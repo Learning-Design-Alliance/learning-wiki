@@ -1,0 +1,49 @@
+{
+ "wiki_dois": 20698,
+ "open_copies": {
+  "failed_ids": 141,
+  "failed_with_doi": 125,
+  "in_openalex": 122,
+  "with_pdf_url": 22,
+  "with_any_oa": 40,
+  "seconds": 1
+ },
+ "backward": {
+  "seeds_sampled": 300,
+  "seeds_with_refs_openalex": 288,
+  "seeds_with_refs_crossref": 256,
+  "mean_refs_openalex": 57.4,
+  "mean_doi_refs_crossref": 45.4,
+  "cocited_not_in_wiki_openalex": 709,
+  "cocited_not_in_wiki_crossref": 485,
+  "overlap": 482,
+  "seconds": 154
+ },
+ "forward": {
+  "load_bearing_studies": 100,
+  "in_openalex": 96,
+  "citing_works_since": 2023,
+  "citing_articles_seen": 11664,
+  "new_syntheses_or_trials": 192,
+  "note": "first 200 citing articles per study (one page)",
+  "seconds": 7
+ },
+ "retracted": {
+  "dois": 20698,
+  "in_openalex": 20449,
+  "lookup_errors": 0,
+  "flagged": 6,
+  "flagged_already_recorded": 3,
+  "recorded_not_flagged": [
+   "10.1007/s10648-019-09490-4",
+   "10.1007/s11423-025-10511-z",
+   "10.1038/s41467-020-19723-8",
+   "10.1155/2022/6808648",
+   "10.1155/2022/8163546",
+   "10.1155/2022/9505764",
+   "10.1371/journal.pone.0219468",
+   "10.3389/fpubh.2020.431835"
+  ],
+  "seconds": 16
+ }
+}

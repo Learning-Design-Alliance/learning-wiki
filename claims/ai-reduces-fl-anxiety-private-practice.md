@@ -118,6 +118,6 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 - [Collaboration and private speech fostered a supportive classroom climate](sct-tblt-classroom-climate.md) — related
 - Students perceive discussion boards as lowering anxiety about expressing opinions in a second language — related
 - Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
-- [Students' lack of confidence in problem-solving skills reduces active participation in PBL](student-confidence-problem-solving-pbl-participation.md) — related
+- Students' lack of confidence in problem-solving skills reduces active participation in PBL — related
 - [English anxiety is negatively related to self-efficacy](english-anxiety-negatively-related-to-self-efficacy.md) — related
 - [A review of 220 articles on personalized language learning identifies seven AI-supported benefits, including multimodal feedback, chatbot speaking practice, and real-time personalized feedback](seven-ai-benefits-personalized-language-learning.md) — related

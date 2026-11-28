@@ -65,7 +65,7 @@ Pre-implementation survey of the same twenty lecturers using 5-point Likert-scal
 
 ## Related Claims
 - [After deploying StudyBuddy, lecturers reported notable improvements in confidence for supporting critical thinking with digital content and in capacity to provide personalised feedback.](lecturer-ai-confidence-gains-post-deployment.md) — related
-- [Nurse educators report high workload and insufficient time as barriers to PBL implementation](nurse-educator-workload-time-barrier-pbl.md) — related
+- Nurse educators report high workload and insufficient time as barriers to PBL implementation — related
 - [Institutional support and opportunities to teach were identified as key facilitators, while time constraints were the primary barrier to sustained skill application](facilitators-and-barriers-to-sustained-teaching-skills.md) — related
 - [Educators see AI as having potential to increase capacity for high-quality formative assessment, which is an operational challenge at scale](ai-formative-assessment-capacity-demand.md) — related
 - [Resource limitations, technical hurdles and time constraints were the primary reported barriers to implementing paediatric SBE](sbe-implementation-barriers-cost-faculty-maintenance.md) — related

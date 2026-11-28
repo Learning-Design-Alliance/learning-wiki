@@ -17,7 +17,7 @@ sources:
 # Prepare standardized PBL cases ahead of time and store them in a PBL case bank
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 To address ambiguous case scenarios and inconsistent delivery, the article recommends building a reserve of standardized cases. Its conclusions state that "Standardized PBL cases should be prepared ahead and stored in the PBL case bank to ensure a continuous supply of varied cases for effective PBL facilitation." The discussion adds that standardized cases with clearly defined objectives and scopes ensure consistency and reduce student workload by eliminating confusion about preparation materials.
@@ -39,7 +39,6 @@ To address ambiguous case scenarios and inconsistent delivery, the article recom
 ## Claims
 
 - [Case scenario-related barriers — ambiguous cases, equal time allocation across cases, and poor alignment of PBL cases with class lectures — hinder PBL implementation](../claims/dbu-pbl-case-related-barriers.md) [+W]
-- [Cases lack clear objectives and standardized delivery, and some essential topics have no listed cases](../claims/pbl-case-clarity-and-standardization-challenges.md) [+W]
 
 ## Related Strategies
 

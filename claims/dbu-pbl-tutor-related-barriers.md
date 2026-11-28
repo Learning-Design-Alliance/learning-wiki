@@ -49,9 +49,9 @@ Interviews with tutors and academic leaders in the qualitative study found that 
 ## Related Claims
 - [Assessment-related barriers — subjective tutor judgment instead of the assessment checklist and one-time end-of-module spot evaluation — create dissatisfaction among PBL students](dbu-pbl-assessment-related-barriers.md) — related
 - [Student-related barriers including resistance to PBL, work overload, dominance by a few students, high expectations of tutors, and insufficient communication skills hinder PBL implementation at Debre Berhan University medical school](dbu-pbl-student-related-barriers.md) — related
-- [Nurse educators report high workload and insufficient time as barriers to PBL implementation](nurse-educator-workload-time-barrier-pbl.md) — related
+- Nurse educators report high workload and insufficient time as barriers to PBL implementation — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
-- [Poor educator knowledge, unfavorable attitudes, and lack of careful planning impede PBL](educator-knowledge-attitude-planning-barriers-pbl.md) — related
+- Poor educator knowledge, unfavorable attitudes, and lack of careful planning impede PBL — related
 - [Perceived barriers to change shift over time: lack of resources dominates at 4 months but at 12–18 months resistance from peers and lack of senior support dominate](safe-ob-barriers-catalysts-shift-over-time.md) — related
 - [Qualitatively, students rate facilitative tutoring positively while non-facilitative tutoring fosters student autonomy that increases with PBL experience](qualitative-tutor-style-autonomy-and-uncertainty.md) — related
 - [Institutional barriers — inadequate training in innovative pedagogies, high course loads, resistance to change, and lacking resources — impede pedagogical modeling in Ghanaian teacher education](institutional-barriers-pedagogical-modeling-ghana.md) — a broader claim this one bears on

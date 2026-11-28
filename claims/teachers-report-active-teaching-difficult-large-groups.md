@@ -45,5 +45,5 @@ Thematic analysis of opening focus groups across nine TTS-EP courses (128 Univer
 
 
 ## Related Claims
-- [Missing facilities, infrastructure, and large class sizes impede PBL delivery](infrastructure-and-class-size-barriers-pbl-ethiopia.md) — possibly the same claim (merge candidate)
+- Missing facilities, infrastructure, and large class sizes impede PBL delivery — possibly the same claim (merge candidate)
 - [Faculty report spending significantly more time on lecture than any other classroom practice in their largest courses, though average lecture time is below 50%.](lecture-dominates-classroom-time.md) — related

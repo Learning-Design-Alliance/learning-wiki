@@ -8,16 +8,16 @@ This wiki is written by language models, from published research, and checked by
 
 | | |
 |---|---|
-| Claims | 85,773, from 20,961 sources |
+| Claims | 85,765, from 20,961 sources |
 | Reviewed by a person | 0 |
 | Every evidence entry compared with its source by the faithfulness judge | 8,412 claims (10%) |
-| Claims citing at least one DOI | 78,710 claims (92%) |
+| Claims citing at least one DOI | 78,702 claims (92%) |
 | Sources whose citations went through the Crossref identity gate | 20,131 of 20,961 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
 | Cited DOIs checked for retraction | 6,793 of 6,793 (2026-10-25) |
-| Retracted sources found and acted on | 11 |
-| Claims past their recheck year (fast-ageing kinds only) | 7,532 of 17,035 with one |
-| Claims removed by a check, all time | 14,744 |
+| Retracted sources found and acted on | 13 |
+| Claims past their recheck year (fast-ageing kinds only) | 7,532 of 17,034 with one |
+| Claims removed by a check, all time | 14,752 |
 
 ## The checks, in the order a claim meets them
 
@@ -51,7 +51,7 @@ A claim whose evidence has no DOI after a Crossref and DataCite search is remove
 
 **Cannot catch.** Whether the DOI'd source is any good.
 
-**Coverage.** 78,710 of 85,773 claims (92%) cite a DOI; 7,434 claims removed for having none.
+**Coverage.** 78,702 of 85,765 claims (92%) cite a DOI; 7,434 claims removed for having none.
 
 ### 5. Faithfulness to the source
 
@@ -67,7 +67,7 @@ Added 2026-10-25, after an audit of AI-in-education meta-analyses found that a s
 
 **Cannot catch.** Invented references that carry no DOI and no anachronism; errors that leave the arithmetic consistent; a source whose text was not available (abstract only).
 
-**Coverage.** 6,251 of 7,135 sources read (2026-10-25): 43 with a finding, 4 high severity. Reference DOIs: 6,519 DOIs from 610 AI-era sources resolved; 202 sources have one that does not resolve or names another work, listed for a person but not acted on automatically, because text extracted from a PDF breaks DOIs across lines and most of these are layout, not invention. 28 findings decided: 9 confirmed and acted on, 19 false alarms. 11 retracted sources found; of 6,793 DOIs the wiki cites, 0 were registered at neither Crossref nor DataCite when last checked (2026-10-25).
+**Coverage.** 6,251 of 7,135 sources read (2026-10-25): 43 with a finding, 4 high severity. Reference DOIs: 6,519 DOIs from 610 AI-era sources resolved; 202 sources have one that does not resolve or names another work, listed for a person but not acted on automatically, because text extracted from a PDF breaks DOIs across lines and most of these are layout, not invention. 30 findings decided: 11 confirmed and acted on, 19 false alarms. 13 retracted sources found; of 6,793 DOIs the wiki cites, 0 were registered at neither Crossref nor DataCite when last checked (2026-10-25).
 
 ### 7. Does the study measure what the claim says?
 
@@ -83,7 +83,7 @@ Each evidence entry carries a design tier (`q1`–`q4`), an impact code (`i0`–
 
 **Cannot catch.** Whether a study's conclusion is true. The codes describe how a study was done, not whether it was right.
 
-**Coverage.** 101,826 evidence entries; 12,176 rest on a printed effect size and 89,682 report none (`i?`); 95,568 carry a rigour rating.
+**Coverage.** 101,815 evidence entries; 12,176 rest on a printed effect size and 89,671 report none (`i?`); 95,557 carry a rigour rating.
 
 ### 9. Duplicates and merges
 
@@ -99,7 +99,7 @@ Each claim states the year of its newest study and when its sources were last ch
 
 **Cannot catch.** A finding superseded by newer research the wiki has not ingested.
 
-**Coverage.** 17,035 claims carry a recheck year; 7,532 are past it.
+**Coverage.** 17,034 claims carry a recheck year; 7,532 are past it.
 
 ### 11. Structure
 
@@ -121,7 +121,7 @@ Removals are logged with their reason in `eval/removed/pages.ndjson`; git histor
 | Source cannot be believed (impossible statistics, invented references, retraction) | 29 |
 | Citation chase: a retracted article or off-topic methods literature | 83 |
 | Misfiled or thin page folded or dropped | 245 |
-| Other (see eval/removed/pages.ndjson) | 2,954 |
+| Other (see eval/removed/pages.ndjson) | 2,962 |
 
 ## What no check here does
 
