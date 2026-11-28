@@ -52,4 +52,4 @@ ANOVA table row from the quasi-experiment (N = 210): the Model * Learning Style 
 - [Kinesthetic learners have higher emotional intelligence than auditory learners (8.35% higher) and read learners (6.11% higher)](kinesthetic-higher-emotional-intelligence-than-auditory-read.md) — related
 - [Learning style (auditory, read, kinesthetic) has a statistically significant effect on elementary students' emotional intelligence](learning-style-significant-effect-emotional-intelligence.md) — related
 - [No significant interaction between learning mode and learning style on gain scores, while the learning-mode main effect was significant](no-mode-by-style-interaction-vr-gains.md) — possibly the same claim (merge candidate)
-- [Teaching model and cognitive style interact significantly in their effect on science achievement](teaching-model-cognitive-style-interaction.md) — related
+- Teaching model and cognitive style interact significantly in their effect on science achievement — related

@@ -45,6 +45,6 @@ Mann Whitney U comparison of posttest creativity scores between the 18-student e
 
 
 ## Related Claims
-- [Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's](razalas-within-between-posttest-differences.md) — related
+- Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's — related
 - [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
 - [A 10-week Enriched Creative Activities Program supported with the Aytürk Technique produced a significant pretest-to-posttest increase in creativity scores of fourth-grade experimental-group students](ayturk-program-pretest-posttest-creativity-gain.md) — related

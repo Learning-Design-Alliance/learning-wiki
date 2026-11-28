@@ -45,6 +45,6 @@ Implementation analysis reported by the AIR evaluation team over the first two y
 
 
 ## Related Claims
-- [ATC was implemented with fidelity in four of five program components in both implementation years, with little cross-site variation](atc-fidelity-four-of-five-components.md) — related
+- ATC was implemented with fidelity in four of five program components in both implementation years, with little cross-site variation — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [Most ERWC teachers completed required professional learning (82-99 percent), but only 0-3 percent taught the curriculum with fidelity across the three study years](erwc-high-pd-fidelity-low-curriculum-fidelity.md) — related

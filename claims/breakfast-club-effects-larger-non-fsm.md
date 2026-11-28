@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: crawford-2016
-    resource: "http://www.isrctn.com/ISRCTN14385822"
-    title: "Crawford, C., Edwards, A., Farquharson, C., Greaves, E., Trevelyan, G., Wallace, E., & White, C. (2016). Magic Breakfast: Evaluation report and executive summary. Education Endowment Foundation. http://www.isrctn.com/ISRCTN14385822"
+    resource: "https://doi.org/10.1920/re.ifs.2024.0452"
+    title: "Crawford, C., Edwards, A., Farquharson, C., Greaves, E., Trevelyan, G., Wallace, E., & White, C. (2016). Magic Breakfast: Evaluation report and executive summary. Education Endowment Foundation. http://www.isrctn.com/ISRCTN14385822 [doi:10.1920/re.ifs.2024.0452](https://doi.org/10.1920/re.ifs.2024.0452)"
     author: "Crawford, C., Edwards, A., Farquharson, C., Greaves, E., Trevelyan, G., Wallace, E., & White, C."
     q: 4
     i: 1
@@ -33,7 +33,7 @@ sources:
 
 ### Crawford 2016
 
-Crawford, C., Edwards, A., Farquharson, C., Greaves, E., Trevelyan, G., Wallace, E., & White, C. (2016). Magic Breakfast: Evaluation report and executive summary. Education Endowment Foundation. http://www.isrctn.com/ISRCTN14385822
+Crawford, C., Edwards, A., Farquharson, C., Greaves, E., Trevelyan, G., Wallace, E., & White, C. (2016). Magic Breakfast: Evaluation report and executive summary. Education Endowment Foundation. http://www.isrctn.com/ISRCTN14385822 [doi:10.1920/re.ifs.2024.0452](https://doi.org/10.1920/re.ifs.2024.0452)
 
 `q4 · i1` · `causal · r3`
 
@@ -48,11 +48,11 @@ Subgroup results table from the cluster-randomised controlled trial comparing FS
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- [EEF interventions showed a small overall narrowing of the literacy attainment gap in favour of FSM pupils, dependent on Key Stage](eef-literacy-attainment-gap-fsm-narrowing.md) — related
-- [Literacy benefits for FSM pupils were greatest in Key Stage 1 (ES 0.09) and Key Stage 3 (ES 0.08) and smallest in Key Stages 2 and 4](eef-fsm-literacy-key-stage-pattern.md) — related
-- [The TextNow programme showed a differential effect by free school meal eligibility: a small non-significant positive effect for FSM-eligible pupils and a significant negative effect for non-FSM pupils](textnow-fsm-differential-effect.md) — related
-- [FSM-eligible pupils made around five additional months' progress under TDTS (effect size +0.38), though this finding has lower security](tdts-fsm-pupils-five-months-progress.md) — related
+- EEF interventions showed a small overall narrowing of the literacy attainment gap in favour of FSM pupils, dependent on Key Stage — related
+- Literacy benefits for FSM pupils were greatest in Key Stage 1 (ES 0.09) and Key Stage 3 (ES 0.08) and smallest in Key Stages 2 and 4 — related
+- The TextNow programme showed a differential effect by free school meal eligibility: a small non-significant positive effect for FSM-eligible pupils and a significant negative effect for non-FSM pupils — related
+- FSM-eligible pupils made around five additional months' progress under TDTS (effect size +0.38), though this finding has lower security — related
 - [Breakfast club provision showed no evidence of an impact on the body mass index of Year 6 students](breakfast-club-no-bmi-impact.md) — related
 - [Providing schools with support to run a free universal before-school breakfast club raised Year 2 (KS1) attainment by around two months' additional progress in maths, reading and writing](ks1-attainment-gains-breakfast-club.md) — related
 - [For Year 6 pupils, breakfast club provision produced around two months' additional progress on writing and English measures, while effects on KS2 reading and maths were positive but could have occurred by chance](ks2-writing-english-gains-breakfast-club.md) — related
-- [Both ABRA and the non-ICT intervention showed larger effects for pupils eligible for free school meals, equivalent to five months' progress](abra-fsm-subgroup-five-months-progress.md) — related
+- Both ABRA and the non-ICT intervention showed larger effects for pupils eligible for free school meals, equivalent to five months' progress — related

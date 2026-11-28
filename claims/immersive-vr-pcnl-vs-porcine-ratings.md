@@ -52,4 +52,4 @@ A study comparing a porcine tissue simulator, the PercMentor VR simulator and th
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — reports the opposite
 - [Novice trainees completing a structured VR simulation curriculum achieved significantly higher total GOALS scores than controls in a porcine cholecystectomy post-test](structured-vrst-curriculum-higher-goals-total.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — a broader claim this one bears on
-- [No significant difference was found between the traditional-method control group and the VRS experimental group on any of five phlebotomy performance metrics measured on actual patients](no-significant-difference-traditional-vs-vrs-phlebotomy-metrics.md) — related
+- No significant difference was found between the traditional-method control group and the VRS experimental group on any of five phlebotomy performance metrics measured on actual patients — related

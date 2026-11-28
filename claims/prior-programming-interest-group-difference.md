@@ -46,4 +46,4 @@ Paper questionnaire on a Likert scale from 1 (total disagreement) to 5 (total ag
 
 
 ## Related Claims
-- [The experimental and control groups did not differ significantly in programming knowledge at pretest](pretest-equivalence-programming-groups.md) — related
+- The experimental and control groups did not differ significantly in programming knowledge at pretest — related

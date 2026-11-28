@@ -52,7 +52,7 @@ In the final longitudinal path model, counting and number knowledge at t2 predic
 
 - [Early language and executive skills at age 3–4 predict preschool counting and number knowledge, which mediate their influence on later arithmetic](language-executive-mediate-arithmetic-via-number-skills.md) — related
 - [Phonological awareness at age 4–5 does not predict later arithmetic skills despite being predicted by early oral language](phonological-awareness-not-arithmetic-predictor.md) — related
-- [Procedural and conceptual counting knowledge each predict kindergarten arithmetic, together explaining about 25% of variance](procedural-conceptual-counting-predict-kindergarten-arithmetic.md) — related
+- Procedural and conceptual counting knowledge each predict kindergarten arithmetic, together explaining about 25% of variance — related
 - [Children at family-risk of dyslexia perform more poorly than typically developing controls on the cognitive foundations of arithmetic and on arithmetic itself](family-risk-dyslexia-poorer-arithmetic-foundations.md) — related
 - [The same cognitive processes account for variability in arithmetic skills in children at family-risk of dyslexia and typically developing controls](same-cognitive-processes-arithmetic-fr-td.md) — related
 - [Kindergarten phonological awareness explains about 34% of the variance in basic numerical skills (QNC Level I) one year later](phonological-awareness-predicts-qnc-level-i.md) — related

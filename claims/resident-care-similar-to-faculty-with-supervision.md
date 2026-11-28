@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: van-der-leeuw-renée-m-2012
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3391170/"
-    title: "van der Leeuw Renée M, Lombarts Kiki MJMH, Arah Onyebuchi A, Heineman Maas Jan. (2012). A systematic review of the effects of residency training on patient outcomes. BMC Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3391170/"
+    resource: "https://doi.org/10.1186/1741-7015-10-65"
+    title: "van der Leeuw Renée M, Lombarts Kiki MJMH, Arah Onyebuchi A, Heineman Maas Jan. (2012). A systematic review of the effects of residency training on patient outcomes. BMC Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3391170/ [doi:10.1186/1741-7015-10-65](https://doi.org/10.1186/1741-7015-10-65)"
     author: van der Leeuw Renée M, Lombarts Kiki MJMH, Arah Onyebuchi A, Heineman Maas Jan
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### van der Leeuw Renée M 2012
 
-van der Leeuw Renée M, Lombarts Kiki MJMH, Arah Onyebuchi A, Heineman Maas Jan. (2012). A systematic review of the effects of residency training on patient outcomes. BMC Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3391170/
+van der Leeuw Renée M, Lombarts Kiki MJMH, Arah Onyebuchi A, Heineman Maas Jan. (2012). A systematic review of the effects of residency training on patient outcomes. BMC Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3391170/ [doi:10.1186/1741-7015-10-65](https://doi.org/10.1186/1741-7015-10-65)
 
 `q2 · i?` · `review · r3`
 

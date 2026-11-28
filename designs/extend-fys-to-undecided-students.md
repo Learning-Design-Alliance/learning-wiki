@@ -17,7 +17,7 @@ sources:
 # Extending the first-year seminar to all undecided students to improve first-term GPA and good standing
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends extending the FYS intervention to all undecided students on the subject campus, given that the seminar's content focused on career and major exploration along with academic skill-building activities and produced significant first-term GPA and good-standing gains. The authors state that "the FYS intervention could be extended to all undecided students on the subject campus with the intention of positively effecting GPA and good standing in the first term."
@@ -41,8 +41,6 @@ The article recommends extending the FYS intervention to all undecided students 
 - Improved first-term GPA and good academic standing
 
 ### Claims
-- [Fys Higher Fall To Spring Gpa Undecided](../claims/fys-higher-fall-to-spring-gpa-undecided.md) [+M]
-- [Fys And Fys Lc Higher Good Standing Fall To Spring](../claims/fys-and-fys-lc-higher-good-standing-fall-to-spring.md) [+M]
 
 ## Related Designs
 - 

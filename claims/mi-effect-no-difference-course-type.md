@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: eyüp-yurt-seyat-polat-2015
-    resource: "https://eric.ed.gov/?id=EJ1105368"
-    title: "Eyüp Yurt & Seyat Polat. (2015). The Effectiveness of Multiple Intelligence Applications on Academic Achievement: A Meta-Analysis. Journal of Social Studies Education Research 6(1), 84-122. https://eric.ed.gov/?id=EJ1105368"
+    resource: "https://doi.org/10.17499/jsser.75161"
+    title: "Eyüp Yurt & Seyat Polat. (2015). The Effectiveness of Multiple Intelligence Applications on Academic Achievement: A Meta-Analysis. Journal of Social Studies Education Research 6(1), 84-122. https://eric.ed.gov/?id=EJ1105368 [doi:10.17499/jsser.75161](https://doi.org/10.17499/jsser.75161)"
     author: "Eyüp Yurt & Seyat Polat"
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Eyüp Yurt & Seyat Polat 2015
 
-Eyüp Yurt & Seyat Polat. (2015). The Effectiveness of Multiple Intelligence Applications on Academic Achievement: A Meta-Analysis. Journal of Social Studies Education Research 6(1), 84-122. https://eric.ed.gov/?id=EJ1105368
+Eyüp Yurt & Seyat Polat. (2015). The Effectiveness of Multiple Intelligence Applications on Academic Achievement: A Meta-Analysis. Journal of Social Studies Education Research 6(1), 84-122. https://eric.ed.gov/?id=EJ1105368 [doi:10.17499/jsser.75161](https://doi.org/10.17499/jsser.75161)
 
 `q3 · i?` · `quant-synthesis · r3`
 
@@ -48,5 +48,5 @@ Sub-group moderator analysis across courses grouped as Biology, Religious Educat
 - [The effect of computer-based teaching on academic success does not differ significantly by type of course, though social studies showed the largest effect size (1.54) and mathematics the lowest (1.06)](cbt-effect-no-difference-by-course-type.md) — related
 - [The effect of learning-styles-tailored instruction on academic achievement does not differ significantly by course type](achievement-effect-independent-of-course-type.md) — related
 - The effect of multiple intelligence practices does not differ significantly by type of study (article, master's thesis, doctoral thesis) — related
-- [Effect sizes differ significantly by course, with the highest effects in science learning, English, and computer courses and the lowest in religion.](moderator-course-effect.md) — reports the opposite
+- Effect sizes differ significantly by course, with the highest effects in science learning, English, and computer courses and the lowest in religion. — reports the opposite
 - [Effect of MIT-based instruction does not differ significantly by course type, though foreign-language courses show the largest point estimate (d = 1.958)](mit-effect-homogeneous-course-type.md) — related

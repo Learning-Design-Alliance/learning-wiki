@@ -106,7 +106,7 @@ Youth focus group accounts in Section II.C; one student said breath to focus hel
 - [Teachers promoted inclusive classroom environments by organizing time and space and fostering peer inclusion](inclusive-environment-time-space-peer-inclusion.md) — related
 - [Qualitative studies depict teachers as emotional socialisers whose modelling, warmth, and structure are perceived to foster students' SEC and classroom engagement](qualitative-teacher-emotional-socialiser-perceptions.md) — related
 - [Classroom-level teacher structure is linked with students' behavioral, cognitive and emotional engagement in language classes](classroom-structure-linked-three-engagement-components.md) — related
-- [Homeschooling supports learning through one-to-one support, safe environments, and special-needs accommodation](homeschooling-three-learning-dimensions.md) — related
+- Homeschooling supports learning through one-to-one support, safe environments, and special-needs accommodation — related
 - [The near-peer structure of the track was perceived to create a psychologically safe learning environment that facilitated peer teaching.](pedagogical-internship-track-near-peer-safety.md) — related
 - [Teacher empathy reduces student stress and contributes to safe learning environments and engagement](teacher-empathy-stress-engagement-safety.md) — related
 - [Near-peers' high social congruence has ambiguous effects: it enables a safe climate but makes leading discussions and sustaining productive tension harder](ambiguous-effects-of-social-congruence-in-npt.md) — related

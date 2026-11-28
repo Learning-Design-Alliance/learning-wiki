@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: shaffer-2015
-    resource: "https://www.youtube.com/watch?v=gK5I_68g0X8"
-    title: "Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8"
+    resource: "https://doi.org/10.46504/10201507sh"
+    title: "Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8 [doi:10.46504/10201507sh](https://doi.org/10.46504/10201507sh)"
     author: "Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Shaffer 2015
 
-Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8
+Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8 [doi:10.46504/10201507sh](https://doi.org/10.46504/10201507sh)
 
 `q2 · i?` · `causal · r1`
 
@@ -46,7 +46,7 @@ Descriptive statistics tracked exam and overall course grades and retention for 
 
 
 ## Related Claims
-- [Fall-to-spring and fall-to-fall retention rates did not differ significantly between intervention and control undecided students](no-significant-retention-difference-interventions.md) — related
-- [Undecided FTIC students in both the FYS and FYS/LC interventions had significantly higher fall-to-spring rates of good academic standing than control students](fys-and-fys-lc-higher-good-standing-fall-to-spring.md) — related
-- [Statistically significant GPA and good-standing advantages for intervention groups disappeared by fall-to-fall measurement](significant-gains-vanish-fall-to-fall.md) — related
-- [Undecided FTIC students in an FYS/learning-community intervention achieved significantly higher fall-to-spring GPA than control students](fys-lc-higher-fall-to-spring-gpa-undecided.md) — related
+- Fall-to-spring and fall-to-fall retention rates did not differ significantly between intervention and control undecided students — related
+- Undecided FTIC students in both the FYS and FYS/LC interventions had significantly higher fall-to-spring rates of good academic standing than control students — related
+- Statistically significant GPA and good-standing advantages for intervention groups disappeared by fall-to-fall measurement — related
+- Undecided FTIC students in an FYS/learning-community intervention achieved significantly higher fall-to-spring GPA than control students — related

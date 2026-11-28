@@ -49,5 +49,5 @@ Sex comparison of medians and errors across all grades in the four fundamentals,
 
 ## Related Claims
 - [Starch's arithmetic scale shows decided grade-to-grade overlap: about 33% of any grade reach or exceed the median of the grade above, with a strong sex difference favoring boys](starch-arithmetic-scale-overlap-sex-difference.md) — reports the opposite
-- [Measured by arithmetic mean or refined median, the Point Scale sex difference is slight relative to its probable error](mean-median-sex-difference-slight-versus-pe.md) — related
-- [Boys are more likely than girls to rank at both the top and the bottom of the grade scale, supporting greater variability of excellence among boys](sex-variability-in-excellence-1912.md) — related
+- Measured by arithmetic mean or refined median, the Point Scale sex difference is slight relative to its probable error — related
+- Boys are more likely than girls to rank at both the top and the bottom of the grade scale, supporting greater variability of excellence among boys — related

@@ -17,7 +17,7 @@ sources:
 # Use an e-learning strategy of mails and software to build English competency in working in-service teachers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's e-learning strategy is defined operationally as "using mails and software" and was executed through a five-step procedure: pre-test both groups to identify problems in the conventional method, prepare the e-learning strategy, treat, and administer the post-test. Because e-learning's flexibility lets working teachers study at convenient times without dramatically altering their schedules, the author recommends it for earning learners and suggests extending it to primary and higher-secondary teachers, other subjects, adult education, other distance teacher-education programmes, and Diploma in Teacher Education.
@@ -39,9 +39,6 @@ The article's e-learning strategy is defined operationally as "using mails and s
 
 ## Claims
 
-- [Control-group teachers showed no significant pre-test to post-test achievement change under conventional methods](../claims/control-group-no-significant-prepost-change-english.md) [+W]
-- [E-learning strategy produced higher post-test achievement in English than conventional methods among low-scoring in-service B.Ed distance teachers](../claims/elearning-strategy-more-effective-english-inservice-bed.md) [+W]
-- [Post-test performance differed sharply between groups, with the experimental group scoring 80% and the control group 20%](../claims/posttest-80-versus-20-percent-groups.md) [+W]
 
 ## Related Strategies
 - 

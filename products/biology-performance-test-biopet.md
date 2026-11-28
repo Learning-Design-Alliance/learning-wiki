@@ -13,7 +13,7 @@ generated:
 # Biology Performance Test (BIOPET)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 30-item, five-option multiple-choice biology achievement test developed by the study authors for SSS I students, aligned to a table of specifications spanning six cognitive-domain levels and used as pre- and post-test.
@@ -23,7 +23,6 @@ A 30-item, five-option multiple-choice biology achievement test developed by the
 - **Biology Performance Test (BIOPET), a 30-item multiple-choice achievement test**: BIOPET was the study's test instrument, "a 30 item multiple-choice objective test with five options each" drawn from past WAEC Senior Secondary Certificate Examination biology paper II questions. Its content was based on a table of specification covering the six levels of the cognitive domain of learning. It served as both pre-test and, rearranged, as post-test for all three groups. (Mudasiru Olalere YUSUF et al. (2010))
 
 ### Claims
-- [Secondary students exposed to CAI in either individualised or cooperative settings outperformed students taught biology by conventional classroom instruction](../claims/cai-beats-conventional-biology-nigeria.md) [+M]
 
 ## Related Products and Programmes
 

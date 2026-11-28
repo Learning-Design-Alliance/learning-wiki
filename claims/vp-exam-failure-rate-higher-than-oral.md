@@ -50,4 +50,4 @@ Descriptive failure counts from the five-year cohort of 586 students taking both
 - [VP exam grades correlate only minimally with bedside oral exam grades (r = 0.101), suggesting the two modalities assess different skills](vp-oral-exam-grade-correlation-minimal.md) — related
 - [Breast cancer CCASP: mean module-test pass of 79.3% and certification exam pass of 83%, with 7% failing](ccasp-breast-program-exam-outcomes.md) — related
 - [Pass/Fail exams in undergraduate medical education show a higher fail rate than Tiered grade exams (3.3% vs 2.0%)](pass-fail-higher-fail-rate-than-tiered-grades.md) — related
-- [Students who failed the question-and-answer oral exam had higher FLCA than those who passed](flca-higher-failed-oral-qa.md) — related
+- Students who failed the question-and-answer oral exam had higher FLCA than those who passed — related

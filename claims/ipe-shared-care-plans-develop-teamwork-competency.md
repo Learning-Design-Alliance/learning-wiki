@@ -67,7 +67,7 @@ Same focus-group data, teamwork domain; the authors note the team acquired bette
 - [The curricular internship period is perceived as an opportune time for effective interprofessional integration of health courses](internship-period-opportune-for-ipe-integration.md) — related
 - [Collaborative practice with other professions develops students' values/ethics competency of mutual respect and shared values](ipe-develops-values-ethics-competency.md) — related
 - [Undergraduate health students initially experience discomfort in multiprofessional IPE teams, which diminishes over the integrated internship experience](ipe-initial-discomfort-diminishes-over-integration-module.md) — related
-- [Intervention reasoning requires collaborative and interprofessional activities in addition to cognitive processes](intervention-reasoning-collaborative-activities.md) — a broader claim this one bears on
+- Intervention reasoning requires collaborative and interprofessional activities in addition to cognitive processes — a broader claim this one bears on
 - [A three-round Delphi panel of 30 Korean experts derived six core shared competencies for physician–nurse collaboration in primary care, all meeting consensus criteria](delphi-six-shared-competencies-primary-care.md) — related
 - [In a theory-guided in-situ simulation programme, an interprofessional primary care team progressed through the expansive learning cycle from questioning current practice to consolidating new practices](simlab-expansive-learning-cycle-progression.md) — related
 - [Mixed interprofessional group training promoted mutual respect, understanding of roles, and appreciation of teamwork among ED participants](interprofessional-mixed-groups-mutual-respect-consent-training.md) — related

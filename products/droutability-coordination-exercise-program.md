@@ -13,7 +13,7 @@ generated:
 # Droutability coordination exercise program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A school-based physical-activity programme developed by Tatsuo Yasumitsu that uses cross plates and colored, numbered disks to train elementary students' agility, orientation, and reaction speed.
@@ -23,7 +23,6 @@ A school-based physical-activity programme developed by Tatsuo Yasumitsu that us
 - **Droutability coordination exercise program with cross plates and colored numbered disks**: The Droutability coordination exercise program, developed by Yasumitsu (2007), uses cross plates (24 cm × 24 cm) and colored disks 15 cm in diameter placed on half of a gymnasium floor. Students in two subgroups alternate 30-second activity bouts: they step quickly over a cross plate, then respond to a command such as a color or number by running to the matching disk, touching it with a foot, and returning to resume stepping. The experimental group completed "four sets of 30-second intervention activity in each intervention recess". (Tatsuo Yasumitsu et al. (2012))
 
 ### Claims
-- [A short-time coordination exercise program held during school recess improves agility in elementary school students](../claims/recess-coordination-program-improves-agility.md) [+M]
 
 ## Related Products and Programmes
 -

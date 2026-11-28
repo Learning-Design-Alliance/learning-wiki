@@ -17,7 +17,7 @@ sources:
 # State-level continuous improvement using longitudinal data, common placement benchmarks, innovation incentives, and barrier removal to identify effective developmental education practices
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that states establish data systems tracking student progression milestones through developmental education, adopt college-readiness assessment policies with comparable start points such as placement assessment scores to enable "apples to apples" comparisons and benchmarking, and provide incentives and supports for leaders, practitioners, researchers, and policymakers to analyze outcomes data in ongoing continuous improvement. States should also bring practitioners, researchers, and policymakers together regularly to share outcomes data and best practices.
@@ -38,9 +38,7 @@ The article recommends that states establish data systems tracking student progr
 
 ## Claims
 
-- [Experimental and quasiexperimental evidence on developmental education is mixed, with studies reporting moderately positive, little to no, and negative impacts](../claims/experimental-evidence-developmental-education-mixed.md) [+W]
 - [Regression-discontinuity studies of developmental education apply only near the placement cut score and aggregate across institutions, risking false negatives about effective local practices](../claims/rd-studies-cut-score-aggregation-false-negatives.md) [+W]
-- [Experimental research on developmental education is in extreme shortage, with the Kingsborough learning communities random assignment study the most well-known example](../claims/shortage-of-experimental-research-developmental-education.md) [+W]
 
 ## Related Strategies
 - 

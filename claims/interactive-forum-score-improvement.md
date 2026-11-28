@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: kyriakoulis-konstantinos-2016
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
-    title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
+    resource: "https://doi.org/10.3352/jeehp.2016.13.34"
+    title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/ [doi:10.3352/jeehp.2016.13.34](https://doi.org/10.3352/jeehp.2016.13.34)"
     author: Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kyriakoulis Konstantinos 2016
 
-Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/
+Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/ [doi:10.3352/jeehp.2016.13.34](https://doi.org/10.3352/jeehp.2016.13.34)
 
 `q3 · i?` · `review · r2`
 
@@ -47,7 +47,7 @@ Pre-post evaluation of an interactive forum organized in six 120-minute sessions
 ## Related Claims
 - [A three-session EBM and critical appraisal course produced a highly statistically significant overall pre-post score difference (Z-score=-3.398, P=0.001) among medical students](three-session-course-significant-pre-post-difference.md) — related
 - [An online EBM course integrated with clinical clerkships significantly improved question development, sources of evidence, and search strategies scores among medical students](online-ebm-course-domain-gains.md) — related
-- [Duration of an average PLL session (50–180 minutes) did not significantly moderate the effect on cognitive achievement; the descriptive 60-versus-120-minute advantage did not generalise across durations](session-duration-nonsignificant-moderator.md) — related
+- Duration of an average PLL session (50–180 minutes) did not significantly moderate the effect on cognitive achievement; the descriptive 60-versus-120-minute advantage did not generalise across durations — related
 - [A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — related
 - [An elective EBM course for pharmacy students improved pre-post course scores from 8.6/15 to 13.7/15, with preceptors and students reporting improved literature critique and interpretation confidence](pharmacy-elective-course-gains-and-preceptor-views.md) — related
 - [Dosage of SM interventions varied extensively, with median session length 45 minutes, six sessions, across twelve weeks](sm-intervention-dosage-variability.md) — related

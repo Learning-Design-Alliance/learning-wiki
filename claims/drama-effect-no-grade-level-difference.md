@@ -45,7 +45,7 @@ Moderator analysis across 12 studies with 4th graders, 10 with 5th, 6 with 6th, 
 
 
 ## Related Claims
-- [Effect size of creative drama on Social Studies achievement varies by grade level, largest at 8th grade (d = 2.733) and lowest at 4th grade (d = 0.709)](creative-drama-effect-varies-by-grade-level.md) — reports the opposite
+- Effect size of creative drama on Social Studies achievement varies by grade level, largest at 8th grade (d = 2.733) and lowest at 4th grade (d = 0.709) — reports the opposite
 - [The effect sizes of drama-based social studies instruction are highly heterogeneous across studies](drama-social-studies-effect-sizes-heterogeneous.md) — related
 - [The effect of drama on social studies achievement does not differ significantly by sample size, though effect sizes decrease slightly as sample size increases](drama-effect-no-sample-size-difference.md) — related
 - [Effectiveness of educational materials does not differ significantly across educational levels (primary, secondary, university)](material-effect-no-difference-education-level.md) — related

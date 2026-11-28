@@ -17,7 +17,7 @@ sources:
 # Use a one-day multimodal simulation workshop combining lectures, manikins, virtual simulation and a 3D-printed model to train basic bronchoscopy to multidisciplinary teams
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 2 studies (1 causal, 1 review), `q3` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 The article describes a workshop combining "didactic lectures, small group skill stations, virtual bronchoscopy simulations and hands-on training using manikins and a novel, cost-effective, 3D-printed airway model". The design was based on Peyton's four-step teaching approach and Gagne's model of instruction. The authors report this multimodal format produced consistent knowledge gains across professional backgrounds and high satisfaction.
@@ -45,7 +45,6 @@ The article describes a workshop combining "didactic lectures, small group skill
 - [Delegates who stayed for extra practice all successfully navigated the bronchoscope to specified bronchopulmonary segments](../claims/bronchoscopy-workshop-informal-skill-assessment.md) [+W]
 - [Among medical doctors in critical care, average bronchoscopy-knowledge scores rose from pre-test to post-test after a one-day simulation-based workshop, in one uncontrolled pre-post study](../claims/one-day-bronchoscopy-workshop-md-knowledge-gains.md) [+W]
 - [Knowledge of bronchoscopy rose among non-physician critical care staff from pre-test to post-test after a one-day simulation-based workshop in one uncontrolled pre-post study](../claims/one-day-bronchoscopy-workshop-nonmd-knowledge-gains.md) [+W]
-- [In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures](../claims/simulation-crossover-22-percent-increase-critically-unwell.md) [+W]
 
 ## Related Strategies
 

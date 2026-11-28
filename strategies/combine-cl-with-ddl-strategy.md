@@ -17,7 +17,7 @@ sources:
 # Combine CL-based cognitive explanations with DDL concordance work when teaching polysemous spatial prepositions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends integrating corpus linguistics with CL pedagogy rather than using either alone. It argues that "DDL by itself may not be sufficient as a pedagogical approach to effectively teach the senses of spatial prepositions despite the rich context in which learners are exposed to  various uses and can thus learn through discovery", while CL-only instruction on decontextualized sentences would be, in the article's words, a gross injustice to language as a living entity. The combination supplies both motivated semantic explanation and rich authentic context.
@@ -42,8 +42,6 @@ The article recommends integrating corpus linguistics with CL pedagogy rather th
 
 ## Claims
 
-- [Both traditional and DDL-based CL-inspired instruction significantly improved learners' knowledge of the English vertical prepositions over, above, under and below](../claims/both-methods-significantly-improve-vertical-prepositions.md) [+M]
-- [DDL-based CL-inspired instruction led to greater learning gains and better retention of the vertical prepositions than traditional instruction](../claims/ddl-cl-instruction-greater-gains-retention.md) [+M]
 
 ## Related Strategies
 

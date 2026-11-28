@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1999
 sources:
   - id: stavros-demetriadis-1999
-    resource: "https://telearn.hal.science/hal-00197391"
-    title: "Stavros Demetriadis, Athanasios Karoulis, Andreas Pombortsis. (1999). “Graphical” Jogthrough: expert based methodology for user interface evaluation, applied in the case of an educational simulation interface. Computers and Education. https://telearn.hal.science/hal-00197391"
+    resource: "https://doi.org/10.1016/s0360-1315(99)00009-3"
+    title: "Stavros Demetriadis, Athanasios Karoulis, Andreas Pombortsis. (1999). “Graphical” Jogthrough: expert based methodology for user interface evaluation, applied in the case of an educational simulation interface. Computers and Education. https://telearn.hal.science/hal-00197391 [doi:10.1016/s0360-1315(99)00009-3](<https://doi.org/10.1016/s0360-1315(99)00009-3>)"
     author: Stavros Demetriadis, Athanasios Karoulis, Andreas Pombortsis
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Stavros Demetriadis 1999
 
-Stavros Demetriadis, Athanasios Karoulis, Andreas Pombortsis. (1999). “Graphical” Jogthrough: expert based methodology for user interface evaluation, applied in the case of an educational simulation interface. Computers and Education. https://telearn.hal.science/hal-00197391
+Stavros Demetriadis, Athanasios Karoulis, Andreas Pombortsis. (1999). “Graphical” Jogthrough: expert based methodology for user interface evaluation, applied in the case of an educational simulation interface. Computers and Education. https://telearn.hal.science/hal-00197391 [doi:10.1016/s0360-1315(99)00009-3](<https://doi.org/10.1016/s0360-1315(99)00009-3>)
 
 `q2 · i?` · `design · r2`
 

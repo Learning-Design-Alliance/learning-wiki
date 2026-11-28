@@ -47,4 +47,4 @@ Teacher perception questionnaire with 12 questions on the benefits of YouTube fo
 ## Related Claims
 - [Students positively perceived YouTube's usefulness, ease of use, and their attitude toward it for vocabulary learning](student-positive-perceptions-youtube-vocabulary.md) — related
 - [EFL students who watched YouTube clips during reading activities scored significantly higher on a vocabulary post-test than students not exposed to the videos](youtube-vocabulary-posttest-outperformed.md) — related
-- [The literature review reports multiple ways YouTube can support language learning, including listening skills, reading comprehension and learner autonomy](youtube-language-learning-reviewed-benefits.md) — related
+- The literature review reports multiple ways YouTube can support language learning, including listening skills, reading comprehension and learner autonomy — related

@@ -17,7 +17,7 @@ sources:
 # Ten-week multimodal stimulation programme with three one-hour sessions per week
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The intervention programme is a lesson-level design in which Grade 1 learners participate in a variety of activities specially planned to stimulate the pedagogical factors identified in the literature survey. "The programme was presented over a period of ten (10) weeks at a rate of three (3) one hour sessions per week", held from 9:00-10:00 in the morning. Activities developed skills, knowledge and values and involved learners "both in individual and group capacity", while the rest of the school programme continued as usual for both groups.
@@ -39,7 +39,6 @@ The intervention programme is a lesson-level design in which Grade 1 learners pa
 
 ### Claims
 
-- [Animal neuroscience studies show spaced stimulation produces greater long-term potentiation than massed stimulation](../claims/spaced-stimulation-greater-ltp-animal-studies.md) [+W]
 
 ## Related Designs
 - 

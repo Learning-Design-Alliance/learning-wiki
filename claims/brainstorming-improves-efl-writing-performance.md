@@ -45,7 +45,7 @@ Quasi-experimental study of 80 English-major students randomly assigned to exper
 
 
 ## Related Claims
-- [No significant gender difference in post-test writing performance among students taught with brainstorming strategy](brainstorming-writing-no-gender-difference.md) — related
+- No significant gender difference in post-test writing performance among students taught with brainstorming strategy — related
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [Sixth-grade students taught English grammar with the brainstorming method achieved significantly higher post-test scores than students taught with traditional methods](brainstorming-improves-english-grammar-achievement-sixth-grade.md) — related
 - [Sixth-grade EFL students taught through multiple intelligences activities showed a statistically significant pre-test to post-test improvement in essay writing scores](mi-activities-significant-within-group-writing-gain.md) — related
@@ -53,4 +53,4 @@ Quasi-experimental study of 80 English-major students randomly assigned to exper
 - [MSBLP remedial teaching produced significant gain-score differences over traditional teaching in English skills among grade-3 primary students](msblp-significant-gains-over-traditional-english-teaching.md) — related
 - [The process writing approach significantly improved academic writing success among first-year preschool teaching students relative to traditional instruction](process-writing-improves-academic-writing-success.md) — related
 - [Wiki-based instruction improved business writing more than traditional instruction among 60 second-year Business Administration EFL students at one Saudi university](wikis-improve-business-writing-skills-efl.md) — related
-- [Contextual teaching and learning produces higher argumentative writing scores than non-contextual instruction in university students](ctl-improves-argumentative-writing-hasani.md) — related
+- Contextual teaching and learning produces higher argumentative writing scores than non-contextual instruction in university students — related

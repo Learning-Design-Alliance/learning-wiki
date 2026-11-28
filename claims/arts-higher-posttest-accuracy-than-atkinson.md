@@ -46,4 +46,4 @@ Same randomized geography experiment with 50 undergraduates; the article reports
 
 ## Related Claims
 - [ARTS's efficiency advantage over the Atkinson algorithm persists at one-week delayed post-test](arts-efficiency-advantage-persists-delayed-test.md) — related
-- [ARTS yields greater trial-based learning efficiency than Atkinson's (1972) scheduling algorithm in adult geography learning](arts-greater-trial-efficiency-than-atkinson.md) — related
+- ARTS yields greater trial-based learning efficiency than Atkinson's (1972) scheduling algorithm in adult geography learning — related

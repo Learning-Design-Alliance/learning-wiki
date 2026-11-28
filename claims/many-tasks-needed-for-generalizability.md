@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1993
 sources:
   - id: shavelson-1993
-    resource: "https://eric.ed.gov/?id=ED359229"
-    title: "Shavelson, R. J., Gao, X., & Baxter, G. P. (1993). Sampling Variability of Performance Assessments. National Center for Research on Evaluation, Standards, and Student Testing. https://eric.ed.gov/?id=ED359229"
+    resource: "https://doi.org/10.1037/e670072011-001"
+    title: "Shavelson, R. J., Gao, X., & Baxter, G. P. (1993). Sampling Variability of Performance Assessments. National Center for Research on Evaluation, Standards, and Student Testing. https://eric.ed.gov/?id=ED359229 [doi:10.1037/e670072011-001](https://doi.org/10.1037/e670072011-001)"
     author: "Shavelson, R. J., Gao, X., & Baxter, G. P."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Shavelson 1993
 
-Shavelson, R. J., Gao, X., & Baxter, G. P. (1993). Sampling Variability of Performance Assessments. National Center for Research on Evaluation, Standards, and Student Testing. https://eric.ed.gov/?id=ED359229
+Shavelson, R. J., Gao, X., & Baxter, G. P. (1993). Sampling Variability of Performance Assessments. National Center for Research on Evaluation, Standards, and Student Testing. https://eric.ed.gov/?id=ED359229 [doi:10.1037/e670072011-001](https://doi.org/10.1037/e670072011-001)
 
 `q2 · i?` · `associational · r2`
 

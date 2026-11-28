@@ -45,6 +45,6 @@ Six subjects learned 25 nonsense syllables forward to automatization by the Ebbi
 
 
 ## Related Claims
-- [Incidental learning of nonsense syllables with no intent to secure permanence can nonetheless be retained long term](incidental-learning-no-intent-permanence-retention.md) — related
-- [A student spontaneously recalled a list of ten nonsense syllables some nine months after incidental learning, with only two minor auditory errors and correct order](spontaneous-nine-month-recall-nonsense-syllables.md) — related
-- [Follow-up testing of thirteen classmates showed variable retention: one near-complete auditory recall, one perfect reconstruction, five unable to arrange the syllables, and seven scores ranging from 2 to 48 steps](classmate-reconstruction-test-variable-retention.md) — related
+- Incidental learning of nonsense syllables with no intent to secure permanence can nonetheless be retained long term — related
+- A student spontaneously recalled a list of ten nonsense syllables some nine months after incidental learning, with only two minor auditory errors and correct order — related
+- Follow-up testing of thirteen classmates showed variable retention: one near-complete auditory recall, one perfect reconstruction, five unable to arrange the syllables, and seven scores ranging from 2 to 48 steps — related

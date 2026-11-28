@@ -49,4 +49,4 @@ Emma, Carol and Ellie's 4th grade study across 5 lessons and 68 questions found 
 - [Performance feedback increased wait time after questions (Item 33) and provision of symbol clues/choices (Item 34) under communicational skills](pf-increased-communication-items-33-34.md) — related
 - [Reviews of classroom studies, read from their abstracts, associate longer teacher wait time with longer, higher-cognitive-level student responses, with no effect size recorded](increasing-wait-time-improves-response-quality.md) — a broader claim this one bears on
 - [Higher proportions of hand-raising virtual classmates raise sixth-graders' perceived class performance level and register more hand-raisers in an IVR lesson](ivr-handraising-raises-perceived-class-performance.md) — related
-- [Instructional resources increased pupil concentration, enthusiasm and class participation in observed lessons](instructional-resources-boost-concentration-participation.md) — related
+- Instructional resources increased pupil concentration, enthusiasm and class participation in observed lessons — related

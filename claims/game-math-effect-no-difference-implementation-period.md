@@ -47,7 +47,7 @@ Subgroup analysis across seven implementation-period groups (1–5 hours ES = 0.
 ## Related Claims
 - [The effect of cooperative learning on mathematics achievement does not differ significantly by implementation period](implementation-period-moderator-not-significant.md) — related
 - [Creative drama's effect on achievement does not significantly differ by implementation period (QB = 7.63, df = 4, p > .05), though the 9–18-week group showed the largest descriptive ES (2.55)](creative-drama-effect-no-implementation-period-difference.md) — related
-- [Application period, publication type, database, grade level, scale used, school starting age, country and sample size do not significantly moderate the effect of student-centred methods on mathematics achievement](non-significant-moderators-meta-analysis-primary-math.md) — a broader claim this one bears on
+- Application period, publication type, database, grade level, scale used, school starting age, country and sample size do not significantly moderate the effect of student-centred methods on mathematics achievement — a broader claim this one bears on
 - [The effect of games on mathematics achievement does not differ significantly by learning domain](game-math-effect-no-difference-learning-domain.md) — related
 - [The effect of games on mathematics achievement differs significantly by educational level, with maximum effect at higher school and minimum at middle school](game-math-effect-varies-by-educational-level.md) — related
 - [The effect of games on mathematics achievement differs significantly by game type, with musical games showing the maximum effect](game-math-effect-varies-by-game-type.md) — related

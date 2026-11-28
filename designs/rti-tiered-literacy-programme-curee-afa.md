@@ -17,7 +17,7 @@ sources:
 # Response to Intervention (RTI) tiered literacy programme with needs analysis, intervention menu and progress tracking tools
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 RTI is a targeted, tiered approach to identifying the needs of low-achieving pupils: "a whole class approach as preventive teaching (Tier 1), followed by small group remediation (Tier 2)" and one-to-one tutoring (Tier 3) for those who do not respond to small group instruction. In this evaluation CUREE developed the tools, resources and training, supported by AfA3As Achievement Coaches. Key elements include needs analysis via a Close-case Analysis Tool, a menu of research-based interventions for different literacy areas, and Tracking Pupil Progress Tools used at mid-intervention and end-of-intervention points.
@@ -38,7 +38,6 @@ RTI is a targeted, tiered approach to identifying the needs of low-achieving pup
 
 ### Claims
 
-- [Prior US studies cited in the report suggest RTI has modest positive effects on literacy for transition-age pupils, but the evidence base is mixed and small-scale](../claims/prior-us-rti-evidence-modest-mixed.md) [+W]
 
 ## Related Designs
 

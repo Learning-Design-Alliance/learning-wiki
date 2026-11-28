@@ -49,4 +49,4 @@ The control group (class B) received no treatment; its pretest and posttest spor
 - [The experimental and control groups were statistically homogeneous in speaking ability before the treatment](groups-homogeneous-speaking-pretest.md) — related
 - [The control group also made statistically significant pretest-to-posttest gains in speaking and writing, so improvement was not exclusive to the short-stories treatment](control-group-also-improved-significantly.md) — reports the opposite
 - [The experimental group's speaking scores improved significantly from pretest to posttest after metadiscourse instruction](experimental-group-speaking-prepost-gain.md) — related
-- [The control group's grammar scores also increased significantly from pretest to posttest without any error correction session](control-group-significant-prepost-gain.md) — related
+- The control group's grammar scores also increased significantly from pretest to posttest without any error correction session — related

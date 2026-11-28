@@ -48,7 +48,7 @@ GEE analysis of Raven's Progressive Matrices pre/post in the cluster-controlled 
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The oracy intervention showed no impact on Year 7 students' non-verbal reasoning skills as measured by the Raven's Progressive Matrices test](oracy-intervention-no-impact-nonverbal-reasoning-ravens.md) — related
+- The oracy intervention showed no impact on Year 7 students' non-verbal reasoning skills as measured by the Raven's Progressive Matrices test — related
 - [Upright active desks reduce classroom sitting time and increase standing time in primary-school children](upright-desks-reduce-classroom-sitting-time.md) — related
 - [Active classrooms show no clear effect on executive function or fluid intelligence](active-classrooms-no-executive-function-effect.md) — related
 - [A 16-week classroom standing desk intervention did not improve cognitive performance or academic achievement in 6th-grade students more than traditional sitting classes](standing-desk-16wk-no-cognitive-academic-advantage.md) — a broader claim this one bears on

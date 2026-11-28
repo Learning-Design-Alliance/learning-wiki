@@ -17,7 +17,7 @@ sources:
 # Plan game use deliberately and combine it with traditional vocabulary techniques
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Based on the limitations it identifies, the review recommends that teachers not bring games into class without thoroughly planning how to use them, and not apply digital games for their own sake given students' different backgrounds, needs and expectations. It also reports de Haan et al.'s (2010) recommendation of "pre-teaching vocabulary using drills and dictionary work", and stresses that language teachers and institutions must know more about computer games to use them effectively.
@@ -38,11 +38,6 @@ Based on the limitations it identifies, the review recommends that teachers not 
 
 ## Claims
 
-- [Educational computer games are effective for vocabulary acquisition in foreign language learning, per a systematic review of six studies](../claims/computer-games-effective-vocabulary-acquisition-efl.md) [+W]
-- [Digital game-based vocabulary learning increases children's motivation compared with traditional methods](../claims/digital-games-increase-children-vocabulary-motivation.md) [+W]
-- [Game-based vocabulary interventions outperformed control conditions in several reviewed studies](../claims/game-interventions-outperform-controls-vocabulary.md) [+W]
-- [High game interactivity hinders vocabulary acquisition: players recalled significantly less vocabulary than watchers](../claims/high-interactivity-hinders-vocabulary-acquisition.md) [+W]
-- [Inference-based computer games produce better vocabulary learning than traditional hardcopy word lists](../claims/inference-based-games-better-than-word-lists.md) [+W]
 - [Newly arrived migrant children taught Italian through games showed larger vocabulary gains than traditionally taught peers on a vocabulary checklist inventory, not a direct test.](../claims/game-based-practice-outperforms-traditional-l2-vocabulary-instruction.md) [+W]
 
 ## Related Strategies

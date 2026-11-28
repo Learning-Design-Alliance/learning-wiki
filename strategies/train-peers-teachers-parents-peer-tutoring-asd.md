@@ -17,7 +17,7 @@ sources:
 # Train normal peers, teachers and parents in peer tutoring to support children with ASD
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's recommendations call for building capacity around the child with ASD: training normal peers in non-verbal communication methods and including them with children with ASD, and "Conducting training courses to train teachers and p arents of children with autism spectrum disorder(ASD) on peer tutoring strategy." It also recommends more studies in other centers on verbal and non-verbal communication outcomes.
@@ -39,7 +39,6 @@ The article's recommendations call for building capacity around the child with A
 ## Claims
 
 - [Peer tutoring produced statistically significant post-test gains in non-verbal communication for children with ASD relative to a control group](../claims/peer-tutoring-improves-nonverbal-communication-asd-posttest.md) [+M]
-- [Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test](../claims/peer-tutoring-asd-gains-retained-two-month-followup.md) [+M]
 
 ## Related Strategies
 

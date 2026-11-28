@@ -13,7 +13,7 @@ generated:
 # Auditory consonant-span immediate memory test with positional scoring (3/2/1 marks)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A classroom-administered auditory immediate-memory test in which learners recall six-consonant sequences and receive weighted positional scores, used by Winch to assess mental fatigue in schoolchildren.
@@ -22,7 +22,6 @@ A classroom-administered auditory immediate-memory test in which learners recall
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Late-afternoon immediate memory work shows about 2 per cent relative inefficiency compared with early morning work in 11-year-old boys](../claims/afternoon-memory-inefficiency-two-percent-winch-1911.md) [+M]
 
 ## Related Products and Programmes
 -

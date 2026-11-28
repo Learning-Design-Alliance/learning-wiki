@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1955
 sources:
   - id: nelson-1955
-    resource: "https://eric.ed.gov/?id=ED016911"
-    title: "Nelson, H. E. and Vandermeer, A. W. (1955). The Relative Effectiveness of Differing Commentaries in an Animated Film on Elementary Meteorology. Technical Report SDC 269-7-43. https://eric.ed.gov/?id=ED016911"
+    resource: "https://doi.org/10.1007/bf02719933"
+    title: "Nelson, H. E. and Vandermeer, A. W. (1955). The Relative Effectiveness of Differing Commentaries in an Animated Film on Elementary Meteorology. Technical Report SDC 269-7-43. https://eric.ed.gov/?id=ED016911 [doi:10.1007/bf02719933](https://doi.org/10.1007/bf02719933)"
     author: Nelson, H. E. and Vandermeer, A. W.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Nelson 1955
 
-Nelson, H. E. and Vandermeer, A. W. (1955). The Relative Effectiveness of Differing Commentaries in an Animated Film on Elementary Meteorology. Technical Report SDC 269-7-43. https://eric.ed.gov/?id=ED016911
+Nelson, H. E. and Vandermeer, A. W. (1955). The Relative Effectiveness of Differing Commentaries in an Animated Film on Elementary Meteorology. Technical Report SDC 269-7-43. https://eric.ed.gov/?id=ED016911 [doi:10.1007/bf02719933](https://doi.org/10.1007/bf02719933)
 
 `q2 · i?` · `causal · r1`
 

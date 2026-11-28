@@ -13,7 +13,7 @@ generated:
 # OPEQ (Opportunities for Equitable Access to High Quality Basic Education)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A five-year IRC-led education programme in the Democratic Republic of the Congo that integrates reading and mathematics instruction, safe and inclusive classroom practices, and cluster-based collaborative teacher professional development.
@@ -24,8 +24,6 @@ A five-year IRC-led education programme in the Democratic Republic of the Congo 
 
 ### Claims
 
-- [Teachers in Katanga, DRC report high motivation and low job dissatisfaction alongside high criticism of their schools' teaching approach and moderate burnout](../claims/katanga-teachers-motivated-but-critical-of-school-pedagogy.md) [+M]
-- [School-level factors, including accountability and the quality of supervision by school directors, are associated with teachers' motivation and job satisfaction in Katanga, DRC](../claims/school-accountability-and-director-supervision-associated-with-teacher-motivation.md) [+W]
 
 ## Related Products and Programmes
 -

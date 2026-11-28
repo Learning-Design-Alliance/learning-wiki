@@ -17,7 +17,7 @@ sources:
 # Adopt the cloze approach for Igbo language reading comprehension instruction, adjust curriculum materials, and retrain teachers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that the cloze approach was superior to conventional instruction, the researcher recommends that the cloze approach be adopted in teaching Igbo language reading comprehension at the secondary school level. The recommendation further states that curriculum materials in Igbo language should be adjusted to suit the cloze instructional approach, and that the Ministries of Education should intensify efforts at retraining Igbo language teachers on the applications of the cloze procedures in the classroom. Implementation in the study relied on instructional guides for teachers and pre-experimental training to establish uniform instructional standards.
@@ -38,9 +38,6 @@ Based on the finding that the cloze approach was superior to conventional instru
 
 ## Claims
 
-- [Male and female students taught Igbo language reading comprehension with the cloze approach do not differ significantly in achievement](../claims/cloze-approach-no-gender-difference-igbo-reading.md) [+W]
-- [The cloze instructional approach produces significantly higher Igbo language reading comprehension achievement than the conventional discussion approach among senior secondary students](../claims/cloze-approach-superior-conventional-igbo-reading-comprehension.md) [+W]
-- [There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement](../claims/no-method-gender-interaction-igbo-reading-comprehension.md) [+W]
 
 ## Related Strategies
 - 

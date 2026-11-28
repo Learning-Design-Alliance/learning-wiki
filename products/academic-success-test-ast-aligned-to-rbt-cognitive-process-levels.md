@@ -13,7 +13,7 @@ generated:
 # Academic Success Test (AST) aligned to RBT cognitive process levels
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed 42-item algebraic-expressions achievement test created by Goksu et al. to assess eighth-grade students across remembering, understanding, applying, analyzing, evaluating, and creating levels.
@@ -22,7 +22,6 @@ A researcher-developed 42-item algebraic-expressions achievement test created by
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Supportive education based on WBES reports raises eighth-grade students' academic success more than traditional supportive education](../claims/wbes-supportive-education-higher-academic-success.md) [+M]
 
 ## Related Products and Programmes
 

@@ -17,7 +17,7 @@ sources:
 # Activity-based resiliency module combining self-directed reflection with group sharing
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The researchers designed an instructional module of classroom activities targeting selected protective factors: creativity, self-esteem, self-efficacy, internal locus of control, autonomy, problem-solving skill, optimism and hope, sense of humor, stress coping skills and teacher-student relationship. "The modules is an amalgamation of self-directed reflection activities with group sharing in order to hear, more in- depth, other peoples’ stories and to identify which skills they feel need additional practice." It was delivered in one-hour daily sessions over three months by a researcher acting as resilience teacher, and was validated through expert opinion.
@@ -38,8 +38,6 @@ The researchers designed an instructional module of classroom activities targeti
 - Protective factors contributing to academic resilience
 
 ### Claims
-- [Resiliency Module Improves Overall Resilience At Risk Secondary](../claims/resiliency-module-improves-overall-resilience-at-risk-secondary.md) [+M]
-- [Resiliency Module Gains All Ten Protective Factors](../claims/resiliency-module-gains-all-ten-protective-factors.md) [+M]
 
 ## Related Designs
 - 

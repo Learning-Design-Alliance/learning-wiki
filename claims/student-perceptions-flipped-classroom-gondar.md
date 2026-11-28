@@ -47,7 +47,7 @@ Descriptive survey of the 50 flipped classroom students using a validated 5-poin
 ## Related Claims
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [Saudi nursing students perceived pre-class assignments in flipped learning as deepening their understanding of course content](fl-preclass-assignments-deepened-understanding-nursing.md) — related
-- [Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction](positive-learner-attitudes-fci-iraq.md) — related
+- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [Most experimental students reported the design-thinking flipped classroom enhanced knowledge comprehension and comprehensive abilities without increasing learning burden](dt-flipped-perceived-gains-no-burden.md) — related
 - [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
 - [After two flipped sessions, nearly 80% of students reported developing multiple abilities, with pre-existing learning pain points reportedly addressed](dt-flipped-students-report-multiple-ability-gains.md) — related

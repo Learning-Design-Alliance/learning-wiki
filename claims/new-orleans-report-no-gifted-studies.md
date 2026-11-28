@@ -46,4 +46,4 @@ Descriptive statement from the editorial's summary of the New Orleans report: it
 
 
 ## Related Claims
-- [Schooling adjusted to the average under-serves exceptionally intelligent pupils and can be morally dangerous for them](average-paced-school-morally-dangerous-for-exceptional.md) — related
+- Schooling adjusted to the average under-serves exceptionally intelligent pupils and can be morally dangerous for them — related

@@ -46,7 +46,7 @@ Logistic prediction of the latent compliance variable in the trial's CACE models
 
 
 ## Related Claims
-- [No differential impact was found for pupils eligible for free school meals](tsl-no-differential-fsm-impact.md) — related
+- No differential impact was found for pupils eligible for free school meals — related
 - [The Good Behavior Game shows no intent-to-treat effect on children's reading attainment at post-test or 1-year follow-up in a cluster RCT](gbg-no-itt-effect-reading-attainment.md) — related
 - [CACE estimation reveals a small sleeper effect of the Good Behavior Game on reading attainment among moderate compliers at 1-year follow-up](gbg-cace-sleeper-effect-moderate-compliers.md) — related
 - [No CACE intervention effects on reading at immediate post-test for either moderate or high compliance levels](gbg-no-cace-effect-post-test.md) — related

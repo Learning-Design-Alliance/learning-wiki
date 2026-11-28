@@ -45,6 +45,6 @@ Facilitators' qualitative observation during the Focused Investigation across th
 
 
 ## Related Claims
-- [Students initially struggled with game questions but acquired the concepts through repeated play](repeated-game-play-overcomes-initial-difficulty.md) — related
+- Students initially struggled with game questions but acquired the concepts through repeated play — related
 - [The Lens Inquiry activity was successful in emphasizing communication skills and giving students opportunities to engage in the process of science](lens-inquiry-built-communication-skills.md) — related
 - [Misconception prevalence is correlated with visualization errors: students shift from difficult exponential, vector or infinitesimal thinking to straightforward linear thinking](misconception-visualization-error-shift-to-linear-thinking.md) — related

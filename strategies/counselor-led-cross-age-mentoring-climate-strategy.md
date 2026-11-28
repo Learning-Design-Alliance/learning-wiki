@@ -17,7 +17,7 @@ sources:
 # School counselors implementing cross-age peer mentoring as a research-based school-climate intervention in rural, high-poverty schools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends school counselors deliver cross-age peer mentoring—pairing older students with younger (seventh grade and under) students—as a research-based intervention targeting school climate via school connectedness, aligning with state school-improvement reporting requirements. The authors state this "postured school counselors within pertinent school improvement activities" and suggest counselors conduct such investigations through collaboration with state school counseling associations and university counselor-preparation faculty.
@@ -42,9 +42,6 @@ The article recommends school counselors deliver cross-age peer mentoring—pair
 
 ## Claims
 
-- [A nine-week cross-age peer mentoring program did not produce statistically significant increases in global school connectedness among rural middle school mentees, though mean scores rose in both groups](../claims/camp-nine-week-global-connectedness-non-significant.md) [-W]
-- [Rural seventh-grade mentees receiving cross-age peer mentoring showed a statistically significant increase on the \"Self-in-Future\" connectedness subscale](../claims/camp-self-in-future-subscale-significant-increase.md) [+W]
-- [The literature reviewed attributes protective academic and behavioral benefits to positive school connectedness](../claims/school-connectedness-protective-factor-literature.md) [+W]
 - [Tutoring is highly effective, and hiring older peers as tutors supports learning gains for both older and younger students](../claims/tutoring-and-cross-age-peer-tutors-effective.md) [+M]
 
 ## Related Strategies

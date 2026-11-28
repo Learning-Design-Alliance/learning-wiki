@@ -19,7 +19,7 @@ sources:
 # National Student Clearinghouse (NSC)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (4 for, 2 against) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 4 claims (2 for, 2 against) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 National Student Clearinghouse data are a nonprofit repository of postsecondary enrollment, completion, and related records voluntarily contributed by participating institutions and used for education research and reporting.
@@ -34,8 +34,6 @@ National Student Clearinghouse data are a nonprofit repository of postsecondary 
 - [Full-time immediate two-year enrollment rates differ substantially between ICCB and NSC data, suggesting limited reliability of the NSC full-time status field](../claims/nsc-full-time-status-limited-reliability.md) [-W]
 - [NSC and ICCB data agree on any-credential completion within four years for 96 percent of immediate two-year enrollees](../claims/nsc-iccb-any-credential-completion-alignment.md) [+W]
 - [NSC and ICCB data agree on immediate two-year college enrollment for about 96 percent of students, with ICCB showing a slightly higher enrollment rate](../claims/nsc-iccb-enrollment-alignment-96-percent.md) [+W]
-- [Of students who started college in fall 2015, 73.4 percent persisted at any U.S. institution and 61.1 percent were retained at their starting institution in fall 2016](../claims/fall-2015-cohort-persistence-73-4-retention-61-1.md) [+M]
-- [On average, the overall persistence rate is about 13 percentage points higher than the retention rate, meaning nearly one in eight starting students transfer by the following fall](../claims/persistence-exceeds-retention-one-in-eight-transfer.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -45,7 +45,7 @@ Self-report satisfaction questionnaire completed by the 60 intervention-group st
 
 
 ## Related Claims
-- [Students report satisfaction with simulation-based maternity sessions, agreeing simulation assisted understanding of clinical practice and should precede real practice](satisfaction-simulation-maternity-sessions.md) — related
+- Students report satisfaction with simulation-based maternity sessions, agreeing simulation assisted understanding of clinical practice and should precede real practice — related
 - [Teachers report high satisfaction and willingness to recommend We Have Skills!](whs-high-social-validity-satisfaction.md) — related
 - [Participants were highly satisfied with the workshop and all would recommend it to colleagues](bronchoscopy-workshop-high-satisfaction.md) — related
 - [Over 96% of novice trainees agree simulator training should precede actual surgery for arthroscopy beginners, and over 94% would recommend arthroscopy simulator training to colleagues, with no disagreements in either group](novices-endorse-arthroscopy-simulator-training-before-surgery.md) — related

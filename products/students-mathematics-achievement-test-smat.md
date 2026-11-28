@@ -13,7 +13,7 @@ generated:
 # Students' Mathematics Achievement Test (SMAT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-constructed 45-item multiple-choice mathematics achievement test for senior secondary students covering circles, volumes, and angles of elevation and depression, developed and validated by Sabainah Oyebola Akinoso.
@@ -22,7 +22,6 @@ A researcher-constructed 45-item multiple-choice mathematics achievement test fo
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Senior secondary students taught with CRAIS achieved significantly higher mathematics posttest scores than students taught with modified conventional teaching strategy](../claims/crais-improves-mathematics-achievement-nigeria-ss2.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -47,5 +47,5 @@ Narrative literature review attributing this null result to Ramaglia (2015), a t
 ## Related Claims
 - [Evidence on flipped-classroom effectiveness is inconsistent across disciplines, with some studies showing no gains in satisfaction, motivation, or exam results](flipped-classroom-evidence-inconsistent.md) — possibly the same claim (merge candidate)
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — a narrower finding that bears on this claim
-- [Adding web-assisted alternative assessment activities to a flipped classroom produces significantly higher unit achievement than video lessons alone in 7th-grade science](web-assisted-activities-flipped-classroom-achievement-gain.md) — related
-- [Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713](flipped-learning-publication-bias-turkey.md) — related
+- Adding web-assisted alternative assessment activities to a flipped classroom produces significantly higher unit achievement than video lessons alone in 7th-grade science — related
+- Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713 — related

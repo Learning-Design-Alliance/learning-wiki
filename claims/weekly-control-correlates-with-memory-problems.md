@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: hahn-elizabeth-a-phd-2014
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156931/"
-    title: "Hahn Elizabeth A. Ph.D., Lachman Margie E. Ph.D. (2014). Everyday Experiences of Memory Problems and Control: The Adaptive Role of Selective Optimization with Compensation in the Context of Memory Decline. Neuropsychology, development, and cognition. Section B, Aging, neuropsychology and cognition. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156931/"
+    resource: "https://doi.org/10.1080/13825585.2014.888391"
+    title: "Hahn Elizabeth A. Ph.D., Lachman Margie E. Ph.D. (2014). Everyday Experiences of Memory Problems and Control: The Adaptive Role of Selective Optimization with Compensation in the Context of Memory Decline. Neuropsychology, development, and cognition. Section B, Aging, neuropsychology and cognition. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156931/ [doi:10.1080/13825585.2014.888391](https://doi.org/10.1080/13825585.2014.888391)"
     author: Hahn Elizabeth A. Ph.D., Lachman Margie E. Ph.D.
     q: 3
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Hahn Elizabeth A. Ph.D. 2014
 
-Hahn Elizabeth A. Ph.D., Lachman Margie E. Ph.D. (2014). Everyday Experiences of Memory Problems and Control: The Adaptive Role of Selective Optimization with Compensation in the Context of Memory Decline. Neuropsychology, development, and cognition. Section B, Aging, neuropsychology and cognition. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156931/
+Hahn Elizabeth A. Ph.D., Lachman Margie E. Ph.D. (2014). Everyday Experiences of Memory Problems and Control: The Adaptive Role of Selective Optimization with Compensation in the Context of Memory Decline. Neuropsychology, development, and cognition. Section B, Aging, neuropsychology and cognition. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4156931/ [doi:10.1080/13825585.2014.888391](https://doi.org/10.1080/13825585.2014.888391)
 
 `q3 · i2` · `associational · r2`
 

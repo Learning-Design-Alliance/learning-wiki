@@ -17,7 +17,7 @@ sources:
 # Revise e-learning material iteratively using LMS log files, mapped learning habits and evaluation-system results
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends using the LMS logging capability and the evaluation system to understand learning habits and revise the material accordingly. The author examined Moodle logs, learning habits and students' answers, then made concrete changes: "Some practical exercises were put in the part of theory and the students had to to send the resulted images of some practical exercises to the teacher guaranteeing the feedback this way", and expressive examples and animations were added to make topics more understandable. The revised material produced higher averages in the next semester.
@@ -38,7 +38,6 @@ The article recommends using the LMS logging capability and the evaluation syste
 
 ## Claims
 
-- [Revising the material based on log files, mapped learning habits and evaluation results raised achievement in the following semester](../claims/log-based-revision-improves-achievement.md) [+W]
 
 ## Related Strategies
 

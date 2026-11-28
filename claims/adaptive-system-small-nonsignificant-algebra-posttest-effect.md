@@ -48,10 +48,10 @@ Updated analysis of post-semester MDTP post-test scores from the multi-site clus
 - [Algebraic Thinking](../learner-variables/algebraic-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Using a WATS in community college elementary algebra corresponds to a statistically significant 2.59-point post-test gain (Hedges g = 0.32) controlling for pretest](wats-community-college-algebra-posttest-gain.md) — reports the opposite
+- Using a WATS in community college elementary algebra corresponds to a statistically significant 2.59-point post-test gain (Hedges g = 0.32) controlling for pretest — reports the opposite
 - [An early aptitude-by-treatment interaction favoring lower-scoring treatment students was no longer statistically significant after updated analyses](aptitude-treatment-interaction-nonsignificant-after-cleaning.md) — related
 - [Treatment but not control instructors reported an increase in their ability to use technology for teaching mathematics after a practice semester, though not statistically significant](treatment-instructor-technology-ability-increase-nonsignificant.md) — related
-- [The WATS efficacy estimate is qualified by high instructor attrition, and replication with a second cohort is underway](wats-study-instructor-attrition-limit.md) — related
+- The WATS efficacy estimate is qualified by high instructor attrition, and replication with a second cohort is underway — related
 - [Learning with intelligent tutoring systems yields a moderate, statistically significant overall advantage in achievement over non-ITS modes of instruction](its-meta-analysis-overall-effect-0-41.md) — a broader claim this one bears on
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — a broader claim this one bears on
 - [In two laboratory experiments, LLM access during learning shows no statistically significant effect on overall learning outcomes in Python coding](llm-access-no-significant-effect-lab-learning.md) — related

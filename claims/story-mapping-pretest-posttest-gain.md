@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: salem-saleh-khalaf-ibnian-2010
-    resource: "http://www.ccsenet.org/elt"
-    title: "Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt"
+    resource: "https://doi.org/10.5539/elt.v3n4p181"
+    title: "Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt [doi:10.5539/elt.v3n4p181](https://doi.org/10.5539/elt.v3n4p181)"
     author: Salem Saleh Khalaf Ibnian
     q: 2
     i: 3
@@ -33,7 +33,7 @@ sources:
 
 ### Salem Saleh Khalaf Ibnian 2010
 
-Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt
+Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt [doi:10.5539/elt.v3n4p181](https://doi.org/10.5539/elt.v3n4p181)
 
 `q2 · i3` · `causal · r1`
 
@@ -49,5 +49,5 @@ Within-group pre-post comparison of the 42-student experimental group over the t
 - [Story-mapping instruction produced higher short story writing post-test scores than traditional instruction in tenth-grade EFL students](story-mapping-improves-short-story-writing-posttest.md) — related
 - [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related
-- [The experimental group's text production improved significantly from pre-test to post-test](experimental-group-pre-post-gain-significant.md) — related
+- The experimental group's text production improved significantly from pre-test to post-test — related
 - [Writing performance improved significantly from pre-test to post-test across the writing-instruction groups](pretest-posttest-writing-gain-significant.md) — related

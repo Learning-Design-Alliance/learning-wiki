@@ -46,5 +46,5 @@ Quasi-experimental control group pretest-posttest study of a Human Immunology co
 
 ## Related Claims
 - [Experimental-group students improved significantly more than control students, but the greater improvement may partly reflect their lower starting knowledge](questournament-greater-improvement-lower-starting-point.md) — related
-- [Twelfth-grade students taught Access databases with Moodle-based educational software obtained significantly higher final-test grades than a comparable control class](moodle-access-software-higher-final-test-grades.md) — related
+- Twelfth-grade students taught Access databases with Moodle-based educational software obtained significantly higher final-test grades than a comparable control class — related
 - [Experimental groups outperformed control groups on post-experiment test by 6.45%](culture-activities-posttest-gain-6-45-percent.md) — related

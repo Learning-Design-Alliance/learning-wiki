@@ -46,5 +46,5 @@ Self-report comparison of the study's 30 instructors (19 Control, 11 Treatment) 
 
 ## Related Claims
 - [Adaptive web-based system treatment showed a small, statistically non-significant advantage over control on elementary algebra post-test scores (Hedges' g = .12)](adaptive-system-small-nonsignificant-algebra-posttest-effect.md) — related
-- [Using a WATS in community college elementary algebra corresponds to a statistically significant 2.59-point post-test gain (Hedges g = 0.32) controlling for pretest](wats-community-college-algebra-posttest-gain.md) — related
+- Using a WATS in community college elementary algebra corresponds to a statistically significant 2.59-point post-test gain (Hedges g = 0.32) controlling for pretest — related
 - [An early aptitude-by-treatment interaction favoring lower-scoring treatment students was no longer statistically significant after updated analyses](aptitude-treatment-interaction-nonsignificant-after-cleaning.md) — related

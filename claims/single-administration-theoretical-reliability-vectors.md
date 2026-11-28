@@ -70,8 +70,8 @@ Comparison of reliability estimates on the same data: split-half reliability rgh
 - [Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — related
 - [The standard deviation of true scores equals the square root of the reliability coefficient times the standard deviation of obtained scores](otis-1922-true-score-sd-formula.md) — related
 - [Cronbach's alpha if-item-deleted analysis identifies constraints that reduce problem consistency](cronbach-alpha-if-deleted-constraint-analysis.md) — related
-- [Both computer-based and paper-based versions of the achievement test show high split-half reliability coefficients](high-reliability-both-test-modes.md) — related
-- [Reliability of classroom means for most instructional variables falls below the .70 threshold](classroom-mean-reliability-below-threshold.md) — related
+- Both computer-based and paper-based versions of the achievement test show high split-half reliability coefficients — related
+- Reliability of classroom means for most instructional variables falls below the .70 threshold — related
 - [The HLC-N shows high internal consistency (total α = 0.958) and temporal stability (test–retest = 0.927)](hlc-n-reliability-alpha-retest.md) — related
 - [CCMI Cronbach's alpha of 0.77 falls just below the 0.80 low-stakes cutoff, but is argued to underestimate true internal consistency](ccmi-cronbach-alpha-internal-consistency.md) — related
 - [Split-half administration shows comparable performance on the 22 common items regardless of item order, supporting reliability](stpfasllong-split-half-reliability-common-items.md) — related

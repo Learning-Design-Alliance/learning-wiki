@@ -47,13 +47,13 @@ Descriptive comparison of individual records within the freshman group. Among th
 ## Related Claims
 
 - [Groups one year ahead of normal grade increase more rapidly in both weight and height than normal groups of the same age, with one exception](above-grade-faster-growth-increments.md) — related
-- [Grades overlap massively in spelling: on average 20.8% of pupils reach or exceed the median of the next grade above](grade-overlapping-in-spelling.md) — related
+- Grades overlap massively in spelling: on average 20.8% of pupils reach or exceed the median of the next grade above — related
 - [Reading score distributions within A–F letter grades overlap heavily, so letter grades misrepresent the achievement of many individual students](letter-grades-hide-within-grade-score-variation.md) — related
-- [Physiologically accelerated children are mentally accelerated: height correlates with mental age +0.53 for 49 girls with age held constant](physiological-acceleration-mental-acceleration.md) — related
-- [Combining reading, writing and spelling scores still leaves immense grade overlap: on average 33.2% of pupils reach the next grade's range and 35.3% fall below their own grade's range](combined-measures-grade-overlapping.md) — related
+- Physiologically accelerated children are mentally accelerated: height correlates with mental age +0.53 for 49 girls with age held constant — related
+- Combining reading, writing and spelling scores still leaves immense grade overlap: on average 33.2% of pupils reach the next grade's range and 35.3% fall below their own grade's range — related
 - [Among boys of the same age, those one year above normal grade average both heavier and taller than boys of normal grade, and in some cases boys one year below normal also average heavier and taller](above-grade-boys-heavier-taller.md) — related
-- [Cross-sectional measurements of children of the same age may yield spurious growth facts because of great individual differences](cross-sectional-growth-facts-may-be-spurious-individual-differences.md) — possibly the same claim (merge candidate)
-- [Physiological age, as evidenced by the advent of pubescence or first menstruation, shows wide variations and low correlations with other traits](physiological-age-low-correlations-other-traits.md) — related
+- Cross-sectional measurements of children of the same age may yield spurious growth facts because of great individual differences — possibly the same claim (merge candidate)
+- Physiological age, as evidenced by the advent of pubescence or first menstruation, shows wide variations and low correlations with other traits — related
 - [Grouping pupils by mental age is not a reliable means of ensuring proper educational treatment](mental-age-grouping-unreliable-for-educational-treatment.md) — a narrower finding that bears on this claim
 - [Children in the same school grade show extreme ranges of ability in every physical and mental trait examined](extreme-ability-within-single-school-grades.md) — related
 - [Seventh- and eighth-grade pupils overlap completely in ability, with no line of demarcation between grades](no-demarcation-between-school-grades.md) — related

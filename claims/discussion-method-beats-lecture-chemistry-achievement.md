@@ -46,19 +46,19 @@ Non-equivalent pretest-posttest control quasi-experiment with 118 SSII students 
 
 
 ## Related Claims
-- [Boys outperformed girls in chemistry achievement in both the discussion and lecture groups](boys-outperform-girls-both-methods.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- Boys outperformed girls in chemistry achievement in both the discussion and lecture groups — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — related
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — related
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](combined-simulation-laboratory-beats-either-alone-electricity.md) — related
-- [Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods](e-content-package-posttest-advantage-iupac-nomenclature.md) — related
-- [Retention scores differed significantly between students taught with discussion and lecture methods](retention-difference-discussion-lecture.md) — related
-- [Treatment (7E learning cycle, case-based learning, or conventional teaching) has a significant main effect on senior secondary students' chemistry achievement](treatment-main-effect-chemistry-achievement-adesoji.md) — related
-- [Students taught a week about discussions scored significantly higher on the first exam than control students, with the advantage gone by the second exam](discussion-week-first-exam-advantage.md) — related
+- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
+- Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
+- Retention scores differed significantly between students taught with discussion and lecture methods — related
+- Treatment (7E learning cycle, case-based learning, or conventional teaching) has a significant main effect on senior secondary students' chemistry achievement — related
+- Students taught a week about discussions scored significantly higher on the first exam than control students, with the advantage gone by the second exam — related
 - [Secondary students taught chemistry with computer simulations achieved higher mean scores than students taught with lecture method](computer-simulation-beats-lecture-chemistry-achievement.md) — related
 - [Only the combined condition outperformed the control condition on a test of chemistry knowledge](combined-condition-only-outperformed-control-chemistry.md) — related
 - [Students taught agricultural science with the demonstration method achieved significantly higher post-test scores than students taught with the conventional lecture method](demonstration-method-higher-achievement-than-lecture.md) — related
-- [Both demonstration and lecture methods were effective in improving academic performance in economics concepts](both-methods-effective-economics-concepts.md) — related
+- Both demonstration and lecture methods were effective in improving academic performance in economics concepts — related
 - [The article reports, citing Dinan and Frydrychowski (1995), that case studies combined with team learning yielded greater material coverage and higher national exam grades than traditional lecture in organic chemistry](case-study-team-learning-exam-grades-organic-chemistry.md) — related

@@ -13,7 +13,7 @@ generated:
 # LASSO platform
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 5 studies (2 causal, 2 associational, 1 design), `q2`–`q3` · 0 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 4 studies (2 associational, 1 causal, 1 design), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 LASSO is a free web-based platform hosted by the Learning Assistant Alliance for faculty to administer online research-based STEM assessments and obtain response and pre/post summary reports.
@@ -31,7 +31,6 @@ LASSO is a free web-based platform hosted by the Learning Assistant Alliance for
 - **LASSO platform dataset of introductory physics assessment responses**: The LASSO platform is an online assessment system supporting administration, scoring, and analysis of research-based assessments, providing anonymous data from consenting students for research. The dataset used here contained social identity information and test performance from Fall 2015 to Fall 2023: "16,810 students collected from 493 calculus-based physics courses across 64 institutions", including 10,723 FCI and 6,087 FMCE responses, with 144 Asian social identity groups identified among 366 distinct groups. (Vy Le et al. (2026))
 
 ### Claims
-- [Online-group learners perceived web-based learning as more effective than face-to-face teaching for all eight common learning activities](../claims/online-group-perceived-wbl-more-effective-all-activities.md) [+W]
 - [CBT participation rates are much lower than PPT rates when instructors use none of the recommended practices, but match PPT rates when all four are used](../claims/cbt-participation-lower-without-recommended-practices.md) [+M]
 - [Intersectional demographic differences predict physics pretest scores, with White male students highest and Black female students lowest, and gender gaps 2.62 percentage points smaller on the FMCE than the FCI](../claims/intersectional-pretest-differences-college-physics.md) [+M]
 - [Strata representation and FCI outcomes vary widely, with educational debts ranging from 21 points (CG Hispanic women) to 2 points (CG Asian men)](../claims/strata-representation-educational-debts-fci.md) [+M]

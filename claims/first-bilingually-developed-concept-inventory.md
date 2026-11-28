@@ -45,8 +45,8 @@ A literature search (ERIC and Google Scholar, 2022-01-15) using PRISMA-inspired 
 
 
 ## Related Claims
-- [Only a small minority of Haitians are truly French/Creole bilingual, making French effectively a foreign language for most students](few-haitians-truly-bilingual-french-foreign.md) — related
-- [Only about seven percent of Haitians are truly French/Creole bilingual, making French a foreign medium of instruction for most students](seven-percent-haitians-truly-bilingual.md) — related
+- Only a small minority of Haitians are truly French/Creole bilingual, making French effectively a foreign language for most students — related
+- Only about seven percent of Haitians are truly French/Creole bilingual, making French a foreign medium of instruction for most students — related
 - [No Concept Inventory for flight physics existed when the FliP-CoIn project began, leaving a research gap in assessing flight physics understanding](no-flight-physics-concept-inventory-existed.md) — related
 - [In the ToTAL trial, instruction in the mother tongue of Haitian Creole was associated with gains in French on skills that were not explicitly taught.](haitian-creole-instruction-french-gains.md) — related
-- [Haitian national exam pass rates were extremely low in 2003, which the article links to the language of instruction](haiti-national-exam-pass-rates-2003.md) — related
+- Haitian national exam pass rates were extremely low in 2003, which the article links to the language of instruction — related

@@ -50,7 +50,7 @@ Prospective randomized controlled trial at WUST: 48 fifth-semester students rand
 - [VSO blended teaching significantly improves comprehensive practical performance in a clinical microbiology laboratory course compared with traditional video-based teaching](vso-improves-comprehensive-practical-performance.md) — related
 - [Integrated micro-skills training-CPTM improves OSCE practical skill scores versus traditional teaching](microskills-cptm-higher-osce.md) — related
 - [Modified Mini-CEX combined with SBAR teaching improves clinical skills scores but not theoretical exam scores](mini-cex-sbar-improves-clinical-skills-not-theory.md) — related
-- [Virtual and traditionally taught nursing groups showed no significant difference in practical skills measured by OSCE](osce-no-difference-virtual-traditional-nursing.md) — related
+- Virtual and traditionally taught nursing groups showed no significant difference in practical skills measured by OSCE — related
 - [The PBL-CBL group achieved significantly higher total post-course test scores than the traditional LBL group in fundamental nursing](pbl-cbl-higher-total-test-scores-anaphylactic-shock.md) — related
 - [Integrated simulation-and-clinical-practice teaching produced no statistically significant difference in clinical basic skills or theory exam scores compared with traditional teaching](integrated-simulation-clinical-practice-no-score-difference.md) — related
 - [Blended learning showed no benefit for practical clinical examination skills: OSCE scores did not differ between NESTOR users and non-users](osce-no-difference-nestor-users-nonusers.md) — reports the opposite

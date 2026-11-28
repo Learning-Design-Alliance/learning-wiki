@@ -17,7 +17,7 @@ sources:
 # Inquiry model of ADHD coaching
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes ADHD coaching as an "inquiry" model that contrasts with didactic academic services such as tutoring or strategy instruction. Rather than telling students what to do, "coaches use speciﬁc types of questions to model effective executive functioning and to elicit students' own ideas as they increase their capacity to clarify, plan, and take action on goals." Coaches' questions promote reflection and more accurate self-awareness, after which coaches hold clients accountable for acting on their plans, so students learn what supports or restricts their goal attainment.
@@ -39,8 +39,6 @@ The article describes ADHD coaching as an "inquiry" model that contrasts with di
 - academic goal attainment
 
 ### Claims
-- [Caring Accountable Coach Relationship Benefits](../claims/caring-accountable-coach-relationship-benefits.md) [+M]
-- [Self Talk Growth Attributed To Coaching](../claims/self-talk-growth-attributed-to-coaching.md) [+M]
 
 ## Related Designs
 - 

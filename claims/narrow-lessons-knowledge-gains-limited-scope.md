@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 2014
 sources:
   - id: schmidt-2014
-    resource: "https://eric.ed.gov/?id=EJ1074678"
-    title: "Hans Schmidt. (2014). Helping Students Understand Media: Examining the Efficacy of Interdisciplinary Media Training at the University Level. Journal of Media Literacy Education 7(2), 50-68. https://eric.ed.gov/?id=EJ1074678"
+    resource: "https://doi.org/10.23860/jmle-7-2-5"
+    title: "Hans Schmidt. (2014). Helping Students Understand Media: Examining the Efficacy of Interdisciplinary Media Training at the University Level. Journal of Media Literacy Education 7(2), 50-68. https://eric.ed.gov/?id=EJ1074678 [doi:10.23860/jmle-7-2-5](https://doi.org/10.23860/jmle-7-2-5)"
     author: Hans Schmidt
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Schmidt 2014
 
-Hans Schmidt. (2014). Helping Students Understand Media: Examining the Efficacy of Interdisciplinary Media Training at the University Level. Journal of Media Literacy Education 7(2), 50-68. https://eric.ed.gov/?id=EJ1074678
+Hans Schmidt. (2014). Helping Students Understand Media: Examining the Efficacy of Interdisciplinary Media Training at the University Level. Journal of Media Literacy Education 7(2), 50-68. https://eric.ed.gov/?id=EJ1074678 [doi:10.23860/jmle-7-2-5](https://doi.org/10.23860/jmle-7-2-5)
 
 `q2 · i?` · `causal · r1`
 

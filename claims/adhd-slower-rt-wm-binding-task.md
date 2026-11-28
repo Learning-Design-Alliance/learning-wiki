@@ -75,4 +75,4 @@ Same RT ANOVA: a main effect of condition, with "The Color-shape condition showe
 - [Encoding P3 amplitude is reduced in ADHD adolescents during visual WM encoding, in both early and late time windows](reduced-encoding-p3-adhd.md) — related
 - [Children with cochlear implants are generally slower than hearing peers in multiplication and subtraction but show comparable error profiles](ci-children-general-slowing-multiplication-subtraction.md) — related
 - [Fourth graders with poor arithmetic-fact abilities (PoorAF) and matched controls did not differ on a perceptual shape-matching speed task](pooraf-no-perceptual-speed-deficit.md) — related
-- [The dual-task condition is more difficult than the single-task condition, with a condition-by-modality interaction in reaction time](dual-task-difficulty-condition-modality-interaction.md) — related
+- The dual-task condition is more difficult than the single-task condition, with a condition-by-modality interaction in reaction time — related

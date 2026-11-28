@@ -59,5 +59,5 @@ The dissertation's pretest-posttest control-group experiment analyzed between-gr
 - [Initial retrieval conditions that provide less cue support, such as free recall rather than recognition or fewer letter cues, tend to produce better retention despite lower initial success](less-initial-retrieval-support-produces-better-retention.md) — related
 - [Students in an unstructured educational robotics curriculum show higher engagement in the learning process than peers in a structured curriculum](unstructured-er-curriculum-higher-engagement.md) — related
 - [Trainees in the unstructured navigation condition showed better operational performance on the transfer task than trainees in the structured condition, approaching significance.](unstructured-navigation-better-transfer-performance.md) — reports the opposite
-- [CAI and control groups showed no significant differences in letter recognition or vocabulary recognition gains](prek-cai-no-difference-letter-vocabulary.md) — related
+- CAI and control groups showed no significant differences in letter recognition or vocabulary recognition gains — related
 - [Any form of structured skills training leads to better basic practical skills learning than unstructured clerkships or bedside teaching alone](structured-skills-training-beats-unstructured-clerkships.md) — related

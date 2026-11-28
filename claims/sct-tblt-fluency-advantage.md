@@ -46,4 +46,4 @@ Descriptive discourse analysis of videotaped performances from the ninth session
 
 ## Related Claims
 - [Turn-taking with an AI partner shows slower responses, reduced learner floor share, and greater within-turn fluency](ai-turn-taking-latency-floor-pause.md) — related
-- [Second Life role-play interactions show more conversational turns with shorter contributions than face-to-face role-play](sl-interaction-turn-patterns.md) — related
+- Second Life role-play interactions show more conversational turns with shorter contributions than face-to-face role-play — related

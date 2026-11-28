@@ -17,7 +17,7 @@ sources:
 # Uschool blog platform with e-portfolio scoring for blog-assisted life education
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Uschool served as "a blog platform for the students to share outlines and reflections on the 10 themes of life education." Students posted learning records containing teaching materials, their own articles, instructor feedback and fine works. Blog articles were scored on a 5-point Likert scale across three domains—organization, content and creativity—by the instructor and a senior instructor; Spearman Rank Correlation scores "reached the significance level of .05, indicating the two scorers’ scorings were consistent."
@@ -41,7 +41,6 @@ Uschool served as "a blog platform for the students to share outlines and reflec
 
 ### Claims
 
-- [Students' attitudes toward life made gradual progress across the ten weekly themes of the course](../claims/gradual-attitude-progress-across-weekly-themes.md) [+W]
 
 ## Related Designs
 

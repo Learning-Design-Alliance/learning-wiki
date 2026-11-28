@@ -12,8 +12,8 @@ newest_evidence: 1996
 recheck_by: 2001
 sources:
   - id: case-1996
-    resource: "https://www.jstor.org/stable/1166077"
-    title: "Case, R., & Okamoto, Y., in collaboration with Griffin, S., McKeough, A., Bleiker, C., Henderson, B., & Stephenson, K. M. (1996). The Role of Central Conceptual Structures in the Development of Children's Thought. Monographs of the Society for Research in Child Development, 61(1-2, Serial No. 246). https://www.jstor.org/stable/1166077"
+    resource: "https://doi.org/10.2307/1166077"
+    title: "Case, R., & Okamoto, Y., in collaboration with Griffin, S., McKeough, A., Bleiker, C., Henderson, B., & Stephenson, K. M. (1996). The Role of Central Conceptual Structures in the Development of Children's Thought. Monographs of the Society for Research in Child Development, 61(1-2, Serial No. 246). https://www.jstor.org/stable/1166077 [doi:10.2307/1166077](https://doi.org/10.2307/1166077)"
     author: "Case, R., & Okamoto, Y., in collaboration with Griffin, S., McKeough, A., Bleiker, C., Henderson, B., & Stephenson, K. M."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Case 1996
 
-Case, R., & Okamoto, Y., in collaboration with Griffin, S., McKeough, A., Bleiker, C., Henderson, B., & Stephenson, K. M. (1996). The Role of Central Conceptual Structures in the Development of Children's Thought. Monographs of the Society for Research in Child Development, 61(1-2, Serial No. 246). https://www.jstor.org/stable/1166077
+Case, R., & Okamoto, Y., in collaboration with Griffin, S., McKeough, A., Bleiker, C., Henderson, B., & Stephenson, K. M. (1996). The Role of Central Conceptual Structures in the Development of Children's Thought. Monographs of the Society for Research in Child Development, 61(1-2, Serial No. 246). https://www.jstor.org/stable/1166077 [doi:10.2307/1166077](https://doi.org/10.2307/1166077)
 
 `q2 · i?` · `associational · r2`
 

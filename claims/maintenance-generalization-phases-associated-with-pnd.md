@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: jemma-kim-christina-h-kimm-2017
-    resource: "https://eric.ed.gov/?id=EJ1149575"
-    title: "Jemma Kim & Christina H. Kimm. (2017). Functional Technology for Individuals with Intellectual Disabilities: Meta-Analysis of Mobile Device-Based Interventions. The Journal of Special Education Apprenticeship, 6(1). https://eric.ed.gov/?id=EJ1149575"
+    resource: "https://doi.org/10.58729/2167-3454.1058"
+    title: "Jemma Kim & Christina H. Kimm. (2017). Functional Technology for Individuals with Intellectual Disabilities: Meta-Analysis of Mobile Device-Based Interventions. The Journal of Special Education Apprenticeship, 6(1). https://eric.ed.gov/?id=EJ1149575 [doi:10.58729/2167-3454.1058](https://doi.org/10.58729/2167-3454.1058)"
     author: "Jemma Kim & Christina H. Kimm"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Jemma Kim & Christina H. Kimm 2017
 
-Jemma Kim & Christina H. Kimm. (2017). Functional Technology for Individuals with Intellectual Disabilities: Meta-Analysis of Mobile Device-Based Interventions. The Journal of Special Education Apprenticeship, 6(1). https://eric.ed.gov/?id=EJ1149575
+Jemma Kim & Christina H. Kimm. (2017). Functional Technology for Individuals with Intellectual Disabilities: Meta-Analysis of Mobile Device-Based Interventions. The Journal of Special Education Apprenticeship, 6(1). https://eric.ed.gov/?id=EJ1149575 [doi:10.58729/2167-3454.1058](https://doi.org/10.58729/2167-3454.1058)
 
 `q2 · i?` · `quant-synthesis · r2`
 
@@ -49,6 +49,6 @@ Kruskal-Wallis test across phase conditions among the 140 observed cases, follow
 - [Employment of a mastery criterion was positively associated with PND scores (τ = .168, p = .023)](mastery-criterion-positive-association-pnd.md) — related
 - [Mobile device-based interventions are very effective for individuals with intellectual disabilities, with a mean PND of 91.8 across 140 observed cases](mobile-devices-very-effective-id-mean-pnd-91-8.md) — related
 - [Video modeling interventions yield strong or moderate treatment effects in 56% of reviewed studies of students with EBD](vm-ebd-56-percent-strong-moderate-pnd.md) — related
-- [Contrived approaches show greater generalization of spoken language skills than naturalistic approaches in children with autism](contrived-approaches-greater-generalization-pnd.md) — related
-- [Naturalistic approaches show higher mean PND than contrived approaches for maintenance of language skills](naturalistic-approaches-higher-maintenance-pnd.md) — related
+- Contrived approaches show greater generalization of spoken language skills than naturalistic approaches in children with autism — related
+- Naturalistic approaches show higher mean PND than contrived approaches for maintenance of language skills — related
 - [PND is sensitive to the number of baseline sessions, observation session length, and recording system, but not to the number of treatment sessions](pnd-sensitive-to-baseline-sessions-session-length-recording-system.md) — related

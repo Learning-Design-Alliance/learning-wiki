@@ -70,11 +70,11 @@ This is a single-site design-based study (evidence tier q2) without a comparison
 - [Curiosity about AI shifted between pre- and post-survey, from 71% to 50%, which the authors interpret as a move from diffuse curiosity to concrete critical engagement](curiosity-shifted-diffuse-to-critical.md) — related
 - [Students hold a generally critical stance toward media influence on their opinions, with traditional formats inspiring more trust than digital platforms](media-influence-perception-trust-formats.md) — related
 - [Daoism offers a more generative framework than Confucianism for thinking about education in an AI-shaped world because it pursues understanding of reality rather than social hierarchy](daoism-more-generative-than-confucianism-ai-education.md) — related
-- [An AI-enabled world demands a data-literate citizenry able to read, use, interpret, and communicate about data and participate in AI-related policy debates](ai-enabled-world-demands-data-literate-citizenry.md) — related
+- An AI-enabled world demands a data-literate citizenry able to read, use, interpret, and communicate about data and participate in AI-related policy debates — related
 - [Writing to the teacher led students to treat writing as evaluation and reproduce transmitted content rather than construct their own knowledge](teacher-audience-promotes-evaluation-not-construction.md) — related
 - [Awareness of discourse patterns lets teachers scaffold students toward an epistemic orientation and stance](discourse-pattern-awareness-scaffolds-epistemic-orientation.md) — related
 - [Teachers see diversification as deliberate design of experiences for engaging with difference, not curriculum expansion](diversification-as-pedagogical-design-not-content-inclusion.md) — related
-- [Teacher-researchers shifted epistemic stances from a positivistic perspective to a more grounded framework](action-research-epistemic-shift.md) — related
+- Teacher-researchers shifted epistemic stances from a positivistic perspective to a more grounded framework — related
 - [Qualitative analysis found shifts from uncritical deference to technical experts toward well-justified inclusion of public actors](cl-qualitative-shift-toward-justified-public-inclusion.md) — related
 - [Productive reflective discussion about teaching is anchored in specific observed practices and in connections between concrete examples and general principles of teaching and learning](contextual-and-conceptual-anchors-productive-reflection.md) — related
 - [NITARP educators' self-described motivations span a whole inward-to-outward range and shift along the continuum during the program year](educators-shift-inward-outward-motivation-continuum.md) — related

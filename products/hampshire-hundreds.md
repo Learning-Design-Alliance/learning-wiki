@@ -13,7 +13,7 @@ generated:
 # Hampshire Hundreds
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (2 for, 2 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Hampshire Hundreds was a local-authority-led teacher-support programme for Years 5 and 6 that combined cluster meetings, pupil-vulnerability identification, lesson observation and co-planning, and research-informed feedback and questioning materials.
@@ -24,10 +24,6 @@ Hampshire Hundreds was a local-authority-led teacher-support programme for Years
 
 ### Claims
 
-- [The Hampshire Hundreds intervention showed no statistically significant impact on the attainment of disadvantaged pupils in reading and maths (effect size 0.03).](../claims/hampshire-hundreds-no-significant-impact-disadvantaged.md) [+M]
-- [The intervention showed no statistically significant impact on other (non-disadvantaged) pupils in the same classes (effect size -0.02).](../claims/hampshire-hundreds-no-significant-impact-other-pupils.md) [+M]
-- [An additional analysis using Key Stage 2 administrative test scores also found indeterminate, close-to-zero effects for Year 6 pupils.](../claims/hampshire-hundreds-ks2-indeterminate-effect.md) [-W]
-- [Subgroup analyses by gender, ethnicity, free school meal status and baseline ability all showed point estimates near zero with wide confidence intervals.](../claims/hampshire-hundreds-subgroup-analyses-null.md) [-W]
 
 ## Related Products and Programmes
 -

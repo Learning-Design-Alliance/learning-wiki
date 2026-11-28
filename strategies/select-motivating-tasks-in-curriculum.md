@@ -17,7 +17,7 @@ sources:
 # Select motivating tasks and include more motivating practices in course books and curriculum programs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that content designers and teachers choose effective teaching instruments and build motivating practices into materials, because the study's two task types differed mainly in the motivation they offered learners. As the authors put it, "the main difference between the tasks is the amount of motivation which they offer to learn a foreign language". The recommendation follows their finding that the CALL-based task group outperformed the written-question group.
@@ -38,9 +38,6 @@ The article recommends that content designers and teachers choose effective teac
 
 ## Claims
 
-- [Both CALL-based and written-question tasks produce positive effects on EFL grammar learning](../claims/both-task-types-improve-grammar-learning.md) [+W]
-- [EFL learners doing CALL-based tasks outperform learners doing written-question tasks on a grammar post-test](../claims/call-based-tasks-beat-written-question-tasks-grammar.md) [+W]
-- [The authors observed higher motivation among learners doing CALL-based tasks than among those doing written-question tasks](../claims/call-tasks-higher-observed-motivation.md) [+W]
 
 ## Related Strategies
 

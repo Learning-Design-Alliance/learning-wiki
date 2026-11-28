@@ -13,7 +13,7 @@ generated:
 # Kingsbury pictorial primary scale, Pintner combined mental-educational survey test, and Pressey seventh-grade attainment scale
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A set of early group-administered school assessments measuring primary-grade intelligence, class mental status and educational attainments, and seventh-grade subject attainments.
@@ -24,10 +24,7 @@ A set of early group-administered school assessments measuring primary-grade int
 
 ### Claims
 
-- [A Difference score comparing educational and mental index values diagnoses whether a child's attainment is commensurate with measured ability, with Differences between minus 8 and plus 8 occurring in about half of cases](../claims/difference-score-ability-attainment-diagnosis.md) [+W]
 - [Against Stanford Binet criteria for 300 grade 3–6 children, the mental index correlated .47, the educational index .52, crude score with mental age .80, mental with educational index .62, and Difference with I.Q. .21](../claims/binet-agreement-correlations.md) [+W]
-- [For schools, where the Difference derives from median indices, the middle 50 per cent of 56 tested schools fell within plus 3 to minus 3, making school differences beyond 3 significant](../claims/school-difference-median-threshold.md) [+W]
-- [Cases with Differences of minus 9 or below — 21.5 per cent of the standardization sample — are described as marked cases of wasted intelligence whose ability is not being utilized](../claims/wasted-intelligence-minus-nine-below.md) [+W]
 
 ## Related Products and Programmes
 

@@ -47,5 +47,5 @@ Same one-semester implementation: social attitudes of 47 experimental and 41 con
 ## Related Claims
 - [Experimental classes taught with local-wisdom-based social studies materials scored higher on knowledge than control classes after one semester](local-wisdom-materials-higher-knowledge-ttest.md) — related
 - [A local-wisdom-based social studies learning model is judged feasible by expert panels, with CVR > 0 on every assessed item](local-wisdom-model-expert-feasibility-cvr.md) — related
-- [When pretest scores were controlled, the posttest attitude difference between the visual-materials and traditional groups was not statistically significant, though the experimental group's adjusted mean was higher](ancova-no-significant-group-attitude-difference.md) — related
-- [Before intervention, attitude scores of the pretested experimental and control groups were statistically the same](pi-pretest-attitude-equivalence.md) — related
+- When pretest scores were controlled, the posttest attitude difference between the visual-materials and traditional groups was not statistically significant, though the experimental group's adjusted mean was higher — related
+- Before intervention, attitude scores of the pretested experimental and control groups were statistically the same — related

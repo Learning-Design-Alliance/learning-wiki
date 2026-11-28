@@ -45,7 +45,7 @@ Regression of teacher expectation accuracy on pupil sex and SEN status (statemen
 
 
 ## Related Claims
-- [Switch-on Reading shows a considerably higher effect for pupils with special educational needs (+0.33)](switch-on-sen-higher-effect.md) — related
+- Switch-on Reading shows a considerably higher effect for pupils with special educational needs (+0.33) — related
 - [Reading screening scores differ significantly by special educational needs status across all four subtests, with students with intellectual disabilities lowest](sen-status-differences-all-four-subtests.md) — related
 - [Teacher gender, teaching experience and class size show little evidence of association with teacher expectation accuracy](teacher-characteristics-null-expectation-accuracy.md) — related
 - [Teacher expectations of achievement are strongly associated with pupils' realised national exam scores at ages 11 and 14](teacher-expectations-strongly-track-achievement-ks2-ks3.md) — related

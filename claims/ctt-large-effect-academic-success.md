@@ -49,7 +49,7 @@ Meta-analysis of three CTT studies under REM. The article reports "the average e
 - [Creative thinking (CT) instruction shows a large positive effect on academic success (REM ES = 1.336)](ct-large-effect-academic-success.md) — related
 - [Creative writing applications (CWA) show a large positive effect on academic success (REM ES = 1.150)](cwa-large-effect-academic-success.md) — related
 - [Creative drama-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.712)](creative-drama-large-effect-turkish.md) — related
-- [STEM educational practices have a moderate positive effect on students' academic achievement compared with traditional teaching (REM ES = 0.442)](stem-practices-moderate-academic-achievement-effect.md) — related
+- STEM educational practices have a moderate positive effect on students' academic achievement compared with traditional teaching (REM ES = 0.442) — related
 - [AR applications have a medium positive pooled effect (ES = 0.517) on students' academic achievement compared with traditional learning methods](ar-medium-positive-effect-academic-achievement.md) — related
 - [Game-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.538)](game-based-learning-large-effect-turkish.md) — related
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related

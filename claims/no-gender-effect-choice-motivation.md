@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2013
 sources:
   - id: meyer-2013
-    resource: "https://eric.ed.gov/?id=EJ1086332"
-    title: "Meyer, A., Meyer-Ahrens, I., & Wilde, M. (2013). The Beneficial Effects of Non-received Choice: A Study on Intrinsic Motivation in Biology Education. European Journal of Educational Research, 2(4), 185-190. https://eric.ed.gov/?id=EJ1086332"
+    resource: "https://doi.org/10.12973/eu-jer.2.4.185"
+    title: "Meyer, A., Meyer-Ahrens, I., & Wilde, M. (2013). The Beneficial Effects of Non-received Choice: A Study on Intrinsic Motivation in Biology Education. European Journal of Educational Research, 2(4), 185-190. https://eric.ed.gov/?id=EJ1086332 [doi:10.12973/eu-jer.2.4.185](https://doi.org/10.12973/eu-jer.2.4.185)"
     author: "Meyer, A., Meyer-Ahrens, I., & Wilde, M."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Meyer 2013
 
-Meyer, A., Meyer-Ahrens, I., & Wilde, M. (2013). The Beneficial Effects of Non-received Choice: A Study on Intrinsic Motivation in Biology Education. European Journal of Educational Research, 2(4), 185-190. https://eric.ed.gov/?id=EJ1086332
+Meyer, A., Meyer-Ahrens, I., & Wilde, M. (2013). The Beneficial Effects of Non-received Choice: A Study on Intrinsic Motivation in Biology Education. European Journal of Educational Research, 2(4), 185-190. https://eric.ed.gov/?id=EJ1086332 [doi:10.12973/eu-jer.2.4.185](https://doi.org/10.12973/eu-jer.2.4.185)
 
 `q2 · i?` · `causal · r1`
 

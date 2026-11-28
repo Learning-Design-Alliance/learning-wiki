@@ -17,7 +17,7 @@ sources:
 # Flipped classroom process plan combining pre-class video and activities, in-class cooperative learning, and post-class self-assessment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's planned process for the unit: students watch video lectures and use the instructional material before class, then "conduct cooperative learning activities in the classroom" guided by the teacher using the same activities, and after the unit complete web-assisted self-assessment plus a teacher-administered quiz. The material serves as pre-class individual study and as an alternative after-class measurement and evaluation tool.
@@ -37,7 +37,6 @@ The article's planned process for the unit: students watch video lectures and us
 - Science unit achievement and meaningful, permanent conceptual learning
 
 ### Claims
-- [Web Assisted Activities Flipped Classroom Achievement Gain](../claims/web-assisted-activities-flipped-classroom-achievement-gain.md) [+M]
 
 ## Related Designs
 - 

@@ -73,12 +73,12 @@ Quasi-experimental comparison across four university courses with pre–post mea
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
 - [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — related
-- [Tenth-grade students who wrote structured reflective science journals significantly outperformed control students on overall self-regulation strategies](reflective-journal-writing-improves-self-regulation-strategies.md) — related
+- Tenth-grade students who wrote structured reflective science journals significantly outperformed control students on overall self-regulation strategies — related
 - [Keeping a journal as a writing-to-learn activity showed no statistically significant achievement difference from conventional instruction](journal-keeping-no-achievement-effect.md) — related
-- [Diary keeping significantly increases academic achievement of pre-service science teachers](diaries-increase-academic-achievement.md) — related
-- [Diary keeping significantly increases metacognition strategy use of pre-service science teachers](diaries-increase-metacognition-strategies.md) — related
-- [Diary keeping significantly increases time management strategy use of pre-service science teachers](diaries-increase-time-management-strategies.md) — related
-- [Diary keeping significantly increases intrinsic motivation and task value of pre-service science teachers](diaries-increase-intrinsic-motivation-task-value.md) — related
+- Diary keeping significantly increases academic achievement of pre-service science teachers — related
+- Diary keeping significantly increases metacognition strategy use of pre-service science teachers — related
+- Diary keeping significantly increases time management strategy use of pre-service science teachers — related
+- Diary keeping significantly increases intrinsic motivation and task value of pre-service science teachers — related
 - [Lower achieving students who wrote weekly reflective diaries during software design achieved overall course scores statistically comparable to higher achieving students who did not.](reflective-diary-comparable-overall-scores.md) — related
 - [Self-rated positive academic emotions (activity and outcome orientation) rose from pre-test to post-test after reflective diary writing, in one uncontrolled pre-post study among nursing students](reflective-diaries-increase-positive-academic-emotions.md) — related
 - [In nursing students, self-rated scores for negative academic emotions (activity and outcome orientation) fell from pre-test to post-test after reflective diary writing in one single-group pre-post study](reflective-diaries-reduce-negative-academic-emotions.md) — related

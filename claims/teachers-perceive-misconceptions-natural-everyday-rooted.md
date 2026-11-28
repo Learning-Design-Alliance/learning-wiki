@@ -65,5 +65,5 @@ Same interview study: participant Budi reported students "find it very difficult
 ## Related Claims
 - [Students are not blank slates: naive conceptions from everyday experience can interfere with physics learning, so instructors should assess initial knowledge and build on it](prior-knowledge-naive-conceptions-physics.md) — a broader claim this one bears on
 - [Teachers report misconceptions persist across connected grades and can propagate through prospective teachers](teachers-report-misconception-impact-propagation.md) — related
-- [Students commonly hold the everyday-experience-based misconception that electrostatic interaction stops when charged objects are placed at greater distance](greater-distance-no-interaction-misconception.md) — a narrower finding that bears on this claim
+- Students commonly hold the everyday-experience-based misconception that electrostatic interaction stops when charged objects are placed at greater distance — a narrower finding that bears on this claim
 - [B.Sc. students hold widespread misconceptions about ATP generation by mitochondrial oxidative phosphorylation, rooted in preconceptions from everyday experience](widespread-misconceptions-atp-generation-preconceptions.md) — related

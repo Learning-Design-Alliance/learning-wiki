@@ -46,5 +46,5 @@ Pearson correlation analysis in the randomized trial found "a significant correl
 
 ## Related Claims
 - [No significant correlation between demographic variables and clinical skills scores](no-demographic-correlation-clinical-skills.md) — reports the opposite
-- [Partial and multiple correlation show the last two tests contribute most and the tests are fairly well selected](cross-out-scale-partial-correlation-test-contributions.md) — related
+- Partial and multiple correlation show the last two tests contribute most and the tests are fairly well selected — related
 - [Anxiety weakly positively correlated with semester achievement in all subjects, but at the state exam only for Latvian language](weak-positive-anxiety-semester-correlation.md) — related

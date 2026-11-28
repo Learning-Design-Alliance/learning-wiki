@@ -17,7 +17,7 @@ sources:
 # Three-week preclinical simulation lab structured as briefing, recorded practice, and 20-minute debriefing every 40 minutes of practice
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's simulation lab ran over three weeks (one day per week per section of 8-10 students, 8 am to 4 pm) before clinical placement, week by week covering antenatal, labor and delivery, and postpartum skills. Each session begins with a patient report and a work-allocation meeting, and "The student's practice was recorded and used for debriefing and evaluation. Debriefing was done every 40 minutes of practice for 20 minutes." This mirrors the briefing-participation-debriefing structure the article attributes to Cant & Cooper (2009) and the Jeffries framework.
@@ -37,8 +37,6 @@ The article's simulation lab ran over three weeks (one day per week per section 
 - basic maternity skills: history taking, physical examination, antepartum, labor and delivery, and postpartum care
 
 ### Claims
-- [Simulation Cohort Higher Final Grades Maternity](../claims/simulation-cohort-higher-final-grades-maternity.md) [+M]
-- [Positive Perception Preclinical Maternity Simulation](../claims/positive-perception-preclinical-maternity-simulation.md) [+M]
 
 ## Related Designs
 

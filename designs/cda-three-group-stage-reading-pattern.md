@@ -17,7 +17,7 @@ sources:
 # Three overlapping CDA analysis groups with integrated whole-class discussion
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 During treatment, students were divided into three groups, each addressing one stage of analysis, since the levels "can be simultaneously operationalized in an EFL reading classroom as three overlapping stages". Group A describes vocabulary and sentence structure using context; group B interprets by writing about the topic from background knowledge, putting students "in the position of writers rather than readers"; group C explains using a question list, bringing ideologies and reading against the text. Representatives then present results and an integrated analysis is discussed.
@@ -39,9 +39,6 @@ During treatment, students were divided into three groups, each addressing one s
 - explanation of sociocultural dimensions of texts
 
 ### Claims
-- [Cda Improves Text Analysis Description](../claims/cda-improves-text-analysis-description.md) [+M]
-- [Cda Improves Discourse Analysis Interpretation](../claims/cda-improves-discourse-analysis-interpretation.md) [+M]
-- [Cda Improves Explanation Practice](../claims/cda-improves-explanation-practice.md) [+M]
 
 ## Related Designs
 - 

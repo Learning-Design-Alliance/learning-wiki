@@ -48,4 +48,4 @@ Regression of OEIT mean accuracy rates onto feedback type, time spent on practic
 - [Mini-game-supported controlled L2 practice improves accuracy and response times on a timed grammaticality judgment test relative to a control group](mini-game-controlled-practice-improves-tgjt-accuracy-and-speed.md) — related
 - [Mini-game-supported controlled L2 practice transfers to written productive use, with higher accuracy on a written discourse completion test](mini-game-practice-transfers-to-written-productive-wdct.md) — related
 - [Transfer from mini-game practice to spoken production is smaller than transfer to written tasks](spoken-transfer-weaker-than-written-transfer.md) — related
-- [Instruction with focused communication tasks produced a significantly larger gain in implicit knowledge of past unreal conditionals than control instruction on an elicited imitation test](fct-implicit-knowledge-elicited-imitation.md) — related
+- Instruction with focused communication tasks produced a significantly larger gain in implicit knowledge of past unreal conditionals than control instruction on an elicited imitation test — related

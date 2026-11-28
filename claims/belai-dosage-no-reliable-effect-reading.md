@@ -50,4 +50,4 @@ ANCOVA using percent-complete as covariate to test whether dosage of BELA activi
 ## Related Claims
 - [No relationship was found between treatment dosage variables and students' response to the NS1 intervention](nsl1-no-dose-response-relationship.md) — related
 - [No instruction characteristic (dosage, program availability, literacy domain) significantly moderated effects, though phonics and spelling instruction approached significance descriptively favoring treatments that included them](no-instruction-moderators-phonics-spelling-marginal.md) — related
-- [An on-treatment dosage analysis found no significant relationship between number of sessions attended and reading outcomes](chatterbooks-dosage-null.md) — related
+- An on-treatment dosage analysis found no significant relationship between number of sessions attended and reading outcomes — related

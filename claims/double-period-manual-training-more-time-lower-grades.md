@@ -46,5 +46,4 @@ Observational comparison of time and grade records from 14 boys working single p
 
 ## Related Claims
 
-- [Manual-training experience is associated with roughly two scale units higher constructive ability test scores among high-school boys of the same age, but the author attributes this to selection rather than transfer](manual-training-two-scale-units-higher-selection.md)
 - [Failure rates increased and grades declined for higher-skill students in single-period algebra after the policy](grades-declined-higher-skill-single-period-students.md)

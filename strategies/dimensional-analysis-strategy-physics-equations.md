@@ -17,7 +17,7 @@ sources:
 # Dimensional analysis: checking units to evaluate plausibility and describe situations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (1 qualitative, 1 design, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Dimensional analysis interrogates an expression at the level of units, where "in a physically valid equation, the units on both sides must agree". Checking homogeneity realizes the evaluate function; read as indicating what kind of quantity a composite term represents, it also describes situations, as when the quotient of mass and drag coefficient "carries the unit s", identifying the time constant of a drag fall.
@@ -40,8 +40,6 @@ Dimensional analysis interrogates an expression at the level of units, where "in
 ## Claims
 
 - [Competence in manipulating symbolic expressions does not entail the ability to read what they express](../claims/symbol-manipulation-does-not-entail-reading.md) [+W]
-- [The subsystem handles dimensional units of physical quantities throughout, described as a new feature](../claims/algebra-subsystem-dimensional-units-throughout.md) [+W]
-- [The subsystem checks the validity of equations students enter and determines dependence on other equations](../claims/equation-validity-and-dependence-checking.md) [+W]
 - [Students rarely reflect on results: they struggle to check units and physical limits of reflection and transmission coefficients](../claims/weak-reflection-skills-rt-coefficients.md) [+W]
 
 ## Related Strategies

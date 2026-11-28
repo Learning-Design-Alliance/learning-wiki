@@ -47,4 +47,4 @@ Independent t-test on 15-item attitude questionnaire (opinions, feelings, inclin
 ## Related Claims
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
 - [EFL students taught literature with the integrated approach achieved significantly higher literature achievement scores than control students at both universities](integrated-approach-higher-efl-literature-achievement.md) — related
-- [Reciprocal teaching produced significantly more favourable attitudes towards Islamic culture than the traditional method](reciprocal-teaching-attitudes-islamic-culture.md) — related
+- Reciprocal teaching produced significantly more favourable attitudes towards Islamic culture than the traditional method — related

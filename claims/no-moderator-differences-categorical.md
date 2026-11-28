@@ -46,7 +46,7 @@ Moderator analysis (Table 4) of the 31 studies under the random effects model; e
 
 ## Related Claims
 - [Geographical region does not significantly moderate the effect of constructivism on attitudes towards lessons](geographical-region-not-significant-moderator-constructivism-attitudes.md) — related
-- [No moderator variable significantly differentiates hands-on science effect sizes across subgroups](hands-on-moderators-not-significant.md) — related
+- No moderator variable significantly differentiates hands-on science effect sizes across subgroups — related
 - [Geographical region significantly moderates AI literacy intervention effects, with Europe and East Asia outperforming North America](geographic-region-moderates-ai-literacy-effects.md) — reports the opposite
 - [Geographical region moderated several engagement-correlate relations, with Eastern students showing higher relations than Western students](region-moderates-engagement-correlate-relations.md) — reports the opposite
 - [The ToM–achievement association is significantly weaker in European samples than in Asian and North American samples](european-samples-weaker-tom-achievement-link.md) — reports the opposite

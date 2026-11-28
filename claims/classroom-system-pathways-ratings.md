@@ -65,4 +65,4 @@ A repeated-measures ANOVA on the classroom survey showed "students reported more
 
 ## Related Claims
 - [Students rated dynamic visual, auditory, and still-image resources as contributing more to skill acquisition than kinesthetic simulator practice or self-written notes](multimodal-resource-contribution-rankings.md) — related
-- [Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted](positive-student-ratings-mobile-ar-application.md) — related
+- Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted — related

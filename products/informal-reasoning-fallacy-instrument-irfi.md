@@ -13,7 +13,7 @@ generated:
 # Informal Reasoning Fallacy Instrument (IRFI)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 50-item multiple-choice assessment developed by Ramasamy to measure undergraduate reasoning quality across five informal fallacies using a 0–2 scoring rubric.
@@ -23,9 +23,6 @@ A 50-item multiple-choice assessment developed by Ramasamy to measure undergradu
 
 ### Claims
 
-- [Malaysian undergraduates scored a mean of 71.20 (SD 10.88) on the overall IRFI, with 183 of 189 scoring above the midpoint of 50](../claims/malaysian-undergraduates-irfi-mean-71-20.md) [+M]
-- [Undergraduates' fallacy sub-scale means ranged from 13.45 to 15.31, with slippery slope highest and false analogy lowest](../claims/fallacy-subscale-means-slippery-slope-highest.md) [+W]
-- [Among undergraduates who fell into a fallacy trap, false analogy was the most common and slippery slope the least common](../claims/false-analogy-most-common-fallacy-trap.md) [+W]
 
 ## Related Products and Programmes
 

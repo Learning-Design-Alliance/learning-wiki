@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: lancaster-2019
-    resource: "https://ro.ecu.edu.au/ajte/vol44/iss2/4"
-    title: "Lancaster, J., & Bain, A. (2019). Designing University Courses to Improve Pre-Service Teachers' Pedagogical Content Knowledge of Evidence-Based Inclusive Practice. Australian Journal of Teacher Education, 44(2). https://ro.ecu.edu.au/ajte/vol44/iss2/4"
+    resource: "https://doi.org/10.14221/ajte.2018v44n2.4"
+    title: "Lancaster, J., & Bain, A. (2019). Designing University Courses to Improve Pre-Service Teachers' Pedagogical Content Knowledge of Evidence-Based Inclusive Practice. Australian Journal of Teacher Education, 44(2). https://ro.ecu.edu.au/ajte/vol44/iss2/4 [doi:10.14221/ajte.2018v44n2.4](https://doi.org/10.14221/ajte.2018v44n2.4)"
     author: "Lancaster, J., & Bain, A."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Lancaster 2019
 
-Lancaster, J., & Bain, A. (2019). Designing University Courses to Improve Pre-Service Teachers' Pedagogical Content Knowledge of Evidence-Based Inclusive Practice. Australian Journal of Teacher Education, 44(2). https://ro.ecu.edu.au/ajte/vol44/iss2/4
+Lancaster, J., & Bain, A. (2019). Designing University Courses to Improve Pre-Service Teachers' Pedagogical Content Knowledge of Evidence-Based Inclusive Practice. Australian Journal of Teacher Education, 44(2). https://ro.ecu.edu.au/ajte/vol44/iss2/4 [doi:10.14221/ajte.2018v44n2.4](https://doi.org/10.14221/ajte.2018v44n2.4)
 
 `q2 · i?` · `causal · r1`
 
@@ -50,4 +50,4 @@ Pretest equivalence check in the 40-participant quasi-experiment; participants w
 - [Embedded design quiz performance exceeded the 80% mastery threshold on all three quizzes while applied experience quiz scores ranged from 34-80%](embedded-design-mastery-quiz-threshold.md) — related
 - [Adding eleven hours of in-situ applied experience to the course did not increase pedagogical content knowledge achievement over the embedded design course alone](insitu-hours-no-achievement-gain.md) — related
 - [Before the intervention, the experimental and control groups did not differ significantly in self-efficacy toward science education](pretest-equivalence-self-efficacy-groups.md)
-- [Classroom and online students did not differ significantly on the first course quiz taken before the instructional design could take effect](first-quiz-no-group-difference-online-classroom.md) — related
+- Classroom and online students did not differ significantly on the first course quiz taken before the instructional design could take effect — related

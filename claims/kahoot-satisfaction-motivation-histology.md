@@ -49,9 +49,9 @@ Voluntary anonymous end-of-course survey answered by 160 of 215 students (74% re
 ## Related Claims
 - [Students perceived the gamified quizzes as a risk-free anonymous environment for practicing histology without fear of judgment](kahoot-risk-free-anonymous-practice-environment.md) — related
 - [Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5.](students-satisfied-gamified-crs-anatomy.md) — related
-- [Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall](positive-student-attitudes-toward-kahoot-gamification.md) — related
+- Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — reports the opposite
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
-- [Students taught with Kahoot reported significantly higher learning motivation than students taught with paper quizzes](kahoot-higher-motivation-than-paper-quizzes.md) — related
+- Students taught with Kahoot reported significantly higher learning motivation than students taught with paper quizzes — related
 - [Student overall satisfaction was high for both gamification activities, with no statistically significant difference between Nanogames (93.7%) and NanoTechStart (76.2%) participants](gamification-activity-satisfaction-nanogames-nanotechstart.md) — related

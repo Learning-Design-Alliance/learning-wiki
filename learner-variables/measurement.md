@@ -13,7 +13,7 @@ generated:
 # Measurement
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 32 claims (24 show a difference, 5 mixed, 3 no difference) · 23 studies (8 causal, 7 qualitative, 4 design, 3 associational, 1 theoretical), `q1`–`q3` · 2 of 23 report an effect size · 31 claims rest on one study
+> **Evidence** · 31 claims (23 show a difference, 5 mixed, 3 no difference) · 22 studies (7 causal, 7 qualitative, 4 design, 3 associational, 1 theoretical), `q1`–`q3` · 2 of 22 report an effect size · 30 claims rest on one study
 
 ## Description
 Measurement, as a mathematical skill, is identifying an attribute of something (its length, area, volume or duration) and comparing it with a unit that has the same attribute (an inch, a square centimetre, a minute), so that the attribute gets a number that can be reasoned with and calculated with. The Learner Variability Navigator describes it as the basis of scientific inquiry and a way into other mathematics, including estimation, fractions and [statistical reasoning](statistical-reasoning.md). It is assessed with instruments that separate spatial or conceptual reasoning about length, distance, perimeter, area and volume from the use of formulas.
@@ -47,7 +47,7 @@ LVN follows it from grade 3 to grade 10. It draws on [spatial ability](spatial-a
 - [VR and conventional teaching produce equivalent medium-term learning success after one month](../claims/vr-unit-equivalent-medium-term-learning-success.md) [-M] — instruction changes it
 - [VR and conventional teaching produce equivalent short-term learning success in a quasi-randomized field experiment](../claims/vr-unit-equivalent-short-term-learning-success.md) [-M] — instruction changes it
 - [VR unit effectiveness differed by content type: tasks on linear measures were solved better by the experimental group and hollow-measure tasks by the control group](../claims/vr-linear-versus-hollow-measures-effectiveness.md) [~M] — an instructional effect differs with it
-- [Students in experimental classes reached higher levels of measuring, computing, graphical and experimental polytechnic skills than control-class students](../claims/polytechnic-skills-higher-experimental-physics.md) [+M] — instruction changes it
+- Students in experimental classes reached higher levels of measuring, computing, graphical and experimental polytechnic skills than control-class students [+M] — instruction changes it
 - [Approximately two-fifths of the children had difficulty differentiating the general concept of area from measuring area, despite good memorization of the area formula.](../claims/two-fifths-difficulty-differentiating-area-claim.md) [~M] — learners who differ on it differ in outcomes
 - [Children unable to interpret the property of multiplication underlying the area formula exhibited common weaknesses in identifying geometric shapes and differentiating between area and perimeter.](../claims/no-multiplication-interpretation-weaknesses-claim.md) [+M] — learners who differ on it differ in outcomes
 - [Children with a good understanding of multiplication underlying the area formula, but who misunderstood the concept of area, showed some ability to use area formulas.](../claims/multiplication-understanding-partial-formula-ability-claim.md) [~M] — learners who differ on it differ in outcomes

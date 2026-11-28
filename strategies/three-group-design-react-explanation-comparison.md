@@ -17,7 +17,7 @@ sources:
 # Use a three-group design (two experimental, one control) to isolate the added explanation principle's effect
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that future studies compare the refined strategy against the original one directly. They suggest "an experimental design that should include two experimental and one control group", with explanation assisted REACT in the first experimental group and REACT alone in the second, so the added explanation principle's effect can be seen more clearly.
@@ -40,7 +40,6 @@ The authors recommend that future studies compare the refined strategy against t
 
 ## Claims
 
-- [Explanation assisted REACT strategy produces significantly higher post-test conceptual understanding of impulse, momentum and collisions than traditional teaching](../claims/react-explanation-posttest-impulse-momentum.md) [+W]
 
 ## Related Strategies
 

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2010
 sources:
   - id: roland-g-fryer-2010
-    resource: "http://www.nber.org/papers/w15898"
-    title: "Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898"
+    resource: "https://doi.org/10.3386/w15898"
+    title: "Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898 [doi:10.3386/w15898](https://doi.org/10.3386/w15898)"
     author: Roland G. Fryer, Jr
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Roland G. Fryer 2010
 
-Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898
+Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898 [doi:10.3386/w15898](https://doi.org/10.3386/w15898)
 
 `q2 · i?` · `causal · r2`
 
@@ -53,5 +53,5 @@ The article compares its experimental effect sizes to those of well-known interv
 - [Paying students for performance on standardized tests or for course grades does not increase achievement test scores in urban public schools](output-incentives-no-achievement-gains.md) — related
 - [After three years of Teacher Incentive Fund implementation, pay-for-performance bonuses had small positive impacts on student math and reading achievement in ten evaluation districts](tif-pay-for-performance-small-positive-achievement-impacts.md) — related
 - [Offering pay-for-performance bonuses in 10 TIF districts increased student reading achievement by 1 percentile point after two years, with a similar-magnitude but statistically non-significant math effect](tif-bonuses-reading-gain-one-percentile.md) — related
-- [Financial incentives significantly improved classwork effort across English, Maths and Science, with no secure evidence of impact on behaviour, attendance or homework](financial-incentives-improve-classwork-effort-only.md) — related
+- Financial incentives significantly improved classwork effort across English, Maths and Science, with no secure evidence of impact on behaviour, attendance or homework — related
 - [Comprehensive teaching reform shows an extremely small effect size of ES = 0.22](comprehensive-teaching-reform-small-effect.md) — related

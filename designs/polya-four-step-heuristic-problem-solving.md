@@ -16,7 +16,7 @@ sources:
 # Polya's four-step heuristic problem-solving framework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article uses Polya's framework, in which problem-solving is "the process used to solve a problem that does not have an obvious solution" and teaching it means teaching "strategies, or heuristics". The four-step process is: 1) understand the problem, 2) devise a plan, 3) carry out the plan, and 4) look back. The experimental group's lesson plans were built on these heuristic steps together with Shireen (2006) guidelines.
@@ -37,7 +37,6 @@ The article uses Polya's framework, in which problem-solving is "the process use
 - mathematics achievement
 
 ### Claims
-- [Problem Solving Approach Beats Expository Secondary Math](../claims/problem-solving-approach-beats-expository-secondary-math.md) [+M]
 
 ## Related Designs
 - 

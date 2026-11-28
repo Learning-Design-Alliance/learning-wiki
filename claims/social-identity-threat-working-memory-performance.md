@@ -55,7 +55,7 @@ The review reports experimental social identity threat research (Beilock et al.,
 - [Working memory effectiveness mediates the relation between chronic stereotype threat and mathematical achievement only for highly gender-identified girls](working-memory-mediation-chronic-stereotype-threat.md) — related
 - [Intellectual helplessness mediates the relation between chronic stereotype threat and mathematical achievement only for highly gender-identified girls](intellectual-helplessness-mediation-stereotype-threat.md) — related
 - [Stereotype threat in collaborative contexts can interfere with working memory and reduce meaningful contribution](stereotype-threat-undermines-collaborative-contribution.md) — related
-- [Negative stereotype salience combined with high ethnic self-identification inhibits academic performance, while positive stereotypes facilitate it](stereotype-threat-ethnic-identity-performance.md) — related
+- Negative stereotype salience combined with high ethnic self-identification inhibits academic performance, while positive stereotypes facilitate it — related
 - [Sequential mediation through both intellectual helplessness and working memory is not significant](no-sequential-mediation-helplessness-working-memory.md) — related
 - [Threat of an aversive scream lowers verbal working memory accuracy at low and medium load but not at high load in both adolescents and adults](threat-impairs-accuracy-low-medium-not-high-load.md) — related
 - [White men performed measurably worse on tests of innate athletic ability when under stereotype threat](stereotype-threat-athletic-task-white-men.md) — a narrower finding that bears on this claim

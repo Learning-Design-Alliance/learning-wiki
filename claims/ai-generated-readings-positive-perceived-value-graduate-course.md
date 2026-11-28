@@ -51,8 +51,8 @@ Descriptive analysis of an end-of-course survey completed by 24 consenting stude
 - [Students in a 13-week lecture-free course reported accepting the weekly closed-book gate and rated the format as deeper and faster than lectures](tdaa-student-acceptance-weekly-gate.md) — related
 - [Over 80% of pilot students agreed the AI proctor accurately understood their responses and scaffolded them appropriately](socratic-test-pilot-scaffolding-acceptance.md) — related
 - [Weekly engagement with course materials varied widely (mean 63.9 page views), and student feedback on the AI-supported format was largely positive](variable-engagement-positive-feedback-ai-course.md) — related
-- [Despite implementation problems, teaching assistants and students rated Units of Sound positively, with 81% of surveyed students saying it helped them read better](units-of-sound-positive-perceptions.md) — related
-- [In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach](pilot-positive-perceptions-student-centered-guest-lecturing.md) — related
+- Despite implementation problems, teaching assistants and students rated Units of Sound positively, with 81% of surveyed students saying it helped them read better — related
+- In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach — related
 - [Students who used the module reported positive perceptions and supported its curricular implementation with modifications](student-perceptions-online-caries-module.md) — related
 - [Participants viewed AI assistance as helpful for struggling students but doubted the understandability and correctness of AI-generated code and were neutral about recommending it with proper acknowledgment](student-perspectives-ai-assistance-likert.md) — related
 - [Students perceived the AI Hub as most helpful for understanding concepts and completing homework, and were more ambivalent about its effect on grades and studying](ai-hub-helpfulness-concepts-homework-grades.md) — related

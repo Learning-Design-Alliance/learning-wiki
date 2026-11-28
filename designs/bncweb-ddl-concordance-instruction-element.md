@@ -17,7 +17,7 @@ sources:
 # BNCweb-based DDL concordance instruction (CPDL) for vertical prepositions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The CPDL treatment combined BNCweb corpus consultation with PP-based cognitive explanations. BNCweb is described as "a web -based client program used for searching and retrie ving lexical, grammatical and textual data from the British National Corpus (BNC), which contains a 100 -million-word rich variety of annotated texts". Students received a three-hour DDL training session a week before instruction, then generated and interpreted concordance lines of the target prepositions, matching discovered senses to the PP polysemy networks. The control group instead used only print or electronic dictionaries on the same fill-in-the-blank materials.
@@ -38,8 +38,6 @@ The CPDL treatment combined BNCweb corpus consultation with PP-based cognitive e
 - learning the distinct senses and uses of the vertical prepositions over, above, under and below
 
 ### Claims
-- [Both Methods Significantly Improve Vertical Prepositions](../claims/both-methods-significantly-improve-vertical-prepositions.md) [+M]
-- [Ddl Cl Instruction Greater Gains Retention](../claims/ddl-cl-instruction-greater-gains-retention.md) [+M]
 
 ## Related Designs
 - 

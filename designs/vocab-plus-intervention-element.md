@@ -17,7 +17,7 @@ sources:
 # Vocab+ vocabulary-added intervention (semantic-relations and morphological-awareness variants)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A supplementary push-in classroom intervention for first-grade English Learners combining explicit vocabulary instruction with phonological awareness and decoding. Words were Tier II words drawn from weekly expository passage read-alouds, introduced with "synonyms, antonyms, pictures, examples and non-examples, and definitional sentences," and revisited across the eight weeks. The SR variant taught grouping, comparing, and semantic feature analysis of word meanings; the MA variant taught roots, inflectional and derivational suffixes, and word formation through activities such as a cubes game.
@@ -43,7 +43,6 @@ A supplementary push-in classroom intervention for first-grade English Learners 
 
 ### Claims
 - [Vocab Added Larger Target Vocabulary Gains](../claims/vocab-added-larger-target-vocabulary-gains.md) [+M]
-- [Vocab Added Maintains Decoding Gains](../claims/vocab-added-maintains-decoding-gains.md) [+M]
 
 ## Related Designs
 - 

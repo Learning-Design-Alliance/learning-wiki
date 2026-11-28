@@ -17,7 +17,7 @@ sources:
 # Teach two-dimensional shape properties through Logo construction activities sequenced by van Hiele phases
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's instructional approach integrates Logo programming activities with van Hiele-based phases: pupils name and recognize shapes, write commands to move the turtle, observe properties during Guided Orientation, present and discuss ideas during Explication, construct models in Free Orientation, and summarize properties in Integration. The authors recommend teachers "could use Logo as a teaching tool to create a meaningful lesson for pupils" and design instructional activities with Logo to increase interest in mathematical concepts.
@@ -43,9 +43,6 @@ The article's instructional approach integrates Logo programming activities with
 
 ## Claims
 
-- [Year 4 pupils taught two-dimensional shape properties with Logo outperformed a traditionally taught control group on the post-test](../claims/logo-posttest-outperformed-control-2d-shapes.md) [+W]
-- [Pupils reported generally positive perceptions of learning two-dimensional shape properties with Logo](../claims/logo-positive-pupil-perceptions-2d-shapes.md) [+W]
-- [Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes](../claims/logo-pretest-no-significant-difference.md) [~W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Direct students' attention to relating Themes and Rhemes to preceding and succeeding text when writing in English
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article concludes that "pedagogical efforts are needed to direct students' attention to properly relating Theme or Rheme to preceding and succeeding Themes and Rhemes to hold onto important information when writing in English." This strategy shifts focus from sentence-level grammar to discourse-level information flow, implemented in the study through ten 50-minute sessions of explicit TP instruction over 10 weeks.
@@ -41,12 +41,6 @@ The article concludes that "pedagogical efforts are needed to direct students' a
 
 ## Claims
 
-- [Before instruction, Chinese college students used fewer progression-forming Themes and more new and contextual Themes than native speakers](../claims/chinese-learners-deviate-from-ns-tp-patterns.md) [+W]
-- [After TP instruction, the experimental group's linear progression use no longer differed significantly from native speakers'](../claims/tp-instruction-closes-linear-gap-to-native-speakers.md) [+W]
-- [The experimental group moved closer to native speakers in constant progression, though less significantly than in linear progression or new Themes](../claims/tp-instruction-constant-progression-partial-convergence.md) [+W]
-- [After instruction, the experimental group used significantly more linear progressions and fewer new Themes than the control group](../claims/tp-instruction-experimental-beats-control-post.md) [+W]
-- [Instruction in thematic progression significantly increased Chinese college students' use of linear progressions between pre- and post-essays](../claims/tp-instruction-increases-linear-progressions.md) [+W]
-- [Instruction in thematic progression significantly reduced Chinese college students' use of new Themes between pre- and post-essays](../claims/tp-instruction-reduces-new-themes.md) [+W]
 
 ## Related Strategies
 

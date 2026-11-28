@@ -17,7 +17,7 @@ sources:
 # Introduce play cues mid-meeting as an external consultant or facilitator would
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article suggests introducing play cues to meeting participants during a natural break, something "an external consultant might do to inject play, for example, during a creativity workshop." In the study, cues were placed during a fifteen-minute midmeeting break after participants completed a first questionnaire. The authors also note that organizational leaders demonstrating their own playfulness could lead to more robust outcomes.
@@ -39,10 +39,6 @@ The article suggests introducing play cues to meeting participants during a natu
 
 ## Claims
 
-- [Play cues slightly increase experienced meeting productivity rather than harming it](../claims/play-cues-do-not-harm-meeting-productivity.md) [+W]
-- [Play cues in workplace meetings significantly increase experienced meeting creativity climate with a small effect size](../claims/play-cues-increase-meeting-creativity-climate.md) [+W]
-- [Play cues significantly increase state playfulness in workplace meetings with a moderate effect size](../claims/play-cues-increase-state-playfulness.md) [+W]
-- [Playfulness can be induced through a variety of contextual play cues without requiring engagement](../claims/playfulness-induced-through-variety-of-play-cues.md) [+W]
 
 ## Related Strategies
 - 

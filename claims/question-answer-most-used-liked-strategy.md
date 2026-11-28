@@ -49,4 +49,4 @@ Student-report survey (Table 6, 307 students): question and answer 75% used/59% 
 - [Pictures are the most used and most liked instructional media in these middle schools, with thirteen media identified as applicable](pictures-most-used-liked-media.md) — related
 - [Preferred strategies and media differ across Felder-Silverman learning-style combinations, with A-S-Vi-Se students favouring games and simulations plus visual media](style-combination-strategy-media-mapping.md) — related
 - [Clinical teachers on surgical wards use a repertoire of seven pedagogical strategies: questions and answers, lecturing, piloting, prompting, supplementing, demonstrating, and intervening](seven-pedagogical-strategies-clinical-teaching.md) — related
-- [The authoritarian method of teaching still dominates in schools](authoritarian-teaching-dominates-schools.md) — related
+- The authoritarian method of teaching still dominates in schools — related

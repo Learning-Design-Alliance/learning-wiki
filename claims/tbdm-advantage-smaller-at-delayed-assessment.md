@@ -48,7 +48,7 @@ Timing/view sensitivity analysis of the randomized cross-over study. The article
 - [TBDM was associated with a higher total drawing score than TMBM, with an adjusted mean difference of 11.96 points](tbdm-higher-total-drawing-score.md) — related
 - [TBDM outperformed TMBM on all four drawing-score dimensions: structural completeness, proportional accuracy, adjacency accuracy, and artistic quality](tbdm-higher-on-all-four-dimensions.md) — related
 - [Concept mapping supports retention of science knowledge over five days](concept-mapping-supports-retention-delayed-posttest.md) — related
-- [The treatment's benefits on the second conditional were maintained on delayed posttests four and eight weeks after instruction](virtual-world-gains-maintained-delayed-posttests.md) — related
+- The treatment's benefits on the second conditional were maintained on delayed posttests four and eight weeks after instruction — related
 - [The experimental group's advantage persisted on a delayed posttest one week later, with scores 8.19% higher than the control group and a small-to-medium effect (d = −0.40) that was not statistically significant](audiovisual-listening-delayed-posttest-advantage.md) — related
 - [Students rated TBDM more positively than TMBM across all eight learner-reported TALES dimensions, with an adjusted overall difference of 0.55 points on a five-point scale](tbdm-higher-learner-ratings-tales.md) — related
 - [Retention and transfer knowledge decreased significantly between the immediate posttest and the test one week later across conditions and groups](retention-transfer-decrease-over-one-week.md) — related

@@ -47,10 +47,10 @@ Pre/post matched questionnaires (42 matched answers). Pre-survey also found 62% 
 
 ## Related Claims
 - [Participants held positive attitudes toward Web-based reading strategy instruction](positive-attitudes-toward-web-based-strategy-instruction.md) — related
-- [Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction](positive-learner-attitudes-fci-iraq.md) — related
+- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [Medical students held consistently positive attitudes toward using patient-generated information and digital applications in patient care from 2016 to 2022, with no major changes across the three cohorts](stable-positive-attitudes-patient-generated-info-apps.md) — related
 - [Participants in the experimental group held positive attitudes toward contemplative and transformative L2 instruction](positive-attitudes-contemplative-instruction.md) — related
-- [Iranian EFL learners held predominantly positive attitudes toward blended vocabulary learning, citing flexible timing, personalized learning, and the systematic app design](positive-attitudes-memrise-blended-learning.md) — related
+- Iranian EFL learners held predominantly positive attitudes toward blended vocabulary learning, citing flexible timing, personalized learning, and the systematic app design — related
 - [Interviewed students held positive attitudes toward syntactic parsing instruction and reported benefits including faster reading and greater confidence with long complex sentences](positive-attitudes-toward-syntactic-parsing-instruction.md) — related
 - [Most student groups voluntarily adopted Python and Jupyter Notebooks for data analysis in their first-semester lab experiments, rising from 83% to 100%](python-jn-group-adoption-first-semester.md) — related
 - [Students held generally positive views about integrating computation into the physics laboratory course and maintained them throughout the intervention](positive-student-attitudes-computation-integration.md) — related

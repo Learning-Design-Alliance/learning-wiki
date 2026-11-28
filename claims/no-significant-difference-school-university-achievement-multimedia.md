@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: jena-et-al-2015
-    resource: "https://www.google.com/search?q=%22Effects+of+Multimedia+on+Knowledge%2C+Understanding%2C+Skills%2C+Practice+and+Confidence+in+Environmental+Sustainability%22"
-    title: "Ananta Kumar Jena, Satarupa Bhattacharjee, Pimily Langthasa. (2015). Effects of Multimedia on Knowledge, Understanding, Skills, Practice and Confidence in Environmental Sustainability: A Non-equivalent Pre-test-Post-test, Quasi Experimental Design. i-manager's Journal of Educational Technology, Vol. 12 No. 3, October-December 2015. https://www.google.com/search?q=%22Effects+of+Multimedia+on+Knowledge%2C+Understanding%2C+Skills%2C+Practice+and+Confidence+in+Environmental+Sustainability%22"
+    resource: "https://doi.org/10.26634/jet.12.3.3744"
+    title: "Ananta Kumar Jena, Satarupa Bhattacharjee, Pimily Langthasa. (2015). Effects of Multimedia on Knowledge, Understanding, Skills, Practice and Confidence in Environmental Sustainability: A Non-equivalent Pre-test-Post-test, Quasi Experimental Design. i-manager's Journal of Educational Technology, Vol. 12 No. 3, October-December 2015. https://www.google.com/search?q=%22Effects+of+Multimedia+on+Knowledge%2C+Understanding%2C+Skills%2C+Practice+and+Confidence+in+Environmental+Sustainability%22 [doi:10.26634/jet.12.3.3744](https://doi.org/10.26634/jet.12.3.3744)"
     author: Ananta Kumar Jena, Satarupa Bhattacharjee, Pimily Langthasa
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Jena et al. 2015
 
-Ananta Kumar Jena, Satarupa Bhattacharjee, Pimily Langthasa. (2015). Effects of Multimedia on Knowledge, Understanding, Skills, Practice and Confidence in Environmental Sustainability: A Non-equivalent Pre-test-Post-test, Quasi Experimental Design. i-manager's Journal of Educational Technology, Vol. 12 No. 3, October-December 2015. https://www.google.com/search?q=%22Effects+of+Multimedia+on+Knowledge%2C+Understanding%2C+Skills%2C+Practice+and+Confidence+in+Environmental+Sustainability%22
+Ananta Kumar Jena, Satarupa Bhattacharjee, Pimily Langthasa. (2015). Effects of Multimedia on Knowledge, Understanding, Skills, Practice and Confidence in Environmental Sustainability: A Non-equivalent Pre-test-Post-test, Quasi Experimental Design. i-manager's Journal of Educational Technology, Vol. 12 No. 3, October-December 2015. https://www.google.com/search?q=%22Effects+of+Multimedia+on+Knowledge%2C+Understanding%2C+Skills%2C+Practice+and+Confidence+in+Environmental+Sustainability%22 [doi:10.26634/jet.12.3.3744](https://doi.org/10.26634/jet.12.3.3744)
 
 `q2 · i?` · `causal · r1`
 

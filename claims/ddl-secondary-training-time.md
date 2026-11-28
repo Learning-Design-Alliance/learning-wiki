@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2019
 sources:
   - id: rasikawati-2019
-    resource: "https://eric.ed.gov/?id=EJ1245249"
-    title: "Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249"
+    resource: "https://doi.org/10.53308/ide.v6i2.61"
+    title: "Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249 [doi:10.53308/ide.v6i2.61](https://doi.org/10.53308/ide.v6i2.61)"
     author: Ira Rasikawati
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Rasikawati 2019
 
-Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249
+Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249 [doi:10.53308/ide.v6i2.61](https://doi.org/10.53308/ide.v6i2.61)
 
 `q2 · i?` · `review · r2`
 

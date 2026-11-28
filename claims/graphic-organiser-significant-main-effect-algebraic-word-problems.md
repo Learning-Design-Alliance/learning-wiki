@@ -49,5 +49,5 @@ ANCOVA of post-test scores in a pre-test/post-test non-equivalent group control 
 
 ## Related Claims
 - [The group taught to design graphic organisers (Experimental group B) scored statistically higher than both the prepared-organiser group and the control group](design-your-own-organiser-group-outperformed.md) — related
-- [Gender has no statistically significant main effect on achievement in algebraic word problems](gender-main-effect-not-significant-word-problems.md) — related
-- [The interaction of treatment and gender has no statistically significant effect on achievement in algebraic word problems](treatment-gender-interaction-not-significant.md) — related
+- Gender has no statistically significant main effect on achievement in algebraic word problems — related
+- The interaction of treatment and gender has no statistically significant effect on achievement in algebraic word problems — related

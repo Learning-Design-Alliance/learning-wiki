@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2026
 sources:
   - id: ismail-ahmad-2026
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/"
-    title: "Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/"
+    resource: "https://doi.org/10.1155/jonm/3985380"
+    title: "Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/ [doi:10.1155/jonm/3985380](https://doi.org/10.1155/jonm/3985380)"
     author: Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ismail Ahmad 2026
 
-Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/
+Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/ [doi:10.1155/jonm/3985380](https://doi.org/10.1155/jonm/3985380)
 
 `q2 · i?` · `causal · r1`
 
@@ -46,7 +46,7 @@ Descriptive comparison of grade point averages between the two groups (n = 30 ea
 
 ## Related Claims
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
-- [The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test](blended-vocabulary-pretest-equivalence.md) — related
+- The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related
 - [AI Interaction Competence, not GPA or prior knowledge, is the decisive moderator of LLM-assisted learning gains](aic-moderates-llm-learning-gains.md) — reports the opposite

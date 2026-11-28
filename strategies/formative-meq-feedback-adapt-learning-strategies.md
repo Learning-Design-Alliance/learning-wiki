@@ -17,7 +17,7 @@ sources:
 # Use a formative MEQ under exam conditions with immediate peer-review feedback so students can adapt their learning strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a formative exam (MEQ*) taken under examination conditions at the end of the first semester, corrected within 75 minutes via student peer review so that "students receive immediate feedback on their performance and can align their individual learning strategies". Because the MEQ* score predicts the summative MEQ-1, the feedback informs students of their current knowledge state in time to adjust preparation during the second semester.
@@ -42,9 +42,6 @@ The article describes a formative exam (MEQ*) taken under examination conditions
 
 ## Claims
 
-- [Student peer review scoring of the formative MEQ* does not differ significantly from expert post-evaluation and correlates highly with it](../claims/peer-review-scoring-matches-expert-meq-evaluation.md) [+W]
-- [The formative MEQ* score is a significant predictor of summative MEQ-1 performance, explaining 40.5% of variance](../claims/formative-meq-predicts-summative-meq1.md) [+W]
-- [Anatomy and clinical reasoning scores on the formative MEQ* are the strongest subject-level predictors of the summative MEQ-1](../claims/anatomy-clinical-reasoning-strongest-meq-predictors.md) [+W]
 
 ## Related Strategies
 

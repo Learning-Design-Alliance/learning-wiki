@@ -65,6 +65,6 @@ Regression analysis of performance subscales (Table 4) in the same study; drug t
 
 ## Related Claims
 - [Kolb- and Peyton-based CPR training each increased nurses' knowledge scores over time, but knowledge gains did not differ between the three groups at any time point](kolb-peyton-cpr-knowledge-gains-no-between-group-difference.md) — related
-- [Gender does not significantly influence CPR skills retention in secondary school students](gender-no-significant-influence-cpr-retention.md) — reports the opposite
-- [Age does not significantly influence CPR skills retention in secondary school students](age-no-significant-influence-cpr-retention.md) — reports the opposite
-- [School class (SS1 vs SS2) does not significantly influence CPR skills retention](school-class-no-significant-influence-cpr-retention.md) — related
+- Gender does not significantly influence CPR skills retention in secondary school students — reports the opposite
+- Age does not significantly influence CPR skills retention in secondary school students — reports the opposite
+- School class (SS1 vs SS2) does not significantly influence CPR skills retention — related

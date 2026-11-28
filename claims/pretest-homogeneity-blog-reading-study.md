@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: behjat-2013
-    resource: "https://eric.ed.gov/?id=EJ1068891"
-    title: "Behjat, F. (2013). Joint Book Reading: How Do Blogs Foster Collaborative Comprehension? i-manager's Journal of English Language Teaching, Vol. 3 No. 2, April-June. https://eric.ed.gov/?id=EJ1068891"
+    resource: "https://doi.org/10.26634/jelt.3.2.2297"
+    title: "Behjat, F. (2013). Joint Book Reading: How Do Blogs Foster Collaborative Comprehension? i-manager's Journal of English Language Teaching, Vol. 3 No. 2, April-June. https://eric.ed.gov/?id=EJ1068891 [doi:10.26634/jelt.3.2.2297](https://doi.org/10.26634/jelt.3.2.2297)"
     author: Behjat, F.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Behjat 2013
 
-Behjat, F. (2013). Joint Book Reading: How Do Blogs Foster Collaborative Comprehension? i-manager's Journal of English Language Teaching, Vol. 3 No. 2, April-June. https://eric.ed.gov/?id=EJ1068891
+Behjat, F. (2013). Joint Book Reading: How Do Blogs Foster Collaborative Comprehension? i-manager's Journal of English Language Teaching, Vol. 3 No. 2, April-June. https://eric.ed.gov/?id=EJ1068891 [doi:10.26634/jelt.3.2.2297](https://doi.org/10.26634/jelt.3.2.2297)
 
 `q2 · i?` · `causal · r1`
 
@@ -59,9 +59,9 @@ Pre-test homogeneity check on the Longman TOEFL reading comprehension test (30 q
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [Posttest scores differed significantly across the four gender-by-instruction subgroups in a one-way ANOVA](anova-four-subgroups-thanking-significant.md) — related
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — related
-- [Male and female groups differed significantly on the pretest before the intervention, with females scoring higher](pretest-gender-difference-females-higher.md) — related
-- [The treatment-by-gender interaction on post-test achievement is not significant](treatment-gender-interaction-not-significant-gifted.md) — related
+- Male and female groups differed significantly on the pretest before the intervention, with females scoring higher — related
+- The treatment-by-gender interaction on post-test achievement is not significant — related
 - [CDA-based reading instruction does not differ significantly between male and female EFL students](cda-instruction-no-gender-difference.md) — related
 - [Pre-treatment reading comprehension of the two groups was statistically equivalent (Levene sig. 0.247; F = 3.959, sig. 0.051)](circ-pretest-groups-equivalent-homogeneity.md) — related
-- [Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension](gender-no-moderator-intertextuality-instruction.md) — related
+- Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension — related
 - [Female students scored significantly higher than males on several post-test competency domains despite no pre-test gender differences](sbl-gender-differences-post-test-females-higher.md) — related

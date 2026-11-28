@@ -46,6 +46,6 @@ The commentary cites Demaria et al. as showing that "Adding emotional stressors 
 
 ## Related Claims
 - [Neither test-with-feedback nor reflection added to CPR training affects long-term willingness to make a life-saving effort at 6-month follow-up](cpr-interventions-no-willingness-effect-six-months.md) — related
-- [One month after simulation training for cardiac arrest, residents in the ACR group had scores that fell significantly from the initial assessment to the one-month assessment for all skill levels except defibrillation mastery, whose scores rose, in a within-group pre-post comparison](cardiac-arrest-simulation-skills-decline-one-month.md) — related
+- One month after simulation training for cardiac arrest, residents in the ACR group had scores that fell significantly from the initial assessment to the one-month assessment for all skill levels except defibrillation mastery, whose scores rose, in a within-group pre-post comparison — related
 - [Reflection immediately after CPR training increases willingness to intervene for a stranger, but the effect is not present at 6 months](reflection-stranger-willingness-short-term-only.md) — related
-- [At one month, the simulation-trained group remains significantly better than the control group on the ACS scenario, but not on the cardiac-arrest scenario](one-month-between-group-advantage-only-acs.md) — related
+- At one month, the simulation-trained group remains significantly better than the control group on the ACS scenario, but not on the cardiac-arrest scenario — related

@@ -69,14 +69,14 @@ Pedagogical experiment at the Technical University in Zvolen (2009/10) with four
 
 ## Related Claims
 
-- [The experimental group's posttest mean (75.71) exceeded the control group's (63.72) after treatment](posttest-mean-experimental-75-71-control-63-72.md) — related
-- [Both groups improved from pretest to posttest, with most experimental students passing the KKM threshold of 60](pretest-posttest-gains-and-kkm-passing.md) — related
-- [High, average and low achievers taught with SMTV each significantly outperformed their DMTV counterparts on the posttest](smtv-achiever-levels-posttest.md) — related
-- [High, average and low achievers taught with SMTV each significantly outperformed their DMTV counterparts on the retention test](smtv-achiever-levels-retention.md) — related
+- The experimental group's posttest mean (75.71) exceeded the control group's (63.72) after treatment — related
+- Both groups improved from pretest to posttest, with most experimental students passing the KKM threshold of 60 — related
+- High, average and low achievers taught with SMTV each significantly outperformed their DMTV counterparts on the posttest — related
+- High, average and low achievers taught with SMTV each significantly outperformed their DMTV counterparts on the retention test — related
 - [The benefit of interactive methods appeared independently of students' incoming knowledge, including weak and strong pretest performers](interactive-gains-independent-of-pretest.md)
 - [The constructive method benefited higher-performing students more, while the explicit group had a lower failure percentage](constructive-method-failure-rate-lower-performers.md) — reports the opposite
-- [CPS sections showed larger pre-posttest gains than the control group despite lower pretest preparedness](cps-larger-preposttest-gains.md) — related
-- [Experimental class shows higher average SPS observation percentages across all three meetings](experimental-class-higher-sps-observation-across-meetings.md) — related
+- CPS sections showed larger pre-posttest gains than the control group despite lower pretest preparedness — related
+- Experimental class shows higher average SPS observation percentages across all three meetings — related
 - [Experimental groups' post-test mean scores far exceeded control groups' across all three school categories](pbl-post-test-means-exceed-control.md) — related
 - [Cooperative learning benefits higher-achieving students more on competency tests](cooperative-learning-benefits-higher-achievers.md) — related
 - [Hand hygiene passing rate measured by bacterial colony count was significantly higher in the intervention group (95.0%) than the control group (57.5%) at posttest](mixed-media-intervention-improved-hand-hygiene-passing.md) — related

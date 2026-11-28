@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: vahideh-sadat-vahedi-2014
-    resource: "http://www.tewtjournal.org"
-    title: "Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. http://www.tewtjournal.org"
+    resource: "https://doi.org/10.18052/www.scipress.com/ilshs.13.10"
+    title: "Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. http://www.tewtjournal.org [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)"
     author: Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Vahideh Sadat Vahedi 2014
 
-Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. http://www.tewtjournal.org
+Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. http://www.tewtjournal.org [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)
 
 `q3 · i?` · `quant-synthesis · r3`
 
@@ -51,4 +51,4 @@ Moderator analysis across three proficiency subgroups (elementary N=7, intermedi
 - [Research design does not significantly moderate the gloss effect: randomized (ES = 1.16) versus matched (ES = 0.71) studies do not differ significantly](research-design-not-significant-gloss-moderator.md) — related
 - [CHLS self-study significantly benefited advanced-level students but not intermediate- or lower-level students](chls-benefits-advanced-learners-only.md) — related
 - [The percentage of text glossed significantly differentiates effect sizes, with the highest mean for more than 50% glossing (1.13) and the second highest for less than 5% (0.85), but a much smaller mean for 5-10% (0.20)](glossing-percentage-groups-significant-difference.md) — related
-- [Error correction feedback produces significant gains across all six collocation categories at advanced and intermediate levels but none at the elementary level](collocation-category-level-gains-advanced-intermediate.md) — related
+- Error correction feedback produces significant gains across all six collocation categories at advanced and intermediate levels but none at the elementary level — related

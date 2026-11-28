@@ -50,11 +50,11 @@ The study measured treatment exposure as number of student practice opportunitie
 ## Related Claims
 - [NS1 intervention effects were not statistically significant for distal outcome measures](nsl1-distal-effects-not-significant.md) — related
 - [NS1 was implemented with moderate overall fidelity and substantial variability between groups, with treatment students completing on average 18.6 sessions and 499.8 practice opportunities](nsl1-moderate-fidelity-variability-dosage.md) — related
-- [An on-treatment dosage analysis found no significant relationship between number of sessions attended and reading outcomes](chatterbooks-dosage-null.md) — related
-- [An on-treatment analysis found no significant effect of intervention dosage on reading outcomes](rhythm-for-reading-dosage-null.md) — related
+- An on-treatment dosage analysis found no significant relationship between number of sessions attended and reading outcomes — related
+- An on-treatment analysis found no significant effect of intervention dosage on reading outcomes — related
 - [Number of treatment sessions received was not associated with end-of-treatment performance](dosage-not-associated-with-outcomes.md) — related
-- [The on-treatment analysis revealed a significant positive relationship between total coaching contact time (dosage) and pupils' reading and writing outcomes](perry-beeches-coaching-dosage-outcome-relationship.md) — related
+- The on-treatment analysis revealed a significant positive relationship between total coaching contact time (dosage) and pupils' reading and writing outcomes — related
 - [Number of intervention sessions delivered is not associated with school-pair level impacts on TEMA-3](no-dosage-impact-relationship.md) — related
-- [An on-treatment analysis found no significant effect of intervention dosage on reading outcomes](vefp-dosage-null-on-treatment.md) — related
+- An on-treatment analysis found no significant effect of intervention dosage on reading outcomes — related
 - [The NS1 gaming intervention produced significant effects favoring the treatment group on proximal measures of whole-number concepts and skills in first-grade students at risk for mathematics difficulties](nsl1-significant-proximal-whole-number-effects.md) — related
 - [Treatment dosage (percentage of BELA activities completed) showed no reliable effect on reading achievement change](belai-dosage-no-reliable-effect-reading.md) — related

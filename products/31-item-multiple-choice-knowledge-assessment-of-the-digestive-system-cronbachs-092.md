@@ -13,7 +13,7 @@ generated:
 # 31-item multiple-choice knowledge assessment of the digestive system (Cronbach's α = 0.92)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 31-item multiple-choice knowledge assessment of the digestive system developed for evaluating 7th-grade students' biology learning by Li-Ying Liu (2015).
@@ -22,7 +22,6 @@ A 31-item multiple-choice knowledge assessment of the digestive system developed
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Teaching with an interactive projector produced no significant difference in 7th-grade biology achievement compared with a general data projector](../claims/interactive-projector-no-achievement-difference.md) [+M]
 
 ## Related Products and Programmes
 

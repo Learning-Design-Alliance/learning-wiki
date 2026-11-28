@@ -47,8 +47,8 @@ Nonparametric Mann-Whitney U tests on VASS scores (pre-test n = 239, post-test n
 ## Related Claims
 - [Female students increased their attitudes toward physical education classes more than male students.](female-students-greater-attitude-increase.md) — related
 - [Attitude gains were significant in male students but not in female students](csas-gains-males-not-females.md) — related
-- [Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction](gender-not-significant-in-entrepreneurial-attitudes.md) — related
-- [Case-study instruction affected male and female students' environmental attitudes at the same level](case-study-attitudes-no-gender-difference.md) — related
+- Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction — related
+- Case-study instruction affected male and female students' environmental attitudes at the same level — related
 - [Jigsaw's advantage over conventional instruction held for both male and female students, with no significant main effect of treatment on gender](jigsaw-gender-neutral-attitude-effect.md) — related
 - [Posttest attitude differences between experimental and control groups did not vary by gender](mesnevi-values-education-no-gender-difference.md) — related
 - [No statistically significant difference in physics attitudes between public and private school students under PBL or traditional instruction](no-school-type-difference-physics-attitude.md) — related

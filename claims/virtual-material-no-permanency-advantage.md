@@ -64,7 +64,7 @@ In the same permanency comparison, control group post-test scores fell from 57.6
 
 
 ## Related Claims
-- [Three weeks after the experiment, retest grades showed a very slight decrease in both groups, but experimental-group students with home Internet access showed no decrease](retest-durability-internet-access-home.md) — related
+- Three weeks after the experiment, retest grades showed a very slight decrease in both groups, but experimental-group students with home Internet access showed no decrease — related
 - [The experimental group showed no significant score decline between post-test and four-week retention test, while the control group declined significantly](smart-board-group-retention-stable-control-declined.md) — related
 - [Knowledge gained through performing-arts teaching persisted: permanence-test scores four weeks later showed no significant drop from posttest and remained higher than the control group](performing-arts-knowledge-permanence.md) — related
 - [Active learning-based education shows a more permanent effect on achievement than traditional methods four weeks after instruction](active-learning-permanence-effect-my-town-unit.md) — related

@@ -17,7 +17,7 @@ sources:
 # Structure cartoon-supported PBL activities in sequential problem-solving steps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article describes a specific sequence of steps for implementing cartoon-supported PBL: feeling the problem, defining the problem, creating hypotheses, planning for data collection, data collection, reviewing and analysing data, and generalisation. Each step is scaffolded with specific cartoon-based tasks, such as writing down problems seen in pictures, formulating problems as question sentences, conducting research over four days, and responding to opinion questions.
@@ -43,9 +43,6 @@ The article describes a specific sequence of steps for implementing cartoon-supp
 
 - [Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills](../claims/cartoon-pbl-improves-problem-solving-perceptions.md) [+W]
 - [Cartoon-supported problem-based learning improves fourth-grade students' achievement on two Science, Technology and Society outcomes in Social Studies](../claims/cartoon-pbl-improves-social-studies-achievement.md) [+W]
-- [Cartoon-supported PBL reduces avoidance, a negative aspect of problem-solving, in the experimental group](../claims/cartoon-pbl-reduces-avoidance.md) [+W]
-- [Gains in problem-solving self-confidence and self-control persist at retention test, but avoidance and total inventory scores regress](../claims/cartoon-pbl-retention-subdimensions.md) [+W]
-- [The control group showed no significant change in problem-solving perceptions or achievement over the seven-week period](../claims/control-group-no-change-social-studies.md) [+W]
 
 ## Related Strategies
 

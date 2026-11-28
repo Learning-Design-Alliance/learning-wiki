@@ -46,6 +46,6 @@ Authors' statement in the Results and Discussion section about the no-treatment 
 
 ## Related Claims
 - [Control-group students showed no improvement in using ILP features while interpreting without instruction](control-group-no-ilp-improvement.md) — related
-- [Both RT and regular remedial instruction significantly improved underachievers' oral reading fluency over 15 weeks](both-remedial-forms-improved-oral-fluency.md) — reports the opposite
+- Both RT and regular remedial instruction significantly improved underachievers' oral reading fluency over 15 weeks — reports the opposite
 - [Students with learning disabilities trained with the Neurological Impress Method showed significantly greater post-test reading fluency than a no-treatment control group](nim-improves-reading-fluency-learning-disabilities.md) — related
 - [The control group following the regular Games and Physical Activities course showed no statistically significant pre-to-post change on any motor test](control-group-no-significant-motor-change.md) — a broader claim this one bears on

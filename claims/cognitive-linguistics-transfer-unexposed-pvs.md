@@ -47,5 +47,5 @@ Independent-samples t test on unexposed phrasal verbs comparing control (mean 6.
 ## Related Claims
 - [Cognitive-linguistic approach fosters learner autonomy and motivation in phrasal-verb learning](cognitive-linguistics-fosters-autonomy-motivation.md) — related
 - [Cognitive-linguistic instruction of phrasal verbs outperforms translation for exposed phrasal verbs among intermediate Iranian EFL learners](cognitive-linguistics-outperforms-translation-exposed-pvs.md) — related
-- [A 20-item multiple-choice check confirmed participants were almost completely unfamiliar with the target phrasal verbs before treatment](prior-knowledge-check-phrasal-verbs-unfamiliar.md) — related
+- A 20-item multiple-choice check confirmed participants were almost completely unfamiliar with the target phrasal verbs before treatment — related
 - [Selecting less-frequent versus most-productive particles made no meaningful difference to cognitive-linguistic treatment outcomes](particle-selection-no-meaningful-difference.md) — related

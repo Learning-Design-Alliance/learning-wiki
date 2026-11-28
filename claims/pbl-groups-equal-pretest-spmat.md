@@ -12,8 +12,8 @@ newest_evidence: 2017
 recheck_by: 2020
 sources:
   - id: kızkapan-2017
-    resource: "http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf"
-    title: "Kızkapan, O. & Bektaş, O. (2017). The Effect of Project Based Learning on Seventh Grade Students' Academic Achievement. International Journal of Instruction, 10(1), 37-54. http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf"
+    resource: "https://doi.org/10.12973/iji.2017.1013a"
+    title: "Kızkapan, O. & Bektaş, O. (2017). The Effect of Project Based Learning on Seventh Grade Students' Academic Achievement. International Journal of Instruction, 10(1), 37-54. http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf [doi:10.12973/iji.2017.1013a](https://doi.org/10.12973/iji.2017.1013a)"
     author: "Kızkapan, O. & Bektaş, O."
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Kızkapan 2017
 
-Kızkapan, O. & Bektaş, O. (2017). The Effect of Project Based Learning on Seventh Grade Students' Academic Achievement. International Journal of Instruction, 10(1), 37-54. http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf
+Kızkapan, O. & Bektaş, O. (2017). The Effect of Project Based Learning on Seventh Grade Students' Academic Achievement. International Journal of Instruction, 10(1), 37-54. http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf [doi:10.12973/iji.2017.1013a](https://doi.org/10.12973/iji.2017.1013a)
 
 `q3 · i?` · `causal · r1`
 
@@ -47,8 +47,8 @@ Independent samples t-test on pre-SPMAT scores of the 38 students (18 experiment
 
 ## Related Claims
 - [PBL produced no statistically significant post-test achievement difference compared with traditional instruction on the structure and properties of matter in seventh grade](pbl-no-significant-achievement-effect-structure-properties-matter.md) — related
-- [Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes](logo-pretest-no-significant-difference.md) — related
-- [The experimental and control groups did not differ significantly on the pre test](microsoft-mathematics-pretest-equivalence.md) — a broader claim this one bears on
+- Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes — related
+- The experimental and control groups did not differ significantly on the pre test — a broader claim this one bears on
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Before instruction, the PBL and control groups did not differ significantly in mixtures achievement](pretest-equivalence-mixtures-groups.md) — related
 - [Experimental and control 7th-grade students did not differ significantly on achievement pre-test scores before the particulate nature of matter unit](concept-cartoon-study-pretest-equivalence.md) — possibly the same claim (merge candidate)

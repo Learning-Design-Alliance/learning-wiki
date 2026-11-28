@@ -46,7 +46,7 @@ Same multivariable logistic regression on the 436-child cross-sectional sample. 
 
 ## Related Claims
 - [Stunted children were significantly less likely to score high academic performance than normal-nutrition children](stunting-associated-with-low-academic-performance.md) — related
-- [Normal BMI is associated with approximately four times higher academic performance compared with underweight among Ethiopian primary school students](normal-bmi-associated-academic-performance-ethiopia.md) — related
+- Normal BMI is associated with approximately four times higher academic performance compared with underweight among Ethiopian primary school students — related
 - [In the adjusted model, height-for-age (HAZ) nutritional status did not statistically predict academic performance among urban primary school children in northern Ethiopia](haz-nutritional-status-not-predicting-academic-performance-ethiopia.md) — related
 - [Underweight children are less likely to achieve high academic scores (pooled effect size 0.605)](underweight-lower-academic-scores-ethiopia.md) — possibly the same claim (merge candidate)
 - [Underweight girls showed no statistically significant academic differences from normal-weight girls at any time point or over time](underweight-no-significant-academic-differences.md) — reports the opposite

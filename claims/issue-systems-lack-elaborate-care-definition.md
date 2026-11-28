@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2003
 sources:
   - id: bridget-cooper-2003
-    resource: "https://telearn.hal.science/hal-00197311"
-    title: "Bridget Cooper. (2003). Care - Making the Affective Leap: More Than a Concerned Interest in a Learner's Cognitive Abilities. International Journal of Artificial Intelligence in Education, 13, pp.3-9. https://telearn.hal.science/hal-00197311"
+    resource: "https://doi.org/10.3233/irg-2003-13(1)02"
+    title: "Bridget Cooper. (2003). Care - Making the Affective Leap: More Than a Concerned Interest in a Learner's Cognitive Abilities. International Journal of Artificial Intelligence in Education, 13, pp.3-9. https://telearn.hal.science/hal-00197311 [doi:10.3233/irg-2003-13(1)02](<https://doi.org/10.3233/irg-2003-13(1)02>)"
     author: Bridget Cooper
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Bridget Cooper 2003
 
-Bridget Cooper. (2003). Care - Making the Affective Leap: More Than a Concerned Interest in a Learner's Cognitive Abilities. International Journal of Artificial Intelligence in Education, 13, pp.3-9. https://telearn.hal.science/hal-00197311
+Bridget Cooper. (2003). Care - Making the Affective Leap: More Than a Concerned Interest in a Learner's Cognitive Abilities. International Journal of Artificial Intelligence in Education, 13, pp.3-9. https://telearn.hal.science/hal-00197311 [doi:10.3233/irg-2003-13(1)02](<https://doi.org/10.3233/irg-2003-13(1)02>)
 
 `q1 · i?` · `theoretical · r2`
 

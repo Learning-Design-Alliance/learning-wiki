@@ -17,7 +17,7 @@ sources:
 # Mind the Gap animation course (Animate Learning): five facilitated family workshops creating an animated film with an explicit metacognitive focus
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The animation project is the parental engagement component of Mind the Gap: "five sessions (10 hours in total , 2 hours per week for 5 weeks ) where children and their parents worked together to create an animated film", usually after the school day and coordinated by a CfL-trained practitioner who helped participants reflect on how they were learning. Sessions covered story planning, modelling, trialling equipment, animation techniques, filming and editing, with goal and reflection sheets standardising the metacognitive elements. The child invited a parent or guardian via a 'wanted poster', targeting fathers or male guardians.
@@ -41,8 +41,6 @@ The animation project is the parental engagement component of Mind the Gap: "fiv
 - literacy and digital literacy skills
 
 ### Claims
-- [Animation Course Eligibility Increased Metacognition](../claims/animation-course-eligibility-increased-metacognition.md) [+M]
-- [Animation Course Low Participation Eligibility Effect](../claims/animation-course-low-participation-eligibility-effect.md) [~M]
 
 ## Related Designs
 - 

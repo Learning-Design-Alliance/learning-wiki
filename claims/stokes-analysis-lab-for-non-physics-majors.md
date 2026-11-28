@@ -45,7 +45,7 @@ Authors' evaluative report of a lab developed and taught for several years in Ge
 
 
 ## Related Claims
-- [Students in the cooperative group reported positive perceptions of cooperative learning, with 90% wanting to help, get help, and mutually discuss experiments with partners](positive-student-perceptions-cooperative-chemistry-lab.md) — related
+- Students in the cooperative group reported positive perceptions of cooperative learning, with 90% wanting to help, get help, and mutually discuss experiments with partners — related
 - [Students in RTP labs report a stronger perceived connection between lab experiment concepts and lecture theory than students in traditional labs](rtp-students-report-lab-lecture-connection.md) — related
 - [Substantial content-knowledge gains are achievable for non-science majors in courses built on research-verified, active-engagement curricula](active-engagement-content-gains-non-majors.md) — related
 - [Interviewed students gave majority-positive feedback on the RTP lab format, reporting modified preconceptions and improved understanding](student-interviews-positive-rtp-feedback.md) — related

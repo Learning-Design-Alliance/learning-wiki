@@ -45,4 +45,4 @@ Pilot in 2019/20 with self-selected secondary students, reiterated in 2020/21 wi
 
 
 ## Related Claims
-- [Self-reported sympathy and interest toward mathematics on the paired interest/love items differed significantly from pre-test to post-test after Second Life-based instruction, with post-test scores favored in one uncontrolled pre-post study (z=3.01, p<.05)](sl-math-robot-interest-love-pair-increase.md) — related
+- Self-reported sympathy and interest toward mathematics on the paired interest/love items differed significantly from pre-test to post-test after Second Life-based instruction, with post-test scores favored in one uncontrolled pre-post study (z=3.01, p<.05) — related

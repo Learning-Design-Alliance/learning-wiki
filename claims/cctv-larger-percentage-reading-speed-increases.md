@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2017
 sources:
   - id: leat-et-al-2017
-    resource: "https://clinicaltrials.gov/ct2/show/NCT00971464"
-    title: "Susan J. Leat, Francis Fengqin Si, Deborah Gold, Dawn Pickering, Keith Gordon, and William Hodge. (2017). The Experience of a Randomized Clinical Trial of Closed-Circuit Television Versus Eccentric Viewing Training for People with Age-Related Macular Degeneration. Journal of Visual Impairment & Blindness. https://clinicaltrials.gov/ct2/show/NCT00971464"
+    resource: "https://doi.org/10.1177/0145482x1711100405"
+    title: "Susan J. Leat, Francis Fengqin Si, Deborah Gold, Dawn Pickering, Keith Gordon, and William Hodge. (2017). The Experience of a Randomized Clinical Trial of Closed-Circuit Television Versus Eccentric Viewing Training for People with Age-Related Macular Degeneration. Journal of Visual Impairment & Blindness. https://clinicaltrials.gov/ct2/show/NCT00971464 [doi:10.1177/0145482x1711100405](https://doi.org/10.1177/0145482x1711100405)"
     author: Susan J. Leat, Francis Fengqin Si, Deborah Gold, Dawn Pickering, Keith Gordon, and William Hodge
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Leat et al. 2017
 
-Susan J. Leat, Francis Fengqin Si, Deborah Gold, Dawn Pickering, Keith Gordon, and William Hodge. (2017). The Experience of a Randomized Clinical Trial of Closed-Circuit Television Versus Eccentric Viewing Training for People with Age-Related Macular Degeneration. Journal of Visual Impairment & Blindness. https://clinicaltrials.gov/ct2/show/NCT00971464
+Susan J. Leat, Francis Fengqin Si, Deborah Gold, Dawn Pickering, Keith Gordon, and William Hodge. (2017). The Experience of a Randomized Clinical Trial of Closed-Circuit Television Versus Eccentric Viewing Training for People with Age-Related Macular Degeneration. Journal of Visual Impairment & Blindness. https://clinicaltrials.gov/ct2/show/NCT00971464 [doi:10.1177/0145482x1711100405](https://doi.org/10.1177/0145482x1711100405)
 
 `q2 · i?` · `causal · r1`
 

@@ -17,7 +17,7 @@ sources:
 # Extend game-based financial literacy instruction to students with substantial debt and low-to-moderate income adults
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend extending their successful classroom experience beyond campus to groups who need financial knowledge most. They suggest school administrators target students with substantial student loans, and that off campus a good starting group is people seeking tax assistance from the IRS Volunteer Income Tax Assistance (VITA) program, since financial literacy is especially important for these groups.
@@ -40,10 +40,6 @@ The authors recommend extending their successful classroom experience beyond cam
 
 ## Claims
 
-- [A Mann-Whitney U test also showed the game-based session's scores differed statistically from the traditional session's](../claims/mann-whitney-confirms-game-session-difference.md) [+W]
-- [Final exam scores were significantly higher for the game-based homework session (t = -2.5559, p = 0.0168)](../claims/online-games-homework-higher-final-exam.md) [+W]
-- [College students assigned free online games as homework scored significantly higher on the midterm than students given traditional assignments](../claims/online-games-homework-higher-midterm-personal-finance.md) [+W]
-- [Students initially struggled with game questions but acquired the concepts through repeated play](../claims/repeated-game-play-overcomes-initial-difficulty.md) [+W]
 
 ## Related Strategies
 

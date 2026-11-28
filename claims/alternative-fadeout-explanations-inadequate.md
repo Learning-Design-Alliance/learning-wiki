@@ -49,4 +49,4 @@ Narrative discussion section reviewing candidate explanations, here the raising 
 - [Main findings were robust to inverse-probability weighting and propensity-score matching, but the mathematics effect lost significance in the lower-performing-half sample](robustness-ipw-psm-math-null.md) — related
 - [The authors conclude education is the most consistent, robust, and durable method yet identified for raising intelligence](education-most-durable-method-raising-intelligence.md) — related
 - [High heritability does not imply that environmental interventions to modify a trait are doomed to failure](high-heritability-does-not-preclude-environmental-intervention.md) — related
-- [Inverse-probability weights for attrition, non-consent, and non-response improved validity only to the extent the missing-data assumptions held](attrition-nonresponse-weights-validity.md) — related
+- Inverse-probability weights for attrition, non-consent, and non-response improved validity only to the extent the missing-data assumptions held — related

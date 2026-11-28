@@ -46,6 +46,6 @@ Quasi-experimental comparison of online (n = 104) and hybrid (n = 203) sections 
 
 ## Related Claims
 - [No significant difference in final examination scores between online and hybrid students](no-significant-difference-final-examination.md) — possibly the same claim (merge candidate)
-- [No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals](no-significant-difference-midterm-journal-combined.md) — related
-- [No statistically significant differences in common activities shared between web-facilitated and hybrid or hybrid and online sections](no-significant-difference-common-activities.md) — related
+- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
+- No statistically significant differences in common activities shared between web-facilitated and hybrid or hybrid and online sections — related
 - [Hybrid students significantly outperformed online students on the second major assignment](hybrid-outperform-second-major-assignment.md) — reports the opposite

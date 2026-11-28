@@ -45,6 +45,6 @@ Secondary moderator analyses reported in the findings section: post-test scores 
 
 
 ## Related Claims
-- [Project based learning produced higher post-test achievement than traditional teaching in the ratio, proportion and percentage unit](pbl-higher-posttest-achievement-ratio-proportion.md) — related
-- [Post-test mathematics attitude scores did not differ significantly between the differentiated-instruction and control groups](gifted-attitude-posttest-no-between-group-difference.md) — related
-- [The effect of Mathematics Mastery did not differ significantly between children with different levels of prior achievement](mathematics-mastery-no-differential-effect-by-prior-achievement.md) — related
+- Project based learning produced higher post-test achievement than traditional teaching in the ratio, proportion and percentage unit — related
+- Post-test mathematics attitude scores did not differ significantly between the differentiated-instruction and control groups — related
+- The effect of Mathematics Mastery did not differ significantly between children with different levels of prior achievement — related

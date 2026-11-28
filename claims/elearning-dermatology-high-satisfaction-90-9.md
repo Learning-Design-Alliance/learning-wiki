@@ -46,7 +46,7 @@ End-of-course satisfaction questionnaire administered to the online-group studen
 
 
 ## Related Claims
-- [Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration](icm-periodontology-module-high-student-satisfaction.md) — related
+- Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration — related
 - [Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents](high-satisfaction-simulation-laparoscopic-program.md) — related
 - [Student satisfaction was highest in the interactive flipped classroom, with 97.7% rating the experience Excellent or Very Good](satisfaction-highest-interactive-flipped-classroom.md) — related
 - [Learners rated the microlearning-based pharmacovigilance e-learning modules very highly, with over 90% selecting 'excellent' or 'good'](over-90-percent-rated-modules-excellent-or-good.md) — related

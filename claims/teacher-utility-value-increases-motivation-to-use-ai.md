@@ -96,7 +96,7 @@ Theoretical argument summarising the utility value section, with no data: when A
 - [Teachers' beliefs show no correlation with their 3D printing integration levels](no-correlation-teacher-beliefs-3d-printing.md) — related
 - [Qualitative analysis suggests reciprocal relationship between utility-value and quality of technology integration, dependent on instructional context](reciprocal-utility-quality-relationship.md) — related
 - [Teachers' perceived utility-value of technology is associated with how often and how well they integrate it; self-efficacy showed no significant association with frequency, exploitation or task-specific quality](utility-value-predicts-tech-integration.md) — related
-- [Teachers' disbelief about curricular change effectiveness reduces willingness to implement it](micro-teacher-disbelief-reduces-implementation-willingness.md) — a narrower finding that bears on this claim
+- Teachers' disbelief about curricular change effectiveness reduces willingness to implement it — a narrower finding that bears on this claim
 - [Greater familiarity with SBE is associated with more positive attitudes, stronger motivation, and fewer perceived resource and cost barriers](sbe-familiarity-attitudes-motivation-association.md) — a narrower finding that bears on this claim
 - [Department-wide acceptance and integration increased students' willingness to use Learning Moment, with utility rising as peer use rose](lm-department-wide-acceptance-theme.md) — a narrower finding that bears on this claim
 - [Teachers agreed AI can assist with planning tasks such as preparing lessons and activities before class and improving professional training](teachers-agree-ai-assists-planning-tasks.md) — related

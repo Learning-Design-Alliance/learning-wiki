@@ -17,7 +17,7 @@ sources:
 # Use open-ended scenario-based assessments to corroborate self-report evaluation results in online learning environments
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that developers of online learning environments use open-ended, skill-based assessments alongside self-report rating scales when measured learning objectives include skill-based concepts. The authors state that "The use of open-ended assessments as a method for corroborating evaluation results obtained from self-report scales also provides important evidence for other online learning environment developers who are looking to demonstrate the effectiveness of their instructional materials." Although resources required are higher than for a standard rating-scale assessment, confidence in the results should be higher for skill-based concepts.
@@ -38,10 +38,6 @@ The article recommends that developers of online learning environments use open-
 
 ## Claims
 
-- [In an RCT, CareerWISE treatment participants showed a statistically better ability to apply interpersonal problem solving knowledge to an open-ended scenario than wait-list controls](../claims/careerwise-rct-scenario-application.md) [+W]
-- [In an RCT, women STEM doctoral students who used CareerWISE showed greater knowledge of interpersonal problem solving steps than wait-list controls](../claims/careerwise-rct-treatment-steps-knowledge.md) [+W]
-- [Wait-list control participants scored significantly higher on both APSS questions after their own exposure to CareerWISE](../claims/careerwise-wlc-pre-post-gains.md) [+W]
-- [No statistical difference was found between engineering and non-engineering participants on either APSS question, supporting conclusions about engineering students from the full STEM sample](../claims/engineering-nonengineering-no-difference-apss.md) [+W]
 
 ## Related Strategies
 - 

@@ -46,7 +46,7 @@ Authors' informal classroom observation during the teaching implementations, rep
 
 
 ## Related Claims
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](combined-simulation-laboratory-beats-either-alone-electricity.md) — related
+- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](guided-note-taking-supported-remote-engagement.md) — related
 - [Eager students (high talk, high engagement) achieved the best reading literacy scores and disconnected students (low talk, low engagement) the worst, with only the eager–disconnected difference statistically significant](eager-best-disconnected-worst-achievement.md) — related
 - [Motivation, internet connectivity, and hardware/software problems were widespread challenges in remote STEM courses](widespread-remote-stem-challenges-motivation-connectivity.md) — related

@@ -47,4 +47,4 @@ Exploratory mixed design ANCOVA on Editor-generated word counts; unlike the othe
 
 ## Related Claims
 - [Developmental writing students' rubric-scored drafts improved significantly from first to revised draft across all feedback groups](drafts-improved-significantly-raters-scores.md) — related
-- [Revised drafts contained more Editor-identified grammar and style errors than first drafts, despite significant pre-post change](editor-errors-increased-in-revised-drafts.md) — related
+- Revised drafts contained more Editor-identified grammar and style errors than first drafts, despite significant pre-post change — related

@@ -49,7 +49,7 @@ Results of the classification model comparison (Table 2) on the 922-student reco
 - [Ensemble (Soft Voting) is the best regression model for predicting postgraduate public health students' CGPA, with the lowest MAE (0.3383), lowest RMSE (0.4316) and highest R² (0.3832)](ensemble-soft-voting-best-regression-ap.md) — related
 - [Regression models outperform classification models for predicting postgraduate public health students' academic performance, with Ensemble (Soft Voting) reaching 74.25% accuracy versus Random Forest's 71.43%](regression-outperforms-classification-ap-prediction.md) — related
 - [CatBoost achieved the best classification performance among tested algorithms for predicting course completion risk (F-measure .77, accuracy 78%, AUC .87)](catboost-best-performing-risk-classifier.md) — related
-- [An LSTM-based strategy temporal analytics framework outperforms random forest, SVM, and majority-class baselines for stealth assessment predictive accuracy](lstm-strategy-temporal-analytics-outperforms-baselines.md) — related
+- An LSTM-based strategy temporal analytics framework outperforms random forest, SVM, and majority-class baselines for stealth assessment predictive accuracy — related
 - [Machine learning methods outperformed logistic regression in classification accuracy across reviewed studies](ml-outperforms-logistic-regression-aied.md) — related
 - [Random forest algorithms yielded the best classification performance in K–8 MMLA studies comparing multiple machine learning models](mmla-k8-random-forest-best-performance.md) — related
 - [A random forest classified flagged versus non-flagged word problems with the best accuracy of five tested models (AUC = 0.75)](random-forest-best-auc-flagged-problems.md) — related

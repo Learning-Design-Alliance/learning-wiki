@@ -46,5 +46,5 @@ Wilcoxon Signed Ranks Test on the control group's pre-post scores (n=29; 15 nega
 
 ## Related Claims
 - [Control-group students taught with the current curriculum showed no significant change in classroom engagement from pre-test to post-test](control-group-no-engagement-change.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [Under current training, the control group improved significantly only on the questioning sub-dimension, with no significant change on other sub-dimensions or the scale overall](control-group-questioning-only-gain.md) — related

@@ -17,7 +17,7 @@ sources:
 # Six principles of activity development for learning-for-teaching geometry activities
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 From the synthesis of qualitative findings, methods course resources, and teacher education literature, the researchers derived "six principles of activity development" guiding the intervention activities: addressing content alongside pedagogy, targeting weak 2-D geometry topics such as quadrilaterals, discussing content before pedagogical practices, sequencing from easier to more advanced topics, using visual aids, and combining small group and individual work. The activities also progressed through van Hiele levels from level 0-1 sorting to level 2 true-false tasks.
@@ -38,7 +38,6 @@ From the synthesis of qualitative findings, methods course resources, and teache
 - geometry content knowledge for teaching, especially quadrilaterals and shape classification
 
 ### Claims
-- [Preservice Limited Distorted Geometry Perceptions](../claims/preservice-limited-distorted-geometry-perceptions.md) [+M]
 
 ## Related Designs
 - 

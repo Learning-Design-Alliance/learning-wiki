@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: killingsworth-2015
-    resource: "https://eric.ed.gov/?id=EJ1066360"
-    title: "Killingsworth, S. S., Clark, D. B., & Adams, D. M. (2015). Self-Explanation and Explanatory Feedback in Games: Individual Differences, Gameplay, and Learning. International Journal of Education in Mathematics, Science and Technology, 3(3), 162-186. https://eric.ed.gov/?id=EJ1066360"
+    resource: "https://doi.org/10.18404/ijemst.15600"
+    title: "Killingsworth, S. S., Clark, D. B., & Adams, D. M. (2015). Self-Explanation and Explanatory Feedback in Games: Individual Differences, Gameplay, and Learning. International Journal of Education in Mathematics, Science and Technology, 3(3), 162-186. https://eric.ed.gov/?id=EJ1066360 [doi:10.18404/ijemst.15600](https://doi.org/10.18404/ijemst.15600)"
     author: "Killingsworth, S. S., Clark, D. B., & Adams, D. M."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Killingsworth 2015
 
-Killingsworth, S. S., Clark, D. B., & Adams, D. M. (2015). Self-Explanation and Explanatory Feedback in Games: Individual Differences, Gameplay, and Learning. International Journal of Education in Mathematics, Science and Technology, 3(3), 162-186. https://eric.ed.gov/?id=EJ1066360
+Killingsworth, S. S., Clark, D. B., & Adams, D. M. (2015). Self-Explanation and Explanatory Feedback in Games: Individual Differences, Gameplay, and Learning. International Journal of Education in Mathematics, Science and Technology, 3(3), 162-186. https://eric.ed.gov/?id=EJ1066360 [doi:10.18404/ijemst.15600](https://doi.org/10.18404/ijemst.15600)
 
 `q3 · i?` · `causal · r?`
 
@@ -45,5 +45,5 @@ Regression analysis with mean actions per trial as dependent variable and ANT ne
 
 
 ## Related Claims
-- [Clustering n-gram flip sequences per task yields three distinct problem-solving strategy groups across the binary challenges](three-strategy-clusters-from-ngram-flip-sequences.md) — related
+- Clustering n-gram flip sequences per task yields three distinct problem-solving strategy groups across the binary challenges — related
 - [None of the ANT network scores or neutral reaction times predicted significant variance in collapsed physics pre-test scores](ant-scores-no-variance-pre-test.md) — related

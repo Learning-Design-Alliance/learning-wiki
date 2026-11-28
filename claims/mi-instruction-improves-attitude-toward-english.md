@@ -49,14 +49,14 @@ ANCOVA on the researcher-made 15-item Likert attitude scale for the experimental
 - [MI-based instruction significantly improved the vocabulary sub-skill of General English relative to traditional instruction](mi-instruction-improves-vocabulary-subskill.md) — related
 - [MI-based instruction significantly improved reading comprehension relative to traditional instruction, tested by independent-samples t-test](mi-instruction-improves-reading-comprehension.md) — related
 - [MI-based instruction produced significantly greater overall improvement in General English achievement than traditional instruction among Iranian university students](mi-instruction-improves-general-english-achievement.md) — related
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
 - [E-platform in-service training produced more positive attitudes toward teaching Scratch programming than traditional training](eplatform-training-improves-attitudes-teaching-programming.md) — related
 - [Students reflected more positively on multiple intelligences activities than on traditional instruction, reporting the lessons more interesting, enjoyable and easier to learn from](mi-activities-positive-student-reflections.md) — related
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [The experimental group showed significantly more positive attitudes towards learning English than the control group on the post-test attitude scale](e-mind-maps-attitude-posttest-advantage.md) — related
 - [Participants expressed overall agreement (positive attitudes) towards using e-Mind Maps in teaching the English curriculum, with a general mean of 2.15 out of 3.00](positive-attitudes-toward-e-mind-maps-descriptive.md) — related
-- [Students in the WhatsApp blended course expressed significantly more positive attitudes toward their learning process than the fully in-class control group](whatsapp-blended-attitude-gains.md) — related
+- Students in the WhatsApp blended course expressed significantly more positive attitudes toward their learning process than the fully in-class control group — related
 - [Using infographics in geography lessons improves students' attitudes towards the geography lesson relative to usual instruction](infographics-improve-geography-attitudes.md) — related
-- [Students in the Twitter-supported blended course reported more positive attitudes toward the learning process than students in the fully in-class course](twitter-blended-attitude-gain.md) — related
+- Students in the Twitter-supported blended course reported more positive attitudes toward the learning process than students in the fully in-class course — related
 - [Traditional teaching strategies dominated the classroom (87%) with no multiple intelligences activities before the intervention](traditional-strategies-dominated-baseline.md) — related
 - [Service learning participation is associated with more positive attitudes and greater willingness toward oral health practice](service-learning-improves-attitudes-willingness.md) — a narrower finding that bears on this claim

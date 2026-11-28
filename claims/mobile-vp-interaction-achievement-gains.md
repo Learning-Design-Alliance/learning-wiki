@@ -45,8 +45,8 @@ Two-factor mixed-measures ANOVA in a quasi-experimental pretest-posttest study o
 
 
 ## Related Claims
-- [Supporting traditional instruction with WhatsApp information messages produces significantly greater achievement gains than traditional instruction alone in 10th-grade literature](whatsapp-support-greater-success-gains.md) — related
-- [The experimental group learning idioms via the mobile application outside classroom hours achieved significant within-group gains](whatsapp-mms-group-significant-within-gains.md) — related
+- Supporting traditional instruction with WhatsApp information messages produces significantly greater achievement gains than traditional instruction alone in 10th-grade literature — related
+- The experimental group learning idioms via the mobile application outside classroom hours achieved significant within-group gains — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
 - [A ChatGPT-supported virtual manipulative learning environment produces higher anatomy academic achievement than simulation-only and traditional teaching](chatgpt-virtual-manipulatives-higher-anatomy-achievement.md) — related
 - [3D game-based simulation produces no significant difference in vital signs academic achievement compared with traditional instruction (d = 0.02)](3d-game-simulation-no-achievement-difference-vital-signs.md) — related

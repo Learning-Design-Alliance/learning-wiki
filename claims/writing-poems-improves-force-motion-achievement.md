@@ -48,9 +48,9 @@ Quasi-experimental post-test comparison of EG1 (writing poems, N = 11, mean rank
 - [Writing-to-learn activities were implemented over four weeks within a seven-week study plan with identical teaching across groups](four-week-writing-implementation-plan.md) — related
 - [Keeping a journal as a writing-to-learn activity showed no statistically significant achievement difference from conventional instruction](journal-keeping-no-achievement-effect.md) — related
 - [The three groups did not differ in prior achievement before the Force and Motion intervention](pretest-homogeneity-writing-groups.md) — related
-- [Poem-enhanced instruction produced higher posttest interest than game-enhanced and modified lecture instruction](peis-beats-geis-and-mlis-interest.md) — related
+- Poem-enhanced instruction produced higher posttest interest than game-enhanced and modified lecture instruction — related
 - [Fifth-grade female students taught an English unit with e-Mind Maps scored significantly higher on the post achievement test than students taught with the traditional teacher-guide method](e-mind-maps-achievement-posttest-advantage.md) — related
-- [ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion](ict-narratives-posttest-achievement-advantage.md) — related
+- ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion — related
 - [Computer-assisted Roundhouse Diagrams produced higher posttest scores than the Context-Based Learning curriculum alone on a 9th-grade Force and Motion multiple-choice achievement test](roundhouse-diagrams-higher-achievement-test-posttest.md) — a narrower finding that bears on this claim
 - [The VAK model produces higher narrative writing skill gains than guided inquiry in fifth-grade primary students, with a reported Cohen's d of 7.58](vak-model-improves-narrative-writing-gains-grade-5.md) — related
 - [Active learning activities produce higher post-test achievement than traditional direct instruction in a fifth-grade English unit](active-learning-higher-posttest-achievement-my-town-unit.md) — related

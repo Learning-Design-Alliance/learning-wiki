@@ -45,11 +45,11 @@ Khalid A. Alsoudi. (2017). The Effect of Using K.W.L Strategy upon Acquiring Rel
 
 
 ## Related Claims
-- [The three groups were equivalent on EPT pre-test scores before the intervention](equivalent-pretest-scores-three-electricity-groups.md) — related
+- The three groups were equivalent on EPT pre-test scores before the intervention — related
 - [K.W.L instruction produces significantly higher acquisition of religious concepts than traditional teaching among 8th-grade Jordanian students](kwl-improves-religious-concept-acquisition.md) — a broader claim this one bears on
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
-- [The experimental and control groups did not differ significantly in programming knowledge at pretest](pretest-equivalence-programming-groups.md) — related
+- The experimental and control groups did not differ significantly in programming knowledge at pretest — related
 - [No significant pre-test difference existed between the two groups' entry listening knowledge](no-pretest-listening-difference-groups.md) — related
 - [Groups were equivalent in mathematics achievement before the application](digital-storytelling-math-pretest-equivalence.md) — related
 - [The three groups were statistically equivalent in transformational geometry achievement before instruction](pretest-equivalence-three-groups-tg.md) — related

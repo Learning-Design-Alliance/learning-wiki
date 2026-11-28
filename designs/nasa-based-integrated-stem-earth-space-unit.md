@@ -17,7 +17,7 @@ sources:
 # Six-week NASA-based integrated STEM Earth/Space curriculum unit
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An integrated, NASA-based Earth/Space curriculum implemented over six weeks by two experimental teachers, contrasted with a control teacher's regular Earth/Space lessons of the same duration. The article states "7reatment teachers employed an integrated 1ASA-based cXrricXlXm over a si[x-Zeek period Zhile the control teacher implemented her regXlar (arth/Space lessons for the same time dXration." Weekly activities (Table 1) included lunar journaling for five weeks, Stellarium software, 3D Earth-Moon-Sun modeling activities, altitude/azimuth angle measurement and graphing, longitude/latitude work, and scaling activities with balloons; some lessons were not part of the NASA-based curriculum.
@@ -40,9 +40,6 @@ An integrated, NASA-based Earth/Space curriculum implemented over six weeks by t
 
 ### Claims
 
-- [Lpci Domain Gains Differ By Curriculum Group](../claims/lpci-domain-gains-differ-by-curriculum-group.md) [+M]
-- [Gsa Gains Females Only](../claims/gsa-gains-females-only.md) [~M]
-- [Both control and experimental sixth-grade groups made statistically significant overall gains on the Lunar Phases Concept Inventory from pre to post](../claims/earth-space-unit-lpci-overall-gains-both-groups.md) [+M]
 
 ## Related Designs
 - 

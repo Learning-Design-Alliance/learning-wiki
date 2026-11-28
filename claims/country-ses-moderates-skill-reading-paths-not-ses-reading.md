@@ -68,8 +68,8 @@ In the OSMASEM country-SES analyses, besides the PA-to-accuracy path (β = 0.15,
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- [Age moderates the vocabulary-to-reading paths (effects increase with age) but not the fluency model or any SES paths](age-moderates-vocabulary-reading-paths-not-ses-paths.md) — related
-- [Composite SES indices predict phonological awareness more strongly than single SES indicators](composite-ses-index-stronger-predictor-phonological-awareness.md) — related
+- Age moderates the vocabulary-to-reading paths (effects increase with age) but not the fluency model or any SES paths — related
+- Composite SES indices predict phonological awareness more strongly than single SES indicators — related
 - [SES longitudinally predicts later reading (r = 0.24), and phonological awareness and vocabulary jointly explain about 45% of that association](longitudinal-ses-predicts-reading-linguistic-skills-explain-variance.md) — related
 - [SES moderates relationships between other variables and student learning](ses-as-moderator-of-other-relationships.md) — related
 - [Across 70 countries, socioeconomic status is positively associated with reading achievement (meta-analytic r = 0.339)](ses-reading-achievement-association-70-countries.md) — related

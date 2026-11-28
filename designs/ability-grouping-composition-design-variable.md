@@ -16,7 +16,7 @@ sources:
 # Ability-grouping composition as an instructional-design variable in collaborative learning
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article frames grouping composition (homogeneous vs. heterogeneous) as a manipulable instructional-design variable within collaborative learning. Homogeneous groups can be "divided into high group of homogeneous, middle group of homogeneous, and the lower group of homogeneous", each with distinct psychological dynamics: low and middle homogeneous groups experience low competition and mental pressure but lack high-ability peers to push them upward, while high-ability groups face high competition. Heterogeneous grouping allows upper-ability members to contribute to lower-ability members but may weigh down the upper group. This framework organizes the study's comparison of four compositions.
@@ -38,7 +38,6 @@ The article frames grouping composition (homogeneous vs. heterogeneous) as a man
 
 ### Claims
 - [Ability Grouping Affects Individual Achievement Rt](../claims/ability-grouping-affects-individual-achievement-rt.md) [+M]
-- [Ability Grouping Affects Social Skills Rt](../claims/ability-grouping-affects-social-skills-rt.md) [+M]
 
 ## Related Designs
 - 

@@ -17,7 +17,7 @@ sources:
 # Instructional Conversation (IC) pedagogy combined with Joint Productive Activities (JPAs)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Instructional Conversation pedagogy centers on educational discussion in which "the teacher adjusts their side of a conversation toward what they believe a student is trying to say about a topic," with teacher and student working together through conversation to form an authentic idea or conclusion. Combined with Joint Productive Activities (JPAs), students complete a content-related task through collaboration and conversation, creating a tangible product such as a t-chart. What distinguishes IC-JPAs from other classroom collaboration is the emphasis on students creating their own conversational goals, leading the conversations, and working together toward the product. The framework aims to build learning through educational conversations and relationships rather than pencil-and-paper work, and to bridge social-emotional learning and academic content in one cohesive activity.
@@ -42,8 +42,6 @@ The Instructional Conversation pedagogy centers on educational discussion in whi
 - social-emotional learning
 
 ### Claims
-- [Icjpa Increased Student Engagement](../claims/icjpa-increased-student-engagement.md) [+M]
-- [Icjpa Traditional Outperformed Math Achievement](../claims/icjpa-traditional-outperformed-math-achievement.md) [-M]
 
 ## Related Designs
 - 

@@ -46,4 +46,4 @@ Independent-samples t test comparing an experimental group (n = 52) receiving li
 
 ## Related Claims
 - [The posttest advantage of literacy-based instruction persisted two weeks later on the delayed posttest (d = .51)](literacy-methods-delayed-posttest-advantage-persists.md) — related
-- [Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally](joke-telling-improves-retention-equivocal-words.md) — related
+- Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally — related

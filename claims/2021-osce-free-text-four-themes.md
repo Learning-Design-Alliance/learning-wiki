@@ -46,7 +46,7 @@ Consensus open-coding of free-text questionnaire responses from the 2021 OSCE co
 
 ## Related Claims
 - [Thematic analysis of students' open-ended responses identified four themes about the blended course experience, including that LXD enhanced engagement and that the teacher's use of multiple solution strategies had pedagogical value](qualitative-four-themes-blended-lxd.md) — related
-- [Open-ended student feedback yielded four themes: PBL is acceptable, challenging but beneficial, improves soft skills, and suits only students with basic accounting knowledge](pbl-qualitative-feedback-four-themes.md) — related
+- Open-ended student feedback yielded four themes: PBL is acceptable, challenging but beneficial, improves soft skills, and suits only students with basic accounting knowledge — related
 - [Qualitative feedback raised concerns about perceived lack of experience for certain tasks, such as complex endodontic treatment and communication skills](qualitative-concerns-experience-epas.md) — related
 - [Majorities of students rated both modified OSCEs as safe, well-coordinated and fair, but roughly half reported face masks impeded communication with patients](modified-osce-student-satisfaction-masks-communication.md) — related
 - [Spidergram learning-outcome data showed safety practice marks higher in 2020 and communication skills marks higher in 2021](spidergram-safety-communication-year-differences.md) — related

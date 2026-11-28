@@ -64,8 +64,8 @@ Mann-Whitney U comparisons in the control group (13 female, 8 male); post-test m
 
 
 ## Related Claims
-- [Seventh graders learning geometry with GSP dynamic geometry software scored significantly higher on a geometry achievement posttest than peers taught by traditional methods](gsp-dynamic-geometry-higher-posttest-achievement.md) — related
-- [GSP-taught students retained significantly more geometry learning one month after instruction than traditionally taught students](gsp-dynamic-geometry-higher-retention-one-month.md) — related
-- [The experimental group's geometry achievement did not change significantly between posttest and one-month retention test](gsp-group-no-posttest-retention-change.md) — related
-- [The control group's geometry achievement did not change significantly between posttest and one-month retention test](control-group-no-posttest-retention-change.md) — related
+- Seventh graders learning geometry with GSP dynamic geometry software scored significantly higher on a geometry achievement posttest than peers taught by traditional methods — related
+- GSP-taught students retained significantly more geometry learning one month after instruction than traditionally taught students — related
+- The experimental group's geometry achievement did not change significantly between posttest and one-month retention test — related
+- The control group's geometry achievement did not change significantly between posttest and one-month retention test — related
 - [Knowledge improvement after the SDL package does not differ significantly by gender](no-gender-difference-sdl-ecg-knowledge-gain.md) — related

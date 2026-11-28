@@ -43,6 +43,6 @@ Scheffe Test on attitude scores from the same randomised block experiment, repor
 
 ## Related Claims
 - [Scheffe post-hoc comparisons ranked concept mapping highest, followed by cooperative learning, then conventional teaching, with all pairwise differences significant](scheffe-posthoc-concept-mapping-highest-trigonometry.md) — related
-- [The only significant pairwise post-test difference in attitudes was between two e-learning-taught groups differing only in pre-test exposure, favouring the pre-tested group](pretest-presence-drove-attitude-difference.md) — related
+- The only significant pairwise post-test difference in attitudes was between two e-learning-taught groups differing only in pre-test exposure, favouring the pre-tested group — related
 - [Instructional strategy (Pre-question, genre-based, or combined) shows no significant main effect on science undergraduates' reading comprehension achievement](no-strategy-effect-reading-achievement-nigerian-undergraduates.md) — related
 - [Instructional strategy has a significant main effect on undergraduates' attitude to reading](strategy-instruction-significant-attitude-effect.md) — a broader claim this one bears on

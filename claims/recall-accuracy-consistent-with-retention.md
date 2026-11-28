@@ -45,6 +45,6 @@ Authors' interpretation in the Discussion, drawing on their variance-component r
 
 
 ## Related Claims
-- [Seeming exactness of recall of long-forgotten incidents is largely illusory because belief in exact recall usually cannot be verified](seeming-exactness-recall-largely-illusory.md) — related
+- Seeming exactness of recall of long-forgotten incidents is largely illusory because belief in exact recall usually cannot be verified — related
 - [Students recognize more belief-consistent science facts than belief-inconsistent facts, an effect appearing on recognition but not recall tests](belief-consistent-facts-better-recognized.md) — related
-- [Unmeasured factors such as reluctance to seem slow, over-certainty, and persistence in recalling complicate time-based memory measures](unmeasured-factors-learning-recall-times.md) — related
+- Unmeasured factors such as reluctance to seem slow, over-certainty, and persistence in recalling complicate time-based memory measures — related

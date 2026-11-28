@@ -67,5 +67,5 @@ The image-preference group's best condition was IGenAI Summary, and their lowest
 - [AI-generated inline images yield only a slight average improvement over baseline and add performance variability](genai-inline-images-slight-gain-high-variability.md) — related
 - [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — reports the opposite
 - [AI-generated summary materials improve reading comprehension, with image summaries raising post-reading test scores by 7.50% over baseline](genai-summary-materials-raise-post-reading-scores.md) — related
-- [Auditory learners are the highest scorers under both teaching styles but gain no significant benefit from the experiment format](auditory-learners-highest-scorers-no-experiment-gain.md) — related
+- Auditory learners are the highest scorers under both teaching styles but gain no significant benefit from the experiment format — related
 - [Verbal vs. visual preference learners show distinct gaze patterns, though no statistical correlation is claimed](verbal-visual-preference-gaze-patterns.md) — related

@@ -46,7 +46,7 @@ Post-session surveys (14 questions, five-point Likert satisfaction ratings plus 
 
 ## Related Claims
 - [Participants report very high satisfaction with the cadaveric workshop's content, quality, and materials](cadaveric-workshop-high-satisfaction.md) — related
-- [Parents report high satisfaction with the transition program content and delivery](parent-transition-program-high-satisfaction.md) — related
+- Parents report high satisfaction with the transition program content and delivery — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Students rate the SBE ophthalmology workshop highly on relevance, clarity, facilitation, and applicability to future clinical practice](sbe-ophthalmology-workshop-feedback-ratings.md) — related
 - [Teachers and students report strong satisfaction with ConnectED, with 94% of teachers willing to reuse it](connected-high-teacher-student-satisfaction.md) — related

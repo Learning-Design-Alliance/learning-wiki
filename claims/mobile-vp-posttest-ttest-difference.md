@@ -45,6 +45,6 @@ Independent-samples t-test on the 32-item posttest as a second analysis verifyin
 
 
 ## Related Claims
-- [Learners taught 40 figurative idioms via WhatsApp MMS messages scored significantly higher on the posttest than learners taught with traditional paper-based activities](whatsapp-mms-idiom-instruction-outperforms-paper-activities.md) — related
+- Learners taught 40 figurative idioms via WhatsApp MMS messages scored significantly higher on the posttest than learners taught with traditional paper-based activities — related
 - [Educational games-based iPad applications produced statistically significant higher post-test social studies achievement than traditional teaching in a quasi-experiment with 48 sixth graders](ipad-games-post-achievement-significant.md) — related
 - [Mobile voice-based WhatsApp chat use produces greater speaking proficiency gains than traditional instruction alone in B1 ESL learners](whatsapp-voice-chat-improves-speaking-proficiency.md) — related

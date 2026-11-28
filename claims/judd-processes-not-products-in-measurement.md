@@ -64,5 +64,5 @@ Judd's reported experimental evidence, cited in his conference paper as showing 
 
 
 ## Related Claims
-- [Baerwald's study of motor imagery finds no relation between development of musical performance skill and degree of native motor endowment](musical-skill-not-dependent-native-motor-endowment.md) — related
+- Baerwald's study of motor imagery finds no relation between development of musical performance skill and degree of native motor endowment — related
 - [The validity of mental testing rests on the assumption that those tested have had common opportunity to learn](mental-test-validity-common-opportunity-to-learn.md) — related

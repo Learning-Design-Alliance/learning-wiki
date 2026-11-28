@@ -13,7 +13,7 @@ generated:
 # Poem Generator
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Poem Generator is a browser-based block-programming microworld created by Craig Jenkins using BYOB/Snap! for teaching computational and poetic thinking in English.
@@ -22,8 +22,6 @@ Poem Generator is a browser-based block-programming microworld created by Craig 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [A microworld-based intervention produced a modestly greater gain in computational thinking than comparison teaching, with a modest-to-moderate effect size (d = 0.50) that was not statistically significant](../claims/microworld-intervention-ct-gain-d050.md) [+W]
-- [A microworld-based intervention produced a modestly greater gain in poetic thinking than comparison teaching, with a modest effect size (d = 0.46) that was not statistically significant](../claims/microworld-intervention-poetic-thinking-gain.md) [+W]
 
 ## Related Products and Programmes
 -

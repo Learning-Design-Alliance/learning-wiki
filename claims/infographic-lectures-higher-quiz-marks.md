@@ -48,10 +48,10 @@ Quasi-experimental comparison of short quizzes on a 10-point scale after three c
 ## Related Claims
 
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related
-- [Students taught with the LAPS-Heuristic model show higher critical thinking skills than students taught conventionally on demand and supply material in vocational economics](laps-heuristic-improves-critical-thinking-vocational-economics.md) — related
-- [In one quasi-experiment with two intact senior secondary classes in Ilorin, Nigeria, students taught Civic Education with the 5Es strategy scored higher on civic literacy than a conventionally taught class](5es-higher-civic-literacy-scores.md) — related
-- [Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction](scientific-heuristic-outperforms-direct-instruction-posttest.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- Students taught with the LAPS-Heuristic model show higher critical thinking skills than students taught conventionally on demand and supply material in vocational economics — related
+- In one quasi-experiment with two intact senior secondary classes in Ilorin, Nigeria, students taught Civic Education with the 5Es strategy scored higher on civic literacy than a conventionally taught class — related
+- Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [The impact of instructional infographics on classroom interaction differs between scientific-college (IT) and humanistic-college (Business) students](infographic-interaction-effect-differs-by-college.md)
 - [The impact of instructional infographics on information perception does not differ between scientific-college (IT) and humanistic-college (Business) students](infographic-perception-effect-similar-across-colleges.md)
 - [Regression shows a significant relationship between quiz marks and students' perception in both colleges, though far stronger in the IT College (R-square 0.919) than the Business College (R-square 0.226)](infographic-quiz-marks-predict-perception.md)

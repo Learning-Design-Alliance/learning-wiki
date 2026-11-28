@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
 sources:
   - id: galvao-tais-f-2014
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/"
-    title: "Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G. (2014). Problem-Based Learning in Pharmaceutical Education: A Systematic Review and Meta-Analysis. The Scientific World Journal. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/"
+    resource: "https://doi.org/10.1155/2014/578382"
+    title: "Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G. (2014). Problem-Based Learning in Pharmaceutical Education: A Systematic Review and Meta-Analysis. The Scientific World Journal. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/ [doi:10.1155/2014/578382](https://doi.org/10.1155/2014/578382)"
     author: Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G.
     q: 3
     i: 1
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q3` · `i1` small
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Meta-analysis of controlled pharmacy education studies found PBL students performed better on midterm examinations (OR = 1.46; 95% CI 1.16–1.89). [→ Galvao Tais F. 2014](#galvao-tais-f-2014)
@@ -34,7 +33,7 @@ sources:
 
 ### Galvao Tais F. 2014
 
-Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G. (2014). Problem-Based Learning in Pharmaceutical Education: A Systematic Review and Meta-Analysis. The Scientific World Journal. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/
+Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G. (2014). Problem-Based Learning in Pharmaceutical Education: A Systematic Review and Meta-Analysis. The Scientific World Journal. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/ [doi:10.1155/2014/578382](https://doi.org/10.1155/2014/578382)
 
 `q3 · i1` · `quant-synthesis · r1`
 

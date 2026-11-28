@@ -17,7 +17,7 @@ sources:
 # Allow lead-in time for schools, provide ongoing TA support beyond initial training, and segment comprehension material into shorter, more varied pieces.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report draws implementation recommendations from its process evaluation: schools need lead-in time before delivery, TAs need ongoing support after the five days of initial training, and the language comprehension material should be more varied and broken into shorter pieces. The report states "Schools in the second phase , which had more notice of the interventions’ introduction, were noticeably more prepared than those in the first phase." It also notes the 35-minute sessions were not well matched with standard one-hour school lessons.
@@ -39,7 +39,6 @@ The report draws implementation recommendations from its process evaluation: sch
 
 ## Claims
 
-- [Many teaching assistants did not feel confident delivering the intervention after the initial five days of training without ongoing support, and the language comprehension component was hardest to deliver.](../claims/reach-ta-confidence-and-comprehension-delivery-difficulty.md) [+M]
 
 ## Related Strategies
 

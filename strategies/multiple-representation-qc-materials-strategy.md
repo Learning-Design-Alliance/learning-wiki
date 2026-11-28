@@ -17,7 +17,7 @@ sources:
 # Develop multiple-representation learning and homework materials in which students answer one question using several methods
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 causal, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors' proposed response to the observed difficulties: multiple representation learning and homework materials in which "students would be made to answer a single question using different methods (matrix method, Dirac method, Bloch sphere, step-by-step circuit method, and conceptual explanation)" — answering one question using several approaches to master the methods and understand how they relate for solving problems. A sample question is shown in Fig. 9.
@@ -43,7 +43,6 @@ The authors' proposed response to the observed difficulties: multiple representa
 - [Inconsistent notations across various texts and online resources confused students and made it difficult to balance learning from multiple resources](../claims/notation-inconsistency-confusion-qc.md) [+W]
 - [After an introductory quantum computing course, students commonly show strengths in measurement, matrix operations, the Bloch sphere, common gates, and interpreting quantum circuit diagrams](../claims/qc-intro-strengths-measurement-matrix-bloch-circuits.md) [+W]
 - [More than 60% of interviewed students could not tell how rotation operators and the Toffoli gate manipulate qubit states](../claims/rotation-toffoli-gates-difficulty.md) [+W]
-- [Homework solutions showed experimental students using multiple strategies correctly while control students made additive errors](../claims/homework-solutions-show-strategy-and-error-differences.md) [+W]
 
 ## Related Strategies
 

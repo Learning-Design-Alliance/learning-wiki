@@ -45,7 +45,7 @@ Motivation and engagement items (adapted Short Motivation and Engagement Scale) 
 
 
 ## Related Claims
-- [Teachers perceived the Task-First Approach as building student persistence through productive uncertainty](task-first-builds-persistence.md) — related
+- Teachers perceived the Task-First Approach as building student persistence through productive uncertainty — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — a broader claim this one bears on
 - [Four EFL learners interviewed about synchronous online forum discussion described seven themes: positive feelings, motivation, interaction, writing-skill gains and autonomy, alongside practical challenges and a cultural issue](ofd-learner-perceptions-seven-themes.md) — related
 - [Residents perceived preceptorship positively, reporting more structured learning and gains in knowledge, skills, and motivation](preceptorship-positive-resident-perceptions-structured-learning.md) — related

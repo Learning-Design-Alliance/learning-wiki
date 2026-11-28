@@ -17,7 +17,7 @@ sources:
 # CAI package on Work, Power and Energy
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Computer Assisted Instruction package developed and validated by the investigator on the IX standard physics unit Work, Power and Energy of the Tamil Nadu State Board syllabus. It served as the treatment (independent variable) in the experiment, delivered in four equal sessions, with embedded tests used to measure students' progressive achievement during the treatment. Teaching points identified for the package also served as the criteria for the achievement test.
@@ -39,7 +39,6 @@ A Computer Assisted Instruction package developed and validated by the investiga
 - Learning physics concepts of work, power, energy and sources of energy
 
 ### Claims
-- [Cai Package Improves Ix Physics Achievement](../claims/cai-package-improves-ix-physics-achievement.md) [+M]
 
 ## Related Designs
 - 

@@ -47,8 +47,8 @@ Same survey (Table 9): the carry-on-learning item showed PBL mean 3.82 vs non-PB
 
 
 ## Related Claims
-- [No significant differences between groups were found on story-telling complexity (rubric item No. 9), contrary to the authors' hypothesis](no-group-difference-story-complexity.md) — related
-- [RCL and PBL groups did not differ significantly on drill-and-practice posttest items](rcl-pbl-no-difference-drill-practice.md) — related
+- No significant differences between groups were found on story-telling complexity (rubric item No. 9), contrary to the authors' hypothesis — related
+- RCL and PBL groups did not differ significantly on drill-and-practice posttest items — related
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test teacher-made test than students taught with the traditional method](pbl-beats-traditional-method-tmt-further-mathematics.md) — related
-- [Sixth-grade students taught with robotic cooperative learning scored significantly higher on critical-thinking posttest items than students taught with problem-based learning](rcl-critical-thinking-posttest-higher-than-pbl.md) — related
+- Sixth-grade students taught with robotic cooperative learning scored significantly higher on critical-thinking posttest items than students taught with problem-based learning — related
 - [Personalization did not improve Attractiveness ratings, and no significant effects were found on the Stimulation subscale](personalization-no-enjoyment-benefit.md) — related

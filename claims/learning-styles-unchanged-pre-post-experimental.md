@@ -50,4 +50,4 @@ Authors' interpretation in the Discussion comparing pre- and post-test inventory
 ## Related Claims
 - [Post-test learning styles of the experimental group showed no significant difference by gender](layered-curriculum-posttest-no-gender-difference-experimental.md) — related
 - [Pre-test learning styles of the experimental group differed significantly by gender, with females dominant in converging and males in accommodating styles](layered-curriculum-pretest-gender-difference-experimental.md) — related
-- [Conflict resolution skills training produced no statistically significant change in college students' conflict handling styles on any of the five MODE subscales](conflict-training-no-change-handling-styles.md) — related
+- Conflict resolution skills training produced no statistically significant change in college students' conflict handling styles on any of the five MODE subscales — related

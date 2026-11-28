@@ -17,7 +17,7 @@ sources:
 # Use paired resident–intern observation instruments to give structured feedback on consult calls and inform supervision decisions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (4 for, 2 mixed, 1 against) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (3 for, 2 mixed, 1 against) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 The article recommends using its EPA-based instruments so a supervising resident observes the intern's consult call, completes the Resident Supervisor Instrument, provides feedback immediately or later the same day, and the intern completes a self-reflection instrument. The authors state the instruments "lend themselves to a supervisor and learner, not necessarily a resident and intern," and that the information "can be used in clinical competency committees when assessing how well a learner is meeting his or her goals."
@@ -50,7 +50,6 @@ The article recommends using its EPA-based instruments so a supervising resident
 - [The assessment did not measure improvement over time because fewer than three observations per intern were collected](../claims/no-repeated-observation-improvement-measured.md) [-W]
 - [Resident opinion of intern consult ability correlates strongly (r = .65) with how well the consult question used the PICO framework](../claims/strong-correlation-resident-rating-pico-quality.md) [+W]
 - [Interns and residents disagreed on supervision level needed: 77% of interns felt they needed no supervision versus 35% of residents saying so](../claims/supervision-level-self-assessment-discrepancy.md) [~W]
-- [Frequent app-based workplace-based assessments of EPAs were feasible at scale in Swiss anesthesia residency programs, with 3936 assessments recorded by 306 supervisors for 295 trainees over five months](../claims/app-based-epa-wba-feasible-at-scale-swiss-anesthesia.md) [+W]
 
 ## Related Strategies
 - 

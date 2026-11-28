@@ -13,7 +13,7 @@ generated:
 # Arithmetic Fact Retrieval
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 61 claims (41 show a difference, 9 mixed, 11 no difference) · 25 studies (13 causal, 11 associational, 1 review), `q2`–`q3` · 10 of 25 report an effect size · 59 claims rest on one study
+> **Evidence** · 51 claims (33 show a difference, 8 mixed, 10 no difference) · 21 studies (11 associational, 9 causal, 1 review), `q2`–`q3` · 7 of 21 report an effect size · 49 claims rest on one study
 
 ## Description
 Arithmetic fact retrieval is the ability to pull basic number combinations (3 + 4, 6 × 7) from long-term memory efficiently, accurately and flexibly, rather than working them out each time, so that they can be used inside larger calculations. It is usually assessed by having learners solve simple problems while their strategy is observed or self-reported (did they retrieve the answer or count it out?), and, for a fuller picture of accuracy, flexibility and efficiency, through interviews, observations and short untimed quizzes.
@@ -66,27 +66,27 @@ Facts are usually in place by the end of primary school, but the Learner Variabi
 - [Tutoring condition interacts with MD subtype status in effects on third graders' fact retrieval skill](../claims/fact-retrieval-tutoring-md-subtype-interaction.md) [~M] — an instructional effect differs with it
 - [Children retain self-derived knowledge over a one-week delay in classroom settings, with performance increasing from Session 1 to Session 2](../claims/retention-self-derived-knowledge-one-week.md) [+M] — instruction changes it
 - [Arithmetic fluency increases significantly from first to third grade, with substantial individual differences in initial levels and growth](../claims/arithmetic-fluency-growth-grades-1-3.md) [+W] — instruction changes it
-- [Equal practice increases rather than reduces initial ability differences in addition within the same grade](../claims/equal-practice-increases-initial-differences-addition.md) [+M] — instruction changes it
+- Equal practice increases rather than reduces initial ability differences in addition within the same grade [+M] — instruction changes it
 - [In the reading fluency contrast model, numerical abilities and serial retrieval fluency predict multiplication fluency but working memory does not, indicating partial domain-specificity](../claims/reading-model-domain-specificity-multiplication.md) [+M] — learners who differ on it differ in outcomes
 - [Numerical abilities and serial retrieval fluency predict third-grade multiplication fluency, while working memory shows no significant association in the baseline model](../claims/numerical-abilities-retrieval-fluency-predict-multiplication-baseline.md) [+M] — learners who differ on it differ in outcomes
 - [Brief passive reactivations induce significant learning gains in numeric fact recall at retest 8 days after encoding](../claims/reactivations-induce-numeric-fact-learning-gains.md) [+M] — instruction changes it
 - [Standard active-retrieval practice produces larger absolute learning gains than brief reactivations, though at far greater practice time](../claims/standard-practice-larger-gains-than-reactivations.md) [+M] — instruction changes it
 - [Math fact retrieval (MFR) fluency training before Wayang tutoring improved math learning (Wayang vs. no-Wayang d = 0.39), with the Wayang-MFR combination scoring highest](../claims/mfr-fluency-training-improves-learning.md) [~W] — an instructional effect differs with it
-- [Both the control and treatment groups improved significantly in accuracy of multiplication fact answers from pretest to posttest](../claims/both-groups-significant-accuracy-gains.md) [+M] — instruction changes it
-- [Gain-score MANOVA shows a significant between-group difference in multiplication fact fluency favoring the control group on completion time, with a large multivariate effect size](../claims/mathletics-gain-manova-control-faster.md) [+M] — instruction changes it
-- [Posttest accuracy scores did not differ significantly between the treatment and control groups](../claims/posttest-accuracy-no-group-difference.md) [-M] — instruction changes it
-- [The authors conclude that intentional practice with basic mathematics facts offers benefits regardless of the method used to rehearse](../claims/intentional-practice-any-method-benefits-fluency.md) [+W] — instruction changes it
-- [The control group improved significantly in completion speed from pretest to posttest while the treatment group showed no significant speed improvement](../claims/control-group-significant-speed-gain-treatment-not.md) [~M] — instruction changes it
+- Both the control and treatment groups improved significantly in accuracy of multiplication fact answers from pretest to posttest [+M] — instruction changes it
+- Gain-score MANOVA shows a significant between-group difference in multiplication fact fluency favoring the control group on completion time, with a large multivariate effect size [+M] — instruction changes it
+- Posttest accuracy scores did not differ significantly between the treatment and control groups [-M] — instruction changes it
+- The authors conclude that intentional practice with basic mathematics facts offers benefits regardless of the method used to rehearse [+W] — instruction changes it
+- The control group improved significantly in completion speed from pretest to posttest while the treatment group showed no significant speed improvement [~M] — instruction changes it
 - [A ten-week Grade 3 multiplication facts intervention significantly increased the number of facts students attempted correctly on a fall Grade 4 inventory (d = 0.52)](../claims/facts-intervention-increased-attempted-correct.md) [+M] — instruction changes it
 - [The intervention significantly increased correct answers out of all possible facts on the fall Grade 4 inventory (d = 0.86)](../claims/facts-intervention-increased-possible-correct.md) [+M] — instruction changes it
 - [Treatment status correlated significantly with both inventory scores, with the treatment–possible-correct correlation at r = .392](../claims/treatment-correlations-facts-scores.md) [+M] — instruction changes it
 - [Adding alternative fact grouping to effective instruction produces no significant additional benefit in fluency or generalization of arithmetic combinations](../claims/alternative-ac-grouping-no-added-benefit.md) [-M] — instruction changes it
 - [Both an effective-instruction intervention and the same intervention plus alternative AC grouping produce significant pre-to-post gains in multiplication and division fact fluency for students with LD or MID](../claims/effective-instruction-improves-ac-fluency-ld-mid.md) [+M] — instruction changes it
 - [Students with LD significantly outperform students with MID in post-intervention multiplication fact fluency, but not in division fluency or generalization](../claims/ld-outperform-mid-multiplication-fluency.md) [~M] — instruction changes it
-- [ARTS treatment outperformed standard instruction in accuracy and fluency gains in the online-school deployment](../claims/arts-outperforms-standard-instruction-multiplication.md) [+M] — instruction changes it
-- [Third graders using ARTS mastered basic multiplication facts in about two hours with large pretest-to-posttest gains](../claims/arts-third-graders-multiplication-two-hours.md) [+M] — instruction changes it
-- [Pre- and post-test scores are positively correlated in the whole sample (r=0.63, p<0.01) and in the middle school subsample (r=0.63, p<0.01)](../claims/pre-post-test-correlation-computational-fluency.md) [+M] — learners who differ on it differ in outcomes
-- [Science-contextualized drill practices produce higher gains in computational fluency than traditional context-free drill practices for middle and high school students](../claims/scp-higher-computational-fluency-gains-than-traditional-drill.md) [+M] — instruction changes it
+- ARTS treatment outperformed standard instruction in accuracy and fluency gains in the online-school deployment [+M] — instruction changes it
+- Third graders using ARTS mastered basic multiplication facts in about two hours with large pretest-to-posttest gains [+M] — instruction changes it
+- Pre- and post-test scores are positively correlated in the whole sample (r=0.63, p<0.01) and in the middle school subsample (r=0.63, p<0.01) [+M] — learners who differ on it differ in outcomes
+- Science-contextualized drill practices produce higher gains in computational fluency than traditional context-free drill practices for middle and high school students [+M] — instruction changes it
 - [The HGC intervention group significantly outperformed the comparison group on each of the four Basic Number Facts sub-tests (addition, subtraction, multiplication, division)](../claims/hgc-gains-across-all-four-operations.md) [+M] — instruction changes it
 - [Conventional teaching method shows no significant pre-post difference in multiplication facts achievement among deaf students](../claims/ctm-no-significant-pre-post-difference.md) [-M] — instruction changes it
 - [MFTM significantly improves multiplication facts achievement among deaf students from pre-test to post-test](../claims/mftm-significant-pre-post-gain-deaf-students.md) [+M] — instruction changes it

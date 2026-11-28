@@ -66,8 +66,8 @@ The article's concluding synthesis, an authors' interpretation connecting proces
 - [Large language models can support learning and teaching across education levels, from reading and writing support for elementary students to professional training](llm-support-learning-across-education-levels.md) — related
 - [Second language learners' private speech is associated with L2 development and motivation to learn the language](private-speech-associated-l2-development-motivation.md) — related
 - [Thesis Writer, a domain-specific online scaffolding environment for academic writing, was used and deemed supportive by first-year business administration students](thesis-writer-used-and-deemed-supportive-by-students.md) — related
-- [Review-reported studies: writing portfolios were valued for improving writing and reflection and reported to reduce EFL learners' test anxiety](review-reported-writing-portfolios-reduce-anxiety-build-skills.md) — a narrower finding that bears on this claim
+- Review-reported studies: writing portfolios were valued for improving writing and reflection and reported to reduce EFL learners' test anxiety — a narrower finding that bears on this claim
 - Methodological features explain variation in structure findings: methods centering teachers' and students' experiences and aligning with the focal outcome matter — related
 - [Song-based instruction is consistently associated with increased affective engagement in EFL listening classrooms](song-based-instruction-affective-engagement.md) — related
-- [Pair interaction reportedly reduces anxiety and increases confidence and motivation](pair-interaction-reduces-anxiety-increases-motivation.md) — related
+- Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
 - [Three approaches to writing—Communication, WTL, and WAP—are argued to be simultaneously necessary for writing in science](three-writing-approaches-necessary-simultaneously.md) — related

@@ -17,7 +17,7 @@ sources:
 # Split-ballot survey intervention with mirrored 5-item support scales
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 5–10 minute online Qualtrics survey, open two weeks in June 2015, that randomly assigned K-12 teachers after consent to treatment or control. All participants answered a 5-item support for student perception surveys scale (𝛼 = .86); treatment participants additionally answered a mirrored 5-item support for teacher perception surveys scale (𝛼 = .75) about evaluating administrators. Both measures were developed for this study following survey design best practices and are printed in the appendix.
@@ -37,8 +37,6 @@ A 5–10 minute online Qualtrics survey, open two weeks in June 2015, that rando
 - Measuring and shifting support for student perception surveys as an evaluation source
 
 ### Claims
-- [Dissonance Nudge Student Perception Survey Support](../claims/dissonance-nudge-student-perception-survey-support.md) [+M]
-- [Teachers Favor Teacher Surveys Over Student Surveys](../claims/teachers-favor-teacher-surveys-over-student-surveys.md) [+M]
 
 ## Related Designs
 - 

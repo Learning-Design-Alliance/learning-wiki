@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: ebadi-2018
-    resource: "https://eric.ed.gov/?id=EJ1198886"
-    title: "Ebadi, S., & Asakereh, A. (2018). Using Voice Thread to Enhance Speaking Accuracy: A Case Study of Iranian EFL Learners. i-manager's Journal of English Language Teaching, 8(3). https://eric.ed.gov/?id=EJ1198886"
+    resource: "https://doi.org/10.26634/jelt.8.3.13998"
+    title: "Ebadi, S., & Asakereh, A. (2018). Using Voice Thread to Enhance Speaking Accuracy: A Case Study of Iranian EFL Learners. i-manager's Journal of English Language Teaching, 8(3). https://eric.ed.gov/?id=EJ1198886 [doi:10.26634/jelt.8.3.13998](https://doi.org/10.26634/jelt.8.3.13998)"
     author: "Ebadi, S., & Asakereh, A."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ebadi 2018
 
-Ebadi, S., & Asakereh, A. (2018). Using Voice Thread to Enhance Speaking Accuracy: A Case Study of Iranian EFL Learners. i-manager's Journal of English Language Teaching, 8(3). https://eric.ed.gov/?id=EJ1198886
+Ebadi, S., & Asakereh, A. (2018). Using Voice Thread to Enhance Speaking Accuracy: A Case Study of Iranian EFL Learners. i-manager's Journal of English Language Teaching, 8(3). https://eric.ed.gov/?id=EJ1198886 [doi:10.26634/jelt.8.3.13998](https://doi.org/10.26634/jelt.8.3.13998)
 
 `q2 · i?` · `causal · r1`
 
@@ -47,4 +47,4 @@ Quantitative comparison in a mixed-methods study of 18 English Literature freshm
 ## Related Claims
 - [Learners perceived face-to-face speaking tasks as more useful than asynchronous online tasks, citing lack of interaction and naturalness](learners-prefer-face-to-face-over-asynchronous-vt-tasks.md) — related
 - [Learners perceived instructor corrective feedback delivered through Voice Thread as helpful for improving grammar accuracy](online-instructor-feedback-perceived-helpful.md) — related
-- [Supplemental blended learning with the Memrise app produced significantly higher post-test vocabulary scores than face-to-face instruction in Iranian EFL learners](memrise-blended-learning-vocabulary-posttest-gain.md) — reports the opposite
+- Supplemental blended learning with the Memrise app produced significantly higher post-test vocabulary scores than face-to-face instruction in Iranian EFL learners — reports the opposite

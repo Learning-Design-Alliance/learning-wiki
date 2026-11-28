@@ -17,7 +17,7 @@ sources:
 # Incorporate language pedagogy methods such as suggestopedia into teacher-training curricula
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the study's findings, the author recommends that language pedagogy be incorporated into the curriculum of teacher training colleges and universities so that student-teachers benefit from the latest methods used in teaching English language. The recommendation rests on the study's result that suggestopedia improved listening skill relative to conventional methods, and on the article's diagnosis that conventional or traditional methods in Nigerian schools are not student-centered or humanistic.
@@ -41,7 +41,6 @@ Based on the study's findings, the author recommends that language pedagogy be i
 
 ## Claims
 
-- [Students taught listening with suggestopedia outperformed students taught with conventional methods on a posttest of English listening ability](../claims/suggestopedia-improves-listening-skill.md) [+W]
 
 ## Related Strategies
 

@@ -45,6 +45,6 @@ A theoretical-argument element of the model (Transmission: Undergraduates Learn 
 
 
 ## Related Claims
-- [Civic education teaching in Nigerian secondary schools has been dominated by teacher-centered strategies emphasizing transmission of civic information](teacher-centered-civic-education-nigeria.md) — related
-- [The authoritarian method of teaching still dominates in schools](authoritarian-teaching-dominates-schools.md) — related
+- Civic education teaching in Nigerian secondary schools has been dominated by teacher-centered strategies emphasizing transmission of civic information — related
+- The authoritarian method of teaching still dominates in schools — related
 - [Lecturing in genetics didactic courses is the most common classroom teaching activity genetic counselors report across all student populations](gc-lecturing-most-common-classroom-activity.md) — related

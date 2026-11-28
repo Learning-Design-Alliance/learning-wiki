@@ -55,7 +55,7 @@ Narrative synthesis of single-modality comparisons in the review corpus. The rev
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
 - [Affective outcomes of virtual-laboratory modalities are divided and interact with learners' initial attitude profiles](affective-outcomes-divided-moderated-by-attitudes.md) — related
 - [The greatest impact of virtual or blended laboratories is in the cognitive domain and the least in the psychomotor domain](virtual-labs-greatest-cognitive-least-psychomotor-impact.md) — related
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](combined-simulation-laboratory-beats-either-alone-electricity.md) — a narrower finding that bears on this claim
+- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — a narrower finding that bears on this claim
 - [Empirical studies show online labs produce equal or greater content-knowledge gains than hands-on labs, with no meaningful difference in inquiry skills](online-labs-equal-or-greater-gains-brinson.md) — possibly the same claim (merge candidate)
 - [Students reported that pandemic suspension of laboratory activities negatively impacted their learning, even with remote experiments, and preferred in-person lab work](students-prefer-in-person-labs-over-remote.md) — reports the opposite
 - [A review of 50 empirical studies found virtual laboratory learning outcomes equal or better than traditional labs](virtual-labs-outcomes-equal-or-better-50-study-review.md) — related

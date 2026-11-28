@@ -55,4 +55,4 @@ Multivariable logistic regression in the cross-sectional study (n = 630) found a
 - [Foster care entry at any point before age 5 is associated with lower odds of grade 3 chronic absenteeism](foster-care-entry-lower-chronic-absenteeism.md) — related
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](breakfast-skipping-poor-mathematics-performance.md) — related
 - [Multivictimization is associated with over threefold increased odds of very poor school performance in maltreated primary-school children](multivictimization-poor-school-performance.md) — related
-- [Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students](breakfast-consumption-associated-academic-performance-ethiopia.md) — related
+- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — related

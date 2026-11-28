@@ -48,4 +48,4 @@ Quasi-experimental study of 20 students in the buzz group class at SMA HKBP 1 Ta
 - [ANOVA shows a statistically significant difference in writing scores across buzz group, clustering, and control groups](anova-significant-writing-difference-three-groups.md) — related
 - [Clustering pre-writing technique improves descriptive writing scores more than conventional teaching](clustering-improves-descriptive-writing-scores.md) — related
 - [Conventional teaching produces a smaller writing score gain than either experimental technique](conventional-teaching-smaller-writing-gain.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related

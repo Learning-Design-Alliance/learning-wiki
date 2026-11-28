@@ -12,8 +12,8 @@ newest_evidence: 1960
 recheck_by: 1963
 sources:
   - id: myers-1960
-    resource: "https://eric.ed.gov/?id=EDDIGITS"
-    title: "Myers, Lawrence, Jr., and Gardner, Eric F. (1960). An Inexpensive Method to Determine the Efficiency of a Television Program. https://eric.ed.gov/?id=EDDIGITS"
+    resource: "https://doi.org/10.1007/bf02713454"
+    title: "Myers, Lawrence, Jr., and Gardner, Eric F. (1960). An Inexpensive Method to Determine the Efficiency of a Television Program. https://eric.ed.gov/?id=EDDIGITS [doi:10.1007/bf02713454](https://doi.org/10.1007/bf02713454)"
     author: Myers, Lawrence, Jr., and Gardner, Eric F.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Myers 1960
 
-Myers, Lawrence, Jr., and Gardner, Eric F. (1960). An Inexpensive Method to Determine the Efficiency of a Television Program. https://eric.ed.gov/?id=EDDIGITS
+Myers, Lawrence, Jr., and Gardner, Eric F. (1960). An Inexpensive Method to Determine the Efficiency of a Television Program. https://eric.ed.gov/?id=EDDIGITS [doi:10.1007/bf02713454](https://doi.org/10.1007/bf02713454)
 
 `q2 · i?` · `design · r?`
 

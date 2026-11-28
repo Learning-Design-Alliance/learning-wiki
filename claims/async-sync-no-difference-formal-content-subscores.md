@@ -47,4 +47,4 @@ Same RCT of 50 speech therapy students; the checklist's formal part (6 items) an
 
 ## Related Claims
 - [Asynchronous and synchronous e-learning produce no difference in total clinical record writing quality among speech therapy students](async-sync-no-difference-cr-total-score.md) — a broader claim this one bears on
-- [Synchronous online learning significantly and positively impacts cognitive outcomes compared with asynchronous online learning (g = 0.37)](sol-beats-asynchronous-cognitive-outcomes.md) — related
+- Synchronous online learning significantly and positively impacts cognitive outcomes compared with asynchronous online learning (g = 0.37) — related

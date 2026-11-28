@@ -49,7 +49,7 @@ Longitudinal comparison of first versus last responses among 21 students who sub
 - [LSAS scores on simulation days did not differ significantly from baseline (p = 0.30)](lsas-simulation-days-not-different-baseline.md) — related
 - [State anxiety on simulation days was moderate for most students (mean 48.93 ± 10.75; 63.6% in the moderate range)](moderate-state-anxiety-simulation-days.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — reports the opposite
-- [Simulation exposure produced no detectable change in clinical trials career interest](vct-no-career-interest-change.md) — related
+- Simulation exposure produced no detectable change in clinical trials career interest — related
 - [First encounters with delirium produce intense fear, professional inadequacy, and empathy-based emotional burden in nursing students](delirium-first-encounter-emotional-burden.md) — related
 - [Mean clinical skill anxiety scores declined progressively with year of study](csa-declines-with-year-of-study.md) — reports the opposite
 - [Post-course state anxiety did not differ between cohorts](post-course-stai-s-similar-across-cohorts.md) — related

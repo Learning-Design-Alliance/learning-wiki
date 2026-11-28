@@ -17,7 +17,7 @@ sources:
 # Provide in-service training, workshops, seminars and conferences on ICT utilization for teachers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends ongoing professional development so teachers can handle ICT facilities effectively: "In-service training, workshops, seminars and conferences on the utilization of ICT should be organized from time to time to update the knowledge of teachers in our schools." This operationalises the abstract's recommendation that teachers go for in-service training on the best way of handling ICT facilities to impact knowledge.
@@ -38,10 +38,6 @@ The article recommends ongoing professional development so teachers can handle I
 
 ## Claims
 
-- [Adjusted post-test scores favour the ICT group over the conventional group](../claims/ict-group-adjusted-scores-higher-than-conventional.md) [+W]
-- [Students taught with ICT obtained higher mean Economics Achievement Test scores than control students](../claims/ict-higher-mean-scores-than-control-economics.md) [+W]
-- [The ICT effect is consistent with prior findings linking ICT use to academic performance of students with hearing impairment](../claims/ict-performance-consistent-with-prior-findings.md) [+W]
-- [ICT-based instruction produces a significant main effect on the economics learning outcomes of students with hearing impairment](../claims/ict-significant-main-effect-learning-outcomes-hearing-impairment.md) [+W]
 
 ## Related Strategies
 

@@ -47,5 +47,5 @@ User-log data recorded students' multiple-choice attempts on embedded questions,
 ## Related Claims
 - [Students made significant pretest-to-posttest gains in the five targeted hurricane concepts after reading the Hurricane! WKe-Book](wkebook-hurricane-concept-gains.md) — related
 - [Answers to elaborative interrogation questions were mostly poor in quality, and answer quality correlated positively with posttest scores](elaborative-interrogation-answer-quality-poor-correlates-with-posttest.md) — related
-- [Question quality, not study time, predicted comprehension test performance among questioners](question-quality-not-time-predicts-achievement.md) — related
+- Question quality, not study time, predicted comprehension test performance among questioners — related
 - [Reading Hurricane! two or more times was associated with higher posttest scores, but rereading Dragon's Lair was not associated with higher posttest outcomes](hurricane-repeated-reading-gains.md) — related

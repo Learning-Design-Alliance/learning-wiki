@@ -50,4 +50,4 @@ Meta-regression analyses (Robumeta) of research design features (Table 8) and in
 - [Review findings are consistent across study design features; no moderator showed meaningful relationships](sble-findings-consistent-across-design-features.md) — related
 - [Contextual variables (educational level, language context, study design, duration, intensity) do not significantly moderate the effects of ICT-supported writing interventions](contextual-variables-no-moderation-ict-writing.md) — related
 - [Integrated literacy and content-area instruction significantly improves vocabulary in the elementary years (g = 0.91)](integrated-instruction-vocabulary-g-091.md) — related
-- [No moderator variable (intervention type, group size, grade level, implementer, hours of intervention) significantly explained variance in intervention effects, though moderator analyses were underpowered.](tier2-k3-no-significant-moderators-underpowered.md) — related
+- No moderator variable (intervention type, group size, grade level, implementer, hours of intervention) significantly explained variance in intervention effects, though moderator analyses were underpowered. — related

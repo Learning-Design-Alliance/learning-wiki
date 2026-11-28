@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: fien-2015
-    resource: "https://eric.ed.gov/?id=ED601958"
-    title: "Fien, H., Smith, J. L. M., Smolkowski, K., Baker, S. K., Nelson, N. J., & Chaparro, E. (2015). An Examination of the Efficacy of a Multitiered Intervention on Early Reading Outcomes for First Grade Students at-Risk for Reading Difficulties. Journal of Learning Disabilities, 48, 602-621. https://eric.ed.gov/?id=ED601958"
+    resource: "https://doi.org/10.1177/0022219414521664"
+    title: "Fien, H., Smith, J. L. M., Smolkowski, K., Baker, S. K., Nelson, N. J., & Chaparro, E. (2015). An Examination of the Efficacy of a Multitiered Intervention on Early Reading Outcomes for First Grade Students at-Risk for Reading Difficulties. Journal of Learning Disabilities, 48, 602-621. https://eric.ed.gov/?id=ED601958 [doi:10.1177/0022219414521664](https://doi.org/10.1177/0022219414521664)"
     author: "Fien, H., Smith, J. L. M., Smolkowski, K., Baker, S. K., Nelson, N. J., & Chaparro, E."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Fien 2015
 
-Fien, H., Smith, J. L. M., Smolkowski, K., Baker, S. K., Nelson, N. J., & Chaparro, E. (2015). An Examination of the Efficacy of a Multitiered Intervention on Early Reading Outcomes for First Grade Students at-Risk for Reading Difficulties. Journal of Learning Disabilities, 48, 602-621. https://eric.ed.gov/?id=ED601958
+Fien, H., Smith, J. L. M., Smolkowski, K., Baker, S. K., Nelson, N. J., & Chaparro, E. (2015). An Examination of the Efficacy of a Multitiered Intervention on Early Reading Outcomes for First Grade Students at-Risk for Reading Difficulties. Journal of Learning Disabilities, 48, 602-621. https://eric.ed.gov/?id=ED601958 [doi:10.1177/0022219414521664](https://doi.org/10.1177/0022219414521664)
 
 `q3 · i?` · `causal · r2`
 
@@ -50,4 +50,4 @@ Interaction analysis of condition by rate of independent group practice opportun
 ## Related Claims
 - [ECRI fall-to-spring gains were only marginally significant on NWF-WRC and absent on NWF-CLS and ORF](ecri-fall-to-spring-marginal-nwf-wrc-only.md) — related
 - [Year-1 ELM classrooms provided more than twice as many group response opportunities per minute as control classrooms](year1-elm-double-group-responses.md) — related
-- [Rate of group or individual response sequences shows small trend-level positive associations with ECRI reading outcomes](response-rate-trend-association-ecri-reading.md) — related
+- Rate of group or individual response sequences shows small trend-level positive associations with ECRI reading outcomes — related

@@ -17,7 +17,7 @@ sources:
 # Scripted matched science unit pairs with curriculum-based assessments for arts-integrated and conventional instruction
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The research team developed four pairs of matched science units (Astronomy, Life Science, Chemistry, Environmental Science), each covering 15 days of instruction aligned to Next Generation Science Standards and Common Core, following the 5E Learning Cycle model. Units included scripted teacher presentation language, student workbooks, PowerPoint presentations, and lesson materials, with pre, post, and delayed 30-item multiple-choice curriculum-based assessments. Scripting was added, based on a preliminary study, to control implementation fidelity.
@@ -38,10 +38,6 @@ The research team developed four pairs of matched science units (Astronomy, Life
 
 ### Claims
 
-- [Arts Integrated No Overall Retention Difference](../claims/arts-integrated-no-overall-retention-difference.md) [+M]
-- [Arts Integration Basic Readers Retention Interaction](../claims/arts-integration-basic-readers-retention-interaction.md) [+M]
-- [Neither unit pair nor its interaction with instructional method significantly affected retention of science content](../claims/unit-pairs-no-retention-effect.md) [~W]
-- [A condition-by-timing interaction suggests students who received arts-integrated science first retained more when later taught conventionally](../claims/arts-integration-condition-timing-transfer-effect.md) [+W]
 
 ## Related Designs
 

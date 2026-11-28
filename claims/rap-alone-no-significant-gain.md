@@ -45,5 +45,5 @@ Paired t-tests comparing reading comprehension at t1 and t2 for both groups duri
 
 
 ## Related Claims
-- [RAP strategy instruction combined with a multicomponent motivational system produced significant reading comprehension gains with very large effect sizes in both peer-tutoring groups](rap-peer-tutoring-motivational-system-significant-gains.md) — related
-- [All group 1 tutees improved from t1 to t3, while three group 2 tutees scored lower at t3 than at t1](rap-responder-pattern-group-differences.md) — related
+- RAP strategy instruction combined with a multicomponent motivational system produced significant reading comprehension gains with very large effect sizes in both peer-tutoring groups — related
+- All group 1 tutees improved from t1 to t3, while three group 2 tutees scored lower at t3 than at t1 — related

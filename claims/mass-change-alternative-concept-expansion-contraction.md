@@ -49,4 +49,4 @@ Drawing-test frequency analysis across both groups; the article attributes the a
 - [Fire-context REACT materials improve 5th graders' conceptual understanding of expansion-contraction](fire-context-react-improves-expansion-contraction-understanding.md) — related
 - [Flexibility is a persistent alternative concept for expansion-contraction, especially in the control group](flexibility-alternative-concept-expansion-contraction.md) — related
 - [Interviews show fire-context instruction eliminated alternative concepts among experiment group students](fire-context-interviews-eliminate-alternative-concepts.md) — reports the opposite
-- [Some alternative conceptions persisted or newly emerged after instruction, including conceptions not seen in pre-tests](alternative-conceptions-persist-emerge-posttest.md) — related
+- Some alternative conceptions persisted or newly emerged after instruction, including conceptions not seen in pre-tests — related

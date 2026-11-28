@@ -46,6 +46,6 @@ Combined-sample analysis of 1,113 US adults completing both assessments in one s
 
 
 ## Related Claims
-- [The GISA shows moderately strong convergent validity with the six RISE subtests (r = .71 to .77)](gisa-convergent-validity-rise-subtests.md) — related
+- The GISA shows moderately strong convergent validity with the six RISE subtests (r = .71 to .77) — related
 - [Pairwise sub-score correlations across physical, 2D, and VR modalities provide evidence of convergent validity for bellringer testing](convergent-validity-across-br-modalities.md) — related
 - [MAKQ dimensions correlate moderately with each other, with strategy knowledge only weakly related to the self-perception scales](makq-intercorrelations-self-strategy.md) — related

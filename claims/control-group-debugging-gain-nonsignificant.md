@@ -45,6 +45,6 @@ Wilcoxon significance analysis of pre-to-post differences in the control group o
 
 
 ## Related Claims
-- [Within the experimental group, pre-post gains were significant only for attitudes and uses, while the control group showed no significant change on any dimension](within-group-prepost-gains-experimental-only-attitudes-uses.md) — related
+- Within the experimental group, pre-post gains were significant only for attitudes and uses, while the control group showed no significant change on any dimension — related
 - [The control group also improved significantly from pre-test to post-test under direct instruction, but less than the experimental group](control-group-smaller-significant-gain-direct-instruction.md) — reports the opposite
 - [Control-group students also improved significantly from pre-test to post-test under the 2018 Turkish Course Curriculum, gaining about 9 points](control-group-curriculum-gain.md) — reports the opposite

@@ -46,18 +46,18 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 
 ## Related Claims
 - [Applying critical thinking aspects on the module makes an effective contribution of 64% to students' academic achievement enhancement](cta-module-64-percent-contribution.md) — related
-- [Form Four students taught statistical reasoning with Fathom outperformed control-group students on posttest statistical reasoning scores after controlling for pretest](fathom-instruction-improves-statistical-reasoning-form-four.md) — related
+- Form Four students taught statistical reasoning with Fathom outperformed control-group students on posttest statistical reasoning scores after controlling for pretest — related
 - [Class X students taught geography principles with the make a match model scored higher on the post-test than students taught with the conventional model](make-a-match-higher-posttest-geography-principles.md) — related
 - [Using a module containing critical thinking aspects produces significantly higher academic achievement than the commonly used school module in 8th-grade human circulatory system learning](cta-module-higher-academic-achievement-circulatory.md) — related
 - [The CTa module reduces the academic achievement gap between students compared with the commonly used module](cta-module-lower-achievement-gap.md) — related
 - [Both groups improved from pre-test to post-test on both topic tests, with the experimental group's Test 2 post-test mean exceeding the control group's](pre-post-improvement-both-groups-physics-tests.md) — related
 - [Across all four measured HOTS skills, the experimental group's posttest means exceeded the control group's, and pretest-posttest values were significantly linear](experiment-group-higher-means-all-skills.md) — related
 - [Students taught with activity-based posters scored significantly higher on a retention test 21 days after the post-test than the control group](activity-based-posters-higher-retention-21-days.md) — related
-- [CPS sections showed larger pre-posttest gains than the control group despite lower pretest preparedness](cps-larger-preposttest-gains.md) — related
+- CPS sections showed larger pre-posttest gains than the control group despite lower pretest preparedness — related
 - [Experimental group also scored higher than control group on post-test academic achievement](experimental-higher-achievement-posttest.md) — related
 - [Narrative theory instruction improved students' visual aesthetic scores for poster design](narrative-theory-improved-visual-aesthetic-scores.md) — related
 - [Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest.](wikipedia-corpus-overall-posttest-significant-advantage.md) — related
-- [Active learning students outperformed traditional-instruction students on each of the 14 individual writing and research skills, with an average 10.5-point higher score](active-learning-gains-fourteen-individual-skills.md) — related
+- Active learning students outperformed traditional-instruction students on each of the 14 individual writing and research skills, with an average 10.5-point higher score — related
 - [Both the situated learning group and the traditional instruction group improved significantly from pre-test to post-test in vocational English vocabulary](both-groups-significant-pretest-posttest-gains-vocational-english.md) — related
 - [The experimental group started with lower pre-test scores but achieved a higher average than the control group in the post-test](qmp-lower-pretest-higher-posttest-descriptive.md) — related
 - [English academic performance scores rose significantly from pre-test to post-test, with a large effect size (d = 0.93), in one group with no comparison group](intervention-improves-english-performance-large-effect.md) — related

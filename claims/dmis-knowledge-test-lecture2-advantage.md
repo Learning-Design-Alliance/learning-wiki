@@ -67,5 +67,5 @@ Per-lecture analysis of the same knowledge test found the DMIS group significant
 - [DMIS students rated course content and self-efficacy higher than controls after laboratory lectures](dmis-higher-course-content-self-efficacy-ratings.md) — related
 - [Medical students using the 5G digital microscopy interactive system earned significantly higher laboratory report scores than controls](dmis-higher-laboratory-report-scores.md) — related
 - [No significant post-test difference between groups on science process skills despite significant within-group gains in both groups](gems-no-between-group-science-process-difference.md) — related
-- [Post-test comprehension scores did not differ significantly between the strategy-instruction and skill-based groups despite a higher experimental mean](between-group-posttest-not-significant.md) — related
+- Post-test comprehension scores did not differ significantly between the strategy-instruction and skill-based groups despite a higher experimental mean — related
 - [More DMIS students than controls named microscope technology as their biggest learning gain](dmis-microscope-technology-open-ended-gains.md) — related

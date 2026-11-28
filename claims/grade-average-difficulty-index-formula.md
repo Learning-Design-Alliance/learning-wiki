@@ -46,6 +46,6 @@ Definitional/implementation statement in Section 3 on estimating difficulty from
 
 ## Related Claims
 - [ABET-Bloom mapping difficulty estimates show small mean square error against grade-based difficulty across 11 courses](abet-bloom-difficulty-low-mse-grades.md) — related
-- [Applying the difficulty weights yields highly unequal per-elision values within a sentence, e.g. elision 8 of unit 1 worth 15.19% of the unit versus 3.99% for several others.](per-elision-computed-values-unequal.md) — related
-- [The two test forms were built to pair exercises of closely the same value, equal total values, and similar inter-exercise intervals, with 100 total points per form](parallel-forms-equal-total-values.md) — related
-- [The P.E. (median deviation) serves as an equal-step unit of difficulty, defined as the distance cutting off 25% of measures next the median](pe-unit-equal-steps-difficulty.md) — related
+- Applying the difficulty weights yields highly unequal per-elision values within a sentence, e.g. elision 8 of unit 1 worth 15.19% of the unit versus 3.99% for several others. — related
+- The two test forms were built to pair exercises of closely the same value, equal total values, and similar inter-exercise intervals, with 100 total points per form — related
+- The P.E. (median deviation) serves as an equal-step unit of difficulty, defined as the distance cutting off 25% of measures next the median — related

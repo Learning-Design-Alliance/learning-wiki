@@ -46,5 +46,5 @@ Student self-report from open-ended survey responses about the most interesting 
 
 ## Related Claims
 - [Semantically congruent iconic gestures improve L2 vocabulary retention relative to meaningless or incongruent gestures](iconic-congruent-gestures-improve-retention.md) — related
-- [Interns observed extremely high enthusiasm for ASL vocabulary learning, including home practice and increased self-confidence](asl-sight-word-instruction-high-enthusiasm-qualitative.md) — related
-- [In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach](pilot-positive-perceptions-student-centered-guest-lecturing.md) — related
+- Interns observed extremely high enthusiasm for ASL vocabulary learning, including home practice and increased self-confidence — related
+- In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach — related

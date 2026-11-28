@@ -45,8 +45,8 @@ Quasi-experimental study of 291 Secondary Two students in three Malaysian second
 
 
 ## Related Claims
-- [The GN mode provides equivalent benefits to both surface-approach and deep-approach students, with no significant difference in their posttest scores.](gn-mode-equivalent-benefits-surface-deep-approach.md) — related
-- [Students exposed to the GT mode obtained significantly higher mean posttest scores than students exposed to the GTN mode.](gt-mode-outperforms-gtn-mode.md) — related
-- [The interaction effect between students' learning approaches and the three treatment modes on posttest scores was not significant.](no-interaction-learning-approach-treatment-mode.md) — related
+- The GN mode provides equivalent benefits to both surface-approach and deep-approach students, with no significant difference in their posttest scores. — related
+- Students exposed to the GT mode obtained significantly higher mean posttest scores than students exposed to the GTN mode. — related
+- The interaction effect between students' learning approaches and the three treatment modes on posttest scores was not significant. — related
 - [Pupils using the audio-and-image (AI) mode significantly outperformed pupils using the audio-image-text (AIT) mode on the music theory post-test](ai-mode-outperformed-ait-mode-music-theory.md) — related
-- [Graphic novel instruction increased EFL students' motivation and engagement with reading literature](graphic-novels-increase-reading-motivation.md) — related
+- Graphic novel instruction increased EFL students' motivation and engagement with reading literature — related

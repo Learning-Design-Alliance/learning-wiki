@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2021
 sources:
   - id: yıldız-2021
-    resource: "https://eric.ed.gov/?id=EJ1285162"
-    title: "Yıldız, M. (2021). Language choices of language teachers and learners: Meta-synthesis of qualitative research. Journal of Language and Linguistic Studies, 17(Special Issue 1), 472-492. https://eric.ed.gov/?id=EJ1285162"
+    resource: "https://doi.org/10.17263/jlls.903481"
+    title: "Yıldız, M. (2021). Language choices of language teachers and learners: Meta-synthesis of qualitative research. Journal of Language and Linguistic Studies, 17(Special Issue 1), 472-492. https://eric.ed.gov/?id=EJ1285162 [doi:10.17263/jlls.903481](https://doi.org/10.17263/jlls.903481)"
     author: Yıldız, M.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Yıldız 2021
 
-Yıldız, M. (2021). Language choices of language teachers and learners: Meta-synthesis of qualitative research. Journal of Language and Linguistic Studies, 17(Special Issue 1), 472-492. https://eric.ed.gov/?id=EJ1285162
+Yıldız, M. (2021). Language choices of language teachers and learners: Meta-synthesis of qualitative research. Journal of Language and Linguistic Studies, 17(Special Issue 1), 472-492. https://eric.ed.gov/?id=EJ1285162 [doi:10.17263/jlls.903481](https://doi.org/10.17263/jlls.903481)
 
 `q2 · i?` · `review · r2`
 
@@ -48,6 +48,6 @@ Synthesis finding on language context and content factors. The article quotes a 
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Observation of CLIL science lessons showed meaningful language use, teacher scaffolding, code-switching, and development of both social and academic language](clil-lesson-observation-processes.md) — related
+- Observation of CLIL science lessons showed meaningful language use, teacher scaffolding, code-switching, and development of both social and academic language — related
 - [Reactive FOF is more time-consuming than proactive FOF, reducing opportunities to elaborate on preselected grammar points](reactive-fof-time-cost-fewer-opportunities.md) — related
 - [Monolingual English BERT shows only a slight advantage over multilingual BERT for English content scoring](monolingual-bert-slight-advantage-over-mbert.md) — related

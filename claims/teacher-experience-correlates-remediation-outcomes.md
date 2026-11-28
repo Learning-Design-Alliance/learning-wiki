@@ -66,5 +66,5 @@ Same observational analysis of teacher experience and student outcomes. The arti
 ## Related Claims
 - [In pre-clerkship remediation, fifteen or more sessions doubled long-term pass rates compared with ten or fewer sessions](remediation-session-dose-effect-pass-rates.md) — related
 - [Early identification of struggling pre-clerkship students at 4, 7, and 12 months increased participation in supportive services versus historical controls and improved completion of pre-clerkship studies](early-identification-supportive-services-completion.md) — related
-- [Spelling test scores correlate highly with teachers' year-long marks (average coefficient .69 across grades 3–8)](spelling-test-teacher-mark-correlations.md) — related
+- Spelling test scores correlate highly with teachers' year-long marks (average coefficient .69 across grades 3–8) — related
 - [Total point score correlates with teachers' school marks at .80, .41, and .50 in the fourth, sixth, and eighth grades, and brightness coefficients rise with amount of schooling](point-scale-school-mark-and-schooling-correlations.md) — related

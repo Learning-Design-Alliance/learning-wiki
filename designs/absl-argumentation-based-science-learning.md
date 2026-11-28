@@ -17,7 +17,7 @@ sources:
 # Argumentation Based Science Learning (ABSL) approach
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The ABSL approach, originally named the Science Writing Heuristic, is a constructivist-based instructional method in which students determine research questions, design activities, develop claims, support them with evidence, and defend results in small and large group discussions. The article describes it as built on constructivist learning theory and requiring guided inquiry activities, interactive group work, meaning via collective negotiated exchange of ideas and argumentation, and reflective writing. Its argumentation structure follows Toulmin's model, in which data, claims, and warrants are mandatory and backing, rebuttals, and qualifier increase the validity of the argument.
@@ -38,7 +38,6 @@ The ABSL approach, originally named the Science Writing Heuristic, is a construc
 - argumentation and scientific reasoning skills
 
 ### Claims
-- [Absl Probability Achievement Advantage](../claims/absl-probability-achievement-advantage.md) [+M]
 
 ## Related Designs
 

@@ -45,11 +45,11 @@ Post-hoc ANOVA using condition (control, redesigned) and item type (forward, bac
 
 
 ## Related Claims
-- [A hypothesis-driven KC model splitting forward/backward only for circle and square area items predicts student performance best on the novel dataset](sqrt-skill-cir-sq-distinct-best-fit.md) — related
-- [In a novel dataset, forward-to-backward performance drops were specific to items requiring square-root application (circle and square area), supporting generalization of the hidden-difficulty interpretation](square-root-difficulty-generalizes-novel-dataset.md) — a broader claim this one bears on
+- A hypothesis-driven KC model splitting forward/backward only for circle and square area items predicts student performance best on the novel dataset — related
+- In a novel dataset, forward-to-backward performance drops were specific to items requiring square-root application (circle and square area), supporting generalization of the hidden-difficulty interpretation — a broader claim this one bears on
 - [LFA discovered that backward application of the circle area formula is a distinct, harder skill with no transfer from forward application](lfa-circle-area-backward-separate-skill.md) — related
-- [The redesigned tutor's advantage was driven by post-test items requiring square-root application, not by items that did not](gains-driven-by-square-root-items.md) — a narrower finding that bears on this claim
-- [Students using the redesigned tutor achieved significantly higher post-test scores than control students, controlling for pre-test scores](redesigned-tutor-significant-posttest-gains.md) — related
+- The redesigned tutor's advantage was driven by post-test items requiring square-root application, not by items that did not — a narrower finding that bears on this claim
+- Students using the redesigned tutor achieved significantly higher post-test scores than control students, controlling for pre-test scores — related
 - [Backward reasoning problems are significantly more difficult than forward reasoning problems on cross product direction questions](backward-reasoning-harder-than-forward-cross-product.md) — related
 - [GPP training leads to significantly more backward reasoning attempts on posttest problems](gpp-increases-backward-attempts.md) — related
 - [The Redesigned Tutor made practice more difficult and reallocated practice opportunities toward newly split KCs](redesigned-tutor-practice-reallocation-hard-kcs.md) — a broader claim this one bears on

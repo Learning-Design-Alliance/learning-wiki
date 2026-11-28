@@ -13,7 +13,7 @@ generated:
 # Modified Westside Test Anxiety Scale for young children
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A young-reader adaptation of the Westside Test Anxiety Scale developed and used by Larson et al. to measure general test anxiety in third-grade students.
@@ -22,7 +22,6 @@ A young-reader adaptation of the Westside Test Anxiety Scale developed and used 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Relaxation training produced a significant pre-to-post reduction in test anxiety among third-grade students in the experimental group](../claims/relaxation-training-reduces-test-anxiety-third-graders.md) [+M]
 
 ## Related Products and Programmes
 -

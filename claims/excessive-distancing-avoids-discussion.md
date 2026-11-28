@@ -45,8 +45,8 @@ Video case study of one four-student group's first tutorial discussion (Episode 
 
 
 ## Related Claims
-- [Both too much and too little epistemic distancing can shut down group discussion](too-much-or-little-distancing-shuts-discussion.md) — a broader claim this one bears on
-- [Epistemic distancing plays a critical role in student groups' construction of a safe space for collaborative sensemaking in physics tutorials](epistemic-distancing-builds-safe-space-sensemaking.md) — a broader claim this one bears on
+- Both too much and too little epistemic distancing can shut down group discussion — a broader claim this one bears on
+- Epistemic distancing plays a critical role in student groups' construction of a safe space for collaborative sensemaking in physics tutorials — a broader claim this one bears on
 - [The instructor's introduction of epistemic distancing helped the group switch from a dismissive approach to deep inquiry](distancing-switches-group-to-inquiry.md) — related
 - [An instructor's hedged, eye-level rephrasing of a student question opened space for a dismissive tutorial group to offer tentative ideas](hedged-rephrasing-opens-discussion-space.md) — related
-- [A TA's intervention that incrementally added epistemic distancing to his questions shifted a dismissive group into sensemaking with a lasting effect](ta-epistemic-distancing-intervention-silver-group.md) — related
+- A TA's intervention that incrementally added epistemic distancing to his questions shifted a dismissive group into sensemaking with a lasting effect — related

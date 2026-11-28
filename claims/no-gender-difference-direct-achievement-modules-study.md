@@ -48,11 +48,11 @@ ANCOVA of the direct post-test by teaching method and gender in the two-group qu
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [No statistically significant gender difference in first graders' scientific concepts acquisition](no-gender-difference-game-based-concept-acquisition.md) — related
-- [The effect of Jigsaw teaching on scientific concept acquisition did not differ by student gender](jigsaw-concept-acquisition-no-gender-difference.md) — related
-- [No statistically significant interaction between instructional method and gender on scientific concepts acquisition](no-method-gender-interaction-concept-acquisition.md) — related
-- [Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction](pictorial-story-effect-no-gender-or-interaction-difference.md) — related
-- [Among students taught Basic Science with the self-regulated learning approach, there is no significant difference between male and female achievement](no-gender-difference-srl-basic-science.md) — related
-- [No significant difference in achievement between male and female students taught basic science with concept mapping](no-gender-difference-concept-mapping-achievement.md) — related
+- No statistically significant gender difference in first graders' scientific concepts acquisition — related
+- The effect of Jigsaw teaching on scientific concept acquisition did not differ by student gender — related
+- No statistically significant interaction between instructional method and gender on scientific concepts acquisition — related
+- Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction — related
+- Among students taught Basic Science with the self-regulated learning approach, there is no significant difference between male and female achievement — related
+- No significant difference in achievement between male and female students taught basic science with concept mapping — related
 - [No statistically significant gender difference or gender-by-method interaction in postponed achievement](no-gender-difference-postponed-achievement-modules-study.md) — related
 - [The constructivist model's effects on achievement and scientific thinking did not differ by gender](clm-effects-no-gender-difference.md) — related

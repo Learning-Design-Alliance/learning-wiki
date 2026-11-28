@@ -48,4 +48,4 @@ Descriptive finding from the Findings section: pre-test scores were low, with th
 ## Related Claims
 - [Demonstration technique significantly improves the vocabulary and grammar element of speaking in EFL learners](demonstration-technique-improves-vocabulary-grammar-efl-speaking.md) — related
 - [After demonstration-technique treatment, students were more active and more confident expressing their ideas than at pre-test](demonstration-treatment-increased-activity-confidence.md) — related
-- [EFL learners rank speaking as the skill most urgently needing improvement, with pragmatic routines the top speaking sub-skill](efl-learners-rank-speaking-and-pragmatic-routines-top-needs.md) — related
+- EFL learners rank speaking as the skill most urgently needing improvement, with pragmatic routines the top speaking sub-skill — related

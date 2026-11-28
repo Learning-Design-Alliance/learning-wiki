@@ -71,4 +71,4 @@ Same ANOVA analysis for the Computational Practices dimension. The article repor
 - [Primary students' self-reported computational thinking (PCTS) scores rose significantly on every dimension after an 18-lesson Code.org course, in one uncontrolled pre-post group](codeorg-pcts-gains-primary.md) — related
 - [Achievement level significantly influenced performance within computer-assisted Jigsaw II, with high achievers outperforming medium and low achievers.](caj2-achievement-level-moderation.md) — related
 - [Achievement level significantly moderated outcomes under IWB instruction, with high achievers outperforming medium and low achievers](iwb-achievement-level-moderation.md) — related
-- [Achievement level significantly differentiated posttest performance among students taught with PowerPoint, with high achievers outperforming medium and low achievers](ppt-achievement-level-main-effect.md) — related
+- Achievement level significantly differentiated posttest performance among students taught with PowerPoint, with high achievers outperforming medium and low achievers — related

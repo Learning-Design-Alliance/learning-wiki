@@ -48,4 +48,4 @@ Applied examination of 250 delinquent boys using the test and grading scale. The
 ## Related Claims
 - [Applying the Stanford revision to selected children in four California cities, Williams classified 32% feeble-minded, 20% borderline, 22% dull normal, and 26% normal or superior.](williams-stanford-revision-four-california-cities-classification.md) — related
 - [Scattering on the Binet scales does not support the claim that unequal development is the specific characteristic of the feeble-minded; normal pupils scatter most and imbeciles least](scattering-not-pathognomonic-of-feeble-mindedness.md) — related
-- [Manual-training experience is associated with roughly two scale units higher constructive ability test scores among high-school boys of the same age, but the author attributes this to selection rather than transfer](manual-training-two-scale-units-higher-selection.md) — related
+- Manual-training experience is associated with roughly two scale units higher constructive ability test scores among high-school boys of the same age, but the author attributes this to selection rather than transfer — related

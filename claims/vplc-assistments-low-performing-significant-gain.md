@@ -59,7 +59,7 @@ Subgroup analysis of the same QED using the partially nested model on the low-pe
 - [Across the full sample, students receiving the ASSISTments intervention performed comparably to their virtual comparison peers on end-of-year MAP Growth](assistments-full-sample-no-significant-effect.md) — related
 - [Rural students in the 2nd baseline achievement quartile significantly outperformed their comparison peers by 1.53 points](assistments-rural-q2-significant-gains.md) — related
 - [Impacts varied across teachers: 40 of 59 teachers had a majority of their students outperform their virtual comparison counterparts](assistments-teacher-variation-outperformance.md) — related
-- [An average-scoring student rises from the 50th to the 82nd percentile after application of CAME](came-percentile-gain-50-to-82.md) — related
+- An average-scoring student rises from the 50th to the 82nd percentile after application of CAME — related
 - [Intervention effects on WJIII passage comprehension were moderated by pretest: only students starting at or above the 60th percentile benefited](pretest-moderation-wjiii-passage-comprehension.md) — related
 - [Science-enhanced CTE instruction produced a statistically significant positive impact on posttest science achievement for students in the second, third, and fourth quartiles on pretest science achievement](science-in-cte-positive-impact-quartiles-2-4.md) — related
 - [Among students scoring at or below the 50th percentile on the pretest, number of correct answers rose by an average of 12% from pre-test to post-test in one uncontrolled pre-post study, with greatest gains among those most deficient in critical appraisal](caw-lowest-half-12-percent-gain.md) — related

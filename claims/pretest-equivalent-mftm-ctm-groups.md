@@ -49,5 +49,5 @@ Baseline comparison of experimental (mean = 29.86) and control (mean = 29.09) gr
 - [Post-test achievement of the MFTM group significantly exceeds that of the CTM group](mftm-posttest-significantly-higher-than-ctm.md) — related
 - [MFTM significantly improves multiplication facts achievement among deaf students from pre-test to post-test](mftm-significant-pre-post-gain-deaf-students.md) — related
 - [The experimental and control groups were homogeneous in teaching methods achievement at the start of the experiment](groups-homogeneous-pretest-teaching-methods.md) — possibly the same claim (merge candidate)
-- [The two groups did not differ significantly on the pretest before instruction](ecme-pretest-no-difference.md) — possibly the same claim (merge candidate)
-- [Experimental and control groups showed no significant pre-test difference before the intervention](cct-pretest-equivalence.md) — related
+- The two groups did not differ significantly on the pretest before instruction — possibly the same claim (merge candidate)
+- Experimental and control groups showed no significant pre-test difference before the intervention — related

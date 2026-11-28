@@ -50,12 +50,12 @@ Quasi-experimental study of 145 10th-grade students in three Turkish high school
 
 ## Related Claims
 - [The parabola achievement test used was a 27-item open-ended instrument with high internal consistency (Cronbach's alpha 0.942) and near-perfect inter-rater agreement](pat-27-item-reliable-achievement-test.md) — related
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — a broader claim this one bears on
-- [CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course](cami-superior-traditional-narrative-chinese-instruments.md) — related
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — a broader claim this one bears on
+- CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course — related
 - [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Pre-service teachers who learned ICT spreadsheets via a Semantic Web based learning environment achieved significantly higher post-test scores than those receiving traditional teaching](swbl-higher-ict-achievement-than-traditional-teaching.md) — related
 - [Before instruction, the experimental and control groups showed no statistically significant differences in mathematics report grades or parabola pretest scores](no-pretest-or-report-grade-group-differences.md) — related
-- [Prior studies reviewed in the article consistently report achievement advantages for computer-assisted mathematics teaching over traditional methods](reviewed-studies-favor-computer-assisted-math-teaching.md) — a broader claim this one bears on
+- Prior studies reviewed in the article consistently report achievement advantages for computer-assisted mathematics teaching over traditional methods — a broader claim this one bears on
 - [Teachers reported high student motivation and self-directed learning when teaching through ICT tools](teacher-reports-high-motivation-ict-teaching.md) — related
 - [Computer modeling in a computer algebra system during all basic mathematical courses is proposed as the way to overcome the contradiction between modern scientific demands and mathematics education's potential](cas-modeling-concept-informatization.md) — related
 - [Teaching higher mathematics with CAS-based computer modeling raised exam performance above reference groups in first- and second-year non-mathematical-specialty groups](cas-modeling-exam-performance-gain.md) — related

@@ -17,7 +17,7 @@ sources:
 # Add cartoon analysis and creation to lessons about perfectionism while retaining bibliotherapy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors recommend a combined approach: "we recommend that teachers not abandon bibliotherapy, but add cartoon analysis and creation as another effective strategy for teaching about the important concepts of perfectionism". Cartoon lessons involve discussing numbered cartoons with prompts, completing partly-finished cartoons, performing skits applying concepts to new situations, and co-constructing three-panel cartoon strips. This maintains student interest while conveying the same concepts bibliotherapy delivers.
@@ -39,9 +39,6 @@ The authors recommend a combined approach: "we recommend that teachers not aband
 
 ## Claims
 
-- [Primary-grade students taught perfectionism concepts through cartoon analysis and production scored significantly higher on a posttest than students taught through bibliotherapy](../claims/cartoon-condition-greater-perfectionism-concept-learning.md) [+W]
-- [Student-completed cartoons served as evidence that students in the cartoon condition understood the perfectionism concepts taught](../claims/student-cartoons-evidence-concept-understanding.md) [+W]
-- [Teacher observations indicated sustained engagement in cartoon lessons versus diminishing excitement and reported boredom in bibliotherapy lessons](../claims/cartoon-lessons-engagement-versus-bibliotherapy-boredom.md) [+W]
 - [Students rated the cartoon condition as more enjoyable than bibliotherapy, though the difference was significant only at the alpha = 0.10 level](../claims/cartoon-condition-higher-enjoyment-rating.md) [+W]
 
 ## Related Strategies

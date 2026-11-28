@@ -50,6 +50,6 @@ Observational analysis of 108,140 BPT participations at nine medical schools usi
 - [Presentation type and individuality of discussed results show no significant relation to serious test-taking behavior as main effects](null-presentation-type-individuality-results.md) — related
 - [Seriously disengaged initial testers who stopped rapid-guessing on retest showed large RIT gains, averaging about 6 points in Reading and 12 in Math](serious-disengagement-retest-zero-guessing-gains.md) — related
 - [Rapid-guessing behavior can distort test scores and adversely affect measurement](rapid-guessing-distorts-test-scores-and-measurement.md) — related
-- [Army Alpha scores correlate moderately with first-semester college scholarship, and correlations were higher when students took the test seriously](alpha-correlation-total-scholarship-dartmouth.md) — related
+- Army Alpha scores correlate moderately with first-semester college scholarship, and correlations were higher when students took the test seriously — related
 - [Rapid guessing is a validated indicator of disengaged item responding](rapid-guessing-validated-disengagement-indicator.md) — related
 - [Nonserious test-taking behavior varies widely across medical schools in the low-stakes BPT, from 1% to 26%](nonserious-test-taking-range-schools.md) — related

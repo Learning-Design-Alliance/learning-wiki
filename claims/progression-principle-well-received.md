@@ -48,7 +48,7 @@ Post-course Likert survey of course delivery aspects (figure 11) in the 16-parti
 ## Related Claims
 - [Buddies and Buddy Leaders evaluated the SBS scheme very positively, with all 28 survey respondents agreeing sessions were an effective way to learn in a non-threatening environment](sbs-evaluation-survey-overwhelmingly-positive.md) — related
 - [Participants in a VRChat virtual ALMA Observatory tour very positively accepted the lecture and guided tour, and 40 respondents reported increased interest in astronomy](vrchat-alma-tour-positive-acceptance.md) — related
-- [Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted](positive-student-ratings-mobile-ar-application.md) — related
+- Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted — related
 - [Students rated the AMSC highly valuable at course end and reported it prepared them for their internships](amsc-student-evaluation-ratings.md) — related
 - [Among the 2008 AO Summer School lab activities, the AO Demonstrator received the highest learner ratings, with 83% of respondents rating it very valuable or higher](ao-demonstrator-highest-2008-ratings.md) — related
 - [Ninety percent of responding completers rated their preparation program effective or very effective and felt at least adequately prepared across all teaching performance expectation domains](completers-rate-preparation-highly-90-percent.md) — related

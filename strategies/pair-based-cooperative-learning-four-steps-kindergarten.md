@@ -17,7 +17,7 @@ sources:
 # Structured pair-based cooperative learning procedure with four explicit cooperation steps for young children
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 quant-synthesis, 1 causal), `q2`–`q4` · 2 of 3 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 2 studies (2 quant-synthesis), `q2`–`q4` · 1 of 2 report an effect size
 
 ## Description
 The cooperative learning training followed the learning together approach (Johnson et al., 2008): students worked cooperatively in pairs, with different pairs formed for each session and heterogeneous pairs in terms of skill levels. Children were taught four explicit steps to cooperate effectively: listen and formulate an answer individually, share the answer by whispering to the partner, try to reach an agreement, and be ready to answer if asked. Positive goal interdependence and positive identity interdependence were established, pair scores were shared and commented at the end of each activity, and students were encouraged to celebrate other students' successes.
@@ -39,8 +39,6 @@ The cooperative learning training followed the learning together approach (Johns
 ## Claims
 
 - [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [+M]
-- [Early numeracy scores rose significantly from pre-test to post-test over 12 weeks in the cooperative learning, individual learning, and control groups, with changes measured within each group](../claims/all-groups-significant-pre-post-numeracy-gain-middle-income-kindergarteners.md) [+W]
-- [Among low-early-math-ability kindergarteners, supplemental training produced significantly higher improvement than an equally low-ability control group](../claims/low-ability-kindergarteners-training-outperforms-control.md) [+W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Avoid isolated simulation sessions; embed simulation training over time within a structured medical-education programme
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that cardiac-arrest skills declined significantly at one month after a single simulation session while ACS skills were maintained, the authors recommend against one-off simulation. They state "Il faudrait ainsi éviter de proposer des séances isolées de simulation aux futurs professionnels et il serait préférable d'inscrire la formation dans le temps, ainsi que dans un programme pédagogique de formation médicale initiale", and that renewing the training would keep knowledge and skills at an optimal level. The ultimate goal is full integration of simulation into initial and continuing health-professional education.
@@ -39,11 +39,6 @@ Based on the finding that cardiac-arrest skills declined significantly at one mo
 
 ## Claims
 
-- [One month after simulation training for ACS, the trained group maintains its scores and continues to improve on its trained scenario, unlike the untrained control group](../claims/acs-simulation-skills-maintained-one-month.md) [+M]
-- [One month after simulation training for cardiac arrest, residents in the ACR group had scores that fell significantly from the initial assessment to the one-month assessment for all skill levels except defibrillation mastery, whose scores rose, in a within-group pre-post comparison](../claims/cardiac-arrest-simulation-skills-decline-one-month.md) [+M]
-- [At one month, the simulation-trained group remains significantly better than the control group on the ACS scenario, but not on the cardiac-arrest scenario](../claims/one-month-between-group-advantage-only-acs.md) [+M]
-- [Immediately after simulation training, residents outperform the cross-over control group on the scenario they were trained for, on both the cardiac-arrest and the ACS scenarios](../claims/simulation-immediate-advantage-trained-scenario.md) [+M]
-- [A single simulation session appears insufficient for acquiring cardiac-arrest skills; several sessions may be needed to progress on this topic](../claims/single-simulation-session-insufficient-cardiac-arrest.md) [+W]
 
 ## Related Strategies
 - 

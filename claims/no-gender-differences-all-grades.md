@@ -47,5 +47,5 @@ Grade 7 ANCOVA gender contrast (49 male, 26 female); the article reports the sam
 ## Related Claims
 - [In grade 7 inclusive classrooms, combined strategy instruction outperformed regular instruction on narrative text comprehension](grade7-combined-strategy-narrative-outperformed.md) — related
 - [In grade 8 inclusive classrooms, combined strategy instruction outperformed regular instruction on narrative text comprehension](grade8-combined-strategy-narrative-outperformed.md) — related
-- [There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement](no-method-gender-interaction-igbo-reading-comprehension.md) — related
+- There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement — related
 - [In grade 10 expository-text classrooms, neither treatment, gender, nor school type significantly affected reading comprehension](grade10-expository-no-significant-effects.md) — related

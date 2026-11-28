@@ -55,7 +55,7 @@ Heterogeneity test of the 19 coded studies using Q and I² statistics with a 95%
 - [Effect sizes of technology-delivered literacy instruction are heterogeneous across studies (Q = 165.38, I2 = 68.56)](tech-literacy-effect-heterogeneity.md) — related
 - [Quality of technology integration varies substantially across lessons, with most variance unexplained by teacher traits or time course](tech-integration-quality-varies-across-lessons.md) — related
 - Effect sizes across the 38 comparisons are highly heterogeneous, requiring a random-effects model — related
-- [Effect size estimates for hands-on science interventions are highly heterogeneous across studies](hands-on-effect-sizes-high-heterogeneity.md) — related
+- Effect size estimates for hands-on science interventions are highly heterogeneous across studies — related
 - [Innovative learning models produce a large pooled effect on mathematical and statistical critical thinking compared with conventional instruction](innovative-models-large-effect-critical-thinking-math-stat.md) — related
 - [Effect sizes of multiple intelligence practices are highly heterogeneous across studies](mi-effect-heterogeneous-distribution.md) — related
 - Effect sizes across the modelling study pool were heterogeneous, requiring a random-effects model — related

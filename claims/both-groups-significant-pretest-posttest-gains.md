@@ -51,21 +51,21 @@ Paired-samples t-test for related samples (Table 3): experimental pretest-postes
 - [CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores](clil-experimental-group-levels-with-control-posttest.md) — related
 - [Experimental-group students received 610 more minutes of English exposure than control-group students through the CLIL applications](clil-extra-610-minutes-exposure.md) — related
 - [Both the SMS and control groups improved significantly from pretest to posttest in the programming course](both-groups-pretest-posttest-gains.md) — a narrower finding that bears on this claim
-- [Both samples improved from pretest to post-test, with the ICT experimental sample improving faster](ict-tourism-intragroup-faster-evolution.md) — a narrower finding that bears on this claim
+- Both samples improved from pretest to post-test, with the ICT experimental sample improving faster — a narrower finding that bears on this claim
 - [The zero class hour group and the traditionally taught group made statistically similar listening gains after two months](zero-class-hour-equivalent-to-traditional-listening-gains.md) — related
 - [Traditional vocabulary teaching produced no statistically significant pretest-to-posttest gain in the control group](traditional-teaching-no-significant-vocabulary-gain.md) — reports the opposite
 - [Both groups improved significantly from pretest to posttest on the BLAT](blat-within-group-gains-both-groups.md) — possibly the same claim (merge candidate)
-- [Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62)](blended-gain-double-traditional-gain-music.md) — a narrower finding that bears on this claim
+- Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62) — a narrower finding that bears on this claim
 - [Students in both the experimental and control groups improved on all four outcomes from pretest to posttest](both-groups-pre-to-post-gains.md) — related
 - [Both the experimental and control classes improved significantly from pre-test to post-test in listening](otil-both-classes-significant-pre-post-gains.md) — related
 - [The experimental group's performance scores improved significantly from pretest to posttest over the application year](experimental-group-prepost-gain.md) — related
 - [The KR-21 reliability index for the posttest was higher than for the pretest](kr21-reliability-posttest-higher-than-pretest.md) — related
 - [Paired t-tests show a statistically significant pretest-to-posttest increase in analytical thinking skills in all four classes at α = 0.05](cbl-analytical-thinking-significant-paired-t-test.md) — a narrower finding that bears on this claim
-- [All four groups showed statistically significant pretest-to-posttest achievement gains, but gains differed greatly in size](all-groups-gained-unequally-pretest-posttest.md) — related
-- [Both groups improved from pretest to posttest, with the blended group's posttest means exceeding the control group's](pre-post-gains-blended-exceed-control.md) — related
-- [Both CLIL and L1 groups improved significantly in science content knowledge within each experiment](content-knowledge-gains-both-groups.md) — related
-- [The conventionally instructed control group also improved significantly from pretest to posttest in all three teaching-skill domains](control-group-prepost-gains.md) — a narrower finding that bears on this claim
-- [The WebQuest experimental group improved significantly from pretest to posttest in planning, implementation and evaluation teaching skills](webquest-group-prepost-gains.md) — a narrower finding that bears on this claim
+- All four groups showed statistically significant pretest-to-posttest achievement gains, but gains differed greatly in size — related
+- Both groups improved from pretest to posttest, with the blended group's posttest means exceeding the control group's — related
+- Both CLIL and L1 groups improved significantly in science content knowledge within each experiment — related
+- The conventionally instructed control group also improved significantly from pretest to posttest in all three teaching-skill domains — a narrower finding that bears on this claim
+- The WebQuest experimental group improved significantly from pretest to posttest in planning, implementation and evaluation teaching skills — a narrower finding that bears on this claim
 - [Higher-order thinking ability improved significantly in both the experimental and control groups after learning activities](within-group-hots-gains-significant.md) — a narrower finding that bears on this claim
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — reports the opposite
 - [Online instruction through the CMC-ELT blended model significantly improved MA TEFL students' teaching skills in Pakistan](online-instruction-improves-tefl-teaching-skills-pakistan.md) — related

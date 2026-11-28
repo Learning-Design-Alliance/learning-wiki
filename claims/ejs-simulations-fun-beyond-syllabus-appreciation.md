@@ -46,8 +46,8 @@ Qualitative survey excerpts under the themes Learning with computer models can b
 
 ## Related Claims
 - [Students reported that the computer models enabled self-directed inquiry learning at a suitable pace](ejs-simulations-enable-self-directed-inquiry.md) — related
-- [Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction](cami-learning-satisfaction-chinese-instruments.md) — related
-- [Entertainment was the most frequently reported reason young children liked using computers, and it increased post-intervention](entertainment-main-reason-children-like-computers.md) — related
+- Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction — related
+- Entertainment was the most frequently reported reason young children liked using computers, and it increased post-intervention — related
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Students reported that ABSL activities helped them understand subjects better, learn permanently, become more active, and increased their interest and attitudes towards social studies](absl-student-views-positive-outcomes.md) — related

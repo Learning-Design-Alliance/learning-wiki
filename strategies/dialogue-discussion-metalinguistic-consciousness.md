@@ -17,7 +17,7 @@ sources:
 # Use dialogue and shared interpretation discussion to develop reading and writing competences and metalinguistic consciousness
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (1 causal, 1 qualitative, 1 theoretical), `q2` · 0 of 3 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 2 studies (1 qualitative, 1 theoretical), `q2` · 0 of 2 report an effect size
 
 ## Description
 The article recommends that pupils share thoughts about a text and discuss interpretation-related questions, because dialogue is extremely beneficial when developing reading and writing competences. Sharing thoughts lets pupils consciously observe their own reading processes, and discussing interpretive questions develops critical reading skills reaching metalinguistic consciousness. In the study, group work gave all children the opportunity to participate, and even less competent children actively expressed opinions and contributed to writing stories.
@@ -43,8 +43,6 @@ The article recommends that pupils share thoughts about a text and discuss inter
 
 ## Claims
 
-- [The experimental group's text production improved significantly from pre-test to post-test](../claims/experimental-group-pre-post-gain-significant.md) [+W]
-- [A five-month reader-response-based development program improved third graders' written text production competence relative to a control group](../claims/reader-response-improves-text-production-grade3.md) [+W]
 - [Fluent bilingualism is linked to metalinguistic awareness of how the two languages relate](../claims/bilingual-fluency-enhances-metalinguistic-awareness.md) [+W]
 
 ## Related Strategies

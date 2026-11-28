@@ -46,6 +46,6 @@ A method-comparison study in one girls' secondary school (n=57): the Terman voca
 
 
 ## Related Claims
-- [Terman group vocabulary scores correlate with intelligence test scores and school grades in the secondary group](terman-vocabulary-correlations-other-tests.md) — related
+- Terman group vocabulary scores correlate with intelligence test scores and school grades in the secondary group — related
 - [Written and oral Terman vocabulary tests place most pupils in the same vocabulary-age group under Terman norms](terman-vocabulary-age-agreement-written-oral.md) — related
-- [For elementary children above the fifth grade, the written group vocabulary test is as accurate a chronological-age measure as the oral test](terman-group-vocabulary-accurate-above-fifth-grade.md) — related
+- For elementary children above the fifth grade, the written group vocabulary test is as accurate a chronological-age measure as the oral test — related

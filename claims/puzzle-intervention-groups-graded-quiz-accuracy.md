@@ -49,6 +49,6 @@ Bonferroni-corrected post hoc pairwise comparisons among the three intervention 
 - [Puzzle intervention groups achieve significantly higher quiz accuracy than control groups in antibiotic pharmacology](puzzle-higher-quiz-accuracy-than-controls.md) — related
 - [Embedded design quiz performance exceeded the 80% mastery threshold on all three quizzes while applied experience quiz scores ranged from 34-80%](embedded-design-mastery-quiz-threshold.md) — related
 - [Voiceover-plus-review-game pedagogy produces quiz performance statistically equivalent to traditional didactic lecture and significantly better than no prior exposure](voiceover-review-game-quiz-equivalence.md) — related
-- [One-way ANOVA showed significant differences in pretest and posttest performance across control and the four style categories](anova-significant-difference-across-style-categories.md) — related
+- One-way ANOVA showed significant differences in pretest and posttest performance across control and the four style categories — related
 - [Written quiz scores did not differ significantly among the three point-of-view groups, though the reportorial group had the highest mean](quiz-scores-no-significant-pov-difference.md) — related
 - [On the rule-bound posttest, focused outperformed both unfocused and control groups, and unfocused outperformed control](three-group-rule-bound-posttest-ordering.md) — related

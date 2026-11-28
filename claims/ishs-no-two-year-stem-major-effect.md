@@ -51,4 +51,3 @@ Propensity score-weighted HLM on the same Texas survey sample, analyzed separate
 - [ISHS attendance is associated with more Core STEM courses completed at four-year colleges but not with STEM GPA or total courses, and shows no course-taking advantage at two-year colleges](ishs-more-core-stem-courses-four-year-only.md) — related
 - [Attending an inclusive STEM high school nearly triples the odds of declaring a Core STEM major at a four-year college two years after high school graduation](ishs-triples-odds-four-year-stem-major.md) — related
 - [The four-year college STEM major advantage of inclusive STEM high schools holds for Hispanic, female, and economically disadvantaged students, with odds ratios above three](ishs-stem-major-advantage-underrepresented-subgroups.md) — related
-- [Science club participation shows no statistically significant relationship with selecting a STEM college major](science-club-no-stem-major-association.md)

@@ -17,7 +17,7 @@ sources:
 # The school as community center: extending education beyond school age to the entire community
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article characterizes the community-center school as a sociological movement in which the school plant serves the whole community that supports it. It reads the movement as "extending education far beyond the limits of school age" and as "sending the entire community to school," a vista of possibilities the reporter finds fascinating yet potentially distracting from routine classroom work.
@@ -37,7 +37,6 @@ The article characterizes the community-center school as a sociological movement
 - community education and civic use of the school plant
 
 ### Claims
-- [School Community Center Yearbooks 1911](../claims/school-community-center-yearbooks-1911.md) [+M]
 
 ## Related Designs
 - 

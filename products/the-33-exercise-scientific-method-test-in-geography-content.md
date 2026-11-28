@@ -13,7 +13,7 @@ generated:
 # The 33-exercise scientific method test in geography content
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A paper-and-pencil geography assessment by Herring containing 33 multiple-option exercises designed to measure pupils' ability to use elements of the scientific method rather than recall geography content.
@@ -26,9 +26,6 @@ A paper-and-pencil geography assessment by Herring containing 33 multiple-option
 - [The second edition was tried with 140 grade and 141 high school pupils; seven exercises were discarded, and about 1800 grade pupils took the final test in May 1917](../claims/test-administration-140-141-pupils-1800-may-1917.md) [+W]
 - [Class graphs from the test are judged sufficiently reliable, while individual graphs are usefully suggestive but the least reliable conclusion](../claims/class-graphs-reliable-individual-graphs-suggestive.md) [+W]
 - [The test yields an analytical diagnosis of classes and individuals, illustrated by a pupil profile identifying specific abilities needing improvement](../claims/test-diagnostic-individual-profile-ls.md) [+W]
-- [Intermedian grade distances on the scientific-thinking scale are derived from the per cent of each grade's pupils lying between successive grade medians](../claims/intermedian-distances-from-score-distributions.md) [+M]
-- [The zero point of the scale is located from the zero-scoring pupils, giving a weighted average distance O-MIII of 1.654 P.E.](../claims/zero-location-from-zero-scorers.md) [+M]
-- [Problem positions are averaged across grades with a weighting scheme that distrusts per cents near 0% and 100% and omits entries 3 P.E. or more from the median](../claims/weighting-scheme-problem-averaging.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -52,5 +52,5 @@ The bibliography's annotation of Haines (1915, Psychol. Rev. 22: 104-109) states
 - [Large majorities of delinquent and reformatory girls tested with the Binet scale were classified feeble-minded](reformatory-girls-binet-feeble-minded-majorities.md) — related
 - [Scattering is considerably greater on the Stanford-Binet than on the earlier Binet-Simon scales, so conclusions about scattering differ according to the scale used](scattering-varies-by-binet-scale-version.md) — related
 - [Applying the Stanford revision to selected children in four California cities, Williams classified 32% feeble-minded, 20% borderline, 22% dull normal, and 26% normal or superior.](williams-stanford-revision-four-california-cities-classification.md) — related
-- [Sex differences in scattering reverse across scales: girls scatter more on the 1908 scale, boys on the 1911 and Stanford scales](sex-differences-in-binet-scattering-reverse-by-scale.md) — related
+- Sex differences in scattering reverse across scales: girls scatter more on the 1908 scale, boys on the 1911 and Stanford scales — related
 - [In Wallin's St. Louis psycho-educational clinic, of 430 referred cases, 25.9% of 320 boys and 40% of 110 girls were found feeble-minded, with almost twice as many backward and retarded as feeble-minded.](wallin-st-louis-clinic-430-cases-feeble-minded-by-sex.md) — related

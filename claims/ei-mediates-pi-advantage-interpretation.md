@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: adem-soruç-2017
-    resource: "http://dx.doi.org/1018806/tesl.v34i2.1262"
-    title: "Adem Soruç, Jingjing Qin, YouJin Kim. (2017). Comparing the Effectiveness of Processing Instruction and Production-Based Instruction on L2 Grammar Learning: The Role of Explicit Information. TESL Canada Journal/Revue TESL du Canada, 34(2), 49–70. http://dx.doi.org/1018806/tesl.v34i2.1262"
+    resource: "https://doi.org/10.18806/tesl.v34i2.1266"
+    title: "Adem Soruç, Jingjing Qin, YouJin Kim. (2017). Comparing the Effectiveness of Processing Instruction and Production-Based Instruction on L2 Grammar Learning: The Role of Explicit Information. TESL Canada Journal/Revue TESL du Canada, 34(2), 49–70. http://dx.doi.org/1018806/tesl.v34i2.1262 [doi:10.18806/tesl.v34i2.1266](https://doi.org/10.18806/tesl.v34i2.1266)"
     author: Adem Soruç, Jingjing Qin, YouJin Kim
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Adem Soruç 2017
 
-Adem Soruç, Jingjing Qin, YouJin Kim. (2017). Comparing the Effectiveness of Processing Instruction and Production-Based Instruction on L2 Grammar Learning: The Role of Explicit Information. TESL Canada Journal/Revue TESL du Canada, 34(2), 49–70. http://dx.doi.org/1018806/tesl.v34i2.1262
+Adem Soruç, Jingjing Qin, YouJin Kim. (2017). Comparing the Effectiveness of Processing Instruction and Production-Based Instruction on L2 Grammar Learning: The Role of Explicit Information. TESL Canada Journal/Revue TESL du Canada, 34(2), 49–70. http://dx.doi.org/1018806/tesl.v34i2.1262 [doi:10.18806/tesl.v34i2.1266](https://doi.org/10.18806/tesl.v34i2.1266)
 
 `q3 · i?` · `causal · r2`
 
@@ -51,4 +51,4 @@ Authors' interpretation in the Discussion of the interpretation-task results fro
 - [Prior studies reviewed in this article report PI superior to mechanical output practice for acquisition, especially on interpretation tasks](review-pi-superior-to-output-practice-interpretation.md) — related
 - [The authors interpret their results as showing that explicit metapragmatic instruction provides input enhancement that facilitates interlanguage pragmatic development](input-enhancement-facilitates-pragmatic-development.md) — related
 - [The authors attribute the v.2 improvement to the two instructional changes made — greater student activity and task specificity via rubrics — since all else remained equal](student-activity-and-rubric-specificity-drive-improvement.md) — related
-- [Replication studies attribute PI's effects mainly to structured input activities rather than to explicit information or explicit feedback](pi-effects-due-to-structured-input-not-explicit-information.md) — reports the opposite
+- Replication studies attribute PI's effects mainly to structured input activities rather than to explicit information or explicit feedback — reports the opposite

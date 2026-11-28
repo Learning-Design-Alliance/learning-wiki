@@ -64,7 +64,7 @@ The same questionnaire and interview analysis found "No significant differences 
 
 
 ## Related Claims
-- [ESL students using an e-portfolio system with peer and teacher feedback showed significant improvement in writing performance compared with a conventional group](eportfolio-improves-esl-writing-performance.md) — related
-- [E-portfolio use increased ESL students' self-consistency in applying a process approach to writing](eportfolio-process-approach-self-consistency.md) — related
-- [E-portfolio students were more confident in judging their writing skills (content, organization, word choice, conventions) than conventional-group students](eportfolio-writing-self-efficacy-confidence.md) — related
-- [Review-reported studies: writing portfolios were valued for improving writing and reflection and reported to reduce EFL learners' test anxiety](review-reported-writing-portfolios-reduce-anxiety-build-skills.md) — reports the opposite
+- ESL students using an e-portfolio system with peer and teacher feedback showed significant improvement in writing performance compared with a conventional group — related
+- E-portfolio use increased ESL students' self-consistency in applying a process approach to writing — related
+- E-portfolio students were more confident in judging their writing skills (content, organization, word choice, conventions) than conventional-group students — related
+- Review-reported studies: writing portfolios were valued for improving writing and reflection and reported to reduce EFL learners' test anxiety — reports the opposite

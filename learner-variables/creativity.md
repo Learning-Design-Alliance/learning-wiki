@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 196 claims (150 show a difference, 32 mixed, 14 no difference) · 104 studies (42 causal, 26 associational, 13 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 22 of 104 report an effect size · 194 claims rest on one study
+> **Evidence** · 192 claims (146 show a difference, 32 mixed, 14 no difference) · 101 studies (40 causal, 26 associational, 13 review, 8 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 22 of 101 report an effect size · 190 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -161,7 +161,7 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Higher-creativity physical activity interventions showed a small significant negative effect on cognitive flexibility](../claims/higher-creativity-pa-negative-cognitive-flexibility.md) [+W] — an instructional effect differs with it
 - [Highly creative physical activity interventions produce a large summary effect on creativity measures in children](../claims/high-creativity-pa-improves-creativity-outcomes.md) [+M] — instruction changes it
 - [The extent to which physical activity interventions foster creativity does not associate with their effect size on executive functions in children](../claims/pa-creativity-rating-no-association-executive-functions.md) [-W] — an instructional effect differs with it
-- [Physics teaching materials show high average effect sizes on high school students' critical thinking skills (ES = 3.97) and creative thinking skills (ES = 2.97) in a meta-analysis of 20 national-journal articles](../claims/physics-teaching-materials-high-effect-critical-creative-thinking.md) [+M] — instruction changes it
+- Physics teaching materials show high average effect sizes on high school students' critical thinking skills (ES = 3.97) and creative thinking skills (ES = 2.97) in a meta-analysis of 20 national-journal articles [+M] — instruction changes it
 - [Descriptive scores for mathematical creative thinking ability were higher in the ATI class (mean 87.07) than in the PBL class (mean 77.18)](../claims/ati-pbl-descriptive-creative-thinking-scores.md) [+M] — instruction changes it
 - [Gender does not significantly affect students' creative thinking in problem solving](../claims/gender-no-effect-creative-thinking-problem-solving.md) [-M] — learners who differ on it differ in outcomes
 - [Parents' education level affects students' creative thinking, with BA and MA parents' children scoring higher](../claims/parents-education-affects-creative-thinking.md) [+M] — learners who differ on it differ in outcomes
@@ -185,8 +185,8 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Gamification of web-based learning improves creative thinking among primary school students learning English](../claims/gamification-web-learning-improves-creative-thinking.md) [+M] — instruction changes it
 - [Low-proficiency learners showed the largest creative thinking gains under virtual learning instruction](../claims/vli-largest-gains-low-proficiency-learners.md) [+M] — instruction changes it
 - [Virtual learning instruction produced significantly greater creative thinking gains than traditional classroom instruction in Iranian female EFL learners](../claims/vli-greater-creative-thinking-gains-than-tci.md) [+M] — instruction changes it
-- [Intertextual reading advantages on Originality of Ideas and Vocabulary Richness appear at each midtest during the intervention](../claims/intertextual-reading-midtest-advantages.md) [+M] — instruction changes it
-- [Intertextual reading instruction raises fifth-graders' Originality of Ideas scores in creative writing relative to conventional instruction](../claims/intertextual-reading-originality-of-ideas.md) [+M] — instruction changes it
+- Intertextual reading advantages on Originality of Ideas and Vocabulary Richness appear at each midtest during the intervention [+M] — instruction changes it
+- Intertextual reading instruction raises fifth-graders' Originality of Ideas scores in creative writing relative to conventional instruction [+M] — instruction changes it
 - [Teachers perceived that beginning a lesson with a challenging task fosters more creative and empowered mathematical thinking in students](../claims/task-first-fosters-creativity-empowerment.md) [+M] — instruction changes it
 - [Experimental-group students showed higher creative thinking than the traditionally taught control group at the .01 level of significance](../claims/experimental-higher-creative-thinking-than-control.md) [+M] — instruction changes it
 - [Experimental-group students' learning achievement and creative thinking posttest scores were significantly higher than their pretest scores after learning with the model](../claims/model-pretest-posttest-gains-creative-thinking-achievement.md) [+M] — instruction changes it
@@ -200,7 +200,7 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [EFL learners with high creativity had better writing scores than those with low creativity](../claims/high-creativity-better-efl-writing.md) [+M] — learners who differ on it differ in outcomes
 - [Problem-Based Learning was reported as more effective than Content-Based Instruction for EFL learners with low creativity](../claims/pbl-better-for-low-creativity-learners.md) [+W] — an instructional effect differs with it
 - [Students reported that the DPBL approach improved knowledge, creative thinking and teamwork skills](../claims/dpbl-improves-knowledge-creative-thinking-teamwork.md) [+M] — instruction changes it
-- [Significant differences exist in student achievement based on creativity indicators within the Facebook-based learning treatment group](../claims/significant-differences-student-achievement-creativity-indicators-facebook-treatment.md) [+M] — learners who differ on it differ in outcomes
+- Significant differences exist in student achievement based on creativity indicators within the Facebook-based learning treatment group [+M] — learners who differ on it differ in outcomes
 - [Learning model and academic ability each significantly affect creative thinking, but their interaction does not](../claims/sscs-ms-ancova-main-effects-no-interaction.md) [+M] — instruction changes it
 - [SSCS+MS learning improves low academic students' creative thinking ability 36.18% more than high academic students](../claims/sscs-ms-creative-thinking-low-academic-36-percent.md) [+M] — instruction changes it
 - [Under SSCS+MS, low academic students' creative thinking improvement exceeded high academic students' (descriptive corrected means)](../claims/sscs-ms-low-academic-exceeds-high-corrected-means.md) [+M] — instruction changes it

@@ -13,7 +13,7 @@ generated:
 # AlgebraByExample
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 AlgebraByExample is a freely downloadable set of algebra worked-example and problem-solving assignments co-developed by researchers, teachers, and mathematics administrators in the SERP-MSAN partnership.
@@ -26,7 +26,6 @@ AlgebraByExample is a freely downloadable set of algebra worked-example and prob
 ### Claims
 - [In a randomized classroom experiment on linear equations, students using worked-example assignments outscored control students on the unit posttest](../claims/worked-examples-classroom-exp1-main-effect.md) [+M]
 - [In Experiment 2, low prior knowledge students improved more from worked-example assignments than higher prior knowledge peers](../claims/prior-knowledge-moderates-worked-example-benefit.md) [+M]
-- [Providing correct and incorrect worked examples can improve learning, perhaps especially for disadvantaged students](../claims/worked-examples-benefit-disadvantaged-students.md) [+M]
 
 ## Related Products and Programmes
 -

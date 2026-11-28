@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: mcmanus-ic-2013
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3827328/"
-    title: "McManus IC, Dewberry Chris, Nicholson Sandra, Dowell Jonathan S, Woolf Katherine, Potts Henry WW. (2013). Construct-level predictive validity of educational attainment and intellectual aptitude tests in medical student selection: meta-regression of six UK longitudinal studies. BMC Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3827328/"
+    resource: "https://doi.org/10.1186/1741-7015-11-243"
+    title: "McManus IC, Dewberry Chris, Nicholson Sandra, Dowell Jonathan S, Woolf Katherine, Potts Henry WW. (2013). Construct-level predictive validity of educational attainment and intellectual aptitude tests in medical student selection: meta-regression of six UK longitudinal studies. BMC Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3827328/ [doi:10.1186/1741-7015-11-243](https://doi.org/10.1186/1741-7015-11-243)"
     author: McManus IC, Dewberry Chris, Nicholson Sandra, Dowell Jonathan S, Woolf Katherine, Potts Henry WW
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### McManus IC 2013
 
-McManus IC, Dewberry Chris, Nicholson Sandra, Dowell Jonathan S, Woolf Katherine, Potts Henry WW. (2013). Construct-level predictive validity of educational attainment and intellectual aptitude tests in medical student selection: meta-regression of six UK longitudinal studies. BMC Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3827328/
+McManus IC, Dewberry Chris, Nicholson Sandra, Dowell Jonathan S, Woolf Katherine, Potts Henry WW. (2013). Construct-level predictive validity of educational attainment and intellectual aptitude tests in medical student selection: meta-regression of six UK longitudinal studies. BMC Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3827328/ [doi:10.1186/1741-7015-11-243](https://doi.org/10.1186/1741-7015-11-243)
 
 `q3 · i?` · `quant-synthesis · r1`
 

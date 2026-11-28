@@ -17,7 +17,7 @@ sources:
 # Emotionalized dynamic assessment (EDA): dynamic assessment mediation loaded with Goleman's emotional intelligence framework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 EDA is the article's central construct: a form of dynamic assessment, grounded in Vygotsky's zone of proximal development, in which mediation after each reading test deliberately targets learners' emotions. The authors describe DA as grounded in socio-cultural theory whereby "instruction leads development", and EDA adds emotional content: after each test the instructor gives elaborated feedback, poses guiding questions, encourages task involvement, and focuses attention on "the emotional aspects of the task" while presenting texts with an emotional theme. The study uses EDA to raise adolescent EFL learners' trait emotional intelligence as measured by the TEIQue-ASF.
@@ -39,7 +39,6 @@ EDA is the article's central construct: a form of dynamic assessment, grounded i
 - Reading comprehension in an L2
 
 ### Claims
-- [Eda Raises Trait Ei More Than Da And Control](../claims/eda-raises-trait-ei-more-than-da-and-control.md) [+M]
 
 ## Related Designs
 - 

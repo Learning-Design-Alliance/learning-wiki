@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: al-madani-2015
-    resource: "https://clutejournals.com/index.php/JIER"
-    title: "Feras Mohammed Al-Madani. (2015). The Effect Of Blended Learning Approach On Fifth Grade Students' Academic Achievement In My Beautiful Language Textbook And The Development Of Their Verbal Creative Thinking In Saudi Arabia. Journal of International Education Research, 11(4). https://clutejournals.com/index.php/JIER"
+    resource: "https://doi.org/10.19030/jier.v11i4.9459"
+    title: "Feras Mohammed Al-Madani. (2015). The Effect Of Blended Learning Approach On Fifth Grade Students' Academic Achievement In My Beautiful Language Textbook And The Development Of Their Verbal Creative Thinking In Saudi Arabia. Journal of International Education Research, 11(4). https://clutejournals.com/index.php/JIER [doi:10.19030/jier.v11i4.9459](https://doi.org/10.19030/jier.v11i4.9459)"
     author: Feras Mohammed Al-Madani
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Al-Madani 2015
 
-Feras Mohammed Al-Madani. (2015). The Effect Of Blended Learning Approach On Fifth Grade Students' Academic Achievement In My Beautiful Language Textbook And The Development Of Their Verbal Creative Thinking In Saudi Arabia. Journal of International Education Research, 11(4). https://clutejournals.com/index.php/JIER
+Feras Mohammed Al-Madani. (2015). The Effect Of Blended Learning Approach On Fifth Grade Students' Academic Achievement In My Beautiful Language Textbook And The Development Of Their Verbal Creative Thinking In Saudi Arabia. Journal of International Education Research, 11(4). https://clutejournals.com/index.php/JIER [doi:10.19030/jier.v11i4.9459](https://doi.org/10.19030/jier.v11i4.9459)
 
 `q2 · i?` · `causal · r1`
 
@@ -46,7 +46,7 @@ Quasi-experiment with 49 fifth graders: Experimental Group (25) taught via blend
 
 ## Related Claims
 - [Blended learning develops fifth graders' verbal creative thinking more than traditional instruction](blended-learning-develops-verbal-creative-thinking.md) — related
-- [The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test](tablet-etextbook-outperformed-traditional-posttest.md) — related
+- The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test — related
 - [Blended learning improves the originality skill of verbal creative thinking](blended-learning-improves-originality-skill.md) — related
 - [Blended learning improves the flexibility skill of verbal creative thinking](blended-learning-improves-flexibility-skill.md) — related
 - [Blended learning improves the fluency skill of verbal creative thinking](blended-learning-improves-fluency-skill.md) — related

@@ -46,5 +46,5 @@ Concluding argument of the paper: the wide spread of sites from Portugal to Pola
 
 ## Related Claims
 - [Exploring archaeo-astronomy fosters citizenship through the development of empathy by replacing stereotypes of ancient societies](archaeo-astronomy-fosters-citizenship-empathy.md) — related
-- [Teaching science and mathematics through human modeling and collaborative cross-border projects can serve the purpose of developing tolerance and international understanding](science-teaching-modeling-international-understanding.md) — related
+- Teaching science and mathematics through human modeling and collaborative cross-border projects can serve the purpose of developing tolerance and international understanding — related
 - [Student-chosen final presentations indicated that all predefined outcomes of the archaeo-astronomy summer school were achieved across ecology, archaeology and astronomy](summer-school-presentations-covered-all-targeted-areas.md) — related

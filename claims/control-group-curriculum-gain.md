@@ -46,14 +46,14 @@ Paired-samples t test within the control group (n=36): t = -16.621, p = .000, si
 
 ## Related Claims
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — reports the opposite
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — reports the opposite
 - [Experimental-group students' listening comprehension scores rose significantly from pre-test to post-test after interactive whiteboard instruction with visual materials](iwb-visual-within-group-gain.md) — related
-- [The control group's pre-test to post-test difference in Mathematics achievement was not statistically significant](control-group-no-significant-pre-post-difference-mathematics.md) — related
+- The control group's pre-test to post-test difference in Mathematics achievement was not statistically significant — related
 - [The control group also improved from pre-test to post-test under conventional teaching, but less than the experimental group](control-group-also-improved-conventional-teaching.md) — related
 - [The control group taught with non-authentic materials also improved significantly from pre-test to post-test in listening comprehension](control-group-prepost-gain-listening.md) — related
 - [The control group also improved significantly from pre-test to post-test under direct instruction, but less than the experimental group](control-group-smaller-significant-gain-direct-instruction.md) — possibly the same claim (merge candidate)
 - [Both groups improved significantly from pre- to post-test, with greater progress in the test group](pre-post-gains-both-groups-test-greater.md) — related
 - [Control-group gains were under 1 point per dimension and non-significant only in debugging](control-group-debugging-gain-nonsignificant.md) — reports the opposite
-- [Conventional leaflet-based instruction places mothers as passive recipients and yields smaller independence gains than ELC](conventional-instruction-passive-recipient-smaller-gains.md) — related
+- Conventional leaflet-based instruction places mothers as passive recipients and yields smaller independence gains than ELC — related
 - [The control group's academic achievement also rose significantly from pre-test to post-test under guidebook-based teaching](control-group-significant-pre-post-gain.md) — related
-- [The complete sample showed a significant overall pre-to-post gain of about 16 points](overall-sample-significant-prepost-gain.md) — related
+- The complete sample showed a significant overall pre-to-post gain of about 16 points — related

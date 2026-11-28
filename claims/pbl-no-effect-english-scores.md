@@ -47,6 +47,6 @@ Paired samples T test of the experimental group's CET4 scores (Table 3), with po
 ## Related Claims
 - [PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores](pbl-improves-analysis-openness-justice-temperament.md) — related
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
-- [Project based learning produced higher post-test achievement than traditional teaching in the ratio, proportion and percentage unit](pbl-higher-posttest-achievement-ratio-proportion.md) — related
-- [The experimental group improved significantly from pre-test to post-test while the control group did not](pbl-within-group-achievement-gain.md) — related
+- Project based learning produced higher post-test achievement than traditional teaching in the ratio, proportion and percentage unit — related
+- The experimental group improved significantly from pre-test to post-test while the control group did not — related
 - [PBL and traditional teaching do not differ significantly in their effect on pre-service teachers’ critical thinking dispositions](pbl-no-difference-critical-thinking-disposition.md) — related

@@ -65,11 +65,11 @@ Independent samples t-test of pre-treatment ASGL scores for Experimental Group I
 
 ## Related Claims
 - [Using infographics in geography lessons improves students' attitudes towards the geography lesson relative to usual instruction](infographics-improve-geography-attitudes.md) — related
-- [Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability](fci-pretest-equivalence-iraqi-efl.md) — related
-- [The experiment and control groups were equivalent on the triangles achievement test before instruction](triangles-pretest-equivalence-groups.md) — a narrower finding that bears on this claim
-- [The experimental and control groups did not differ significantly on the pre test](microsoft-mathematics-pretest-equivalence.md) — a narrower finding that bears on this claim
-- [The control and experimental groups did not differ significantly on the pre-test](analogy-study-pretest-homogeneity.md) — a narrower finding that bears on this claim
-- [The flipped and control groups did not differ significantly on pre-test achievement scores](fc-pretest-equivalence-t-test.md) — a narrower finding that bears on this claim
+- Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability — related
+- The experiment and control groups were equivalent on the triangles achievement test before instruction — a narrower finding that bears on this claim
+- The experimental and control groups did not differ significantly on the pre test — a narrower finding that bears on this claim
+- The control and experimental groups did not differ significantly on the pre-test — a narrower finding that bears on this claim
+- The flipped and control groups did not differ significantly on pre-test achievement scores — a narrower finding that bears on this claim
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
 - [The music and non-music groups did not differ significantly on the mathematics achievement pretest](music-math-pretest-equivalence-achievement.md) — a narrower finding that bears on this claim
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related

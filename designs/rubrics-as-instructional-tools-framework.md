@@ -17,7 +17,7 @@ sources:
 # Rubrics as instructional tools: holistic and analytic scoring guides that make assessment criteria visible to learners
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A rubric is defined in the article as "a descriptive list of the criteria which teachers employ to judge their students’ work". Holistic rubrics score the overall product as a whole, while analytic rubrics score separate parts and sum them, allowing a profile of strengths and weaknesses and specific feedback. Originally assessment-only tools, rubrics are reframed here as teaching tools that support student learning, used in this study via the adapted ESL Composition Profile with content, organization, vocabulary, language use and mechanics components.
@@ -38,7 +38,6 @@ A rubric is defined in the article as "a descriptive list of the criteria which 
 
 ### Claims
 - [Rubric Instruction Improves Efl Writing Performance](../claims/rubric-instruction-improves-efl-writing-performance.md) [+M]
-- [Rubric Interviews Appreciation Good Writing](../claims/rubric-interviews-appreciation-good-writing.md) [+M]
 
 ## Related Designs
 - 

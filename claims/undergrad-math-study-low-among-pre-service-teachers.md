@@ -48,5 +48,5 @@ Questionnaire item 2 on two undergraduate subjects; the printed counts are 9 (ca
 
 ## Related Claims
 - [Few pre-service science teachers have confidence in Math III, Math C or high-school physics relative to other subjects](low-confidence-advanced-math-physics-subjects.md) — related
-- [No single rule was professed to be known by half the university students despite all having been taught the rules the previous winter](rule-recall-miserable-half-known.md) — related
+- No single rule was professed to be known by half the university students despite all having been taught the rules the previous winter — related
 - [Final level of mathematics training was strongly dependent on 9th-grade course enrollment: early tracking into advanced math dramatically raised Calculus completion](9th-grade-placement-strongly-determines-final-math-level.md) — related

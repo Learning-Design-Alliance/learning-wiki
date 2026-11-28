@@ -49,13 +49,13 @@ Independent-samples t-test (SPSS 13) on pretest listening scores of the experime
 - [The experimental and control classes did not differ significantly on the listening pre-test](otil-pretest-equivalence-classes.md) — possibly the same claim (merge candidate)
 - [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
 - [The mock-test and conventional-instruction groups did not differ significantly on the pretest before the intervention](mock-test-groups-homogeneous-pretest.md) — related
-- [The control and experimental groups did not differ significantly on the pre-test](analogy-study-pretest-homogeneity.md) — related
+- The control and experimental groups did not differ significantly on the pre-test — related
 - [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
 - [Chatbot and search engine classes showed no significant baseline differences in science learning ability and knowledge before the intervention](class-level-baseline-equivalence-chatbot-vs-search-engine.md) — related
 - [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md) — related
-- [The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test](blended-vocabulary-pretest-equivalence.md) — related
-- [The treatment and control groups had equivalent vocabulary sizes at pre-test](equivalent-vocabulary-sizes-at-pretest.md) — related
-- [Access and public school students showed no significant difference in English scores before treatment](access-public-schools-no-pretest-difference.md) — related
+- The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test — related
+- The treatment and control groups had equivalent vocabulary sizes at pre-test — related
+- Access and public school students showed no significant difference in English scores before treatment — related
 - [Experimental and control groups showed no significant difference in pre-test vocabulary scores, supporting group equivalence at baseline](youtube-study-pretest-equivalence.md) — related
 - [Treatment and contrast groups showed no significant differences in listening ability before instruction](no-pretest-group-differences.md) — related
 - [The intervention and control groups did not differ significantly in GPA, supporting the intervention rather than baseline ability as the source of the competence difference](no-gpa-difference-between-groups.md) — related

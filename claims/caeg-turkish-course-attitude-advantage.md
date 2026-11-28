@@ -48,5 +48,5 @@ Mann Whitney U test on the Turkish Course Attitude Scale posttest in the same qu
 - [Computer-assisted educational games raised 6th-grade grammar achievement more than the existing curriculum over 12 weeks](caeg-grammar-achievement-posttest-advantage.md) — related
 - [Computer-assisted educational games improved attitudes toward grammar more than the existing curriculum](caeg-grammar-attitude-posttest-advantage.md) — related
 - [Attitudes toward grammar correlate positively and moderately with attitudes toward the Turkish course](grammar-attitude-turkish-course-attitude-correlation.md) — related
-- [Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course](no-attitude-difference-game-versus-powerpoint.md) — related
-- [Experiment group students developed more positive attitudes toward computers and toward social studies than control group students](interactive-workbook-computer-social-attitudes.md) — related
+- Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course — related
+- Experiment group students developed more positive attitudes toward computers and toward social studies than control group students — related

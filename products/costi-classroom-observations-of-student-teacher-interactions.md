@@ -13,7 +13,7 @@ generated:
 # COSTI (Classroom Observations of Student-Teacher Interactions)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 COSTI is a low-inference, frequency-based observation instrument developed by Christian Doabler and colleagues to measure instructional behaviors and student–teacher interactions in small-group interventions.
@@ -25,7 +25,6 @@ COSTI is a low-inference, frequency-based observation instrument developed by Ch
 - **Modified COSTI observation instrument for explicit instructional interactions**: The Classroom Observations of Student Teacher Interactions (COSTI) instrument, modified for these projects, "measures the frequency of explicit instructional interactions by specifically targeting six instructional interaction behaviors: two at the teacher level and four at the student level." Teacher behaviors are demonstrations and academic feedback; student behaviors include group responses, individual responses, errors, and other forms of student practice. All behaviors are coded continually and serially. (Doabler et al. (2013))
 
 ### Claims
-- [Preliminary COSTI observations suggest students in ROOTS-small (2:1) groups received rates of practice opportunities greater than or equal to peers in ROOTS-large (5:1) groups](../claims/roots-small-group-practice-rates.md) [+M]
 
 ## Related Products and Programmes
 -

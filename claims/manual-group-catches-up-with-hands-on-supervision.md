@@ -47,4 +47,4 @@ In Phase 5, the manual group received hands-on supervision identical to that of 
 ## Related Claims
 - [The teaching-skill advantage of hands-on supervision was maintained at two-month follow-up](hands-on-supervision-gains-maintained-follow-up.md) — related
 - [Hands-on supervision produced higher correct teaching skills than a self-instructional manual after training](hands-on-supervision-superior-to-self-instructional-manual.md) — related
-- [Theory training alone significantly improved teaching skills but not to mastery](theory-training-improves-teaching-not-mastery.md) — related
+- Theory training alone significantly improved teaching skills but not to mastery — related

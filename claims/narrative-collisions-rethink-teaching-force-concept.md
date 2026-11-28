@@ -46,4 +46,4 @@ Rehearsal reflection: A2 used physics lecture language to describe A3's story of
 
 ## Related Claims
 - [A high school student embedded law-like electrostatic ideas about attraction and collision within his comic-strip narrative](zixuan-embedded-physical-ideas-in-charge-narratives.md) — related
-- [ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion](ict-narratives-posttest-achievement-advantage.md) — related
+- ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion — related

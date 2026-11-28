@@ -48,4 +48,4 @@ Chi-square tests compared categorical demographics across affectedness regions i
 ## Related Claims
 - [Higher school-level bushfire affectedness flattens the Year 3 to Year 5 developmental trajectory in reading and numeracy scores 2–4 years after the disaster](bushfire-affectedness-flattens-reading-numeracy-trajectories.md) — related
 - [Parents' socio-educational level predicts adolescent achievement, with maternal education a direct predictor and paternal education indirect](parental-education-predicts-adolescent-achievement.md) — related
-- [Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia](maternal-education-associated-academic-performance-ethiopia.md) — related
+- Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia — related

@@ -54,7 +54,7 @@ HLM regression of preliteracy, language, and mathematics on inattention, aggress
 - [Children's positive feelings about school attenuate the relationship between aggression and academic development](feelings-about-school-protective-moderator.md) — related
 - [Early language skills predict later adolescent externalizing behavior problems](early-language-predicts-externalizing.md) — related
 - [Prevalence of sustained shared thinking in preschool settings predicts children's outcomes on academic and social-behavioral measures](sustained-shared-thinking-predicts-child-outcomes.md) — related
-- [Baseline levels of aggressive and antisocial behavior did not interact with any other predictor variables](baseline-aggression-no-moderation.md) — related
+- Baseline levels of aggressive and antisocial behavior did not interact with any other predictor variables — related
 - [Trait anxiety, GAD symptoms, social anxiety and anxiety sensitivity do not predict any school grades after controlling for other predictors](four-anxiety-measures-predict-no-grades.md) — related
 - [All CBCL symptom scales relate to lower grades when examined separately, but somatic, social, and aggressive problems lose significance once comorbid symptoms are controlled](comorbid-symptoms-confound-single-scale-findings.md) — related
 - [The negative association between childhood aggressive behavior and academic attainment attenuates to non-significance once comorbid attention problems are accounted for](aggressive-behavior-association-explained-by-attention-problems.md) — possibly the same claim (merge candidate)

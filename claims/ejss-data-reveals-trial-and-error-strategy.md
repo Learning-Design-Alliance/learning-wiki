@@ -47,5 +47,5 @@ Authors' illustration (Section 2.2) of the projectile motion frog game at stage 
 
 ## Related Claims
 - [EJSS dashboard data can reveal students' specific misconceptions, e.g. confusing an angle with its complement in vector problems](ejss-dashboard-reveals-vector-angle-misconception.md) — related
-- [Clustering n-gram flip sequences per task yields three distinct problem-solving strategy groups across the binary challenges](three-strategy-clusters-from-ngram-flip-sequences.md) — related
+- Clustering n-gram flip sequences per task yields three distinct problem-solving strategy groups across the binary challenges — related
 - [Behavioural analytics alone cannot distinguish the cognitive origins of identical learner errors](behaviour-alone-insufficient-cognitive-origins.md) — related

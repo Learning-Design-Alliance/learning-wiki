@@ -63,16 +63,16 @@ Qualitative thematic analysis of 30-minute semi-structured interviews with 10 ra
 - [Students in the chatbot-assisted SRL condition reported personalized learning opportunities, enhanced reflection, and improved performance in interviews](srl-cgf-student-perceptions-interviews.md) — related
 - [Interviewed POED students reported the two-tier test fostered deep learning, self-checking, and reflection on misconceptions](poed-interviews-deep-learning-reflection.md) — related
 - [Preservice teachers must critically reflect on both the potential and limitations of technology in education, with research tasks and digital identity emerging as reflective strategies](reflective-practice-digital-identity-preservice-teachers.md) — related
-- [Experimental-group students reported no difficulty, full participation, and self-confidence when performing experiments in the VCL](eg-students-no-difficulty-full-participation-vcl.md) — related
-- [Test-group students showed high motivation and interest toward the interdisciplinary project in qualitative interviews](idt-test-group-motivation-interest-interviews.md) — related
-- [Qualitative data indicated the Razalas' Method of grouping developed self-confidence, encouraged effective communication and facilitated exchange of ideas toward a common goal](razalas-grouping-qualitative-benefits.md) — related
+- Experimental-group students reported no difficulty, full participation, and self-confidence when performing experiments in the VCL — related
+- Test-group students showed high motivation and interest toward the interdisciplinary project in qualitative interviews — related
+- Qualitative data indicated the Razalas' Method of grouping developed self-confidence, encouraged effective communication and facilitated exchange of ideas toward a common goal — related
 - [Interviewed experimental-group students reported using self-regulated learning strategies across forethought, performance and self-reflection phases in their independent studies](jigsaw-iv-students-report-srl-phases.md) — related
-- [Experimental-group students perceived the MPS as increasing interactivity, supporting multimodal-integrated learning, and making instruction more student-centered](mps-perceived-interactivity-student-centered.md) — related
+- Experimental-group students perceived the MPS as increasing interactivity, supporting multimodal-integrated learning, and making instruction more student-centered — related
 - [Prospective teachers' views on both applications clustered into four themes, with a minority of the reflective group reporting initial difficulties](four-themes-views-applications.md) — related
 - [The multimedia tool was reported to motivate students and support positive attitudes toward the course](mbio-motivates-and-positive-attitudes.md) — related
 - [A review of 17 e-learning course-design studies identified four major design themes: course structure, content presentation, collaboration and interaction, and timely feedback](lister-four-elearning-design-themes.md) — related
-- [Teachers in the project increased expertise and improved internal motivation through self-reflection and consultations.](clil-teacher-expertise-motivation.md) — related
-- [ESL learners trained in metacognitive strategies hold more positive views of the strategies' effectiveness than untrained peers](trained-esl-learners-positive-views-metacognitive-strategies.md) — related
+- Teachers in the project increased expertise and improved internal motivation through self-reflection and consultations. — related
+- ESL learners trained in metacognitive strategies hold more positive views of the strategies' effectiveness than untrained peers — related
 - [Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions](boppps-virtual-simulation-qualitative-themes.md) — related
 - [Qualitative content analysis of student interviews identified five themes: novelty, engagement, critical awareness of child health determinants, deeper learning through visual contextualization, and practical barriers](photovoice-tbl-five-themes.md) — related
 - [Embedded reflective writing in e-learning fostered metacognitive engagement and transformative learning beyond formal objectives](reflective-writing-elearning-metacognitive-transformative.md) — related

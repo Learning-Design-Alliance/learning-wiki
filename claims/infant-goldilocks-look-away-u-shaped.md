@@ -53,10 +53,10 @@ The review reports the authors' infant studies (Kidd, Piantadosi, & Aslin, 2012,
 - [Eleven-month-old infants who see a core knowledge violation preferentially explore the violating object over a novel distractor](infants-explore-core-knowledge-violating-objects.md) — related
 - [Eleven-month-old infants learn a new object-sound mapping after a surprising core knowledge violation but not after an expected outcome](surprise-enhances-infant-object-sound-learning.md) — related
 - [Learning enhancements from core knowledge violations are entity-specific: no benefit for unrelated bystander objects](surprise-learning-effect-is-entity-specific.md) — related
-- [Sound localization ability is present in the first ten days of infancy as soon as the infant begins to notice sound](infant-sound-localization-first-ten-days.md) — related
+- Sound localization ability is present in the first ten days of infancy as soon as the infant begins to notice sound — related
 - [The authors propose a new predictability principle: motion and unexpected visual or audio change help maintain viewer attention in instructional video](proposed-predictability-principle-motion-attention.md) — related
 - [The ease of learning varies with age from infancy to old age, informing timing of formal education and interventions](ease-of-learning-varies-with-age.md) — related
-- [Two students found the sitcom characters' speech too fast and some suggested showing short episodes, which the authors read as support for short subtitled video segments to avoid overload](short-video-segments-avoid-cognitive-overload.md) — a narrower finding that bears on this claim
+- Two students found the sitcom characters' speech too fast and some suggested showing short episodes, which the authors read as support for short subtitled video segments to avoid overload — a narrower finding that bears on this claim
 - [During a first middle-school test of Edukoi, classes maintained high attention and reported enjoyment, but found counting stars by sound very difficult.](edukoi-classroom-test-qualitative-feedback.md) — related
 - [The digital self's novelty draws learners' attention away from the historical learning content](novelty-attention-capture-digital-self.md) — related
 - [Human perceptual learning from early infancy discovers abstract relations rather than concrete features, as shown by infant pattern learning and cross-modality transfer](abstract-relations-discovered-in-perceptual-learning.md) — related

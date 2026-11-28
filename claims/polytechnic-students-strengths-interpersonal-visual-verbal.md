@@ -50,4 +50,4 @@ Descriptive result from the UMI instrument (taken from Bushro, 2008, translated 
 - [Self-perceived verbal-linguistic intelligence correlates significantly positively with polytechnic academic achievement (r = 0.471)](verbal-linguistic-intelligence-correlates-with-achievement.md) — related
 - [Self-perceived multiple intelligences correlate positively with polytechnic students' CGPA, with correlations the authors describe as significant, positive, moderate or weak](all-mi-types-correlate-with-achievement.md) — related
 - [MI-based strategy improves five intelligence types while logical-mathematical intelligence decreases, partly due to instrument bias](five-intelligences-improve-logical-math-declines.md) — related
-- [Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal)](manova-omnibus-learning-method-personal-intelligence.md) — related
+- Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal) — related

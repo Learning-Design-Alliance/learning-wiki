@@ -45,6 +45,6 @@ Table 2 groups subjects by days of practice (1 to 20); improvement in the practi
 
 
 ## Related Claims
-- [Practice in substituting digits for letters transferred positively to writing symbols for digits but interfered with writing digits for symbols](kline-substitution-transfer-asymmetric.md) — related
+- Practice in substituting digits for letters transferred positively to writing symbols for digits but interfered with writing digits for symbols — related
 - [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — related
-- [Practice produced large within-task speed gains: averaging 89 per cent for letter cancellation and over 200 per cent for digit-for-letter substitution](kline-large-within-task-practice-gains.md) — related
+- Practice produced large within-task speed gains: averaging 89 per cent for letter cancellation and over 200 per cent for digit-for-letter substitution — related

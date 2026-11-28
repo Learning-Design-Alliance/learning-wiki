@@ -46,4 +46,4 @@ Editorial assessment of college science teaching, hedged by the author ("seem to
 
 
 ## Related Claims
-- [The editorial asserts that public education is still dominated by traditional aims and accomplishes little in inculcating the scientific temper of thought.](education-dominated-by-traditional-aims-1915.md) — related
+- The editorial asserts that public education is still dominated by traditional aims and accomplishes little in inculcating the scientific temper of thought. — related

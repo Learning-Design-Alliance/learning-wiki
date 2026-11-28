@@ -9,11 +9,10 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
 sources:
   - id: woods-groves-et-al-2017
-    resource: "https://eric.ed.gov/?id=EJ1160277"
-    title: "Suzanne Woods-Groves, Youjia Hua, Jeremy W. Ford, Katelyn M. Neil. (2017). Efficacy of an Electronic Editing Strategy with College Students with Intellectual and Developmental Disabilities. Education and Training in Autism and Developmental Disabilities, 52(4), 422-436. https://eric.ed.gov/?id=EJ1160277"
+    resource: "https://doi.org/10.1177/215416471705200408"
+    title: "Suzanne Woods-Groves, Youjia Hua, Jeremy W. Ford, Katelyn M. Neil. (2017). Efficacy of an Electronic Editing Strategy with College Students with Intellectual and Developmental Disabilities. Education and Training in Autism and Developmental Disabilities, 52(4), 422-436. https://eric.ed.gov/?id=EJ1160277 [doi:10.1177/215416471705200408](https://doi.org/10.1177/215416471705200408)"
     author: Suzanne Woods-Groves, Youjia Hua, Jeremy W. Ford, Katelyn M. Neil
     q: 3
     i: 3
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` College students with IDD who received EDIT Strategy instruction corrected a significantly higher total number of editing errors at posttest than controls (d = .84). [→ Woods-Groves et al. 2017](#woods-groves-et-al-2017)
@@ -34,7 +33,7 @@ sources:
 
 ### Woods-Groves et al. 2017
 
-Suzanne Woods-Groves, Youjia Hua, Jeremy W. Ford, Katelyn M. Neil. (2017). Efficacy of an Electronic Editing Strategy with College Students with Intellectual and Developmental Disabilities. Education and Training in Autism and Developmental Disabilities, 52(4), 422-436. https://eric.ed.gov/?id=EJ1160277
+Suzanne Woods-Groves, Youjia Hua, Jeremy W. Ford, Katelyn M. Neil. (2017). Efficacy of an Electronic Editing Strategy with College Students with Intellectual and Developmental Disabilities. Education and Training in Autism and Developmental Disabilities, 52(4), 422-436. https://eric.ed.gov/?id=EJ1160277 [doi:10.1177/215416471705200408](https://doi.org/10.1177/215416471705200408)
 
 `q3 · i3` · `causal · r1`
 

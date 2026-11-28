@@ -9,11 +9,10 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-05
 sources:
   - id: kartal-and-yangineksi-2018
-    resource: "https://so04.tci-thaijo.org/index.php/pasaa"
-    title: "Galip Kartal, Gonca Yangin Eksi. (2018). The Effects of Using Corpus Tools on EFL Student Teachers' Learning and Production of Verb-Noun Collocations. PASAA, Vol. 55. https://so04.tci-thaijo.org/index.php/pasaa"
+    resource: "https://doi.org/10.58837/chula.pasaa.55.1.5"
+    title: "Galip Kartal, Gonca Yangin Eksi. (2018). The Effects of Using Corpus Tools on EFL Student Teachers' Learning and Production of Verb-Noun Collocations. PASAA, Vol. 55. https://so04.tci-thaijo.org/index.php/pasaa [doi:10.58837/chula.pasaa.55.1.5](https://doi.org/10.58837/chula.pasaa.55.1.5)"
     author: Galip Kartal, Gonca Yangin Eksi
     q: 2
     i: 3
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Controlling for pre-test production, the corpus group produced significantly more correct verb-noun collocations in post-experiment writing than the control group, with a medium-to-large effect size (r = .418, adjusted r = .397). [→ Kartal and Yangineksi 2018](#kartal-and-yangineksi-2018)
@@ -34,7 +33,7 @@ sources:
 
 ### Kartal and Yangineksi 2018
 
-Galip Kartal, Gonca Yangin Eksi. (2018). The Effects of Using Corpus Tools on EFL Student Teachers' Learning and Production of Verb-Noun Collocations. PASAA, Vol. 55. https://so04.tci-thaijo.org/index.php/pasaa
+Galip Kartal, Gonca Yangin Eksi. (2018). The Effects of Using Corpus Tools on EFL Student Teachers' Learning and Production of Verb-Noun Collocations. PASAA, Vol. 55. https://so04.tci-thaijo.org/index.php/pasaa [doi:10.58837/chula.pasaa.55.1.5](https://doi.org/10.58837/chula.pasaa.55.1.5)
 
 `q2 · i3` · `causal · r1`
 
@@ -49,8 +48,8 @@ ANCOVA on collocation production counts from mid-term (pre) and final (post) exa
 - [The corpus-tool production advantage is bounded: findings are limited to verb-noun collocations in one Turkish ELT setting](corpus-tool-collocation-findings-scope-limits.md) — related
 - [Corpus-tool instruction produces no statistically significant advantage over traditional instruction on EFL student teachers' verb-noun collocation knowledge](corpus-tools-no-significant-collocation-knowledge-gain.md) — related
 - [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
-- [The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction](experimental-group-significant-pre-post-gain-corpus-instruction.md) — related
-- [Corpus-based collocation findings align with prior concordancing and data-driven learning studies](corpus-collocation-findings-consistent-with-prior-ddl-research.md) — a broader claim this one bears on
+- The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction — related
+- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — a broader claim this one bears on
 - [Written corrective feedback reduces grammatical errors in EFL post-test writing](wcf-reduces-grammatical-errors-posttest.md) — related
 - [EFL student teachers hold positive views of concordancing for collocation learning and most intend future use](student-teachers-positive-views-concordancing.md) — related
 - [Corpus-based lexical instruction using the Wikipedia Corpus produced significantly higher lexical gains than conventional instruction for medium-level (Level II) learners.](wikipedia-corpus-medium-level-learners-significant-gains.md) — related

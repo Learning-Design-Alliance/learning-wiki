@@ -17,7 +17,7 @@ sources:
 # Train teachers in argumentation-based science instruction through sustained multi-year workshop programs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study's intervention model trained all teachers in randomized treatment schools in the SWH technique starting in summer 2009 at workshops in four geographic regions of Iowa. Training "took part over three days and included specific training on the SWH approach including how to foster argumentation and science inquiry skills for students in the classroom," with follow-up training the next summer, within-year training days, and two days before classes began.
@@ -43,9 +43,6 @@ The study's intervention model trained all teachers in randomized treatment scho
 
 ## Claims
 
-- [Students in SWH treatment schools gained about one-tenth of a standard deviation in Mathematics scores per quarter of exposure, erasing an initial disadvantage of roughly 0.4 SD after four semesters](../claims/swh-math-scores-gain-per-quarter.md) [+M]
-- [The SWH implementation showed no effect on Science scores](../claims/swh-no-effect-science-scores.md) [-M]
-- [The authors conclude that argumentation-based science teaching produces spillover benefits into Mathematics and Reading via critical thinking rather than content acquisition](../claims/swh-spillover-critical-thinking-conclusion.md) [+W]
 
 ## Related Strategies
 - 

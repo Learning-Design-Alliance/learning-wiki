@@ -50,7 +50,7 @@ Subgroup analyses within the same Tulsa longitudinal propensity score weighted r
 ## Related Claims
 - [Supplemental analyses show statistically significant positive Head Start effects on one social-emotional subscale and two mothers' race/ethnicity subgroup comparisons for the 3-year-old cohort](head-start-supplemental-subgroup-subscale-effects.md) — related
 - [Pre-kindergarten attendance predicts college enrollment across racial and ethnic groups, most strongly four-year enrollment among Black and Hispanic students](prek-predicts-college-enrollment.md) — a narrower finding that bears on this claim
-- [Head Start impacts on receptive vocabulary and early numeracy were statistically significantly larger among Hispanic students](head-start-larger-impacts-hispanic-children.md) — a narrower finding that bears on this claim
+- Head Start impacts on receptive vocabulary and early numeracy were statistically significantly larger among Hispanic students — a narrower finding that bears on this claim
 - [Early childhood education programs often yield larger benefits for children most in need, such as low-income children, children of color, and those with fewer educational resources](ece-larger-benefits-children-most-in-need.md) — a broader claim this one bears on
 - [School nutrition policies most often show larger academic improvements among low-income and racial/ethnic minority subpopulations, supporting equity goals](nutrition-policy-equity-gains.md) — related
 - [Among Tulsa students, pre-K attendance but not Head Start attendance was associated with missing less school and with being less likely to fail courses or be retained in grade through high school](tulsa-prek-high-school-engagement-outcomes.md) — related

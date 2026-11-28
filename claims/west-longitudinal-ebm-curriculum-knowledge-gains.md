@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: kyriakoulis-konstantinos-2016
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
-    title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
+    resource: "https://doi.org/10.3352/jeehp.2016.13.34"
+    title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/ [doi:10.3352/jeehp.2016.13.34](https://doi.org/10.3352/jeehp.2016.13.34)"
     author: Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Kyriakoulis Konstantinos 2016
 
-Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/
+Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/ [doi:10.3352/jeehp.2016.13.34](https://doi.org/10.3352/jeehp.2016.13.34)
 
 `q3 · i?` · `review · r2`
 
@@ -72,7 +72,7 @@ Same longitudinal curriculum evaluation; Fresno test scores increased from basel
 - [A multifaceted EBM course for pharmacy students significantly improved overall EBM test scores (11.4 vs. 12.6, P<0.0001)](pharmacy-ebm-workshop-test-score-gain.md) — related
 - [Medical students who received multifaceted EBM training and searched PubMed or Medline more than three times per week increased from 9.7% to 31.7% (P<0.001)](search-frequency-increased-after-ebm-training.md) — related
 - [All but seven of the 20 included studies reported using valid and reliable instruments, including the Fresno test, Berlin questionnaire, and EBP competence questionnaire](validated-instruments-used-in-most-studies.md) — related
-- [A single experiment-based session within a lecture-dominated course produces no significant overall learning gains on a post-experiment questionnaire](no-significant-gains-single-experiment-session.md) — related
+- A single experiment-based session within a lecture-dominated course produces no significant overall learning gains on a post-experiment questionnaire — related
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
 - [The EBP course significantly improved Fresno Test scores in the intervention group, with a 24.2% gain](ebp-course-improves-fresno-scores.md) — related
 - [First-year medical students completing an 8-week critical appraisal worksheet intervention showed an average 4% improvement in Berlin questionnaire correct answers](caw-pbl-4-percent-berlin-improvement.md) — related

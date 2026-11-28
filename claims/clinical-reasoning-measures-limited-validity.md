@@ -66,7 +66,7 @@ Predictive validity analysis correlating both reasoning measures with diagnostic
 
 ## Related Claims
 - [Knowledge and self-reported competence represent distinct but weakly correlated constructs within the DKSCQ-N (r = 0.13).](dkscqn-knowledge-competence-distinct-constructs.md) — related
-- [Casper shows weak but significant correlations with cognitive admission criteria including Abitur grade, TMS, and HAM-Nat logical reasoning, but not with science knowledge or arithmetic subtests](casper-german-pilot-discriminant-validity-cognitive.md) — related
+- Casper shows weak but significant correlations with cognitive admission criteria including Abitur grade, TMS, and HAM-Nat logical reasoning, but not with science knowledge or arithmetic subtests — related
 - [MBEA scores correlate weakly with percussion note identification competency among pre-clinical medical students (r≈0.18)](mbea-weak-correlation-percussion-competency.md) — related
 - [OSCE validity correlations with other measures range from very weak to strong, suggesting OSCEs resemble narrow course examinations more than broad clinical practice](pt-osce-validity-correlations-mixed.md) — related
 - [The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing](indicator-system-predictive-validity-unverified.md) — related

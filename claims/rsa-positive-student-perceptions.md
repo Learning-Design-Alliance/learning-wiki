@@ -9,11 +9,10 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-11-05
 sources:
   - id: charumanee-2014
-    resource: "https://eric.ed.gov/?id=EJ1077997"
-    title: "Charumanee, N. (2014). IDEA SHARING: THE USE OF READ-SHARE-ACT TO PROMOTE EXTENSIVE READING. PASAA, 47. https://eric.ed.gov/?id=EJ1077997"
+    resource: "https://doi.org/10.58837/chula.pasaa.47.1.7"
+    title: "Charumanee, N. (2014). IDEA SHARING: THE USE OF READ-SHARE-ACT TO PROMOTE EXTENSIVE READING. PASAA, 47. https://eric.ed.gov/?id=EJ1077997 [doi:10.58837/chula.pasaa.47.1.7](https://doi.org/10.58837/chula.pasaa.47.1.7)"
     author: Charumanee, N.
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All 24 students expressed positive attitudes towards specific aspects of RSA in completing extensive reading tasks. [→ Charumanee 2014](#charumanee-2014)
@@ -34,7 +33,7 @@ sources:
 
 ### Charumanee 2014
 
-Charumanee, N. (2014). IDEA SHARING: THE USE OF READ-SHARE-ACT TO PROMOTE EXTENSIVE READING. PASAA, 47. https://eric.ed.gov/?id=EJ1077997
+Charumanee, N. (2014). IDEA SHARING: THE USE OF READ-SHARE-ACT TO PROMOTE EXTENSIVE READING. PASAA, 47. https://eric.ed.gov/?id=EJ1077997 [doi:10.58837/chula.pasaa.47.1.7](https://doi.org/10.58837/chula.pasaa.47.1.7)
 
 `q2 · i?` · `design · r2`
 

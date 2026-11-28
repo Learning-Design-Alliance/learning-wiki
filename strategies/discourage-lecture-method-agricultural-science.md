@@ -16,7 +16,7 @@ sources:
 # Discourage the continuous use of the conventional lecture method in agricultural science teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that secondary school teachers be discouraged from the continuous use of the conventional lecture method in teaching agricultural science, because the method made students perform poorly on the ASAT tasks compared with the demonstration method. This strategy targets a reduction in lecture-only instruction.
@@ -39,7 +39,6 @@ The article recommends that secondary school teachers be discouraged from the co
 
 - [Students taught agricultural science with the demonstration method achieved significantly higher post-test scores than students taught with the conventional lecture method](../claims/demonstration-method-higher-achievement-than-lecture.md) [+W]
 - [The demonstration method produced a larger mean gain in achievement scores than the conventional lecture method](../claims/demonstration-method-larger-mean-gain.md) [+W]
-- [Students taught with computer-based multimedia presentation significantly outperformed students taught by the conventional method on the post-test](../claims/cbmp-outperformed-conventional-posttest.md) [+W]
 
 ## Related Strategies
 - 

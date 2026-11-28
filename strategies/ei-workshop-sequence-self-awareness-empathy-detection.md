@@ -17,7 +17,7 @@ sources:
 # Deliver EI workshops through a sequence covering self-awareness, empathy, and emotional detection
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a three-workshop sequence for teaching EI: Workshop 1 uses a Myers-Briggs video scenario to teach self-awareness; Workshop 2 uses a TED talk and augmented reality design activity to build empathy; Workshop 3 teaches emotional detection of facial expressions based on Ekman's six basic emotions. Each workshop includes a manipulation check survey. The sequence was delivered in both face-to-face and online formats with minimal instructor interaction to reduce confounding.
@@ -40,10 +40,6 @@ The article describes a three-workshop sequence for teaching EI: Workshop 1 uses
 
 ## Claims
 
-- [Students in intervention groups reported greater EI skill improvements than control students in interviews](../claims/intervention-students-report-greater-ei-improvement.md) [+W]
-- [No significant difference in EI growth between online and face-to-face intervention groups](../claims/no-difference-online-versus-face-to-face-ei.md) [~W]
-- [Online EI workshops combined with mindfulness training significantly predicted peer-assessed EI growth, while neither intervention alone did](../claims/online-ei-plus-mindfulness-significant-peer-growth.md) [~W]
-- [Pre-test scores were the only statistically significant predictor of Trait EI post-test scores](../claims/pre-test-only-significant-trait-ei-predictor.md) [~W]
 
 ## Related Strategies
 

@@ -45,5 +45,5 @@ Systematic review of 19 single-case design studies (Mulcahy et al., 2016) applyi
 
 
 ## Related Claims
-- [Self-regulation and teacher-mediated interventions improve mathematics skills for students with EBD](self-regulation-teacher-mediated-math-ebd.md) — related
+- Self-regulation and teacher-mediated interventions improve mathematics skills for students with EBD — related
 - [The evidence base for UCSMP is small, with no studies meeting WWC group design standards without reservations](ucsmp-small-evidence-base-no-unreserved-studies.md) — related

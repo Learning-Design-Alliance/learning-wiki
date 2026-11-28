@@ -46,7 +46,7 @@ Meta-analysis of the same two medication RCTs on anxiety outcomes at posttest. T
 
 ## Related Claims
 - [CBT combined with medication favors medication-plus-CBT on attendance in school refusal](cbt-medication-attendance-school-refusal.md) — related
-- [Adding medication to CBT yields significant attendance gains but no significant anxiety effect relative to placebo-plus-CBT](medication-plus-cbt-school-refusal-attendance-only.md) — possibly the same claim (merge candidate)
+- Adding medication to CBT yields significant attendance gains but no significant anxiety effect relative to placebo-plus-CBT — possibly the same claim (merge candidate)
 - [Psychosocial treatments for school refusal show no significant short-term effect on anxiety at posttest](school-refusal-interventions-anxiety-nonsignificant.md) — related
-- [Only six rigorous studies of school refusal interventions exist, all testing CBT variants, and most carry high risk of performance and detection bias](school-refusal-evidence-base-sparse-high-bias.md) — related
+- Only six rigorous studies of school refusal interventions exist, all testing CBT variants, and most carry high risk of performance and detection bias — related
 - [Psychosocial treatments for school refusal produce a significant positive effect on school attendance at posttest](school-refusal-interventions-improve-attendance-moderate.md) — related

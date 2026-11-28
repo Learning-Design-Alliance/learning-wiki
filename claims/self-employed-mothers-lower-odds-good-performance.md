@@ -47,7 +47,7 @@ Multivariable logistic regression in the cross-sectional study of 481 pupils; ma
 ## Related Claims
 - [Mode of delivery was not a significant predictor of academic performance after adjusting for confounding variables](delivery-mode-not-independent-predictor-academic-performance.md) — related
 - [Exclusive breastfeeding doubled the odds of good academic performance](exclusive-breastfeeding-doubled-odds-good-performance.md) — related
-- [Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia](maternal-education-associated-academic-performance-ethiopia.md) — related
+- Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia — related
 - [Birth weights of 2.5–3.9 kg and ≥ 4.0 kg were associated with reduced odds of good academic performance compared with < 2.5 kg](birth-weight-reduced-odds-good-performance.md) — related
 - [Father-headed households showed significantly higher odds of good academic performance compared with mother-headed households](father-head-household-academic-performance-ethiopia.md) — related
 - [BMI Z-score, anemia, parental education, and parental occupation show no association with academic performance in this sample](bmi-anemia-parental-factors-null-academic-performance.md) — reports the opposite

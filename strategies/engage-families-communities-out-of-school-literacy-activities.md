@@ -17,7 +17,7 @@ sources:
 # Engage students, families, and communities in literacy activities outside of school
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on findings that home and community environments relate to reading outcomes, the article recommends that reading programs focus on engaging students both inside and outside of school, and that interventions "pay greater attention to home and community learning environments." Concrete mechanisms described include Community Action programs that establish book banks and reading camps for children and run reading awareness workshops for parents and community leaders, plus specific activities such as Reading Buddies, Book Bank borrowing, Reading Camps, Make-and-Take activities, and Read-A-Thons.
@@ -38,10 +38,6 @@ Based on findings that home and community environments relate to reading outcome
 
 ## Claims
 
-- [Participation in community reading activities is positively associated with reading gains](../claims/community-reading-activities-associated-reading-gains.md) [+M]
-- [Home literacy environment and out-of-school reading practice are positively correlated with reading growth in developed-world research](../claims/hle-correlated-reading-growth-background.md) [+W]
-- [Home literacy environment is modestly and mostly positively associated with baseline reading scores across 12 low-resource sites, though not at every site](../claims/hle-positively-associated-baseline-reading-scores.md) [+W]
-- [Students with perfect attendance in low-resource settings spend less than 25 percent of their time in a classroom](../claims/perfect-attendance-less-than-25-percent-time-in-classroom.md) [+W]
 
 ## Related Strategies
 

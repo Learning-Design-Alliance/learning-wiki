@@ -51,5 +51,5 @@ The abstract asserts that "Using a multimethod approach would provide a richer p
 - [Observational measures spanning the preschool to elementary age range offer an alternative to direct testing of young children.](observational-measures-alternative-direct-testing-early-grades.md) — related
 - [The EDIT uses a multimethod approach gathering evidence with checklists, ratings, and rubrics](edit-multimethod-checklists-ratings-rubrics.md) — a narrower finding that bears on this claim
 - [Whether an SRL component correlates with GPA depends on how it is assessed: cognition via a strategy knowledge test, motivation via questionnaire, metacognition via an open-ended microanalytic question](different-methods-different-srl-components-achievement.md) — related
-- [A hybrid stealth assessment framework selecting the optimal model per concept outperforms any single homogeneous modeling technique for predicting student competencies](hybrid-stealth-assessment-outperforms-single-model.md) — related
+- A hybrid stealth assessment framework selecting the optimal model per concept outperforms any single homogeneous modeling technique for predicting student competencies — related
 - [The three equivalence approaches offer students multiple avenues for mathematical connections and arguments](equivalence-approaches-multiple-avenues-connections.md) — related

@@ -12,8 +12,8 @@ newest_evidence: 2024
 recheck_by: 2029
 sources:
   - id: kraus-2024
-    resource: "https://osf.io/bu2ad/"
-    title: "Kraus, E. B., Wild, J., Schilcher, A., & Hilbert, S. (2024). Exploring the Short-Term and Long-Term Effects of the COVID-19 School Closures on Reading Fluency in Southern Germany: A Longitudinal Causal Effects Analysis. https://osf.io/bu2ad/"
+    resource: "https://doi.org/10.31234/osf.io/pu7ft"
+    title: "Kraus, E. B., Wild, J., Schilcher, A., & Hilbert, S. (2024). Exploring the Short-Term and Long-Term Effects of the COVID-19 School Closures on Reading Fluency in Southern Germany: A Longitudinal Causal Effects Analysis. https://osf.io/bu2ad/ [doi:10.31234/osf.io/pu7ft](https://doi.org/10.31234/osf.io/pu7ft)"
     author: "Kraus, E. B., Wild, J., Schilcher, A., & Hilbert, S."
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Kraus 2024
 
-Kraus, E. B., Wild, J., Schilcher, A., & Hilbert, S. (2024). Exploring the Short-Term and Long-Term Effects of the COVID-19 School Closures on Reading Fluency in Southern Germany: A Longitudinal Causal Effects Analysis. https://osf.io/bu2ad/
+Kraus, E. B., Wild, J., Schilcher, A., & Hilbert, S. (2024). Exploring the Short-Term and Long-Term Effects of the COVID-19 School Closures on Reading Fluency in Southern Germany: A Longitudinal Causal Effects Analysis. https://osf.io/bu2ad/ [doi:10.31234/osf.io/pu7ft](https://doi.org/10.31234/osf.io/pu7ft)
 
 `q3 · i?` · `causal · r2`
 

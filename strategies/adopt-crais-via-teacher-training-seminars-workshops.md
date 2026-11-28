@@ -17,7 +17,7 @@ sources:
 # Adopt active-participation strategies such as CRAIS for mathematics teaching and train teachers through seminars and workshops
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that mathematics teaching move away from abstract-only instruction by adopting strategies involving students' active participation, specifically CRAIS. It calls for "Training and retraining programmes such as seminars and workshops" organized by government and professional associations such as STAN and MAN so teachers learn CRAIS. It further recommends that government purchase and distribute teaching materials to schools to make learning real and increase assimilation.
@@ -41,7 +41,6 @@ The article recommends that mathematics teaching move away from abstract-only in
 
 ## Claims
 
-- [Senior secondary students taught with CRAIS achieved significantly higher mathematics posttest scores than students taught with modified conventional teaching strategy](../claims/crais-improves-mathematics-achievement-nigeria-ss2.md) [+M]
 
 ## Related Strategies
 

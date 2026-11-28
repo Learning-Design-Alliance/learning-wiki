@@ -47,4 +47,4 @@ Behavioral results of the 38-participant associative learning experiment; the d'
 
 ## Related Claims
 - [Individual differences in substitution-test learning are large, ranging from 8 to 44 substitutions on the first day and reaching 214 for the best performer by trial sixteen](large-individual-differences-substitution-learning.md) — related
-- [A sixteen-day wigwag-code learning task yields reliable learning curves with wide individual differences, with negro girls as a group inferior to white girls (Baldwin)](wigwag-code-learning-curves-delinquent-girls.md) — related
+- A sixteen-day wigwag-code learning task yields reliable learning curves with wide individual differences, with negro girls as a group inferior to white girls (Baldwin) — related

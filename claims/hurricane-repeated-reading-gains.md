@@ -65,7 +65,7 @@ User-log read counts for Dragon's Lair (mean 2.20 readings) were entered in the 
 
 ## Related Claims
 - [No comprehension strategy version (word learning/general comprehension, summarization, or question generation) was associated with greater posttest gains for either WKe-Book](wkebook-no-strategy-version-effect.md) — related
-- [Questioning-with-training produced higher posttest scores than read-reread study (Experiment 2)](questioning-with-training-beats-rereading.md) — related
+- Questioning-with-training produced higher posttest scores than read-reread study (Experiment 2) — related
 - [Higher performance on embedded comprehension questions predicted higher posttest scores on the Hurricane! Concept Knowledge Task](embedded-questions-predict-hurricane-posttest.md) — related
 - [Third-fifth grade students' target vocabulary scores rose significantly from pretest to posttest in one uncontrolled pre-post study of the Dragon's Lair WKe-Book](wkebook-dragons-lair-word-knowledge-gains.md) — related
 - [Students made significant pretest-to-posttest gains in the five targeted hurricane concepts after reading the Hurricane! WKe-Book](wkebook-hurricane-concept-gains.md) — related

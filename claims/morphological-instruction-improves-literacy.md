@@ -111,8 +111,8 @@ Meta-analysis of 22 peer-reviewed studies of morphological intervention with par
 - [Working memory, orthographic, phonological, and morphological training each show significant medium effects on Chinese children's literacy](medium-effects-wm-ortho-phono-morph-training.md) — related
 - [Morphological awareness has a significant direct effect on reading comprehension controlling for word reading and vocabulary knowledge (β = .146)](ma-direct-effect-reading-comprehension.md) — related
 - [Effect sizes for the intervention were less than g = .03 on most outcomes, with small comprehension effects of g = 0.15 and g = 0.19](small-comprehension-effect-sizes-g-015-019.md) — related
-- [Prior work found positive intention-to-treat STARI effects on word reading, morphological awareness, and efficiency of basic reading](stari-prior-positive-effects-reading-domains.md) — related
-- [Neither REACH variant provided confident evidence of improving reading comprehension in particular, as opposed to skills such as word recognition.](reach-no-secure-comprehension-effect.md) — related
+- Prior work found positive intention-to-treat STARI effects on word reading, morphological awareness, and efficiency of basic reading — related
+- Neither REACH variant provided confident evidence of improving reading comprehension in particular, as opposed to skills such as word recognition. — related
 - [Vocabulary-added instruction produced larger gains on taught vocabulary than phonological-awareness-and-decoding-only instruction, though differences were not statistically significant](vocab-added-larger-target-vocabulary-gains.md) — a narrower finding that bears on this claim
 - [Vocabulary training did not significantly improve memory for target-word spellings, with moderate nonsignificant effect sizes (ds .47–.73) possibly suppressed by ceiling effects](spelling-memory-no-significant-treatment-effect.md) — related
 - [Academic vocabulary instruction improves morphological awareness skills](alias-academic-vocabulary-improves-morphological-awareness.md) — a narrower finding that bears on this claim

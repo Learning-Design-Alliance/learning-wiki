@@ -46,7 +46,7 @@ Pre-experiment baseline assessment using a questionnaire survey and a simulated 
 
 ## Related Claims
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related
-- [The two groups did not differ significantly on the pretest before instruction](ecme-pretest-no-difference.md) — related
+- The two groups did not differ significantly on the pretest before instruction — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [The experimental and control classes did not differ significantly on the listening pre-test](otil-pretest-equivalence-classes.md) — related
 - [Experimental and control groups did not differ significantly on the listening pretest](listening-pretest-groups-equivalent.md) — related

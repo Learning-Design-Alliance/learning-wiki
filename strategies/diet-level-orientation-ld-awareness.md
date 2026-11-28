@@ -17,7 +17,7 @@ sources:
 # DIET-level orientation to help teachers identify and combat learning disabilities early
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that because CAI enhances the achievement of LD students, orientation be organised at the District Institute of Education and Training (DIET) level so that primary and high school teachers become aware of learning disabilities and can identify and address them at an early stage. The authors frame this as a way to reduce wastage and stagnation in schools.
@@ -38,11 +38,6 @@ The article recommends that because CAI enhances the achievement of LD students,
 
 ## Claims
 
-- [CAI-taught LD students narrow but do not close the gap with normal-group students](../claims/cai-narrows-gap-with-normal-group.md) [+W]
-- [CAI-taught LD students significantly outperform lecture-taught LD students on the post-test](../claims/cai-outperforms-lecture-ld-posttest.md) [+W]
-- [Experimental-group LD students taught through CAI show a significant pre-test to post-test achievement gain in English](../claims/cai-significant-pre-post-gain-ld-students.md) [+W]
-- [Lecture-taught LD students remain significantly behind normal-group students at post-test](../claims/lecture-ld-behind-normal-group.md) [+W]
-- [Control-group LD students taught by traditional lecture show no significant pre-test to post-test difference](../claims/lecture-no-significant-gain-ld-students.md) [+W]
 
 ## Related Strategies
 - 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: baabdullah-2021
-    resource: "https://scholar.google.com/scholar?q=Usage+of+Augmented+Reality+AR+and+Development+of+e-Learning+Outcomes+An+Empirical+Evaluation+of+Students+e-Learning+Experience"
-    title: "Baabdullah, Alsulaimani, Allamnakhrah, Alalwan, Dwivedi & Rana. (2021). Usage of Augmented Reality (AR) and Development of e-Learning Outcomes: An Empirical Evaluation of Students' e-Learning Experience. https://scholar.google.com/scholar?q=Usage+of+Augmented+Reality+AR+and+Development+of+e-Learning+Outcomes+An+Empirical+Evaluation+of+Students+e-Learning+Experience"
+    resource: "https://doi.org/10.1016/j.compedu.2021.104383"
+    title: "Baabdullah, Alsulaimani, Allamnakhrah, Alalwan, Dwivedi & Rana. (2021). Usage of Augmented Reality (AR) and Development of e-Learning Outcomes: An Empirical Evaluation of Students' e-Learning Experience. https://scholar.google.com/scholar?q=Usage+of+Augmented+Reality+AR+and+Development+of+e-Learning+Outcomes+An+Empirical+Evaluation+of+Students+e-Learning+Experience [doi:10.1016/j.compedu.2021.104383](https://doi.org/10.1016/j.compedu.2021.104383)"
     author: "Baabdullah, Alsulaimani, Allamnakhrah, Alalwan, Dwivedi & Rana"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Baabdullah 2021
 
-Baabdullah, Alsulaimani, Allamnakhrah, Alalwan, Dwivedi & Rana. (2021). Usage of Augmented Reality (AR) and Development of e-Learning Outcomes: An Empirical Evaluation of Students' e-Learning Experience. https://scholar.google.com/scholar?q=Usage+of+Augmented+Reality+AR+and+Development+of+e-Learning+Outcomes+An+Empirical+Evaluation+of+Students+e-Learning+Experience
+Baabdullah, Alsulaimani, Allamnakhrah, Alalwan, Dwivedi & Rana. (2021). Usage of Augmented Reality (AR) and Development of e-Learning Outcomes: An Empirical Evaluation of Students' e-Learning Experience. https://scholar.google.com/scholar?q=Usage+of+Augmented+Reality+AR+and+Development+of+e-Learning+Outcomes+An+Empirical+Evaluation+of+Students+e-Learning+Experience [doi:10.1016/j.compedu.2021.104383](https://doi.org/10.1016/j.compedu.2021.104383)
 
 `q2 · i?` · `associational · r1`
 

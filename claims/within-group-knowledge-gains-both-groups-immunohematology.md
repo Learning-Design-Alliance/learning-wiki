@@ -49,8 +49,8 @@ Within-group pre–post comparisons using Wilcoxon Signed Ranks Test found stati
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — related
 - [Blended learning achieves higher student satisfaction than traditional lectures in practical immunohematology training](blended-learning-higher-satisfaction-immunohematology.md) — related
 - [Blended learning achieves higher self-perceived laboratory competence than traditional lectures in practical immunohematology training](blended-learning-higher-self-perceived-competence-immunohematology.md) — related
-- [Within the experimental group, pre-post gains were significant only for attitudes and uses, while the control group showed no significant change on any dimension](within-group-prepost-gains-experimental-only-attitudes-uses.md) — reports the opposite
-- [Measured climate science knowledge significantly decreased pre- to post-intervention in all three groups, including controls](climate-knowledge-decreased-all-groups.md) — reports the opposite
+- Within the experimental group, pre-post gains were significant only for attitudes and uses, while the control group showed no significant change on any dimension — reports the opposite
+- Measured climate science knowledge significantly decreased pre- to post-intervention in all three groups, including controls — reports the opposite
 - [Both traditional and MIT-based Technology instruction produce statistically significant pre-to-post gains in emotional and knowledge scores](both-methods-significant-pre-post-gains.md) — related
 - [Both e-lecturing and eHistoLab instruction significantly improved histology knowledge from pre-test to post-test](both-methods-improved-histology-knowledge.md) — a narrower finding that bears on this claim
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — possibly the same claim (merge candidate)

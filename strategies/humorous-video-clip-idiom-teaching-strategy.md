@@ -17,7 +17,7 @@ sources:
 # Teach EFL idioms through humorous video clips with contextual guessing and collaborative sentence production
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that EFL teachers provide students with humorous video clips for idiom instruction, and that material developers and curriculum designers "enrich their EFL idiom textbooks accompanied by CDs containing humorous idiom video clips." The tested procedure showed each clip twice, had learners infer meanings from context, allowed requests for clarification, and asked learners to use idioms in new sentences in collaboration with classmates.
@@ -38,8 +38,6 @@ The article recommends that EFL teachers provide students with humorous video cl
 
 ## Claims
 
-- [Humorous video clips improve Iranian undergraduate EFL learners' idiom achievement compared with conventional instruction without clips](../claims/humorous-video-clips-improve-efl-idiom-achievement.md) [+W]
-- [Iranian undergraduate EFL learners taught idioms with humorous video clips hold positive attitudes toward their classroom use](../claims/positive-attitudes-toward-humorous-video-clips.md) [+W]
 
 ## Related Strategies
 

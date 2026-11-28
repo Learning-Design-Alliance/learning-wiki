@@ -46,4 +46,4 @@ Descriptive statistics from Table 1 reporting pre-test and post-test mathematics
 
 ## Related Claims
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
-- [The multimedia and Active Learning Methodology groups did not differ significantly in pre-test Mathematics scores](no-pretest-difference-multimedia-versus-active-learning-groups.md) — related
+- The multimedia and Active Learning Methodology groups did not differ significantly in pre-test Mathematics scores — related

@@ -13,7 +13,7 @@ generated:
 # ROOTS Tier 2 kindergarten mathematics intervention
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 10 claims (10 for) · 6 studies (6 causal), `q2`–`q3` · 6 of 6 report an effect size · 10 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 5 studies (5 causal), `q3` · 5 of 5 report an effect size · 8 claims rest on one study
 
 ## Description
 A 50-lesson small-group intervention developed for kindergarten students with mathematics difficulties to build whole-number concepts, counting and cardinality, operations and algebraic thinking, and number sense.
@@ -29,8 +29,6 @@ A 50-lesson small-group intervention developed for kindergarten students with ma
 
 ### Claims
 - [Kindergartners with mathematics difficulties randomly assigned to the ROOTS intervention made significantly greater fall-to-spring gains than control students on the NSB, ASPENS, TEMA-3, and RAENS](../claims/roots-replication-significant-gains-four-measures.md) [+M]
-- [An earlier preliminary investigation of ROOTS found small-to-medium positive effects on kindergarten mathematics achievement measures](../claims/roots-preliminary-small-medium-effects.md) [+M]
-- [Preliminary COSTI observations suggest students in ROOTS-small (2:1) groups received rates of practice opportunities greater than or equal to peers in ROOTS-large (5:1) groups](../claims/roots-small-group-practice-rates.md) [+M]
 - [The ROOTS intervention produced greater fall-to-spring kindergarten gains than control instruction on four of five outcome measures for at-risk students](../claims/roots-greater-kindergarten-gains-four-of-five-measures.md) [+M]
 - [ROOTS students made greater gains than their not-at-risk peers, reducing the achievement gap](../claims/roots-students-exceed-not-at-risk-peers-gains.md) [+M]
 - [At-risk kindergarten students receiving the ROOTS Tier 2 intervention made significantly greater mathematics gains than at-risk control peers on the TEMA standard score](../claims/roots-at-risk-gains-tema-significant.md) [+M]

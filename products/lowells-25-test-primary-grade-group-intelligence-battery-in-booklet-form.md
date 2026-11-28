@@ -13,7 +13,7 @@ generated:
 # Lowell's 25-test primary-grade group intelligence battery in booklet form
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 25-test group intelligence assessment battery developed by Lowell for first- through third-grade pupils and used to identify children needing individual Binet testing.
@@ -22,7 +22,6 @@ A 25-test group intelligence assessment battery developed by Lowell for first- t
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Several of the group tests (Discriminating Colors, Mutilated Pictures, Tying Bowknot) showed little discriminative capacity as group tests and are slated for substitution](../claims/lowell-group-tests-low-discriminative-capacity.md) [+M]
 
 ## Related Products and Programmes
 -

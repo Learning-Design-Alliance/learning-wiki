@@ -45,6 +45,6 @@ Implementation finding from the Consortium report on YOUmedia Chicago. Staff rep
 
 
 ## Related Claims
-- [Most teens at any given time chose the hanging out space, though staff reported a substantial number also engaged in geeking out activities](youmedia-hanging-out-dominant-with-geeking-out-subgroup.md) — related
+- Most teens at any given time chose the hanging out space, though staff reported a substantial number also engaged in geeking out activities — related
 - [In Year 1, teens left on their own did not automatically connect with structured workshops; adult mentors reaching out socially changed this](youmedia-teens-needed-mentor-outreach-to-connect.md) — related
 - [Participation at YOUmedia differs substantially across teens, spanning creation, homework, varied media use, and socializing](youmedia-participation-patterns-vary-substantially.md) — related

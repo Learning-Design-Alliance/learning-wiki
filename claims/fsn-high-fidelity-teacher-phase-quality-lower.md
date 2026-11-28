@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2020
 sources:
   - id: feil-2020
-    resource: "https://journals.sagepub.com/home/ecx"
-    title: "Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx"
+    resource: "https://doi.org/10.1177/0014402920924848"
+    title: "Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx [doi:10.1177/0014402920924848](https://doi.org/10.1177/0014402920924848)"
     author: "Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R."
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Feil 2020
 
-Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx
+Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx [doi:10.1177/0014402920924848](https://doi.org/10.1177/0014402920924848)
 
 `q3 · i?` · `causal · r2`
 
@@ -69,8 +69,8 @@ Fidelity quality ratings on the five-point IFC scale were collected by observers
 - [Teachers receiving BEST in CLASS showed higher observed adherence and competence in delivering the intervention practices at posttest than comparison teachers](best-in-class-higher-adherence-competence.md) — related
 - [Research quality and outcome durability were highest when coaching targeted fidelity of specific academic tasks rather than teacher-specific behaviors](coaching-academic-task-fidelity-higher-quality.md) — related
 - [First Step Next reduces relational aggression and child-teacher conflict in at-risk preschoolers](fsn-relational-aggression-teacher-conflict-reduction.md) — related
-- [Implementation fidelity and global instructional quality were high across the intervention's instructional components](high-fidelity-vocabulary-self-regulation-tutoring.md) — related
-- [Treatment teachers showed relatively high fidelity to the ECHOS model, with adherence and quality scores increasing slightly from mid-year to year end](echos-high-fidelity-adherence-quality.md) — related
+- Implementation fidelity and global instructional quality were high across the intervention's instructional components — related
+- Treatment teachers showed relatively high fidelity to the ECHOS model, with adherence and quality scores increasing slightly from mid-year to year end — related
 - [PFS was implemented with high coach and teacher fidelity and child compliance, but parent compliance was low](pfs-implementation-fidelity-high-parent-compliance-low.md) — related
 - [Basic and Plus teachers showed fairly high and statistically similar adherence to the MTP-M/S curricula](mtp-ms-teacher-adherence-fidelity.md) — related
 - [Teachers implemented on average 98% of juggling-math lessons and 99% of control math lessons over the 5-week program](juggling-math-high-implementation-rates.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use group interaction, peer evaluation and shared productions in task-based grammar teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Drawing on the sociocultural aspects of language development, the article recommends instructional designs focusing on optimal learner interaction, converting learner roles from participants to interlocutory participants. It specifies "sharing post-task productions within the group and evaluating one another's written productions," and advises valuing content organization and cohesion alongside accuracy in assessment criteria for task-based productions.
@@ -38,10 +38,6 @@ Drawing on the sociocultural aspects of language development, the article recomm
 
 ## Claims
 
-- [A minority of students found individual written work not effective, preferring that individual productions be shared with others](../claims/individual-work-rated-ineffective-by-minority.md) [+W]
-- [Students in the task-based grammar course rated its in-class activities, portfolio development, peer correction and conferences as effective](../claims/students-rate-task-based-grammar-course-components-effective.md) [+W]
-- [Tertiary EFL students taught advanced grammar via task-based instruction outperformed peers taught with explicit form-focused instruction on negotiated written-production scores](../claims/tblt-outperforms-form-focused-grammar-tertiary-writing.md) [+W]
-- [Students rated teacher feedback as very effective more often than peer feedback in the task-based course](../claims/teacher-feedback-rated-above-peer-feedback-task-based-course.md) [~W]
 
 ## Related Strategies
 

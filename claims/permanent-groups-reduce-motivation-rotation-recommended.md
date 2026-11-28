@@ -47,5 +47,5 @@ A student quote (Subject 32) from the open-ended survey illustrating the 7.5% of
 ## Related Claims
 - [Asian students in a Confucian-heritage learning culture can adapt to cooperative learning within six weeks of instruction.](asian-students-adapt-cooperative-learning-six-weeks.md) — related
 - [Role rotation created opportunities for perspective-taking and collaborative accountability, but also produced difficulty adapting to unfamiliar roles and uneven participation](role-rotation-perspective-taking-and-challenges.md) — related
-- [Field notes documented implementation difficulties: initial group membership, mother-tongue use, and group-composition complaints](web2-implementation-difficulties-field-notes.md) — related
+- Field notes documented implementation difficulties: initial group membership, mother-tongue use, and group-composition complaints — related
 - [Systematic role rotation structured pre-service educational psychologists' engagement in AI-supported case-based learning by distributing problem-framing, analytical, intervention-oriented, and reflective responsibilities](role-rotation-distributes-professional-engagement-ai-cases.md) — related

@@ -47,12 +47,12 @@ Secondary analysis of post-test scores by gender across the 100 study participan
 ## Related Claims
 - [Students taught with the eHistoLab virtual microscopy web application achieved significantly higher histology post-test scores than students taught by e-lecturing](ehistolab-higher-posttest-than-e-lecturing.md) — related
 - [No statistically significant post-test difference between male and female students within the Prezi experimental group](no-gender-difference-prezi-group-posttest.md) — related
-- [Gender has no significant main effect on gifted students' post-test achievement in the study](gender-no-significant-main-effect-gifted-achievement.md) — related
+- Gender has no significant main effect on gifted students' post-test achievement in the study — related
 - [Under cooperative learning instruction, there was no statistically significant gender difference in trigonometry achievement, though female students scored higher on average](cooperative-learning-no-gender-difference-trigonometry.md) — related
 - [Male and female students taught algebra with problem-based learning show no statistically significant difference in achievement scores](pbl-no-gender-achievement-difference.md) — related
-- [No significant difference in achievement between male and female students taught with the demonstration method](no-gender-difference-demonstration-method.md) — related
+- No significant difference in achievement between male and female students taught with the demonstration method — related
 - [The article reports a significant mediating effect of gender on the role of sight translation in reading ability acquisition, while its own printed posttest means for females and males are nearly identical](gender-mediating-effect-sight-translation-reading.md) — reports the opposite
-- [In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students](gender-difference-prior-objectives-not-significant.md) — related
+- In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students — related
 - [Female gifted students slightly outperformed males on creative thinking posttests in both groups, with no group-by-gender interaction](six-hats-gender-difference-females-creative-thinking.md) — related
 - [Gender differences in satisfaction were not statistically significant in either curriculum group](satisfaction-gender-differences-nonsignificant-both-groups.md) — related
 - [Male students show large advantages with live demonstration in knowledge, knowledge gain, and procedural grading, while female students perform equally in both groups; gender-by-group interactions are nonsignificant](male-students-benefit-more-from-live-demonstration.md) — related

@@ -17,7 +17,7 @@ sources:
 # Pilot multi-component interventions before trial and choose outcome tests that capture the targeted skill
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Drawing on this evaluation, the report recommends that a multi-component literacy intervention should pass through a pilot stage to refine its elements before a full trial, and that future trials should select outcome measures aligned to what teachers actually emphasise. The report states that "a future trial might use a different test that captures this aspect better than the New Group Reading Test", given the emphasis some teachers placed on vocabulary skills, and that the intervention "would therefore have benefited from a pilot stage to refine the elements used in the Full Programme".
@@ -40,8 +40,6 @@ Drawing on this evaluation, the report recommends that a multi-component literac
 
 ## Claims
 
-- [Schools combined the three intervention components with considerable variation, and the evaluators concluded the programme would have benefited from a pilot stage](../claims/vefp-component-variation-pilot-needed.md) [+W]
-- [Some higher-ability pupils found the VEFP too easy and teachers felt such pupils should not have been in the study](../claims/vefp-higher-ability-pupils-found-programme-too-easy.md) [+W]
 
 ## Related Strategies
 

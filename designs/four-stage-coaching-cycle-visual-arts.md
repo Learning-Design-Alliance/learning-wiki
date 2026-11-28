@@ -17,7 +17,7 @@ sources:
 # Four-stage coaching cycle applied to teaching history of visual arts
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article adopts the Parsloe and Wray conception of coaching as "a process furthering implementation of training and development and consequently improvement of the trainee's competence and professional skills", structured in four basic stages: goal setting, reality check, courses of action, and will to act. In History of Visual Arts classes, students set a goal such as mastering the historical periods of visual arts, assess their initial knowledge via questionnaires and self-study, seek courses of action in collaboration with the professor coach, and then carry out planned activities.
@@ -39,7 +39,6 @@ The article adopts the Parsloe and Wray conception of coaching as "a process fur
 - representative artists of each period and their best-known works
 
 ### Claims
-- [Coaching Method Doubles Artists Recalled](../claims/coaching-method-doubles-artists-recalled.md) [+M]
 
 ## Related Designs
 

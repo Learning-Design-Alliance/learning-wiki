@@ -17,7 +17,7 @@ sources:
 # Use structured Cooperative Learning activities — Think-Pair-Share, Numbered Heads Together, Jigsaw, and Circle the Sage — to maximize learner interaction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article presents four common Cooperative Learning activities as concrete structures for interaction. Think-Pair-Share is "a multi-mode discussion cycle" of individual thinking, pair talk, and sharing with the larger group; Numbered Heads Together has students number off, answer a high-consensus question as a team, and random numbers respond for team points; Jigsaw sends students to expert groups then back to teach their portion; Circle the Sage has knowledgeable students explain to classmates who then compare notes as teams.
@@ -44,9 +44,6 @@ The article presents four common Cooperative Learning activities as concrete str
 
 ## Claims
 
-- [When numbered heads was launched against high-achiever dominance, 36% of randomly called students were hitchhikers, which the author attributes to insufficient learning time rather than freeloading](../claims/cl-hitchhiking-36-percent.md) [~W]
-- [89.19% of experimental-group students made strong statements that Cooperative Learning improved their understanding of the course material](../claims/cl-positive-course-evaluations.md) [+W]
-- [In the experimental group, student interaction increased over 40% compared with the first day and absence rate fell to 11% after the first seven weeks of Cooperative Learning](../claims/cl-seven-weeks-interaction-gain.md) [+W]
 
 ## Related Strategies
 

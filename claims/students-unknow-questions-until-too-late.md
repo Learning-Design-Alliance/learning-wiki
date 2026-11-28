@@ -50,7 +50,7 @@ In the focus groups, a current student described the problem of not knowing what
 - [Former students who dropped out want colleges to proactively invite them to return and explain how to return](noncompleters-want-proactive-return-outreach.md) — related
 - [Community college students want to feel connected to their college — faculty, staff, peers, and services — from entry through completion](students-want-connection-to-college-throughout-experience.md) — related
 - [Information barriers disadvantage low-income students in the college transition: bright low-income students miss selective colleges, and mailed information packages raise application and enrollment](college-information-barriers-low-income-students.md) — related
-- [Financial and logistical pressures precluded low-income students from anticipatory socialization for college](summer-tasks-preclude-anticipatory-socialization.md) — related
+- Financial and logistical pressures precluded low-income students from anticipatory socialization for college — related
 - [A majority of PER graduate students did not know the field existed until they were already in graduate school](per-grad-students-discover-field-in-graduate-school.md) — related
 - [Physics students expressed dissatisfaction with withheld information on Public Exam questions involving procedural knowledge and suggested fully revealed problems with changed values](student-dissatisfaction-withheld-procedural-information.md) — related
 - [First-generation Native Hawaiian students face financial barriers that can interrupt college persistence, including dropping out over unpaid funding](financial-barriers-native-hawaiian-astronomy-students.md) — related

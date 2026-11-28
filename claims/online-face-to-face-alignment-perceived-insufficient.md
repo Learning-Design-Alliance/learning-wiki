@@ -46,5 +46,5 @@ Open-ended questionnaire comments on the face-to-face component. One student sai
 
 ## Related Claims
 - [Postgraduate health professionals rated blended online modules as an effective preparation for face-to-face meetings, with a 7.6 median overall rating](blended-online-preparation-rated-effective-postgraduates.md) — related
-- [Before data-driven adjustment, components of the pedagogy (problem-posing dialogue, multimodal online work) were experienced as inequitable by students](unadjusted-pedagogy-components-initially-inequitable.md) — related
+- Before data-driven adjustment, components of the pedagogy (problem-posing dialogue, multimodal online work) were experienced as inequitable by students — related
 - [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related

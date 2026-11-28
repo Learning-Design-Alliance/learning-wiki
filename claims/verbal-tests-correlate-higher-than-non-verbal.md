@@ -47,4 +47,4 @@ Grade-averaged correlations of intelligence with segments of scale N show "With 
 
 
 ## Related Claims
-- [Corrected-for-attenuation correlations between intelligence and the abstract scale segments approach 0.95–0.96](corrected-attenuation-abstract-segments-high-correlations.md) — related
+- Corrected-for-attenuation correlations between intelligence and the abstract scale segments approach 0.95–0.96 — related

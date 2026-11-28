@@ -48,7 +48,7 @@ Qualitative report from the authors' optional extracurricular laboratory with fe
 
 ## Related Claims
 - [Serious deficiency in laboratory or practical classes within medical advanced mathematics courses, nearly absent in Batch-2 universities](deficiency-practical-classes-medical-math.md) — related
-- [The Physics Film Project concluded that physics can be taught effectively with the filmed course despite inadequately prepared instructors and ill-equipped laboratories](physics-taught-effectively-with-filmed-course.md) — related
+- The Physics Film Project concluded that physics can be taught effectively with the filmed course despite inadequately prepared instructors and ill-equipped laboratories — related
 - [A formative study with 7 students and 3 instructors identified five key challenges impeding exploratory learning in existing supply chain simulations.](five-barriers-exploratory-scm-simulation.md) — related
 - [Even districts with consistent curriculum use encountered persistent equity access gaps for multilingual learners and students with learning differences](consistent-hqim-use-does-not-guarantee-equitable-access.md) — related
 - [Students in the wave-physics learning path were adept with devices and simple measurements but showed difficulty handling open-ended experimental situations and home tasks](open-situations-difficulty-wave-lab-students.md) — related

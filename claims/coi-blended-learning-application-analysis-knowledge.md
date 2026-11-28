@@ -46,6 +46,6 @@ Independent-samples t tests on knowledge-test items grouped by modified Bloom's 
 
 ## Related Claims
 - [CoI-based blended learning did not significantly improve overall SPD management knowledge scores compared with face-to-face teaching](coi-blended-learning-no-knowledge-total-gain.md) — related
-- [Cooperative learning produced significantly higher gain scores than lecture teaching for each of the knowledge, understanding and application objectives](cooperative-learning-gains-knowledge-understanding-application.md) — related
+- Cooperative learning produced significantly higher gain scores than lecture teaching for each of the knowledge, understanding and application objectives — related
 - [CoI-based blended learning improved nursing students' total practical ability score for managing sudden patient deterioration more than face-to-face teaching](coi-blended-learning-practical-ability-total.md) — related
 - [CoI-based blended learning improved skill performance and management efficiency subscores of practical ability more than face-to-face teaching](coi-blended-learning-skill-performance-efficiency.md) — related

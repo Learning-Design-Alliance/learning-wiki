@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: kyriakoulis-konstantinos-2016
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
-    title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
+    resource: "https://doi.org/10.3352/jeehp.2016.13.34"
+    title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/ [doi:10.3352/jeehp.2016.13.34](https://doi.org/10.3352/jeehp.2016.13.34)"
     author: Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kyriakoulis Konstantinos 2016
 
-Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/
+Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/ [doi:10.3352/jeehp.2016.13.34](https://doi.org/10.3352/jeehp.2016.13.34)
 
 `q3 · i?` · `review · r2`
 
@@ -50,6 +50,6 @@ Longitudinal pre-post evaluation of EBM integration into a medical school curric
 - [A statistically significant increase in medical students' self-reported EBM knowledge and attitudes was found after a 3-month single-intervention course, with EBM concept understanding rising from 2.20 to 3.17 (P<0.001)](nigeria-ebm-course-self-reported-knowledge-gains.md) — related
 - [A multifaceted EBM course for pharmacy students significantly improved overall EBM test scores (11.4 vs. 12.6, P<0.0001)](pharmacy-ebm-workshop-test-score-gain.md) — related
 - [A three-session EBM and critical appraisal course produced a highly statistically significant overall pre-post score difference (Z-score=-3.398, P=0.001) among medical students](three-session-course-significant-pre-post-difference.md) — related
-- [A single experiment-based session within a lecture-dominated course produces no significant overall learning gains on a post-experiment questionnaire](no-significant-gains-single-experiment-session.md) — related
+- A single experiment-based session within a lecture-dominated course produces no significant overall learning gains on a post-experiment questionnaire — related
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related
 - [PRiSE students show lasting STEM confidence and skills effects and greater physics and STEM uptake at university three years later](prise-lasting-longitudinal-impacts.md) — related

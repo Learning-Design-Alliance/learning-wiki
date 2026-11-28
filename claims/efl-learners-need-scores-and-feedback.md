@@ -47,4 +47,4 @@ A group interview with six EFL learners and written interviews with three instru
 
 ## Related Claims
 - [First-time online feedback via GradeMark was received positively by Chinese-educated undergraduates who previously had little or no feedback on their writing](grademark-first-online-feedback-positive-perceptions.md) — related
-- [Students reported rubric-driven gains in content awareness, paragraph organization, and vocabulary use, but mechanics received the least attention](rubric-category-specific-student-gains.md) — related
+- Students reported rubric-driven gains in content awareness, paragraph organization, and vocabulary use, but mechanics received the least attention — related

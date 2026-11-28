@@ -16,7 +16,7 @@ sources:
 # Science Scholars Learning Community: a two-course, writing-intensive, team-taught interdisciplinary cluster comparing scientific and pseudoscientific thinking
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A six-semester-hour learning community in which two newly created courses, neither counting toward any major, explored the nature of science by comparing scientific fields and thinking with pseudoscience and science fiction. Students received "the same grade for both courses", both instructors read all major papers, and a substantial grade component came from writing assignments and "a group research project that culminated in a large team-run debate". Faculty met regularly to connect each class period to the previous and subsequent ones.
@@ -40,8 +40,6 @@ A six-semester-hour learning community in which two newly created courses, neith
 - scientific writing
 
 ### Claims
-- [Lc Lowered Paranormal Beliefs Prepost](../claims/lc-lowered-paranormal-beliefs-prepost.md) [+M]
-- [Unprompted Evaluations Critical Thinking](../claims/unprompted-evaluations-critical-thinking.md) [+M]
 
 ## Related Designs
 - 

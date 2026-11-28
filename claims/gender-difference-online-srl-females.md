@@ -73,7 +73,7 @@ Mann–Whitney U test on age in the same survey found "a lack of substantial age
 - [Demographic characteristics (gender, age, race, major) showed no significant association with lower digital distraction in the rule-mining profiles](demographics-not-associated-lower-distraction.md) — related
 - [No significant differences between Polish and Turkish students in perceived importance and improvement of SRL with applications, and no differences in frequency of use](no-national-difference-use-frequency-importance.md) — related
 - [Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups](participant-characteristics-oklahoma-animal-science-students.md) — related
-- [Male pre-service teachers provided more total feedback than females in this study, contrary to previous research](males-provided-more-feedback-than-females.md) — related
+- Male pre-service teachers provided more total feedback than females in this study, contrary to previous research — related
 - [Cluster analysis identified two student phenotypes differing in satisfaction, modality, gender and age](two-student-phenotypes-pbl-satisfaction.md) — related
 - [Gender and major differences in agentic engagement and autonomy-support perceptions among Chinese EFL students](gender-major-differences-ae-past.md) — related
 - [Female Saudi PE students report higher autonomy and competence than males during online PE learning, with no gender difference in relatedness](gender-difference-autonomy-competence-online-pe.md) — related

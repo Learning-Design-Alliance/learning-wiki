@@ -48,4 +48,4 @@ Authors' interpretive claim (type e) about student beliefs, drawn from teaching 
 ## Related Claims
 - [Students avoid difficult topics hoping weaknesses will not be tested, and instructors must communicate that required competencies carry substantial exam credit](weak-areas-wont-be-tested-fantasy.md) — related
 - [Less experienced OSCE raters judge more stringently and adhere rigidly to instructions, while experienced raters deviate and rely on gestalt](rater-experience-stringency-and-deviation.md) — related
-- [Across the total sample, exam scores correlated only weakly with total course points earned in learning activities (r = 0.30), suggesting grades did not strictly follow assessed learning](weak-correlation-exam-scores-course-points.md) — related
+- Across the total sample, exam scores correlated only weakly with total course points earned in learning activities (r = 0.30), suggesting grades did not strictly follow assessed learning — related

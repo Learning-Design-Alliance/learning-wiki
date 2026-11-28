@@ -17,7 +17,7 @@ sources:
 # Anchor an experimental problem in a widely used technical patent so students connect school physics to real devices
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends designing olympiad problems around technical patents implemented in contemporary devices. The EPO10 set-up "illustrates the principle of chopper stabilized DC amplifiers described in the patent by Edwin Goldberg and Jules Lehmann", and "Now this principle is implemented in many contemporary operational amplifiers. In such a way this student problem is related to the operation of widely used technical device and many participants successfully solved the problem." The authors note EPO problems are related either to fundamental physics or to technical patents used in contemporary devices.
@@ -40,7 +40,6 @@ The article recommends designing olympiad problems around technical patents impl
 
 ## Claims
 
-- [Olympiad participants reliably solve the circuit problem but none solved the technical-application task, indicating a need to complement physics education](../claims/epo10-application-task-unsolved-by-participants.md) [+W]
 
 ## Related Strategies
 

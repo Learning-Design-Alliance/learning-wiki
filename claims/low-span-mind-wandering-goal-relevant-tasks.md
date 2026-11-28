@@ -8,20 +8,20 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-28
 evidence_strength: weak
-newest_evidence: 2012
+newest_evidence: 2014
 sources:
-  - id: what-is-working-memory-an-introduction-and-review-2012
-    resource: "https://en.wikipedia.org/wiki/Working_memory"
-    title: "What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory"
-    author: What is Working Memory? An Introduction and Review
+  - id: cowan-2014
+    resource: "https://doi.org/10.1007/s10648-013-9246-y"
+    title: "Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)"
+    author: Cowan, N.
     q: 2
     i: "?"
     kind: review
     rigour: "?"
-  - id: what-is-working-memory-an-introduction-and-review-2012-2
-    resource: "https://en.wikipedia.org/wiki/Working_memory"
-    title: "What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory"
-    author: What is Working Memory? An Introduction and Review
+  - id: cowan-2014-2
+    resource: "https://doi.org/10.1007/s10648-013-9246-y"
+    title: "Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)"
+    author: Cowan, N.
     q: 2
     i: "?"
     kind: associational
@@ -32,17 +32,17 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r?` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In daily-life experience sampling, low-span individuals reported more mind-wandering from tasks they were trying to focus on. [→ What is Working Memory? An Introduction and Review 2012](#what-is-working-memory-an-introduction-and-review-2012)
-`q2 i?` The span-related difference in attending held only for tasks participants wanted to pay attention to, not for boring tasks. [→ What is Working Memory? An Introduction and Review 2012 (2)](#what-is-working-memory-an-introduction-and-review-2012-2)
+`q2 i?` In daily-life experience sampling, low-span individuals reported more mind-wandering from tasks they were trying to focus on. [→ Cowan 2014](#cowan-2014)
+`q2 i?` The span-related difference in attending held only for tasks participants wanted to pay attention to, not for boring tasks. [→ Cowan 2014 (2)](#cowan-2014-2)
 
 ## Evidence
 
-### What is Working Memory? An Introduction and Review 2012
+### Cowan 2014
 
-What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory
+Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)
 
 `q2 · i?` · `review · r?`
 
@@ -50,9 +50,9 @@ Review reports the Kane et al. (2007) experience-sampling study in which partici
 
 > "It was found that low-span individuals were more likely to report that their minds were wandering away from the tasks on which they were trying to focus attention."
 
-### What is Working Memory? An Introduction and Review 2012 (2)
+### Cowan 2014 (2)
 
-What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory
+Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)
 
 `q2 · i?` · `associational · r?`
 

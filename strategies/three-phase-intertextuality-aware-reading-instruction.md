@@ -17,7 +17,7 @@ sources:
 # Three-phase intertextuality-aware reading instruction (pre-reading, during-reading, post-reading)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes intertextuality-aware instruction as a teaching method "composed of three phases of pre -reading, during -reading and post -reading". Pre-reading stimulates background knowledge; during-reading raises learners' consciousness of reporting strategies and intertextuality types while clarifying ambiguous vocabulary; post-reading asks students to relate understanding to real life and express opinions. The experimental group received this in ten two-hour sessions.
@@ -42,8 +42,6 @@ The article describes intertextuality-aware instruction as a teaching method "co
 
 ## Claims
 
-- [Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension](../claims/gender-no-moderator-intertextuality-instruction.md) [+W]
-- [Intertextuality-aware instruction improves reading comprehension of intermediate EFL learners versus control instruction](../claims/intertextuality-aware-instruction-improves-efl-reading-comprehension.md) [+W]
 
 ## Related Strategies
 

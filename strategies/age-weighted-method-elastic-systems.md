@@ -17,7 +17,7 @@ sources:
 # Apply the age-weighted school-progress method in any educational system elastic enough to permit the comparison
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Winch proposes that his monograph's method of measuring school progress weighted for age can be applied to the entry-age question wherever a system is sufficiently flexible to allow the needed groupings. He writes that "The method of the monograph may be appleid to test the question, if there is an educational system anywhere suflSciently elastic." This is an implementable recommendation for researchers rather than a classroom recipe.
@@ -38,9 +38,6 @@ Winch proposes that his monograph's method of measuring school progress weighted
 
 ## Claims
 
-- [Winch's age-weighted method of measuring school progress cannot test the value of preliminary kindergarten teaching in large American cities](../claims/age-weighted-progress-method-scope-limit.md) [~W]
-- [Early school entry shows no intellectual advantage when comparison groups are of equal intellectual ability, per Winch's monograph](../claims/early-entry-no-advantage-equal-ability.md) [+W]
-- [The monograph's conclusions on entry age were independent of the form of teaching adopted, across schools with different educational attitudes](../claims/entry-age-conclusions-independent-of-teaching-form.md) [+W]
 
 ## Related Strategies
 - 

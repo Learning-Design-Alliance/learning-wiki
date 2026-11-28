@@ -17,7 +17,7 @@ sources:
 # Provide ongoing, targeted professional learning on ESL instructional strategies for middle grades content-area teachers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors encourage school administrators to "consider ongoing, targeted professional learning opportunities on appropriate ESL instructional strategies for their middle grades science (and other content-area) teachers." In MSSELL this took the form of bi-weekly, 90-minute, face-to-face after-school sessions over one year, taught by research coordinators specializing in science and second language development, covering upcoming lessons and the ESL strategies embedded in the scripted curriculum. The authors link this professional learning to the observed differences in teachers' ESL strategy implementation.
@@ -38,8 +38,6 @@ The authors encourage school administrators to "consider ongoing, targeted profe
 
 ## Claims
 
-- [Treatment teachers devoted the largest observed shares of time to collaborative grouping, questioning, manipulatives/realia, and academic language scaffolding, while control teachers spent over 50% of time on no ESL strategies](../claims/esl-strategy-time-allocation-percentages-sixth-grade.md) [+W]
-- [Treatment teachers implemented ESL strategies significantly more than control teachers during observed sixth-grade science instruction](../claims/treatment-teachers-more-esl-strategies-observation.md) [+W]
 
 ## Related Strategies
 

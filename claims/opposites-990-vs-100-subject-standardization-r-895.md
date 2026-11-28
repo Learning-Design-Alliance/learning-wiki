@@ -46,5 +46,5 @@ A reliability comparison analysis in which the present evaluation based on "990 
 
 
 ## Related Claims
-- [Wells' proposed equally-difficult easy list was not fully standardized, with sick, open, and glad producing non-uniform responses](wells-list-not-fully-standardized.md) — related
+- Wells' proposed equally-difficult easy list was not fully standardized, with sick, open, and glad producing non-uniform responses — related
 - [Response frequencies to stimulus words vary widely, with easy words answered correctly by most subjects and hard words such as suave missed by 96%](opposites-word-difficulty-range-suave-96-percent.md) — related

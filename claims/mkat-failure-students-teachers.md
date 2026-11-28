@@ -66,4 +66,4 @@ MKAT test administered to 32 physics teachers attending a master degree matricul
 
 ## Related Claims
 - [Self-reported metacognitive regulation of reading contributes to expository digital text comprehension in a home e-learning environment](metacognitive-regulation-digital-text-comprehension-elearning.md) — related
-- [Preliminary testing found most General Physics students could not get beyond the plan-making stage of Polya problem solving](preliminary-study-polya-stage-failure.md) — related
+- Preliminary testing found most General Physics students could not get beyond the plan-making stage of Polya problem solving — related

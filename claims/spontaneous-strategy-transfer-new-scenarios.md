@@ -48,9 +48,9 @@ From the exploratory interview study with introductory physics for life sciences
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Strategy transfer to social studies content was incomplete without teacher reminders.](anticipatory-guide-transfer-social-studies.md) — reports the opposite
-- [Creative independence develops through three levels: copying, reproductive-and-creative, and constructive-and-creative](three-levels-creative-independence-copying-reproductive-constructive.md) — related
+- Strategy transfer to social studies content was incomplete without teacher reminders. — reports the opposite
+- Creative independence develops through three levels: copying, reproductive-and-creative, and constructive-and-creative — related
 - [Qualitative observations and interviews indicated learners learned to identify and solve problems and experienced the intervention positively](qualitative-support-for-intervention-experience.md) — related
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) — related
-- [In an RCT, CareerWISE treatment participants showed a statistically better ability to apply interpersonal problem solving knowledge to an open-ended scenario than wait-list controls](careerwise-rct-scenario-application.md) — related
+- In an RCT, CareerWISE treatment participants showed a statistically better ability to apply interpersonal problem solving knowledge to an open-ended scenario than wait-list controls — related
 - [Level designs spontaneously triggered default strategies mirroring the targeted cognitive distortions, and players linked level experiences to real-life academic and interpersonal stress](distortion-default-strategies-and-realistic-resonance.md) — related

@@ -46,5 +46,5 @@ Teacher timetable self-report of PAL dose during the pilot follow-up week, acros
 
 ## Related Claims
 - [No preliminary effectiveness of PAL training on students' sedentary time was demonstrated in either study, despite a measured increase in PAL delivery in the pilot](no-preliminary-effectiveness-sedentary-time.md) — related
-- [Very few interviewed staff reported learners receiving the intended two 15-minute sessions a week, and they named timetabling and absence as barriers](catch-up-numeracy-fidelity-timetabling-barriers.md) — related
+- Very few interviewed staff reported learners receiving the intended two 15-minute sessions a week, and they named timetabling and absence as barriers — related
 - [High intervention adherence (78–83% of target dose) was achieved, delivering 94–100 min/week of additional physical activity](scim-high-adherence-delivery.md) — related

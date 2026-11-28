@@ -57,5 +57,5 @@ Synthesis of the 13 correlational meta-analyses in the MetaX database (559 studi
 - [Type of achievement measure moderates the correlation only when laboratory measures are excluded; course-exam correlation drops to r = .04](achievement-measure-moderator-lab-exclusion.md) — related
 - [Strong unmet learning-style preferences produce stronger negative effects on performance than moderate or weak unmet preferences](strong-preferences-stronger-mismatch-effects.md) — related
 - [The effect of learning-styles-tailored instruction on academic achievement does not differ significantly by learning style model](achievement-effect-independent-of-learning-style-model.md) — related
-- [In an adaptive e-learning system, students whose actual learning mode matches their profile achieve higher test scores than mismatched students](matched-learning-mode-higher-scores-aes.md) — related
+- In an adaptive e-learning system, students whose actual learning mode matches their profile achieve higher test scores than mismatched students — related
 - [Matching styles of learning shows a small effect size of ES = 0.41, limited by difficulty discerning meta-analyses](matching-learning-styles-small-effect-limited.md) — related

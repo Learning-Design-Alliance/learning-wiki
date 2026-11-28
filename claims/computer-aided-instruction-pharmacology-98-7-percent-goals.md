@@ -45,4 +45,4 @@ The article reports, citing Wang, a computer-aided training implementation in ph
 
 
 ## Related Claims
-- [The article reports that prior Turkish studies found computer-aided and simulation-supported instruction more effective than traditional methods](prior-studies-computer-aided-instruction-more-effective.md) — related
+- The article reports that prior Turkish studies found computer-aided and simulation-supported instruction more effective than traditional methods — related

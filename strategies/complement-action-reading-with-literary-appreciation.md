@@ -17,7 +17,7 @@ sources:
 # Pair an action-based silent reading method with instruction in literary appreciation and extensive reading
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The reviewer closes by noting, via Ernest Horn's introduction, that Watkins' method is intended only as a supplement rather than a replacement for broader reading experiences. The proposed method 'is not supposed to displace instruction in literary appreciation and extensive reading from printed materials.' The strategy is therefore to treat direct command-based reading exercises as one strand within a wider program that retains literary and extensive reading.
@@ -39,7 +39,6 @@ The reviewer closes by noting, via Ernest Horn's introduction, that Watkins' met
 
 ## Claims
 
-- [Literary appreciation is hardly attainable as a by-product of formal language-training instruction](../claims/appreciation-not-byproduct-of-formal-instruction.md) [+W]
 
 ## Related Strategies
 

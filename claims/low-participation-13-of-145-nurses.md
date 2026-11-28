@@ -46,6 +46,6 @@ Results section of the QIP reporting attendance and test completion. The article
 
 
 ## Related Claims
-- [Only 57% of intervention parents attended the five or more sessions judged necessary to count as programme completers](spokes-low-parent-attendance-57-percent.md) — related
+- Only 57% of intervention parents attended the five or more sessions judged necessary to count as programme completers — related
 - [NSAID-use knowledge among heart failure nurses increased from 10% to 70% after palliative care education](nsaid-knowledge-increase-10-to-70.md) — related
 - [Hybrid, virtual, and asynchronous palliative care education sessions improved nurses' palliative care knowledge of heart failure symptom management and communication](pc-education-improved-nurse-knowledge-hf.md) — related

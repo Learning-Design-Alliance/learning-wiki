@@ -16,7 +16,7 @@ sources:
 # Keyword strategy: a three-stage mnemonic for learning science concepts
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The keyword strategy is a mnemonic strategy first developed by Atkinson (1975) that consists of "an acoustic bond established between words and the steps of supporting this bond with visuals". Levin (1988) simplified it into three stages: saving (selecting a pronunciation-similar keyword), associating (linking the target word to the keyword via verbal repetition and an image), and retrieval (recalling the keyword and image to derive the target word's meaning). The article applies this strategy to teach ten Turkish science concepts to students with SLD.
@@ -37,8 +37,6 @@ The keyword strategy is a mnemonic strategy first developed by Atkinson (1975) t
 - science concept acquisition and retention
 
 ### Claims
-- [Keyword Strategy Improves Science Concepts Sld](../claims/keyword-strategy-improves-science-concepts-sld.md) [+M]
-- [Keyword Strategy Gains Retained Six Weeks](../claims/keyword-strategy-gains-retained-six-weeks.md) [+M]
 
 ## Related Designs
 - 

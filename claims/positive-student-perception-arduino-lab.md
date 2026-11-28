@@ -65,4 +65,4 @@ Open-comment and closed items from the same end-of-course questionnaire of 46 re
 ## Related Claims
 - [Final exam scores showed no measurable difference between students in the Arduino/smartphone lab section and students in traditional lab sections](no-exam-score-difference-arduino-vs-traditional-sections.md) — related
 - [Pilot IPLS students shifted toward perceiving the reformed physics labs as valuable for their future careers](nexus-physics-labs-career-perception-shift.md) — related
-- [Students in the cooperative group reported positive perceptions of cooperative learning, with 90% wanting to help, get help, and mutually discuss experiments with partners](positive-student-perceptions-cooperative-chemistry-lab.md) — related
+- Students in the cooperative group reported positive perceptions of cooperative learning, with 90% wanting to help, get help, and mutually discuss experiments with partners — related

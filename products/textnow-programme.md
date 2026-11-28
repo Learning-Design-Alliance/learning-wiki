@@ -13,7 +13,7 @@ generated:
 # TextNow programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 TextNow is a coached literacy programme for struggling readers that supports text choice, enjoyment, and comprehension through individualized reading activities.
@@ -23,7 +23,6 @@ TextNow is a coached literacy programme for struggling readers that supports tex
 - **The 'choose, enjoy and understand' rubric underlying the TextNow programme**: TextNow coaching is organised around three strands captured by the rubric that the programme's "role of the coach is to support the three Text Now core principals of 'choose, enjoy and understand'". 'Choosing texts' develops pupils' skills in selecting suitable, interesting reading materials and familiarity with environments where texts are found; 'enjoying texts' uses shared reading, ICT, audio books and related discussion; 'understanding texts' targets literal and inferential comprehension through techniques such as skimming and scanning, KWL, storyboards and reciprocal teaching. The report situates this as a model with strong common-sense appeal but inconclusive causal evidence. (Maxwell et al. (2014))
 
 ### Claims
-- [The TextNow programme produced no statistically significant difference in enjoyment of reading or motivation to read compared with the comparison group](../claims/textnow-secondary-reading-attitudes-null.md) [~M]
 
 ## Related Products and Programmes
 -

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: jena-2015
-    resource: "https://eric.ed.gov/?id=EJ1107841"
-    title: "Jena, A. K. (2015). Animation model to conceptualize ATP generation: A mitochondrial oxidative phosphorylation. European Journal of Science and Mathematics Education, 3(1), 61-76. https://eric.ed.gov/?id=EJ1107841"
+    resource: "https://doi.org/10.30935/scimath/9421"
+    title: "Jena, A. K. (2015). Animation model to conceptualize ATP generation: A mitochondrial oxidative phosphorylation. European Journal of Science and Mathematics Education, 3(1), 61-76. https://eric.ed.gov/?id=EJ1107841 [doi:10.30935/scimath/9421](https://doi.org/10.30935/scimath/9421)"
     author: Jena, A. K.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Jena 2015
 
-Jena, A. K. (2015). Animation model to conceptualize ATP generation: A mitochondrial oxidative phosphorylation. European Journal of Science and Mathematics Education, 3(1), 61-76. https://eric.ed.gov/?id=EJ1107841
+Jena, A. K. (2015). Animation model to conceptualize ATP generation: A mitochondrial oxidative phosphorylation. European Journal of Science and Mathematics Education, 3(1), 61-76. https://eric.ed.gov/?id=EJ1107841 [doi:10.30935/scimath/9421](https://doi.org/10.30935/scimath/9421)
 
 `q2 · i?` · `causal · r2`
 

@@ -17,7 +17,7 @@ sources:
 # Employ a comprehensive local assessment model instead of relying solely on standardized test scores
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that schools employ a more comprehensive assessment model at the local level, listing five steps: "identifying and defining local issues and establishing strategic priorities"; piloting new interventions or programs; taking systematic measurements of successes and failures; analyzing data and committing to evidence-based improvement and action; and selecting an indicator that signals whether the intervention or strategy has been effective. They argue this makes it easier for administrators, teachers, community members, and parents to fight for what is essentially important for students.
@@ -42,7 +42,6 @@ The authors recommend that schools employ a more comprehensive assessment model 
 
 ## Claims
 
-- [The year-two decline in school climate scores is attributed to a leadership change focused on improving test scores](../claims/leadership-testing-focus-caused-decline.md) [+W]
 
 ## Related Strategies
 

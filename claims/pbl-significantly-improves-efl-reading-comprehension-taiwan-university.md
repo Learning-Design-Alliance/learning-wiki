@@ -67,7 +67,7 @@ Paired t test within the PBL group (n = 26): post-test mean 28.15 vs pre-test 24
 ## Related Claims
 - [PBL participants exhibited significantly higher active English learning attitudes than non-PBL participants overall and on motivation intensity, desire to learn English, and communication inside and outside the classroom](pbl-fosters-active-english-learning-attitudes.md) — related
 - [PBL participants used the synthesizing-subject-matter and searching-for-supporting-details strategies significantly better than non-PBL participants](pbl-improves-subm-sdet-strategies.md) — related
-- [Project-based activities significantly improve intermediate EFL students' reading comprehension compared with communicative language teaching instruction](pbl-improves-efl-reading-comprehension.md) — related
+- Project-based activities significantly improve intermediate EFL students' reading comprehension compared with communicative language teaching instruction — related
 - [Task-based reading instruction produces significantly higher reading post-test scores than traditional reading instruction for intermediate Iranian EFL learners](tblt-reading-outperforms-traditional-instruction-iranian-efl.md) — related
 - [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related

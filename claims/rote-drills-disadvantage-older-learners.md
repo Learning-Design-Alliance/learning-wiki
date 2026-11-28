@@ -61,7 +61,7 @@ In its classroom practices section, the digest states that oral drills and memor
 - [Executive-control tasks discriminate old performance groups while speed, attention and memory tests show less consistent or no differences](executive-control-tasks-discriminate-old-groups.md) — related
 - [In one practitioner's report on her own older-beginner Step One class, with no comparison group, students gained an average of 128 BEST Plus points over 6 months and two former absolute beginners passed the citizenship test](older-beginner-esl-outcome-gains.md) — related
 - [A practitioner digest asserts, without cited studies, that no research evidence suggests older adults cannot succeed in learning another language](no-evidence-older-adults-cannot-learn-language.md) — related
-- [Best and poorest drill pupils both gained more than their non-drill counterparts, narrowing the within-class gap](drill-narrows-best-poorest-gap.md) — related
+- Best and poorest drill pupils both gained more than their non-drill counterparts, narrowing the within-class gap — related
 - [Learning is a process of development in which the beginner's mode of working constantly changes and cannot use expert methods](learning-is-developmental-beginner-methods-differ-from-experts.md) — related
 - [The authors tentatively suggest fast-paced reading may potentially improve reading comprehension for adult ESL learners](fast-paced-reading-may-improve-comprehension.md) — related
 - [Individual teaching and video tutorials are valued for personalised pacing in older adults' digital learning](individual-teaching-video-tutorials-personalised-pacing.md) — related

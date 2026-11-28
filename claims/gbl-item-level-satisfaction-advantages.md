@@ -45,8 +45,8 @@ Item-level t-tests on the 18-item satisfaction questionnaire in the randomized c
 
 
 ## Related Claims
-- [Experimental-group students reported significantly higher overall learning satisfaction with the MPS-based English course than control-group students](mps-higher-learning-satisfaction-esl.md) — related
+- Experimental-group students reported significantly higher overall learning satisfaction with the MPS-based English course than control-group students — related
 - [Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results](vp-attitudes-satisfaction-mixed.md) — related
-- [Blog-assisted life education instruction significantly enhances students' information literacy and competence and course satisfaction](blog-life-education-enhances-learning-effectiveness.md) — related
+- Blog-assisted life education instruction significantly enhances students' information literacy and competence and course satisfaction — related
 - [PBE-trained teachers report significantly higher satisfaction with teaching materials and methods than control teachers (effect size 1.09)](pbe-teachers-more-satisfied-materials-methods.md) — related
 - [No statistically significant difference in test scores or satisfaction between GBL and CBL groups](no-significant-gbl-cbl-difference.md) — reports the opposite

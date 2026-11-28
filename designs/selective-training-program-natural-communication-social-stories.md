@@ -17,7 +17,7 @@ sources:
 # Selective training program combining natural communication strategies and social stories
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A researcher-designed teacher-training program in two axes: first training teachers of students with autism to use "some of the techniques found in the natural communication strategies and social stories", then having trained teachers apply a series of sessions with students. It comprised 20 teacher-training sessions over four weeks and 30 application sessions over six weeks, five weekly sessions of 60-90 minutes each.
@@ -42,7 +42,6 @@ A researcher-designed teacher-training program in two axes: first training teach
 
 - [Teacher training in natural communication strategies and social stories improved social skills of students with autism versus control](../claims/teacher-training-natural-communication-social-stories-improved-social-skills-autism.md) [+W]
 - [Experimental group's social skills scores improved significantly from pre- to post-test](../claims/pre-post-gains-social-skills-experimental-group.md) [+W]
-- [Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test](../claims/peer-tutoring-asd-gains-retained-two-month-followup.md) [+W]
 
 ## Related Designs
 - 

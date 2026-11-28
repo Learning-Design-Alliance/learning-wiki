@@ -13,7 +13,7 @@ generated:
 # Curriculum package on multicultural education (CPME)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A multicultural-education curriculum package developed by Ajitoni Sunday Olukayode et al., guided by NCSS multiculturalism and diversity guidelines and containing instructional content plus teacher and student activities.
@@ -24,8 +24,6 @@ A multicultural-education curriculum package developed by Ajitoni Sunday Olukayo
 
 ### Claims
 - [Jigsaw instruction produced more favourable student attitudes toward ethnic integration than conventional lecture in Nigerian Social Studies classrooms](../claims/jigsaw-improves-attitude-ethnic-integration-nigeria.md) [+M]
-- [The multicultural education programme significantly improved students' cultural literacy](../claims/multicultural-education-improves-cultural-literacy.md) [+M]
-- [A multicultural education programme showed no significant effect on high school students' attitude towards national integration](../claims/multicultural-education-no-effect-national-integration.md) [-M]
 
 ## Related Products and Programmes
 -

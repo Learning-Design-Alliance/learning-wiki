@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 143 claims (101 show a difference, 24 mixed, 18 no difference) · 88 studies (29 causal, 29 associational, 16 review, 10 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 25 of 88 report an effect size · 142 claims rest on one study
+> **Evidence** · 135 claims (95 show a difference, 23 mixed, 17 no difference) · 82 studies (29 associational, 23 causal, 16 review, 10 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 23 of 82 report an effect size · 134 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -108,12 +108,12 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Emotional intelligence is not a strong predictor of clinical performance in rehabilitation science students](../claims/emotional-intelligence-not-strong-predictor-clinical-performance.md) [-M] — learners who differ on it differ in outcomes
 - [Emotional intelligence is significantly but weakly positively correlated with academic success in undergraduate MD programs (r = .13)](../claims/ei-weakly-predicts-md-academic-success.md) [+M] — learners who differ on it differ in outcomes
 - [The EI–academic success effect size varies significantly by EI subscale, with perceiving emotions highest (r = .20)](../claims/ei-subscale-moderates-md-academic-success.md) [~M] — learners who differ on it differ in outcomes
-- [Baseline externalizing symptoms moderated the social-cognitive outcome, with children lower in externalizing showing larger improvement in emotion recognition](../claims/externalizing-moderates-cam-c-outcome.md) [~M] — instruction changes it
-- [The schoolMAX intervention was superior to services-as-usual on emotion recognition, ASD symptoms, and social/communication skills in the prior cluster RCT](../claims/schoolmax-superior-to-sau-primary-outcomes.md) [+M] — instruction changes it
-- [Emotionalized dynamic assessment produces higher posttest trait emotional intelligence scores than pure dynamic assessment and normal instruction in intermediate EFL learners](../claims/eda-raises-trait-ei-more-than-da-and-control.md) [+M] — instruction changes it
+- Baseline externalizing symptoms moderated the social-cognitive outcome, with children lower in externalizing showing larger improvement in emotion recognition [~M] — instruction changes it
+- The schoolMAX intervention was superior to services-as-usual on emotion recognition, ASD symptoms, and social/communication skills in the prior cluster RCT [+M] — instruction changes it
+- Emotionalized dynamic assessment produces higher posttest trait emotional intelligence scores than pure dynamic assessment and normal instruction in intermediate EFL learners [+M] — instruction changes it
 - [MIT-based instruction produced a statistically significant post-test emotional-yield advantage over traditional instruction](../claims/mit-emotional-posttest-advantage.md) [+M] — instruction changes it
-- [IY TCM improves elementary students' emotional regulation](../claims/iytcm-improves-emotional-regulation.md) [+M] — instruction changes it
-- [Positive Action mitigated the age-related decline in social-emotional and character development skills in both trials and a third small trial](../claims/positive-action-slows-secd-decline.md) [+M] — instruction changes it
+- IY TCM improves elementary students' emotional regulation [+M] — instruction changes it
+- Positive Action mitigated the age-related decline in social-emotional and character development skills in both trials and a third small trial [+M] — instruction changes it
 - [In one small non-randomised waitlist-controlled study, MBSR improved teachers' self-reported self-efficacy and emotion regulation, with mixed effects across self-regulation competences](../claims/mbsr-improves-self-regulation-competences.md) [+W] — instruction changes it
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](../claims/iy-tcm-reduced-emotional-dysregulation.md) [+M] — instruction changes it
 - [A school-based social-emotional skills program produced significant pre-post gains in interpersonal relationships and defining goals, while a waiting-list group showed no significant change](../claims/isc-program-improves-interpersonal-relationships-and-goal-definition.md) [+M] — instruction changes it
@@ -122,9 +122,9 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Kinesthetic learners have higher emotional intelligence than auditory learners (8.35% higher) and read learners (6.11% higher)](../claims/kinesthetic-higher-emotional-intelligence-than-auditory-read.md) [+W] — instruction changes it
 - [Learning style (auditory, read, kinesthetic) has a statistically significant effect on elementary students' emotional intelligence](../claims/learning-style-significant-effect-emotional-intelligence.md) [+W] — instruction changes it
 - [The interaction between learning model and learning style on emotional intelligence is not significant](../claims/model-by-learning-style-interaction-not-significant.md) [-W] — instruction changes it
-- [Web-assisted instruction with emotional intelligence content produced higher post-test academic achievement, environmental attitudes and emotional intelligence than traditional lecture in 8th-grade energy-saving instruction](../claims/web-assisted-ei-content-posttest-advantage.md) [+M] — instruction changes it
-- [No significant difference in EI growth between online and face-to-face intervention groups](../claims/no-difference-online-versus-face-to-face-ei.md) [-M] — instruction changes it
-- [Pre-test scores were the only statistically significant predictor of Trait EI post-test scores](../claims/pre-test-only-significant-trait-ei-predictor.md) [+M] — learners who differ on it differ in outcomes
+- Web-assisted instruction with emotional intelligence content produced higher post-test academic achievement, environmental attitudes and emotional intelligence than traditional lecture in 8th-grade energy-saving instruction [+M] — instruction changes it
+- No significant difference in EI growth between online and face-to-face intervention groups [-M] — instruction changes it
+- Pre-test scores were the only statistically significant predictor of Trait EI post-test scores [+M] — learners who differ on it differ in outcomes
 - [Facial emotion recognition accuracy does not differ significantly between low-achieving and control adolescents, though accuracy varies strongly across emotion categories.](../claims/no-fer-accuracy-group-difference.md) [-M] — learners who differ on it differ in outcomes
 - [Health sciences students experience emotional intelligence as self-awareness and emotional regulation that develops over time rather than as an innate trait](../claims/ei-self-awareness-regulation-developmental-qualitative.md) [+M] — measured as an outcome of the instruction studied
 - [Performance-based emotion recognition ability is a small but significant independent predictor of OSCE performance](../claims/emotion-recognition-predicts-osce-performance.md) [+W] — learners who differ on it differ in outcomes

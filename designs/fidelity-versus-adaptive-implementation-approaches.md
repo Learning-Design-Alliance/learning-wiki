@@ -16,7 +16,7 @@ sources:
 # Fidelity versus adaptive implementation approaches to scaling up educational programs
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article contrasts two program-management frameworks for scale-up. Under the fidelity approach, "the teacher's job is to achieve the program ideal envisioned by the program developers," supported by top-down management. Under the adaptive approach, teachers diagnose problems, devise and test solutions, and adapt programs to context, which the authors link to a "context-focused approach to scale-up" requiring teacher control and collaborative work structures. The study tests these approaches empirically as Traditional versus Adaptive READS.
@@ -38,7 +38,6 @@ The article contrasts two program-management frameworks for scale-up. Under the 
 
 ### Claims
 - Adaptive Reads Learning Experience Interaction [+M]
-- [Adaptive Practice Incorporation Experience Interaction](../claims/adaptive-practice-incorporation-experience-interaction.md) [+M]
 
 ## Related Designs
 - 

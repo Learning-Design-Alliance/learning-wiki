@@ -45,7 +45,7 @@ Post-test analysis of the explicit instruction group's DCT responses in this qua
 
 
 ## Related Claims
-- [Before instruction, only 16.20% of participants deployed proper compliment and compliment-response strategies](pretest-low-pragmatic-strategy-use.md) — related
+- Before instruction, only 16.20% of participants deployed proper compliment and compliment-response strategies — related
 - [Implicitly instructed learners used 8 strategies (83% of the group) compared with only 3 strategies in the control group](implicit-group-eight-strategies-versus-control-three.md) — related
-- [Both explicit and implicit pragmatic instruction significantly improved EFL learners' use of compliments and compliment responses while the uninstructed control group's patterns did not change](explicit-implicit-instruction-improve-compliments-crs.md) — a broader claim this one bears on
-- [After instruction, learners used all 8 possible complimenting strategies, whereas the three groups mainly used three strategies in the pre-test](strategy-repertoire-expanded-post-instruction.md) — related
+- Both explicit and implicit pragmatic instruction significantly improved EFL learners' use of compliments and compliment responses while the uninstructed control group's patterns did not change — a broader claim this one bears on
+- After instruction, learners used all 8 possible complimenting strategies, whereas the three groups mainly used three strategies in the pre-test — related

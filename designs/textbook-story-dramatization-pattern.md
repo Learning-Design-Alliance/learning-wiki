@@ -17,7 +17,7 @@ sources:
 # Story dramatization pattern: rewriting a textbook story into dialogue scenes taught through role play over multiple sessions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's experimental treatment converted the prescribed textbook story The Boy from the Past into a dramatized script and taught it through role play. "The Boy from the Past was rewritten into thirteen scenes in dialogue format and taught through dramatization in ffteen sessions over a period of nine weeks." Students worked in groups to role play the dramatized scenes, answered questions about them, and produced writing tied to each episode's focus (e.g., thesis statement modeling and paragraph production).
@@ -38,8 +38,6 @@ The article's experimental treatment converted the prescribed textbook story The
 - Writing performance across thesis statement, unity, completeness and coherence, wording and cohesion, and organization
 
 ### Claims
-- [Drama Based Instruction Improves Efl Writing Overall](../claims/drama-based-instruction-improves-efl-writing-overall.md) [+M]
-- [Drama Instruction Significant All Five Writing Aspects](../claims/drama-instruction-significant-all-five-writing-aspects.md) [+M]
 
 ## Related Designs
 - 

@@ -17,7 +17,7 @@ sources:
 # Select target formulaic sequences from corpus-informed phrase lists using frequency, semantic transparency, and genre relevance criteria.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study selected 50 target FSs from five sources (AFL, PHRASE List, ACL, OFS, Academic Phrasebank) using "frequency of occurrence and meaning or function" as criteria, following Martinez's (2013) Frequency-Transparency Framework. Spoken and general genres were excluded to focus on academic writing, and frequency thresholds (e.g., over 3.0 per million for ACL) filtered items for likely usefulness in student writing.
@@ -42,7 +42,6 @@ The study selected 50 target FSs from five sources (AFL, PHRASE List, ACL, OFS, 
 
 ## Claims
 
-- [Explicit instruction on academic formulaic sequences significantly improved EFL college learners' FS test performance from pretest to posttest.](../claims/explicit-fs-instruction-improves-fs-test-performance.md) [+W]
 
 ## Related Strategies
 

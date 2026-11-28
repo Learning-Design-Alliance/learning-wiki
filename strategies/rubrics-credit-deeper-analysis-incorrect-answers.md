@@ -17,7 +17,7 @@ sources:
 # Develop grading rubrics that credit deeper expert-like analysis even when the final answer is incorrect
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because partially correct responses imply different levels of expertise, the article recommends objective grading schemes that distinguish types of incorrect responses. Rubrics should "favor students who provide better responses involving deeper analysis" similar to experts "although the answers are incorrect". Rubrics can be built by expert theoretical analysis of the problem plus categorizing student responses by quality of conceptual analysis and decision making.
@@ -38,7 +38,6 @@ Because partially correct responses imply different levels of expertise, the art
 
 ## Claims
 
-- [Grading answers required weighted partial credit because responses varied in degrees of rightness](../claims/weighted-partial-credit-grading.md) [+W]
 
 ## Related Strategies
 

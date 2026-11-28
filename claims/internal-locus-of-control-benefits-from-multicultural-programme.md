@@ -45,7 +45,7 @@ The article's stated educational implication and recommendation, offered as the 
 
 
 ## Related Claims
-- [A multicultural education programme showed no significant effect on high school students' attitude towards national integration](multicultural-education-no-effect-national-integration.md) — related
-- [The multicultural education programme significantly improved students' cultural literacy](multicultural-education-improves-cultural-literacy.md) — related
-- [The multicultural education programme showed no significant effect on students' attitude towards cultural diversity](multicultural-education-no-effect-cultural-diversity.md) — related
+- A multicultural education programme showed no significant effect on high school students' attitude towards national integration — related
+- The multicultural education programme significantly improved students' cultural literacy — related
+- The multicultural education programme showed no significant effect on students' attitude towards cultural diversity — related
 - [Multiple non-academic competencies (leadership, sports-related skills, work habits, prosocial behavior, locus of control) appear to predict students' later success in higher education and the labor market](non-academic-competencies-predict-later-success.md) — related

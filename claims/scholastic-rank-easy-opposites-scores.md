@@ -45,8 +45,8 @@ Table III reports median scores and ranges for the 100 subjects by group on easy
 
 
 ## Related Claims
-- [Standardized easy opposites lists can be built from words answered correctly by ninety percent or more of subjects](easy-opposites-lists-ninety-percent-criterion.md) — related
-- [Opposites performance correlates positively with information and vocabulary, most strongly with range of information](opposites-correlate-information-vocabulary.md) — related
-- [Women were less accurate than men on the opposites tests but were less mature and less advanced in scholarship](sex-differences-opposites-accuracy.md) — related
-- [Speed and accuracy correlate slightly on easy opposites lists but not on hard lists](speed-accuracy-easy-versus-hard-opposites.md) — related
-- [The reported difficulty values are based on scholastically advanced adults, and whether the proportions would hold for less mature subjects remains an open question.](completion-test-values-adult-scope-limit.md) — related
+- Standardized easy opposites lists can be built from words answered correctly by ninety percent or more of subjects — related
+- Opposites performance correlates positively with information and vocabulary, most strongly with range of information — related
+- Women were less accurate than men on the opposites tests but were less mature and less advanced in scholarship — related
+- Speed and accuracy correlate slightly on easy opposites lists but not on hard lists — related
+- The reported difficulty values are based on scholastically advanced adults, and whether the proportions would hold for less mature subjects remains an open question. — related

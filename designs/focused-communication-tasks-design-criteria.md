@@ -17,7 +17,7 @@ sources:
 # Focused communication tasks defined by the task-naturalness, task-utility and task-essentialness design criteria
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Focused communication tasks are communicative tasks "designed to elicit production of a specific target feature in the context of performing a communicative task", also called structure-based communication tasks. The article adopts Loschky and Bley-Vroman's three design criteria: task-naturalness, where the construction may arise naturally but the task can be performed without it; task-utility, where the structure makes the task easier; and task-essentialness, where the task cannot be successfully performed unless the structure is used. The study's fourth treatment lesson applied these criteria to elicit the third conditional without telling learners which structure to use.
@@ -37,8 +37,6 @@ Focused communication tasks are communicative tasks "designed to elicit producti
 - implicit knowledge of specific grammatical structures, e.g. past unreal conditionals
 
 ### Claims
-- [Fct Outperformed Cpa Paired Communication Task](../claims/fct-outperformed-cpa-paired-communication-task.md) [+M]
-- [Fct Implicit Knowledge Elicited Imitation](../claims/fct-implicit-knowledge-elicited-imitation.md) [+M]
 
 ## Related Designs
 

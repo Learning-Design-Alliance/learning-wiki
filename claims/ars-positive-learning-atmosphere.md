@@ -46,7 +46,7 @@ Authors' conclusion combining the null exam result with the positive evaluation 
 
 ## Related Claims
 - [Students in flipped college algebra rated 'Overall, the instructor effectively facilitated my learning' significantly lower despite higher exam achievement (p = .04)](flipped-lower-facilitation-rating-despite-higher-achievement.md) — reports the opposite
-- [Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability.](flipped-courses-higher-satisfaction-instructor-availability.md) — related
+- Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability. — related
 - [MLM students report more positive perceptions of instructor clarity, class atmosphere, and effective use of class time than non-MLM students despite identical instructors and in-class activities](mlm-students-better-perceptions-of-instruction.md) — related
 - [Learners reported higher perceived learning and satisfaction and lower mental effort with the instructor video, despite no performance gains — a perception-performance gap](instructor-presence-perception-performance-gap.md) — related
 - [The difference in ratings of 'The instructor created an environment conducive to the learning process' between flipped and traditional sections was not statistically significant (p = .09)](environment-item-no-significant-difference.md) — related

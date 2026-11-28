@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: viljaranta-2017
-    resource: "https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School"
-    title: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School"
+    resource: "https://doi.org/10.1016/j.learninstruc.2018.04.005"
+    title: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)"
     author: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Viljaranta 2017
 
-Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School
+Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)
 
 `q3 · i?` · `associational · r3`
 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: muslem-2017
-    resource: "http://www.e-iji.net/dosyalar/iji_2017_1_13.pdf"
-    title: "Muslem, A., & Abbas, M. (2017). The Effectiveness of Immersive Multimedia Learning with Peer Support on English Speaking and Reading Aloud. International Journal of Instruction, 10(1). http://www.e-iji.net/dosyalar/iji_2017_1_13.pdf"
+    resource: "https://doi.org/10.12973/iji.2017.10113a"
+    title: "Muslem, A., & Abbas, M. (2017). The Effectiveness of Immersive Multimedia Learning with Peer Support on English Speaking and Reading Aloud. International Journal of Instruction, 10(1). http://www.e-iji.net/dosyalar/iji_2017_1_13.pdf [doi:10.12973/iji.2017.10113a](https://doi.org/10.12973/iji.2017.10113a)"
     author: "Muslem, A., & Abbas, M."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Muslem 2017
 
-Muslem, A., & Abbas, M. (2017). The Effectiveness of Immersive Multimedia Learning with Peer Support on English Speaking and Reading Aloud. International Journal of Instruction, 10(1). http://www.e-iji.net/dosyalar/iji_2017_1_13.pdf
+Muslem, A., & Abbas, M. (2017). The Effectiveness of Immersive Multimedia Learning with Peer Support on English Speaking and Reading Aloud. International Journal of Instruction, 10(1). http://www.e-iji.net/dosyalar/iji_2017_1_13.pdf [doi:10.12973/iji.2017.10113a](https://doi.org/10.12973/iji.2017.10113a)
 
 `q2 · i?` · `causal · r1`
 
@@ -48,4 +48,4 @@ ANOVA on the high-achievement subsample (n = 12 with peer support, 13 without) f
 - [Peer support significantly improves oral production in both reading aloud and speaking among low English achievers](peer-support-gains-low-achievers.md) — related
 - [Immersive multimedia learning with peer support significantly improves oral production in reading aloud across all rubric aspects compared with no peer support](peer-support-immersive-multimedia-reading-aloud.md) — related
 - [Peer support does not significantly improve reading-aloud oral production among high English achievers](peer-support-no-reading-gain-high-achievers.md) — related
-- [Peer-supported low-achieving university students significantly outperformed unsupported controls on English posttest scores after a 15-week LTA program](peer-support-raises-low-achievers-english-posttest.md) — related
+- Peer-supported low-achieving university students significantly outperformed unsupported controls on English posttest scores after a 15-week LTA program — related

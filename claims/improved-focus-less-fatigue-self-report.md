@@ -46,4 +46,4 @@ Engagement items in the post-training survey, analyzed by group and major with K
 
 ## Related Claims
 - [Clinical pharmacy trainees gave generally positive evaluations of an AI-assisted multi-advisor BOPPPS teaching model](positive-evaluations-ai-boppps-clinical-pharmacy.md) — possibly the same claim (merge candidate)
-- [In experience sampling during lessons, tired was the only feeling rated above the scale midpoint, and positive feelings (calm, happy, relaxed) ranked second to fourth, ahead of stressed and bored](esm-in-the-moment-positive-feelings-more-prominent.md) — related
+- In experience sampling during lessons, tired was the only feeling rated above the scale midpoint, and positive feelings (calm, happy, relaxed) ranked second to fourth, ahead of stressed and bored — related

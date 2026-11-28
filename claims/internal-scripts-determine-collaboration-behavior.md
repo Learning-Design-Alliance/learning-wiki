@@ -48,5 +48,5 @@ A conceptual argument advanced in the article's analysis: internal collaboration
 - [Collaboration](../learner-variables/collaboration.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Macro scripts disturb a team's natural convergence and increase required interaction intensity](scripts-disturb-convergence-increase-interaction-intensity.md) — related
+- Macro scripts disturb a team's natural convergence and increase required interaction intensity — related
 - [Macro scripts foster knowledge-productive interactions: argumentation, explanations and mutual regulation](macro-scripts-foster-productive-interactions.md) — related

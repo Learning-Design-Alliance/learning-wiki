@@ -17,7 +17,7 @@ sources:
 # Use a baseline 50-states pretest to inform differentiated geography instruction, and do not rely on CMT spatial-reasoning scores for placement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends giving students a fill-in-the-blank baseline test on the 50 states before direct map instruction, because baseline scores proved a strong predictor of performance on the computer-based games. It explicitly advises that "the implementation of baseline tests throughout my curriculum is recommended," while CMT math scores "are not recommended for application in the future" for geography tasks. The strategy supports matching game difficulty to varied map-literacy skill levels.
@@ -38,7 +38,6 @@ The article recommends giving students a fill-in-the-blank baseline test on the 
 
 ## Claims
 
-- [Baseline 50-states pretest scores predicted game performance more strongly than CMT spatial-reasoning scores](../claims/baseline-pretest-predicts-game-performance-better-than-cmt.md) [+W]
 
 ## Related Strategies
 

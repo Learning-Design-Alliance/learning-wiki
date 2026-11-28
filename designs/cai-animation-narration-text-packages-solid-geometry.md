@@ -17,7 +17,7 @@ sources:
 # Researcher-developed CAI packages: Animation with Narration (AN) and Animation with On-Screen Text (AT) for solid geometry
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Two multimedia treatment packages were "developed by the researchers and programmers" using software including flash 8 and dream-weaver. Both presented "animation of the major concepts in solid geometry and on-screen texts with lesson objectives, examples, illustrations in animation format, quizzes"; the only difference was narration in AN versus on-screen text in AT. The AT package presented words and graphics near each other to reduce cognitive load.
@@ -37,8 +37,6 @@ Two multimedia treatment packages were "developed by the researchers and program
 - Solid geometry: surface area and volume of cubes, cuboids, cones, cylinders, spheres, hemispheres and pyramids
 
 ### Claims
-- [An Cai Outperformed Lecture Solid Geometry](../claims/an-cai-outperformed-lecture-solid-geometry.md) [+M]
-- [No Significant Difference An Vs At](../claims/no-significant-difference-an-vs-at.md) [~M]
 
 ## Related Designs
 - 

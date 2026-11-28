@@ -13,7 +13,7 @@ generated:
 # ARDESOS-DIAPROVE program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (7 for) · 3 studies (3 causal), `q2` · 2 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 A 16-week classroom programme developed by the ARDESOS-DIAPROVE team that teaches critical thinking through problem-based and cooperative learning activities, contextualized problems, rubrics, and feedback.
@@ -27,9 +27,6 @@ A 16-week classroom programme developed by the ARDESOS-DIAPROVE team that teache
 ### Claims
 - [The ARDESOS-DIAPROVE intervention significantly improved critical thinking skills, with higher PENCRISAL medians after intervention in the total score and all five factors](../claims/ardesos-diaprove-improves-pencrisal-scores.md) [+M]
 - [A critical thinking instruction program (ARDESOS-DIAPROVE) improved students' metacognition, with significant pre-post gains in the metaknowledge total and most MAI dimensions](../claims/ct-instruction-improves-metacognition-mai.md) [+M]
-- [Students taught with the DIAPROVE methodology outperformed the ARDESOS-only group in deductive reasoning](../claims/diaprove-better-deductive-reasoning.md) [+M]
-- [The group-by-time interaction was significant only for inductive reasoning, where the DIAPROVE group improved more than the ARDESOS-only group](../claims/diaprove-interaction-inductive-reasoning.md) [+M]
-- [The ARDESOS program produced a significant pre-post improvement in overall critical thinking scores](../claims/ardesos-significant-total-critical-thinking-gain.md) [+M]
 - [The ARDESOS v.2 program significantly improved pre-to-post performance on the PENCRISAL critical thinking test across the whole scale and all factors except decision making](../claims/ardesos-v2-significant-pre-post-gains-except-decision-making.md) [+M]
 - [Effect sizes for critical thinking gains were substantially higher in ARDESOS v.2 than in v.1, with practical reasoning (d=.83) and deduction (d=.63) the largest](../claims/ardesos-v2-larger-effect-sizes-than-v1.md) [+M]
 

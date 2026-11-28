@@ -82,10 +82,10 @@ This report narrates the prior i3-funded RCT by Jones & Christian (2020), which 
 - Regression discontinuity impact estimates for two education interventions were not significantly different from experimental impact estimates, though point-estimate differences were sometimes nontrivial — related
 - The case study cannot distinguish which program elements caused the positive impacts — related
 - [The Kauffman School raised student attendance by approximately 1 percentage point relative to comparison students](kauffman-school-attendance-impact-one-percentage-point.md) — related
-- [SPARK showed no statistically significant impact on regular school day attendance](spark-no-attendance-impact.md) — related
-- [The SPARK program produced a small but statistically significant positive impact on reading achievement of 0.12 standard deviations in a two-year RCT](spark-rct-reading-impact-012-sd.md) — possibly the same claim (merge candidate)
-- [SPARK tutoring significantly improved early-grade reading achievement (MAP), with an overall effect of 2.8 RIT points (g = .23)](spark-improves-map-reading-achievement.md) — related
-- [SPARK significantly improved early-grade literacy (PALS), with an overall effect of 5.7 scale points (g = .35)](spark-improves-pals-literacy.md) — related
-- [SPARK significantly improved school attendance, with students averaging 5.8 fewer absences over two years (g = .25)](spark-improves-school-attendance.md) — related
-- [Switch-on Reading produces a small positive impact on reading (+0.24) for Year 7 weak readers in a waiting-list RCT](switch-on-reading-overall-effect-024.md) — related
-- [After one year of participation, SPARK/MCLP produced a significant 0.12 SD improvement in MAP/MPG reading scores for Cohort 2](spark-mclp-cohort2-one-year-mpg-impact-012sd.md) — related
+- SPARK showed no statistically significant impact on regular school day attendance — related
+- The SPARK program produced a small but statistically significant positive impact on reading achievement of 0.12 standard deviations in a two-year RCT — possibly the same claim (merge candidate)
+- SPARK tutoring significantly improved early-grade reading achievement (MAP), with an overall effect of 2.8 RIT points (g = .23) — related
+- SPARK significantly improved early-grade literacy (PALS), with an overall effect of 5.7 scale points (g = .35) — related
+- SPARK significantly improved school attendance, with students averaging 5.8 fewer absences over two years (g = .25) — related
+- Switch-on Reading produces a small positive impact on reading (+0.24) for Year 7 weak readers in a waiting-list RCT — related
+- After one year of participation, SPARK/MCLP produced a significant 0.12 SD improvement in MAP/MPG reading scores for Cohort 2 — related

@@ -47,4 +47,4 @@ Quasi-experimental comparison of enrollment and final scores across academic yea
 ## Related Claims
 - [Student-rated course quality in the gamified nanotechnology course rose from 3.6 in the control year to a peak of 5.0 and remained above 4.5 in later years](gamification-course-quality-faculty-survey-ratings.md) — related
 - [Medical students taught embryology with a gamification platform added to routine instruction scored significantly higher on the final exam than students taught by routine instruction alone](gamification-final-exam-scores-higher-embryology.md) — related
-- [The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance)](gamification-higher-attendance-programming-course.md) — related
+- The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance) — related

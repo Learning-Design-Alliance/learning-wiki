@@ -48,5 +48,5 @@ Comparative analysis of mid-semester assessment scores across the four IT 341 se
 ## Related Claims
 - [An ANOVA F test across the four sections finds statistically significant evidence that not all section means are equal (p = 0.002863)](anova-section-means-unequal-it341.md) — a broader claim this one bears on
 - [The online (DL) section performed worse in lab assignments than the in-class sections, attributed to lack of on-site help](dl-section-labs-worse-than-in-class.md) — related
-- [No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals](no-significant-difference-midterm-journal-combined.md) — related
+- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
 - [Introducing a mid-term check on day 8 of online ligation practice did not significantly increase examination scores](midterm-check-no-significant-score-increase.md) — related

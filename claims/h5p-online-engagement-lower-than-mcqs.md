@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2023
 sources:
   - id: posner-mareike-g-2023
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10340524/"
-    title: "Posner Mareike G., Dempsey Nina C., Unsworth Amanda J. (2023). The Benefits of Using Case Study Focussed, Problem Based Learning Approaches to Unit Design for Biomedical Science Students. British Journal of Biomedical Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10340524/"
+    resource: "https://doi.org/10.3389/bjbs.2023.11494"
+    title: "Posner Mareike G., Dempsey Nina C., Unsworth Amanda J. (2023). The Benefits of Using Case Study Focussed, Problem Based Learning Approaches to Unit Design for Biomedical Science Students. British Journal of Biomedical Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10340524/ [doi:10.3389/bjbs.2023.11494](https://doi.org/10.3389/bjbs.2023.11494)"
     author: Posner Mareike G., Dempsey Nina C., Unsworth Amanda J.
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Posner Mareike G. 2023
 
-Posner Mareike G., Dempsey Nina C., Unsworth Amanda J. (2023). The Benefits of Using Case Study Focussed, Problem Based Learning Approaches to Unit Design for Biomedical Science Students. British Journal of Biomedical Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10340524/
+Posner Mareike G., Dempsey Nina C., Unsworth Amanda J. (2023). The Benefits of Using Case Study Focussed, Problem Based Learning Approaches to Unit Design for Biomedical Science Students. British Journal of Biomedical Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10340524/ [doi:10.3389/bjbs.2023.11494](https://doi.org/10.3389/bjbs.2023.11494)
 
 `q2 · i?` · `design · r2`
 

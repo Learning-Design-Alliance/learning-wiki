@@ -47,9 +47,9 @@ Pretest mean-similarity t-test (Table 2) comparing the two classes after normali
 ## Related Claims
 - [Discovery learning produces significantly greater improvement in junior high students' mathematical analogical ability than expository teaching](discovery-learning-beats-expository-analogical-gain.md) — related
 - [The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge](tuce-pretest-equivalence-controversy-lecture.md) — related
-- [Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes](logo-pretest-no-significant-difference.md) — related
-- [Experimental and control groups were academically equivalent on the organic chemistry achievement test before the treatment](pre-test-equivalence-organic-chemistry-analogy-study.md) — related
+- Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes — related
+- Experimental and control groups were academically equivalent on the organic chemistry achievement test before the treatment — related
 - [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
-- [The three groups were equivalent on EPT pre-test scores before the intervention](equivalent-pretest-scores-three-electricity-groups.md) — related
+- The three groups were equivalent on EPT pre-test scores before the intervention — related
 - [Groups were equivalent in mathematics achievement before the application](digital-storytelling-math-pretest-equivalence.md) — related
-- [Initial physics ability differed between the two experimental groups before treatment](initial-ability-difference-between-groups.md) — related
+- Initial physics ability differed between the two experimental groups before treatment — related

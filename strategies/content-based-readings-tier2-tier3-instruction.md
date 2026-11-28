@@ -17,7 +17,7 @@ sources:
 # Use content-based social studies readings for supplemental small-group reading instruction within MTSS
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors state that "This study also supports the idea of using content-based readings (i.e., Social Studies) for supplemental reading instruction as a means of supporting better learning outcomes within content area instruction." Within a multi-tiered system of support, they locate the small-group intervention in "tier 2 and tier 3 interventions designed to remediate the skill deficits of students who are at-risk or students with disabilities." Intervention passages on Colonial America were aligned with the general education social studies unit.
@@ -40,7 +40,6 @@ The authors state that "This study also supports the idea of using content-based
 
 ## Claims
 
-- [Fourth graders with low reading comprehension in a text-based vocabulary and reading intervention with self-regulation supports outperformed comparison students on a researcher-developed vocabulary and reading measure](../claims/text-based-vocabulary-intervention-gains-fourth-graders.md) [+W]
 
 ## Related Strategies
 

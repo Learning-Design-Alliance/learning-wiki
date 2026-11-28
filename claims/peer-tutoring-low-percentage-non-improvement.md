@@ -45,6 +45,6 @@ Descriptive counts from Table 2 showing the number of students that increased or
 
 
 ## Related Claims
-- [After the goal-oriented program, a higher percentage of experimental-group students had no academic debt and a lower percentage had constant academic debt compared with the test group](experimental-group-fewer-academic-debts-than-test-group.md) — related
-- [The experimental group outgained the control group on adaptation indicators: debts down 8%, adequate self-esteem up 24%, socio-psychological adaptability up 14%, knowledge motivation up 19%, overall adaptation up 14%](experimental-group-adaptation-indicator-gains-versus-control.md) — related
+- After the goal-oriented program, a higher percentage of experimental-group students had no academic debt and a lower percentage had constant academic debt compared with the test group — related
+- The experimental group outgained the control group on adaptation indicators: debts down 8%, adequate self-esteem up 24%, socio-psychological adaptability up 14%, knowledge motivation up 19%, overall adaptation up 14% — related
 - [Tutees attribute their learning during peer tutoring to significant materials, direct and adjusted help from tutors, and dialogue between partners](focus-group-tutee-learning-causes.md) — related

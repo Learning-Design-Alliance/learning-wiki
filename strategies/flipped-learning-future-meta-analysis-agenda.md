@@ -17,7 +17,7 @@ sources:
 # Extend meta-analytic synthesis of flipped learning to additional outcomes, samples, and regions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 quant-synthesis), `q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's concluding suggestions call for future research beyond academic achievement: analyzing flipped learning's effects on "attitude, self-efficacy, and motivation" through meta-analysis, repeating the synthesis after the diversity of sample groups increases, and meta-analyzing studies outside Turkey for comparison. It also recommends research on flipped learning activities and learning outcomes variables to understand the rising effect and the strategic approaches contributing to student performance.
@@ -39,8 +39,6 @@ The article's concluding suggestions call for future research beyond academic ac
 ## Claims
 
 - [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](../claims/srl-meta-analysis-publication-bias-absent.md) [+W]
-- [Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713](../claims/flipped-learning-publication-bias-turkey.md) [+W]
-- [Study type, educational level, and year do not significantly moderate the effect of flipped learning on success](../claims/flipped-learning-moderators-nonsignificant.md) [+W]
 
 ## Related Strategies
 

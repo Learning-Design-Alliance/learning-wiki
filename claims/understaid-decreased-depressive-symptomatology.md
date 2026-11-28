@@ -73,7 +73,7 @@ Pilot randomized controlled pre-post trial; paired-sample comparison within the 
 - [The iCare Stress Management e-Training Program significantly reduced perceived stress in the iCare condition but not the education-only condition](icare-stress-training-reduced-caregiver-stress.md)
 - [Caregivers valued e-learning for flexibility, accessibility, personalization, user-friendliness, and cost-effectiveness](e-learning-caregiver-benefits-flexibility-accessibility.md) — reports the opposite
 - [E-learning interventions for dementia caregivers show mixed outcomes, including high drop-out rates and a reduced sense of competence in one trial](e-learning-caregiver-mixed-outcomes-dropout.md) — related
-- [Families (couples analyzed as a whole) who received antenatal orientation interviews showed a statistically significant decrease in postnatal depression scores, while control families did not](orientation-interviews-significant-family-level-pnd-decrease.md) — related
+- Families (couples analyzed as a whole) who received antenatal orientation interviews showed a statistically significant decrease in postnatal depression scores, while control families did not — related
 - [Caregiver satisfaction with understAID was low, with 66.7% rating the application unacceptable overall](understaid-low-satisfaction-66-7-unacceptable.md) — possibly the same claim (merge candidate)
 - [understAID use produced no change in caregivers' sense of competence or caregiving satisfaction, plausibly because participants were experienced caregivers](understaid-no-change-competence-satisfaction.md) — related
 - [Technical acceptability of understAID was split overall and lowest among smartphone users](understaid-technical-ratings-device-dependent.md) — related

@@ -45,6 +45,6 @@ Authors' report of subscale-level results from the RCT (Multimedia Appendix 5). 
 
 
 ## Related Claims
-- [All Health Belief Model subscale scores increased significantly after the educational intervention (p=0.000)](bse-education-improved-health-belief-subscales.md) — related
-- [Both instructional programmes improved children's literacy performance from pre-test to post-test](both-programmes-improved-literacy-pre-post.md) — related
+- All Health Belief Model subscale scores increased significantly after the educational intervention (p=0.000) — related
+- Both instructional programmes improved children's literacy performance from pre-test to post-test — related
 - [An eHealth care experiential learning program significantly improves eHealth literacy among patients with type 2 diabetes, with effects persisting 3 months after the intervention](elt-ehealth-program-improves-ehealth-literacy.md) — a broader claim this one bears on

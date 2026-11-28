@@ -47,6 +47,6 @@ Qualitative analysis of open-ended evaluation responses from Buddies, who cited 
 ## Related Claims
 - [Buddies and Buddy Leaders evaluated the SBS scheme very positively, with all 28 survey respondents agreeing sessions were an effective way to learn in a non-threatening environment](sbs-evaluation-survey-overwhelmingly-positive.md) — related
 - [Students perceive the breakout space as more democratic than the teacher-owned lecture theatre, feeling freer to direct questions and take learning risks](breakout-space-democratic-ownership-agentic-tension.md) — related
-- [Buddy Leaders reported consolidation of their own learning, developing networks, and improved team and leadership skills as benefits of leading SBS groups](buddy-leaders-reported-consolidation-and-leadership-benefits.md) — related
-- [After implementation of the SBS scheme, course withdrawal rates in Human Body 1 dropped for both internal and external students](sbs-implementation-lowered-withdrawal-rates.md) — related
-- [At-risk first-year Bioscience students who participated in the Study Buddy Support scheme passed at a higher rate (72%) than at-risk students who did not participate (49%)](sbs-participants-higher-pass-rate-than-non-participants.md) — related
+- Buddy Leaders reported consolidation of their own learning, developing networks, and improved team and leadership skills as benefits of leading SBS groups — related
+- After implementation of the SBS scheme, course withdrawal rates in Human Body 1 dropped for both internal and external students — related
+- At-risk first-year Bioscience students who participated in the Study Buddy Support scheme passed at a higher rate (72%) than at-risk students who did not participate (49%) — related

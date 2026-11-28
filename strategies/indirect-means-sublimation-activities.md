@@ -17,7 +17,7 @@ sources:
 # Use indirect means—athletics, social affairs, literature, religion, and a lifework—to redirect the youth's instinctive energies alongside direct sex instruction.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 2 studies (1 review, 1 theoretical), `q1` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Beyond instruction in a narrow sense, the essay recommends filling the adolescent's life with absorbing activities and purposes. It lists "Interest and participation in athletics and social affairs, in literature, poetry, language, religion, and so on, the filling of the youth's mind with a lifework" as means that help, in the terms of Hall, Jones and Cabot, to long-circuit instinctive tendencies, sublimate desires, and transform vital energy. These indirect means supplement, not replace, direct instruction.
@@ -39,10 +39,6 @@ Beyond instruction in a narrow sense, the essay recommends filling the adolescen
 
 ## Claims
 
-- [Instruction in sexual matters is held by authorities to be the best and most powerful means of prevention, though not a cure-all, and the alternative to good instruction is bad instruction rather than silence.](../claims/sex-instruction-best-means-of-prevention.md) [+W]
-- [Imparting simple facts of sex is insufficient; instruction must be given in a vital, dynamic way by teachers who understand childhood and youth](../claims/facts-insufficient-vital-dynamic-sex-instruction.md) [+W]
-- [The instructor's personality and attitudes influence outcomes of sex instruction as much as the facts taught, so personal appeal should carry greater stress than information alone.](../claims/instructor-personality-as-important-as-facts.md) [+W]
-- [An indirect, gradual nature-study approach to sex instruction is superfluous and may arouse pupils' suspicions rather than disarm them](../claims/indirect-nature-study-approach-arouses-suspicion.md) [-W]
 
 ## Related Strategies
 

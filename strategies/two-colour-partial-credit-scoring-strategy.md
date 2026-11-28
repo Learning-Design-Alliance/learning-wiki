@@ -17,7 +17,7 @@ sources:
 # Colour-coded partial-credit scoring that keeps points in jeopardy during collaboration
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Scoring differentiates work by pen colour: full credit for correct answers in the individual-phase colour, half credit (or another decreased value) for correct answers amended in the collaborative colour, and half credit deducted when a correct individual answer is crossed out for an incorrect collaborative one. This makes the decision to amend an answer consequential, which the authors describe as brokering decision-making in a peer situation and keeping points in jeopardy for amended answers.
@@ -39,7 +39,6 @@ Scoring differentiates work by pen colour: full credit for correct answers in th
 
 ## Claims
 
-- [Grading answers required weighted partial credit because responses varied in degrees of rightness](../claims/weighted-partial-credit-grading.md) [+W]
 
 ## Related Strategies
 

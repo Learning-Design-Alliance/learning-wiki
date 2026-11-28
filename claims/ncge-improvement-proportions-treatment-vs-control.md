@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: richardson-2013
-    resource: "http://escholarship.org/uc/item/71g4x3cr"
-    title: "Richardson, Ronald; Brouillette, Liane. (2013). Historic and Ethnic Music Found to Increase Geographic Understanding: A Quasi-Experimental Study. Journal for Learning through the Arts, 9(1). http://escholarship.org/uc/item/71g4x3cr"
+    resource: "https://doi.org/10.21977/d99116259"
+    title: "Richardson, Ronald; Brouillette, Liane. (2013). Historic and Ethnic Music Found to Increase Geographic Understanding: A Quasi-Experimental Study. Journal for Learning through the Arts, 9(1). http://escholarship.org/uc/item/71g4x3cr [doi:10.21977/d99116259](https://doi.org/10.21977/d99116259)"
     author: Richardson, Ronald; Brouillette, Liane
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Richardson 2013
 
-Richardson, Ronald; Brouillette, Liane. (2013). Historic and Ethnic Music Found to Increase Geographic Understanding: A Quasi-Experimental Study. Journal for Learning through the Arts, 9(1). http://escholarship.org/uc/item/71g4x3cr
+Richardson, Ronald; Brouillette, Liane. (2013). Historic and Ethnic Music Found to Increase Geographic Understanding: A Quasi-Experimental Study. Journal for Learning through the Arts, 9(1). http://escholarship.org/uc/item/71g4x3cr [doi:10.21977/d99116259](https://doi.org/10.21977/d99116259)
 
 `q3 · i?` · `causal · r2`
 
@@ -46,4 +46,4 @@ Contingency-table analysis (Table 4) of baseline-to-follow-up NCGE change catego
 
 ## Related Claims
 - [Eighth-grade students taught with Mapping the Beat music workshops showed greater growth in geographic knowledge than control students (effect size=.854)](music-workshops-increase-geographic-knowledge.md) — related
-- [Cohort 1 cross-sectional effects in years 2 and 3 were mixed: significant without pretest control (ES = 0.36) but not significant with it (ES = 0.23, 0.24)](cct-cohort1-years2-3-mixed-effects.md) — related
+- Cohort 1 cross-sectional effects in years 2 and 3 were mixed: significant without pretest control (ES = 0.36) but not significant with it (ES = 0.23, 0.24) — related

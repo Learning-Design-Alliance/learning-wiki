@@ -46,6 +46,6 @@ Paired-sample t-test on the control group (n=31 completers), who attended normal
 
 ## Related Claims
 - [Traditional vocabulary teaching produced no statistically significant pretest-to-posttest gain in the control group](traditional-teaching-no-significant-vocabulary-gain.md) — related
-- [Skill-based teaching alone produced no statistically significant pre-to-post gain in reading comprehension in the control group](skill-based-teaching-no-significant-gain.md) — related
+- Skill-based teaching alone produced no statistically significant pre-to-post gain in reading comprehension in the control group — related
 - [The control group instructed through the traditional method showed no statistically significant improvement in writing from pre-test to post-test](traditional-method-no-significant-writing-gain.md) — related
 - [Explicit phonological awareness instruction significantly improved adult Saudi EFL learners' oral reading literacy from pretest to posttest](pa-instruction-improves-adult-arab-efl-literacy-prepost.md) — related

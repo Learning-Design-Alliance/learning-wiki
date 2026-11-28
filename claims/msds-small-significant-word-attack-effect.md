@@ -45,10 +45,10 @@ Randomized control field trial with 16 ABE programs randomly assigned at the pro
 
 
 ## Related Claims
-- [Struggling adult readers made significant reading gains across all instructional groups, but all improvements were associated with small effect sizes](adult-literacy-significant-gains-small-effect-sizes.md) — related
+- Struggling adult readers made significant reading gains across all instructional groups, but all improvements were associated with small effect sizes — related
 - [Learners in K-3 structured decoding curricula adapted for adults (comparison group) did not differ significantly from treatment or control groups on any reading measure](k3-adapted-curricula-no-differential-gains.md) — related
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
 - [Treatment effects on word recognition differed by native status: the curriculum was more effective for native than non-native adults, though subgroup impacts were not individually significant](treatment-native-status-interaction-word-recognition.md) — related
 - [Non-native English learners made significantly greater reading gains than native learners on 7 of 11 measures, while native learners gained more on vocabulary](non-native-learners-larger-reading-gains.md) — related
-- [Decoding (Word Attack) showed the strongest gain of the targeted skills, with a moderate effect size of d = .46 overall](word-attack-strongest-gain-d46.md) — related
-- [Only one between-group difference emerged: the Control/Comparison, Decoding and Fluency, and DCEF groups showed stronger word attack outcomes than the Extensive Reading group](word-attack-group-differences-er-weakest.md) — related
+- Decoding (Word Attack) showed the strongest gain of the targeted skills, with a moderate effect size of d = .46 overall — related
+- Only one between-group difference emerged: the Control/Comparison, Decoding and Fluency, and DCEF groups showed stronger word attack outcomes than the Extensive Reading group — related

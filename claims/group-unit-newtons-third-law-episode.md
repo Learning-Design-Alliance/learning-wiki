@@ -47,8 +47,8 @@ Qualitative case analysis of video from a tutorial session in which four student
 ## Related Claims
 - [Conflicting lines of reasoning among group members precipitate entry into the discussion frame](conflicting-reasoning-precipitates-discussion-frame.md) — related
 - [In a shadows-and-light tutorial episode, evidence supports the individual, not the group, as the unit of cognitive analysis](individual-unit-shadows-light-episode.md) — reports the opposite
-- [A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore](behavioral-bids-for-frame-change.md) — related
+- A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore — related
 - [Chaining instances cluster near transitions between worksheet and discussion frames](chaining-near-frame-transitions.md) — related
 - [Shifts from the blue to the green behavioral cluster correspond to shifts from completing the worksheet to discussing ideas](blue-green-shift-marks-framing-shift.md) — related
 - [A teaching assistant's arrival shifts group behavior to the red cluster, corresponding to framing the activity as listening to the TA](ta-arrival-shifts-framing-to-listening.md) — related
-- [The yellow behavioral cluster corresponds to a joking frame in which ambiguous tone protects students who venture risky ideas](yellow-cluster-joking-frame-protects-ideas.md) — related
+- The yellow behavioral cluster corresponds to a joking frame in which ambiguous tone protects students who venture risky ideas — related

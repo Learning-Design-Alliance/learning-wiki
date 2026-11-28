@@ -46,9 +46,9 @@ Quasi-experimental classroom study with a non-equivalent control group: 413 lear
 
 ## Related Claims
 - [Cooperative learning students significantly outperformed conventional-approach students in financial accounting achievement after a four-week treatment](cooperative-learning-improves-financial-accounting-achievement.md) — related
-- [Group learning produced significantly higher mathematics achievement than conventional teaching among rural grade-nine students after a 15-week intervention](group-learning-beats-conventional-math-rural-secondary.md) — related
+- Group learning produced significantly higher mathematics achievement than conventional teaching among rural grade-nine students after a 15-week intervention — related
 - [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](posttest-descriptive-means-cooperative-vs-control.md) — related
-- [Internet-based teaching of 8th-grade triangles via the Vitamin Program produced higher post-test achievement than conventional teaching](vitamin-internet-based-triangles-higher-posttest.md) — related
+- Internet-based teaching of 8th-grade triangles via the Vitamin Program produced higher post-test achievement than conventional teaching — related
 - [All three experimental approaches were equally effective for spelling achievement and significantly better than conventional instruction](three-approaches-equal-spelling-achievement.md) — related
-- [Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions](pbis-highest-adjusted-math-achievement.md) — related
-- [Paired sample t-test confirms significantly higher post-test scores for the experimental group](pbl-paired-t-test-significant.md) — related
+- Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions — related
+- Paired sample t-test confirms significantly higher post-test scores for the experimental group — related

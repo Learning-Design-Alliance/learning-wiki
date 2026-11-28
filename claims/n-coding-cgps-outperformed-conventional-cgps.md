@@ -68,5 +68,5 @@ Univariate ANOVAs for the nCodHi&Med vs nCodLo comparison: Exam p<0.001, FCI gai
 - [All CGPS (interactive engagement) groups significantly outperformed traditional instruction (p=0.0497), extending to weighted FCI gains](cgps-groups-outperformed-traditional-instruction.md) — related
 - [Learning gains increased with the level of n-coding across the four sections](greater-n-coding-greater-learning-gains.md) — a broader claim this one bears on
 - [Treatment condition had an overall multivariate effect on physics learning outcomes (MANOVA p=0.009)](manova-overall-treatment-effect-n-coding-study.md) — a broader claim this one bears on
-- [MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement](manova-group-learning-testtime-interaction-math.md) — related
+- MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement — related
 - [No significant difference in learning outcomes between the high and medium n-coding groups (MANOVA p=0.740)](no-difference-high-versus-medium-n-coding-groups.md) — related

@@ -54,11 +54,11 @@ The review reports that Maskarinec and Thompson (1976, Experiment 2) and Shaughn
 - [Preschoolers' recall of repeated items exceeds the maximum predicted by encoding variability theories assuming independent encodings](preschoolers-recall-exceeds-encoding-variability-prediction.md) — related
 - [With constant judgment standards, the same-different orienting task at repetitions did not affect the within-list lag effect, arguing against inattention and encoding-variability explanations](same-different-task-no-lag-interaction.md) — related
 - [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings does not alter this effect](spacing-effect-free-recall-dp-beats-mp.md) — related
-- [Unintentional learning of word associations occurs when items co-occur in the focus of attention](focus-of-attention-incidental-binding.md) — related
+- Unintentional learning of word associations occurs when items co-occur in the focus of attention — related
 - [A within-list lag effect appeared in almost every list, at retention intervals up to 7 days, when the orienting task allowed interitem associations, contrary to what a context-only retrieval account predicts for that condition](within-list-lag-persists-with-interitem-associations.md) — related
 - [Structured CAI with spaced practice and spaced review produced better recall and retention than unstructured CAI](structured-cai-spacing-improves-recall-and-retention.md) — a narrower finding that bears on this claim
 - [Chen et al. (2018): spaced practice superiority was associated with increased availability of working memory resources](chen-2018-spaced-superiority-associated-with-wm-recovery.md) — related
 - [Distributing drill repetitions in time gives better learning results than making many repetitions in succession](distributed-drill-repetitions-better-than-succession.md) — related
 - [Game accuracy increases across sessions only in the encoding phase of the word-object task, and encoding accuracy exceeds recognition accuracy](encoding-accuracy-exceeds-recognition-across-sessions.md) — related
-- [Differing presentations varying verbalization from low to high may be somewhat superior to repeating the same presentation](differing-presentations-low-to-high-verbalization.md) — related
+- Differing presentations varying verbalization from low to high may be somewhat superior to repeating the same presentation — related
 - [Meta-analysis of 829 conditions from 72 articles shows spaced repetitions increasingly exceed the independence baseline as lag grows](superadditivity-ubiquitous-meta-analysis.md) — related

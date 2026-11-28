@@ -67,11 +67,11 @@ Cochran's Q heterogeneity test on the pooled effect sizes. The variance "is larg
 - [Nearly all (97.33%) of the included studies show effect sizes in favor of MIT-based instruction over control-group instruction](mit-effect-direction-mostly-positive.md) — related
 - [Computer-based teaching has a large, positive, significant effect on students' academic success compared with traditional teaching methods in Turkish studies from 2006-2014](cbt-large-positive-effect-academic-success-turkey-meta-analysis.md) — related
 - [The 5E instructional model shows a large, significant pooled effect on academic achievement versus traditional teaching methods in Turkish studies (2008-2014)](5e-model-large-effect-academic-achievement.md) — related
-- [Computer-Assisted Mathematics Education has a large positive overall effect on academic achievement (ES = .8999) in Turkish experimental and quasi-experimental studies](came-large-positive-effect-academic-achievement.md) — related
+- Computer-Assisted Mathematics Education has a large positive overall effect on academic achievement (ES = .8999) in Turkish experimental and quasi-experimental studies — related
 - [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish experimental studies](learning-styles-instruction-large-pooled-achievement-effect.md) — related
 - [Context-based learning has a statistically significant positive overall effect on academic achievement (g=0.970) compared to traditional lecture-based instruction](cbl-positive-overall-effect-academic-achievement.md) — related
-- [The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156).](constructivist-approach-overall-effect-achievement.md) — related
+- The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156). — related
 - [Control groups taught with traditional methods in Turkish geometry and numbers theses show a large average pretest-posttest gain of about 0.83 standard deviations](traditional-methods-control-group-gain-083-sd.md) — related
 - [Effect of MIT-based instruction does not differ significantly between master's theses and doctoral dissertations](mit-effect-homogeneous-thesis-type.md) — related
-- [The article reports that prior Turkish studies found computer-aided and simulation-supported instruction more effective than traditional methods](prior-studies-computer-aided-instruction-more-effective.md) — related
-- [Brain-based learning has a large positive effect on academic achievement in science education in Turkey (ES = 1.382)](bbl-large-positive-effect-achievement-turkey.md) — related
+- The article reports that prior Turkish studies found computer-aided and simulation-supported instruction more effective than traditional methods — related
+- Brain-based learning has a large positive effect on academic achievement in science education in Turkey (ES = 1.382) — related

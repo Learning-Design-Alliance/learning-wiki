@@ -17,7 +17,7 @@ sources:
 # CREST: a schoolwide Positive Action-based social and character development program grounded in Cognitive Behavioral Theory and integrated with Belize's HFLE curriculum
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 CREST was a one-year comprehensive schoolwide social and character development program piloted in Belize City primary schools to decrease violence and assist students exposed to violence. It integrated the Positive Action curriculum with the existing Health and Family Life Education curriculum, "providing grounding in a theoretical framework (Cognitive Behavioral Therapy)" and a consistent organizational structure so children could self-reinforce positive behaviors. Positive Action is organized into six units (self-concept; positive actions for body and mind; managing yourself responsibly; treating others the way you like to be treated; telling yourself the truth; improving yourself continually), and the program includes curriculum, school infrastructure elements, and parent and community involvement activities.
@@ -39,8 +39,6 @@ CREST was a one-year comprehensive schoolwide social and character development p
 - reduced violence and negative youth behaviors
 
 ### Claims
-- [Crest Significant Engage Effect Standards 1 3](../claims/crest-significant-engage-effect-standards-1-3.md) [+M]
-- [Crest Multivariate Effect Standards 4 6](../claims/crest-multivariate-effect-standards-4-6.md) [+M]
 
 ## Related Designs
 - 

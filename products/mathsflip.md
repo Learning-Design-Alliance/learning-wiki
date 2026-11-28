@@ -13,7 +13,7 @@ generated:
 # MathsFlip
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 MathsFlip is an online mathematics learning environment built on Microsoft Office 365, comprising teacher-managed class sites and a topic-organised learning zone for primary pupils' learning inside and outside school.
@@ -25,8 +25,6 @@ MathsFlip is an online mathematics learning environment built on Microsoft Offic
 ### Claims
 
 - [Ongoing technical and pedagogical support plus ample mathematics resources were the two elements teachers identified as key to successful implementation](../claims/mathsflip-implementation-support-resources.md) [+W]
-- [The MathsFlip effect on KS2 maths for FSM-eligible pupils was slightly higher than for all pupils but not statistically significant](../claims/mathsflip-fsm-subgroup-effect.md) [+W]
-- [MathsFlip showed no statistically significant impact on KS2 maths achievement in a two-armed cluster RCT of 24 primary schools](../claims/mathsflip-no-significant-ks2-maths-impact.md) [-W]
 - [Lesson observations indicated MathsFlip was delivered well, with class behaviour reflecting key components of a flipped learning approach](../claims/mathsflip-fidelity-observations-hots.md) [+W]
 
 ## Related Products and Programmes

@@ -46,8 +46,8 @@ Authors' interpretation in the Discussion, not a tested result: the deliberately
 
 ## Related Claims
 - [The authors judge the one-month treatment duration insufficient for developing judge-rated L2 pronunciation, and impressionistic ratings a possible reason for the null fluency result](short-treatment-impressionistic-ratings-limit-pronunciation-gains.md) — related
-- [The null UK trial result contrasts with two US retrospective cohort studies, possibly due to shorter duration and lower intensity and to control groups already teaching foreign languages](fll-null-contrasts-us-cohort-studies-dose.md) — related
-- [The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks](mbsep-short-duration-interpretation.md) — related
+- The null UK trial result contrasts with two US retrospective cohort studies, possibly due to shorter duration and lower intensity and to control groups already teaching foreign languages — related
+- The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks — related
 - [Null results for Cognitive Tutors may reflect poor implementation rather than ineffectiveness, and policy-level experiments should be distinguished from effectiveness studies](null-results-may-reflect-poor-implementation.md) — related
 - [Learning deliberate reflection through example study plus learning-by-teaching did not improve general-practice residents' diagnostic accuracy on future cases diagnosed without reflection instructions](lbt-deliberate-reflection-no-accuracy-gain.md) — related
 - [Learning-by-teaching deliberate reflection did not increase residents' reflective reasoning (proportion of contradiction units) when diagnosing future cases](lbt-deliberate-reflection-no-contradiction-unit-gain.md) — related

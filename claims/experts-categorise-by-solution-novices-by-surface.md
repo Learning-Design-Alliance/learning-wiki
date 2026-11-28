@@ -117,7 +117,7 @@ Qualitative analysis of Study One, in which eight physics PhD students and eight
 
 - [Novices and experts differ in problem representation: novices segment the problem and use surface analogies, while experts apply general underlying principles](novices-segment-experts-generalize-problem-representation.md) — a broader claim this one bears on
 - [The report attributes to expert-novice comparisons that experts relate symptoms to inoperative system functions while novices focus on physically proximal components](expert-deep-versus-novice-surface-device-models.md) — related
-- [Experts work forwards from givens while novices work backwards via means-ends analysis](experts-work-forwards-novices-means-ends.md) — related
+- Experts work forwards from givens while novices work backwards via means-ends analysis — related
 - [Novices' categorization tendency shifted toward categorizing problems by principle rather than surface feature from pre-test to post-test after brief exposure to computer-constrained conceptual analysis, in one uncontrolled pre-post study](computer-constrained-conceptual-analysis-shifts-categorization.md) — a narrower finding that bears on this claim
 - [Structure-emphasizing example sets, using varied cover stories across problem types, lead students to categorize problems by structure rather than surface features](structure-emphasizing-cover-stories-categorization.md) — related
 - [Expert and novice card sorters are not distinguishable by the number of categories they create](expert-novice-category-number-ks-null.md) — related

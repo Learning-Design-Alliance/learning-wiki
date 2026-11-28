@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2024
 sources:
   - id: johansson-2024
-    resource: "https://github.com/ann1ejohansson/three-strikes"
-    title: "Johansson, A. M., Savi, A. O., van der Maas, H. L. J., & Hofman, A. D. (2024). Three Strikes and Who is Out? Individual Differences in Error-Induced Quitting. https://github.com/ann1ejohansson/three-strikes"
+    resource: "https://doi.org/10.31234/osf.io/6tduv"
+    title: "Johansson, A. M., Savi, A. O., van der Maas, H. L. J., & Hofman, A. D. (2024). Three Strikes and Who is Out? Individual Differences in Error-Induced Quitting. https://github.com/ann1ejohansson/three-strikes [doi:10.31234/osf.io/6tduv](https://doi.org/10.31234/osf.io/6tduv)"
     author: "Johansson, A. M., Savi, A. O., van der Maas, H. L. J., & Hofman, A. D."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Johansson 2024
 
-Johansson, A. M., Savi, A. O., van der Maas, H. L. J., & Hofman, A. D. (2024). Three Strikes and Who is Out? Individual Differences in Error-Induced Quitting. https://github.com/ann1ejohansson/three-strikes
+Johansson, A. M., Savi, A. O., van der Maas, H. L. J., & Hofman, A. D. (2024). Three Strikes and Who is Out? Individual Differences in Error-Induced Quitting. https://github.com/ann1ejohansson/three-strikes [doi:10.31234/osf.io/6tduv](https://doi.org/10.31234/osf.io/6tduv)
 
 `q2 · i?` · `associational · r2`
 

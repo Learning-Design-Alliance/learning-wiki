@@ -57,21 +57,21 @@ Quasi-experimental baseline check comparing the two intact classes on previous-s
 - Baseline equivalence across stimulation groups rules out prior memory-ability differences as an explanation for post-intervention effects — related
 - The three media conditions did not differ significantly in prior knowledge or previous grades, supporting baseline equivalence — related
 - Prior knowledge and ability levels controlled via semester evaluation score — related
-- [The three groups were equivalent on EPT pre-test scores before the intervention](equivalent-pretest-scores-three-electricity-groups.md) — related
-- [The experimental and control classes were statistically equivalent before the intervention on prior economics achievement](laps-study-class-equivalence-normality-homogeneity.md) — related
+- The three groups were equivalent on EPT pre-test scores before the intervention — related
+- The experimental and control classes were statistically equivalent before the intervention on prior economics achievement — related
 - [The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge](tuce-pretest-equivalence-controversy-lecture.md) — related
-- [The experimental and control groups did not differ significantly on the pre test](microsoft-mathematics-pretest-equivalence.md) — related
+- The experimental and control groups did not differ significantly on the pre test — related
 - [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
-- [Pretest analysis showed the control and treatment groups of 7th graders were parallel in previous algebra knowledge](pretest-parallel-groups-algebra-jamshoro.md) — related
-- [The two groups did not differ significantly on the pretest before instruction](ecme-pretest-no-difference.md) — related
-- [The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test](blended-vocabulary-pretest-equivalence.md) — related
+- Pretest analysis showed the control and treatment groups of 7th graders were parallel in previous algebra knowledge — related
+- The two groups did not differ significantly on the pretest before instruction — related
+- The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test — related
 - [The mock-test and conventional-instruction groups did not differ significantly on the pretest before the intervention](mock-test-groups-homogeneous-pretest.md) — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
-- [Experimental and control groups showed no significant pre-test difference before the intervention](cct-pretest-equivalence.md) — related
-- [Experimental and control groups did not differ significantly on the stoichiometry pre-test](stoichiometry-pretest-no-significant-group-difference.md) — related
-- [The treatment and control groups had equivalent vocabulary sizes at pre-test](equivalent-vocabulary-sizes-at-pretest.md) — related
+- Experimental and control groups showed no significant pre-test difference before the intervention — related
+- Experimental and control groups did not differ significantly on the stoichiometry pre-test — related
+- The treatment and control groups had equivalent vocabulary sizes at pre-test — related
 - [No pre-treatment differences in biofuels content knowledge existed between adaptive and innovative students before the treatment](pretest-equivalence-adaptive-innovative-groups.md) — related
-- [Prior knowledge does not significantly influence treatment-dependent learning achievement](prior-knowledge-no-treatment-influence.md) — related
+- Prior knowledge does not significantly influence treatment-dependent learning achievement — related
 - [The two groups were comparable in gender, age, and educational background before instruction](3d-visualization-pbl-groups-comparable-baseline.md) — related
 - [Prior AI tool use and end-of-semester course scores did not differ between groups, supporting attribution of the score difference to chatbot use](baseline-ai-use-and-course-scores-comparable.md) — related
 - [The intervention and control groups did not differ significantly in knowledge before the intervention](no-baseline-knowledge-difference-groups.md) — related

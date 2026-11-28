@@ -57,7 +57,7 @@ Focus group thematic analysis: students described stress from being made to sing
 - [Students perceive pleasure—positive emotions during learning and the active minimization of boredom and displeasure—as an element of fun in learning](pleasure-positive-emotion-fun-element.md) — related
 - [Positive classroom climate is associated with more frequent socially shared regulation of learning](positive-climate-promotes-shared-regulation.md) — related
 - [Creating a safe and supportive learning environment is crucial for clinical reasoning development](safe-learning-environment-clinical-reasoning.md) — related
-- [Students identified teacher teaching style as the top motivator and interest as the top reason for favorite subjects](teacher-style-top-motivator-survey.md) — related
+- Students identified teacher teaching style as the top motivator and interest as the top reason for favorite subjects — related
 - [Teachers perceived that making students feel stressed during simulations is nonbeneficial for developing nursing students' critical thinking, favouring exciting and fun learning opportunities.](stress-free-motivating-climate-ct-nursing-sbl.md) — related
 - [Facilitators invest significant effort in creating a safe learning environment, viewing stress and tension as hindrances to learning](facilitators-create-safe-learning-space.md) — related
 - [The authors conclude that a one-semester elective can form engineers who understand the origin of the current atmosphere, climate-related atmospheric processes, pollutant dispersion, and key concepts such as solar activity and climate change and variability](atmospheric-physics-semester-feasibility-claim.md) — related

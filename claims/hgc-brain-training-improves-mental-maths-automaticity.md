@@ -85,6 +85,6 @@ Pre-test equivalence check using independent samples t-test showed "no significa
 ## Related Claims
 - [Comparison classes that later received the HGC intervention showed greater improvement after using HGCs than during traditional instruction, replicating the initial finding](hgc-replication-crossover-classes.md) — a narrower finding that bears on this claim
 - [Brain games produce statistically significant cognitive performance gains in older adults, but gains are modest and do not detect improvements over control tasks or produce far transfer](brain-gains-modest-no-far-transfer.md) — related
-- [A 2×2 mixed ANOVA showed a significant time-by-group interaction in narrative writing scores favoring DS-integrated instruction over traditional writing instruction](ds-integrated-writing-instruction-interaction-advantage.md) — related
+- A 2×2 mixed ANOVA showed a significant time-by-group interaction in narrative writing scores favoring DS-integrated instruction over traditional writing instruction — related
 - [The HGC intervention group significantly outperformed the comparison group on each of the four Basic Number Facts sub-tests (addition, subtraction, multiplication, division)](hgc-gains-across-all-four-operations.md) — related
 - [Teacher pedagogical approach with HGCs appeared to have little influence on positive student perceptions and mental-maths improvements, though the teacher's role remained vital for strategy support](teacher-style-little-influence-hgc-outcomes.md) — related

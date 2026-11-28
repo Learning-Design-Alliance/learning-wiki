@@ -17,7 +17,7 @@ sources:
 # DynEd and Imagine Learning computer-assisted English learning software packages
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Two multimedia English-as-a-foreign-language software packages evaluated in Costa Rican primary schools. DynEd uses a "non-linear," blended approach presenting all material only in English (immersion), with worksheets, online teacher training, and placement and mastery tests; Imagine Learning uses a "linear" teaching approach and a "fade" approach explaining early vocabulary and concepts in Spanish, with no supplementary materials or teacher training. Project documentation reports average time spent per week of 67 minutes for DynEd and 127 minutes for Imagine Learning.
@@ -37,9 +37,6 @@ Two multimedia English-as-a-foreign-language software packages evaluated in Cost
 - English language proficiency in reading, writing, listening and comprehension
 
 ### Claims
-- [Dyned Significant Positive Effects Vs Control](../claims/dyned-significant-positive-effects-vs-control.md) [+M]
-- [Imagine Learning No Positive Effects](../claims/imagine-learning-no-positive-effects.md) [-M]
-- [Dyned Outperforms Imagine Learning](../claims/dyned-outperforms-imagine-learning.md) [+M]
 
 ## Related Designs
 - 

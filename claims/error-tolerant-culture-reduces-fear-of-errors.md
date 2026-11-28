@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: rach-2013
-    resource: "http://hdl.handle.net/10481/27879"
-    title: "Rach, S., Ufer, S., & Heinze, A. (2013). Learning from errors: effects of teachers’ training on students’ attitudes towards and their individual use of errors. PNA, 8(1), 21-30. http://hdl.handle.net/10481/27879"
+    resource: "https://doi.org/10.30827/pna.v8i1.6122"
+    title: "Rach, S., Ufer, S., & Heinze, A. (2013). Learning from errors: effects of teachers’ training on students’ attitudes towards and their individual use of errors. PNA, 8(1), 21-30. http://hdl.handle.net/10481/27879 [doi:10.30827/pna.v8i1.6122](https://doi.org/10.30827/pna.v8i1.6122)"
     author: "Rach, S., Ufer, S., & Heinze, A."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Rach 2013
 
-Rach, S., Ufer, S., & Heinze, A. (2013). Learning from errors: effects of teachers’ training on students’ attitudes towards and their individual use of errors. PNA, 8(1), 21-30. http://hdl.handle.net/10481/27879
+Rach, S., Ufer, S., & Heinze, A. (2013). Learning from errors: effects of teachers’ training on students’ attitudes towards and their individual use of errors. PNA, 8(1), 21-30. http://hdl.handle.net/10481/27879 [doi:10.30827/pna.v8i1.6122](https://doi.org/10.30827/pna.v8i1.6122)
 
 `q2 · i?` · `causal · r2`
 
@@ -47,5 +47,5 @@ ANCOVA on the no-fear-of-errors scale in the same quasi-experimental pre-post st
 ## Related Claims
 - [Adding error-analysis strategy instruction to error-tolerant culture training yields no additional benefit over culture training alone](no-differential-benefit-strategy-instruction.md) — related
 - [Error-tolerant culture training with additional error-analysis strategy instruction does not change students' individual use of errors or perceived cognitive teacher support](no-effect-individual-use-of-errors-cognitive-support.md) — related
-- [Homework solutions showed experimental students using multiple strategies correctly while control students made additive errors](homework-solutions-show-strategy-and-error-differences.md) — related
-- [Strategy teaching increased students' use of problem-solving strategies and reduced error types in ratio problems](strategy-teaching-increases-strategy-use-reduces-errors.md) — related
+- Homework solutions showed experimental students using multiple strategies correctly while control students made additive errors — related
+- Strategy teaching increased students' use of problem-solving strategies and reduced error types in ratio problems — related

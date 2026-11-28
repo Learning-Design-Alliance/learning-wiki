@@ -17,7 +17,7 @@ sources:
 # Design and teaching recommendations for CAMI-based music appreciation instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 From the experiment's outcomes the authors recommend: keep "Concise Words on a Single Page Making Key Points Easy to Present" because too much text made pages hard to learn from; enhance software-student interaction with immediate feedback and pre-class/after-class access via CD or Internet; add melody explanation and instrumental ensembles; use animations to demonstrate the principle of sound production; adopt a diversified teaching pattern; and have teachers interact with students rather than act as a voiceover.
@@ -39,8 +39,6 @@ From the experiment's outcomes the authors recommend: keep "Concise Words on a S
 
 ## Claims
 
-- [SEM shows software interface and content design positively and directly influence learning attitude and self-awareness learning results, and learning attitude influences results](../claims/sem-interface-design-attitude-self-awareness.md) [+W]
-- [CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course](../claims/cami-superior-traditional-narrative-chinese-instruments.md) [+M]
 
 ## Related Strategies
 

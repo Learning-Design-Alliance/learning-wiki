@@ -17,7 +17,7 @@ sources:
 # Adopt Jigsaw in science teaching and train science teachers in its effective use
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Based on the study's findings, the author recommends "Adopting a teaching method by using (Jigsaw) in t eaching science due to its effect on the acquisitio n of scientific concepts" and "holding training courses for the science teachers  on the effective and proper use of the Jigsaw stra tegyon teaching science". The recommendation extends to further research on Jigsaw in other subjects such as social studies and Arabic, including studying students' attitudes.
@@ -39,7 +39,6 @@ Based on the study's findings, the author recommends "Adopting a teaching method
 ## Claims
 
 - [Fourth graders taught science with the Jigsaw strategy acquired more scientific concepts than peers taught the traditional way](../claims/jigsaw-improves-scientific-concept-acquisition-fourth-grade.md) [+W]
-- [The effect of Jigsaw teaching on scientific concept acquisition did not differ by student gender](../claims/jigsaw-concept-acquisition-no-gender-difference.md) [~W]
 
 ## Related Strategies
 

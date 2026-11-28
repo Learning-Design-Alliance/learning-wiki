@@ -49,8 +49,8 @@ Experimental contrast on ASSIST student outcomes from the RCT (N = 158 teachers)
 ## Related Claims
 - [Coached teachers were observed to use significantly more proactive behavior management and greater anticipation of and responsiveness to student problems than comparison teachers](coaching-improves-observed-proactive-management.md) — related
 - [TAPP improves school-related behavioral problems per teacher ratings in the rural trial (effect size = +0.45)](tapp-rural-trial-behavior-problems-improvement.md) — related
-- [SSS participation prevented a rise in disruptive behavior over the school year that was observed in control students](sss-prevented-rise-in-disruptive-behavior.md) — related
-- [SSS participation increased growth in cooperation in classroom interactions](sss-increased-cooperation-growth-fifth-grade.md) — related
+- SSS participation prevented a rise in disruptive behavior over the school year that was observed in control students — related
+- SSS participation increased growth in cooperation in classroom interactions — related
 - [CBC significantly improves directly observed classroom behaviors, including on-task, off-task, appropriate social behaviors, and motor movements, in rural classrooms](cbc-improves-observed-classroom-behaviors-rural.md) — related
 - [Disruptive student behavior is associated with less academic engaged time and lower achievement](disruptive-behavior-lowers-engagement-and-achievement.md) — a broader claim this one bears on
 - [More teacher time using A2i software is associated with less classroom time in disruption and discipline events](a2i-use-fewer-disruptions.md) — related

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: sirpa-kärkkäinen-2014
-    resource: "https://eric.ed.gov/?id=EJ1129505"
-    title: "Sirpa Kärkkäinen, Jari Kukkonen and Tuula Keinonen. (2014). Scaffolding in a Medicine Education Intervention for Student Teachers Based on the PROFILES Three Stage Model. ceps Journal, Vol. 4, No. 1. https://eric.ed.gov/?id=EJ1129505"
+    resource: "https://doi.org/10.26529/cepsj.215"
+    title: "Sirpa Kärkkäinen, Jari Kukkonen and Tuula Keinonen. (2014). Scaffolding in a Medicine Education Intervention for Student Teachers Based on the PROFILES Three Stage Model. ceps Journal, Vol. 4, No. 1. https://eric.ed.gov/?id=EJ1129505 [doi:10.26529/cepsj.215](https://doi.org/10.26529/cepsj.215)"
     author: Sirpa Kärkkäinen, Jari Kukkonen and Tuula Keinonen
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Sirpa Kärkkäinen 2014
 
-Sirpa Kärkkäinen, Jari Kukkonen and Tuula Keinonen. (2014). Scaffolding in a Medicine Education Intervention for Student Teachers Based on the PROFILES Three Stage Model. ceps Journal, Vol. 4, No. 1. https://eric.ed.gov/?id=EJ1129505
+Sirpa Kärkkäinen, Jari Kukkonen and Tuula Keinonen. (2014). Scaffolding in a Medicine Education Intervention for Student Teachers Based on the PROFILES Three Stage Model. ceps Journal, Vol. 4, No. 1. https://eric.ed.gov/?id=EJ1129505 [doi:10.26529/cepsj.215](https://doi.org/10.26529/cepsj.215)
 
 `q2 · i?` · `causal · r1`
 

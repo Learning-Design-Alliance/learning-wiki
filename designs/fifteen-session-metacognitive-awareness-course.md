@@ -17,7 +17,7 @@ sources:
 # Fifteen-session topic-based metacognitive awareness listening and speaking course
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The treatment was a fifteen-week topic-based listening and speaking course "based on Cotterall's (2000) principles of autonomous learning". Six metacognitive strategies drawn from Oxford (1990) were taught at three levels: centering learning (overviewing, focusing attention), arranging and planning learning (identifying task purpose and planning), and evaluating learning (self-editing, self-evaluation). Tasks were linked to the recognition-to-production (PPP) model from Communicative Language Teaching and practiced under the study's three planning conditions.
@@ -40,7 +40,6 @@ The treatment was a fifteen-week topic-based listening and speaking course "base
 - strategic self-planning of speech
 
 ### Claims
-- [Metacognitive Awareness Improves Repair Fluency](../claims/metacognitive-awareness-improves-repair-fluency.md) [+M]
 
 ## Related Designs
 - 

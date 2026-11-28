@@ -13,7 +13,7 @@ generated:
 # Global Integrated Scenario-Based Assessment (GISA)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 GISA is a 45-minute scenario-based Internet assessment developed by ETS researchers to measure middle-school students’ ability to integrate information across multiple text sources.
@@ -24,7 +24,6 @@ GISA is a 45-minute scenario-based Internet assessment developed by ETS research
 
 ### Claims
 
-- [The GISA shows moderately strong convergent validity with the six RISE subtests (r = .71 to .77)](../claims/gisa-convergent-validity-rise-subtests.md) [+W]
 
 ## Related Products and Programmes
 

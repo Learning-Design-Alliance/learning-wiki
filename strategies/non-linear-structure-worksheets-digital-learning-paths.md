@@ -17,7 +17,7 @@ sources:
 # Structure digital learning material non-linearly and add worksheets to force active thinking and written scientific explanations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends structuring the learning material in another way than the linear trajectory used in their tablet learning path, suggesting that more structure in the learning material, and even an extra worksheet on paper, might have forced students to think more actively and to express scientific explanations. Students in the study followed one linear trajectory throughout the lesson and did not take notes.
@@ -39,11 +39,6 @@ The article recommends structuring the learning material in another way than the
 
 ## Claims
 
-- [The cloud formation experiment strengthened the misconception that clouds always arise above a water surface in the experiment and tablet conditions](../claims/experiment-strengthens-water-surface-misconception.md) [+W]
-- [Misconceptions about cloud and wind formation remain robust after instruction in all three conditions](../claims/misconceptions-remain-robust-after-instruction.md) [+W]
-- [Students found the tablet PC lesson difficult to attend to and doubted they would remember its content, while rating it as innovative](../claims/student-perceptions-tablet-attention-difficulty.md) [+W]
-- [Learning gains in the tablet PC condition are significantly lower than in the traditional and experiment-based conditions on posttest gain scores](../claims/tablet-pc-gains-lower-than-other-formats.md) [+W]
-- [The tablet PC condition's disadvantage relative to the traditional lecture persists at retention test, but its difference from the experiment condition disappears](../claims/tablet-retention-disadvantage-persists-vs-traditional.md) [+W]
 
 ## Related Strategies
 - 

@@ -47,6 +47,6 @@ This is the author's discussion-section reflection on their chosen methodologies
 ## Related Claims
 - [Peer discussion and poster activities prompted students to articulate and revise their ideas, with metaconceptual awareness and evaluation observed](peer-discussion-revision-metaconceptual-awareness.md) — related
 - [Promoting higher-order thinking through questions requiring analysis, explanation, and idea development is among the practices most consistently related to student growth](higher-order-thinking-questions-related-to-growth.md) — a broader claim this one bears on
-- [Qualitative data indicated the Razalas' Method of grouping developed self-confidence, encouraged effective communication and facilitated exchange of ideas toward a common goal](razalas-grouping-qualitative-benefits.md) — related
+- Qualitative data indicated the Razalas' Method of grouping developed self-confidence, encouraged effective communication and facilitated exchange of ideas toward a common goal — related
 - [After metaconceptual activities, participants differentiated the republic as a form of government from democracy as its method of implementation](post-teaching-republic-democracy-differentiation.md) — related
 - [Gestures can reveal the content and source of student physics ideas, including ideas generated before they are articulated verbally](gestures-reveal-content-and-source-of-student-ideas.md) — related

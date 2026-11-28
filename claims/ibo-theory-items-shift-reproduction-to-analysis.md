@@ -87,4 +87,4 @@ Knowledge-type coding of IBO items shows reproduction drew on conceptual knowled
 - [IBO theoretical items increasingly addressed authentic pieces of life science research (6% in 1993 to 48% in 2017), while relevance to students' everyday life-worlds remained low](ibo-authentic-research-contexts-increase.md) — related
 - [IBO exam content shifted toward genetics and molecular-level processes, with significantly rising emphasis on the core ideas Regulation and Information and Communication](ibo-content-shift-genetics-regulation.md) — related
 - [IBO practical exams emphasized higher-order cognitive processes more than theory exams, with two-thirds of practical items requiring analyze, evaluate, or create and three-fourths encompassing procedural knowledge](ibo-practicals-higher-order-emphasis.md) — related
-- [Important intellectual differences among people are not found on the sensory, perceptual, or purely reproductive level](intellectual-differences-not-sensory-perceptual-level.md) — related
+- Important intellectual differences among people are not found on the sensory, perceptual, or purely reproductive level — related

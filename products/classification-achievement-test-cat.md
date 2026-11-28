@@ -13,7 +13,7 @@ generated:
 # Classification Achievement Test (CAT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-administered achievement test measuring secondary students' knowledge of organism classification, used for pretest and posttest assessment.
@@ -22,7 +22,6 @@ A researcher-administered achievement test measuring secondary students' knowled
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Project based learning improves academic achievement in classification of organisms compared with conventional instruction](../claims/pbl-improves-achievement-classification-organisms.md) [+M]
 
 ## Related Products and Programmes
 -

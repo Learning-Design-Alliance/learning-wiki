@@ -46,6 +46,6 @@ Meta-regression of 890 QWK observations across a systematic review of LLM short-
 
 
 ## Related Claims
-- [Human-perceived item difficulty (human-human QWK) does not reliably predict LLM scoring difficulty on the same items](human-difficulty-does-not-predict-llm-difficulty.md) — related
+- Human-perceived item difficulty (human-human QWK) does not reliably predict LLM scoring difficulty on the same items — related
 - [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](llm-grading-mixed-against-human-raters.md) — related
 - [Course Context Raised an LLM Grader's Agreement on Terse Answers and Lowered It on Long Ones](course-context-helps-sparse-items-and-dilutes-rich-ones.md) — related

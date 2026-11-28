@@ -45,5 +45,5 @@ An editorial statement in the Journal of Educational Psychology summarizing obje
 
 
 ## Related Claims
-- [The editorial asserts that competition is particularly valuable in developing the capacities of pupils of more than average ability](competition-powerful-incentive-advanced-pupils.md) — related
-- [The editorial argues that a school system cannot be successfully conducted without some sort of unification and standardization](school-system-needs-unification-standardization.md) — related
+- The editorial asserts that competition is particularly valuable in developing the capacities of pupils of more than average ability — related
+- The editorial argues that a school system cannot be successfully conducted without some sort of unification and standardization — related

@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 2014
 sources:
   - id: stephanie-simmons-zuilkowski-benjamin-piper-2014
-    resource: "https://eric.ed.gov/?id=ED562806"
-    title: "Stephanie Simmons Zuilkowski & Benjamin Piper. (2014). Improving Reading Outcomes in Kenya: First-Year Effects of the PRIMR Initiative. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562806"
+    resource: "https://doi.org/10.1016/j.ijedudev.2014.02.006"
+    title: "Stephanie Simmons Zuilkowski & Benjamin Piper. (2014). Improving Reading Outcomes in Kenya: First-Year Effects of the PRIMR Initiative. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562806 [doi:10.1016/j.ijedudev.2014.02.006](https://doi.org/10.1016/j.ijedudev.2014.02.006)"
     author: "Stephanie Simmons Zuilkowski & Benjamin Piper"
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Stephanie Simmons Zuilkowski & Benjamin Piper 2014
 
-Stephanie Simmons Zuilkowski & Benjamin Piper. (2014). Improving Reading Outcomes in Kenya: First-Year Effects of the PRIMR Initiative. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562806
+Stephanie Simmons Zuilkowski & Benjamin Piper. (2014). Improving Reading Outcomes in Kenya: First-Year Effects of the PRIMR Initiative. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562806 [doi:10.1016/j.ijedudev.2014.02.006](https://doi.org/10.1016/j.ijedudev.2014.02.006)
 
 `q3 · i?` · `causal · r2`
 
@@ -64,7 +64,7 @@ Table 1 DID comprehension estimates by grade and school type, copied from the pr
 
 
 ## Related Claims
-- [The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type.](primr-positive-impact-kenya-literacy.md) — a broader claim this one bears on
-- [Previous non-longitudinal analyses of the PRIMR dataset reported statistically significant impacts on English and Kiswahili outcomes, with impacts ranging from .3 to .5 standard deviations.](primr-prior-impacts-point-three-to-point-five-sd.md) — related
+- The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type. — a broader claim this one bears on
+- Previous non-longitudinal analyses of the PRIMR dataset reported statistically significant impacts on English and Kiswahili outcomes, with impacts ranging from .3 to .5 standard deviations. — related
 - [One year of PRIMR produced statistically significant gains in oral reading fluency in grade 1 formal and nonformal schools and grade 2 nonformal schools, in both English and Kiswahili, but not in grade 2 formal schools](primr-oral-reading-fluency-first-year-gains.md) — related
 - [Kenya's Tusome program sharply reduced grade 2 nonreaders in English and Kiswahili, with targeted-skill effect sizes of 0.4 to 2.57 SD](tusome-nonreader-reduction-effect-sizes.md) — related

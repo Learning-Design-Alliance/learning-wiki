@@ -17,7 +17,7 @@ sources:
 # Implement successive relearning regularly in university courses using digital delivery
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends regular classroom implementation, stating that "successive relearning is a valuable addition to any university course and is easy to implement using digital resources." In the study, students received email links to weekly online practice consisting of fill-in-the-blank questions with corrective feedback, mastery and dropout, in three sessions per week separated by two days.
@@ -46,11 +46,6 @@ The article recommends regular classroom implementation, stating that "successiv
 
 ## Claims
 
-- [Individual differences were not associated with the retention benefit of relearning over restudying](../claims/individual-differences-null-relearning-retention-benefit.md) [+W]
-- [Aggregate judgments of learning shift from lower under relearning to higher under relearning across the three sessions](../claims/relearning-ajol-reversal-across-sessions.md) [+W]
-- [Anxious affect and self-rated mastery start worse for relearning but reverse in favour of relearning by the third session](../claims/relearning-anxiety-mastery-reversal.md) [+W]
-- [Self-rated attentional control improves for relearning relative to restudying from the second session onward](../claims/relearning-attentional-control-gains.md) [+W]
-- [First-pass recall accuracy rises while trials-to-criterion and exposure duration fall across the three weekly relearning sessions](../claims/relearning-session-gains-recall-trials-exposure.md) [+W]
 
 ## Related Strategies
 - 

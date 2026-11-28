@@ -17,7 +17,7 @@ sources:
 # Differentiated swimming-training program pattern: specialization-specific exercise sets with assistive equipment, per-group plans and varied exercise dosage
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A lesson-level instructional pattern in which swimming instruction is differentiated by students' long-term sport specialization and initial ability. Distinctive features include "The use of fins, 'a net', auxiliary belts, partner employment assistance" for developing swimming equipment skills, increased practice volume through fins, specialization-specific foot and hand exercises, high-density lessons with optimal rest pauses, and a separate plan of educational material for each group with differing exercise volume, intensity, rest intervals and repetitions.
@@ -38,9 +38,6 @@ A lesson-level instructional pattern in which swimming instruction is differenti
 - mastering swimming techniques (front crawl, back crawl, breaststroke) and navigation methods
 
 ### Claims
-- [Differentiated Swimming Exercises Complex Coordination Gains](../claims/differentiated-swimming-exercises-complex-coordination-gains.md) [+M]
-- [Cyclic Sports Front Crawl Technique Gains](../claims/cyclic-sports-front-crawl-technique-gains.md) [+M]
-- [Differentiated Gains Breaststroke Back Crawl Specializations](../claims/differentiated-gains-breaststroke-back-crawl-specializations.md) [+M]
 
 ## Related Designs
 - 

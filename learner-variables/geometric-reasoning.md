@@ -13,7 +13,7 @@ generated:
 # Geometric Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 61 claims (43 show a difference, 10 mixed, 8 no difference) · 41 studies (24 causal, 6 qualitative, 3 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 5 of 41 report an effect size · 61 claims rest on one study
+> **Evidence** · 51 claims (36 show a difference, 9 mixed, 6 no difference) · 35 studies (18 causal, 6 qualitative, 3 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 3 of 35 report an effect size · 51 claims rest on one study
 
 ## Description
 Geometric reasoning is the abstract thinking used to define shapes, analyse their properties and relationships, and argue about them; in the secondary grades it extends to formalising those arguments as written proofs. The Learner Variability Navigator notes that geometric knowledge gives concrete representations and models for abstract mathematical ideas, which can serve as an entry point to higher-order mathematical thinking. It is assessed with short geometry tasks that ask learners to explain their reasoning in writing or diagrams, which also reveal misconceptions, and with the geometry subtests of diagnostic batteries.
@@ -62,12 +62,12 @@ LVN follows it from grade 3 to grade 10. It is distinct from, but draws on, [spa
 - [Early introduction of a scientific video appeared to constrain students' representations, which they applied without adjusting for new contexts](../claims/early-scientific-video-constrained-representations.md) [+W] — instruction changes it
 - [In the motion capture game The Hidden Village, pose creation spurred gesturally embodied argumentation expressed more in gesture than in precise mathematical speech](../claims/thv-gesturally-embodied-argumentation.md) [+M] — instruction changes it
 - [Relational-understanding technologies show the most divergent effects (.09 to 1.02), moderated by grade level, duration, and mathematics subject matter](../claims/relational-technology-divergent-effects-subject-matter.md) [~M] — instruction changes it
-- [Year 4 pupils taught two-dimensional shape properties with Logo outperformed a traditionally taught control group on the post-test](../claims/logo-posttest-outperformed-control-2d-shapes.md) [+M] — instruction changes it
+- Year 4 pupils taught two-dimensional shape properties with Logo outperformed a traditionally taught control group on the post-test [+M] — instruction changes it
 - [Students taught with MEAC produced work showing understanding of line and angle concepts, including manipulating figures to determine angles](../claims/meac-student-work-line-angle-understanding.md) [+W] — instruction changes it
 - [Media scaffolding helped students investigate geometry properties, form mental concrete shapes, and complete geometry tasks](../claims/media-scaffolding-three-helps-geometry.md) [+W] — instruction changes it
 - [Media scaffolding increases fifth-grade students' understanding of geometry concepts more effectively than no media scaffolding](../claims/media-scaffolding-effective-geometry-concepts.md) [+W] — instruction changes it
-- [The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test](../claims/tablet-etextbook-outperformed-traditional-posttest.md) [+M] — instruction changes it
-- [Both ITS and traditionally instructed groups improved significantly from pre-test to post-test](../claims/both-groups-pre-post-gains.md) [+M] — instruction changes it
+- The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test [+M] — instruction changes it
+- Both ITS and traditionally instructed groups improved significantly from pre-test to post-test [+M] — instruction changes it
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](../claims/media-experiment-beat-control-geometry-achievement.md) [+M] — instruction changes it
 - [Students' basic geometry skills on curved-solid objects improved after learning with the media](../claims/before-after-basic-geometry-skills-improved.md) [+M] — instruction changes it
 - [Most entering pre-service teachers in the sample were at van Hiele Levels 0–2, and none attained Level 5 before or after instruction](../claims/ghanaian-pts-low-van-hiele-levels-no-level-5.md) [-M] — instruction changes it
@@ -75,14 +75,14 @@ LVN follows it from grade 3 to grade 10. It is distinct from, but draws on, [spa
 - [Pre-service teachers taught with van Hiele Phase-based Instruction attained significantly higher van Hiele levels of geometric thinking than those taught with conventional instruction](../claims/vhpi-higher-geometric-thinking-levels-than-conventional.md) [+M] — instruction changes it
 - [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](../claims/structured-inquiry-higher-geometry-concept-understanding.md) [+M] — instruction changes it
 - [Experimental-class students showed higher diagrammatic representation gains than control-class students after using the Android media](../claims/diagrammatic-gain-higher-experimental-class.md) [+M] — instruction changes it
-- [First-year architecture and civil construction students taught isometric transformations with interactive multimedia lessons scored significantly higher than traditionally taught peers](../claims/multimedia-lessons-higher-isometric-transformations-scores.md) [+M] — instruction changes it
-- [The multimedia advantage was concentrated on tasks demanding visual and spatial comprehension, while scores on definitional tasks were similar between groups](../claims/multimedia-advantage-concentrated-visual-spatial-tasks.md) [~M] — instruction changes it
+- First-year architecture and civil construction students taught isometric transformations with interactive multimedia lessons scored significantly higher than traditionally taught peers [+M] — instruction changes it
+- The multimedia advantage was concentrated on tasks demanding visual and spatial comprehension, while scores on definitional tasks were similar between groups [~M] — instruction changes it
 - [Origami instruction yields statistically significant posttest gains in geometric knowledge for teaching shape and space relative to conventional instruction](../claims/origami-geometric-knowledge-significant-gain.md) [+M] — instruction changes it
-- [Post-test performance differed sharply between groups, with the experimental group scoring 80% and the control group 20%](../claims/posttest-80-versus-20-percent-groups.md) [+M] — instruction changes it
-- [Post-test van Hiele levels did not differ significantly between the Geometer's Sketchpad group and the traditional instruction group on any angle concept](../claims/no-posttest-difference-gsp-versus-traditional.md) [-M] — instruction changes it
-- [Students' ICT literacy showed no significant correlation with their van Hiele level of geometric thinking after Geometer's Sketchpad instruction](../claims/no-correlation-ict-literacy-van-hiele.md) [-M] — instruction changes it
-- [Traditional chalk-and-talk instruction also produced significant pre-to-post gains in van Hiele level of geometric thinking on all three angle concepts](../claims/traditional-instruction-also-improves-van-hiele-levels.md) [+M] — instruction changes it
-- [Within the experimental group, van Hiele levels differed significantly across the three posttests, increasing from right to acute to obtuse angle tests](../claims/repeated-measures-increase-across-posttests-gsp.md) [+M] — instruction changes it
+- Post-test performance differed sharply between groups, with the experimental group scoring 80% and the control group 20% [+M] — instruction changes it
+- Post-test van Hiele levels did not differ significantly between the Geometer's Sketchpad group and the traditional instruction group on any angle concept [-M] — instruction changes it
+- Students' ICT literacy showed no significant correlation with their van Hiele level of geometric thinking after Geometer's Sketchpad instruction [-M] — instruction changes it
+- Traditional chalk-and-talk instruction also produced significant pre-to-post gains in van Hiele level of geometric thinking on all three angle concepts [+M] — instruction changes it
+- Within the experimental group, van Hiele levels differed significantly across the three posttests, increasing from right to acute to obtuse angle tests [+M] — instruction changes it
 - [Experimental class showed a larger gain on the state standardized geometry assessment than the control class](../claims/state-assessment-gain-experimental-larger.md) [+M] — instruction changes it
 - [No significant difference between scaffolding and control classes on the teacher-made geometry unit test](../claims/no-unit-test-difference-scaffolding.md) [-M] — instruction changes it
 - [Approximately two-fifths of the children had difficulty differentiating the general concept of area from measuring area, despite good memorization of the area formula.](../claims/two-fifths-difficulty-differentiating-area-claim.md) [~M] — learners who differ on it differ in outcomes

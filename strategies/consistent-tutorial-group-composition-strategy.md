@@ -17,7 +17,7 @@ sources:
 # Keep tutorial group membership consistent across rotations to enable continuous group development
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A concrete organizational strategy: tutorial group members go through various clinical rotations on a weekly basis but remain within their group for at least one semester. "This concept was chosen for group dynamic reasons in order to enable the group's continuous development process within a familiar constellation." The consistency of the group was classified as a major target in consultation with student representatives, since grouping by clinical rotation would imply weekly change of group members.
@@ -40,7 +40,6 @@ A concrete organizational strategy: tutorial group members go through various cl
 
 ## Claims
 
-- [Field notes documented implementation difficulties: initial group membership, mother-tongue use, and group-composition complaints](../claims/web2-implementation-difficulties-field-notes.md) [~W]
 
 ## Related Strategies
 

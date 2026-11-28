@@ -31,7 +31,7 @@ sources:
 # Chicago Annenberg Challenge
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 12 claims (6 for, 3 mixed, 3 against) · 5 studies (3 qualitative, 2 associational), `q2` · 0 of 5 report an effect size · 12 claims rest on one study
+> **Evidence** · 11 claims (6 for, 3 mixed, 2 against) · 4 studies (3 qualitative, 1 associational), `q2` · 0 of 4 report an effect size · 11 claims rest on one study
 
 ## Description
 A school-improvement initiative that organized schools into networks supported by external partner organizations and was run by the Chicago Annenberg Challenge.
@@ -49,7 +49,6 @@ A school-improvement initiative that organized schools into networks supported b
 - [Most Annenberg partners found the Challenge's twice-yearly written reporting requirements burdensome and detrimental to their work with schools](../claims/annenberg-reporting-requirements-onerous.md) [-W]
 - [Many Annenberg schools had weak human and social resources, including low trust among teachers, limiting their capacity for school development](../claims/annenberg-schools-weak-capacity-low-trust.md) [~W]
 - [High-stakes testing pushed some Chicago schools toward test preparation and away from partners' long-term instructional improvement efforts](../claims/high-stakes-testing-crowded-out-partner-efforts.md) [-W]
-- [Initial improvements in Annenberg schools' organizational capacity by 1999 largely disappeared by 2001, leaving little net change](../claims/annenberg-capacity-gains-eroded-by-2001.md) [-W]
 - [Principals in implementation networks reported moderate school improvement from working with external partners and other network schools, attributed largely to teacher collaboration](../claims/network-participation-moderate-school-improvement.md) [+M]
 - [Most principals in implementation networks reported moderate reductions in school-community isolation as a result of network participation](../claims/networks-reduce-school-community-isolation.md) [+M]
 - [External partners played the central role in forming and running implementation networks, with most principal interaction directed at partners rather than other schools](../claims/external-partners-central-to-network-function.md) [+W]
@@ -103,7 +102,6 @@ The Chicago Annenberg Challenge organized school improvement around networks of 
 - [Most Annenberg partners found the Challenge's twice-yearly written reporting requirements burdensome and detrimental to their work with schools](../claims/annenberg-reporting-requirements-onerous.md) [-W]
 - [Many Annenberg schools had weak human and social resources, including low trust among teachers, limiting their capacity for school development](../claims/annenberg-schools-weak-capacity-low-trust.md) [~W]
 - [High-stakes testing pushed some Chicago schools toward test preparation and away from partners' long-term instructional improvement efforts](../claims/high-stakes-testing-crowded-out-partner-efforts.md) [-W]
-- [Initial improvements in Annenberg schools' organizational capacity by 1999 largely disappeared by 2001, leaving little net change](../claims/annenberg-capacity-gains-eroded-by-2001.md) [-W]
 
 ## Related Theories
 - 

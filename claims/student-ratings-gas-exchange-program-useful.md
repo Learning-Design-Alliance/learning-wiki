@@ -48,7 +48,7 @@ Anonymous postcourse survey of the intervention class with a 34.7% response rate
 - [Adding an interactive computer-based gas exchange program and small-group exercise was followed by improved exam scores on both gas exchange and non–gas exchange questions (P < 0.001 each)](gas-exchange-program-scores-improved-both-question-types.md) — related
 - [Most teachers participate in informal professional development activities, which generate more satisfaction than formal in-service days](informal-pd-more-satisfying-than-in-service.md) — related
 - [Learners rated the CBL module highly, with 100% reporting learning objectives were met and 93.5% endorsing anticipated practice change](cbl-pediatric-meningitis-learner-ratings.md) — related
-- [In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach](pilot-positive-perceptions-student-centered-guest-lecturing.md) — related
+- In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach — related
 - [Students perceived the journal club skills as useful for future careers and reported high satisfaction and willingness to recommend the activity](journal-club-perceptions-satisfaction-future-use.md) — related
-- [Students rated activity-based lessons as more motivational than lecture-based lessons in post-lesson surveys](abl-rated-more-motivational-post-lesson.md) — related
+- Students rated activity-based lessons as more motivational than lecture-based lessons in post-lesson surveys — related
 - [Small-group teaching, online or face-to-face, receives higher satisfaction ratings than didactic large-group lectures for feedback, instruction clarity and answers to questions](small-group-higher-satisfaction-than-didactic.md) — related

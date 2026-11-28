@@ -46,6 +46,6 @@ Observational analysis linking the student course database with the graduate dat
 
 ## Related Claims
 - [The lower the level of a student's first math course, the longer students take to graduate, though Pre-MAP graduates finish in a similar number of quarters as UW graduates overall](first-math-course-level-time-to-degree.md) — related
-- [Grade in the first mathematics class is a major determinant of whether a student stays in a STEM major](first-math-grade-determines-stem-retention.md) — related
+- Grade in the first mathematics class is a major determinant of whether a student stays in a STEM major — related
 - [Pre-MAP students placing into lower-level math courses complete STEM degrees at higher rates than their UW counterparts](premap-lower-math-placement-higher-stem-completion.md) — related
 - [Undergraduate research participation benefits STEM students in learning retention, graduation rates, and graduate program entry](ugr-benefits-retention-graduation-graduate-entry.md) — related

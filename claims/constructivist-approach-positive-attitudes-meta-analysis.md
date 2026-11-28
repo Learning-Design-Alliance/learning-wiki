@@ -48,15 +48,15 @@ Meta-analysis of 43 studies (28 theses, 15 articles) conducted in Turkey between
 ## Related Claims
 - [Constructivist learning models show high-level effects on thinking skills (ES=.88) and academic success (ES=.81) but a medium-level effect on attitudes (ES=.51)](clm-effect-varies-by-outcome-type.md) — related
 - The 43 studies on constructivism and attitudes are highly heterogeneous (I² = 92.562%), requiring a random effects model — related
-- [The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156).](constructivist-approach-overall-effect-achievement.md) — related
-- [STEM educational practices have a moderate positive effect on students' attitude toward the course (REM ES = 0.620)](stem-practices-moderate-attitude-effect.md) — related
-- [50 of the 53 studies in the meta-analysis show positive effect sizes favoring the constructivist approach; 3 show negative effects favoring traditional teaching.](fifty-of-53-studies-positive-effect.md) — related
+- The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156). — related
+- STEM educational practices have a moderate positive effect on students' attitude toward the course (REM ES = 0.620) — related
+- 50 of the 53 studies in the meta-analysis show positive effect sizes favoring the constructivist approach; 3 show negative effects favoring traditional teaching. — related
 - [Innovative teaching approaches produce significant positive effects on overall attitude toward science and mathematics (d = 0.35 after outlier removal)](innovative-teaching-positive-overall-attitude-meta-analysis.md) — related
 - [Year of publication does not significantly moderate the effect of constructivism on attitudes towards lessons](publication-year-not-significant-moderator-constructivism-attitudes.md) — related
 - [Flipped classrooms in higher education show a medium overall positive effect on student outcomes compared with traditional lecture-based classrooms](flipped-classroom-medium-overall-effect-higher-education.md) — related
 - [Argumentation-based teaching of Functions yields more positive attitudes toward mathematics than traditional teaching](argumentation-improves-maths-attitude-functions.md) — a narrower finding that bears on this claim
 - [Students in the active-learning flipped course reported strongly positive attitudes, and course retention was higher than in the control group](active-learning-positive-attitudes-and-retention-ap.md) — related
 - [Jigsaw I produced no significant difference in attitudes toward the Turkish course compared with conventional teaching](jigsaw-i-no-attitude-difference-turkish-course.md) — related
-- [Reciprocal teaching produced significantly more favourable attitudes towards Islamic culture than the traditional method](reciprocal-teaching-attitudes-islamic-culture.md) — a narrower finding that bears on this claim
-- [Constructivist-trained teachers show significantly more positive teaching attitudes than conventionally trained teachers](constructivist-training-improves-teacher-attitude.md) — a narrower finding that bears on this claim
-- [TAI and framing strategies were more effective than the traditional method in promoting students' attitudes toward mathematics](tai-framing-more-effective-than-traditional-method-attitudes.md) — related
+- Reciprocal teaching produced significantly more favourable attitudes towards Islamic culture than the traditional method — a narrower finding that bears on this claim
+- Constructivist-trained teachers show significantly more positive teaching attitudes than conventionally trained teachers — a narrower finding that bears on this claim
+- TAI and framing strategies were more effective than the traditional method in promoting students' attitudes toward mathematics — related

@@ -13,7 +13,7 @@ generated:
 # Cross-out scale
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 associational, 1 design), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A standardized school assessment developed by Pressey and normed for interpreting pupils' scores across grades and ages.
@@ -25,8 +25,6 @@ A standardized school assessment developed by Pressey and normed for interpretin
 ### Claims
 
 - [Group-scale scores correlate moderately with teachers' ability rankings of first- to third-grade pupils](../claims/group-scale-correlates-teacher-rankings-primary.md) [+W]
-- [School surveys with the scale found clear-cut group differences between sections, schools, and institutional children](../claims/cross-out-scale-survey-group-differences.md) [+W]
-- [Partial and multiple correlation show the last two tests contribute most and the tests are fairly well selected](../claims/cross-out-scale-partial-correlation-test-contributions.md) [+W]
 - [The scale differentiates pupil material between schools in neighborhoods of different character](../claims/scale-differentiates-schools-pupil-material.md) [+W]
 
 ## Related Products and Programmes

@@ -13,7 +13,7 @@ generated:
 # FTF-K Attention Test for Children of Age 5-6 (Frankfurter Tests für Fünfjährige-Konzentration)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A timed visual-search concentration test developed by Raatz and Möhling in which young children mark target pears among distractor apples.
@@ -22,7 +22,6 @@ A timed visual-search concentration test developed by Raatz and Möhling in whic
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [A 10-week brain teaser curriculum significantly improved six-year-old children's attention span scores from pre-test to post-test](../claims/brain-teaser-curriculum-improves-attention-span-pre-post.md) [+M]
 
 ## Related Products and Programmes
 -

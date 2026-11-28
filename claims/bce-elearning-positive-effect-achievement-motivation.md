@@ -47,5 +47,5 @@ The dissertation reports a controlled experiment in which an e-learning interven
 ## Related Claims
 - [Anxiety and toxic stress from stereotypes, bullying, and exclusionary practices impede learning by preoccupying the brain with worry and fear](toxic-stress-impedes-learning.md) — related
 - [Cognitive, emotional, and social skills should be taught alongside content because learning is integrated in the brain](integrated-skills-habits-mindsets-instruction.md) — a broader claim this one bears on
-- [Coherent instruction is theorized to promote achievement by supporting connected learning experiences and student motivation](coherence-theory-student-learning-motivation.md) — related
+- Coherent instruction is theorized to promote achievement by supporting connected learning experiences and student motivation — related
 - [After three prior training sessions, implicit learning of sequences compatible in movement transitions (both Compatible and Incompatible groups) is faster than learning a completely new sequence in experiment 1.](implicit-msl-transition-compatible-facilitation.md) — related

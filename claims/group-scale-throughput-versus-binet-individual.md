@@ -46,17 +46,17 @@ The editorial contrasts the Binet scale, whose per-pupil individual examination 
 
 
 ## Related Claims
-- [The Advanced examination is calibrated at six semester hours, about three hundred hours of work, and about three thousand pages of reading](advanced-exam-six-semester-hours-300-hours.md) — related
-- [The reviewer finds the tests-and-scales book's intelligence-measurement chapter useful but its least satisfactory part, criticizing the Stanford-Binet treatment and the omission of the National Tests](intelligence-chapter-least-satisfactory.md) — related
-- [A National Research Council committee secured a $25,000 General Education Board grant to develop intelligence tests for school children](nrc-committee-25000-grant-group-intelligence-tests.md) — related
+- The Advanced examination is calibrated at six semester hours, about three hundred hours of work, and about three thousand pages of reading — related
+- The reviewer finds the tests-and-scales book's intelligence-measurement chapter useful but its least satisfactory part, criticizing the Stanford-Binet treatment and the omission of the National Tests — related
+- A National Research Council committee secured a $25,000 General Education Board grant to develop intelligence tests for school children — related
 - [The editor predicts NRC group tests will make intelligence testing a routine school measure and open the way for adjusting school work to pupil needs](nrc-tests-predicted-routine-school-intelligence-testing.md) — related
-- [The NRC committee trialed some twenty tests on five thousand children and produced two series of group intelligence tests of high reliability](nrc-group-tests-tried-5000-children-two-series.md) — related
-- [The reviewed tests-and-scales book describes a third stage in which standardized tests are used for diagnosis of individual pupils and for testing the efficiency of teaching methods](standardized-tests-third-stage-diagnosis.md) — related
+- The NRC committee trialed some twenty tests on five thousand children and produced two series of group intelligence tests of high reliability — related
+- The reviewed tests-and-scales book describes a third stage in which standardized tests are used for diagnosis of individual pupils and for testing the efficiency of teaching methods — related
 - [Binet's norms were worked out for Paris working-class children and may need revision for other social classes and regions](binet-norms-paris-working-class-need-revision.md) — related
 - [Group tests combined with teachers' estimates correlate .77 with the Stanford Revision, questioning the necessity of individual examination](combined-group-tests-estimates-correlate-77-stanford.md) — related
 - [Against Stanford Binet criteria for 300 grade 3–6 children, the mental index correlated .47, the educational index .52, crude score with mental age .80, mental with educational index .62, and Difference with I.Q. .21](binet-agreement-correlations.md) — related
 - [The amount of advance credit earned on the Binet scale depends on the extent of testing, not the grade of intelligence of the pupils](binet-credits-depend-on-extent-of-testing.md) — related
 - [The Myers Mental Measure requires only 20 minutes and is said to correlate .80 with the Standard Revision of the Binet Scale](myers-mental-measure-20-minutes-80-binet.md) — related
 - [The short form saves about eleven hours of giving and scoring time per class of thirty pupils compared with the long scales](survey-test-saves-eleven-hours-per-class.md) — related
-- [Every scale or test then available can be given, scored, and tabulated by an intelligent teacher with a little careful practice](any-test-givable-by-intelligent-teacher-with-practice.md) — related
+- Every scale or test then available can be given, scored, and tabulated by an intelligent teacher with a little careful practice — related
 - [Applying the Binet-Simon tests thoroughly requires forty-five minutes to an hour per child, so school laboratories should train special-class teachers to give some tests and reserve laboratory time for the rest.](wallin-1911-teacher-testing-delegation.md) — related

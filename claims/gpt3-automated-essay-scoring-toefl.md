@@ -48,5 +48,5 @@ The review reports, citing Mizumoto and Eguchi, use of GPT-3 for automated essay
 ## Related Claims
 - [In one reviewed study, GPT-4 automated essay scoring showed score inflation, with AI–human rating discrepancies exceeding 1.5 standard deviations in 38% of graduate-level bibliographies](gpt4-essay-score-inflation.md) — related
 - [Automated essay scoring can achieve high agreement with human raters but faces calibration constraints](aes-high-agreement-calibration-constraint.md) — a broader claim this one bears on
-- [A broad linguistic feature set yields 73.2% classification accuracy for three-level proficiency scoring of TOEFL11 essays](broad-linguistic-features-73-percent-toefl11-classification.md) — related
-- [Regression on TOEFL11SUBSET reaches a Pearson correlation of 0.8 with proficiency scores](toefl11-regression-correlation-0-8.md) — related
+- A broad linguistic feature set yields 73.2% classification accuracy for three-level proficiency scoring of TOEFL11 essays — related
+- Regression on TOEFL11SUBSET reaches a Pearson correlation of 0.8 with proficiency scores — related

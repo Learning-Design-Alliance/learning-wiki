@@ -45,7 +45,7 @@ Pooled post-intervention analysis of the 92-student randomized study found the g
 
 
 ## Related Claims
-- [Performance on clinical case 1 predicted basic and relative scores but not the conservative score, an unexpected finding the authors attribute to order effects or content saliency](clinical-case-1-predicts-bs-rs-not-cs.md) — related
-- [Scientific-stream students significantly outperformed literary-stream students in passive-voice achievement regardless of teaching method](scientific-stream-outperforms-literary-grammar.md) — related
+- Performance on clinical case 1 predicted basic and relative scores but not the conservative score, an unexpected finding the authors attribute to order effects or content saliency — related
+- Scientific-stream students significantly outperformed literary-stream students in passive-voice achievement regardless of teaching method — related
 - [Semester 2 students outperformed semester 1 students on HOCS exam questions regardless of clicker question type](semester-cohort-difference-hocs-exams.md) — related
 - [Problem-solving benefits of modern methods hold across durations, designs, sample sizes, and sophomore/senior grades, but not third-year students](problem-solving-benefits-robust-across-moderators.md) — related

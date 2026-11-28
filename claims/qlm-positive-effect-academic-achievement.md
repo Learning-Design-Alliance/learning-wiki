@@ -47,6 +47,6 @@ Discussion section of the meta-synthesis, reviewing the studies examined. The au
 ## Related Claims
 - [Academic achievement, attitude, and science education are the most discussed topics in QLM research, and eight studies report a positive effect of QLM on academic achievement.](qlm-meta-synthesis-subject-distribution.md) — possibly the same claim (merge candidate)
 - [The article concludes that computer-assisted education produced more permanent and more associable learning of seasons concepts than traditional teaching methods](cae-permanent-associable-learning-seasons.md) — related
-- [The authors conclude educational software and computer-assisted instruction contribute to a significant increase of educational efficiency](educational-software-increases-teaching-efficiency.md) — related
+- The authors conclude educational software and computer-assisted instruction contribute to a significant increase of educational efficiency — related
 - [The study concludes that ICT tools/models help teachers teach effectively compared with traditional/conventional teaching methods](ict-tools-more-effective-than-conventional-methods.md) — related
 - [Students reported that ABSL activities helped them understand subjects better, learn permanently, become more active, and increased their interest and attitudes towards social studies](absl-student-views-positive-outcomes.md) — related

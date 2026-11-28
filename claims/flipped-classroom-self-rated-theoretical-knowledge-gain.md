@@ -46,6 +46,6 @@ Questionnaire comparison (10-point scale, 100% response rate in both groups of 1
 
 ## Related Claims
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — reports the opposite
-- [Flipped courses show no reduction in academic performance compared with lecture-based courses.](flipped-courses-no-performance-reduction.md) — related
+- Flipped courses show no reduction in academic performance compared with lecture-based courses. — related
 - [Flipped classrooms are associated with higher theoretical knowledge scores than lecture-based teaching in medical education (pooled SMD = 1.26), with very high heterogeneity](flipped-classroom-theoretical-knowledge-medical-education.md) — a broader claim this one bears on
 - [Theoretical examination scores did not differ between flipped classroom and lecture-based residents](fc-lb-theoretical-exam-no-difference.md) — related

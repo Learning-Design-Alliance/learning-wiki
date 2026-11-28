@@ -17,7 +17,7 @@ sources:
 # Dynamic web technology-supported problem-based collaborative learning environment built on Google tools
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An 8-week online collaborative environment for problem-based learning, developed with Nelson's (2009) collaborative problem solving method and expert input. It used "Google+ Circle, Google Chat, Google+ Documents, Mind 42 (for creating online concept maps), Google+, Blogger, Google Hangouts (for verbal, written and visual calls) Google+ Homepage (sharing the video records), Google Calendar, and Google+, Drive (Survey)". Experimental-group students saved weekly work in blogs and Google Drive while solving real designed problems.
@@ -39,7 +39,6 @@ An 8-week online collaborative environment for problem-based learning, developed
 - course content achievement
 
 ### Claims
-- [Dwt Pbl Higher Achievement Posttest](../claims/dwt-pbl-higher-achievement-posttest.md) [+M]
 
 ## Related Designs
 - 

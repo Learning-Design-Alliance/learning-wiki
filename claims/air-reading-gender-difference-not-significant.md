@@ -50,9 +50,9 @@ Subgroup analysis by gender within the main RCT model with interaction terms; th
 - [No significant gender differences in CTAT performance within either educational pathway](no-gender-differences-ctat-performance.md) — related
 - [Basic conclusions about male-female achievement gaps and changes in gaps as students progress through school may change when models account for test effort](male-female-gap-conclusions-sensitive-to-test-effort.md) — related
 - [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
-- [The ASSISTments intervention raised TerraNova scores by 10.26 points and girls outscored boys by 5.21 points overall, both statistically significant](assistments-main-effects-treatment-and-gender.md) — related
+- The ASSISTments intervention raised TerraNova scores by 10.26 points and girls outscored boys by 5.21 points overall, both statistically significant — related
 - [Among top-performing math students, male students show strongly math-oriented math–reading achievement profiles whereas female students' profiles are more balanced](math-reading-profile-gender-tilt-top5.md) — related
-- [Accelerated Reader appears more effective for girls than boys, though results are positive for both](ar-more-effective-for-girls.md) — reports the opposite
+- Accelerated Reader appears more effective for girls than boys, though results are positive for both — reports the opposite
 - [Book desert severity does not significantly moderate the book distribution treatment effect, though marginal effects differ descriptively](book-desert-moderator-null.md) — related
 - [Male students report slightly higher classroom engagement than female students in the sample](gender-gap-engagement-boys-higher.md) — related
 - [Quizzical participation showed no gender difference even though males outperformed females on course exams in both cohorts](no-gender-difference-quizzical-participation.md) — related

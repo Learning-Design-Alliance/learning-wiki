@@ -47,4 +47,4 @@ Questionnaire domain on availability of resources and teaching aids among 55 Kar
 ## Related Claims
 - [Teachers report medium-level problems related to teaching environment, with electricity supply unavailability the highest-ranked difficulty](karak-teachers-environment-problems-listening.md) — related
 - [Teachers report medium-level problems related to their own proficiency, with an overall mean of 2.81](karak-teacher-proficiency-problems-listening.md) — related
-- [Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures](teaching-aids-lower-post-test-variability.md) — related
+- Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related

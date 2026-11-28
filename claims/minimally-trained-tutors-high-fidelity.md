@@ -46,11 +46,11 @@ Fidelity observations of 13.5% of tutoring sessions, twice each semester, by res
 
 ## Related Claims
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
-- [School-based facilitators implemented TSG sessions with high mean fidelity (88%) but varied more than expert facilitators](tsg-school-facilitator-fidelity-88-percent-variable.md) — related
+- School-based facilitators implemented TSG sessions with high mean fidelity (88%) but varied more than expert facilitators — related
 - [In a meta-analysis of single-case studies, participants trained with complete behavioral skills training had significantly higher DTT implementation fidelity than those trained with only one, two, or three BST components](bst-more-effective-than-partial-component-training.md) — related
 - [Teachers implemented Preschool PATHS with high fidelity and positive engagement in the trial](paths-preschool-high-implementation-fidelity.md) — related
 - [Nearly all teachers implemented the TEC Summer Learning Program as planned despite wide variation in program conditions](tec-summer-high-fidelity-despite-variation.md) — related
 - [Tutoring sessions were implemented with high procedural fidelity (mean 93.4%)](treatment-fidelity-peer-tutoring-sessions.md) — related
-- [Implementation fidelity and global instructional quality were high across the intervention's instructional components](high-fidelity-vocabulary-self-regulation-tutoring.md) — related
+- Implementation fidelity and global instructional quality were high across the intervention's instructional components — related
 - [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [Paraprofessional facilitators trained for 4.5 days plus weekly phone supervision adhered to over 90% of prescribed session content in a community pediatric weight control program](paraprofessional-high-content-adherence-community-weight-control.md) — related

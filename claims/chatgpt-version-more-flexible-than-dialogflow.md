@@ -46,5 +46,5 @@ Comparative analysis between the two chatbot versions (Table 7) covering interfa
 
 
 ## Related Claims
-- [In a case study, LLM-generated assessment conversations handled common student speech acts more naturalistically than RegExp/LSA conversations](llm-cba-more-naturalistic-than-regexp-lsa.md) — related
+- In a case study, LLM-generated assessment conversations handled common student speech acts more naturalistically than RegExp/LSA conversations — related
 - [Low-proficiency EFL undergraduates report feeling more competent in English tasks through ChatGPT-assisted writing feedback, conversational practice, and translation support](chatgpt-competence-experience-efl-undergraduates.md) — related

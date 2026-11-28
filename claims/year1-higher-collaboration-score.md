@@ -46,4 +46,4 @@ Independent-samples t-test comparing mean collaboration scores between cohorts (
 
 ## Related Claims
 - [The Skill-Application Paradox: stopped competitive programmers self-report higher theoretical confidence than active peers yet show significantly weaker practice habits and peer support](skill-application-paradox-cp-attrition.md) — related
-- [First-year architecture and civil construction students taught isometric transformations with interactive multimedia lessons scored significantly higher than traditionally taught peers](multimedia-lessons-higher-isometric-transformations-scores.md) — related
+- First-year architecture and civil construction students taught isometric transformations with interactive multimedia lessons scored significantly higher than traditionally taught peers — related

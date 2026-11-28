@@ -17,7 +17,7 @@ sources:
 # Use rhythmic guides in early years to organize unit strokes and facile movement, with imposed rhythm reserved for simple repetitive forms rather than word writing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that the rhythmic guide in penmanship instruction be carefully supervised and scientifically directed. Its value in the early years is described as unquestioned, as an aid in organizing writing into unit strokes and in facile movement. For temporal rhythmitization, imposed rhythm is not thoroughly adaptable to constructing word forms but may be used to better advantage with simple repetitive forms.
@@ -39,10 +39,6 @@ The article recommends that the rhythmic guide in penmanship instruction be care
 
 ## Claims
 
-- [Better writers and older children anticipate the rhythmic beat while poorer writers and young children lag behind it; the arm is less accurate than the fingers except for younger children](../claims/beat-following-anticipation-versus-lag-arm-versus-finger.md) [~W]
-- [Following a slow rhythmic beat while writing words slows habituated writers and produces speed uncertainties that harm form quality](../claims/imposed-beat-slows-word-writing-harms-quality.md) [~W]
-- [Imposed rhythm increases the proportionate rest time within strokes, especially for younger children with finger movement, while the time on the stroke proper tends to remain constant](../claims/imposed-rhythm-increases-rest-proportion.md) [+W]
-- [For habituated adult writers, following an imposed rhythmic beat increases temporal variation, with better writers adapting better than poor writers](../claims/imposed-rhythm-increases-variation-habituated-adults.md) [~W]
 
 ## Related Strategies
 

@@ -47,6 +47,6 @@ Content analysis of the n=16 case studies in the qualitative synthesis; the revi
 ## Related Claims
 - [Studies report cognitive learning outcomes of improved student grades and technical skills from SBC use](sbc-cognitive-outcomes-grades-technical-skills.md) — related
 - [Teachers commonly attribute increased student engagement to ILC-influenced instruction](ilc-attributed-student-engagement-gains.md) — related
-- [Experimental-group students described literature lessons using the discourse analysis method as enjoyable and confidence-building, reporting increased interest and participation](discourse-analysis-increases-interest-and-participation.md) — related
-- [The authors report that multimedia use appeared to include more students in the learning process and increase interest, motivation and participation](multimedia-engagement-observation.md) — related
+- Experimental-group students described literature lessons using the discourse analysis method as enjoyable and confidence-building, reporting increased interest and participation — related
+- The authors report that multimedia use appeared to include more students in the learning process and increase interest, motivation and participation — related
 - [SBC use in engineering and CS tertiary education clusters into five application areas: laboratories and e-learning, computing education, robotics, IoT, and persons with disabilities](sbc-five-educational-application-areas.md) — related

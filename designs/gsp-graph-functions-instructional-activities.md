@@ -17,7 +17,7 @@ sources:
 # Geometer's Sketchpad-based instructional activities for graph functions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A ten-week set of instructional activities in which Form Six students used Geometer's Sketchpad worksheets, each student with access to one computer equipped with the software, to draw algebraic, trigonometric and absolute value functions. The article states the activities "allowed the students to explore, discover  and investigate the concepts of  graphing of functions". The control group used only textbooks with chalk-and-talk teaching.
@@ -38,8 +38,6 @@ A ten-week set of instructional activities in which Form Six students used Geome
 - Graphing and understanding properties of algebraic, trigonometric, and absolute value functions
 
 ### Claims
-- [Gsp Post Test Achievement Significant](../claims/gsp-post-test-achievement-significant.md) [+M]
-- [Gsp Attitude Post Test Significant](../claims/gsp-attitude-post-test-significant.md) [+M]
 
 ## Related Designs
 - 

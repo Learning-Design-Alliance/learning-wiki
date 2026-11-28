@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2023
 sources:
   - id: courtney-hattan-2023
-    resource: "https://scholar.google.com/scholar?q=Leveraging+What+Students+Know+to+Make+Sense+of+Texts+Prior+Knowledge+Activation"
-    title: "Courtney Hattan, Patricia A. Alexander, and Sarah M. Lupo. (2023). Leveraging What Students Know to Make Sense of Texts: What the Research Says About Prior Knowledge Activation. Review of Educational Research. https://scholar.google.com/scholar?q=Leveraging+What+Students+Know+to+Make+Sense+of+Texts+Prior+Knowledge+Activation"
+    resource: "https://doi.org/10.31219/osf.io/q5cjy"
+    title: "Courtney Hattan, Patricia A. Alexander, and Sarah M. Lupo. (2023). Leveraging What Students Know to Make Sense of Texts: What the Research Says About Prior Knowledge Activation. Review of Educational Research. https://scholar.google.com/scholar?q=Leveraging+What+Students+Know+to+Make+Sense+of+Texts+Prior+Knowledge+Activation [doi:10.31219/osf.io/q5cjy](https://doi.org/10.31219/osf.io/q5cjy)"
     author: Courtney Hattan, Patricia A. Alexander, and Sarah M. Lupo
     q: 3
     i: "?"
@@ -51,7 +51,7 @@ sources:
 
 ### Courtney Hattan 2023
 
-Courtney Hattan, Patricia A. Alexander, and Sarah M. Lupo. (2023). Leveraging What Students Know to Make Sense of Texts: What the Research Says About Prior Knowledge Activation. Review of Educational Research. https://scholar.google.com/scholar?q=Leveraging+What+Students+Know+to+Make+Sense+of+Texts+Prior+Knowledge+Activation
+Courtney Hattan, Patricia A. Alexander, and Sarah M. Lupo. (2023). Leveraging What Students Know to Make Sense of Texts: What the Research Says About Prior Knowledge Activation. Review of Educational Research. https://scholar.google.com/scholar?q=Leveraging+What+Students+Know+to+Make+Sense+of+Texts+Prior+Knowledge+Activation [doi:10.31219/osf.io/q5cjy](https://doi.org/10.31219/osf.io/q5cjy)
 
 `q3 · i?` · `review · r3`
 

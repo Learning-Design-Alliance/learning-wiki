@@ -46,8 +46,8 @@ The study evaluated acceptability of television instruction to Naval Air Reservi
 
 ## Related Claims
 - [Direct TV narration appeared to be the most effective method of presentation.](direct-tv-narration-most-effective-presentation-method.md) — related
-- [deKieffer taught one of the first distance learning classes via television from the University of Colorado](early-distance-learning-class-television.md) — related
+- deKieffer taught one of the first distance learning classes via television from the University of Colorado — related
 - [Live television and television recordings were superior to local instructors in teaching Naval Air Reservists.](tv-instruction-superior-to-local-instructors-naval-reservists.md) — related
 - [Live television and television recordings were about equal in their instructional effectiveness.](live-tv-and-tv-recordings-about-equal-effectiveness.md) — related
 - [Participating artists reported the method avoided the pressure of live TV and the tedium of film production](artist-enthusiasm-for-closed-circuit-recording.md) — related
-- [Reservists accepted TV instruction, more than half preferring it to conventional classroom instruction](reservists-preferred-tv-to-classroom.md) — related
+- Reservists accepted TV instruction, more than half preferring it to conventional classroom instruction — related

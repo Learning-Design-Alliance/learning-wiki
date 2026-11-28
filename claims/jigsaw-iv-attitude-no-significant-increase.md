@@ -45,7 +45,7 @@ Independent samples t-test on attitude gain scores in the same quasi-experiment 
 
 
 ## Related Claims
-- [Conflict orientation scores decreased significantly in both trained and untrained groups, so the decrease cannot be ascribed to the training](conflict-orientation-decrease-both-groups.md) — related
+- Conflict orientation scores decreased significantly in both trained and untrained groups, so the decrease cannot be ascribed to the training — related
 - [Jigsaw I produced no significant difference in attitudes toward the Turkish course compared with conventional teaching](jigsaw-i-no-attitude-difference-turkish-course.md) — related
 - [Self-regulated jigsaw IV produced significantly higher achievement gain scores than traditional teaching in a university EFL grammar unit](self-regulated-jigsaw-iv-achievement-gains.md) — related
 - [Both groups improved significantly on the achievement test from pre-test to post-test, with the experimental group reaching a much higher post-test mean](jigsaw-iv-within-group-achievement-gains.md) — related

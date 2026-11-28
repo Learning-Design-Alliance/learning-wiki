@@ -61,8 +61,8 @@ Longitudinal mixed-effects modeling of the PSID-CDS accelerated longitudinal sam
 - [Music training RCTs show improved verbal working memory (backward digit span), but not visuospatial or forward-span tasks](music-training-verbal-working-memory-backward-span.md) — related
 - [Quadratic and cubic trends significantly improved the linear model of teacher and student behavior, showing the importance of studying nonlinearity](quadratic-cubic-trends-improve-linear-model-teacher-behavior.md) — related
 - [Math achievement growth from preschool through second grade is best characterized by a latent basis curve rather than linear, exponential, or quadratic functions](latent-basis-best-fit-math-growth.md) — related
-- [Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier](average-superior-mental-curves-diverge.md) — related
-- [Mental growth curves of superior children diverge from those of average children and resemble physical growth curves](superior-children-growth-curves-diverge.md) — related
+- Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier — related
+- Mental growth curves of superior children diverge from those of average children and resemble physical growth curves — related
 - [Growth models show substantial variability in the shape and rate of learning, but no statistically significant EAPGS associations with that variation](growth-models-pgs-null-shape-rate.md) — related
 - [Power-function models fit the developmental trajectory better than linear models, with significant developmental change for high and moderate consistency only](power-function-developmental-trajectory-statistical-learning.md) — a narrower finding that bears on this claim
 - [TRAP appears to hamper the developmental trajectory of working memory, with the relation becoming stronger over longer assessment periods](trap-hampers-working-memory-trajectory.md) — related

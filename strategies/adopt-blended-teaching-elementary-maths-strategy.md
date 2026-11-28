@@ -17,7 +17,7 @@ sources:
 # Adopt blended teaching in elementary mathematics and provide the resources and staff to support it
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the study's results, the researcher recommends using blended teaching by elementary grade teachers and other grade levels because it "assist in supporting the achievement of the students and improves the quality of teaching", and recommends providing the resources and staff required for supporting its use. Implementation in the study required qualified teachers (ICDL and Intel certificates), available and ready computers and monitors, a computerized unit with activities and printed materials, and supervised instruction time for both methods.
@@ -42,8 +42,6 @@ Based on the study's results, the researcher recommends using blended teaching b
 
 ## Claims
 
-- [Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance](../claims/bonferroni-corrected-means-blended-vs-traditional.md) [+M]
-- [Both groups improved from pretest to posttest, with the blended group's posttest means exceeding the control group's](../claims/pre-post-gains-blended-exceed-control.md) [+M]
 
 ## Related Strategies
 

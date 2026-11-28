@@ -67,6 +67,6 @@ Across parts, the same distribution analysis shows Part II relatively balanced, 
 - [Annotating an existing open programming course with A/S/P markers reveals a theory-practice split that violates interleaving and procedure requirements](existing-material-annotation-reveals-theory-practice-split.md) — related
 - [Page-count marker distributions show the redesigned course is application-dominant while reserving substantial space for structure and procedure knowledge](redesigned-course-page-counts-application-dominant.md) — related
 - [On raw exam scores, interleaved homework produced no significant midterm difference between sections but a significant final exam advantage for the interleaved section](interleaved-homework-final-exam-raw-advantage-calculus.md) — related
-- [Student satisfaction with the redesigned course was statistically significantly higher than in sections using the existing course design.](pbl-altrg-redesign-improves-satisfaction.md) — related
+- Student satisfaction with the redesigned course was statistically significantly higher than in sections using the existing course design. — related
 - [A pilot study with 83 seventh graders found a large interleaving benefit (d = 0.97) preceding the main trial](interleaving-pilot-study-large-effect.md) — related
 - [Pre-intervention cohort showed compressed grades (mean 9.27, SD 0.33) versus broader distributions after redesign (SD 0.70 and 0.90)](grade-compression-baseline-vs-redesigned-sd.md) — related

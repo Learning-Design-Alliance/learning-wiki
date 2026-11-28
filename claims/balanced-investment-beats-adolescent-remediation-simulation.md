@@ -11,24 +11,24 @@ evidence_strength: moderate
 newest_evidence: 2007
 sources:
   - id: cunha-2007
-    resource: "http://www.nber.org/papers/w12840"
-    title: "Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840"
+    resource: "https://doi.org/10.3386/w12840"
+    title: "Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840 [doi:10.3386/w12840](https://doi.org/10.3386/w12840)"
     author: Flavio Cunha and James Heckman
     q: 2
     i: "?"
     kind: theoretical
     rigour: 3
   - id: cunha-2007-2
-    resource: "http://www.nber.org/papers/w12840"
-    title: "Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840"
+    resource: "https://doi.org/10.3386/w12840"
+    title: "Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840 [doi:10.3386/w12840](https://doi.org/10.3386/w12840)"
     author: Flavio Cunha and James Heckman
     q: 2
     i: "?"
     kind: theoretical
     rigour: 3
   - id: cunha-2007-3
-    resource: "http://www.nber.org/papers/w12840"
-    title: "Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840"
+    resource: "https://doi.org/10.3386/w12840"
+    title: "Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840 [doi:10.3386/w12840](https://doi.org/10.3386/w12840)"
     author: Flavio Cunha and James Heckman
     q: 2
     i: "?"
@@ -51,7 +51,7 @@ sources:
 
 ### Cunha 2007
 
-Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840
+Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840 [doi:10.3386/w12840](https://doi.org/10.3386/w12840)
 
 `q2 · i?` · `theoretical · r3`
 
@@ -61,7 +61,7 @@ Simulation of the estimated nonlinear skill formation model for children from fi
 
 ### Cunha 2007 (2)
 
-Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840
+Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840 [doi:10.3386/w12840](https://doi.org/10.3386/w12840)
 
 `q2 · i?` · `theoretical · r3`
 
@@ -71,7 +71,7 @@ Simulation comparing a postponed adolescent remediation policy (college tuition,
 
 ### Cunha 2007 (3)
 
-Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840
+Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840 [doi:10.3386/w12840](https://doi.org/10.3386/w12840)
 
 `q2 · i?` · `theoretical · r3`
 

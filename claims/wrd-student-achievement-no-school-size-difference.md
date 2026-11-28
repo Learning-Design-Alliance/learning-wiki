@@ -46,4 +46,4 @@ A one-way ANOVA of learning outcomes in the experimental group across large, med
 
 ## Related Claims
 - [Students taught by WRD-trained teachers achieve significantly higher learning outcomes than students in control classes](wrd-trained-teachers-boost-student-achievement.md) — related
-- [Gender shows no significant difference in inferring word meanings between experimental and control groups](no-gender-difference-inferring-word-meanings.md) — related
+- Gender shows no significant difference in inferring word meanings between experimental and control groups — related

@@ -45,6 +45,6 @@ Post-study survey ratings in the pilot (n = 12; VCI ratings n = 6). All students
 
 
 ## Related Claims
-- [Combined pre-task and on-line planners achieved significantly more fluent speech than on-line-only planners](polp-outperforms-olp-fluency.md) — related
+- Combined pre-task and on-line planners achieved significantly more fluent speech than on-line-only planners — related
 - [No significant difference was found between the OLP-only and OLP+VCI groups in scored SP encounter skills](no-group-difference-olp-versus-olp-vci.md) — related
 - [Self-reported confidence in telemedicine skills improved significantly after the interventions across nearly all domains](tm-training-significant-confidence-gains.md) — related

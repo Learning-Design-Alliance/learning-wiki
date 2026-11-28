@@ -47,6 +47,6 @@ Qualitative interview dimension D5 from the Genoa FSL focus groups. One particip
 ## Related Claims
 - [Students perceived a jump in accountable disciplinary knowledge in the advanced laboratory, describing more authentic, less prescribed work than in previous labs](adlab-students-perceived-adk-jump-and-authentic-practice.md) — related
 - [Student evaluation of the transformed lab was positive on the freedom of the second session but split on the logbook (20 of 50 surveyed)](student-feedback-split-on-logbook-positive-on-freedom.md) — related
-- [Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions](learning-stories-meaningful-learning-dimensions.md) — a broader claim this one bears on
+- Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions — a broader claim this one bears on
 - [Students gave positive feedback on the MKID laboratory course, which became the primary student-led initiative in the new laboratory course](positive-student-feedback-mkid-course-student-led.md) — related
 - [Jigsaw group students reported mostly positive opinions, most commonly easier experiments, exchange of ideas, and shorter experiment duration](jigsaw-positive-student-opinions.md) — related

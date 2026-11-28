@@ -45,10 +45,10 @@ Post-test comparison in a pre-test/post-test control group design with 179 unive
 
 
 ## Related Claims
-- [FTF and blended groups were equivalent in prior music knowledge and attitudes before instruction](blended-ftf-groups-equivalent-prior-knowledge-attitudes.md) — related
+- FTF and blended groups were equivalent in prior music knowledge and attitudes before instruction — related
 - [Blended instruction produced more positive attitudes toward music learning than face-to-face instruction](blended-music-course-more-positive-attitudes-than-ftf.md) — related
-- [Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62)](blended-gain-double-traditional-gain-music.md) — related
-- [CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course](cami-superior-traditional-narrative-chinese-instruments.md) — a broader claim this one bears on
-- [Prior studies of music technology in face-to-face settings and one e-learning composition study inform but do not settle the effectiveness of blended music instruction](music-technology-literature-gap-blended-effectiveness.md) — related
+- Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62) — related
+- CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course — a broader claim this one bears on
+- Prior studies of music technology in face-to-face settings and one e-learning composition study inform but do not settle the effectiveness of blended music instruction — related
 - [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related
 - [The performance gap between blended-teaching and control groups widens significantly over the course of the intervention](rg-uclass-performance-gap-widens-over-time.md) — related

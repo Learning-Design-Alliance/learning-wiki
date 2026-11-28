@@ -48,4 +48,4 @@ A pretest–posttest quasi-experiment with two intact biology classes (n = 40 an
 
 ## Related Claims
 - [Both card-game reinforcement and traditional reinforcement produced significant pretest-to-posttest score increases](both-methods-significant-gains.md) — related
-- [Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method](games-enhance-algebraic-expressions-achievement-js2.md) — related
+- Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method — related

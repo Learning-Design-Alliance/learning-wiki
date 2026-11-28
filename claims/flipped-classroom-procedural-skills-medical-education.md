@@ -95,7 +95,7 @@ Course-type subgroup analysis (Fig. 3C): theoretical-course SMD = 4.11 (95% CI 3
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — related
 - [Flipped classroom instruction is associated with higher student satisfaction than traditional instruction in medical education (SMD 0.82), but a trim-and-fill adjustment for publication bias reduces it to SMD 0.07](flipped-classroom-higher-student-satisfaction-medical-education.md) — related
 - [Flipped classroom advantages appear across outcome measures, with the largest for exam scores and smaller for course grades](flipped-pharmacy-outcome-measure-subgroups.md) — related
-- [Flipped courses show no reduction in academic performance compared with lecture-based courses.](flipped-courses-no-performance-reduction.md) — related
+- Flipped courses show no reduction in academic performance compared with lecture-based courses. — related
 - [Flipped classroom group scored significantly higher on Satisfaction, Involvement, Task Orientation, and Innovation, but not on Personalization, Student Cohesiveness, or Individualization](flipped-rct-cucei-four-of-seven-subscales.md) — related
 - [Performance differences favoring the blended model are larger in practical skill-focused Refractive Classroom than memory-based Amblyopia Classroom](mooc-hfs-larger-effects-practical-refractive-classroom.md) — a narrower finding that bears on this claim
 - [Students rated OSCEai favourably compared to lecture-based teaching methods (4.14/5, P < 0.0001)](osceai-favoured-over-lecture-teaching.md) — related

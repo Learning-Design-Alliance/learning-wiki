@@ -17,7 +17,7 @@ sources:
 # Design synchronous online sessions as interactive lessons rather than recorded-style lectures
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 quant-synthesis), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's discussion recommends that synchronous online time be used for interactivity rather than one-way lecturing, because students who schedule time for live sessions expect interaction. It reasons that "Students scheduling time to participate in synchronous sessions would prefer to have an interactive session (Martin et al., 2012) rather than listen to a lecture which could have been recorded and delivered asynchronously." This strategy follows from the moderator result that interactive lessons outperformed lectures on affective outcomes in the synchronous-versus-asynchronous condition.
@@ -40,9 +40,6 @@ The article's discussion recommends that synchronous online time be used for int
 
 ## Claims
 
-- [Interactive synchronous lessons yielded larger effects than lectures for affective outcomes versus asynchronous learning](../claims/interactive-lesson-moderator-sol-affective.md) [+W]
-- [Synchronous online learning did not significantly affect affective outcomes compared with asynchronous online learning (g = 0.32, p = .051)](../claims/sol-asynchronous-affective-null.md) [~W]
-- [Synchronous online learning significantly and positively impacts cognitive outcomes compared with asynchronous online learning (g = 0.37)](../claims/sol-beats-asynchronous-cognitive-outcomes.md) [+W]
 
 ## Related Strategies
 

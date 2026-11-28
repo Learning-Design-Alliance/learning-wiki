@@ -46,7 +46,7 @@ Experiment 2 partitioned results by a median split on cumulative science grades;
 
 ## Related Claims
 - [Telling first and inventing first produce equal proficiency at applying the formulas on standard word problems](equal-word-problem-proficiency.md) — related
-- [Prior knowledge does not significantly influence treatment-dependent learning achievement](prior-knowledge-no-treatment-influence.md) — a broader claim this one bears on
+- Prior knowledge does not significantly influence treatment-dependent learning achievement — a broader claim this one bears on
 - [In one physics experiment, the hierarchical-organization advantage was significant for medium-ability but not low-ability subjects; no ability-by-treatment interaction was reported](ability-moderates-hierarchical-organization-benefit.md) — related
 - [Students told concepts and formulas before practicing contrasting cases recall the ratio deep structure of those cases less well than students who invent first](telling-first-reduces-deep-structure-recall.md) — related
 - [ICC students transferred an understanding of ratio rather than a multiple-case strategy, maintaining their advantage on a single-case transfer problem](transferred-ratio-not-case-strategy.md) — related

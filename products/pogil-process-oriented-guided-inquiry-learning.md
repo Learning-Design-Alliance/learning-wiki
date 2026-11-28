@@ -13,7 +13,7 @@ generated:
 # POGIL (Process Oriented Guided Inquiry Learning)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (2 causal, 1 quant-synthesis), `q2`–`q3` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 quant-synthesis), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 POGIL is a guided-inquiry instructional programme and activity design model developed and supported by The POGIL Project for collaborative content learning and process-skill development across disciplines.
@@ -28,7 +28,6 @@ POGIL is a guided-inquiry instructional programme and activity design model deve
 ### Claims
 - [POGIL instruction produces a small but statistically significant improvement in student achievement outcomes compared to standard lecture (g = 0.29)](../claims/pogil-small-achievement-effect.md) [+M]
 - [Students in POGIL classrooms have roughly twice the odds of passing a course as students in standard lecture classrooms (OR = 2.02)](../claims/pogil-doubles-course-pass-odds.md) [+M]
-- [Nursing students who participated in POGIL group scenario exercises scored significantly higher on the ATI standardized national exam than non-participants](../claims/pogil-higher-ati-standardized-exam-nursing.md) [+M]
 - [POGIL instruction produces significantly higher posttest critical thinking skills than traditional lecture among preservice elementary teachers](../claims/pogil-raises-posttest-critical-thinking-preservice-elementary-teachers.md) [+M]
 - [POGIL instruction produces significantly higher posttest problem solving skills than traditional lecture among preservice elementary teachers](../claims/pogil-raises-posttest-problem-solving-preservice-elementary-teachers.md) [+M]
 

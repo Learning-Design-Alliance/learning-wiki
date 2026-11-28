@@ -13,7 +13,7 @@ generated:
 # schoolMAX comprehensive school intervention
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 schoolMAX is a manualized school-staff-delivered social-cognitive and behavioral intervention programme for elementary children with autism spectrum disorder without intellectual disability, developed for implementation in public schools with parent participation.
@@ -22,7 +22,6 @@ schoolMAX is a manualized school-staff-delivered social-cognitive and behavioral
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The schoolMAX intervention was superior to services-as-usual on emotion recognition, ASD symptoms, and social/communication skills in the prior cluster RCT](../claims/schoolmax-superior-to-sau-primary-outcomes.md) [+M]
 
 ## Related Products and Programmes
 -

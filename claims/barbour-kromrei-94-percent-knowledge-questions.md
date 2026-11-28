@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2011
 sources:
   - id: jason-paul-siko-2011
-    resource: "http://it.coe.uga.edu/wwild/pptgames"
-    title: "Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames"
+    resource: "https://doi.org/10.1080/07380569.2012.734430"
+    title: "Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)"
     author: Jason Paul Siko
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Jason Paul Siko 2011
 
-Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames
+Jason Paul Siko. (2011). Homemade PowerPoint Games. http://it.coe.uga.edu/wwild/pptgames [doi:10.1080/07380569.2012.734430](https://doi.org/10.1080/07380569.2012.734430)
 
 `q1 · i?` · `design · r?`
 

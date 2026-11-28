@@ -13,7 +13,7 @@ generated:
 # ENGAGE
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 ENGAGE is a Unity-based game learning environment that teaches computational thinking to middle school students through an immersive underwater storyworld, visual programming tasks, and progressive challenge levels.
@@ -24,7 +24,6 @@ ENGAGE is a Unity-based game learning environment that teaches computational thi
 
 ### Claims
 
-- [Students showed significant content-knowledge gains from pre-test to post-test after the Digital World level](../claims/engage-binary-tasks-pretest-posttest-gain.md) [+M]
 - [Situated, task-based and game-based learning were the most used strategies in VR/AR-supported K-12 STEM learning](../claims/situated-task-game-based-top-vr-ar-strategies.md) [+W]
 
 ## Related Products and Programmes

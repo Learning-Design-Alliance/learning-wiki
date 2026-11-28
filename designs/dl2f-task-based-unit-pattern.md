@@ -17,7 +17,7 @@ sources:
 # Task-based learning units integrated into the curriculum structure with collaborative real-world communication activities
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 DL2F organizes instruction into task-based learning units embedded in the existing curriculum structure, with collaboration and communication as focal points through group activities mirroring real-world language use. The article states that 'task-based learning units are integrated into the curriculum, aligning seamlessly with the K -12 structure', exemplified by a collaborative podcast project integrating listening, speaking, and research skills, alongside collaborative writing projects and virtual debates.
@@ -41,8 +41,6 @@ DL2F organizes instruction into task-based learning units embedded in the existi
 ### Claims
 
 - [Dl2F Dynamic Language Learning Framework](../theories/dl2f-dynamic-language-learning-framework.md) [+M]
-- [DL2F is grounded in communicative language teaching theory prioritizing communication as the key objective of language learning](../claims/dl2f-grounded-in-clt-theory.md) [+W]
-- [DL2F aligns with social and cognitive constructivist theories of learning](../claims/dl2f-constructivist-alignment.md) [+W]
 
 ## Related Designs
 

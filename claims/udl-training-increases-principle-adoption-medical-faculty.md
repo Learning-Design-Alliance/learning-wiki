@@ -46,6 +46,6 @@ Pre/post survey of 262 medical faculty in a UDL-based faculty development progra
 
 
 ## Related Claims
-- [UDL treatment students were significantly more actively engaged while control students were significantly more passively engaged and spent more time not engaged](udl-increases-active-engagement-doubles-active-time.md) — related
-- [UDL instructor training significantly increased students' reported observation of representation-related UDL strategies in intervention sections but not control sections](udl-training-increases-representation-strategies.md) — related
-- [Student-reported engagement, instructor enthusiasm, and helpful feedback improved across a semester in both trained and untrained sections, suggesting rapport effects independent of UDL training](semester-rapport-improves-engagement-items.md) — related
+- UDL treatment students were significantly more actively engaged while control students were significantly more passively engaged and spent more time not engaged — related
+- UDL instructor training significantly increased students' reported observation of representation-related UDL strategies in intervention sections but not control sections — related
+- Student-reported engagement, instructor enthusiasm, and helpful feedback improved across a semester in both trained and untrained sections, suggesting rapport effects independent of UDL training — related

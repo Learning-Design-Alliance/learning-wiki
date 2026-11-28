@@ -17,7 +17,7 @@ sources:
 # Train early-grade teachers to use blended learning in teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's recommendation section states "The need for training the teachers of the first three grades and encouraging them to learn using the blendedlearning in teaching." This is an implementable professional-development action grounded in the study's finding that blended learning improved third-grade science achievement. The article also recommends studying blended learning's effect on other outcomes and variables.
@@ -38,7 +38,6 @@ The article's recommendation section states "The need for training the teachers 
 
 ## Claims
 
-- [Blended learning produced higher post-achievement in third-grade science than traditional teaching, explaining 16.9% of variance](../claims/blended-learning-beats-traditional-third-grade-science-achievement.md) [+W]
 
 ## Related Strategies
 

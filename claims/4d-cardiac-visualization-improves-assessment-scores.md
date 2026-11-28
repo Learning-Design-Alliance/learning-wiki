@@ -45,4 +45,4 @@ Study of 97 (88%) of 110 Swedish medical students using a 4D model combining 3D 
 
 
 ## Related Claims
-- [Neither blood circulation nor diffusion has an inherent correct ontology; predicates from both direct and emergent process categories apply to each](blood-flow-diffusion-no-inherent-ontology.md) — related
+- Neither blood circulation nor diffusion has an inherent correct ontology; predicates from both direct and emergent process categories apply to each — related

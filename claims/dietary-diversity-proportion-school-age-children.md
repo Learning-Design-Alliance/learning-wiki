@@ -47,4 +47,4 @@ Descriptive dietary result from the cross-sectional survey; intake was assessed 
 
 ## Related Claims
 - [After adjustment, dietary diversity had a negative indirect effect on academic performance (β = -0.095)](dds-negative-indirect-effect-ap.md) — related
-- [Minimum dietary diversity is associated with approximately three times better academic performance in Ethiopian primary school children](dietary-diversity-associated-academic-performance-ethiopia.md) — related
+- Minimum dietary diversity is associated with approximately three times better academic performance in Ethiopian primary school children — related

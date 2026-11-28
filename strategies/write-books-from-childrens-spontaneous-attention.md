@@ -17,7 +17,7 @@ sources:
 # Write children's reading material from direct observation of what children of different ages spontaneously attend to
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The reviewer sketches a method for creating children's books: live close to the children, record what they do and say, and "put into the books the things to which children of the different ages give spontaneous attention." Mitchell's Here and Now Story Book is presented as the product of exactly this approach, applied at the City and Country School, in contrast with the Mother Goose and fairy-story primers then standard in primary schools.
@@ -38,8 +38,6 @@ The reviewer sketches a method for creating children's books: live close to the 
 
 ## Claims
 
-- [The reviewer judges standard primary-school readers (Mother Goose, fairy and repetitional animal stories) mismatched with what young children spontaneously attend to](../claims/primary-readers-mismatched-child-interests.md) [+W]
-- [Three-year-old children show strong spontaneous interest in story-form recitals of their own daily activities](../claims/three-year-olds-revel-in-daily-routine-stories.md) [+W]
 
 ## Related Strategies
 - 

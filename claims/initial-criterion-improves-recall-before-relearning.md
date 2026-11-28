@@ -50,4 +50,4 @@ Experiment 1 between-groups comparison of first-test cued recall in Session 2 ac
 - [One relearning session to one correct recall nearly eliminated the effect of initial learning criterion on cued recall, indicating subadditive effects](relearning-eliminates-initial-criterion-recall-effect.md) — related
 - [Initial learning criterion showed a small persistent effect on relearning rate after relearning: lower-criterion items required more relearning trials](initial-criterion-persistent-relearning-rate-exp1.md) — related
 - [Three versus one relearning sessions substantially improved final cued recall about five weeks after the last relearning session](three-relearning-sessions-boost-final-recall-exp2.md) — related
-- [First-pass recall accuracy rises while trials-to-criterion and exposure duration fall across the three weekly relearning sessions](relearning-session-gains-recall-trials-exposure.md) — related
+- First-pass recall accuracy rises while trials-to-criterion and exposure duration fall across the three weekly relearning sessions — related

@@ -46,7 +46,7 @@ Same quasi-experimental pretest–posttest study (n=50, 25 per group). Mann-Whit
 
 ## Related Claims
 - [PBL-treated undergraduates produced more accurate problem solutions than non-PBL controls after one semester](pbl-improves-solution-accuracy-malaysian-undergraduates.md) — related
-- [Task type significantly moderates the effect of peer-led learning: sessions where student leaders facilitate complete problem-based learning tasks yield achievement 0.30 standard deviation units higher than non-PBL sessions](pbl-facilitation-moderates-pll-effect.md) — a broader claim this one bears on
+- Task type significantly moderates the effect of peer-led learning: sessions where student leaders facilitate complete problem-based learning tasks yield achievement 0.30 standard deviation units higher than non-PBL sessions — a broader claim this one bears on
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — related
 - [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — related
 - [Experimental-group post-test descriptive scores on conceptual understanding exceeded control-group scores](bbl-polyhedron-descriptive-means-higher.md) — related

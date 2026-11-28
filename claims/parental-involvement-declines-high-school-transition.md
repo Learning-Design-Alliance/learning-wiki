@@ -71,8 +71,8 @@ National Education Longitudinal Study of 1988 panel of 17,224 students in roughl
 - [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](charting-reform-surveys-266-elementary-40-high-schools.md) — related
 - [Family engagement typically declines from elementary to middle school for several identified reasons](family-engagement-declines-elementary-to-middle.md) — a broader claim this one bears on
 - [The relationships among perceived parental involvement in homework, student homework behaviors, and academic achievement differ among elementary, junior high, and high school students.](parental-homework-involvement-homework-behaviors-achievement-grade-differences.md) — related
-- [Chicago public high school seniors do considerably less homework than high school seniors nationally](cps-seniors-less-homework-than-national.md) — related
+- Chicago public high school seniors do considerably less homework than high school seniors nationally — related
 - [Stakeholders reported parents became less involved in schools after the 1988 reform act, despite the act's involvement goal](parent-involvement-declined-after-reform-act.md) — related
 - [Nearly half of Chicago eighth graders and more than a third of tenth graders rate their classes as disruptive or very disruptive, and teachers corroborate frequent disruption](chicago-classroom-disruption-widespread.md) — related
 - [UC exposure was concentrated in upper elementary and middle school grades, and ninth and tenth graders were least likely to use it](uc-usage-concentrated-elementary-middle-grades.md) — related
-- [School staff substantially underestimate the at-school involvement of parents they label uninvolved](staff-underestimate-parent-involvement.md) — related
+- School staff substantially underestimate the at-school involvement of parents they label uninvolved — related

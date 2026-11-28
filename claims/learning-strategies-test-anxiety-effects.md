@@ -54,7 +54,7 @@ Model M5 (Table 4) combining student characteristics, contextual factors, famili
 - [Higher internet literacy is associated with lower test anxiety in online exams](internet-literacy-lower-test-anxiety.md) — related
 - [Female students report higher job finding anxiety, AI anxiety, and negative AI attitudes than male students](female-students-higher-ai-and-job-anxiety.md) — related
 - [Men show significantly lower autonomous regulation than women among adult learners](gender-difference-autonomous-regulation-adults.md) — related
-- [Contrary to prior situational-measure findings, female students in the ESM study reported lower positive and higher negative situational feelings, including significantly higher situational anxiety with a small effect (β = .158**) the authors question for practical relevance](gender-differences-persisted-in-situational-measures.md) — related
+- Contrary to prior situational-measure findings, female students in the ESM study reported lower positive and higher negative situational feelings, including significantly higher situational anxiety with a small effect (β = .158**) the authors question for practical relevance — related
 - [Women academics mentioned fewer external motivators and more resource management strategies than men](gender-differences-in-advice-content.md) — related
 - [Female EFL students report more positive and fewer negative achievement emotions than males, and age and home resources show distinct associations](gender-age-home-resources-emotion-associations.md) — related
 - [Female students report significantly higher trait anxiety than male students](female-students-higher-trait-anxiety.md) — related

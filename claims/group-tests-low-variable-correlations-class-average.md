@@ -48,6 +48,6 @@ Analysis of 99 freshmen tested with a series of standardized group tests scored 
 ## Related Claims
 
 - [Poorest and best students differed most in speed-of-association tests but little in Marble Statue and Substitution tests](poor-best-students-association-versus-memory-tests.md) — related
-- [Group intelligence scores correlated only modestly with school marks (freshmen: 0.41 Thurstone, 0.56 Brown; junior high: 0.25 Illinois, 0.32 Otis), which the author attributes to marks depending on many non-intelligence factors](intelligence-scores-school-mark-correlations.md) — related
+- Group intelligence scores correlated only modestly with school marks (freshmen: 0.41 Thurstone, 0.56 Brown; junior high: 0.25 Illinois, 0.32 Otis), which the author attributes to marks depending on many non-intelligence factors — related
 - [An information test correlates only weakly with college class grades, with r = .13 for freshmen and r = 0 for seniors](information-test-weak-correlation-class-grades.md) — related
 - [Students in different course groups (B.A., Education, Art and Music) differed in aesthetic judgment types and in test-class-average correlations](course-groups-differ-aesthetic-judgments-test-correlations.md)

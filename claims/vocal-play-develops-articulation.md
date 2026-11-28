@@ -47,7 +47,7 @@ Theoretical claim about the child's tendency to treat 'the tones of the human vo
 
 ## Related Claims
 - [The article argues the social instinct — the craving for sympathy and appreciation — underlies speech because its full development is possible only through language](social-instinct-underlies-speech.md) — related
-- [The article argues that articulate utterance is due to an inherited impulse correlated with a particular phase of organic development](speech-due-to-inherited-impulse.md) — related
+- The article argues that articulate utterance is due to an inherited impulse correlated with a particular phase of organic development — related
 - [The article argues that the expressive instinct drives children to objectify mental states through muscular activity, increasingly the musculature of speech](expressive-instinct-speech-development.md) — related
 - [Social contingency in parent–child interaction supports early language learning, and infants actively elicit higher-quality input through a social feedback loop](social-feedback-loop-contingency-language.md) — related
 - [Instinctive tendencies, particularly those evinced in play, already provide efficient machinery for children's acquaintance with the world](instinctive-play-suffices-sensory-acquaintance.md) — a broader claim this one bears on

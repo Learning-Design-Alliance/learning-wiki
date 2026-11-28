@@ -54,8 +54,8 @@ Confusion-matrix comparison across the 5-fold test sets (Table 2) on a balanced 
 - [LLM-based automated assessment of student code self-explanations outperforms semantic similarity methods on a balanced classification task](llm-assessment-outperforms-semantic-similarity-code-explanations.md) — related
 - [No consistent relationship was observed between false-positive and false-negative rates and either the question or the LLM model](no-consistent-fp-fn-pattern.md) — related
 - [Validator false-negative cases reveal structural reasoning weaknesses, including answer-schema misinterpretation and internal inconsistency](code-gen-validator-fn-reasoning-weaknesses.md) — related
-- [A scoring method that deducts one count for each incorrect answer, correcting for guessing, produced more reliable scores than simply counting correct answers](guessing-correction-improves-score-reliability.md) — related
+- A scoring method that deducts one count for each incorrect answer, correcting for guessing, produced more reliable scores than simply counting correct answers — related
 - [81.54% of incorrectly analysed programs were incorrect programs analysed as correct](php-its-error-direction-misleading-majority.md) — related
-- [Teachers and pupils identified weaknesses in the LRS: no showing of working, mis-programmed answers, and small handsets](lrs-implementation-weaknesses.md) — related
+- Teachers and pupils identified weaknesses in the LRS: no showing of working, mis-programmed answers, and small handsets — related
 - [A relatively high percentage of correct-choice-incorrect-explanation (CI) answers appeared across many problems, revealing false positives invisible to answer-only scoring](high-percentage-ci-answers-free-response.md) — related
 - [False positives (categories 1, 2 and 3) were no more than 1% of total responses, which the authors attribute to the required justification tier discouraging guessing.](false-positives-below-one-percent-with-justification-tier.md) — related

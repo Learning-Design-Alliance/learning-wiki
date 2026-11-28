@@ -50,5 +50,5 @@ Pre-post comparison within each condition of the randomized study: RAFT means ro
 - [Students who received adaptive RAFT training achieved significantly higher post-test scores than students who received non-adaptive RoR training](adaptive-raft-higher-posttest-scores-ror.md) — related
 - [After experiencing both trainers, most students judged RAFT more effective and rated it higher on engagement and feedback](student-preferences-favor-raft.md) — related
 - [Difficulty values for all 15 students in the RAFT condition rose from the novice range to the intermediate range during training, measured within that group from start to end](raft-difficulty-trajectories-novice-to-intermediate.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related
 - [The experimental group's pre-to-post achievement gain was statistically significant (t = 9.79473, P = 0.0001)](experimental-group-significant-prepost-gain.md) — related

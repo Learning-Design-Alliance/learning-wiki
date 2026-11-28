@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: rodrigo-2014
-    resource: "http://nflrc.hawaii.edu/rfl"
-    title: "Rodrigo, V., Greenberg, D., & Segal, D. (2014). Changes in reading habits by low literate adults through extensive reading. Reading in a Foreign Language, 26(1), 73-91. http://nflrc.hawaii.edu/rfl"
+    resource: "https://doi.org/10.64152/10125/66688"
+    title: "Rodrigo, V., Greenberg, D., & Segal, D. (2014). Changes in reading habits by low literate adults through extensive reading. Reading in a Foreign Language, 26(1), 73-91. http://nflrc.hawaii.edu/rfl [doi:10.64152/10125/66688](https://doi.org/10.64152/10125/66688)"
     author: "Rodrigo, V., Greenberg, D., & Segal, D."
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Rodrigo 2014
 
-Rodrigo, V., Greenberg, D., & Segal, D. (2014). Changes in reading habits by low literate adults through extensive reading. Reading in a Foreign Language, 26(1), 73-91. http://nflrc.hawaii.edu/rfl
+Rodrigo, V., Greenberg, D., & Segal, D. (2014). Changes in reading habits by low literate adults through extensive reading. Reading in a Foreign Language, 26(1), 73-91. http://nflrc.hawaii.edu/rfl [doi:10.64152/10125/66688](https://doi.org/10.64152/10125/66688)
 
 `q3 · i?` · `causal · r2`
 

@@ -45,7 +45,7 @@ Real-life physiological sampling before written and oral physiology exams in the
 
 
 ## Related Claims
-- [Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories](stress-measures-negative-correlation-performance.md) — related
+- Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories — related
 - [Threat-appraising students showed a significant cortisol increase after Scenario 1, while the challenge group's rise was not significant](threat-appraisal-cortisol-increase-scenario1.md) — related
 - [Acute stress response in simulated emergencies is measured with multiple cardiovascular, endocrine, immune and psychological markers because no gold standard exists](multimarker-acute-stress-measurement-simulation.md) — related
 - [Across both scenarios, participants showed significant increases in systolic blood pressure and heart rate, with a notably higher relative increment in the threat group](cardiovascular-increases-both-groups-threat-higher.md) — related

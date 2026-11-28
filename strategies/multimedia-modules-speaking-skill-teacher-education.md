@@ -17,7 +17,7 @@ sources:
 # Use multimedia modules with audio-video clips to develop speaking skill in teacher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends introducing multimedia modular approaches in colleges of education for developing student-teachers' communication skill. The strategy involves preparing structured multimedia modules with audio and video clips, graphics, animation and sound, organized into units of one hour each. The article recommends that colleges provide spacious multimedia language laboratories, train teacher educators in multimedia use, and organize workshops on preparing multimedia presentations and editing audio-video clips.
@@ -42,10 +42,6 @@ The article recommends introducing multimedia modular approaches in colleges of 
 
 ## Claims
 
-- [ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences.](../claims/ancova-confirms-multimedia-speaking-advantage.md) [+W]
-- [The experimental group shows significant within-group gains from pre-test to post-test in speaking skill.](../claims/experimental-group-significant-pre-post-gains.md) [+W]
-- [Multimedia modular instruction produces significantly higher speaking-skill post-test scores than traditional method among student-teachers.](../claims/multimedia-modular-approach-improves-speaking-skill.md) [+W]
-- [The speaking-skill advantage of multimedia modular instruction is retained at delayed post-test.](../claims/multimedia-speaking-gains-retained-delayed-posttest.md) [+W]
 - [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](../claims/audio-visual-outperforms-audio-only-at-speed.md) [+W]
 
 ## Related Strategies

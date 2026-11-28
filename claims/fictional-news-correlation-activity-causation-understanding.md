@@ -46,5 +46,5 @@ Qualitative analysis of individual exit tickets written after the classroom impl
 
 ## Related Claims
 - [A higher number of completed simulations correlated with better quiz performance, but the author explicitly warns this correlation does not establish causation](simulation-count-correlates-with-quiz-performance.md) — related
-- [Intervention students reported fiction videos made instruction more interesting and helped them understand difficult concepts, but rated hands-on labs as most helpful](student-interviews-fiction-interest-labs-preferred.md) — related
+- Intervention students reported fiction videos made instruction more interesting and helped them understand difficult concepts, but rated hands-on labs as most helpful — related
 - [Detecting that students are tracked to teachers does not necessarily imply bias in teacher effectiveness estimates](tracking-detection-does-not-imply-vam-bias.md) — related

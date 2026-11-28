@@ -47,10 +47,10 @@ Pretest-posttest control group experiment with 62 tenth-grade students randomly 
 
 ## Related Claims
 - [Experimental group students reached three of four quadratic functions acquisitions at the .75 criterion level while control students reached none, and neither group reached the fourth acquisition](geogebra-group-reached-three-of-four-acquisitions.md) — related
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — a broader claim this one bears on
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — a broader claim this one bears on
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [75% of experimental group students reached the pre-determined quadratic functions acquisitions versus 0% of control group students](seventy-five-percent-experimental-reached-acquisitions.md) — a narrower finding that bears on this claim
-- [Use of the educational software during the experimental stage produced better worksheet grades for the experimental group, with the gap widening from Worksheet 1 to Worksheet 2](worksheet-grades-favor-software-group.md) — related
+- Use of the educational software during the experimental stage produced better worksheet grades for the experimental group, with the gap widening from Worksheet 1 to Worksheet 2 — related
 - [Geogebra-assisted instruction improves overall post-test scores on applications of derivative](geogebra-improves-overall-scores-applications-derivative.md) — related
 - [Geogebra-assisted instruction improves conceptual knowledge of applications of derivative compared to traditional instruction](geogebra-improves-conceptual-knowledge-applications-derivative.md) — related
 - [Deliberate practice produces better overall competency grades than conventional lecture, with no clear failures and seven good passes versus five clear failures and none](deliberate-practice-better-overall-grades-trauma.md) — related

@@ -50,5 +50,5 @@ The article attributes these errors to extensive STEM education research (citing
 - [A student confounded a quantity decreasing with its rate of decrease, mistaking a linear v-t graph for 'velocity decreasing at a decreasing rate'](student-confusion-slope-versus-height-of-graphs.md) — a narrower finding that bears on this claim
 - [Students tend to treat potential energy vs. position graphs as position vs. time graphs, reading velocity from the slope](students-treat-ped-as-position-time-graph.md) — a narrower finding that bears on this claim
 - [Few graduate students identified the introductory difficulty that determining slopes does not require examining initial conditions, while slope-height confusion was identified by more](initial-conditions-slope-difficulty-rarely-identified.md) — related
-- [Theoretical difficulties during graphing most commonly involve connecting graphs to STEM concepts and interpreting data](theoretical-difficulties-concept-connection-interpretation.md) — a broader claim this one bears on
+- Theoretical difficulties during graphing most commonly involve connecting graphs to STEM concepts and interpreting data — a broader claim this one bears on
 - [Graduate students' ability to identify common introductory difficulties was context dependent, e.g., for area-under-curve difficulties](gs-pck-context-dependent-tugk.md) — related

@@ -45,7 +45,7 @@ Transfer question on high/low pressure areas and wind (Table 17): posttest fract
 
 
 ## Related Claims
-- [Learning gains in the tablet PC condition are significantly lower than in the traditional and experiment-based conditions on posttest gain scores](tablet-pc-gains-lower-than-other-formats.md) — related
-- [The tablet PC condition's disadvantage relative to the traditional lecture persists at retention test, but its difference from the experiment condition disappears](tablet-retention-disadvantage-persists-vs-traditional.md) — related
-- [All three lecture formats significantly improve global test scores on cloud and wind formation from pretest to posttest and retention test](three-lecture-formats-improve-cloud-wind-scores.md) — related
-- [Students in traditional and experiment conditions outperform tablet condition on transfer questions about fog formation](transfer-fog-traditional-experiment-outperform-tablet.md) — related
+- Learning gains in the tablet PC condition are significantly lower than in the traditional and experiment-based conditions on posttest gain scores — related
+- The tablet PC condition's disadvantage relative to the traditional lecture persists at retention test, but its difference from the experiment condition disappears — related
+- All three lecture formats significantly improve global test scores on cloud and wind formation from pretest to posttest and retention test — related
+- Students in traditional and experiment conditions outperform tablet condition on transfer questions about fog formation — related

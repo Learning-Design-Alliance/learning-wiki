@@ -17,7 +17,7 @@ sources:
 # Foreign-language teachers can use the study's materials to involve students in creative independent cognitive activity
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's recommendations state that "Research materials and results may be used by teachers of foreign languages to involve students in creative independent cognitive activity", and that the materials help enrich courses of didactics, pedagogics and faculties of advanced training and staff retraining. This is the authors' own forward-looking recommendation grounded in their experimental work, not an independently tested application.
@@ -38,8 +38,6 @@ The article's recommendations state that "Research materials and results may be 
 
 ## Claims
 
-- [Ability for creative independent work is assessed at four levels, from ignorance of theory to independently posing and solving a problem](../claims/four-levels-creative-independent-work-ability.md) [+W]
-- [Creative independence develops through three levels: copying, reproductive-and-creative, and constructive-and-creative](../claims/three-levels-creative-independence-copying-reproductive-constructive.md) [+W]
 
 ## Related Strategies
 

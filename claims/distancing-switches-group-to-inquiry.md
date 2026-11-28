@@ -45,9 +45,9 @@ The author's concluding interpretation of the case study: students offered ideas
 
 
 ## Related Claims
-- [A TA's intervention that incrementally added epistemic distancing to his questions shifted a dismissive group into sensemaking with a lasting effect](ta-epistemic-distancing-intervention-silver-group.md) — possibly the same claim (merge candidate)
+- A TA's intervention that incrementally added epistemic distancing to his questions shifted a dismissive group into sensemaking with a lasting effect — possibly the same claim (merge candidate)
 - [An instructor's hedged, eye-level rephrasing of a student question opened space for a dismissive tutorial group to offer tentative ideas](hedged-rephrasing-opens-discussion-space.md) — possibly the same claim (merge candidate)
-- [Epistemic distancing plays a critical role in student groups' construction of a safe space for collaborative sensemaking in physics tutorials](epistemic-distancing-builds-safe-space-sensemaking.md) — a broader claim this one bears on
+- Epistemic distancing plays a critical role in student groups' construction of a safe space for collaborative sensemaking in physics tutorials — a broader claim this one bears on
 - [After the instructor left, the group sustained mechanistic sensemaking discussion of the graph discrepancy on its own](group-sustains-sensemaking-after-instructor-leaves.md) — related
 - [Excessive epistemic distancing led one tutorial group to avoid discussing its ideas in its first tutorial discussion](excessive-distancing-avoids-discussion.md) — related
 - [Instructor cues shifted students' experimental predictions more successfully than their epistemic agency](instructor-cues-shift-predictions-not-agency.md) — related

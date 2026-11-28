@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2004
 sources:
   - id: baker-et-al-2004
-    resource: "https://telearn.hal.science/hal-00190176v1"
-    title: "Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger, Angela Z. Wagner. (2004). Off-Task Behavior in the Cognitive Tutor Classroom: When Students \"Game the System\". CHI 2004, Vienna, Austria. https://telearn.hal.science/hal-00190176v1"
+    resource: "https://doi.org/10.1145/985692.985741"
+    title: "Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger, Angela Z. Wagner. (2004). Off-Task Behavior in the Cognitive Tutor Classroom: When Students \"Game the System\". CHI 2004, Vienna, Austria. https://telearn.hal.science/hal-00190176v1 [doi:10.1145/985692.985741](https://doi.org/10.1145/985692.985741)"
     author: Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger, Angela Z. Wagner
     q: 3
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Baker et al. 2004
 
-Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger, Angela Z. Wagner. (2004). Off-Task Behavior in the Cognitive Tutor Classroom: When Students "Game the System". CHI 2004, Vienna, Austria. https://telearn.hal.science/hal-00190176v1
+Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger, Angela Z. Wagner. (2004). Off-Task Behavior in the Cognitive Tutor Classroom: When Students "Game the System". CHI 2004, Vienna, Austria. https://telearn.hal.science/hal-00190176v1 [doi:10.1145/985692.985741](https://doi.org/10.1145/985692.985741)
 
 `q3 · i2` · `associational · r2`
 

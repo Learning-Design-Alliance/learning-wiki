@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: badeleh-2011
-    resource: "https://eric.ed.gov/?id=EJ1102743"
-    title: "Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and Traditional Method on Knowledge, Comprehension, Application, Skills-Components of Achievement, Total Achievement and Retention Level in Chemistry. i-manager's Journal of School Educational Technology, Vol. 7, No. 1. https://eric.ed.gov/?id=EJ1102743"
+    resource: "https://doi.org/10.26634/jsch.7.1.1516"
+    title: "Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and Traditional Method on Knowledge, Comprehension, Application, Skills-Components of Achievement, Total Achievement and Retention Level in Chemistry. i-manager's Journal of School Educational Technology, Vol. 7, No. 1. https://eric.ed.gov/?id=EJ1102743 [doi:10.26634/jsch.7.1.1516](https://doi.org/10.26634/jsch.7.1.1516)"
     author: Alireza Badeleh
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Badeleh 2011
 
-Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and Traditional Method on Knowledge, Comprehension, Application, Skills-Components of Achievement, Total Achievement and Retention Level in Chemistry. i-manager's Journal of School Educational Technology, Vol. 7, No. 1. https://eric.ed.gov/?id=EJ1102743
+Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and Traditional Method on Knowledge, Comprehension, Application, Skills-Components of Achievement, Total Achievement and Retention Level in Chemistry. i-manager's Journal of School Educational Technology, Vol. 7, No. 1. https://eric.ed.gov/?id=EJ1102743 [doi:10.26634/jsch.7.1.1516](https://doi.org/10.26634/jsch.7.1.1516)
 
 `q2 · i?` · `causal · r2`
 
@@ -50,10 +50,10 @@ Independent sample t-tests comparing male (n = 61) and female (n = 59) students 
 ## Related Claims
 - [LTM-taught students achieve significantly higher overall chemistry achievement than traditionally taught students](ltm-higher-overall-chemistry-achievement.md) — related
 - [No significant gender difference in performance among undergraduates taught with blended learning](no-gender-difference-blended-learning-performance.md) — related
-- [No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method](no-gender-difference-organic-chemistry-achievement.md) — related
-- [No significant difference in achievement between male and female students taught with the demonstration method](no-gender-difference-demonstration-method.md) — related
-- [The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students](method-gender-interaction-algebra-games.md) — related
+- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
+- No significant difference in achievement between male and female students taught with the demonstration method — related
+- The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — related
 - [The article infers male students performed better than female students using WBI, although its reported gender comparison was not statistically significant](wbi-gender-difference-inference-unsupported.md) — related
-- [No statistically significant gender difference in chemistry achievement among students taught through computer-based simulations](cbs-no-gender-difference-chemistry-achievement.md) — related
-- [No significant achievement difference between male and female students taught physics with computer-assisted STAD](no-gender-difference-cai-stad-achievement.md) — related
+- No statistically significant gender difference in chemistry achievement among students taught through computer-based simulations — related
+- No significant achievement difference between male and female students taught physics with computer-assisted STAD — related
 - [No significant gender differences on any component of achievement or retention](no-gender-difference-components.md) — a narrower finding that bears on this claim

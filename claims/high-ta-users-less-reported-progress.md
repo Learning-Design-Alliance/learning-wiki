@@ -64,7 +64,7 @@ The same ANOVA analyses found no significant differences across usage levels for
 
 
 ## Related Claims
-- [Interventions located in one or up to three geographical areas showed higher primary ITT and FSM effect sizes than interventions spread across more areas](eef-geographical-spread-moderates-effect-sizes.md) — related
-- [TA-led interventions were associated with higher primary ITT and FSM effect sizes than other interventions, a pattern not observed for secondary ITT effect sizes](eef-ta-led-interventions-higher-primary-fsm-effect-sizes.md) — related
+- Interventions located in one or up to three geographical areas showed higher primary ITT and FSM effect sizes than interventions spread across more areas — related
+- TA-led interventions were associated with higher primary ITT and FSM effect sizes than other interventions, a pattern not observed for secondary ITT effect sizes — related
 - [TA usage varied by jurisdiction, with tribal grantees more likely to be high users than local or state grantees](tribal-grantees-higher-ta-usage.md) — related
 - [Grantees received significantly less TA than expected on seven topics relative to their stated goals](under-provision-ta-seven-topics.md) — related

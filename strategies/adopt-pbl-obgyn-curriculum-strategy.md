@@ -17,7 +17,7 @@ sources:
 # Adopt PBL in OB/GYN undergraduate curricula to enhance clinical competence and satisfaction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (6 for, 1 against) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 7 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the review's synthesis, the authors recommend PBL as an interesting tool for OB/GYN education "due to its potential benefits and its importance in the curriculum of medical schools". They expect PBL methodology to evolve, adapting itself to ever-changing social and educational contexts, allowing its strengths to be maximized and its weaknesses addressed. The recommendation rests on favorable findings for academic performance and student satisfaction compared with conventional education.
@@ -41,13 +41,6 @@ Based on the review's synthesis, the authors recommend PBL as an interesting too
 
 ## Claims
 
-- [Systematic review finds PBL contributes to clinical skill development in OB/GYN education](../claims/pbl-clinical-skills-development-obgyn.md) [+W]
-- [Evidence on PBL performance in evaluation tests is mixed, with some studies showing PBL inferior](../claims/pbl-evaluation-test-performance-mixed.md) [-W]
-- [Systematic review finds positive faculty satisfaction with PBL in OB/GYN education](../claims/pbl-faculty-satisfaction-obgyn.md) [+W]
-- [Systematic review finds PBL improves clinical reasoning in OB/GYN education](../claims/pbl-improves-clinical-reasoning-obgyn.md) [+W]
-- [Systematic review finds positive student satisfaction with PBL in OB/GYN education](../claims/pbl-positive-student-satisfaction-obgyn.md) [+W]
-- [Systematic review finds PBL superior for consolidating information in OB/GYN undergraduate education](../claims/pbl-superior-knowledge-consolidation-obgyn.md) [+W]
-- [PBL structured steps develop teamwork and communication skills in OB/GYN students](../claims/pbl-teamwork-communication-skills-obgyn.md) [+W]
 
 ## Related Strategies
 

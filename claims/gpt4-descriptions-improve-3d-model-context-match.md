@@ -49,4 +49,4 @@ Workshop comparative experiment using 25 example items; I6 generated models via 
 - [The IRead question generation model, fine-tuned on in-text OpenStax questions, matched reference questions in human ratings and outperformed zero-shot GPT-4 on automatic metrics](iread-qg-model-evaluation-performance.md) — related
 - [Chain-of-thought and reasoning prompting significantly improve LLM proportional match with human-authored distractors over direct prompting on both math and science MCQs](reasoning-prompting-improves-llm-distractor-match.md) — related
 - [GPT-4 (CoT) prompting achieves the highest recall but the lowest F1 score among GPT baselines because most of its generated questions do not match ground truth](gpt4-cot-highest-recall-lowest-f1.md) — related
-- [GPT-3-generated cues matched hand-crafted cues in offensiveness, contextual relevance, semantic relatedness, and divergence level](gpt3-cue-quality-comparable.md) — related
+- GPT-3-generated cues matched hand-crafted cues in offensiveness, contextual relevance, semantic relatedness, and divergence level — related

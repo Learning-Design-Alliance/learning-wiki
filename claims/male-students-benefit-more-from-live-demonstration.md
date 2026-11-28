@@ -86,7 +86,7 @@ The gender analyses were exploratory with limited subgroup sizes; Table 3 footno
 - [Procedural grading scores favor live demonstration over video demonstration, but the difference is not statistically significant](ld-grading-nonsignificant-advantage-dental.md) — related
 - [Knowledge scores rose significantly within the live demonstration group from pre- to postdemonstration, with a large effect size](ld-within-group-knowledge-improvement-dental.md) — related
 - [Live demonstrations yield higher postdemonstration knowledge than prerecorded video demonstrations in first-year dental students learning a class II amalgam restoration](live-demo-beats-video-demo-postknowledge-dental.md) — related
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — reports the opposite
+- Achievement differences favor females over males under both teaching conditions, with a small effect — reports the opposite
 - [Female and male students' histology post-test scores did not differ significantly](no-gender-difference-histology-posttest.md) — related
 - [Student perceptions of the two demonstration methods do not differ significantly, though the video group tended to prefer its assigned method](no-perception-differences-ld-vd-survey.md) — related
 - [Female students achieved higher MSE accuracy than male students across intervention groups](sex-difference-mse-accuracy-females-higher.md) — related

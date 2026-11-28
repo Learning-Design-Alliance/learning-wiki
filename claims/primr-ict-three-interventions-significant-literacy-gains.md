@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: piper-2015
-    resource: "http://preserve.lehigh.edu/fire/vol2/iss1/2"
-    title: "Piper, B., Jepkemei, E., Kwayumba, D., & Kibukho, K. (2015). Kenya's ICT Policy in Practice: The Effectiveness of Tablets and E-readers in Improving Student Outcomes. FIRE: Forum for International Research in Education, 2(1). http://preserve.lehigh.edu/fire/vol2/iss1/2"
+    resource: "https://doi.org/10.18275/fire201502011025"
+    title: "Piper, B., Jepkemei, E., Kwayumba, D., & Kibukho, K. (2015). Kenya's ICT Policy in Practice: The Effectiveness of Tablets and E-readers in Improving Student Outcomes. FIRE: Forum for International Research in Education, 2(1). http://preserve.lehigh.edu/fire/vol2/iss1/2 [doi:10.18275/fire201502011025](https://doi.org/10.18275/fire201502011025)"
     author: "Piper, B., Jepkemei, E., Kwayumba, D., & Kibukho, K."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Piper 2015
 
-Piper, B., Jepkemei, E., Kwayumba, D., & Kibukho, K. (2015). Kenya's ICT Policy in Practice: The Effectiveness of Tablets and E-readers in Improving Student Outcomes. FIRE: Forum for International Research in Education, 2(1). http://preserve.lehigh.edu/fire/vol2/iss1/2
+Piper, B., Jepkemei, E., Kwayumba, D., & Kibukho, K. (2015). Kenya's ICT Policy in Practice: The Effectiveness of Tablets and E-readers in Improving Student Outcomes. FIRE: Forum for International Research in Education, 2(1). http://preserve.lehigh.edu/fire/vol2/iss1/2 [doi:10.18275/fire201502011025](https://doi.org/10.18275/fire201502011025)
 
 `q3 · i?` · `causal · r2`
 
@@ -53,6 +53,6 @@ Randomized controlled trial of three ICT interventions in Kisumu County, Kenya, 
 - [The impacts of the three PRIMR ICT interventions were not statistically significantly different from one another](primr-ict-intervention-impacts-not-different.md) — related
 - [The TAC tutor tablet intervention was by far the most cost-effective of the three PRIMR ICT interventions](tac-tutor-tablet-most-cost-effective.md) — related
 - [Frequency of TAC tutors' classroom visits was positively associated with learning outcomes, though the relationship is noncausal](tac-tutor-visit-frequency-associated-with-outcomes.md) — related
-- [ICT-based instruction produces a significant main effect on the economics learning outcomes of students with hearing impairment](ict-significant-main-effect-learning-outcomes-hearing-impairment.md) — related
-- [The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type.](primr-positive-impact-kenya-literacy.md) — related
+- ICT-based instruction produces a significant main effect on the economics learning outcomes of students with hearing impairment — related
+- The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type. — related
 - [Pupils with hearing impairment taught reading with the embossed picture technique significantly outperformed pupils taught with the look-and-say method](embossed-picture-technique-beats-look-and-say-reading.md) — related

@@ -17,7 +17,7 @@ sources:
 # Pair guideline-implementation education with dedicated implementation leaders who identify local barriers, in-service new staff and audit advice delivery
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 3 studies (2 causal, 1 qualitative), `q1`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 2 studies (1 causal, 1 qualitative), `q1`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors state they did not explore strategies beyond the education piece and propose that dedicated implementation leaders could support guideline implementation. Such leaders "could identify hospital‐specific enablers and barriers to implementation; location‐specific solutions to these barriers; in‐servicing solutions to support education for new staff; mechanisms to ensure educational materials are readily available, and could complete auditing of whether pregnant women are given CMV prevention advice". The article says new research is required to test whether these strategies work.
@@ -40,7 +40,6 @@ The authors state they did not explore strategies beyond the education piece and
 ## Claims
 
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](../claims/leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) [+W]
-- [Nearly a quarter of schools failed to deliver the intervention, and successful implementation required senior-leader support, dedicated space, staff time and a timetabled slot](../claims/youth-united-implementation-conditions.md) [~W]
 - [Self-reported CMV counselling behaviour changes after the course, with midwives not discussing CMV dropping from 70% to 22%](../claims/cmv-elearning-changes-counselling-behaviour.md) [~W]
 - [The eLearning course dramatically increases midwives' confidence in providing CMV advice, from 6% to 95% agreeing, maintained at three months](../claims/cmv-elearning-increases-confidence.md) [~W]
 

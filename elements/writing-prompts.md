@@ -13,7 +13,7 @@ generated:
 # Writing Prompts
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (9 for, 6 mixed) · 23 studies (9 causal, 6 quant-synthesis, 3 associational, 2 review, 2 theoretical, 1 design), `q1`–`q4` · 7 of 23 report an effect size · 10 claims rest on one study
+> **Evidence** · 13 claims (7 for, 6 mixed) · 21 studies (8 causal, 6 quant-synthesis, 2 review, 2 associational, 2 theoretical, 1 design), `q1`–`q4` · 7 of 21 report an effect size · 8 claims rest on one study
 
 ## Description
 A writing prompt specifies a task that requires learners to generate written text — an explanation, argument, reflection, or summary — rather than select or recognize a response. Prompts function both as learning activities (writing to consolidate understanding) and as assessment instruments (writing to reveal it), and their design determines which of these functions dominates.
@@ -57,12 +57,11 @@ Writing prompts leverage the "generation effect": producing explanations and arg
 - [In an OLS regression, explicit finish lines in teacher prompts were associated with smaller DOK gaps, while explain-reasoning epistemic framing was associated with larger gaps](../claims/prompt-features-predict-dok-gap.md) [~W]
 - [Teachers' belief that their students were ready for argumentative writing significantly predicted student growth within the first prompt](../claims/teacher-readiness-belief-predicts-first-prompt-growth.md) [~W]
 - [Assessment shifts from the quality of AI-generated text to articulating tasks, justifying prompt choices, and reflexively evaluating AI behaviour](../claims/assessment-shift-task-articulation-over-text-quality.md) [+W]
-- [Gaps in reflective training: 42.9 per cent of trainees had not experienced on-line collaborative talk and 42 per cent had not been asked to produce written assignments about ELT in Oman](../claims/gaps-collaborative-talk-and-written-assignments.md) [+W]
 - [No significant medium, context, or medium-by-context effects on written response length as a measure of behavioral engagement](../claims/no-medium-context-effect-response-length.md) [~W]
 - [Experimental research on free writing's effectiveness for improving writing is inconclusive](../claims/free-writing-experimental-evidence-inconclusive.md) [~W]
 - [For the low-difficult text, oral explaining, written explaining, and retrieval practice yield comparable learning outcomes](../claims/low-difficult-text-no-modality-differences.md) [~W]
 - [After 8 weeks, the AWT experimental group scored significantly higher than the control group on all five writing criteria, with lower error count](../claims/awt-posttest-outperforms-traditional-writing.md) [+W] — attached 2026-11-01 from Nazife Burcu TAKIL (2016), which proposed "“Ask, write, throw” (AWT) peer question-exchange writing technique"; tests this page's relationship.
-- [A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group](../claims/reflective-writing-significant-posttest-gain-chemistry-lab.md) [+W] — attached 2026-11-02 from Ng Sook Han et al. (2012), which proposed "Reflective writing intervention with seven guided prompts after chemistry lab experiments"; tests this page's relationship.
+- A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group [+W] — attached 2026-11-02 from Ng Sook Han et al. (2012), which proposed "Reflective writing intervention with seven guided prompts after chemistry lab experiments"; tests this page's relationship.
 
 ## The evidence by question
 

@@ -50,21 +50,21 @@ ANCOVA on the blended learning group (n = 30 per Table 2) with pretest as covari
 
 ## Related Claims
 - [Undergraduates taught with blended learning significantly outperformed those taught with traditional teaching in an educational technology course](blended-learning-outperformed-traditional-teaching-nigerian-undergraduates.md) — related
-- [No significant gender difference in performance among undergraduates exposed to e-learning](no-gender-difference-elearning-performance.md) — related
-- [No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method](no-gender-difference-organic-chemistry-achievement.md) — a broader claim this one bears on
-- [Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender](portfolio-assessment-no-gender-difference-map-sketching.md) — related
-- [Among students taught Basic Technology via field trip, male and female post-test performance did not differ in the authors' conclusion, though the article also reports a significant difference](field-trip-gender-no-difference-basic-technology.md) — related
-- [Male students taught algebraic expressions with games achieved significantly higher adjusted scores than female students](games-favor-male-algebra-achievement.md) — reports the opposite
+- No significant gender difference in performance among undergraduates exposed to e-learning — related
+- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — a broader claim this one bears on
+- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
+- Among students taught Basic Technology via field trip, male and female post-test performance did not differ in the authors' conclusion, though the article also reports a significant difference — related
+- Male students taught algebraic expressions with games achieved significantly higher adjusted scores than female students — reports the opposite
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related
-- [No statistically significant gender difference in chemistry achievement among students taught through computer-based simulations](cbs-no-gender-difference-chemistry-achievement.md) — related
+- No statistically significant gender difference in chemistry achievement among students taught through computer-based simulations — related
 - [No statistically significant gender difference in achievement among ninth graders taught with practical presentations](no-gender-difference-practical-presentations-achievement.md) — related
-- [Post-test achievement did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found](no-gender-gpa-achievement-effects.md) — related
-- [Male students taught with the Target-Task Model significantly outperformed female students on the PTCE](target-task-gender-difference-males-outperform.md) — reports the opposite
-- [Motivation did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found for motivation](no-gender-gpa-motivation-effects.md) — related
-- [No significant difference in listening performance between male and female students taught with suggestopedia](suggestopedia-listening-no-gender-difference.md) — related
-- [No significant achievement difference between male and female students taught physics with computer-assisted Learning Together](no-gender-difference-cai-ltm-achievement.md) — a narrower finding that bears on this claim
-- [No significant achievement difference between male and female students taught physics with computer-assisted STAD](no-gender-difference-cai-stad-achievement.md) — related
-- [Gender showed no significant difference in retention among students taught physics with computer-assisted STAD](gender-no-effect-stad-physics-retention.md) — related
+- Post-test achievement did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found — related
+- Male students taught with the Target-Task Model significantly outperformed female students on the PTCE — reports the opposite
+- Motivation did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found for motivation — related
+- No significant difference in listening performance between male and female students taught with suggestopedia — related
+- No significant achievement difference between male and female students taught physics with computer-assisted Learning Together — a narrower finding that bears on this claim
+- No significant achievement difference between male and female students taught physics with computer-assisted STAD — related
+- Gender showed no significant difference in retention among students taught physics with computer-assisted STAD — related
 - [No significant gender differences in overall chemistry achievement or retention](no-gender-difference-achievement-retention.md) — related
 - [The authors argue blended learning could be used to close the gender gap in algebra achievement because male and female students achieved comparably under BL](bl-closes-gender-gap-algebra.md) — possibly the same claim (merge candidate)
 - [In this cohort, females scored significantly higher in Chinese, English, and Politics, whereas males outperformed females in Mathematics, Physics, Chemistry, Geography, and overall achievement](gender-gap-subject-grades-chinese-cohort.md) — reports the opposite

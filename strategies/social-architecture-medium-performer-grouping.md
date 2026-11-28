@@ -17,7 +17,7 @@ sources:
 # Design social architectures that expose medium-performing students to similar and slightly higher-performing peers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study recommends designing online social environments so that medium-performing students are grouped with peers of similar and slightly higher performance, since peer influence was strongest for this group. The authors note that medium performers' social context "combines their sufficient level of prior knowledge with an optimal amount of similarity and difference." Low-performing students, by contrast, may benefit more from instructor presence and scaffolding than from peer interaction with similar peers.
@@ -38,10 +38,6 @@ The study recommends designing online social environments so that medium-perform
 
 ## Claims
 
-- [Peer influence on performance is strongest for medium-performing students](../claims/peer-influence-strongest-medium-performers.md) [+W]
-- [Students interact most with peers in the same performance quartile and least with peers in the opposite quartile](../claims/ego-network-quartile-composition.md) [+W]
-- [Students interacting in online university forums tend to have similar average academic performance](../claims/grade-based-similarity-online-forum-interactions.md) [+W]
-- [Low-performing students are least likely to change performance through peer interaction](../claims/low-performers-least-peer-influence.md) [+W]
 
 ## Related Strategies
 - 

@@ -68,5 +68,5 @@ Same correlational survey-and-records analysis; the article reports the reverse 
 - [In a piloted virtual reality WIL, most students reported improved crisis-problem-solving understanding and high enjoyment](vr-wil-crisis-pilot-outcomes.md) — related
 - [Students accept a robotic telescope in place of on-site practical work when realistic activities, a stable internet connection, and at least one live video feed are present](re-acceptance-conditions.md) — related
 - [Students in the group-work class reported that group work deepened their understanding of integration and developed their critical and analytical thinking skills](group-work-positive-student-perceptions-mathematics.md) — related
-- [Students found the virtual museum application enjoyable, useful, and motivating.](virtual-museum-enjoyable-useful-motivating.md) — related
+- Students found the virtual museum application enjoyable, useful, and motivating. — related
 - [Students accept virtual experiments for hands-on activities when the interfaces approximate real instruments, the data are genuinely messy, differences from realistic portrayal are clarified, and the tool is flagged as training](ve-acceptance-messy-data.md) — related

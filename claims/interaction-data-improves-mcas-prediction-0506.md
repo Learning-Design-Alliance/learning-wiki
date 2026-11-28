@@ -12,8 +12,8 @@ newest_evidence: 2009
 recheck_by: 2012
 sources:
   - id: feng-2009
-    resource: "http://www.doe.mass.edu/mcas/2002/results/summary.pdf"
-    title: "Feng, M., Heffernan, N.T., & Koedinger, K.R. (2009). Addressing the Assessment Challenge with an Online System That Tutors as it Assesses. User Modeling and User-Adapted Interaction: The Journal of Personalization Research (UMUAI journal), 19(3), 243-266. http://www.doe.mass.edu/mcas/2002/results/summary.pdf"
+    resource: "https://doi.org/10.1007/s11257-009-9063-7"
+    title: "Feng, M., Heffernan, N.T., & Koedinger, K.R. (2009). Addressing the Assessment Challenge with an Online System That Tutors as it Assesses. User Modeling and User-Adapted Interaction: The Journal of Personalization Research (UMUAI journal), 19(3), 243-266. http://www.doe.mass.edu/mcas/2002/results/summary.pdf [doi:10.1007/s11257-009-9063-7](https://doi.org/10.1007/s11257-009-9063-7)"
     author: "Feng, M., Heffernan, N.T., & Koedinger, K.R."
     q: 2
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### Feng 2009
 
-Feng, M., Heffernan, N.T., & Koedinger, K.R. (2009). Addressing the Assessment Challenge with an Online System That Tutors as it Assesses. User Modeling and User-Adapted Interaction: The Journal of Personalization Research (UMUAI journal), 19(3), 243-266. http://www.doe.mass.edu/mcas/2002/results/summary.pdf
+Feng, M., Heffernan, N.T., & Koedinger, K.R. (2009). Addressing the Assessment Challenge with an Online System That Tutors as it Assesses. User Modeling and User-Adapted Interaction: The Journal of Personalization Research (UMUAI journal), 19(3), 243-266. http://www.doe.mass.edu/mcas/2002/results/summary.pdf [doi:10.1007/s11257-009-9063-7](https://doi.org/10.1007/s11257-009-9063-7)
 
 `q2 · i?` · `associational · r2`
 

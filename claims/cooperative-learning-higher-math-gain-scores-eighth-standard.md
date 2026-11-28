@@ -46,20 +46,20 @@ Two equivalent-group quasi-experiment with 20 students per group matched on pre-
 
 
 ## Related Claims
-- [Cooperative learning produced significantly higher gain scores than lecture teaching for each of the knowledge, understanding and application objectives](cooperative-learning-gains-knowledge-understanding-application.md) — possibly the same claim (merge candidate)
-- [The TGT group scored higher than the lecture-based control group on the mathematics posttest, a difference the authors call significant though they print only within-group pretest-posttest tests](tgt-outperformed-lecture-posttest.md) — related
-- [Grade VIII students taught mathematics with the TGT web-based game technique showed a significant pretest-to-posttest achievement gain over three weeks](tgt-significant-achievement-gain-grade-eight.md) — related
+- Cooperative learning produced significantly higher gain scores than lecture teaching for each of the knowledge, understanding and application objectives — possibly the same claim (merge candidate)
+- The TGT group scored higher than the lecture-based control group on the mathematics posttest, a difference the authors call significant though they print only within-group pretest-posttest tests — related
+- Grade VIII students taught mathematics with the TGT web-based game technique showed a significant pretest-to-posttest achievement gain over three weeks — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
-- [Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method](games-enhance-algebraic-expressions-achievement-js2.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [Form two physics students taught through intensive practical activities significantly outperformed students taught by conventional lecture-based methods on a post-test of chosen topics](intensive-practical-work-beats-conventional-physics-teaching.md) — related
 - [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — related
 - [Students taught with the Learning Together technique achieved significantly higher psychology posttest scores than students taught by lecture-based teaching](learning-together-higher-achievement-posttest.md) — related
-- [Retention scores differed significantly between students taught with discussion and lecture methods](retention-difference-discussion-lecture.md) — related
+- Retention scores differed significantly between students taught with discussion and lecture methods — related
 - [Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
 - [Cooperative learning reduced test anxiety relative to lecture-based teaching](cooperative-learning-lower-test-anxiety.md) — related
 - [Students taught with the reform-based instructional method retained significantly more mathematics knowledge than those taught with the traditional method](reform-based-method-better-math-retention.md) — related
-- [Computerized educational packages produced statistically significant higher mathematics achievement than traditional teaching in eighth-grade classes in Ma'an](computerized-packages-improve-eighth-grade-math-achievement.md) — related
+- Computerized educational packages produced statistically significant higher mathematics achievement than traditional teaching in eighth-grade classes in Ma'an — related
 - [Instruction through the situated learning model significantly reduces mathematics anxiety of seventh-grade students compared with traditional teaching](situated-learning-reduces-mathematics-anxiety.md) — related
 - [Cooperative learning produced higher General Science posttest achievement than traditional teaching among 9th-grade students](cooperative-learning-higher-general-science-achievement.md) — related
 - [Cooperative learning improves course exam achievement more than lecture teaching in college Comprehensive English classes](cooperative-learning-improves-course-exam-achievement-college.md) — related

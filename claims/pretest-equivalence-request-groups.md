@@ -45,9 +45,9 @@ Independent-samples t-test on pretest DCT scores of the two groups of 30 learner
 
 
 ## Related Claims
-- [The multimedia and Active Learning Methodology groups did not differ significantly in pre-test Mathematics scores](no-pretest-difference-multimedia-versus-active-learning-groups.md) — related
+- The multimedia and Active Learning Methodology groups did not differ significantly in pre-test Mathematics scores — related
 - [Before the intervention, the AWT experimental group and the traditional-instruction control group showed no significant difference on any of the five writing-skill criteria](awt-pretest-groups-equivalent-writing-skills.md) — related
-- [Test and control groups were equivalent at pretest on both Turkish verbal skills and speech anxiety](pretest-equivalence-verbal-skills-and-speech-anxiety.md) — related
+- Test and control groups were equivalent at pretest on both Turkish verbal skills and speech anxiety — related
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related
 - [Before the intervention, the experimental and control groups did not differ significantly in self-efficacy toward science education](pretest-equivalence-self-efficacy-groups.md) — related
 - [Before instruction, control and experimental groups showed no significant difference in apology speech act performance at either proficiency level](pretest-equivalence-apology-groups.md) — related

@@ -48,7 +48,7 @@ Discussion of correlational results from the 971-student survey (Table 1): perfo
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Psychological variables show a wide range of effects on academic achievement, with self-efficacy showing a huge positive effect (ES = 1.173) and negative low-arousal emotions showing a medium negative effect (ES = -.799)](psychological-variables-effects-academic-achievement-meta-review.md) — a broader claim this one bears on
+- Psychological variables show a wide range of effects on academic achievement, with self-efficacy showing a huge positive effect (ES = 1.173) and negative low-arousal emotions showing a medium negative effect (ES = -.799) — a broader claim this one bears on
 - [Medical students' positive emotions correlate with better diagnostic performance in a computer-based learning environment](positive-emotions-correlate-diagnostic-performance-medical-students.md) — related
 - [Online presence significantly positively predicts positive online academic emotions and significantly negatively predicts negative online academic emotions in blended learning](online-predicts-academic-emotions-blended.md) — related
 - [Academic grit is positively associated with positive high- and low-arousal academic emotions and with academic achievement](academic-grit-predicts-emotions-achievement.md) — related

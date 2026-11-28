@@ -47,5 +47,5 @@ Multilevel regression analysis of 126 persistent counters in 35 classes randomiz
 
 ## Related Claims
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](cl-pretest-cross-level-interaction-posttest.md) — related
-- [Persistent counters were defined as students solving more than five problems with counting strategies at pretest, with a mean of 10.0 counting strategies](persistent-counters-selection-criteria.md) — related
-- [Cooperative TGT significantly improves Grade 11 students' mathematics understanding compared with conventional teaching over a five-week intervention](tgt-improves-mathematics-understanding.md) — related
+- Persistent counters were defined as students solving more than five problems with counting strategies at pretest, with a mean of 10.0 counting strategies — related
+- Cooperative TGT significantly improves Grade 11 students' mathematics understanding compared with conventional teaching over a five-week intervention — related

@@ -45,9 +45,9 @@ The review quotes Dewey's account of how the scientific attitude is formed: pupi
 
 
 ## Related Claims
-- [Dewey holds the aim of science teaching should be to give pupils the scientific attitude and habit of mind](dewey-aim-scientific-attitude-habit-of-mind.md) — a broader claim this one bears on
-- [Dewey argues that science has not justified its early promises as part of the educational curriculum](dewey-science-not-justified-curriculum-promises.md) — related
+- Dewey holds the aim of science teaching should be to give pupils the scientific attitude and habit of mind — a broader claim this one bears on
+- Dewey argues that science has not justified its early promises as part of the educational curriculum — related
 - [The article argues that continued simple, single-object experiments tend to make pupils unguarded and hasty in their conclusions, and that premise-testing experiments should correct this.](simple-experiments-hasty-judgments.md) — related
-- [The editorial asserts that public education is still dominated by traditional aims and accomplishes little in inculcating the scientific temper of thought.](education-dominated-by-traditional-aims-1915.md) — related
-- [The editorial holds that the formal disciplinary idea of science as developing accuracy of method dominates science instruction and underlies claims of elementary pupils' immaturity.](formal-disciplinary-ideal-dominates-science-instruction.md) — a narrower finding that bears on this claim
+- The editorial asserts that public education is still dominated by traditional aims and accomplishes little in inculcating the scientific temper of thought. — related
+- The editorial holds that the formal disciplinary idea of science as developing accuracy of method dominates science instruction and underlies claims of elementary pupils' immaturity. — a narrower finding that bears on this claim
 - [The article claims inquiry-based learning increases pupil motivation and develops practical and research skills](inquiry-learning-motivation-and-research-skills.md) — a narrower finding that bears on this claim

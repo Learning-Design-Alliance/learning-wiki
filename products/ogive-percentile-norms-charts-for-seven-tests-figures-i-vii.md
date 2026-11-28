@@ -13,7 +13,7 @@ generated:
 # Ogive percentile norms charts for seven tests (Figures I-VII)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Bingham's set of percentile-norm charts for seven Dartmouth freshman mental-ability and performance tests, used to convert test scores into ranks within the norm group.
@@ -22,7 +22,6 @@ Bingham's set of percentile-norm charts for seven Dartmouth freshman mental-abil
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Galton's ogive percentile graph serves as a convenient scale that lets an individual's test score be instantly translated into a rank within the normed group](../claims/ogive-percentile-graph-convenient-scale-rank.md) [+M]
 
 ## Related Products and Programmes
 -

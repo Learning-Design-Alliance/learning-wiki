@@ -48,4 +48,4 @@ Quasi-experimental pre/post study with unbiased assignment of two intact 8th-gra
 ## Related Claims
 - [MIT-based teaching produced significantly higher permanence-test scores three weeks after instruction than conventional teaching](mit-teaching-higher-permanence-scores-visual-arts.md) — related
 - [Students taught with two- or three-dimensional visual objects identified visual objects significantly better than conventionally taught students](visual-objects-improve-object-identification.md) — related
-- [Internet-based teaching of 8th-grade triangles via the Vitamin Program produced higher post-test achievement than conventional teaching](vitamin-internet-based-triangles-higher-posttest.md) — related
+- Internet-based teaching of 8th-grade triangles via the Vitamin Program produced higher post-test achievement than conventional teaching — related

@@ -13,7 +13,7 @@ generated:
 # WATS platform
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 WATS is an internet-based algebra learning platform used as a replacement for some in-class seatwork and homework, combining adaptive problem sets, instructional videos, mastery mechanics, instructor analytics, and coaching tools.
@@ -22,7 +22,6 @@ WATS is an internet-based algebra learning platform used as a replacement for so
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Using a WATS in community college elementary algebra corresponds to a statistically significant 2.59-point post-test gain (Hedges g = 0.32) controlling for pretest](../claims/wats-community-college-algebra-posttest-gain.md) [+M]
 
 ## Related Products and Programmes
 -

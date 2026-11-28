@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: j-durga-prasad-rao-raksha-singh-2011
-    resource: "https://eric.ed.gov/?id=EJ1102746"
-    title: "J. Durga Prasad Rao & Raksha Singh. (2011). Measuring effectiveness of Information, Communication and Technology (ICT) tools in teaching school children: A case study from Chattisgarh state, India. i-manager's Journal of School Educational Technology, 6(3). https://eric.ed.gov/?id=EJ1102746"
+    resource: "https://doi.org/10.26634/jsch.6.3.1376"
+    title: "J. Durga Prasad Rao & Raksha Singh. (2011). Measuring effectiveness of Information, Communication and Technology (ICT) tools in teaching school children: A case study from Chattisgarh state, India. i-manager's Journal of School Educational Technology, 6(3). https://eric.ed.gov/?id=EJ1102746 [doi:10.26634/jsch.6.3.1376](https://doi.org/10.26634/jsch.6.3.1376)"
     author: "J. Durga Prasad Rao & Raksha Singh"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### J. Durga Prasad Rao & Raksha Singh 2011
 
-J. Durga Prasad Rao & Raksha Singh. (2011). Measuring effectiveness of Information, Communication and Technology (ICT) tools in teaching school children: A case study from Chattisgarh state, India. i-manager's Journal of School Educational Technology, 6(3). https://eric.ed.gov/?id=EJ1102746
+J. Durga Prasad Rao & Raksha Singh. (2011). Measuring effectiveness of Information, Communication and Technology (ICT) tools in teaching school children: A case study from Chattisgarh state, India. i-manager's Journal of School Educational Technology, 6(3). https://eric.ed.gov/?id=EJ1102746 [doi:10.26634/jsch.6.3.1376](https://doi.org/10.26634/jsch.6.3.1376)
 
 `q2 · i?` · `causal · r1`
 
@@ -47,10 +47,10 @@ Authors' findings-and-conclusion section following the ANOVA results; it states 
 ## Related Claims
 - [Pupils taught with DLP achieved slightly higher average gain scores than pupils taught with Computer/laptop, and both ICT groups outperformed Chart and Chalk Talk groups](dlp-and-computer-outperform-chart-and-chalk-talk.md) — a narrower finding that bears on this claim
 - [Multimedia application is more effective than conventional media for sixth-semester students' listening comprehension, per a t-test comparison](multimedia-more-effective-than-conventional-media-listening.md) — a broader claim this one bears on
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — a broader claim this one bears on
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — a broader claim this one bears on
 - [Adoption of the four teaching methods depends on teachers' technical competence, and the DLP option was judged most feasible for Chhattisgarh schools facing low teacher motivation and competence](teacher-technical-competence-gates-ict-method-adoption.md) — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
-- [Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods](e-content-package-posttest-advantage-iupac-nomenclature.md) — a broader claim this one bears on
+- Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — a broader claim this one bears on
 - [The article concludes that computer-assisted education produced more permanent and more associable learning of seasons concepts than traditional teaching methods](cae-permanent-associable-learning-seasons.md) — a narrower finding that bears on this claim
 - [Teachers reported high student motivation and self-directed learning when teaching through ICT tools](teacher-reports-high-motivation-ict-teaching.md) — related
 - [The reviewed studies conclude that the quantum learning model increases academic achievement, ensures meaningful learning, and increases permanence in learning.](qlm-positive-effect-academic-achievement.md) — related

@@ -13,7 +13,7 @@ generated:
 # The River conceptual model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Flash-based interactive geography learning object developed by Daniel Churchill that lets secondary students manipulate river parameters, calculate discharge, and visualize river-flow relationships across handheld and other presentation devices.
@@ -24,8 +24,6 @@ A Flash-based interactive geography learning object developed by Daniel Churchil
 
 ### Claims
 
-- [A river-study conceptual model on handhelds supported observation, analysis, experimentation, and report writing for 72 secondary students in fieldwork](../claims/river-conceptual-model-fieldwork-case.md) [+M]
-- [Reading text and presenting graphics on handheld screens are more difficult than on paper, and interactivity may be compromised](../claims/small-screen-usability-limitations.md) [-W]
 
 ## Related Products and Programmes
 

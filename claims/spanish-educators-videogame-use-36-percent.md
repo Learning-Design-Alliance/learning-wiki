@@ -46,6 +46,6 @@ Secondary statistic reported from the aDeSe industry study and cited by the arti
 
 ## Related Claims
 - [Age is significantly associated with leaders' ICT use, with younger nurse leaders more able than older counterparts](age-associated-ict-use-nurse-leaders.md) — related
-- [Videogame training improves non-native speech categorization in adult learners](videogame-training-improves-speech-categorization.md) — related
+- Videogame training improves non-native speech categorization in adult learners — related
 - [Younger male gamers report more anti-social motivations; pro-social gaming is more prevalent in older gamers](younger-male-gamers-antisocial-motivations.md) — related
 - [Trainee teachers shift toward agreement that videogames help develop the curriculum crosswise after experiencing one](videogame-experience-shifts-trainee-teacher-acceptance.md) — related

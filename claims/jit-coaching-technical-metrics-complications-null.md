@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 2024
 sources:
   - id: flynn-stephen-g-2024
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11648086/"
-    title: "Flynn Stephen G, Park Raymond S, Jena Anupam B, Staffa Steven J, Kim Samuel Y, Clarke Julia D, Pham Ivy V, Lukovits Karina E, Huang Sheng Xiang, Sideridis Georgios D, Bernier Rachel S, Fiadjoe John E, Weinstock Peter H, Peyton James M, Stein Mary Lyn, Kovatsis Pete G. (2024). Coaching inexperienced clinicians before a high stakes medical procedure: randomized clinical trial. The BMJ. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11648086/"
+    resource: "https://doi.org/10.1136/bmj-2024-080924"
+    title: "Flynn Stephen G, Park Raymond S, Jena Anupam B, Staffa Steven J, Kim Samuel Y, Clarke Julia D, Pham Ivy V, Lukovits Karina E, Huang Sheng Xiang, Sideridis Georgios D, Bernier Rachel S, Fiadjoe John E, Weinstock Peter H, Peyton James M, Stein Mary Lyn, Kovatsis Pete G. (2024). Coaching inexperienced clinicians before a high stakes medical procedure: randomized clinical trial. The BMJ. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11648086/ [doi:10.1136/bmj-2024-080924](https://doi.org/10.1136/bmj-2024-080924)"
     author: Flynn Stephen G, Park Raymond S, Jena Anupam B, Staffa Steven J, Kim Samuel Y, Clarke Julia D, Pham Ivy V, Lukovits Karina E, Huang Sheng Xiang, Sideridis Georgios D, Bernier Rachel S, Fiadjoe John E, Weinstock Peter H, Peyton James M, Stein Mary Lyn, Kovatsis Pete G.
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Flynn Stephen G 2024
 
-Flynn Stephen G, Park Raymond S, Jena Anupam B, Staffa Steven J, Kim Samuel Y, Clarke Julia D, Pham Ivy V, Lukovits Karina E, Huang Sheng Xiang, Sideridis Georgios D, Bernier Rachel S, Fiadjoe John E, Weinstock Peter H, Peyton James M, Stein Mary Lyn, Kovatsis Pete G. (2024). Coaching inexperienced clinicians before a high stakes medical procedure: randomized clinical trial. The BMJ. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11648086/
+Flynn Stephen G, Park Raymond S, Jena Anupam B, Staffa Steven J, Kim Samuel Y, Clarke Julia D, Pham Ivy V, Lukovits Karina E, Huang Sheng Xiang, Sideridis Georgios D, Bernier Rachel S, Fiadjoe John E, Weinstock Peter H, Peyton James M, Stein Mary Lyn, Kovatsis Pete G. (2024). Coaching inexperienced clinicians before a high stakes medical procedure: randomized clinical trial. The BMJ. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11648086/ [doi:10.1136/bmj-2024-080924](https://doi.org/10.1136/bmj-2024-080924)
 
 `q3 · i?` · `causal · r2`
 

@@ -46,5 +46,5 @@ Qualitative reflection on the evolutionary development of the task: problems "be
 
 ## Related Claims
 - [Switching from strategy building to puzzle solving overcame the implementation impasse](puzzle-solving-overcame-implementation-impasse.md) — related
-- [Children are capable of more complex graphical interaction than most current software permits](children-capable-complex-graphical-interaction.md) — related
+- Children are capable of more complex graphical interaction than most current software permits — related
 - [Language becomes an operational medium in AI-supported design, with risks of narrowing exploration](language-operational-medium-design-ai.md) — related

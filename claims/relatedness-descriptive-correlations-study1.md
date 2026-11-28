@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2024
 sources:
   - id: núñez-regueiro-2024
-    resource: "https://hal.science/hal-04920252v1"
-    title: "Núñez-Regueiro, F., & Wang, M.-T. (2024). Adolescent Well-Being and School Engagement as a Function of Teacher and Peer Relatedness: The More (Relatedness) Is Not Always the Merrier. Journal of Educational Psychology, 117(3), 466-484. https://hal.science/hal-04920252v1"
+    resource: "https://doi.org/10.1037/edu0000910"
+    title: "Núñez-Regueiro, F., & Wang, M.-T. (2024). Adolescent Well-Being and School Engagement as a Function of Teacher and Peer Relatedness: The More (Relatedness) Is Not Always the Merrier. Journal of Educational Psychology, 117(3), 466-484. https://hal.science/hal-04920252v1 [doi:10.1037/edu0000910](https://doi.org/10.1037/edu0000910)"
     author: "Núñez-Regueiro, F., & Wang, M.-T."
     q: 2
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Núñez-Regueiro 2024
 
-Núñez-Regueiro, F., & Wang, M.-T. (2024). Adolescent Well-Being and School Engagement as a Function of Teacher and Peer Relatedness: The More (Relatedness) Is Not Always the Merrier. Journal of Educational Psychology, 117(3), 466-484. https://hal.science/hal-04920252v1
+Núñez-Regueiro, F., & Wang, M.-T. (2024). Adolescent Well-Being and School Engagement as a Function of Teacher and Peer Relatedness: The More (Relatedness) Is Not Always the Merrier. Journal of Educational Psychology, 117(3), 466-484. https://hal.science/hal-04920252v1 [doi:10.1037/edu0000910](https://doi.org/10.1037/edu0000910)
 
 `q2 · i2` · `associational · r2`
 

@@ -46,4 +46,4 @@ Duration analysis of the 45 video-recorded simulated consultations using paired 
 
 ## Related Claims
 - [GPs' competency scores for conducting enhanced osteoarthritis consultations rose from a median of 7 to 11 of 14 tasks from before to after behaviour change workshops, in one uncontrolled pre-post study](bci-workshops-increase-gp-oa-consultation-competency.md) — related
-- [Duration of an average PLL session (50–180 minutes) did not significantly moderate the effect on cognitive achievement; the descriptive 60-versus-120-minute advantage did not generalise across durations](session-duration-nonsignificant-moderator.md) — related
+- Duration of an average PLL session (50–180 minutes) did not significantly moderate the effect on cognitive achievement; the descriptive 60-versus-120-minute advantage did not generalise across durations — related

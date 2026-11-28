@@ -17,7 +17,7 @@ sources:
 # Provide more training, ongoing support and shared interactive resources to enable effective IWB use
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's recommendations target the barriers its survey identified: "More training and ongoing support for educators in order for them to make maximum use of the interactive boards", designating a responsible staff member, teacher teams curating and adapting materials, peer help sessions at lunch, collaborative exchange of practices, sharing lesson plans to save time, reliable internet, a troubleshooting/maintenance team, budgetary support, and assessing students using technology.
@@ -38,9 +38,6 @@ The article's recommendations target the barriers its survey identified: "More t
 
 ## Claims
 
-- [Most teachers did not feel adequately prepared to use the IWB and wanted more training](../claims/iwb-teachers-unprepared-training-need.md) [+W]
-- [Only a minority of surveyed teachers had used the IWB, mainly due to lack of access](../claims/iwb-low-teacher-use-access-barriers.md) [+W]
-- [Most teachers viewed the IWB as an effective tool benefiting all types of learners](../claims/iwb-teachers-positive-perceptions.md) [+W]
 
 ## Related Strategies
 

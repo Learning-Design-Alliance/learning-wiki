@@ -48,5 +48,5 @@ Quasi-experimental comparison of two intact groups of 33 Turkish 6th graders eac
 - [Vocabulary learned by phonetic association was retained better in the second week than vocabulary learned conventionally](phonetic-association-better-retention-week-two.md) — related
 - [Most experimental-group participants improved their success rates from week one to week two](experimental-group-success-increased-second-week.md) — possibly the same claim (merge candidate)
 - [PBL-taught Iranian EFL learners achieved significantly higher vocabulary recall (total post-test) than conventionally taught learners](pbl-improves-efl-vocabulary-recall.md) — a broader claim this one bears on
-- [Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention](sms-vocabulary-posttest-advantage.md) — related
-- [Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally](joke-telling-improves-retention-equivocal-words.md) — related
+- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
+- Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally — related

@@ -54,12 +54,12 @@ Quasi-experimental pretest–posttest study with 30 experimental and 30 control 
 - [The GCR and control groups were equivalent in grammar performance before treatment](gcr-pretest-group-equivalence.md) — related
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — a broader claim this one bears on
 - [Foreign learners of Turkish taught grammar with personalized texts scored significantly higher on the post-test than learners taught with ordinary textbook examples](personalized-texts-higher-turkish-grammar-achievement.md) — related
-- [Explicit instruction alone produced no statistically significant pretest-to-posttest gain in conditional sentences (p=.18)](explicit-instruction-no-significant-gain-conditionals.md) — related
+- Explicit instruction alone produced no statistically significant pretest-to-posttest gain in conditional sentences (p=.18) — related
 - [Cross-linguistic consciousness-raising significantly improves EFL learners' recognition of subject-verb agreement errors relative to traditional grammar teaching](cross-linguistic-cr-improves-sva-error-recognition.md) — a narrower finding that bears on this claim
 - [Dynamic assessment with mediated grammar testing produced higher post-test syntactic scores than deductive grammar instruction in Iranian college-preparatory EFL learners](dynamic-assessment-outperforms-static-syntactic-development.md) — related
 - [Most experimental students held favorable attitudes toward the consciousness-raising task instruction, including many who overall disliked the method](favorable-attitudes-toward-iegi-tasks.md) — related
 - [EFL students taught with indirect explicit grammar instruction (consciousness-raising tasks) significantly outperformed direct-instruction peers on rule analysis of English tenses](iegi-outperforms-degi-rule-analysis.md) — related
 - [Inductive grammar teaching produced significantly higher post-test grammar achievement than deductive teaching among Jordanian elementary-stage EFL students](inductive-beats-deductive-grammar-elementary-jordan.md) — related
 - [The review concludes the inductive method has proved effective for grammar teaching in most reviewed university- and school-level cases, whereas the deductive method has not](review-inductive-effective-most-cases.md) — related
-- [The RS group scored significantly lower on grammar posttests](rs-group-significantly-lower-grammar-posttest.md) — related
+- The RS group scored significantly lower on grammar posttests — related
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — related

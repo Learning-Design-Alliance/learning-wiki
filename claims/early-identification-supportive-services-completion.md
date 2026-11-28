@@ -69,7 +69,7 @@ The paper reports, citing Stegers-Jager and colleagues, a Dutch model with warni
 
 ## Related Claims
 
-- [Beginning Algebra students who completed the month-long ITS program passed at 65.6% versus 22.2% for the non-ITS control group](its-pass-rate-versus-control-beginning-algebra.md) — related
+- Beginning Algebra students who completed the month-long ITS program passed at 65.6% versus 22.2% for the non-ITS control group — related
 - [In pre-clerkship remediation, fifteen or more sessions doubled long-term pass rates compared with ten or fewer sessions](remediation-session-dose-effect-pass-rates.md) — related
 - [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — related
 - [Selection into Dutch COVID-19 remediation programs was strongly linked to disadvantage, with students with extremely low test scores most likely to participate](remediation-selection-linked-to-disadvantage.md) — related

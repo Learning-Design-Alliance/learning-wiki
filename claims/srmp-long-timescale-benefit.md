@@ -46,7 +46,7 @@ The author's interpretation of the September-to-May program design, contrasted w
 
 
 ## Related Claims
-- [Students viewed probability as important but about half lacked perseverance to work long on probability problems](probability-importance-without-perseverance.md) — related
+- Students viewed probability as important but about half lacked perseverance to work long on probability problems — related
 - [Patience gains from the training program were maintained at the three-month follow-up test](patience-gains-maintained-follow-up.md) — related
 - [Peer tutors reported that tutoring developed their problem-solving, critical thinking, communication and patience skills, and some expressed interest in education roles](tutor-skill-development-peer-tutoring-nursing.md) — related
 - [A 5-week patience training program significantly raised all three patience sub-dimension scores of university students compared to a control group at post-test](patience-training-raises-patience-scores.md) — related

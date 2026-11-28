@@ -22,7 +22,7 @@ sources:
 # Fraction Face-Off!
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (7 for) · 7 studies (7 causal), `q3`–`q4` · 6 of 7 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 6 studies (6 causal), `q3`–`q4` · 6 of 6 report an effect size · 7 claims rest on one study
 
 ## Description
 Fraction Face-Off! is a structured small-group tutoring programme for at-risk fourth graders, delivered by teachers or paraprofessionals through daily supplementary fraction lessons and accompanying manuals and materials.

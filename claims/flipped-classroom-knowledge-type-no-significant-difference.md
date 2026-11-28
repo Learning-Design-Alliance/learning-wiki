@@ -46,7 +46,7 @@ Moderator analysis of knowledge type across the included studies (Table 3): both
 
 ## Related Claims
 - [Flipped classroom shows significant positive effects across class sizes, with the largest reported effect for medium-sized classes](flipped-classroom-class-size-moderation.md) — related
-- [Study type, educational level, and year do not significantly moderate the effect of flipped learning on success](flipped-learning-moderators-nonsignificant.md) — related
+- Study type, educational level, and year do not significantly moderate the effect of flipped learning on success — related
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - [Testing student preparation is associated with slightly higher learning gains in flipped classroom implementations](test-of-preparation-moderates-flipped-learning.md) — related
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — related

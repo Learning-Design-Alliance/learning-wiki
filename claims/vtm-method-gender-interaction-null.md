@@ -51,14 +51,14 @@ ANCOVA on the 48-student quasi-experiment tested the Group*Gender interaction on
 ## Related Claims
 - [No significant gender difference in Arabic oral skills gains when both groups are taught with VTM or traditional methods](vtm-arabic-oral-skills-no-gender-effect.md) — related
 - [No statistically significant interaction between gender and teaching strategy on acquiring religious concepts](no-gender-strategy-interaction-kwl.md) — related
-- [The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students](method-gender-interaction-algebra-games.md) — related
-- [The interaction effect of gender and instructional analogy strategy on acquisition of organic chemistry concepts is not significant](no-gender-by-analogy-interaction-organic-chemistry.md) — related
-- [There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement](no-method-gender-interaction-igbo-reading-comprehension.md) — related
-- [No statistically significant interaction between instructional method and gender on scientific concepts acquisition](no-method-gender-interaction-concept-acquisition.md) — related
-- [No statistically significant main effect of gender on Arabic grammar achievement](no-gender-main-effect-arabic-grammar-achievement.md) — related
-- [No statistically significant interaction between teaching method and gender on Arabic grammar achievement](no-gender-method-interaction-arabic-grammar.md) — related
+- The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — related
+- The interaction effect of gender and instructional analogy strategy on acquisition of organic chemistry concepts is not significant — related
+- There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement — related
+- No statistically significant interaction between instructional method and gender on scientific concepts acquisition — related
+- No statistically significant main effect of gender on Arabic grammar achievement — related
+- No statistically significant interaction between teaching method and gender on Arabic grammar achievement — related
 - [The teaching method by gender interaction on chemistry achievement was not significant](no-method-gender-interaction-chemistry-achievement.md) — related
 - [The group-by-gender interaction on reading fluency was not statistically significant](nim-group-gender-interaction-null.md) — related
-- [No significant difference in mathematics achievement due to gender among third graders](no-gender-effect-maths-achievement-blended-study.md) — related
-- [No statistically significant interaction between teaching method and gender on post-achievement](no-method-gender-interaction-third-grade-science.md) — related
-- [No significant interaction between teaching strategy and gender on third-grade mathematics achievement](no-strategy-gender-interaction-maths-achievement.md) — related
+- No significant difference in mathematics achievement due to gender among third graders — related
+- No statistically significant interaction between teaching method and gender on post-achievement — related
+- No significant interaction between teaching strategy and gender on third-grade mathematics achievement — related

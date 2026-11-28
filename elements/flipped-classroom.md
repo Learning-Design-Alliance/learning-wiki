@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 91 claims (56 for, 30 mixed, 5 against) · 53 studies (33 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 16 of 53 report an effect size · 89 claims rest on one study
+> **Evidence** · 84 claims (51 for, 29 mixed, 4 against) · 51 studies (32 causal, 11 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 15 of 51 report an effect size · 82 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -63,25 +63,20 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Pre-service teachers in the flipped-learning group reported high satisfaction with the flipped learning activity's usefulness for video-production skills](../claims/positive-questionnaire-feedback-flipped-activity.md) [+W] — attached 2026-11-02 from Faisal M. Almutairi et al. (2020), which proposed "Six-week flipped video-production workshop course at PAAET's College of Basic Education".
 - [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](../claims/fc-student-resistance-self-learning.md) [-W]
 - [Flipped learning produced no statistically significant difference in post-test video-production skill and knowledge scores compared with traditional lectures](../claims/flipped-learning-no-posttest-advantage-video-production.md) [-W]
-- [Descriptive means showed a small decrease in the flipped group's scores and a small increase in the control group's scores](../claims/fc-descriptive-mean-shifts.md) [-W]
 - [Experimental-class students gave significantly higher course evaluation ratings than control students on all selected questions](../claims/discussion-week-higher-course-evaluations.md) [+W]
-- [The MathsFlip effect on KS2 maths for FSM-eligible pupils was slightly higher than for all pupils but not statistically significant](../claims/mathsflip-fsm-subgroup-effect.md) [~W]
 - [Lesson observations indicated MathsFlip was delivered well, with class behaviour reflecting key components of a flipped learning approach](../claims/mathsflip-fidelity-observations-hots.md) [+W]
 - [No significant difference in teacher–student interaction ratings between the flipped and conventional OCW classroom groups](../claims/no-interaction-difference-flipped-conventional-ocw.md) [-W]
 - [Both flipped and nonflipped ESL/EFL students showed statistically significant increases in self-reported grammar confidence over the semester](../claims/grammar-confidence-increased-both-groups.md) [~W]
 - [In the 2010 posttest the experimental group averaged 57.72% versus 44.41% in the control group (N=70 each)](../claims/2010-posttest-means-experimental-vs-control.md) [+W]
-- [Students strongly prefer flipped courses, with high approval ratios on preference items including technology ease and in-class activity effectiveness.](../claims/students-strongly-prefer-flipped-courses.md) [+W]
-- [University students taught with a Blackboard-Mashup flipped classroom strategy scored significantly higher on an achievement test than students taught traditionally](../claims/fcrs-achievement-beats-traditional-instruction.md) [+W] — attached 2026-11-02 from El-Senousy et al. (2017), which proposed "Blackboard Learn Mashup sources (YouTube, Flickr, SlideShare, PDF portfolios, Word documents) used to deliver out-of-class flipped content"; tests this page's relationship.
-- [Students taught with the flipped classroom strategy scored significantly higher on a self-regulated learning skills scale than traditionally taught students](../claims/fcrs-raises-srls-versus-control.md) [+W] — attached 2026-11-02 from El-Senousy et al. (2017), which proposed "Blackboard Learn Mashup sources (YouTube, Flickr, SlideShare, PDF portfolios, Word documents) used to deliver out-of-class flipped content"; tests this page's relationship.
+- University students taught with a Blackboard-Mashup flipped classroom strategy scored significantly higher on an achievement test than students taught traditionally [+W] — attached 2026-11-02 from El-Senousy et al. (2017), which proposed "Blackboard Learn Mashup sources (YouTube, Flickr, SlideShare, PDF portfolios, Word documents) used to deliver out-of-class flipped content"; tests this page's relationship.
+- Students taught with the flipped classroom strategy scored significantly higher on a self-regulated learning skills scale than traditionally taught students [+W] — attached 2026-11-02 from El-Senousy et al. (2017), which proposed "Blackboard Learn Mashup sources (YouTube, Flickr, SlideShare, PDF portfolios, Word documents) used to deliver out-of-class flipped content"; tests this page's relationship.
 - [The flipped classroom strategy showed a very large effect size on achievement (d = 3) and a large effect size on self-regulated learning skills (d = 0.8)](../claims/fcrs-effect-sizes-achievement-srls.md) [+W]
 - [Students taught by a teacher with no flipped-learning experience showed statistically significant improvements in EFL composition writing proficiency over a 15-week flipped course](../claims/flipped-learning-significant-writing-gains-nfe-group.md) [+W]
 - [The flipped-learning experimental group improved TOEIC scores significantly more than the paper-based control group](../claims/flipped-course-toeic-gain-exceeds-control.md) [+W]
 - [Class size showed no significant relationship with TPR effect sizes in meta-regression](../claims/tpr-class-size-null-meta-regression.md) [~W]
-- [In the experimental stage, FCM was implemented with 64 teacher candidates in a pretest–posttest control-group quasi-experimental design](../claims/fcm-experimental-stage-design.md) [+W]
 - [Out-of-class motivation showed a smaller group difference but greater within-class spread in the flipped class, attributed to client versus translator roles](../claims/flipped-translation-out-of-class-motivation-mixed.md) [+W]
 - [Students in the flipped project-based class rated their translation competence self-evaluation higher than control-class students](../claims/flipped-translation-self-evaluation-higher.md) [+W]
 - [Self-rated mastery of translation skills differed little between the flipped and traditional classes](../claims/flipped-translation-skills-mastery-small-difference.md) [~M]
-- [Publication bias checks indicate the positive FCM effect is robust: trim-and-fill estimate 0.21619 and fail-safe number 5725.2](../claims/fcm-meta-publication-bias-robust.md) [+W]
 - [The flipped classroom has two components: direct video instruction outside class and active face-to-face learning inside class](../claims/flipped-classroom-two-components.md) [+W]
 - [Ahmad (2016) identified blended learning, student-centered learning, and active learning as theoretical foundations of the flipped classroom](../claims/flipped-classroom-theoretical-foundations.md) [+W]
 - [The flipped classroom intervention was implemented through planning, implementation, and evaluation stages over 12 weeks](../claims/flipped-classroom-three-stage-implementation.md) [~W]

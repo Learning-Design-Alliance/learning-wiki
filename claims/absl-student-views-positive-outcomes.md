@@ -87,11 +87,11 @@ Interview question on effects on success in social studies; permanent learning w
 - [Students reported difficulties with the ABSL implementation, most commonly problems in the discussion process and difficulties creating arguments in concept cartoon and migration story activities](absl-student-views-difficulties.md) — related
 - [Students most often attributed OrCheTaboo's contribution to retention in learning, followed by fun learning, association between concepts, and increased motivation](orchetaboo-perceived-contribution-categories.md) — a narrower finding that bears on this claim
 - [Students reported cognitive benefits of case-based learning, with CBL2 frequencies higher but time-management problems reported](cbl-cognitive-impact-student-opinions.md) — related
-- [Treatment students evaluated the lessons positively, reporting that the classes helped them master the second conditional](positive-student-evaluations-virtual-world-lessons.md) — related
-- [Scientific argumentation based learning improves student attitudes toward the science and technology course on the positive attitude and interest dimensions, but not on negative attitude or importance.](argumentation-improves-attitudes-partially.md) — related
+- Treatment students evaluated the lessons positively, reporting that the classes helped them master the second conditional — related
+- Scientific argumentation based learning improves student attitudes toward the science and technology course on the positive attitude and interest dimensions, but not on negative attitude or importance. — related
 - [Students in the situated learning environment reported mostly positive perceptions, including improved communication, pronunciation, learning, and motivation](positive-student-perceptions-situated-learning-vocational-english.md) — related
 - [The reviewed studies conclude that the quantum learning model increases academic achievement, ensures meaningful learning, and increases permanence in learning.](qlm-positive-effect-academic-achievement.md) — related
-- [Scenario-based learning through assignments was viewed as making learning more permanent](scenario-based-learning-permanent.md) — related
+- Scenario-based learning through assignments was viewed as making learning more permanent — related
 - [Most students wanted argumentation-based activities continued, mainly in science lessons](students-want-argumentation-activities-continued-science.md) — related
 - [Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation](ejs-simulations-fun-beyond-syllabus-appreciation.md) — related
 - [Students reported the Korbit dialogue chat was at least as fun as learning alone and often helped them learn](korbit-chat-fun-and-learning-help-questionnaire.md) — related

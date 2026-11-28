@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2012
 sources:
   - id: plana-et-al-2012
-    resource: "https://eric.ed.gov/?id=EJ1064974"
-    title: "Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E. (2012). SMS as a learning tool: an experimental study. The EUROCALL Review, 20(2). https://eric.ed.gov/?id=EJ1064974"
+    resource: "https://doi.org/10.4995/eurocall.2012.11376"
+    title: "Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E. (2012). SMS as a learning tool: an experimental study. The EUROCALL Review, 20(2). https://eric.ed.gov/?id=EJ1064974 [doi:10.4995/eurocall.2012.11376](https://doi.org/10.4995/eurocall.2012.11376)"
     author: Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Plana et al. 2012
 
-Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E. (2012). SMS as a learning tool: an experimental study. The EUROCALL Review, 20(2). https://eric.ed.gov/?id=EJ1064974
+Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E. (2012). SMS as a learning tool: an experimental study. The EUROCALL Review, 20(2). https://eric.ed.gov/?id=EJ1064974 [doi:10.4995/eurocall.2012.11376](https://doi.org/10.4995/eurocall.2012.11376)
 
 `q2 · i?` · `causal · r1`
 
@@ -45,8 +45,8 @@ Pre-test/post-test comparison (Table 3) of the experimental group and a control 
 
 
 ## Related Claims
-- [Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention](sms-vocabulary-posttest-advantage.md) — related
+- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - [University freshmen learning academic vocabulary via SMS show no significant short-term advantage over freshmen learning the same words with a dictionary](sms-vs-dictionary-no-posttest-difference.md) — reports the opposite
-- [No significant difference in prior vocabulary knowledge between the SMS and paper groups at pretest](sms-vocabulary-pretest-no-difference.md) — related
-- [First-year EFL students who did vocabulary exercises via SMS outperformed those doing paper-based exercises on a post-test](sms-exercises-outperform-paper-based-vocabulary.md) — related
+- No significant difference in prior vocabulary knowledge between the SMS and paper groups at pretest — related
+- First-year EFL students who did vocabulary exercises via SMS outperformed those doing paper-based exercises on a post-test — related
 - [Students receiving SMS learning support scored significantly higher on the programming posttest than control students](sms-support-higher-posttest-programming.md) — related

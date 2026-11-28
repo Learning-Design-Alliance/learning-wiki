@@ -47,4 +47,4 @@ Repeated measures MANOVA on parent and teacher DBDRS Inattention and Hyperactivi
 ## Related Claims
 - [Parent-rated EF behavior and general problem behavior improved significantly over time in all conditions, without differing between treatment conditions](bgb-ef-and-problem-behavior-nonspecific-gains.md) — related
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — possibly the same claim (merge candidate)
-- [Both intervention and control groups remained significantly more symptomatic than the normal comparison group at post-assessment](post-assessment-gap-with-normal-comparison-remains.md) — related
+- Both intervention and control groups remained significantly more symptomatic than the normal comparison group at post-assessment — related

@@ -50,7 +50,7 @@ Quasi-experimental study of 30 Brazilian nursing students (15 per group) compari
 - [Simulation training increased nursing students' confidence in cardiopulmonary physical examination skills more than traditional training (Tawalbeh et al. study)](simulation-confidence-cardiopulmonary-tawalbeh.md) — related
 - [High-fidelity simulation improved auscultation performance in the intervention group, with no statistical or clinical differences between groups (Menon et al. pilot study)](high-fidelity-simulation-auscultation-pilot.md) — related
 - [Peer tutoring in clinical simulation is associated with improved technical skills such as laparoscopic tasks, lumbar puncture, and cardiovascular examination](peer-tutoring-simulation-technical-skill-gains.md) — related
-- [Simulation training improves cardiac auscultation skills but shows no effect on respiratory auscultation skills](sbme-cardiac-not-respiratory-auscultation.md) — related
+- Simulation training improves cardiac auscultation skills but shows no effect on respiratory auscultation skills — related
 - [A post-ROSC simulation curriculum increased intern knowledge of post-ROSC hemodynamic and respiratory targets](post-rosc-simulation-increased-knowledge-targets.md) — related
 - [Knowledge gains varied by workshop topic, largest for pulmonary auscultation and smallest for rectal and breast examination](knowledge-gain-varies-by-workshop-topic.md) — related
 - [Nursing students trained with a high-fidelity simulator achieved significantly higher post-test cardiac auscultation knowledge scores than students taught by traditional lecture and static manikin methods](hfs-higher-knowledge-cardiac-auscultation.md) — related

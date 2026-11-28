@@ -49,7 +49,7 @@ Repeated-measures analysis across both conditions (N=190) found "an effect of ti
 - [Active-learning sequence did not significantly improve critical thinking scores over control](active-learning-no-significant-critical-thinking-gain.md) — related
 - [The ARDESOS v.2 program significantly improved pre-to-post performance on the PENCRISAL critical thinking test across the whole scale and all factors except decision making](ardesos-v2-significant-pre-post-gains-except-decision-making.md) — related
 - [Per-question pre/post analysis showed significant improvement on almost all questions, with Q1 (DBMS use) and Q4 (basic normalization) as exceptions due to high pre-test scores](per-question-prepost-gains-five-of-seven.md) — related
-- [Both instruction groups improved significantly in deductive, inductive and practical reasoning and in decision-making after the ARDESOS-based intervention](ardesos-factor-level-prepost-gains.md) — related
-- [The ARDESOS program produced a significant pre-post improvement in overall critical thinking scores](ardesos-significant-total-critical-thinking-gain.md) — related
+- Both instruction groups improved significantly in deductive, inductive and practical reasoning and in decision-making after the ARDESOS-based intervention — related
+- The ARDESOS program produced a significant pre-post improvement in overall critical thinking scores — related
 - [The ARDESOS-DIAPROVE intervention significantly improved critical thinking skills, with higher PENCRISAL medians after intervention in the total score and all five factors](ardesos-diaprove-improves-pencrisal-scores.md) — related
 - [Management vignette showed no significant gains unlike Legal and Motivation](management-vignette-no-significant-gains.md) — a broader claim this one bears on

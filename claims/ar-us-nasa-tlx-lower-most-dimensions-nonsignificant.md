@@ -46,5 +46,5 @@ Cognitive-load analysis of the crossover trial using the NASA-TLX across six dim
 
 ## Related Claims
 - [Female trainees reported significantly lower effort with AR-US than with S-US](ar-us-female-trainees-lower-effort.md) — related
-- [Under NASA TLX, AR-group students felt more frustrated but believed they performed relatively better, with nearly equal overall workload scores](nasa-tlx-frustration-perceived-performance-ar.md) — related
+- Under NASA TLX, AR-group students felt more frustrated but believed they performed relatively better, with nearly equal overall workload scores — related
 - [AR telestration lowers cognitive workload during surgical training as measured by validated instruments](ar-lowers-cognitive-workload.md) — related

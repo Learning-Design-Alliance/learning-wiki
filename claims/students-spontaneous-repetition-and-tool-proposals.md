@@ -48,4 +48,4 @@ Observation from Stage 4 of the classroom session; the author reports the later 
 ## Related Claims
 - [Students given retrieval practice instructions spontaneously used a repeated retrieval strategy on new materials one week later without further instructions](spontaneous-strategy-transfer-one-week-delay.md) — related
 - [Upper-division students rarely spontaneously reflect on their delta-function solutions, such as checking total charge in a region](students-rarely-reflect-spontaneously-on-delta-function-solutions.md) — related
-- [Strategy transfer to social studies content was incomplete without teacher reminders.](anticipatory-guide-transfer-social-studies.md) — related
+- Strategy transfer to social studies content was incomplete without teacher reminders. — related

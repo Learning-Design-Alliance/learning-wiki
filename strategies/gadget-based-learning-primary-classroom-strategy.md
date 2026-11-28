@@ -17,7 +17,7 @@ sources:
 # Adopt gadget-based learning as a classroom strategy for primary-level English grammar teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the study's findings, the author recommends gadget-based learning as an implementable classroom strategy: "Gadget Based Learning can become an effective strategy in the classroom teaching at primary level". He further states it is effective for grammar and related subjects, suits slow and average learners, fosters self-reliance, confidence and cooperation, and, if well planned and executed, can extend to upper primary levels and all categories of primary students.
@@ -39,9 +39,6 @@ Based on the study's findings, the author recommends gadget-based learning as an
 
 ## Claims
 
-- [Gadget Based Learning is more effective than conventional method in learning English grammar at standard II in both an aided and a government school](../claims/gadget-based-learning-more-effective-grammar-standard-ii.md) [+W]
-- [Experimental groups showed significant pre-to-post gains in English grammar achievement after gadget-based learning in Gopala Samudram Middle School](../claims/gadget-significant-gain-gopala-samudram.md) [+W]
-- [Experimental groups showed significant pre-to-post gains in English grammar achievement after gadget-based learning in Shri Vani Vilas Middle School](../claims/gadget-significant-gain-shri-vani-vilas.md) [+W]
 
 ## Related Strategies
 - 

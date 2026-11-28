@@ -9,11 +9,10 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
 sources:
   - id: iahn-aun-marina-aun-marcelo-vivolo-pereira-welbert-oliveira-2025
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/"
-    title: "Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira. (2025). Characteristic competencies for effective teachers in healthcare education. Einstein (Sao Paulo). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/"
+    resource: "https://doi.org/10.31744/einstein_journal/2025rw1360"
+    title: "Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira. (2025). Characteristic competencies for effective teachers in healthcare education. Einstein (Sao Paulo). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/ [doi:10.31744/einstein_journal/2025rw1360](https://doi.org/10.31744/einstein_journal/2025rw1360)"
     author: Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Teachers' empathy can reduce students' stress levels, positively affecting engagement, and contributes to developing safe learning environments where students share doubts and seek help. [→ Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira 2025](#iahn-aun-marina-aun-marcelo-vivolo-pereira-welbert-oliveira-2025)
@@ -34,7 +33,7 @@ sources:
 
 ### Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira 2025
 
-Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira. (2025). Characteristic competencies for effective teachers in healthcare education. Einstein (Sao Paulo). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/
+Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira. (2025). Characteristic competencies for effective teachers in healthcare education. Einstein (Sao Paulo). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/ [doi:10.31744/einstein_journal/2025rw1360](https://doi.org/10.31744/einstein_journal/2025rw1360)
 
 `q2 · i?` · `review · r2`
 

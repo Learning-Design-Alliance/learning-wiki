@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2019
 sources:
   - id: rasikawati-2019
-    resource: "https://eric.ed.gov/?id=EJ1245249"
-    title: "Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249"
+    resource: "https://doi.org/10.53308/ide.v6i2.61"
+    title: "Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249 [doi:10.53308/ide.v6i2.61](https://doi.org/10.53308/ide.v6i2.61)"
     author: Ira Rasikawati
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Rasikawati 2019
 
-Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249
+Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249 [doi:10.53308/ide.v6i2.61](https://doi.org/10.53308/ide.v6i2.61)
 
 `q2 · i?` · `review · r2`
 
@@ -46,11 +46,11 @@ The review reports this single comparison study of 46 first-year students in Mac
 
 ## Related Claims
 - [Corpus-based collocation instruction on lexical collocations improved collocational knowledge more than learning individual words](collocation-chunks-beat-individual-words.md) — related
-- [Corpus-based collocation findings align with prior concordancing and data-driven learning studies](corpus-collocation-findings-consistent-with-prior-ddl-research.md) — a broader claim this one bears on
+- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — a broader claim this one bears on
 - [The corpus-tool production advantage is bounded: findings are limited to verb-noun collocations in one Turkish ELT setting](corpus-tool-collocation-findings-scope-limits.md) — related
 - [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
 - [Corpus-tool instruction produces no statistically significant advantage over traditional instruction on EFL student teachers' verb-noun collocation knowledge](corpus-tools-no-significant-collocation-knowledge-gain.md) — reports the opposite
-- [The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction](experimental-group-significant-pre-post-gain-corpus-instruction.md) — related
+- The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
 - [DDL effects are consistent under specific conditions: limited native-speaker instructors, higher-level learners, both computer- and paper-based concordancing, and vocabulary/lexicogrammar uses](ddl-effective-conditions.md) — related
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — related

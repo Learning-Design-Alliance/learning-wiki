@@ -17,7 +17,7 @@ sources:
 # Explicit, structured small-group intervention combining vocabulary, story reading, main idea identification, and text structure
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article pilots a theory-based intervention in which, over 10 weeks, a research assistant offered three 30-minute sessions per week to small groups of three to four students, totalling 15 hours. Instruction was "structured (it followed a detailed protocol) and explicit (a clear and coherent terminology was used)", with students' participation continuously required. Most sessions combined tier-2 vocabulary teaching, story reading, main idea identification, and text structure review, with three separate sessions on anaphoric relations.
@@ -41,10 +41,6 @@ The article pilots a theory-based intervention in which, over 10 weeks, a resear
 - text structure
 
 ### Claims
-- [Vocabulary Instruction Strong Effect Hfasd Pilot](../claims/vocabulary-instruction-strong-effect-hfasd-pilot.md) [+M]
-- [Main Idea Instruction Moderate Effect Hfasd](../claims/main-idea-instruction-moderate-effect-hfasd.md) [+M]
-- [Comprehension Moderate Effect Hfasd Pilot](../claims/comprehension-moderate-effect-hfasd-pilot.md) [+M]
-- [Anaphoric Relations No Effect Hfasd](../claims/anaphoric-relations-no-effect-hfasd.md) [-M]
 
 ## Related Designs
 - 

@@ -17,7 +17,7 @@ sources:
 # Leverage teachers' existing positive attitudes toward the profession to engage and maintain their interest in professional development activities that receive no compensation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that programs build on baseline teacher motivation and job satisfaction when asking teachers to invest effort in new techniques and content. Because teachers "are eager to help children learn", these positive attitudes "can serve to engage and maintain teachers' interest in learning new techniques and contents", which matters particularly where no monetary or in-kind compensation is provided for time spent in professional development.
@@ -38,8 +38,6 @@ The article recommends that programs build on baseline teacher motivation and jo
 
 ## Claims
 
-- [Teachers in Katanga, DRC report high motivation and low job dissatisfaction alongside high criticism of their schools' teaching approach and moderate burnout](../claims/katanga-teachers-motivated-but-critical-of-school-pedagogy.md) [+W]
-- [School-level factors, including accountability and the quality of supervision by school directors, are associated with teachers' motivation and job satisfaction in Katanga, DRC](../claims/school-accountability-and-director-supervision-associated-with-teacher-motivation.md) [+W]
 - [Most teachers and principals reported satisfaction with professional opportunities, school environment, and the TIF program](../claims/tif-most-educators-satisfied.md) [+W]
 
 ## Related Strategies

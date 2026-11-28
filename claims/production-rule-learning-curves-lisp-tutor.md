@@ -12,8 +12,8 @@ newest_evidence: 1995
 recheck_by: 1998
 sources:
   - id: corbett-1995
-    resource: "https://reports-archive.adm.cs.cmu.edu/anon/1995/CMU-CS-95-129.pdf"
-    title: "Albert T. Corbett and John R. Anderson. (1995). Knowledge tracing: Modeling the acquisition of procedural knowledge. CMU-CS-95-129, School of Computer Science, Carnegie Mellon University. https://reports-archive.adm.cs.cmu.edu/anon/1995/CMU-CS-95-129.pdf"
+    resource: "https://doi.org/10.1007/bf01099821"
+    title: "Albert T. Corbett and John R. Anderson. (1995). Knowledge tracing: Modeling the acquisition of procedural knowledge. CMU-CS-95-129, School of Computer Science, Carnegie Mellon University. https://reports-archive.adm.cs.cmu.edu/anon/1995/CMU-CS-95-129.pdf [doi:10.1007/bf01099821](https://doi.org/10.1007/bf01099821)"
     author: Albert T. Corbett and John R. Anderson
     q: 2
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### Corbett 1995
 
-Albert T. Corbett and John R. Anderson. (1995). Knowledge tracing: Modeling the acquisition of procedural knowledge. CMU-CS-95-129, School of Computer Science, Carnegie Mellon University. https://reports-archive.adm.cs.cmu.edu/anon/1995/CMU-CS-95-129.pdf
+Albert T. Corbett and John R. Anderson. (1995). Knowledge tracing: Modeling the acquisition of procedural knowledge. CMU-CS-95-129, School of Computer Science, Carnegie Mellon University. https://reports-archive.adm.cs.cmu.edu/anon/1995/CMU-CS-95-129.pdf [doi:10.1007/bf01099821](https://doi.org/10.1007/bf01099821)
 
 `q2 · i?` · `associational · r1`
 

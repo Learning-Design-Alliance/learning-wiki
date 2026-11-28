@@ -46,4 +46,4 @@ Self-report and download-log survey after informal distribution of the game in J
 
 ## Related Claims
 - Pretest Vector Field Fluency 57 Percent
-- [Gamified students downloaded reference material more consistently (1.7 vs 1.2 files per student weekly) without exam-period spikes](gamification-weekly-downloads-reference-material.md) — related
+- Gamified students downloaded reference material more consistently (1.7 vs 1.2 files per student weekly) without exam-period spikes — related

@@ -51,5 +51,5 @@ Longitudinal analysis of weekly CCOP prosocial behavior (Figure 3, n = 20 classr
 - [Intervention classrooms showed higher whole-class prosocial behavior and discussion practices than comparison classrooms](interdependent-cooperative-learning-raises-class-collaboration.md) — related
 - [Preschool First Step intervention improves teacher-reported social skills (ESP-ABI) in preschoolers with challenging behaviors](pfs-improves-teacher-reported-social-skills-abi.md) — related
 - [Tertiary First Step improves teacher- and parent-rated adaptive and social skills relative to a comparison group](tertiary-first-step-improves-prosocial-outcomes.md) — related
-- [Students in treatment schools had higher baseline problem behaviors than control students, while baseline GPA and prosocial behaviors did not differ](second-step-baseline-group-differences.md) — related
+- Students in treatment schools had higher baseline problem behaviors than control students, while baseline GPA and prosocial behaviors did not differ — related
 - [SWPBIS produces a very small improvement in teacher-rated prosocial behavior among elementary school children (ES = 0.17)](swpbis-improves-prosocial-behavior.md) — related

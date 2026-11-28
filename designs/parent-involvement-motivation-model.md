@@ -17,7 +17,7 @@ sources:
 # Hoover-Dempsey model of parent involvement motivation extended with perceived staff care and trust
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article applies the Hoover-Dempsey and Sandler account in which involvement is motivated by "how parents construct their role for parent involvement" and by parents' beliefs in their own effectiveness, supplemented by invitations from school, teachers, and child, and by perceived life context. It adds Mapp's finding that parents' perception that staff are caring and trustworthy is crucial, and uses these constructs to design and interpret the outreach intervention.
@@ -37,7 +37,6 @@ The article applies the Hoover-Dempsey and Sandler account in which involvement 
 - Increasing at-home and at-school parent involvement to support student achievement
 
 ### Claims
-- [Staff Underestimate Parent Involvement](../claims/staff-underestimate-parent-involvement.md) [+M]
 
 ## Related Designs
 - 

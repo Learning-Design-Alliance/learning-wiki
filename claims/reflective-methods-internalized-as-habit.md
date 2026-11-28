@@ -55,7 +55,7 @@ Theoretical exposition of Dewey's account of internalization, presented in the p
 - [Academic misconduct emerges primarily from systemic pressures rather than individual moral failure, and academic integrity is a collective epistemic practice institutions must sustain](misconduct-from-systemic-pressures-integrity-collective.md) — related
 - [Dewey rejects Kohlberg's fixed stage hierarchy: moral inquiry happens only in problematic situations where no single action seems morally justified, and must be repeated as concrete situations arise](dewey-rejects-fixed-moral-stages.md) — related
 - [Consciousness is most prominent during change and has little role in fixed reflexes and well-established habits](consciousness-prominent-in-change-not-habits.md) — related
-- [Edwards' textbook's thesis is that all learning is habit formation, and that learning should be of permanent value with generalized as well as specific improvement sought](edwards-learning-habit-formation-thesis.md) — related
+- Edwards' textbook's thesis is that all learning is habit formation, and that learning should be of permanent value with generalized as well as specific improvement sought — related
 - [Reflective portfolios cause student and teacher dissatisfaction because forced, fixed-format reflection offers little perceived gain and little learner direction](reflective-portfolio-dissatisfaction-forced-reflection.md) — related
 - [Academic dishonesty builds a propensity for dishonesty into student character because actions form habits and habits form character](cheating-builds-dishonest-character-propensity.md) — related
 - [Habits are the missing link between intentional decision-making and actual teaching practice](habits-missing-link-intention-to-practice.md) — related

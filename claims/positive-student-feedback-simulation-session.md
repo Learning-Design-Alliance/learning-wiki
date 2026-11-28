@@ -46,4 +46,4 @@ Quantitative feedback survey of 44 of the 55 intervention students using a valid
 
 ## Related Claims
 - [Students reported in open-ended responses that the simulation was positive and improved their interprofessional communication and confidence](student-open-ended-feedback-positive-simulation-experience.md) — related
-- [Most students enjoyed the blog-assisted life education course, favoring film watching and blog activity as instructional methods](students-favored-blog-assisted-life-education-course.md) — related
+- Most students enjoyed the blog-assisted life education course, favoring film watching and blog activity as instructional methods — related

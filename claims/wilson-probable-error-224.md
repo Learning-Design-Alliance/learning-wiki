@@ -47,6 +47,6 @@ Reliability analysis of the tests using Otis's Difference Method, yielding "The 
 
 ## Related Claims
 - [The three Wilson Language Error Tests (A, B, and C) approach equality across grades III to XII](wilson-language-error-tests-equal-value.md) — related
-- [The Yerkes-Bridges Point Scale scoring method fails entirely to accomplish its stated purpose of bringing out the full value of the test material.](yerkes-bridges-point-scale-fails-stated-purpose.md) — related
+- The Yerkes-Bridges Point Scale scoring method fails entirely to accomplish its stated purpose of bringing out the full value of the test material. — related
 - [Yerkes-Bridges coefficients of intelligence of 1.20 or more are attained by very different percentages of children at successive ages (34.5% at ages 4-5 down to 0% at ages 16-17 and 18-on), so they do not represent the same degree of brightness at all ages.](non-comparable-brightness-coefficients-yerkes-bridges.md) — related
 - [In one community-college lab class, six scorers rating six teams with an engineering rubric differed by a mean of 1.2 of 9 points, which the authors read as a sign the rubric may not be reliable](engineering-rubric-low-scoring-reliability.md) — related

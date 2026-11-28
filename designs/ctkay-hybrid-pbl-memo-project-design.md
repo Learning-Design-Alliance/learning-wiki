@@ -17,7 +17,7 @@ sources:
 # Hybrid PBL project design: authentic company problems delivered as four memos with driving questions, integrated into selected syllabus topics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors embedded a partial PBL project in the Financial Accounting Principles course using problems faced by a fast-growing halal food manufacturing company, delivered as four entry-document memos from the Finance Manager to the Assistant Accountant. They state the problems "helped to facilitate the self-directed learning of six of the ten topics found in the syllabus", with driving questions designed to help students identify what they needed to learn. Authenticity was ensured by interviewing the CEO and visiting the plant. The project contributed 30% of course marks, assessed with rubrics, written reports, presentations, logs and peer evaluation.
@@ -41,8 +41,6 @@ The authors embedded a partial PBL project in the Financial Accounting Principle
 - teamwork, communication and presentation skills
 
 ### Claims
-- [Pbl Outperformed Non Pbl Accounting Grades](../claims/pbl-outperformed-non-pbl-accounting-grades.md) [+M]
-- [Pbl Significant Perceived Skill Benefits](../claims/pbl-significant-perceived-skill-benefits.md) [+M]
 
 ## Related Designs
 - Problem Based Learning

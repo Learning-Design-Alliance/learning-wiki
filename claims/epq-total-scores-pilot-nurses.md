@@ -47,5 +47,5 @@ Pilot testing (step 3) with eight nurses working in adult care who completed the
 ## Related Claims
 - [On the Simulation Design Scale, Scenario 1 scored 4.73 (SD=0.07) agreement and Scenario 2 scored 4.80 (SD=0.05), with importance scores of 4.81 and 4.86](sds-scores-both-scenarios-pilot.md) — related
 - [Eight of 37 respondents reported OSCEai scenarios or elements that were confusing or not representative of real-life practice](osceai-limitations-realism-confusion.md) — related
-- [Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest](positive-perception-preclinical-maternity-simulation.md) — related
+- Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
 - [Students rated the case-based VR simulation highly acceptable: 95% affirmed it simulated real-patient scenarios, and all 40 reported making real-life doctor decisions and finding it interesting and useful](vr-pelvic-trauma-student-acceptability-ratings.md) — related

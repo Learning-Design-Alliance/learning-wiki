@@ -48,6 +48,6 @@ Spearman rank correlations between output-oriented quality parameters in Study 2
 ## Related Claims
 - [More unequal distribution of participation in online collaboration groups is associated with lower satisfaction with the collaboration](unequal-participation-lower-satisfaction.md) — possibly the same claim (merge candidate)
 - [Courses with higher posting participation show more subgroups and more unequal communication than expected by chance, while high-interactivity courses show more equal participation](participation-unequal-communication-interactivity-equal.md) — related
-- [Longer game reviews tend to correspond to lower levels of satisfaction with the game](longer-reviews-lower-satisfaction-correlation.md) — related
+- Longer game reviews tend to correspond to lower levels of satisfaction with the game — related
 - [Platform satisfaction is strongly positively correlated with willingness to recommend](cataract-vsim-satisfaction-recommend-correlation.md) — related
 - [Willingness to recommend the course and perceived benefit correlated positively with overall DREEM scores](abcs3-recommendation-correlates-with-dreem.md) — related

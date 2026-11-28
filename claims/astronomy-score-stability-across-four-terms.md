@@ -49,5 +49,5 @@ Histogram analysis (Fig. 2) of ASTR122 total scores for the four terms in Table 
 - [Natural science majors score significantly higher in the objective-graded astronomy course (mean 61±13) than other majors, whose mean scores are identical at 55±12](natural-science-majors-score-higher-intro-astronomy.md) — related
 - [Introducing clickers raised attendance from 40% to 85% and evaluations by 30% but produced no significant difference in exam and quiz scores](clickers-raise-attendance-not-scores-astronomy.md) — related
 - [ASTR122 total scores correlate with combined SAT score (R=0.49) and with overall college GPA (Pearson r = 0.65)](astronomy-course-score-correlates-sat-and-gpa.md) — related
-- [FLEX students with 57% less face-to-face time showed no significant difference in final exam results compared with conventionally taught students](flex-no-significant-exam-difference-reduced-contact-time.md) — related
+- FLEX students with 57% less face-to-face time showed no significant difference in final exam results compared with conventionally taught students — related
 - [Under an objective grading scheme, 29% of introductory astronomy students fail to meet minimal college standards, 41% perform satisfactorily, and 30% reach good or superior work](objective-astronomy-grading-29-percent-fail-minimal-standards.md) — related

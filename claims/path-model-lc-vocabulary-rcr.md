@@ -12,8 +12,8 @@ newest_evidence: 2024
 source_checked: 2026-10-23
 sources:
   - id: lefèvre-2024
-    resource: "https://osf.io/fzyeh/?view_only=84fc51248a0d48ba9a505835e525efdc"
-    title: "Lefèvre, E., Law, J. M., Prado, J., Anders, R., & Cavalli, E. (2024). Reading Comprehension Resiliency in Adolescents with and without Dyslexia relates to Vocabulary, Listening Comprehension and Socioeconomic Status. https://osf.io/fzyeh/?view_only=84fc51248a0d48ba9a505835e525efdc"
+    resource: "https://doi.org/10.1016/j.learninstruc.2025.102081"
+    title: "Lefèvre, E., Law, J. M., Prado, J., Anders, R., & Cavalli, E. (2024). Reading Comprehension Resiliency in Adolescents with and without Dyslexia relates to Vocabulary, Listening Comprehension and Socioeconomic Status. https://osf.io/fzyeh/?view_only=84fc51248a0d48ba9a505835e525efdc [doi:10.1016/j.learninstruc.2025.102081](https://doi.org/10.1016/j.learninstruc.2025.102081)"
     author: "Lefèvre, E., Law, J. M., Prado, J., Anders, R., & Cavalli, E."
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Lefèvre 2024
 
-Lefèvre, E., Law, J. M., Prado, J., Anders, R., & Cavalli, E. (2024). Reading Comprehension Resiliency in Adolescents with and without Dyslexia relates to Vocabulary, Listening Comprehension and Socioeconomic Status. https://osf.io/fzyeh/?view_only=84fc51248a0d48ba9a505835e525efdc
+Lefèvre, E., Law, J. M., Prado, J., Anders, R., & Cavalli, E. (2024). Reading Comprehension Resiliency in Adolescents with and without Dyslexia relates to Vocabulary, Listening Comprehension and Socioeconomic Status. https://osf.io/fzyeh/?view_only=84fc51248a0d48ba9a505835e525efdc [doi:10.1016/j.learninstruc.2025.102081](https://doi.org/10.1016/j.learninstruc.2025.102081)
 
 `q2 · i?` · `associational · r2`
 

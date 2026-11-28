@@ -13,7 +13,7 @@ generated:
 # Three-part 15-idiom pen-and-paper test replicated from Boers et al. (2007)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 15-idiom paper-and-pencil assessment for intermediate-to-advanced EFL learners combining origin matching, definition multiple-choice items, and delayed sentence gap-filling to measure idiom comprehension and retention.
@@ -23,7 +23,6 @@ A 15-idiom paper-and-pencil assessment for intermediate-to-advanced EFL learners
 
 ### Claims
 
-- [Etymological elaboration improves EFL learners' comprehension of idioms](../claims/etymological-elaboration-improves-idiom-comprehension.md) [+W]
 
 ## Related Products and Programmes
 -

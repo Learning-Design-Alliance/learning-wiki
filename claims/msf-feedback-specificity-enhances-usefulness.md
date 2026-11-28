@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-11-06
 sources:
   - id: saedon-h-2012
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432628/"
-    title: "Saedon H, Salleh S, Balakrishnan A, Imray CHE, Saedon M. (2012). The role of feedback in improving the effectiveness of workplace based assessments: a systematic review. BMC Medical Education, 12, 25. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432628/"
+    resource: "https://doi.org/10.1186/1472-6920-12-25"
+    title: "Saedon H, Salleh S, Balakrishnan A, Imray CHE, Saedon M. (2012). The role of feedback in improving the effectiveness of workplace based assessments: a systematic review. BMC Medical Education, 12, 25. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432628/ [doi:10.1186/1472-6920-12-25](https://doi.org/10.1186/1472-6920-12-25)"
     author: Saedon H, Salleh S, Balakrishnan A, Imray CHE, Saedon M.
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Feedback usefulness is enhanced by increasing its specificity; the feedback most consistently used was specific, received from patients, and addressed communication skills. [→ Saedon H 2012](#saedon-h-2012)
@@ -34,7 +33,7 @@ sources:
 
 ### Saedon H 2012
 
-Saedon H, Salleh S, Balakrishnan A, Imray CHE, Saedon M. (2012). The role of feedback in improving the effectiveness of workplace based assessments: a systematic review. BMC Medical Education, 12, 25. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432628/
+Saedon H, Salleh S, Balakrishnan A, Imray CHE, Saedon M. (2012). The role of feedback in improving the effectiveness of workplace based assessments: a systematic review. BMC Medical Education, 12, 25. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432628/ [doi:10.1186/1472-6920-12-25](https://doi.org/10.1186/1472-6920-12-25)
 
 `q2 · i?` · `review · r2`
 

@@ -45,5 +45,5 @@ Comparison of letter-grade distributions between the 2019-Pre-COVID semester and
 
 
 ## Related Claims
-- [More than 92.3% of web-facilitated students earned an overall grade of A compared to 83.3% of hybrid and 62.5% of online students](letter-grade-a-distribution-by-section.md) — related
-- [Web-facilitated section students earned significantly higher final course grade and final letter grade means than online section students](web-facilitated-higher-final-grade-than-online.md) — related
+- More than 92.3% of web-facilitated students earned an overall grade of A compared to 83.3% of hybrid and 62.5% of online students — related
+- Web-facilitated section students earned significantly higher final course grade and final letter grade means than online section students — related

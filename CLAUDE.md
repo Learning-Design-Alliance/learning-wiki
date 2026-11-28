@@ -86,7 +86,7 @@ work is done, not that the check is broken.
   simulator does** (maintainer, 2026-11-27). The learning-graph simulator keeps its simulation index,
   configurations and ensemble results in its own repository. A pattern it finds is written here as a
   principle page carrying `hypothesis: simulated`, `hypothesis_status` (open / under-test / supported /
-  refuted), `simulated_by: <release>@<version>` and `proposed_study` (the simulator's `experiment` issue,
+  refuted), `simulated_by: <repo>@<version>` (the simulator tag anyone can check out) and `proposed_study` (the simulator's `experiment` issue,
   or `pending`), with a second banner line saying it is a model prediction. The study that would test it
   is filed in the simulator repository, not here. A hypothesis is never evidence: it cites no claim with a
   `[+]` marker, is never `canonical: true`, and is never folded, auto-linked or searched for evidence by the
@@ -94,6 +94,11 @@ work is done, not that the check is broken.
   `lint.py --type hypotheses` fails an incomplete flag; `ingest_simulator_hypothesis.py` writes the page from
   the simulator's discovery record, after resolving every id. When a study settles one, its status changes and
   a person decides whether a research-based principle is written; the flag is never removed silently.
+  **The record format was agreed with the card owner on 2026-11-28** (Learning-engineering-research,
+  `studies/simulation/whole-model/out/audit/wiki-discovery-record-format-response-2026-11-28.md`; the format is in
+  the script's docstring). Only a tagged simulator release whose research release is public emits one; V1 emits
+  none. A `discovery_id` is never reused, so a later record with the same id updates the existing page. A settled
+  status arrives as a record carrying `decided_by: human:<id>`, and the script refuses any other.
 
 - **Embargoed research never enters this repository, on any branch.** learning-wiki is
   **public**: a pushed branch or an opened PR is visible to anyone, merged or not, so

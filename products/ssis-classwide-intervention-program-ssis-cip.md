@@ -13,7 +13,7 @@ generated:
 # SSIS Classwide Intervention Program (SSIS-CIP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 SSIS-CIP is a 10-week universal classroom intervention within the Social Skills Improvement System, delivered by classroom teachers to teach primary-grade students social skills and support classroom engagement.
@@ -24,9 +24,6 @@ SSIS-CIP is a 10-week universal classroom intervention within the Social Skills 
 ### Claims
 
 - [SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms](../claims/ssis-cip-teacher-rated-social-skills-effects.md) [+M]
-- [SSIS-CIP effects on teacher-rated outcomes are moderated by class-level pretest, favoring lower-pretest classrooms](../claims/ssis-cip-class-pretest-moderation.md) [~M]
-- [SSIS-CIP positively impacts teacher-rated academic motivation and engagement, with a student-level pretest interaction on motivation](../claims/ssis-cip-academic-motivation-engagement-effects.md) [+W]
-- [SSIS-CIP shows no effects on directly observed positive social behavior or observed engaged time](../claims/ssis-cip-no-observed-behavior-effects.md) [-W]
 
 ## Related Products and Programmes
 -

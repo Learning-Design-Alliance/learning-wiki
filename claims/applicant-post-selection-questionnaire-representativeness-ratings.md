@@ -47,7 +47,7 @@ Post-selection questionnaire administered to second-round applicants; 458 answer
 ## Related Claims
 - [A saturated G-DINA Q-matrix validation found 89% overlap between the expected and measured competencies in a blueprint-based medical school selection procedure (n = 547 applicants).](g-dina-q-matrix-validation-89-percent-overlap-selection-blueprint.md) — related
 - [Test-level classification accuracy was moderate for the V-SJT (0.72) but very low for the WAT (0.20), while attribute-level accuracies were acceptable for both tests.](test-level-accuracy-vs-attribute-level-accuracy-selection-tests.md) — related
-- [German medical school applicants evaluate the open-ended online SJT Casper favorably, rating it fair and less stressful than other exams](casper-german-pilot-acceptable-test-takers.md) — related
+- German medical school applicants evaluate the open-ended online SJT Casper favorably, rating it fair and less stressful than other exams — related
 - [Medical students score significantly higher than flight school applicants on adherence to procedures and communication](medical-students-adherence-communication-higher.md) — related
 - [Adverse impact of SJTs on under-represented groups is generally less than for cognitive or academic tests](sjt-less-adverse-impact-than-cognitive-tests.md) — related
 - [Participants rated the integrity SJT positively on acceptability, with item means from 3.4 to 4.4 on a 5-point scale](integrity-sjt-acceptability-ratings.md) — related

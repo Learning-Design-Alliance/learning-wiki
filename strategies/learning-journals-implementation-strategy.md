@@ -17,7 +17,7 @@ sources:
 # Use and train pre-service teachers in learning journals, with low-stakes grading and instructor feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends using learning journals in teaching and learning, especially for pre-service teachers, and training them on using learning journals. Implementation in the study used prompts about understanding, learning difficulties, attitudes and feelings, journals filled at the start or end of lessons, and instructor checking that supplied feedback the instructor did not get in the classroom. Reflection papers were initially not numerically graded, following a low-stakes writing model where grading may interfere with learning, but were evaluated pass/fail with extensive feedback.
@@ -41,7 +41,6 @@ The article recommends using learning journals in teaching and learning, especia
 
 ## Claims
 
-- [Using learning journals in an educational psychology course produces statistically significant gains in pre-service teachers' reflective thinking relative to traditional instruction](../claims/learning-journals-improve-reflective-thinking.md) [+W]
 - [Using learning journals produces statistically significant gains in pre-service teachers' self-regulated learning relative to traditional instruction](../claims/learning-journals-improve-self-regulated-learning.md) [+W]
 
 ## Related Strategies

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2020
 sources:
   - id: wolff-et-al-2020
-    resource: "https://osf.io/7f6gb/"
-    title: "Fabian Wolff, Fabio Sticca, Christoph Niepel, Thomas Götz, Jan Van Damme, and Jens Möller. (2020). The Reciprocal 2I/E Model: An Investigation of Mutual Relations Between Achievement and Self-Concept Levels and Changes in the Math and Verbal Domain Across Three Countries. https://osf.io/7f6gb/"
+    resource: "https://doi.org/10.1037/edu0000632"
+    title: "Fabian Wolff, Fabio Sticca, Christoph Niepel, Thomas Götz, Jan Van Damme, and Jens Möller. (2020). The Reciprocal 2I/E Model: An Investigation of Mutual Relations Between Achievement and Self-Concept Levels and Changes in the Math and Verbal Domain Across Three Countries. https://osf.io/7f6gb/ [doi:10.1037/edu0000632](https://doi.org/10.1037/edu0000632)"
     author: Fabian Wolff, Fabio Sticca, Christoph Niepel, Thomas Götz, Jan Van Damme, and Jens Möller
     q: 3
     i: 0
@@ -34,7 +34,7 @@ sources:
 
 ### Wolff et al. 2020
 
-Fabian Wolff, Fabio Sticca, Christoph Niepel, Thomas Götz, Jan Van Damme, and Jens Möller. (2020). The Reciprocal 2I/E Model: An Investigation of Mutual Relations Between Achievement and Self-Concept Levels and Changes in the Math and Verbal Domain Across Three Countries. https://osf.io/7f6gb/
+Fabian Wolff, Fabio Sticca, Christoph Niepel, Thomas Götz, Jan Van Damme, and Jens Möller. (2020). The Reciprocal 2I/E Model: An Investigation of Mutual Relations Between Achievement and Self-Concept Levels and Changes in the Math and Verbal Domain Across Three Countries. https://osf.io/7f6gb/ [doi:10.1037/edu0000632](https://doi.org/10.1037/edu0000632)
 
 `q3 · i0` · `associational · r3`
 

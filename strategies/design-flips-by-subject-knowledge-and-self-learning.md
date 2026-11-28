@@ -17,7 +17,7 @@ sources:
 # Design flipped classroom instruction according to subject type, knowledge type, and students' independent learning ability
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 2 studies (2 quant-synthesis), `q3` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 quant-synthesis), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's Implications section recommends designing flipped classroom teaching scientifically according to students' characteristics at different stages, subjects, and knowledge points. For theoretical knowledge it advises designing "more background knowledge of advanced organizers before class" and internalizing critical points in class; for practical knowledge, arranging operational knowledge before class and focusing class time on deeper skills. It also recommends cultivating students' independent learning ability and developing subject-specific flipping models.
@@ -45,7 +45,6 @@ The article's Implications section recommends designing flipped classroom teachi
 
 - [Flipped classroom effects differ by subject type, favoring science (SMD = 0.75) and liberal arts (SMD = 0.72) over engineering (SMD = 0.34)](../claims/flipped-classroom-effect-varies-by-subject-type.md) [+W]
 - [Flipped classroom effects do not differ significantly between theoretical and practical knowledge, though practical knowledge shows a slightly larger effect](../claims/flipped-classroom-knowledge-type-no-significant-difference.md) [~W]
-- [Study type, educational level, and year do not significantly moderate the effect of flipped learning on success](../claims/flipped-learning-moderators-nonsignificant.md) [~W]
 
 ## Related Strategies
 

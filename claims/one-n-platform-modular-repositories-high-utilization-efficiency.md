@@ -46,7 +46,7 @@ Platform backend data (page views, user activity, resource utilization rates) we
 
 ## Related Claims
 - [AI-personalized recommendation changed learning behavior: daily effective learning duration rose 20% while the proportion of repeated question brushing fell from 44.1% to 27.3%](ai-kg-learning-behavior-efficiency.md) — related
-- [Teaching with educational technology innovations and techniques produces statistically significant gains in total academic achievement among pre-service teachers compared with traditional methods](edtech-innovations-increase-academic-achievement-practicum.md) — a broader claim this one bears on
+- Teaching with educational technology innovations and techniques produces statistically significant gains in total academic achievement among pre-service teachers compared with traditional methods — a broader claim this one bears on
 - [Pre-study survey found most art teachers spend 1-3 hours daily planning and struggle to integrate and assess teaching resources across platforms](art-teachers-resource-integration-challenges-prestudy.md) — related
 - [Usage of the digital learning module varied widely, with 152 of 351 assigned students visiting all pages and most students spending less time than planned](variable-usage-digital-radiotherapy-module.md) — related
 - [Monthly click rates on the e-learning platform increased roughly sixfold from the first to the third year after launch, with clinical cases the most used category](elearning-click-rates-increased-three-years.md) — related

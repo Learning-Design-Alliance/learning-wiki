@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-24
 evidence_strength: moderate
-newest_evidence: 2005
-recheck_by: 2008
+newest_evidence: 2007
+recheck_by: 2010
 sources:
   - id: hausknecht-2005
-    resource: "https://psycnet.apa.org/journals/apl"
-    title: "Hausknecht, J. P., Halpert, J. A., Di Paolo, N. T., & Moriarty Gerrard, M. O. (2005). Retesting in Selection: A Meta-Analysis of Practice Effects for Tests of Cognitive Ability. Journal of Applied Psychology (in press). https://psycnet.apa.org/journals/apl"
+    resource: "https://doi.org/10.1037/0021-9010.92.2.373"
+    title: "Hausknecht, J. P., Halpert, J. A., Di Paolo, N. T., & Moriarty Gerrard, M. O. (2007). Retesting in Selection: A Meta-Analysis of Practice Effects for Tests of Cognitive Ability. Journal of Applied Psychology (in press). https://psycnet.apa.org/journals/apl [doi:10.1037/0021-9010.92.2.373](https://doi.org/10.1037/0021-9010.92.2.373)"
     author: "Hausknecht, J. P., Halpert, J. A., Di Paolo, N. T., & Moriarty Gerrard, M. O."
     q: 3
     i: 1
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i1` small
-> **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2008**: tool and model accuracy changes quickly
+> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2010**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i1` Meta-analysis of 107 samples shows scores improve about one-quarter of a standard deviation across first and second administrations (sample-weighted d = .24, corrected δ = .26). [→ Hausknecht 2005](#hausknecht-2005)
@@ -35,7 +35,7 @@ sources:
 
 ### Hausknecht 2005
 
-Hausknecht, J. P., Halpert, J. A., Di Paolo, N. T., & Moriarty Gerrard, M. O. (2005). Retesting in Selection: A Meta-Analysis of Practice Effects for Tests of Cognitive Ability. Journal of Applied Psychology (in press). https://psycnet.apa.org/journals/apl
+Hausknecht, J. P., Halpert, J. A., Di Paolo, N. T., & Moriarty Gerrard, M. O. (2007). Retesting in Selection: A Meta-Analysis of Practice Effects for Tests of Cognitive Ability. Journal of Applied Psychology (in press). https://psycnet.apa.org/journals/apl [doi:10.1037/0021-9010.92.2.373](https://doi.org/10.1037/0021-9010.92.2.373)
 
 `q3 · i1` · `quant-synthesis · r?`
 

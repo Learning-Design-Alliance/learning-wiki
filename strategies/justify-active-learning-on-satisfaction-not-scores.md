@@ -17,7 +17,7 @@ sources:
 # Justify active learning on grounds of student satisfaction and wellness rather than shelf score gains
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Since active learning does not appear to decrease shelf scores but has not consistently improved them, the review suggests increasing such opportunities could still be justified on the grounds of student happiness, satisfaction, or wellness. As the review states, "increasing such opportunities could still be justified on the grounds of student happiness, satisfaction, or wellness at large". Students overall enjoy learning more when changes engage them in their education.
@@ -40,7 +40,6 @@ Since active learning does not appear to decrease shelf scores but has not consi
 ## Claims
 
 - [Active learning and team-based learning interventions have not consistently improved shelf exam scores](../claims/active-learning-no-consistent-shelf-improvement.md) [~W]
-- [Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability.](../claims/flipped-courses-higher-satisfaction-instructor-availability.md) [+W]
 - [Flipped classrooms are associated with higher learner satisfaction in medical education (pooled SMD = 0.69), with residents showing larger improvement than undergraduates (SMD 1.69 vs 0.37)](../claims/flipped-classroom-learner-satisfaction-residents.md) [+W]
 
 ## Related Strategies

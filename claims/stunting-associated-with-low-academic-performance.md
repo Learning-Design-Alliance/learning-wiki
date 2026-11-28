@@ -47,4 +47,4 @@ Multivariable logistic regression on the 436-child cross-sectional sample, with 
 ## Related Claims
 - [In the adjusted model, height-for-age (HAZ) nutritional status did not statistically predict academic performance among urban primary school children in northern Ethiopia](haz-nutritional-status-not-predicting-academic-performance-ethiopia.md) — reports the opposite
 - [Underweight children were significantly less likely to score high academic performance than their normal-weight counterparts](underweight-associated-with-low-academic-performance.md) — related
-- [Normal BMI is associated with approximately four times higher academic performance compared with underweight among Ethiopian primary school students](normal-bmi-associated-academic-performance-ethiopia.md) — related
+- Normal BMI is associated with approximately four times higher academic performance compared with underweight among Ethiopian primary school students — related

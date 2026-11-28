@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: putwain-2021
-    resource: "https://eric.ed.gov/?id=EJ1329876"
-    title: "Putwain, D. W., Nicholson, L. J., & Kutuk, G. (2021). Warning Students of the Consequences of Examination Failure: An Effective Strategy for Promoting Student Engagement? https://eric.ed.gov/?id=EJ1329876"
+    resource: "https://doi.org/10.1037/edu0000741"
+    title: "Putwain, D. W., Nicholson, L. J., & Kutuk, G. (2021). Warning Students of the Consequences of Examination Failure: An Effective Strategy for Promoting Student Engagement? https://eric.ed.gov/?id=EJ1329876 [doi:10.1037/edu0000741](https://doi.org/10.1037/edu0000741)"
     author: "Putwain, D. W., Nicholson, L. J., & Kutuk, G."
     q: 3
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Putwain 2021
 
-Putwain, D. W., Nicholson, L. J., & Kutuk, G. (2021). Warning Students of the Consequences of Examination Failure: An Effective Strategy for Promoting Student Engagement? https://eric.ed.gov/?id=EJ1329876
+Putwain, D. W., Nicholson, L. J., & Kutuk, G. (2021). Warning Students of the Consequences of Examination Failure: An Effective Strategy for Promoting Student Engagement? https://eric.ed.gov/?id=EJ1329876 [doi:10.1037/edu0000741](https://doi.org/10.1037/edu0000741)
 
 `q3 · i2` · `associational · r3`
 

@@ -17,7 +17,7 @@ sources:
 # Employ trained teachers with adequate infrastructure to integrate e-labs into science lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's prospective field-work steps operationalize e-lab employment: contract science teachers across different educational regions, install the required technological infrastructure (e-lab, software, equipment, licenses), train the teachers on the use of research tools and software, and ensure equivalency of experimental and control groups before implementation. An external experienced consultant is contracted to ensure the application procedures of the e-lab field work.
@@ -39,8 +39,6 @@ The article's prospective field-work steps operationalize e-lab employment: cont
 
 ## Claims
 
-- [A reviewed Omani quasi-experimental study found chemistry e-lab instruction improved achievement, observed practical skills and attitudes toward the e-lab](../claims/al-balushi-2009-chemistry-e-lab-practical-skills-attitudes.md) [+W]
-- [Reviewed Arab-world studies report statistically significant achievement differences favoring e-lab or computer-simulation groups over traditional-method groups](../claims/arab-world-e-lab-achievement-studies-favor-experimental-groups.md) [+W]
 - [In one qualitative interview study, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](../claims/ai-enables-authentic-contextualized-science-experiences.md) [+W]
 
 ## Related Strategies

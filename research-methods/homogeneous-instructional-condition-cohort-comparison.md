@@ -12,7 +12,7 @@ generated:
 # Homogeneous instructional-condition cohort comparison
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's method is to first establish constancy of conditions, then compare standings. The authors write that "in order to make our investigations as constant as possible it was necessary that we should select from the many students a certain group which had passed through the same conditions in respect to time of studying the subjects investigated, years of schooling, instructors, etc." This makes grade-based group comparisons interpretable as reflecting pupil ability rather than differing instruction.
@@ -22,8 +22,6 @@ The article's method is to first establish constancy of conditions, then compare
 - **Control instructional conditions by studying a cohort with identical instructors, subjects and years before comparing grade-based ability correlations**: The article's method is to first establish constancy of conditions, then compare standings. The authors write that "in order to make our investigations as constant as possible it was necessary that we should select from the many students a certain group which had passed through the same conditions in respect to time of studying the subjects investigated, years of schooling, instructors, etc." This makes grade-based group comparisons interpretable as reflecting pupil ability rather than differing instruction. (L. E. Frailey et al. (1912))
 
 ### Claims
-- [Pupil standing in one school subject correlates with standing in other subjects, most perfectly among the highest- and lowest-ranked pupils and least among pupils of medium ability](../claims/cross-subject-correlation-of-excellence-1912.md) [+M]
-- [Pupil standing in one subject is more stable across successive school years than across subjects of different nature, with 13 of 32 pupils in the same group for all four years of English](../claims/year-to-year-stability-of-standing-1912.md) [+M]
 
 ## Related Research Methods
 -

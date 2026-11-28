@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: marquez-2014
-    resource: "https://eric.ed.gov/?id=EJ1070194"
-    title: "Marquez, B., Marquez, J., Vincent, C. G., Pennefather, J., Sprague, J. R., Smolkowski, K., & Yeaton, P. (2014). The Iterative Development and Initial Evaluation of We Have Skills!, an Innovative Approach to Teaching Social Skills to Elementary Students. Education and Treatment of Children, 37(1), 137-161. https://eric.ed.gov/?id=EJ1070194"
+    resource: "https://doi.org/10.1353/etc.2014.0000"
+    title: "Marquez, B., Marquez, J., Vincent, C. G., Pennefather, J., Sprague, J. R., Smolkowski, K., & Yeaton, P. (2014). The Iterative Development and Initial Evaluation of We Have Skills!, an Innovative Approach to Teaching Social Skills to Elementary Students. Education and Treatment of Children, 37(1), 137-161. https://eric.ed.gov/?id=EJ1070194 [doi:10.1353/etc.2014.0000](https://doi.org/10.1353/etc.2014.0000)"
     author: "Marquez, B., Marquez, J., Vincent, C. G., Pennefather, J., Sprague, J. R., Smolkowski, K., & Yeaton, P."
     q: 3
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Marquez 2014
 
-Marquez, B., Marquez, J., Vincent, C. G., Pennefather, J., Sprague, J. R., Smolkowski, K., & Yeaton, P. (2014). The Iterative Development and Initial Evaluation of We Have Skills!, an Innovative Approach to Teaching Social Skills to Elementary Students. Education and Treatment of Children, 37(1), 137-161. https://eric.ed.gov/?id=EJ1070194
+Marquez, B., Marquez, J., Vincent, C. G., Pennefather, J., Sprague, J. R., Smolkowski, K., & Yeaton, P. (2014). The Iterative Development and Initial Evaluation of We Have Skills!, an Innovative Approach to Teaching Social Skills to Elementary Students. Education and Treatment of Children, 37(1), 137-161. https://eric.ed.gov/?id=EJ1070194 [doi:10.1353/etc.2014.0000](https://doi.org/10.1353/etc.2014.0000)
 
 `q3 · i2` · `causal · r2`
 
@@ -49,6 +49,6 @@ A randomized controlled trial with 70 K-3 classrooms (37 intervention, 33 contro
 - [Students in WHS classrooms are rated higher on social skills at posttest than control students](whs-student-social-skills-improvement.md) — related
 - [Teachers report high satisfaction and willingness to recommend We Have Skills!](whs-high-social-validity-satisfaction.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
-- [Both Blended and Behavioral professional development training significantly increased teachers' knowledge, self-efficacy, and self-reported use of instructional methods compared with a no-training control](blended-and-behavioral-pd-increase-teacher-knowledge-efficacy-use.md) — related
+- Both Blended and Behavioral professional development training significantly increased teachers' knowledge, self-efficacy, and self-reported use of instructional methods compared with a no-training control — related
 - [Both groups gained self-efficacy, but the digital RPP group improved more and more consistently](rpp-digital-platform-self-efficacy-gains.md) — related
 - [Student ratings of self-efficacy, attitudes, and behaviors show a significant preference for the blended learning model](bl-significant-preference-self-efficacy-attitudes-behavior.md) — related

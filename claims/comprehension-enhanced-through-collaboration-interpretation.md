@@ -46,7 +46,7 @@ Authors' interpretive conclusion in the Discussion section, drawing on their own
 
 ## Related Claims
 - [Iranian undergraduate EFL students who performed sight translation exercises during reading instruction scored significantly differently on a TOLIMO reading posttest than control students, which the author interprets as the experimental group outperforming the control group](sight-translation-exercises-improve-reading-comprehension-iranian-efl.md) — related
-- [Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages](call-improves-reading-comprehension-iranian-efl.md) — related
+- Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [Genre-based reading instruction produces significantly higher reading posttest scores than traditional instruction for Iranian female high school EFL learners](gbi-outperforms-traditional-reading-instruction-iranian-high-school.md) — related
 - [Iranian intermediate EFL learners taught through dynamic assessment outperformed a non-dynamically taught control group on a reading comprehension post-test](da-outperformed-nda-reading-comprehension-posttest.md) — related
 - [SMS use improved both vocabulary retention and reading comprehension among Iranian EFL learners relative to a control group](sms-vocabulary-retention-reading-comprehension-efl.md) — related

@@ -66,6 +66,6 @@ Null result from the same satisfaction survey: learning burden ratings were 4.16
 ## Related Claims
 - [SST residents receive higher EPA scores and EPA compliance rates than conventionally trained residents across all nine assessed clinical practice dimensions](sst-higher-epa-scores-compliance.md) — related
 - [SST produces higher post-course total clinical thinking scores and higher scores in all seven assessed dimensions than conventional teaching in second-year emergency residents](sst-higher-clinical-thinking-scores-rct.md) — related
-- [Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability.](flipped-courses-higher-satisfaction-instructor-availability.md) — related
+- Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability. — related
 - [SST's advantage over conventional teaching holds across undergraduate, postgraduate, emergency-specialty, and non-emergency-specialty resident subgroups](sst-advantage-holds-across-strata.md) — related
 - [The intervention group reported significantly higher perceived learning burden (Cohen's d = 1.90)](boppps-cbl-higher-perceived-learning-burden.md) — related

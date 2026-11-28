@@ -17,7 +17,7 @@ sources:
 # Four-week guided rubric internalization sequence: sample analysis, modeling, peer scoring, and justified judgment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The treatment embedded the rubric in a staged sequence across four weeks: clarifying rubric vocabulary, analyzing exemplary and defective samples with yes-no checklist questions, teacher modeling of scoring on imperfect models, then students analyzing, judging and scoring samples and peers' drafts while justifying their scores. This progression is presented as how students move from seeing criteria to internalizing them and applying them to their own writing.
@@ -38,7 +38,6 @@ The treatment embedded the rubric in a staged sequence across four weeks: clarif
 
 ### Claims
 - [Rubric Instruction Improves Efl Writing Performance](../claims/rubric-instruction-improves-efl-writing-performance.md) [+M]
-- [Rubric Category Specific Student Gains](../claims/rubric-category-specific-student-gains.md) [+M]
 
 ## Related Designs
 - 

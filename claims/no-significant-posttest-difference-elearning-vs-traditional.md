@@ -46,11 +46,11 @@ Independent t-test comparing post-test scores of 9 control and 12 intervention G
 
 ## Related Claims
 - [A dermatology E-learning programme produced a significant pre-to-post knowledge gain in GP residents (Cohen's d = 0.51)](elearning-significant-prepost-knowledge-gain-gp-residents.md) — related
-- [Before instruction, the jigsaw and traditional groups were equivalent on prior knowledge, unit pre-test, and prior grades](jigsaw-groups-equivalent-at-baseline.md) — related
+- Before instruction, the jigsaw and traditional groups were equivalent on prior knowledge, unit pre-test, and prior grades — related
 - [The intervention and control groups did not differ significantly in knowledge before the intervention](no-baseline-knowledge-difference-groups.md) — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related
-- [Intervention and control groups did not differ significantly in attitudes towards statistics at pre-test](pbl-statistics-attitude-no-pretest-difference.md) — related
-- [The control and experimental groups did not differ significantly on the pre-test](ocra-groups-equivalent-pretest.md) — related
+- Intervention and control groups did not differ significantly in attitudes towards statistics at pre-test — related
+- The control and experimental groups did not differ significantly on the pre-test — related
 - [First-year medical students taught respiratory physiology with simulation-based education showed significantly greater knowledge gain than students receiving traditional small group teaching](sbe-greater-knowledge-gain-than-tsgt-first-year-physiology.md) — related

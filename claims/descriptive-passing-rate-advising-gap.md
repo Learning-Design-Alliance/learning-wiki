@@ -64,5 +64,5 @@ T-test of mean differences (Table 2) between advising and non-advising groups fo
 
 
 ## Related Claims
-- [At-risk students who received advising in the early intervention program had higher odds of passing the course than at-risk students who did not](advising-higher-pass-odds-at-risk-students.md) — related
-- [Passing rate is significantly positively correlated with advising, GPA, and gender among at-risk students](passing-correlations-advising-gpa-gender.md) — related
+- At-risk students who received advising in the early intervention program had higher odds of passing the course than at-risk students who did not — related
+- Passing rate is significantly positively correlated with advising, GPA, and gender among at-risk students — related

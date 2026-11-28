@@ -46,5 +46,5 @@ Ad hoc survey with two yes/no questions assessing satisfaction and perceived app
 
 ## Related Claims
 - [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — a broader claim this one bears on
-- [Systematic review finds PBL superior for consolidating information in OB/GYN undergraduate education](pbl-superior-knowledge-consolidation-obgyn.md) — related
+- Systematic review finds PBL superior for consolidating information in OB/GYN undergraduate education — related
 - [Puzzle intervention groups achieve significantly higher quiz accuracy than control groups in antibiotic pharmacology](puzzle-higher-quiz-accuracy-than-controls.md) — related

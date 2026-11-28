@@ -47,5 +47,5 @@ Quasi-experimental study of 197 grade-eight students in six randomly assigned cl
 ## Related Claims
 - [The mental group outperformed the technology group in reasoning on the postponed test, with no other significant postponed differences](mental-beats-technology-reasoning-postponed.md) — related
 - [The short-lived advantage of technology-delivered instruction may reflect a novelty effect, though further research is needed](novelty-effect-short-term-technology-impact.md) — related
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — a broader claim this one bears on
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — a broader claim this one bears on
 - [Brain Based Learning produces better mathematics conceptual understanding on polyhedron than conventional learning in eighth-grade students](bbl-improves-polyhedron-conceptual-understanding.md) — related

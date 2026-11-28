@@ -48,5 +48,5 @@ Post-practice questionnaire of the 134 trainees with 103 respondents assessing p
 - [Online ligation training with flipped e-learning enabled all 134 medical students to achieve passing scores, with a combined average score of 12.2 out of 15](online-flipped-elearning-ligation-passing-scores.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [Students rated the ChatGPT-based virtual bedside teaching positively, with 75.6% satisfied with its impact on learning efficacy and 73.3% with learning experience](chatbot-bedside-teaching-positive-ratings.md) — related
-- [In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach](pilot-positive-perceptions-student-centered-guest-lecturing.md) — related
+- In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach — related
 - [Students without prior ligation training scored the same as experienced students in the online practice](no-score-difference-experienced-inexperienced-ligation.md) — related

@@ -57,7 +57,7 @@ Heterogeneity assessment in the CHE meta-analysis of 60 effect sizes nested in n
 - [Mathematics interventions produce a positive overall mean effect on mathematical outcomes for students with co-occurring mathematics and reading difficulties compared to business-as-usual control](math-interventions-positive-effect-co-occurring-md-rd.md) — related
 - [Effects of the 5E model on science outcomes are highly heterogeneous, with a 95% prediction interval spanning −0.38 to 1.92](5e-science-effect-heterogeneity.md) — a narrower finding that bears on this claim
 - Included flipped classroom studies show substantial heterogeneity, requiring a random-effects model — related
-- [Effect size estimates for hands-on science interventions are highly heterogeneous across studies](hands-on-effect-sizes-high-heterogeneity.md) — a narrower finding that bears on this claim
+- Effect size estimates for hands-on science interventions are highly heterogeneous across studies — a narrower finding that bears on this claim
 - [Individual study effect sizes range from negative to very strong, with one study showing no effect](study-level-effect-sizes-range-including-null.md) — a narrower finding that bears on this claim
 - [Heterogeneity across flipped-classroom studies was consistently high (I² > 90%) and was largely not explained by prespecified subgroup analyses, indicating context-dependent effects](flipped-classroom-high-heterogeneity-context-dependent.md) — a narrower finding that bears on this claim
 - [Between-study heterogeneity in LLM dental-question accuracy is very high (I² = 91.5%), with a prediction interval spanning 29.65% to 91.71%](high-heterogeneity-llm-dental-accuracy.md) — related
@@ -65,5 +65,5 @@ Heterogeneity assessment in the CHE meta-analysis of 60 effect sizes nested in n
 - [High heterogeneity (I-squared = 100.0%) across reconfigured teaching strategy effect sizes indicates substantial variation](high-heterogeneity-teaching-strategies.md) — related
 - [Closeness centrality has a negative lower predictive interval bound and high heterogeneity (I²=79%), making it unreliable as an indicator of success](closeness-centrality-unreliable-indicator.md) — a narrower finding that bears on this claim
 - [Individual gains in skills and knowledge were highly heterogeneous, ranging from 13% to 48%](individual-gain-heterogeneity-13-48-percent.md) — a narrower finding that bears on this claim
-- [True effects in the choice-making re-analysis are highly heterogeneous across cases](choice-making-between-case-heterogeneity.md) — related
+- True effects in the choice-making re-analysis are highly heterogeneous across cases — related
 - [Effect sizes linking self-handicapping to achievement are highly heterogeneous across studies](self-handicapping-effect-heterogeneity.md) — a narrower finding that bears on this claim

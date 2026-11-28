@@ -17,7 +17,7 @@ sources:
 # Implement TGT game-based cooperative learning in after-school programs with adequately trained teachers and extended treatment duration
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends practical adjustments for integrating web-based game playing: extending treatment to 4-6 weeks across topics, recruiting teachers with sufficient ICT and pedagogic skills, and running TGT outside regular class time because sessions overran the 40-minute period. It states "TGT technique can be employed in an after school program so that other school subjects would not be affected."
@@ -41,12 +41,6 @@ The article recommends practical adjustments for integrating web-based game play
 
 ## Claims
 
-- [The study school faced contextual barriers to game-based learning: teacher shortage, low teacher pedagogic profile, minimal ICT infrastructure, remoteness, and overcrowding](../claims/rural-school-barriers-game-based-learning.md) [+W]
-- [The TGT group scored higher than the lecture-based control group on the mathematics posttest, a difference the authors call significant though they print only within-group pretest-posttest tests](../claims/tgt-outperformed-lecture-posttest.md) [+W]
-- [Grade VIII students taught mathematics with the TGT web-based game technique showed a significant pretest-to-posttest achievement gain over three weeks](../claims/tgt-significant-achievement-gain-grade-eight.md) [+W]
-- [Cooperative TGT significantly improves Grade 11 students' mathematics understanding compared with conventional teaching over a five-week intervention](../claims/tgt-improves-mathematics-understanding.md) [+M]
-- [Cooperative TGT significantly improves Grade 11 students' mathematics communication compared with conventional teaching](../claims/tgt-improves-mathematics-communication.md) [+M]
-- [Mathematics understanding and communication gains from Cooperative TGT were not sustained after the intervention was withdrawn](../claims/tgt-gains-not-sustained-after-withdrawal.md) [-M]
 
 ## Related Strategies
 

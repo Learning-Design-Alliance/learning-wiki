@@ -17,7 +17,7 @@ sources:
 # Use true-false examinations with immediate self-correction and public display of scores as a time-saving teaching and assessment routine
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends a true-false examination routine in which students check 30 or more statements as true or false, correct their own papers as the instructor rereads each question with the proper answer, and see scores displayed on the board. The authors report that "It saves an enormous amount of time" and that the examination "is really an excellent teaching instrument" because immediate correction reveals haziness, misunderstandings and ignorance of facts and principles.
@@ -38,11 +38,6 @@ The article recommends a true-false examination routine in which students check 
 
 ## Claims
 
-- [A single true-false test correlates with an essay examination (.33) about as highly as essay examinations correlate with each other](../claims/single-true-false-matches-essay-essay-correlation.md) [~W]
-- [Case studies of sharp test disagreements suggest the better the criterion of achievement, the greater the predictive value of true-false compared with essay examinations](../claims/true-false-case-studies-application-deficiency.md) [+W]
-- [A single true-false test correlates with the criterion of achievement (.65) more highly than an essay examination (.56) or written work (.39)](../claims/true-false-criterion-correlation-exceeds-essay.md) [+W]
-- [True-false tests correlate with intelligence ratings (.406) more highly than essays (.344) or written work (.255), and combining true-false tests raises the intelligence correlation while combining essays does not](../claims/true-false-intelligence-correlations-exceed-essay.md) [+W]
-- [No method of presenting true-false questions (oral, oral-and-visual, or visual) shows superiority in criterion correlation](../claims/true-false-presentation-method-no-superiority.md) [~W]
 
 ## Related Strategies
 

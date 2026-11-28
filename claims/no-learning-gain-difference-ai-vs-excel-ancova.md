@@ -46,8 +46,8 @@ ANCOVA on post-test scores of the randomized two-group experiment (n = 50, 25 pe
 
 ## Related Claims
 - [Both AI-supported and Excel-based data analysis produced significant intragroup learning gains, with domain-specific patterns across pendulum physics and data evaluation](intragroup-learning-gains-domain-specific-ai-excel.md) — related
-- [After adjusting for pre-test critical thinking scores, the modeling based program produced no statistically significant difference between experimental and control groups' post-test critical thinking scores](mbsep-ancova-no-between-group-effect.md) — a broader claim this one bears on
-- [ANCOVA on post-test RCPM scores found no statistically significant difference between the experimental and control groups](mle-posttest-ancova-no-significant-group-difference.md) — a broader claim this one bears on
+- After adjusting for pre-test critical thinking scores, the modeling based program produced no statistically significant difference between experimental and control groups' post-test critical thinking scores — a broader claim this one bears on
+- ANCOVA on post-test RCPM scores found no statistically significant difference between the experimental and control groups — a broader claim this one bears on
 - [The post-test advantage of generative AI-supported instruction persists after controlling for pre-test performance (ANCOVA)](genai-geometry-ancova-group-effect.md) — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
 - [AI-generated explanations show no significant effect on overall physics performance-test scores](ai-explanations-no-overall-performance-effect.md) — related

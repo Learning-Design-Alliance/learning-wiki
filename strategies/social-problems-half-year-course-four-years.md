@@ -17,7 +17,7 @@ sources:
 # Outline a half-year 'Social Problems' course distributed in bi-weekly sessions over the four high school years, moving from basic facts to social aspects and eugenics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The author recommends that high school students 'would take the keenest sort of interest in the larger social aspects of these questions' and proposes 'A half-year course in "Social Problems" could advantageously be outlined, to be distributed in bi-weekly sessions over the entire four years.' The course would start from facts imparted in the lower school, then treat prostitution and its control, the relation of licensed vice to municipal government and crime, a sociological study of the Lamarckian-Weismannian controversy, heredity-based treatment of delinquents and dependents, and end with an appreciation of eugenics and its field.
@@ -39,9 +39,6 @@ The author recommends that high school students 'would take the keenest sort of 
 
 ## Claims
 
-- [High school pupils are the peculiarly ripe starting point for sex instruction, and the appropriate lower grade limit should be established by starting at the top of the school and working down](../claims/high-school-start-work-down-grade-limit.md) [+W]
-- [Imparting simple facts of sex is insufficient; instruction must be given in a vital, dynamic way by teachers who understand childhood and youth](../claims/facts-insufficient-vital-dynamic-sex-instruction.md) [+W]
-- [The school is the only organized agency that can assure sex instruction reaches all children, since the home and free literature cannot be relied upon](../claims/school-only-agency-reaching-all-children-sex-instruction.md) [+W]
 
 ## Related Strategies
 

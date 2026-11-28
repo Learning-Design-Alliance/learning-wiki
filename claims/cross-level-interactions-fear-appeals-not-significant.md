@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: putwain-2021
-    resource: "https://eric.ed.gov/?id=EJ1329876"
-    title: "Putwain, D. W., Nicholson, L. J., & Kutuk, G. (2021). Warning Students of the Consequences of Examination Failure: An Effective Strategy for Promoting Student Engagement? https://eric.ed.gov/?id=EJ1329876"
+    resource: "https://doi.org/10.1037/edu0000741"
+    title: "Putwain, D. W., Nicholson, L. J., & Kutuk, G. (2021). Warning Students of the Consequences of Examination Failure: An Effective Strategy for Promoting Student Engagement? https://eric.ed.gov/?id=EJ1329876 [doi:10.1037/edu0000741](https://doi.org/10.1037/edu0000741)"
     author: "Putwain, D. W., Nicholson, L. J., & Kutuk, G."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Putwain 2021
 
-Putwain, D. W., Nicholson, L. J., & Kutuk, G. (2021). Warning Students of the Consequences of Examination Failure: An Effective Strategy for Promoting Student Engagement? https://eric.ed.gov/?id=EJ1329876
+Putwain, D. W., Nicholson, L. J., & Kutuk, G. (2021). Warning Students of the Consequences of Examination Failure: An Effective Strategy for Promoting Student Engagement? https://eric.ed.gov/?id=EJ1329876 [doi:10.1037/edu0000741](https://doi.org/10.1037/edu0000741)
 
 `q3 · i?` · `associational · r3`
 
@@ -46,6 +46,6 @@ Supplementary exploratory analysis testing whether within-level relations were a
 
 ## Related Claims
 - [Class-aggregated fear appeals show no concurrent or time-lagged relations with challenge or threat evaluations](between-level-fear-appeals-unrelated-to-evaluations.md) — related
-- [Gender and year group are associated with fear appeal appraisals and baseline academic self-efficacy](gender-year-group-covariates-fear-appeal-appraisal.md) — related
+- Gender and year group are associated with fear appeal appraisals and baseline academic self-efficacy — related
 - [Teachers use more frequent fear appeals in lower-achieving mathematics classes](teachers-use-fear-appeals-more-in-lower-achieving-classes.md) — related
-- [Prior academic self-efficacy and attainment value do not cross-predict each other over the school year](no-cross-paths-between-efficacy-and-attainment-value.md) — related
+- Prior academic self-efficacy and attainment value do not cross-predict each other over the school year — related

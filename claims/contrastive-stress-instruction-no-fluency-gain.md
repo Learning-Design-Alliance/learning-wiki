@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: levis-and-levis-2018
-    resource: "https://eric.ed.gov/?id=EJ1174193"
-    title: "John M. Levis & Greta Muller Levis. (2018). Teaching High-Value Pronunciation Features: Contrastive Stress for Intermediate Learners. The CATESOL Journal, 30(1). https://eric.ed.gov/?id=EJ1174193"
+    resource: "https://doi.org/10.5070/b5.35968"
+    title: "John M. Levis & Greta Muller Levis. (2018). Teaching High-Value Pronunciation Features: Contrastive Stress for Intermediate Learners. The CATESOL Journal, 30(1). https://eric.ed.gov/?id=EJ1174193 [doi:10.5070/b5.35968](https://doi.org/10.5070/b5.35968)"
     author: "John M. Levis & Greta Muller Levis"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Levis and Levis 2018
 
-John M. Levis & Greta Muller Levis. (2018). Teaching High-Value Pronunciation Features: Contrastive Stress for Intermediate Learners. The CATESOL Journal, 30(1). https://eric.ed.gov/?id=EJ1174193
+John M. Levis & Greta Muller Levis. (2018). Teaching High-Value Pronunciation Features: Contrastive Stress for Intermediate Learners. The CATESOL Journal, 30(1). https://eric.ed.gov/?id=EJ1174193 [doi:10.5070/b5.35968](https://doi.org/10.5070/b5.35968)
 
 `q2 · i?` · `causal · r1`
 

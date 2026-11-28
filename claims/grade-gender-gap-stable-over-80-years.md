@@ -50,4 +50,4 @@ Meta-regression of school data on scaled study year (lnRR slope 0.019, CI −0.0
 
 ## Related Claims
 - [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](pisa-sex-differences-math-small-reading-three-times-larger.md) — related
-- [Boys are more likely than girls to rank at both the top and the bottom of the grade scale, supporting greater variability of excellence among boys](sex-variability-in-excellence-1912.md) — related
+- Boys are more likely than girls to rank at both the top and the bottom of the grade scale, supporting greater variability of excellence among boys — related

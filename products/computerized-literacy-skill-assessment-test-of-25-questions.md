@@ -13,7 +13,7 @@ generated:
 # Computerized literacy skill assessment test of 25 questions
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 25-question computer-administered emergent-literacy assessment developed by Gahwaji to measure kindergarten children's recognition of letters, phonics, words, rhymes, missing letters, and unnamed pictures.
@@ -22,7 +22,6 @@ A 25-question computer-administered emergent-literacy assessment developed by Ga
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The literacy skill assessment test showed a reliability coefficient of 0.87](../claims/literacy-assessment-test-reliability-087.md) [+M]
 
 ## Related Products and Programmes
 -

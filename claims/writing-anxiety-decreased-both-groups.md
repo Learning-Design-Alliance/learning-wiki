@@ -68,8 +68,8 @@ Dependent samples t-test on the same scale for the control group (n=48). The art
 
 ## Related Claims
 - [Writing achievement decreased significantly in the control group but did not change significantly in the Facebook experimental group over the 14-week course](facebook-writing-achievement-control-decreased-experimental-unchanged.md) — related
-- [Within the drama group, speech anxiety decreased significantly from intermediate to very low level](drama-group-speech-anxiety-pretest-posttest-decrease.md) — related
+- Within the drama group, speech anxiety decreased significantly from intermediate to very low level — related
 - [Writing self-efficacy increased significantly in both the Facebook experimental group and the control group](writing-self-efficacy-increased-both-groups.md) — related
 - [Writing attitude changed negatively in the control group but remained unchanged in the Facebook experimental group](writing-attitude-control-negative-experimental-unchanged.md) — related
 - [In the private-school experimental group only test anxiety changed significantly from pre-test to post-test, decreasing; pre-post differences on the other motivation dimensions were not statistically significant](grid-model-private-school-test-anxiety-decrease.md) — related
-- [Drama instruction reduced students' speech anxiety to a lower level than conventional instruction at posttest](drama-instruction-reduces-speech-anxiety-more-than-conventional.md) — related
+- Drama instruction reduced students' speech anxiety to a lower level than conventional instruction at posttest — related

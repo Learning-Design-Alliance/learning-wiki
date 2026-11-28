@@ -13,7 +13,7 @@ generated:
 # Web Based Expert System (WBES) for RBT-based evaluation and reporting
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A web-based expert system developed by Goksu et al. for creating RBT-tagged tests, diagnosing students' unmet cognitive-level gains, and generating reports for teachers and administrators.
@@ -22,8 +22,6 @@ A web-based expert system developed by Goksu et al. for creating RBT-tagged test
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Supportive education based on WBES reports raises eighth-grade students' academic success more than traditional supportive education](../claims/wbes-supportive-education-higher-academic-success.md) [+M]
-- [WBES-based supportive education produced more students achieving mastery learning across all RBT cognitive process levels than traditional supportive education](../claims/wbes-mastery-learning-all-levels.md) [+M]
 
 ## Related Products and Programmes
 -

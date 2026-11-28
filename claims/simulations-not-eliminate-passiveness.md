@@ -47,4 +47,4 @@ Authors' concluding interpretation drawn from the qualitative analysis of studen
 ## Related Claims
 - [Working time and satisfaction do not differ between interactive and passive e-learning groups](e-learning-working-time-satisfaction-no-difference.md) — related
 - [System-controlled adaptive instruction does not necessarily yield higher transfer than nonadaptive static approaches](system-control-not-superior-transfer.md) — related
-- [A Simulated Student architecture detects and avoids three situations that decrease the benefits of learning in collaboration](simulated-student-detects-negative-collaboration-situations.md) — related
+- A Simulated Student architecture detects and avoids three situations that decrease the benefits of learning in collaboration — related

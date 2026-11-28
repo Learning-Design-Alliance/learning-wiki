@@ -46,5 +46,5 @@ Fidelity evaluation of five SMILE(UK) courses (28% of those delivered) across th
 
 ## Related Claims
 - [Teachers receiving BEST in CLASS showed higher observed adherence and competence in delivering the intervention practices at posttest than comparison teachers](best-in-class-higher-adherence-competence.md) — related
-- [Implementation fidelity and global instructional quality were high across the intervention's instructional components](high-fidelity-vocabulary-self-regulation-tutoring.md) — related
+- Implementation fidelity and global instructional quality were high across the intervention's instructional components — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related

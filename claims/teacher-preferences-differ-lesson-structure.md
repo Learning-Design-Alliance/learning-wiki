@@ -46,4 +46,4 @@ Sally argued different students respond best to each structure, making any singl
 
 ## Related Claims
 - [Not all students would benefit from improving the same competencies, suggesting an individualized approach to education may be preferable to a one-size-fits-all approach](heterogeneous-competency-benefits-individualized-education.md) — related
-- [Schools combined the three intervention components with considerable variation, and the evaluators concluded the programme would have benefited from a pilot stage](vefp-component-variation-pilot-needed.md) — related
+- Schools combined the three intervention components with considerable variation, and the evaluators concluded the programme would have benefited from a pilot stage — related

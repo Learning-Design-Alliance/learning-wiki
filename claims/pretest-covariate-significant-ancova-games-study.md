@@ -49,10 +49,10 @@ Secondary analysis within the same ANCOVA of the three groups (n = 90 as printed
 
 ## Related Claims
 - [English recall posttest scores differed significantly across three groups (video games with English language concepts, games without them, and no games) after controlling for pretest scores; the English-concept games group scored highest, but no pairwise comparisons were reported](linguistic-video-games-improve-english-recalling.md) — related
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
-- [The pretest covariate showed no significant effect on posttest statistical reasoning scores in the ANCOVA model](pretest-covariate-nonsignificant-fathom-ancova.md) — reports the opposite
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
+- The pretest covariate showed no significant effect on posttest statistical reasoning scores in the ANCOVA model — reports the opposite
 - [Seminar group membership remained a significant predictor of improvement after controlling for pretest scores (η²p = 0.075)](seminar-ancova-group-effect.md) — related
-- [Pretest and posttest scores correlated significantly (r=0.21, p<0.05), justifying the pretest covariate](pretest-posttest-correlation-r021.md) — possibly the same claim (merge candidate)
-- [Pre-test achievement significantly predicted post-test achievement in the ANCOVA model](pretest-covariate-significant-arabic-grammar.md) — possibly the same claim (merge candidate)
-- [The pre-test covariate had no statistically significant effect on post-test concept acquisition](pretest-covariate-nonsignificant-jigsaw-study.md) — reports the opposite
+- Pretest and posttest scores correlated significantly (r=0.21, p<0.05), justifying the pretest covariate — possibly the same claim (merge candidate)
+- Pre-test achievement significantly predicted post-test achievement in the ANCOVA model — possibly the same claim (merge candidate)
+- The pre-test covariate had no statistically significant effect on post-test concept acquisition — reports the opposite
 - [Group (AR vs non-AR) had no significant impact on math post-test scores when pre-test was the covariate](ancova-group-no-significant-impact-math-posttest.md) — related

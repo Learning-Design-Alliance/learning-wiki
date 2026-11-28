@@ -45,7 +45,7 @@ Adjusted logistic regression (Table 3) in the full sample of 8,795 children. Des
 
 
 ## Related Claims
-- [Asian and white CPS students score consistently higher than Latino and African-American students in reading and math, and Asian students score significantly higher in math than white students](cps-itbs-racial-ethnic-score-gaps-1992-1999.md) — a broader claim this one bears on
+- Asian and white CPS students score consistently higher than Latino and African-American students in reading and math, and Asian students score significantly higher in math than white students — a broader claim this one bears on
 - [Racial achievement gaps in Chicago increased in all three eras, with African American students falling behind all other groups, especially in Era 3](cps-racial-gaps-increased-african-american-students.md) — related
 - [African American boys received out-of-school suspensions at five times the rate of white/Asian boys in CPS high schools in 2013-14](african-american-boys-oss-disparity-cps.md) — related
 - [Academic benefits of early foster care placement are concentrated among Black children, who show higher reading and math odds and lower absenteeism](foster-care-benefits-concentrated-black-children.md) — related

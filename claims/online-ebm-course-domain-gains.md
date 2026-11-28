@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: kyriakoulis-konstantinos-2016
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
-    title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
+    resource: "https://doi.org/10.3352/jeehp.2016.13.34"
+    title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/ [doi:10.3352/jeehp.2016.13.34](https://doi.org/10.3352/jeehp.2016.13.34)"
     author: Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kyriakoulis Konstantinos 2016
 
-Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/
+Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/ [doi:10.3352/jeehp.2016.13.34](https://doi.org/10.3352/jeehp.2016.13.34)
 
 `q3 · i?` · `causal · r1`
 

@@ -45,5 +45,5 @@ Final plenary discussion and closing Mentimeter question with the 15-student coh
 
 
 ## Related Claims
-- [Students commonly hold the everyday-experience-based misconception that electrostatic interaction stops when charged objects are placed at greater distance](greater-distance-no-interaction-misconception.md) — related
+- Students commonly hold the everyday-experience-based misconception that electrostatic interaction stops when charged objects are placed at greater distance — related
 - [After the black-box Rutherford activity, most first-year high school students rejected atomic indivisibility and identified a small dense nucleus](rutherford-black-box-conceptual-gains.md) — related

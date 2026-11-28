@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: harvey-j-ginsburg-2016
-    resource: "https://eric.ed.gov/?id=EJ1123456"
-    title: "Harvey J. GINSBURG, Rebecca CAMERON, Roque V. MENDEZ & Michael WESTHOFF. (2016). Helping others use social media: age stereotypes when estimating learner's success. Psychology, Society, & Education, 8(1), 1-12. https://eric.ed.gov/?id=EJ1123456"
+    resource: "https://doi.org/10.25115/psye.v8i1.456"
+    title: "Harvey J. GINSBURG, Rebecca CAMERON, Roque V. MENDEZ & Michael WESTHOFF. (2016). Helping others use social media: age stereotypes when estimating learner's success. Psychology, Society, & Education, 8(1), 1-12. https://eric.ed.gov/?id=EJ1123456 [doi:10.25115/psye.v8i1.456](https://doi.org/10.25115/psye.v8i1.456)"
     author: "Harvey J. GINSBURG, Rebecca CAMERON, Roque V. MENDEZ & Michael WESTHOFF"
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Harvey J. GINSBURG 2016
 
-Harvey J. GINSBURG, Rebecca CAMERON, Roque V. MENDEZ & Michael WESTHOFF. (2016). Helping others use social media: age stereotypes when estimating learner's success. Psychology, Society, & Education, 8(1), 1-12. https://eric.ed.gov/?id=EJ1123456
+Harvey J. GINSBURG, Rebecca CAMERON, Roque V. MENDEZ & Michael WESTHOFF. (2016). Helping others use social media: age stereotypes when estimating learner's success. Psychology, Society, & Education, 8(1), 1-12. https://eric.ed.gov/?id=EJ1123456 [doi:10.25115/psye.v8i1.456](https://doi.org/10.25115/psye.v8i1.456)
 
 `q3 · i?` · `causal · r2`
 
@@ -48,4 +48,4 @@ Descriptive means across the six scenarios: 20-year-old relative M =7.80 vs frie
 - [Estimated success at helping others learn Facebook decreases significantly as the hypothetical learner's age increases from 20 to 60](estimated-success-decreases-older-learners-facebook.md) — related
 - [Whether the learner is a friend or a relative shows no significant main effect on estimated success at helping them learn Facebook](no-acquaintance-type-effect-success-estimates.md) — related
 - [No significant age x acquaintance interaction on estimated success helping others learn Facebook](no-age-acquaintance-interaction-success-estimates.md) — related
-- [Mean problem scores decreased after the intervention across all age groups (12, 13, and 14 years)](intervention-means-decreased-across-age-groups.md) — related
+- Mean problem scores decreased after the intervention across all age groups (12, 13, and 14 years) — related

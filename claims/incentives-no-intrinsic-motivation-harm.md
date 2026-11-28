@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2010
 sources:
   - id: roland-g-fryer-2010
-    resource: "http://www.nber.org/papers/w15898"
-    title: "Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898"
+    resource: "https://doi.org/10.3386/w15898"
+    title: "Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898 [doi:10.3386/w15898](https://doi.org/10.3386/w15898)"
     author: Roland G. Fryer, Jr
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Roland G. Fryer 2010
 
-Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898
+Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898 [doi:10.3386/w15898](https://doi.org/10.3386/w15898)
 
 `q3 · i?` · `causal · r2`
 
@@ -52,4 +52,4 @@ Survey data across all four cities using the Intrinsic Motivation Inventory (Rya
 - [Financial incentives for reading books produce negative achievement effects for Spanish-speaking students in Dallas, consistent with a crowd-out hypothesis](dallas-spanish-speakers-negative-effects.md) — related
 - [Tracing and pointing does not significantly raise intrinsic motivation, though the point estimate resembles prior meta-analytic estimates](tracing-pointing-intrinsic-motivation-null.md) — related
 - [Performance-based financial incentives sometimes led CHWs to neglect unpaid tasks](performance-based-incentives-neglect-unpaid-tasks.md) — reports the opposite
-- [The activity associated with the second wave of data collection had a positive influence on Engagement, Intrinsic Motivation, Positive Affect and Work and Play, and a negative effect on Negative Affect.](wave2-pendu-car-positive-influence-engagement-edutorcs.md) — related
+- The activity associated with the second wave of data collection had a positive influence on Engagement, Intrinsic Motivation, Positive Affect and Work and Play, and a negative effect on Negative Affect. — related

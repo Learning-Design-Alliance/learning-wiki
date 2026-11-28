@@ -45,7 +45,7 @@ Theoretical argument in the ICT section: the author argues governments require t
 
 
 ## Related Claims
-- [ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion](ict-narratives-posttest-achievement-advantage.md) — reports the opposite
+- ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion — reports the opposite
 - [No e-learning assessment method guarantees prevention of online cheating, and specific assessment strategies were proposed to minimize it](no-guarantee-against-online-cheating-assessment-strategies.md) — related
-- [In the Escuela 2.0 program in Castilla-La Mancha, only about one third of teachers integrate ICT into classroom practice with active methodologies, while two thirds use technology in isolated activities or retain traditional pedagogical models.](escuela2-teacher-ict-integration-third-active.md) — related
+- In the Escuela 2.0 program in Castilla-La Mancha, only about one third of teachers integrate ICT into classroom practice with active methodologies, while two thirds use technology in isolated activities or retain traditional pedagogical models. — related
 - [Five common AI misconceptions debunked: AI does not think like humans, create original ideas, replace teachers, or guarantee accuracy, and well-designed AI use need not lower rigor](five-ai-misconceptions-for-educators.md) — related

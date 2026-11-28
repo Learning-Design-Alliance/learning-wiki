@@ -47,4 +47,4 @@ Randomized control group design with 12 undergraduate health or social-work stud
 ## Related Claims
 - [The teaching-skill advantage of hands-on supervision was maintained at two-month follow-up](hands-on-supervision-gains-maintained-follow-up.md) — related
 - [Manual group participants reached levels similar to the hands-on group after receiving hands-on supervision](manual-group-catches-up-with-hands-on-supervision.md) — related
-- [Theory training alone significantly improved teaching skills but not to mastery](theory-training-improves-teaching-not-mastery.md) — related
+- Theory training alone significantly improved teaching skills but not to mastery — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: menzies-2016
-    resource: "https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
-    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
+    resource: "https://doi.org/10.1177/1365480216659733"
+    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf [doi:10.1177/1365480216659733](https://doi.org/10.1177/1365480216659733)"
     author: Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Menzies 2016
 
-Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf
+Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf [doi:10.1177/1365480216659733](https://doi.org/10.1177/1365480216659733)
 
 `q2 · i?` · `causal · r2`
 
@@ -47,5 +47,5 @@ Conclusion from the process evaluation of the 12 intervention schools, based on 
 ## Related Claims
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Provider assistance to probation schools suffered from low intensity, poor communication among providers, and weak organizational change strategies](probation-support-implementation-constraints.md) — related
-- [Successful implementation of both interventions was supported by a training programme emphasising fidelity and consistency with ongoing project-team support](abra-implementation-training-fidelity-support.md) — related
-- [In the TESLA project, the fidelity instrument failed to capture important variation in the ways teachers did or did not maintain cognitive demand](tesla-fidelity-instrument-missed-cognitive-demand.md) — related
+- Successful implementation of both interventions was supported by a training programme emphasising fidelity and consistency with ongoing project-team support — related
+- In the TESLA project, the fidelity instrument failed to capture important variation in the ways teachers did or did not maintain cognitive demand — related

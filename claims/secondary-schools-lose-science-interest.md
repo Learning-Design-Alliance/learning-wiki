@@ -47,4 +47,4 @@ The article attributes this finding to the Rocard Report 2007 (Science Education
 
 ## Related Claims
 - [Most students reported in diaries that each book in a mostly science-fiction reading set increased their science curiosity, with 24 to 29 of 30 saying so per book](diaries-report-books-pique-curiosity.md) — related
-- [Families reported expanded vocabulary and increased interest in scientific matters after the program](families-report-expanded-vocabulary-and-science-interest.md) — related
+- Families reported expanded vocabulary and increased interest in scientific matters after the program — related

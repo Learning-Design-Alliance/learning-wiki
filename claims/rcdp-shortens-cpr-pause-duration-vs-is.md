@@ -46,8 +46,8 @@ Randomized controlled curriculum evaluation with 10 teams (28 RCDP, 27 IS partic
 
 
 ## Related Claims
-- [RCDP-trained residents reported lower experienced stress as resuscitation participants than IS-trained peers](rcdp-lower-experienced-stress-participant.md) — related
-- [Other timed ACLS actions (first pulse check, compressions, defibrillation, epinephrine, antiarrhythmic) did not differ significantly between RCDP and IS groups, though trends favored RCDP](rcdp-other-timed-acls-metrics-null.md) — related
+- RCDP-trained residents reported lower experienced stress as resuscitation participants than IS-trained peers — related
+- Other timed ACLS actions (first pulse check, compressions, defibrillation, epinephrine, antiarrhythmic) did not differ significantly between RCDP and IS groups, though trends favored RCDP — related
 - [Time to initiation of chest compressions decreased significantly from baseline to post-training in both RCDP and PSD groups](rcdp-psd-both-improve-time-to-chest-compressions.md) — related
 - [Secondary task times (e.g., time to defibrillation) improved then decayed, with no between-group differences; compression quality showed no group differences](secondary-outcomes-no-group-differences.md) — related
 - [Simulated pediatric CPR performance deteriorated after a 5-6-week washout in both groups](cpr-performance-decay-after-5-week-washout.md) — related

@@ -17,7 +17,7 @@ sources:
 # Couple an RBT-based expert system with school supportive-education courses and place students by beginning-of-semester testing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that education ministries or schools couple the WBES system, or an expert system based on it, with supportive-education courses in middle or high schools, so that administrators can prepare supportive education based on reported levels and parents can see learning status. They further suggest that "all the students which will particip ate in the supportive education programs" be given "a comprehensive test in the beginning of the semes ter" to determine levels and form different classes via the WBES system.
@@ -39,10 +39,6 @@ The authors recommend that education ministries or schools couple the WBES syste
 
 ## Claims
 
-- [After traditional supportive education, completely learned students decreased in the remembering and analysis levels of the control group](../claims/traditional-supportive-education-level-declines.md) [+W]
-- [After WBES-based supportive education, the number of mastery-learning students increased at every RBT cognitive process level in the experimental group](../claims/wbes-mastery-gains-per-rbt-level.md) [+W]
-- [WBES-based supportive education produced more students achieving mastery learning across all RBT cognitive process levels than traditional supportive education](../claims/wbes-mastery-learning-all-levels.md) [+W]
-- [Supportive education based on WBES reports raises eighth-grade students' academic success more than traditional supportive education](../claims/wbes-supportive-education-higher-academic-success.md) [+W]
 
 ## Related Strategies
 - 

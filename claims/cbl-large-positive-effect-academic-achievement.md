@@ -51,7 +51,7 @@ Meta-analysis of five CBL studies using Hedges' d under a fixed-effect model; th
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related
 - [SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](srl-scaffolds-positive-effect-academic-performance.md) — related
 - [Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
-- [Digital story applications have a high positive average effect on students' academic achievement compared to other teaching methods (ES = 0.750)](digital-story-high-positive-effect-academic-achievement.md) — related
+- Digital story applications have a high positive average effect on students' academic achievement compared to other teaching methods (ES = 0.750) — related
 - [Individual study effect sizes range from -0.07 to 3.35, with most classified as moderate to amazing effects](effect-size-distribution-range-indonesian-studies.md) — related
 - [AR applications have a medium positive pooled effect (ES = 0.517) on students' academic achievement compared with traditional learning methods](ar-medium-positive-effect-academic-achievement.md) — related
 - [Creative applications show a large positive effect on learning retention (FEM ES = 1.244; REM ES = 1.311)](creative-applications-large-effect-retention.md) — related

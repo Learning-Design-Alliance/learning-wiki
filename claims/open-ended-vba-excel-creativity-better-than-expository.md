@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: rohaeti-2019
-    resource: "https://eric.ed.gov/?id=EJ1204890"
-    title: "Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive learning media for school level mathematics through open-ended approach aided by Visual Basic application for Excel. Journal on Mathematics Education, 10(1), 59-68. https://eric.ed.gov/?id=EJ1204890"
+    resource: "https://doi.org/10.22342/jme.10.1.5391.59-68"
+    title: "Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive learning media for school level mathematics through open-ended approach aided by Visual Basic application for Excel. Journal on Mathematics Education, 10(1), 59-68. https://eric.ed.gov/?id=EJ1204890 [doi:10.22342/jme.10.1.5391.59-68](https://doi.org/10.22342/jme.10.1.5391.59-68)"
     author: "Rohaeti, E.E., Bernard, M., & Primandhika, R.B."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Rohaeti 2019
 
-Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive learning media for school level mathematics through open-ended approach aided by Visual Basic application for Excel. Journal on Mathematics Education, 10(1), 59-68. https://eric.ed.gov/?id=EJ1204890
+Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive learning media for school level mathematics through open-ended approach aided by Visual Basic application for Excel. Journal on Mathematics Education, 10(1), 59-68. https://eric.ed.gov/?id=EJ1204890 [doi:10.22342/jme.10.1.5391.59-68](https://doi.org/10.22342/jme.10.1.5391.59-68)
 
 `q2 · i?` · `causal · r1`
 
@@ -49,5 +49,5 @@ Quasi-experiment comparing an experiment class (35 students, open-ended VBA for 
 - [In one uncontrolled pre-post study, after open-ended VBA-based learning, 31.43% of students created new ideas without following examples and 20% made animation-based props, compared with 8.69% and 60.86% before learning](post-learning-creation-gains-vba-open-ended.md) — related
 - [Post-learning media products spanned multiple mathematics topics: 42.8% geometry-related props, 28.57% arithmetic-related props, 51.43% could explain prop creation, and 60% could use shapes to run their code](post-learning-media-topic-distribution.md) — related
 - [The article reports that PBL raised average creative thinking ability above a class taught with the ATI model, which it calls the control class](pbl-above-control-creative-thinking.md) — related
-- [Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test](problem-solving-approach-beats-expository-secondary-math.md) — related
+- Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
 - [Students show fear of solving problems outside taught methods, limiting creative thinking performance](student-fear-of-untaught-methods-limits-creativity.md) — related

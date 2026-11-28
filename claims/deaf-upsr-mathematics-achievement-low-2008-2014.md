@@ -46,4 +46,4 @@ National examination statistics reported from Lembaga Peperiksaan Malaysia (2011
 
 
 ## Related Claims
-- [Nigerian students' credit-pass rates in WASSCE mathematics remained poor from 1999 to 2011, peaking at about 57.3% in 2008](wassce-mathematics-credit-pass-rates-1999-2011-poor.md) — related
+- Nigerian students' credit-pass rates in WASSCE mathematics remained poor from 1999 to 2011, peaking at about 57.3% in 2008 — related

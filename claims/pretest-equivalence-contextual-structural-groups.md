@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: malik-behlol-mohammad-munir-kaini-2011
-    resource: "http://www.ccsenet.org/elt"
-    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt"
+    resource: "https://doi.org/10.5539/elt.v4n1p90"
+    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)"
     author: "Malik Behlol & Mohammad Munir Kaini"
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Malik Behlol & Mohammad Munir Kaini 2011
 
-Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt
+Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)
 
 `q3 · i?` · `causal · r1`
 
@@ -45,12 +45,12 @@ Pretest comparison after matching on pretest scores; whole-group means were 47.1
 
 
 ## Related Claims
-- [Test and control groups were equivalent at pretest on both Turkish verbal skills and speech anxiety](pretest-equivalence-verbal-skills-and-speech-anxiety.md) — related
-- [The experimental and control groups did not differ significantly on the pre test](microsoft-mathematics-pretest-equivalence.md) — related
+- Test and control groups were equivalent at pretest on both Turkish verbal skills and speech anxiety — related
+- The experimental and control groups did not differ significantly on the pre test — related
 - [Experimental and control groups were equivalent in speaking achievement before the intervention](abl-speaking-pretest-equivalence.md) — related
-- [Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention](no-pretest-difference-between-scp-and-tp-groups.md) — related
+- Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention — related
 - [VLI and TCI groups did not differ significantly in creative thinking before instruction](vli-tci-no-pretest-difference.md) — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
-- [The two groups did not differ significantly on the pretest before instruction](ecme-pretest-no-difference.md) — related
+- The two groups did not differ significantly on the pretest before instruction — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [The DwGJ and control groups did not differ in admission theoretical or skill examination scores at baseline](dwgj-trial-baseline-equivalence-admission-scores.md) — related

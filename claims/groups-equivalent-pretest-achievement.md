@@ -45,12 +45,12 @@ Independent-samples t test on pre-test scores of 30 experimental and 30 control 
 
 
 ## Related Claims
-- [The two groups did not differ significantly on the pretest before instruction](ecme-pretest-no-difference.md) — related
+- The two groups did not differ significantly on the pretest before instruction — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
-- [The three groups were equivalent on EPT pre-test scores before the intervention](equivalent-pretest-scores-three-electricity-groups.md) — related
-- [The flipped and control groups did not differ significantly on pre-test achievement scores](fc-pretest-equivalence-t-test.md) — related
-- [Experimental and control groups were academically equivalent on the organic chemistry achievement test before the treatment](pre-test-equivalence-organic-chemistry-analogy-study.md) — related
-- [The experimental and control groups did not differ significantly on the pre test](microsoft-mathematics-pretest-equivalence.md) — related
+- The three groups were equivalent on EPT pre-test scores before the intervention — related
+- The flipped and control groups did not differ significantly on pre-test achievement scores — related
+- Experimental and control groups were academically equivalent on the organic chemistry achievement test before the treatment — related
+- The experimental and control groups did not differ significantly on the pre test — related
 - [No significant pre-test difference existed between the two groups' entry listening knowledge](no-pretest-listening-difference-groups.md) — related
 - [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
-- [The control and experimental groups did not differ significantly on the pre-test](ocra-groups-equivalent-pretest.md) — a narrower finding that bears on this claim
+- The control and experimental groups did not differ significantly on the pre-test — a narrower finding that bears on this claim

@@ -46,7 +46,7 @@ An authors' interpretive claim (type e) from the literature-review section, grou
 
 ## Related Claims
 - [Teachers' language reflected a substance-based, agentive ontology of gravity, treating gravity as an active noun participant capable of pulling](gravity-agent-metaphor-teacher-talk.md) — related
-- [Experts' ontological choices about the same physical phenomenon are context-dependent](expert-ontological-choices-context-dependent.md) — related
+- Experts' ontological choices about the same physical phenomenon are context-dependent — related
 - [The authors interpret that the content topic of training and the corresponding assessment task may dominate training effects on ontology quality](topic-may-dominate-ontology-training-effects.md) — related
 - [Lynn's substance-based reasoning mapped gravity onto force per unit mass, the correct definition of gravitational field](substance-gravity-mapped-to-gravitational-field.md) — a narrower finding that bears on this claim
 - [Substance-based ontological metaphors for gravity served as the source for teachers' generation of a sophisticated argument about equal gravitational acceleration](substance-ontologies-seed-sophisticated-argument.md) — a narrower finding that bears on this claim

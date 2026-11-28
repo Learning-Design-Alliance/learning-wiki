@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2024
 sources:
   - id: schenck-2024
-    resource: "https://eric.ed.gov/?id=EJ1457419"
-    title: "Schenck, A. (2024). Learning How to Use Input-Based and Output-Based Form-Focused Instruction: A Meta-Analytic Comparison of Persian EFL Learners. Journal of Second Language Acquisition and Teaching, 30. https://eric.ed.gov/?id=EJ1457419"
+    resource: "https://doi.org/10.2458/jslat.5947"
+    title: "Schenck, A. (2024). Learning How to Use Input-Based and Output-Based Form-Focused Instruction: A Meta-Analytic Comparison of Persian EFL Learners. Journal of Second Language Acquisition and Teaching, 30. https://eric.ed.gov/?id=EJ1457419 [doi:10.2458/jslat.5947](https://doi.org/10.2458/jslat.5947)"
     author: Schenck, A.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Schenck 2024
 
-Schenck, A. (2024). Learning How to Use Input-Based and Output-Based Form-Focused Instruction: A Meta-Analytic Comparison of Persian EFL Learners. Journal of Second Language Acquisition and Teaching, 30. https://eric.ed.gov/?id=EJ1457419
+Schenck, A. (2024). Learning How to Use Input-Based and Output-Based Form-Focused Instruction: A Meta-Analytic Comparison of Persian EFL Learners. Journal of Second Language Acquisition and Teaching, 30. https://eric.ed.gov/?id=EJ1457419 [doi:10.2458/jslat.5947](https://doi.org/10.2458/jslat.5947)
 
 `q2 · i?` · `quant-synthesis · r1`
 
@@ -51,4 +51,4 @@ Meta-analysis of Persian-L1 EFL studies; Table 2 reports intra-phrasal input mea
 - [L1 transfer may moderate FFI effectiveness: features similar to Persian benefit more from input, while disparate features benefit more from output](l1-transfer-moderates-ffi-effectiveness.md) — related
 - [Output-based FFI was more effective than input-based FFI for complex clausal grammatical features, a difference the article characterizes as a large effect](output-ffi-advantage-clausal.md) — related
 - [Proficiency level and input delivery method (FFI vs. no-FFI) interact significantly in their effect on grammatical knowledge](ffi-proficiency-interaction-grammar.md) — related
-- [Teaching phrasal verbs through pictures significantly improves pre-intermediate EFL learners' active application of phrasal verbs in speaking](pictures-improve-active-phrasal-verb-use-speaking.md) — related
+- Teaching phrasal verbs through pictures significantly improves pre-intermediate EFL learners' active application of phrasal verbs in speaking — related

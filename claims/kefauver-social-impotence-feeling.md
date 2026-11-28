@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1952
 sources:
   - id: wiebe-1952
-    resource: "https://www.jstor.org/stable/2745943"
-    title: "Wiebe, G. D. (1952). Responses to the Televised Kefauver Hearings: Some Social Psychological Implications. Public Opinion Quarterly, 16, 179-200. https://www.jstor.org/stable/2745943"
+    resource: "https://doi.org/10.1086/266382"
+    title: "Wiebe, G. D. (1952). Responses to the Televised Kefauver Hearings: Some Social Psychological Implications. Public Opinion Quarterly, 16, 179-200. https://www.jstor.org/stable/2745943 [doi:10.1086/266382](https://doi.org/10.1086/266382)"
     author: Wiebe, G. D.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Wiebe 1952
 
-Wiebe, G. D. (1952). Responses to the Televised Kefauver Hearings: Some Social Psychological Implications. Public Opinion Quarterly, 16, 179-200. https://www.jstor.org/stable/2745943
+Wiebe, G. D. (1952). Responses to the Televised Kefauver Hearings: Some Social Psychological Implications. Public Opinion Quarterly, 16, 179-200. https://www.jstor.org/stable/2745943 [doi:10.1086/266382](https://doi.org/10.1086/266382)
 
 `q2 · i?` · `associational · r1`
 

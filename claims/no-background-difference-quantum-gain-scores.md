@@ -48,6 +48,6 @@ Among 258 participants who provided department information, grouped into CS, phy
 - [No statistically significant difference in calculus achievement was found among students by major (medicine, applied medical science, engineering, computer science, science)](no-achievement-difference-by-major-flipped-calculus.md) — related
 - [Vocational ability scores differ significantly across academic backgrounds, with each discipline showing distinct strengths and weaknesses.](vocational-ability-differs-by-discipline.md) — reports the opposite
 - [Senior high school majors' background affects calculus conceptual understanding and self-efficacy, with no method-by-major interaction](majors-background-affects-outcomes.md) — reports the opposite
-- [No statistical difference was found between engineering and non-engineering participants on either APSS question, supporting conclusions about engineering students from the full STEM sample](engineering-nonengineering-no-difference-apss.md) — related
+- No statistical difference was found between engineering and non-engineering participants on either APSS question, supporting conclusions about engineering students from the full STEM sample — related
 - [Gain scores increased significantly for every educational-background group with a large effect size in each](all-groups-significant-gain-increase.md) — related
 - [Engineering and technology students show no significant difference in attitudes towards learning physics](no-significant-difference-attitudes-physics-guido.md) — related

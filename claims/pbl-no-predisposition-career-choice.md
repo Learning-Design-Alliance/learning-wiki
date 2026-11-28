@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: tsigarides-jordan-2017
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5219658/"
-    title: "Tsigarides Jordan, Wingfield Laura R., Kulendran Myutan. (2017). Does a PBL-based medical curriculum predispose training in specific career paths? A systematic review of the literature. BMC Research Notes. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5219658/"
+    resource: "https://doi.org/10.1186/s13104-016-2348-0"
+    title: "Tsigarides Jordan, Wingfield Laura R., Kulendran Myutan. (2017). Does a PBL-based medical curriculum predispose training in specific career paths? A systematic review of the literature. BMC Research Notes. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5219658/ [doi:10.1186/s13104-016-2348-0](https://doi.org/10.1186/s13104-016-2348-0)"
     author: Tsigarides Jordan, Wingfield Laura R., Kulendran Myutan
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Tsigarides Jordan 2017
 
-Tsigarides Jordan, Wingfield Laura R., Kulendran Myutan. (2017). Does a PBL-based medical curriculum predispose training in specific career paths? A systematic review of the literature. BMC Research Notes. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5219658/
+Tsigarides Jordan, Wingfield Laura R., Kulendran Myutan. (2017). Does a PBL-based medical curriculum predispose training in specific career paths? A systematic review of the literature. BMC Research Notes. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5219658/ [doi:10.1186/s13104-016-2348-0](https://doi.org/10.1186/s13104-016-2348-0)
 
 `q3 · i?` · `review · r3`
 

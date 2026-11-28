@@ -47,4 +47,4 @@ Results across the regression models in the quasi-experiment for the public heal
 ## Related Claims
 - [Asynchronous E-learning improved TB knowledge among primary care workers but not clinicians or public health physicians](asynchronous-elearning-raises-primary-care-tb-knowledge.md) — related
 - [Traditional face-to-face training had no significant impact on TB knowledge for any staff type](face-to-face-cme-no-significant-knowledge-impact.md) — related
-- [Synchronous online learning significantly and positively impacts cognitive outcomes compared with asynchronous online learning (g = 0.37)](sol-beats-asynchronous-cognitive-outcomes.md) — reports the opposite
+- Synchronous online learning significantly and positively impacts cognitive outcomes compared with asynchronous online learning (g = 0.37) — reports the opposite

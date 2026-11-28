@@ -52,7 +52,7 @@ Chi-square analysis of OSCE outcome in Table 5 shows a significant sex differenc
 - [Participation in a situational simulation course directly affects OSCE performance among fifth-year dental students](ssc-direct-effect-osce-performance-dental.md) — related
 - [Male sex showed higher first-sitting pass rates in this cohort, contrasting with earlier MRCP studies that found no difference or the reverse direction](mrcp-part1-male-higher-pass-rate-vs-prior-studies.md) — related
 - [SSC participation is associated with higher clerkship performance, but SSC outcome itself is not](ssc-participation-clerkship-performance.md) — related
-- [Female at-risk students had higher odds of passing than male students, but the gender effect became insignificant when advising was included in the model](gender-effect-passing-multicollinearity.md) — related
+- Female at-risk students had higher odds of passing than male students, but the gender effect became insignificant when advising was included in the model — related
 - [Gender composition differed significantly between the flipped virtual classroom cohort and the other two cohorts](gender-composition-difference-cohorts.md) — related
 - [OSCE red-card outcomes did not differ significantly between the video cohort (2016) and the no-video cohort (2013), though odds of a red card were 3.36 times higher in 2013](osce-red-cards-no-significant-difference-videos.md) — related
 - [Sex, prior training in healthcare and place of study showed no significant influence on OSCE performance](no-sex-prior-training-study-place-effect-osce.md) — related

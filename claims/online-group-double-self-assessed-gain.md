@@ -47,7 +47,7 @@ Repeated-measures ANOVA of 10-cm visual analog scale self-ratings (16 items) pre
 ## Related Claims
 - [Online and face-to-face communication trainings in otolaryngology education show no statistically significant difference in student acceptance ratings](online-communication-training-acceptance-equals-presence.md) — related
 - [Self-assessed improvement favoured online training on 8 of the items, but on eye contact and appropriate pauses the face-to-face group hardly improved, so the advantage did not hold uniformly](online-gain-advantage-item-specific-mixed.md) — related
-- [Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62)](blended-gain-double-traditional-gain-music.md) — related
+- Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62) — related
 - [Interactive learning technologies produced greater gains in foreign language communicative competence than traditional instruction in a 54-student quasi-experiment](interactive-technologies-greater-flcc-gains-kfu.md) — related
 - [Pre-post self-assessments showed increases across all assessed competence domains, with larger gains for managing digital innovations than narrative communication](prepost-gains-larger-digital-than-narrative.md) — related
 - [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related

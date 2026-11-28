@@ -13,7 +13,7 @@ generated:
 # Addressing Student Misconceptions
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 45 claims (32 for, 11 mixed, 2 against) · 35 studies (19 causal, 6 associational, 4 quant-synthesis, 3 review, 2 qualitative, 1 design), `q1`–`q4` · 9 of 35 report an effect size · 41 claims rest on one study
+> **Evidence** · 40 claims (27 for, 11 mixed, 2 against) · 30 studies (15 causal, 6 associational, 4 quant-synthesis, 2 review, 2 qualitative, 1 design), `q1`–`q4` · 9 of 30 report an effect size · 36 claims rest on one study
 
 ## Description
 Activating students' prior knowledge is usually beneficial, but it is a mixed blessing when that prior knowledge is itself misleading or wrong — a common situation at any grade level, not just among young children. A kindergartner may think the sun literally "rises" (echoing adult speech) or that the earth is flat because it looks flat from the ground; a high school student may believe a boulder falls faster than a pebble, or that an object dropped from a moving car falls straight down rather than continuing to travel alongside the car as it falls.
@@ -67,7 +67,6 @@ Second, and just as important: **treat students' existing beliefs with respect**
 - [Readers with misconceptions spend more time reading law sentences than readers without misconceptions, but only in refutation texts](../claims/misconception-slower-reading-refutation-law-sentences.md) [+M]
 - [The true-versus-false statement accuracy difference is larger for misconception than control trials, and significant for science but not maths](../claims/trial-statement-interaction-science-not-maths.md) [+M]
 - [Conceptual change interventions in biology produce large effects on conceptual understanding compared with traditional teaching, with refutational text the most effective single intervention type](../claims/biology-cc-interventions-large-effects-refutational-text-best.md) [+W]
-- [Children's concepts regarding matters assumed in their instruction are often inadequate](../claims/children-inadequate-concepts-assumed-instruction.md) [+W]
 - [Both truth sandwich and bottom-loaded refutation corrections reduced belief in cancer misinformation relative to no correction](../claims/corrections-reduce-belief-in-cancer-misinformation.md) [+W]
 - [Belief reduction depended on correction condition in Experiment 1 (pre/post × condition interaction)](../claims/belief-reduction-depends-on-correction-condition-exp1.md) [~W]
 - [No belief difference between truth sandwich and bottom-loaded refutation immediately or after a two-week delay](../claims/no-format-difference-belief-after-delay.md) [~W]
@@ -78,11 +77,7 @@ Second, and just as important: **treat students' existing beliefs with respect**
 - [The proportion of product-misconception errors among LCM errors increases significantly across trials despite feedback](../claims/product-misconception-increases-across-trials.md) [~W]
 - [Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts](../claims/physics-instruction-belief-shifts-meta-analysis.md) [+W]
 - [Students in all three instructional groups hold the misconception that no ions pass through the salt bridge to maintain load balance in a working electrochemical cell](../claims/salt-bridge-ion-passage-misconception-all-groups.md) [~W]
-- [Eighth graders in both conditions performed poorly on the electric-circuits pretest, confirming prevalent misconceptions](../claims/pretest-misconceptions-electric-circuits-jordan.md) [+W]
 - [Students' difficulties and misconceptions about symmetry fall into four main areas](../claims/symmetry-misconceptions-four-areas.md) [+W]
-- [Students commonly hold the everyday-experience-based misconception that electrostatic interaction stops when charged objects are placed at greater distance](../claims/greater-distance-no-interaction-misconception.md) [+W]
-- [Some alternative conceptions persisted or newly emerged after instruction, including conceptions not seen in pre-tests](../claims/alternative-conceptions-persist-emerge-posttest.md) [+W]
-- [Semi-structured interviews with 110 undergraduates confirmed factual preconceptions about moons, including confusing moons with stars and asteroids and believing moons originate only as captured asteroids](../claims/student-moon-preconceptions-interviews.md) [+W]
 - [Interviews show constructivist-taught students explained path difference and fringe formation, while control students retained path-difference misconceptions](../claims/interview-path-difference-understanding-difference.md) [~W]
 - [Misconceptions about atoms, compounds and mixtures detected at pre-test persisted or re-emerged at post-test in both experimental and control groups](../claims/misconceptions-persist-posttest-both-groups.md) [-W]
 - [Experimental-group students' opinions on concept cartoons clustered into five themes: learning, applicability to other lessons, correcting missing and false information, persistence, and being funny or different](../claims/student-opinions-concept-cartoons-five-themes.md) [~W]

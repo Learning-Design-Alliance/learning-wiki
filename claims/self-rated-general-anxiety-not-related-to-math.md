@@ -48,7 +48,7 @@ Null finding from the same path analysis (Model 1a) in 146 children; Table 3 sho
 - [Affect Regulation](../learner-variables/affect-regulation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Math anxiety in DD is specific to the math context and occurs in the absence of generalized anxiety](math-anxiety-specific-to-math-context-dd.md) — related
+- Math anxiety in DD is specific to the math context and occurs in the absence of generalized anxiety — related
 - [Math anxiety's direct effect on math performance emerges in grade 4 but not grade 3, suggesting a developmental trajectory](math-anxiety-direct-effect-emerges-grade-4.md) — related
 - [Teacher-rated general anxiety negatively predicts concurrent and future math performance in third and fourth graders](teacher-rated-general-anxiety-predicts-math-performance.md) — related
 - [Math anxiety is present and relates to math performance already in early primary school (Grades 2-3)](math-anxiety-arises-early-primary-school.md) — related

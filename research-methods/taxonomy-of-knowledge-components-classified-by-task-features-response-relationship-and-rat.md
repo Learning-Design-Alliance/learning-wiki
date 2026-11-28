@@ -12,7 +12,7 @@ generated:
 # Taxonomy of knowledge components classified by task features, response, relationship, and rationale
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article defines a knowledge component as 'an acquired unit of cognitive function or structure that can be inferred from performance on a set of related tasks' and classifies KCs along four dimensions: whether task features and response are constant or variable, whether the feature-response relationship is implicit or explicit, and whether a rationale is known. This yields categories such as facts (constant-constant, explicit), categories and concepts (variable-constant), productions, skills, rules and plans (variable-variable), and principles with rationales. KCs are chosen at the level where novice students actually make errors.
@@ -23,7 +23,6 @@ The article defines a knowledge component as 'an acquired unit of cognitive func
 - **Knowledge Component taxonomy: conditions of application, response generality, verbal status, and rationale**: KLI defines a Knowledge Component as "an acquired unit of cognitive function or structure that can be inferred from performance on a set of related tasks." The taxonomy distinguishes KCs by generality of application conditions (constant vs. variable), generality of response, whether the KC is verbal or non-verbal, and whether it can be rationalized, yielding categories such as associations, facts, categories, concepts, skills, rules, and principles. The condition-response format emphasizes that knowing is also knowing when, and learning the conditions of application may be more difficult than learning the responses. (Koedinger et al. (2012))
 
 ### Claims
-- [Simpler knowledge components are executed faster: correct application times rise from about 3-6 seconds for constant-constant KCs to 10-14 seconds for variable-variable KCs](../claims/kc-complexity-predicts-application-time.md) [+M]
 
 ## Related Research Methods
 -

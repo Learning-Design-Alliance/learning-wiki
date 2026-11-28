@@ -50,7 +50,7 @@ Study 1 results, mixed-model ANOVA on the meeting deadlines facet; the interacti
 - [In one 2×2 experiment with 120 undergraduates, an Assessment-Performance Calibration Activity (APCA) gave the most accurate self-assessment and least overconfidence, and adding a feedback-literacy script did not improve calibration further](apca-improves-self-assessment-accuracy-overconfidence.md) — related
 - [The Monitoring Exercise protected against overconfidence in the second exam score prediction but showed no significant effect on exam scores](monitoring-exercise-reduced-overconfidence-only.md) — related
 - [Bias scores did not improve over the school year, but school year level mattered: year 1 students became less overconfident while year 3 students improved their underconfidence](bias-no-change-year-level-effects.md) — related
-- [In Study 1 the treatment group reported a significant decrease in stress while the control group reported no change](stress-decrease-time-management-intervention.md) — related
-- [The time management intervention did not improve self-reported time management skills relative to control in skill-bucket analyses](tm-intervention-no-self-reported-skill-gain.md) — related
+- In Study 1 the treatment group reported a significant decrease in stress while the control group reported no change — related
+- The time management intervention did not improve self-reported time management skills relative to control in skill-bucket analyses — related
 - [Students in the treatment group decreased in self-awareness while control students increased, a finding the authors attribute to the self-consciousness measure used.](rd-program-self-awareness-decreased-in-treatment-group.md) — related
 - [Brief time management training increased sense of control over time and decreased stress and procrastination in small-scale interventions](brief-time-management-training-control-stress.md) — a broader claim this one bears on

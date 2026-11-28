@@ -46,4 +46,4 @@ Longitudinal analysis of the same children tested at fourteen and fifteen, with 
 
 ## Related Claims
 - [Mental and physical test ranks correlate positively but weakly, allowing rough sorting into five ability groups](weak-mental-physical-correlation-five-groups.md) — related
-- [IQs obtained by dividing mental by chronological age remain fairly constant up to the age of 14, which supports treating yearly increments of intelligence as equal absolute units up to about age 14.](iq-constant-to-age-14.md) — related
+- IQs obtained by dividing mental by chronological age remain fairly constant up to the age of 14, which supports treating yearly increments of intelligence as equal absolute units up to about age 14. — related

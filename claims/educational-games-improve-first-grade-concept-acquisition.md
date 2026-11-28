@@ -47,18 +47,18 @@ Quasi-experiment with 53 first graders in two intact sections (experimental n=26
 
 
 ## Related Claims
-- [ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group](ancova-posttest-its-group-effect.md) — related
-- [Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method](games-enhance-algebraic-expressions-achievement-js2.md) — related
+- ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group — related
+- Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
-- [Eighth graders taught with the Herrmann Whole Brain Teaching Method significantly outperformed conventionally taught peers on conceptual understanding of simple electric circuits](hwbtm-outperforms-conventional-electric-circuits.md) — related
+- Eighth graders taught with the Herrmann Whole Brain Teaching Method significantly outperformed conventionally taught peers on conceptual understanding of simple electric circuits — related
 - [Educational games-based iPad applications produced statistically significant higher post-test social studies achievement than traditional teaching in a quasi-experiment with 48 sixth graders](ipad-games-post-achievement-significant.md) — related
 - [Drama-based science teaching improved seventh-grade students' understanding of scientific concepts compared with traditional teaching](drama-teaching-improved-scientific-concept-understanding.md) — related
-- [Intermediate first-grade students taught Arabic grammar with a computerized program achieved significantly higher adjusted scores than students taught the usual way](computerized-program-arabic-grammar-achievement-iraq.md) — related
-- [CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course](cami-superior-traditional-narrative-chinese-instruments.md) — related
-- [The pre-test covariate had no statistically significant effect on post-test concept acquisition](pretest-covariate-nonsignificant-jigsaw-study.md) — related
-- [Eighth-grade students taught geography with Web Quest Strategy scored significantly higher on a geographic concepts acquisition test than students taught by the traditional method](web-quest-improves-geographic-concept-acquisition.md) — related
+- Intermediate first-grade students taught Arabic grammar with a computerized program achieved significantly higher adjusted scores than students taught the usual way — related
+- CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course — related
+- The pre-test covariate had no statistically significant effect on post-test concept acquisition — related
+- Eighth-grade students taught geography with Web Quest Strategy scored significantly higher on a geographic concepts acquisition test than students taught by the traditional method — related
 - [Teaching with the created didactic set of high-tech educational laboratory equipment produced higher acquisition of the course's basic concepts than traditional teaching in control groups](high-tech-lab-equipment-higher-concept-acquisition.md) — related
-- [Computerized educational packages produced statistically significant higher mathematics achievement than traditional teaching in eighth-grade classes in Ma'an](computerized-packages-improve-eighth-grade-math-achievement.md) — related
+- Computerized educational packages produced statistically significant higher mathematics achievement than traditional teaching in eighth-grade classes in Ma'an — related
 - [Vocabulary instruction with the educational marble game produced significantly higher adjusted post-test scores than traditional instruction in a German second-foreign-language course](marble-game-higher-vocabulary-posttest-than-traditional.md) — related
 - [Students learning a system analysis unit with a 3D game-based learning system achieve higher post-test scores than students taught by traditional face-to-face instruction](3d-game-based-learning-higher-posttest-software-engineering.md) — related
-- [Reviewed Arab-world studies report statistically significant achievement differences favoring e-lab or computer-simulation groups over traditional-method groups](arab-world-e-lab-achievement-studies-favor-experimental-groups.md) — a broader claim this one bears on
+- Reviewed Arab-world studies report statistically significant achievement differences favoring e-lab or computer-simulation groups over traditional-method groups — a broader claim this one bears on

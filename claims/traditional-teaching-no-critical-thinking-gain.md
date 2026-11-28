@@ -47,7 +47,7 @@ Paired samples T test of the control group receiving conventional classroom teac
 ## Related Claims
 - [PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores](pbl-improves-analysis-openness-justice-temperament.md) — related
 - [PBL teaching did not significantly improve students' CET4 English scores compared with traditional teaching](pbl-no-effect-english-scores.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — possibly the same claim (merge candidate)
+- The control group showed no significant pre-test to post-test difference under conventional teaching — possibly the same claim (merge candidate)
 - [The control group taught by the traditional method showed no significant pre-test to post-test improvement](traditional-group-no-vocabulary-gain.md) — possibly the same claim (merge candidate)
 - [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — reports the opposite
 - [Post-test comparison shows the PBL group significantly outperformed the control group on analysis, openness and justice temperaments and analysis and interpretation skills](pbl-posttest-group-differences.md) — related

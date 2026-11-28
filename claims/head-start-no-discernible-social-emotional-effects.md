@@ -56,7 +56,7 @@ In the DHHS ACF (2010) randomized controlled trial, three social-emotional outco
 - The first trial also found social-emotional gains including increased attachment and initiative and reduced anxiety/withdrawal — related
 - [Preschool PATHS increases emotion knowledge and parent- and teacher-rated social competence in Head Start children](paths-preschool-improves-emotion-knowledge-social-competence.md) — related
 - [Head Start has potentially positive effects on general reading achievement for 3- and 4-year-old children, based on parent-rated emergent literacy](head-start-potentially-positive-reading-achievement.md) — related
-- [Teacher-rated approaches to learning and math concepts and problem solving showed no differences between intervention and comparison children](peg-cat-no-teacher-rated-atl-mcps-differences.md) — related
-- [Head Start impacts at the end of preschool were concentrated on language and literacy for 4-year-olds and on cognitive, social-emotional, health, and parenting outcomes for 3-year-olds, but faded by kindergarten and first grade](head-start-early-advantages-fade-by-kindergarten.md) — reports the opposite
-- [The HSIS randomly assigned 2,559 3-year-olds and 2,108 4-year-olds from 84 grantee/delegate agencies to Head Start access or a control condition](hsis-random-assignment-2559-and-2108-children.md) — related
+- Teacher-rated approaches to learning and math concepts and problem solving showed no differences between intervention and comparison children — related
+- Head Start impacts at the end of preschool were concentrated on language and literacy for 4-year-olds and on cognitive, social-emotional, health, and parenting outcomes for 3-year-olds, but faded by kindergarten and first grade — reports the opposite
+- The HSIS randomly assigned 2,559 3-year-olds and 2,108 4-year-olds from 84 grantee/delegate agencies to Head Start access or a control condition — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related

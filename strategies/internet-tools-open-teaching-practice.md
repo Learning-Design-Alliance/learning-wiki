@@ -17,7 +17,7 @@ sources:
 # Use Internet-based tools to underpin the development of Open Teaching as an educational practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article identifies certain Internet-based tools that underpin the development of Open Teaching as an educational practice, including virtual classrooms, virtual learning environments, learning and content management systems, chat rooms, forums, mobile apps, learning communities/networks as well as social networks and collaboration and content sharing platforms like Google Drive or Dropbox.
@@ -42,11 +42,7 @@ The article identifies certain Internet-based tools that underpin the developmen
 
 ## Claims
 
-- [75% of recent studies report a direct relation between Open Teaching and MOOC, dependent on MOOC design](../claims/mooc-open-teaching-relation-design-dependent.md) [~W]
-- [Open Teaching can function as a driving strategy in autonomous learning](../claims/open-teaching-autonomous-learning-strategy.md) [+W]
-- [Flexibility and access are an initial characterization of Open Teaching](../claims/open-teaching-flexibility-and-access.md) [+W]
 - [Teachers controlled instructional content in large virtual classes by creating interactive environments through questioning, student presentations and out-of-class discussions, and by using learner-centred methods such as breakout rooms, flipped classroom and case study techniques](../claims/large-virtual-class-instructional-content-control.md) [+W]
-- [Incorporating OER is widely accepted as sufficient to confer 'open' status on educational practice](../claims/oer-sufficient-for-open-status.md) [+W]
 
 ## Related Strategies
 

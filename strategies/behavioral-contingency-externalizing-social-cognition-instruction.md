@@ -17,7 +17,7 @@ sources:
 # Add a behavioral contingency to social-cognition instruction for children with elevated externalizing behaviors
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because children higher in baseline externalizing behaviors showed less improvement on the social-cognitive outcome, the authors recommend supplementing the emotion-recognition instruction with contingency management. As they write, "a behavioral contingency could be added to the instruction targeting social-cognition in order to improve task attention or completion", alongside closer monitoring and increased prompting so externalizing behaviors do not interfere with learning. The need for such adaptation appears small since externalizing did not moderate the other two outcomes.
@@ -39,7 +39,6 @@ Because children higher in baseline externalizing behaviors showed less improvem
 
 ## Claims
 
-- [Baseline externalizing symptoms moderated the social-cognitive outcome, with children lower in externalizing showing larger improvement in emotion recognition](../claims/externalizing-moderates-cam-c-outcome.md) [+W]
 
 ## Related Strategies
 - 

@@ -52,7 +52,7 @@ A between-groups classroom comparison of 49 9th- and 10th-grade students in the 
 - [SDT-based online unit significantly increased competence in online Algebra 2 students](sdt-based-online-unit-increased-competence.md) — related
 - [GraphoGame exposure showed no significant effect on arithmetic (ZAT-M) scores, consistent with the expectation of no Hawthorne effect](graphogame-no-effect-arithmetic.md) — related
 - [Gamified activities did not significantly change students' perceived engagement in the online course](gamification-no-engagement-change.md) — related
-- [Prior knowledge does not significantly influence treatment-dependent learning achievement](prior-knowledge-no-treatment-influence.md) — related
+- Prior knowledge does not significantly influence treatment-dependent learning achievement — related
 - [Low pretest knowledge, hospital work and motivation predict better learning outcome, while sex, hospital work and low pretest scores predict reduced risk of error](predictors-learning-outcome-risk-error-drug-calculations.md) — related
 - [Conceptual learning scores rose from pre-test to post-test in one group with no comparison group; prior physics grade was associated with the gains, while class and gender were not, and no significant associations were found between the predictors and affective outcomes](predictors-cosmology-course-outcomes.md) — related
 - [Agent pedagogical role does not significantly affect objective learning outcomes: post-test scores did not differ across Tutee, Peer, Challenger, and Control conditions](no-role-effect-objective-posttest.md) — related

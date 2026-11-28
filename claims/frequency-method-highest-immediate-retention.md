@@ -48,5 +48,5 @@ Results section of the quasi-experimental study (40 students, four groups): at T
 - [Corpus-assisted methods produced significantly higher retention of medical terminology than lecture-based teaching at all three testing intervals](corpus-assisted-outperform-lecture-medical-terminology.md) — related
 - [Concordancing produced the strongest long-term retention of medical terminology, leading at two weeks and one month](concordancing-strongest-long-term-retention.md) — reports the opposite
 - [Retention of the target medical terms declined significantly over the month across all teaching methods](retention-declines-over-time-all-groups.md) — related
-- [Corpus-based collocation findings align with prior concordancing and data-driven learning studies](corpus-collocation-findings-consistent-with-prior-ddl-research.md) — related
+- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — related
 - [Retention patterns over time differed significantly by teaching method (time × method interaction)](time-method-interaction-retention-patterns.md) — related

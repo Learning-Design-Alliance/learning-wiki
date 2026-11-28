@@ -13,7 +13,7 @@ generated:
 # Lex30 productive vocabulary size test
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 30-word elicitation test introduced by Meara and Fitzpatrick for measuring learners' productive vocabulary size.
@@ -22,7 +22,6 @@ A 30-word elicitation test introduced by Meara and Fitzpatrick for measuring lea
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Meaning-focused listening input significantly enhances productive vocabulary size of Iranian intermediate EFL learners compared with traditional instruction](../claims/meaning-focused-listening-input-productive-vocabulary-gains.md) [+M]
 
 ## Related Products and Programmes
 -

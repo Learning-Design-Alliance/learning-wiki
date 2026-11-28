@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2024
 sources:
   - id: supriya-k-2024
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440740/"
-    title: "Supriya K., Bang Christofer, Ebie Jessica, Pagliarulo Christopher, Tucker Derek, Villegas Kaela, Wright Christian, Brownell Sara. (2024). Optional Exam Retakes Reduce Anxiety but may Exacerbate Score Disparities Between Students with Different Social Identities. CBE—Life Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440740/"
+    resource: "https://doi.org/10.1187/cbe.21-11-0320"
+    title: "Supriya K., Bang Christofer, Ebie Jessica, Pagliarulo Christopher, Tucker Derek, Villegas Kaela, Wright Christian, Brownell Sara. (2024). Optional Exam Retakes Reduce Anxiety but may Exacerbate Score Disparities Between Students with Different Social Identities. CBE—Life Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440740/ [doi:10.1187/cbe.21-11-0320](https://doi.org/10.1187/cbe.21-11-0320)"
     author: Supriya K., Bang Christofer, Ebie Jessica, Pagliarulo Christopher, Tucker Derek, Villegas Kaela, Wright Christian, Brownell Sara
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Supriya K. 2024
 
-Supriya K., Bang Christofer, Ebie Jessica, Pagliarulo Christopher, Tucker Derek, Villegas Kaela, Wright Christian, Brownell Sara. (2024). Optional Exam Retakes Reduce Anxiety but may Exacerbate Score Disparities Between Students with Different Social Identities. CBE—Life Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440740/
+Supriya K., Bang Christofer, Ebie Jessica, Pagliarulo Christopher, Tucker Derek, Villegas Kaela, Wright Christian, Brownell Sara. (2024). Optional Exam Retakes Reduce Anxiety but may Exacerbate Score Disparities Between Students with Different Social Identities. CBE—Life Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440740/ [doi:10.1187/cbe.21-11-0320](https://doi.org/10.1187/cbe.21-11-0320)
 
 `q2 · i?` · `causal · r1`
 

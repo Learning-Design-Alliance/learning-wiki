@@ -49,4 +49,4 @@ Background statistic reported in the Introduction citing prior surveys of public
 - [Minority of undergraduate health science students reported using GenAI for reflective writing, mostly to support rather than replace reflection](minority-health-students-genai-reflective-writing.md) — related
 - [Most work-based learning participants have been CTE students despite district intent to expand access](wbl-participation-concentrated-among-cte-students.md) — related
 - [CPS concentrated CCL resources in a subset of schools with numerous CTE programs of study](ccl-resources-concentrated-in-strong-cte-schools.md) — related
-- [Diversity and matching associations with kindergarten achievement vary by child race/ethnicity, with academic benefits concentrated among White students](composition-achievement-benefits-concentrated-white-students.md) — related
+- Diversity and matching associations with kindergarten achievement vary by child race/ethnicity, with academic benefits concentrated among White students — related

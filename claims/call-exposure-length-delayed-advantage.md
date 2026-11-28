@@ -66,4 +66,4 @@ Delayed post-test administered two weeks after treatment; ANOVA gave F (2, 42) =
 ## Related Claims
 - [Integrating CALL technology significantly improves young Iranian elementary EFL learners' immediate grammar gain compared with book-based teaching](call-improves-immediate-grammar-gain-young-efl.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — related
-- [PBL-taught learners showed significantly higher vocabulary retention on delayed post-tests in all modules except module 3](pbl-improves-efl-vocabulary-retention.md) — related
+- PBL-taught learners showed significantly higher vocabulary retention on delayed post-tests in all modules except module 3 — related

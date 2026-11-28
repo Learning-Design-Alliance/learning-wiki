@@ -46,7 +46,7 @@ Descriptive subgroup analysis of the cohort's pre- and post-test OSCE scores (n 
 
 ## Related Claims
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
-- [Student prior achievement, gender, province, and school prior achievement predicted reading post-test scores, while father's education (SES) was not significant](covariates-predict-reading-achievement.md) — reports the opposite
+- Student prior achievement, gender, province, and school prior achievement predicted reading post-test scores, while father's education (SES) was not significant — reports the opposite
 - [In the traditional-instruction control group, male students' scores rose significantly from pre-test to post-test, while female students' scores did not change significantly](control-group-gender-reversal-traditional-instruction.md) — related
 - [Score gains from before to after the lecture did not differ significantly by sex or GPA category in a single-group pre-post study](no-sex-gpa-differences-in-score-gains.md) — related
 - [No GPA difference between male and female older learners, or across faculties](no-gender-faculty-gpa-difference-older-learners.md) — related

@@ -17,7 +17,7 @@ sources:
 # Touch-screen manipulation of electrons and bonds as an interactive multimedia design for abstract reaction mechanisms
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The pattern transfers control of learning to students through touch-screen interaction with multimedia content: students slide their fingers on the screen to move electrons or atoms, form and break bonds, predict mechanistic steps, and check their answers. The article states that "By transferring the control of learning to students with its touch-screen feature, students are able to form and break apart a chemical bond by sliding their fingers on the screen", enabling analysis of electron movement and bond formation and breaking. Activities were designed around the revised Bloom's taxonomy levels from Remember to Create.
@@ -38,7 +38,6 @@ The pattern transfers control of learning to students through touch-screen inter
 - Visualizing and predicting the mechanistic steps of organic reaction mechanisms and developing conceptual thinking
 
 ### Claims
-- [Ocra Post Test Higher Than Control](../claims/ocra-post-test-higher-than-control.md) [+M]
 
 ## Related Designs
 - Ocra Mobile Prototype Element

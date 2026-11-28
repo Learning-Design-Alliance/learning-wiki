@@ -46,4 +46,4 @@ Weekly TA-completed CCOP observations (n = 20 classrooms, df = 358) showed no in
 
 ## Related Claims
 - [Prosocial behavior grew over the intervention in cooperative-learning classrooms but not in comparison classrooms](prosocial-behavior-grows-only-in-intervention.md) — related
-- [IYT benefited prosocial behavior for kindergarteners on free/reduced lunch and for first graders regardless of lunch status](iyt-prosocial-behavior-moderated-benefit.md) — related
+- IYT benefited prosocial behavior for kindergarteners on free/reduced lunch and for first graders regardless of lunch status — related

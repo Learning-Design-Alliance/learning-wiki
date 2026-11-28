@@ -47,4 +47,4 @@ Null result from the same quasi-experimental between-class comparison reported i
 ## Related Claims
 - [Sidak post hoc tests showed blended learning and e-learning each significantly outperformed traditional teaching, but did not differ significantly from each other](sidak-posthoc-blended-elearning-traditional.md) — related
 - [Objective multiple-choice test scores do not differ significantly between 3D-PBL-annotation teaching and traditional lecture-based learning](3d-pbl-annotation-no-objective-score-difference.md) — related
-- [Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance](bonferroni-corrected-means-blended-vs-traditional.md) — related
+- Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1995
 sources:
   - id: newman-1995
-    resource: "https://www.jstor.org/stable/1163435"
-    title: "Richard S. Newman and Mahna T. Schwager. (1995). Students' Help Seeking During Problem Solving: Effects of Grade, Goal, and Prior Achievement. American Educational Research Journal, 32(2), 352-376. https://www.jstor.org/stable/1163435"
+    resource: "https://doi.org/10.3102/00028312032002352"
+    title: "Richard S. Newman and Mahna T. Schwager. (1995). Students' Help Seeking During Problem Solving: Effects of Grade, Goal, and Prior Achievement. American Educational Research Journal, 32(2), 352-376. https://www.jstor.org/stable/1163435 [doi:10.3102/00028312032002352](https://doi.org/10.3102/00028312032002352)"
     author: Richard S. Newman and Mahna T. Schwager
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Newman 1995
 
-Richard S. Newman and Mahna T. Schwager. (1995). Students' Help Seeking During Problem Solving: Effects of Grade, Goal, and Prior Achievement. American Educational Research Journal, 32(2), 352-376. https://www.jstor.org/stable/1163435
+Richard S. Newman and Mahna T. Schwager. (1995). Students' Help Seeking During Problem Solving: Effects of Grade, Goal, and Prior Achievement. American Educational Research Journal, 32(2), 352-376. https://www.jstor.org/stable/1163435 [doi:10.3102/00028312032002352](https://doi.org/10.3102/00028312032002352)
 
 `q3 · i?` · `causal · r2`
 

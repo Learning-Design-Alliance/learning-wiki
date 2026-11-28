@@ -47,7 +47,7 @@ Experimental study of 60 fourth-year and internship nursing students randomized 
 ## Related Claims
 - [Nursing students trained with a high-fidelity simulator achieved significantly higher post-test cardiac auscultation skill scores than students taught with a static manikin](hfs-higher-skill-cardiac-auscultation.md) — related
 - [The high-fidelity simulation group achieved a significantly higher overall (knowledge plus skill) post-test score than the traditional instruction group](hfs-higher-overall-performance-score.md) — related
-- [Simulation training improves cardiac auscultation skills but shows no effect on respiratory auscultation skills](sbme-cardiac-not-respiratory-auscultation.md) — related
+- Simulation training improves cardiac auscultation skills but shows no effect on respiratory auscultation skills — related
 - [Within the high-fidelity simulation group, cardiac auscultation knowledge, skill, and overall scores improved significantly from pretest to post-test, while the traditional-instruction control group's gains were not statistically significant](hfs-within-group-gains-control-null.md) — related
 - [Clinical simulation improves nursing students' knowledge, confidence and performance in cardiovascular physical examination compared with traditional teaching, per a systematic review of six studies](clinical-simulation-improves-cardiovascular-assessment-nursing.md) — a broader claim this one bears on
 - [Clinical simulation improved overall cardiovascular examination performance compared with traditional lecture in the Brazilian quasi-experimental study (Fernandes et al.)](simulation-vs-lecture-cardiovascular-performance-brazil.md) — related

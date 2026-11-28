@@ -49,4 +49,4 @@ The authors evaluated task appropriateness relative to learner proficiency. They
 - [Learning losses accumulate because children fall behind the curriculum and outside the range of the pedagogical production function, making no further gains: 72 percent of in-school children after the unmitigated shock](children-falling-outside-ppf-learn-zero.md) — related
 - [A larger shock halving grade 3 learning leaves the cohort 1.5 years behind by grade 10, with more than 80 percent of in-school children learning nothing](grade-3-half-shock-1-5-year-loss.md) — related
 - [The tVNS-easy group's performance falls outside the normal range of individual learning variability observed across 678 comparable unstimulated learners](tvns-easy-performance-outside-normal-learning-variability.md) — related
-- [Third graders' text production performance varied by task type, with simpler lexical tasks easier than productive composition tasks](task-difficulty-pattern-text-production-subtests.md) — related
+- Third graders' text production performance varied by task type, with simpler lexical tasks easier than productive composition tasks — related

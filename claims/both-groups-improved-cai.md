@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: gambari-2016
-    resource: "https://eric.ed.gov/?id=EJ1117586"
-    title: "Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Cooperative Learning Strategy on Physics Achievement and Retention. Contemporary Educational Technology, 7(4), 352-367. https://eric.ed.gov/?id=EJ1117586"
+    resource: "https://doi.org/10.30935/cedtech/6181"
+    title: "Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Cooperative Learning Strategy on Physics Achievement and Retention. Contemporary Educational Technology, 7(4), 352-367. https://eric.ed.gov/?id=EJ1117586 [doi:10.30935/cedtech/6181](https://doi.org/10.30935/cedtech/6181)"
     author: "Gambari, I. A. & Yusuf, M. O."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Gambari 2016
 
-Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Cooperative Learning Strategy on Physics Achievement and Retention. Contemporary Educational Technology, 7(4), 352-367. https://eric.ed.gov/?id=EJ1117586
+Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Cooperative Learning Strategy on Physics Achievement and Retention. Contemporary Educational Technology, 7(4), 352-367. https://eric.ed.gov/?id=EJ1117586 [doi:10.30935/cedtech/6181](https://doi.org/10.30935/cedtech/6181)
 
 `q2 · i?` · `causal · r2`
 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: javadi-2019
-    resource: "https://eric.ed.gov/?id=EJ1201136"
-    title: "Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136"
+    resource: "https://doi.org/10.29333/iji.2019.1213a"
+    title: "Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136 [doi:10.29333/iji.2019.1213a](https://doi.org/10.29333/iji.2019.1213a)"
     author: "Javadi, J., & Mohammadi, M."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Javadi 2019
 
-Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136
+Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136 [doi:10.29333/iji.2019.1213a](https://doi.org/10.29333/iji.2019.1213a)
 
 `q2 · i?` · `causal · r2`
 
@@ -54,5 +54,5 @@ Independent t-test on pre-to-post gains of male and female students in the exper
 - [Female EFL learners attain significantly higher reading comprehension scores than male learners under question-generation strategy](female-efl-learners-outperform-males-reading-comprehension.md) — reports the opposite
 - [Experimental-group females significantly outperformed both control-group subgroups in post-hoc comparisons](experimental-females-outperformed-control-subgroups.md) — related
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — reports the opposite
-- [Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension](gender-no-moderator-intertextuality-instruction.md) — related
+- Achievement differences favor females over males under both teaching conditions, with a small effect — reports the opposite
+- Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension — related

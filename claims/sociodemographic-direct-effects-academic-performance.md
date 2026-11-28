@@ -48,4 +48,4 @@ Adjusted structural equation model among 395 school-age children controlling bac
 - [HAZ score, BAZ score, and dietary diversity score showed no direct, indirect, or total effects on academic performance](haz-baz-dds-no-effect-academic-performance.md) — related
 - [Father-headed households showed significantly higher odds of good academic performance compared with mother-headed households](father-head-household-academic-performance-ethiopia.md) — related
 - [Maternal education is positively and maternal migration negatively associated with student self-esteem in rural China](maternal-education-migration-self-esteem-rural-china.md) — related
-- [Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia](maternal-education-associated-academic-performance-ethiopia.md) — reports the opposite
+- Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia — reports the opposite

@@ -47,5 +47,5 @@ Comparison of parent ADHD rating scale data from 11 ONTRAC completers against 30
 ## Related Claims
 - [Training-driven improvements in distractor suppression, but not attended-signal accuracy, correlate with ADHD symptom improvement](distractor-suppression-correlates-adhd-improvement.md) — related
 - [ONTRAC was feasible to deploy in Indian homes, with 52% completion, and control games were rated more enjoyable and easier to initiate](ontrac-home-deployment-feasibility.md) — related
-- [Both intervention and control groups remained significantly more symptomatic than the normal comparison group at post-assessment](post-assessment-gap-with-normal-comparison-remains.md) — related
+- Both intervention and control groups remained significantly more symptomatic than the normal comparison group at post-assessment — related
 - [ONTRAC training improves response inhibition and Stroop interference relative to control, while sustained attention and short-term memory show nonsignificant improvement trends](ontrac-cognitive-gains-inhibition-stroop.md) — related

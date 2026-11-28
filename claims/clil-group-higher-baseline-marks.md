@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: gonzález-gándara-2015
-    resource: "https://eric.ed.gov/?id=EJ1132120"
-    title: "González Gándara, D. (2015). CLIL in Galicia: Repercussions on academic performance. Latin American Journal of Content and Language Integrated Learning, 8(1), 13-24. https://eric.ed.gov/?id=EJ1132120"
+    resource: "https://doi.org/10.5294/laclil.2015.8.1.2"
+    title: "González Gándara, D. (2015). CLIL in Galicia: Repercussions on academic performance. Latin American Journal of Content and Language Integrated Learning, 8(1), 13-24. https://eric.ed.gov/?id=EJ1132120 [doi:10.5294/laclil.2015.8.1.2](https://doi.org/10.5294/laclil.2015.8.1.2)"
     author: González Gándara, D.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### González Gándara 2015
 
-González Gándara, D. (2015). CLIL in Galicia: Repercussions on academic performance. Latin American Journal of Content and Language Integrated Learning, 8(1), 13-24. https://eric.ed.gov/?id=EJ1132120
+González Gándara, D. (2015). CLIL in Galicia: Repercussions on academic performance. Latin American Journal of Content and Language Integrated Learning, 8(1), 13-24. https://eric.ed.gov/?id=EJ1132120 [doi:10.5294/laclil.2015.8.1.2](https://doi.org/10.5294/laclil.2015.8.1.2)
 
 `q2 · i?` · `causal · r1`
 

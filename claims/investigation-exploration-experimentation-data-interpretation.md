@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: constantinos-c-manoli-2015
-    resource: "https://telearn.hal.science/hal-01206700"
-    title: "Constantinos C. Manoli, Margus Pedaste, Mario Mäeots, Leo Siiman, Ton de Jong, Siswa A. N. van Riesen, Ellen T. Kamp, Zacharias C. Zacharia, Eleftheria Tsourlidaki. (2015). Phases of inquiry-based learning: definitions and the inquiry cycle. Educational Research Review. https://telearn.hal.science/hal-01206700"
+    resource: "https://doi.org/10.1016/j.edurev.2015.02.003"
+    title: "Constantinos C. Manoli, Margus Pedaste, Mario Mäeots, Leo Siiman, Ton de Jong, Siswa A. N. van Riesen, Ellen T. Kamp, Zacharias C. Zacharia, Eleftheria Tsourlidaki. (2015). Phases of inquiry-based learning: definitions and the inquiry cycle. Educational Research Review. https://telearn.hal.science/hal-01206700 [doi:10.1016/j.edurev.2015.02.003](https://doi.org/10.1016/j.edurev.2015.02.003)"
     author: Constantinos C. Manoli, Margus Pedaste, Mario Mäeots, Leo Siiman, Ton de Jong, Siswa A. N. van Riesen, Ellen T. Kamp, Zacharias C. Zacharia, Eleftheria Tsourlidaki
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Constantinos C. Manoli 2015
 
-Constantinos C. Manoli, Margus Pedaste, Mario Mäeots, Leo Siiman, Ton de Jong, Siswa A. N. van Riesen, Ellen T. Kamp, Zacharias C. Zacharia, Eleftheria Tsourlidaki. (2015). Phases of inquiry-based learning: definitions and the inquiry cycle. Educational Research Review. https://telearn.hal.science/hal-01206700
+Constantinos C. Manoli, Margus Pedaste, Mario Mäeots, Leo Siiman, Ton de Jong, Siswa A. N. van Riesen, Ellen T. Kamp, Zacharias C. Zacharia, Eleftheria Tsourlidaki. (2015). Phases of inquiry-based learning: definitions and the inquiry cycle. Educational Research Review. https://telearn.hal.science/hal-01206700 [doi:10.1016/j.edurev.2015.02.003](https://doi.org/10.1016/j.edurev.2015.02.003)
 
 `q2 · i?` · `review · r2`
 

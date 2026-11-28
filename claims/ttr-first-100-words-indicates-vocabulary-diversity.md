@@ -12,8 +12,8 @@ newest_evidence: 2002
 recheck_by: 2005
 sources:
   - id: ce-holdich-2002
-    resource: "http://creativecommons.org/licenses/by-nc-nd/2.5/"
-    title: "C.E. Holdich, R.G. Holdich and P.W.H. Chung. (2002). Assessing aspects of children's written grammar: automating the process. Computers and Education, Vol 39, pp37-50. http://creativecommons.org/licenses/by-nc-nd/2.5/"
+    resource: "https://doi.org/10.1016/s0360-1315(02)00021-0"
+    title: "C.E. Holdich, R.G. Holdich and P.W.H. Chung. (2002). Assessing aspects of children's written grammar: automating the process. Computers and Education, Vol 39, pp37-50. http://creativecommons.org/licenses/by-nc-nd/2.5/ [doi:10.1016/s0360-1315(02)00021-0](<https://doi.org/10.1016/s0360-1315(02)00021-0>)"
     author: C.E. Holdich, R.G. Holdich and P.W.H. Chung
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### C.E. Holdich 2002
 
-C.E. Holdich, R.G. Holdich and P.W.H. Chung. (2002). Assessing aspects of children's written grammar: automating the process. Computers and Education, Vol 39, pp37-50. http://creativecommons.org/licenses/by-nc-nd/2.5/
+C.E. Holdich, R.G. Holdich and P.W.H. Chung. (2002). Assessing aspects of children's written grammar: automating the process. Computers and Education, Vol 39, pp37-50. http://creativecommons.org/licenses/by-nc-nd/2.5/ [doi:10.1016/s0360-1315(02)00021-0](<https://doi.org/10.1016/s0360-1315(02)00021-0>)
 
 `q2 · i?` · `design · r2`
 
@@ -67,5 +67,5 @@ The normalised TTR-drop curves plotted in Figure 1 showed only the Level 2 story
 ## Related Claims
 - [The ratio of mean sentence length to commas was the most useful computer test for discriminating maturity level in children's writing](sentence-length-comma-ratio-discriminates-maturity.md) — related
 - [Story length correlates with National Curriculum attainment level in children's Key Stage 2 narrative writing, with roughly 300 words needed for Level 4 and 400 or more for Level 5](story-length-correlates-with-ks2-attainment.md) — related
-- [Feature operationalization can reverse the direction of the relationship with essay score, as with document length and TTR variants](feature-operationalization-reverses-score-relationship.md) — related
-- [The most predictive linguistic features differ across datasets, overlapping only in lexical diversity measures](aes-predictive-features-not-generalizable-across-corpora.md) — related
+- Feature operationalization can reverse the direction of the relationship with essay score, as with document length and TTR variants — related
+- The most predictive linguistic features differ across datasets, overlapping only in lexical diversity measures — related

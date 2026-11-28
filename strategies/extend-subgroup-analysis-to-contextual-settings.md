@@ -17,7 +17,7 @@ sources:
 # Extend program subgroup analysis from individual characteristics to contextual settings (schools and neighborhoods)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The study proposes moving beyond "what works for whom?" at the individual level to "what works best in which contexts?" by "extending subgroup definitions to the contextual level." It examines how school characteristics (size, resources, safety perceptions) and neighborhood characteristics (SES, racial composition) moderate program impacts, building on ecological theory.
@@ -38,7 +38,6 @@ The study proposes moving beyond "what works for whom?" at the individual level 
 
 ## Claims
 
-- [Preliminary analyses show significant variation in Family Rewards impact estimates across the six community districts](../claims/family-rewards-impact-variation-across-community-districts.md) [+M]
 - [No school type stood out on TAP performance, but charter schools had substantially lower dropout rates after controlling for incoming student characteristics](../claims/chicago-charter-schools-lower-dropout-rates.md) [+W]
 
 ## Related Strategies

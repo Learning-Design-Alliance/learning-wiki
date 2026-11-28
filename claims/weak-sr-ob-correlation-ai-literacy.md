@@ -59,9 +59,9 @@ Correlational analysis in the full sample (N = 288) found SR–OB correlations "
 - Recent AI-in-education studies often rely on subjective or performance-during-support measures and weak comparison designs, limiting claims about learning effects — a narrower finding that bears on this claim
 - [Teachers' ratings of children's creativity correlate poorly with psychometric performance, and teachers tend to prefer appropriate answers over novel ones](teacher-ratings-creativity-poorly-correlate-psychometric.md) — related
 - [Self-reported instruments measure AI self-efficacy (perceptions) rather than AI literacy abilities, so both should be included in comprehensive assessment](self-report-measures-self-efficacy-not-literacy.md) — a broader claim this one bears on
-- [Technical competence of students is negatively correlated with learner perceptions (r = -0.5595)](technical-competence-negative-correlation-learner-perceptions.md) — related
+- Technical competence of students is negatively correlated with learner perceptions (r = -0.5595) — related
 - [Self-assessed abilities are uncorrelated with actual performance measures, and Kirkpatrick level 1 is generally not recommended](self-assessment-uncorrelated-with-performance.md) — a broader claim this one bears on
-- [Self-reported understanding of climate change correlates only weakly with measured climate science knowledge](weak-correlation-self-reported-measured-climate-knowledge.md) — a narrower finding that bears on this claim
+- Self-reported understanding of climate change correlates only weakly with measured climate science knowledge — a narrower finding that bears on this claim
 - [Knowledge and self-reported competence represent distinct but weakly correlated constructs within the DKSCQ-N (r = 0.13).](dkscqn-knowledge-competence-distinct-constructs.md) — a narrower finding that bears on this claim
 - [Perceived educational value and anticipation of anaphylaxis correlate weakly but significantly with objective VR performance](perceived-value-anticipation-correlate-performance.md) — a narrower finding that bears on this claim
 - [Self‐assessed nutritional competencies did not correlate with actual nutritional knowledge, suggesting a mismatch between perceived and actual proficiency](self-assessment-knowledge-no-correlation.md) — a narrower finding that bears on this claim

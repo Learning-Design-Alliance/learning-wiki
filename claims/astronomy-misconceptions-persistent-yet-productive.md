@@ -83,5 +83,5 @@ From a constructivist perspective, the review reports that prior conceptions "ca
 
 
 ## Related Claims
-- [Semi-structured interviews with 110 undergraduates confirmed factual preconceptions about moons, including confusing moons with stars and asteroids and believing moons originate only as captured asteroids](student-moon-preconceptions-interviews.md) — a narrower finding that bears on this claim
+- Semi-structured interviews with 110 undergraduates confirmed factual preconceptions about moons, including confusing moons with stars and asteroids and believing moons originate only as captured asteroids — a narrower finding that bears on this claim
 - [Misconception rate increased hierarchically from item 1 to item 15 of the concept test, tracked by Euclidean distance between item responses](hierarchical-growth-misconception-euclidean-distance.md) — related

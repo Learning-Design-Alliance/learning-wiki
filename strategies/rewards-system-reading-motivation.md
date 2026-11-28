@@ -17,7 +17,7 @@ sources:
 # Pair reading interventions with a rewards system to motivate students with learning disabilities who dislike reading
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 After observing that one experimental participant scored below the maximum and stated he did not like reading, the author recommends that educators use a rewards system tied to focused reading and test performance. The article states educators "should utilize a rewards system and inform the students with learning disabilities that there is a reward for each one who focuses on what he or she reads and then performs well on the test". The author also wondered whether a reward would have motivated that participant to gain a full score.
@@ -39,7 +39,6 @@ After observing that one experimental participant scored below the maximum and s
 ## Claims
 
 - [Experimental-group students with learning disabilities scored higher on a reading comprehension test after the group story-mapping intervention than control-group students](../claims/group-story-mapping-higher-comprehension-scores.md) [+W]
-- [Experimental-group participants attributed their comprehension gains to the group story-mapping strategy in interviews](../claims/group-story-mapping-interview-endorsement.md) [+W]
 
 ## Related Strategies
 

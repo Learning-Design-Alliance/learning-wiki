@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1997
 sources:
   - id: renkl-1997
-    resource: "https://www.cogsci.org/journal/21-1"
-    title: "Renkl, A. (1997). Learning from Worked-Out Examples: A Study on Individual Differences. Cognitive Science, 21(1), 1-29. https://www.cogsci.org/journal/21-1"
+    resource: "https://doi.org/10.1016/s0364-0213(99)80017-2"
+    title: "Renkl, A. (1997). Learning from Worked-Out Examples: A Study on Individual Differences. Cognitive Science, 21(1), 1-29. https://www.cogsci.org/journal/21-1 [doi:10.1016/s0364-0213(99)80017-2](<https://doi.org/10.1016/s0364-0213(99)80017-2>)"
     author: Renkl, A.
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Renkl 1997
 
-Renkl, A. (1997). Learning from Worked-Out Examples: A Study on Individual Differences. Cognitive Science, 21(1), 1-29. https://www.cogsci.org/journal/21-1
+Renkl, A. (1997). Learning from Worked-Out Examples: A Study on Individual Differences. Cognitive Science, 21(1), 1-29. https://www.cogsci.org/journal/21-1 [doi:10.1016/s0364-0213(99)80017-2](<https://doi.org/10.1016/s0364-0213(99)80017-2>)
 
 `q3 · i?` · `associational · r2`
 

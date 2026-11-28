@@ -48,7 +48,7 @@ Dichotomous course feedback items from the same study; the article reports "87.1
 - [Most students report that the service learning programme enhanced empathy and sense of professional responsibility](service-learning-enhances-empathy-responsibility.md) — related
 - [Over 80% of orthodontic postgraduates rated the SCL model superior to traditional teaching methods](scl-rated-superior-to-traditional-teaching-orthodontic-postgraduates.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
-- [Most experimental-group pre-service teachers viewed the project-based HNOS course positively and recommended carrying it out through project activities](participants-endorse-pbhnos.md) — related
+- Most experimental-group pre-service teachers viewed the project-based HNOS course positively and recommended carrying it out through project activities — related
 - [Most students said they would prefer to use the flipped classroom method as future teachers](flipped-classroom-future-teacher-preference.md) — related
 - [Student preference for CBL, PBL or TBL over traditional teaching was reported in 15 of 22 studies (68.1%), but only two studies used a controlled comparison with lecture](preference-over-lecture-15-studies-only-two-controlled.md) — a broader claim this one bears on
 - [Students valued teacher guidance (90%) and recommended continuation of the activity (93%)](pbl-scaffolding-teacher-guidance-continuation.md) — related

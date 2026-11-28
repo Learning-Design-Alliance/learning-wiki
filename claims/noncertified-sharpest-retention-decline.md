@@ -54,4 +54,4 @@ Report analysis of Texas retention data by pathway (Figure 1), comparing noncert
 - [Teachers who enter without completed preparation are typically less effective and have significantly higher turnover than prepared teachers](underprepared-teachers-less-effective-higher-turnover.md) — a broader claim this one bears on
 - [Alternatively certified teachers are 25% more likely to leave their schools and the profession, controlling for other factors](alternative-certification-25-percent-more-likely-to-leave.md) — related
 - [In 2021–22, only 28% of Texas first-time teacher hires held a standard certificate; 57% held a substandard intern certificate, emergency permit, or no certification at all](texas-first-time-hires-largely-underprepared.md) — related
-- [State-level percentage of uncertified teachers correlates negatively with NAEP state assessment performance (r from –.40 to –.63)](uncertified-rate-negative-naep-correlation.md) — related
+- State-level percentage of uncertified teachers correlates negatively with NAEP state assessment performance (r from –.40 to –.63) — related

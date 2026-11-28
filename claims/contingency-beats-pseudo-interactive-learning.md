@@ -12,8 +12,8 @@ newest_evidence: 2023
 source_checked: 2026-10-24
 sources:
   - id: ying-xu-2023
-    resource: "https://osf.io/j7upd"
-    title: "Ying Xu, Kunlei He, Julian Levine, Daniel Ritchie, Zexuan Pan, Andres Bustamante, and Mark Warschauer. (2023). Artificial Intelligence Enhances Children's Science Learning from Television Shows. https://osf.io/j7upd"
+    resource: "https://doi.org/10.35542/osf.io/5kypd"
+    title: "Ying Xu, Kunlei He, Julian Levine, Daniel Ritchie, Zexuan Pan, Andres Bustamante, and Mark Warschauer. (2023). Artificial Intelligence Enhances Children's Science Learning from Television Shows. https://osf.io/j7upd [doi:10.35542/osf.io/5kypd](https://doi.org/10.35542/osf.io/5kypd)"
     author: Ying Xu, Kunlei He, Julian Levine, Daniel Ritchie, Zexuan Pan, Andres Bustamante, and Mark Warschauer
     q: 3
     i: 1
@@ -34,7 +34,7 @@ sources:
 
 ### Ying Xu 2023
 
-Ying Xu, Kunlei He, Julian Levine, Daniel Ritchie, Zexuan Pan, Andres Bustamante, and Mark Warschauer. (2023). Artificial Intelligence Enhances Children's Science Learning from Television Shows. https://osf.io/j7upd
+Ying Xu, Kunlei He, Julian Levine, Daniel Ritchie, Zexuan Pan, Andres Bustamante, and Mark Warschauer. (2023). Artificial Intelligence Enhances Children's Science Learning from Television Shows. https://osf.io/j7upd [doi:10.35542/osf.io/5kypd](https://doi.org/10.35542/osf.io/5kypd)
 
 `q3 · i1` · `causal · r3`
 

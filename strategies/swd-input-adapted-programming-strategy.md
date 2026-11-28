@@ -17,7 +17,7 @@ sources:
 # Design adapted recreation programming with SWD input, undergraduate assistants interested in therapy careers, adequate equipment, and academic credit
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors' recommendations for disability services educators designing adapted recreational programs: gather SWD input through focus groups and program committees, use programming strategies such as Benefits Based Programming, staff classes with undergraduate assistants with career goals in physical or occupational therapy, ensure sufficient equipment, and advocate for academic course credit. Participants "suggested that for future programming, assistants remain undergraduate students with career goals in physical and occupational therapy," and the authors argue credit "may affect the participation rates and success of adapted recreation programs."
@@ -42,9 +42,6 @@ The authors' recommendations for disability services educators designing adapted
 
 ## Claims
 
-- [An inclusive aquatic exercise class produced no significant pre/post survey differences between SWD intervention and control groups except in recreational physical activity levels](../claims/ae-class-null-survey-outcomes-except-activity.md) [+W]
-- [Thematic analysis indicates intervention participants perceived numerous positive physical, psychological, and social outcomes from the inclusive aquatic exercise class](../claims/ae-class-perceived-positive-outcomes.md) [+W]
-- [Participants reported positive social relationships primarily with their assigned undergraduate exercise personal assistants rather than with other class participants](../claims/ae-class-social-benefits-via-assistants.md) [+W]
 
 ## Related Strategies
 - 

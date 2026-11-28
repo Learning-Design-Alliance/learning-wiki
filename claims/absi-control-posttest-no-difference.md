@@ -50,8 +50,8 @@ Independent samples t-test on post-test scores of 55 experimental and 29 control
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
 - [No statistically significant post-test difference was found between the Jigsaw IV and Jigsaw II groups](jigsaw-iv-vs-ii-no-posttest-difference.md) — related
 - [ADI-based laboratory instruction does not significantly change pre-service teachers' argumentativeness compared to traditional laboratory instruction](adi-no-change-argumentativeness.md) — related
-- [Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant](within-group-gain-experimental-significant-control-not.md) — related
+- Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
 - [The jigsaw and control groups did not differ on material recognition or usage pre-tests](jigsaw-no-pretest-difference.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related
 - [The experimental group's achievement scores rose significantly from pre-test to post-test under the technology-supported program](experimental-group-significant-pretest-posttest-gain.md) — related
 - [No statistically significant difference in practical pathology and practical semiology scores between e-learning and in-person education](no-significant-difference-practical-courses-e-learning.md) — related

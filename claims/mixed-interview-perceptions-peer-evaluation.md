@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2011
 sources:
   - id: ngo-2011
-    resource: "https://eric.ed.gov/?id=EJ1071038"
-    title: "Ngo, C. M. & Trinh, L. Q. (2011). Lagging Behind Writing Pedagogical Developments: The Impact of Implementing Process-Based Approach on Learners' Writing in a Vietnamese Secondary Education Context. i-manager's Journal of English Language Teaching, 1(3), July-September 2011. https://eric.ed.gov/?id=EJ1071038"
+    resource: "https://doi.org/10.26634/jelt.1.3.1596"
+    title: "Ngo, C. M. & Trinh, L. Q. (2011). Lagging Behind Writing Pedagogical Developments: The Impact of Implementing Process-Based Approach on Learners' Writing in a Vietnamese Secondary Education Context. i-manager's Journal of English Language Teaching, 1(3), July-September 2011. https://eric.ed.gov/?id=EJ1071038 [doi:10.26634/jelt.1.3.1596](https://doi.org/10.26634/jelt.1.3.1596)"
     author: "Ngo, C. M. & Trinh, L. Q."
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ngo 2011
 
-Ngo, C. M. & Trinh, L. Q. (2011). Lagging Behind Writing Pedagogical Developments: The Impact of Implementing Process-Based Approach on Learners' Writing in a Vietnamese Secondary Education Context. i-manager's Journal of English Language Teaching, 1(3), July-September 2011. https://eric.ed.gov/?id=EJ1071038
+Ngo, C. M. & Trinh, L. Q. (2011). Lagging Behind Writing Pedagogical Developments: The Impact of Implementing Process-Based Approach on Learners' Writing in a Vietnamese Secondary Education Context. i-manager's Journal of English Language Teaching, 1(3), July-September 2011. https://eric.ed.gov/?id=EJ1071038 [doi:10.26634/jelt.1.3.1596](https://doi.org/10.26634/jelt.1.3.1596)
 
 `q1 · i?` · `causal · r1`
 
@@ -47,7 +47,7 @@ Qualitative follow-up interviews with six experimental-group students selected b
 ## Related Claims
 - [Most interviewees attributed writing improvement to explicit instruction, scaffolding and collaborative learning, and self-regulated writing, though some felt uncomfortable in pair work](gbsri-interview-attributions-and-pair-work-discomfort.md) — related
 - [Access to spell check and editing tools without explicit instruction did not improve, and may have reduced, control students' error correction](tool-access-alone-insufficient-editing.md) — related
-- [Journal writing with weekly teacher feedback fostered cooperative learning atmosphere and student-teacher rapport](journal-writing-builds-rapport-and-cooperation.md) — related
+- Journal writing with weekly teacher feedback fostered cooperative learning atmosphere and student-teacher rapport — related
 - [Time management is the most overwhelming writing difficulty reported by the EFL students, alongside spelling and grammatical mistakes](time-management-overwhelming-efl-writing-difficulty.md) — related
-- [EFL students' writing skill rose from pre-test to post-test after scaffolding through the writing process approach in one uncontrolled pre-post study, while most students still had difficulty with basic elements such as grammar.](scaffolding-met-needs-despite-grammar-difficulty.md) — related
+- EFL students' writing skill rose from pre-test to post-test after scaffolding through the writing process approach in one uncontrolled pre-post study, while most students still had difficulty with basic elements such as grammar. — related
 - [Students reported practical barriers including discomfort photographing in public, difficulty photographing children, unequal group participation, and time management difficulties](photovoice-tbl-practical-barriers.md) — related

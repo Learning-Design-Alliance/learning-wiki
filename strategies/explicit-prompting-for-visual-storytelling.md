@@ -17,7 +17,7 @@ sources:
 # Provide explicit process prompting (including picture-to-text transcription guidance) when visual storytelling precedes writing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends explicit prompting at several points in the visual-storytelling-to-writing process. Users did not spontaneously use close-ups or extend initial sequences, and "the lack of resequencing and use of close-ups described above shows that users do need explicit prompting if they are to deploy a fuller range of visual techniques". The conclusion further suggests participants lacked picture-to-text transcription strategies, so explicit guidance for translating expressive visual choices into text, such as the software-mediated storywriting guidance of the HARRY system, may be valuable.
@@ -40,8 +40,6 @@ The article recommends explicit prompting at several points in the visual-storyt
 
 ## Claims
 
-- [No preparation process (software cartooning, paper cartooning, or teacher's normal planning) produced clearly different written stories](../claims/no-consistent-writing-effect-preparation-process.md) [~W]
-- [In the Ramayana sub-study, software-group stories scored higher for strong descriptions of characters or actions at both story stages](../claims/ramayana-more-character-descriptions.md) [+W]
 
 ## Related Strategies
 

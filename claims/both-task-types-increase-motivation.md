@@ -45,6 +45,6 @@ Descriptive comparison of AMTB scores from pretest to posttest in the same exper
 
 
 ## Related Claims
-- [Convergent and divergent tasks do not differ significantly in improving EFL learners' motivation](convergent-divergent-tasks-no-motivation-difference.md) — related
-- [The two experimental groups showed no significant difference in writing or motivation at the outset](convergent-divergent-groups-equivalent-at-pretest.md) — related
-- [Convergent tasks improve EFL learners' writing significantly more than divergent tasks](convergent-tasks-improve-efl-writing-more-than-divergent.md) — related
+- Convergent and divergent tasks do not differ significantly in improving EFL learners' motivation — related
+- The two experimental groups showed no significant difference in writing or motivation at the outset — related
+- Convergent tasks improve EFL learners' writing significantly more than divergent tasks — related

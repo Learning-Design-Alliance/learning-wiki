@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2022
 sources:
   - id: biwer-felicitas-2022
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397154/"
-    title: "Biwer Felicitas, de Bruin Anique, Persky Adam. (2022). Study smart – impact of a learning strategy training on students’ study behavior and academic performance. Advances in Health Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397154/"
+    resource: "https://doi.org/10.1007/s10459-022-10149-z"
+    title: "Biwer Felicitas, de Bruin Anique, Persky Adam. (2022). Study smart – impact of a learning strategy training on students’ study behavior and academic performance. Advances in Health Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397154/ [doi:10.1007/s10459-022-10149-z](https://doi.org/10.1007/s10459-022-10149-z)"
     author: Biwer Felicitas, de Bruin Anique, Persky Adam
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Biwer Felicitas 2022
 
-Biwer Felicitas, de Bruin Anique, Persky Adam. (2022). Study smart – impact of a learning strategy training on students’ study behavior and academic performance. Advances in Health Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397154/
+Biwer Felicitas, de Bruin Anique, Persky Adam. (2022). Study smart – impact of a learning strategy training on students’ study behavior and academic performance. Advances in Health Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9397154/ [doi:10.1007/s10459-022-10149-z](https://doi.org/10.1007/s10459-022-10149-z)
 
 `q2 · i?` · `causal · r1`
 

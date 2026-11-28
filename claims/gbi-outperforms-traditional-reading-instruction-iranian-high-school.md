@@ -45,7 +45,7 @@ Quasi-experimental comparison of 40 experimental and 40 control participants aft
 
 
 ## Related Claims
-- [Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages](call-improves-reading-comprehension-iranian-efl.md) — related
+- Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related
 - [Teacher-student interactive semantic mapping produced higher EFL reading comprehension posttest scores than teacher-initiated and student-mediated semantic mapping](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) — related
 - [Telegram-group instruction yields significantly larger reading comprehension gain scores than traditional classroom instruction, with a printed effect size of .50](telegram-group-instruction-larger-reading-gain-scores.md) — related
@@ -59,9 +59,9 @@ Quasi-experimental comparison of 40 experimental and 40 control participants aft
 - [Comic reading materials improve EFL reading comprehension more than general texts and pictures](comic-materials-improve-efl-reading-comprehension.md) — related
 - [Task-based reading instruction produces significantly higher reading post-test scores than traditional reading instruction for intermediate Iranian EFL learners](tblt-reading-outperforms-traditional-instruction-iranian-efl.md) — related
 - [EFL learners taught reading comprehension with animation films outperformed traditionally taught controls on a posttest](animation-films-improve-efl-reading-comprehension-posttest.md) — related
-- [Eleventh-grade students taught literature with the discourse analysis method showed larger pretest-to-posttest gains in reading comprehension than the traditionally taught control group](discourse-analysis-improves-reading-comprehension.md) — related
+- Eleventh-grade students taught literature with the discourse analysis method showed larger pretest-to-posttest gains in reading comprehension than the traditionally taught control group — related
 - [Reading strategies training improves literal reading comprehension of elementary-proficiency EFL vocational students relative to conventional teaching](strategies-training-improves-literal-comprehension-efl.md) — related
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [Flipped model of instruction has a significant positive effect on Iranian EFL learners' reading comprehension](flipped-instruction-improves-efl-reading-comprehension.md) — related
-- [Nine of ten scored treatment-group participants performed at high-intermediate or advanced ESL reading comprehension levels on the TABE-CLAS-E posttest](treatment-tabe-reading-proficiency-levels.md) — related
+- Nine of ten scored treatment-group participants performed at high-intermediate or advanced ESL reading comprehension levels on the TABE-CLAS-E posttest — related
 - [Supplementary textbook use (Khate Sefid) improves reading comprehension of Iranian female high school EFL learners compared with the national textbook alone](khate-sefid-supplementary-textbook-improves-reading-comprehension.md) — related

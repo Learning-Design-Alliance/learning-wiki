@@ -65,4 +65,4 @@ Between-class comparison for the third questionnaire section (indications, metho
 
 ## Related Claims
 - [Nursing students' overall CPR knowledge averaged 64.62±17.84 out of 100 points, with good knowledge of CPR's importance but average knowledge of its indications and effectiveness](nursing-students-cpr-knowledge-mean-score-64-62.md) — related
-- [Perception-time corresponds fairly with age, with noticeable gains in the eighth over the seventh and in the twelfth over the eleventh year](perception-time-corresponds-with-age.md) — related
+- Perception-time corresponds fairly with age, with noticeable gains in the eighth over the seventh and in the twelfth over the eleventh year — related

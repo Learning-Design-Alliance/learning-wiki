@@ -50,6 +50,6 @@ Linear model predicting post-score from lab treatment and pre-score, fit to 273 
 - [Experimental group's critical thinking disposition improved significantly from pre-test to post-test](experimental-group-cctdi-pre-post-gain.md) — related
 - [PLIC scores show no statistically significant pre- to post-instruction gains for students in FY, BFY, or graduate labs overall](no-significant-plic-gains-following-instruction.md) — reports the opposite
 - [Following instruction, SQI-lab students favor the residual-distribution expert response much more than traditional-lab students](sqi-students-favor-residual-distribution-response.md) — related
-- [A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group](reflective-writing-significant-posttest-gain-chemistry-lab.md) — related
+- A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group — related
 - [Descriptive means moved in opposite directions: the treatment group's critical thinking disposition mean rose while the control group's fell](ctd-means-opposite-directions.md) — related
-- [A reviewed study found e-lab effectiveness in developing scientific thinking varied by e-lab type, favoring enquiry-based e-labs](redha-2010-enquiry-e-lab-scientific-thinking.md) — related
+- A reviewed study found e-lab effectiveness in developing scientific thinking varied by e-lab type, favoring enquiry-based e-labs — related

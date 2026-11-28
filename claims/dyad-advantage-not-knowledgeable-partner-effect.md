@@ -46,5 +46,5 @@ Bootstrap resampling (n = 106) of all possible dyads from the individual group, 
 
 ## Related Claims
 - [Students instructed to prepare in collaborative dyads during the self-study phase of an inverted classroom achieve higher knowledge-test scores than students instructed to prepare individually](dyadic-self-study-beats-individual-inverted-classroom.md) — related
-- [Dyadic pair interaction showed domination and unequal cognitive engagement, consistent with prior CSCL drawback findings](dyadic-domination-unequal-engagement.md) — related
+- Dyadic pair interaction showed domination and unequal cognitive engagement, consistent with prior CSCL drawback findings — related
 - [Collaborative dyadic learning in the self-study phase increases students' motivation and interest in the topic](dyadic-learning-raises-motivation-interest.md) — related

@@ -17,7 +17,7 @@ sources:
 # ELC module: a structured experiential learning module for mothers of preterm infants
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The ELC module is the treatment artifact given to the treatment group during phase 2, contrasted with leaflets given to the control group. The article states "ELC learning process gives the mother an experience that is structured by using modules independence of mothers in caring for preterm infants." Learning activities begin with maternal awareness of problems faced by preterm infants, then mothers learn the skills nurses perform, think through problems as they arise, and finally demonstrate mastered skills. Treatment was given "during 2 weeks is calculated from the first day of birth until the age of neonates (28 days)."
@@ -40,7 +40,6 @@ The ELC module is the treatment artifact given to the treatment group during pha
 
 - Elc Increases Mother Independence Preterm Care [+M]
 - [A model routing maternal interaction through Experiential Learning Care fits independence outcomes better than direct interaction alone](../claims/elc-path-model-better-fit-than-direct-interaction.md) [+W]
-- [Conventional leaflet-based instruction places mothers as passive recipients and yields smaller independence gains than ELC](../claims/conventional-instruction-passive-recipient-smaller-gains.md) [+W]
 
 ## Related Designs
 - 

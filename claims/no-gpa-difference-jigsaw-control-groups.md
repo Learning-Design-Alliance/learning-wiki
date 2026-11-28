@@ -45,8 +45,8 @@ Independent samples t-test comparing GPA of the Jigsaw Cooperative Learning Grou
 
 
 ## Related Claims
-- [Before instruction, the jigsaw and traditional groups were equivalent on prior knowledge, unit pre-test, and prior grades](jigsaw-groups-equivalent-at-baseline.md) — a broader claim this one bears on
-- [The Jigsaw and control groups differed significantly in scientific process skills before treatment](spst-pretest-group-difference.md) — related
+- Before instruction, the jigsaw and traditional groups were equivalent on prior knowledge, unit pre-test, and prior grades — a broader claim this one bears on
+- The Jigsaw and control groups differed significantly in scientific process skills before treatment — related
 - [Student teachers' opinions of the Jigsaw and confirmatory laboratory approaches do not differ significantly](no-opinion-difference-between-laboratory-approaches.md) — related
 - [No statistically significant post-test difference was found between the Jigsaw IV and Jigsaw II groups](jigsaw-iv-vs-ii-no-posttest-difference.md) — related
 - [Before the intervention, the experimental and control groups were statistically equivalent in entering cumulative GPA](equivalent-entering-gpa-blended-flipped-quasi-experiment.md) — related

@@ -59,7 +59,7 @@ Footnote in the experiments' method section reporting that exploratory moderator
 - [Sample characteristics (immigrant/minority status, L2 status, age) show no significant moderator effects, and several program and delivery features are also nonsignificant](flp-nonsignificant-moderators.md) — related
 - [Neither URM status nor first-generation status moderates the intervention effects on retrieval practice outcomes](no-demographic-moderation-intervention-effects.md) — related
 - [Student background variables significantly affect learning motivation and demographic variables significantly affect learning achievement](background-demographic-variables-affect-motivation-achievement.md) — related
-- [Educational impacts of Family Rewards for high school students differed by baseline academic proficiency, with no impacts for unprepared students and strong impacts for better-prepared students](family-rewards-high-school-impacts-by-baseline-proficiency.md) — related
+- Educational impacts of Family Rewards for high school students differed by baseline academic proficiency, with no impacts for unprepared students and strong impacts for better-prepared students — related
 - [Baseline characteristics and prior laparoscopic experience did not differ significantly between the structured VRST and control groups](no-baseline-differences-vrst-groups.md) — related
 - [Demographics and prior tourniquet experience do not significantly impact post-training outcomes](prior-experience-no-effect-on-post-training-scores.md) — related
 - [Little reliable moderation by learner characteristics, with one exploratory gender interaction favoring women and non-binary students under constructive instruction](moderation-gender-interaction-exploratory.md) — related

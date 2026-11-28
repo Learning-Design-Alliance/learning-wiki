@@ -47,7 +47,7 @@ End-of-course university survey (participation 8+8 students) on weekly hours. Re
 
 ## Related Claims
 - [Students without prior Rust experience achieved implementation of state-of-the-art nonlinear robotics components within a 9 ECTS course without provided math libraries](no-prior-rust-students-complete-nonlinear-pipeline.md) — related
-- [Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies](fc-out-of-class-study-time-strategies.md) — related
+- Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies — related
 - [PHYS 170 students view the course as challenging but not requiring excessive effort, with 85% spending 12 hours or less per week on physics outside class](phys170-challenging-not-excessive-effort.md) — related
 - [Self-estimated workload rises from about twenty to about fifty hours per week in the first lecture weeks and correlates strongly with perceived stress](workload-trajectory-stress-correlation.md) — related
 - [Assignments were rated manageable, with most students spending under two days per assignment](q-beast-assignments-manageable-workload.md) — related

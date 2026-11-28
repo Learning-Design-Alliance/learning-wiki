@@ -13,7 +13,7 @@ generated:
 # The Pressey 'Cross-out' brief group intelligence scale for grades 4-8
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A four-test group intelligence assessment developed by Pressey for measuring general ability in grades 4–8 and preliminarily identifying pupils for further individual study.
@@ -24,9 +24,7 @@ A four-test group intelligence assessment developed by Pressey for measuring gen
 
 ### Claims
 
-- [School surveys with the scale found clear-cut group differences between sections, schools, and institutional children](../claims/cross-out-scale-survey-group-differences.md) [+W]
 - [The scale differentiates pupil material between schools in neighborhoods of different character](../claims/scale-differentiates-schools-pupil-material.md) [+W]
-- [Partial and multiple correlation show the last two tests contribute most and the tests are fairly well selected](../claims/cross-out-scale-partial-correlation-test-contributions.md) [+W]
 
 ## Related Products and Programmes
 

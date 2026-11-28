@@ -46,8 +46,8 @@ Reliability test splitting the survey into 48- and 52-question parts with 22 com
 
 
 ## Related Claims
-- [Both computer-based and paper-based versions of the achievement test show high split-half reliability coefficients](high-reliability-both-test-modes.md) — related
-- [The 60-item achievement test showed very good pilot reliability (r = .90) before mode administration](pilot-reliability-achievement-test.md) — related
+- Both computer-based and paper-based versions of the achievement test show high split-half reliability coefficients — related
+- The 60-item achievement test showed very good pilot reliability (r = .90) before mode administration — related
 - [Theoretically defined test reliability computable from a single administration via parallel-half vector lengths and angle exceeds split-half reliability but falls below Cronbach alpha](single-administration-theoretical-reliability-vectors.md) — related
 - [A pilot study (N = 10) established timed-administration parameters, showing high internal consistency and minimal speededness for the SCS1 12-item subset](pilot-timed-scs1-subset-reliability-speededness.md) — related
 - [Split-half analysis supports the internal consistency of the Turkish-adapted tool (Spearman–Brown = 0.800, Guttman = 0.796)](turkish-clt-tool-split-half-spearman-brown-0800.md) — related

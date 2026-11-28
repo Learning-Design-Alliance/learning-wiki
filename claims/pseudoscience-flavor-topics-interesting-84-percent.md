@@ -48,5 +48,5 @@ Course-evaluation data collected via an in-class electronic personal response sy
 - [Students strongly approved of the Physics in Films course on in-class response-system questions in Summer and Fall 2002](physics-in-films-student-approval.md) — possibly the same claim (merge candidate)
 - [The Physics in Films approach, which uses popular movie scenes to illustrate physical principles, excited student interest and improved student performance in general education physical science.](physics-in-films-improved-interest-performance.md) — a broader claim this one bears on
 - [Students participated enthusiastically in physical science discussions when topics were familiar from TV shows or movies](familiar-media-topics-drive-enthusiastic-discussion.md) — related
-- [Written movie reflections become progressively more positive across successive movies](movie-reflections-increasingly-positive-across-movies.md) — related
+- Written movie reflections become progressively more positive across successive movies — related
 - [In the Pseudoscience-flavor class of 90 students, almost every student participated in heated discussions driven by movie scenes](pseudoscience-flavor-near-universal-discussion-participation.md) — related

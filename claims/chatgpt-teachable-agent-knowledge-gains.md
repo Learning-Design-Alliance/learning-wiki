@@ -62,9 +62,9 @@ ANCOVA with pre-test scores as covariate compared students who taught a gpt-4 te
 - [Flipped classroom teaching with structured interaction improves learning outcomes more than lecture-based teaching and a video-lecture control](structured-interaction-flipped-classroom-improves-learning.md) — related
 - [Young primary school students can act as successful tutors of a teachable agent](young-students-successful-agent-tutors.md) — related
 - [The video lectures were effective overall, producing significant knowledge gains](video-lecture-overall-effectiveness.md) — related
-- [Learning-by-teaching with robots and teachable agents is theoretically grounded in cooperative learning mechanisms, but direct experimental evaluations in elementary STEM classrooms remain limited](learning-by-teaching-robots-limited-direct-evidence.md) — related
-- [Adding web-assisted alternative assessment activities to a flipped classroom produces significantly higher unit achievement than video lessons alone in 7th-grade science](web-assisted-activities-flipped-classroom-achievement-gain.md) — related
-- [Students taught with ICT obtained higher mean Economics Achievement Test scores than control students](ict-higher-mean-scores-than-control-economics.md) — related
+- Learning-by-teaching with robots and teachable agents is theoretically grounded in cooperative learning mechanisms, but direct experimental evaluations in elementary STEM classrooms remain limited — related
+- Adding web-assisted alternative assessment activities to a flipped classroom produces significantly higher unit achievement than video lessons alone in 7th-grade science — related
+- Students taught with ICT obtained higher mean Economics Achievement Test scores than control students — related
 - [A chatbot-based self-directed learning program for mechanical ventilation nursing raises nursing students' clinical reasoning competency more than video lectures alone](chatbot-sdl-raises-clinical-reasoning-competency.md) — related
 - [ChatGPT-assisted learners report higher posttest learning motivation and self-efficacy than video-only learners](chatgpt-assisted-learning-raises-motivation-self-efficacy.md) — related
 - [ChatGPT-assisted and video-only groups show no significant difference in theoretical knowledge test scores before operational learning](no-group-difference-theoretical-knowledge-pretest.md) — related

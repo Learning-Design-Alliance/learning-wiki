@@ -13,7 +13,7 @@ generated:
 # De Bono's Six Thinking Hats
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (3 causal), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 A thinking and facilitation framework developed by Edward de Bono that organizes individual or group reasoning into six symbolic modes for parallel, structured consideration of an issue.
@@ -24,7 +24,6 @@ A thinking and facilitation framework developed by Edward de Bono that organizes
 - **Six Thinking Hats as a multi-perspective framework for structured diagnostic reasoning**: The Six Thinking Hats (STH) method, developed by Edward De Bono, is a problem-solving and decision-making tool in which six coloured hats each represent one perspective applied in turn to a case. The article describes it as encouraging "looking at a case from multiple perspectives", with white hat covering facts and information, red hat emotions and intuitions, black hat caution and critical thinking, yellow hat optimism and benefits, green hat creativity and innovation, and blue hat process and control. In this study it structures group discussion of a histopathology case within PBL. (Das Reena et al. (2025))
 
 ### Claims
-- [A six-hats-based training program produces larger achievement gains in Islamic concepts than usual teaching among university students](../claims/six-hats-program-improves-islamic-concepts-achievement.md) [+M]
 - [A Six Hats Model training program significantly improves creative thinking scores of gifted seventh-grade students](../claims/six-hats-training-improves-creative-thinking-gifted.md) [+M]
 - [A Six Hats Model training program significantly improves academic achievement in Arabic among gifted seventh-grade students](../claims/six-hats-training-improves-arabic-achievement-gifted.md) [+M]
 - [Among residents, critical evaluation of diagnostic pitfalls rose from 30% in traditional sessions to 93.3% during the STH 'Black Hat' phase, measured within the same group](../claims/pbl-sth-critical-thinking-black-hat.md) [+M]

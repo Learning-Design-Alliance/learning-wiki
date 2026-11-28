@@ -46,7 +46,7 @@ Independent groups t-test on immediate post-test scores of the 14-week quasi-exp
 
 ## Related Claims
 - [Students taught with a flipped classroom model in live online classes show significantly higher delayed post-test retention than traditionally taught peers](fcm-loc-higher-delayed-retention.md) — related
-- [The flipped classroom model did not significantly affect pre-service teachers' academic achievement compared with traditional blended learning over four weeks](fc-model-no-significant-achievement-effect.md) — related
+- The flipped classroom model did not significantly affect pre-service teachers' academic achievement compared with traditional blended learning over four weeks — related
 - [The flipped classroom model does not significantly enhance student course interaction in live online classes](fcm-loc-no-interaction-difference.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — reports the opposite
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — reports the opposite

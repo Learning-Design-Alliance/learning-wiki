@@ -47,4 +47,4 @@ Mann Whitney-U test on post-test SNP subscale scores in the 25-child pre-test/po
 ## Related Claims
 - [GEMS education produced higher post-test overall problem solving scores in science education than the control program (d = 1.41)](gems-improves-science-problem-solving-posttest.md) — related
 - [GEMS education produced a large post-test advantage on the Material Usage Problems subscale (d = 1.77)](gems-material-usage-problems-advantage.md) — related
-- [TPS students showed significantly larger pretest-to-posttest gains than Non-TPS students on all five CT subscales](tps-subscale-gains-significant.md) — related
+- TPS students showed significantly larger pretest-to-posttest gains than Non-TPS students on all five CT subscales — related

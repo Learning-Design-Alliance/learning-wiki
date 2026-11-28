@@ -8,13 +8,13 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-28
 evidence_strength: weak
-newest_evidence: 2012
-recheck_by: 2017
+newest_evidence: 2014
+recheck_by: 2019
 sources:
-  - id: what-is-working-memory-an-introduction-and-review-2012
-    resource: "https://en.wikipedia.org/wiki/Working_memory"
-    title: "What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory"
-    author: What is Working Memory? An Introduction and Review
+  - id: cowan-2014
+    resource: "https://doi.org/10.1007/s10648-013-9246-y"
+    title: "Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)"
+    author: Cowan, N.
     q: 2
     i: "?"
     kind: review
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: baselines and conditions change
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` When chunking or covert verbal rehearsal is not possible, adults typically can retain only 3 or 4 pre-existing chunks, rather than the seven chunks of Miller's classic estimate. [→ What is Working Memory? An Introduction and Review 2012](#what-is-working-memory-an-introduction-and-review-2012)
+`q2 i?` When chunking or covert verbal rehearsal is not possible, adults typically can retain only 3 or 4 pre-existing chunks, rather than the seven chunks of Miller's classic estimate. [→ Cowan 2014](#cowan-2014)
 
 ## Evidence
 
-### What is Working Memory? An Introduction and Review 2012
+### Cowan 2014
 
-What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory
+Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)
 
 `q2 · i?` · `review · r?`
 

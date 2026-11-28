@@ -17,7 +17,7 @@ sources:
 # Systematic drill in skimming for children who have mastered the mechanics of reading
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (2 for, 4 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that, in the absence of evidence to the contrary, systematic drill in skimming is desirable for children who have mastered the mechanics of reading and regularly use reading to acquire knowledge. They suggest practice in skimming might profitably be given in the public school, possibly in the upper grades after children have sufficiently mastered careful word-by-word reading.
@@ -41,12 +41,6 @@ The authors recommend that, in the absence of evidence to the contrary, systemat
 
 ## Claims
 
-- [Forcing readers to skim at unusually high prescribed rates makes reproduction very poor and the process disagreeable](../claims/forced-fast-skimming-degrades-reproduction.md) [~W]
-- [Individual differences in skimming speed are large even among college-trained readers, with one observer skimming nearly three times the pace of another](../claims/large-individual-differences-skimming-speed.md) [~W]
-- [Knowing that reproduction will be demanded slows reading rate across all readers and methods](../claims/reproduction-demand-slows-reading.md) [~W]
-- [Skimming is the fastest of five reading modes, roughly 0.13-0.14 seconds per word versus 0.22-0.35 for normal and maximal silent and aloud reading](../claims/skimming-fastest-reading-mode.md) [+W]
-- [Skimming rate correlates strongly with normal silent reading rate (r = +0.71)](../claims/skimming-rate-correlates-normal-silent-reading.md) [+W]
-- [Skimming speed increases across the later pages of multi-page texts](../claims/skimming-speed-increases-later-pages.md) [~W]
 
 ## Related Strategies
 

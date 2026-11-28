@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: galvao-tais-f-2014
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/"
-    title: "Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G. (2014). Problem-Based Learning in Pharmaceutical Education: A Systematic Review and Meta-Analysis. The Scientific World Journal. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/"
+    resource: "https://doi.org/10.1155/2014/578382"
+    title: "Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G. (2014). Problem-Based Learning in Pharmaceutical Education: A Systematic Review and Meta-Analysis. The Scientific World Journal. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/ [doi:10.1155/2014/578382](https://doi.org/10.1155/2014/578382)"
     author: Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G.
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Galvao Tais F. 2014
 
-Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G. (2014). Problem-Based Learning in Pharmaceutical Education: A Systematic Review and Meta-Analysis. The Scientific World Journal. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/
+Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G. (2014). Problem-Based Learning in Pharmaceutical Education: A Systematic Review and Meta-Analysis. The Scientific World Journal. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/ [doi:10.1155/2014/578382](https://doi.org/10.1155/2014/578382)
 
 `q3 · i?` · `quant-synthesis · r1`
 

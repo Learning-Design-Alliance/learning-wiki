@@ -13,7 +13,7 @@ generated:
 # J1.2 interactive blind map teaching-examining e-learning system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A University of Debrecen-developed web-based e-learning application that lets geography students practise and take blind-map examinations while allowing teachers to configure exams and manage results.
@@ -23,7 +23,6 @@ A University of Debrecen-developed web-based e-learning application that lets ge
 
 ### Claims
 
-- [The difference in mean topography test scores between the digital-map experimental group and the paper-map control group was not statistically significant](../claims/digital-blind-map-mean-difference-not-significant.md) [~W]
 
 ## Related Products and Programmes
 

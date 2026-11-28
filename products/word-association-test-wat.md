@@ -13,7 +13,7 @@ generated:
 # Word Association Test (WAT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (7 for) · 2 studies (2 associational), `q2` · 1 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A timed psycholinguistic assessment instrument that elicits and analyzes learners' spontaneous word associations to diagnose the organization and integration of concepts in a knowledge domain.
@@ -29,10 +29,6 @@ A timed psycholinguistic assessment instrument that elicits and analyzes learner
 - [Turkish undergraduates' AI associations are anchored by utilitarian concepts, with Convenience and Speed alone accounting for 18.5% of all responses](../claims/utilitarian-anchors-convenience-speed-ai-associations.md) [+M]
 - [AI governance vocabulary (bias, transparency, privacy, accountability, regulation, fairness) is a structural zero in students' AI associative networks](../claims/structural-zero-ai-governance-vocabulary.md) [+M]
 - [Positive and negative AI perceptions are strongly negatively co-related within individuals (τ = −0.819), refuting an ambivalent-attitude reading of aggregate frequencies](../claims/perception-polarisation-tau-negative-0819.md) [+M]
-- [More-than-one-word association responses (Type IV) are more frequent among defectives than normals and persist to a later age](../claims/type-iv-multiword-responses-more-frequent-defectives.md) [+M]
-- [Repetition-of-stimulus responses (Type I) drop to zero by age 6 in normals but age 7 in defectives and recur sporadically in older defectives](../claims/type-i-repetition-drops-later-defectives.md) [+M]
-- [Non-logical responses (Type II) appear more frequently among normal children than among defectives, especially at age 5](../claims/type-ii-non-logical-more-frequent-normals.md) [+M]
-- [Sound reactions (Type III) occur sporadically at any age and indicate abnormality of mind rather than a developmental level](../claims/type-iii-sound-reactions-sporadic-abnormality.md) [+M]
 
 ## Related Products and Programmes
 -

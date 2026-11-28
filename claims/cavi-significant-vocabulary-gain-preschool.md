@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
 sources:
   - id: basoz-2016
-    resource: "http://sproc.org/ojs/index.php/cjes/"
-    title: "Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/"
+    resource: "https://doi.org/10.18844/cjes.v11i1.266"
+    title: "Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/ [doi:10.18844/cjes.v11i1.266](https://doi.org/10.18844/cjes.v11i1.266)"
     author: "Basoz, T. & Can, T., D."
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Preschool children taught 20 target vocabulary words through computer assisted vocabulary instruction improved significantly from pre-test to post-test, with a large eta squared effect. [→ Basoz 2016](#basoz-2016)
@@ -34,7 +33,7 @@ sources:
 
 ### Basoz 2016
 
-Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/
+Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/ [doi:10.18844/cjes.v11i1.266](https://doi.org/10.18844/cjes.v11i1.266)
 
 `q2 · i?` · `causal · r2`
 
@@ -50,14 +49,14 @@ Paired-samples t-test on the CAVI experimental group (n=16) in a quasi-experimen
 
 ## Related Claims
 - [Traditional vocabulary instruction also produces a statistically significant vocabulary gain in preschool EFL children](tvi-significant-vocabulary-gain-preschool.md) — related
-- [Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages](call-improves-reading-comprehension-iranian-efl.md) — related
+- Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [World of Words produced a statistically significant medium-to-large effect on a researcher-developed vocabulary inductive reasoning test (effect size 0.66)](world-of-words-inductive-reasoning-significant.md) — related
 - [World of Words produced a large, statistically significant effect on taught-word sorting performance (effect size 0.94) in a two-site Head Start study](world-of-words-sorting-task-large-effect.md) — related
 - [CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment](cavi-tvi-pretest-equivalence.md) — related
 - [No significant difference in preschool vocabulary gain between computer assisted and traditional vocabulary instruction](no-difference-cavi-tvi-preschool-vocabulary.md) — related
-- [CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for intermediate Iranian EFL learners](cavi-outperforms-teacher-led-intermediate-vocabulary.md) — related
-- [CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for pre-intermediate Iranian EFL learners](cavi-outperforms-teacher-led-pre-intermediate-vocabulary.md) — related
-- [The study's findings are limited to pre-intermediate and intermediate learners tested on paper, with abstract words, over eight sessions](cavi-study-scope-limitations.md) — related
+- CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for intermediate Iranian EFL learners — related
+- CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for pre-intermediate Iranian EFL learners — related
+- The study's findings are limited to pre-intermediate and intermediate learners tested on paper, with abstract words, over eight sessions — related
 - [The experimental group improved its vocabulary scores significantly from pre-test to post-test under CALL instruction](experimental-group-significant-pre-post-vocabulary-gain.md) — related
-- [The animation group showed a statistically significant gain from pre-test to post-test in vocabulary achievement](animation-group-significant-pretest-posttest-gain.md) — a narrower finding that bears on this claim
+- The animation group showed a statistically significant gain from pre-test to post-test in vocabulary achievement — a narrower finding that bears on this claim
 - [Direct vocabulary learning strategies (Structured Reviewing and Using Mechanical Techniques) significantly improve vocabulary acquisition of pre-intermediate EFL learners](direct-strategies-improve-vocabulary-acquisition-pre-intermediate.md) — related

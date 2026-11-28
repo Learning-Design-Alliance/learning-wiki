@@ -17,7 +17,7 @@ sources:
 # Four-stage CASP-based sequence: lecture with worked examples, individual RCT analysis, instructor feedback, then collaborative group evaluation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A lesson/unit-level instructional pattern for teaching critical appraisal of clinical trials. The article's abstract describes "four stages: 1) introducing principles and providing example RCT evaluations, 2) assigning individual students the RCT analysis tasks, 3) instructor feedback, and 4) collaborative group assignments for new drug evaluations using CASP." Performance was evaluated with a rubric across individual and group work, and the sequence culminates in teamwork mirroring real-world pharmacy evaluation scenarios.
@@ -42,8 +42,6 @@ A lesson/unit-level instructional pattern for teaching critical appraisal of cli
 - applying evidence in medication evaluation
 
 ### Claims
-- [Feedback Improves Pharmacy Rct Evaluation Scores](../claims/feedback-improves-pharmacy-rct-evaluation-scores.md) [+M]
-- [Group Casp Drug Evaluations Exceed 80](../claims/group-casp-drug-evaluations-exceed-80.md) [+M]
 
 ## Related Designs
 

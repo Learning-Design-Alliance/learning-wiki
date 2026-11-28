@@ -48,7 +48,7 @@ Randomized comparative study of 84 undergraduate medical students at Peking Unio
 
 ## Related Claims
 - [Previously NIHSS-trained health care professionals who followed an interactive e-learning module scored higher on a knowledge acquisition quiz than those who followed a didactic video](elearning-beats-video-nihss-acquisition.md) — related
-- [In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures](simulation-crossover-22-percent-increase-critically-unwell.md) — related
+- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — related
 - [The intervention group receiving lecture plus clinical simulation showed greater cognitive-performance improvement (67.8%) than the control group receiving lecture plus routine training (57.4%), a statistically significant intergroup difference](pph-simulation-outperforms-lecture-intergroup.md) — related
 - [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [Scenario-based simulation yields higher post-test knowledge scores than video-based training in anaesthesia undergraduates learning perioperative anaphylaxis management](sbs-higher-post-test-than-vbt-perioperative-anaphylaxis.md) — related

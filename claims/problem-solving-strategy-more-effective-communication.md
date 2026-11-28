@@ -51,4 +51,4 @@ Quasi-experiment with non-equivalent pretest-posttest control group design; expe
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical reasoning ability](problem-solving-strategy-more-effective-reasoning.md) — related
 - [Problem solving strategy is more effective than the scientific approach for students' ability to solve mathematical problems](problem-solving-strategy-more-effective-problem-solving.md) — related
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical creativity](problem-solving-strategy-more-effective-creativity.md) — related
-- [Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction](scientific-heuristic-outperforms-direct-instruction-posttest.md) — related
+- Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction — related

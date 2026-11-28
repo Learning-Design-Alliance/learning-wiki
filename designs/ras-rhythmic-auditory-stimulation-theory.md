@@ -16,7 +16,7 @@ sources:
 # Rhythmic Auditory Stimulation (RAS) as the theoretical basis for music and movement interventions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article defines RAS as "a neurological technique using the physiological effects of auditory rhythm on the motor system to improve the control of movement in rehabilitation and therapy". It grounds the intervention: rhythmic auditory cuing provides "a mechanism for planning movements", and the authors state auditory rhythm "increases the excitability of motor neurons in the spinal cord" and activates motor areas including the SMA, premotor cortex, basal ganglia and cerebellum. The 8-week program was designed on this theory.
@@ -37,9 +37,6 @@ The article defines RAS as "a neurological technique using the physiological eff
 - psychological well-being
 
 ### Claims
-- [Ras Music Movement Improves Gait Cp Athletes](../claims/ras-music-movement-improves-gait-cp-athletes.md) [+M]
-- [Ras Music Movement Improves Balance Cp](../claims/ras-music-movement-improves-balance-cp.md) [+M]
-- [Ras Music Movement Improves Self Esteem Mood Cp](../claims/ras-music-movement-improves-self-esteem-mood-cp.md) [+M]
 
 ## Related Designs
 - 

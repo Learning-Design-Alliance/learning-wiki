@@ -45,6 +45,6 @@ Paired samples T tests comparing pre and post achievement for each group: test g
 
 
 ## Related Claims
-- [Both groups improved significantly from pre test to post test, with a larger mean gain in the GeoGebra group](geogebra-circles-paired-gains.md) — possibly the same claim (merge candidate)
+- Both groups improved significantly from pre test to post test, with a larger mean gain in the GeoGebra group — possibly the same claim (merge candidate)
 - [Both groups improved significantly on the achievement test from pre-test to post-test, with the experimental group reaching a much higher post-test mean](jigsaw-iv-within-group-achievement-gains.md) — related
 - [Control-group students also improved significantly from pre-test to post-test under the 2018 Turkish Course Curriculum, gaining about 9 points](control-group-curriculum-gain.md) — related

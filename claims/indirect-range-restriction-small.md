@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2022
 sources:
   - id: sackett-2022
-    resource: "https://ink.library.smu.edu.sg/lkcsb_research/6894"
-    title: "Sackett, P. R.; Zhang, C.; Berry, C. M.; and Lievens, F. (2022). Revisiting Meta-Analytic Estimates of Validity in Personnel Selection: Addressing Systematic Overcorrection for Restriction of Range. Journal of Applied Psychology, 107(11), 2040-2068. https://ink.library.smu.edu.sg/lkcsb_research/6894"
+    resource: "https://doi.org/10.1037/apl0000994"
+    title: "Sackett, P. R.; Zhang, C.; Berry, C. M.; and Lievens, F. (2022). Revisiting Meta-Analytic Estimates of Validity in Personnel Selection: Addressing Systematic Overcorrection for Restriction of Range. Journal of Applied Psychology, 107(11), 2040-2068. https://ink.library.smu.edu.sg/lkcsb_research/6894 [doi:10.1037/apl0000994](https://doi.org/10.1037/apl0000994)"
     author: Sackett, P. R.; Zhang, C.; Berry, C. M.; and Lievens, F.
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Sackett 2022
 
-Sackett, P. R.; Zhang, C.; Berry, C. M.; and Lievens, F. (2022). Revisiting Meta-Analytic Estimates of Validity in Personnel Selection: Addressing Systematic Overcorrection for Restriction of Range. Journal of Applied Psychology, 107(11), 2040-2068. https://ink.library.smu.edu.sg/lkcsb_research/6894
+Sackett, P. R.; Zhang, C.; Berry, C. M.; and Lievens, F. (2022). Revisiting Meta-Analytic Estimates of Validity in Personnel Selection: Addressing Systematic Overcorrection for Restriction of Range. Journal of Applied Psychology, 107(11), 2040-2068. https://ink.library.smu.edu.sg/lkcsb_research/6894 [doi:10.1037/apl0000994](https://doi.org/10.1037/apl0000994)
 
 `q2 · i?` · `theoretical · r3`
 

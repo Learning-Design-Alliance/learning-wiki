@@ -49,5 +49,5 @@ Secondary gender analysis of EQ-40 scores within each teaching group, displayed 
 
 ## Related Claims
 - [Female medical students were reported to have higher empathy scores than male students in 18 of the included studies, with no gender differences found in seven cross-sectional studies](female-medical-students-higher-empathy-scores.md) — a broader claim this one bears on
-- [Male and female groups differed significantly on the pretest before the intervention, with females scoring higher](pretest-gender-difference-females-higher.md) — related
+- Male and female groups differed significantly on the pretest before the intervention, with females scoring higher — related
 - [PBL-FC teaching is associated with significantly higher post-class empathy (EQ-40) scores than traditional teaching](pbl-fc-higher-empathy-eq40.md) — related

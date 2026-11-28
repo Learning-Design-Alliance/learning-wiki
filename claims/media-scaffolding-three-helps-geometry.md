@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: sutiarso-2018
-    resource: "https://ejournal.unsri.ac.id/index.php/jme"
-    title: "Sutiarso, S., Coesamin, M., & Nurhanurawati. (2018). The effect of various media scaffolding on increasing understanding of students' geometry concepts. Journal on Mathematics Education, 9(1), 95-102. https://ejournal.unsri.ac.id/index.php/jme"
+    resource: "https://doi.org/10.22342/jme.9.1.4291.95-102"
+    title: "Sutiarso, S., Coesamin, M., & Nurhanurawati. (2018). The effect of various media scaffolding on increasing understanding of students' geometry concepts. Journal on Mathematics Education, 9(1), 95-102. https://ejournal.unsri.ac.id/index.php/jme [doi:10.22342/jme.9.1.4291.95-102](https://doi.org/10.22342/jme.9.1.4291.95-102)"
     author: "Sutiarso, S., Coesamin, M., & Nurhanurawati"
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Sutiarso 2018
 
-Sutiarso, S., Coesamin, M., & Nurhanurawati. (2018). The effect of various media scaffolding on increasing understanding of students' geometry concepts. Journal on Mathematics Education, 9(1), 95-102. https://ejournal.unsri.ac.id/index.php/jme
+Sutiarso, S., Coesamin, M., & Nurhanurawati. (2018). The effect of various media scaffolding on increasing understanding of students' geometry concepts. Journal on Mathematics Education, 9(1), 95-102. https://ejournal.unsri.ac.id/index.php/jme [doi:10.22342/jme.9.1.4291.95-102](https://doi.org/10.22342/jme.9.1.4291.95-102)
 
 `q2 · i?` · `causal · r1`
 
@@ -72,7 +72,7 @@ Authors' discussion of observed attitudes and practical benefits: charts present
 - [Embodied collaborative construction can build shared geometric reasoning](embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) — related
 - [Spatial Training Improves Math Performance](spatial-training-improves-math-performance.md) — a broader claim this one bears on
 - [Identical representational designs produced wide individual variation in what felt helpful versus overwhelming (representational fit)](representational-fit-individual-variation.md) — related
-- [The multimedia advantage was concentrated on tasks demanding visual and spatial comprehension, while scores on definitional tasks were similar between groups](multimedia-advantage-concentrated-visual-spatial-tasks.md) — related
+- The multimedia advantage was concentrated on tasks demanding visual and spatial comprehension, while scores on definitional tasks were similar between groups — related
 - [Post-learning media products spanned multiple mathematics topics: 42.8% geometry-related props, 28.57% arithmetic-related props, 51.43% could explain prop creation, and 60% could use shapes to run their code](post-learning-media-topic-distribution.md) — related
 - [Elementary students' internal thinking in geometry involves two types of abstraction: process and product](abstraction-process-product-types.md) — related
 - [Careless selection of astronomy images can promote undesirable alternative concepts, so image selection and detailed descriptions are crucial](image-selection-prevents-alternative-concepts-astronomy.md) — related

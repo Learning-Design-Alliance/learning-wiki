@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: gray-lobe-2021
-    resource: "http://www.nber.org/papers/w28756"
-    title: "Gray-Lobe, G., Pathak, P. A., & Walters, C. R. (2021). The Long-Term Effects of Universal Preschool in Boston. NBER Working Paper No. 28756. http://www.nber.org/papers/w28756"
+    resource: "https://doi.org/10.3386/w28756"
+    title: "Gray-Lobe, G., Pathak, P. A., & Walters, C. R. (2021). The Long-Term Effects of Universal Preschool in Boston. NBER Working Paper No. 28756. http://www.nber.org/papers/w28756 [doi:10.3386/w28756](https://doi.org/10.3386/w28756)"
     author: "Gray-Lobe, G., Pathak, P. A., & Walters, C. R."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Gray-Lobe 2021
 
-Gray-Lobe, G., Pathak, P. A., & Walters, C. R. (2021). The Long-Term Effects of Universal Preschool in Boston. NBER Working Paper No. 28756. http://www.nber.org/papers/w28756
+Gray-Lobe, G., Pathak, P. A., & Walters, C. R. (2021). The Long-Term Effects of Universal Preschool in Boston. NBER Working Paper No. 28756. http://www.nber.org/papers/w28756 [doi:10.3386/w28756](https://doi.org/10.3386/w28756)
 
 `q3 · i?` · `causal · r3`
 

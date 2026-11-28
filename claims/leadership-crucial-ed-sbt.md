@@ -47,7 +47,7 @@ Authors' interpretation in the discussion of the interview study; support and le
 ## Related Claims
 - [CV benefit is the most widely reported motivator for running ED simulation programmes, with exams and research also cited](cv-benefit-motivator-ed-sbt.md) — related
 - [Barriers arising during interprofessional simulation sessions include unclear team leadership, unequal profession numbers, unfamiliar teammates, perceived hierarchies, and information-sharing gaps](sim-ipe-session-level-barriers.md) — related
-- [Staff and parent support, recognition by the school, confidence, cohesive leader teams and time together enabled cyber leadership, while lack of staff support inhibited it](cyber-leadership-enablers-and-barriers.md) — related
+- Staff and parent support, recognition by the school, confidence, cohesive leader teams and time together enabled cyber leadership, while lack of staff support inhibited it — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
 - [Core Teams identified communication challenges, school and district leadership turnover, and teacher burnout as barriers that influenced solution success](inclusive-innovation-implementation-barriers.md) — related
 - [Local departmental culture is a leading barrier to establishing simulation-based training in emergency departments](local-culture-barrier-ed-sbt.md) — related

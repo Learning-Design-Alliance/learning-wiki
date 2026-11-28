@@ -46,6 +46,6 @@ Preliminary field study at the two target schools: observation and interviews fo
 
 
 ## Related Claims
-- [Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions](learning-stories-meaningful-learning-dimensions.md) — related
+- Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions — related
 - [Multimedia motivational introductory messages produce better immediate knowledge-test outcomes than traditional teaching aids in elementary Nature and Society lessons](multimedia-introductory-message-better-immediate-tests.md) — related
 - [Observed classes in high-performing CHSRI schools showed high or medium student engagement and calm, well-behaved classrooms, with only one low-engagement class](chsri-classes-engagement-calm.md) — related

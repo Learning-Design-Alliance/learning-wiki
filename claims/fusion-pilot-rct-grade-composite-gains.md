@@ -46,4 +46,4 @@ Underpowered random assignment study in which 34 students received Fusion Readin
 
 ## Related Claims
 - [Middle school students with reading disabilities taught Fusion Reading significantly outperformed matched comparison students on the overall GRADE reading measure after Year 1 (Hedges's g = 1.66)](fusion-reading-grade-overall-gain-1-66.md) — related
-- [The Year 3 pilot is a randomized control trial assigning at-risk first graders within schools to FUSION or at-risk control, with an additional average control condition](fusion-pilot-rct-design.md) — related
+- The Year 3 pilot is a randomized control trial assigning at-risk first graders within schools to FUSION or at-risk control, with an additional average control condition — related

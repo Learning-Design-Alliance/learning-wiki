@@ -17,7 +17,7 @@ sources:
 # Lloyd and Gray bulletin Reading in a Texas City: Diagnosis and Remedy
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A University of Texas Bulletin (No. 1853) prepared especially for elementary teachers of Texas, reporting a city school system's program for diagnosing and remediating pupils' reading ability. From available reading tests described in its first chapter, two were chosen and used as described in chapter two; chapters four and five describe the diagnosis and remedial program in detail. The reviewer judges that its "numerous charts and diagrams should make it quite possible for any teacher to make regular use of the procedures devised," and that its literature listing supplements the meagre diagnosis-and-remedy literature.
@@ -39,7 +39,6 @@ A University of Texas Bulletin (No. 1853) prepared especially for elementary tea
 - reading remediation
 
 ### Claims
-- [Texas Reading Remediation Remeasurement Profitable](../claims/texas-reading-remediation-remeasurement-profitable.md) [+M]
 
 ## Related Designs
 - 

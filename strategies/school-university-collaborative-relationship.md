@@ -17,7 +17,7 @@ sources:
 # Foster a school-university collaborative relationship to support identification, assessment access, and communication
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors attribute the impact of the pilot reading intervention to their "school-university collaborative relationship, which proved essential in terms of identifying students in need of reading assistance, access to pertinent assessment data, providing an environment conducive to tutoring sessions, and enabling excellent communication among tutors, parents, and the first grade teachers". This collaboration was central to building the school's capacity to support the literacy development of at-risk readers.
@@ -38,9 +38,6 @@ The authors attribute the impact of the pilot reading intervention to their "sch
 
 ## Claims
 
-- [An achievement gap remained between tutored at-risk students and typically developing peers despite significant tutoring gains](../claims/achievement-gap-remains-despite-tutoring-gains.md) [+W]
-- [At-risk tutored students gained nearly 20 NCE points while non-tutored at-risk peers declined from fall to spring](../claims/nce-growth-tutored-versus-non-tutored-decline.md) [+W]
-- [At-risk first graders who received 47 hours of one-on-one tutoring read significantly more proficiently than matched at-risk non-tutored peers](../claims/one-on-one-tutoring-improves-at-risk-first-grade-reading.md) [+W]
 
 ## Related Strategies
 

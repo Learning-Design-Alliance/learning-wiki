@@ -52,7 +52,7 @@ Interview finding on mentorship: mentors offered real-world examples, consistent
 - [Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity](principal-internships-expert-coaching-value.md) — a broader claim this one bears on
 - [Only 46% of principals reported a preparation internship involving real leadership responsibilities, and few in-service principals had coaching or mentoring](limited-access-job-based-principal-learning.md) — related
 - [Time spent on specific mentoring activities varied widely, with some teachers never observed by mentors and others observed an hour or more a month](mentoring-activity-time-varied-widely.md) — related
-- [Learning was observed even when teachers engaged in the training alone without mentoring or feedback](antecedent-only-training-produces-learning.md) — related
+- Learning was observed even when teachers engaged in the training alone without mentoring or feedback — related
 - [SL placement duration and mentor preparation moderate the effectiveness of SL experiences](sl-duration-and-mentor-moderators.md) — related
 - [Effective telementored psychomotor feedback requires a shared psychomotor vocabulary and a dual feedback role combining real-time instruction with supportive mentorship](telementoring-dual-feedback-mentorship.md) — related
 - [Healthcare leaders in the Balkans acquire leadership skills through experiential learning and mentorship rather than formal training programs](leadership-skills-experiential-mentorship.md) — related

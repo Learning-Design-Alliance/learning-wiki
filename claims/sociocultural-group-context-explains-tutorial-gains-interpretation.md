@@ -45,7 +45,7 @@ Authors' interpretation (type e) from Results and discussion, not a tested resul
 
 
 ## Related Claims
-- [The yellow behavioral cluster corresponds to a joking frame in which ambiguous tone protects students who venture risky ideas](yellow-cluster-joking-frame-protects-ideas.md) — related
+- The yellow behavioral cluster corresponds to a joking frame in which ambiguous tone protects students who venture risky ideas — related
 - [The yellow joking frame appears less stable than the other clusters and lets students venture ideas with reduced risk](joking-frame-protective-idea-venturing.md) — related
 - [Solo AcePhysics tutorial users tend toward self-critical negative self-talk after mistakes, a newly proposed Purple frustration frame not observed in group work](purple-frustration-frame-solo-tutorials-negative-self-talk.md) — related
 - [In the group pencil-and-paper tutorial, students shift into Green or Yellow frames after mistakes, with humor restoring an atmosphere of collegial equality](group-tutorial-yellow-frame-defuses-tension-after-mistakes.md) — related

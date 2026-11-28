@@ -49,7 +49,7 @@ Unconditional multilevel latent change models on 1000 students in 47 classrooms 
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Interest and self-concept measures decrease between pre- and post-tests regardless of intervention, making a control group essential for interpretation](questionnaire-effect-decreases-require-control-group.md) — related
+- Interest and self-concept measures decrease between pre- and post-tests regardless of intervention, making a control group essential for interpretation — related
 - [Grade 5 class-level perceived teacher support buffers the decline in class-level mathematics interest, unidirectionally](class-teacher-support-predicts-interest-change.md) — related
 - [Declines in class-level mathematics interest and perceived teacher support occur independently of each other](independent-declines-interest-support.md) — related
 - [Teacher-reported enthusiasm in Grade 5 buffers the decline in class-level mathematics interest but is unrelated to change in perceived teacher support](teacher-enthusiasm-buffers-interest-decline.md) — related

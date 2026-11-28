@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: žáčok-2010
-    resource: "https://eric.ed.gov/?id=EJ1064256"
-    title: "Žáčok, L'. (2010). Research Examination of the Options to Increase the Education Effectiveness in the Technical Subjects at the 7th Grade of Elementary School Using Hypertext Educational Material. Informatics in Education, 9(2), 283–299. https://eric.ed.gov/?id=EJ1064256"
+    resource: "https://doi.org/10.15388/infedu.2010.20"
+    title: "Žáčok, L'. (2010). Research Examination of the Options to Increase the Education Effectiveness in the Technical Subjects at the 7th Grade of Elementary School Using Hypertext Educational Material. Informatics in Education, 9(2), 283–299. https://eric.ed.gov/?id=EJ1064256 [doi:10.15388/infedu.2010.20](https://doi.org/10.15388/infedu.2010.20)"
     author: "Žáčok, L'"
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Žáčok 2010
 
-Žáčok, L'. (2010). Research Examination of the Options to Increase the Education Effectiveness in the Technical Subjects at the 7th Grade of Elementary School Using Hypertext Educational Material. Informatics in Education, 9(2), 283–299. https://eric.ed.gov/?id=EJ1064256
+Žáčok, L'. (2010). Research Examination of the Options to Increase the Education Effectiveness in the Technical Subjects at the 7th Grade of Elementary School Using Hypertext Educational Material. Informatics in Education, 9(2), 283–299. https://eric.ed.gov/?id=EJ1064256 [doi:10.15388/infedu.2010.20](https://doi.org/10.15388/infedu.2010.20)
 
 `q3 · i?` · `causal · r2`
 

@@ -51,8 +51,8 @@ Chi-Square comparison of confidence, skills, and behavioral awareness items afte
 - [Simulation-based breast health education significantly increased awareness of breast cancer risk factors among Afghan refugee women compared to the control group](simulation-education-risk-factor-awareness-increase.md) — a narrower finding that bears on this claim
 - [Simulation-based breast health education significantly increased awareness of the 11 warning signs of breast cancer among Afghan refugee women compared to the control group](simulation-education-warning-sign-awareness-increase.md) — a narrower finding that bears on this claim
 - [A student-led breast cancer awareness workshop significantly improved total breast cancer knowledge scores among female secondary school students.](student-led-bc-campaign-significant-knowledge-gains-adolescents.md) — related
-- [All Health Belief Model subscale scores increased significantly after the educational intervention (p=0.000)](bse-education-improved-health-belief-subscales.md) — related
+- All Health Belief Model subscale scores increased significantly after the educational intervention (p=0.000) — related
 - [The PBL-KAP-AI spiral health education model improves quality of life in breast cancer patients more than conventional health education](pbl-kap-ai-improves-quality-of-life-breast-cancer.md) — related
-- [Perceived susceptibility and seriousness of breast cancer did not differ by teaching method, remaining parallel across groups after the intervention and at follow-up](susceptibility-seriousness-parallel-across-teaching-methods.md) — related
-- [Knowledge and belief gains decayed from immediate post-test to 4-week follow-up regardless of teaching condition](post-test-to-follow-up-decay-regardless-of-condition.md) — related
+- Perceived susceptibility and seriousness of breast cancer did not differ by teaching method, remaining parallel across groups after the intervention and at follow-up — related
+- Knowledge and belief gains decayed from immediate post-test to 4-week follow-up regardless of teaching condition — related
 - [Simulation-based training combined with education supported self-monitoring of continuous drainage, with most mastectomy patients keeping the system patent (study A6)](drainage-self-monitoring-patency-a6.md) — related

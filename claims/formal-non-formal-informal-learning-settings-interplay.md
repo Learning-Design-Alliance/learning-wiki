@@ -46,7 +46,7 @@ A descriptive statement of the ISEE Assessment's third key question (where we le
 
 
 ## Related Claims
-- [Unintentional learning of word associations occurs when items co-occur in the focus of attention](focus-of-attention-incidental-binding.md) — a narrower finding that bears on this claim
+- Unintentional learning of word associations occurs when items co-occur in the focus of attention — a narrower finding that bears on this claim
 - [Emergent group understanding is an empirical phenomenon arising from the interplay of a social object and a technology object, revealed by two subprocesses: spontaneous information provision and setting localized goals](emergent-group-understanding-phenomenon.md) — a narrower finding that bears on this claim
 - [Moderation of synchronous computer-mediated interaction differs from face-to-face or asynchronous moderation](moderation-synchronous-cmc-differs-from-other-modes.md) — related
 - [Creating community and interacting with students online required deliberate, planned effort unlike spontaneous face-to-face co-presence](online-community-requires-conscious-effort.md) — a narrower finding that bears on this claim
@@ -56,5 +56,5 @@ A descriptive statement of the ISEE Assessment's third key question (where we le
 - [Schools and teachers unintentionally communicate identity messages to adolescents through the hidden curriculum](hidden-curriculum-unintentional-identity-messages.md) — related
 - [A majority of CMC studies (79%) produced effect sizes favoring CMC, while 21% favored face-to-face or non-computer-mediated communication](cmc-79-percent-positive-21-negative.md) — a narrower finding that bears on this claim
 - [VP collection may convey a hidden curriculum through unrepresentative demographics](vp-collection-hidden-curriculum.md) — a narrower finding that bears on this claim
-- [Prior studies of music technology in face-to-face settings and one e-learning composition study inform but do not settle the effectiveness of blended music instruction](music-technology-literature-gap-blended-effectiveness.md) — related
+- Prior studies of music technology in face-to-face settings and one e-learning composition study inform but do not settle the effectiveness of blended music instruction — related
 - [Synchronous online discussions led by Makerere University were the central learning technique and enabled peer-to-peer learning across three countries](synchronous-online-discussions-central-peer-learning.md) — related

@@ -17,7 +17,7 @@ sources:
 # Spread a collaborative group project across the semester with clearly delineated session tasks rather than a final-weeks report
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that "a collaborative comprehensive group project consist of many interrelated components and be spread across the semester, as opposed to requiring students to prepare the final report, in its entirety, during the last few weeks of the semester". In the study, students completed seven collaborative sessions with predetermined objectives, performing 19 detailed tasks guided by a seven-page blueprint integrated with the textbook. Project information, reading assignments and tutorials should be carefully prepared and communicated in advance.
@@ -40,7 +40,6 @@ The article recommends that "a collaborative comprehensive group project consist
 - critical thinking through considering others' ideas
 
 ### Claims
-- [Marketing Plan Project Grade Correlation](../claims/marketing-plan-project-grade-correlation.md) [+M]
 
 ## Related Designs
 - 

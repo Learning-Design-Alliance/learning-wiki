@@ -45,7 +45,7 @@ Pretest–posttest control group quasi-experiment with 30 experimental and 30 co
 
 
 ## Related Claims
-- [Case-study instruction affected male and female students' environmental attitudes at the same level](case-study-attitudes-no-gender-difference.md) — related
-- [Teaching based on the existing curriculum produced no statistically significant change in students' environmental attitudes](existing-curriculum-no-attitude-change.md) — related
+- Case-study instruction affected male and female students' environmental attitudes at the same level — related
+- Teaching based on the existing curriculum produced no statistically significant change in students' environmental attitudes — related
 - [An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related
 - [Within the experimental group, environmental attitudes improved significantly from pre-test to post-test after case-study instruction](experimental-group-pre-post-attitude-gain.md) — related

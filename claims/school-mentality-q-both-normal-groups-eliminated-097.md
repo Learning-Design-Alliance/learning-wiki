@@ -45,7 +45,7 @@ Numerical reanalysis of the same three-school mental-survey data, with middle I.
 
 
 ## Related Claims
-- [Four or more grades of school retardation perfectly indicates a mentality not above normal, and more than one grade of advancement perfectly indicates a mentality not below normal (Q = +1.00)](grade-limits-perfect-mentality-indication-q100.md) — related
+- Four or more grades of school retardation perfectly indicates a mentality not above normal, and more than one grade of advancement perfectly indicates a mentality not below normal (Q = +1.00) — related
 - [Excluding a middle 'normal' school group raises the association between school retardation/advancement and median-mentality to Q = +.85](school-mentality-q-eliminating-normal-school-group-085.md) — related
 - [Schools retard more children than mentality levels would predict: 36.8% are below normal in school versus 20.1% below normal in mentality](schools-retard-mentally-normal-children.md) — related
 - [In Goddard's Vineland examination of 1547 pupils, only about half of mentally over-age and under-age pupils show corresponding advancement or retardation in school grading](goddard-binet-mental-age-vs-pedagogical-age.md) — related

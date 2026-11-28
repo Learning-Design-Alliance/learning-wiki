@@ -17,7 +17,7 @@ sources:
 # Intensive theoretical and practical BSE training sessions using lectures, demonstration and redemonstration on breast modules
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a multi-component educational program: "each group of participant we re given intensive theoretical and practical sessio ns in breast cancer and breast self exam." The theoretical part consisted of two lecture/discussion sessions on epidemiology, risk factors, presentation, screening programs, and BSE steps, delivered via PowerPoint. The practical part involved "two subsequent r einforcement sessions for practice (demonstration a nd redemonstration) using breast modules" with students practicing on modules and themselves under researcher supervision, plus self-explanatory pictures illustrating BSE positions and procedures.
@@ -40,12 +40,6 @@ The article describes a multi-component educational program: "each group of part
 
 ## Claims
 
-- [All Health Belief Model subscale scores increased significantly after the educational intervention (p=0.000)](../claims/bse-education-improved-health-belief-subscales.md) [+W]
-- [An educational training program significantly improved nursing students' satisfactory knowledge of BSE from 10.6% pre-program to 78.8% post-program](../claims/bse-education-improved-nursing-student-knowledge.md) [+W]
-- [Adequate BSE performance increased from 5.3% pre-program to 67.3% post-program (p=0.001)](../claims/bse-education-improved-nursing-student-performance.md) [+W]
-- [After the program, 88.5% of students stated they would go to a doctor upon discovering a breast problem, a highly statistically significant change](../claims/bse-education-improved-referral-intention.md) [+W]
-- [Interactive learning lowered adolescent females' perceived barriers to breast self-examination immediately after the program](../claims/interactive-learning-lower-perceived-barriers-bse.md) [+W]
-- [Knowledge and belief gains decayed from immediate post-test to 4-week follow-up regardless of teaching condition](../claims/post-test-to-follow-up-decay-regardless-of-condition.md) [-W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Provide teacher scaffolding throughout all stages of the writing process, giving feedback on drafts and gradually transferring responsibility to learners.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The teacher provides step-by-step guidance from the beginning until the end of the writing process, giving feedback on students' drafts regarding "improper use of articles, pluralization, and syntactic forms" as well as on drafts of less good quality such as lack of paragraph unity. Students use the feedback to revise and rewrite before editing and submitting final writings. The teacher gradually gives up support in order to transfer responsibility to learners for completing the task.
@@ -40,9 +40,6 @@ The teacher provides step-by-step guidance from the beginning until the end of t
 
 ## Claims
 
-- [After the scaffolding intervention, learners could more confidently express their ideas in their writings.](../claims/scaffolding-increased-writing-confidence.md) [+W]
-- [EFL students' writing skill rose from pre-test to post-test after scaffolding through the writing process approach in one uncontrolled pre-post study, while most students still had difficulty with basic elements such as grammar.](../claims/scaffolding-met-needs-despite-grammar-difficulty.md) [+W]
-- [EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach.](../claims/scaffolding-writing-process-improves-efl-writing.md) [+W]
 
 ## Related Strategies
 

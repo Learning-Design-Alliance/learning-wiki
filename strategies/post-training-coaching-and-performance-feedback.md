@@ -17,7 +17,7 @@ sources:
 # Provide coaching and performance feedback to teachers after initial training to sustain knowledge and skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because follow-up knowledge showed a small decrease that the authors attributed to not guiding teachers or giving feedback on their instruction, they recommend that future research examine whether providing performance feedback while teachers teach increases their knowledge and skills. They note literature stating that "coaching and providing feedback to the teachers improves their teaching skills and instructional practices as well as implementation integrity of their treatment".
@@ -38,7 +38,6 @@ Because follow-up knowledge showed a small decrease that the authors attributed 
 
 ## Claims
 
-- [Knowledge gains from the SSTP were maintained at follow-up, with a small decrease attributed to absence of coaching and feedback](../claims/sstp-knowledge-gains-maintained-follow-up.md) [+W]
 
 ## Related Strategies
 

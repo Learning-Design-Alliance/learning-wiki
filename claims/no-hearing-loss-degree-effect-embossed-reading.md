@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2010
 sources:
   - id: sella-munyendo-franciscah-irangi-wamocho-2010
-    resource: "https://eric.ed.gov/?id=EJ1137051"
-    title: "Sella Munyendo & Franciscah Irangi Wamocho. (2010). The Effect of Embossed Picture Technique on Reading Performance of Learners with Hearing Impairments: A Case of Kambui School for the Deaf. Journal of the American Academy of Special Education Professionals, Spring/Summer 2010. https://eric.ed.gov/?id=EJ1137051"
+    resource: "https://doi.org/10.64546/jaasep.112"
+    title: "Sella Munyendo & Franciscah Irangi Wamocho. (2010). The Effect of Embossed Picture Technique on Reading Performance of Learners with Hearing Impairments: A Case of Kambui School for the Deaf. Journal of the American Academy of Special Education Professionals, Spring/Summer 2010. https://eric.ed.gov/?id=EJ1137051 [doi:10.64546/jaasep.112](https://doi.org/10.64546/jaasep.112)"
     author: "Sella Munyendo & Franciscah Irangi Wamocho"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Sella Munyendo & Franciscah Irangi Wamocho 2010
 
-Sella Munyendo & Franciscah Irangi Wamocho. (2010). The Effect of Embossed Picture Technique on Reading Performance of Learners with Hearing Impairments: A Case of Kambui School for the Deaf. Journal of the American Academy of Special Education Professionals, Spring/Summer 2010. https://eric.ed.gov/?id=EJ1137051
+Sella Munyendo & Franciscah Irangi Wamocho. (2010). The Effect of Embossed Picture Technique on Reading Performance of Learners with Hearing Impairments: A Case of Kambui School for the Deaf. Journal of the American Academy of Special Education Professionals, Spring/Summer 2010. https://eric.ed.gov/?id=EJ1137051 [doi:10.64546/jaasep.112](https://doi.org/10.64546/jaasep.112)
 
 `q2 · i?` · `causal · r1`
 

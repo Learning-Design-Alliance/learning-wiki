@@ -46,7 +46,7 @@ In the think-aloud cognitive interviews, students expressed uncertainty about te
 
 ## Related Claims
 - [Recurring comprehension difficulties with ITEM involved nonspecific referents such as \"activity\" and \"technology\", unfamiliar or abstract terminology, negative wording, temporal ambiguity, and contextual relevance](item-comprehension-difficulty-categories.md) — related
-- [Abbreviation analysis yielded no meaningful findings despite extensive abbreviation use](edgc-abbreviation-analysis-null.md) — related
+- Abbreviation analysis yielded no meaningful findings despite extensive abbreviation use — related
 - [Cognitive interviewing informed differentiated item-level decisions for ITEM: 11 questions received proposed wording or contextual revisions, 2 presentation-only modifications, and 6 were retained unchanged, with no items removed](item-item-level-decision-distribution.md) — related
 - [Instruments show conceptual inconsistency: the same terms label different competence aspects, and disciplinary origin does not significantly correlate with definition or terminology choice](inconsistent-terminology-competence-aspects-autism-instruments.md) — related
 - [Open-ended QVP questions enabled nuanced reflection but introduced risk of socially desirable responses](open-ended-questions-reflection-and-bias-qvp.md) — related

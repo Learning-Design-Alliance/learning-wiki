@@ -47,5 +47,5 @@ Item-level discussion of the posttest: the authors report "a relatively low perc
 
 ## Related Claims
 - [Students who used the VCell meiosis online-learning module as their only instruction scored significantly higher on a meiosis assessment than students who received traditional lecture alone (d = 0.40)](vcell-meiosis-module-outperforms-lecture.md) — related
-- [Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely](analogical-instruction-reduces-misconceptions-more.md) — related
+- Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely — related
 - [Some achievement-test items on ecosystem elements, biodiversity, and pollution causes were answered correctly by low percentages of experimental students](low-percentage-at-items-remaining-gaps.md) — related

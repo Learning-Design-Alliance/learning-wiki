@@ -50,7 +50,7 @@ Mann-Whitney U comparison of both groups (N = 25 each) on post-training reading 
 ## Related Claims
 - [Control-group students who received no vision-span training show no significant change in reading speed](control-group-no-speed-change.md) — related
 - [At the end of the programme, the trained experimental group differed significantly from the control group in argumentation competence](posttest-experimental-beats-control-argumentation.md) — related
-- [The control and experimental groups were statistically equivalent on the ESP pre-test before the clicker implementation](esp-pretest-group-equivalence.md) — related
+- The control and experimental groups were statistically equivalent on the ESP pre-test before the clicker implementation — related
 - [Teaching the strategy of organizing rhythmic structures through synthesis produces significantly higher polyrhythmic tapping post-test scores than traditional training](synthesis-strategy-improves-polyrhythmic-tapping.md) — related
 - [A metacognition-based instructional practice produced higher post-test metacognitive awareness than current training in planning, awareness, regulation and questioning sub-dimensions and scale-wide among prospective teachers](metacognition-practice-posttest-group-differences.md) — related
 - [Training in expansion of vision span significantly increases the reading speed of EFL undergraduates from pre-test to post-test](vision-span-training-increases-efl-reading-speed.md) — related

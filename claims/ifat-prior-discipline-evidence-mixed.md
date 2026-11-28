@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 2015
 sources:
   - id: lawrence-c-mohrweis-kathe-m-shinham-2015
-    resource: "https://eric.ed.gov/?id=EJ1053380"
-    title: "Lawrence C. Mohrweis & Kathe M. Shinham. (2015). Enhancing Students' Learning: Instant Feedback Cards. American Journal Of Business Education – First Quarter 2015 Volume 8, Number 1. https://eric.ed.gov/?id=EJ1053380"
+    resource: "https://doi.org/10.19030/ajbe.v8i1.9017"
+    title: "Lawrence C. Mohrweis & Kathe M. Shinham. (2015). Enhancing Students' Learning: Instant Feedback Cards. American Journal Of Business Education – First Quarter 2015 Volume 8, Number 1. https://eric.ed.gov/?id=EJ1053380 [doi:10.19030/ajbe.v8i1.9017](https://doi.org/10.19030/ajbe.v8i1.9017)"
     author: "Lawrence C. Mohrweis & Kathe M. Shinham"
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Lawrence C. Mohrweis & Kathe M. Shinham 2015
 
-Lawrence C. Mohrweis & Kathe M. Shinham. (2015). Enhancing Students' Learning: Instant Feedback Cards. American Journal Of Business Education – First Quarter 2015 Volume 8, Number 1. https://eric.ed.gov/?id=EJ1053380
+Lawrence C. Mohrweis & Kathe M. Shinham. (2015). Enhancing Students' Learning: Instant Feedback Cards. American Journal Of Business Education – First Quarter 2015 Volume 8, Number 1. https://eric.ed.gov/?id=EJ1053380 [doi:10.19030/ajbe.v8i1.9017](https://doi.org/10.19030/ajbe.v8i1.9017)
 
 `q1 · i?` · `causal · r2`
 

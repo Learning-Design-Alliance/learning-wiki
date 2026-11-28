@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2021
 sources:
   - id: christa-cody-2021
-    resource: "https://arxiv.org/abs/2102.05741"
-    title: "Christa Cody, Mehak Maniktala, Nicholas Lytle, Min Chi, Tiffany Barnes. (2021). The Impact of Looking Further Ahead: A Comparison of Two Data-driven Unsolicited Hint Types on Performance in an Intelligent Data-driven Logic Tutor. https://arxiv.org/abs/2102.05741"
+    resource: "https://doi.org/10.1007/s40593-021-00237-3"
+    title: "Christa Cody, Mehak Maniktala, Nicholas Lytle, Min Chi, Tiffany Barnes. (2021). The Impact of Looking Further Ahead: A Comparison of Two Data-driven Unsolicited Hint Types on Performance in an Intelligent Data-driven Logic Tutor. https://arxiv.org/abs/2102.05741 [doi:10.1007/s40593-021-00237-3](https://doi.org/10.1007/s40593-021-00237-3)"
     author: Christa Cody, Mehak Maniktala, Nicholas Lytle, Min Chi, Tiffany Barnes
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Christa Cody 2021
 
-Christa Cody, Mehak Maniktala, Nicholas Lytle, Min Chi, Tiffany Barnes. (2021). The Impact of Looking Further Ahead: A Comparison of Two Data-driven Unsolicited Hint Types on Performance in an Intelligent Data-driven Logic Tutor. https://arxiv.org/abs/2102.05741
+Christa Cody, Mehak Maniktala, Nicholas Lytle, Min Chi, Tiffany Barnes. (2021). The Impact of Looking Further Ahead: A Comparison of Two Data-driven Unsolicited Hint Types on Performance in an Intelligent Data-driven Logic Tutor. https://arxiv.org/abs/2102.05741 [doi:10.1007/s40593-021-00237-3](https://doi.org/10.1007/s40593-021-00237-3)
 
 `q2 · i?` · `causal · r2`
 

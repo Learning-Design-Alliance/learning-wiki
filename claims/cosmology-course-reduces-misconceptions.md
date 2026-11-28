@@ -45,7 +45,7 @@ Item-level analysis of the 14-item conceptual pre/post test (N = 68) tracked per
 
 
 ## Related Claims
-- [Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely](analogical-instruction-reduces-misconceptions-more.md) — related
+- Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely — related
 - [On six FCI force-identification questions, student answers cluster on a pair of dominant answers containing the correct choice and a superset wrong choice](polarising-choices-force-identification.md) — related
 - [Physical Science students' pre-to-post FCI answer choices were more chaotic, while Engineering students converged on either the persistent misconception or the correct answer](bphys-chaotic-alluvial-choices.md) — related
 - [FCI questions 5, 11, 13, 18, 29 and 30 showed polarisation between the correct answer and one dominant incorrect answer at UJ, consistent with prior studies](fci-polarising-questions-dominant-incorrect-answers-uj.md) — related

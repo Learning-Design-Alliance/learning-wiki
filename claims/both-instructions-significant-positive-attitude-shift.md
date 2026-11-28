@@ -46,4 +46,4 @@ Study abstract-level statement of the overall quasi-experimental result; Results
 
 ## Related Claims
 - [PBL instruction produces a larger shift toward physics expert-like attitude than traditional instruction among secondary students](pbl-greater-expert-like-attitude-shift-than-traditional.md) — related
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related

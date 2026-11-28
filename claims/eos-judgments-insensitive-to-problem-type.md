@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2017
 sources:
   - id: marie-geurten-patrick-lemaire-2017
-    resource: "https://www.google.com/search?q=Metacognition+for+Strategy+Selection+during+Arithmetic+Problem+Solving+in+Young+and+Older+Adults"
-    title: "Marie Geurten & Patrick Lemaire. (2017). Metacognition for Strategy Selection during Arithmetic Problem Solving in Young and Older Adults. https://www.google.com/search?q=Metacognition+for+Strategy+Selection+during+Arithmetic+Problem+Solving+in+Young+and+Older+Adults"
+    resource: "https://doi.org/10.1080/13825585.2018.1464114"
+    title: "Marie Geurten & Patrick Lemaire. (2017). Metacognition for Strategy Selection during Arithmetic Problem Solving in Young and Older Adults. https://www.google.com/search?q=Metacognition+for+Strategy+Selection+during+Arithmetic+Problem+Solving+in+Young+and+Older+Adults [doi:10.1080/13825585.2018.1464114](https://doi.org/10.1080/13825585.2018.1464114)"
     author: "Marie Geurten & Patrick Lemaire"
     q: 2
     i: 0
@@ -33,7 +33,7 @@ sources:
 
 ### Marie Geurten & Patrick Lemaire 2017
 
-Marie Geurten & Patrick Lemaire. (2017). Metacognition for Strategy Selection during Arithmetic Problem Solving in Young and Older Adults. https://www.google.com/search?q=Metacognition+for+Strategy+Selection+during+Arithmetic+Problem+Solving+in+Young+and+Older+Adults
+Marie Geurten & Patrick Lemaire. (2017). Metacognition for Strategy Selection during Arithmetic Problem Solving in Young and Older Adults. https://www.google.com/search?q=Metacognition+for+Strategy+Selection+during+Arithmetic+Problem+Solving+in+Young+and+Older+Adults [doi:10.1080/13825585.2018.1464114](https://doi.org/10.1080/13825585.2018.1464114)
 
 `q2 · i0` · `causal · r2`
 

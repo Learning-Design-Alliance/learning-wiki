@@ -52,7 +52,7 @@ Quasi-experiment in Royersford, Pa. public schools, 1914-15: 207 pupils in grade
 - [Speed-drill gains in reading speed were concentrated in the early part of the training period](speed-drill-gains-concentrated-early.md) — related
 - [An anomalous third-test result was attributed to urging all pupils to read as rapidly as possible, which spurred the no-drill group more](test-exhortation-unbalanced-groups.md) — related
 - [The experiment did not confirm that speed increase carries increased reading effectiveness within the same individual](speed-gain-does-not-carry-effectiveness-gain.md) — related
-- [Instructed slow reading ran about 40% below normal rate and rapid reading about 16% below normal time, fairly uniformly across groups except seventh graders](rate-manipulation-magnitude-groups.md) — related
+- Instructed slow reading ran about 40% below normal rate and rapid reading about 16% below normal time, fairly uniformly across groups except seventh graders — related
 - [Rate of silent reading rises most rapidly in grades 2, 3 and 4, while quality of silent reading increases at about the same rate throughout the grades.](rate-versus-quality-progress-curves.md) — related
-- [Merely making pupils conscious of the need to change mental set improved silent reading rate while comprehension was checked](consciousness-of-set-change-raises-silent-reading-rate.md) — related
-- [More effective readers are those who vary their reading rate to suit the type of material](rate-flexibility-marks-effective-readers.md) — related
+- Merely making pupils conscious of the need to change mental set improved silent reading rate while comprehension was checked — related
+- More effective readers are those who vary their reading rate to suit the type of material — related

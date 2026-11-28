@@ -45,6 +45,6 @@ Repeated-measures weekly gain scores (posttest minus pretest on 10-question test
 
 
 ## Related Claims
-- [Students in the adaptive equity-oriented pedagogy section earned significantly higher final assessment scores than control students (p<.0001)](equity-pedagogy-higher-final-assessment-scores.md) — related
+- Students in the adaptive equity-oriented pedagogy section earned significantly higher final assessment scores than control students (p<.0001) — related
 - [Inquiry-based students' scores increased at a faster pace than subject matter students' scores over the twelve-week study](ibi-scores-increased-faster-pace-twelve-weeks.md) — related
 - [Struggling K–6 readers tutored twice weekly by minimally trained college students made significantly greater gains than controls in letter-word identification, word attack, and passage comprehension](structured-tutoring-gains-wlpb.md) — related

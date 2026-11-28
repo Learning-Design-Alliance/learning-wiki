@@ -64,7 +64,7 @@ Paired-samples t-test on Course 554 pre- and post-test marks of the 18-student c
 
 
 ## Related Claims
-- [The traditionally taught control group also improved significantly from pre-test to post-test](control-group-pre-post-gain.md) — related
+- The traditionally taught control group also improved significantly from pre-test to post-test — related
 - [Both the experimental and control classes improved significantly from pre-test to post-test in listening](otil-both-classes-significant-pre-post-gains.md) — related
 - [The control group taught by the traditional method showed no significant pre-test to post-test improvement](traditional-group-no-vocabulary-gain.md) — reports the opposite
 - [Experimental group outperformed control group on post-tests in both courses](experimental-group-outperformed-control-post-tests.md) — related

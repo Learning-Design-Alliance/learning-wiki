@@ -12,8 +12,8 @@ newest_evidence: 2022
 recheck_by: 2027
 sources:
   - id: sammy-f-ahmed-2022
-    resource: "https://orcid.org/0000-0003-3814-2955"
-    title: "Sammy F. Ahmed, Janelle J. Montroy, Lori E. Skibbe, Ryan P. Bowles, & Frederick J. Morrison. (2022). The Timing of Executive Function Development is Associated with Growth in Math Achievement from Preschool through Second Grade. Manuscript in-press at Learning and Instruction. https://orcid.org/0000-0003-3814-2955"
+    resource: "https://doi.org/10.1016/j.learninstruc.2022.101713"
+    title: "Sammy F. Ahmed, Janelle J. Montroy, Lori E. Skibbe, Ryan P. Bowles, & Frederick J. Morrison. (2022). The Timing of Executive Function Development is Associated with Growth in Math Achievement from Preschool through Second Grade. Manuscript in-press at Learning and Instruction. https://orcid.org/0000-0003-3814-2955 [doi:10.1016/j.learninstruc.2022.101713](https://doi.org/10.1016/j.learninstruc.2022.101713)"
     author: "Sammy F. Ahmed, Janelle J. Montroy, Lori E. Skibbe, Ryan P. Bowles, & Frederick J. Morrison"
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Sammy F. Ahmed 2022
 
-Sammy F. Ahmed, Janelle J. Montroy, Lori E. Skibbe, Ryan P. Bowles, & Frederick J. Morrison. (2022). The Timing of Executive Function Development is Associated with Growth in Math Achievement from Preschool through Second Grade. Manuscript in-press at Learning and Instruction. https://orcid.org/0000-0003-3814-2955
+Sammy F. Ahmed, Janelle J. Montroy, Lori E. Skibbe, Ryan P. Bowles, & Frederick J. Morrison. (2022). The Timing of Executive Function Development is Associated with Growth in Math Achievement from Preschool through Second Grade. Manuscript in-press at Learning and Instruction. https://orcid.org/0000-0003-3814-2955 [doi:10.1016/j.learninstruc.2022.101713](https://doi.org/10.1016/j.learninstruc.2022.101713)
 
 `q3 · i?` · `associational · r2`
 
@@ -51,7 +51,7 @@ Latent growth curve model comparison in Results for the 351-child sample, covary
 - [Verbal working memory shows non-linear growth from ages 3–19, with the most rapid growth during childhood and a brief accelerated period during early adolescence](wm-nonlinear-growth-childhood-acceleration-adolescence.md) — related
 - [Quadratic latent growth fits MAP longitudinal achievement data better than linear growth across ten states](quadratic-growth-fits-map-better-than-linear.md) — related
 - [In a prospective longitudinal sample (ECLS-K:2011), numbers reversed performance follows a logarithmic growth pattern, decelerating over ages 6–11](wm-logarithmic-growth-ecls.md) — related
-- [Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier](average-superior-mental-curves-diverge.md) — related
+- Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier — related
 - [The average child develops more drawing ability before entering school than during the entire eight years of elementary school](drawing-growth-before-school-exceeds-eight-school-years.md) — related
 - [Growth models show substantial variability in the shape and rate of learning, but no statistically significant EAPGS associations with that variation](growth-models-pgs-null-shape-rate.md) — related
 - [Math students bring reliable linear-function covariational resources, with emerging non-linear resources among calculus students](math-student-covariation-resources-linear-reliable.md) — related

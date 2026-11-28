@@ -45,5 +45,5 @@ Process evaluation findings from a web-based survey of all participating schools
 
 
 ## Related Claims
-- [Participating staff held positive perceptions of Switch-on, reporting increased pupil confidence, motivation and interest in reading](switch-on-staff-positive-perceptions.md) — related
-- [The LIT programme showed no statistically significant impact on reading ability at the Year 7 year-group level](lit-no-significant-year-group-impact.md) — related
+- Participating staff held positive perceptions of Switch-on, reporting increased pupil confidence, motivation and interest in reading — related
+- The LIT programme showed no statistically significant impact on reading ability at the Year 7 year-group level — related

@@ -45,6 +45,6 @@ Independent sample t-test analysis (Table 1) in respect of research question 1, 
 
 
 ## Related Claims
-- [Students taught chemical bonding with the demonstration method scored higher on the post-test than students taught by lecture method](demonstration-outperforms-lecture-chemistry-posttest.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- Students taught chemical bonding with the demonstration method scored higher on the post-test than students taught by lecture method — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](mastery-learning-gender-no-significant-effect-mole-concept.md) — related

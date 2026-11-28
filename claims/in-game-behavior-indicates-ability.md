@@ -47,8 +47,8 @@ The review's unobtrusive data collection synthesis (Table 6) identifies accuracy
 
 ## Related Claims
 - [Adaptivity is rarely implemented in serious games for professional competencies, no reviewed game adjusts difficulty down based on player actions, and none were found for cognitive skills](adaptivity-rare-in-serious-games.md) — related
-- [Relative-Hards Solved Complex, a log measure of using complex code on personally difficult levels, predicts time spent on an unsolvable challenge task](relative-hards-solved-complex-predicts-challenge-time.md) — a narrower finding that bears on this claim
-- [In-game willingness to solve hard levels with complex code is positively associated with posttest coding knowledge, controlling for pretest](hards-solved-complex-predicts-posttest.md) — a narrower finding that bears on this claim
+- Relative-Hards Solved Complex, a log measure of using complex code on personally difficult levels, predicts time spent on an unsolvable challenge task — a narrower finding that bears on this claim
+- In-game willingness to solve hard levels with complex code is positively associated with posttest coding knowledge, controlling for pretest — a narrower finding that bears on this claim
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](sensor-free-disengagement-detectors-accuracy.md) — related
 - [Serious games can provide an authentic physical context and task for professional competencies, though a few successful games lacked an authentic physical context or an authentic task](serious-games-authentic-context-task.md) — related
 - [Serious games are frequently successful in teaching, training, or assessing professional competencies, with reported success rates of 84% for cognitive skills, 83% for knowledge, and 100% for motor skills](serious-games-successful-professional-competencies.md) — related

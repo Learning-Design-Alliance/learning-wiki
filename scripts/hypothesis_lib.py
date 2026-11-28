@@ -21,7 +21,7 @@ Frontmatter (flat scalars, so every frontmatter writer keeps them):
 
     hypothesis: simulated
     hypothesis_status: open | under-test | supported | refuted
-    simulated_by: <simulator release>@<version>
+    simulated_by: <simulator repo>@<version>, the tag anyone can check out
     proposed_study: <URL of the simulator issue>, or `pending` until it is filed
 
 and a second banner line under the type banner:
@@ -88,7 +88,7 @@ def problems(text: str, folder: str) -> list[str]:
         out.append(f"hypothesis_status must be one of {', '.join(STATUSES)}")
     sim = field(fm, "simulated_by")
     if not sim or "@" not in sim:
-        out.append("simulated_by must name the simulator release and version, `<release>@<version>`")
+        out.append("simulated_by must name the simulator repository and tagged version, `<repo>@<version>`")
     study = field(fm, "proposed_study")
     if not study:
         out.append("proposed_study must be the simulator issue URL, or `pending` until it is filed")

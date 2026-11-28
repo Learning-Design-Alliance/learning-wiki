@@ -17,7 +17,7 @@ sources:
 # Eight-step digital storytelling production sequence embedded in a writing course
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article prescribes a reusable lesson/unit sequence for DS-integrated writing: writing and rewriting the narrative in three drafts, storyboarding, selecting suitable multimedia elements and accompanying them with scripts, recording the voice, using WeVideo to make digital stories, in-class presentations, sharing via Facebook, and getting feedback on the videos via Facebook. The sequence keeps the process-writing core while adding multimodal layers and authentic audience feedback.
@@ -38,7 +38,6 @@ The article prescribes a reusable lesson/unit sequence for DS-integrated writing
 - multimodal composition
 
 ### Claims
-- [Ds Integrated Writing Instruction Interaction Advantage](../claims/ds-integrated-writing-instruction-interaction-advantage.md) [+M]
 
 ## Related Designs
 

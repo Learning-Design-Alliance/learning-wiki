@@ -68,6 +68,6 @@ Mann-Whitney comparison of post-intervention division ACs between experimental a
 
 ## Related Claims
 - [Both an effective-instruction intervention and the same intervention plus alternative AC grouping produce significant pre-to-post gains in multiplication and division fact fluency for students with LD or MID](effective-instruction-improves-ac-fluency-ld-mid.md) — related
-- [Gain-score MANOVA shows a significant between-group difference in multiplication fact fluency favoring the control group on completion time, with a large multivariate effect size](mathletics-gain-manova-control-faster.md) — reports the opposite
-- [Posttest accuracy scores did not differ significantly between the treatment and control groups](posttest-accuracy-no-group-difference.md) — possibly the same claim (merge candidate)
+- Gain-score MANOVA shows a significant between-group difference in multiplication fact fluency favoring the control group on completion time, with a large multivariate effect size — reports the opposite
+- Posttest accuracy scores did not differ significantly between the treatment and control groups — possibly the same claim (merge candidate)
 - [Students with LD significantly outperform students with MID in post-intervention multiplication fact fluency, but not in division fluency or generalization](ld-outperform-mid-multiplication-fluency.md) — related

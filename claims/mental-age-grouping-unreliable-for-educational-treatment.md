@@ -45,10 +45,10 @@ The author's conclusion from the test distributions across the seven classes, wh
 
 
 ## Related Claims
-- [Sixty-three per cent of Detroit prevocational pupils have an I.Q. below .70](detroit-prevocational-63-percent-iq-below-70.md) — related
-- [80% of Detroit prevocational pupils lie below the normal fifth-grade level in arithmetical ability](detroit-prevocational-arithmetic-below-grade-5.md) — related
+- Sixty-three per cent of Detroit prevocational pupils have an I.Q. below .70 — related
+- 80% of Detroit prevocational pupils lie below the normal fifth-grade level in arithmetical ability — related
 - [Relative to mental age, 68% of pupils do arithmetic work comparable to same-mental-age children, 59.8% in language, but only 13.5% in silent reading](detroit-prevocational-attainment-relative-to-mental-age.md) — a narrower finding that bears on this claim
-- [75% of Detroit prevocational pupils rate below the normal third-grade level in language completion](detroit-prevocational-language-below-grade-3.md) — related
+- 75% of Detroit prevocational pupils rate below the normal third-grade level in language completion — related
 - [Group averages are misleading when applied to individual pupils because of extensive overlapping in weight and height across grades](group-averages-misleading-individual-overlap.md) — a broader claim this one bears on
 - [The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments](binet-simon-grades-individual-differences.md) — related
 - [Scattering on the Binet scales does not support the claim that unequal development is the specific characteristic of the feeble-minded; normal pupils scatter most and imbeciles least](scattering-not-pathognomonic-of-feeble-mindedness.md) — related

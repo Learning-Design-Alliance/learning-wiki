@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 176 claims (101 show a difference, 49 mixed, 26 no difference) · 142 studies (55 causal, 35 associational, 25 review, 14 quant-synthesis, 8 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 27 of 142 report an effect size · 167 claims rest on one study
+> **Evidence** · 173 claims (100 show a difference, 49 mixed, 24 no difference) · 139 studies (52 causal, 35 associational, 25 review, 14 quant-synthesis, 8 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 27 of 139 report an effect size · 165 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -136,7 +136,7 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [Working-memory limitations can be circumvented by schema construction, automation, and multiple presentation modalities](../claims/clt-circumvent-working-memory-limits.md) [~W] — instruction changes it
 - [Working memory compensatorily moderates the explaining intervention's advantage: supported self-explaining benefits students with weaker working memory most](../claims/working-memory-compensatory-moderator-self-explaining.md) [~M] — an instructional effect differs with it
 - [Instruction based on cognitive load theory can compensate for age-related cognitive declines](../claims/clt-instruction-compensates-age-related-declines.md) [+M] — an instructional effect differs with it
-- [Chunking via prior knowledge can massively increase the information processed in working memory](../claims/chunking-increases-effective-working-memory.md) [+M] — instruction changes it
+- Chunking via prior knowledge can massively increase the information processed in working memory [+M] — instruction changes it
 - [For the C/DM, only short-term memory deficit status significantly predicted posttest word reading](../claims/cdm-gsm-deficit-word-reading-predictor.md) [+M] — learners who differ on it differ in outcomes
 - [In high-frequency (low WM demand) associations, the testing effect occurred regardless of working memory capacity, with no Condition by WM interaction](../claims/testing-effect-high-frequency-regardless-wm.md) [-M] — an instructional effect differs with it
 - [In low-frequency (high WM demand) associations, the testing effect depended on WM capacity: higher-capacity participants showed it, lower-capacity participants showed a non-significant trend toward a negative effect](../claims/wm-capacity-by-condition-interaction-low-frequency.md) [~M] — an instructional effect differs with it
@@ -174,8 +174,8 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [Practice format effects depend on working memory: conceptual practice favors very low working memory students while fluency practice favors students with more adequate working memory](../claims/practice-format-working-memory-moderator.md) [~W] — an instructional effect differs with it
 - [The 5P model produced significantly better working memory accuracy than the 5E model, with a large model-by-time interaction](../claims/5p-model-improves-working-memory-accuracy.md) [+M] — instruction changes it
 - [The 5P model produced significantly faster working memory reaction times than the 5E model](../claims/5p-model-improves-working-memory-reaction-time.md) [+M] — instruction changes it
-- [The effect of learning mode on preschoolers' working memory capacity did not differ by cognitive style (field-dependent vs field-independent)](../claims/grasplearn-cognitive-style-no-interaction.md) [-M] — instruction changes it
-- [Using the graspable multimedia system GraspLearn did not improve preschoolers' working memory capacity significantly more than the conventional multimedia system CLearn](../claims/grasplearn-no-wmc-gain-over-clearn.md) [-M] — instruction changes it
+- The effect of learning mode on preschoolers' working memory capacity did not differ by cognitive style (field-dependent vs field-independent) [-M] — instruction changes it
+- Using the graspable multimedia system GraspLearn did not improve preschoolers' working memory capacity significantly more than the conventional multimedia system CLearn [-M] — instruction changes it
 - [Dual n-back task training has a positive and significant effect on the expansion of phonological memory capacity in adult beginner-level EFL learners](../claims/dual-n-back-training-expands-pmc-adult-efl-beginners.md) [+M] — instruction changes it
 - [Prior studies report positive correlations between working memory capacity and second-language vocabulary and proficiency outcomes](../claims/wm-capacity-correlates-l2-learning.md) [+M] — learners who differ on it differ in outcomes
 - [Strategy training outcomes on word problem accuracy interact with working memory capacity, favoring children with higher WMC](../claims/wmc-by-treatment-interaction-cmat-solution-accuracy.md) [+M] — an instructional effect differs with it

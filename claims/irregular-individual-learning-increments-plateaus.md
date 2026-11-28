@@ -51,8 +51,8 @@ Analysis of individual practice curves for the white girls in Chart I. The autho
 ## Related Claims
 - [Efficiency in the work curve is conditioned by factors beyond fatigue proper: practice, adaptation, preparedness, warming up, spurts, voluntary effort, ennui, and diurnal rhythms (Offner)](work-curve-factors-beyond-fatigue.md) — related
 - [Note-level singing correctness rises with practice repetition in a negatively accelerated curve, gaining about 7 percentage points over 30 repetitions](singing-accuracy-negatively-accurated-repetition-curve.md) — related
-- [Learning-curve plateaus were caused by learners' failure to overcome specific difficulties at critical stages, not by the order in which habits developed](plateaus-caused-by-unovercome-difficulties.md) — related
-- [Practice curves in computation and reasoning would resemble the learning curves of Bryan and Harter and Book](practice-curves-computation-reasoning-bryan-harter.md) — related
-- [A sixteen-day wigwag-code learning task yields reliable learning curves with wide individual differences, with negro girls as a group inferior to white girls (Baldwin)](wigwag-code-learning-curves-delinquent-girls.md) — related
-- [Feasibility of implementing PAL in classrooms was mixed: initial enthusiasm faded as teacher workload accumulated](pal-feasibility-mixed-enthusiasm-faded.md) — related
+- Learning-curve plateaus were caused by learners' failure to overcome specific difficulties at critical stages, not by the order in which habits developed — related
+- Practice curves in computation and reasoning would resemble the learning curves of Bryan and Harter and Book — related
+- A sixteen-day wigwag-code learning task yields reliable learning curves with wide individual differences, with negro girls as a group inferior to white girls (Baldwin) — related
+- Feasibility of implementing PAL in classrooms was mixed: initial enthusiasm faded as teacher workload accumulated — related
 - [Gains in patient outcomes rise with clinical experience but plateau once a threshold caseload is reached](patient-outcomes-plateau-at-threshold-caseload.md) — related

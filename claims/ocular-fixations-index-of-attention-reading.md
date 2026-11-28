@@ -46,4 +46,4 @@ A conference report of Dearborn's Dodge photographic recording of eye-movements 
 
 
 ## Related Claims
-- [O'Brien's eye-movement records showed reading improvement came chiefly from fewer fixation pauses rather than shorter ones.](obrien-eye-movements-fewer-fixation-pauses.md) — related
+- O'Brien's eye-movement records showed reading improvement came chiefly from fewer fixation pauses rather than shorter ones. — related

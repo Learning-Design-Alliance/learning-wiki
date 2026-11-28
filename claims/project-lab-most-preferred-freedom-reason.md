@@ -49,6 +49,6 @@ Analysis of the open-ended post-survey question about students' favorite lab uni
 - [Freedom was the most frequently written word in students' explanations of why they liked a lab unit, written by 25% of students](freedom-most-frequent-word-favorite-lab.md) — possibly the same claim (merge candidate)
 - [Students overwhelmingly preferred the VR condition as their favorite learning method regardless of which condition they studied in](students-overwhelmingly-prefer-vr-moon-phases.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — a broader claim this one bears on
-- [Intervention students reported fiction videos made instruction more interesting and helped them understand difficult concepts, but rated hands-on labs as most helpful](student-interviews-fiction-interest-labs-preferred.md) — related
+- Intervention students reported fiction videos made instruction more interesting and helped them understand difficult concepts, but rated hands-on labs as most helpful — related
 - [A majority of students (81.4%) preferred the standardized patient unit, most often citing insufficient speech recognition](students-prefer-standardized-patient-unit.md) — related
 - [Receptivity frequently intersects with freedom of action in tools affording learner creativity and exploration](receptivity-freedom-of-action-intersection.md) — related

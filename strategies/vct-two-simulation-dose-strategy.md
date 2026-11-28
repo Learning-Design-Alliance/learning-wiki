@@ -17,7 +17,7 @@ sources:
 # Use multiple complementary simulations (a 'dose' of two) to maximize knowledge and attitude gains
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's dose-effect design shows that assigning students two different, complementary simulations produced greater knowledge and attitude gains than a single simulation. Teachers with adequate time can sequence two related simulations on the same topic area to reinforce experimental design concepts and clinical trials attitudes, exploiting repeated exposure to content.
@@ -40,9 +40,6 @@ The article's dose-effect design shows that assigning students two different, co
 
 ## Claims
 
-- [Exposure to two simulations produced greater gains in positive attitudes toward clinical trials than exposure to one](../claims/vct-two-simulations-greater-attitude-gain.md) [+W]
-- [Students exposed to two Virtual Clinical Trials simulations show greater pre-post gains in experimental design knowledge than students exposed to one](../claims/vct-two-simulations-greater-knowledge-gain.md) [+W]
-- [Any simulation exposure slightly improved scientific possible selves, but two simulations conferred no additional benefit](../claims/vct-possible-selves-small-gain-no-dose-effect.md) [-W]
 
 ## Related Strategies
 - 

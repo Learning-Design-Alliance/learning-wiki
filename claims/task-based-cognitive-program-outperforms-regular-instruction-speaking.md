@@ -48,5 +48,5 @@ Independent-samples t-test on PET speaking post-test scores of 36 experimental a
 - [The experimental group improved significantly from pre-test to post-test in overall speaking proficiency, with a large within-group effect](experimental-group-prepost-speaking-gain.md) — related
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
 - [OPS-English intervention produced a significant post-test difference in speaking scores favouring the experimental group over the control group](ops-english-post-test-significant-speaking-gain.md) — related
-- [Multimedia modular instruction produces significantly higher speaking-skill post-test scores than traditional method among student-teachers.](multimedia-modular-approach-improves-speaking-skill.md) — related
-- [ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences.](ancova-confirms-multimedia-speaking-advantage.md) — related
+- Multimedia modular instruction produces significantly higher speaking-skill post-test scores than traditional method among student-teachers. — related
+- ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences. — related

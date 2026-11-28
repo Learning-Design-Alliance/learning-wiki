@@ -17,7 +17,7 @@ sources:
 # Task-based language teaching and its three-phase task procedure
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Task-based language teaching treats in-class tasks as the center of second language learning, with meaning paramount and outcomes assessed. For design and sequence, the article describes Ellis's three principal phases: "'pre-task,' 'during task' and 'post-task.'" Pre-task options include a similar task, observing a model, non-task preparation activities, or strategic planning; the pre-task phase acts as an advance organizer. The study operationalized this as in-class tasks, out-of-class written assignments as during-task activities, and in-class sharing as post-task activities.
@@ -37,7 +37,6 @@ Task-based language teaching treats in-class tasks as the center of second langu
 - Advanced English grammar structures used in written production
 
 ### Claims
-- [Tblt Outperforms Form Focused Grammar Tertiary Writing](../claims/tblt-outperforms-form-focused-grammar-tertiary-writing.md) [+M]
 
 ## Related Designs
 - 

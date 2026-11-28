@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-23
 evidence_strength: weak
-newest_evidence: 1993
+newest_evidence: 1995
 sources:
   - id: ericsson-1993
-    resource: "https://scholar.google.com/scholar?q=Long-Term+Working+Memory"
-    title: "K. Anders Ericsson and Walter Kintsch. (1993). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory"
+    resource: "https://doi.org/10.1037/0033-295x.102.2.211"
+    title: "K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)"
     author: K. Anders Ericsson and Walter Kintsch
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 1993 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1995 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After hundreds of hours of practice, two subjects increased digit-span recall from around 7 digits to over 80 digits, and other subjects exceeded 20 digits within 50 hours of practice. [→ Ericsson 1993](#ericsson-1993)
@@ -33,7 +33,7 @@ sources:
 
 ### Ericsson 1993
 
-K. Anders Ericsson and Walter Kintsch. (1993). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory
+K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)
 
 `q2 · i?` · `theoretical · r3`
 
@@ -46,5 +46,5 @@ The review reports, citing Chase & Ericsson (1982) and Staszewski (1988a), studi
 
 ## Related Claims
 - [With appropriate retrieval cues, selective retrieval from LTM after brief presentation can reach speeds comparable to retrieval from STM](ltm-retrieval-speed-comparable-to-stm.md) — related
-- [Chunking via prior knowledge can massively increase the information processed in working memory](chunking-increases-effective-working-memory.md) — possibly the same claim (merge candidate)
+- Chunking via prior knowledge can massively increase the information processed in working memory — possibly the same claim (merge candidate)
 - [Deliberate practice can expand short-term memory capacity beyond the conventional seven-item limit](deliberate-practice-expands-memory-capacity.md) — a broader claim this one bears on

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: demichele-2015
-    resource: "http://www.ijea.org/v16n10/"
-    title: "DeMichele, M. (2015). Improv and ink: Increasing individual writing fluency with collaborative improv. International Journal of Education & the Arts, 16(10). http://www.ijea.org/v16n10/"
+    resource: "https://doi.org/10.59236/ijea16n10"
+    title: "DeMichele, M. (2015). Improv and ink: Increasing individual writing fluency with collaborative improv. International Journal of Education & the Arts, 16(10). http://www.ijea.org/v16n10/ [doi:10.59236/ijea16n10](https://doi.org/10.59236/ijea16n10)"
     author: DeMichele, M.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### DeMichele 2015
 
-DeMichele, M. (2015). Improv and ink: Increasing individual writing fluency with collaborative improv. International Journal of Education & the Arts, 16(10). http://www.ijea.org/v16n10/
+DeMichele, M. (2015). Improv and ink: Increasing individual writing fluency with collaborative improv. International Journal of Education & the Arts, 16(10). http://www.ijea.org/v16n10/ [doi:10.59236/ijea16n10](https://doi.org/10.59236/ijea16n10)
 
 `q2 · i?` · `causal · r1`
 

@@ -46,5 +46,5 @@ Baseline comparison of the 253-student sample's pretest means by condition (Tabl
 
 
 ## Related Claims
-- [The Year 3 pilot is a randomized control trial assigning at-risk first graders within schools to FUSION or at-risk control, with an additional average control condition](fusion-pilot-rct-design.md) — related
+- The Year 3 pilot is a randomized control trial assigning at-risk first graders within schools to FUSION or at-risk control, with an additional average control condition — related
 - [Practitioner-implemented Fusion produced a statistically significant positive effect on the proximal ProFusion mathematics measure in a quasi-experimental study](fusion-practitioner-implementation-significant-profusion-effect.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use structured character education activities based on Rational Emotive Behavior Therapy with weekly themes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 2 mixed, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The intervention used activities based on Rational Emotive Behavior Therapy (Vernon, 1989), organized into five weekly themes: self-acceptance, feelings, beliefs and behavior, problem solving/decision making, and interpersonal relationships. Each daily 30-minute session divided time between discussion and stimulus activity. The article reports that "The activities were run in an interactive manner; in that they were student-centered where students were encouraged to brainstorm and communicate with their friends whenever possible."
@@ -43,11 +43,6 @@ The intervention used activities based on Rational Emotive Behavior Therapy (Ver
 
 ## Claims
 
-- [Gender differences in self-esteem change under character education: boys increased while girls decreased](../claims/character-education-gender-differences-self-esteem.md) [+W]
-- [The main effect of character education program on self-esteem was non-significant compared to traditional instruction](../claims/character-education-main-effect-non-significant.md) [~W]
-- [The gap in self-esteem between intellectually able and less able students narrowed after character education](../claims/character-education-narrowed-ability-gap-self-esteem.md) [+W]
-- [Character education activities improved self-esteem of intellectually less able students but decreased self-esteem of intellectually able students](../claims/character-education-self-esteem-ability-groups-kuwait.md) [~W]
-- [Self-rated self-esteem among intellectually less able students fell from pre-test to post-test in one single-group pre-post study of the traditional instructional program](../claims/traditional-instruction-self-esteem-decline-less-able.md) [-W]
 
 ## Related Strategies
 - 

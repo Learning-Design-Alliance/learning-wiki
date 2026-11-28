@@ -17,7 +17,7 @@ sources:
 # Use home-viewable videos (Home Links) to reinforce classroom language and vocabulary learning and connect families to instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The ATC strategy sends home videos children have seen in class so families can rewatch them, reinforcing classroom language concepts and giving parents insight into instruction. The report states Home Links provide "the repeated experiences with language concepts and vocabulary that are necessary to language development," and parents reported the videos let them "see what my daughter is learning each day in school and engage her in more conversation about it." Most children watched daily, with an adult or sibling.
@@ -43,9 +43,6 @@ The ATC strategy sends home videos children have seen in class so families can r
 
 ## Claims
 
-- [ATC showed no statistically significant differences on exploratory early reading outcomes (Letter-Word Identification, PPVT, TOLD-4 Sentence Imitation)](../claims/atc-exploratory-outcomes-null.md) [-W]
-- [Teachers and parents reported that ATC's Home Links videos improved home-to-school interactions and student engagement](../claims/atc-home-links-engagement-home-school.md) [+W]
-- [ATC produced no statistically significant difference from business-as-usual controls on the confirmatory Word Attack measure over two years](../claims/atc-no-significant-word-attack-impact.md) [-W]
 
 ## Related Strategies
 

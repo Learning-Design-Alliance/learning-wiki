@@ -49,8 +49,8 @@ Same averaged model (N = 64): Percent Teaching Time Allocation had relative impo
 - [Stronger intentions toward knowledge transmission are associated with lower learner-centered teaching practices](knowledge-transmission-intentions-negative-rtop.md) — related
 - [Higher teaching-methods self-efficacy is associated with more learner-centered teaching practices among biology faculty](teaching-self-efficacy-predicts-learner-centered-practices.md) — reports the opposite
 - [Participation in the FIRST IV professional development program predicts higher learner-centered teaching practices years later](first-iv-participation-predicts-rtop.md) — related
-- [Participating teachers' classroom practice became significantly more reformed and inquiry-based over the PD year, as measured by RTOP](modeling-pd-improves-reformed-practice-rtop.md) — related
-- [Teachers' RTOP scores correlated moderately-to-highly with their post-test content knowledge (Spearman rho = .50, p = .007)](rtop-content-knowledge-correlation.md) — related
+- Participating teachers' classroom practice became significantly more reformed and inquiry-based over the PD year, as measured by RTOP — related
+- Teachers' RTOP scores correlated moderately-to-highly with their post-test content knowledge (Spearman rho = .50, p = .007) — related
 - [Longer-serving clinical faculty show lower preference for teacher-centeredness, suggesting teaching conceptions shift with experience](longer-serving-faculty-less-teacher-centered.md) — related
 - [Faculty report spending significantly more time on lecture than any other classroom practice in their largest courses, though average lecture time is below 50%.](lecture-dominates-classroom-time.md) — related
 - [RTOP scores correlate with assessment Bloom scores and with student participation rates](rtop-correlates-assessment-bloom-and-participation.md) — related

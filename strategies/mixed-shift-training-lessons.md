@@ -17,7 +17,7 @@ sources:
 # Devise supplementary training lessons that require shifting between processes and sets within one lesson
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Where drill materials isolate one process or one set at a time, the article recommends supplementing them with lessons that combine contrasting demands so pupils practise changing set. In arithmetic, 'A lesson was framed to give training in changing from one process to the other', mixing examples from earlier lessons with time allowances proportionate to their sources; in reading, material was devised so the need of change was made inherent, with pupils underlining parts previously unnoticed and later completing a timed four-part test requiring change of set.
@@ -45,9 +45,6 @@ Where drill materials isolate one process or one set at a time, the article reco
 ## Claims
 
 - [In arithmetic practice tests, pupils carry the previous operation's mental set into the next examples, and a supplementary lesson in shifting processes improves both accuracy and speed](../claims/operation-set-carryover-arithmetic-courtis.md) [+W]
-- [Mental set acquired for one task persists and impairs performance in spelling recall and in geography problem-solving](../claims/set-persistence-spelling-geography.md) [+W]
-- [Merely making pupils conscious of the need to change mental set improved silent reading rate while comprehension was checked](../claims/consciousness-of-set-change-raises-silent-reading-rate.md) [+W]
-- [More effective readers are those who vary their reading rate to suit the type of material](../claims/rate-flexibility-marks-effective-readers.md) [+W]
 
 ## Related Strategies
 - 

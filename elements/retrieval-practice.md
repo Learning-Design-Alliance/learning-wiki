@@ -13,7 +13,7 @@ generated:
 # Retrieval Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 29 claims (20 for, 7 mixed, 2 against) · 27 studies (15 causal, 6 review, 5 quant-synthesis, 1 theoretical), `q2`–`q4` · 13 of 27 report an effect size · 25 claims rest on one study
+> **Evidence** · 28 claims (20 for, 6 mixed, 2 against) · 26 studies (14 causal, 6 review, 5 quant-synthesis, 1 theoretical), `q2`–`q4` · 13 of 26 report an effect size · 24 claims rest on one study
 
 ## Description
 Retrieval practice is the element in which learners recall information from memory rather than only re-exposing themselves to it.
@@ -57,7 +57,6 @@ Retrieval practice is the element in which learners recall information from memo
 - [The memory rating requirement moderated the restudy-versus-retrieval pattern: interference on retrieval trials and facilitation on restudy trials both contributed to the restudy superiority.](../claims/memory-rating-reactivity-moderates-restudy-advantage.md) [~W]
 - [Text quality after initial study moderates whether free recall beats generative tasks](../claims/text-quality-moderates-recall-vs-generative-sequence.md) [~W]
 - [When learners receive initial instruction, retrieval practice yields better generalization than worked examples regardless of item variability](../claims/retrieval-practice-beats-worked-examples-with-initial-instruction.md) [+W]
-- [A minority of children cease to improve and deteriorate during repeated memory tests, deterioration being concentrated among afternoon workers](../claims/individual-deterioration-afternoon-workers-winch-1911.md) [~W]
 - [Retrieval practice boosts learning, and the testing effect generalizes to the acquisition of entirely new material (forward testing effect)](../claims/testing-effect-backward-and-forward.md) [+W]
 - [In inductive learning, interim testing of studied category exemplars enhances learning and retention of new categories](../claims/forward-testing-inductive-learning.md) [+W]
 - [In single item learning, interim testing of studied lists roughly doubles recall of new items compared with distractor or restudy control groups](../claims/forward-testing-single-items-doubled-recall.md) [+W]

@@ -45,5 +45,5 @@ Observational teacher outcome analysis in the randomized trial found a counter-t
 
 
 ## Related Claims
-- [IYT showed no significant effect on STAR Math, Early Literacy, teacher-rated Academic Competence, or Conners inattention, with one contrary math interaction](iyt-null-math-and-attention-outcomes.md) — related
-- [IYT improved STAR Reading growth in first grade but not second grade](iyt-improved-first-grade-reading-growth.md) — related
+- IYT showed no significant effect on STAR Math, Early Literacy, teacher-rated Academic Competence, or Conners inattention, with one contrary math interaction — related
+- IYT improved STAR Reading growth in first grade but not second grade — related

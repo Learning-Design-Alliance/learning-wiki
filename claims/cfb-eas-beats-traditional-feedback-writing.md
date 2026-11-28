@@ -47,5 +47,5 @@ Pre/post-test comparison of two randomly selected groups of 15 secondary student
 ## Related Claims
 - [One month of constructive-feedback remedial teaching cut experimental-group writing errors by 52% to 78% per student](cfb-remedial-teaching-error-reduction-52-78.md) — a narrower finding that bears on this claim
 - [Traditional feedback methods produced only minor writing-error improvement in the control group](traditional-feedback-minor-improvement-control.md) — a narrower finding that bears on this claim
-- [Both ITS and traditionally instructed groups improved significantly from pre-test to post-test](both-groups-pre-post-gains.md) — related
+- Both ITS and traditionally instructed groups improved significantly from pre-test to post-test — related
 - [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related

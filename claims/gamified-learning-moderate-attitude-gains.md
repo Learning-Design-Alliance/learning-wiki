@@ -51,6 +51,6 @@ Random-effects meta-analysis of four randomized controlled trials pooling 434 st
 - [Gamified simulation-based learning shows a large knowledge effect but with substantial heterogeneity](gamified-simulation-large-variable-knowledge-effect.md) — related
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related
 - [Gamified flipped classroom/animation knowledge effects are inconclusive due to few studies and extreme heterogeneity](gamified-flipped-classroom-inconclusive-knowledge.md) — related
-- [STEM educational practices have a moderate positive effect on students' attitude toward the course (REM ES = 0.620)](stem-practices-moderate-attitude-effect.md) — related
+- STEM educational practices have a moderate positive effect on students' attitude toward the course (REM ES = 0.620) — related
 - [Gamified mobile microlearning improved written exam scores but not global clinical performance assessments in psychiatry clerkship students](gamified-microlearning-exam-only.md) — related
 - [Game-thinking interventions improve nursing students' academic achievement (Pooled ES = 0.99)](game-thinking-improves-nursing-academic-achievement.md) — related

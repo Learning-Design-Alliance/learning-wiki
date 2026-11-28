@@ -13,7 +13,7 @@ generated:
 # Sixteen-point instructional log instrument for measuring teacher practice
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An online checklist-based assessment developed by Chojnacki et al. for measuring teachers' content coverage, grouping practices, and instructional level across mathematics and English language arts.
@@ -23,9 +23,6 @@ An online checklist-based assessment developed by Chojnacki et al. for measuring
 
 ### Claims
 
-- [Access to the Acuity Predictive interim assessment produced no statistically significant treatment-control differences in math content coverage in any of seven content areas in year one](../claims/acuity-no-significant-content-coverage-contrast.md) [+M]
-- [Treatment-control contrasts in use of small-group and individual math instruction were positive and of substantial magnitude but not statistically significant](../claims/acuity-grouping-contrasts-positive-not-significant.md) [+M]
-- [No significant treatment-control difference in targeted (enriched or remedial) math instruction, though the estimate's sign and magnitude suggest Acuity teachers may increase targeted instruction](../claims/acuity-targeted-instruction-no-significant-difference.md) [+W]
 
 ## Related Products and Programmes
 

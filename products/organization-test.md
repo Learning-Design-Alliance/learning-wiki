@@ -13,7 +13,7 @@ generated:
 # Organization Test
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A standardized sentence-rearrangement assessment developed by Greene for children in grades three through eight to measure logical organization within sentences.
@@ -23,8 +23,6 @@ A standardized sentence-rearrangement assessment developed by Greene for childre
 
 ### Claims
 
-- [The Organization Test exercises were scaled on 1634 children in grades three to eight, yielding difficulty values from .03 to 6.4 units](../claims/greene-organization-test-standardized-1634.md) [+M]
-- [The two test forms were built to pair exercises of closely the same value, equal total values, and similar inter-exercise intervals, with 100 total points per form](../claims/parallel-forms-equal-total-values.md) [+W]
 
 ## Related Products and Programmes
 -

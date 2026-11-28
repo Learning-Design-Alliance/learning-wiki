@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-24
 evidence_strength: weak
-newest_evidence: 2005
+newest_evidence: 2007
 sources:
   - id: hausknecht-2005
-    resource: "https://psycnet.apa.org/journals/apl"
-    title: "Hausknecht, J. P., Halpert, J. A., Di Paolo, N. T., & Moriarty Gerrard, M. O. (2005). Retesting in Selection: A Meta-Analysis of Practice Effects for Tests of Cognitive Ability. Journal of Applied Psychology (in press). https://psycnet.apa.org/journals/apl"
+    resource: "https://doi.org/10.1037/0021-9010.92.2.373"
+    title: "Hausknecht, J. P., Halpert, J. A., Di Paolo, N. T., & Moriarty Gerrard, M. O. (2007). Retesting in Selection: A Meta-Analysis of Practice Effects for Tests of Cognitive Ability. Journal of Applied Psychology (in press). https://psycnet.apa.org/journals/apl [doi:10.1037/0021-9010.92.2.373](https://doi.org/10.1037/0021-9010.92.2.373)"
     author: "Hausknecht, J. P., Halpert, J. A., Di Paolo, N. T., & Moriarty Gerrard, M. O."
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q2`
-> **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Lievens et al. data, .04 SD of the observed d = .42 was attributable to regression to the mean; in Tuzinski et al. data, .04 SD of d = .41. [→ Hausknecht 2005](#hausknecht-2005)
@@ -33,7 +33,7 @@ sources:
 
 ### Hausknecht 2005
 
-Hausknecht, J. P., Halpert, J. A., Di Paolo, N. T., & Moriarty Gerrard, M. O. (2005). Retesting in Selection: A Meta-Analysis of Practice Effects for Tests of Cognitive Ability. Journal of Applied Psychology (in press). https://psycnet.apa.org/journals/apl
+Hausknecht, J. P., Halpert, J. A., Di Paolo, N. T., & Moriarty Gerrard, M. O. (2007). Retesting in Selection: A Meta-Analysis of Practice Effects for Tests of Cognitive Ability. Journal of Applied Psychology (in press). https://psycnet.apa.org/journals/apl [doi:10.1037/0021-9010.92.2.373](https://doi.org/10.1037/0021-9010.92.2.373)
 
 `q2 · i?` · `quant-synthesis · r?`
 

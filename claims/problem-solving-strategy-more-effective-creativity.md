@@ -48,6 +48,6 @@ Same quasi-experimental design (n = 138 experimental, n = 139 control). Creativi
 - [Problem solving strategy is more effective than the scientific approach for 10th-grade students' mathematical communication ability](problem-solving-strategy-more-effective-communication.md) — related
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical reasoning ability](problem-solving-strategy-more-effective-reasoning.md) — related
 - [Problem solving strategy is more effective than the scientific approach for students' ability to solve mathematical problems](problem-solving-strategy-more-effective-problem-solving.md) — related
-- [Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test](problem-solving-approach-beats-expository-secondary-math.md) — related
+- Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
 - [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
 - [AI-supported inquiry-based learning significantly improved secondary students' creative mathematical performance compared with traditional instruction](ai-ibi-improves-creative-mathematical-performance.md) — related

@@ -45,8 +45,8 @@ Independent t-test on performance rankings from the 284-student questionnaire. A
 
 
 ## Related Claims
-- [Female students assign significantly higher ratings than male students to specific e-learning aspects, including planning, presential sessions, content, self-evaluation, tutor contribution and illustrations](female-higher-ratings-specific-aspects.md) — related
+- Female students assign significantly higher ratings than male students to specific e-learning aspects, including planning, presential sessions, content, self-evaluation, tutor contribution and illustrations — related
 - [Male interns report significantly higher self-perceived clinical confidence than females, while theoretical knowledge does not differ significantly by gender](gender-confidence-knowledge-difference-veneers.md) — related
 - [Male residents reported significantly higher interest in oral and maxillofacial surgery and higher self-assessed clinical abilities than female residents, with no gender difference in self-assessed theoretical knowledge](male-residents-higher-interest-and-clinical-self-assessment.md) — related
-- [Among students taught Basic Science with the self-regulated learning approach, there is no significant difference between male and female achievement](no-gender-difference-srl-basic-science.md) — related
+- Among students taught Basic Science with the self-regulated learning approach, there is no significant difference between male and female achievement — related
 - [Students rated PBL tutors' mean performance ranking above halfway on a 10-point scale, with most tutors ranked in the sufficient range](pbl-tutor-mean-performance-ranking-above-halfway.md) — a broader claim this one bears on

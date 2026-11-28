@@ -46,11 +46,11 @@ Analysis of Covariance (ANCOVA) conducted to assess whether the effect of master
 
 ## Related Claims
 - [Students taught the mole concept with mastery learning instructional strategy performed better (mean score 15.50) than controls taught conventionally (mean score 7.04) in a quasi-experimental Nigerian study.](mastery-learning-better-mole-concept-achievement-nigeria.md) — related
-- [No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method](no-gender-difference-organic-chemistry-achievement.md) — related
-- [No significant difference in achievement between male and female students taught basic science with concept mapping](no-gender-difference-concept-mapping-achievement.md) — related
+- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
+- No significant difference in achievement between male and female students taught basic science with concept mapping — related
 - [Under cooperative learning instruction, there was no statistically significant gender difference in trigonometry achievement, though female students scored higher on average](cooperative-learning-no-gender-difference-trigonometry.md) — related
-- [No significant gender difference in performance among undergraduates exposed to e-learning](no-gender-difference-elearning-performance.md) — related
-- [Gender has no influence on performance of students taught geometry with the video-based cooperative strategy](no-gender-difference-coovip-geometry.md) — related
+- No significant gender difference in performance among undergraduates exposed to e-learning — related
+- Gender has no influence on performance of students taught geometry with the video-based cooperative strategy — related
 - [Gender did not significantly influence achievement among students taught Geography with PowerPoint presentation](powerpoint-no-gender-difference-geography.md) — related
 - [Gender had no significant influence on performance when taught solubility with practical activities](no-gender-difference-practical-activities-solubility.md) — related
-- [Gender had no significant influence on performance when taught solubility with practical manual](no-gender-difference-practical-manual-solubility.md) — a narrower finding that bears on this claim
+- Gender had no significant influence on performance when taught solubility with practical manual — a narrower finding that bears on this claim

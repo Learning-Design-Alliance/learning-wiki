@@ -50,12 +50,12 @@ Repeated-measures ANOVA on the 30-student experimental group's three attitude me
 - [Control group students receiving only the standard science curriculum showed no significant change in attitude across pretest, posttest and monitoring test](control-group-no-attitude-change.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — possibly the same claim (merge candidate)
 - [Within the experimental group, POESPBEE produced significant gains in attitudes and behaviors that were maintained at follow-up, with large within-group effect sizes](poespbee-within-group-gains-maintained-followup.md) — possibly the same claim (merge candidate)
-- [Before intervention, attitude scores of the pretested experimental and control groups were statistically the same](pi-pretest-attitude-equivalence.md) — related
+- Before intervention, attitude scores of the pretested experimental and control groups were statistically the same — related
 - [The attitude advantage of out-of-school learning environments persists three months after the intervention ends](out-of-school-attitude-gain-persists-three-months.md) — related
 - [Including out-of-school learning environments in 6th-grade science instruction produces significantly higher attitudes toward the science course than curriculum-only instruction at posttest](out-of-school-environments-raise-science-attitudes-posttest.md) — related
 - [Experimental-group students' attitudes toward collaboration became more positive after a wiki-supported CSCL intervention in Lyceum Literature teaching](cscl-wiki-improves-collaboration-attitudes-pre-post.md) — related
 - [Both groups improved greatly from pretest to posttest and maintained performance from posttest to delayed posttest](both-groups-gained-and-maintained-over-time.md) — related
-- [Within the experimental group, AAT, EIS and EAS scores rose significantly from pre-test to post-test](experimental-group-prepost-gains.md) — related
+- Within the experimental group, AAT, EIS and EAS scores rose significantly from pre-test to post-test — related
 - [Within-group gains over time occurred in both groups for academic performance, but only the embodied learning group showed significant within-group gains in attitudes and self-efficacy.](el-within-group-gains-three-outcomes.md) — related
 - [AI attitudes improve in all groups with no significant between-group differences](ai-attitudes-improve-all-groups-no-between-group-difference.md) — a broader claim this one bears on
 - [Student attitudes toward LLM graders became more positive over the semester, and students strongly felt a manual-review option must remain available](student-attitudes-toward-llm-graders-improved-over-semester.md) — a narrower finding that bears on this claim

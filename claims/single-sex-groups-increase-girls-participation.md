@@ -49,4 +49,4 @@ Evidence cited in the Fair section of this review on coeducational PE. The revie
 
 ## Related Claims
 - [Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample](sex-differences-fitness-activity-not-achievement.md) — related
-- [Regular twice-weekly 40-minute physical education alone lacked sufficient intensity to enhance cardiovascular endurance](regular-pe-insufficient-intensity-cardiovascular-endurance.md) — related
+- Regular twice-weekly 40-minute physical education alone lacked sufficient intensity to enhance cardiovascular endurance — related

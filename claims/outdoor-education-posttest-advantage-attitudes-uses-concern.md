@@ -45,14 +45,14 @@ Independent samples t-tests on post-test scores of a true-experimental pretest-p
 
 
 ## Related Claims
-- [Within the experimental group, pre-post gains were significant only for attitudes and uses, while the control group showed no significant change on any dimension](within-group-prepost-gains-experimental-only-attitudes-uses.md) — a narrower finding that bears on this claim
-- [The experimental and control groups were equivalent on all four environmental literacy dimensions at pre-test](pretest-equivalence-environmental-literacy-groups.md) — a narrower finding that bears on this claim
-- [ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group](ancova-posttest-its-group-effect.md) — related
+- Within the experimental group, pre-post gains were significant only for attitudes and uses, while the control group showed no significant change on any dimension — a narrower finding that bears on this claim
+- The experimental and control groups were equivalent on all four environmental literacy dimensions at pre-test — a narrower finding that bears on this claim
+- ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — reports the opposite
-- [The experimental group reported richer and more frequent outcomes from the environmental education course than the control group](experimental-group-richer-course-outcomes-content-analysis.md) — a narrower finding that bears on this claim
+- The experimental group reported richer and more frequent outcomes from the environmental education course than the control group — a narrower finding that bears on this claim
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
-- [All pre-service teachers planned to teach environmental education, but only the experimental group specified concrete student-centered methods and outdoor activities](future-teaching-plans-methods-specified-experimental-only.md) — a narrower finding that bears on this claim
-- [Groups were equivalent at pre-test but differed significantly at post-test](video-podcast-pretest-equivalent-posttest-difference.md) — related
+- All pre-service teachers planned to teach environmental education, but only the experimental group specified concrete student-centered methods and outdoor activities — a narrower finding that bears on this claim
+- Groups were equivalent at pre-test but differed significantly at post-test — related
 - [Case-study-based teaching in 6th-grade social studies produces higher post-test environmental attitudes than existing-curriculum teaching](case-study-teaching-higher-environmental-attitudes.md) — related
-- [Web-assisted instruction with emotional intelligence content produced higher post-test academic achievement, environmental attitudes and emotional intelligence than traditional lecture in 8th-grade energy-saving instruction](web-assisted-ei-content-posttest-advantage.md) — related
+- Web-assisted instruction with emotional intelligence content produced higher post-test academic achievement, environmental attitudes and emotional intelligence than traditional lecture in 8th-grade energy-saving instruction — related
 - [Outdoor learning furthers deeper learning and demonstrates the practicality of taught skills, per the Rickinson et al. review](outdoor-classroom-deeper-learning.md) — a broader claim this one bears on

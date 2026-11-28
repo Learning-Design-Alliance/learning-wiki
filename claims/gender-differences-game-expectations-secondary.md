@@ -46,9 +46,9 @@ The chapter reports, citing Karakus, Inal and Cagiltay (2008), a descriptive stu
 
 ## Related Claims
 - [Female players significantly outperform male players on tutorial scores even though males play more games per day](females-outperform-males-tutorial-scores.md) — related
-- [Male students taught algebraic expressions with games achieved significantly higher adjusted scores than female students](games-favor-male-algebra-achievement.md) — related
-- [Male students significantly outperformed female students in the video-based competitive instructional strategy](males-outperformed-females-comvip.md) — related
-- [Female groups performed better than male groups when using the AR platform, reversing the gender pattern seen in the print-manual treatment](female-groups-performed-better-ar-platform.md) — related
+- Male students taught algebraic expressions with games achieved significantly higher adjusted scores than female students — related
+- Male students significantly outperformed female students in the video-based competitive instructional strategy — related
+- Female groups performed better than male groups when using the AR platform, reversing the gender pattern seen in the print-manual treatment — related
 - [In the task-based ESP class, male learners significantly outperformed female learners on the technical vocabulary post-test](male-outperform-female-tblt-vocabulary.md) — related
 - [Players decided to engage in gaming primarily for escapism and fun, social connectivity, and achievement of task-related goals through control](gaming-engagement-decision-factors.md) — related
 - [Recognition of AI's role in entertainment platforms rose from pre-test to post-test for both genders after the workshop, and females' recognition of TikTok also rose, in one uncontrolled pre-post study](platform-recognition-gains-netflix-spotify.md) — related

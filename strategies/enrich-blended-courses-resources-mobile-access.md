@@ -17,7 +17,7 @@ sources:
 # Enrich blended courses with varied authentic online resources and mobile-device access, per learner recommendations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 3 studies (2 causal, 1 theoretical), `q1` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 theoretical), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 In the interviews, participants recommended making blended learning more efficient by using various resources and mobile devices. One participant described "authentic resources apart from the teacher include online books, websites and the various files associated with the course", and another preferred the smartphone because it makes "learning possible anytime anywhere". The article reports these as learners' own suggestions for promoting the blended learning approach.
@@ -38,8 +38,6 @@ In the interviews, participants recommended making blended learning more efficie
 
 ## Claims
 
-- [Participants reported drawbacks of blended learning: limited student-teacher interaction and distraction from ICT tools](../claims/blended-learning-limited-interaction-distractions.md) [-W]
-- [Iranian EFL learners held predominantly positive attitudes toward blended vocabulary learning, citing flexible timing, personalized learning, and the systematic app design](../claims/positive-attitudes-memrise-blended-learning.md) [+W]
 - [Interviewed students reported increased motivation and learning support from mobile learning, alongside technical problems](../claims/mobile-learning-student-views-motivation-technical-issues.md) [+W]
 - [Mobile devices make education more accessible anytime and anywhere, but this attractiveness comes with limitations for adoption and usage](../claims/mobile-access-anytime-anywhere-with-adoption-limits.md) [~W]
 

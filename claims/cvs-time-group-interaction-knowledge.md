@@ -64,8 +64,8 @@ Bonferroni post hoc tests across measurement points: the experimental group impr
 
 
 ## Related Claims
-- [MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement](manova-group-learning-testtime-interaction-math.md) — related
-- [Exposure to two simulations produced greater gains in positive attitudes toward clinical trials than exposure to one](vct-two-simulations-greater-attitude-gain.md) — related
-- [Students exposed to two Virtual Clinical Trials simulations show greater pre-post gains in experimental design knowledge than students exposed to one](vct-two-simulations-greater-knowledge-gain.md) — related
-- [Cooperative TGT significantly improves Grade 11 students' mathematics understanding compared with conventional teaching over a five-week intervention](tgt-improves-mathematics-understanding.md) — related
-- [Cooperative TGT significantly improves Grade 11 students' mathematics communication compared with conventional teaching](tgt-improves-mathematics-communication.md) — related
+- MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement — related
+- Exposure to two simulations produced greater gains in positive attitudes toward clinical trials than exposure to one — related
+- Students exposed to two Virtual Clinical Trials simulations show greater pre-post gains in experimental design knowledge than students exposed to one — related
+- Cooperative TGT significantly improves Grade 11 students' mathematics understanding compared with conventional teaching over a five-week intervention — related
+- Cooperative TGT significantly improves Grade 11 students' mathematics communication compared with conventional teaching — related

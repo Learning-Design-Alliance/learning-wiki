@@ -49,5 +49,5 @@ Cross-sectional descriptive survey of nursing and midwifery students (n = 233, 7
 - [Respondents were predominantly prepared for an e-learning pilot project in behavioral adaptability despite infrastructure constraints](ghana-health-trainees-predominantly-prepared-e-learning-pilot.md) — related
 - [Over 70% of surveyed Ghanaian health trainees used social media, social networking applications and internet searches for learning purposes](ghana-health-trainees-social-media-learning-over-70.md) — related
 - [High connectivity cost was a potential implementation threat despite high smartphone utilization among Ghanaian health trainees](high-connectivity-cost-threat-e-learning-pilot-ghana.md) — related
-- [In a 2012-13 survey of 241 junior-level engineering students, 92% identified as visual learners and 93% owned a smartphone or tablet](survey-visual-learners-device-ownership.md) — related
-- [A majority of surveyed US college students report using their smartphones to study](college-students-smartphone-study-survey.md) — related
+- In a 2012-13 survey of 241 junior-level engineering students, 92% identified as visual learners and 93% owned a smartphone or tablet — related
+- A majority of surveyed US college students report using their smartphones to study — related

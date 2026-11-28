@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-24
 evidence_strength: weak
-newest_evidence: 1962
+newest_evidence: 1963
 sources:
   - id: carroll-1962
-    resource: "https://www.google.com/search?q=%22A+Model+Of+School+Learning%22+Carroll"
-    title: "John B. Carroll. (1962). A Model Of School Learning. Harvard University. https://www.google.com/search?q=%22A+Model+Of+School+Learning%22+Carroll"
+    resource: "https://doi.org/10.1177/016146816306400801"
+    title: "John B. Carroll. (1963). A Model Of School Learning. Harvard University. https://www.google.com/search?q=%22A+Model+Of+School+Learning%22+Carroll [doi:10.1177/016146816306400801](https://doi.org/10.1177/016146816306400801)"
     author: John B. Carroll
     q: 1
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 1962 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1963 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` If perseverance is less than the time needed to master a task, it reduces the degree of learning; a child needing two hours, allowed one hour, who perseveres only thirty minutes learns 25 per cent under an assumed linear function. [→ Carroll 1962](#carroll-1962)
@@ -33,7 +33,7 @@ sources:
 
 ### Carroll 1962
 
-John B. Carroll. (1962). A Model Of School Learning. Harvard University. https://www.google.com/search?q=%22A+Model+Of+School+Learning%22+Carroll
+John B. Carroll. (1963). A Model Of School Learning. Harvard University. https://www.google.com/search?q=%22A+Model+Of+School+Learning%22+Carroll [doi:10.1177/016146816306400801](https://doi.org/10.1177/016146816306400801)
 
 `q1 · i?` · `theoretical · r3`
 

@@ -48,9 +48,9 @@ Descriptive comparison of pre-test scores in the quasi-experiment: experimental 
 - [Teaching reading comprehension with prior knowledge questions improves primary pupils' reading comprehension performance](prior-knowledge-questions-improve-reading-comprehension.md) — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
-- [Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes](logo-pretest-no-significant-difference.md) — related
+- Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes — related
 - [No significant pre-test difference existed between the two groups' entry listening knowledge](no-pretest-listening-difference-groups.md) — related
 - [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md) — reports the opposite
 - [Experimental and control groups did not differ significantly on the ESP reading pretest](esp-pictorial-pretest-no-difference.md) — related
-- [Instructional treatment has a significant main effect on primary pupils' environmental knowledge](treatment-main-effect-environmental-knowledge.md) — related
+- Instructional treatment has a significant main effect on primary pupils' environmental knowledge — related
 - [The experimental and control groups differed significantly in reading performance before the treatment](pretest-group-difference-pkbm-reading.md) — reports the opposite

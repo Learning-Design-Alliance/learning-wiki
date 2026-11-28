@@ -69,7 +69,7 @@ In the same conclusion the author argues that "the rich immersive 3D  massively 
 - [Using Second Life for physics teaching is limited by system instability, a high learning curve requiring hours of basic-task familiarisation, and inability to export simulations to web browsers](sl-instability-learning-curve-no-export.md) — reports the opposite
 - [Second Life scripts can represent physical quantities in real time and set initial position, velocity, and mass, satisfying key teaching-oriented simulator criteria](sl-real-time-representation-and-initial-parameters-feasible.md) — a narrower finding that bears on this claim
 - [The authors argue SL simulation via video conference is a flexible debriefer-training model adaptable across expertise levels and professions, enabling deliberate hands-on practice regardless of distance or time](sl-simulation-flexible-distance-independent-training.md) — related
-- [Second Life role-play yields higher cultural awareness and diversity understanding than face-to-face role-play](sl-higher-cultural-awareness.md) — related
+- Second Life role-play yields higher cultural awareness and diversity understanding than face-to-face role-play — related
 - [Second Life role-play yields higher multicultural acceptance and cultural enrichment than face-to-face role-play](sl-higher-multicultural-acceptance.md) — related
 - [Microworld-type pedagogical software can give significant pedagogical effect despite minimal teaching-management functions](activity-oriented-software-develops-intellect.md) — related
 - [Learning-focus A is non-productive for learning, while B and C carry restricted value](focus-a-nonproductive-b-c-restricted.md) — related

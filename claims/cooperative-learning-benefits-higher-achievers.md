@@ -48,6 +48,6 @@ Categorical competency test results (fail/pass/good/great) showed EG pass rate o
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](cl-pretest-cross-level-interaction-posttest.md) — reports the opposite
 - [In the 2010 posttest the experimental group averaged 57.72% versus 44.41% in the control group (N=70 each)](2010-posttest-means-experimental-vs-control.md) — related
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related
-- [A significantly higher proportion of students passed college algebra in the scientific heuristic group than in the direct instruction group](higher-pass-proportion-scientific-heuristic-group.md) — related
+- A significantly higher proportion of students passed college algebra in the scientific heuristic group than in the direct instruction group — related
 - [A larger share of the group-work class (47.8%) than the control class (37.5%) scored better on integration questions than on the rest of the exam](group-work-larger-share-better-integration.md) — related
 - [Within individual assignment types, Fisher exact tests show almost no difference between experimental and control groups](fisher-tests-no-within-strata-difference.md) — related

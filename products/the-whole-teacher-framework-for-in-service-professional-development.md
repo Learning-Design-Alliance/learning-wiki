@@ -13,7 +13,7 @@ generated:
 # The Whole Teacher framework for in-service professional development
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A programme-specific framework developed by McCray et al. for supporting early-childhood teachers through simultaneous attention to attitudes, knowledge, and classroom practice, with coaching and other ongoing support.
@@ -22,7 +22,6 @@ A programme-specific framework developed by McCray et al. for supporting early-c
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Children whose teachers participated in the early math PD intervention showed significantly greater growth in WJ-III age estimate scores than children in comparison classrooms over the intervention year](../claims/emc-pd-children-three-months-additional-growth.md) [+M]
 
 ## Related Products and Programmes
 -

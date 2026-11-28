@@ -50,9 +50,9 @@ ANCOVA of the postponed post-test by gender and teaching approach in the same qu
 ## Related Claims
 - [No statistically significant gender difference in direct achievement of scientific concepts](no-gender-difference-direct-achievement-modules-study.md) — related
 - [Literacy achievement differences showed no statistically significant effect of gender or of the method-by-gender interaction](no-gender-effect-systemic-approach-literacy.md) — related
-- [Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction](pictorial-story-effect-no-gender-or-interaction-difference.md) — related
+- Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction — related
 - [The modules strategy group also significantly outperforms the conventional group on the postponed (three-week-delayed) achievement test](modules-strategy-superior-postponed-achievement-science.md) — related
-- [Number relationships instruction shows no differential benefit by gender](no-gender-moderation-number-relationships.md) — related
-- [Treatment method significantly affected reading comprehension achievement and was not sex-biased](treatment-effect-significant-not-sex-biased.md) — related
+- Number relationships instruction shows no differential benefit by gender — related
+- Treatment method significantly affected reading comprehension achievement and was not sex-biased — related
 - [In grade 10 expository-text classrooms, neither treatment, gender, nor school type significantly affected reading comprehension](grade10-expository-no-significant-effects.md) — related
-- [Gender shows no significant difference in reading comprehension achievement between experimental and control groups in the Ekiti quasi-experiment](no-gender-difference-reading-comprehension-ekiti.md) — related
+- Gender shows no significant difference in reading comprehension achievement between experimental and control groups in the Ekiti quasi-experiment — related

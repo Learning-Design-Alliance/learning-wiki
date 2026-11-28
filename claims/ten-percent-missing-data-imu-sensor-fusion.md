@@ -67,5 +67,5 @@ Authors' forward-looking proposal in the discussion: an IMU alone produces consi
 ## Related Claims
 - [During cadaver surgical training the system recorded six instruments with success rates of approximately 90% across 25 analyzable cases](cadaver-training-measurement-success-rates.md) — related
 - [Questionnaire surveys found the attached markers only slightly affected instrument operation in both wet-lab and cadaver training](markers-minimal-interference-questionnaires.md) — related
-- [Multimodal sensor fusion outperforms single sensors for detecting learner states, yet few studies integrate continuous biometric monitoring with elementary learning outcomes](multimodal-fusion-outperforms-single-sensors-lab-classroom-gap.md) — related
+- Multimodal sensor fusion outperforms single sensors for detecting learner states, yet few studies integrate continuous biometric monitoring with elementary learning outcomes — related
 - [The developed system measures instrument tip position with median errors of about 2–4 mm and attitude angles of about 0.8–1.4°, supporting practical skill evaluation](trio-practical-accuracy-mm-errors.md) — related

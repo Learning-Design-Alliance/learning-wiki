@@ -13,7 +13,7 @@ generated:
 # Partnership for 21st Century Skills (P21) framework
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A framework developed by the Partnership for 21st Century Skills that organizes core subjects, 21st-century content, learning and thinking skills, ICT literacy, and life skills for K–12 education and promotes integrated assessment.
@@ -24,7 +24,6 @@ A framework developed by the Partnership for 21st Century Skills that organizes 
 - **Partnership for 21st Century Skills (P21) framework of learning and innovation, information/media/technology, and life and career skills**: The article organizes 21st century skills using the Partnership for 21st Century Learning framework, in which skills fall into three categories: "learning and innovation skills", "information, media, and technology skills", and "life and career skills" (Farisi, 2016; [Pearson, 2013](https://doi.org/10.5032/jae.2013.04162)). The framework rests on "a solid foundation of content knowledge" supported by specific skills, expertise and literacies, and holds that every student should be a critical thinker, problem solver, innovator, effective communicator, self-directed learner, and information- and media-literate. Figure 1 depicts "pools" of standards and assessments, curriculum and instruction, professional development, and learning environment beneath the framework. (Hamid Ashraf et al. (2017))
 
 ### Claims
-- [Major 21st century skills frameworks are largely consistent, adding to P21 either highlighted subskills or areas underemphasized in its categories](../claims/frameworks-consistent-two-addition-types.md) [+W]
 - [In one Iranian study of two high-school EFL classes, the class taught with 21st century skills scored significantly higher in listening than the class taught traditionally](../claims/21st-century-skills-improve-listening-efl.md) [+W]
 - [In one Iranian study of two high-school EFL classes, the class taught with 21st century skills scored significantly higher in speaking than the class taught traditionally](../claims/21st-century-skills-improve-speaking-efl.md) [+W]
 

@@ -47,5 +47,5 @@ Quasi-experiment with 80 graduate students randomly assigned to gamified (n = 44
 ## Related Claims
 - [Students in the gamified course reported significantly higher statistical competency after the gamified activities](gamification-increased-statistical-competency.md) — related
 - [Gamified activities did not significantly change students' perceived engagement in the online course](gamification-no-engagement-change.md) — related
-- [No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals](no-significant-difference-midterm-journal-combined.md) — related
+- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
 - [Individual reviewed studies reported statistically significant knowledge and skill gains from e-learning interventions compared with controls](elearning-significant-gains-individual-studies.md) — a broader claim this one bears on

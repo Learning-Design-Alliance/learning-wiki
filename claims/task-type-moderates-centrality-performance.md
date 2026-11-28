@@ -45,5 +45,5 @@ The chapter reports, citing Pulgar, Candia, and Leonardi (2020), that the tie-pe
 
 
 ## Related Claims
-- [Cognitive presence appears in 46% and social presence in 45% of VR learning studies, each tied to distinct task families](cognitive-social-presence-frequencies.md) — related
+- Cognitive presence appears in 46% and social presence in 45% of VR learning studies, each tied to distinct task families — related
 - [Type of interdependence shifts the nature of interactions: no-structure groups show the most cognitive interactions, role groups the most group processing, and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related

@@ -47,4 +47,4 @@ Wilcoxon signed-rank tests on pre-post self-efficacy in the control group (n = 6
 ## Related Claims
 - [Focus group discussion feedback during teaching practice raises pre-service teachers' self-efficacy perceptions more than teaching practice alone](focus-group-discussion-feedback-raises-pst-self-efficacy.md) — related
 - [Inquiry-based instruction significantly improved pre-service science teachers' laboratory usage self-efficacy perceptions from pretest to post-test](inquiry-instruction-improved-lusps-pre-post.md) — related
-- [Self-efficacy perceptions improved significantly in the ICT-narrative group but not in the control group](ict-narratives-self-efficacy-gain-experimental-only.md) — related
+- Self-efficacy perceptions improved significantly in the ICT-narrative group but not in the control group — related

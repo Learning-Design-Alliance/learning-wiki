@@ -45,4 +45,4 @@ Observational comparison of mean QuaRCS score by self-reported calculator usage 
 
 
 ## Related Claims
-- [Qualitative teacher data showed enthusiasm and covert finger use among younger and lower-functioning students, but resistance among grade 5 students who calculated as quickly in their heads](chisanbop-qualitative-teacher-accounts.md) — related
+- Qualitative teacher data showed enthusiasm and covert finger use among younger and lower-functioning students, but resistance among grade 5 students who calculated as quickly in their heads — related

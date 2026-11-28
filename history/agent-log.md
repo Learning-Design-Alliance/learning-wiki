@@ -5,6 +5,43 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-11-28 · Tier A pruning: the 2026-10-15 no-DOI rule re-run
+
+The maintainer approved Tier A of the pruning proposal: re-run the 2026-10-15 "quality over quantity" rule, which
+had not been run since, on claims ingested after it.
+
+- **Selection.** Claims with no DOI on any evidence entry and no evaluation-organisation report (lint's
+  `EVAL_ORG`), carrying no `Evidence quality` line: 6,545. The rule's own exemptions held: a principle or pattern
+  cites the claim (804 kept), or 10 or more designs do (none of these did). The maintainer asked that nothing the
+  simulator depends on be removed, so four exemptions were added: a canonical theory page cites the claim (339 kept),
+  an `observations/` record names it (25), Learning-engineering-research references it (1), or it came from a source
+  the maintainer supplied or the simulator cites (`drive*` and `sim*` manifest ids, 20).
+- **DOI recovery first, in two passes.**
+  - Pass 1: `find_missing_dois.decide` (title, first author, year within one, form and venue) on the 1,678 distinct
+    citation lines. 456 matched, written onto 1,916 evidence entries on 1,914 claims. A sample of 15 was read by eye.
+    One borderline match was left: Koedinger et al. (2008) matched the same authors' 2009 handbook chapter.
+  - Pass 2, after a first removal took 97 claims from sources the maintainer had supplied (that removal was undone):
+    the DOI printed in the cached article where its Crossref title matches the source's title, and for `drive` and
+    `sim` sources a Crossref search on the source title, kept only when the first author and the year in the source id
+    agree. 92 entries on 75 claims got DOIs, among them Ericsson & Kintsch (1995), Carroll (1963), Bahrick (1987),
+    Gray-Lobe et al. (2021, the NBER paper) and Cunha & Heckman (2007). Pass 1 had missed them for two reasons: the
+    model wrote wrong years (Ericsson "1993", Carroll "1962", Hausknecht "2005"), now corrected to the record's, and
+    the title extractor keeps the venue text ("NBER Working Paper No. 28756"), so `same_title` fails on it. Pass 2
+    matched on the source's own title instead.
+  - 53 DOIs contain parentheses and use the `<...>` link form.
+- **Removed: 4,519 claims** (`remove_pages.py`, logged in `eval/removed/pages.ndjson`). 14,187 links came off about
+  8,000 pages, none of them principles or patterns, and 3,401 `log.md` links became plain text
+  (`remove_research_practice.plain_log_links`). Most removed claims cited ERIC records (3,847 URLs), PubMed Central
+  pages with no DOI match, or Google Scholar links. Git history keeps every page.
+- **Found on the way:** the four Cowan (2014) claims from `j-drive-k63` cited a section heading and a Wikipedia URL
+  in place of the paper. The PubMed Central copy had been cached from its abstract onward, with no title for the
+  model to read. They are corrected to the Crossref record (doi:10.1007/s10648-013-9246-y). No other page from this
+  session's batches had the fault. A cached text should start with the article's title.
+- **`remove_pages.py` is now one pass.** It used to run a recursive grep per removed page, which at 4,600 pages ran
+  21 minutes without finishing. It now reads the content folders once. On a 30-page sample the two versions found
+  the same 173 links. The full dry run took 50 seconds.
+- **Still proposed, not run:** Tier B (weak claims that only other claims cite, judged by two models) and Tier C.
+
 ## 2026-11-28 · Theory pages for the simulator's spacing card
 
 The mechanism-link pilot (27 Nov) found that the spacing card's forgetting form and its rival accounts had no wiki

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1974
 sources:
   - id: miller-1974
-    resource: "https://eric.ed.gov/?id=ED105975"
-    title: "Miller, Scott A.; Brownell, Celia A. (1974). Peers, Persuasion, and Piaget: Dyadic Interaction Between Conservers and Nonconservers. Developmental Program Report No. 44, University of Michigan. https://eric.ed.gov/?id=ED105975"
+    resource: "https://doi.org/10.2307/1128411"
+    title: "Miller, Scott A.; Brownell, Celia A. (1974). Peers, Persuasion, and Piaget: Dyadic Interaction Between Conservers and Nonconservers. Developmental Program Report No. 44, University of Michigan. https://eric.ed.gov/?id=ED105975 [doi:10.2307/1128411](https://doi.org/10.2307/1128411)"
     author: Miller, Scott A.; Brownell, Celia A.
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Miller 1974
 
-Miller, Scott A.; Brownell, Celia A. (1974). Peers, Persuasion, and Piaget: Dyadic Interaction Between Conservers and Nonconservers. Developmental Program Report No. 44, University of Michigan. https://eric.ed.gov/?id=ED105975
+Miller, Scott A.; Brownell, Celia A. (1974). Peers, Persuasion, and Piaget: Dyadic Interaction Between Conservers and Nonconservers. Developmental Program Report No. 44, University of Michigan. https://eric.ed.gov/?id=ED105975 [doi:10.2307/1128411](https://doi.org/10.2307/1128411)
 
 `q3 · i?` · `causal · r1`
 

@@ -45,6 +45,6 @@ From the same materials analysis of the curricular proposals (Figure 3), the aut
 
 
 ## Related Claims
-- [Teachers' teaching approaches were constrained by university entrance exam pressure and laboratory resource shortages](exam-pressure-and-resources-constrain-teaching-approach.md) — related
+- Teachers' teaching approaches were constrained by university entrance exam pressure and laboratory resource shortages — related
 - [Technology-based assessment innovations, including digital question banks, machine learning-assisted systems, LMS-based assessments and game-based quizzes, are increasingly adopted in general chemistry assessment](digital-assessment-innovation-trend-general-chemistry.md) — related
 - [MI-based strategy improves five intelligence types while logical-mathematical intelligence decreases, partly due to instrument bias](five-intelligences-improve-logical-math-declines.md) — related

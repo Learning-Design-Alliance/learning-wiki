@@ -56,9 +56,9 @@ Between-gender comparison of 60 experimental-group students (30 male, 30 female)
 - [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
 - [Jigsaw's advantage over conventional instruction held for both male and female students, with no significant main effect of treatment on gender](jigsaw-gender-neutral-attitude-effect.md) — related
 - [Pre-test learning styles of the experimental group differed significantly by gender, with females dominant in converging and males in accommodating styles](layered-curriculum-pretest-gender-difference-experimental.md) — related
-- [Group × gender interaction favored females in the experimental group](group-gender-interaction-favor-female-experimental.md) — related
+- Group × gender interaction favored females in the experimental group — related
 - [CDA-based reading instruction does not differ significantly between male and female EFL students](cda-instruction-no-gender-difference.md) — reports the opposite
 - [Gender is not a significant factor in EFL learners' reading comprehension gains from debate instruction](gender-no-effect-reading-comprehension-debate.md) — reports the opposite
-- [Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension](gender-no-moderator-intertextuality-instruction.md) — related
+- Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension — related
 - [In AI-mediated active learning, female EFL students show higher engagement and greater improvement than male students](ai-active-learning-gender-engagement-females.md) — related
 - [Parenting style's association with academic performance is almost identical for male and female students, with no significant gender difference in performance](no-gender-difference-parenting-performance.md) — related

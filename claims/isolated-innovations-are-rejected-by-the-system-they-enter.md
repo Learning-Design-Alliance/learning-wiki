@@ -103,7 +103,7 @@ A public-domain ERIC digest from 2000, drawn from Ellsworth's book *Surviving Ch
 - [An article on narrative inquiry asserts, without data, that teachers' internal drive rather than top-down prescriptions leads to the most successful change in educational practice](teacher-internal-drive-successful-change.md) — related
 - An intensive competency-based mastery workshop can be an effective diffusion strategy for statewide curriculum leaders to develop learning systems — related
 - An innovation and improvement space in local school communities brought forward new leaders — related
-- [Coherence is theorized to assist teacher effectiveness through coordinated professional development and collaborative work on clear goals](coherence-theory-teacher-effectiveness.md) — a narrower finding that bears on this claim
+- Coherence is theorized to assist teacher effectiveness through coordinated professional development and collaborative work on clear goals — a narrower finding that bears on this claim
 - [Better coordination, communication, and coherence across professional learning and supports are needed to sustain centering student experience](coherence-alignment-student-experience-supports.md) — a narrower finding that bears on this claim
 - [Assessment accommodations, once adopted, tend to feel transitional rather than fully equal parts of an assessment](accommodations-feel-transitional-not-fully-equal.md) — a narrower finding that bears on this claim
 - [Discontinuity: breakthrough innovations introduce new models that depart from dominant approaches](breakthrough-discontinuity-departs-dominant-approaches.md) — related
@@ -115,7 +115,7 @@ A public-domain ERIC digest from 2000, drawn from Ellsworth's book *Surviving Ch
 - [The article asserts that potential impact and social change rise with increasing stakeholder participation](participation-level-tied-to-real-world-impact.md) — related
 - [Scaling up educational innovation requires attention to breadth of use, depth of understanding, sustainability, and teachers' ability to refine the innovation](scaling-up-dimensions-breadth-depth-sustainability.md) — related
 - [Starting the FTW process in the far future (Box 4) frees participants from present technological limitations](ftw-start-far-future-box4.md) — a narrower finding that bears on this claim
-- [Integrating scientific visualization into secondary education faces three named problems: basic scientific practices, classroom-format incompatibility, and infrastructure needs](scivis-secondary-integration-problems.md) — related
+- Integrating scientific visualization into secondary education faces three named problems: basic scientific practices, classroom-format incompatibility, and infrastructure needs — related
 - [New teachers introduced to Knowledge Forum first tended to use it for teacher-directed instruction rather than collaborative knowledge building](premature-knowledge-forum-lethal-mutation.md) — a narrower finding that bears on this claim
 - [Generativity: breakthroughs enable follow-on innovations, adaptation, and scaling through recombination](breakthrough-generativity-new-opportunity-spaces.md) — related
 - [CHAT analysis identified three Type 2 secondary contradictions whose operation through psychological need frustration explained motivational decline despite growing competence](type2-contradictions-thwart-sdt-needs.md) — related
@@ -131,7 +131,7 @@ A public-domain ERIC digest from 2000, drawn from Ellsworth's book *Surviving Ch
 - [Technical restorative practices implementation falls short when the adaptive components of values, mindsets, and beliefs have not shifted](adaptive-shift-precedes-technical-restorative-success.md) — related
 - [A 2026 case-study brief describes a practical model of a coherent instructional system for reading and science improvement that school leaders can adapt](coherent-instructional-system-reading-science-case-study.md) — related
 - [Balancing the need for pilot-testing with the goal of scaled change is a common challenge to community college reform efforts](pilot-testing-versus-scaled-change-challenge.md) — related
-- [Reviewer judges Cameron's educational psychology textbook innovative for its chapters on the four main school subjects but finds its treatment of learning scanty](cameron-textbook-school-subject-chapters-innovation.md) — related
+- Reviewer judges Cameron's educational psychology textbook innovative for its chapters on the four main school subjects but finds its treatment of learning scanty — related
 - [Instructional technology is rejected when it mismatches the dominant pedagogy, as with the blackboard in monitorial schools](technology-pedagogy-mismatch-blackboard.md) — a narrower finding that bears on this claim
 - [Failures of education technology implementations are attributed to social, psychological, and cultural issues rather than technical shortcomings](edtech-failures-social-psychological-cultural.md) — a narrower finding that bears on this claim
 - [A key factor in the slow adoption of adaptive learning environments is the inherent complexity of developing them, particularly the modeling component](adaptive-adoption-slow-modeling-complexity.md) — a narrower finding that bears on this claim

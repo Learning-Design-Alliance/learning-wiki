@@ -17,7 +17,7 @@ sources:
 # Recruit ICT-trained teachers and outline computer-based demonstration approaches for the agricultural science curriculum
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the findings, the authors recommend that recruiting, preparing and training teachers with ICT knowledge should be central strategies for improving schools, since teachers translate subject content into teachable lessons. They further recommend that "Ministries of education, curriculum planners and developers should outline appropriate Computer -base demonstration mode for use by teachers to teach any topic highlighted in the agricultural science curriculum", and that individual teachers apply appropriate instructional technologies to capture and sustain student interest.
@@ -39,8 +39,6 @@ Based on the findings, the authors recommend that recruiting, preparing and trai
 
 ## Claims
 
-- [Students taught with computer-based multimedia presentation significantly outperformed students taught by the conventional method on the post-test](../claims/cbmp-outperformed-conventional-posttest.md) [+W]
-- [Computer-based multimedia presentation significantly improved SS II students' agricultural science achievement from pre-test to post-test](../claims/cbmp-significant-pre-post-achievement-gain.md) [+W]
 
 ## Related Strategies
 

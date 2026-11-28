@@ -48,5 +48,5 @@ Qualitative observation from the 2024 SIAPeC Quiz session. The article reports t
 ## Related Claims
 - [The 2024 SIAPeC Quiz achieved its dual objectives of educational value and participant engagement](siapec-quiz-achieved-educational-and-engagement-objectives.md) — related
 - [Participant performance in the SIAPeC Quiz varied widely, with correct response rates ranging from 0% to 100% across questions](siapec-quiz-performance-variation.md) — related
-- [Trainee and trainer responses contradicted each other on ten questionnaire items (4, 10, 11, 14, 17, 18, 19, 21, 23, 25), suggesting a lack of coordination among trainers](trainee-trainer-response-contradiction-ten-items.md) — related
+- Trainee and trainer responses contradicted each other on ten questionnaire items (4, 10, 11, 14, 17, 18, 19, 21, 23, 25), suggesting a lack of coordination among trainers — related
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related

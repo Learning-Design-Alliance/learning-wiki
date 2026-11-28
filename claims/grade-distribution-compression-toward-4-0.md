@@ -47,6 +47,6 @@ Descriptive analysis of grade-bucket proportions by admission year (Fig 2) at ma
 
 ## Related Claims
 - [Out-of-class assignments shift specific grade proportions upward: the A proportion rises from 16.9% to 24.2% while the D proportion falls from 15.5% to 7.5%](grade-proportion-shifts-a-and-d.md) — related
-- [Speaking-skill score distribution shifted upward from pre-test to post-test in one single-group pre-post study of integrative teaching (mean 65.75 to 76.5)](german-speaking-pre-post-descriptives.md) — related
+- Speaking-skill score distribution shifted upward from pre-test to post-test in one single-group pre-post study of integrative teaching (mean 65.75 to 76.5) — related
 - [The magnitude of graduate grade inflation differs between master's and doctoral programs, with slightly higher cumulative inflation for master's programs](inflation-magnitude-masters-vs-doctoral.md) — related
 - [Graduate GPAs increased over time even after controlling for student prior ability, providing preliminary evidence of graduate grade inflation](graduate-grade-inflation-after-ability-controls.md) — a broader claim this one bears on

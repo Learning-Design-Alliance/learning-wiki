@@ -17,7 +17,7 @@ sources:
 # Use free, text- and vocabulary-centered tools (MEM, WOW) as supplemental resources in resource-limited settings
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 3 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that teachers consider free, open-source supplemental tools given the study's findings. It states that "MEM and WOW remain free, open-source tools available to any learner in the world with an Internet connection and therefore might represent the most potent supplemental tools for settings with limited resources." This strategy is grounded in the finding that text- and vocabulary-centered tools impacted writing and speaking performance more than practice-and-drill packages marketed as one-stop solutions.
@@ -39,11 +39,6 @@ The article recommends that teachers consider free, open-source supplemental too
 
 ## Claims
 
-- [All four software groups showed significant rises in writing scores from pretest to posttest over the 15-week semester in an uncontrolled pre-post study](../claims/all-groups-significantly-improved-writing.md) [+W]
-- [No significant correlation between hours of software use and posttest scores](../claims/no-correlation-software-hours-posttest-scores.md) [~W]
-- [No practice-and-drill software group (RS, TMM, MEM) significantly outperformed the reference group (WOW) on high-stakes English test performance](../claims/no-practice-drill-software-outperformed-reference-group.md) [~W]
-- [TMM and MEM groups used the software significantly more hours than the WOW group](../claims/tmm-mem-more-hours-than-wow.md) [~W]
-- [The WOW group showed significant improvement in writing, listening, and speaking, and overall](../claims/wow-group-significant-improvement-three-skills.md) [+W]
 
 ## Related Strategies
 

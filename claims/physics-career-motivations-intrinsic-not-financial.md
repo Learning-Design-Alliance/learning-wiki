@@ -68,5 +68,5 @@ Descriptive survey results on motivations. The article reports "Approximately 80
 - [Students' stated reasons for taking the introductory astronomy course were predominantly interest-based (95%), not utilitarian](interest-dominant-motivation-astronomy-course.md) — related
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — related
 - [The dominant motivation for EPO engagement among DES researchers is a desire to educate the general public, followed by personal enjoyment](epo-motivation-educate-public.md) — related
-- [Financial and informational barriers dominate students' summers and can force them to reopen college decisions](financial-informational-barriers-reopen-college-decisions.md) — reports the opposite
+- Financial and informational barriers dominate students' summers and can force them to reopen college decisions — reports the opposite
 - [Socioeconomic vulnerability is the main obstacle reported along physics studies and careers in Brazil](socioeconomic-vulnerability-main-career-obstacle.md) — related

@@ -13,7 +13,7 @@ generated:
 # LeCS
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 LeCS is an agent-based collaborative case-study learning system developed to provide distance learners with real-time support during collaborative problem solving.
@@ -24,7 +24,6 @@ LeCS is an agent-based collaborative case-study learning system developed to pro
 
 ### Claims
 
-- [An empirical qualitative study of paired distance collaboration informed the design of LeCS](../claims/empirical-qualitative-study-informed-lecs-design.md) [+W]
 
 ## Related Products and Programmes
 

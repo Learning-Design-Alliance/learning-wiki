@@ -13,7 +13,7 @@ generated:
 # Degree Qualifications Profile (DQP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Lumina Foundation's Degree Qualifications Profile is a framework describing expected knowledge and abilities across associate's, bachelor's, and master's degree levels in five learning areas.
@@ -23,7 +23,6 @@ The Lumina Foundation's Degree Qualifications Profile is a framework describing 
 
 ### Claims
 
-- [Quantitative skills were explicitly addressed by only three of the seven reviewed frameworks](../claims/quantitative-skills-absent-most-frameworks.md) [+W]
 
 ## Related Products and Programmes
 -

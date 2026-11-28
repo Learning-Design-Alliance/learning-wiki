@@ -17,7 +17,7 @@ sources:
 # Adopt PBL-based techniques and strengthen curriculum coverage so linear programming is taught to all learners
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that teachers use PBL-based techniques such as the origin test and extreme points technique, since results showed learners taught with PBL "achieved better results than those taught using conventional methods". It further urges curriculum planners (KIE) to examine the nature, depth and breadth of linear programming coverage, and addresses sequencing and timing so the topic is taught to all learners given its usefulness in daily life.
@@ -38,10 +38,6 @@ The article recommends that teachers use PBL-based techniques such as the origin
 
 ## Claims
 
-- [Conventionally taught students struggled to differentiate broken from smooth lines and to shade out unwanted regions, while both groups could form inequalities and equations](../claims/conventional-methods-graphing-shading-difficulties.md) [+W]
-- [Linear programming is hardly taught in Kenyan secondary schools, with only 10 of 352 KCSE examination questions testing it between 2002 and 2010](../claims/linear-programming-hardly-taught-kenya.md) [+W]
-- [Form four students taught linear programming with the origin test and extreme points technique achieved significantly higher post-test scores than students taught with conventional methods](../claims/pbl-origin-test-extreme-points-higher-achievement.md) [+M]
-- [Students taught with the origin test and extreme points technique acquired linear programming skills significantly better than students taught with conventional methods](../claims/pbl-origin-test-extreme-points-skill-acquisition.md) [+M]
 
 ## Related Strategies
 

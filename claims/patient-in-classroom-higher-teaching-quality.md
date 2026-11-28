@@ -45,7 +45,7 @@ Quasi-experimental two-group post-test-only study of 682 nursing students (341 p
 
 
 ## Related Claims
-- [In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures](simulation-crossover-22-percent-increase-critically-unwell.md) — related
+- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — related
 - [Virtual patients blended with traditional education show moderate positive skills effects, but the pooled interval crosses zero](vp-blended-skills-mixed.md) — related
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — a narrower finding that bears on this claim
 - [All 13 individual teaching quality items favored the patient-in-classroom group, with effect sizes exceeding d = 1.0](patient-in-classroom-item-level-gains.md) — a narrower finding that bears on this claim

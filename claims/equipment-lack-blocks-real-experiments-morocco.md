@@ -50,4 +50,4 @@ Survey results section (§3.2) reporting frequency of real experiments and state
 - [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — related
 - [Infrastructure, educator, socioeconomic, and gender barriers severely constrain STEM education in underdeveloped regions](stem-infrastructure-barriers-underdeveloped-regions.md) — related
 - [Simulations can supplement experiential learning where hands-on activities are absent](simulations-supplement-hands-on-physics.md) — related
-- [Lecturing is the dominant teaching method in educational psychology, with well-equipped laboratories in about one-third of institutions](lecture-method-dominant-labs-one-third.md) — related
+- Lecturing is the dominant teaching method in educational psychology, with well-equipped laboratories in about one-third of institutions — related

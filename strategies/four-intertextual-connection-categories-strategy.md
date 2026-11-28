@@ -17,7 +17,7 @@ sources:
 # Teach coursebook texts through four intertextual connection categories before creative writing tasks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article applies intertextual reading by having students make four kinds of connections while reading: "1. making connections with other written texts about the same subject, 2. making connections with research outputs, 3. making connections with communicated events, and 4. making connections with other situations that were not explicitly explained, only implied." Each of three coursebook texts was taught for six hours under this approach, after which students wrote narrative or informative essays. The strategy is credited with gains in originality of ideas and vocabulary richness.
@@ -44,9 +44,6 @@ The article applies intertextual reading by having students make four kinds of c
 
 ## Claims
 
-- [Intertextual reading instruction raises fifth-graders' Originality of Ideas scores in creative writing relative to conventional instruction](../claims/intertextual-reading-originality-of-ideas.md) [+W]
-- [Intertextual reading instruction raises fifth-graders' Vocabulary Richness scores in creative writing relative to conventional instruction](../claims/intertextual-reading-vocabulary-richness.md) [+W]
-- [Overall post-test creative writing scores differ significantly between intertextual-reading and control groups](../claims/intertextual-reading-posttest-overall-difference.md) [+W]
 
 ## Related Strategies
 

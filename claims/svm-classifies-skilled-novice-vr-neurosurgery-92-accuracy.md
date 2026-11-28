@@ -50,4 +50,4 @@ Framework validation study: 50 participants (28 skilled: staff neurosurgeons, fe
 - [Machine learning models classify the three learning stages from EEG features with over 80% test accuracy, SVM highest at 82.6%](eeg-stage-classification-over-80.md) — related
 - [Functional connectivity among six task-difficulty-sensitive ROIs classifies HMA versus LMA individuals at 70.49% accuracy, with PI–MCC, HPC–precuneus and TPJ–NAc edges most diagnostic](functional-connectivity-classifies-math-anxiety.md) — related
 - [A support vector machine classifier outperformed decision tree and random forest models in predicting cognitive engagement levels of online discussion posts](svm-outperforms-dt-rf-cognitive-engagement-prediction.md) — related
-- [An LSTM-based strategy temporal analytics framework outperforms random forest, SVM, and majority-class baselines for stealth assessment predictive accuracy](lstm-strategy-temporal-analytics-outperforms-baselines.md) — related
+- An LSTM-based strategy temporal analytics framework outperforms random forest, SVM, and majority-class baselines for stealth assessment predictive accuracy — related

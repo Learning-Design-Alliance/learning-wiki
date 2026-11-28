@@ -17,7 +17,7 @@ sources:
 # MobiLAP: mobile learning combined with authentic citizen science practice to foster scientific citizenship identity
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 MobiLAP is a learning approach that, as the article states, "integrates citizen science, mobile learning and authentic practice" to foster scientific citizenship in participants. Students use their own smartphones (a BYOD approach) with apps such as Leafsnap and Where Am I At to observe, record and submit real phenology data to a national citizen science project, acting like professional scientists on a legitimate research task. The approach builds on work by Gaydos and Squire (2012) and rests on identity theory and transformative learning accounts holding that engagement in authentic activity, plus reflection on it, can shift learners' perceptions, frames of reference and identities.
@@ -43,10 +43,6 @@ MobiLAP is a learning approach that, as the article states, "integrates citizen 
 - understanding of climate change through phenology observation
 
 ### Claims
-- [Mobilap Significant Overall Sci Ml Interaction](../claims/mobilap-significant-overall-sci-ml-interaction.md) [+M]
-- [Mobilap Increased Citizen Science Identity](../claims/mobilap-increased-citizen-science-identity.md) [+M]
-- [Mobilap Increased Stem Career Interest](../claims/mobilap-increased-stem-career-interest.md) [+M]
-- [Mobilap No Effect Learning And Mobile Attitudes](../claims/mobilap-no-effect-learning-and-mobile-attitudes.md) [~M]
 
 ## Related Designs
 - 

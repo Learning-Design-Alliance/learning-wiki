@@ -64,7 +64,7 @@ Student questionnaire results from the IST QUC system: students gave the course 
 
 
 ## Related Claims
-- [Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration](icm-periodontology-module-high-student-satisfaction.md) — related
+- Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration — related
 - [Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents](high-satisfaction-simulation-laparoscopic-program.md) — related
 - [Across its first three editions Athena enrolled on average 70–80 pupils per year, with 80–90% obtaining participation certificates and withdrawal around 15–20%](athena-participation-completion-rates.md) — related
 - [Adding a quantum computing course-chapter increased elective course enrollment by 24% between the first and second editions](quantum-chapter-enrollment-increase-24-percent.md) — related

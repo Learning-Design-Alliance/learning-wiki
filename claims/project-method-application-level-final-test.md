@@ -48,4 +48,4 @@ Covariance analysis of the final test's application section (Table 6: group F= 5
 - [Project-method learners significantly outperformed control learners on the final test's reproduction-level questions](project-method-reproduction-level-final-test.md) — related
 - [Project-method learners significantly outperformed control learners on the final test's understanding-level questions](project-method-understanding-level-final-test.md) — related
 - [On the initial test's application section the experimental and control groups did not differ significantly](project-method-application-initial-null.md) — related
-- [Seventh-grade students taught statistics through project-based learning achieved higher learning outcomes than students taught with conventional learning](pbl-higher-statistics-outcomes-than-conventional.md) — a broader claim this one bears on
+- Seventh-grade students taught statistics through project-based learning achieved higher learning outcomes than students taught with conventional learning — a broader claim this one bears on

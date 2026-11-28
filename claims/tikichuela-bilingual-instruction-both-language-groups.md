@@ -45,8 +45,8 @@ Household-characteristic analysis of the RCT (Table 9): printed effect sizes of 
 
 
 ## Related Claims
-- [Tikichuela worked equally well in multigrade and single-grade classrooms](tikichuela-works-in-multigrade-classrooms.md) — related
-- [The Tikichuela interactive audio math program raised preschool standardized math scores by 0.16 standard deviations in under five months](tikichuela-overall-016-sd-gain.md) — related
-- [Tikichuela improved both boys' and girls' math scores but widened the gender gap because boys gained more](tikichuela-widened-gender-gap.md) — related
-- [Tikichuela produced no literacy spillovers except a 0.11 standard deviation improvement in oral comprehension, distributed equally by gender](tikichuela-oral-comprehension-spillover.md) — related
-- [Tikichuela improved peripheral low-resource schools by 0.21 standard deviations while central schools showed no significant effect, narrowing the gap between school types](tikichuela-peripheral-school-gains.md) — related
+- Tikichuela worked equally well in multigrade and single-grade classrooms — related
+- The Tikichuela interactive audio math program raised preschool standardized math scores by 0.16 standard deviations in under five months — related
+- Tikichuela improved both boys' and girls' math scores but widened the gender gap because boys gained more — related
+- Tikichuela produced no literacy spillovers except a 0.11 standard deviation improvement in oral comprehension, distributed equally by gender — related
+- Tikichuela improved peripheral low-resource schools by 0.21 standard deviations while central schools showed no significant effect, narrowing the gap between school types — related

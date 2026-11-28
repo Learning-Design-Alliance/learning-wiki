@@ -50,10 +50,10 @@ Two-way ANOVA on writing grades found no significant gender effect (p=0.395) and
 
 ## Related Claims
 - [No statistically significant interaction between teaching method and gender was found on the post-test or follow-up test](pictured-letters-no-method-gender-interaction.md) — related
-- [No statistically significant interaction between teaching method and gender on Arabic grammar achievement](no-gender-method-interaction-arabic-grammar.md) — related
-- [There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement](no-method-gender-interaction-igbo-reading-comprehension.md) — related
-- [Number relationships instruction shows no differential benefit by gender](no-gender-moderation-number-relationships.md) — related
+- No statistically significant interaction between teaching method and gender on Arabic grammar achievement — related
+- There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement — related
+- Number relationships instruction shows no differential benefit by gender — related
 - [No statistically significant difference in reading achievement due to the interaction between gender and teaching strategy](no-gender-strategy-interaction-achievement.md) — possibly the same claim (merge candidate)
-- [No statistically significant interaction between teaching method and gender on post-achievement](no-method-gender-interaction-third-grade-science.md) — related
+- No statistically significant interaction between teaching method and gender on post-achievement — related
 - [No statistically significant gender difference or gender-by-method interaction in postponed achievement](no-gender-difference-postponed-achievement-modules-study.md) — related
 - [The constructivist model's effects on achievement and scientific thinking did not differ by gender](clm-effects-no-gender-difference.md) — related

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: dennis-relojo-angelo-emil-gagani-2016
-    resource: "https://eric.ed.gov/?id=EJ1131412"
-    title: "Dennis Relojo & Angelo Emil Gagani. (2016). Power of Pen: Expressive Writing as an Intervention Tool on Exposure to Thin-Ideal Images with Dietary Restraint and Self-Compassion as Covariates. i-manager's Journal of English Language Teaching, Vol. 6, No. 3, July-September 2016. https://eric.ed.gov/?id=EJ1131412"
+    resource: "https://doi.org/10.26634/jelt.6.3.8177"
+    title: "Dennis Relojo & Angelo Emil Gagani. (2016). Power of Pen: Expressive Writing as an Intervention Tool on Exposure to Thin-Ideal Images with Dietary Restraint and Self-Compassion as Covariates. i-manager's Journal of English Language Teaching, Vol. 6, No. 3, July-September 2016. https://eric.ed.gov/?id=EJ1131412 [doi:10.26634/jelt.6.3.8177](https://doi.org/10.26634/jelt.6.3.8177)"
     author: "Dennis Relojo & Angelo Emil Gagani"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Dennis Relojo & Angelo Emil Gagani 2016
 
-Dennis Relojo & Angelo Emil Gagani. (2016). Power of Pen: Expressive Writing as an Intervention Tool on Exposure to Thin-Ideal Images with Dietary Restraint and Self-Compassion as Covariates. i-manager's Journal of English Language Teaching, Vol. 6, No. 3, July-September 2016. https://eric.ed.gov/?id=EJ1131412
+Dennis Relojo & Angelo Emil Gagani. (2016). Power of Pen: Expressive Writing as an Intervention Tool on Exposure to Thin-Ideal Images with Dietary Restraint and Self-Compassion as Covariates. i-manager's Journal of English Language Teaching, Vol. 6, No. 3, July-September 2016. https://eric.ed.gov/?id=EJ1131412 [doi:10.26634/jelt.6.3.8177](https://doi.org/10.26634/jelt.6.3.8177)
 
 `q2 · i?` · `causal · r1`
 

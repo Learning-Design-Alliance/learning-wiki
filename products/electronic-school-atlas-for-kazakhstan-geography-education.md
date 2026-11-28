@@ -13,7 +13,7 @@ generated:
 # Electronic school atlas for Kazakhstan geography education
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A MapWinGIS- and C#-based digital atlas developed for Kazakhstan schools that provides layered maps, geographic measurement and search tools, multilingual support, and contour-map creation for secondary geography education.
@@ -23,7 +23,6 @@ A MapWinGIS- and C#-based digital atlas developed for Kazakhstan schools that pr
 
 ### Claims
 
-- [Layer overlay in the electronic atlas supports relational geographic analysis difficult with paper maps](../claims/atlas-layer-overlay-relational-analysis.md) [+W]
 
 ## Related Products and Programmes
 -

@@ -13,7 +13,7 @@ generated:
 # ReWi's Achievement Test in English Language Skills (RATELS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A self-made achievement test developed by Jose et al. to measure English language skills, including speaking, among B.Ed. student-teachers.
@@ -22,7 +22,6 @@ A self-made achievement test developed by Jose et al. to measure English languag
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Multimedia modular instruction produces significantly higher speaking-skill post-test scores than traditional method among student-teachers.](../claims/multimedia-modular-approach-improves-speaking-skill.md) [+M]
 
 ## Related Products and Programmes
 -

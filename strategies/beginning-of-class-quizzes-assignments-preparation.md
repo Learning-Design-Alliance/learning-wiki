@@ -17,7 +17,7 @@ sources:
 # Use quizzes or assignments due at the beginning of class to ensure students review materials and come prepared.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors found students were initially slow to adapt to flipped course norms, so instructors used beginning-of-class quizzes or assignments to ensure preparation. This strategy addresses the adaptation challenge they identified in their study.
@@ -38,7 +38,6 @@ The authors found students were initially slow to adapt to flipped course norms,
 
 ## Claims
 
-- [Pre-service teachers reported coming to class prepared and completing assignments in class as the flipped classroom's main positive aspects](../claims/fc-positive-aspects-participant-opinions.md) [+W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Middle school science teachers should implement a variety of ESL strategies frequently, for at least 60% of instructional minutes
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on their observation findings, the authors advocate focused instructional time engaging ESL strategies that promote academic language in science. They recommend that middle school science teachers "implement a variety of ESL instructional strategies frequently and for periods of at least 60% of their instructional minutes" to make content comprehensible and engaging for ELL students and economically-challenged English-speaking students placed in the same classrooms.
@@ -37,8 +37,6 @@ Based on their observation findings, the authors advocate focused instructional 
 - Comprehensible, engaging science content and academic English language development
 
 ### Claims
-- [Treatment Teachers More Esl Strategies Observation](../claims/treatment-teachers-more-esl-strategies-observation.md) [+M]
-- [Esl Strategy Time Allocation Percentages Sixth Grade](../claims/esl-strategy-time-allocation-percentages-sixth-grade.md) [+M]
 
 ## Related Designs
 - 

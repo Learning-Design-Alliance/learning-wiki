@@ -96,7 +96,7 @@ The review reports a set of studies (e.g., Siegler & Chen 2008 on water displace
 - [Correct and complete exemplar supports produced greater improvement in preservice teachers' fraction comparison explanations than supports displaying common misconceptions and errors](correct-exemplars-improve-pst-fraction-explanations.md) — a narrower finding that bears on this claim
 - [Misconception-based adaptive feedback reduced mathematics anxiety and supported motivation without cognitive outcome differences](misconception-feedback-affective-benefits.md) — related
 - [Children who actively generate their own predictions show better conceptual learning about water displacement than children who observe matched predictions from another learner](diy-prediction-better-conceptual-learning-than-yoked-observation.md) — related
-- [Providing correct and incorrect worked examples can improve learning, perhaps especially for disadvantaged students](worked-examples-benefit-disadvantaged-students.md) — related
+- Providing correct and incorrect worked examples can improve learning, perhaps especially for disadvantaged students — related
 - [Instructor practices targeting student misconceptions about natural selection are positively associated with learning gains on the CINS-abbr](misconception-targeting-associated-with-gains.md) — related
 - [Authoritative science teaching fosters the mistaken idea that truth is easy to arrive at and self-evident](authoritative-teaching-hinders-enquiry.md) — related
 - [Recording predictions before observation is reported to improve conceptual engagement and reduce uncritical acceptance of confirming outcomes](prediction-before-observation-engagement.md) — related

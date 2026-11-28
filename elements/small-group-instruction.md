@@ -13,7 +13,7 @@ generated:
 # Small-Group Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (8 for, 2 mixed, 2 against) · 12 studies (6 quant-synthesis, 3 review, 2 qualitative, 1 causal), `q2`–`q3` · 6 of 12 report an effect size · 12 claims rest on one study
+> **Evidence** · 11 claims (7 for, 2 mixed, 2 against) · 11 studies (5 quant-synthesis, 3 review, 2 qualitative, 1 causal), `q2`–`q3` · 5 of 11 report an effect size · 11 claims rest on one study
 
 ## Description
 Small-group instruction is the element in which learners work with an instructor or facilitator in a reduced-size group for targeted teaching, discussion, or support. It is useful when instruction benefits from more responsiveness than whole-class delivery allows.
@@ -43,7 +43,6 @@ Small-group instruction is the element in which learners work with an instructor
 - [Tutorial group size moderates SDL gains in PBL: small and medium groups gained SDL, large groups declined](../claims/tutorial-group-size-moderates-sdl.md) [+W]
 - [Small-group instructional intervention for students struggling in literacy and English language development is supported by six RCTs at moderate evidence level](../claims/small-group-intervention-literacy-eld-moderate-evidence.md) [+W]
 - [Group size moderates intervention effects: 1:1 interventions had effect sizes about 0.5 points higher than small-group interventions at 20 h of dosage](../claims/one-on-one-outperforms-small-group.md) [-W]
-- [Small group and one-to-one interventions produced larger literacy gains for FSM pupils than whole class or whole school approaches](../claims/small-group-one-to-one-literacy-fsm-largest.md) [+W]
 - [Small-group learning effects vary by classroom gender and ethnic diversity, with effects smaller in female-dominated and predominately White classrooms](../claims/diversity-composition-moderates-small-group-effects.md) [~W]
 - [Small group sizes produced the largest CMC effect compared with no grouping or groups of more than 3 students](../claims/cmc-small-group-sizes-largest-effect.md) [+W]
 - [Higher SDL ability is reported when students work in small groups with peers and an educator rather than one-on-one](../claims/small-groups-peers-educator-higher-sdl.md) [+W]

@@ -17,7 +17,7 @@ sources:
 # Discovery learning activity sequence for English grammar (diagnose, design, interactions, presentation)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a set of classroom activities designed to implement discovery learning for standard V English grammar: 'Diagnose the problems, Designing the Discovery learning, Face–to- Face interaction, Internet interaction, Team interaction, Team pair Table and Presentation'. The sequence begins by diagnosing learning obstacles from a pre-test, then has pupils discover grammar content through face-to-face, internet and team interaction before presenting results. Planning guidance includes selecting an activity, gathering materials, staying focused, using caution, planning extra time, recording process and results, discussing and reviewing, and trying again.
@@ -38,7 +38,6 @@ The article describes a set of classroom activities designed to implement discov
 - functional English grammar achievement
 
 ### Claims
-- [Discovery Learning Effective English Grammar Standard V](../claims/discovery-learning-effective-english-grammar-standard-v.md) [+M]
 
 ## Related Designs
 - 

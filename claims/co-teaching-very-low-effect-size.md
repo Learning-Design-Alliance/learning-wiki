@@ -48,5 +48,5 @@ Re-analysis of Hattie's (2009) synthesis on co-teaching/team teaching, examined 
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Several learning theories and teaching strategies have very large positive effects on academic achievement (e.g., creative drama ES = 1.453), while the surface approach to learning has a small negative effect (ES = -.366)](teaching-strategies-effects-academic-achievement-meta-review.md) — a broader claim this one bears on
+- Several learning theories and teaching strategies have very large positive effects on academic achievement (e.g., creative drama ES = 1.453), while the surface approach to learning has a small negative effect (ES = -.366) — a broader claim this one bears on
 - [Reciprocal teaching shows a very high effect size of ES = 0.74 on student learning](reciprocal-teaching-high-effect-size.md) — related

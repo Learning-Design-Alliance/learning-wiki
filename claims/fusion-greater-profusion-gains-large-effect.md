@@ -89,7 +89,7 @@ The article reports the concurrent formal pilot study, in which 89 at-risk first
 
 ## Related Claims
 
-- [The Year 3 pilot is a randomized control trial assigning at-risk first graders within schools to FUSION or at-risk control, with an additional average control condition](fusion-pilot-rct-design.md) — a broader claim this one bears on
+- The Year 3 pilot is a randomized control trial assigning at-risk first graders within schools to FUSION or at-risk control, with an additional average control condition — a broader claim this one bears on
 - [Fusion produced no statistically significant gains on proximal procedural fluency (EN-CBM) or distal (SAT-10) measures, though effect sizes were small and positive](fusion-no-significant-gains-en-cbm-sat10.md) — related
 - [Fusion showed positive but nonsignificant effects on some distal measures and negative nonsignificant effects on others in the practitioner implementation](fusion-nonsignificant-distal-measure-effects.md) — related
 - [The Fusion intervention produced a statistically significant positive effect on the proximal ProFusion measure in a practitioner-led quasi-experimental implementation](fusion-practitioner-implementation-significant-profusion-effect.md) — related

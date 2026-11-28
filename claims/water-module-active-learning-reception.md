@@ -46,7 +46,7 @@ End-of-semester interviews with Water Module students evaluating teaching method
 
 ## Related Claims
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
-- [Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development](expert-validation-suggestopedia-prototype.md) — related
+- Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development — related
 - [Grade 10 students who constructed game adventures with ScriptEase scored in the mid-range (14-17) of the Video Game Cognitive Variability Scale, indicating the activity stimulates higher order thinking skills.](game-construction-higher-order-thinking-midrange.md) — related
 - [First-year students in the integrative 'Water Module' course showed changes in all four Draw-an-Engineer-Test themes, unlike both control groups](water-module-changes-all-four-daet-themes.md) — related
 - [Water Module interviewees shifted toward viewing engineering as requiring broader knowledge and people skills, with one considering engineering as a career](water-module-interview-perception-shifts.md) — related

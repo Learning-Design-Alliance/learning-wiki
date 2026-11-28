@@ -48,7 +48,7 @@ Abstract of a Navy indoctrination-course comparison reported by the abstractor; 
 - [Live television and television recordings were superior to local instructors in teaching Naval Air Reservists.](tv-instruction-superior-to-local-instructors-naval-reservists.md) — related
 - [Almost 90 percent of comparisons between television and conventional instruction showed no substantial differences in achievement or information gain](tv-research-90-percent-no-substantial-differences.md) — a broader claim this one bears on
 - [A Facts About Science Test showed no significant differences between instruction types or ability levels, but below-average pupils preferred televised biology while above-average pupils preferred conventional instruction](tv-biology-null-test-ability-preference-split.md) — related
-- [Reservists accepted TV instruction, more than half preferring it to conventional classroom instruction](reservists-preferred-tv-to-classroom.md) — related
+- Reservists accepted TV instruction, more than half preferring it to conventional classroom instruction — related
 - [In telecast mathematics, high-ability pupils did better with conventional instruction while average-ability pupils did better watching television](tv-math-ability-interaction.md) — related
 - [One biology test showed televised instruction significantly more effective than conventional instruction, with effects uniform across ability groups](tv-biology-test-significantly-more-effective.md) — related
 - [In the 1957-58 national television-in-schools experiment, more control-versus-experimental comparisons favored television than favored control classes](tv-in-schools-comparisons-favor-television.md) — related

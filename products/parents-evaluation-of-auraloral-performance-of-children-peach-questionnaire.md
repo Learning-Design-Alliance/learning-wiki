@@ -13,7 +13,7 @@ generated:
 # Parents’ Evaluation of Aural/oral performance of Children (PEACH) questionnaire
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The PEACH is an interview-administered questionnaire developed by Ching and colleagues that uses parent observations and normative data to assess everyday functional communication in children with hearing loss and evaluate amplification effectiveness.
@@ -22,7 +22,6 @@ The PEACH is an interview-administered questionnaire developed by Ching and coll
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Parent-reported everyday functioning (PEACH) correlates significantly with standardized language measures in 3-year-old children with hearing loss](../claims/peach-correlates-standardized-language-measures.md) [+M]
 
 ## Related Products and Programmes
 -

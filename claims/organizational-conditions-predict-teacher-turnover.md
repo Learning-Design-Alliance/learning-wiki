@@ -12,8 +12,8 @@ newest_evidence: 2001
 recheck_by: 2006
 sources:
   - id: ingersoll-2001
-    resource: "https://eric.ed.gov/?q=Teacher+Turnover+and+Teacher+Shortages+Ingersoll"
-    title: "Ingersoll, R. M. (2001). Teacher Turnover and Teacher Shortages: An Organizational Analysis. American Educational Research Journal, 38(3), 499-534. https://eric.ed.gov/?q=Teacher+Turnover+and+Teacher+Shortages+Ingersoll"
+    resource: "https://doi.org/10.3102/00028312038003499"
+    title: "Ingersoll, R. M. (2001). Teacher Turnover and Teacher Shortages: An Organizational Analysis. American Educational Research Journal, 38(3), 499-534. https://eric.ed.gov/?q=Teacher+Turnover+and+Teacher+Shortages+Ingersoll [doi:10.3102/00028312038003499](https://doi.org/10.3102/00028312038003499)"
     author: Ingersoll, R. M.
     q: 3
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Ingersoll 2001
 
-Ingersoll, R. M. (2001). Teacher Turnover and Teacher Shortages: An Organizational Analysis. American Educational Research Journal, 38(3), 499-534. https://eric.ed.gov/?q=Teacher+Turnover+and+Teacher+Shortages+Ingersoll
+Ingersoll, R. M. (2001). Teacher Turnover and Teacher Shortages: An Organizational Analysis. American Educational Research Journal, 38(3), 499-534. https://eric.ed.gov/?q=Teacher+Turnover+and+Teacher+Shortages+Ingersoll [doi:10.3102/00028312038003499](https://doi.org/10.3102/00028312038003499)
 
 `q3 · i?` · `associational · r2`
 

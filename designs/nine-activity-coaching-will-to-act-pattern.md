@@ -17,7 +17,7 @@ sources:
 # Nine-activity implementation pattern for the coaching method's will-to-act stage in art history seminars
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article enumerates nine activities implementing the final coaching stage in History of Visual Arts classes: seminar road maps, presentations on artists, the artist's portfolio, the student portfolio, games, reports, work with official museum websites, study of art reproductions, and analytical work filling in tables. The road map is described as "a sort of a cheat sheet because one sheet contains the period of art, the artists, and their key works", and each student assembles a personal "Portfolio of History of Visual Arts" combining road maps and artists' portfolios as an album for quick recall.
@@ -40,7 +40,6 @@ The article enumerates nine activities implementing the final coaching stage in 
 - analytical understanding of artists' contributions to world visual arts
 
 ### Claims
-- [Coaching Method Doubles Artists Recalled](../claims/coaching-method-doubles-artists-recalled.md) [+M]
 
 ## Related Designs
 

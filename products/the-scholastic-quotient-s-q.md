@@ -13,7 +13,7 @@ generated:
 # The Scholastic Quotient (S. Q.)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A historical scholastic-ranking assessment formula devised by Cummins that weights pupils' A–D marks from school records to estimate and classify scholastic standing.
@@ -23,7 +23,6 @@ A historical scholastic-ranking assessment formula devised by Cummins that weigh
 - **The Scholastic Quotient (S. Q.), a weighted-mark formula for ranking pupils' scholarship**: A formula devised by the author to rank pupils from high school record cards, weighting the counts of A, B, C and D marks as 3A+2B+C−D over A+B+C+D to yield a 'Scholastic Quotient'. The article states the quotient "has a range of from minus 1 to plus 3" and that the limits hold whether a pupil has one mark or a thousand and one. It was used to classify the upper quartile as 'Bright' and the lower quartile as 'Slow'. (Cummins (1917))
 
 ### Claims
-- [Ranking by the Scholastic Quotient corresponded very closely with the consensus ranking of all teachers across more than 4,000 report cards](../claims/scholastic-quotient-matches-teacher-consensus.md) [+M]
 
 ## Related Products and Programmes
 -

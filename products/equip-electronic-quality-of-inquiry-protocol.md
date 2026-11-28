@@ -13,7 +13,7 @@ generated:
 # EQUIP (Electronic Quality of Inquiry Protocol)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A classroom observation protocol developed by Marshall and colleagues that rates inquiry-based instruction across instruction, assessment, discourse, and curriculum on a four-level scale.
@@ -22,7 +22,6 @@ A classroom observation protocol developed by Marshall and colleagues that rates
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The F-Ratio from Repeated Measures ANOVA was significant (p < .001) for the overall observation score and for each composite score (N = 40) for the five observations.](../claims/pd-improved-instructional-practices-equip.md) [+M]
 
 ## Related Products and Programmes
 -

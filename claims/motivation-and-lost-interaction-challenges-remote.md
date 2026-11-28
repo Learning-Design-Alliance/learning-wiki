@@ -92,8 +92,8 @@ Thematic analysis of open-ended greatest-challenge responses found motivation, m
 - [Students report mixed social perceptions of DPBL, with some feeling isolated and others valuing the focused learning environment](dpbl-mixed-social-perceptions-isolation-focus.md) — related
 - [Peers have an essential role in promoting SDL through collaboration, motivation and support, though effects are mixed](peers-promote-sdl-collaboration-motivation.md) — related
 - [The authors attribute the blended group's advantage to enhanced interaction, flexibility, and opportunities for continuous improvement](blended-advantage-attributed-interaction-flexibility.md) — related
-- [The most frequent student criticisms of FLEX concerned self-regulated learning, missing interaction, and difficulty estimating learning time](flex-negative-perceptions-self-regulation-interaction.md) — related
-- [Before the intervention, most students reported little classroom technology use, but most felt motivated when teachers used technological tools](students-report-scarce-technology-use-but-motivated-by-it.md) — related
+- The most frequent student criticisms of FLEX concerned self-regulated learning, missing interaction, and difficulty estimating learning time — related
+- Before the intervention, most students reported little classroom technology use, but most felt motivated when teachers used technological tools — related
 - [Students most often value study groups for learning from others (38%) and collaboration (32%), but stated reasons do not predict exam performance](reasons-valuing-study-groups-no-exam-effect.md) — related
 - [Students most often cite learning-focused activities, peer work, and access to instructional support as helpful, and content/IA problems, poor environments, and modality as unhelpful](helpful-unhelpful-section-themes.md) — related
 - [Students in in-person sections report more helpful and fewer unhelpful aspects than students in remote sections](in-person-more-helpful-perceptions.md) — related

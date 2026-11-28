@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: delisio-2018
-    resource: "https://eric.ed.gov/?id=EJ1185372"
-    title: "Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372"
+    resource: "https://doi.org/10.58729/2167-3454.1069"
+    title: "Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372 [doi:10.58729/2167-3454.1069](https://doi.org/10.58729/2167-3454.1069)"
     author: "Delisio, L. A., Bukaty, C. A., & Taylor, M."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Delisio 2018
 
-Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372
+Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372 [doi:10.58729/2167-3454.1069](https://doi.org/10.58729/2167-3454.1069)
 
 `q2 · i?` · `causal · r1`
 

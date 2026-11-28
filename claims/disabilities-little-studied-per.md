@@ -50,6 +50,6 @@ Terminology frequency analysis of the journal's full text (Table III): disab{ili
 - [Distance estimation is preserved in adults with developmental dyscalculia](dd-adults-distance-estimation-preserved.md) — related
 - [Adults with dyslexia without dyscalculia show no deficit in nonsymbolic numerical magnitude processing](dyslexia-without-dyscalculia-intact-magnitude-processing.md) — related
 - [Children with DD show slower reaction times than TD children during arithmetic problem solving, with no operation-specific RT effect](dd-slower-reaction-times-arithmetic.md) — related
-- [Special education and violence variables relate to academic achievement, with absence of reading disability (ES = 1.266) showing very large effects and peer victimization (ES = -.292) a medium negative effect](special-education-violence-effects-academic-achievement-meta-review.md) — related
-- [Timing/rhythmicity deficits are associated with poor reading, and the authors suggest improving timing skill may reduce the impact of reading disabilities](timing-deficits-associated-poor-reading.md) — related
+- Special education and violence variables relate to academic achievement, with absence of reading disability (ES = 1.266) showing very large effects and peer victimization (ES = -.292) a medium negative effect — related
+- Timing/rhythmicity deficits are associated with poor reading, and the authors suggest improving timing skill may reduce the impact of reading disabilities — related
 - [Individual records revealed contrasting specific disabilities within the same pupil across arithmetic operations](individual-records-specific-disabilities.md) — related

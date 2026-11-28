@@ -13,7 +13,7 @@ generated:
 # SPARK
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (6 for, 1 mixed) · 4 studies (4 causal), `q2`–`q3` · 3 of 4 report an effect size · 6 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 SPARK is a family–school–community early-literacy partnership programme that combines in-school tutoring, afterschool enrichment, and family engagement for early-grade students.
@@ -28,12 +28,6 @@ SPARK is a family–school–community early-literacy partnership programme that
 - **SPARK teaching model: five-section case-database learning cycle (sub-specialty, problem-based learning, assessment, report, reading skill)**: A teaching model combining case-based, problem-based and lecture-based approaches into five app-delivered sections: "sub-specialty (S), problem-based learning (P), assessment (A), report (R), and reading skill (K), named as “SPARK”". Cases are assigned one week in advance as tasks; assessment sections present image-interpretation questions from the central slice of each lesion sequence; reading-skill sections present short videos walking through the imaging diagnosis of real clinical cases. The authors position it as using residents' fragmented time amid busy clinical schedules. (He Xiayin et al. (2025))
 
 ### Claims
-- [The SPARK program produced a small but statistically significant positive impact on reading achievement of 0.12 standard deviations in a two-year RCT](../claims/spark-rct-reading-impact-012-sd.md) [+M]
-- [SPARK showed no statistically significant impact on regular school day attendance](../claims/spark-no-attendance-impact.md) [~M]
-- [SPARK tutoring significantly improved early-grade reading achievement (MAP), with an overall effect of 2.8 RIT points (g = .23)](../claims/spark-improves-map-reading-achievement.md) [+M]
-- [SPARK significantly improved early-grade literacy (PALS), with an overall effect of 5.7 scale points (g = .35)](../claims/spark-improves-pals-literacy.md) [+M]
-- [SPARK significantly improved school attendance, with students averaging 5.8 fewer absences over two years (g = .25)](../claims/spark-improves-school-attendance.md) [+M]
-- [Cohort 2 SPARK/MCLP participants scored substantially higher than controls on the PALS early literacy assessment, with a large pooled effect of 0.40 SD](../claims/spark-mclp-cohort2-pals-pooled-effect-040.md) [+M]
 - [Non-radiology residents taught with an image case database in gastroenterology scored higher at mid-term (P = 0.006) and exit (P = 0.002) examinations than residents taught conventionally, with no admission difference (P = 0.728)](../claims/spark-case-database-higher-midterm-exit-scores-gastroenterology-residents.md) [+M]
 
 ## Related Products and Programmes

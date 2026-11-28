@@ -49,5 +49,5 @@ Moderator analysis of treatments in group contrasts. The comprehension-question 
 - [Graded Readers are the most effective extensive reading material for vocabulary learning, outperforming story books and Reading Power](graded-readers-most-effective-er-material.md) — related
 - [Extensive reading benefits vocabulary learning across all age groups, with the largest effect for children (d = 5.18), though most subgroup estimates rest on very few studies](extensive-reading-vocabulary-across-age-groups.md) — related
 - [One semester (less than three months) is the most appropriate length of extensive reading instruction for vocabulary learning, with effects declining for longer programs](one-semester-optimal-extensive-reading-length.md) — related
-- [Hyper-reference dictionary users consulted vocabulary twice as often as paper-dictionary users, though comprehension did not differ significantly](hyper-reference-consultation-frequency-no-comprehension-gain.md) — related
+- Hyper-reference dictionary users consulted vocabulary twice as often as paper-dictionary users, though comprehension did not differ significantly — related
 - [Extensive reading has a very large positive effect on English vocabulary learning in between-group comparisons (d = 1.32)](extensive-reading-large-effect-vocabulary-group-contrasts.md) — a broader claim this one bears on

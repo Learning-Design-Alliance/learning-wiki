@@ -17,7 +17,7 @@ sources:
 # Embed ICT-supported short narratives in the engagement, exploration, and evaluation phases of the 5E learning cycle
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's implementable teaching recipe: compose short fables aligned to curriculum acquisitions, have them reviewed by language and science experts, convert them into animated cartoons, and play them within a 5E (Engagement, Exploration, Explanation, Extension, Evaluation) learning cycle. The article reports that "instructions conducted with the help of ICT-supported short stories in the phases (especially engagement, exploration and evaluation) of learning cycle", over six weeks at four hours per week alongside the course and activity books.
@@ -44,10 +44,6 @@ The article's implementable teaching recipe: compose short fables aligned to cur
 
 ## Claims
 
-- [Post-test attitudes towards science differed significantly in favor of the ICT-narrative group, with a small-to-medium effect](../claims/ict-narratives-attitudes-posttest-difference.md) [+W]
-- [ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion](../claims/ict-narratives-posttest-achievement-advantage.md) [+W]
-- [Self-efficacy perceptions improved significantly in the ICT-narrative group but not in the control group](../claims/ict-narratives-self-efficacy-gain-experimental-only.md) [+W]
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](../claims/ict-narratives-within-group-achievement-gain.md) [+W]
 
 ## Related Strategies
 

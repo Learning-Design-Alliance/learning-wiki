@@ -47,5 +47,5 @@ Review of Ayres' criticism and the reviewer's reply (type e), which also notes m
 
 ## Related Claims
 - [The more verbal the test material, the higher its correlation with school achievement, with a partial correlation of 0.69 for verbalness alone](verbalness-predicts-school-achievement.md) — related
-- [The Yerkes-Bridges Point Scale scoring method fails entirely to accomplish its stated purpose of bringing out the full value of the test material.](yerkes-bridges-point-scale-fails-stated-purpose.md) — related
+- The Yerkes-Bridges Point Scale scoring method fails entirely to accomplish its stated purpose of bringing out the full value of the test material. — related
 - [The Binet scale can be understood and applied by the average teacher or school principal as readily as current pedagogical tests](binet-scale-usable-by-teachers-and-principals.md) — related

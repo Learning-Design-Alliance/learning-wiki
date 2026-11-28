@@ -17,7 +17,7 @@ sources:
 # MacroMedia Flash software program for teaching the English passive voice
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The researcher developed an instructional program in MacroMedia Flash Professional Version 6 to teach the passive voice to first-secondary pupils. It is organized into sections covering construction, use, agent, present, past and modal verbs in the passive, and problematic issues, each with "Explanation and Examples: presented in an audio-visual manner" plus exercises, drills, and a Test Yourself section. The program provides model answers and "a system for correction" so students receive immediate feedback and scores. Its stated objectives include facilitating understanding, increasing motivation, building self-confidence, and reducing shyness.
@@ -37,7 +37,6 @@ The researcher developed an instructional program in MacroMedia Flash Profession
 - understanding and producing the English passive voice
 
 ### Claims
-- [Call Passive Voice Beats Traditional Jordan](../claims/call-passive-voice-beats-traditional-jordan.md) [+M]
 
 ## Related Designs
 

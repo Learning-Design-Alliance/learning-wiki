@@ -45,5 +45,5 @@ The authors demonstrate this through analysis of the experimental design tutor, 
 
 
 ## Related Claims
-- [Neither blood circulation nor diffusion has an inherent correct ontology; predicates from both direct and emergent process categories apply to each](blood-flow-diffusion-no-inherent-ontology.md) — related
-- [Experts' ontological choices about the same physical phenomenon are context-dependent](expert-ontological-choices-context-dependent.md) — related
+- Neither blood circulation nor diffusion has an inherent correct ontology; predicates from both direct and emergent process categories apply to each — related
+- Experts' ontological choices about the same physical phenomenon are context-dependent — related

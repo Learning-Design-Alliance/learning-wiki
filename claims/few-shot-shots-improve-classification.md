@@ -12,8 +12,8 @@ newest_evidence: 2024
 recheck_by: 2027
 sources:
   - id: jionghao-lin-2024
-    resource: "https://arxiv.org/abs/2405.00970"
-    title: "Jionghao Lin, Zifei Han, Danielle R. Thomas, Ashish Gurung, Shivang Gupta, Vincent Aleven, Kenneth R. Koedinger. (2024). How Can I Get It Right? Using GPT to Rephrase Incorrect Trainee Responses. arXiv preprint. https://arxiv.org/abs/2405.00970"
+    resource: "https://doi.org/10.1007/s40593-024-00408-y"
+    title: "Jionghao Lin, Zifei Han, Danielle R. Thomas, Ashish Gurung, Shivang Gupta, Vincent Aleven, Kenneth R. Koedinger. (2024). How Can I Get It Right? Using GPT to Rephrase Incorrect Trainee Responses. arXiv preprint. https://arxiv.org/abs/2405.00970 [doi:10.1007/s40593-024-00408-y](https://doi.org/10.1007/s40593-024-00408-y)"
     author: Jionghao Lin, Zifei Han, Danielle R. Thomas, Ashish Gurung, Shivang Gupta, Vincent Aleven, Kenneth R. Koedinger
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Jionghao Lin 2024
 
-Jionghao Lin, Zifei Han, Danielle R. Thomas, Ashish Gurung, Shivang Gupta, Vincent Aleven, Kenneth R. Koedinger. (2024). How Can I Get It Right? Using GPT to Rephrase Incorrect Trainee Responses. arXiv preprint. https://arxiv.org/abs/2405.00970
+Jionghao Lin, Zifei Han, Danielle R. Thomas, Ashish Gurung, Shivang Gupta, Vincent Aleven, Kenneth R. Koedinger. (2024). How Can I Get It Right? Using GPT to Rephrase Incorrect Trainee Responses. arXiv preprint. https://arxiv.org/abs/2405.00970 [doi:10.1007/s40593-024-00408-y](https://doi.org/10.1007/s40593-024-00408-y)
 
 `q2 · i?` · `design · r2`
 

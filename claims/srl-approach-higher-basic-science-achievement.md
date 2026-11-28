@@ -46,5 +46,5 @@ Quasi-experimental pretest posttest non-equivalent control group study with four
 
 
 ## Related Claims
-- [There is no significant interaction between gender and teaching method on students' achievement in Basic Science](no-method-gender-interaction-basic-science.md) — related
-- [Among students taught Basic Science with the self-regulated learning approach, there is no significant difference between male and female achievement](no-gender-difference-srl-basic-science.md) — related
+- There is no significant interaction between gender and teaching method on students' achievement in Basic Science — related
+- Among students taught Basic Science with the self-regulated learning approach, there is no significant difference between male and female achievement — related

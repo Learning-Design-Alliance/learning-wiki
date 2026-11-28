@@ -17,7 +17,7 @@ sources:
 # Web-assisted six thinking hats teaching material for the Human Beings and the Environment unit
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed software package covering ecosystems, biological variety, and environmental problems. The material opens with animations to attract interest, presents lecture content in written and visual formats "prepared according to the dual coding theory", and embeds the six thinking hats after each sub-topic via animation. Students select the hat matching their thinking style and answer multiple-choice questions in an assessment section.
@@ -41,8 +41,6 @@ A researcher-developed software package covering ecosystems, biological variety,
 ### Claims
 
 - Web Assisted Six Hats Increased Science Achievement [+M]
-- [The web-assisted six thinking hats intervention significantly increased students' attitudes towards science compared to the control group.](../claims/web-assisted-six-hats-increased-science-attitudes.md) [+W]
-- [The web-assisted six thinking hats intervention significantly increased students' attitudes towards computers compared to the control group.](../claims/web-assisted-six-hats-increased-computer-attitudes.md) [+W]
 
 ## Related Designs
 - 

@@ -49,8 +49,8 @@ Publication-bias analysis conducted in Comprehensive Meta-Analysis within the re
 - [Diagnostic analyses show the pooled effect sizes for achievement, attitude and retention are robust and not attributable to publication bias](learning-styles-meta-analysis-no-publication-bias.md) — related
 - [No evidence of publication bias was found for the overall effect of gamification on intrinsic motivation](gamification-meta-analysis-no-publication-bias.md) — related
 - [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
-- [Publication bias is present and may inflate the overall hands-on effect size estimate](hands-on-publication-bias-inflates-estimate.md) — related
+- Publication bias is present and may inflate the overall hands-on effect size estimate — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
 - [Publication bias does not explain the significant positive outcomes of the 7E learning cycle in this meta-analysis](7e-meta-analysis-no-publication-bias.md) — related
-- [The digital story meta-analysis is resistant to publication bias by fail-safe N and trim-and-fill tests](digital-story-meta-analysis-resistant-publication-bias.md) — related
+- The digital story meta-analysis is resistant to publication bias by fail-safe N and trim-and-fill tests — related
 - [An earlier synthesis by the same group (Abrami et al., 2008) found 161 effect sizes from 117 studies with an average effect of g+ = +0.34.](prior-ct-meta-analysis-g-034.md) — related

@@ -46,7 +46,7 @@ Comparison of post-training scores by prior experience (Table 2) showed non-sign
 
 ## Related Claims
 - [Higher educational qualification and longer nursing experience predict self‐reported skills, but demographic factors do not predict perceived knowledge](qualification-experience-predict-skills-not-knowledge.md) — reports the opposite
-- [Gender differences in prior disassembly experience and perceived competence did not affect DAA learning or transfer outcomes](daa-gender-experience-null-moderators.md) — related
+- Gender differences in prior disassembly experience and perceived competence did not affect DAA learning or transfer outcomes — related
 - [Background variables (need for cognition, test anxiety, mindset, puzzle experience) showed no consistent moderating patterns across the three experiments](background-moderators-no-consistent-patterns.md) — related
 - [Three-hour simulation-based tourniquet training significantly improves medical interns' knowledge, skills, attitudes, self-confidence and self-efficacy](simulation-tourniquet-training-improves-intern-outcomes.md) — related
 - [Student perceptions of LLM influence on collaboration and creativity do not differ significantly by digital familiarity, AI comfort, or prior AI use](no-perception-differences-by-digital-familiarity-ai-comfort-prior-use.md) — related

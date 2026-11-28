@@ -17,7 +17,7 @@ sources:
 # Employ new technologies in teaching English language skills and incorporate them into syllabi and teaching practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that computer-assisted grammar teaching outperformed traditional instruction, the researcher recommends "Employing the new technologies in teaching English language skills and other components of language" and encouraging students to work independently and devise language activities. A second recommendation is "Incorporating the new technologies in the syllabi and in teaching practices and citing websites relevant to language skills". A third advises teachers to vary methods and techniques according to students' needs and interests.
@@ -38,7 +38,6 @@ Based on the finding that computer-assisted grammar teaching outperformed tradit
 
 ## Claims
 
-- [Computer-assisted teaching of the passive voice produced significantly higher post-test achievement than traditional instruction among Jordanian first-secondary EFL pupils](../claims/call-passive-voice-beats-traditional-jordan.md) [+W]
 
 ## Related Strategies
 

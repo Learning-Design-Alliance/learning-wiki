@@ -49,5 +49,5 @@ Administrative outcomes from the state education database for the randomized VPK
 ## Related Claims
 - [Michigan's GSRP participants showed better kindergarten readiness, fewer grade repetitions, better reading and math proficiency, and better on-time graduation rates than non-participants, per a HighScope longitudinal evaluation](gsrp-longitudinal-evaluation-positive-outcomes.md) — related
 - [In the Chicago Longitudinal Study, CPC preschool participation is associated with higher school readiness, achievement, high school completion, and reduced special education placement and juvenile arrest](cpc-longitudinal-benefits-chicago-longitudinal-study.md) — related
-- [Children who participated in HIPPY as preschoolers appear to have benefited long-term from the experience](hippy-long-term-benefit-school-performance.md) — related
+- Children who participated in HIPPY as preschoolers appear to have benefited long-term from the experience — related
 - [A state funding report's research review, citing earlier studies, states that inclusive preschool special education benefits students with and without disabilities and that effective early education reduces later special education identification](inclusive-preschool-benefits-reduced-identification.md) — related

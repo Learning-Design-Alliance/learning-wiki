@@ -48,7 +48,7 @@ Time-point t-tests and repeated measures ANOVA in the NW-CHILD study comparing u
 - [Stunted primary school girls performed significantly poorer academically than normal-weight girls at each time point and over the six-year follow-up period](stunting-poorer-academic-performance-girls-longitudinal.md) — related
 - [Thinness showed no significant academic differences from normal weight over time, with significance reached only in grade 1 GPA](thinness-no-significant-academic-differences-over-time.md) — related
 - [No interaction effects between nutrition groups were found for academic performance over time](no-interaction-effects-nutrition-groups-academic.md) — related
-- [Normal BMI is associated with approximately four times higher academic performance compared with underweight among Ethiopian primary school students](normal-bmi-associated-academic-performance-ethiopia.md) — reports the opposite
+- Normal BMI is associated with approximately four times higher academic performance compared with underweight among Ethiopian primary school students — reports the opposite
 - [Underweight children are less likely to achieve high academic scores (pooled effect size 0.605)](underweight-lower-academic-scores-ethiopia.md) — reports the opposite
 - [Normal BMI is associated with better academic performance](normal-bmi-better-academic-performance.md) — reports the opposite
 - [Stunting showed prolonged significant negative influences on language, mathematics, and grade point average, with the stunted group underperforming by almost 9% over the long term](stunting-language-math-gpa-long-term-deficit.md) — related

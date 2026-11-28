@@ -17,7 +17,7 @@ sources:
 # Three further-work priorities: comprehensive OEC, identifying predictors of learning, and efficient outcome-based assessment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The review proposes three significant areas of focus for further work in ERS research. First, "Defining a comprehensive overall evaluation criteria (OEC) that incorporates outcome-based, user-centric, and product-oriented metrics". Second, identifying the key predictors of learning, i.e. metrics and user-context properties that strongly correlate with learning when recommending items. Third, experimenting with various efficient ways to implement outcome-based assessments, possibly through automation or correlated metrics.
@@ -40,9 +40,6 @@ The review proposes three significant areas of focus for further work in ERS res
 
 ## Claims
 
-- [Formal education is by far the most common deployment context for ERS, with learners as the main end-users](../claims/ers-formal-education-dominant-context.md) [+W]
-- [Rating-based relevance is the most popular target metric in educational recommender systems, with only 12 of 28 reviewed papers optimizing learning-centered metrics](../claims/ers-rating-relevance-dominant-target-metric.md) [+W]
-- [Higher user satisfaction and self-evaluation do not necessarily correlate with academic performance in an ERS deployment](../claims/ers-satisfaction-not-correlate-academic-performance.md) [+W]
 
 ## Related Strategies
 

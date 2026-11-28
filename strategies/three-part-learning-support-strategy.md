@@ -17,7 +17,7 @@ sources:
 # Three-part learning support: contextualized real-world problems, hot topics, and question-and-answer
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The FOCUS learning support strategy divides weekly one-hour sessions into three sections: connections between mathematics and the real world using technology and culturally relevant problems, mini-instruction of hot topics addressing common misconceptions via alternative approaches, and Socratic-style question-and-answer time. The article states "The learning support model was a three-part approach generalizable to any mathematics course". Time was allocated roughly 50% connections, 30% hot topics, and 20% question and answer.
@@ -43,10 +43,6 @@ The FOCUS learning support strategy divides weekly one-hour sessions into three 
 
 ## Claims
 
-- [FOCUS Intervention students earned significantly more College Algebra grade points than the baseline comparison group, but the effect was small (η²p = .01)](../claims/focus-intervention-higher-grade-points-small-effect.md) [+W]
-- [FOCUS Intervention students were significantly less likely to withdraw from College Algebra than a baseline comparison group (OR = 0.22, a large effect)](../claims/focus-intervention-lower-course-withdrawal.md) [+W]
-- [FOCUS Intervention students' THEA mathematics scores rose from pretest to posttest in a single-group pre-post study (d = .61)](../claims/focus-intervention-significant-thea-gains.md) [+W]
-- [THEA score gains did not differ significantly across the five semester/year administrations of the FOCUS Intervention](../claims/focus-thea-gains-no-semester-interaction.md) [+W]
 
 ## Related Strategies
 

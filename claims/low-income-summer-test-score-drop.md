@@ -65,13 +65,13 @@ The article states, as background motivating the study, that "a growing body of 
 - [Summer learning loss findings call into question explanations based on summer program access and school-year length](summer-loss-explanations-questioned.md) — related
 - [Steeper summer learning losses for students with disabilities contribute to widening disparities with peers](swd-summer-loss-widens-disparities.md) — related
 - [The parental summer education gap is largely college-educated parents spending more time facilitating children's summer activities](college-parents-facilitate-summer-activities.md) — related
-- [Children with poorer parents suffer more, and children of high school educated parents experience the largest welfare losses](ses-heterogeneity-welfare-losses-closures.md) — related
+- Children with poorer parents suffer more, and children of high school educated parents experience the largest welfare losses — related
 - [Failure to transition to literacy early triggers a Matthew effect of widening reading and vocabulary gaps](matthew-effect-literacy-transition.md) — related
 - [No statistically significant summer gap in children's reading time by parental education in the APSCC](no-significant-summer-reading-gap-apscc.md) — related
 - [Grade 1 thematic lessons plus summer wide reading reduced summer losses on domain-general reading relative to control](more-grade1-summer-smaller-reading-losses.md) — a narrower finding that bears on this claim
 - [Children reporting top grades come from systematically more advantaged socioeconomic circumstances than children reporting weaker grades, a pattern the authors relate to the Matthew effect](higher-grades-socioeconomically-better-off-matthew-effect.md) — related
-- [Within the same summer math programs, low-income students benefited more than higher-income students, a statistically significant difference.](summer-math-income-moderator-within-study.md) — related
-- [Summer math program effects differ by income status, with low-income samples showing d=0.11 and mixed-income samples showing a non-significant d=-0.02.](summer-math-income-moderator-between-study.md) — related
+- Within the same summer math programs, low-income students benefited more than higher-income students, a statistically significant difference. — related
+- Summer math program effects differ by income status, with low-income samples showing d=0.11 and mixed-income samples showing a non-significant d=-0.02. — related
 - [Learning losses varied by parental education and parental income, on top of already existing inequalities](covid-learning-loss-inequality-parental-education-income.md) — related
 - [CMC questions disproportionately harm female, low-income, and domestic students relative to their peers](cmc-questions-disproportionately-harm-marginalized-groups.md) — related
 - [Summer learning studies have produced mixed results for more than a century, with the historical record showing heterogeneous findings rather than consensus on summer loss](century-of-summer-replication-failure.md) — related

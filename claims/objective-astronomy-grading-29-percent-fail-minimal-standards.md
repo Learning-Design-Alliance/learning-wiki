@@ -49,7 +49,7 @@ Score-distribution analysis (Table 2) of 794 students across four identical ASTR
 - [Active-learning techniques improve STEM student performance relative to traditional lecture, including reduced failure and withdrawal among underrepresented groups](active-learning-outperforms-lecture-stem.md) — related
 - [Active learning produces better student outcomes than lecture across STEM, including lower failure rates and higher test performance](active-learning-superior-to-lecture-stem.md) — related
 - [Total ASTR122 scores were uniform across four terms, with means of 56.5, 54.1, 56.7 and 56.3 and standard deviations of 12](astronomy-score-stability-across-four-terms.md) — related
-- [The redesigned course showed a non-significant 8.55% improvement in retention (drop/fail/withdraw) compared with the existing course.](pbl-altrg-redesign-retention-nonsignificant.md) — related
+- The redesigned course showed a non-significant 8.55% improvement in retention (drop/fail/withdraw) compared with the existing course. — related
 - [Introducing clickers raised attendance from 40% to 85% and evaluations by 30% but produced no significant difference in exam and quiz scores](clickers-raise-attendance-not-scores-astronomy.md) — related
 - [The role model letter lowered the DEW (fail/withdraw) rate for women in introductory psychology (OR = .38)](role-model-letter-lower-psychology-dew.md) — related
 - [Active learning reduced the failure rate by 66% overall, with students on average 2.98 times more likely to fail under traditional teaching](active-learning-mena-failure-rate-reduction.md) — related

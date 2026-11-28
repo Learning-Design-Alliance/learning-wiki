@@ -54,8 +54,8 @@ Classroom-embedded experiment by B. L. Smith et al. (2010) described in the mono
 - [Elaborative-interrogation students are less confident in their incorrect recognition selections than reading controls, who express great confidence in erroneous answers](elaborative-interrogation-reduces-confidence-in-errors.md) — related
 - [The quality of elaborative-interrogation answers had little effect on retention; even failed or inadequate why-answers facilitated learning relative to reading](response-quality-little-effect-on-elaborative-interrogation-retention.md) — related
 - [Elaborative interrogation benefits increase as learners' prior knowledge increases](elaborative-interrogation-prior-knowledge-moderator.md) — related
-- [Questioning-with-training produced higher posttest scores than read-reread study (Experiment 2)](questioning-with-training-beats-rereading.md) — related
-- [Generating a good question for a topic strongly predicts answering the matching test item correctly](good-question-predicts-matching-item-correct.md) — related
+- Questioning-with-training produced higher posttest scores than read-reread study (Experiment 2) — related
+- Generating a good question for a topic strongly predicts answering the matching test item correctly — related
 - [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — related
 - [Voluntary practice quizzes plus a true/false summative test alone (step I) produced no measurable knowledge improvement](step-i-quizzes-no-knowledge-improvement.md) — related
 - [A diagnostic test of seven randomly chosen True/False questions per concept category makes random guessing across a category less than one per cent likely](seven-tf-questions-per-category-guessing-below-one-percent.md) — related

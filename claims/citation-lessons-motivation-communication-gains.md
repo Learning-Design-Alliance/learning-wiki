@@ -47,7 +47,7 @@ Authors' summary of the ascertaining stage comparing the experimental group 10 "
 ## Related Claims
 - [At baseline, students in both groups showed low knowledge of aphorisms, proverbs and sayings, with no student at the high level](baseline-low-quotation-knowledge-both-groups.md) — related
 - [A series of lessons using citations raised senior students' proficiency in using quotations, with 85% of the experimental group reaching the high level versus none in the control group](citation-lessons-raise-quotation-proficiency.md) — related
-- [Implementing the structural-functional model with a teacher training program produced relevant experimental-group outcomes while control-group outcomes remained unchanged](project-target-model-implementation-experimental-gains.md) — a broader claim this one bears on
+- Implementing the structural-functional model with a teacher training program produced relevant experimental-group outcomes while control-group outcomes remained unchanged — a broader claim this one bears on
 - [The process-based intervention significantly improved students' perceptions toward the writing process, while control-group perceptions stayed unchanged](process-approach-improves-perceptions-writing-process.md) — related
 - [Trainee teachers who receive voice training with VR classroom simulations show greater improvement in communication self-efficacy in noise than those receiving an information session only](vr-voice-training-greater-self-efficacy-gains-than-information-only.md) — related
-- [The experiment assessed communicative-skill formation across seven printed criteria with groups similar at assertion stage](seven-criteria-assertion-stage-similar-groups.md) — related
+- The experiment assessed communicative-skill formation across seven printed criteria with groups similar at assertion stage — related

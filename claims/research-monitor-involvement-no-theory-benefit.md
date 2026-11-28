@@ -45,4 +45,4 @@ Cross-sectional comparison reported in the Results section; the article states t
 
 
 ## Related Claims
-- [Directors of pupils' project and research works report that about 50% of school children lack skills to self-dependently propose hypotheses, plan activity, search and analyze information, and present results](half-pupils-lack-self-dependent-research-skills.md) — related
+- Directors of pupils' project and research works report that about 50% of school children lack skills to self-dependently propose hypotheses, plan activity, search and analyze information, and present results — related

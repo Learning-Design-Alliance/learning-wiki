@@ -50,5 +50,5 @@ Analysis of DFW rates by cohort before and after ALPaCA implementation, shown wi
 
 ## Related Claims
 - [Implementing ALPaCA competency-based grading increased average course grades in calculus-based introductory physics, with larger improvements for women and first-generation students](alpaca-grading-largest-gains-women-first-generation.md) — related
-- [The redesigned course showed a non-significant 8.55% improvement in retention (drop/fail/withdraw) compared with the existing course.](pbl-altrg-redesign-retention-nonsignificant.md) — related
+- The redesigned course showed a non-significant 8.55% improvement in retention (drop/fail/withdraw) compared with the existing course. — related
 - [ALPaCA grading weakened the dependence of course grade on ACT math score](alpaca-weakened-act-math-dependence.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: morrison-d-2014
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3958674/"
-    title: "Morrison D, Wyke S, Agur K, Cameron EJ, Docking RI, MacKenzie AM, McConnachie A, Raghuvir V, Thomson NC, Mair FS. (2014). Digital Asthma Self-Management Interventions: A Systematic Review. Journal of Medical Internet Research. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3958674/"
+    resource: "https://doi.org/10.2196/jmir.2814"
+    title: "Morrison D, Wyke S, Agur K, Cameron EJ, Docking RI, MacKenzie AM, McConnachie A, Raghuvir V, Thomson NC, Mair FS. (2014). Digital Asthma Self-Management Interventions: A Systematic Review. Journal of Medical Internet Research. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3958674/ [doi:10.2196/jmir.2814](https://doi.org/10.2196/jmir.2814)"
     author: Morrison D, Wyke S, Agur K, Cameron EJ, Docking RI, MacKenzie AM, McConnachie A, Raghuvir V, Thomson NC, Mair FS
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Morrison D 2014
 
-Morrison D, Wyke S, Agur K, Cameron EJ, Docking RI, MacKenzie AM, McConnachie A, Raghuvir V, Thomson NC, Mair FS. (2014). Digital Asthma Self-Management Interventions: A Systematic Review. Journal of Medical Internet Research. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3958674/
+Morrison D, Wyke S, Agur K, Cameron EJ, Docking RI, MacKenzie AM, McConnachie A, Raghuvir V, Thomson NC, Mair FS. (2014). Digital Asthma Self-Management Interventions: A Systematic Review. Journal of Medical Internet Research. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3958674/ [doi:10.2196/jmir.2814](https://doi.org/10.2196/jmir.2814)
 
 `q2 · i?` · `review · r3`
 

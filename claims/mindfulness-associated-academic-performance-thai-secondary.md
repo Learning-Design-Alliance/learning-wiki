@@ -49,6 +49,6 @@ Cross-sectional study of 350 students in grades 8–11 at Bo Kluea School, Thail
 - [Female students outperform male students academically in the studied Thai school](female-students-better-academic-performance-thai-school.md) — related
 - [Students aged 16–18 are more likely to achieve good academic performance than those aged 14–15](older-adolescents-better-academic-performance.md) — related
 - [Positive attitudes towards nutrition are associated with better academic performance](nutrition-attitudes-better-academic-performance.md) — related
-- [Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students](breakfast-consumption-associated-academic-performance-ethiopia.md) — related
+- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — related
 - [Abstaining from junk food is associated with better academic performance](junk-food-avoidance-better-academic-performance.md) — related
 - [Female gender, normal waist circumference and good mindfulness predict normal BMI](predictors-normal-bmi-students.md) — related

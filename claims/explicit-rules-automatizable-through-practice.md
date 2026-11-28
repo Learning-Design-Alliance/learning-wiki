@@ -56,7 +56,7 @@ Experimental study of automatization: 61 subjects first reached criterion on met
 - [Peer assessment skills are complex and not automatically acquired, so training and guidance are a crucial design variable](peer-assessment-skills-need-training.md) — related
 - [Automatization of L2 skills requires extensive practice in a consistent environment, not repetition of grammar rules as in traditional exercises](automatization-requires-practice-consistent-environment.md) — related
 - [Learners acquired untaught syntactic properties but failed to show sensitivity to agreement they had been explicitly taught and practiced](untaught-syntax-acquired-taught-agreement-not.md) — reports the opposite
-- [No single rule was professed to be known by half the university students despite all having been taught the rules the previous winter](rule-recall-miserable-half-known.md) — related
-- [Project-method proponents claim skills are acquired without specific repetition through motivated life situations, refusing compromise with demands for economical skill practice](project-method-no-specific-repetition-claim.md) — reports the opposite
+- No single rule was professed to be known by half the university students despite all having been taught the rules the previous winter — related
+- Project-method proponents claim skills are acquired without specific repetition through motivated life situations, refusing compromise with demands for economical skill practice — reports the opposite
 - [Students Without Previous AI Knowledge Acquired Fundamental AI Skills Through Practical Challenges](students-acquire-ai-skills-without-prior-knowledge.md) — related
 - [Aggregating Lisp learning data by production rule yields systematic learning curves, while aggregation by more superficial units does not](production-rule-learning-curves-lisp-tutor.md) — related

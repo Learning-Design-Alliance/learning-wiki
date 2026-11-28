@@ -17,7 +17,7 @@ sources:
 # Use comprehensible-input strategies in CLIL: visuals, synonyms and paraphrasing in L2, and code-switching to L1
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends developing CLIL methodology beyond task-based learning alone by making input comprehensible. It suggests "the use of particular strategies by the teacher such as visuals may enhance the communication of content", alongside L2-medium strategies such as synonyms or paraphrasing and L1-medium strategies such as code-switching, which may enhance L2 benefits.
@@ -39,7 +39,6 @@ The article recommends developing CLIL methodology beyond task-based learning al
 
 ## Claims
 
-- [Observation of CLIL science lessons showed meaningful language use, teacher scaffolding, code-switching, and development of both social and academic language](../claims/clil-lesson-observation-processes.md) [+W]
 
 ## Related Strategies
 - 

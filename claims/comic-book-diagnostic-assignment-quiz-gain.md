@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: rahman-2014
-    resource: "https://www.bps.org.uk/journals/psychology-teaching-review"
-    title: "Rahman, R. O. & Zeglin, R. J. (2014). Holy psychopathology Batman: The pedagogical use of comic books in the teaching of abnormal psychology. Psychology Teaching Review, 20(1). https://www.bps.org.uk/journals/psychology-teaching-review"
+    resource: "https://doi.org/10.53841/bpsptr.2014.20.1.61"
+    title: "Rahman, R. O. & Zeglin, R. J. (2014). Holy psychopathology Batman: The pedagogical use of comic books in the teaching of abnormal psychology. Psychology Teaching Review, 20(1). https://www.bps.org.uk/journals/psychology-teaching-review [doi:10.53841/bpsptr.2014.20.1.61](https://doi.org/10.53841/bpsptr.2014.20.1.61)"
     author: "Rahman, R. O. & Zeglin, R. J."
     q: 2
     i: 3
@@ -33,7 +33,7 @@ sources:
 
 ### Rahman 2014
 
-Rahman, R. O. & Zeglin, R. J. (2014). Holy psychopathology Batman: The pedagogical use of comic books in the teaching of abnormal psychology. Psychology Teaching Review, 20(1). https://www.bps.org.uk/journals/psychology-teaching-review
+Rahman, R. O. & Zeglin, R. J. (2014). Holy psychopathology Batman: The pedagogical use of comic books in the teaching of abnormal psychology. Psychology Teaching Review, 20(1). https://www.bps.org.uk/journals/psychology-teaching-review [doi:10.53841/bpsptr.2014.20.1.61](https://doi.org/10.53841/bpsptr.2014.20.1.61)
 
 `q2 · i3` · `causal · r1`
 

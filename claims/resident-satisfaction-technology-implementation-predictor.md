@@ -66,7 +66,7 @@ Multiple regression on the same satisfaction survey data. The article reports "t
 ## Related Claims
 - [After 12 months of AI-enhanced platform training, obstetrics and gynecology residents improved significantly across all four competency dimensions, with the largest gains in clinical reasoning and clinical skills](ai-progressive-training-four-dimension-competency-gains.md) — related
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related
-- [Students in the cloud-platform group reported significantly positive learning satisfaction across all measured domains](cloud-platform-learning-satisfaction-domains.md) — related
+- Students in the cloud-platform group reported significantly positive learning satisfaction across all measured domains — related
 - [Residents taught with BOPPPS/FC-CBL self-rated teaching satisfaction and self-directed learning higher than lecture-taught residents, with large reported effect sizes but an inconsistently described rating scale](boppps-fc-cbl-large-effect-satisfaction-self-directed-learning.md) — related
 - [Across five aggregated pedagogical dimensions, flipped-cohort satisfaction rose markedly, with the largest gain in Instructional Implementation](five-dimension-satisfaction-gains-radar.md) — related
 - [Online learning and preview test activities were the strongest contributors to student satisfaction in flipped physical classroom blended learning](online-learning-main-driver-satisfaction.md) — related

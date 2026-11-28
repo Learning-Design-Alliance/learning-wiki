@@ -45,5 +45,5 @@ Repeated measures ANOVA on the three repetition-activity groups across the five 
 
 
 ## Related Claims
-- [The F-Ratio from Repeated Measures ANOVA was significant (p < .001) for the overall observation score and for each composite score (N = 40) for the five observations.](pd-improved-instructional-practices-equip.md) — related
+- The F-Ratio from Repeated Measures ANOVA was significant (p < .001) for the overall observation score and for each composite score (N = 40) for the five observations. — related
 - [Two-way repeated measures ANOVA showed significant improvement over time in both confidence and competency, with no significant differences between applications and no time × application interaction](pocus-time-application-anova-no-interaction.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: j-durga-prasad-rao-raksha-singh-2011
-    resource: "https://eric.ed.gov/?id=EJ1102746"
-    title: "J. Durga Prasad Rao & Raksha Singh. (2011). Measuring effectiveness of Information, Communication and Technology (ICT) tools in teaching school children: A case study from Chattisgarh state, India. i-manager's Journal of School Educational Technology, 6(3). https://eric.ed.gov/?id=EJ1102746"
+    resource: "https://doi.org/10.26634/jsch.6.3.1376"
+    title: "J. Durga Prasad Rao & Raksha Singh. (2011). Measuring effectiveness of Information, Communication and Technology (ICT) tools in teaching school children: A case study from Chattisgarh state, India. i-manager's Journal of School Educational Technology, 6(3). https://eric.ed.gov/?id=EJ1102746 [doi:10.26634/jsch.6.3.1376](https://doi.org/10.26634/jsch.6.3.1376)"
     author: "J. Durga Prasad Rao & Raksha Singh"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### J. Durga Prasad Rao & Raksha Singh 2011
 
-J. Durga Prasad Rao & Raksha Singh. (2011). Measuring effectiveness of Information, Communication and Technology (ICT) tools in teaching school children: A case study from Chattisgarh state, India. i-manager's Journal of School Educational Technology, 6(3). https://eric.ed.gov/?id=EJ1102746
+J. Durga Prasad Rao & Raksha Singh. (2011). Measuring effectiveness of Information, Communication and Technology (ICT) tools in teaching school children: A case study from Chattisgarh state, India. i-manager's Journal of School Educational Technology, 6(3). https://eric.ed.gov/?id=EJ1102746 [doi:10.26634/jsch.6.3.1376](https://doi.org/10.26634/jsch.6.3.1376)
 
 `q2 · i?` · `causal · r1`
 
@@ -46,9 +46,9 @@ Quasi-experimental comparison of four treatment groups (25 pupils each) taught t
 
 ## Related Claims
 - [The study concludes that ICT tools/models help teachers teach effectively compared with traditional/conventional teaching methods](ict-tools-more-effective-than-conventional-methods.md) — a broader claim this one bears on
-- [Form Six students taught graph functions with Geometer's Sketchpad scored significantly higher on the post-test achievement measure than students taught by chalk and talk](gsp-post-test-achievement-significant.md) — related
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — related
-- [ICT-based instruction produces a significant main effect on the economics learning outcomes of students with hearing impairment](ict-significant-main-effect-learning-outcomes-hearing-impairment.md) — related
-- [Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods](e-content-package-posttest-advantage-iupac-nomenclature.md) — related
-- [Prospective teachers taught Mathematics with a multimedia package scored significantly higher on the post-test than peers taught with Active Learning Methodology](multimedia-package-higher-posttest-mathematics-prospective-teachers.md) — related
-- [ICT-supported social studies teaching produced higher achievement post-test scores than traditional instruction in a quasi-experiment with 6th graders](ict-treatment-higher-achievement-post-test-social-studies.md) — related
+- Form Six students taught graph functions with Geometer's Sketchpad scored significantly higher on the post-test achievement measure than students taught by chalk and talk — related
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
+- ICT-based instruction produces a significant main effect on the economics learning outcomes of students with hearing impairment — related
+- Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
+- Prospective teachers taught Mathematics with a multimedia package scored significantly higher on the post-test than peers taught with Active Learning Methodology — related
+- ICT-supported social studies teaching produced higher achievement post-test scores than traditional instruction in a quasi-experiment with 6th graders — related

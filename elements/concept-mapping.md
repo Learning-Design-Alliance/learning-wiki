@@ -13,7 +13,7 @@ generated:
 # Concept Mapping
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (19 for, 13 mixed, 3 against) · 24 studies (12 causal, 4 associational, 3 quant-synthesis, 3 design, 1 review, 1 qualitative), `q1`–`q4` · 9 of 24 report an effect size · 32 claims rest on one study
+> **Evidence** · 31 claims (17 for, 11 mixed, 3 against) · 20 studies (8 causal, 4 associational, 3 quant-synthesis, 3 design, 1 review, 1 qualitative), `q1`–`q4` · 9 of 20 report an effect size · 28 claims rest on one study
 
 ## Description
 Concept mapping is the element in which learners represent concepts and their relationships visually, typically as nodes and labeled links. It is useful for organizing prior knowledge, identifying structure, and making connections visible before, during, or after learning.
@@ -47,7 +47,6 @@ Concept mapping is the element in which learners represent concepts and their re
 - [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](../claims/learner-constructed-graphic-organizers-outperform-provided.md) [+M]
 - [AI-section students showed tool-linked self-efficacy and attenuated metacognitive calibration, with the human-pair contrast group showing larger concept-map gains in cross-links and hierarchy](../claims/attenuated-calibration-tool-linked-self-efficacy.md) [~W]
 - [Younger adults outperform older adults in concept-map performance, and older adults show no concept-map improvement](../claims/concept-map-performance-age-difference.md) [~W]
-- [ESL students taught concept mapping show significantly greater gains in self-efficacy for learning from text than students taught an alternative learning strategy](../claims/concept-mapping-greater-self-efficacy-gains-esl.md) [+W]
 - [Concept mapping shows a large effect for low-achieving students (g = 2.019) and moderate effect for high-achieving students (g = 0.610), not significantly different](../claims/concept-maps-large-effect-low-achieving-students.md) [~W]
 - [High teaching guidance in concept mapping yields larger effects than low guidance, though marginal after excluding influential studies](../claims/high-teaching-guidance-larger-concept-map-effects.md) [~W]
 - [Concept-mapping effects are larger in low- and middle-income countries (g = 1.053) than high-income countries (g = 0.626)](../claims/concept-map-effects-larger-low-middle-income-countries.md) [~W]
@@ -59,15 +58,12 @@ Concept mapping is the element in which learners represent concepts and their re
 - [Use of yellow quotation nodes (marking logical inconsistencies) correlated negatively with essay logical coherence in the knowledge-mapping class](../claims/yellow-quotation-nodes-negative-coherence-correlation.md) [-W]
 - [An individual preparation phase shows no significant difference on concepts, domains or cross-links in the resulting collaborative concept maps](../claims/wip-no-difference-concepts-domains-crosslinks.md) [~W]
 - [An individual preparation phase yields significantly more types of cross-links in collaborative concept maps, with a large effect size](../claims/wip-significant-types-of-cross-links.md) [+W]
-- [No significant difference in achievement between male and female students taught basic science with concept mapping](../claims/no-gender-difference-concept-mapping-achievement.md) [~W]
 - [Fifth-grade female students taught an English unit with e-Mind Maps scored significantly higher on the post achievement test than students taught with the traditional teacher-guide method](../claims/e-mind-maps-achievement-posttest-advantage.md) [+W] — attached 2026-11-01 from Afaf M. Aljaser (2017), which proposed "E-Mind Maps instructional unit for fifth-grade English (I Mind Maps software with a reviewed teacher guide)".
 - [The experimental group's achievement scores improved significantly from pre-test to post-test after instruction with e-Mind Maps](../claims/e-mind-maps-within-group-achievement-gain.md) [+W]
 - [Participants expressed overall agreement (positive attitudes) towards using e-Mind Maps in teaching the English curriculum, with a general mean of 2.15 out of 3.00](../claims/positive-attitudes-toward-e-mind-maps-descriptive.md) [+W]
 - [Interviews indicated that students whose post-test scores improved showed interest in and understanding of concept mapping, while poor performers did not, though stated usefulness did not always match achievement](../claims/interview-attitude-achievement-consistency-concept-mapping.md) [+W]
 - [Students taught with concept mapping expressed a positive attitude toward concept mapping on a 14-item Likert questionnaire](../claims/positive-attitude-toward-concept-mapping-likert.md) [+W]
 - [Subjects reported high satisfaction with the computer-based mapping training](../claims/high-satisfaction-concept-map-training.md) [+W] — attached 2026-11-02 from Foster et al. (2016), which proposed "Two-hour Lectora-based computer training using VUE conceptual mapping on industrial technical problems".
-- [Preschool children's mind maps consisted mostly of first- and second-level branches, with cross links and examples appearing rarely and only in specific themes](../claims/preschool-mind-map-element-distribution.md) [~W]
-- [The sharing mind map system was rated significantly higher on interactivity but not on ease of use](../claims/smm-interactivity-higher-ease-of-use-null.md) [+W]
 - [Written text and concept maps represent different structural and semantic content](../claims/written-text-and-concept-maps-represent-different-content.md) [+W]
 - [Postgraduate immunology students report that small-group mind maps encouraged idea sharing (87% agree or strongly agree)](../claims/pbl-small-group-mind-maps-idea-sharing-immunology.md) [~W] — attached 2026-11-04 from Abeysuriya V. et al. (2026), which proposed "PBL and knowledge-scaffolding mind mapping intervention for postgraduate immunology".
 - [Class-wide mind map integration boosted students' confidence to share ideas (83% agree or strongly agree)](../claims/class-wide-map-integration-confidence.md) [~W] — attached 2026-11-04 from Abeysuriya V. et al. (2026), which proposed "PBL and knowledge-scaffolding mind mapping intervention for postgraduate immunology".

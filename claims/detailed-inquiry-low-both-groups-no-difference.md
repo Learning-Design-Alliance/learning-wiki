@@ -46,6 +46,6 @@ Medical Anamnesis domain scores at 12-month follow-up compared between groups us
 
 ## Related Claims
 - [Anesthesiologist-led active learning yields higher 12-month theoretical knowledge retention in medical history-taking, vital signs monitoring, and safe local anesthetic dosing than theory-based instruction](anesthesiologist-led-active-learning-12-month-knowledge-retention.md) — related
-- [Biology knowledge and scientific reasoning skills predict scientific inquiry abilities, with reasoning becoming a significant predictor only at retention](reasoning-predicts-inquiry-retention-only.md) — related
+- Biology knowledge and scientific reasoning skills predict scientific inquiry abilities, with reasoning becoming a significant predictor only at retention — related
 - [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
 - [The PISG and PSGI script sequences showed no statistically significant differences on high- and low-level inquiry processes, with small effect sizes despite descriptive trends favoring PISG on high-level processes](pisg-psgi-no-significant-inquiry-process-difference.md) — related

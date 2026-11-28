@@ -47,7 +47,7 @@ This is the article's own CoRP-lens re-analysis of published mathematics educati
 
 ## Related Claims
 - [Students show facility with directly linear scaling relationships but largely skip the nonlinear (diagonal) and unknown-function (backbone) answer choices, treating (c) and (d) together about two-thirds of the time](flag-bhutan-linear-facility-nonlinear-difficulty.md) — related
-- [The authors conclude that elementary students are capable of sophisticated functional thinking and that this calls into question the lack of focus on covarying quantities in many elementary curricula and standards](elementary-students-capable-of-sophisticated-functional-thinking.md) — related
+- The authors conclude that elementary students are capable of sophisticated functional thinking and that this calls into question the lack of focus on covarying quantities in many elementary curricula and standards — related
 - [Math achievement growth from preschool through second grade is best characterized by a latent basis curve rather than linear, exponential, or quadratic functions](latent-basis-best-fit-math-growth.md) — related
 - [Introductory physics students recognize air-resistance–velocity covariation but engage only incomplete function choosing](physics-students-incomplete-function-choosing.md) — related
 - [Interviewed students show strong compiled relationships with Pythagorean triangles and, when stuck, use plugging in physically significant points, a strategy identified as expert-like in previous studies](ferris-wheel-interview-resources-point-testing.md) — related

@@ -47,4 +47,4 @@ Quasi-experimental pretest-posttest study with 92 experimental and 92 control st
 
 ## Related Claims
 - [Time-by-method interaction shows authentic learning and the available program differ in achievement growth](time-method-interaction-achievement-growth.md) — possibly the same claim (merge candidate)
-- [Activity-based teaching produced significantly higher post-test achievement than traditional lecture instruction in a higher-secondary education course](abl-higher-posttest-achievement-than-lecture.md) — related
+- Activity-based teaching produced significantly higher post-test achievement than traditional lecture instruction in a higher-secondary education course — related

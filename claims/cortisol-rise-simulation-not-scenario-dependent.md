@@ -45,7 +45,7 @@ Objective stress measurement in the Lizotte 2017 parallel-group randomised trial
 
 
 ## Related Claims
-- [Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories](stress-measures-negative-correlation-performance.md) — related
+- Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories — related
 - [Healthcare professionals report that paediatric manikin death increases the realism of simulation scenarios](manikin-death-increases-scenario-realism.md) — related
 - [Paediatric manikin death does not impair resuscitation performance measured against the NRP algorithm](manikin-death-no-performance-impairment-nrp.md) — related
 - [Prebrief disclosure that the manikin may die was not reported by participants as essential for psychological safety](prebrief-death-disclosure-not-essential.md) — related

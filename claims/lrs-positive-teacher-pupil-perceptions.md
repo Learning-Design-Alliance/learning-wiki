@@ -45,5 +45,5 @@ Process evaluation using classroom observations, teacher interviews, pupil focus
 
 
 ## Related Claims
-- [Teachers and pupils identified weaknesses in the LRS: no showing of working, mis-programmed answers, and small handsets](lrs-implementation-weaknesses.md) — related
-- [The LRS showed no evidence of improving average scores for boys, girls, or pupils ever eligible for free school meals](lrs-no-impact-subgroups-fsm.md) — related
+- Teachers and pupils identified weaknesses in the LRS: no showing of working, mis-programmed answers, and small handsets — related
+- The LRS showed no evidence of improving average scores for boys, girls, or pupils ever eligible for free school meals — related

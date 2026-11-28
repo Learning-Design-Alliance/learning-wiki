@@ -45,5 +45,5 @@ Third reported result of the two-year free-order classroom experiment: the teach
 
 
 ## Related Claims
-- [In the Bruckner experiment, work in all subjects except arithmetic was equal to or better than that in regular classes](bruckner-achievement-equal-or-better-except-arithmetic.md) — related
+- In the Bruckner experiment, work in all subjects except arithmetic was equal to or better than that in regular classes — related
 - [Freedom of instruction added remarkably to the interest and happiness of children in the Bruckner experiment](bruckner-freedom-increased-interest-happiness.md) — related

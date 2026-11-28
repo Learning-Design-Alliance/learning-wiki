@@ -46,4 +46,4 @@ Continuation of the Episode 2 case analysis: after a clean second trial, Chrissi
 
 ## Related Claims
 - [The instructor's introduction of epistemic distancing helped the group switch from a dismissive approach to deep inquiry](distancing-switches-group-to-inquiry.md) — related
-- [A TA's intervention that incrementally added epistemic distancing to his questions shifted a dismissive group into sensemaking with a lasting effect](ta-epistemic-distancing-intervention-silver-group.md) — a broader claim this one bears on
+- A TA's intervention that incrementally added epistemic distancing to his questions shifted a dismissive group into sensemaking with a lasting effect — a broader claim this one bears on

@@ -12,8 +12,8 @@ newest_evidence: 2008
 recheck_by: 2013
 sources:
   - id: hurtado-nereyda-2008
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2898277/"
-    title: "Hurtado Nereyda, Marchman Virginia A., Fernald Anne. (2008). Does input influence uptake? Links between maternal talk, processing speed and vocabulary size in Spanish-learning children. Developmental Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2898277/"
+    resource: "https://doi.org/10.1111/j.1467-7687.2008.00768.x"
+    title: "Hurtado Nereyda, Marchman Virginia A., Fernald Anne. (2008). Does input influence uptake? Links between maternal talk, processing speed and vocabulary size in Spanish-learning children. Developmental Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2898277/ [doi:10.1111/j.1467-7687.2008.00768.x](https://doi.org/10.1111/j.1467-7687.2008.00768.x)"
     author: Hurtado Nereyda, Marchman Virginia A., Fernald Anne
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Hurtado Nereyda 2008
 
-Hurtado Nereyda, Marchman Virginia A., Fernald Anne. (2008). Does input influence uptake? Links between maternal talk, processing speed and vocabulary size in Spanish-learning children. Developmental Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2898277/
+Hurtado Nereyda, Marchman Virginia A., Fernald Anne. (2008). Does input influence uptake? Links between maternal talk, processing speed and vocabulary size in Spanish-learning children. Developmental Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2898277/ [doi:10.1111/j.1467-7687.2008.00768.x](https://doi.org/10.1111/j.1467-7687.2008.00768.x)
 
 `q2 · i?` · `associational · r2`
 

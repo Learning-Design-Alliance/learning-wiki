@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2005
 sources:
   - id: kalina-yacef-2005
-    resource: "https://telearn.hal.science/hal-00257107"
-    title: "Kalina Yacef. (2005). The Logic-ITA in the classroom: a medium scale experiment. International Journal of Artificial Intelligence in Education. https://telearn.hal.science/hal-00257107"
+    resource: "https://doi.org/10.3233/irg-2005-15(1)03"
+    title: "Kalina Yacef. (2005). The Logic-ITA in the classroom: a medium scale experiment. International Journal of Artificial Intelligence in Education. https://telearn.hal.science/hal-00257107 [doi:10.3233/irg-2005-15(1)03](<https://doi.org/10.3233/irg-2005-15(1)03>)"
     author: Kalina Yacef
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kalina Yacef 2005
 
-Kalina Yacef. (2005). The Logic-ITA in the classroom: a medium scale experiment. International Journal of Artificial Intelligence in Education. https://telearn.hal.science/hal-00257107
+Kalina Yacef. (2005). The Logic-ITA in the classroom: a medium scale experiment. International Journal of Artificial Intelligence in Education. https://telearn.hal.science/hal-00257107 [doi:10.3233/irg-2005-15(1)03](<https://doi.org/10.3233/irg-2005-15(1)03>)
 
 `q3 · i?` · `causal · r?`
 

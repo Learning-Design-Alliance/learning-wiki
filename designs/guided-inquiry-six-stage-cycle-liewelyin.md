@@ -17,7 +17,7 @@ sources:
 # Guided inquiry learning model via Liewelyin's six-stage inquiry cycle
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article implements guided inquiry as a six-stage inquiry cycle from Liewelyin (2002): "(1) Inquisition - starting from the statement to be investigated, (2) Acquisition - enabling a brainstorming procedure, (3) Supposition - identifying the statement to be tested, (4) Implementation - designing and carrying out  a plan, (5) Summation - collecting evidence and drawing conclusions, and (6) Exhibition - sharing and communicating results." It was delivered over 12 meetings to fifth-grade science classes, with the teacher acting as facilitator rather than transmitting knowledge directly.
@@ -39,8 +39,6 @@ The article implements guided inquiry as a six-stage inquiry cycle from Liewelyi
 - scientific process skills such as predicting, experimenting, concluding, and communicating
 
 ### Claims
-- [Guided Inquiry Beats Conventional Science Achievement](../claims/guided-inquiry-beats-conventional-science-achievement.md) [+M]
-- [Guided Inquiry Advantage Reflective Only](../claims/guided-inquiry-advantage-reflective-only.md) [~M]
 
 ## Related Designs
 

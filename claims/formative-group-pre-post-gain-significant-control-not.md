@@ -64,9 +64,9 @@ Paired samples t-test on the control group's pre and post scores (Table 6, Pair 
 
 
 ## Related Claims
-- [The ICT-taught experimental group improved significantly from pre-test to post-test](ict-group-pre-post-gain.md) — related
+- The ICT-taught experimental group improved significantly from pre-test to post-test — related
 - [Within the experimental group, pre-to-post gains in prosodic ability were significant, while the control group's pre-to-post change was not](paired-gains-experimental-significant-control-not.md) — related
 - [Both the experimental and control classes improved significantly from pre-test to post-test in listening](otil-both-classes-significant-pre-post-gains.md) — reports the opposite
 - [Only the experimental group showed a significant pretest-to-posttest change in difference scores](gda-difference-scores-only-experimental-changed.md) — related
-- [Within-group gains on the multiple-choice achievement test were significant only for the Roundhouse Diagram group, not the control group](roundhouse-gain-significant-control-not.md) — related
+- Within-group gains on the multiple-choice achievement test were significant only for the Roundhouse Diagram group, not the control group — related
 - [The ADI group showed significant within-group gains on demonstrated scientific literacy from pre- to post-test, while the structured-inquiry group did not](adi-within-group-sla-d-gain-comparison-null.md) — related

@@ -12,8 +12,8 @@ newest_evidence: 2013
 recheck_by: 2016
 sources:
   - id: kai-kunze-2013
-    resource: "http://kaikunze.de/papers/2013Kunze-1.pdf"
-    title: "Kai Kunze, Masakazu Iwamura, Koichi Kise, Seiichi Uchida, and Shinichiro Omachi. (2013). Activity Recognition for the Mind: Toward a Cognitive “Quantified Self.” Computer, IEEE Computer Society, October 2013. http://kaikunze.de/papers/2013Kunze-1.pdf"
+    resource: "https://doi.org/10.1109/mc.2013.339"
+    title: "Kai Kunze, Masakazu Iwamura, Koichi Kise, Seiichi Uchida, and Shinichiro Omachi. (2013). Activity Recognition for the Mind: Toward a Cognitive “Quantified Self.” Computer, IEEE Computer Society, October 2013. http://kaikunze.de/papers/2013Kunze-1.pdf [doi:10.1109/mc.2013.339](https://doi.org/10.1109/mc.2013.339)"
     author: Kai Kunze, Masakazu Iwamura, Koichi Kise, Seiichi Uchida, and Shinichiro Omachi
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Kai Kunze 2013
 
-Kai Kunze, Masakazu Iwamura, Koichi Kise, Seiichi Uchida, and Shinichiro Omachi. (2013). Activity Recognition for the Mind: Toward a Cognitive “Quantified Self.” Computer, IEEE Computer Society, October 2013. http://kaikunze.de/papers/2013Kunze-1.pdf
+Kai Kunze, Masakazu Iwamura, Koichi Kise, Seiichi Uchida, and Shinichiro Omachi. (2013). Activity Recognition for the Mind: Toward a Cognitive “Quantified Self.” Computer, IEEE Computer Society, October 2013. http://kaikunze.de/papers/2013Kunze-1.pdf [doi:10.1109/mc.2013.339](https://doi.org/10.1109/mc.2013.339)
 
 `q2 · i?` · `design · r2`
 

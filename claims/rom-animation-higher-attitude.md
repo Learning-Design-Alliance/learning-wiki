@@ -47,9 +47,9 @@ Between- and within-group attitude comparisons in the randomized experiment (n =
 ## Related Claims
 - [Scenario-based animation training produced higher post-test e-learning motivation than routine skill video training in nursing students](rom-animation-higher-motivation.md) — related
 - [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
-- [Both the animation-enriched and cooperative-learning-enriched 5E models improved seventh-graders' scientific attitudes relative to the 5E model alone, with no difference between the two enriched groups](5e-enrichments-improve-scientific-attitudes-over-control.md) — related
-- [The 5E instructional model enriched with animations produced higher seventh-grade achievement on the light unit than the 5E model enriched with cooperative learning and the 5E model alone](5e-animation-enrichment-beats-cooperative-and-control-on-achievement.md) — related
+- Both the animation-enriched and cooperative-learning-enriched 5E models improved seventh-graders' scientific attitudes relative to the 5E model alone, with no difference between the two enriched groups — related
+- The 5E instructional model enriched with animations produced higher seventh-grade achievement on the light unit than the 5E model enriched with cooperative learning and the 5E model alone — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
-- [Caricature animations in the online learning environment did not significantly change students' attitudes toward humor](caricature-animation-no-attitude-toward-humor-effect.md) — related
+- Caricature animations in the online learning environment did not significantly change students' attitudes toward humor — related
 - [Scenario-based animation and routine skill video both increased nursing students' ROM exercise knowledge, with no significant difference between the groups](rom-animation-skill-video-equal-knowledge-gains.md) — related
 - [Animated instruction videos on tablets alone produced no significant change in episiotomy rates in intervention hospitals](animated-tablet-instruction-no-episiotomy-change.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use recess time for short coordination interventions without disrupting regular physical education classes
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article argues that recess periods can host brief, effective coordination interventions because they require little time and leave regular physical education untouched. The experimental program occupied only two to three of five weekly 20-minute recesses over five weeks and still produced significant agility gains. The authors state that "effective use of the recess time also enables intervention to be carried out without disrupting regular physical education classes and produces significant results".
@@ -38,7 +38,6 @@ The article argues that recess periods can host brief, effective coordination in
 - Improve physical fitness, specifically agility and coordination
 
 ### Claims
-- [Recess Coordination Program Improves Agility](../claims/recess-coordination-program-improves-agility.md) [+M]
 
 ## Related Designs
 - 

@@ -48,7 +48,7 @@ Moderator analysis comparing applications delivered to selected students (12 stu
 ## Related Claims
 - [The effect of drama on social studies achievement does not differ significantly by duration of application (1–4 vs 5–10 weeks)](drama-effect-no-duration-difference.md) — related
 - [The effect of drama on social studies achievement does not differ significantly by sample size, though effect sizes decrease slightly as sample size increases](drama-effect-no-sample-size-difference.md) — related
-- [Effect sizes do not differ significantly by sample size, practice time, or constructivist method used.](moderators-sample-time-method-null.md) — related
+- Effect sizes do not differ significantly by sample size, practice time, or constructivist method used. — related
 - [Effect sizes do not differ significantly by duration of application, with 1-10 hours (g = 1.837) and 21-30 hours (g = 1.894) showing larger point estimates](no-significant-difference-by-application-duration.md) — related
 - [Effect sizes do not differ significantly by education level, though primary school applications showed the largest point estimate (g = 1.564)](no-significant-difference-by-education-level.md) — related
 - [The effect sizes of drama-based social studies instruction are highly heterogeneous across studies](drama-social-studies-effect-sizes-heterogeneous.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: rasikawati-2019
-    resource: "https://eric.ed.gov/?id=EJ1245249"
-    title: "Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249"
+    resource: "https://doi.org/10.53308/ide.v6i2.61"
+    title: "Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249 [doi:10.53308/ide.v6i2.61](https://doi.org/10.53308/ide.v6i2.61)"
     author: Ira Rasikawati
     q: 3
     i: 3
@@ -33,7 +33,7 @@ sources:
 
 ### Rasikawati 2019
 
-Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249
+Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249 [doi:10.53308/ide.v6i2.61](https://doi.org/10.53308/ide.v6i2.61)
 
 `q3 · i3` · `review · r2`
 
@@ -48,8 +48,8 @@ The article reports the Boulton & Cobb (2017) meta-analysis, the first on corpus
 - [DDL favors higher-level learners and poses challenges of query analysis, intensive training, and corpus access](ddl-challenges-limitations.md) — related
 - [DDL effects are consistent under specific conditions: limited native-speaker instructors, higher-level learners, both computer- and paper-based concordancing, and vocabulary/lexicogrammar uses](ddl-effective-conditions.md) — a narrower finding that bears on this claim
 - [Corpus-based DDL activities outperformed traditional activities for learning verb-adverb collocations in a Macedonian university study](ddl-collocations-daskalovska.md) — related
-- [The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction](experimental-group-significant-pre-post-gain-corpus-instruction.md) — related
-- [Corpus-based collocation findings align with prior concordancing and data-driven learning studies](corpus-collocation-findings-consistent-with-prior-ddl-research.md) — related
+- The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction — related
+- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — related
 - [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
 - [Some DDL-treated learners outperformed native English speakers on the vocabulary choice appropriateness posttest](ddl-learners-surpass-native-speaker-judgments.md) — a narrower finding that bears on this claim

@@ -46,7 +46,7 @@ Reported advantages and disadvantages from the trainee and lecturer evaluation o
 
 ## Related Claims
 - [Students name travel savings and free choice of location as the main advantages, and chat-communication limits and lack of personal contact as the main drawbacks, of chat-based PbL](bpbl-interview-advantages-drawbacks.md) — related
-- [Students perceived advantages of e-learning for quality of educational life, including flexibility, economic savings, time savings and improved didactic continuity through recorded content](elearning-advantages-flexibility-savings-didactic-continuity.md) — related
+- Students perceived advantages of e-learning for quality of educational life, including flexibility, economic savings, time savings and improved didactic continuity through recorded content — related
 - [Online professional development offers potential advantages of reduced travel costs, increased convenience, and community building among participants](online-pd-reduces-travel-supports-community.md) — related
 - [Reported benefits of asynchronous e-learning include cost-effectiveness, self-paced learning, flexibility, and immediate feedback](asynchronous-elearning-benefits-nurses.md) — related
 - [VM users cited internet access and its cost as the main obstacles to using virtual microscopy](vm-users-internet-cost-obstacles.md) — related

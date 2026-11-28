@@ -17,7 +17,7 @@ sources:
 # Design LLM deployments as sustained, tutor-like, scaffolded activities rather than one-off answer-provision tools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (6 for, 1 mixed) · 8 studies (2 review, 2 associational, 2 theoretical, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 2 of 8 report an effect size · 6 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 7 studies (2 review, 2 associational, 2 theoretical, 1 qualitative), `q1`–`q2` · 1 of 7 report an effect size · 3 claims rest on one study
 
 ## Description
 Across all three purposes, the article's moderator analyses point to the same design lesson: implementation design, not simply access, determines outcomes. Programs that "positioned LLMs as active tutors, and that sustained their use over eight weeks or longer, achieved the largest and most reliable gains", while unguided or answer-provision use can harm long-term learning. The article recommends designs that keep learners initiating, explaining, and revising, such as tutor-like systems that hold back the final answer and ask for justification, plan–revise cycles, and reflective journals.
@@ -46,9 +46,6 @@ Across all three purposes, the article's moderator analyses point to the same de
 
 ## Claims
 
-- [For qualification outcomes, LLM role and intervention duration are significant moderators: tutor roles (g = 0.902) and interventions over eight weeks (g = 1.024) yield the largest gains](../claims/qualification-moderators-role-duration.md) [+W]
-- [For socialisation outcomes, effects hinge on sustained duration and structured pedagogy: >8-week interventions yield g = 1.204 while contextual learning yields g = 0.168](../claims/socialisation-moderators-duration-strategy.md) [+W]
-- [For subjectification outcomes, effects are strongest under tutor roles, long duration, and small samples: g = 1.044 for 1–50 participants versus g = 0.470 for cohorts over 100](../claims/subjectification-moderators-small-scale.md) [+W]
 - [A general-purpose LLM used as a tutor without pedagogical prompting overwhelmingly provides high assistance, with more than 95% of responses classified as Explaining or Solving](../claims/default-llm-tutoring-high-assistance-concentration.md) [+W]
 - [Classroom deployments report faster help and higher perceived understanding when assistance emphasizes explanation, pseudocode, and staged hints while withholding final solutions by default](../claims/tutoring-deployment-outcome-signals.md) [+W]
 - [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](../claims/gpt4-access-harms-learning-after-withdrawal.md) [+W]

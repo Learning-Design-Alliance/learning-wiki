@@ -13,7 +13,7 @@ generated:
 # Geography Achievement Test (GAT) instrument
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed geography achievement assessment by Ugodulunwa et al. measuring senior secondary students’ map-sketching and location knowledge and skills.
@@ -24,9 +24,6 @@ A researcher-developed geography achievement assessment by Ugodulunwa et al. mea
 - **Geography Achievement Test (GAT)**: The Geography Achievement Test is a researcher-developed instrument used as both pre-test and post-test in the study. "Section B of the GAT consists of 50 -multiple-choice test items with five options (A -E)", each scored two points to a maximum of 100, preceded by a demographic section. Experts in the Faculty of Education, University of Ilorin validated it, and its "reliability coefficient was obtained as .83 using Kuder Richardson (KR-21)". The full 50-item instrument is reproduced in the article's annex. (Adams Ogirima Onivehu (2018))
 
 ### Claims
-- [Students taught map sketching and location with portfolio assessment showed significantly higher post-test Geography Achievement Test scores than their own pre-test scores](../claims/portfolio-assessment-pre-post-gain-map-sketching.md) [+M]
-- [Post-test Geography Achievement Test scores of the portfolio-assessment group were significantly higher than those of the discussion-method control group](../claims/portfolio-assessment-outperforms-discussion-method-geography.md) [+M]
-- [Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender](../claims/portfolio-assessment-no-gender-difference-map-sketching.md) [+M]
 
 ## Related Products and Programmes
 

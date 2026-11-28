@@ -46,6 +46,6 @@ Interpretation of estimated regression coefficients for father's education in th
 
 ## Related Claims
 - [Class typology effects on math-ability transitions vary across grade intervals](class-type-transition-effects-vary-by-grade.md) — related
-- [Student prior achievement, gender, province, and school prior achievement predicted reading post-test scores, while father's education (SES) was not significant](covariates-predict-reading-achievement.md) — related
+- Student prior achievement, gender, province, and school prior achievement predicted reading post-test scores, while father's education (SES) was not significant — related
 - [Mothers' education predicts spelling and fathers' education predicts reading, but not math, in the fully adjusted model](parental-education-predicts-reading-spelling-rural-bangladesh.md) — reports the opposite
-- [Family variables relate to academic achievement, with parents' attitudes and behaviors (ES = .873) and parental expectations (ES = .865) showing large effects, and father's education level relating more strongly than mother's](family-variables-effects-academic-achievement-meta-review.md) — a broader claim this one bears on
+- Family variables relate to academic achievement, with parents' attitudes and behaviors (ES = .873) and parental expectations (ES = .865) showing large effects, and father's education level relating more strongly than mother's — a broader claim this one bears on

@@ -45,6 +45,6 @@ Independent samples t-test on the second major assignment showed hybrid students
 
 
 ## Related Claims
-- [No significant difference between online and hybrid students on the first major assignment](no-significant-difference-first-major-assignment.md) — related
+- No significant difference between online and hybrid students on the first major assignment — related
 - [Hybrid students significantly outperformed online students on weekly assignments](hybrid-outperform-weekly-assignments.md) — related
 - [Online students were as successful as hybrid students in overall course performance](online-as-successful-as-hybrid-overall-performance.md) — reports the opposite

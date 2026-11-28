@@ -17,7 +17,7 @@ sources:
 # Watch, write, and talk about movies as a structured sequence for raising multicultural awareness in teacher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article proposes a four-day structured sequence in which trainee teachers watch a multicultural-themed movie, individually write reflections on a Movie Evaluation Scale, then participate in a whole-group debate on the movie's reflections on their teaching. The researcher gives feedback, reads anonymous phrases, and asks "drilling questions" to build new cognitive structures. This watch-write-talk cycle was implemented over 22 total hours across three movies chosen from a National Education Ministry recommended list.
@@ -41,11 +41,6 @@ The article proposes a four-day structured sequence in which trainee teachers wa
 
 ## Claims
 
-- [Multiculturalism perceptions rose from pre-test to post-test after a movie-based watch-write-talk intervention, in one uncontrolled pre-post study](../claims/movie-intervention-raises-multiculturalism-perceptions.md) [+M]
-- [Written movie reflections become progressively more positive across successive movies](../claims/movie-reflections-increasingly-positive-across-movies.md) [+W]
-- [Post-intervention perception gains do not differ by gender, age, region of birth, or graduation type](../claims/posttest-gains-no-demographic-differences.md) [+M]
-- [Pre-intervention multiculturalism perceptions do not differ by gender, age, region of birth, or graduation type](../claims/pretest-perceptions-no-demographic-differences.md) [+M]
-- [Trainee teachers hold high multiculturalism perceptions prior to intervention](../claims/trainee-teachers-high-multiculturalism-perceptions-pretest.md) [+M]
 
 ## Related Strategies
 

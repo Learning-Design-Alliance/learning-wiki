@@ -48,4 +48,4 @@ Authors' discussion of the informal teacher assessment after the face-to-face me
 - [Postgraduate health professionals rated blended online modules as an effective preparation for face-to-face meetings, with a 7.6 median overall rating](blended-online-preparation-rated-effective-postgraduates.md) — related
 - [Most responding postgraduates most liked interacting online with peers and faculty over individual passive homework](online-social-interaction-valued-over-passive-homework.md) — related
 - [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — a broader claim this one bears on
-- [Blended learning poses challenges for students and institutions, including unrealistic expectations, isolation, and technology and support issues](blended-learning-challenges-students-institutions.md) — a broader claim this one bears on
+- Blended learning poses challenges for students and institutions, including unrealistic expectations, isolation, and technology and support issues — a broader claim this one bears on

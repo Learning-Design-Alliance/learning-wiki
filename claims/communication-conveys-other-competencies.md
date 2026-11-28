@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2025
 sources:
   - id: iahn-aun-marina-aun-marcelo-vivolo-pereira-welbert-oliveira-2025
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/"
-    title: "Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira. (2025). Characteristic competencies for effective teachers in healthcare education. Einstein (Sao Paulo). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/"
+    resource: "https://doi.org/10.31744/einstein_journal/2025rw1360"
+    title: "Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira. (2025). Characteristic competencies for effective teachers in healthcare education. Einstein (Sao Paulo). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/ [doi:10.31744/einstein_journal/2025rw1360](https://doi.org/10.31744/einstein_journal/2025rw1360)"
     author: Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira 2025
 
-Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira. (2025). Characteristic competencies for effective teachers in healthcare education. Einstein (Sao Paulo). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/
+Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira. (2025). Characteristic competencies for effective teachers in healthcare education. Einstein (Sao Paulo). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/ [doi:10.31744/einstein_journal/2025rw1360](https://doi.org/10.31744/einstein_journal/2025rw1360)
 
 `q2 · i?` · `review · r?`
 

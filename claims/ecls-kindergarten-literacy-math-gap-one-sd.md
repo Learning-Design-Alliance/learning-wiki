@@ -52,11 +52,11 @@ The brief reports this ECLS-K finding, citing Zill & West (2001), as background 
 - [School test score averages are strongly related to the income of the families a school serves](school-test-scores-strongly-related-to-family-income.md) — the general claim this finding bears on, with the studies behind it
 - [Students from poor families lag behind more affluent peers in early elementary math performance](poor-families-lag-affluent-peers-early-math.md) — related
 - [Many children enter kindergarten without the foundational mathematics skills needed to succeed](children-enter-kindergarten-without-foundational-math-skills.md) — a broader claim this one bears on
-- [Participants entered the study with very poor skills, at least 1 SD below the mean on every measure and 2 SD below on receptive vocabulary, phonological awareness, and fluency](struggling-adult-reader-skill-profile.md) — a narrower finding that bears on this claim
+- Participants entered the study with very poor skills, at least 1 SD below the mean on every measure and 2 SD below on receptive vocabulary, phonological awareness, and fluency — a narrower finding that bears on this claim
 - [Prior nationally representative studies found incoming kindergarteners' math and literacy skills were higher in 2010 than in 1998](kindergarten-entry-skills-higher-2010-than-1998.md) — related
 - [Many U.S. students enter elementary school with poor math skills](many-students-enter-school-poor-math-skills.md) — a broader claim this one bears on
 - [Children from economically disadvantaged families are at greater risk for poor kindergarten transitions than their peers](economically-disadvantaged-greater-kindergarten-transition-risk.md) — related
-- [MFAS produced a statistically significant positive effect of 0.20 on Kindergarten student mathematics achievement](mfas-kindergarten-student-effect-020.md) — related
+- MFAS produced a statistically significant positive effect of 0.20 on Kindergarten student mathematics achievement — related
 - [Low school entry academic skills and low socioeconomic position each roughly triple the risk of poor educational achievement at ages 15–16](low-school-entry-scores-triple-poor-achievement-risk.md) — related
 - [Students entered Dynamics with poor background knowledge and skills despite prior Statics](poor-dynamics-background-readiness-test.md) — related
 - [On the ECLS-K ability scale, poor–nonpoor gaps shrank by roughly one-quarter in reading and math from first through eighth grade](ecls-k-ability-scale-poor-nonpoor-gaps-shrank.md) — related

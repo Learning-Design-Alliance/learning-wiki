@@ -12,8 +12,8 @@ newest_evidence: 2015
 recheck_by: 2018
 sources:
   - id: brezovnik-2015
-    resource: "https://eric.ed.gov/?id=EJ1128967"
-    title: "Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://eric.ed.gov/?id=EJ1128967"
+    resource: "https://doi.org/10.26529/cepsj.125"
+    title: "Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://eric.ed.gov/?id=EJ1128967 [doi:10.26529/cepsj.125](https://doi.org/10.26529/cepsj.125)"
     author: Brezovnik, A.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Brezovnik 2015
 
-Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://eric.ed.gov/?id=EJ1128967
+Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://eric.ed.gov/?id=EJ1128967 [doi:10.26529/cepsj.125](https://doi.org/10.26529/cepsj.125)
 
 `q2 · i?` · `causal · r1`
 
@@ -47,5 +47,5 @@ Pre-experiment comparison of the two groups (105 each) using final marks from th
 
 ## Related Claims
 - [Students successful in fine art (previous-year mark of 5) who received art-integrated mathematics instruction outperformed equally successful fine art students taught traditionally on all four tests](fine-art-successful-students-benefit-most.md) — related
-- [The experimental and control groups did not differ significantly on the pre test](microsoft-mathematics-pretest-equivalence.md) — related
-- [Experimental and control groups were statistically equivalent in mathematics self-efficacy perceptions before the intervention](pretest-equivalence-experimental-control-groups.md) — related
+- The experimental and control groups did not differ significantly on the pre test — related
+- Experimental and control groups were statistically equivalent in mathematics self-efficacy perceptions before the intervention — related

@@ -67,6 +67,6 @@ The same multi-mediator meta-analysis reports the direct c-path as "βc, SMD = 0
 - [Self-efficacy showed a slightly negative meta-analytic mediation effect, with negative mediation in some countries and positive in others](self-efficacy-negative-mediation-effect.md) — related
 - [Self-perceived reading competency is the strongest mediator of SES–reading achievement (indirect βa×b, SMD = 0.020); fear of failure is the weakest](self-perceived-competency-strongest-mediator.md) — related
 - [The association between family SES and children's reading is partially mediated, statistically, in parallel by phonological awareness and vocabulary knowledge](ses-reading-partial-parallel-mediation-linguistic-skills.md) — related
-- [SES shows significant direct and indirect effects on each reading outcome separately, with larger indirect effects through vocabulary for comprehension](ses-effects-on-accuracy-comprehension-fluency-separately.md) — related
+- SES shows significant direct and indirect effects on each reading outcome separately, with larger indirect effects through vocabulary for comprehension — related
 - [SES longitudinally predicts later reading (r = 0.24), and phonological awareness and vocabulary jointly explain about 45% of that association](longitudinal-ses-predicts-reading-linguistic-skills-explain-variance.md) — related
 - [Across 70 countries, socioeconomic status is positively associated with reading achievement (meta-analytic r = 0.339)](ses-reading-achievement-association-70-countries.md) — related

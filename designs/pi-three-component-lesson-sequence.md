@@ -17,7 +17,7 @@ sources:
 # Processing Instruction lesson sequence: explicit information, processing-strategy warning, then structured input activities moving from sentence to discourse
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 mixed) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article implements PI as a three-part lesson sequence: a lecture on the target structure and its meaning, awareness-raising about counterproductive processing strategies, and structured input activities. The activities "used a combination of referentially oriented activities and affectively oriented activities" and "operated from sentence to longer stretches of discourse as they progressed." In this study the structured-input component comprised five activities taught over one and a half hours across three sessions.
@@ -40,7 +40,6 @@ The article implements PI as a three-part lesson sequence: a lecture on the targ
 
 - Pi Outperforms Ti Present Perfect Filipino College [+M]
 - [Explicit information mediated PI's superiority over PBI on interpretation: PI-EI and PBI-EI performed equally, so the PI+EI advantage was attributed to EI, not structured input alone](../claims/ei-mediates-pi-advantage-interpretation.md) [~W]
-- [Replication studies attribute PI's effects mainly to structured input activities rather than to explicit information or explicit feedback](../claims/pi-effects-due-to-structured-input-not-explicit-information.md) [~M]
 
 ## Related Designs
 - 

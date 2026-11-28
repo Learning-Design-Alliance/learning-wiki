@@ -50,9 +50,9 @@ Independent-samples t-test comparing male (n=58) and female (n=50) students acro
 ## Related Claims
 - [Before the intervention, male students scored significantly higher than female students on the English grammar pre-test](pretest-gender-difference-males-favor-grammar.md) — related
 - [Male students significantly outperformed female students in listening success in most film categories](male-students-outperform-females-listening.md) — related
-- [Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction](pictorial-story-effect-no-gender-or-interaction-difference.md) — reports the opposite
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — reports the opposite
+- Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction — reports the opposite
+- Achievement differences favor females over males under both teaching conditions, with a small effect — reports the opposite
 - [Male and female students taught algebra with problem-based learning show no statistically significant difference in achievement scores](pbl-no-gender-achievement-difference.md) — reports the opposite
-- [Female students score significantly higher than male counterparts in the experiment group, but show no differential experiment-class gains in regression](female-students-significantly-higher-experiment-group.md) — reports the opposite
+- Female students score significantly higher than male counterparts in the experiment group, but show no differential experiment-class gains in regression — reports the opposite
 - [CT self-efficacy gains varied by gender, grade, and prior Minecraft experience, with significant increases for female students, Grade 8 students, and students with limited Minecraft experience](gbl-ct-self-efficacy-moderators.md) — related
 - [Gender and expertise domain are the most robust grade predictors; females outperform males in 9 of 13 subjects with negligible effects](gender-and-expertise-robust-grade-predictors.md) — related

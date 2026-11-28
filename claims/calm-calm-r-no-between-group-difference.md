@@ -45,5 +45,5 @@ Pilot RCT outcome comparisons (Table 7): independent evaluator CGI-I ratings sho
 
 ## Related Claims
 - [Nurses in CALM used more consultation than CALM-R nurses, but consultation use was not associated with adherence ratings or child outcomes](calm-nurses-consultation-use.md) — related
-- [CALM participants improved in mindful observation compared to controls](calm-improves-mindful-observation.md) — related
+- CALM participants improved in mindful observation compared to controls — related
 - [School-nurse delivery of brief anxiety interventions was feasible: nurse retention, youth retention, satisfaction, and adherence were high or adequate](school-nurse-calm-feasibility.md) — related

@@ -49,7 +49,7 @@ Quasi-experimental post-test comparison of two intact Grade 10 classes (EG N=46,
 ## Related Claims
 - [ANCOVA controlling for pretest scores confirmed a significant intervention effect of GIBLEI on science process skills post-test scores](ancova-confirms-giblei-effect-on-sps.md) — possibly the same claim (merge candidate)
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](giblei-within-group-sps-gain-wilcoxon.md) — related
-- [Scientific inquiry learning model based on conceptual change improves science process skills better than conventional learning](scientific-inquiry-conceptual-change-improves-science-process-skills.md) — related
+- Scientific inquiry learning model based on conceptual change improves science process skills better than conventional learning — related
 - [Science process skills scores fell from pretest to posttest within the control group under traditional laboratory instruction, without a significant change](traditional-lab-instruction-no-sps-improvement.md) — related
 - [Science process skills post-test scores did not differ significantly by gender in either the guided-inquiry or the traditional instruction group](no-gender-difference-in-sps-posttest.md) — related
 - [Pre-service science teachers' scientific process skills rose significantly from pretest to post-test within the experimental group during inquiry-based instruction in a university biology laboratory](inquiry-instruction-improved-preservice-spst-pre-post.md) — related

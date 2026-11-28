@@ -17,7 +17,7 @@ sources:
 # Support multi-directional thinking activities and technology-adapted engaging lessons for abstract science topics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that "Activities that allow students to think multi-directionally should be supported to ensure better comprehension of abstract science topics" and that "Students should be encouraged to think multi-directionally rather than thinking in a uniform manner by using methods and techniques such as the six hats thinking technique." It further recommends making lessons more fun by adapting methods to technology and developing activities that increase permanency of learning rather than memorization.
@@ -40,9 +40,6 @@ The article recommends that "Activities that allow students to think multi-direc
 
 ## Claims
 
-- [The experimental group showed a statistically significant pre-test to post-test gain in academic achievement.](../claims/experimental-group-significant-achievement-gain.md) [+W]
-- [The web-assisted six thinking hats intervention significantly increased students' attitudes towards computers compared to the control group.](../claims/web-assisted-six-hats-increased-computer-attitudes.md) [+W]
-- [The web-assisted six thinking hats intervention significantly increased students' attitudes towards science compared to the control group.](../claims/web-assisted-six-hats-increased-science-attitudes.md) [+W]
 
 ## Related Strategies
 - 

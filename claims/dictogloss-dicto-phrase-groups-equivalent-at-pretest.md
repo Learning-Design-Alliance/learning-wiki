@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: hamid-marashi-2013
-    resource: "https://eric.ed.gov/?id=EJ1068862"
-    title: "Hamid Marashi, Mojgan Khaksar. (2013). Dictogloss or Dicto-Phrase: Which Works Better for Listening Comprehension? li-manager's Journal of English Language Teaching, Vol. 3 No. 1, January-March. https://eric.ed.gov/?id=EJ1068862"
+    resource: "https://doi.org/10.26634/jelt.3.1.2147"
+    title: "Hamid Marashi, Mojgan Khaksar. (2013). Dictogloss or Dicto-Phrase: Which Works Better for Listening Comprehension? li-manager's Journal of English Language Teaching, Vol. 3 No. 1, January-March. https://eric.ed.gov/?id=EJ1068862 [doi:10.26634/jelt.3.1.2147](https://doi.org/10.26634/jelt.3.1.2147)"
     author: Hamid Marashi, Mojgan Khaksar
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Hamid Marashi 2013
 
-Hamid Marashi, Mojgan Khaksar. (2013). Dictogloss or Dicto-Phrase: Which Works Better for Listening Comprehension? li-manager's Journal of English Language Teaching, Vol. 3 No. 1, January-March. https://eric.ed.gov/?id=EJ1068862
+Hamid Marashi, Mojgan Khaksar. (2013). Dictogloss or Dicto-Phrase: Which Works Better for Listening Comprehension? li-manager's Journal of English Language Teaching, Vol. 3 No. 1, January-March. https://eric.ed.gov/?id=EJ1068862 [doi:10.26634/jelt.3.1.2147](https://doi.org/10.26634/jelt.3.1.2147)
 
 `q3 · i?` · `causal · r2`
 

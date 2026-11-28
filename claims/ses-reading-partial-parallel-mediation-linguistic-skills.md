@@ -52,10 +52,10 @@ Two-stage MASEM (TSSEM) of the latent reading model (k = 458 independent samples
 - [Vocabulary](../learner-variables/vocabulary.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [SES shows significant direct and indirect effects on each reading outcome separately, with larger indirect effects through vocabulary for comprehension](ses-effects-on-accuracy-comprehension-fluency-separately.md) — related
+- SES shows significant direct and indirect effects on each reading outcome separately, with larger indirect effects through vocabulary for comprehension — related
 - [SES longitudinally predicts later reading (r = 0.24), and phonological awareness and vocabulary jointly explain about 45% of that association](longitudinal-ses-predicts-reading-linguistic-skills-explain-variance.md) — related
-- [Age moderates the vocabulary-to-reading paths (effects increase with age) but not the fluency model or any SES paths](age-moderates-vocabulary-reading-paths-not-ses-paths.md) — related
-- [Composite SES indices predict phonological awareness more strongly than single SES indicators](composite-ses-index-stronger-predictor-phonological-awareness.md) — related
+- Age moderates the vocabulary-to-reading paths (effects increase with age) but not the fluency model or any SES paths — related
+- Composite SES indices predict phonological awareness more strongly than single SES indicators — related
 - [SES is indirectly associated with listening comprehension through vocabulary, and has a significant total indirect effect on RCR](ses-indirect-vocabulary-lc-rcr.md) — related
 - [Phonological awareness and rapid bimodal temporal processing partially mediate the Reading-PGS-to-reading association](pa-rbtp-mediate-reading-pgs-reading-skills.md) — related
 - [Phonological awareness statistically mediates the association between the DCDC2-READ1 RU2-Short allele and word reading accuracy, word reading fluency, and reading comprehension](phonological-awareness-mediate-read1-reading-outcomes.md) — related

@@ -45,5 +45,5 @@ Within-group paired t-tests on NEO FFI subscales showed significant pretest-post
 
 
 ## Related Claims
-- [Students' self-assessment scores rose significantly from before to after studying through blended e-learning, with medium-to-large gains on all three aspects](self-assessment-gains-after-blended-elearning.md) — related
-- [Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance](bonferroni-corrected-means-blended-vs-traditional.md) — related
+- Students' self-assessment scores rose significantly from before to after studying through blended e-learning, with medium-to-large gains on all three aspects — related
+- Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance — related

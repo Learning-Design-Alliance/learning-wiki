@@ -46,13 +46,13 @@ Descriptive summation figures from Table IV of the three-school mental survey. T
 
 
 ## Related Claims
-- [Four or more grades of school retardation perfectly indicates a mentality not above normal, and more than one grade of advancement perfectly indicates a mentality not below normal (Q = +1.00)](grade-limits-perfect-mentality-indication-q100.md) — related
+- Four or more grades of school retardation perfectly indicates a mentality not above normal, and more than one grade of advancement perfectly indicates a mentality not below normal (Q = +1.00) — related
 - [Eliminating both the normal school and normal mentality (I.Q.) groups yields Q = +.97 between school retarded/advanced and mentally backward/bright](school-mentality-q-both-normal-groups-eliminated-097.md) — related
 - [Excluding a middle 'normal' school group raises the association between school retardation/advancement and median-mentality to Q = +.85](school-mentality-q-eliminating-normal-school-group-085.md) — related
-- [The school of highest social status shows a consistently greater rate of increase in median mental age relative to chronological age across grades, yet a smaller retardation percentage (33.5% vs 38.4%) than the lowest-status school](grade-difficulty-social-status-retardation-paradox.md) — related
-- [Pupils designated accelerated by their teachers, or selected by age-grade criteria, score above grade standards on the alertness tests](accelerated-pupils-above-standard.md) — related
+- The school of highest social status shows a consistently greater rate of increase in median mental age relative to chronological age across grades, yet a smaller retardation percentage (33.5% vs 38.4%) than the lowest-status school — related
+- Pupils designated accelerated by their teachers, or selected by age-grade criteria, score above grade standards on the alertness tests — related
 - [In Goddard's Vineland examination of 1547 pupils, only about half of mentally over-age and under-age pupils show corresponding advancement or retardation in school grading](goddard-binet-mental-age-vs-pedagogical-age.md) — related
 - [Psychological studies of children's endowments show schools must set different aims and materials for different classes of children, and have broken up lock-step promotion](aims-and-materials-matched-to-endowments.md) — a broader claim this one bears on
 - [In Wallin's St. Louis psycho-educational clinic, of 430 referred cases, 25.9% of 320 boys and 40% of 110 girls were found feeble-minded, with almost twice as many backward and retarded as feeble-minded.](wallin-st-louis-clinic-430-cases-feeble-minded-by-sex.md) — related
-- [Median age per grade, not per cent of retardation, is the best single statement of the age-grade situation for most practical purposes](median-age-per-grade-better-than-percent-retardation.md) — related
+- Median age per grade, not per cent of retardation, is the best single statement of the age-grade situation for most practical purposes — related
 - [Pedagogical retardation is far more prevalent than acceleration in American school systems, with retardation-to-acceleration ratios reported from several cities.](wallin-1911-retardation-prevalence-ratios.md) — related

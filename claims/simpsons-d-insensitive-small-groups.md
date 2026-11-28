@@ -12,8 +12,8 @@ newest_evidence: 2023
 recheck_by: 2026
 sources:
   - id: chan-2023
-    resource: "https://orcid.org/0000-0001-6451-2417"
-    title: "Chan, M.-k., & Benner, A. D. (2023). A Consideration of Racial/Ethnic Diversity Conceptualization and Measurement: Clarifying Ambiguities and Advancing Scholarship. Educational Psychologist (accepted manuscript). https://orcid.org/0000-0001-6451-2417"
+    resource: "https://doi.org/10.1080/00461520.2024.2376020"
+    title: "Chan, M.-k., & Benner, A. D. (2023). A Consideration of Racial/Ethnic Diversity Conceptualization and Measurement: Clarifying Ambiguities and Advancing Scholarship. Educational Psychologist (accepted manuscript). https://orcid.org/0000-0001-6451-2417 [doi:10.1080/00461520.2024.2376020](https://doi.org/10.1080/00461520.2024.2376020)"
     author: "Chan, M.-k., & Benner, A. D."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Chan 2023
 
-Chan, M.-k., & Benner, A. D. (2023). A Consideration of Racial/Ethnic Diversity Conceptualization and Measurement: Clarifying Ambiguities and Advancing Scholarship. Educational Psychologist (accepted manuscript). https://orcid.org/0000-0001-6451-2417
+Chan, M.-k., & Benner, A. D. (2023). A Consideration of Racial/Ethnic Diversity Conceptualization and Measurement: Clarifying Ambiguities and Advancing Scholarship. Educational Psychologist (accepted manuscript). https://orcid.org/0000-0001-6451-2417 [doi:10.1080/00461520.2024.2376020](https://doi.org/10.1080/00461520.2024.2376020)
 
 `q2 · i?` · `review · r3`
 

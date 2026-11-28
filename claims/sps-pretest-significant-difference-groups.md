@@ -46,4 +46,4 @@ Independent-samples t-test on Scientific Process Skills Scale pre-test scores of
 
 ## Related Claims
 - [Argumentation-based teaching shows no significant effect on 7th graders' scientific process skills compared to the current program when pretest scores are controlled](argumentation-teaching-no-effect-scientific-process-skills-grade7.md) — related
-- [The Jigsaw and control groups differed significantly in scientific process skills before treatment](spst-pretest-group-difference.md) — related
+- The Jigsaw and control groups differed significantly in scientific process skills before treatment — related

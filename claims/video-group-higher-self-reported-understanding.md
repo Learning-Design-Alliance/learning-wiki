@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: jose-j-vazquez-eric-p-chiang-2016
-    resource: "https://eric.ed.gov/?id=EJ1095763"
-    title: "Jose J. Vazquez & Eric P. Chiang. (2016). Preparing Students For Class: A Clinical Trial Testing The Efficacy Between Multimedia Pre-lectures And Textbooks in an Economics Course. Journal of College Teaching & Learning, 13(2). https://eric.ed.gov/?id=EJ1095763"
+    resource: "https://doi.org/10.19030/tlc.v13i2.9631"
+    title: "Jose J. Vazquez & Eric P. Chiang. (2016). Preparing Students For Class: A Clinical Trial Testing The Efficacy Between Multimedia Pre-lectures And Textbooks in an Economics Course. Journal of College Teaching & Learning, 13(2). https://eric.ed.gov/?id=EJ1095763 [doi:10.19030/tlc.v13i2.9631](https://doi.org/10.19030/tlc.v13i2.9631)"
     author: "Jose J. Vazquez & Eric P. Chiang"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Jose J. Vazquez & Eric P. Chiang 2016
 
-Jose J. Vazquez & Eric P. Chiang. (2016). Preparing Students For Class: A Clinical Trial Testing The Efficacy Between Multimedia Pre-lectures And Textbooks in an Economics Course. Journal of College Teaching & Learning, 13(2). https://eric.ed.gov/?id=EJ1095763
+Jose J. Vazquez & Eric P. Chiang. (2016). Preparing Students For Class: A Clinical Trial Testing The Efficacy Between Multimedia Pre-lectures And Textbooks in an Economics Course. Journal of College Teaching & Learning, 13(2). https://eric.ed.gov/?id=EJ1095763 [doi:10.19030/tlc.v13i2.9631](https://doi.org/10.19030/tlc.v13i2.9631)
 
 `q2 · i?` · `causal · r2`
 

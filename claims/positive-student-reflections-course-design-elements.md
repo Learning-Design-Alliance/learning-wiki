@@ -46,6 +46,6 @@ Qualitative collection of final-exam reflection responses and anonymous Universi
 
 ## Related Claims
 - [Students reported uniformly positive reactions to using IF-AT scratch-off cards in group review](ifat-student-comments-positive.md) — a narrower finding that bears on this claim
-- [Without prompting, 14 students wrote on course evaluations that the course improved critical thinking, with other unprompted comments citing skepticism and scientific reasoning.](unprompted-evaluations-critical-thinking.md) — related
+- Without prompting, 14 students wrote on course evaluations that the course improved critical thinking, with other unprompted comments citing skepticism and scientific reasoning. — related
 - [Student feedback on the story-writing activity was overwhelmingly negative in both semesters despite high effort](story-writing-negative-feedback.md) — related
 - [Offering voluntary multiple-choice questions was associated with overwhelmingly positive student evaluation comments each semester](voluntary-mcqs-positive-student-evaluation-comments.md) — related

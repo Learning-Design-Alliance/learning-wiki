@@ -17,7 +17,7 @@ sources:
 # Explanation assisted REACT strategy: the REACT strategy extended with an explanation principle for context-based learning
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The REACT strategy teaches a topic related to daily-life contexts through five principles: "Relating", "Experiencing", "Applying", "Cooperating" and "Transferring". Prior studies found discussion and explanation parts were missing, so this study extends REACT by adding an explanation principle, used cyclically across all principles in lesson plans. Making explanation is said to help students replace unfruitful pre-existing ideas because students often cannot find new thinking ways without teachers' guidance.
@@ -41,8 +41,6 @@ The REACT strategy teaches a topic related to daily-life contexts through five p
 - elimination of alternative conceptions
 
 ### Claims
-- [React Explanation Posttest Impulse Momentum](../claims/react-explanation-posttest-impulse-momentum.md) [+M]
-- [React Explanation Delayed Retention](../claims/react-explanation-delayed-retention.md) [+M]
 
 ## Related Designs
 - 

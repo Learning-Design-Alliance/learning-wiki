@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2024
 sources:
   - id: imundo-2024
-    resource: "https://link.springer.com/journal/11409/articles"
-    title: "Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles"
+    resource: "https://doi.org/10.31234/osf.io/xaysc"
+    title: "Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles [doi:10.31234/osf.io/xaysc](https://doi.org/10.31234/osf.io/xaysc)"
     author: "Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Imundo 2024
 
-Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles
+Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles [doi:10.31234/osf.io/xaysc](https://doi.org/10.31234/osf.io/xaysc)
 
 `q3 · i?` · `causal · r2`
 

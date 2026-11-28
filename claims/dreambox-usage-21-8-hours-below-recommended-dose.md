@@ -53,7 +53,7 @@ Descriptive usage data from the Wang and Woodworth (2011) RCT, conducted mid-Oct
 - [Edtech tool access per district grew more than 350% between 2019 and 2025, yet most tools are unused or used at low intensity](edtech-procurement-implementation-gap.md) — a broader claim this one bears on
 - [Students in treatment schools used the Core5 digital component for an average of 78.4 minutes per week, with usage varying by grade](core5-digital-component-usage-patterns.md) — related
 - [Gains were achieved with a relatively small tutoring dose: about 27 sessions averaging 25–45 minutes, roughly 15–19 hours across one school year](tutoring-dose-27-sessions-15-19-hours.md) — related
-- [The e-learning group needed far less time for reading and learning than the traditional group](ecme-less-learning-time.md) — related
-- [Requiring school-level commitments to technology access in year two roughly quintupled the share of students meeting recommended usage](access-commitments-increased-fidelity-usage-year-two.md) — related
-- [Implementation of the LRS was variable, with many teachers not meeting weekly usage targets](lrs-variable-implementation.md) — related
+- The e-learning group needed far less time for reading and learning than the traditional group — related
+- Requiring school-level commitments to technology access in year two roughly quintupled the share of students meeting recommended usage — related
+- Implementation of the LRS was variable, with many teachers not meeting weekly usage targets — related
 - [Median CTAI usage decreased from year 1 to year 2 across hours, problems, and sections, while median units worked increased](ctai-usage-decreased-year-2.md) — related

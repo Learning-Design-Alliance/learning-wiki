@@ -17,7 +17,7 @@ sources:
 # Embedded instructional support within a college-level course as an alternative to remediation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A course-design pattern in which underprepared students are enrolled directly in a college-level course that embeds added instructional time and support rather than being routed into remedial courses. In this study, General Chemistry-IS covered "typical content taught in a freshman-level chemistry course" while requiring weekly 1.25-hour TA-led sessions with small groups of 12 students (maximum), focused on problem-solving practice. The pattern aligns with reform recommendations to integrate underprepared students into college-level content courses while providing additional support.
@@ -39,8 +39,6 @@ A course-design pattern in which underprepared students are enrolled directly in
 - Succeed in a college-level general chemistry course without prior remediation
 
 ### Claims
-- [Underprepared students in embedded-support chemistry showed no statistically significant difference from college-ready peers on overall common-question results](../claims/embedded-support-equivalent-overall-achievement.md) [+W]
-- [Late Semester Underprepared Outperform College Ready](../claims/late-semester-underprepared-outperform-college-ready.md) [+M]
 
 ## Related Designs
 - 

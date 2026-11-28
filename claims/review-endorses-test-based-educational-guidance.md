@@ -45,5 +45,5 @@ The reviewer's evaluative statement in a book review of an intelligence-testing 
 
 
 ## Related Claims
-- [Goddard's book endorses educational and vocational placement by tested intelligence levels, predicting increased efficiency and reduced delinquency](goddard-placement-by-intelligence-levels.md) — related
+- Goddard's book endorses educational and vocational placement by tested intelligence levels, predicting increased efficiency and reduced delinquency — related
 - [Test scores measure accumulated knowledge at a moment in time, not innate student ability](test-scores-measure-opportunity-not-innate-ability.md) — related

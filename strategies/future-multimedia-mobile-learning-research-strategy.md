@@ -17,7 +17,7 @@ sources:
 # Future studies should test multimedia mobile features such as Podcast and Vodcast on different course contents
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size
 
 ## Description
 In its conclusion the article proposes extending mobile learning research beyond SMS to richer mobile media. It states that further studies "can test the multimedia features of especially mobile phones such as Podcast, Vodcast etc., and investigate the effects of these media on different course contents". This is a forward-looking research and design recommendation rather than a tested finding of the study.
@@ -38,9 +38,7 @@ In its conclusion the article proposes extending mobile learning research beyond
 
 ## Claims
 
-- [The SMS-supported experimental group's posttest achievement scores were significantly higher than its own pretest scores](../claims/sms-group-pretest-posttest-gain.md) [+W]
 - [SMS support during programming education produced significantly higher posttest achievement scores than no SMS support](../claims/sms-support-higher-posttest-programming.md) [+W]
-- [Not all students responded to every SMS message, with students citing lack of time, though code-word returns were later collected via e-mail](../claims/sms-read-receipt-tracking-outcomes.md) [~W]
 
 ## Related Strategies
 

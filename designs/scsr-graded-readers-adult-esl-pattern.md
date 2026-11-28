@@ -17,7 +17,7 @@ sources:
 # Scaffolded silent reading with graded readers: teacher-guided book selection, accountability conferences, reading logs, and journals in a set silent-reading block
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The pattern adapts Reutzel et al.'s scaffolded silent reading for adult ESL: unlike sustained silent reading, "The teacher plays a more active role." In this study the teacher "assisted the participants in selecting graded readers, monitored their progress, and provided them with feedback," while participants kept a reading log and wrote three journal entries for accountability. Students read graded readers in a 20-minute class block with the goal of finishing and selecting a new book weekly, while the teacher conferenced individually and modeled silent reading himself.
@@ -41,8 +41,6 @@ The pattern adapts Reutzel et al.'s scaffolded silent reading for adult ESL: unl
 - positive attitude toward L2 reading
 
 ### Claims
-- [Positive Attitudes Graded Readers Scsr](../claims/positive-attitudes-graded-readers-scsr.md) [+M]
-- [Graded Readers Percent Correct Vocabulary Gains](../claims/graded-readers-percent-correct-vocabulary-gains.md) [+M]
 
 ## Related Designs
 - Mastery Learning

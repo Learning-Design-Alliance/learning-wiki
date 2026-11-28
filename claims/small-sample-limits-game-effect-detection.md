@@ -47,7 +47,7 @@ The author's own interpretation identifies two reasons for the null finding: the
 ## Related Claims
 - [The authors attribute the null intervention effect to children's prior formal mathematics teaching and note the study is a failed conceptual replication of earlier linear board-game studies](null-attributed-to-formal-schooling-teaching-as-usual.md) — related
 - [The authors attribute the null PBL effect partly to students' adaptation problems when moving from traditional instruction](pbl-adaptation-problems-null-result.md) — related
-- [The authors attribute CAVI's vocabulary advantage to individualised pacing, instant feedback, low-anxiety interaction and motivating game features](cavi-advantage-attributed-to-feedback-autonomy-motivation.md) — related
+- The authors attribute CAVI's vocabulary advantage to individualised pacing, instant feedback, low-anxiety interaction and motivating game features — related
 - [The authors interpret the null result as partly reflecting a tension between adaptive mastery learning and curricular coverage: students who master early topics slowly may not reach later topics tested by the state assessment](adaptive-mastery-versus-coverage-tension-null-result.md) — related
 - [The authors attribute the control group's flat self-esteem partly to classic works being inappropriate for students' developmental and age levels](classic-works-inappropriate-developmental-level.md) — related
 - [Brief written rubric-based assessments may have limited sensitivity to detect incremental effects of serious-game add-ons due to potential ceiling effects](brief-rubric-assessment-limited-sensitivity-ceiling.md) — related

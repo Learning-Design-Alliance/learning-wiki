@@ -66,13 +66,13 @@ Wilcoxon signed rank test on the control group's (N total 13) pre- and post-test
 ## Related Claims
 - [Both the graphic-novel and traditional-activity groups improved significantly from pre-test to post-test, with a larger gain in the experimental group](both-groups-significant-pre-post-gains-graphic-novel-larger.md) — possibly the same claim (merge candidate)
 - [Both experimental and control groups improved significantly on all questions and conceptual questions from pre- to post-test after using PyKinetic](pykinetic-improves-python-learning.md) — related
-- [Both experimental and control groups improved their proportional reasoning scores from pretest to posttest](both-groups-pretest-posttest-prt-gains.md) — related
+- Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — related
 - [Preservice elementary science teachers who completed the argumentation training programme made significant pre-to-post gains across the three argument elements and overall argumentative performance](training-programme-significant-prepost-argumentation-gains.md) — related
 - [Both experimental groups significantly improved in active learning strategies, value of mathematics learning, and learning environment stimulation, while the control group did not](experimental-groups-gains-active-learning-value-environment.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — a broader claim this one bears on
 - [The experimental group improved significantly from pre-test to post-test after learning the synthesis strategy](experimental-group-pre-post-gain.md) — related
-- [Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's](razalas-within-between-posttest-differences.md) — related
-- [Both groups improved from pre-test to post-test, but the experiment group's within-group gains in mastery goal and achievement were larger than the control group's](within-group-gains-both-teaching-methods.md) — related
+- Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's — related
+- Both groups improved from pre-test to post-test, but the experiment group's within-group gains in mastery goal and achievement were larger than the control group's — related
 - [The experimental group's achievement scores improved significantly from pre-test to post-test after instruction with e-Mind Maps](e-mind-maps-within-group-achievement-gain.md) — related
 - [Both groups improved significantly from pretest to posttest on the BLAT](blat-within-group-gains-both-groups.md) — possibly the same claim (merge candidate)
 - [Experimental group gained memorization skill over time while control group did not](experimental-group-gained-memorization-skill-over-time.md) — related

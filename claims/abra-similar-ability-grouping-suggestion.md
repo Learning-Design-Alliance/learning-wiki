@@ -45,6 +45,6 @@ Finding from the qualitative process evaluation of six intervention schools. In 
 
 
 ## Related Claims
-- [The non-ICT paper-and-pencil version of ABRA produced a larger literacy effect (0.231 SD, three months' progress) than the ICT version (0.138 SD)](abra-non-ict-larger-effect-than-ict.md) — related
+- The non-ICT paper-and-pencil version of ABRA produced a larger literacy effect (0.231 SD, three months' progress) than the ICT version (0.138 SD) — related
 - [Mixed-ability groups generated a broader range of RSMs than all-low and all-high ability groups, relating to better uptake of the canonical formula](mixed-ability-groups-broader-rsm-range.md) — reports the opposite
 - [Whether individual or peer practice works better with ASR-based pronunciation training is unsettled: one study found individual work best, a meta-analysis found peer practice gave larger effects](individual-work-best-asr-pronunciation-training.md) — related

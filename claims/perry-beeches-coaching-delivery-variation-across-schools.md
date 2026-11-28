@@ -49,8 +49,8 @@ Process evaluation based on observations of nine sessions (400 minutes of tuitio
 - [No specific coaching dosage is established as necessary; coaching outcomes appear more sensitive to coaching quality than dosage, with sustained duration favoring comprehensive coaching](coaching-dosage-quality-over-quantity.md) — related
 - [Coaches reported that pupils engaged well with the variety of coaching sessions and found both one-to-one and small group work beneficial](perry-beeches-coaching-pupil-engagement-sessions.md) — related
 - [Frequency of coaching field support varies across California induction programs and is positively related to administrators' ratings of program effectiveness](coaching-frequency-related-to-induction-effectiveness.md) — related
-- [The process evaluation found ThinkForward feasible to deliver, with teachers reporting benefits for intervention pupils' behaviour](thinkforward-process-evaluation-feasibility.md) — related
-- [Implementation of Paired Reading varied across schools but variations appeared unlikely to have affected dosage](paired-reading-implementation-variation-dosage-unaffected.md) — related
+- The process evaluation found ThinkForward feasible to deliver, with teachers reporting benefits for intervention pupils' behaviour — related
+- Implementation of Paired Reading varied across schools but variations appeared unlikely to have affected dosage — related
 - [Research training appears in 76.2% of curricula but with substantial variation, ranging from introductory methods courses (11.9%) to full‐time research projects (16.7%)](research-training-76-2-percent-variable-implementation.md) — related
 - [RaT curricular timing and duration vary widely, with single early-intern-year interventions of 4–8 hours most common and longitudinal curricula spanning full training](rat-curriculum-timing-duration-variation.md) — related
 - [Examiner training was the most frequently used quality-assurance measure, but practices varied widely across programmes](dach-examiner-training-quality-assurance.md) — related

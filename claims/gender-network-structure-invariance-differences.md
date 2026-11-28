@@ -12,8 +12,8 @@ newest_evidence: 2023
 recheck_by: 2028
 sources:
   - id: ma-2023
-    resource: "https://www.nwnu.edu.cn"
-    title: "Ma, C., Song, M., & Zhao, X. (2023). The impact of executive functions on English academic performance among Chinese primary school students: A network analysis. https://www.nwnu.edu.cn"
+    resource: "https://doi.org/10.31234/osf.io/yf92p"
+    title: "Ma, C., Song, M., & Zhao, X. (2023). The impact of executive functions on English academic performance among Chinese primary school students: A network analysis. https://www.nwnu.edu.cn [doi:10.31234/osf.io/yf92p](https://doi.org/10.31234/osf.io/yf92p)"
     author: "Ma, C., Song, M., & Zhao, X."
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Ma 2023
 
-Ma, C., Song, M., & Zhao, X. (2023). The impact of executive functions on English academic performance among Chinese primary school students: A network analysis. https://www.nwnu.edu.cn
+Ma, C., Song, M., & Zhao, X. (2023). The impact of executive functions on English academic performance among Chinese primary school students: A network analysis. https://www.nwnu.edu.cn [doi:10.31234/osf.io/yf92p](https://doi.org/10.31234/osf.io/yf92p)
 
 `q2 · i?` · `associational · r2`
 

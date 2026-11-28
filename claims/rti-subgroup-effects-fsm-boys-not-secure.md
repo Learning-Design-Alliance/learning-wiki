@@ -45,11 +45,11 @@ Sub-group analyses of the NGRT post-test in the same trial (FSM-eligible n=96, +
 
 
 ## Related Claims
-- [Gain-score analysis from NGRTA pre-test to NGRTB post-test gave a similar small positive effect (+0.15) for RTI](rti-gain-score-effect-015-ngrt.md) — related
-- [RTI showed a small positive headline effect of +0.19 on the New Group Reading Test, but the spoilt trial means it should not be taken as indicative of impact](rti-ngrt-headline-effect-019-insecure.md) — related
-- [Fresh Start showed positive progress results for FSM-eligible pupils and for all pupil sub-groups, though these findings are less secure](fresh-start-fsm-subgroup-effect.md) — related
-- [FSM-eligible pupils made around five additional months' progress under TDTS (effect size +0.38), though this finding has lower security](tdts-fsm-pupils-five-months-progress.md) — related
-- [FSM-eligible pupils receiving ReflectED made an average of two months' additional progress in maths, a result the report flags as less secure than the findings for all pupils](reflected-fsm-subgroup-maths-progress.md) — related
-- [Any English benefit of the summer school extended to FSM-eligible pupils and boys, with no apparent benefit in maths for these groups](future-foundations-english-benefit-boys-fsm.md) — related
-- [Pupils in both interventions achieved higher growth mindset scores than controls, but with low security](mindset-scores-higher-low-security.md) — related
-- [Small effects were found for Factor 2 (d=.33) and Factor 4 (d=.26) in the intervention group.](ipd-factor2-factor4-small-effects.md) — related
+- Gain-score analysis from NGRTA pre-test to NGRTB post-test gave a similar small positive effect (+0.15) for RTI — related
+- RTI showed a small positive headline effect of +0.19 on the New Group Reading Test, but the spoilt trial means it should not be taken as indicative of impact — related
+- Fresh Start showed positive progress results for FSM-eligible pupils and for all pupil sub-groups, though these findings are less secure — related
+- FSM-eligible pupils made around five additional months' progress under TDTS (effect size +0.38), though this finding has lower security — related
+- FSM-eligible pupils receiving ReflectED made an average of two months' additional progress in maths, a result the report flags as less secure than the findings for all pupils — related
+- Any English benefit of the summer school extended to FSM-eligible pupils and boys, with no apparent benefit in maths for these groups — related
+- Pupils in both interventions achieved higher growth mindset scores than controls, but with low security — related
+- Small effects were found for Factor 2 (d=.33) and Factor 4 (d=.26) in the intervention group. — related

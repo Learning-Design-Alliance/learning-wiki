@@ -17,7 +17,7 @@ sources:
 # Integrate project activities and applied NOS courses into science teacher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's recommendations call for practical, project-oriented treatment of nature of science in teacher preparation: pre-service teachers should "gain experiences on the effective ways of teaching their knowledge of history and nature of science" via in-class practices, applied courses enabling concrete understanding of science and scientific research should join the theoretical HNOS course, and direct-reflective, indirect and historical methods for teaching NOS should be introduced with designed activities.
@@ -40,11 +40,6 @@ The article's recommendations call for practical, project-oriented treatment of 
 
 ## Claims
 
-- [Most experimental-group pre-service teachers viewed the project-based HNOS course positively and recommended carrying it out through project activities](../claims/participants-endorse-pbhnos.md) [+W]
-- [Post-test SUSSI scores of pre-service science teachers taught through project-based HNOS training are significantly higher than those of the control group taught by conventional method](../claims/pbl-hnos-higher-posttest-sussi.md) [+W]
-- [After PBHNOS training, experimental-group participants' open-ended SUSSI responses shifted mainly into Transitional and Informed Views, while control-group responses remained in Naïve and Transitional categories](../claims/open-ended-views-shift-tv-iv.md) [+W]
-- [Before treatment, pre-service science teachers' open-ended SUSSI responses were mostly Not Classifiable or Naïve, with few Transitional and no Informed Views](../claims/pretest-views-mostly-nc-nv.md) [+W]
-- [At pre-test the control group scored significantly higher than the experimental group on overall SUSSI and on the scientific theories and laws and social and cultural embeddedness aspects](../claims/pretest-sussi-favors-control.md) [~W]
 
 ## Related Strategies
 

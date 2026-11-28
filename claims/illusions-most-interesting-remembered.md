@@ -47,6 +47,6 @@ Descriptive analysis of interest questions in Survey 2 from 106 respondents and 
 ## Related Claims
 - [Learners fail to recognize the benefits of pre-instruction testing, ranking it as least effective despite benefiting from it](metacognitive-illusion-pretesting-underrated.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related
-- [In immediate recall by school pupils, objects shown are remembered better than written words, and written words better than spoken words](objects-remembered-better-than-written-then-spoken-names.md) — related
+- In immediate recall by school pupils, objects shown are remembered better than written words, and written words better than spoken words — related
 - [Congruent new information is better remembered, though strongly surprising incongruent information can also be learned well](memory-congruency-effect-prior-knowledge.md) — related
 - [Effortful, fluent-feeling experiences can create an illusion of learning: felt sense of learning is a poor gauge of actual learning](effortless-ai-use-creates-illusion-of-learning.md) — related

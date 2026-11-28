@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: fuchs-2015
-    resource: "https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties"
-    title: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties"
+    resource: "https://doi.org/10.1177/0022219416677249"
+    title: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties [doi:10.1177/0022219416677249](https://doi.org/10.1177/0022219416677249)"
     author: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A."
     q: 3
     i: 3
@@ -33,7 +33,7 @@ sources:
 
 ### Fuchs 2015
 
-Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties
+Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., & Wang, A. (2015). Fraction Intervention for Students with Mathematics Difficulties: Lessons Learned from Five Randomized Control Trials. Vanderbilt University. https://www.researchgate.net/publication/Fraction-Intervention-for-Students-with-Mathematics-Difficulties [doi:10.1177/0022219416677249](https://doi.org/10.1177/0022219416677249)
 
 `q3 · i3` · `quant-synthesis · r1`
 

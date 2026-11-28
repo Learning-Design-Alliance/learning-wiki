@@ -12,8 +12,8 @@ newest_evidence: 2019
 source_checked: 2026-11-01
 sources:
   - id: nurwijayanti-2019
-    resource: "https://jme.ejournal.uns.ac.id/index.php/jme"
-    title: "Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme"
+    resource: "https://doi.org/10.22342/jme.10.1.5380.103-116"
+    title: "Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme [doi:10.22342/jme.10.1.5380.103-116](https://doi.org/10.22342/jme.10.1.5380.103-116)"
     author: "Nurwijayanti, A., Budiyono, & Fitriana, L."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Nurwijayanti 2019
 
-Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme
+Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme [doi:10.22342/jme.10.1.5380.103-116](https://doi.org/10.22342/jme.10.1.5380.103-116)
 
 `q2 · i?` · `design · r3`
 
@@ -58,7 +58,7 @@ Product-trials effectiveness test using a static group comparison design with fo
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Desktop VR showed no significant declarative-knowledge advantage over traditional instruction after unguided exploration (d = 0.24), and a marginal, non-significant one after scaffolded guidance (d = 0.63, p = .06)](desktop-vr-scaffolded-guidance-declarative-knowledge-statics.md) — related
 - [Students taught with a structured AI-supported writing workflow rated their own digital critical thinking and AI literacy much higher at posttest than traditionally taught students](structured-ai-workflow-dcts-gains-efl.md) — related
-- [The experimental class XI AP1 averaged 90 on the posttest after using the media, versus 79.7 for control class XI AP2](corel-videostudio-posttest-experimental-90-control-79-7.md) — related
+- The experimental class XI AP1 averaged 90 on the posttest after using the media, versus 79.7 for control class XI AP2 — related
 - [Varied grouping scaffolds produced significantly higher daily-task scores than graphic-organizer-only instruction in sixth-grade geometry](grouping-scaffolds-significant-daily-task-gain.md) — related
 - [No significant difference between scaffolding and control classes on the teacher-made geometry unit test](no-unit-test-difference-scaffolding.md) — reports the opposite
 - [Students taught by WRD-trained teachers achieve significantly higher learning outcomes than students in control classes](wrd-trained-teachers-boost-student-achievement.md) — related

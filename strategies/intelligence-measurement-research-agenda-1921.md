@@ -17,7 +17,7 @@ sources:
 # Research agenda for intelligence measurement: intercorrelations, IQ permanence, distribution form, and effects of coaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 associational, 1 theoretical), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 theoretical), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Thorndike closes by listing next steps in research: studies of the intercorrelations, total and partial, of the various forms of intellectual work of the world and of the abilities used in tests; the permanence of IQs and EQs; correlations of each test at each age with itself at later ages and with features of intellectual work; the form of distribution of intelligence in the general adult population, which he calls "a matter of great practical moment"; and the effect of coaching, special and general, which he calls fundamental for educational and industrial uses.
@@ -41,9 +41,6 @@ Thorndike closes by listing next steps in research: studies of the intercorrelat
 
 - [Correlations between performance on different intellectual tasks fail to reach 1.00, indicating specialization of intelligence](../claims/intellectual-task-correlations-below-unity-specialization.md) [+W]
 - [In latent-variable SEM models, intelligence — not working memory — is the significant direct predictor of academic outcomes in both childhood and early adulthood](../claims/sem-iq-only-significant-predictor.md) [+W]
-- [Test tasks requiring analysis, selection and organization of elements give better predictive results per unit cost than simpler tasks](../claims/analytic-tasks-better-prediction-per-cost.md) [+W]
-- [Important intellectual differences among people are not found on the sensory, perceptual, or purely reproductive level](../claims/intellectual-differences-not-sensory-perceptual-level.md) [+W]
-- [A 12-year-old's intelligence test score prophesies book-learning outcomes more accurately than practical or social-intellectual performance](../claims/test-scores-prophesy-book-learning-better-than-practical-tasks.md) [+W]
 
 ## Related Strategies
 - 

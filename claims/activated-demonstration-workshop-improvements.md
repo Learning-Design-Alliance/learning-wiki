@@ -66,4 +66,4 @@ Narrative review report of an OSTE workshop evaluation; activated demonstration 
 ## Related Claims
 - [Effective skill training combines theory presentation, demonstration, practice with feedback, and coaching for transfer (review attribution)](skill-training-effective-techniques.md) — a broader claim this one bears on
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
-- [Synectics workshops significantly increase perceived teamwork skills immediately after training, with gains retained three months later](synectics-improves-teamwork-skills-retained.md) — related
+- Synectics workshops significantly increase perceived teamwork skills immediately after training, with gains retained three months later — related

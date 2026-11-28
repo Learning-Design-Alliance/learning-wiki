@@ -17,7 +17,7 @@ sources:
 # Pair weekly interactive homework with proactive teacher phone outreach to build parent–teacher communication
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's intervention gives all classes weekly TIPS interactive homework requiring parent–child collaboration, then has teachers of randomly selected classes proactively initiate phone or in-person conversations of at least five minutes about the assignments and the child's progress. The author reports the approach is low-cost: the teacher "averaged less than 30 minutes per student during the entire intervention". Phase 1 confirmed parents would welcome such contact, which was used to overcome teacher reluctance.
@@ -41,7 +41,6 @@ The article's intervention gives all classes weekly TIPS interactive homework re
 
 ## Claims
 
-- [Teacher outreach on top of interactive homework produces a large increase in parent–teacher bidirectional communication among 8th grade parents](../claims/teacher-outreach-increases-bidirectional-communication.md) [+M]
 
 ## Related Strategies
 

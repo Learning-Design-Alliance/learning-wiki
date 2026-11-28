@@ -47,5 +47,5 @@ Theoretical argument in the section on congenital mental predispositions; the ar
 ## Related Claims
 - [The article argues that the expressive instinct drives children to objectify mental states through muscular activity, increasingly the musculature of speech](expressive-instinct-speech-development.md) — related
 - [The article argues that children's play with vocal sounds develops the range of articulate sounds before proper speech is acquired](vocal-play-develops-articulation.md) — related
-- [The article argues that articulate utterance is due to an inherited impulse correlated with a particular phase of organic development](speech-due-to-inherited-impulse.md) — related
+- The article argues that articulate utterance is due to an inherited impulse correlated with a particular phase of organic development — related
 - [Social contingency in parent–child interaction supports early language learning, and infants actively elicit higher-quality input through a social feedback loop](social-feedback-loop-contingency-language.md) — related

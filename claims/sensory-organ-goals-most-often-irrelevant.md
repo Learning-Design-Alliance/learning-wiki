@@ -47,4 +47,4 @@ Organ-system-level analysis of the Delphi relevance ratings of the 288 learning 
 ## Related Claims
 - [Only 8% of skills required at advanced-training level were judged irrelevant, yet 42% of skills were assessed at the lowest mastery level (seen demonstrated)](advanced-training-skills-relevant-but-low-mastery.md) — related
 - [In a two-round explorative Delphi survey, 231 of the 288 Consensus Statement practical-skills learning goals were assessed as relevant and 57 as irrelevant for the short-term future of undergraduate medical education](delphi-231-of-288-practical-skills-goals-relevant.md) — a broader claim this one bears on
-- [Normal sense organs possess surplus discriminative efficiency beyond ordinary practical demands](sense-organs-surplus-efficiency.md) — related
+- Normal sense organs possess surplus discriminative efficiency beyond ordinary practical demands — related

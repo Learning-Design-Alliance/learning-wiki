@@ -17,7 +17,7 @@ sources:
 # Modeling Based Science Education Program (MBSEP), a 16-hour electricity unit for 7th grade
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The MBSEP is an instructional program the authors prepared to explore modeling based science education's influence on critical thinking. It was "designed in the way to include the objectives and the modeling process steps" of the Physical Phenomena Learning Field unit Electricity in Our Lives from the 2005 Turkish 7th grade Science and Technology program, which comprises 32 objectives and 16 class hours. Daily plans and activities covered 16 hours, with special teacher and student forms per activity, and student activity flyers were collected as a qualitative data source.
@@ -40,9 +40,6 @@ The MBSEP is an instructional program the authors prepared to explore modeling b
 
 ### Claims
 
-- [Mbsep Experimental Group Prepost Gain](../claims/mbsep-experimental-group-prepost-gain.md) [+M]
-- [Mbsep Ancova No Between Group Effect](../claims/mbsep-ancova-no-between-group-effect.md) [+M]
-- [The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks](../claims/mbsep-short-duration-interpretation.md) [~W]
 
 ## Related Designs
 

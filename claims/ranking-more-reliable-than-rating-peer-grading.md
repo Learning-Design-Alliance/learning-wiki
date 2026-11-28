@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: paul-2025
-    resource: "https://arxiv.org/abs/2508.11677"
-    title: "Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677"
+    resource: "https://doi.org/10.1109/fie63693.2025.11328205"
+    title: "Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677 [doi:10.1109/fie63693.2025.11328205](https://doi.org/10.1109/fie63693.2025.11328205)"
     author: "Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E."
     q: 2
     i: "?"
@@ -51,7 +51,7 @@ sources:
 
 ### Paul 2025
 
-Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677
+Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677 [doi:10.1109/fie63693.2025.11328205](https://doi.org/10.1109/fie63693.2025.11328205)
 
 `q2 · i?` · `review · r3`
 
@@ -84,7 +84,7 @@ The review notes, citing Caragiannis et al., that ranking systems are "less susc
 
 ## Related Claims
 - [Calibration-based weighting improves peer–instructor grade agreement and mitigates collusion and inflation](calibration-weighting-improves-peer-grade-agreement.md) — related
-- [Grading time shows a sweet spot: students grading around 20 minutes (time z-score near -0.25) have significantly lower residual standard deviations than slow graders, while snap graders are unreliable and inflate grades](grading-time-sweet-spot-twenty-minutes.md) — related
+- Grading time shows a sweet spot: students grading around 20 minutes (time z-score near -0.25) have significantly lower residual standard deviations than slow graders, while snap graders are unreliable and inflate grades — related
 - [Higher-scoring students tend to be more reliable graders (except the very best), and students are least biased when grading peers with similar scores](grader-grade-relates-to-grading-reliability.md) — related
 - [Ranking and pairwise comparison reduce graders' cognitive load relative to numeric scoring, with limits when submissions are similar or numerous](ranking-reduces-grader-cognitive-load.md) — related
 - [Students noted inherent subjectivity in fixed numerical rating scales within the QVP](numerical-scale-subjectivity-qvp.md) — related

@@ -68,7 +68,7 @@ Same post-course self-assessment (Table 3, n = 54) covering perceived ability im
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Students reported highest satisfaction with the feedback process in the CASP-based teaching format](satisfaction-feedback-process-casp-teaching.md) — related
+- Students reported highest satisfaction with the feedback process in the CASP-based teaching format — related
 - [Medical students report high overall satisfaction with an interprofessional simulation-based learning module](ipe-module-high-student-satisfaction.md) — related
 - [District leaders reported high satisfaction with the key features of the Learning Salon model across all three surveyed salons](district-leaders-satisfied-learning-salon-features.md) — related
 - [Students experiencing more major challenges reported lower satisfaction with their post-COVID STEM course and learning](more-challenges-lower-post-covid-satisfaction.md) — related

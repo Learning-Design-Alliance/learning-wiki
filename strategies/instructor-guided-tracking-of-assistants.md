@@ -17,7 +17,7 @@ sources:
 # Guide and track peer-support assistants in a more organized manner to increase the supported group's effect size
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 In its suggestions the article recommends strengthening the organizational side of peer-support programs: "to increase the effect siz e of the supported group, assistant should be guided and tracked by their instructors in more organized manner". In the study this took the form of LTA booklet logs checked weekly by class-teachers; the authors suggest intensifying such instructor oversight. They also call for qualitative research on the affective impact of peer support, since the quantitative design could not capture it.
@@ -39,9 +39,6 @@ In its suggestions the article recommends strengthening the organizational side 
 
 ## Claims
 
-- [Peer-supported low-achieving university students significantly outperformed unsupported controls on English posttest scores after a 15-week LTA program](../claims/peer-support-raises-low-achievers-english-posttest.md) [+W]
-- [Unsupported low-achieving students showed only a slight achievement increase (d = 0.19) under traditional instruction](../claims/not-supported-slight-gain-d-019.md) [+W]
-- [Acting as a Language Teacher Assistant did not significantly change successful students' English achievement in either direction](../claims/assistant-role-no-achievement-effect.md) [~W]
 
 ## Related Strategies
 

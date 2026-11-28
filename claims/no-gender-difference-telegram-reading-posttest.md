@@ -48,18 +48,18 @@ Independent-samples t-test on post-test scores of the male and female Telegram e
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method](no-gender-difference-organic-chemistry-achievement.md) — related
-- [Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender](portfolio-assessment-no-gender-difference-map-sketching.md) — related
-- [Male and female students taught Igbo language reading comprehension with the cloze approach do not differ significantly in achievement](cloze-approach-no-gender-difference-igbo-reading.md) — related
+- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
+- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
+- Male and female students taught Igbo language reading comprehension with the cloze approach do not differ significantly in achievement — related
 - [No significant gender difference in performance among undergraduates taught with blended learning](no-gender-difference-blended-learning-performance.md) — related
-- [No significant gender difference in performance among undergraduates exposed to e-learning](no-gender-difference-elearning-performance.md) — related
-- [Gender shows no significant difference in inferring word meanings between experimental and control groups](no-gender-difference-inferring-word-meanings.md) — related
-- [Gender shows no significant difference in reading comprehension achievement between experimental and control groups in the Ekiti quasi-experiment](no-gender-difference-reading-comprehension-ekiti.md) — related
-- [No significant gender difference in mathematics achievement within the performance-assessment experimental group](no-gender-gap-in-pa-experimental-group.md) — related
-- [Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students](females-outperform-males-group-learning-math.md) — related
+- No significant gender difference in performance among undergraduates exposed to e-learning — related
+- Gender shows no significant difference in inferring word meanings between experimental and control groups — related
+- Gender shows no significant difference in reading comprehension achievement between experimental and control groups in the Ekiti quasi-experiment — related
+- No significant gender difference in mathematics achievement within the performance-assessment experimental group — related
+- Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students — related
 - [No significant gender difference in biology achievement among students taught with concept mapping](no-gender-difference-concept-mapping-biology.md) — related
-- [No significant difference in achievement between male and female students taught with the demonstration method](no-gender-difference-demonstration-method.md) — related
-- [No significant difference in listening performance between male and female students taught with suggestopedia](suggestopedia-listening-no-gender-difference.md) — related
+- No significant difference in achievement between male and female students taught with the demonstration method — related
+- No significant difference in listening performance between male and female students taught with suggestopedia — related
 - [The article reports a significant mediating effect of gender on the role of sight translation in reading ability acquisition, while its own printed posttest means for females and males are nearly identical](gender-mediating-effect-sight-translation-reading.md) — related
 - [Female participants exposed to goal-setting training scored significantly higher in English language post-test than male participants](gender-difference-english-posttest-goal-setting.md) — related
 - [Post-training communication skills did not differ significantly between male and female participants](cort-breadth-no-sex-difference-communication.md) — related
@@ -69,7 +69,7 @@ Independent-samples t-test on post-test scores of the male and female Telegram e
 - [No statistically significant post-test difference between male and female students within the Prezi experimental group](no-gender-difference-prezi-group-posttest.md) — related
 - [CDA-based reading instruction does not differ significantly between male and female EFL students](cda-instruction-no-gender-difference.md) — related
 - [No significant gender difference in achievement among students taught with interactive whiteboard](iwb-gender-friendly-achievement.md) — related
-- [Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension](gender-no-moderator-intertextuality-instruction.md) — related
+- Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension — related
 - [Female students report significantly higher learning environment perceptions than male students, though post-test performance does not differ by gender](female-students-higher-perceptions-exploratory.md) — related
 - [Female students scored significantly higher than males on several post-test competency domains despite no pre-test gender differences](sbl-gender-differences-post-test-females-higher.md) — related
 - [Within the MIND model group, learning outcomes did not differ significantly by gender, locality, or employment status](mind-outcomes-consistent-gender-locality-employment.md) — related

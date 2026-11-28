@@ -54,21 +54,21 @@ Independent-samples t-test on pre-test essay scores of both groups (N = 25 each)
 - [Facebook-based peer comments outperform paper-and-pen peer comments on post-test writing quality](facebook-peer-comments-outperform-paper-pen.md) — related
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [Paper-and-pen peer comment activities significantly improve students' writing quality over a semester](paper-pen-peer-comments-improve-writing-quality.md) — related
-- [The difference in mean topography test scores between the digital-map experimental group and the paper-map control group was not statistically significant](digital-blind-map-mean-difference-not-significant.md) — related
+- The difference in mean topography test scores between the digital-map experimental group and the paper-map control group was not statistically significant — related
 - [The PI group performed significantly better than the TI group on the writing post-test after equivalent pre-tests](pi-outperforms-ti-writing-posttest.md) — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
 - [Writing achievement decreased significantly in the control group but did not change significantly in the Facebook experimental group over the 14-week course](facebook-writing-achievement-control-decreased-experimental-unchanged.md) — related
 - [Facebook-supplemented instruction benefited medium-skilled (50-80%) students most, while the highest-ability students improved less than traditionally taught peers](facebook-gains-concentrated-medium-skilled.md) — related
 - [Tertiary EFL students whose instruction was supplemented with Facebook tasks showed almost double the average test improvement of a traditionally taught comparison group over one semester](facebook-supplemented-efl-larger-average-improvement.md) — related
 - [College EFL learners taught writing with Willis' task-based framework scored significantly higher on a writing posttest than peers taught by the common method](tbl-writing-posttest-beats-common-method.md) — related
-- [Eleventh-grade students taught with the discourse analysis method showed larger pretest-to-posttest gains in making discourse skill than the traditionally taught control group](discourse-analysis-improves-making-discourse.md) — related
-- [Eleventh-grade students taught with the discourse analysis method showed larger pretest-to-posttest gains in textual analysis skill than the traditionally taught control group](discourse-analysis-improves-textual-analysis.md) — related
+- Eleventh-grade students taught with the discourse analysis method showed larger pretest-to-posttest gains in making discourse skill than the traditionally taught control group — related
+- Eleventh-grade students taught with the discourse analysis method showed larger pretest-to-posttest gains in textual analysis skill than the traditionally taught control group — related
 - [Virtual collaborative writing yields higher clout, emotional tone and function-word scores than face-to-face pen-and-paper collaborative writing](telecollaborative-writing-higher-clout-tone-function-words.md) — related
 - [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
-- [Both wiki-based and traditional pen-and-paper process-based writing instruction improve EFL writing achievement across all measured subskills.](process-based-writing-improves-all-efl-writing-subskills.md) — related
-- [Wiki-based writing environments increase EFL writing achievement in content compared with traditional pen-and-paper process writing.](wiki-based-writing-increases-efl-content-achievement.md) — related
+- Both wiki-based and traditional pen-and-paper process-based writing instruction improve EFL writing achievement across all measured subskills. — related
+- Wiki-based writing environments increase EFL writing achievement in content compared with traditional pen-and-paper process writing. — related
 - [Making-suggestions subskill scores among EFL pre-service teachers rose from pre-test to post-test after MI-based instruction, in one uncontrolled pre-post study](mi-instruction-improves-making-suggestions-subskill.md) — related
-- [Active learning students outperformed traditional-instruction students on each of the 14 individual writing and research skills, with an average 10.5-point higher score](active-learning-gains-fourteen-individual-skills.md) — related
+- Active learning students outperformed traditional-instruction students on each of the 14 individual writing and research skills, with an average 10.5-point higher score — related
 - [ABSI activity-report writing scores were significantly higher for the multi-modal treatment group than the ABSI-only comparison group](absi-multimodal-higher-writing-scores.md) — related
-- [Facebook-based learning significantly enhances creativity in writing among Islamic Studies students compared to control group](facebook-based-learning-enhances-creativity-writing-islamic-studies.md) — related
-- [EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach.](scaffolding-writing-process-improves-efl-writing.md) — related
+- Facebook-based learning significantly enhances creativity in writing among Islamic Studies students compared to control group — related
+- EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. — related

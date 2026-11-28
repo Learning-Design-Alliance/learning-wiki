@@ -48,6 +48,6 @@ Secondary simple linear regression analysis relating overall OSCE score to writt
 - [Students in the TBL with video vignettes group score higher on the clinical-skills component of the OSCE than students in the TBL-alone group](tbl-video-vignettes-higher-clinical-skills.md) — related
 - [Students in the TBL with video vignettes group score higher on the generic-skills component of the OSCE than students in the TBL-alone group](tbl-video-vignettes-higher-generic-skills.md) — related
 - [Fifth-year medical students taught with TBL plus scripted video vignettes achieve a higher OSCE pass rate and higher mean overall OSCE score than students taught with TBL alone](tbl-video-vignettes-higher-osce-score.md) — related
-- [FLCA is a statistically significant predictor of English exam performance in the immersion group but not the whole sample](flca-predicts-english-immersion-regression.md) — related
+- FLCA is a statistically significant predictor of English exam performance in the immersion group but not the whole sample — related
 - [Listening comprehension achievement significantly predicts vocabulary achievement, explaining about 25% of its variance](listening-comprehension-predicts-vocabulary.md) — related
 - [Scaffolding level provides no consistent additional predictive information about subsequent exam performance beyond prior achievement and observed dialogue behavior](scaffolding-little-incremental-exam-prediction.md) — related

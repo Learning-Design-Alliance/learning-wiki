@@ -48,6 +48,6 @@ Mann-Whitney U comparison of pre-test scores between control and implementation 
 - [Control-year students showed little consistent change in ethical reasoning from pre-test to post-test](cl-control-year-reasoning-stable-without-curriculum.md) — related
 - [Students receiving the dialogue-based curriculum improved significantly from pre-test to post-test on seven measures of ethical reasoning](cl-implementation-prepost-gains-seven-measures.md) — related
 - [Implementation-year students scored higher than control students at post-test on four measures of ethical reasoning about values and policy](cl-post-test-reasoning-gains-dialogue-curriculum.md) — related
-- [The experimental and control groups did not differ significantly on the pre test](microsoft-mathematics-pretest-equivalence.md) — a broader claim this one bears on
-- [The two intervention groups were equivalent at baseline except in practical reasoning, where group 1 scored higher](baseline-equivalence-except-practical-reasoning.md) — related
+- The experimental and control groups did not differ significantly on the pre test — a broader claim this one bears on
+- The two intervention groups were equivalent at baseline except in practical reasoning, where group 1 scored higher — related
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related

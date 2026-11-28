@@ -47,5 +47,5 @@ Same before-and-after study (n = 160). Table 2 shows alcohol consumption when dr
 ## Related Claims
 - [The education program reduces self-reported driving without a seat belt among Colombian adolescents from 75.6% to 20.0%](road-safety-education-reduces-seat-belt-non-use-drivers.md) — related
 - [The percentage of helmet non-use among Colombian adolescents fell from 72.5% to 24.3% after a six-month road-safety education program, in one uncontrolled pre-post study](road-safety-education-reduces-helmet-non-use-adolescents.md) — related
-- [Positive alcohol expectancies, especially enhanced social behaviour, are significantly associated with alcohol consumption among Maltese adolescents at pre-intervention](positive-alcohol-expectancies-associated-with-adolescent-consumption-malta.md) — related
+- Positive alcohol expectancies, especially enhanced social behaviour, are significantly associated with alcohol consumption among Maltese adolescents at pre-intervention — related
 - [The authors conclude the injury-prevention education model is effective in changing adolescents' attitudes toward alcohol and road safety standards in Colombia](trauma-education-model-effective-attitude-change.md) — a broader claim this one bears on

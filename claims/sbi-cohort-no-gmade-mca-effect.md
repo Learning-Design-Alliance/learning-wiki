@@ -45,8 +45,8 @@ Multilevel analyses of the GMADE posttest and MCA-III outcome for 1,845 students
 
 
 ## Related Claims
-- [Prior knowledge measures were strong predictors of both algebra outcomes](prior-knowledge-strong-predictor-algebra-outcomes.md) — a narrower finding that bears on this claim
+- Prior knowledge measures were strong predictors of both algebra outcomes — a narrower finding that bears on this claim
 - [Cohort (teacher experience with SBI) was not a significant predictor of proportional problem-solving posttest or delayed posttest scores](sbi-cohort-no-pps-effect.md) — related
-- [School-mean fall GMADE pretest scores strongly predicted spring posttest math achievement in the year-one EM trial](em-school-pretest-predicts-posttest.md) — related
+- School-mean fall GMADE pretest scores strongly predicted spring posttest math achievement in the year-one EM trial — related
 - [Pre-existing differences between cohorts favored Cohort 1 students on PPS and GMADE pretests, which were statistically adjusted as covariates](sbi-pretest-cohort-differences-adjusted.md) — related
 - [Students in experienced-teacher (Cohort 1) classrooms reported significantly higher satisfaction with SBI than students in novice-teacher (Cohort 2) classrooms](sbi-student-satisfaction-cohort-difference.md) — related

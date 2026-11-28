@@ -66,8 +66,8 @@ Item characteristic curve for item 70 (Fig. 10) comparing the mirt model with em
 ## Related Claims
 - [On the traditional select-and-justify pretest question, most students do not answer correctly, with remains the same the most chosen response](traditional-pretest-most-students-incorrect.md) — related
 - [After using the Electron Sink model, significantly more students correctly explained that current is the same everywhere in a closed circuit](electron-sink-model-increases-closed-circuit-explanations.md) — related
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](combined-simulation-laboratory-beats-either-alone-electricity.md) — related
-- [The assumption that observing functioning systems aids understanding was tested by comparing wiring-board manipulation with trainee-drawn schematics](wiring-board-versus-drawn-schematics-comparison.md) — related
+- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
+- The assumption that observing functioning systems aids understanding was tested by comparing wiring-board manipulation with trainee-drawn schematics — related
 - [Enem 2012 item 47 (pressure–force–area) is difficult with good discrimination: about 44% correct, with most students knowing pressure must be reduced but fewer holding a clear conceptual explanation](enem-2012-item47-pressure-analysis.md) — related
 - [Brazilian high-school graduating students answer on average only about one third of Enem Natural Sciences items correctly, with the mean slowly decreasing from 2009 to 2014](enem-natural-sciences-one-third-correct-answers.md) — related
 - [Students often lack qualitative understanding of simple electric circuits, particularly circuits with multiple batteries in multiple loops](student-difficulty-multiple-battery-circuits.md) — a broader claim this one bears on

@@ -13,7 +13,7 @@ generated:
 # Statecraft X
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Statecraft X is a multiplayer mobile governance simulation game in which students act as town governors and make value-laden decisions about wealth, citizenship, and citizen happiness.
@@ -24,7 +24,6 @@ Statecraft X is a multiplayer mobile governance simulation game in which student
 
 ### Claims
 
-- [Students in the Statecraft X intervention class outperformed control class students on all four essay criteria in a summative writing task](../claims/statecraft-x-intervention-outperformed-control-essay.md) [+W]
 
 ## Related Products and Programmes
 

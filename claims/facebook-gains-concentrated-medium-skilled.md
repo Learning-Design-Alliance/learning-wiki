@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: shams-2014
-    resource: "https://iafor.org/journal"
-    title: "Shaila Shams. (2014). Efficacy of Online Social Networks on Language Teaching: A Bangladeshi Perspective. The IAFOR Journal of Education, Volume II - Issue II - Summer 2014. https://iafor.org/journal"
+    resource: "https://doi.org/10.22492/ije.2.2.04"
+    title: "Shaila Shams. (2014). Efficacy of Online Social Networks on Language Teaching: A Bangladeshi Perspective. The IAFOR Journal of Education, Volume II - Issue II - Summer 2014. https://iafor.org/journal [doi:10.22492/ije.2.2.04](https://doi.org/10.22492/ije.2.2.04)"
     author: Shaila Shams
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Shams 2014
 
-Shaila Shams. (2014). Efficacy of Online Social Networks on Language Teaching: A Bangladeshi Perspective. The IAFOR Journal of Education, Volume II - Issue II - Summer 2014. https://iafor.org/journal
+Shaila Shams. (2014). Efficacy of Online Social Networks on Language Teaching: A Bangladeshi Perspective. The IAFOR Journal of Education, Volume II - Issue II - Summer 2014. https://iafor.org/journal [doi:10.22492/ije.2.2.04](https://doi.org/10.22492/ije.2.2.04)
 
 `q2 · i?` · `causal · r1`
 

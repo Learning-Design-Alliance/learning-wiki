@@ -17,7 +17,7 @@ sources:
 # Elaborated standards document and 'Becoming an effective teacher of English' booklet
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Two supporting documents were developed for the interventions. The elaborated standards document made the general and broad competencies in the Indonesian government standards clearer, more specific, and easier to measure by defining the listed reading competencies. The second document, a booklet titled "Becoming an effective teacher of English", discussed the characteristics of effective teaching as defined by the classroom factors in the dynamic model, linking these factors with the specific reading skills in the elaborated standards.
@@ -38,7 +38,6 @@ Two supporting documents were developed for the interventions. The elaborated st
 - effective teaching of reading competencies
 
 ### Claims
-- [Standards Plus Teacher Program Improves Achievement](../claims/standards-plus-teacher-program-improves-achievement.md) [+M]
 
 ## Related Designs
 - 

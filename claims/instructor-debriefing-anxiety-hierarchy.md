@@ -50,4 +50,4 @@ Interview study of 31 instructors, managers and project team members across five
 - [Facilitators invest significant effort in creating a safe learning environment, viewing stress and tension as hindrances to learning](facilitators-create-safe-learning-space.md) — related
 - [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [Inexperienced participants hesitate to contribute in mixed-seniority group supervision, a social-positioning challenge unique to the group format](social-positioning-junior-hesitance-group-supervision.md) — related
-- [Debriefing effects on learning remain highly dependent on the individual instructor even when a structuring cognitive aid is used](debriefing-effects-dependent-on-instructor.md) — related
+- Debriefing effects on learning remain highly dependent on the individual instructor even when a structuring cognitive aid is used — related

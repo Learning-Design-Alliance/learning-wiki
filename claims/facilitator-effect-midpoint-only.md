@@ -67,4 +67,4 @@ One-way ANOVA across the same eleven facilitator groups at course endpoint for t
 - [First-year medical students' self-assessed SDL competency total scores increased significantly from midpoint to endpoint of a PBL-based CRE course (d = 0.44)](cre-course-significant-self-assessed-sdl-gain.md) — related
 - [Self-assessed competency increased significantly for four of five SDL component skills, but not for critical thinking](four-of-five-sdl-skills-significant-increase.md) — related
 - [About 63% of responding first-year students agreed the CRE course contributed to their ability to demonstrate initiative and self-direction in learning](cre-satisfaction-self-direction-agreement.md) — related
-- [No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals](no-significant-difference-midterm-journal-combined.md) — related
+- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related

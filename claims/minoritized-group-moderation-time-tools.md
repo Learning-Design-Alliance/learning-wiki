@@ -48,6 +48,6 @@ SEM interaction analyses tested intervention condition by minoritized group stat
 ## Related Claims
 - [Metacognition+TM participants showed greater increases in degree commitment than Metacognition-only participants](metacognition-tm-degree-commitment-gains.md) — a broader claim this one bears on
 - [Metacognition+TM workshop participants showed greater exam score increases than Metacognition-only participants](metacognition-tm-greater-exam-gains.md) — related
-- [The time management intervention did not improve self-reported time management skills relative to control in skill-bucket analyses](tm-intervention-no-self-reported-skill-gain.md) — reports the opposite
+- The time management intervention did not improve self-reported time management skills relative to control in skill-bucket analyses — reports the opposite
 - [On the final exam, interleaving reduced gaps for URM students, first-generation students, students with lower mother's education, and students with weaker high school mathematics preparation](interleaving-reduces-prior-knowledge-gaps-final-exam.md) — related
 - [Fixed mindset peer cultures are theorized to erode belonging via identity threat, especially for minoritized students](fixed-mindset-peer-culture-identity-threat.md) — related

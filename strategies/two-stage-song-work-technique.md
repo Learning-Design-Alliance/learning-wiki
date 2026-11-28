@@ -17,7 +17,7 @@ sources:
 # Two-stage song-work technique: pre-listening word work, then work during and after listening
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 For song material, the article allocates two stages: "1. use of the words without music, prior listening to the song. 2. work with the song during and after listening." Stage one develops reading/listening strategies and language skills via text reconstruction, rhyme completion, and tense/pronoun changes, plus dictations and verse writing. Stage two targets speech skills, linguistic memory, expressive reading, rhythm and intonation, creative writing, philological connections, and text interpretation through tasks such as singing along, retelling, essays, and discursive song analysis.
@@ -38,7 +38,6 @@ For song material, the article allocates two stages: "1. use of the words withou
 
 ## Claims
 
-- [Using music and musical information in English classes somewhat improved formation of communicative skills relative to traditional methods](../claims/music-use-improves-communicative-skills-formation.md) [+W]
 
 ## Related Strategies
 

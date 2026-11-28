@@ -45,13 +45,13 @@ Paired pre-test/post-test comparison of the 15-student control group under conve
 
 
 ## Related Claims
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — reports the opposite
+- The control group showed no significant pre-test to post-test difference under conventional teaching — reports the opposite
 - [The control group's mean score rose 3.2 points from pre-test (3.2) to post-test (6.4) under traditional teaching](control-group-pre-post-gain-3-2-points.md) — related
 - [Control-group students also improved significantly from pre-test to post-test under the 2018 Turkish Course Curriculum, gaining about 9 points](control-group-curriculum-gain.md) — related
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — related
 - [Teaching reading with picture story books improved reading comprehension in first-year Paket B students at PKBM Medaso Kolaka](picture-story-books-improve-paket-b-reading-comprehension.md) — related
 - [The control group also improved significantly from pre-test to post-test under direct instruction, but less than the experimental group](control-group-smaller-significant-gain-direct-instruction.md) — possibly the same claim (merge candidate)
-- [Conventional leaflet-based instruction places mothers as passive recipients and yields smaller independence gains than ELC](conventional-instruction-passive-recipient-smaller-gains.md) — related
+- Conventional leaflet-based instruction places mothers as passive recipients and yields smaller independence gains than ELC — related
 - [Conventional teaching produces a smaller writing score gain than either experimental technique](conventional-teaching-smaller-writing-gain.md) — related
-- [Traditional course-book instruction showed no significant pre-to-post achievement change in the control group](traditional-instruction-no-significant-change.md) — reports the opposite
-- [Traditional teaching also produced a significant pre-to-post achievement gain in the control group](control-group-significant-gain.md) — related
+- Traditional course-book instruction showed no significant pre-to-post achievement change in the control group — reports the opposite
+- Traditional teaching also produced a significant pre-to-post achievement gain in the control group — related

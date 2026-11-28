@@ -48,13 +48,13 @@ Descriptive comparison of teacher-made test scores (Fig 2, N = 351) reported gra
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [No statistically significant difference in mathematics achievement between male and female students taught with computerized packages](no-gender-difference-computerized-math-achievement.md) — related
-- [Male and female groups differed significantly on the pretest before the intervention, with females scoring higher](pretest-gender-difference-females-higher.md) — reports the opposite
+- No statistically significant difference in mathematics achievement between male and female students taught with computerized packages — related
+- Male and female groups differed significantly on the pretest before the intervention, with females scoring higher — reports the opposite
 - [Under cooperative learning instruction, there was no statistically significant gender difference in trigonometry achievement, though female students scored higher on average](cooperative-learning-no-gender-difference-trigonometry.md) — reports the opposite
-- [Female groups performed better than male groups when using the AR platform, reversing the gender pattern seen in the print-manual treatment](female-groups-performed-better-ar-platform.md) — reports the opposite
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — reports the opposite
+- Female groups performed better than male groups when using the AR platform, reversing the gender pattern seen in the print-manual treatment — reports the opposite
+- Achievement differences favor females over males under both teaching conditions, with a small effect — reports the opposite
 - [Under concept mapping instruction, male students achieved significantly better than female students in trigonometry](concept-mapping-gender-advantage-males-trigonometry.md) — related
-- [Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students](females-outperform-males-group-learning-math.md) — reports the opposite
+- Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students — reports the opposite
 - [Male top-performing math students report higher math self-efficacy and stronger math-oriented motivation than female top performers](math-self-efficacy-gender-gap-top5.md) — related
 - [Male-instructed classes show a small performance gender gap in favor of males (0.20 SD), while female-instructed classes show no significant gap](male-instructed-classes-performance-gap.md) — related
 - [Male gender is associated with a significant reduction in both literacy and mathematics achievement-test scores](male-gender-lower-achievement-scores.md) — reports the opposite

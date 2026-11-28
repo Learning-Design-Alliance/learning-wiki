@@ -53,4 +53,4 @@ Repeated measures ANOVA on the somatic anxiety subscale of the Competitive State
 - [The interdisciplinary dance program significantly reduces cognitive anxiety in 8th-grade students](interdisciplinary-dance-reduces-cognitive-anxiety.md) — related
 - [The interdisciplinary dance program significantly increases students' self-confidence](interdisciplinary-dance-increases-self-confidence.md) — related
 - [Student satisfaction correlates positively with self-confidence and negatively with somatic and cognitive anxiety](satisfaction-correlates-self-confidence-anxiety.md) — related
-- [The subject-taught control group showed no significant knowledge increase while the interdisciplinary test group did](control-group-no-significant-knowledge-increase.md) — related
+- The subject-taught control group showed no significant knowledge increase while the interdisciplinary test group did — related

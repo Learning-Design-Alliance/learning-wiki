@@ -17,7 +17,7 @@ sources:
 # Performance assessment-driven instruction (PA-driven instruction)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 PA-driven instruction is teaching that ensures learners apply relevant previous knowledge and abilities to solve open-ended mathematics problems with the teacher as a facilitator, so that students demonstrate proficiency in solving mathematical problems. It builds on Nitko's definition of performance assessment as requiring students to apply knowledge and skills from several areas to complete a task, combining formative and summative assessment. In this study it was operationalised as six weeks of lessons using performance assessment test items, contrasted with traditional instruction in which students memorise presented facts or apply formulae without attention to why or when.
@@ -40,8 +40,6 @@ PA-driven instruction is teaching that ensures learners apply relevant previous 
 - positive attitude to mathematics
 
 ### Claims
-- [Pa Driven Instruction Higher Posttest Achievement](../claims/pa-driven-instruction-higher-posttest-achievement.md) [+M]
-- [Pa Driven Instruction Improved Attitude](../claims/pa-driven-instruction-improved-attitude.md) [+M]
 
 ## Related Designs
 - 

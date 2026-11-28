@@ -68,4 +68,4 @@ Qualitative analysis of work on item T2, involving transformations on a K-number
 
 ## Related Claims
 - [The EA intervention made the most difference on assessment items involving variables, functional relations, intra-mathematical contexts, tables, and algebraic expressions](ea-impact-items-variables-functions-tables-expressions.md) — a broader claim this one bears on
-- [The authors conclude that elementary students are capable of sophisticated functional thinking and that this calls into question the lack of focus on covarying quantities in many elementary curricula and standards](elementary-students-capable-of-sophisticated-functional-thinking.md) — a broader claim this one bears on
+- The authors conclude that elementary students are capable of sophisticated functional thinking and that this calls into question the lack of focus on covarying quantities in many elementary curricula and standards — a broader claim this one bears on

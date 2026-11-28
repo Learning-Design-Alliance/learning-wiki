@@ -47,4 +47,4 @@ Follow-up Wilcoxon Signed Rank tests with Bonferroni-adjusted alpha (.025) on th
 ## Related Claims
 - [Experimental-group test-takers agree that embedded questions helped them complete the tasks](embedded-questions-perceived-helpfulness.md) — related
 - [Embedded questions in video as synchronized subtitles do not affect SFL audiovisual comprehension test performance](embedded-subtitled-questions-no-test-performance-effect.md) — related
-- [In experience sampling during lessons, tired was the only feeling rated above the scale midpoint, and positive feelings (calm, happy, relaxed) ranked second to fourth, ahead of stressed and bored](esm-in-the-moment-positive-feelings-more-prominent.md) — related
+- In experience sampling during lessons, tired was the only feeling rated above the scale midpoint, and positive feelings (calm, happy, relaxed) ranked second to fourth, ahead of stressed and bored — related

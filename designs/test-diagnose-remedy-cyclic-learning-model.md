@@ -17,7 +17,7 @@ sources:
 # Test-Diagnose-Remedy cyclic learning model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The CSTPP is organized around a continuous improvement cycle in which students self-test, receive a diagnosis of subject-specific weaknesses mapped to each item in the question pool, and receive targeted remediation through answer explanations and short teaching videos before retesting. As the article states, "The entire learning process involved an uninterrupted cycle of Test, Diagnose, and Remedy, forming a progressive improvement learning process." Stronger students spend less time in the remedy stage and progress at their own pace, while weaker students build confidence by repeatedly addressing weaknesses across cycles.
@@ -39,7 +39,6 @@ The CSTPP is organized around a continuous improvement cycle in which students s
 - remediation of specific learning weaknesses
 
 ### Claims
-- [Cstpp Parental Participation Attitudes Toward Instruction Gain](../claims/cstpp-parental-participation-attitudes-toward-instruction-gain.md) [+M]
 
 ## Related Designs
 - 

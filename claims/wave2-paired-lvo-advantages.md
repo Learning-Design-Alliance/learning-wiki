@@ -46,9 +46,9 @@ Paired-samples t-tests in Wave 2, where all 40 students (Section 1 n = 17; Secti
 
 ## Related Claims
 - [Students conducting live video observations produce richer scientific observation notes than students conducting onsite observations](lvo-richer-observation-notes-than-oso.md) — related
-- [Students observing remotely via live video rate instructor comments, peer discussion, and question-asking as more beneficial than onsite observers do](wave1-lvo-perceptions-favor-lvo.md) — related
-- [Limited camera views and poor sound quality are the two main weaknesses of live video observation](lvo-weaknesses-limited-view-poor-sound.md) — related
-- [After experiencing only live video observations, students rate nearly all aspects of the experience significantly positively except seeing and hearing everything in the classroom](wave3-lvo-ratings-significant-except-see-hear.md) — related
+- Students observing remotely via live video rate instructor comments, peer discussion, and question-asking as more beneficial than onsite observers do — related
+- Limited camera views and poor sound quality are the two main weaknesses of live video observation — related
+- After experiencing only live video observations, students rate nearly all aspects of the experience significantly positively except seeing and hearing everything in the classroom — related
 - [Flexibility was a key benefit for many students: 53% valued not having to travel, 61% found video recordings helpful, and 59% valued assignment deadline extensions](flexibility-benefits-recordings-extensions.md) — related
 - [Online professional development offers potential advantages of reduced travel costs, increased convenience, and community building among participants](online-pd-reduces-travel-supports-community.md) — a broader claim this one bears on
 - [Recorded video demonstrations offer classroom advantages over live demonstrations, including slow motion, annotations, visible detail and easier logistics](recorded-demonstration-advantages-over-live.md) — related

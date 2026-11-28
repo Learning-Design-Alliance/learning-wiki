@@ -46,5 +46,5 @@ Authors' discussion of the negative-experience codes: Time Management occurred 3
 
 ## Related Claims
 - [Nursing students perceived the in-class flipped classroom as addressing limited self-operational practice time and enhancing learning efficiency and effectiveness](perceived-efficiency-limited-practice-time.md) — reports the opposite
-- [Before data-driven adjustment, components of the pedagogy (problem-posing dialogue, multimodal online work) were experienced as inequitable by students](unadjusted-pedagogy-components-initially-inequitable.md) — related
+- Before data-driven adjustment, components of the pedagogy (problem-posing dialogue, multimodal online work) were experienced as inequitable by students — related
 - [Students perceived peer instruction and group discussion as motivating and helpful in the flipped statistics class](flipped-peer-instruction-group-discussion-perceived-positive.md) — related

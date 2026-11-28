@@ -12,8 +12,8 @@ newest_evidence: 2010
 recheck_by: 2013
 sources:
   - id: de-la-varre-2010
-    resource: "https://eric.ed.gov/?id=EJ951828"
-    title: "de la Varre, C., Keane, J., & Irvin, M. J. (2010). Enhancing online distance education in small rural US schools: A hybrid, learner-centered model. Journal of Asynchronous Learning Networks, 15(4). https://eric.ed.gov/?id=EJ951828"
+    resource: "https://doi.org/10.24059/olj.v15i4.205"
+    title: "de la Varre, C., Keane, J., & Irvin, M. J. (2010). Enhancing online distance education in small rural US schools: A hybrid, learner-centered model. Journal of Asynchronous Learning Networks, 15(4). https://eric.ed.gov/?id=EJ951828 [doi:10.24059/olj.v15i4.205](https://doi.org/10.24059/olj.v15i4.205)"
     author: "de la Varre, C., Keane, J., & Irvin, M. J."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### de la Varre 2010
 
-de la Varre, C., Keane, J., & Irvin, M. J. (2010). Enhancing online distance education in small rural US schools: A hybrid, learner-centered model. Journal of Asynchronous Learning Networks, 15(4). https://eric.ed.gov/?id=EJ951828
+de la Varre, C., Keane, J., & Irvin, M. J. (2010). Enhancing online distance education in small rural US schools: A hybrid, learner-centered model. Journal of Asynchronous Learning Networks, 15(4). https://eric.ed.gov/?id=EJ951828 [doi:10.24059/olj.v15i4.205](https://doi.org/10.24059/olj.v15i4.205)
 
 `q2 · i?` · `qualitative · r2`
 

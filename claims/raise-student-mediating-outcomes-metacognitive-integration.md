@@ -46,6 +46,6 @@ Year-2 student survey impacts in the cluster RCT (Exhibit 4, N = 11,456–11,463
 
 
 ## Related Claims
-- [RAISE's impact on the full literacy-assessment sample was positive but not statistically significant (ES = 0.11), which the authors attribute to possibly insufficient sample size](raise-full-sample-literacy-impact-not-significant.md) — related
-- [By the end of year 2, RAISE significantly improved science students' literacy assessment scores (ES = 0.32), with a non-significant meaningful effect in ELA (0.22) and no effect in history](raise-literacy-impact-significant-science-only.md) — related
-- [RAISE significantly improved teachers' use of core Reading Apprenticeship practices and their confidence in literacy instruction, with effect sizes from 0.41 to 0.62](raise-significant-teacher-practice-confidence-impacts.md) — related
+- RAISE's impact on the full literacy-assessment sample was positive but not statistically significant (ES = 0.11), which the authors attribute to possibly insufficient sample size — related
+- By the end of year 2, RAISE significantly improved science students' literacy assessment scores (ES = 0.32), with a non-significant meaningful effect in ELA (0.22) and no effect in history — related
+- RAISE significantly improved teachers' use of core Reading Apprenticeship practices and their confidence in literacy instruction, with effect sizes from 0.41 to 0.62 — related

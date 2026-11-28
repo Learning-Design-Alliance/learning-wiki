@@ -13,7 +13,7 @@ generated:
 # FUSION
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (5 for, 2 mixed) · 3 studies (3 causal), `q2`–`q3` · 2 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 causal), `q2`–`q3` · 2 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 FUSION is a Grade 1 small-group mathematics intervention programme developed by Strand Cary et al. with 60 scripted explicit lessons targeting whole-number concepts and early operations.
@@ -26,11 +26,7 @@ FUSION is a Grade 1 small-group mathematics intervention programme developed by 
 - **Fusion Tier 2 first-grade mathematics intervention curriculum**: Fusion is a Tier 2 Grade 1 mathematics intervention for students at risk in whole-number concepts and skills. "Students are taught in small groups of approximately five students and receive 60 lessons, each lasting 30 min, delivered over a period of 20 weeks." Lessons contain four to five brief scripted activities with teacher modeling, scaffolded examples, and academic feedback, drawing on Operations and Algebraic Thinking and Number and Operations in Base Ten. In this study the intervention averaged 18.6 weeks and 50.7 delivered lessons. (Clarke et al. (2014))
 
 ### Claims
-- [Prior implementation studies and a single-case design indicate FUSION is a feasible, usable Tier 2 intervention with promise for improving student math achievement](../claims/fusion-feasible-usable-promise.md) [+M]
-- [The Year 3 pilot is a randomized control trial assigning at-risk first graders within schools to FUSION or at-risk control, with an additional average control condition](../claims/fusion-pilot-rct-design.md) [+W]
-- [Educators tend to perceive meaningful effects of the developers' curricula on student outcomes, but standardized measures tend not to reflect the same level of impact as proximal assessments](../claims/proximal-vs-standardized-measure-perceptions.md) [+W]
 - [At-risk first graders receiving Fusion showed significantly greater gains than control peers on the proximal conceptual-understanding measure ProFusion, with a large effect](../claims/fusion-greater-profusion-gains-large-effect.md) [+M]
-- [Implementation fidelity and instructional quality ratings were not significantly associated with student outcome gains in treatment classrooms, with mixed positive and negative associations](../claims/fidelity-quality-null-associations-gains.md) [~M]
 - [Practitioner-implemented Fusion produced a statistically significant positive effect on the proximal ProFusion mathematics measure in a quasi-experimental study](../claims/fusion-practitioner-implementation-significant-profusion-effect.md) [+M]
 - [Fusion showed positive but nonsignificant effects on some distal measures and negative nonsignificant effects on others in the practitioner implementation](../claims/fusion-nonsignificant-distal-measure-effects.md) [~M]
 

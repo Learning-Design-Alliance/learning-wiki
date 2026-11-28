@@ -47,10 +47,10 @@ Literature review section summarizing seven prior studies (Wissler through King 
 
 ## Related Claims
 - [Stanford Adult test results correlate .44 with college grades when Juniors and Sophomores are re-ranked as one group](caldwell-1919-iq-grades-correlation-44.md) — related
-- [Group intelligence scores correlated only modestly with school marks (freshmen: 0.41 Thurstone, 0.56 Brown; junior high: 0.25 Illinois, 0.32 Otis), which the author attributes to marks depending on many non-intelligence factors](intelligence-scores-school-mark-correlations.md) — related
+- Group intelligence scores correlated only modestly with school marks (freshmen: 0.41 Thurstone, 0.56 Brown; junior high: 0.25 Illinois, 0.32 Otis), which the author attributes to marks depending on many non-intelligence factors — related
 - Correlation magnitude rises with the standard deviation of mental age of the group, so cross-group comparisons of the two traits are spurious — related
 - [IQ-grade correlation differs sharply by class standing: .69 for Juniors versus .17 for Sophomores, rising to .48 when three discrepant records are omitted](caldwell-1919-junior-sophomore-correlation-difference.md) — a narrower finding that bears on this claim
 - [An information test correlates only weakly with college class grades, with r = .13 for freshmen and r = 0 for seniors](information-test-weak-correlation-class-grades.md) — a narrower finding that bears on this claim
 - [Intelligence test correlations with college performance are reportedly too low for administrative classification use](low-correlations-limit-college-intelligence-test-classification.md) — a narrower finding that bears on this claim
 - [College seniors improved over their freshman standing on mental tests, with the largest gains in range of information (44.7%) and class standing (19%) and smaller gains in attention, learning speed, and association](college-senior-freshman-test-gains.md) — related
-- [Teachers' marks often correlate so weakly with the four abilities that heavy instructional time on them may be hard to justify in some schools](low-correlations-undermine-time-spent.md) — a narrower finding that bears on this claim
+- Teachers' marks often correlate so weakly with the four abilities that heavy instructional time on them may be hard to justify in some schools — a narrower finding that bears on this claim

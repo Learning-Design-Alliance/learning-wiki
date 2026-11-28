@@ -17,7 +17,7 @@ sources:
 # Allow learners to place their own characters into visual story tools to increase purpose and utility
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 causal, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends extending the software concept by allowing learners to place their own characters into the tool, arguing that "being able to pose and warp one's own creation would increase the meaning which one attatches to the activity". Combining this with producing products for a meaningful audience may increase natural use of pose and warp features.
@@ -39,11 +39,6 @@ The article recommends extending the software concept by allowing learners to pl
 
 ## Claims
 
-- [Half of participants significantly posed or warped characters in 71% or more of their pictures while the other half did so 30% of the time or less](../claims/pose-warp-use-split-between-participants.md) [+W]
-- [Children are capable of more complex graphical interaction than most current software permits](../claims/children-capable-complex-graphical-interaction.md) [+W]
-- [Software cartoons depicted significantly more character poses and far more physical character-to-character interaction](../claims/software-cartoons-more-action-interaction.md) [+W]
-- [In the Ramayana sub-study, software-group stories scored higher for strong descriptions of characters or actions at both story stages](../claims/ramayana-more-character-descriptions.md) [+W]
-- [Children using a visual story software process produced more on-topic story content than a control group using brainstorming and independent writing](../claims/visual-story-software-more-on-topic-writing.md) [+W]
 
 ## Related Strategies
 

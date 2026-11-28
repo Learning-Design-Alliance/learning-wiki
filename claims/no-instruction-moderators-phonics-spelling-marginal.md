@@ -54,7 +54,7 @@ Instruction-characteristic moderator analyses (Table 6) across the 53 studies. T
 - [No study or participant characteristic (publication type, research design, sample size, grade level, reading difficulties) significantly moderated effects of technology-delivered literacy instruction](no-study-participant-moderators.md) — related
 - [Variation in instructional dosage did not explain variation in writing instruction effect sizes](instructional-dosage-no-moderation-writing-instruction.md) — related
 - [Interventions providing more than 15 total hours significantly moderate mathematics outcomes for students with MD in grades 4–12](more-than-15-hours-moderates-math-outcomes.md) — related
-- [No moderator variable (intervention type, group size, grade level, implementer, hours of intervention) significantly explained variance in intervention effects, though moderator analyses were underpowered.](tier2-k3-no-significant-moderators-underpowered.md) — related
+- No moderator variable (intervention type, group size, grade level, implementer, hours of intervention) significantly explained variance in intervention effects, though moderator analyses were underpowered. — related
 - [Significant differences in spelling effect sizes were found between interventions of different total amounts of treatment](spelling-effect-size-varies-by-treatment-amount.md) — reports the opposite
-- [An on-treatment analysis found no significant effect of intervention dosage on reading outcomes](vefp-dosage-null-on-treatment.md) — related
+- An on-treatment analysis found no significant effect of intervention dosage on reading outcomes — related
 - [Treatment dosage (percentage of BELA activities completed) showed no reliable effect on reading achievement change](belai-dosage-no-reliable-effect-reading.md) — related

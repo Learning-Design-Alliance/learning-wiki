@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 2014
 sources:
   - id: mayer-2014
-    resource: "http://direct.mit.edu/books/monograph/4028/bookpreview-pdf/2362507"
-    title: "Mayer, Richard E. (2014). Computer Games for Learning: An Evidence-Based Approach. The MIT Press. http://direct.mit.edu/books/monograph/4028/bookpreview-pdf/2362507"
+    resource: "https://doi.org/10.7551/mitpress/9427.001.0001"
+    title: "Mayer, Richard E. (2014). Computer Games for Learning: An Evidence-Based Approach. The MIT Press. http://direct.mit.edu/books/monograph/4028/bookpreview-pdf/2362507 [doi:10.7551/mitpress/9427.001.0001](https://doi.org/10.7551/mitpress/9427.001.0001)"
     author: Mayer, Richard E.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Mayer 2014
 
-Mayer, Richard E. (2014). Computer Games for Learning: An Evidence-Based Approach. The MIT Press. http://direct.mit.edu/books/monograph/4028/bookpreview-pdf/2362507
+Mayer, Richard E. (2014). Computer Games for Learning: An Evidence-Based Approach. The MIT Press. http://direct.mit.edu/books/monograph/4028/bookpreview-pdf/2362507 [doi:10.7551/mitpress/9427.001.0001](https://doi.org/10.7551/mitpress/9427.001.0001)
 
 `q2 · i?` · `causal · r?`
 
@@ -50,5 +50,5 @@ Cognitive consequences study from the author's lab comparing pretest-to-posttest
 - [Effects of two-dimensional mental rotation training on children's mathematics performance are mixed, with significant correlations between rotation and mathematics measures](2d-rotation-training-math-effects-mixed.md) — related
 - [Spatial ability correlates with educational performance across many STEM disciplines and sub-disciplines](spatial-ability-correlates-stem-performance.md) — related
 - [Tetris cognitive gains mostly appear on tests resembling the game itself, with training studies finding no gains on general cognitive tasks](tetris-gains-test-resemblance-only.md) — related
-- [A single session of mental rotation training improves math calculation performance in 6- to 8-year-olds](mental-rotation-training-improves-math-calculation-children.md) — related
-- [Mental rotation training did not generalize to a broader spatial relations test](no-transfer-spatial-relations-pma.md) — related
+- A single session of mental rotation training improves math calculation performance in 6- to 8-year-olds — related
+- Mental rotation training did not generalize to a broader spatial relations test — related

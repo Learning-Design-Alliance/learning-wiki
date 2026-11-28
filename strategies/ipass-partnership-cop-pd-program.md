@@ -17,7 +17,7 @@ sources:
 # Sustained university–school partnership PD with material provision and peer support to shift teachers toward open-ended labs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 3 studies (2 qualitative, 1 causal), `q2` · 1 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (2 qualitative), `q2` · 1 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 The IPaSS partnership program builds a physics teacher Community of Practice around prolonged, physics-specific professional development: teachers receive "100 hours of in-person and online professional development for up to four years," research-based university-level lab materials including class sets of iOLab devices, structured opportunities to share course materials with one another, year-round implementation support from developers and peers, and a pathway toward becoming program leaders and mentors. The strategy aims to give teachers the tools to overcome barriers to open-ended lab instruction.
@@ -46,7 +46,6 @@ The IPaSS partnership program builds a physics teacher Community of Practice aro
 - [In an embodied rating task, most teachers repositioned themselves toward the open-ended end of the structured–open-ended continuum when asked where they desired to be.](../claims/embodied-rating-task-movement-toward-open-ended.md) [+M]
 - [Teachers reported significant shifts toward valuing guided inquiry labs after one or more years in the IPaSS Community of Practice.](../claims/retrospective-gis-perception-shifts-toward-guided-inquiry.md) [+M]
 - [Teachers most frequently identified access to instructional materials and sustained university support as the most salient features of the responsive PD program](../claims/teachers-value-materials-access-and-sustained-support-in-rpd.md) [+W]
-- [A one-year PD program emphasizing IBI significantly increased middle school science teachers' overall belief about IBI from pre- to post-survey.](../claims/pd-increased-teacher-beliefs-ibi.md) [+M]
 - [Flexibility in uptake and implementation of university materials was a responsive feature that gave teachers agency to adopt resources at their own pace](../claims/flexibility-in-uptake-gives-teachers-agency.md) [+W]
 - [All 13 teachers valued exchanging and developing pedagogical ideas and instructional materials with peers in the responsive PD community](../claims/peer-pedagogical-sharing-valued-by-all-teachers.md) [+W]
 

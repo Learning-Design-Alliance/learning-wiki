@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: bailey-2015
-    resource: "https://eric.ed.gov/?id=ED562173"
-    title: "Bailey, D. H., Nguyen, T., Jenkins, J. M., Domina, T., Clements, D. H., Sarama, J., Wolfe, C. B., & Spitler, M. E. (2015). Fadeout in an Early Mathematics Intervention: Same Old Schools or Underlying Skills? SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562173"
+    resource: "https://doi.org/10.1037/dev0000188"
+    title: "Bailey, D. H., Nguyen, T., Jenkins, J. M., Domina, T., Clements, D. H., Sarama, J., Wolfe, C. B., & Spitler, M. E. (2015). Fadeout in an Early Mathematics Intervention: Same Old Schools or Underlying Skills? SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562173 [doi:10.1037/dev0000188](https://doi.org/10.1037/dev0000188)"
     author: "Bailey, D. H., Nguyen, T., Jenkins, J. M., Domina, T., Clements, D. H., Sarama, J., Wolfe, C. B., & Spitler, M. E."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Bailey 2015
 
-Bailey, D. H., Nguyen, T., Jenkins, J. M., Domina, T., Clements, D. H., Sarama, J., Wolfe, C. B., & Spitler, M. E. (2015). Fadeout in an Early Mathematics Intervention: Same Old Schools or Underlying Skills? SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562173
+Bailey, D. H., Nguyen, T., Jenkins, J. M., Domina, T., Clements, D. H., Sarama, J., Wolfe, C. B., & Spitler, M. E. (2015). Fadeout in an Early Mathematics Intervention: Same Old Schools or Underlying Skills? SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562173 [doi:10.1037/dev0000188](https://doi.org/10.1037/dev0000188)
 
 `q3 · i?` · `causal · r2`
 
@@ -45,7 +45,7 @@ Analysis of the TRIAD evaluation of the Building Blocks curriculum in 42 low-res
 
 
 ## Related Claims
-- [Gains from the one-year intervention fade in kindergarten while gains from the two-year intervention are sustained](two-year-gains-sustained-kindergarten.md) — related
+- Gains from the one-year intervention fade in kindergarten while gains from the two-year intervention are sustained — related
 - [Follow-up effects of targeted K-6 interventions remain positive up to 2 years after intervention ends, with evidence of fadeout](targeted-k6-interventions-followup-fadeout.md) — a broader claim this one bears on
 - [Matched control children with similar post-test scores outperform matched treatment children at follow-up](matched-controls-outperform-matched-treatment-at-followup.md) — related
 - [Intervention effects on student math progress persisted without fadeout through the 8-week post-intervention period](nudge-effects-persist-8-weeks.md) — related

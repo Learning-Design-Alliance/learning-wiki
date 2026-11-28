@@ -46,13 +46,13 @@ Description of the common design of the three Gates-funded pilot interventions, 
 
 
 ## Related Claims
-- [Open Teaching can function as a driving strategy in autonomous learning](open-teaching-autonomous-learning-strategy.md) — related
-- [Site A pilot students numbered about 651 in grades 8-9 mathematics, Site B about 2,369 in grades 9-12 social studies and ELA, and Site C about 528 ninth-grade ELA students](proficiency-pilot-populations-three-sites.md) — related
+- Open Teaching can function as a driving strategy in autonomous learning — related
+- Site A pilot students numbered about 651 in grades 8-9 mathematics, Site B about 2,369 in grades 9-12 social studies and ELA, and Site C about 528 ninth-grade ELA students — related
 - [Mobile devices make education more accessible anytime and anywhere, but this attractiveness comes with limitations for adoption and usage](mobile-access-anytime-anywhere-with-adoption-limits.md) — related
 - [Interviewed students reported increased motivation and learning support from mobile learning, alongside technical problems](mobile-learning-student-views-motivation-technical-issues.md) — related
 - [WhatsApp's most cited benefit is enabling learning anytime and anywhere, but intrusiveness, message volume and cognitive load impede learning](whatsapp-anytime-anywhere-benefit-intrusiveness-limit.md) — related
 - [Desire to learn and curiosity, anywhere-anytime viewing, doing practice, and occupational relevance were the most prominent motivation-increasing factors](flipped-classroom-motivation-factors.md) — related
 - [Friedman's prediction that training could occur anytime and anywhere has proven only partially true, as most simulation training still depends on dedicated centers with specialized equipment](space-dimension-partially-realized.md) — related
-- [Three proficiency-based pilot programs implemented the design principles differently, with a strong data management system as a common thread](proficiency-pilots-varied-implementation-data-management-common-thread.md) — possibly the same claim (merge candidate)
+- Three proficiency-based pilot programs implemented the design principles differently, with a strong data management system as a common thread — possibly the same claim (merge candidate)
 - [Students valued desktop VE-based simulation for its accessibility, allowing them to log in anytime and anywhere and to stop and resume sessions](dvsim-accessible-repeatable-practice.md) — related
 - [OBER enabled outcome mastery measurement embedded in the normal recommendation flow, without separate dedicated testing phases](ober-embedded-outcome-measurement.md) — related

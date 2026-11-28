@@ -47,5 +47,5 @@ Descriptive statistics from the paired-sample t-test show pretest and posttest m
 ## Related Claims
 - [Dynamic assessment significantly improves ESP learners' incidental vocabulary learning.](da-improves-esp-incidental-vocabulary.md) — possibly the same claim (merge candidate)
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
-- [Pretest-posttest gains were largest in the telling and selling (low-readiness) style categories compared with participating and delegating](telling-selling-styles-largest-gains-low-readiness.md) — related
+- Pretest-posttest gains were largest in the telling and selling (low-readiness) style categories compared with participating and delegating — related
 - [DA makes learners aware of word-guessing strategies of identifying, evaluating, and monitoring.](da-promotes-vocabulary-strategy-awareness.md) — related

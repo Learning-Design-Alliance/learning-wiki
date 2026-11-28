@@ -65,6 +65,6 @@ Dependent paired-sample t tests on the five coded incident categories (Table 9).
 
 ## Related Claims
 - [In the treatment group, aggressive incidents dropped 92.86% while group incidents increased 25% between the first and second halves of the intervention](treatment-group-aggression-drop-group-increase.md) — related
-- [Observed off-task, disruptive, and aggressive behaviors decreased from fall to spring observations](gbg-cohort1-behavior-decrease-over-school-year.md) — related
+- Observed off-task, disruptive, and aggressive behaviors decreased from fall to spring observations — related
 - [Four-day school weeks decrease per-pupil fighting incidents among high school students by approximately 31%](four-day-week-decreases-fighting-incidents.md) — related
 - [SWPBIS reduces the odds of receiving an office discipline referral](swpbis-reduces-office-discipline-referrals.md) — related

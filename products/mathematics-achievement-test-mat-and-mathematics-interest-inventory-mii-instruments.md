@@ -13,7 +13,7 @@ generated:
 # Mathematics Achievement Test (MAT) and Mathematics Interest Inventory (MII) instruments
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed 30-item mathematics achievement test and 20-item mathematics-interest inventory created by Stephen Akinyemi Omotayo et al. for senior secondary school students in Nigeria.
@@ -24,8 +24,6 @@ A researcher-developed 30-item mathematics achievement test and 20-item mathemat
 - **MAT 1 and MAT 2 mathematics achievement instruments**: Two researcher-developed instruments measured entry ability and final performance: "MAT 1 had five items that tested linear programming prerequisites" (constructing linear graphs, forming and graphing inequalities, shading unwanted regions, solving simultaneous linear equations graphically), and MAT 2 had five items on linear programming and optimization. Reliability was determined by the split half method, acceptable at indices of 0.6, with Pearson's r values of 0.9211 and 0.9131 (MAT 1) and 0.8786 and 0.8896 (MAT 2). (Shikuku Beatrice Nakhanu (2015))
 
 ### Claims
-- [The 5E instructional model produced significantly higher posttest mathematics achievement than traditional instruction in a Nigerian quasi-experiment](../claims/5e-model-improves-math-achievement-nigeria.md) [+M]
-- [The 5E instructional model produced significantly higher posttest interest in mathematics than traditional instruction](../claims/5e-model-improves-math-interest-nigeria.md) [+M]
 
 ## Related Products and Programmes
 

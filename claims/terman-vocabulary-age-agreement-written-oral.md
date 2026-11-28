@@ -46,6 +46,6 @@ Classification agreement analysis of the same 57 secondary-school girls under tw
 
 
 ## Related Claims
-- [For elementary children above the fifth grade, the written group vocabulary test is as accurate a chronological-age measure as the oral test](terman-group-vocabulary-accurate-above-fifth-grade.md) — related
+- For elementary children above the fifth grade, the written group vocabulary test is as accurate a chronological-age measure as the oral test — related
 - [The group-written Terman vocabulary test correlates +0.7487 with the individual oral test in 57 secondary-school girls](terman-group-vocabulary-correlates-oral-secondary.md) — related
-- [Terman group vocabulary scores correlate with intelligence test scores and school grades in the secondary group](terman-vocabulary-correlations-other-tests.md) — related
+- Terman group vocabulary scores correlate with intelligence test scores and school grades in the secondary group — related

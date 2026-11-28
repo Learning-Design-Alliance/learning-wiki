@@ -17,7 +17,7 @@ sources:
 # Meta-cognitive phonics with prosodic ERP reinforcement as a mechanism for older L2 learners to overcome Critical Period Hypothesis barriers
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's explanatory framework holds that older L2 learners can overcome Critical Period Hypothesis barriers by relying on cognitive reasoning rather than rote learning: meta-cognitive phonics techniques teach phonics patterns rather than sight words, so students can recognise or invent new lexis intuitively, while prosodic exercises using rhymes, songs or dictation create Event Related Potential events that, citing Nickels et al. (2013), open neurological circuits for efficient learning. The authors define prosody as "a series of exercises, which use the natural prosody of rhymes, songs or dictation to reinforce phonic patterns". The trial was designed to test these inter-disciplinary neurological findings in a TESOL classroom.
@@ -41,7 +41,6 @@ The article's explanatory framework holds that older L2 learners can overcome Cr
 
 ### Claims
 - Phonics Prosody Course Improves L2 Orthography [+M]
-- [Phonics Prosody Course Improves L2 Pronunciation](../claims/phonics-prosody-course-improves-l2-pronunciation.md) [+M]
 
 ## Related Designs
 - 

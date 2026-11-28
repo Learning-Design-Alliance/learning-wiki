@@ -17,7 +17,7 @@ sources:
 # Teach idioms through interactive, contextualized activities such as role-play and movie clips rather than isolated definitions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that role-play, movies, and sentence-use outperformed definitions, the authors recommend that teachers create innovative idiom-based activities and embed idioms in authentic contexts. They suggest teachers 'resolve to create innovative idiom-based listening-speaking activities and to teach and explain more idioms in authentic contexts', and propose projects giving learners opportunities to comprehend and use idioms in real-life situations. They also suggest trying new technologies, which offer learners an authentic context to comprehend the meaning of expressions.
@@ -42,8 +42,6 @@ Based on the finding that role-play, movies, and sentence-use outperformed defin
 
 ## Claims
 
-- [Role-play was the most effective idiom-teaching mode, with effectiveness descending through movie, sentence-use, and definition modes](../claims/role-play-most-effective-idiom-teaching-mode.md) [+W]
-- [Mode of teaching idioms has a statistically significant effect on EFL learners’ idiomatic competence](../claims/teaching-mode-significant-effect-idiomatic-competence.md) [+W]
 
 ## Related Strategies
 

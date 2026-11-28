@@ -17,7 +17,7 @@ sources:
 # Equip secondary classrooms with computers and data show devices and train teachers to implement e-learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's recommendations to education authorities are to supply classroom hardware and build teacher capability for e-learning. It recommends working "on the provision of computers and devices ( Data  show) in the classroom with a sufficient numb er in secondary schools" so teachers and students have sufficient time to use them, and running training courses on using computers, the Internet, and e-learning implementation. This follows the study's finding that e-learning enrichment outperformed traditional teaching.
@@ -39,10 +39,6 @@ The article's recommendations to education authorities are to supply classroom h
 
 ## Claims
 
-- [E-learning-enriched physics teaching significantly improved students' attitude toward physics from pre-test to post-test in the experimental group](../claims/e-learning-enrichment-improves-attitude-pre-post.md) [+W]
-- [E-learning-enriched physics teaching significantly improved scientific thinking scores from pre-test to post-test in the experimental group of intermediate girls](../claims/e-learning-enrichment-improves-scientific-thinking-pre-post.md) [+W]
-- [At post-test, the e-learning experimental group significantly outperformed the control group in attitude toward physics](../claims/e-learning-outperforms-control-attitude.md) [+W]
-- [At post-test, the e-learning experimental group significantly outperformed the control group in scientific thinking](../claims/e-learning-outperforms-control-scientific-thinking.md) [+W]
 
 ## Related Strategies
 

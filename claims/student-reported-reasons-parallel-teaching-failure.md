@@ -45,5 +45,5 @@ Qualitative open-ended questionnaire administered to the experimental-group stud
 
 
 ## Related Claims
-- [Students welcomed parallel teaching positively despite the null proficiency result](students-welcomed-parallel-teaching-positively.md) — related
-- [Higher social presence tends to align with improved learning outcomes and team performance, but can distract or increase social pressure in large-scale multi-user settings](social-presence-learning-outcomes-mixed.md) — related
+- Students welcomed parallel teaching positively despite the null proficiency result — related
+- Higher social presence tends to align with improved learning outcomes and team performance, but can distract or increase social pressure in large-scale multi-user settings — related

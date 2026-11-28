@@ -47,7 +47,7 @@ Post-session student interviews in the 14-session qualitative study captured per
 
 ## Related Claims
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
-- [Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction](cami-learning-satisfaction-chinese-instruments.md) — related
+- Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction — related
 - [Tutors integrated interests either peripherally (inserted into prepared content at specific points) or centrally (interest as the lesson's organizing frame), with central integration used in most sessions](central-versus-peripheral-interest-integration.md) — related
 - [Tutors struggled to design interest-based content when unfamiliar with the hobby, broadening interests or producing forced examples, and wanted more student involvement](tutor-challenges-low-interest-knowledge.md) — related
 - [Group interviews found that films kept students' attention better than lecture and helped them remember the concepts illustrated in the films](student-interviews-films-aid-attention-and-memory.md) — related

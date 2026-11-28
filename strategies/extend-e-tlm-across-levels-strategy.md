@@ -17,7 +17,7 @@ sources:
 # Extend multimedia e-TLM packages across subjects, school levels and adult education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 3 studies (3 causal), `q2` · 0 of 3 report an effect size · 8 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's educational implications recommend widening the use of multimedia e-TLM beyond the study setting: "Using Multimedia e-TLM package can be used for learning different subjects and it can be extended to primary level, secondary level and higher secondary level." Further recommendations include adult education, teacher education, alternative schools, and support for slow learners.
@@ -41,14 +41,6 @@ The article's educational implications recommend widening the use of multimedia 
 
 ## Claims
 
-- [Standard VI pupils learning English vocabulary through a multimedia e-TLM package showed significant pretest-to-posttest achievement gains](../claims/e-tlm-vocabulary-significant-gains-standard-vi.md) [+W]
-- [Post-test achievement of the e-TLM experimental group (86.78) exceeded that of the conventionally taught control group (47.30)](../claims/e-tlm-outperforms-conventional-posttest.md) [+W]
-- [Control group taught with conventional TLM showed no significant pretest-to-posttest difference in vocabulary achievement](../claims/conventional-tlm-no-significant-gain.md) [+W]
-- [Conventional TLM such as textbooks, papers and flash cards did not attract learners, while e-TLM captured attention and motivation](../claims/e-tlm-attention-motivation-conventional-unattractive.md) [+W]
-- [Prospective teachers taught Mathematics with a multimedia package scored significantly higher on the post-test than peers taught with Active Learning Methodology](../claims/multimedia-package-higher-posttest-mathematics-prospective-teachers.md) [+W]
-- [Learning the physics unit Work, Power and Energy through a CAI package produced significantly higher posttest achievement than traditional teaching among IX standard students](../claims/cai-package-improves-ix-physics-achievement.md) [+W]
-- [The experimental group's Mathematics achievement rose significantly from pre-test to post-test after multimedia instruction](../claims/multimedia-group-significant-pre-post-gain-mathematics.md) [+W]
-- [Pupils scored low on the vocabulary pretest under conventional instruction, which the author reads as a problem with conventional TLM](../claims/low-pretest-conventional-tlm-problem.md) [+W]
 
 ## Related Strategies
 

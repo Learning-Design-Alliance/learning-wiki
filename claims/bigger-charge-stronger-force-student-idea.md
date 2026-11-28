@@ -47,6 +47,6 @@ Mandi reasoned that the strength of attraction from a big charge is bigger than 
 ## Related Claims
 - [Students express that electric interactions are stronger when charges are closer and that charges have a range of effect](electric-interaction-strength-varies-with-distance.md) — related
 - [Students express the idea that electric interactions transmit through space, using language of signals](electric-interactions-transmit-through-space.md) — related
-- [Achievement on questions testing force-distance and force-charge relations dropped sharply in all groups, with experimental groups still ahead of the control group](force-relation-questions-low-all-groups.md) — related
+- Achievement on questions testing force-distance and force-charge relations dropped sharply in all groups, with experimental groups still ahead of the control group — related
 - [Students connect magnetic field line knowledge to reason about electric field lines](magnetic-to-electric-field-line-transfer.md) — a broader claim this one bears on
 - [Students express that opposite charges attract and like charges repel across multiple activity sections](opposite-attract-like-repel-student-idea.md) — related

@@ -17,7 +17,7 @@ sources:
 # Practical steps for building a pedagogical model in sport
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article offers practical recommendations aimed at building a pedagogical model in sports, particularly Russian lapta. The steps include "determination of the actual environment (competitive activity), where the studied process takes place", identification of external and internal factors and conditions governing the educational model, specification of the subjects of competitive activity and their functional characteristics, and development of indicators of technical and tactical skills expressed in space-time, quantitative and qualitative parameters.
@@ -41,9 +41,6 @@ The article offers practical recommendations aimed at building a pedagogical mod
 
 ## Claims
 
-- [Model-based training significantly improved special physical fitness of the experimental lapta group](../claims/model-training-improved-special-physical-fitness-lapta.md) [+W]
-- [Model-based training produced positive dynamics of technical and tactical actions in competition compared with the control group](../claims/model-training-improved-technical-tactical-actions-lapta.md) [+W]
-- [Three levels of play activity in Russian lapta were identified through pedagogical observation](../claims/three-levels-play-activity-lapta.md) [+W]
 
 ## Related Strategies
 - 

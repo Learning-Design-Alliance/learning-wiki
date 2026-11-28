@@ -46,5 +46,5 @@ Definitional statement from the article's review of discussions surrounding the 
 
 
 ## Related Claims
-- [Neither blood circulation nor diffusion has an inherent correct ontology; predicates from both direct and emergent process categories apply to each](blood-flow-diffusion-no-inherent-ontology.md) — related
+- Neither blood circulation nor diffusion has an inherent correct ontology; predicates from both direct and emergent process categories apply to each — related
 - [Neither the expert educational psychologist alone nor the expert empirical teacher alone can solve the problems of method; a combination is needed](combination-psychologist-teacher-needed.md) — related

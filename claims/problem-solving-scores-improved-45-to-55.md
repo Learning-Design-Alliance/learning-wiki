@@ -105,6 +105,6 @@ The same homework scores converted to within-class z-scores each week showed "an
 - [CBR worker competence improved across training and 12 months of field delivery, with mean ENACT-E scores rising from 1.97 at training week 1 to 2.95 at pilot month 11](cbr-worker-competence-improves-over-12-months.md) — related
 - [Correct-answer percentages rise steadily across academic years on the competency-based progress test, from 22.02% in year one to 66.67% in year six](progress-test-scores-rise-academic-years.md) — related
 - [Post-intervention knowledge and skill scores rise 20–50% over pre-intervention scores in reviewed SBL studies](sbl-post-intervention-gains-20-50-percent.md) — related
-- [Experimental-group students taught with the hybrid CFC-analogy-template approach scored significantly higher than control-group students on the overall posttest (ProKT)](hybrid-approach-improves-introductory-programming-posttest.md) — related
+- Experimental-group students taught with the hybrid CFC-analogy-template approach scored significantly higher than control-group students on the overall posttest (ProKT) — related
 - [The correlation between TA-assigned scores and template problem-solving scores increased substantially over the term, from r = 0.286 to r = 0.689](ta-grading-template-correlation-increased.md) — related
 - [Second graders' multiplication performance improved substantially in both accuracy and speed across a school year of learning](multiplication-learning-overall-speed-accuracy-gains.md) — related

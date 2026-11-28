@@ -46,7 +46,7 @@ Tertile analysis (top, middle, bottom) of estimated versus actual knowledge test
 
 ## Related Claims
 - [Bounded data (scale limits) naturally lead to overestimation by lower performers and underestimation by higher performers, a statistical constraint on interpreting the Dunning-Kruger effect](bounded-data-scale-limits-over-underestimation.md) — related
-- [The better residents perform objectively, the more they underestimate their performance, while the worst quartile overestimates it](better-performance-more-underestimated.md) — related
+- The better residents perform objectively, the more they underestimate their performance, while the worst quartile overestimates it — related
 - [Self-assessment is often inaccurate: high performers underestimate and lower performers overestimate their performance](self-assessment-inaccuracy-high-low-performers.md) — a broader claim this one bears on
 - [For postdiction bias on factual questions, underestimation was prevalent for females, higher reading skill, and lower self-perceived topic knowledge and metacomprehension ability](factual-postdiction-underestimation-pattern.md) — related
 - [Both high and lower performers significantly underestimated their OSCE performance, so the high/low performer self-estimation pattern did not hold for the practical skills test](osce-underestimation-across-performer-levels.md) — related

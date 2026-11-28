@@ -17,7 +17,7 @@ sources:
 # Supplement TV demonstrations with a printed bulletin or similar printed matter
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The USDA sewing study concluded that television demonstrations of practices should be paired with printed support material. The digest states: "The data point emphatically to the importance of a bulletin or similar printed matter as a supplement to TV demonstrations in teaching sewing practices." The bulletin gave viewers a lasting reference for the demonstrated practices.
@@ -38,8 +38,6 @@ The USDA sewing study concluded that television demonstrations of practices shou
 
 ## Claims
 
-- [In the sewing telecast series, most homemaker viewers learned new things and practice use increased with the number of programs viewed](../claims/sewing-tv-learning-and-dose-response.md) [+W]
-- [The sewing telecast audience favored longer programs, the twice-weekly schedule, and more sewing TV, suggesting TV's potential for adult education of homemakers](../claims/tv-adult-education-potential-homemakers.md) [+W]
 
 ## Related Strategies
 

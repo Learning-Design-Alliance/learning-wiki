@@ -48,7 +48,7 @@ Consistency test using Spearman's rank correlation between pre/post-course self-
 - [On the post-course suturing test, the module-plus-animation group did not differ significantly from traditional teaching, but both outperformed the module-video group](post-test-ma-equals-te-both-beat-mv.md) — related
 - [Students' post-training confidence ratings do not correlate with their objectively assessed US-PIVC competency scores.](us-pivc-confidence-not-correlated-with-competency.md) — related
 - [Practice frequency and perceived competence were positively but weakly correlated (Spearman's r = 0.303, p = 0.019)](practice-frequency-perceived-competence-correlation.md) — related
-- [The number of face-to-face practical attendances correlates positively with exam points (Spearman r=0.236, p<.001), a small positive correlation](ftf-attendance-correlates-with-exam-points.md) — related
+- The number of face-to-face practical attendances correlates positively with exam points (Spearman r=0.236, p<.001), a small positive correlation — related
 - [Students' self-rated competency scores across all 12 suturing techniques rose from 1.85 to 3.84 after the course, in one uncontrolled pre-post study](self-rated-competency-improved-median-1-85-to-3-84.md) — related
 - [Module-plus-animation video outperformed traditional teaching on post-course self-evaluation improvement for all suturing methods except SIS, FIS, CMS, and PSS, while module-only video showed no advantage over traditional teaching](ma-beats-te-all-but-four-sutures-mv-does-not.md) — related
 - [A moderate positive but non-significant correlation between post-module four confidence and final competency (r = 0.585, p = 0.059)](confidence-competency-correlation-pocus.md) — related

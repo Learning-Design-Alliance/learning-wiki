@@ -50,6 +50,6 @@ In the same RCT, the delayed test administered four weeks after the course to as
 - [Active learning-based education shows a more permanent effect on achievement than traditional methods four weeks after instruction](active-learning-permanence-effect-my-town-unit.md) — a broader claim this one bears on
 - [3D printing integrated with PBL yields higher immediate post-course knowledge scores than lecture-based teaching for AGP trainees on thoracolumbar fractures](3dp-pbl-higher-immediate-post-course-scores.md) — related
 - [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — related
-- [Parole users retained more vocabulary twelve weeks after instruction than control students](parole-software-improves-vocabulary-retention.md) — related
+- Parole users retained more vocabulary twelve weeks after instruction than control students — related
 - [No difference between 3DP and lecture-based groups in self-reported mastery of basic knowledge](3dp-pbl-no-difference-basic-knowledge-mastery.md) — related
 - [Understanding and knowledge retention is the same for basic-science topics taught by PBL and by lectures among Nepalese medical students](pbl-lecture-equal-retention-basic-science-nepal.md) — reports the opposite

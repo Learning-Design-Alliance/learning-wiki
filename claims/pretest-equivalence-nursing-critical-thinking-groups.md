@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: abdullah-et-al-2010
-    resource: "https://journals.ccsenet.org/index.php/ies"
-    title: "Abdul Ghani Kanesan Abdullah, Naser Jamil Alzaidiyeen, Ng Mooi Yee. (2010). The Practices of Critical Thinking Component and Its Impact in Malaysian Nurses Health Education. International Education Studies, 3(1). https://journals.ccsenet.org/index.php/ies"
+    resource: "https://doi.org/10.5539/ies.v3n1p73"
+    title: "Abdul Ghani Kanesan Abdullah, Naser Jamil Alzaidiyeen, Ng Mooi Yee. (2010). The Practices of Critical Thinking Component and Its Impact in Malaysian Nurses Health Education. International Education Studies, 3(1). https://journals.ccsenet.org/index.php/ies [doi:10.5539/ies.v3n1p73](https://doi.org/10.5539/ies.v3n1p73)"
     author: Abdul Ghani Kanesan Abdullah, Naser Jamil Alzaidiyeen, Ng Mooi Yee
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Abdullah et al. 2010
 
-Abdul Ghani Kanesan Abdullah, Naser Jamil Alzaidiyeen, Ng Mooi Yee. (2010). The Practices of Critical Thinking Component and Its Impact in Malaysian Nurses Health Education. International Education Studies, 3(1). https://journals.ccsenet.org/index.php/ies
+Abdul Ghani Kanesan Abdullah, Naser Jamil Alzaidiyeen, Ng Mooi Yee. (2010). The Practices of Critical Thinking Component and Its Impact in Malaysian Nurses Health Education. International Education Studies, 3(1). https://journals.ccsenet.org/index.php/ies [doi:10.5539/ies.v3n1p73](https://doi.org/10.5539/ies.v3n1p73)
 
 `q2 · i?` · `causal · r1`
 
@@ -46,15 +46,15 @@ Static-group comparison design; Levene's test and t-test on pre-test vignette sc
 
 ## Related Claims
 - [A critical thinking module produced significantly higher post-test achievement in health education than control among Malaysian nursing students](critical-thinking-module-improves-nursing-health-education-achievement.md) — related
-- [Critical thinking disposition progress did not differ significantly among the four groups, and the teacher-only group gained the most](ctd-progress-no-group-difference-teacher-only-largest-gain.md) — related
+- Critical thinking disposition progress did not differ significantly among the four groups, and the teacher-only group gained the most — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
-- [Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes](logo-pretest-no-significant-difference.md) — related
-- [The experimental and control classes were statistically equivalent before the intervention on prior economics achievement](laps-study-class-equivalence-normality-homogeneity.md) — related
-- [Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability](fci-pretest-equivalence-iraqi-efl.md) — related
+- Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes — related
+- The experimental and control classes were statistically equivalent before the intervention on prior economics achievement — related
+- Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability — related
 - [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
-- [The experiment and control groups were equivalent on the triangles achievement test before instruction](triangles-pretest-equivalence-groups.md) — related
+- The experiment and control groups were equivalent on the triangles achievement test before instruction — related
 - [Control group showed no statistically significant pre-test to post-test change in critical thinking disposition](control-group-no-cctdi-change.md) — related
 - [Experimental group's critical thinking disposition improved significantly from pre-test to post-test](experimental-group-cctdi-pre-post-gain.md) — related
 - [Active-learning sequence did not significantly improve critical thinking scores over control](active-learning-no-significant-critical-thinking-gain.md) — related

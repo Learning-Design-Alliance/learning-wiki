@@ -45,5 +45,5 @@ The article reports artist reactions to the closed circuit video recording metho
 
 
 ## Related Claims
-- [Visual presentation, especially motion pictures, dispenses largely with the teacher's personal influence and the group's social interaction](visual-presentation-reduces-teacher-influence.md) — related
+- Visual presentation, especially motion pictures, dispenses largely with the teacher's personal influence and the group's social interaction — related
 - [Naval trainees generally liked television instruction, with over half the comments being favorable.](naval-trainees-favorable-comments-tv-instruction.md) — related

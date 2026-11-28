@@ -17,7 +17,7 @@ sources:
 # Extend college support services over the summer through simple, cost-effective near-age mentor outreach
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that "Extending support services to students over the summer through simple, cost-effective outreach might further increase the likelihood of students successfully fulfilling their postsecondary aspirations." The implementable recipe is near-age mentors (undergraduate and graduate students working on campus over the summer) contacting assigned graduating seniors at least twice by email and phone, then holding follow-up meetings in person or by phone or Skype for interested students.
@@ -40,9 +40,6 @@ The authors recommend that "Extending support services to students over the summ
 
 ## Claims
 
-- [Students who declined follow-up with a summer mentor most often cited being on-track and not needing additional help](../claims/declined-mentoring-cited-being-on-track.md) [~W]
-- [The summer outreach study uses a pretest-posttest randomized design with 40 percent of each graduating class assigned to treatment, analyzed via intent-to-treat models of fall enrollment](../claims/randomized-summer-outreach-itt-design.md) [+W]
-- [The summer between high school graduation and college start is a vulnerable period in which students intending to enroll fail to matriculate (summer melt)](../claims/summer-melt-vulnerable-transition-period.md) [+W]
 
 ## Related Strategies
 

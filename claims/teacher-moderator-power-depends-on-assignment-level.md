@@ -45,5 +45,5 @@ Power analysis of the 10 three-level CRTs for a teacher-level (middle-level) mod
 
 
 ## Related Claims
-- [Group-mean centering allows the within-group (teacher-level) mediation effect to be estimated separately from the between-group (school-level) mediation effect in three-level CRTs](group-mean-centering-separates-within-between-mediation-power.md) — related
-- [The article develops closed-form analytic expressions for the test statistic of the 3-2-1 cross-level mediation effect in three-level cluster randomized trials](closed-form-test-statistic-3-2-1-cross-level-mediation-crt.md) — related
+- Group-mean centering allows the within-group (teacher-level) mediation effect to be estimated separately from the between-group (school-level) mediation effect in three-level CRTs — related
+- The article develops closed-form analytic expressions for the test statistic of the 3-2-1 cross-level mediation effect in three-level cluster randomized trials — related

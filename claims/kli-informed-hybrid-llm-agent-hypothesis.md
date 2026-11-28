@@ -45,7 +45,7 @@ This is the article's design proposal and stated hypothesis, not a tested result
 
 
 ## Related Claims
-- [KLI complexity-matching hypothesis: instructional principles of a given complexity are effective for knowledge components of equal or greater complexity but not less complex ones](kli-complexity-matching-hypothesis.md) — related
+- KLI complexity-matching hypothesis: instructional principles of a given complexity are effective for knowledge components of equal or greater complexity but not less complex ones — related
 - [Integrating cognitive scores with non-cognitive learner attributes enables the system to dynamically adapt AI-generated explanations in tone, depth and instructional strategy to individual learner performance](cognitive-noncognitive-integration-adapts-ai-explanations.md) — related
 - [Direct GenAI-supported feedback improves immediate argument-quality gain over peer feedback, while reflective and hybrid designs outperform direct GenAI feedback](genai-feedback-design-argument-quality-gain.md) — related
 - [A between-groups study with 173 pharmacy technician apprentices comparing structuring, problematizing, and hybrid scaffolding was conducted in January 2026, with results under analysis](pharmasim-between-groups-study-173-apprentices.md) — related

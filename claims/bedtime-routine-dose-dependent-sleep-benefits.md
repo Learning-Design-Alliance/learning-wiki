@@ -50,7 +50,7 @@ Cross-sectional analysis of the Mindell et al. cross-cultural dataset reported i
 - [A language-based bedtime routine at age 3 predicted longer nighttime sleep duration at age 5 and higher language abilities and receptive vocabulary at age 5](language-based-bedtime-routine-predicts-sleep-and-language.md) — related
 - [Bedtime routine interventions improved maternal mood, maternal confidence, and, in one study, marital satisfaction, beyond child sleep outcomes](bedtime-routine-interventions-improve-maternal-and-family-outcomes.md) — related
 - [Shorter sleep duration is associated with more screen time in children aged 0–4 years (5 of 5 studies)](shorter-sleep-more-screen-time-early-years.md)
-- [The later, shorter, inconsistent sleep health class shows later bedtimes, shorter sleep duration, less consistent routines, and higher pre-bedtime caffeine consumption than the earlier, longer, consistent class](later-shorter-inconsistent-class-profile.md) — related
+- The later, shorter, inconsistent sleep health class shows later bedtimes, shorter sleep duration, less consistent routines, and higher pre-bedtime caffeine consumption than the earlier, longer, consistent class — related
 - [91.1% of students reported longer sleep onset latency during the pandemic, characterizing a discontinuous sleep cycle](delayed-sleep-onset-91-percent-pandemic.md) — related
 - [Children of lower socioeconomic status tend to have longer screen time, later bedtimes, more daytime sleepiness, and lower cram school attendance](lower-ses-children-unhealthy-lifestyle-patterns.md) — related
 - [Intervention adherence, sleep quality improvement, and stress reduction were identified as factors associated with outcomes](adherence-sleep-stress-associated-with-outcomes.md) — related

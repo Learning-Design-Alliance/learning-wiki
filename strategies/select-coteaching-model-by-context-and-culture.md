@@ -17,7 +17,7 @@ sources:
 # Select co-teaching models cautiously against student characteristics, teacher preferences, curricular demands, and cultural context
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because the study found no grammatical-proficiency advantage for team teaching in an Iranian EFL context, the authors recommend that co-teaching classes be used cautiously and that implementation require "the meticulous consideration of cultural background, which might vary across different contexts". This echoes Cook and Friend's (1995) advice quoted in the article that approaches to co-teaching should be selected on the basis of student characteristics and needs, teacher preferences, curricular demands, and pragmatics such as available teaching space.
@@ -40,7 +40,6 @@ Because the study found no grammatical-proficiency advantage for team teaching i
 
 ## Claims
 
-- [Team-teaching grammar instruction does not produce significantly better grammatical proficiency than single-teacher instruction among Iranian junior-high EFL learners](../claims/team-teaching-no-grammar-proficiency-gain-efl-iran.md) [+W]
 
 ## Related Strategies
 - 

@@ -54,6 +54,6 @@ The review suggests that blended learning or flipped classroom models may enable
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — related
 - [E-learning is an important adjunct to traditional learning methods in anaesthesia education](e-learning-adjunct-anaesthesia-education.md) — related
 - [Electronic resources as adjuncts to in-person teaching were associated with increased attendance in three studies](electronic-resources-adjunct-increased-attendance.md) — a narrower finding that bears on this claim
-- [The review reports that a blended learning model contributed more to high school students' biology achievement than traditional teaching methods](blended-learning-beats-traditional-biology-achievement-review.md) — related
+- The review reports that a blended learning model contributed more to high school students' biology achievement than traditional teaching methods — related
 - [Ahmad (2016) identified blended learning, student-centered learning, and active learning as theoretical foundations of the flipped classroom](flipped-classroom-theoretical-foundations.md) — related
 - [Meta-analyses of several active-learning methods (flipped classroom, team-based learning, simulation-based medical education with deliberate practice, problem-based learning) suggest improvement over traditional teaching](active-learning-meta-analyses-improvement.md) — related

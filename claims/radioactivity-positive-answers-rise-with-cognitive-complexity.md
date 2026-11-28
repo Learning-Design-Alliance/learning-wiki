@@ -47,5 +47,5 @@ Cross-sectional questionnaire analysis of 191 secondary students in the Valencia
 
 ## Related Claims
 - [Only 'gas', 'smoke' and 'electricity' show statistically significant response differences across educational levels, indicating formal instruction shapes association of radioactivity with intermediate ontological categories](fisher-significant-entities-gas-smoke-electricity.md) — related
-- [Everyday language routinely and productively crosses ontological categories](everyday-language-crosses-ontological-categories.md) — related
+- Everyday language routinely and productively crosses ontological categories — related
 - [Formal instruction mitigates the misconception that radioactivity is artificial-only: compulsory students call it special, artificial and rare while trainee teachers prefer common, natural-and-artificial and frequent](formal-instruction-amends-artificial-only-misconception.md) — related

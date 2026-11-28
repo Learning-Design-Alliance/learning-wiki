@@ -45,7 +45,7 @@ Post-course satisfaction questionnaire administered only to the 29 VR-group stud
 
 
 ## Related Claims
-- [Students report satisfaction with simulation-based maternity sessions, agreeing simulation assisted understanding of clinical practice and should precede real practice](satisfaction-simulation-maternity-sessions.md) — related
+- Students report satisfaction with simulation-based maternity sessions, agreeing simulation assisted understanding of clinical practice and should precede real practice — related
 - [Students perceived HVRS training as useful and wanted it integrated into the endodontics curriculum](hvrs-positive-student-perceptions.md) — related
 - [DVRS students reported the simulator relieved procedural anxiety, honed operational skills, and boosted confidence for clinical practice](dvrs-anxiety-skills-confidence-ratings.md) — related
 - [Residents perceived marked improvements in basic laparoscopic skills, VR-based surgical skills, animal-based procedural ability, and clinical environment adaptability after the program](perceived-competency-gains-laparoscopic-program.md) — related

@@ -47,12 +47,12 @@ A quasi-experimental study of 134 university students in an Electronic Commerce 
 ## Related Claims
 - [Assimilating and Diverging learners report significantly higher observational modelling through mobile Facebook than Converging and Accommodating learners](assimilating-diverging-higher-observational-modelling-mobile-facebook.md) — related
 - [Assimilating and Diverging learners report significantly higher self-efficacy toward learning in mobile Facebook than Converging and Accommodating learners](assimilating-diverging-higher-self-efficacy-mobile-facebook.md) — related
-- [No significant pre-test score differences existed among learning style groups before the mobile Facebook treatment](no-significant-pretest-differences-learning-style-groups-mobile-facebook.md) — related
+- No significant pre-test score differences existed among learning style groups before the mobile Facebook treatment — related
 - [Pre-test learning styles of the experimental group differed significantly by gender, with females dominant in converging and males in accommodating styles](layered-curriculum-pretest-gender-difference-experimental.md) — related
 - [Mobile learning produced significantly higher academic achievement than face-to-face learning in a fourteen-week quasi-experiment with English-major students](mobile-learning-higher-achievement-quasi-experiment.md) — related
-- [Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention](sms-vocabulary-posttest-advantage.md) — related
+- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - [Writing achievement decreased significantly in the control group but did not change significantly in the Facebook experimental group over the 14-week course](facebook-writing-achievement-control-decreased-experimental-unchanged.md) — related
-- [Learners taught 40 figurative idioms via WhatsApp MMS messages scored significantly higher on the posttest than learners taught with traditional paper-based activities](whatsapp-mms-idiom-instruction-outperforms-paper-activities.md) — related
-- [Students across all learning styles found mobile Facebook convenient and easy to use for uploading, editing, and viewing ideas](mobile-facebook-convenient-easy-interface-all-learning-styles.md) — related
-- [Convergent tasks improve EFL learners' writing significantly more than divergent tasks](convergent-tasks-improve-efl-writing-more-than-divergent.md) — related
+- Learners taught 40 figurative idioms via WhatsApp MMS messages scored significantly higher on the posttest than learners taught with traditional paper-based activities — related
+- Students across all learning styles found mobile Facebook convenient and easy to use for uploading, editing, and viewing ideas — related
+- Convergent tasks improve EFL learners' writing significantly more than divergent tasks — related
 - [No included study used a pre-posttest or controlled trial design, and there is no conclusive evidence that medical students benefit from Facebook as a learning environment on higher competence levels](no-controlled-studies-facebook-educational-effectiveness.md) — related

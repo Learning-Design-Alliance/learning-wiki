@@ -13,7 +13,7 @@ generated:
 # Experimentation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 23 claims (12 for, 9 mixed, 2 against) · 32 studies (14 causal, 9 quant-synthesis, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q4` · 11 of 32 report an effect size · 17 claims rest on one study
+> **Evidence** · 19 claims (9 for, 8 mixed, 2 against) · 29 studies (11 causal, 9 quant-synthesis, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q4` · 11 of 29 report an effect size · 13 claims rest on one study
 
 ## Description
 Experimentation asks learners to pose a question or prediction, systematically vary conditions, observe outcomes, and revise their understanding based on evidence. It functions as both a learning activity and a model of scientific reasoning: the learner generates a hypothesis, gathers data, and confronts discrepancies between expectation and result.
@@ -63,11 +63,8 @@ Experimentation supports learning by making learners active generators and teste
 - [In two minimally-guided PhET simulation activities, spectral clustering consistently identifies a larger systematic-inquiry cluster and a smaller free-exploration cluster across all three feature paradigms](../claims/systematic-free-inquiry-clusters-simulations.md) [~W]
 - [The VCL's open infrastructure leaves all variables to students' experimental design](../claims/vcl-open-infrastructure-student-design.md) [~W]
 - [Post-test percentage of uninformative explorations was significantly lower for experimentals than controls](../claims/inquiry-preschool-science-uninformative-posttest-difference.md) [~W]
-- [Secondary students taught physics with experiments achieved higher final-test scores than students taught by traditional method](../claims/experiment-method-higher-physics-achievement-viscosity.md) [+W] — attached 2026-11-02 from Branka Radulović (2015), which proposed "Stokes-method falling-ball experiment for teaching viscosity"; tests this page's relationship.
+- Secondary students taught physics with experiments achieved higher final-test scores than students taught by traditional method [+W] — attached 2026-11-02 from Branka Radulović (2015), which proposed "Stokes-method falling-ball experiment for teaching viscosity"; tests this page's relationship.
 - [Students taught with experiments perceived less cognitive load than students taught by traditional method](../claims/experiment-method-lower-perceived-cognitive-load.md) [+W]
-- [High prior reasoning students outperform low reasoning students in generating questions, identifying variables, and making hypotheses](../claims/high-reasoning-outperforms-inquiry-steps.md) [~W]
-- [All students improved experimental design knowledge after simulation exposure (main effect of time)](../claims/vct-knowledge-main-effect-of-time.md) [+W]
-- [Students in traditional and experiment conditions outperform tablet condition on transfer questions about fog formation](../claims/transfer-fog-traditional-experiment-outperform-tablet.md) [+W]
 - [At least ten students reported learning about quantum concepts from working with the single-photon experiments](../claims/conceptual-learning-self-reported-single-photon.md) [+W] — attached 2026-11-19 from Borish et al. (2023), which proposed "Single-photon quantum optics experiments used in undergraduate instructional labs".
 
 ## The evidence by question

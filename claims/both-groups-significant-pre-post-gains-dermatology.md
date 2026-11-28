@@ -47,5 +47,5 @@ In the same prospective two-group study, paired pre/post comparisons were analyz
 ## Related Claims
 - [Blended learning with online discussion seminars yields higher posttest scores in dermatology than face-to-face teaching alone for second-year medical students](blended-elearning-higher-posttest-dermatology.md) — related
 - [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — possibly the same claim (merge candidate)
-- [Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's](razalas-within-between-posttest-differences.md) — related
+- Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's — related
 - [No statistically significant difference existed between the blended and control groups on the pretest (p=0.7)](no-pretest-difference-dermatology-groups.md) — related

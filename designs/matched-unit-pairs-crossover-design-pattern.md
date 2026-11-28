@@ -17,7 +17,7 @@ sources:
 # Matched-pairs crossover design pattern: equal content, dosage, order, and activity type across treatment and control units
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 This lesson-and-unit-level design pattern pairs an arts-integrated unit with a conventional unit matched in content, dosage, order of content presentation, and type of instructional activity, so that the only systematic difference is the arts-based versus conventional mode of demonstrating knowledge. Students are randomized to one condition for a first unit and cross over to the alternate condition for a second unit, with classroom pairs matched within sites for time of day and within-teacher effects. The article used this pattern to isolate the effect of arts integration on retention.
@@ -38,10 +38,6 @@ This lesson-and-unit-level design pattern pairs an arts-integrated unit with a c
 
 ### Claims
 
-- [Arts Integrated No Overall Retention Difference](../claims/arts-integrated-no-overall-retention-difference.md) [+M]
-- [Arts Integration Condition Timing Transfer Effect](../claims/arts-integration-condition-timing-transfer-effect.md) [+M]
-- [Neither unit pair nor its interaction with instructional method significantly affected retention of science content](../claims/unit-pairs-no-retention-effect.md) [~W]
-- [An instructional-method by reading-level interaction showed basic-level readers retained significantly more science content after arts-integrated instruction](../claims/arts-integration-basic-readers-retention-interaction.md) [+W]
 
 ## Related Designs
 

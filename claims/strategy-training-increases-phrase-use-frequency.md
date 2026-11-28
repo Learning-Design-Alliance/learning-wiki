@@ -47,4 +47,4 @@ Descriptive frequency counts from video-recorded observations of posttreatment s
 
 ## Related Claims
 - [Despite more frequent phrase use, the control group outperformed both strategy-trained groups on posttest discussion scores, with the co-constructed group significantly lower than control](ancova-control-outperformed-trained-groups.md) — related
-- [Learners reflected positively on pragmatic routine instruction, and most wanted more routines taught](learners-reflect-positively-on-pragmatic-routine-teaching.md) — related
+- Learners reflected positively on pragmatic routine instruction, and most wanted more routines taught — related

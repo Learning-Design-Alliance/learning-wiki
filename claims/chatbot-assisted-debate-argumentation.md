@@ -47,5 +47,5 @@ The review reports, citing Guo et al., a Chatbot-Assisted Classroom Debate (CaIc
 ## Related Claims
 - [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — a broader claim this one bears on
 - [Effects of pedagogical debate on students' viewpoints differ between scientific and socio-scientific domains](debate-viewpoint-change-domain-differentiated.md) — related
-- [An experiment compared one-sided and two-sided propaganda presentations for preparing high school students to resist subsequent counter-propaganda](one-sided-vs-two-sided-propaganda-resistance-design.md) — related
+- An experiment compared one-sided and two-sided propaganda presentations for preparing high school students to resist subsequent counter-propaganda — related
 - [Participants envisioned switchable AI roles — strategic advisor, cross-domain translator, and perspective challenger — whose expansion destabilized perceived neutrality and raised authority and accountability concerns](switchable-ai-roles-neutrality-authority-tension.md) — related

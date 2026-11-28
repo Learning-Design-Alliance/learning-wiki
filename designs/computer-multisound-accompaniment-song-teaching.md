@@ -16,7 +16,7 @@ sources:
 # Use computer-supported multi-sound notation and vocalization programs instead of block flute accompaniment when teaching songs in primary music education.
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that "Instead of using the block flute as an accompaniment instrument in teaching songs, using multi-sound accompaniment prepared in the computer is more effective" across all five evaluated singing behaviors. It argues this contributes "easy application and higher success rate" and can fill the gap of rarely available multi-sound instruments in Turkish primary schools.
@@ -36,11 +36,7 @@ The article recommends that "Instead of using the block flute as an accompanimen
 - Singing songs accurately in melody, rhythm, lay-rhythm, intonation and as a whole
 
 ### Claims
-- [Notation Vocalization Program Improves Melody Singing](../claims/notation-vocalization-program-improves-melody-singing.md) [+M]
 - Notation Vocalization Program Improves Rhythm Singing [+M]
-- [Notation Vocalization Program Improves Lay Rhythm Singing](../claims/notation-vocalization-program-improves-lay-rhythm-singing.md) [+M]
-- [Notation Vocalization Program Improves Intonation Singing](../claims/notation-vocalization-program-improves-intonation-singing.md) [+M]
-- [Notation Vocalization Program Improves Whole Song Singing](../claims/notation-vocalization-program-improves-whole-song-singing.md) [+M]
 
 ## Related Designs
 - 

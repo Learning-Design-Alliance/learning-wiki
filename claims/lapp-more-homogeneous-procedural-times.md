@@ -45,6 +45,6 @@ The authors' interpretation of the completion-time data from the two-group compa
 
 
 ## Related Claims
-- [Time to complete the procedure showed the lowest p value between groups but remained non-significant](time-to-complete-lowest-p-value-nonsignificant.md) — related
-- [The control group's means and standard deviations were higher than the experimental group's on five performance metrics, though not significantly](control-group-higher-descriptive-means-five-metrics.md) — related
+- Time to complete the procedure showed the lowest p value between groups but remained non-significant — related
+- The control group's means and standard deviations were higher than the experimental group's on five performance metrics, though not significantly — related
 - [Remote asynchronous feedback through Lapp produces no significant differences in competency levels compared with in-person synchronous feedback](lapp-remote-asynchronous-feedback-no-competency-difference.md) — related

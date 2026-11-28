@@ -47,25 +47,25 @@ Quasi-experimental non-equivalent control group study: 36 students per group, ex
 
 
 ## Related Claims
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — related
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
 - [Experimental and control groups did not differ significantly on the listening pretest](listening-pretest-groups-equivalent.md) — related
-- [Students taught with computer-based multimedia presentation significantly outperformed students taught by the conventional method on the post-test](cbmp-outperformed-conventional-posttest.md) — related
+- Students taught with computer-based multimedia presentation significantly outperformed students taught by the conventional method on the post-test — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [Multimedia application is more effective than conventional media for sixth-semester students' listening comprehension, per a t-test comparison](multimedia-more-effective-than-conventional-media-listening.md) — related
 - [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
 - [EFL learners taught with dictogloss tasks significantly outperform learners taught with dicto-phrase tasks on listening comprehension posttests](dictogloss-outperforms-dicto-phrase-listening.md) — related
-- [Students taught listening with suggestopedia outperformed students taught with conventional methods on a posttest of English listening ability](suggestopedia-improves-listening-skill.md) — related
+- Students taught listening with suggestopedia outperformed students taught with conventional methods on a posttest of English listening ability — related
 - [CALL instruction produced significantly better TOEIC listening score gains than traditional textbook instruction in a quasi-experiment with two groups of 25 Vietnamese college students](call-improves-toeic-listening-scores-over-traditional.md) — related
 - [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
 - [Traditional classroom listening instruction produced significantly higher post-test achievement than online learning after one month](traditional-classroom-outperformed-online-listening-post-test.md) — related
-- [Multimedia modular instruction produces significantly higher speaking-skill post-test scores than traditional method among student-teachers.](multimedia-modular-approach-improves-speaking-skill.md) — related
-- [Audio-only listening instruction produced no statistically significant pre-to-post change in listening comprehension in the control group](audio-only-instruction-no-significant-gain.md) — related
+- Multimedia modular instruction produces significantly higher speaking-skill post-test scores than traditional method among student-teachers. — related
+- Audio-only listening instruction produced no statistically significant pre-to-post change in listening comprehension in the control group — related
 - [Learners value classroom listening practice and prefer video or equal weighting over audio-only materials](learners-prefer-video-over-audio-materials.md) — related
-- [German speaking-skill learning outcomes rose from pre-test to post-test after integrative teaching techniques in a single-group pre-post study with no comparison group](integrative-techniques-improve-german-speaking-outcomes.md) — related
-- [Instructional media teaching produced significantly higher comprehension achievement than conventional teaching among teacher training students](instructional-media-higher-comprehension-achievement.md) — related
-- [Instructional media teaching produced significantly higher lexis formation achievement than conventional teaching among teacher training students](instructional-media-higher-lexis-formation-achievement.md) — related
+- German speaking-skill learning outcomes rose from pre-test to post-test after integrative teaching techniques in a single-group pre-post study with no comparison group — related
+- Instructional media teaching produced significantly higher comprehension achievement than conventional teaching among teacher training students — related
+- Instructional media teaching produced significantly higher lexis formation achievement than conventional teaching among teacher training students — related
 - [Audio-only listening test group outperformed video-only group on overall listening comprehension scores](audio-outperforms-video-efl-listening-test.md) — reports the opposite
 - [Students receiving written pre-placement materials outperform video-material students on the end-of-placement knowledge test](written-materials-better-knowledge-test-than-video.md) — related
 - [Physics teachers at the surveyed schools rely on static, non-interactive media and have not widely adopted interactive multimedia](static-media-dominance-teacher-barriers.md) — related
-- [The review reports that digital stories significantly improved English listening comprehension of 6-year-old Spanish learners versus no multimedia lessons](digital-stories-spanish-learners-significant.md) — related
-- [A cited quasi-experimental study found no visible listening-comprehension difference for multimedia use, though experimental students were more motivated](wang-null-difference-motivation-gain.md) — reports the opposite
+- The review reports that digital stories significantly improved English listening comprehension of 6-year-old Spanish learners versus no multimedia lessons — related
+- A cited quasi-experimental study found no visible listening-comprehension difference for multimedia use, though experimental students were more motivated — reports the opposite

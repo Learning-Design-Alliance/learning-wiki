@@ -46,9 +46,9 @@ ANCOVA on posttest target vocabulary (VOC) with pretest VOC as covariate across 
 
 
 ## Related Claims
-- [Initially lowest-performing students on phonological decoding grew more than peers regardless of condition, with the largest growth in the morphological-awareness vocabulary condition](higher-risk-students-largest-growth-ma.md) — related
-- [Per instructional minute spent on phonological awareness and decoding, vocabulary-added conditions produced larger NWF gains than the PAD-only condition](nwf-gain-per-instructional-minute.md) — related
+- Initially lowest-performing students on phonological decoding grew more than peers regardless of condition, with the largest growth in the morphological-awareness vocabulary condition — related
+- Per instructional minute spent on phonological awareness and decoding, vocabulary-added conditions produced larger NWF gains than the PAD-only condition — related
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — a broader claim this one bears on
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — a broader claim this one bears on
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
-- [Students spending only 30% of intervention time on phonological awareness and decoding maintained phonological decoding gains comparable to or larger than a 100% PAD group](vocab-added-maintains-decoding-gains.md) — related
+- Students spending only 30% of intervention time on phonological awareness and decoding maintained phonological decoding gains comparable to or larger than a 100% PAD group — related

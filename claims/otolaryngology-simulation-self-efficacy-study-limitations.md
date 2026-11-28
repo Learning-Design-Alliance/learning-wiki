@@ -46,7 +46,7 @@ Authors' own stated limitations in the Discussion. They note structured observat
 
 ## Related Claims
 - [Self-reported instruments measure AI self-efficacy (perceptions) rather than AI literacy abilities, so both should be included in comprehensive assessment](self-report-measures-self-efficacy-not-literacy.md) — a broader claim this one bears on
-- [The authors identify open questions: cultural and social background effects and skill-specific self-efficacy effects of self-assessment remain uninvestigated](self-assessment-self-efficacy-open-questions.md) — related
+- The authors identify open questions: cultural and social background effects and skill-specific self-efficacy effects of self-assessment remain uninvestigated — related
 - [Findings are limited to a single-site business school sample, and generalizability across educational systems remains untested](single-site-limitation-mindset-trajectory-findings.md) — a broader claim this one bears on
 - [Findings are limited by perception-based self-report measures and a single online context, requiring further research on generalizability](als-employability-study-limitations-perception-single-context.md) — a broader claim this one bears on
 - [The study's evidence for effectiveness is limited to self-assessment; the authors note a possible mismatch with objectively measured skill acquisition, selection bias, and a 21.7% drop-out rate](self-assessment-limitation-ai-virtual-patient-pilot.md) — possibly the same claim (merge candidate)

@@ -45,7 +45,7 @@ Wilcoxon Signed Rank Test on the experimental group's (n=12) SPST pretest-postte
 
 
 ## Related Claims
-- [Both experimental and control groups improved their proportional reasoning scores from pretest to posttest](both-groups-pretest-posttest-prt-gains.md) — related
+- Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — related
 - [The control group taught with the traditional approach also improved significantly on scientific process skills from pretest to post-test](control-group-spst-also-improved.md) — related
 - [The inquiry-based instruction group scored significantly higher than the traditional-approach group on the post-test of scientific process skills](inquiry-group-higher-post-test-spst.md) — related
 - [Inquiry-based instruction significantly improved pre-service science teachers' laboratory usage self-efficacy perceptions from pretest to post-test](inquiry-instruction-improved-lusps-pre-post.md) — related
@@ -54,11 +54,11 @@ Wilcoxon Signed Rank Test on the experimental group's (n=12) SPST pretest-postte
 - [Only the designing-experiments inquiry skill improved significantly, and its gain correlates with the highest frequency of FACT use](designing-experiments-skill-significant-gain.md) — related
 - [Teaching with FACTs produces significantly better inquiry-skill post-test results than teacher-centred teaching without FACTs in upper-secondary science](facts-improve-inquiry-skills-teacher-centred.md) — related
 - [ADI-based laboratory instruction improves academic achievement in geometrical optics more than traditional laboratory instruction for pre-service science teachers](adi-lab-instruction-improves-optics-achievement.md) — related
-- [Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction](scientific-heuristic-outperforms-direct-instruction-posttest.md) — related
+- Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction — related
 - [The experimental group's science process skills improved significantly from pre-test to post-test after four weeks of place-based teaching](place-based-group-significant-pre-post-gain.md) — related
 - [The pre-inquiry class improved specific science process subskills — measuring, inferencing, controlling variables and generalization — but not observing, classifying or predicting](pre-inquiry-subskill-gains-measuring-inferencing.md) — a narrower finding that bears on this claim
-- [Scientific inquiry learning model based on conceptual change improves science process skills better than conventional learning](scientific-inquiry-conceptual-change-improves-science-process-skills.md) — related
-- [Significant difference favoring general/academic high school graduates on good teaching and generic skills](high-school-type-good-teaching-generic-skills.md) — related
+- Scientific inquiry learning model based on conceptual change improves science process skills better than conventional learning — related
+- Significant difference favoring general/academic high school graduates on good teaching and generic skills — related
 - [Primary school students' scientific process skills did not significantly change from pre-test to post-test after active learning based science camp activities, in one single-group pre-post study](science-camp-no-change-scientific-process-skills.md) — related
 - [Grade 10 biology students taught with the GIBLEI guided-inquiry laboratory approach scored significantly higher on science process skills post-tests than students taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](giblei-within-group-sps-gain-wilcoxon.md) — related

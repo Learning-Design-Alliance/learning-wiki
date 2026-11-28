@@ -17,7 +17,7 @@ sources:
 # Select books with detailed, varied, culturally relevant illustrations for dialogic reading with young children
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that dialogic reading programs choose books whose illustrations support discussion and retelling. They report that the curriculum-aligned books used in this study "were not the best examples of effective books for the dialogic reading method" because the illustrations were often very simplistic and repetitive, possibly limiting parent responses and interactions. Future programs should use books with detailed and varied illustrations including culturally relevant items children are familiar with.
@@ -38,8 +38,6 @@ The authors recommend that dialogic reading programs choose books whose illustra
 
 ## Claims
 
-- [Children whose parents received dialogic reading training acquire significantly more expressive vocabulary words from pre-test to post-test](../claims/dialogic-reading-increases-ell-children-expressive-vocabulary.md) [+W]
-- [Parents in the dialogic reading group show significantly stronger overall skills in promoting interactive reading and using literacy strategies](../claims/dialogic-reading-parents-stronger-interactive-reading-literacy-strategies.md) [+W]
 
 ## Related Strategies
 

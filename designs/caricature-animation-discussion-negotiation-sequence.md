@@ -17,7 +17,7 @@ sources:
 # Caricature-animation activity sequence ending in discussion and negotiation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A lesson-level design pattern in which each subject's activities culminate in a humorous caricature animation that students first respond to individually and then discuss. Students "write their first opinions related with this activity before participating to discussion environment", after which they enter environments where opinions conflict (discussion) and combine (negotiation), with an administrator messaging students to move the process along. Introductory animations at the start of each unit aim "to attract the attention of the student and to arouse the interest s of the students."
@@ -39,7 +39,6 @@ A lesson-level design pattern in which each subject's activities culminate in a 
 - Science concept understanding and discussion skills
 
 ### Claims
-- [Caricature Animation Higher Human Environment Success](../claims/caricature-animation-higher-human-environment-success.md) [+M]
 
 ## Related Designs
 - 

@@ -23,7 +23,7 @@ sources:
 # Success for All
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Success for All is a comprehensive K–5 school reform and reading programme developed and operated by the Success for All Foundation for schools serving students at risk of reading difficulty.
@@ -40,7 +40,6 @@ Success for All is a comprehensive K–5 school reform and reading programme dev
 - [SFA® shows mixed effects on general reading achievement for beginning readers](../claims/sfa-mixed-effects-general-reading-achievement.md) [~W]
 - [SFA® shows positive effects on alphabetics for beginning readers in grades K–4](../claims/sfa-positive-effects-alphabetics-k-4.md) [+M]
 - [SFA® shows potentially positive effects on reading fluency for beginning readers](../claims/sfa-potentially-positive-reading-fluency.md) [+W]
-- [Schools rated as implementing SfA with 'refined' fidelity achieved higher end-of-Year-1 literacy scores, especially on the phonics check (g=.41)](../claims/sfa-implementation-fidelity-associated-larger-gains.md) [+M]
 
 ## Related Products and Programmes
 -

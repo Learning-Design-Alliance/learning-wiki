@@ -17,7 +17,7 @@ sources:
 # Promote regular student breakfast consumption as a mechanism to strengthen academic achievement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (8 for, 1 against) · 6 studies (5 associational, 1 quant-synthesis), `q2`–`q3` · 2 of 6 report an effect size · 9 claims rest on one study
+> **Evidence** · 8 claims (7 for, 1 against) · 5 studies (4 associational, 1 quant-synthesis), `q2`–`q3` · 1 of 5 report an effect size · 8 claims rest on one study
 
 ## Description
 The article recommends that education stakeholders and policymakers support regular student breakfast consumption as one lever for improving literacy and numeracy outcomes, building on its finding that skipping is associated with increased risk of low achievement on all five NAPLAN tests. It states "Supports to promote regular student breakfast consumption may be one mechanism through which education stakeholders and policymakers can strengthen academic achievement." The strategy is framed alongside existing government and donor investment in school breakfast provision in Australia.
@@ -43,7 +43,6 @@ The article recommends that education stakeholders and policymakers support regu
 - [A gradient in low achievement prevalence exists across breakfast skipping categories for all NAPLAN tests](../claims/low-achievement-gradient-skipping-categories.md) [+W]
 - [Students who sometimes skip breakfast also have increased risk of low achievement on all five NAPLAN tests, though lower than always skippers](../claims/sometimes-skippers-increased-risk-all-five-tests.md) [+W]
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](../claims/breakfast-skipping-poor-mathematics-performance.md) [+W]
-- [Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students](../claims/breakfast-consumption-associated-academic-performance-ethiopia.md) [+W]
 - [Regular breakfast consumption is consistently associated with good academic performance across clusters](../claims/breakfast-consumption-academic-performance-association.md) [+W]
 - [Breakfast skipping is associated with poor academic performance among Ethiopian students (pooled effect size 3.47)](../claims/breakfast-skipping-poor-academic-performance-ethiopia.md) [+W]
 - [Regular breakfast consumption is not significantly associated with GPA in the fully adjusted model](../claims/breakfast-gpa-null-association-palestinian-students.md) [-W]

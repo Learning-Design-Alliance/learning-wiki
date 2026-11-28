@@ -46,4 +46,4 @@ Baseline descriptive comparison of the 70 participants (Table 1). Current reside
 
 ## Related Claims
 - [No significant baseline differences between BOPPPS/FC-CBL and LBL groups on demographics or entry-level scores](boppps-fc-cbl-lbl-no-baseline-differences.md) — related
-- [Intervention and control parents did not differ on baseline at-school involvement measured by parent night attendance](baseline-parent-night-attendance-equivalent.md) — related
+- Intervention and control parents did not differ on baseline at-school involvement measured by parent night attendance — related

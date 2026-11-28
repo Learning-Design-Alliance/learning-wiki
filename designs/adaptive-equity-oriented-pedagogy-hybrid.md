@@ -17,7 +17,7 @@ sources:
 # Adaptive equity-oriented pedagogy: a hybrid of democratic, assessment-driven, strengths-based, multimodal, and game-based instructional strategies
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's central framework is an "adaptive equity -oriented pedagogy" that hybridizes specific components of democratic, assessment-driven, strengths-based, multimodal, and game-based pedagogies. Instructors collect weekly ungraded pre- and post-tests, interest surveys, and anonymous course-feedback forms, then adjust practices such as modeling skills, in-class practice, low-stakes feedback, and feedback incorporation. Multimodal instruction is described as a synthesis of "PowerPoint lectures, simulations, role -playing, dialogues, technology, music production, and art" within a universal design for learning framework, and game-based mechanics let students redo graded assignments and earn points as teams.
@@ -42,8 +42,6 @@ The article's central framework is an "adaptive equity -oriented pedagogy" that 
 - growth mindset and reduced stereotype threat
 
 ### Claims
-- [Equity Pedagogy Higher Final Assessment Scores](../claims/equity-pedagogy-higher-final-assessment-scores.md) [+M]
-- [Feedback Ratings Rose After Instructional Adjustment](../claims/feedback-ratings-rose-after-instructional-adjustment.md) [+M]
 
 ## Related Designs
 - 

@@ -48,7 +48,7 @@ Qualitative case analysis of a two-student disagreement about light through an a
 - [In a Newton's Third Law tutorial episode, clustering, persistence, resistance, and transition evidence supports the group as the unit of cognition](group-unit-newtons-third-law-episode.md) — reports the opposite
 - [Shifts from the blue to the green behavioral cluster correspond to shifts from completing the worksheet to discussing ideas](blue-green-shift-marks-framing-shift.md) — related
 - [A teaching assistant's arrival shifts group behavior to the red cluster, corresponding to framing the activity as listening to the TA](ta-arrival-shifts-framing-to-listening.md) — related
-- [The yellow behavioral cluster corresponds to a joking frame in which ambiguous tone protects students who venture risky ideas](yellow-cluster-joking-frame-protects-ideas.md) — related
-- [A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore](behavioral-bids-for-frame-change.md) — related
+- The yellow behavioral cluster corresponds to a joking frame in which ambiguous tone protects students who venture risky ideas — related
+- A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore — related
 - [Incremental conceptual change adds or deletes single resources, and the two incremental changes in the light-and-shadow tutorial can be independent of each other](incremental-change-independent-additions-light-shadow.md) — related
 - [In the light and shadow tutorial Jan sought a formal, \"physics-oriented\" explanation, and her homework revealed she lacked the everyday understanding she claimed in discussion](jan-physics-oriented-formalism-light-shadow.md) — related

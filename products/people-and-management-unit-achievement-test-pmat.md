@@ -13,7 +13,7 @@ generated:
 # People and Management Unit Achievement Test (PMAT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A researcher-developed 18-item multiple-choice assessment created for Orhan Dağdelen’s 2015 study to measure fourth-grade students’ learning and misconceptions about social studies concepts.
@@ -23,7 +23,6 @@ A researcher-developed 18-item multiple-choice assessment created for Orhan Dağ
 
 ### Claims
 - [Fourth graders taught with conceptual change texts scored significantly higher on the post-test than peers taught with traditional methods](../claims/cct-posttest-favors-experimental-group.md) [+M]
-- [The pre-to-post achievement gain was significantly larger in the conceptual change text group than in the control group](../claims/cct-gain-difference-favors-experimental.md) [+M]
 
 ## Related Products and Programmes
 

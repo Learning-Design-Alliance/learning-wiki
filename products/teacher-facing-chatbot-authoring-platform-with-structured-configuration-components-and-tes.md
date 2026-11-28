@@ -13,7 +13,7 @@ generated:
 # Teacher-facing chatbot authoring platform with structured configuration components and testing features
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A web-based no-code platform developed by Riahi et al. for teachers to configure, test, and refine classroom chatbots using instructional purposes, behavioral rules, language-model selection, retrieval, and persona traits.
@@ -25,7 +25,6 @@ A web-based no-code platform developed by Riahi et al. for teachers to configure
 ### Claims
 - [Log-based evaluation showed chatbot alignment was stronger for responsiveness (88.9%) and persona (81.5%) than for rules (70.4%) and purpose (59.3%)](../claims/log-based-alignment-responsiveness-persona-rules-purpose.md) [+M]
 - [Teachers used the Purpose field primarily for instructional goals and content focus while Rules specified pedagogical behavior, guardrails, and learner-specific adaptations](../claims/purpose-field-goals-rules-field-pedagogical-behavior.md) [+M]
-- [In a case study, LLM-generated assessment conversations handled common student speech acts more naturalistically than RegExp/LSA conversations](../claims/llm-cba-more-naturalistic-than-regexp-lsa.md) [+M]
 
 ## Related Products and Programmes
 

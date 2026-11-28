@@ -17,7 +17,7 @@ sources:
 # Implement four-phase scientific inquiry with conceptual change in physics lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Teachers can implement scientific inquiry learning model based on conceptual change by structuring physics lessons in four phases: posing an area of investigation to elicit and confirm current ideas, having students structure the problem to expose them to conflicting evidence, guiding students to construct new explanations, and having students apply and evaluate new explanations while reviewing changes in ideas. This strategy moves students away from their initial ideas toward explanations aligned with accepted scientific explanations.
@@ -45,7 +45,6 @@ Teachers can implement scientific inquiry learning model based on conceptual cha
 
 ## Claims
 
-- [Scientific inquiry learning model based on conceptual change improves science process skills better than conventional learning](../claims/scientific-inquiry-conceptual-change-improves-science-process-skills.md) [+W]
 
 ## Related Strategies
 

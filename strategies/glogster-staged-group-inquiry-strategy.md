@@ -17,7 +17,7 @@ sources:
 # Implement Glogster and cooperative learning differentiated instruction through staged group inquiry with tiered, choice-based products
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's implementable recipe: teachers present a many-sided problem from textbook themes, students generate questions that become subtopics investigated in small groups of four or five, groups divide tasks and gather resources, then synthesize findings into glogs. Stage 4 lets groups plan presentations and choose glog formats, so presentations "were all differentiated b y content and product". Teachers act as facilitators and planners, and evaluation uses rubrics accounting for creativity and content gained during inquiry.
@@ -41,11 +41,6 @@ The article's implementable recipe: teachers present a many-sided problem from t
 
 ## Claims
 
-- [Teachers identified time demands, class size, and curriculum coverage requirements as the main obstacles to differentiating instruction](../claims/di-obstacles-time-class-size-curriculum.md) [-W]
-- [Post-treatment survey and pre-treatment interviews indicated a significant positive change in Science and English teachers' perceptions of differentiated instruction](../claims/glogster-coop-di-improved-teacher-perceptions.md) [+W]
-- [Nearly all surveyed teachers confirmed the Glogster model was effective in increasing students' achievement and enhancing differentiated instruction](../claims/glogster-perceived-effective-achievement.md) [+W]
-- [Experimental teachers reported the Glogster model, tiered assignments and scaffolding were effective for struggling students, though assessment demanded much effort](../claims/glogster-tiered-scaffolding-struggling-students.md) [+W]
-- [After the treatment, 100% of English teachers and 85% of science teachers reported completely changed perceptions of employing differentiated instruction](../claims/post-treatment-perception-shift-percentages.md) [+W]
 
 ## Related Strategies
 

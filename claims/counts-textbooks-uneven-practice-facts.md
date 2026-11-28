@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1921
 sources:
   - id: thorndike-1921
-    resource: "https://psycnet.apa.org/journals/edu/12/4"
-    title: "Thorndike, E. L. (1921). The psychology of drill in arithmetic: The amount of practice. The Journal of Educational Psychology, 12(4). https://psycnet.apa.org/journals/edu/12/4"
+    resource: "https://doi.org/10.1037/h0070097"
+    title: "Thorndike, E. L. (1921). The psychology of drill in arithmetic: The amount of practice. The Journal of Educational Psychology, 12(4). https://psycnet.apa.org/journals/edu/12/4 [doi:10.1037/h0070097](https://doi.org/10.1037/h0070097)"
     author: Thorndike, E. L.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Thorndike 1921
 
-Thorndike, E. L. (1921). The psychology of drill in arithmetic: The amount of practice. The Journal of Educational Psychology, 12(4). https://psycnet.apa.org/journals/edu/12/4
+Thorndike, E. L. (1921). The psychology of drill in arithmetic: The amount of practice. The Journal of Educational Psychology, 12(4). https://psycnet.apa.org/journals/edu/12/4 [doi:10.1037/h0070097](https://doi.org/10.1037/h0070097)
 
 `q2 · i?` · `design · r2`
 

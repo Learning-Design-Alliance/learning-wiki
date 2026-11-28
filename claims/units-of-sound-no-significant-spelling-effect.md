@@ -45,6 +45,6 @@ Table 3 results for the SWST secondary outcome in the same regression analysis: 
 
 
 ## Related Claims
-- [For students eligible for free school meals, effects were considerably more negative but still not significant (NGRT g = -0.21)](units-of-sound-fsm-subgroup-more-negative.md) — related
+- For students eligible for free school meals, effects were considerably more negative but still not significant (NGRT g = -0.21) — related
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
 - [For first-grade nonresponders, PALS showed no statistically significant effects on seven alphabetics outcomes compared with adult tutoring](pals-first-grade-alphabetics-indeterminate-versus-adult-tutoring.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use Bloom's taxonomy to convert lower-order questions into higher-order questions in faculty training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 1 mixed, 2 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A concrete training activity in which educators learn to write behavioral objectives at each level of Bloom's taxonomy, generate questions at each level, and convert lower-order questions into higher-order ones. The intervention's learning outcomes included the ability to "Convert lower order questions into higher order questions" and to identify characteristics of effective questioning. This strategy was part of the workshop content that produced significant gains in higher-order questioning.
@@ -39,11 +39,6 @@ A concrete training activity in which educators learn to write behavioral object
 
 ## Claims
 
-- [A 40-hour critical thinking workshop intervention significantly increases educators' use of higher-order questions compared with a control group](../claims/ct-workshop-increases-higher-order-questions.md) [+W]
-- [The intervention significantly increases educators' encouragement of student questions and reduces dictation of notes](../claims/ct-workshop-improves-facilitation-items.md) [+W]
-- [The intervention does not significantly change the total number of questions educators ask](../claims/ct-workshop-no-change-total-questions.md) [~W]
-- [The intervention does not produce a significant increase in educators' use of active teaching strategies relative to control](../claims/ct-workshop-active-strategies-not-significant.md) [-W]
-- [The intervention significantly increases educators' use of lecture with slide presentation relative to control](../claims/ct-workshop-increases-slide-lecturing.md) [-W]
 
 ## Related Strategies
 

@@ -56,7 +56,7 @@ Cross-sectional comparison of 544 primary school children (130 SDC, 414 non-SDC,
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — related
 - [Effects were larger in intervention schools with a higher percentage of economically disadvantaged students or a lower percentage of White students](assistments-school-composition-moderators.md) — related
 - [Non-symbolic addition performance does not differ by socioeconomic status, though wealthier children score higher on mathematics achievement tests](no-ses-difference-nonsymbolic-addition.md) — related
-- [Spelling scores of large groups of white and colored children taught in separate buildings are contrasted in the compiled results](spelling-scores-white-colored-children-contrasted.md) — related
+- Spelling scores of large groups of white and colored children taught in separate buildings are contrasted in the compiled results — related
 - [Higher muscular fitness is associated with better cognition and academic achievement in school-aged youth](muscular-fitness-associated-cognition-academic-achievement.md) — related
 - [A 20-week school-based physical activity intervention significantly predicted better end-of-year academic results in disadvantaged South African primary school children (B = 0.34, p = 0.032), operating through maintenance of grades rather than gains](pa-intervention-maintains-academic-performance-cluster-rct.md) — related
 - [Among South African primary school boys, higher socioeconomic status is associated with better end-of-year results and grades in life skills and mathematics](ses-associated-boys-academic-achievement-south-africa.md) — related

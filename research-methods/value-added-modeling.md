@@ -47,7 +47,7 @@ sources:
 # Value-added modeling
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 47 claims (37 for, 9 mixed, 1 against) · 26 studies (21 associational, 3 review, 2 design), `q1`–`q3` · 0 of 26 report an effect size · 46 claims rest on one study
+> **Evidence** · 45 claims (37 for, 7 mixed, 1 against) · 25 studies (20 associational, 3 review, 2 design), `q1`–`q3` · 0 of 25 report an effect size · 44 claims rest on one study
 
 ## Description
 Value-added measures quantify a teacher's contribution to students' learning gains. The brief defines the approach: "'Value added' is a teacher's contribution to students' learning gains." It reports that newly emerging research uses these measures to shed light on disadvantaged students' access to effective teaching, and that variation in how researchers present such evidence complicates practitioner use.
@@ -103,12 +103,10 @@ Value-added measures quantify a teacher's contribution to students' learning gai
 - [Across ten districts combined, high-poverty middle schools have significantly fewer highest-performing teachers than low-poverty middle schools](../claims/high-poverty-middle-schools-underrepresented-highest-performing-teachers.md) [+W]
 - [Teachers of students with hard-to-predict achievement levels tend to have less precise value-added estimates than teachers of other students](../claims/hard-to-predict-students-less-precise-teacher-va-estimates.md) [~W]
 - [Some educators are concerned that students scoring at the bottom or top of a test's score distribution will negatively affect the value-added estimates of those students' teachers](../claims/educator-concern-floor-ceiling-value-added.md) [~W]
-- [Teachers with the same observation scores can have very different value-added scores, with considerable overlap across observation-score quintiles](../claims/reach-va-overlap-across-observation-quintiles.md) [~W]
 - [The lower a test's score ceiling, the more teacher value-added estimates shrink toward the average teacher, because ceiling scores contain imprecise information about achievement](../claims/lower-ceilings-shrink-value-added-toward-average.md) [~W]
 - [Schools' K-3 growth estimates are likely less valid than grade 3-4 growth estimates but have similar precision](../claims/k3-growth-less-valid-than-grade3-4-similar-precision.md) [~W]
 - [Observation scores have a stronger relationship with school characteristics such as poverty than value-added scores](../claims/observation-scores-stronger-school-characteristic-relationship.md) [~W]
 - [Minority teachers' lower observation scores are largely attributable to school characteristics, and no race/ethnicity differences appear on value-added scores](../claims/teacher-race-observation-gaps-explained-by-school-poverty.md) [~W]
-- [Observation scores are modestly positively associated with individual value-added (adjusted correlation 0.349) but only weakly associated with performance tasks (0.108) and school-wide literacy value-added (0.119)](../claims/reach-observation-value-added-correlation-0349.md) [~W]
 - [The Memphis value-added model estimates school effects on student performance while adjusting for mobility, demographics, and measurement error](../claims/memphis-model-adjusts-mobility-demographics-measurement-error.md) [+W]
 - [A random effects selection model allowing MNAR data fits longitudinal value-added achievement data better than the MAR model by DIC](../claims/selection-model-better-dic-than-mar.md) [+M]
 - [Allowing achievement data to be missing not at random has little impact on estimated teacher effects in value-added modeling, with MNAR and MAR estimates correlating at 0.98 or better](../claims/mnar-little-impact-teacher-effect-estimates.md) [+M]

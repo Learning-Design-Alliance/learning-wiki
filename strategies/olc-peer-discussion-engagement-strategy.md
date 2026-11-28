@@ -17,7 +17,7 @@ sources:
 # Use online-learning components with peer discussion groups and student choice to increase engagement and attitude toward art
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that art teachers engage students in online research and peer discussion groups as a strategy to raise engagement, attitude, and digital literacy practice. It reports that "students who participated in online-learning components experienced increased levels of engagement, felt the online-learning components provided more choice, and helped them create better quality art products." Students became intrinsically motivated when given choice and located artists they found personally meaningful.
@@ -41,12 +41,6 @@ The article recommends that art teachers engage students in online research and 
 
 ## Claims
 
-- [OLC students made greater gains in art achievement across units than face-to-face students](../claims/olc-greater-art-achievement-gains.md) [+W]
-- [OLC students demonstrated digital literacy skills more frequently than face-to-face students, especially locating art resources online](../claims/olc-improved-digital-literacy-practice.md) [+W]
-- [OLC students reported more favorable attitudes toward art and technology, particularly feeling more choice in what they learned](../claims/olc-more-favorable-attitudes-choice.md) [+W]
-- [An online-learning component with peer discussion groups did not significantly raise eighth-grade art project scores compared with face-to-face instruction, though a small practical effect was found](../claims/olc-no-significant-art-achievement-difference.md) [~W]
-- [Online research was associated with higher creativity in student artwork, with OLC students producing more novel work with a more distinct artistic voice](../claims/olc-online-research-creativity.md) [+W]
-- [OLC students showed significantly higher engagement in art than face-to-face students](../claims/olc-significantly-higher-engagement.md) [+W]
 
 ## Related Strategies
 

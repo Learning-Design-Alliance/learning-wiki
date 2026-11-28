@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: jacob-2019
-    resource: "https://aspredicted.org/sv3zv.pdf"
-    title: "Jacob, L., Lachner, A., & Scheiter, K. (2019). Learning by Explaining Orally or In Written Form? Text Difficulty Matters. https://aspredicted.org/sv3zv.pdf"
+    resource: "https://doi.org/10.1016/j.learninstruc.2020.101344"
+    title: "Jacob, L., Lachner, A., & Scheiter, K. (2019). Learning by Explaining Orally or In Written Form? Text Difficulty Matters. https://aspredicted.org/sv3zv.pdf [doi:10.1016/j.learninstruc.2020.101344](https://doi.org/10.1016/j.learninstruc.2020.101344)"
     author: "Jacob, L., Lachner, A., & Scheiter, K."
     q: 3
     i: 1
@@ -33,7 +33,7 @@ sources:
 
 ### Jacob 2019
 
-Jacob, L., Lachner, A., & Scheiter, K. (2019). Learning by Explaining Orally or In Written Form? Text Difficulty Matters. https://aspredicted.org/sv3zv.pdf
+Jacob, L., Lachner, A., & Scheiter, K. (2019). Learning by Explaining Orally or In Written Form? Text Difficulty Matters. https://aspredicted.org/sv3zv.pdf [doi:10.1016/j.learninstruc.2020.101344](https://doi.org/10.1016/j.learninstruc.2020.101344)
 
 `q3 · i1` · `causal · r3`
 

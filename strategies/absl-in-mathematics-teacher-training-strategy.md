@@ -17,7 +17,7 @@ sources:
 # Use the ABSL approach in mathematics teacher training to address pre-service teachers' knowledge gaps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend extending the ABSL approach within mathematics teacher training: investigating its effect in different subjects and comparing it with other teaching methods, and using it in topics where it has a positive effect to help solve possible lack of pre-service teachers' knowledge in different subject areas. They further suggest that pre-service teachers' own use of the approach in their lessons would help increase their students' success.
@@ -43,8 +43,6 @@ The authors recommend extending the ABSL approach within mathematics teacher tra
 
 ## Claims
 
-- [Pre-service teachers taught probability with the ABSL approach achieved significantly higher post-test scores than those taught with traditional methods](../claims/absl-probability-achievement-advantage.md) [+W]
-- [Both ABSL and traditionally taught groups showed statistically significant pre-test to post-test achievement gains in probability](../claims/both-groups-pre-post-gains-probability.md) [+W]
 
 ## Related Strategies
 - 

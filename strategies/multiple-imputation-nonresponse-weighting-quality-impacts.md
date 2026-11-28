@@ -17,7 +17,7 @@ sources:
 # Use multiple imputation and non-response probability weighting to estimate unbiased impacts on classroom quality
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 As a methodological next step, the authors propose using multiple imputation and non-response probability weighting to estimate the impacts of random assignment to Head Start on quality, and comparing those results with the multinomial logit and Tobit estimates reported here. The goal is to find the most appropriate method given the high amount of missing data while utilizing the continuous quality data for greater precision.
@@ -38,7 +38,6 @@ As a methodological next step, the authors propose using multiple imputation and
 
 ## Claims
 
-- [The original Head Start Impact Study threshold-variable method conflates low quality with missing data and discards continuous variance](../claims/threshold-variable-conflates-missing-and-low-quality.md) [+W]
 
 ## Related Strategies
 

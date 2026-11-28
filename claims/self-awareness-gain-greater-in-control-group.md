@@ -53,5 +53,5 @@ GEE analysis of MINS self-awareness pre/post scores in the quasi-experiment; the
 - [A flipped classroom approach produces greater improvement than traditional teaching in the self-modification metacognition subscale of nursing students](flipped-classroom-self-modification-metacognition-gain.md) — related
 - [A flipped classroom approach produces greater pre-to-post gains than traditional teaching in overall self-directed learning readiness, including the active learning subscale](flipped-classroom-self-directed-learning-readiness-gain.md) — related
 - [Subscale SDLR differences between FCM and CTM groups were not statistically significant, with self-control the one subscale where the CTM group was at best](fcm-subscale-differences-nonsignificant-self-control.md) — related
-- [Students taught with the flipped classroom strategy scored significantly higher on a self-regulated learning skills scale than traditionally taught students](fcrs-raises-srls-versus-control.md) — related
+- Students taught with the flipped classroom strategy scored significantly higher on a self-regulated learning skills scale than traditionally taught students — related
 - [Experimental-group students' self-regulated learning skills scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-srls-gain.md) — related

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: frederick-2014
-    resource: "https://eric.ed.gov/?id=EJ1052936"
-    title: "Frederick, M. L., Courtney, S., & Caniglia, J. (2014). With a Little Help from My Friends: Scaffolding Techniques in Problem Solving. Investigations in Mathematics Learning, 7(2). https://eric.ed.gov/?id=EJ1052936"
+    resource: "https://doi.org/10.1080/24727466.2014.11790340"
+    title: "Frederick, M. L., Courtney, S., & Caniglia, J. (2014). With a Little Help from My Friends: Scaffolding Techniques in Problem Solving. Investigations in Mathematics Learning, 7(2). https://eric.ed.gov/?id=EJ1052936 [doi:10.1080/24727466.2014.11790340](https://doi.org/10.1080/24727466.2014.11790340)"
     author: "Frederick, M. L., Courtney, S., & Caniglia, J."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Frederick 2014
 
-Frederick, M. L., Courtney, S., & Caniglia, J. (2014). With a Little Help from My Friends: Scaffolding Techniques in Problem Solving. Investigations in Mathematics Learning, 7(2). https://eric.ed.gov/?id=EJ1052936
+Frederick, M. L., Courtney, S., & Caniglia, J. (2014). With a Little Help from My Friends: Scaffolding Techniques in Problem Solving. Investigations in Mathematics Learning, 7(2). https://eric.ed.gov/?id=EJ1052936 [doi:10.1080/24727466.2014.11790340](https://doi.org/10.1080/24727466.2014.11790340)
 
 `q2 · i?` · `causal · r1`
 
@@ -51,4 +51,4 @@ Quasi-experimental comparison of the two classes on the end-of-unit geometry tes
 - [Experimental class showed a larger gain on the state standardized geometry assessment than the control class](state-assessment-gain-experimental-larger.md) — related
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — reports the opposite
 - [Media scaffolding increases fifth-grade students' understanding of geometry concepts more effectively than no media scaffolding](media-scaffolding-effective-geometry-concepts.md) — related
-- [Between-class comparisons showed no significant Chisanbop advantage: grade 2 classes did not differ on any measure, and the grade 5 control group outgained the experimental group on Calculations and Quantitative Concepts](chisanbop-no-between-class-advantage.md) — related
+- Between-class comparisons showed no significant Chisanbop advantage: grade 2 classes did not differ on any measure, and the grade 5 control group outgained the experimental group on Calculations and Quantitative Concepts — related

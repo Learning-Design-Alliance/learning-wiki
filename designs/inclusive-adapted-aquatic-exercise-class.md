@@ -17,7 +17,7 @@ sources:
 # Inclusive adapted aquatic exercise class with undergraduate exercise personal assistants
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A socially-inclusive, university-offered adapted aquatic exercise (AE) class designed from SWD focus-group input. Each participant was paired with two to three kinesiology undergraduate exercise personal assistants who received "two weeks of intensive education and training on AE, care, transfers, etc." and earned three experiential academic credits. "Classes were held twice each week on campus, during the regular spring semester, and lasted 50 minutes," with individualized exercise programs created from initial physical assessments.
@@ -42,8 +42,6 @@ A socially-inclusive, university-offered adapted aquatic exercise (AE) class des
 - recreational physical activity participation
 
 ### Claims
-- [Ae Class Perceived Positive Outcomes](../claims/ae-class-perceived-positive-outcomes.md) [+M]
-- [Ae Class Null Survey Outcomes Except Activity](../claims/ae-class-null-survey-outcomes-except-activity.md) [~M]
 
 ## Related Designs
 - 

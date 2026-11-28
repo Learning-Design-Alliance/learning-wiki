@@ -51,6 +51,6 @@ Moderator analysis by publication type (Table 5): doctoral thesis (5 studies, ES
 - The effect of multiple intelligence practices does not differ significantly by type of study (article, master's thesis, doctoral thesis) — related
 - Effect sizes differ significantly by publication type, with master's theses and articles showing higher effects than PhD theses. — reports the opposite
 - [Publication type (article vs. thesis) does not significantly moderate the effect of formative assessment on student learning](publication-type-no-moderation-formative-assessment.md) — related
-- [Academic achievement effects of STEM practices differ significantly by publication type and education level but not by lesson type](stem-achievement-moderators-publication-type-education-level.md) — related
+- Academic achievement effects of STEM practices differ significantly by publication type and education level but not by lesson type — related
 - [Year of publication does not significantly moderate the effect of constructivism on attitudes towards lessons](publication-year-not-significant-moderator-constructivism-attitudes.md) — related
-- [Attitude effects of STEM practices differ significantly by education level but not by publication type or lesson type](stem-attitude-moderators-education-level.md) — related
+- Attitude effects of STEM practices differ significantly by education level but not by publication type or lesson type — related

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2002
 sources:
   - id: kirschner-2002
-    resource: "https://dspace.library.uu.nl/handle/1874/16884"
-    title: "Kirschner, P.A. (2002). Cognitive load theory: implications of cognitive load theory on the design of learning. https://dspace.library.uu.nl/handle/1874/16884"
+    resource: "https://doi.org/10.1016/s0959-4752(01)00014-7"
+    title: "Kirschner, P.A. (2002). Cognitive load theory: implications of cognitive load theory on the design of learning. https://dspace.library.uu.nl/handle/1874/16884 [doi:10.1016/s0959-4752(01)00014-7](<https://doi.org/10.1016/s0959-4752(01)00014-7>)"
     author: Kirschner, P.A.
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kirschner 2002
 
-Kirschner, P.A. (2002). Cognitive load theory: implications of cognitive load theory on the design of learning. https://dspace.library.uu.nl/handle/1874/16884
+Kirschner, P.A. (2002). Cognitive load theory: implications of cognitive load theory on the design of learning. https://dspace.library.uu.nl/handle/1874/16884 [doi:10.1016/s0959-4752(01)00014-7](<https://doi.org/10.1016/s0959-4752(01)00014-7>)
 
 `q1 · i?` · `theoretical · r2`
 

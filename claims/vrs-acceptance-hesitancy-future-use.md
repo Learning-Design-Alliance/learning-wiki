@@ -65,7 +65,7 @@ Survey results (Table 3) show no significant VRS–PHS differences on stress, us
 
 ## Related Claims
 - [All eleven pilot participants recommended curricular integration of VR, and matched self-reported reflections on perceived usefulness shifted from hesitant or uninformed pre-course views to strongly positive post-course views in a single-group pre-post study](vr-pilot-unanimous-curricular-endorsement.md) — related
-- [Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest](positive-perception-preclinical-maternity-simulation.md) — related
+- Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
 - [The VR-based OSCE station shows higher item discrimination and discrimination index than the matched physical station](vrs-higher-discrimination-than-phs.md) — related
 - [A VR-based OSCE station can be integrated into an established curricular OSCE with 93% of students using the VR technology without issues](vrs-osce-integration-feasible.md) — related
 - [Thematic analysis of open-ended feedback finds roughly twice as many positive as negative comments on the VR station, dominated by realism and fairness](vrs-thematic-realism-fairness.md) — related

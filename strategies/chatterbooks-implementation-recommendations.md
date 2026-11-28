@@ -17,7 +17,7 @@ sources:
 # Implementation recommendations: increase pupil motivation, clarify session structure in training, and trial an expanded dialogic reading component separately
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report's key conclusions set out what would need to change for future implementation: schools encountered problems with timetabling, planning and resourcing; motivation must be raised to mitigate behavioural issues; the dialogic reading component "could be expanded and trialled separately"; and reading-for-pleasure sessions need development to demonstrate impact on reading ability. It also recommends that if a strict format is used, it should be clear from the start and emphasised in training.
@@ -40,8 +40,6 @@ The report's key conclusions set out what would need to change for future implem
 
 ## Claims
 
-- [Process evaluation found that poor behaviour and lack of pupil engagement spoiled delivery of some sessions and may have contributed to the lack of impact](../claims/chatterbooks-behaviour-engagement-problems.md) [+W]
-- [Schools combined the three intervention components with considerable variation, and the evaluators concluded the programme would have benefited from a pilot stage](../claims/vefp-component-variation-pilot-needed.md) [+W]
 
 ## Related Strategies
 

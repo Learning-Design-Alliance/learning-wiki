@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: kenneth-r-koedinger-2012
-    resource: "http://learnlab.org/datashop"
-    title: "Kenneth R. Koedinger, Emma Brunskill, Ryan S.J.d. Baker, Elizabeth A. McLaughlin, and John Stamper. (2012). New Potentials for Data-Driven Intelligent Tutoring System Development and Optimization. http://learnlab.org/datashop"
+    resource: "https://doi.org/10.1609/aimag.v34i3.2484"
+    title: "Kenneth R. Koedinger, Emma Brunskill, Ryan S.J.d. Baker, Elizabeth A. McLaughlin, and John Stamper. (2012). New Potentials for Data-Driven Intelligent Tutoring System Development and Optimization. http://learnlab.org/datashop [doi:10.1609/aimag.v34i3.2484](https://doi.org/10.1609/aimag.v34i3.2484)"
     author: Kenneth R. Koedinger, Emma Brunskill, Ryan S.J.d. Baker, Elizabeth A. McLaughlin, and John Stamper
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kenneth R. Koedinger 2012
 
-Kenneth R. Koedinger, Emma Brunskill, Ryan S.J.d. Baker, Elizabeth A. McLaughlin, and John Stamper. (2012). New Potentials for Data-Driven Intelligent Tutoring System Development and Optimization. http://learnlab.org/datashop
+Kenneth R. Koedinger, Emma Brunskill, Ryan S.J.d. Baker, Elizabeth A. McLaughlin, and John Stamper. (2012). New Potentials for Data-Driven Intelligent Tutoring System Development and Optimization. http://learnlab.org/datashop [doi:10.1609/aimag.v34i3.2484](https://doi.org/10.1609/aimag.v34i3.2484)
 
 `q2 · i?` · `review · r2`
 
@@ -50,8 +50,8 @@ Analysis of the Geometry96-97 dataset via LFA model discovery found a forward-vs
 - [The foresight bias has behavioral consequences: learners allocate similar study time to backward and forward pairs despite markedly lower recall for backward pairs](foresight-bias-distorts-study-time-allocation.md) — related
 - [A DataShop-derived cognitive model of problem-decomposition planning skills improved learner mastery when used to redesign a geometry cognitive tutor unit](datashop-model-improved-geometry-mastery.md) — related
 - [The redesigned condition completed more backward circle and square area items while the control completed more forward items, a significant condition-by-item-type interaction](condition-item-type-practice-interaction.md) — related
-- [A hypothesis-driven KC model splitting forward/backward only for circle and square area items predicts student performance best on the novel dataset](sqrt-skill-cir-sq-distinct-best-fit.md) — related
-- [In a novel dataset, forward-to-backward performance drops were specific to items requiring square-root application (circle and square area), supporting generalization of the hidden-difficulty interpretation](square-root-difficulty-generalizes-novel-dataset.md) — related
+- A hypothesis-driven KC model splitting forward/backward only for circle and square area items predicts student performance best on the novel dataset — related
+- In a novel dataset, forward-to-backward performance drops were specific to items requiring square-root application (circle and square area), supporting generalization of the hidden-difficulty interpretation — related
 - [Backward reasoning problems are significantly more difficult than forward reasoning problems on cross product direction questions](backward-reasoning-harder-than-forward-cross-product.md) — related
 - [The Embed difficulty factor increases the difficulty of Circle-area, with CAembed introduced after students have practiced CAalone](embed-factor-increases-circle-area-difficulty.md) — related
 - [LFA finds alternative cognitive models with better statistical fit than the original Geometry Area Unit model](lfa-improves-cognitive-model-fit.md) — related

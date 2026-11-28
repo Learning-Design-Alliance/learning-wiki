@@ -17,7 +17,7 @@ sources:
 # Graduation coaching logic model: proactive identification, individualized student plans, and data-driven monitoring within a constructivist socio-cultural framework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The graduation coaching logic model is a case-management-based intervention adapted from health care and social services, in which a coach "developing/monitoring/modifying an educational development plan" meets weekly with at-risk students, arranges tutoring, liaises between school and home, and monitors academic progress at least weekly. Grounded in constructivist and socio-cultural theory, coaches help students "co-construct viewpoints from which they can understand how their personal world and their educational world intersect." The model was implemented in a rural high school with data-driven classification dashboards, real-time gradebook access, and an Activity Reporting System supporting formative and summative evaluation.
@@ -42,7 +42,6 @@ The graduation coaching logic model is a case-management-based intervention adap
 - promote student retention and progression to graduation
 
 ### Claims
-- [Graduation Coaching Raises Core Gpa Rural](../claims/graduation-coaching-raises-core-gpa-rural.md) [+M]
 - Longitudinal Classification Validity [+M]
 
 ## Related Designs

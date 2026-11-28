@@ -13,7 +13,7 @@ generated:
 # 20-item multiple-choice Arabic grammar achievement test
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed four-option, 20-item test measuring seventh-grade students' Arabic grammar achievement, reviewed by subject specialists and reliability-tested for the study.
@@ -22,7 +22,6 @@ A researcher-developed four-option, 20-item test measuring seventh-grade student
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Intermediate first-grade students taught Arabic grammar with a computerized program achieved significantly higher adjusted scores than students taught the usual way](../claims/computerized-program-arabic-grammar-achievement-iraq.md) [+M]
 
 ## Related Products and Programmes
 

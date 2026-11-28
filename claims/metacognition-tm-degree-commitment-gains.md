@@ -48,4 +48,4 @@ Self-report surveys administered before the intervention and at the end of the s
 - [Metacognition+TM workshop participants showed greater exam score increases than Metacognition-only participants](metacognition-tm-greater-exam-gains.md) — related
 - [The Metacognition+TM intervention especially increased time management tool use among students from minoritized groups](minoritized-group-moderation-time-tools.md) — a narrower finding that bears on this claim
 - [Students who commit to a program of study within their first year are more likely to complete a credential or transfer within five years](early-program-entry-linked-to-completion.md) — related
-- [College students given web-based metacognitive skills training rated their self-plan, self-monitor and total metacognitive scores higher at posttest than pretest, but gained more than a control group only on self-plan](web-training-prepost-gains-self-plan-self-monitor.md) — related
+- College students given web-based metacognitive skills training rated their self-plan, self-monitor and total metacognitive scores higher at posttest than pretest, but gained more than a control group only on self-plan — related

@@ -16,7 +16,7 @@ sources:
 # Five-model professional development package (In-service Training, Fellow Observation/Assessment, Development/Improvement Process, Mentoring, Study Groups)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The treatment combined five of the seven PD models identified in prior reviews: in-service training, observation/assessment, development/improvement process, mentoring, and study groups. The article states that "in the present study attempts have been made to provide various experiences for the participant teachers through the employment of five different PD models", contrasting this with prior studies that targeted only one source of efficacy. Activities included group-based work, critiqued teaching demonstrations, review of organizational programs, observation of successful teachers, and four-to-six-member study groups, delivered across three 16-session courses of 90-minute sessions.
@@ -36,9 +36,6 @@ The treatment combined five of the seven PD models identified in prior reviews: 
 - teachers' sense of efficacy for engagement, instructional strategies, and classroom management
 
 ### Claims
-- [Pd Raises Efl Teacher Efficacy Overall](../claims/pd-raises-efl-teacher-efficacy-overall.md) [+M]
-- [Pd Raises All Three Efficacy Components](../claims/pd-raises-all-three-efficacy-components.md) [+M]
-- [Pd Efficacy Gains Stable Delayed Posttest](../claims/pd-efficacy-gains-stable-delayed-posttest.md) [+M]
 
 ## Related Designs
 - 

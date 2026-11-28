@@ -50,6 +50,6 @@ The article reports, citing Sowell (1989), a meta-analysis of 60 research studie
 - [Attitudes toward mathematics did not differ significantly between the VM-enriched ePBL group and the traditional PBL group after the intervention](vm-enriched-pbl-no-attitude-difference.md) — related
 - [Both the VM-enriched ePBL group and the traditional PBL group showed statistically significant achievement gains from pre-test to post-test](both-pbl-groups-significant-achievement-gains.md) — related
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — related
-- [Manipulatives use during mathematics instruction yields a small statistically significant achievement advantage over nonuse in grades PK-12](manipulatives-use-small-significant-advantage-over-nonuse.md) — a broader claim this one bears on
-- [Virtual manipulatives show a non-significant advantage over physical manipulatives on mathematics achievement](virtual-vs-physical-manipulatives-non-significant.md) — related
+- Manipulatives use during mathematics instruction yields a small statistically significant achievement advantage over nonuse in grades PK-12 — a broader claim this one bears on
+- Virtual manipulatives show a non-significant advantage over physical manipulatives on mathematics achievement — related
 - [The authors conclude that guidance combined with the possibility to manipulate objects supports acquisition of knowledge and skills in a domain](guidance-plus-manipulation-support-acquisition.md) — related

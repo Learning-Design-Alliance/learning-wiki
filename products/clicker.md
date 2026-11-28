@@ -13,7 +13,7 @@ generated:
 # Clicker
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (7 for) · 3 studies (2 causal, 1 associational), `q2` · 0 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Clicker is Crick Software's accessible visual word processor with voice output, word-and-picture grids, and composition tools for supporting learners' writing and literacy.
@@ -30,9 +30,6 @@ Clicker is Crick Software's accessible visual word processor with voice output, 
 - [Students report a far higher likelihood of answering questions in class when handsets are used than when responding by raising hands or verbally](../claims/evs-raises-participation-likelihood-vs-hands-verbal.md) [+M]
 - [Special Education and ELL students in the clicker group earned better objective and benchmark test scores](../claims/clickers-benefit-special-education-ell-students.md) [+M]
 - [Clicker-group students scored higher on the 40-question STAR benchmark summative assessment](../claims/clickers-higher-benchmark-test-scores.md) [+M]
-- [CPS sections showed substantially higher lecture participation than a control section in multicultural anatomy and physiology classes](../claims/cps-increases-participation-anatomy-physiology.md) [+M]
-- [Attendance was significantly higher in each of the four CPS sections than in the control section](../claims/cps-increases-attendance-significant.md) [+M]
-- [CPS sections showed larger pre-posttest gains than the control group despite lower pretest preparedness](../claims/cps-larger-preposttest-gains.md) [+M]
 
 ## Related Products and Programmes
 

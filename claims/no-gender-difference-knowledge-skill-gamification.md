@@ -47,4 +47,4 @@ Secondary analysis comparing male and female students within both groups; printe
 ## Related Claims
 - [Adding gamification to an in-person radiology rotation produces significantly higher radiographic-interpretation knowledge scores than the in-person rotation alone in fifth-year medical students](gamification-raises-radiographic-interpretation-knowledge.md) — related
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
-- [Motivation and knowledge changes did not differ by gender or ethnicity in either sample](iglu-no-gender-ethnicity-effects.md) — related
+- Motivation and knowledge changes did not differ by gender or ethnicity in either sample — related

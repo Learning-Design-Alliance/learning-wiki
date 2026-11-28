@@ -47,4 +47,4 @@ Practice report from the module 'Interprofessional Case Conference' at the Hochs
 ## Related Claims
 - [Structured debriefing after simulation sessions enhances learning outcomes and improves clinical performance](structured-debriefing-enhances-sbt-outcomes.md) — related
 - [An on-premises LLM autograder graded a 200-student course at 1–3 minutes wall-clock time per submission across a full term](lata-onprem-autograder-throughput.md) — related
-- [Prior implementation studies and a single-case design indicate FUSION is a feasible, usable Tier 2 intervention with promise for improving student math achievement](fusion-feasible-usable-promise.md) — related
+- Prior implementation studies and a single-case design indicate FUSION is a feasible, usable Tier 2 intervention with promise for improving student math achievement — related

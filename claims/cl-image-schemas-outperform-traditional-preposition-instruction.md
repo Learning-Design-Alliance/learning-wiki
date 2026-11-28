@@ -49,6 +49,6 @@ Quasi-experimental pretest-posttest between-group study with 50 first-year stude
 - [Individual gains under CL-based instruction varied widely, with all COG participants improving while seven TRAD participants made no gains](individual-gain-variability-cl-vs-traditional.md) — related
 - [Traditional instruction produced no statistically significant score improvement in metaphorical meanings](traditional-instruction-null-metaphorical-gain.md) — related
 - [Both groups scored higher on usage-based sections (sentence completion, multiple choice) than on text completion](usage-based-sections-outscore-text-completion.md) — related
-- [DDL-based CL-inspired instruction led to greater learning gains and better retention of the vertical prepositions than traditional instruction](ddl-cl-instruction-greater-gains-retention.md) — related
-- [Both traditional and DDL-based CL-inspired instruction significantly improved learners' knowledge of the English vertical prepositions over, above, under and below](both-methods-significantly-improve-vertical-prepositions.md) — related
+- DDL-based CL-inspired instruction led to greater learning gains and better retention of the vertical prepositions than traditional instruction — related
+- Both traditional and DDL-based CL-inspired instruction significantly improved learners' knowledge of the English vertical prepositions over, above, under and below — related
 - [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in knowing when to use them, in one uncontrolled study reported second-hand](cl-core-sense-preposition-instruction-improves-use.md) — related

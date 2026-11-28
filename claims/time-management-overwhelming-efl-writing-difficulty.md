@@ -47,5 +47,5 @@ Interview findings elicited on writing difficulties faced by the 10 participants
 
 
 ## Related Claims
-- [Students reported rubric-driven gains in content awareness, paragraph organization, and vocabulary use, but mechanics received the least attention](rubric-category-specific-student-gains.md) — related
+- Students reported rubric-driven gains in content awareness, paragraph organization, and vocabulary use, but mechanics received the least attention — related
 - [Interviewed students valued idea generation and peer evaluation but reported difficulties with editing checklists and unhelpful peer feedback](mixed-interview-perceptions-peer-evaluation.md) — related

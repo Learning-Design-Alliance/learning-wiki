@@ -9,11 +9,10 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
 sources:
   - id: david-miller-and-matthew-schraeder-2015
-    resource: "https://eric.ed.gov/?id=EJ1085089"
-    title: "David Miller and Matthew Schraeder. (2015). Research on Group Learning and Cognitive Science: A Study of Motivation, Knowledge, and Self-Regulation in a Large Lecture College Algebra Class. The Mathematics Educator, Vol. 24, No. 2, 27-55. https://eric.ed.gov/?id=EJ1085089"
+    resource: "https://doi.org/10.63301/tme.v24i2.2002"
+    title: "David Miller and Matthew Schraeder. (2015). Research on Group Learning and Cognitive Science: A Study of Motivation, Knowledge, and Self-Regulation in a Large Lecture College Algebra Class. The Mathematics Educator, Vol. 24, No. 2, 27-55. https://eric.ed.gov/?id=EJ1085089 [doi:10.63301/tme.v24i2.2002](https://doi.org/10.63301/tme.v24i2.2002)"
     author: David Miller and Matthew Schraeder
     q: 3
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The middle experimental group significantly outperformed the middle control group on current points (p = 0.016), test 3 (p = 0.021), final (p = 0.019), quizzes (p = 0.020), and course GPA (p = 0.050). [→ David Miller and Matthew Schraeder 2015](#david-miller-and-matthew-schraeder-2015)
@@ -34,7 +33,7 @@ sources:
 
 ### David Miller and Matthew Schraeder 2015
 
-David Miller and Matthew Schraeder. (2015). Research on Group Learning and Cognitive Science: A Study of Motivation, Knowledge, and Self-Regulation in a Large Lecture College Algebra Class. The Mathematics Educator, Vol. 24, No. 2, 27-55. https://eric.ed.gov/?id=EJ1085089
+David Miller and Matthew Schraeder. (2015). Research on Group Learning and Cognitive Science: A Study of Motivation, Knowledge, and Self-Regulation in a Large Lecture College Algebra Class. The Mathematics Educator, Vol. 24, No. 2, 27-55. https://eric.ed.gov/?id=EJ1085089 [doi:10.63301/tme.v24i2.2002](https://doi.org/10.63301/tme.v24i2.2002)
 
 `q3 · i?` · `causal · r2`
 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2023
 sources:
   - id: nathan-mcjames-2023
-    resource: "https://timssandpirls.bc.edu/timss2019/international-results"
-    title: "Nathan McJames, Andrew Parnell, and Ann O'Shea. (2023). Little and Often: Causal Inference Machine Learning Demonstrates the Benefits of Homework for Improving Achievement in Mathematics and Science. https://timssandpirls.bc.edu/timss2019/international-results"
+    resource: "https://doi.org/10.35542/osf.io/3scwy"
+    title: "Nathan McJames, Andrew Parnell, and Ann O'Shea. (2023). Little and Often: Causal Inference Machine Learning Demonstrates the Benefits of Homework for Improving Achievement in Mathematics and Science. https://timssandpirls.bc.edu/timss2019/international-results [doi:10.35542/osf.io/3scwy](https://doi.org/10.35542/osf.io/3scwy)"
     author: "Nathan McJames, Andrew Parnell, and Ann O'Shea"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Nathan McJames 2023
 
-Nathan McJames, Andrew Parnell, and Ann O'Shea. (2023). Little and Often: Causal Inference Machine Learning Demonstrates the Benefits of Homework for Improving Achievement in Mathematics and Science. https://timssandpirls.bc.edu/timss2019/international-results
+Nathan McJames, Andrew Parnell, and Ann O'Shea. (2023). Little and Often: Causal Inference Machine Learning Demonstrates the Benefits of Homework for Improving Achievement in Mathematics and Science. https://timssandpirls.bc.edu/timss2019/international-results [doi:10.35542/osf.io/3scwy](https://doi.org/10.35542/osf.io/3scwy)
 
 `q2 · i?` · `associational · r3`
 

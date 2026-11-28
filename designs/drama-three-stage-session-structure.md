@@ -17,7 +17,7 @@ sources:
 # Drama sessions structured in three stages: warm-up, impersonation, and assessment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes drama activities as organized in a recurring three-stage session structure. In the warm-up stage students do physical and rhythm activities to get ready to express themselves and socialize; in the impersonation stage the selected activity is performed; in the assessment stage students reflect on their feelings to build awareness and empathy. The study's 8-week test-group program followed these stages meticulously.
@@ -39,8 +39,6 @@ The article describes drama activities as organized in a recurring three-stage s
 - communication skills
 
 ### Claims
-- [Drama Instruction Beats Conventional Turkish Verbal Skills](../claims/drama-instruction-beats-conventional-turkish-verbal-skills.md) [+M]
-- [Drama Instruction Reduces Speech Anxiety More Than Conventional](../claims/drama-instruction-reduces-speech-anxiety-more-than-conventional.md) [+M]
 
 ## Related Designs
 

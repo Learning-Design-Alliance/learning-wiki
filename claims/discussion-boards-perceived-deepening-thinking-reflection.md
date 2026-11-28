@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: mącznik-aleksandra-k-2015
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4587774/"
-    title: "Mącznik Aleksandra K., Ribeiro Daniel Cury, Baxter G. David. (2015). Online technology use in physiotherapy teaching and learning: a systematic review of effectiveness and users’ perceptions. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4587774/"
+    resource: "https://doi.org/10.1186/s12909-015-0429-8"
+    title: "Mącznik Aleksandra K., Ribeiro Daniel Cury, Baxter G. David. (2015). Online technology use in physiotherapy teaching and learning: a systematic review of effectiveness and users’ perceptions. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4587774/ [doi:10.1186/s12909-015-0429-8](https://doi.org/10.1186/s12909-015-0429-8)"
     author: Mącznik Aleksandra K., Ribeiro Daniel Cury, Baxter G. David
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Mącznik Aleksandra K. 2015
 
-Mącznik Aleksandra K., Ribeiro Daniel Cury, Baxter G. David. (2015). Online technology use in physiotherapy teaching and learning: a systematic review of effectiveness and users’ perceptions. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4587774/
+Mącznik Aleksandra K., Ribeiro Daniel Cury, Baxter G. David. (2015). Online technology use in physiotherapy teaching and learning: a systematic review of effectiveness and users’ perceptions. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4587774/ [doi:10.1186/s12909-015-0429-8](https://doi.org/10.1186/s12909-015-0429-8)
 
 `q2 · i?` · `review · r3`
 

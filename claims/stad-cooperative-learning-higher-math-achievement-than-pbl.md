@@ -46,8 +46,8 @@ A quasi-experimental randomized control-group pretest-posttest study with 25 stu
 
 
 ## Related Claims
-- [Both teaching methods improved students' post-test scores over their pre-test scores in mathematics learning achievement and problem solving ability.](both-methods-improved-post-test-scores.md) — related
+- Both teaching methods improved students' post-test scores over their pre-test scores in mathematics learning achievement and problem solving ability. — related
 - [Students taught through the STAD model of cooperative learning achieved significantly higher problem solving ability than students taught through problem-based learning.](stad-cooperative-learning-higher-problem-solving-than-pbl.md) — related
 - [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells](stad-alone-equals-traditional-teaching-electrochemical-cells.md) — related
-- [The STAD group showed a larger descriptive gain in problem solving ability than the PBL group.](stad-larger-descriptive-gain-problem-solving.md) — related
+- The STAD group showed a larger descriptive gain in problem solving ability than the PBL group. — related

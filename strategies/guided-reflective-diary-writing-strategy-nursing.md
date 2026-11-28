@@ -17,7 +17,7 @@ sources:
 # Implement guided reflective diary writing with weekly entries and individualized teacher feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q1`–`q2` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 This is the article's own implementable intervention recipe: students write one guided reflective diary entry per week for 12 weeks during a semester, prompted to record new knowledge, doubts, self-evaluation of academic advancement, emotion-inducing events, subjective emotions, and insights. Adherence mechanisms include "Personalized Feedback" on each entry, regular online Q&A sessions, and a structured biweekly collection protocol run by course representatives. The article recommends educators "integrate reflective journal writing into regular teaching practice".
@@ -48,7 +48,6 @@ This is the article's own implementable intervention recipe: students write one 
 
 - [Self-rated positive academic emotions (activity and outcome orientation) rose from pre-test to post-test after reflective diary writing, in one uncontrolled pre-post study among nursing students](../claims/reflective-diaries-increase-positive-academic-emotions.md) [+W]
 - [In nursing students, self-rated scores for negative academic emotions (activity and outcome orientation) fell from pre-test to post-test after reflective diary writing in one single-group pre-post study](../claims/reflective-diaries-reduce-negative-academic-emotions.md) [+W]
-- [Journal writing with weekly teacher feedback fostered cooperative learning atmosphere and student-teacher rapport](../claims/journal-writing-builds-rapport-and-cooperation.md) [+W]
 
 ## Related Strategies
 

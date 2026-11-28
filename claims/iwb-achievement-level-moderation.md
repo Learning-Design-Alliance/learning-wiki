@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: gambari-2014
-    resource: "https://eric.ed.gov/?id=EJ1105500"
-    title: "Gambari, I. A., Balogun, S. A., & Alfa, A. S. (2014). Efficacy of Interactive Whiteboard on Psychomotor Skills Achievement of Students in Isometric and Orthographic Projection. Contemporary Educational Technology, 5(4), 316-330. https://eric.ed.gov/?id=EJ1105500"
+    resource: "https://doi.org/10.30935/cedtech/6133"
+    title: "Gambari, I. A., Balogun, S. A., & Alfa, A. S. (2014). Efficacy of Interactive Whiteboard on Psychomotor Skills Achievement of Students in Isometric and Orthographic Projection. Contemporary Educational Technology, 5(4), 316-330. https://eric.ed.gov/?id=EJ1105500 [doi:10.30935/cedtech/6133](https://doi.org/10.30935/cedtech/6133)"
     author: "Gambari, I. A., Balogun, S. A., & Alfa, A. S."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Gambari 2014
 
-Gambari, I. A., Balogun, S. A., & Alfa, A. S. (2014). Efficacy of Interactive Whiteboard on Psychomotor Skills Achievement of Students in Isometric and Orthographic Projection. Contemporary Educational Technology, 5(4), 316-330. https://eric.ed.gov/?id=EJ1105500
+Gambari, I. A., Balogun, S. A., & Alfa, A. S. (2014). Efficacy of Interactive Whiteboard on Psychomotor Skills Achievement of Students in Isometric and Orthographic Projection. Contemporary Educational Technology, 5(4), 316-330. https://eric.ed.gov/?id=EJ1105500 [doi:10.30935/cedtech/6133](https://doi.org/10.30935/cedtech/6133)
 
 `q2 · i?` · `causal · r2`
 
@@ -65,7 +65,7 @@ Scheffe post-hoc analysis located the direction of differences among the three a
 
 ## Related Claims
 - [Achievement level significantly influenced performance within computer-assisted Jigsaw II, with high achievers outperforming medium and low achievers.](caj2-achievement-level-moderation.md) — related
-- [Achievement level significantly differentiated posttest performance among students taught with PowerPoint, with high achievers outperforming medium and low achievers](ppt-achievement-level-main-effect.md) — related
-- [Sidak post-hoc comparisons show high achievers significantly outperformed medium and low achievers, and medium achievers outperformed low achievers, under PowerPoint instruction](sidak-pairwise-achievement-levels-ppt.md) — related
+- Achievement level significantly differentiated posttest performance among students taught with PowerPoint, with high achievers outperforming medium and low achievers — related
+- Sidak post-hoc comparisons show high achievers significantly outperformed medium and low achievers, and medium achievers outperformed low achievers, under PowerPoint instruction — related
 - [Achievement groups differ significantly in Computational Concepts and Perspectives but not in Computational Practices](anova-pcts-achievement-groups.md) — related
 - [High prior knowledge learners show worse learning outcomes under high-assistance than low-assistance instruction (d = −0.428)](high-prior-knowledge-learners-benefit-from-low-assistance.md) — related

@@ -17,7 +17,7 @@ sources:
 # One-year IBI-focused professional development program
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Seventy middle school science teachers from a southeastern state were recruited to be part of a PD program designed to improve the quality of IBI. Teachers were provided two weeks of teacher training in the summer, four whole group follow-up sessions during the academic year, four or more full-class observations with debriefing after, and numerous individual support sessions. The emphasis for the summer portion of the PD program and the follow-up meetings was to provide the teachers with modeled IBI lessons, ensure opportunities to reflect on IBI lessons, and collaborate to design inquiry-based lessons that could be implemented.
@@ -37,8 +37,6 @@ Seventy middle school science teachers from a southeastern state were recruited 
 - implementing inquiry-based instruction
 
 ### Claims
-- [Pd Improved Instructional Practices Equip](../claims/pd-improved-instructional-practices-equip.md) [+M]
-- [Pd Increased Teacher Beliefs Ibi](../claims/pd-increased-teacher-beliefs-ibi.md) [+M]
 
 ## Related Designs
 - 

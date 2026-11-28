@@ -17,7 +17,7 @@ sources:
 # Build school staff capacity to support student leaders and sustain cyber leader networks across schools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's forward-looking recommendations are to enhance staff capacity to enable student change agents and to sustain leaders' efforts by building cross-school networks. The authors write that "Further research is needed to determine how to enha nce the capacity of school staff to enable young people to adopt change agent roles", and suggest building "netw orks of cyber leaders across schools to communicate and share ideas via online social networks". Leaders themselves wanted to mentor new leaders and network with other schools.
@@ -38,12 +38,6 @@ The article's forward-looking recommendations are to enhance staff capacity to e
 
 ## Claims
 
-- [Most cyber leaders had not been cyberbullied in the past term, and female leaders reported significantly higher peer support than males](../claims/cyber-leader-baseline-experiences-and-gender-peer-support.md) [+M]
-- [Most cyber leaders rated their contribution as Level 7 on Hart's Ladder of Participation, initiating and directing their own ideas with adults in advisory roles](../claims/cyber-leaders-hart-ladder-level-7.md) [+W]
-- [After training, most student cyber leaders reported high self-efficacy to discuss and prevent cyberbullying and to lead whole-school activities](../claims/cyber-leaders-high-post-training-self-efficacy.md) [+M]
-- [Cyber leaders reported the training was useful, felt committed to the role, supported by their school, and confident asking staff for help](../claims/cyber-leaders-valued-training-and-felt-supported.md) [+M]
-- [Staff and parent support, recognition by the school, confidence, cohesive leader teams and time together enabled cyber leadership, while lack of staff support inhibited it](../claims/cyber-leadership-enablers-and-barriers.md) [+W]
-- [Cyber leaders believed peers found them more credible than adults, and other students proactively sought them out to discuss cyber issues](../claims/peer-credibility-of-student-cyber-leaders.md) [+W]
 
 ## Related Strategies
 

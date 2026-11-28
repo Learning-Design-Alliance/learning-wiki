@@ -47,4 +47,4 @@ The abstract reports a delayed-recall follow-up in the Air Force training-aid co
 ## Related Claims
 - [Engagement profile membership predicts delayed chemistry knowledge (six to eight weeks later) above and beyond prior knowledge](profiles-predict-delayed-knowledge-beyond-prior-knowledge.md) — related
 - [Evidence for lasting learning is mixed at 8-week delays: only interleaving, not spacing or retrieval practice in drawing contexts, was supported](eight-week-delay-evidence-mixed.md) — related
-- [Six types of Air Force training aids used with lecture showed no appreciable differences in training effectiveness](no-appreciable-differences-six-training-aids-lecture.md) — related
+- Six types of Air Force training aids used with lecture showed no appreciable differences in training effectiveness — related

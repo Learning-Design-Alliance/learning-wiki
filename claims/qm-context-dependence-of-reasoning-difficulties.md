@@ -47,7 +47,7 @@ Review's methodological synthesis of the studies it covers. Illustrating example
 
 ## Related Claims
 - [Upper-level students conflate an expectation value with its rate of change in Larmor precession, showing context-dependent reasoning](qm-inconsistent-reasoning-expectation-value-larmor.md) — a narrower finding that bears on this claim
-- [Experts' ontological choices about the same physical phenomenon are context-dependent](expert-ontological-choices-context-dependent.md) — a broader claim this one bears on
+- Experts' ontological choices about the same physical phenomenon are context-dependent — a broader claim this one bears on
 - [Upper-level students show inconsistent reasoning about the position-space wave function across consecutive questions](qm-inconsistent-reasoning-position-representation.md) — related
 - [Student difficulties in upper-level quantum mechanics are common across institutions and analogous in nature to reasoning difficulties found in introductory physics courses](qm-difficulties-analogous-to-introductory-across-institutions.md) — related
 - [More than one-third of surveyed students did not recognize that scattering states have a continuous energy spectrum, claiming energy is always discrete in quantum mechanics](qm-scattering-states-continuous-spectrum-difficulty.md) — related

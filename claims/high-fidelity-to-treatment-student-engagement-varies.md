@@ -64,9 +64,9 @@ Content analysis of student responses across the trial found engagement varied i
 
 
 ## Related Claims
-- [Fidelity of implementation varied substantially across schools and classrooms in the scaled-up values-affirmation trial, particularly in teacher-centered delivery](fidelity-varied-across-schools-classrooms-teacher-delivery.md) — related
+- Fidelity of implementation varied substantially across schools and classrooms in the scaled-up values-affirmation trial, particularly in teacher-centered delivery — related
 - [Student and teacher engagement with the values-affirmation exercise declined notably by the fourth administration](engagement-declines-by-fourth-exercise.md) — related
-- [Significant positive impacts of values affirmation occurred despite low fidelity on some critical components, suggesting some delivery and stealth aspects may be less important than the original protocol defines them](impacts-despite-low-fidelity-components-less-critical.md) — related
-- [A tension between the stealth and low-stress critical components may undermine values-affirmation delivery, with teachers sometimes breaking stealth](stealth-low-stress-tension-values-affirmation.md) — related
+- Significant positive impacts of values affirmation occurred despite low fidelity on some critical components, suggesting some delivery and stealth aspects may be less important than the original protocol defines them — related
+- A tension between the stealth and low-stress critical components may undermine values-affirmation delivery, with teachers sometimes breaking stealth — related
 - [Students in both treatment groups were highly engaged with the stories, with no marked difference between approaches](sre-engagement-both-groups.md) — related
 - [Fidelity to self-affirmation treatment was high in both cohorts, with 98.0% of treatment students providing at least one self-affirming response.](high-fidelity-self-affirmation-implementation.md) — related

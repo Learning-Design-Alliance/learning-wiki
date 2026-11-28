@@ -45,4 +45,4 @@ Meta-analysis using Comprehensive Meta-Analysis 2.0 of 16 measurements from 13 s
 
 
 ## Related Claims
-- [Student-centred strategies, methods and techniques produce a moderate-to-high overall effect on primary school students' mathematics achievement compared to traditional teaching (ES = 0.787, random-effects model)](student-centred-methods-math-achievement-meta-analysis-0787.md) — a broader claim this one bears on
+- Student-centred strategies, methods and techniques produce a moderate-to-high overall effect on primary school students' mathematics achievement compared to traditional teaching (ES = 0.787, random-effects model) — a broader claim this one bears on

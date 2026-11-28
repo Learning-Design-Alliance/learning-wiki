@@ -83,8 +83,8 @@ Student-level academic measures in the Chicago trial at grade 8. The article rep
 
 
 ## Related Claims
-- [Major Positive Action findings from Hawai'i were replicated in Chicago, though often with smaller effect sizes attributed to disadvantage and lower implementation](positive-action-effects-replicated-across-contexts.md) — a broader claim this one bears on
-- [Positive Action mitigated the age-related decline in social-emotional and character development skills in both trials and a third small trial](positive-action-slows-secd-decline.md) — related
+- Major Positive Action findings from Hawai'i were replicated in Chicago, though often with smaller effect sizes attributed to disadvantage and lower implementation — a broader claim this one bears on
+- Positive Action mitigated the age-related decline in social-emotional and character development skills in both trials and a third small trial — related
 - [In the Hawaii randomized trial, Positive Action showed no statistically significant effects on state standardized test scores in reading and math](positive-action-no-significant-effect-state-test-scores.md) — reports the opposite
-- [Positive Action improved school quality and climate in both the Hawai'i and Chicago cluster-randomized trials](positive-action-improves-school-quality-climate.md) — related
+- Positive Action improved school quality and climate in both the Hawai'i and Chicago cluster-randomized trials — related
 - [Lower standardized test scores are not a fixed attribute of African American students](test-scores-not-fixed-attribute.md) — related

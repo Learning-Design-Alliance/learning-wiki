@@ -19,7 +19,7 @@ sources:
 # Universal Design for Learning (UDL) framework
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (6 for, 1 against) · 4 studies (3 causal, 1 qualitative), `q2` · 0 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 against) · 3 studies (2 causal, 1 qualitative), `q2` · 0 of 3 report an effect size · 6 claims rest on one study
 
 ## Description
 CAST's framework for designing flexible instruction around learner variability through multiple means of Engagement, Representation, and Action & Expression.
@@ -38,7 +38,6 @@ CAST's framework for designing flexible instruction around learner variability t
 - [After focus-group professional learning, all nine teacher partners committed to trying Mathspace and reported broader, more integrated uses of Equatio](../claims/professional-learning-expanded-equatio-use.md) [+M]
 - [Teachers described Equatio as a time-saver for creating instructional materials, with 42% of survey respondents strongly agreeing it saves them time](../claims/equatio-time-saver-workflow.md) [+W]
 - [Mathspace dynamic representations, such as fraction smart shapes, let students see how changing the number of equal parts alters part size while the whole stays the same](../claims/mathspace-dynamic-representations-fractions.md) [+W]
-- [UDL instructor training significantly increased students' reported observation of representation-related UDL strategies in intervention sections but not control sections](../claims/udl-training-increases-representation-strategies.md) [+M]
 - [A UDL-based faculty development programme significantly increased medical educators' adoption of all three UDL principles from zero prior use](../claims/udl-training-increases-principle-adoption-medical-faculty.md) [+M]
 - [UDL interventions to lecture slides offered no benefit to simulated ASD learners, with each intervention rated lower on average than the original slides](../claims/udl-interventions-no-benefit-asd-learners.md) [-M]
 

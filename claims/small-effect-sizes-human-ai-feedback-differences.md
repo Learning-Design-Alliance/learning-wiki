@@ -12,8 +12,8 @@ newest_evidence: 2023
 recheck_by: 2026
 sources:
   - id: steiss-2023
-    resource: "https://eric.ed.gov/?q=Comparing+the+Quality+of+Human+and+ChatGPT+Feedback+on+Students+Writing"
-    title: "Steiss, Jacob; Tate, Tamara; Graham, Steve; Cruz, Jazmin; Hebert, Michael; Wang, Jiali; Moon, Youngsun; Tseng, Waverly; Warschauer, Mark. (2023). Comparing the Quality of Human and ChatGPT Feedback on Students' Writing. https://eric.ed.gov/?q=Comparing+the+Quality+of+Human+and+ChatGPT+Feedback+on+Students+Writing"
+    resource: "https://doi.org/10.35542/osf.io/ty3em"
+    title: "Steiss, Jacob; Tate, Tamara; Graham, Steve; Cruz, Jazmin; Hebert, Michael; Wang, Jiali; Moon, Youngsun; Tseng, Waverly; Warschauer, Mark. (2023). Comparing the Quality of Human and ChatGPT Feedback on Students' Writing. https://eric.ed.gov/?q=Comparing+the+Quality+of+Human+and+ChatGPT+Feedback+on+Students+Writing [doi:10.35542/osf.io/ty3em](https://doi.org/10.35542/osf.io/ty3em)"
     author: Steiss, Jacob; Tate, Tamara; Graham, Steve; Cruz, Jazmin; Hebert, Michael; Wang, Jiali; Moon, Youngsun; Tseng, Waverly; Warschauer, Mark
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Steiss 2023
 
-Steiss, Jacob; Tate, Tamara; Graham, Steve; Cruz, Jazmin; Hebert, Michael; Wang, Jiali; Moon, Youngsun; Tseng, Waverly; Warschauer, Mark. (2023). Comparing the Quality of Human and ChatGPT Feedback on Students' Writing. https://eric.ed.gov/?q=Comparing+the+Quality+of+Human+and+ChatGPT+Feedback+on+Students+Writing
+Steiss, Jacob; Tate, Tamara; Graham, Steve; Cruz, Jazmin; Hebert, Michael; Wang, Jiali; Moon, Youngsun; Tseng, Waverly; Warschauer, Mark. (2023). Comparing the Quality of Human and ChatGPT Feedback on Students' Writing. https://eric.ed.gov/?q=Comparing+the+Quality+of+Human+and+ChatGPT+Feedback+on+Students+Writing [doi:10.35542/osf.io/ty3em](https://doi.org/10.35542/osf.io/ty3em)
 
 `q3 · i?` · `causal · r2`
 
@@ -53,4 +53,4 @@ Descriptive and ANOVA analysis of coded feedback ratings (n = 198) found "all sm
 - [Accurate LLM solution diagnosis does not reliably produce pedagogically actionable feedback, with lowest rubric scores on error identification and actionability](accurate-diagnosis-not-actionable-feedback.md) — related
 - [ChatGPT feedback quality varied by essay quality: accuracy declined as essay quality rose, prioritization was best for average essays, and supportive tone was lowest for low-quality essays](ai-feedback-quality-varies-by-essay-quality.md) — related
 - [Students rate human-generated feedback as superior to AI-generated feedback in quality, helpfulness, and clarity, and as more likely to be acted upon](human-feedback-rated-superior-to-ai-feedback.md) — related
-- [Group differences in total feedback time per teaching episode were large, with partial eta-squared ranging from .256 to .707 across the eight weeks](large-partial-eta-squared-group-feedback-episodes.md) — related
+- Group differences in total feedback time per teaching episode were large, with partial eta-squared ranging from .256 to .707 across the eight weeks — related

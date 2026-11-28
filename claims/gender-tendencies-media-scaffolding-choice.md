@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: sutiarso-2018
-    resource: "https://ejournal.unsri.ac.id/index.php/jme"
-    title: "Sutiarso, S., Coesamin, M., & Nurhanurawati. (2018). The effect of various media scaffolding on increasing understanding of students' geometry concepts. Journal on Mathematics Education, 9(1), 95-102. https://ejournal.unsri.ac.id/index.php/jme"
+    resource: "https://doi.org/10.22342/jme.9.1.4291.95-102"
+    title: "Sutiarso, S., Coesamin, M., & Nurhanurawati. (2018). The effect of various media scaffolding on increasing understanding of students' geometry concepts. Journal on Mathematics Education, 9(1), 95-102. https://ejournal.unsri.ac.id/index.php/jme [doi:10.22342/jme.9.1.4291.95-102](https://doi.org/10.22342/jme.9.1.4291.95-102)"
     author: "Sutiarso, S., Coesamin, M., & Nurhanurawati"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Sutiarso 2018
 
-Sutiarso, S., Coesamin, M., & Nurhanurawati. (2018). The effect of various media scaffolding on increasing understanding of students' geometry concepts. Journal on Mathematics Education, 9(1), 95-102. https://ejournal.unsri.ac.id/index.php/jme
+Sutiarso, S., Coesamin, M., & Nurhanurawati. (2018). The effect of various media scaffolding on increasing understanding of students' geometry concepts. Journal on Mathematics Education, 9(1), 95-102. https://ejournal.unsri.ac.id/index.php/jme [doi:10.22342/jme.9.1.4291.95-102](https://doi.org/10.22342/jme.9.1.4291.95-102)
 
 `q2 · i?` · `causal · r1`
 

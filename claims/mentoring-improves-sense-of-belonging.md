@@ -51,6 +51,6 @@ Narrative review statement in the othering section, citing studies of mentoring 
 ## Related Claims
 - [Mentees' sense of belonging grew out of community and social interactions and from scientific contribution](belonging-from-interaction-and-contribution.md) — related
 - [Mentees in remote REUs emphasized the importance of a quality mentor-mentee relationship, which developed more gradually without in-person contact](mentor-mentee-relationship-quality-remote-reu.md) — related
-- [Rural seventh-grade mentees receiving cross-age peer mentoring showed a statistically significant increase on the \"Self-in-Future\" connectedness subscale](camp-self-in-future-subscale-significant-increase.md) — a narrower finding that bears on this claim
-- [A nine-week cross-age peer mentoring program did not produce statistically significant increases in global school connectedness among rural middle school mentees, though mean scores rose in both groups](camp-nine-week-global-connectedness-non-significant.md) — reports the opposite
+- Rural seventh-grade mentees receiving cross-age peer mentoring showed a statistically significant increase on the \"Self-in-Future\" connectedness subscale — a narrower finding that bears on this claim
+- A nine-week cross-age peer mentoring program did not produce statistically significant increases in global school connectedness among rural middle school mentees, though mean scores rose in both groups — reports the opposite
 - [Needs-based mentoring, which first identifies a mentee's specific needs, is more helpful than broad person-based mentorship](needs-based-mentoring-physics.md) — related

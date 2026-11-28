@@ -17,7 +17,7 @@ sources:
 # Lego Mindstorms EV3 robotics summer camp curriculum for elementary children (9 classes with lessons, worksheets, and hands-on activities)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 2 studies (1 causal, 1 design), `q2` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 A 9-class summer camp curriculum (8-17 May 2016, Bangalore) teaching robotics to elementary children using the Lego Mindstorms EV3 kit. Each class combined lecture, practical hands-on activity, tests, and worksheets, progressing from kit basics through robot construction, tank steering, turning, robotic arm construction, and light, gyro, and ultrasonic sensor programming. The authors state each class had "a combination of lecture, practical hands-on activity, tests and work-sheets", and worksheets were evaluated to track improvement in robotics, one of six targeted skills (computational thinking, programming, handling complexity, project management, teamwork, robotics).
@@ -48,7 +48,6 @@ A 9-class summer camp curriculum (8-17 May 2016, Bangalore) teaching robotics to
 - [Three of nine camp students earned the top grade in project and time management after the program](../claims/ev3-camp-project-management-gains.md) [+W]
 - [Pre-camp assessment via a Scratch-based game showed weak baseline computational thinking skills among camp students](../claims/ev3-camp-baseline-game-assessment.md) [~W]
 - [Collaboration skills improved for 7 of 9 camp students, but 2 students remained ineffective group members](../claims/ev3-camp-collaboration-gains-mixed.md) [~W]
-- [Working with LEGO Mindstorms robots was highly engaging and motivating for students, but produced stress, insecurity about theoretical knowledge, and logistical frustration](../claims/robots-engaging-but-stressful.md) [~W]
 
 ## Related Designs
 

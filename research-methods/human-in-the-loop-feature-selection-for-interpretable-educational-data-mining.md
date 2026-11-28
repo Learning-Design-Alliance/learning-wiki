@@ -12,7 +12,7 @@ generated:
 # Human-in-the-loop feature selection for interpretable educational data mining
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article argues that EDM methods which incorporate human effort up front — defining and labeling independent variables that "map to clearly defined constructs" — produce discoveries that are interpretable and actionable for instruction. LFA's human-labeled starting KCs made its circle-area split interpretable as a square-root difficulty, enabling hint, scaffolding, and practice redesigns that purely automated discovery methods have not supported. The authors encourage the field to devote more attention to interpretability and experimental loop-closing.
@@ -22,7 +22,6 @@ The article argues that EDM methods which incorporate human effort up front — 
 - **Incorporate human-in-the-loop feature selection up front in educational data mining to yield interpretable, actionable model improvements**: The article argues that EDM methods which incorporate human effort up front — defining and labeling independent variables that "map to clearly defined constructs" — produce discoveries that are interpretable and actionable for instruction. LFA's human-labeled starting KCs made its circle-area split interpretable as a square-root difficulty, enabling hint, scaffolding, and practice redesigns that purely automated discovery methods have not supported. The authors encourage the field to devote more attention to interpretability and experimental loop-closing. (Ran Liu (2017))
 
 ### Claims
-- [Students using the redesigned tutor achieved significantly higher post-test scores than control students, controlling for pre-test scores](../claims/redesigned-tutor-significant-posttest-gains.md) [+M]
 
 ## Related Research Methods
 -

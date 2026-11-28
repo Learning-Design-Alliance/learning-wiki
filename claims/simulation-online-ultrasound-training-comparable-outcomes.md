@@ -50,7 +50,7 @@ Prospective randomized blinded trial with 68 physiotherapy students (n=34 per gr
 - [Conventional and hybrid instruction produced higher practical exam scores than digital-only Ren'Py instruction in physiotherapy students](face-to-face-hybrid-beat-digital-only-practical-exam-physiotherapy.md) — related
 - [Simulation-based and traditional training produce no statistically significant differences in ultrasound-guided nerve identification success rates across most anatomical approaches](husp-simulation-no-success-rate-difference.md) — related
 - [Procedure times were similar between simulation and traditional groups across most nerve block approaches](procedure-times-similar-most-approaches.md) — related
-- [On the non-randomized circulation topic, the 182 students taught on site answered the exam questions significantly better than the 16 students taught online](circulation-topic-onsite-outperformed-online.md) — related
+- On the non-randomized circulation topic, the 182 students taught on site answered the exam questions significantly better than the 16 students taught online — related
 - [ICU nurses trained with ultrasound simulation achieve significantly higher theoretical test scores than nurses taught with the classic method](simulation-training-higher-theoretical-scores-icu-nurses.md) — related
 - [Physiotherapy students attending a hybrid chest physiotherapy seminar face-to-face achieved higher total scores than remote students](hybrid-face-to-face-higher-total-score-chest-physiotherapy.md) — related
 - [Medical students in a digital sonography course achieved overall test results comparable to students taught in person at the ultrasound machine](online-sonography-course-comparable-overall-scores.md) — a narrower finding that bears on this claim

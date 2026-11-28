@@ -17,7 +17,7 @@ sources:
 # Provide CAI packages across school subjects in school computer labs with dedicated time, staffing and funding
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that schools adopt CAI packages beyond the tested physics unit: they state that "CAI packages on various topics of science can be prepared and given to students" and that schools "should come forward to provide CAI packages on various school subjects in computer labs of schools". Supporting actions include allocating more time for computer periods, heads of institutions insisting teachers prepare CAI packages, and government funds for buying computers and maintaining proper computer labs.
@@ -41,9 +41,6 @@ The authors recommend that schools adopt CAI packages beyond the tested physics 
 
 ## Claims
 
-- [The CAI package on Work, Power and Energy significantly improved physics achievement for boys in the IX standard experimental group](../claims/cai-improves-ix-physics-boys.md) [+W]
-- [The CAI package on Work, Power and Energy significantly improved physics achievement for girls in the IX standard experimental group, significant at the 0.05 level only](../claims/cai-improves-ix-physics-girls.md) [+W]
-- [Learning the physics unit Work, Power and Energy through a CAI package produced significantly higher posttest achievement than traditional teaching among IX standard students](../claims/cai-package-improves-ix-physics-achievement.md) [+W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Implement anticipatory reading guides through a phased release: teacher modeling, collaborative creation, then independent guide construction.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article describes a gradual release sequence for introducing anticipatory reading guides. Students were "first taught the strategy of using anticipatory study guides through a teacher modelling phase," then co-constructed guide elements with the teacher, and finally created their own guides from passage questions independently. By the study's end, students could preview questions to build their own guides without teacher support.
@@ -39,8 +39,6 @@ The article describes a gradual release sequence for introducing anticipatory re
 ## Claims
 
 - [Anticipatory reading guides significantly improve reading comprehension scores for third-grade struggling readers compared to traditional instruction.](../claims/anticipatory-reading-guides-improve-third-grade-comprehension.md) [+W]
-- [The experimental treatment group showed greater gains than comparison classes on benchmark and social studies assessments.](../claims/treatment-group-outperformed-comparison-classes.md) [+W]
-- [Strategy transfer to social studies content was incomplete without teacher reminders.](../claims/anticipatory-guide-transfer-social-studies.md) [~W]
 
 ## Related Strategies
 

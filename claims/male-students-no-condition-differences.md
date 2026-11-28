@@ -49,4 +49,4 @@ Footnoted null result reported for both studies: male students were invited but 
 
 ## Related Claims
 - [The article infers male students performed better than female students using WBI, although its reported gender comparison was not statistically significant](wbi-gender-difference-inference-unsupported.md) — related
-- [Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students](females-outperform-males-group-learning-math.md) — reports the opposite
+- Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students — reports the opposite

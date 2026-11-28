@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-06
 sources:
   - id: wendi-mizer-stachler-2013
-    resource: "https://eric.ed.gov/?id=EJ1122391"
-    title: "Wendi Mizer Stachler, R. Brent Young, Mari Borr. (2013). Sustainability of professional development to enhance student achievement: A shift in the professional development paradigm. Journal of Agricultural Education, 54(4), 13-30. https://eric.ed.gov/?id=EJ1122391"
+    resource: "https://doi.org/10.5032/jae.2013.13"
+    title: "Wendi Mizer Stachler, R. Brent Young, Mari Borr. (2013). Sustainability of professional development to enhance student achievement: A shift in the professional development paradigm. Journal of Agricultural Education, 54(4), 13-30. https://eric.ed.gov/?id=EJ1122391 [doi:10.5032/jae.2013.13](https://doi.org/10.5032/jae.2013.13)"
     author: Wendi Mizer Stachler, R. Brent Young, Mari Borr
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Eight (80%) of the 10 responding science teachers used methods or examples from the Science-in-CTE lessons in their science classes, and all eight used specific agricultural examples from the lessons. [→ Wendi Mizer Stachler 2013](#wendi-mizer-stachler-2013)
@@ -34,7 +33,7 @@ sources:
 
 ### Wendi Mizer Stachler 2013
 
-Wendi Mizer Stachler, R. Brent Young, Mari Borr. (2013). Sustainability of professional development to enhance student achievement: A shift in the professional development paradigm. Journal of Agricultural Education, 54(4), 13-30. https://eric.ed.gov/?id=EJ1122391
+Wendi Mizer Stachler, R. Brent Young, Mari Borr. (2013). Sustainability of professional development to enhance student achievement: A shift in the professional development paradigm. Journal of Agricultural Education, 54(4), 13-30. https://eric.ed.gov/?id=EJ1122391 [doi:10.5032/jae.2013.13](https://doi.org/10.5032/jae.2013.13)
 
 `q2 · i?` · `associational · r1`
 

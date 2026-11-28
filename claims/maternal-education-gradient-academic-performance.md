@@ -45,5 +45,5 @@ Bivariate chi-square analysis of socio-demographic characteristics and academic 
 
 
 ## Related Claims
-- [Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia](maternal-education-associated-academic-performance-ethiopia.md) — related
+- Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia — related
 - [Vaginally delivered pupils showed a crude bivariate association with better academic performance than cesarean-delivered pupils](vaginal-delivery-crude-better-academic-performance.md) — related

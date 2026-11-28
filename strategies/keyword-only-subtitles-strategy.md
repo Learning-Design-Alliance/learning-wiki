@@ -17,7 +17,7 @@ sources:
 # Use keyword-only subtitles instead of full-sentence subtitles when targeting vocabulary learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 For further research and materials design, the article recommends incorporating "only the keywords as subtitles" because whole subtitled sentences make it difficult for learners to follow the flow of speech, as they concentrate on either the speech or the subtitles. Including only target words as keywords is proposed as a way to bring measurement of vocabulary gains closer to the goal.
@@ -38,8 +38,6 @@ For further research and materials design, the article recommends incorporating 
 
 ## Claims
 
-- [Watching cartoons with English subtitles produces no statistically significant vocabulary-gain advantage over watching without subtitles among upper-intermediate ELT students](../claims/no-subtitle-advantage-cartoon-vocabulary-gains.md) [+W]
-- [Vocabulary improvement occurred incidentally regardless of subtitles, attributed to target words being contextualized in the cartoons](../claims/cartoon-context-incidental-vocabulary-learning.md) [+W]
 
 ## Related Strategies
 

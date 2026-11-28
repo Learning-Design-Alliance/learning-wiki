@@ -56,4 +56,4 @@ Simulation analysis fitting both the RI-CCLPM-C and a time-reversed model to SIM
 - [Validation with simulated TRAIN-like data replicates the divergence: RI-CLPM positive, LCSM negative, ESDM no-direct-effects](train-validation-divergent-model-findings.md) — related
 - [Simulated time-on-task achievement correlations resemble empirical distributions from K-12 classroom studies without any fitting procedure](comsa-time-on-task-matches-empirical.md) — related
 - The SIM-NEW simulation's assumptions (fully simulated data, a single latent ability factor, and a non-REM time-reversed analysis) limit its relevance to the reciprocal effects debate — related
-- [Differences between English and American standards lead to widely divergent conclusions from the same data](english-american-standards-divergent-conclusions.md) — a broader claim this one bears on
+- Differences between English and American standards lead to widely divergent conclusions from the same data — a broader claim this one bears on

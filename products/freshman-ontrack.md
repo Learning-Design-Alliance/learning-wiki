@@ -46,7 +46,7 @@ sources:
 # Freshman OnTrack
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 24 claims (22 for, 2 mixed) · 12 studies (5 associational, 3 design, 2 causal, 1 qualitative, 1 theoretical), `q2`–`q3` · 0 of 12 report an effect size · 22 claims rest on one study
+> **Evidence** · 23 claims (21 for, 2 mixed) · 11 studies (4 associational, 3 design, 2 causal, 1 qualitative, 1 theoretical), `q2`–`q3` · 0 of 11 report an effect size · 21 claims rest on one study
 
 ## Description
 A school early-warning indicator and dashboard system that combines student attendance, grades, discipline, and momentum data to monitor freshman on-track status and guide support.
@@ -81,7 +81,6 @@ A school early-warning indicator and dashboard system that combines student atte
 - [The on-track indicator is strongly related to students' likelihood of graduating](../claims/on-track-indicator-related-to-graduation-likelihood.md) [+W]
 - [Vivaldi students' first-year on-track rates differed across destination high schools for the 1997 cohort](../claims/vivaldi-1997-on-track-varies-by-high-school.md) [+W]
 - [Vivaldi students' first-year on-track rates differed across destination high schools for the 2001 cohort](../claims/vivaldi-2001-on-track-varies-by-high-school.md) [+W]
-- [Ninth-grade on-track ELL students in Chicago were up to 3.5 times more likely to graduate than off-track students](../claims/ell-ontrack-35-times-more-likely-graduate.md) [+W]
 - [By the end of sophomore year, 84 percent of eventual non-graduates showed at least one warning indicator](../claims/sophomore-warning-indicators-flag-84-percent-nongraduates.md) [+M]
 - [Student performance declines from freshman to sophomore year, with course failures rising in every subject and attendance declining sharply](../claims/performance-declines-freshman-to-sophomore.md) [+M]
 - [Gains in sophomore performance were unequal: about one in five Latino and Black young men were off-track at the end of sophomore year](../claims/sophomore-gains-unequal-by-race-gender.md) [+M]
@@ -407,7 +406,6 @@ The on-track indicator is a binary first-year achievement measure used by the Co
 - [Vivaldi students' first-year on-track rates differed across destination high schools for the 2001 cohort](../claims/vivaldi-2001-on-track-varies-by-high-school.md) [+W]
 - [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](../claims/ontrack-predicts-graduation-beyond-prior-achievement.md) [+W]
 - [Ninth-graders who are on-track are 3.5 times more likely to graduate than those who are off-track](../claims/on-track-freshmen-graduate-at-higher-rates.md) [+W]
-- [Ninth-grade on-track ELL students in Chicago were up to 3.5 times more likely to graduate than off-track students](../claims/ell-ontrack-35-times-more-likely-graduate.md) [+W]
 
 ## Related Elements
 

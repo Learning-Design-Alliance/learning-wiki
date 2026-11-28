@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: craig-f-santicola-2015
-    resource: "https://www.clutejournals.com/index.php/AJBE"
-    title: "Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://www.clutejournals.com/index.php/AJBE"
+    resource: "https://doi.org/10.19030/ajbe.v8i3.9279"
+    title: "Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://www.clutejournals.com/index.php/AJBE [doi:10.19030/ajbe.v8i3.9279](https://doi.org/10.19030/ajbe.v8i3.9279)"
     author: Craig F. Santicola
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Craig F. Santicola 2015
 
-Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://www.clutejournals.com/index.php/AJBE
+Craig F. Santicola. (2015). Academic Controversy In Macroeconomics: An Active And Collaborative Method To Increase Student Learning. American Journal Of Business Education – Third Quarter 2015 Volume 8, Number 3. https://www.clutejournals.com/index.php/AJBE [doi:10.19030/ajbe.v8i3.9279](https://doi.org/10.19030/ajbe.v8i3.9279)
 
 `q2 · i?` · `causal · r1`
 
@@ -46,16 +46,16 @@ Pretest check in the same quasi-experiment: the TUCE was administered before the
 
 ## Related Claims
 - [Students taught with academic controversy lessons significantly outperformed students taught by traditional lecture on the TUCE overall post-test score in post-secondary macroeconomics](academic-controversy-outperforms-lecture-tuce-macroeconomics.md) — related
-- [Experimental and control groups were academically equivalent on the organic chemistry achievement test before the treatment](pre-test-equivalence-organic-chemistry-analogy-study.md) — related
+- Experimental and control groups were academically equivalent on the organic chemistry achievement test before the treatment — related
 - [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
 - [The two groups did not differ significantly in idiom knowledge at pretest](idiom-drawing-groups-homogeneous-pretest.md) — related
 - [Chatbot and search engine classes showed no significant baseline differences in science learning ability and knowledge before the intervention](class-level-baseline-equivalence-chatbot-vs-search-engine.md) — related
-- [Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes](logo-pretest-no-significant-difference.md) — related
-- [The two groups did not differ significantly on the pretest before instruction](ecme-pretest-no-difference.md) — related
+- Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes — related
+- The two groups did not differ significantly on the pretest before instruction — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
 - [Pretest scores did not differ significantly between the dramatization-first and lecture-first groups](dramatization-pretest-no-group-difference.md) — a narrower finding that bears on this claim
 - [Both groups were equal on the pre-test before the teaching intervention](equal-pretest-combined-vs-control.md) — related
 - [Before teaching, the two departments showed equivalent mathematical performance on a written pre-test](pre-test-equivalent-departments.md) — related
 - [Experimental and control classes had equivalent pretest narrative writing scores before treatment](vak-study-pretest-equivalence-narrative-writing.md) — related
 - [Experimental and control classes were equivalent in mathematical analogical ability before treatment](pretest-equivalence-analogy-groups.md) — related
-- [The control and experimental groups did not differ significantly on the pre-test](ocra-groups-equivalent-pretest.md) — related
+- The control and experimental groups did not differ significantly on the pre-test — related

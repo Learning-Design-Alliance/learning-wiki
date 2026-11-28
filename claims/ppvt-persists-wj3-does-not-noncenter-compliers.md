@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: feller-et-al-2014
-    resource: "https://eric.ed.gov/?id=ED562722"
-    title: "Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page. (2014). Compared to what? Estimating Causal Effects for Latent Subgroups to Understand Variation in the Impacts of Head Start by Alternate Child Care Setting. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562722"
+    resource: "https://doi.org/10.2139/ssrn.2534811"
+    title: "Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page. (2014). Compared to what? Estimating Causal Effects for Latent Subgroups to Understand Variation in the Impacts of Head Start by Alternate Child Care Setting. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562722 [doi:10.2139/ssrn.2534811](https://doi.org/10.2139/ssrn.2534811)"
     author: Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Feller et al. 2014
 
-Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page. (2014). Compared to what? Estimating Causal Effects for Latent Subgroups to Understand Variation in the Impacts of Head Start by Alternate Child Care Setting. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562722
+Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page. (2014). Compared to what? Estimating Causal Effects for Latent Subgroups to Understand Variation in the Impacts of Head Start by Alternate Child Care Setting. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562722 [doi:10.2139/ssrn.2534811](https://doi.org/10.2139/ssrn.2534811)
 
 `q2 · i?` · `causal · r2`
 

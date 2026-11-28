@@ -48,4 +48,4 @@ Quasi-randomized study of five schools with teachers randomized by coin flip; en
 - [Grade-specific gains in the 'can read' category were much higher for treatment in both P3 and P4](bonsaaso-grade-level-can-read-gains.md) — related
 - [Non-readers fell by 30 percentage points in the treatment group versus 9 points in control](bonsaaso-non-reader-reduction-steeper-treatment.md) — related
 - [Most children remained unable to read simple sentences at endline regardless of group](bonsaaso-majority-still-cannot-read.md) — related
-- [Longitudinal PRIMR data suggest pupils transferred literacy skills from English to Kiswahili, a direction opposite to that generally suggested by the Western literature.](english-to-kiswahili-skill-transfer.md) — related
+- Longitudinal PRIMR data suggest pupils transferred literacy skills from English to Kiswahili, a direction opposite to that generally suggested by the Western literature. — related

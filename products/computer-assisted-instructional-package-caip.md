@@ -13,7 +13,7 @@ generated:
 # Computer Assisted Instructional Package (CAIP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed interactive, self-instructional HTML and Flash biology package presenting modular ecology lessons for Nigerian senior secondary students.
@@ -23,8 +23,6 @@ A researcher-developed interactive, self-instructional HTML and Flash biology pa
 - **Computer Assisted Instructional Package (CAIP) on ecology for Nigerian senior secondary biology**: The CAIP was a self-instructional, interactive biology package developed by the researchers with a professional programmer using Dreamweaver and Flash, written in HTML with GIF illustrations. It "contained five lessons structured into modules" covering six ecology topics from the Nigerian senior secondary curriculum, used intrinsic programming with reinforcement frames and navigation buttons. Development followed four phases: analysis, design, implementation and validation, including expert validation and a pilot usability evaluation. (Mudasiru Olalere YUSUF et al. (2010))
 
 ### Claims
-- [Secondary students exposed to CAI in either individualised or cooperative settings outperformed students taught biology by conventional classroom instruction](../claims/cai-beats-conventional-biology-nigeria.md) [+M]
-- [Students using cooperative CAI outperformed students using individualised CAI in biology post-test scores](../claims/cooperative-cai-beats-individualised-cai.md) [+M]
 
 ## Related Products and Programmes
 -

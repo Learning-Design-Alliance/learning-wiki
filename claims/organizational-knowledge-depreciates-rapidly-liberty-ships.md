@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1990
 sources:
   - id: linda-argote-sara-l-beckman-dennis-epple-1990
-    resource: "http://links.jstor.org/sici?sici=0025-1909%28199002%2936%3A2%3C140%3ATPATOL%3E2.0.CO%3B2-0"
-    title: "Linda Argote; Sara L. Beckman; Dennis Epple. (1990). The Persistence and Transfer of Learning in Industrial Settings. Management Science, Vol. 36, No. 2, pp. 140-154. http://links.jstor.org/sici?sici=0025-1909%28199002%2936%3A2%3C140%3ATPATOL%3E2.0.CO%3B2-0"
+    resource: "https://doi.org/10.1287/mnsc.36.2.140"
+    title: "Linda Argote; Sara L. Beckman; Dennis Epple. (1990). The Persistence and Transfer of Learning in Industrial Settings. Management Science, Vol. 36, No. 2, pp. 140-154. http://links.jstor.org/sici?sici=0025-1909%28199002%2936%3A2%3C140%3ATPATOL%3E2.0.CO%3B2-0 [doi:10.1287/mnsc.36.2.140](https://doi.org/10.1287/mnsc.36.2.140)"
     author: Linda Argote; Sara L. Beckman; Dennis Epple
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Linda Argote; Sara L. Beckman; Dennis Epple 1990
 
-Linda Argote; Sara L. Beckman; Dennis Epple. (1990). The Persistence and Transfer of Learning in Industrial Settings. Management Science, Vol. 36, No. 2, pp. 140-154. http://links.jstor.org/sici?sici=0025-1909%28199002%2936%3A2%3C140%3ATPATOL%3E2.0.CO%3B2-0
+Linda Argote; Sara L. Beckman; Dennis Epple. (1990). The Persistence and Transfer of Learning in Industrial Settings. Management Science, Vol. 36, No. 2, pp. 140-154. http://links.jstor.org/sici?sici=0025-1909%28199002%2936%3A2%3C140%3ATPATOL%3E2.0.CO%3B2-0 [doi:10.1287/mnsc.36.2.140](https://doi.org/10.1287/mnsc.36.2.140)
 
 `q3 · i?` · `associational · r2`
 

@@ -17,7 +17,7 @@ sources:
 # Three-test retention design for vocabulary teaching (pre-test, immediate post-test, two-week delayed post-test)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study's measurement instrument is a translation test of ten sentences, each containing one target equivocal word, administered three times. Test I before instruction showed participants did not know the words; Test II immediately after instruction checked understanding; Test III two weeks later measured retention and correct use. German learners took an inverse translation from German into Spanish.
@@ -37,7 +37,6 @@ The study's measurement instrument is a translation test of ten sentences, each 
 - Retention and correct use of equivocal vocabulary
 
 ### Claims
-- [Joke Telling Improves Retention Equivocal Words](../claims/joke-telling-improves-retention-equivocal-words.md) [+M]
 
 ## Related Designs
 - 

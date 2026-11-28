@@ -13,7 +13,7 @@ generated:
 # Multiculturalism Perception Scale (MPS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 25-item five-point Likert self-report scale developed by Ayaz (2016) to measure trainee teachers' perceptions of multiculturalism.
@@ -23,7 +23,6 @@ A 25-item five-point Likert self-report scale developed by Ayaz (2016) to measur
 
 ### Claims
 
-- [Trainee teachers hold high multiculturalism perceptions prior to intervention](../claims/trainee-teachers-high-multiculturalism-perceptions-pretest.md) [+W]
 
 ## Related Products and Programmes
 -

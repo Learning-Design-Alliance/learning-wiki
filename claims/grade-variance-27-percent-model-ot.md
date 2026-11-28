@@ -48,7 +48,7 @@ Hierarchical regression variance decomposition (n = 174): Block 1 explained 11.5
 - [No association between deep approach scores and exam grades in occupational therapy students](deep-approach-no-association-grades-ot.md) — related
 - [LMS activity contributes only modestly to explained variance in exam grades, and gender-by-LMS interactions add no explained variance in any course](lms-activity-no-gap-reduction.md) — related
 - [Scaffolding level provides no consistent additional predictive information about subsequent exam performance beyond prior achievement and observed dialogue behavior](scaffolding-little-incremental-exam-prediction.md) — related
-- [In regression models, prior attainment and background explained most variation, with treatment adding little beyond pupil prior characteristics](future-foundations-regression-treatment-small.md) — a broader claim this one bears on
+- In regression models, prior attainment and background explained most variation, with treatment adding little beyond pupil prior characteristics — a broader claim this one bears on
 - [Self-reported perceptions of integration, surface approach and weekly learning time significantly predict course marks, together explaining about 10% of the variance](self-report-regression-predicts-course-marks.md) — related
 - [Log-data measures of learning approach and time predict course marks more strongly than self-reported measures, explaining around 22% of the variance versus 5%](log-data-explains-more-variance-in-marks.md) — related
 - [Higher strategic approach scores are associated with better exam grades among first-year occupational therapy students](strategic-approach-better-exam-grades-ot-students.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2004
 sources:
   - id: xenia-vamvakoussi-2004
-    resource: "https://telearn.hal.science/hal-00190233"
-    title: "Xenia Vamvakoussi, Stella Vosniadou. (2004). Understanding the structure of the set of rational numbers: a conceptual change approach. Learning and Instruction. https://telearn.hal.science/hal-00190233"
+    resource: "https://doi.org/10.1016/j.learninstruc.2004.06.013"
+    title: "Xenia Vamvakoussi, Stella Vosniadou. (2004). Understanding the structure of the set of rational numbers: a conceptual change approach. Learning and Instruction. https://telearn.hal.science/hal-00190233 [doi:10.1016/j.learninstruc.2004.06.013](https://doi.org/10.1016/j.learninstruc.2004.06.013)"
     author: Xenia Vamvakoussi, Stella Vosniadou
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Xenia Vamvakoussi 2004
 
-Xenia Vamvakoussi, Stella Vosniadou. (2004). Understanding the structure of the set of rational numbers: a conceptual change approach. Learning and Instruction. https://telearn.hal.science/hal-00190233
+Xenia Vamvakoussi, Stella Vosniadou. (2004). Understanding the structure of the set of rational numbers: a conceptual change approach. Learning and Instruction. https://telearn.hal.science/hal-00190233 [doi:10.1016/j.learninstruc.2004.06.013](https://doi.org/10.1016/j.learninstruc.2004.06.013)
 
 `q2 · i?` · `associational · r?`
 

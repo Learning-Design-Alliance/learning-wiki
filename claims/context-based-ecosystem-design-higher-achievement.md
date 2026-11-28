@@ -62,30 +62,30 @@ Post-hoc comparison following the ANCOVA on post-test AT scores in the quasi-exp
 ## Related Claims
 
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
-- [The CBS advantage over RTM in chemistry achievement persists after adjusting post-test scores for prior attainment using KCPE as covariate](cbs-ancova-adjusted-achievement-advantage.md) — related
+- The CBS advantage over RTM in chemistry achievement persists after adjusting post-test scores for prior attainment using KCPE as covariate — related
 - [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [The post-test advantage of generative AI-supported instruction persists after controlling for pre-test performance (ANCOVA)](genai-geometry-ancova-group-effect.md) — related
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
 - [ANCOVA on final test scores showed a significant difference favoring the simulation-based group, with a printed effect size of 0.90](ancova-final-test-simulation-advantage.md) — related
-- [Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method](games-enhance-algebraic-expressions-achievement-js2.md) — related
-- [Group learning produced significantly higher mathematics achievement than conventional teaching among rural grade-nine students after a 15-week intervention](group-learning-beats-conventional-math-rural-secondary.md) — related
-- [Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test](problem-solving-approach-beats-expository-secondary-math.md) — related
-- [ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group](ancova-posttest-its-group-effect.md) — related
-- [Cooperative learning produced significantly higher gain scores than lecture teaching for each of the knowledge, understanding and application objectives](cooperative-learning-gains-knowledge-understanding-application.md) — related
-- [Prior knowledge of topics and instructional objectives before instruction raises Literature-in-English achievement more than conventional teaching](prior-objectives-raise-literature-achievement.md) — related
+- Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method — related
+- Group learning produced significantly higher mathematics achievement than conventional teaching among rural grade-nine students after a 15-week intervention — related
+- Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
+- ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group — related
+- Cooperative learning produced significantly higher gain scores than lecture teaching for each of the knowledge, understanding and application objectives — related
+- Prior knowledge of topics and instructional objectives before instruction raises Literature-in-English achievement more than conventional teaching — related
 - [A four-week intervention using active methods and local environmental problems raised the percentage of first-year middle school students reaching the average on an environmental knowledge test from 1.64% to 98%](local-environmental-intervention-improves-environmental-knowledge.md) — related
 - [An outdoor education program produced higher post-test environmental attitudes, uses and concern than traditional lecturing among pre-service classroom teachers](outdoor-education-posttest-advantage-attitudes-uses-concern.md) — related
 - [A brain-based learning teaching-learning program produced statistically significantly higher chemistry achievement than traditional teaching for 9th-grade female students](bbl-program-improves-chemistry-achievement-grade9.md) — related
 - [After a 27-week performance-focused intervention, 9th-grade students in the experimental group scored significantly higher on the posttest performance measure than control-group students](performance-activities-posttest-favor-experimental.md) — related
-- [ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences.](ancova-confirms-multimedia-speaking-advantage.md) — related
+- ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences. — related
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related
-- [Groups were equivalent at pre-test but differed significantly at post-test](video-podcast-pretest-equivalent-posttest-difference.md) — related
-- [Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance](bonferroni-corrected-means-blended-vs-traditional.md) — a narrower finding that bears on this claim
+- Groups were equivalent at pre-test but differed significantly at post-test — related
+- Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance — a narrower finding that bears on this claim
 - [Problem solving performance of Grade 10 learners rose significantly from pre-test to post-test after CBPSI, in one uncontrolled pre-post study](cbpsi-improves-problem-solving-performance-grade-10.md) — related
 - [ANCOVA adjusting for pre-test scores showed a significant group effect favouring the peer instruction group on post-test comprehension](ancova-group-effect-peer-instruction-posttest.md) — related
 - [CoBl students showed greater learning achievement than traditional-instruction control students (p = .001)](cobl-beats-traditional-achievement.md) — a narrower finding that bears on this claim
-- [High prior readiness was not required for achievement gains with learning objects, contrary to earlier findings](los-gains-not-limited-to-high-readiness-students.md) — related
-- [Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions](pbis-highest-adjusted-math-achievement.md) — related
+- High prior readiness was not required for achievement gains with learning objects, contrary to earlier findings — related
+- Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions — related
 - [Video-production experiential teaching raises theoretical knowledge scores more than lecture-based instruction in dental preventive medicine students](video-production-experiential-teaching-improves-theoretical-knowledge.md) — related
 - [The iHEC cohort showed higher post-rotation self-directed learning readiness than the conventional cohort (Cohen's d = 0.78)](ihec-higher-sdl-readiness.md) — related
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related

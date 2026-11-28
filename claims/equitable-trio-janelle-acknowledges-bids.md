@@ -46,6 +46,6 @@ Video-based case analysis of Group 2 (Charles, Janelle, Veronica) working on a p
 
 ## Related Claims
 - [Group Two's inchargeness was distributed between two members — more equitable than Group One but still inequitable, with similar incivility](group-two-two-person-inchargeness-still-inequitable.md) — related
-- [A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore](behavioral-bids-for-frame-change.md) — a broader claim this one bears on
+- A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore — a broader claim this one bears on
 - [Lower relative on-task expertise is associated with reduced inchargeness in a collaborative physics lab group](lower-on-task-expertise-reduced-inchargeness.md) — related
 - [Group One showed concentrated inchargeness and incivility, making it inequitable and silencing](group-one-concentrated-inchargeness-inequitable.md) — related

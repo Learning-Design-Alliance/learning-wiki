@@ -17,7 +17,7 @@ sources:
 # Changing Mindsets teacher INSET intervention
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A professional development course of two half-days of training in which University of Portsmouth staff trained teachers to teach pupils that intelligence is not fixed and to reinforce this through classroom communication. The first session introduced Dweck's mindset concept, US evidence of impact, and reconsidering whole-school and classroom culture regarding teacher expectation, use of language, reward systems and valuing learning from mistakes; the second, 6–8 weeks later, reviewed teachers' experiences and helped resolve challenges. The report notes it "was not therefore a manualised approach".
@@ -38,8 +38,6 @@ A professional development course of two half-days of training in which Universi
 - Pupil attainment in English and maths
 
 ### Claims
-- [Teacher Mindset Training No Maths Gain Less English](../claims/teacher-mindset-training-no-maths-gain-less-english.md) [-M]
-- [Fsm Pupils Teacher Training Malleability Understanding](../claims/fsm-pupils-teacher-training-malleability-understanding.md) [+M]
 
 ## Related Designs
 - 

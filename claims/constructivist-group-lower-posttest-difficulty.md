@@ -45,5 +45,5 @@ Post-test comparison (Table 2) of area-wise difficulty percentages between the c
 
 
 ## Related Claims
-- [Comprehension is the largest area of difficulty in elementary Hindi learning at pre-test](comprehension-largest-hindi-difficulty-pretest.md) — related
-- [After constructivist teaching, overall difficulty in English fell from 58% to 42%, with comprehension difficulty falling to 44%](posttest-difficulty-reduction-constructivist-class.md) — related
+- Comprehension is the largest area of difficulty in elementary Hindi learning at pre-test — related
+- After constructivist teaching, overall difficulty in English fell from 58% to 42%, with comprehension difficulty falling to 44% — related

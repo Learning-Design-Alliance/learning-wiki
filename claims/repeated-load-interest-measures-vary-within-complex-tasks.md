@@ -63,8 +63,8 @@ Repeated-measures study of N = 360 lower-secondary students in chemistry lessons
 - [Mental effort is more suitably modeled as a non-linear than linear predictor of learning outcomes in most re-analyzed studies](mental-effort-nonlinear-predictor-reanalyses.md) — related
 - [The model's assumed negative correlation between cognitive load and learner resources was not supported; the overall correlation was positive](load-resources-negative-correlation-not-supported.md) — related
 - [Lower secondary students' situation-specific engagement varies most strongly between lessons within students, with smaller between-student variation](engagement-varies-most-between-lessons-within-students.md) — related
-- [Group membership showed weak negative Pearson correlations with knowledge score and perceived interest](weak-negative-correlations-group-membership.md) — related
-- [Self-reported understanding of climate change correlates only weakly with measured climate science knowledge](weak-correlation-self-reported-measured-climate-knowledge.md) — related
+- Group membership showed weak negative Pearson correlations with knowledge score and perceived interest — related
+- Self-reported understanding of climate change correlates only weakly with measured climate science knowledge — related
 - [Perceived visualisation, understanding and self-assessment ratings of 3D IMs were strongly positively inter-correlated, while preference for physical models correlated weakly negatively](spearman-correlations-3d-im-likert-items.md) — related
 - [Collaborative VPs sessions show no significant change in situational interest across time points, and interest was higher than in lecture and independent VPs sessions at 10, 30 and 40 minutes but not at 20](collaborative-vps-si-stable-higher.md) — related
 - [Students rated action physics between relativity and electromagnetism in difficulty, interest and motivation](action-physics-rated-between-relativity-electromagnetism.md) — related

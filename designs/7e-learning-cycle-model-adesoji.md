@@ -17,7 +17,7 @@ sources:
 # 7E learning cycle model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The 7E learning cycle is a constructivist, inquiry-based instructional model with seven phases: elicit, engage, explore, explain, elaborate, evaluate, and extend. The article describes it as helping "make for an  effective learning process through seven steps," beginning by examining learners' prior knowledge before new content and ending with explicit transfer of learning. In the study it was operationalized as a Teachers' Instructional Guide used to teach ionic theory, oxidation-reduction, mole concept, and electrolysis over four weeks.
@@ -40,8 +40,6 @@ The 7E learning cycle is a constructivist, inquiry-based instructional model wit
 - positive attitude to chemistry
 
 ### Claims
-- [Treatment Main Effect Chemistry Achievement Adesoji](../claims/treatment-main-effect-chemistry-achievement-adesoji.md) [+M]
-- [Cbl Highest Achievement Ordering](../claims/cbl-highest-achievement-ordering.md) [~M]
 
 ## Related Designs
 - 

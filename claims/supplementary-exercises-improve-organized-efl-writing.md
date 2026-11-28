@@ -49,10 +49,10 @@ Controlled pre/post-test pedagogical experiment in English classes in Bishkek, K
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization](drama-instruction-significant-all-five-writing-aspects.md) — related
-- [Drama-based instruction improved Jordanian EFL eighth-grade students' overall writing performance more than traditional textbook-based instruction](drama-based-instruction-improves-efl-writing-overall.md) — related
+- Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization — related
+- Drama-based instruction improved Jordanian EFL eighth-grade students' overall writing performance more than traditional textbook-based instruction — related
 - [Teaching the textual metafunction significantly improved Iranian EFL learners' essay coherence and cohesion ratings compared with essay-writing instruction alone](textual-metafunction-instruction-improves-efl-writing.md) — related
-- [The unity component showed a statistically significant but smaller difference than the other aspects](unity-aspect-smaller-drama-effect.md) — related
+- The unity component showed a statistically significant but smaller difference than the other aspects — related
 - [Experimental-group students improved significantly from pre-test to post-test in short story writing after story-mapping instruction](story-mapping-pretest-posttest-gain.md) — related
 - [Students receiving the most Scooter supplementary exercises showed significantly better learning and caught up by post-test, though there was no overall between-condition learning effect](scooter-supplementary-exercises-learning-gains.md) — related
 - [Skilled EFL writers apply procedural planning strategies of brainstorming, organizing, and outlining before writing, and revising strategies of pause-to-think, reviewing, and local plus global revision.](skilled-writers-planning-revising-strategies.md) — related

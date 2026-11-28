@@ -49,7 +49,7 @@ Behavioral analysis in a quasi-experimental classroom MMLA study (N=37) found no
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — moderator: an effect differed by reported style in this study; matching to style is not supported overall
 
 ## Related Claims
-- [Auditory learners are the highest scorers under both teaching styles but gain no significant benefit from the experiment format](auditory-learners-highest-scorers-no-experiment-gain.md) — related
+- Auditory learners are the highest scorers under both teaching styles but gain no significant benefit from the experiment format — related
 - [Self-reported visual and auditory learning preferences declined significantly across matriculating classes during the study](vark-preferences-declining-trend.md) — related
 - [In this Informatics sample, Kinesthetic was the predominant VARK preference (72.97%), reflecting disciplinary context](kinesthetic-predominant-vark-informatics-sample.md) — related
 - [Exploratory subgroup analyses suggest modality-matched Visual and Kinesthetic learners showed marginal, uncorrected performance improvements](modality-matched-subgroup-marginal-improvements.md) — reports the opposite

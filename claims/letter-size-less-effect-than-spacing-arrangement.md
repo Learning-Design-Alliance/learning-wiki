@@ -45,5 +45,5 @@ Summary comparison across the measured mechanical factors of the 604 samples; th
 
 
 ## Related Claims
-- [Medium slant is 9.76 per cent less legible than vertical writing, while mixed writing is 4.26 per cent more legible than extreme slant](legibility-percent-differences-between-slant-styles.md) — related
+- Medium slant is 9.76 per cent less legible than vertical writing, while mixed writing is 4.26 per cent more legible than extreme slant — related
 - [Explicit Handwriting Instruction Improves Legibility](explicit-handwriting-instruction-improves-legibility.md) — related

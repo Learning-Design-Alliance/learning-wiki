@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2009
 sources:
   - id: saadé-2009
-    resource: "https://jite.org/documents/Vol8/JITEv8p177-191Saade708.pdf"
-    title: "Saadé, R. G., & Kira, D. (2009). Computer Anxiety in E-Learning: The Effect of Computer Self-Efficacy. Journal of Information Technology Education, 8. https://jite.org/documents/Vol8/JITEv8p177-191Saade708.pdf"
+    resource: "https://doi.org/10.28945/166"
+    title: "Saadé, R. G., & Kira, D. (2009). Computer Anxiety in E-Learning: The Effect of Computer Self-Efficacy. Journal of Information Technology Education, 8. https://jite.org/documents/Vol8/JITEv8p177-191Saade708.pdf [doi:10.28945/166](https://doi.org/10.28945/166)"
     author: "Saadé, R. G., & Kira, D."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Saadé 2009
 
-Saadé, R. G., & Kira, D. (2009). Computer Anxiety in E-Learning: The Effect of Computer Self-Efficacy. Journal of Information Technology Education, 8. https://jite.org/documents/Vol8/JITEv8p177-191Saade708.pdf
+Saadé, R. G., & Kira, D. (2009). Computer Anxiety in E-Learning: The Effect of Computer Self-Efficacy. Journal of Information Technology Education, 8. https://jite.org/documents/Vol8/JITEv8p177-191Saade708.pdf [doi:10.28945/166](https://doi.org/10.28945/166)
 
 `q3 · i?` · `associational · r2`
 

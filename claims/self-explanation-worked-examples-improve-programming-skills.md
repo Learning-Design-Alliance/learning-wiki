@@ -46,6 +46,6 @@ Independent-samples t-test on the skills posttest, in which learners wrote Visua
 
 
 ## Related Claims
-- [Prior studies reported that self-explanation supported by worked examples was more effective than the strategy alone and improved programming code writing and debugging](prior-self-explanation-worked-examples-evidence.md) — a broader claim this one bears on
-- [Freshmen high school students taught programming with self-explanation supported by worked examples achieved significantly better programming knowledge than students taught by the traditional method](self-explanation-worked-examples-improve-programming-knowledge.md) — related
+- Prior studies reported that self-explanation supported by worked examples was more effective than the strategy alone and improved programming code writing and debugging — a broader claim this one bears on
+- Freshmen high school students taught programming with self-explanation supported by worked examples achieved significantly better programming knowledge than students taught by the traditional method — related
 - [Both the SMS and control groups improved significantly from pretest to posttest in the programming course](both-groups-pretest-posttest-gains.md) — related

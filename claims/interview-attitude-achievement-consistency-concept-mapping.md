@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: luchembe-et-al-2014
-    resource: "https://eric.ed.gov/?id=EJ1068159"
-    title: "Dennis Luchembe, Kaumba Chinyama, Jack Jumbe. (2014). The Effect of Using Concept Mapping on Student's Attitude and Achievement When Learning the Physics Topic of Circular and Rotational Motion. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068159"
+    resource: "https://doi.org/10.20308/ejpe.21138"
+    title: "Dennis Luchembe, Kaumba Chinyama, Jack Jumbe. (2014). The Effect of Using Concept Mapping on Student's Attitude and Achievement When Learning the Physics Topic of Circular and Rotational Motion. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068159 [doi:10.20308/ejpe.21138](https://doi.org/10.20308/ejpe.21138)"
     author: Dennis Luchembe, Kaumba Chinyama, Jack Jumbe
     q: 1
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Luchembe et al. 2014
 
-Dennis Luchembe, Kaumba Chinyama, Jack Jumbe. (2014). The Effect of Using Concept Mapping on Student's Attitude and Achievement When Learning the Physics Topic of Circular and Rotational Motion. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068159
+Dennis Luchembe, Kaumba Chinyama, Jack Jumbe. (2014). The Effect of Using Concept Mapping on Student's Attitude and Achievement When Learning the Physics Topic of Circular and Rotational Motion. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068159 [doi:10.20308/ejpe.21138](https://doi.org/10.20308/ejpe.21138)
 
 `q1 · i?` · `causal · r2`
 
@@ -66,4 +66,4 @@ Within the same interview analysis, the authors note that "Despite all the inter
 ## Related Claims
 - [Undergraduate students taught circular and rotational motion with concept mapping achieved significantly higher post-test scores than students taught with tutorial sheets](concept-mapping-outperforms-tutorial-sheets-achievement.md) — related
 - [Descriptive post-test means numerically favoured the spider concept mapping group, though not significantly](spider-concept-map-descriptive-mean-advantage.md) — related
-- [No significant difference in achievement between male and female students taught basic science with concept mapping](no-gender-difference-concept-mapping-achievement.md) — related
+- No significant difference in achievement between male and female students taught basic science with concept mapping — related

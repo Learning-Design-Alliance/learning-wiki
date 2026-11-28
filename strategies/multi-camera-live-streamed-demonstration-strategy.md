@@ -17,7 +17,7 @@ sources:
 # Use multi-camera close-ups and point-of-view shots during live-streamed clinical demonstrations to enhance visibility
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends using remotely controlled cameras with adjustable settings so teachers can select appropriate perspectives based on demonstration needs. Wide and medium shots showcased the comprehensive patient reception process, while "close-ups and point-of-view shots allowed students to observe the intricacies of the procedure". This addresses the limited intra-oral visibility of conventional face-to-face demonstrations.
@@ -41,7 +41,6 @@ The article recommends using remotely controlled cameras with adjustable setting
 
 ## Claims
 
-- [Limited camera views and poor sound quality are the two main weaknesses of live video observation](../claims/lvo-weaknesses-limited-view-poor-sound.md) [+W]
 
 ## Related Strategies
 

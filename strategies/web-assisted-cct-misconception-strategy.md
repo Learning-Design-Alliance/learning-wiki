@@ -17,7 +17,7 @@ sources:
 # Use web-assisted conceptual change texts with visualizations to prevent and remediate science misconceptions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (7 for, 1 mixed) · 2 studies (2 causal), `q1`–`q2` · 0 of 2 report an effect size · 8 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors recommend combining conceptual change texts with web devices: "Through the use of web devices such as pictures, video, animation and simulation of especially concrete and difficult to reach concepts can decrease the formation of errors." They also recommend three-stage tests for simultaneous, objective diagnosis of conceptual errors and suggest visualizing science textbook texts.
@@ -39,14 +39,9 @@ The authors recommend combining conceptual change texts with web devices: "Throu
 
 ## Claims
 
-- [Conceptual error reduction was more durable in the web-assisted group (61%) than the control group (3.8%) three months after instruction](../claims/web-assisted-cct-durable-error-reduction.md) [+W]
-- [Web-assisted conceptual change texts reduced 8th graders' conceptual errors in water chemistry more than classic conceptual change texts (65% vs. 14% error reduction)](../claims/web-assisted-cct-greater-error-reduction.md) [+W]
-- [Web-assisted conceptual change texts produced significantly higher three-month permanency test scores than classic texts (U = 67, p = 0.011)](../claims/web-assisted-cct-significant-permanency-advantage.md) [+W]
-- [Web-assisted conceptual change texts produced significantly higher three-stage post-test scores than classic conceptual change texts (U = 103, p = 0.038)](../claims/web-assisted-cct-significant-posttest-advantage.md) [+W]
 - [Students reported that videos and 3D animations facilitated conceptual understanding via concretization, pausing, slowing down, replaying, and enlarging features](../claims/video-animation-features-student-perspectives.md) [+W]
 - [The quantity of videos and 3D animations was related to success in remedying misconceptions: where materials were quite limited, incorrect or partly true answers remained high](../claims/material-quantity-related-to-misconception-remediation.md) [~W]
 - [Students who used videos and 3D animations in class or as homework gave fewer incorrect answers about basic computer units after instruction (descriptive pre-post counts, no untreated control)](../claims/videos-3d-animations-remedy-misconceptions.md) [+W]
-- [8th and 9th graders held multiple persistent conceptual errors about water chemistry despite prior instruction](../claims/water-chemistry-conceptual-errors-pilot.md) [+W]
 
 ## Related Strategies
 

@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
 sources:
   - id: stephanie-simmons-zuilkowski-benjamin-piper-2014
-    resource: "https://eric.ed.gov/?id=ED562806"
-    title: "Stephanie Simmons Zuilkowski & Benjamin Piper. (2014). Improving Reading Outcomes in Kenya: First-Year Effects of the PRIMR Initiative. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562806"
+    resource: "https://doi.org/10.1016/j.ijedudev.2014.02.006"
+    title: "Stephanie Simmons Zuilkowski & Benjamin Piper. (2014). Improving Reading Outcomes in Kenya: First-Year Effects of the PRIMR Initiative. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562806 [doi:10.1016/j.ijedudev.2014.02.006](https://doi.org/10.1016/j.ijedudev.2014.02.006)"
     author: "Stephanie Simmons Zuilkowski & Benjamin Piper"
     q: 3
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A larger percentage of children met the MOE fluency benchmarks in treatment schools as a result of improved performance. [→ Stephanie Simmons Zuilkowski & Benjamin Piper 2014](#stephanie-simmons-zuilkowski-benjamin-piper-2014)
@@ -34,7 +33,7 @@ sources:
 
 ### Stephanie Simmons Zuilkowski & Benjamin Piper 2014
 
-Stephanie Simmons Zuilkowski & Benjamin Piper. (2014). Improving Reading Outcomes in Kenya: First-Year Effects of the PRIMR Initiative. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562806
+Stephanie Simmons Zuilkowski & Benjamin Piper. (2014). Improving Reading Outcomes in Kenya: First-Year Effects of the PRIMR Initiative. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562806 [doi:10.1016/j.ijedudev.2014.02.006](https://doi.org/10.1016/j.ijedudev.2014.02.006)
 
 `q3 · i?` · `causal · r2`
 
@@ -49,5 +48,5 @@ DID analysis of the PRIMR RCT reporting benchmark attainment as one of three out
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: instruction changes it
 
 ## Related Claims
-- [The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type.](primr-positive-impact-kenya-literacy.md) — a broader claim this one bears on
+- The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type. — a broader claim this one bears on
 - [The difference between KITS and services-as-usual groups in the percentage of children meeting the PLRS critical literacy score is not statistically significant (61% vs 52%).](kits-plrs-critical-score-null.md) — related

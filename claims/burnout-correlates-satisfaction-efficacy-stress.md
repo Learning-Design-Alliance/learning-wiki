@@ -12,8 +12,8 @@ newest_evidence: 2025
 recheck_by: 2030
 sources:
   - id: rogers-2025
-    resource: "https://eric.ed.gov/?id=ED666666"
-    title: "Rogers, L. K., Nguyen, T. D., Timmer, M., & Samson, J. (2025). Principal Burnout: A Systematic Review. Working paper. https://eric.ed.gov/?id=ED666666"
+    resource: "https://doi.org/10.2139/ssrn.5096001"
+    title: "Rogers, L. K., Nguyen, T. D., Timmer, M., & Samson, J. (2025). Principal Burnout: A Systematic Review. Working paper. https://eric.ed.gov/?id=ED666666 [doi:10.2139/ssrn.5096001](https://doi.org/10.2139/ssrn.5096001)"
     author: "Rogers, L. K., Nguyen, T. D., Timmer, M., & Samson, J."
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Rogers 2025
 
-Rogers, L. K., Nguyen, T. D., Timmer, M., & Samson, J. (2025). Principal Burnout: A Systematic Review. Working paper. https://eric.ed.gov/?id=ED666666
+Rogers, L. K., Nguyen, T. D., Timmer, M., & Samson, J. (2025). Principal Burnout: A Systematic Review. Working paper. https://eric.ed.gov/?id=ED666666 [doi:10.2139/ssrn.5096001](https://doi.org/10.2139/ssrn.5096001)
 
 `q3 · i?` · `review · r2`
 
@@ -52,5 +52,5 @@ Systematic review of correlates across 99 studies. The most assessed constructs 
 - [Teacher self-efficacy shows negative associations with burnout factors](tse-negative-associations-burnout.md) — related
 - [Burnout and work engagement are the strongest correlates of teacher wellbeing](burnout-engagement-strongest-correlates.md) — related
 - [A prolonged period of forced online teaching does not necessarily lead to increased adoption; regression of adoption may occur due to stress and burnout](forced-online-teaching-not-increase-adoption.md) — related
-- [School-level factors, including accountability and the quality of supervision by school directors, are associated with teachers' motivation and job satisfaction in Katanga, DRC](school-accountability-and-director-supervision-associated-with-teacher-motivation.md) — related
+- School-level factors, including accountability and the quality of supervision by school directors, are associated with teachers' motivation and job satisfaction in Katanga, DRC — related
 - [Magnitude of competency change correlated positively with age and job satisfaction and negatively with burnout and complaints](change-magnitude-correlates-sociodemographic-organizational.md) — related

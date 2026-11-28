@@ -66,8 +66,8 @@ Tukey's post-hoc test (Table 8, Fig. 1): active group mean 13.8 (n = 34), tradit
 ## Related Claims
 - [Cognitive apprenticeship instruction produced no significant differences from traditional instruction on post-treatment problem-solving, final, and standardized mathematics exams in community college technical mathematics](cognitive-apprenticeship-no-significant-exam-differences-technical-math.md) — related
 - [Modern teaching methods significantly improve nursing students' problem-solving abilities (SMD = 1.05)](modern-methods-improve-nursing-problem-solving-meta.md) — a broader claim this one bears on
-- [Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction](scientific-heuristic-outperforms-direct-instruction-posttest.md) — related
+- Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction — related
 - [Sidak post hoc tests showed blended learning and e-learning each significantly outperformed traditional teaching, but did not differ significantly from each other](sidak-posthoc-blended-elearning-traditional.md) — related
-- [Patterning instruction produced significantly better performance than reading, mathematics, or social studies instruction on the patterning posttest and far generalization test](patterning-instruction-beats-controls-on-patterning-tests.md) — a narrower finding that bears on this claim
+- Patterning instruction produced significantly better performance than reading, mathematics, or social studies instruction on the patterning posttest and far generalization test — a narrower finding that bears on this claim
 - [PSBLW improves mathematical problem-solving ability more than direct instruction](psblw-improves-math-problem-solving-ability.md) — related
 - [Contextualized heuristic instruction with metacognitive control yields dramatic problem-solving gains, and reciprocal teaching yields large reading gains with in-class transfer](contextualized-heuristic-instruction-yields-gains.md) — reports the opposite

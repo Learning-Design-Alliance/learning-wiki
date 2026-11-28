@@ -49,7 +49,7 @@ Paired t-test comparing aggregate scores on a 14-item multiple-choice questionna
 - [Young children collaboratively develop their own gestures to represent and explain challenging science concepts in a mixed-reality environment](young-children-collaborative-gestures-mr-science.md) — related
 - [Students' task understanding confidence increases after collaborative tasks](task-understanding-increases-after-collaborative-task.md) — related
 - [Students demonstrated significant improvement in genetics knowledge from pre-test to post-test after playing Geniventure](geniventure-significant-pre-post-genetics-improvement.md) — a narrower finding that bears on this claim
-- [Students showed significant content-knowledge gains from pre-test to post-test after the Digital World level](engage-binary-tasks-pretest-posttest-gain.md) — related
-- [Both instructional programmes improved children's literacy performance from pre-test to post-test](both-programmes-improved-literacy-pre-post.md) — related
-- [Theoretical competence improved after theory training with no significant group differences](theoretical-competence-improves-after-lecture.md) — a narrower finding that bears on this claim
+- Students showed significant content-knowledge gains from pre-test to post-test after the Digital World level — related
+- Both instructional programmes improved children's literacy performance from pre-test to post-test — related
+- Theoretical competence improved after theory training with no significant group differences — a narrower finding that bears on this claim
 - [Playing Particle Builder significantly improved high school students' understanding of particle physics concepts](particle-builder-significant-learning-gains.md) — related

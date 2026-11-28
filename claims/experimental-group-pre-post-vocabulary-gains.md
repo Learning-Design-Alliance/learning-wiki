@@ -48,7 +48,7 @@ Paired t-test for the 55 experimental-group students showed vocabulary test scor
 - [The experimental group's pre-to-post achievement gain was statistically significant (t = 9.79473, P = 0.0001)](experimental-group-significant-prepost-gain.md) — possibly the same claim (merge candidate)
 - [The experimental group improved its vocabulary scores significantly from pre-test to post-test under CALL instruction](experimental-group-significant-pre-post-vocabulary-gain.md) — possibly the same claim (merge candidate)
 - [The VSSPlus experimental group improved significantly from pre-test to post-test on the vocabulary achievement test](vssplus-pre-post-vat-gain.md) — possibly the same claim (merge candidate)
-- [The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers](treatment-group-significant-prepost-vocabulary-gain.md) — possibly the same claim (merge candidate)
+- The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers — possibly the same claim (merge candidate)
 - [Within the task-based group, technical vocabulary scores rose significantly from pre-test to post-test](tblt-group-prepost-vocabulary-gain.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [The experimental group's speaking fluency scores rose significantly from pre-test to post-test after lexical chunks treatment](experimental-group-pre-post-fluency-gain.md) — related

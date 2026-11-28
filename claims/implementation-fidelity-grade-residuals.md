@@ -54,7 +54,7 @@ Analysis of 2024-25 classes assessed against seven fidelity criteria developed w
 - [Productive failure, problem-solving before instruction, shows a measured benefit of about d = 0.36 rising to about 0.58 at high design fidelity (as reported)](productive-failure-improves-conceptual-learning.md) — related
 - [Implementation fidelity of the creative writing unit was high: absentee rates below about 3% and completion of crucial divergent-thinking and writing assignments between 88% and 94%](cwi-unit-high-fidelity-attendance-completion.md) — related
 - [Most instructors using adaptive courseware believed it improved student learning and would use it again](instructors-positive-perceptions-adaptive-courseware.md) — related
-- [Schools implemented the Lesson Study programme with high fidelity, attending training and completing roughly one cycle per term](lesson-study-high-implementation-fidelity.md) — related
+- Schools implemented the Lesson Study programme with high fidelity, attending training and completing roughly one cycle per term — related
 - [Case study applies the framework to 24 students evaluated by multiple stakeholder groups](z-mabac-case-study-24-students.md) — related
 - [The same instructional practice can produce different student motivation outcomes depending on the instructor, underscoring fidelity to evidence-based methods](practice-fidelity-varies-motivation-outcomes.md) — related
 - [Case study: weekly TA meetings with a struggling student were associated with improved attendance and more homework completed](brandon-case-conference-intervention.md) — related

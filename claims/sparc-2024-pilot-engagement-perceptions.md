@@ -46,4 +46,4 @@ Student perception survey from the 2024 pilot (56 students), a descriptive self-
 
 ## Related Claims
 - [Students in focus groups wanted more interactive activities like SPARC while valuing teachers' foundational instruction](sparc-focus-groups-teacher-complement.md) — possibly the same claim (merge candidate)
-- [In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach](pilot-positive-perceptions-student-centered-guest-lecturing.md) — related
+- In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach — related

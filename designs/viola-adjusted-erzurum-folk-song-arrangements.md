@@ -17,7 +17,7 @@ sources:
 # Viola-adjusted arrangements of Erzurum folk songs as instrument education materials
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's core instructional element is a set of Erzurum folk songs, selected from a population of 240 provincial folk songs, that were content-analysed for modal structure and playing techniques and then adjusted to viola for use in individual instrument lessons. The experimental group practised "the adjusted form of the work" for one week, while the control group received works whose keys were carried to Do. The element is intended to raise playing skills, modal knowledge and motivation while transferring local culture.
@@ -40,8 +40,6 @@ The article's core instructional element is a set of Erzurum folk songs, selecte
 - knowing and evaluating one's own culture
 
 ### Claims
-- [Erzurum Folk Song Viola Post Test Advantage](../claims/erzurum-folk-song-viola-post-test-advantage.md) [+M]
-- [Erzurum Folk Songs Modal Analysis Nikriz Rast](../claims/erzurum-folk-songs-modal-analysis-nikriz-rast.md) [+M]
 
 ## Related Designs
 - 

@@ -68,5 +68,5 @@ Misranking analysis binning lecture pairs by MNET difference in 0.1 bins from 0 
 - [Random forest achieves the highest mean test accuracy (0.9590) of all models compared for predicting exam grade categories from physiological signals](random-forest-highest-accuracy-physiological-exam-prediction.md) — related
 - [On the CASED challenge test set, all participating engagement-prediction methods converge near random-chance performance, with the best F1 Macro at 0.52](cased-challenge-methods-near-random-chance.md) — related
 - [Engagement, number of views and star ratings carry very different information, with near-zero correlation between engagement and ratings](engagement-decoupled-from-views-and-ratings.md) — related
-- [An LSTM-based strategy temporal analytics framework outperforms random forest, SVM, and majority-class baselines for stealth assessment predictive accuracy](lstm-strategy-temporal-analytics-outperforms-baselines.md) — related
+- An LSTM-based strategy temporal analytics framework outperforms random forest, SVM, and majority-class baselines for stealth assessment predictive accuracy — related
 - [Adding video-specific features improves pairwise accuracy by approximately 2%, and subject-specific comparison is easier than subject-agnostic](video-features-add-two-percent-accuracy.md) — related

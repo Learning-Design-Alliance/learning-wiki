@@ -12,8 +12,8 @@ newest_evidence: 1915
 recheck_by: 1920
 sources:
   - id: kelley-1915
-    resource: "https://www.jstor.org/journal/jeducpsych"
-    title: "Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych"
+    resource: "https://doi.org/10.1037/h0071776"
+    title: "Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych [doi:10.1037/h0071776](https://doi.org/10.1037/h0071776)"
     author: Kelley, T. L.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Kelley 1915
 
-Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych
+Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych [doi:10.1037/h0071776](https://doi.org/10.1037/h0071776)
 
 `q2 · i?` · `review · r1`
 
@@ -50,6 +50,6 @@ Meeting-report description of Starch's arithmetic scale of twelve problems scale
 
 ## Related Claims
 - [Corrected measures of overlapping show 33 per cent correct classification rather than the 17 per cent previously reported, and 19.5 per cent rather than 33 per cent exceeding or falling short of the adjacent grade's median](kelley-corrected-overlapping-classification-percentage.md) — related
-- [Boys are more likely than girls to rank at both the top and the bottom of the grade scale, supporting greater variability of excellence among boys](sex-variability-in-excellence-1912.md) — related
+- Boys are more likely than girls to rank at both the top and the bottom of the grade scale, supporting greater variability of excellence among boys — related
 - [Sex differences in arithmetic work are slight: girls do about 4% more work and make about 4% fewer errors than boys, but boys lead in the eighth grade](sex-differences-slight-arithmetic.md) — reports the opposite
 - [School grades show very wide variation among teachers, shrinking little within a single institution (Starch)](starch-wide-variation-school-grades.md) — related

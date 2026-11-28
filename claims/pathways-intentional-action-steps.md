@@ -47,6 +47,6 @@ Focus-group interview findings on career planning: students reported short-term 
 ## Related Claims
 - [QRX students framed program benefits in terms of career exploration, skill-building, and professional networking, while Quantum Scholars students framed them as academic or intellectual enrichment](divergent-benefit-framing-qrx-quantum-scholars.md) — related
 - [All six Quantum Scholars participants intended to continue into graduate study, while QRX participants' post-program dispositions toward graduate study were more varied and employment-focused](divergent-postprogram-trajectories-graduate-study.md) — related
-- [Science club participation shows no statistically significant relationship with selecting a STEM college major](science-club-no-stem-major-association.md) — related
+- Science club participation shows no statistically significant relationship with selecting a STEM college major — related
 - [Participation in the Pathways to Quantum immersion program increased high school students' awareness of and interest in QIS and QIS-adjacent careers](pathways-quantum-increased-qis-career-awareness-interest.md) — related
 - [Most Pathways participants retained STEM career interest, with 15 of 45 students indicating interest in a QIS-related career](pathways-stem-retention-15-of-45-qis-interest.md) — related

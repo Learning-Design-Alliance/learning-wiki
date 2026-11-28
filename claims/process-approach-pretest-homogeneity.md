@@ -49,6 +49,6 @@ T-test analysis of pre-test scores for Content, Organization, Expression and Mec
 - [Students taught with the Process Approach improved significantly from pre-test to post-test on all essay-writing variables](process-approach-pre-post-gains-experimental.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — possibly the same claim (merge candidate)
 - [Process Approach instruction produced significantly better overall essay-writing performance than the Product Approach in Nigerian ESL senior secondary students](process-approach-better-essay-performance-esl.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
-- [ESL students using an e-portfolio system with peer and teacher feedback showed significant improvement in writing performance compared with a conventional group](eportfolio-improves-esl-writing-performance.md) — related
-- [Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students](online-lms-writing-instruction-equivalent-gains.md) — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
+- ESL students using an e-portfolio system with peer and teacher feedback showed significant improvement in writing performance compared with a conventional group — related
+- Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students — related

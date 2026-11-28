@@ -17,7 +17,7 @@ sources:
 # Concept cartoon discussion routine: present, debate viewpoints, then student research without teacher explanation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a specific classroom routine for using concept cartoons: the teacher projects the cartoon, introduces the characters and their advocated thoughts, asks students which character they agree with and why, and lets all students express ideas openly. Following discussion, the teacher invited the students to suggest a method to research the correctness of the thoughts they advocated, and while students researched, the teacher offered no scientific explanations about the concept. Students then discussed research results and reached a conclusion together.
@@ -40,7 +40,6 @@ The article describes a specific classroom routine for using concept cartoons: t
 
 ## Claims
 
-- [The teacher implementing concept cartoons© supported discussion but took over the design of verification procedures, preventing students from attaining answers by their own cognitive activities](../claims/concept-cartoons-teacher-implementation-problems.md) [~W]
 
 ## Related Strategies
 

@@ -13,7 +13,7 @@ generated:
 # Two-tier Impulse, Momentum and Collisions Concept Test (IMCCT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 34-item two-tier physics concept test developed by Eser Ültay and colleagues to diagnose prospective science teachers’ alternative conceptions about impulse, momentum, and collisions.
@@ -22,7 +22,6 @@ A 34-item two-tier physics concept test developed by Eser Ültay and colleagues 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Explanation assisted REACT strategy produces significantly higher post-test conceptual understanding of impulse, momentum and collisions than traditional teaching](../claims/react-explanation-posttest-impulse-momentum.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -17,7 +17,7 @@ sources:
 # Four ways teachers can administer and score the vocabulary lists, from raw scores to weighted scale values
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article prescribes four practical uses of the 100-word lists: giving them as they stand and comparing raw scores with the ten-school norms; assigning the scientifically determined scale weights to each word in scoring, which the article argues is "far more equitable than to give each word the same value"; selecting a ten-word list differing in difficulty by equal steps for quick large-scale comparison; and using a twenty-word sublist of nearly equal difficulty to simplify scoring. A perfect weighted score on the Latin-English list is 125.5 points.
@@ -38,9 +38,6 @@ The article prescribes four practical uses of the 100-word lists: giving them as
 
 ## Claims
 
-- [Vocabulary test scores correlate moderately with teachers' final Latin grades, averaging .56 for Latin-English and .66 for English-Latin](../claims/latin-vocabulary-test-teacher-grade-correlations.md) [+W]
-- [The Latin-English and English-Latin vocabulary tests correlate very highly (average .82), so either test could be used alone without much error](../claims/latin-vocabulary-two-direction-tests-interchangeable.md) [+W]
-- [First-year Latin vocabulary scores vary widely across ten good high schools, from 90 percent correct to 42 percent correct on the Latin-English list](../claims/latin-vocabulary-wide-school-variation-first-year.md) [+W]
 
 ## Related Strategies
 

@@ -45,4 +45,4 @@ Authors' interpretive argument in the Discussion, offered as the first factor ex
 
 
 ## Related Claims
-- [Some SQU ELT trainers used prescriptive practices contrary to reflective preparation: telling trainees how to teach (74.2% agreement), restricting lesson planning to the teachers guide (53.4%), and training them to teach only the national textbook (66.8%)](prescriptive-training-practices-contrary-to-reflection.md) — related
+- Some SQU ELT trainers used prescriptive practices contrary to reflective preparation: telling trainees how to teach (74.2% agreement), restricting lesson planning to the teachers guide (53.4%), and training them to teach only the national textbook (66.8%) — related

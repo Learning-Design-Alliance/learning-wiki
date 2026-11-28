@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: levis-and-levis-2018
-    resource: "https://eric.ed.gov/?id=EJ1174193"
-    title: "John M. Levis & Greta Muller Levis. (2018). Teaching High-Value Pronunciation Features: Contrastive Stress for Intermediate Learners. The CATESOL Journal, 30(1). https://eric.ed.gov/?id=EJ1174193"
+    resource: "https://doi.org/10.5070/b5.35968"
+    title: "John M. Levis & Greta Muller Levis. (2018). Teaching High-Value Pronunciation Features: Contrastive Stress for Intermediate Learners. The CATESOL Journal, 30(1). https://eric.ed.gov/?id=EJ1174193 [doi:10.5070/b5.35968](https://doi.org/10.5070/b5.35968)"
     author: "John M. Levis & Greta Muller Levis"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Levis and Levis 2018
 
-John M. Levis & Greta Muller Levis. (2018). Teaching High-Value Pronunciation Features: Contrastive Stress for Intermediate Learners. The CATESOL Journal, 30(1). https://eric.ed.gov/?id=EJ1174193
+John M. Levis & Greta Muller Levis. (2018). Teaching High-Value Pronunciation Features: Contrastive Stress for Intermediate Learners. The CATESOL Journal, 30(1). https://eric.ed.gov/?id=EJ1174193 [doi:10.5070/b5.35968](https://doi.org/10.5070/b5.35968)
 
 `q2 · i?` · `causal · r1`
 
@@ -47,5 +47,5 @@ Descriptive comparison of the 3 of 9 control participants who completed the post
 ## Related Claims
 - [Instruction on contrastive stress did not significantly improve fluency ratings of intermediate learners' spontaneous speech](contrastive-stress-instruction-no-fluency-gain.md) — related
 - [The relationship between reading fluency and comprehension was inconsistent among struggling adolescent readers in both groups](inconsistent-fluency-comprehension-relationship.md) — related
-- [No significant instructional-group effects were detected at the six-month follow-up assessment](no-follow-up-group-effects.md) — related
+- No significant instructional-group effects were detected at the six-month follow-up assessment — related
 - [Students struggled to complete synchronous e-learning activities: only 53% completed the pretest and 45% the posttest](low-synchronous-completion-kmtc-research-course.md) — related

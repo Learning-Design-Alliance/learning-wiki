@@ -46,6 +46,6 @@ Author's estimate in the recommendations section, drawing on data collected over
 
 ## Related Claims
 - [Attending an inclusive STEM high school nearly triples the odds of declaring a Core STEM major at a four-year college two years after high school graduation](ishs-triples-odds-four-year-stem-major.md) — related
-- [Science club participation shows no statistically significant relationship with selecting a STEM college major](science-club-no-stem-major-association.md) — related
-- [Math club participation is associated with higher odds of declaring a STEM major in college, remaining significant after propensity score matching](math-club-participation-stem-college-major.md) — related
+- Science club participation shows no statistically significant relationship with selecting a STEM college major — related
+- Math club participation is associated with higher odds of declaring a STEM major in college, remaining significant after propensity score matching — related
 - [Preliminary estimates suggest UBMS participation increases the odds of majoring in math or science](ubms-increases-odds-math-science-major.md) — related

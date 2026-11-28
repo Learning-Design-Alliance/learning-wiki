@@ -16,7 +16,7 @@ sources:
 # Combining expository explanation of facts and procedures with heuristic problem-solving work
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article states that the experimental teaching approach "was, as a matter of fact, a combination of the expository strategy and problem -solving approach", because facts, rules, and action sequences such as terms, formulas and procedures had to be explained through exposition before the heuristics could be used. This lesson-level pattern pairs direct explanation of foundational content with student problem-solving practice built on heuristic steps.
@@ -37,7 +37,6 @@ The article states that the experimental teaching approach "was, as a matter of 
 - problem-solving skill
 
 ### Claims
-- [Problem Solving Approach Beats Expository Secondary Math](../claims/problem-solving-approach-beats-expository-secondary-math.md) [+M]
 
 ## Related Designs
 - 

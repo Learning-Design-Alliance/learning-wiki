@@ -46,4 +46,4 @@ Outcome from the Naval base electricity study's full test battery: neither the w
 
 ## Related Claims
 - [The diagram, but not the wiring board, slightly improved learning of electrical theory for the lower GCT group](diagram-slight-theory-gain-lower-gct.md) — reports the opposite
-- [A wiring board and a diagram method each failed to improve learning how to solve electrical problems, while both improved learning how to use meters to an equal extent](wiring-board-diagram-no-gain-problem-solving.md) — related
+- A wiring board and a diagram method each failed to improve learning how to solve electrical problems, while both improved learning how to use meters to an equal extent — related

@@ -17,7 +17,7 @@ sources:
 # Assess blended e-learning outcomes with both achievement tests and self-assessment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because the study found blended e-learning had no significant impact on achievement test scores but significantly affected self-assessment scores, the authors suggest that "teachers who engage in blended e- learning should not only assess students’ learning performance by achievement tests, but also by self-assessment." Assessing both ways lets teachers capture objective test performance alongside students' subjective perceptions of cognition, skill, and attitude. The article also recommends that the Employment e-Training Platform add more course content and materials with animated simulation.
@@ -38,11 +38,6 @@ Because the study found blended e-learning had no significant impact on achievem
 
 ## Claims
 
-- [Blended e-learning did not significantly affect vocational students' achievement test scores compared with traditional learning after five weeks](../claims/blended-elearning-no-achievement-test-difference.md) [+W]
-- [Blended e-learning significantly raised students' overall self-assessment scores relative to traditional learning (η2 = .129)](../claims/blended-elearning-overall-self-assessment-higher.md) [+W]
-- [Blended e-learning students reported significantly higher self-assessed cognition and skill than traditional-learning students, with no significant difference in attitude](../claims/blended-elearning-self-assessment-cognition-skill.md) [+W]
-- [Students' self-assessment scores rose significantly from before to after studying through blended e-learning, with medium-to-large gains on all three aspects](../claims/self-assessment-gains-after-blended-elearning.md) [+W]
-- [The self-assessment questionnaire measuring cognition, skill, and attitude showed good validity and reliability in this sample](../claims/self-assessment-questionnaire-csa-validity-reliability.md) [+W]
 
 ## Related Strategies
 

@@ -46,5 +46,5 @@ Result statement of the quali-quantitative study of didactic activities in basic
 
 ## Related Claims
 - [Physics education research shows active teaching and problem-solving methodologies strengthen quantitative problem solving and conceptual understanding](per-active-strategies-strengthen-problem-solving.md) — related
-- [A 10-month Chisanbop intervention produced a significant improvement in attitudes toward mathematics for at-risk grade 2 students, with a large corrected effect size](chisanbop-attitude-gain-at-risk-grade2.md) — related
+- A 10-month Chisanbop intervention produced a significant improvement in attitudes toward mathematics for at-risk grade 2 students, with a large corrected effect size — related
 - [The authors report that using the didactic sequences fostered student protagonism, with visible growth in students' confidence and ability to lead interventions](student-protagonism-didactic-sequences.md) — related

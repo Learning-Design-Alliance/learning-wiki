@@ -17,7 +17,7 @@ sources:
 # Team Assisted Individualised (TAI) instruction combining cooperative learning with individualised programmed instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 TAI combines cooperative learning in small mixed-ability groups with individualised programmed instruction where materials are arranged in small sequenced units called 'frames' that lead learners from known to unknown concepts. Students work at their own pace, make frequent responses, and receive immediate feedback. Teams of four to six heterogeneous members earn points and certificates for high performance, combining group goals with individual accountability.
@@ -38,10 +38,6 @@ TAI combines cooperative learning in small mixed-ability groups with individuali
 
 ## Claims
 
-- [TAI and framing strategies were more effective than the traditional method in promoting students' attitudes toward mathematics](../claims/tai-framing-more-effective-than-traditional-method-attitudes.md) [+W]
-- [Significant interaction effect of treatment and style of categorisation on students' attitudes toward mathematics](../claims/treatment-sct-interaction-attitudes.md) [+W]
-- [No significant interaction effect of treatment and gender on students' attitudes toward mathematics](../claims/no-treatment-gender-interaction-attitudes.md) [~W]
-- [Significant three-way interaction effect of treatment, gender and style of categorisation on students' attitudes toward mathematics](../claims/three-way-interaction-treatment-gender-sct-attitudes.md) [~W]
 
 ## Related Strategies
 

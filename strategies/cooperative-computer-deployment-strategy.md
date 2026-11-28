@@ -17,7 +17,7 @@ sources:
 # Deploy school computers for cooperative rather than one-per-student use
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because students working cooperatively on shared computers outperformed those working individually, the authors recommend encouraging social interaction in computer use and procuring fewer machines: "A class of 40 would not need more than eight computers systems for instructional needs." This makes CAI feasible for resource-constrained schools. They also recommend developing relevant CAI packages and equipping Nigerian public schools with ICT facilities.
@@ -38,8 +38,6 @@ Because students working cooperatively on shared computers outperformed those wo
 
 ## Claims
 
-- [Secondary students exposed to CAI in either individualised or cooperative settings outperformed students taught biology by conventional classroom instruction](../claims/cai-beats-conventional-biology-nigeria.md) [+W]
-- [Students using cooperative CAI outperformed students using individualised CAI in biology post-test scores](../claims/cooperative-cai-beats-individualised-cai.md) [+W]
 
 ## Related Strategies
 

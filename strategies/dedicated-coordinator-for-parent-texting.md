@@ -17,7 +17,7 @@ sources:
 # Appoint a dedicated coordinator to monitor the accuracy and frequency of parent texts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report recommends that schools considering parent-texting programmes provide a dedicated coordinator to oversee text content, accuracy and frequency. Respondents felt "the presence of a dedicate d coordinator would be valuable to monitor the accuracy and frequency of texts", and teachers acknowledged someone must be responsible for coordinating texts within the school. Schools should consider whether they can provide this additional resource.
@@ -39,11 +39,6 @@ The report recommends that schools considering parent-texting programmes provide
 
 ## Claims
 
-- [Texting parents about tests, homework and lesson content produced a small positive effect on maths attainment (ES 0.067) in a cluster RCT](../claims/pep-texting-small-maths-attainment-gain.md) [+W]
-- [Texting parents reduced pupil absenteeism (ES -0.054, about half a day) even though no texts concerned attendance](../claims/pep-texting-reduced-absenteeism.md) [+W]
-- [The small positive English attainment effect (ES 0.033) is at risk of bias from missing baseline data and cannot be reliably concluded](../claims/pep-english-effect-bias-risk.md) [+W]
-- [The PEP texting intervention showed no evidence of an impact on science attainment](../claims/pep-no-science-attainment-impact.md) [+W]
-- [Intervention parents were more likely than control parents to ask their child about revising for upcoming tests](../claims/pep-parents-more-likely-ask-about-revision.md) [+W]
 
 ## Related Strategies
 

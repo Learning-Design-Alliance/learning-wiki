@@ -47,7 +47,7 @@ Online Google Forms surveys (five-point Likert scale) deployed after each activi
 
 ## Related Claims
 - [All Nanogames participants (100%) and 81.0% of NanoTechStart participants reported perceived soft-skill improvement, a non-significant difference](gamification-perceived-soft-skills-improvement.md) — related
-- [Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall](positive-student-attitudes-toward-kahoot-gamification.md) — related
+- Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall — related
 - [Students reported high satisfaction and increased motivation to learn from the gamified histology course](kahoot-satisfaction-motivation-histology.md) — related
 - [Students across all groups reported high satisfaction with the module, with no statistically significant group differences in satisfaction or self-reported mastery](high-satisfaction-no-group-differences-perceptions.md) — related
 - [G-Jump participants reported high satisfaction, with a mean Vidakis questionnaire score of 34.8 out of 40 and 93.3% in the high-satisfaction range](gjump-high-satisfaction-vidakis.md) — related

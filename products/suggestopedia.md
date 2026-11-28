@@ -13,7 +13,7 @@ generated:
 # Suggestopedia
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A humanistic foreign-language teaching method developed by Georgi Lozanov that uses relaxation, suggestion, music, and aesthetic classroom conditions to support language learning.
@@ -22,8 +22,6 @@ A humanistic foreign-language teaching method developed by Georgi Lozanov that u
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Students taught listening with suggestopedia outperformed students taught with conventional methods on a posttest of English listening ability](../claims/suggestopedia-improves-listening-skill.md) [+M]
-- [The suggestopedia-based storytelling teaching model produced a larger pretest-to-posttest gain in storytelling skill than conventional teaching in the effectiveness test](../claims/suggestopedia-storytelling-model-higher-gain-than-conventional.md) [+M]
 
 ## Related Products and Programmes
 -

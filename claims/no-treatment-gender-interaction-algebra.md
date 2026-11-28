@@ -47,7 +47,7 @@ ANCOVA interaction test in the same quasi-experimental study; the null hypothesi
 ## Related Claims
 - [The authors argue blended learning could be used to close the gender gap in algebra achievement because male and female students achieved comparably under BL](bl-closes-gender-gap-algebra.md) — related
 - [Gender has a statistically significant but small main effect on algebra achievement favouring male students](gender-small-main-effect-algebra.md) — related
-- [The interaction of treatment and gender has no statistically significant effect on achievement in algebraic word problems](treatment-gender-interaction-not-significant.md) — related
-- [Gender shows no significant difference in reading comprehension achievement between experimental and control groups in the Ekiti quasi-experiment](no-gender-difference-reading-comprehension-ekiti.md) — possibly the same claim (merge candidate)
-- [The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students](method-gender-interaction-algebra-games.md) — reports the opposite
+- The interaction of treatment and gender has no statistically significant effect on achievement in algebraic word problems — related
+- Gender shows no significant difference in reading comprehension achievement between experimental and control groups in the Ekiti quasi-experiment — possibly the same claim (merge candidate)
+- The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — reports the opposite
 - [Instructional strategy has a statistically significant main effect on senior secondary students' achievement in algebra, with a large partial eta squared of .136](treatment-main-effect-algebra-achievement.md) — related

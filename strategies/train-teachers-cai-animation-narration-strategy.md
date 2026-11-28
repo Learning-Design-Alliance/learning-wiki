@@ -17,7 +17,7 @@ sources:
 # Encourage mathematics teachers to use animation-with-narration CAI and train them in computer-based multimedia instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that the AN package was effective for teaching solid geometry, the article recommends that "mathematics teachers should be encouraged to use CAI(AN) for meaningful and effective teaching and learning of mathematics". To achieve this, it recommends training mathematics teachers in computer-based multimedia instruction through seminars, workshops and conferences.
@@ -38,7 +38,6 @@ Based on the finding that the AN package was effective for teaching solid geomet
 
 ## Claims
 
-- [Animation-with-narration CAI produced significantly higher solid geometry achievement than lecture method among senior secondary students](../claims/an-cai-outperformed-lecture-solid-geometry.md) [+W]
 
 ## Related Strategies
 

@@ -46,4 +46,4 @@ Observational analysis of video access data from the Superstar Learning platform
 
 ## Related Claims
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](video-views-declined-across-quarter.md) — related
-- [Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies](fc-out-of-class-study-time-strategies.md) — related
+- Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies — related

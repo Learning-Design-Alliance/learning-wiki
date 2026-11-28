@@ -13,7 +13,7 @@ generated:
 # Chess in Primary Schools programme (CSC)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 2 studies (2 causal), `q2`–`q4` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (2 causal), `q4` · 0 of 2 report an effect size · 1 claim rests on one study
 
 ## Description
 A 30-hour primary-school chess curriculum delivered during the school day by trained chess tutors, with participating class staff and optional chess clubs, run by Chess in Schools and Communities.
@@ -25,7 +25,6 @@ A 30-hour primary-school chess curriculum delivered during the school day by tra
 
 ### Claims
 - [The Chess in Primary Schools programme showed no evidence of a positive impact on Key Stage 2 mathematics attainment one year after the intervention ended](../claims/chess-primary-schools-no-impact-ks2-maths.md) [-M]
-- [Successful implementation of classroom chess lessons required tutors with strong class management and teaching skills](../claims/chess-tutor-class-management-implementation.md) [~M]
 - [Pupils reported high enjoyment of the chess lessons and many continued playing months after the intervention ended](../claims/chess-lessons-high-pupil-enjoyment.md) [+M]
 
 ## Related Products and Programmes

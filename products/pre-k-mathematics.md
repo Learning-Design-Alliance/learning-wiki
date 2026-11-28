@@ -19,7 +19,7 @@ sources:
 # Pre-K Mathematics
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (3 for, 4 mixed) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 5 claims (1 for, 4 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 A supplemental preschool mathematics curriculum developed by Alice Klein and Prentice Starkey with Alma Ramirez and distributed by Pearson Scott Foresman.
@@ -36,8 +36,6 @@ A supplemental preschool mathematics curriculum developed by Alice Klein and Pre
 - [Pre-K Mathematics with DLM Early Childhood Express Math shows no discernible effects on preschool phonological processing](../claims/prek-mathematics-no-phonological-effects.md) [~W]
 - [Pre-K Mathematics with DLM Early Childhood Express Math shows no discernible effects on preschool print knowledge](../claims/prek-mathematics-no-print-knowledge-effects.md) [~W]
 - [Pre-K Mathematics with DLM Early Childhood Express Math produces statistically significant positive effects on preschool children's math outcomes](../claims/prek-mathematics-positive-math-effects.md) [+M]
-- [The Pre-Pre-K Mathematics intervention produces greater math knowledge gains in 3-year-olds than no intervention, with large effect sizes](../claims/pre-pre-k-math-large-gains-3-year-olds.md) [+M]
-- [The Pre-K Mathematics intervention produces greater math knowledge gains in 4-year-olds than business-as-usual control](../claims/pre-k-math-gains-4-year-olds.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -17,7 +17,7 @@ sources:
 # Use sensory-room programs to teach adolescents affirmation, visualization and psycho-physiological self-regulation methods
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends its approach for practitioners: it reports that adolescents learnt to use methods of self-regulation of their mental processes and states including "affirmation, visualization and psycho-physiological regulation", and states the research has practical value for developing and testing teaching programs aimed at adolescents' self-regulation development through the system of sensory room, with methodological recommendations for psychologists, social and supervising teachers working with adolescents.
@@ -39,9 +39,6 @@ The article recommends its approach for practitioners: it reports that adolescen
 
 ## Claims
 
-- [The control group showed no significant changes in self-regulation indicators across the experiment](../claims/control-group-no-significant-self-regulation-changes.md) [+W]
-- [After the program, 100% of the experimental group showed a medium level of behavior self-regulation, with a significant change on the low and medium levels (φ = 2.59)](../claims/sensory-room-program-behavior-self-regulation-medium-level.md) [+W]
-- [The \"Find yourself\" sensory-room program significantly reduced the proportion of adolescents with a low level of subjective control in the experimental group (φ = 2.59, significant at the 1% level)](../claims/sensory-room-program-low-subjective-control-reduced.md) [+W]
 
 ## Related Strategies
 

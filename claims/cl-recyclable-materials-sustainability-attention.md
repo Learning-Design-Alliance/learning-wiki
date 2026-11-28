@@ -48,5 +48,5 @@ Authors' qualitative account of the community-level effect of the recycled-mater
 - [The article attributes the recycle-materials advantage to problem-solving challenge, motivation, and creativity, and notes control-class students without worksheets scored lower](recycle-practicum-attributed-mechanisms.md) — related
 - [Students responded positively to using recycle materials in science practicum (questionnaire mean 2.82 of 3)](recycle-materials-practicum-positive-student-feedback.md) — related
 - [Using recycle materials for science practicum has a statistically significant effect on Open University students' basic science process skills](recycle-materials-practicum-effect-science-process-skills.md) — related
-- [Instructional resources increased pupil concentration, enthusiasm and class participation in observed lessons](instructional-resources-boost-concentration-participation.md) — related
-- [Waste-material instructional resources enabled teachers to teach weaving lessons they had previously omitted for lack of skills and materials](waste-resources-enable-previously-omitted-weaving-lessons.md) — related
+- Instructional resources increased pupil concentration, enthusiasm and class participation in observed lessons — related
+- Waste-material instructional resources enabled teachers to teach weaving lessons they had previously omitted for lack of skills and materials — related

@@ -47,4 +47,4 @@ The same quasi-experimental comparison reports satisfactory completion rates of 
 
 ## Related Claims
 - [Replacing daily homework with daily assessments improved course grade distributions in principles of financial accounting](daily-assessments-improved-course-grades.md) — related
-- [Daily assessments increased withdrawal rates compared to daily homework](daily-assessments-increased-withdrawal-rates.md) — reports the opposite
+- Daily assessments increased withdrawal rates compared to daily homework — reports the opposite

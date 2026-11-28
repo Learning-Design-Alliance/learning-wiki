@@ -17,7 +17,7 @@ sources:
 # Introduce student perception surveys by first making teacher feedback (surveys of administrators) salient
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because a brief pre-question about teacher perception surveys of administrators raised teachers' subsequent support for student perception surveys, the authors recommend that principals and districts attend to how they introduce student feedback. They suggest that "If everyone in a school is receiving feedback from one another, evaluation may become a cultural norm and teachers are likely to be more open to student perception surveys." The ask itself is the lever.
@@ -41,7 +41,6 @@ Because a brief pre-question about teacher perception surveys of administrators 
 
 ## Claims
 
-- [Asking teachers first about teacher perception surveys increases their support for student perception surveys (pre-registered split-ballot experiment)](../claims/dissonance-nudge-student-perception-survey-support.md) [+M]
 
 ## Related Strategies
 - 

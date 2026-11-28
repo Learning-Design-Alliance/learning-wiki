@@ -17,7 +17,7 @@ sources:
 # Methodological system of blended learning in computer science with four components
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article develops a methodological system of blended learning in computer science whose components are "the target one, the content-related one, the procedural component and the assessment and performance one". The target component reflects educational demands and state standards; the content-related component develops information-activity skills and ICT modelling; the procedural component includes the schedule and roadmap activity elements and determines check points; the assessment and performance component uses a module and rating system correlating scores to information and communication competency development level. The system is built on six transformed general didactic principles and realised through learning roadmaps in a subject information environment.
@@ -39,7 +39,6 @@ The article develops a methodological system of blended learning in computer sci
 - self-regulated learning and self-education skills
 
 ### Claims
-- [Roadmap Blended Learning Improves Diagnostic Group Results](../claims/roadmap-blended-learning-improves-diagnostic-group-results.md) [+M]
 
 ## Related Designs
 

@@ -45,4 +45,4 @@ The report attributes this to a 2011 randomised evaluation by the Institute for 
 
 
 ## Related Claims
-- [Prior meta-analyses report small or no effects of out-of-school programmes on literacy and maths achievement under rigorous designs](out-of-school-programmes-small-or-no-effects.md) — related
+- Prior meta-analyses report small or no effects of out-of-school programmes on literacy and maths achievement under rigorous designs — related

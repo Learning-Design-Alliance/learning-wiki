@@ -12,7 +12,7 @@ generated:
 # Small-bias mitigation in highly powered education impact evaluations
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 mixed) · 2 studies (2 theoretical), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's central design recommendation is that "biases that might have once been reasonably ignorable can pose a real threat in evaluations that are powered to detect small impacts". It recommends strategies researchers can use to avoid or mitigate these biases, covering attrition in RCTs, functional form misspecification in RDDs, and all study designs. The article stresses the problem is surmountable so long as it is not ignored, and that findings should not be read as advising against powering for small impacts.
@@ -24,7 +24,6 @@ The article's central design recommendation is that "biases that might have once
 ### Claims
 
 - [Robust RDD methods protect against model misspecification but require much larger sample sizes to detect small effects](../claims/rdd-robust-methods-need-larger-samples.md) [~W]
-- [The Calonico et al. (2014) method is assessed for computing accurate p-values in RDDs powered for small impacts](../claims/calonico-robust-pvalues-assessment.md) [~W]
 
 ## Related Research Methods
 

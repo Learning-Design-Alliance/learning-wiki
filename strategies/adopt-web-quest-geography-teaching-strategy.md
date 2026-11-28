@@ -17,7 +17,7 @@ sources:
 # Adopt Web Quest Strategy in geography teaching and train teachers in its use
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the study's positive results, the author recommends "Using the Web Quest Strategy in teaching the Natural Resources Unit in Geography subject and not only depending on the Traditional Method" to improve eighth-grade students' concept acquisition and achievement. Further recommendations include Ministry of Education training for geography teachers in the strategy, attention from curriculum designers, a dedicated ministry unit for producing Web Quest-based geography units, and using technology that supports student activity and self-learning.
@@ -42,7 +42,6 @@ Based on the study's positive results, the author recommends "Using the Web Ques
 
 ## Claims
 
-- [Eighth-grade students taught geography with Web Quest Strategy scored significantly higher on a geographic concepts acquisition test than students taught by the traditional method](../claims/web-quest-improves-geographic-concept-acquisition.md) [+W]
 
 ## Related Strategies
 

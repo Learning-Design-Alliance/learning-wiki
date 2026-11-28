@@ -47,4 +47,4 @@ Independent t tests across two evaluators in the 72-student clinical exam found 
 ## Related Claims
 - [Analytic rubric scores for all-ceramic crown preparation show no significant gender difference in overall performance](no-gender-difference-overall-rubric-score-crown-preparation.md) — related
 - [Tissue management scored highest and time management lowest among rubric parameters for both genders](tissue-management-highest-time-management-lowest.md) — related
-- [Post-achievement differed significantly by gender in favor of males](post-achievement-gender-difference-favoring-males.md) — related
+- Post-achievement differed significantly by gender in favor of males — related

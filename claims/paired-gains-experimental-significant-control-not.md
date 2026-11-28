@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: namaziandost-2018
-    resource: "https://eric.ed.gov/?id=EJ1191678"
-    title: "Namaziandost, E., Esfahani, F. R., & Hashemifarnia, A. (2018). The Impact of Using Authentic Videos on Prosodic Ability among Foreign Language Learners. International Journal of Instruction, 11(4), 375-390. https://eric.ed.gov/?id=EJ1191678"
+    resource: "https://doi.org/10.12973/iji.2018.11424a"
+    title: "Namaziandost, E., Esfahani, F. R., & Hashemifarnia, A. (2018). The Impact of Using Authentic Videos on Prosodic Ability among Foreign Language Learners. International Journal of Instruction, 11(4), 375-390. https://eric.ed.gov/?id=EJ1191678 [doi:10.12973/iji.2018.11424a](https://doi.org/10.12973/iji.2018.11424a)"
     author: "Namaziandost, E., Esfahani, F. R., & Hashemifarnia, A."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Namaziandost 2018
 
-Namaziandost, E., Esfahani, F. R., & Hashemifarnia, A. (2018). The Impact of Using Authentic Videos on Prosodic Ability among Foreign Language Learners. International Journal of Instruction, 11(4), 375-390. https://eric.ed.gov/?id=EJ1191678
+Namaziandost, E., Esfahani, F. R., & Hashemifarnia, A. (2018). The Impact of Using Authentic Videos on Prosodic Ability among Foreign Language Learners. International Journal of Instruction, 11(4), 375-390. https://eric.ed.gov/?id=EJ1191678 [doi:10.12973/iji.2018.11424a](https://doi.org/10.12973/iji.2018.11424a)
 
 `q2 · i?` · `causal · r1`
 
@@ -66,4 +66,4 @@ Paired samples t-test on the control group's totals (Table 10): mean paired diff
 ## Related Claims
 - [Experimental-group mean prosodic scores rose from 58.2 to 70.6 while control-group means rose only from 59.85 to 61.1](descriptive-gain-videos-vs-traditional.md) — related
 - [The formative-assessment group improved significantly from pre-test to post-test while the control group did not](formative-group-pre-post-gain-significant-control-not.md) — related
-- [Within the experimental group, oral communicative-competency scores rose significantly from pre-test to post-test after hybrid learning](hybrid-learning-pre-post-gain-experimental-group.md) — related
+- Within the experimental group, oral communicative-competency scores rose significantly from pre-test to post-test after hybrid learning — related

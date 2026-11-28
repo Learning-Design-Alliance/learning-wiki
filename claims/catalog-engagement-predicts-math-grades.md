@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2013
 sources:
   - id: daniel-l-schwartz-and-dylan-arena-2013
-    resource: "http://www.macfound.org"
-    title: "Daniel L. Schwartz and Dylan Arena. (2013). Measuring What Matters Most: Choice-Based Assessments for the Digital Age. The MIT Press. http://www.macfound.org"
+    resource: "https://doi.org/10.7551/mitpress/9430.001.0001"
+    title: "Daniel L. Schwartz and Dylan Arena. (2013). Measuring What Matters Most: Choice-Based Assessments for the Digital Age. The MIT Press. http://www.macfound.org [doi:10.7551/mitpress/9430.001.0001](https://doi.org/10.7551/mitpress/9430.001.0001)"
     author: Daniel L. Schwartz and Dylan Arena
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Daniel L. Schwartz and Dylan Arena 2013
 
-Daniel L. Schwartz and Dylan Arena. (2013). Measuring What Matters Most: Choice-Based Assessments for the Digital Age. The MIT Press. http://www.macfound.org
+Daniel L. Schwartz and Dylan Arena. (2013). Measuring What Matters Most: Choice-Based Assessments for the Digital Age. The MIT Press. http://www.macfound.org [doi:10.7551/mitpress/9430.001.0001](https://doi.org/10.7551/mitpress/9430.001.0001)
 
 `q2 · i?` · `associational · r?`
 

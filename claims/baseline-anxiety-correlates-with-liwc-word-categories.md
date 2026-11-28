@@ -47,4 +47,4 @@ Exploratory partial correlation analysis (total word count as covariate) of LIWC
 
 ## Related Claims
 - [Auricular stimulation reduced state exam anxiety in medical students compared with expressive writing and no intervention before the exam](auricular-stimulation-reduces-exam-anxiety-medical-students.md) — related
-- [Trait depression, anxiety, and negative emotionality correlate with baseline emotion parameters but not with temporal dynamics (Study 1)](trait-emotions-correlate-baseline-not-dynamics.md) — related
+- Trait depression, anxiety, and negative emotionality correlate with baseline emotion parameters but not with temporal dynamics (Study 1) — related

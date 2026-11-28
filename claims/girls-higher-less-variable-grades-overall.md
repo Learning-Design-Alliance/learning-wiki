@@ -50,5 +50,5 @@ Meta-analysis of 346 effect sizes from 227 studies of teacher-assigned grades (8
 ## Related Claims
 - [Gender differences in both mean and variance of grades are smaller in STEM than non-STEM subjects](gender-gap-smaller-in-stem-than-non-stem.md) — a narrower finding that bears on this claim
 - [Teacher-rated grades show girls rated slightly higher than boys, but gender is unrelated to test performance](gender-grades-not-test-performance.md) — related
-- [In this group the average girl's grades equal or exceed the average boy's in all six subjects, with the largest advantage in Latin](girl-boy-average-grade-comparison-1912.md) — related
+- In this group the average girl's grades equal or exceed the average boy's in all six subjects, with the largest advantage in Latin — related
 - [Ninth-grade GPAs varied substantially by gender, race/ethnicity, neighborhood SES, incoming test scores, course level, and school](ninth-grade-gpa-demographic-variation.md) — related

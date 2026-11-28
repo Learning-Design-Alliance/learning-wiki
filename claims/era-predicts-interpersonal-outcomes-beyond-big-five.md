@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: ivcevic-zorana-eggers-catherine-2021
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8003666/"
-    title: "Ivcevic Zorana; Eggers Catherine. (2021). Emotion Regulation Ability: Test Performance and Observer Reports in Predicting Relationship, Achievement and Well-Being Outcomes in Adolescents. International Journal of Environmental Research and Public Health. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8003666/"
+    resource: "https://doi.org/10.3390/ijerph18063204"
+    title: "Ivcevic Zorana; Eggers Catherine. (2021). Emotion Regulation Ability: Test Performance and Observer Reports in Predicting Relationship, Achievement and Well-Being Outcomes in Adolescents. International Journal of Environmental Research and Public Health. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8003666/ [doi:10.3390/ijerph18063204](https://doi.org/10.3390/ijerph18063204)"
     author: Ivcevic Zorana; Eggers Catherine
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Ivcevic Zorana; Eggers Catherine 2021
 
-Ivcevic Zorana; Eggers Catherine. (2021). Emotion Regulation Ability: Test Performance and Observer Reports in Predicting Relationship, Achievement and Well-Being Outcomes in Adolescents. International Journal of Environmental Research and Public Health. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8003666/
+Ivcevic Zorana; Eggers Catherine. (2021). Emotion Regulation Ability: Test Performance and Observer Reports in Predicting Relationship, Achievement and Well-Being Outcomes in Adolescents. International Journal of Environmental Research and Public Health. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8003666/ [doi:10.3390/ijerph18063204](https://doi.org/10.3390/ijerph18063204)
 
 `q3 · i?` · `associational · r2`
 

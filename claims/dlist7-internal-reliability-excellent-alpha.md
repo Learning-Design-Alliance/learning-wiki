@@ -12,8 +12,8 @@ newest_evidence: 2016
 recheck_by: 2019
 sources:
   - id: jabar-2016
-    resource: "https://www.jstor.org/stable/j.ctt1gxpcbq"
-    title: "Jabar, S. I., & Albion, P. R. (2016). Assessing the Reliability of Merging Chickering & Gamson's Seven Principles for Good Practice with Merrill's Different Levels of Instructional Strategy (DLISt7). Online Learning, 20(2). https://www.jstor.org/stable/j.ctt1gxpcbq"
+    resource: "https://doi.org/10.24059/olj.v20i2.784"
+    title: "Jabar, S. I., & Albion, P. R. (2016). Assessing the Reliability of Merging Chickering & Gamson's Seven Principles for Good Practice with Merrill's Different Levels of Instructional Strategy (DLISt7). Online Learning, 20(2). https://www.jstor.org/stable/j.ctt1gxpcbq [doi:10.24059/olj.v20i2.784](https://doi.org/10.24059/olj.v20i2.784)"
     author: "Jabar, S. I., & Albion, P. R."
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Jabar 2016
 
-Jabar, S. I., & Albion, P. R. (2016). Assessing the Reliability of Merging Chickering & Gamson's Seven Principles for Good Practice with Merrill's Different Levels of Instructional Strategy (DLISt7). Online Learning, 20(2). https://www.jstor.org/stable/j.ctt1gxpcbq
+Jabar, S. I., & Albion, P. R. (2016). Assessing the Reliability of Merging Chickering & Gamson's Seven Principles for Good Practice with Merrill's Different Levels of Instructional Strategy (DLISt7). Online Learning, 20(2). https://www.jstor.org/stable/j.ctt1gxpcbq [doi:10.24059/olj.v20i2.784](https://doi.org/10.24059/olj.v20i2.784)
 
 `q3 · i?` · `design · r2`
 

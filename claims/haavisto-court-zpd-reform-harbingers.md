@@ -12,8 +12,8 @@ newest_evidence: 2010
 recheck_by: 2013
 sources:
   - id: engeström-2010
-    resource: "https://www.sciencedirect.com/journal/educational-research-review"
-    title: "Engeström, Y., Sannino, A. (2010). Studies of expansive learning: Foundations, findings and future challenges. Educational Research Review, 5. https://www.sciencedirect.com/journal/educational-research-review"
+    resource: "https://doi.org/10.1016/j.edurev.2009.12.002"
+    title: "Engeström, Y., Sannino, A. (2010). Studies of expansive learning: Foundations, findings and future challenges. Educational Research Review, 5. https://www.sciencedirect.com/journal/educational-research-review [doi:10.1016/j.edurev.2009.12.002](https://doi.org/10.1016/j.edurev.2009.12.002)"
     author: Engeström, Y., Sannino, A.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Engeström 2010
 
-Engeström, Y., Sannino, A. (2010). Studies of expansive learning: Foundations, findings and future challenges. Educational Research Review, 5. https://www.sciencedirect.com/journal/educational-research-review
+Engeström, Y., Sannino, A. (2010). Studies of expansive learning: Foundations, findings and future challenges. Educational Research Review, 5. https://www.sciencedirect.com/journal/educational-research-review [doi:10.1016/j.edurev.2009.12.002](https://doi.org/10.1016/j.edurev.2009.12.002)
 
 `q2 · i?` · `review · r2`
 

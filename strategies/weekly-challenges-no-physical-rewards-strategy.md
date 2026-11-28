@@ -17,7 +17,7 @@ sources:
 # Use weekly instructor-set challenges with no physical rewards to sustain intrinsic motivation on practice platforms
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The lecturers set challenges on Codecademy such as highest score in 1 and 4 weeks and fastest to reach 50, 100, and 200 points, each with its own leaderboard on Blackboard, but deliberately gave no physical rewards. The stated rationale was "to allow faculty staff to evaluate whether the aim of winning a challenge was in itself enough as intrinsic motivation for students to complete their tasks". The article reports the challenges motivated the majority of students to perform weekly and engage with programming throughout the semester.
@@ -40,8 +40,6 @@ The lecturers set challenges on Codecademy such as highest score in 1 and 4 week
 
 ## Claims
 
-- [Students rated the classroom games as fun and engaging (mean 4.7/5) and did not find leaderboards intimidating (mean 1.7/5)](../claims/gamification-survey-fun-engagement-leaderboards.md) [+W]
-- [Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged](../claims/kahoot-engagement-decline-leaderboard-trailing.md) [~W]
 
 ## Related Strategies
 

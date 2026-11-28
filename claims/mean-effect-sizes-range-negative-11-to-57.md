@@ -45,7 +45,7 @@ Systematic review screening: 65 initial meta-analyses were reduced to 13 represe
 
 
 ## Related Claims
-- [Prior reviews and meta-analyses of manipulative use yielded conflicting findings, with mean effect sizes ranging from zero to 1.03](prior-manipulatives-meta-analyses-conflicting.md) — related
+- Prior reviews and meta-analyses of manipulative use yielded conflicting findings, with mean effect sizes ranging from zero to 1.03 — related
 - [Prior meta-analyses report mixed effects of growth mindset interventions on achievement, with estimates ranging from a non-significant d = 0.05 to d = 0.14](growth-mindset-intervention-meta-analyses-mixed.md) — related
 - [Constructivist learning models have a medium-level overall effect (ES=.78) on K-12 student outcomes across 19 meta-analyses](clm-medium-overall-effect-second-order-meta-analysis.md) — related
 - [Effect sizes across ADHD between-group intervention studies range from −0.76 to 1.12 with a median of 0.18 and a slightly positive skewed distribution](adhd-study-smd-distribution-median-018.md) — related

@@ -46,6 +46,6 @@ Pre/post online attitudinal survey administered to five consenting module studen
 
 ## Related Claims
 - [Students' self-reported likelihood of training as a secondary physics teacher showed no significant change from pre-test to post-test in one single-group pre-post study, while free-text responses differed across participants](tpis-intentions-no-significant-change.md) — related
-- [Preservice teachers' self-reported attitudes toward the teaching profession rose significantly from before to after participation in a scenario-based blended learning environment combined with teaching practice, in one uncontrolled pre-post study](scenario-blended-learning-positive-teaching-attitudes.md) — related
+- Preservice teachers' self-reported attitudes toward the teaching profession rose significantly from before to after participation in a scenario-based blended learning environment combined with teaching practice, in one uncontrolled pre-post study — related
 - [Attitude towards mathematical calculations showed no significant change after the Einsteinian programmes](no-change-liking-calculations.md) — related
 - [Self-reported attitudes towards mental disorders did not change significantly from before to after the full curriculum in one uncontrolled pre-post study.](mali-elearning-attitudes-unchanged.md) — related

@@ -53,12 +53,12 @@ Post-intervention feedback survey administered only to the experimental group (n
 - [Students rated Zoo U highly for engagement and likeability, with every usability area rated at least 3.8 on a four-point scale](zoo-u-high-student-engagement-likeability.md) — related
 - [After hands-on use, 96% of students wanted AIDA in their studies, with the quiz function the most liked feature](aida-post-use-96-percent-quiz-most-liked.md) — related
 - [Students rated the flipped-learning component highest and the GenAI module lower, with GenAI rated stronger for ideation than for time saving or direct output use](genai-rated-for-ideation-not-time-saving.md) — related
-- [Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation](kahoot-fun-engaging-positive-experience.md) — related
-- [Experimental-group students most frequently named Kahoot as what helped them prepare for the exam](kahoot-named-top-exam-prep-tool.md) — related
+- Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation — related
+- Experimental-group students most frequently named Kahoot as what helped them prepare for the exam — related
 - [Learners using TMM showed positive engagement, motivated by the software's scoring feature](tmm-scoring-feature-drove-learner-engagement.md) — related
-- [Students rated the classroom games as fun and engaging (mean 4.7/5) and did not find leaderboards intimidating (mean 1.7/5)](gamification-survey-fun-engagement-leaderboards.md) — related
-- [Students rated activity-based lessons as more motivational than lecture-based lessons in post-lesson surveys](abl-rated-more-motivational-post-lesson.md) — related
-- [Teacher interviews attributed increased motivation and engagement to the visual and interactive features of learning objects in both settings](teacher-interviews-los-motivation-both-settings.md) — related
+- Students rated the classroom games as fun and engaging (mean 4.7/5) and did not find leaderboards intimidating (mean 1.7/5) — related
+- Students rated activity-based lessons as more motivational than lecture-based lessons in post-lesson surveys — related
+- Teacher interviews attributed increased motivation and engagement to the visual and interactive features of learning objects in both settings — related
 - [PointSolutions wagering questions help keep poorly performing teams engaged in review games](wager-questions-engagement.md) — related
 - [Novice trainees rate PLAN A as engaging and helpful for understanding escalation rationale, though feedback was informal and not formally measured](plan-a-learner-engagement-feedback.md) — related
 - [Students showed a very positive attitude toward the exergame, driven by novelty, fun, music and their affinity with technology](student-positive-attitude-exergame-affinity.md) — related

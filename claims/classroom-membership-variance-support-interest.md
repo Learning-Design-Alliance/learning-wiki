@@ -47,6 +47,6 @@ Descriptive multilevel analysis of the 47 classrooms (average class size 21.28);
 
 ## Related Claims
 - [Approximately 13–14% of total variance in first-grade written composition is attributable to differences among classrooms](classroom-level-variance-written-composition-first-grade.md) — related
-- [Computation competence showed substantial class-specific differential development, with ICC rising from 3% at pretest to 25% at posttest within the measured group](class-specific-differential-development-icc.md) — related
+- Computation competence showed substantial class-specific differential development, with ICC rising from 3% at pretest to 25% at posttest within the measured group — related
 - [Within‐classroom variation in teacher and student perceptions of need support is considerably larger than between‐classroom variation, indicating teachers differentiate between students](within-class-variation-need-support-larger-than-between-class.md) — related
 - [Group membership accounts for a substantial portion of variance in collaboration performance satisfaction](group-membership-variance-collaboration-satisfaction.md) — related

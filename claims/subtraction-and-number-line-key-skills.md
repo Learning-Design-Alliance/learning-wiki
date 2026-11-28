@@ -68,4 +68,4 @@ Descriptive key-skill analysis: indicating a number's position on a 0–100 numb
 ## Related Claims
 - [Both symbolic and nonsymbolic magnitude processing correlate with subtraction accuracy, but subtraction speed is associated only with symbolic tasks](symbolic-nonsymbolic-accuracy-speed-dissociation.md) — related
 - [More accurate symbolic number line representations relate to better performance in exact, but not approximate, addition formats](symbolic-number-line-relates-to-exact-addition.md) — related
-- [The three estimation tasks do not represent the same construct in young children and should not be combined into composites](estimation-tasks-not-same-construct-kindergarten.md) — related
+- The three estimation tasks do not represent the same construct in young children and should not be combined into composites — related

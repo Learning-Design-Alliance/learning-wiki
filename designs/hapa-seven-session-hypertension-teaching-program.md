@@ -17,7 +17,7 @@ sources:
 # Seven-session HAPA-based group teaching program for older adults with hypertension
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A structured teaching program of seven weekly one-hour lecture and group-discussion sessions, each mapped to a HAPA construct: understanding risk, expected outcomes, action self-efficacy, action planning, coping planning, coping self-efficacy, and recovery self-efficacy. Content covered blood-pressure monitoring skills, medication and diet regimens, 30-minute physical activity at least five times per week, weight control, stress management, relaxation and guided imagery. Sessions were delivered at a health center with telephone, texting, and consultation follow-up over two months; content was approved by nursing specialists.
@@ -38,10 +38,6 @@ A structured teaching program of seven weekly one-hour lecture and group-discuss
 
 ### Claims
 
-- [Hapa Teaching Increases Self Care Older Hypertension](../claims/hapa-teaching-increases-self-care-older-hypertension.md) [+M]
-- [Self-reported self-care may not reflect real practical behavior in older people, a stated limitation of the HAPA trial](../claims/self-report-self-care-limitation-older-adults.md) [~W]
-- [HAPA-based teaching significantly improved all four self-care dimensions (dietary regimen, medication regimen, food labeling, disease management) versus control](../claims/hapa-improves-all-four-self-care-dimensions.md) [+M]
-- [The intervention group's self-care increased significantly within-group from baseline to two months, while the control group did not change](../claims/hapa-within-group-self-care-gain-control-unchanged.md) [+M]
 
 ## Related Designs
 

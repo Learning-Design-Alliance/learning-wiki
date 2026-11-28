@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 109 claims (81 show a difference, 14 mixed, 14 no difference) · 83 studies (24 associational, 16 causal, 15 qualitative, 10 review, 9 design, 5 theoretical, 4 quant-synthesis), `q1`–`q4` · 11 of 83 report an effect size · 107 claims rest on one study
+> **Evidence** · 108 claims (80 show a difference, 14 mixed, 14 no difference) · 82 studies (24 associational, 15 causal, 15 qualitative, 10 review, 9 design, 5 theoretical, 4 quant-synthesis), `q1`–`q4` · 11 of 82 report an effect size · 106 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.
@@ -109,7 +109,7 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [Frequency of e-book reading on tablets shows no association with children's emergent literacy skills](../claims/ebook-reading-frequency-no-association-emergent-literacy.md) [-W] — learners who differ on it differ in outcomes
 - [The review finds that pedagogical innovations in digital environments improved motivation, self-regulation, academic performance, and digital skills in higher education](../claims/pedagogical-innovation-digital-environments-gains-higher-education.md) [+M] — instruction changes it
 - [The authors attribute the motivation decrease to researcher-selected applications limiting autonomy, low technological literacy undermining competence, and weak relatedness](../claims/sdt-explanation-motivation-decrease-digital-workshop.md) [+W] — learners who differ on it differ in outcomes
-- [OLC students demonstrated digital literacy skills more frequently than face-to-face students, especially locating art resources online](../claims/olc-improved-digital-literacy-practice.md) [+M] — instruction changes it
+- OLC students demonstrated digital literacy skills more frequently than face-to-face students, especially locating art resources online [+M] — instruction changes it
 - [Pre-post self-assessments showed increases across all assessed competence domains, with larger gains for managing digital innovations than narrative communication](../claims/prepost-gains-larger-digital-than-narrative.md) [+W] — measured as an outcome of the instruction studied
 - [Digital literacy is directly and positively associated with narrative competence among nursing students (β = 0.201)](../claims/digital-literacy-direct-positive-narrative-competence.md) [+M] — learners who differ on it differ in outcomes
 - [Narrative competence correlates positively with self-directed learning (r = 0.603), nursing professional values (r = 0.504), and digital literacy (r = 0.460)](../claims/narrative-competence-bivariate-correlations-sdl-npv-dl.md) [+M] — learners who differ on it differ in outcomes

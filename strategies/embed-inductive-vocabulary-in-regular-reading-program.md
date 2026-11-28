@@ -17,7 +17,7 @@ sources:
 # Embed inductive vocabulary expansion in the regular reading program rather than replacing it
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that schools accelerate vocabulary growth by enhancing their existing reading programs rather than adding separate instruction. It states it is "feasible for schools to accelerate student vocabulary growth in an inductive fashion that also improves student reading comprehension", and that the study is "suggestive of how student vocabulary acquisition and reading proficiency can be accelerated through the enhancement of their regular reading programs".
@@ -39,10 +39,6 @@ The article recommends that schools accelerate vocabulary growth by enhancing th
 
 ## Claims
 
-- [The inductive vocabulary intervention produced a significant overall effect on ITBS Vocabulary achievement in grades 3-5](../claims/inductive-vocabulary-model-itbs-vocabulary-effect.md) [+W]
-- [The inductive vocabulary intervention transferred to ITBS Reading comprehension achievement](../claims/inductive-vocabulary-transfer-reading-comprehension.md) [+W]
-- [Students in experimental classrooms showed consistent pre-post gains on curriculum-based story vocabulary tests](../claims/story-based-prepost-gains-grades-3-5.md) [+W]
-- [Teachers implemented the inductive vocabulary model with fidelity in regular classroom settings](../claims/vocabulary-intervention-implementation-fidelity.md) [+W]
 
 ## Related Strategies
 - 

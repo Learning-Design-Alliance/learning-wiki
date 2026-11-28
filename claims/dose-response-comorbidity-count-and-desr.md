@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: surman-craig-b-h-2013
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009378/"
-    title: "Surman Craig B. H., Biederman Joseph, Spencer Thomas, Miller Carolyn A., McDermott Katie M., Faraone Stephen V. (2013). Understanding deficient emotional self-regulation in adults with attention deficit hyperactivity disorder: a controlled study. Attention deficit and hyperactivity disorders. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009378/"
+    resource: "https://doi.org/10.1007/s12402-012-0100-8"
+    title: "Surman Craig B. H., Biederman Joseph, Spencer Thomas, Miller Carolyn A., McDermott Katie M., Faraone Stephen V. (2013). Understanding deficient emotional self-regulation in adults with attention deficit hyperactivity disorder: a controlled study. Attention deficit and hyperactivity disorders. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009378/ [doi:10.1007/s12402-012-0100-8](https://doi.org/10.1007/s12402-012-0100-8)"
     author: Surman Craig B. H., Biederman Joseph, Spencer Thomas, Miller Carolyn A., McDermott Katie M., Faraone Stephen V.
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Surman Craig B. H. 2013
 
-Surman Craig B. H., Biederman Joseph, Spencer Thomas, Miller Carolyn A., McDermott Katie M., Faraone Stephen V. (2013). Understanding deficient emotional self-regulation in adults with attention deficit hyperactivity disorder: a controlled study. Attention deficit and hyperactivity disorders. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009378/
+Surman Craig B. H., Biederman Joseph, Spencer Thomas, Miller Carolyn A., McDermott Katie M., Faraone Stephen V. (2013). Understanding deficient emotional self-regulation in adults with attention deficit hyperactivity disorder: a controlled study. Attention deficit and hyperactivity disorders. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009378/ [doi:10.1007/s12402-012-0100-8](https://doi.org/10.1007/s12402-012-0100-8)
 
 `q3 · i?` · `associational · r2`
 

@@ -47,4 +47,4 @@ Authors' interpretation of the null motivation results: they argue "the length o
 ## Related Claims
 - [Branched Vp Decision Making No Motivation Difference](branched-vp-decision-making-no-motivation-difference.md)
 - [At ZSMU, the linear VP group reported significantly higher ratings than the branched group on Control of Learning Beliefs and Self-Efficacy for Learning and Performance](zsmu-linear-vp-higher-expectancy-ratings.md) — reports the opposite
-- [The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks](mbsep-short-duration-interpretation.md) — related
+- The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks — related

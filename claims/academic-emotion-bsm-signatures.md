@@ -69,4 +69,4 @@ The same BSM analysis showed emotion-specific negative profiles; the article sta
 - [Head and torso bodily activation during subject learning is modestly positively associated with achievement in the corresponding subject, while head activity during boredom is weakly negatively correlated with overall achievement](bsm-achievement-glm-associations.md) — related
 - [Sex differences in bodily sensation maps are minimal across learning contexts but evident for anxiety, with females showing stronger head and torso activation](sex-difference-anxiety-bsm.md) — related
 - [Students' own bodily responses to the VR film became resources in reflective dialogue for characterizing emotional reactions and reinterpreting prior experiences](students-own-bodily-responses-vr.md) — related
-- [Bodily health and activity make for a normal and happy emotional life, supported by serviceable physical outlets](physical-outlets-emotional-hygiene.md) — related
+- Bodily health and activity make for a normal and happy emotional life, supported by serviceable physical outlets — related

@@ -52,7 +52,7 @@ Case-study finding from written reflections, subsequent lesson plans and researc
 - [Mentor modelling and a school-wide behaviour program's strategies transferred to the mentee's classroom management practices](mentor-modelling-strategies-transfer-mentee-behaviour-management.md) — related
 - [Literacy coaching responsibilities fall into two major areas: teacher mentoring and literacy program advocacy](coaching-responsibilities-mentoring-and-advocacy.md) — related
 - [A continuous cycle of authentic experiences and feedback supports preservice teachers to build their digital practice](authentic-experience-feedback-cycle-digital-practice.md) — a broader claim this one bears on
-- [Student journal reflections surfaced comprehension difficulties that the teacher then addressed in instruction](journal-reflections-reveal-comprehension-difficulties.md) — related
+- Student journal reflections surfaced comprehension difficulties that the teacher then addressed in instruction — related
 - [Interview participants attributed speaking gains to small groups, relaxed environment, and non-interrupting instructor mentoring](interviews-attribute-gains-to-relaxed-small-group-format.md) — related
 - [Participants described developing a clinical teacher identity, growing confidence, and taking on new educational roles after the program.](pedagogical-internship-track-clinical-teacher-identity.md) — related
 - [Peer group reflection combined with teaching self-assessment produces deeper critical reflection and more specific teaching-modification plans](peer-group-reflection-deeper-critical-reflection.md) — related

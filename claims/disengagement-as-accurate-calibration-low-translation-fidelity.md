@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2026
 sources:
   - id: srinivasan-2026
-    resource: "https://osf.io/preprints/psyarxiv"
-    title: "Srinivasan, H. (2026). Possibility Mindset: A Theory of Motivation Under Constraint, with Neurodivergence as a Revealing Interpretive Case. Preprint (v1) posted to PsyArXiv on January 18, 2026. https://osf.io/preprints/psyarxiv"
+    resource: "https://doi.org/10.31234/osf.io/x7jru_v1"
+    title: "Srinivasan, H. (2026). Possibility Mindset: A Theory of Motivation Under Constraint, with Neurodivergence as a Revealing Interpretive Case. Preprint (v1) posted to PsyArXiv on January 18, 2026. https://osf.io/preprints/psyarxiv [doi:10.31234/osf.io/x7jru_v1](https://doi.org/10.31234/osf.io/x7jru_v1)"
     author: Srinivasan, H.
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Srinivasan 2026
 
-Srinivasan, H. (2026). Possibility Mindset: A Theory of Motivation Under Constraint, with Neurodivergence as a Revealing Interpretive Case. Preprint (v1) posted to PsyArXiv on January 18, 2026. https://osf.io/preprints/psyarxiv
+Srinivasan, H. (2026). Possibility Mindset: A Theory of Motivation Under Constraint, with Neurodivergence as a Revealing Interpretive Case. Preprint (v1) posted to PsyArXiv on January 18, 2026. https://osf.io/preprints/psyarxiv [doi:10.31234/osf.io/x7jru_v1](https://doi.org/10.31234/osf.io/x7jru_v1)
 
 `q1 · i?` · `theoretical · r2`
 

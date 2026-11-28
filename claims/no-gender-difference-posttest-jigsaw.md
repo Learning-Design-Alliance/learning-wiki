@@ -48,12 +48,12 @@ Secondary analysis of the same study comparing female (n=20 pooled pre/post grou
 - [Jigsaw cooperative learning produces higher posttest achievement than traditional teaching for preschool sense-organs instruction](jigsaw-outperforms-traditional-preschool-sense-organs.md) — related
 - [Jigsaw's advantage over conventional instruction held for both male and female students, with no significant main effect of treatment on gender](jigsaw-gender-neutral-attitude-effect.md) — related
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — a broader claim this one bears on
-- [No significant difference in achievement between male and female students taught with the demonstration method](no-gender-difference-demonstration-method.md) — a broader claim this one bears on
-- [No significant difference in listening performance between male and female students taught with suggestopedia](suggestopedia-listening-no-gender-difference.md) — a broader claim this one bears on
-- [In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students](gender-difference-prior-objectives-not-significant.md) — related
-- [Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students](females-outperform-males-group-learning-math.md) — related
+- No significant difference in achievement between male and female students taught with the demonstration method — a broader claim this one bears on
+- No significant difference in listening performance between male and female students taught with suggestopedia — a broader claim this one bears on
+- In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students — related
+- Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students — related
 - [Under concept mapping instruction, male students achieved significantly better than female students in trigonometry](concept-mapping-gender-advantage-males-trigonometry.md) — related
-- [The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students](method-gender-interaction-algebra-games.md) — related
+- The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — related
 - [No significant difference in vocabulary achievement between male and female young learners learning vocabulary through games](no-gender-difference-game-based-vocabulary-learning.md) — related
-- [Learning achievement in game-based learning shows no significant difference between males and females](game-based-learning-achievement-no-gender-difference.md) — related
+- Learning achievement in game-based learning shows no significant difference between males and females — related
 - [Males scored significantly higher than females on the gamified test (Cohen d=0.52), but the gender difference was no longer significant after controlling for video game experience](gba-gender-difference-explained-by-video-game-experience.md) — reports the opposite

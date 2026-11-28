@@ -17,7 +17,7 @@ sources:
 # School-based recommendations: teach healthy habits, mindfulness practice and healthy eating
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 associational), `q2` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article closes with four school-level suggestions arising from its findings: "teach healthy habits: schools should teach students how to eat better and stay focused", "practice mindfulness: schools could teach students simple ways to stay calm and focused", "encourage healthy eating: schools should encourage students to eat well", and continued research on how food and focus affect school performance. These follow from the study's associations between mindfulness, junk food consumption, BMI and academic performance.
@@ -44,7 +44,6 @@ The article closes with four school-level suggestions arising from its findings:
 - [Good mindfulness is strongly associated with better academic performance among Thai secondary students](../claims/mindfulness-associated-academic-performance-thai-secondary.md) [+W]
 - [Normal BMI is associated with better academic performance](../claims/normal-bmi-better-academic-performance.md) [+W]
 - [Positive attitudes towards nutrition are associated with better academic performance](../claims/nutrition-attitudes-better-academic-performance.md) [+W]
-- [Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students](../claims/breakfast-consumption-associated-academic-performance-ethiopia.md) [+W]
 
 ## Related Strategies
 

@@ -48,9 +48,9 @@ Baseline comparison in the prospective two-group study using a t test or Mann-Wh
 ## Related Claims
 - [Posttest scores improved significantly from pretest in both the blended and control groups (p<0.01)](both-groups-significant-pre-post-gains-dermatology.md) — related
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
-- [The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test](blended-vocabulary-pretest-equivalence.md) — related
-- [The two groups did not differ significantly on the pretest before instruction](ecme-pretest-no-difference.md) — related
+- The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test — related
+- The two groups did not differ significantly on the pretest before instruction — related
 - [No significant pre-test difference existed between the two groups' entry listening knowledge](no-pretest-listening-difference-groups.md) — related
-- [No significant pre-test differences existed between the simulation and control groups before the intervention.](simulation-biology-no-pretest-difference.md) — related
+- No significant pre-test differences existed between the simulation and control groups before the intervention. — related
 - [Chatbot and search engine classes showed no significant baseline differences in science learning ability and knowledge before the intervention](class-level-baseline-equivalence-chatbot-vs-search-engine.md) — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related

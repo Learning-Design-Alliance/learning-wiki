@@ -17,7 +17,7 @@ sources:
 # Build university design capacity and help students become self-managing participants in enacting designs for learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's key practical recommendation is "to make universities more hospitable environments for design—to build design capacity among all staff (lecturers, professional staff and managers), and also to help students become more capable, self-managing participants in the processes that complete and enact designs for learning". This includes helping students sharpen the definition of learning tasks, enrich their networks and configure their learning environment.
@@ -40,9 +40,6 @@ The article's key practical recommendation is "to make universities more hospita
 
 ## Claims
 
-- [Design for learning works indirectly: designed tasks are resources for activity, not determinants of it](../claims/design-works-indirectly-tasks-are-resources.md) [+W]
-- [Four forces place traditional teaching practices under increasing stress, making design-based strategies necessary](../claims/four-drivers-stress-traditional-teaching.md) [+W]
-- [Empirical research on university teachers' habitual design practices is sparse; interview studies show design thought shaped by beliefs and pragmatic constraints](../claims/sparse-research-teacher-design-practices.md) [+W]
 
 ## Related Strategies
 

@@ -49,4 +49,4 @@ The review's synthesis of the cheating criticism reports experiments in which "p
 
 ## Related Claims
 - [Self-efficacy negatively correlates with cheating, but actual ability does not inversely correlate with dishonesty](self-efficacy-negative-ability-not-correlated-cheating.md) — related
-- [Students exposed to rivalry comics rated rival fan behavior (Out-Group Sportsmanship) more negatively than controls](comics-exposure-more-negative-rival-sportsmanship.md) — related
+- Students exposed to rivalry comics rated rival fan behavior (Out-Group Sportsmanship) more negatively than controls — related

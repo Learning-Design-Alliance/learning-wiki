@@ -17,7 +17,7 @@ sources:
 # Present number lines in multiple formats with zero in varied locations and discuss numbers on either side of reference points
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on students' error patterns, the authors recommend that when introducing and using number lines, "teachers should present numbers in multiple formats (not always starting at the left of the paper) and talk about numbers on either side of key reference points, such as zero." They further suggest that presenting number lines with different numbers marked and with different scales may help students attend to the relevant features of number lines and the placement of numbers. This addresses the observed tendencies to span the whole line and to count from the left edge of the page.
@@ -40,8 +40,6 @@ Based on students' error patterns, the authors recommend that when introducing a
 
 ## Claims
 
-- [Kindergarteners did not improve on placing positive integers, possibly because zero was marked in the middle rather than at the edge of the line](../claims/kindergarten-positives-zero-placement-hypothesis.md) [+W]
-- [Kindergarteners frequently placed integers on the wrong side of zero, and less successful students either spanned the whole line or clustered placements](../claims/wrong-side-of-zero-error-patterns.md) [+W]
 
 ## Related Strategies
 - 

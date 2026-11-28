@@ -46,4 +46,4 @@ Theme D.2 from the qualitative content analysis of the ten interviews: although 
 
 ## Related Claims
 - [Experimental group students valued expert roles and group knowledge exchange but reported boredom, lack of time and uneven member preparation](jigsaw-group-opinions-expert-roles-and-drawbacks.md) — related
-- [Epistemic distancing plays a critical role in student groups' construction of a safe space for collaborative sensemaking in physics tutorials](epistemic-distancing-builds-safe-space-sensemaking.md) — related
+- Epistemic distancing plays a critical role in student groups' construction of a safe space for collaborative sensemaking in physics tutorials — related

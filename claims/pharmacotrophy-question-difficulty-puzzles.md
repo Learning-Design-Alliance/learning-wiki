@@ -51,4 +51,4 @@ Delage Clément, Palayer Maeva, Lerouet Dominique, Besson Valérie C. (2024). �
 - [EMQs are significantly more difficult than MCQs and SAQs in dental exams](emqs-more-difficult-than-mcqs-saqs.md) — related
 - [Complexity measures for logic puzzles vary in correlation with difficulty across puzzle types](puzzle-complexity-measures-correlate-difficulty.md) — related
 - [Evidence on puzzle-based teaching is mixed in the wider literature: some studies find no knowledge-score benefit and one found lectures outperformed online puzzles](puzzle-teaching-literature-mixed.md) — related
-- [The retention advantage of a pre-lecture external stimulus does not differ significantly by stimulus type (poem, game, or puzzle)](stimulus-type-no-retention-difference.md) — related
+- The retention advantage of a pre-lecture external stimulus does not differ significantly by stimulus type (poem, game, or puzzle) — related

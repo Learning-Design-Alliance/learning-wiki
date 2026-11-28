@@ -69,4 +69,4 @@ End-of-program written responses from the same reflection analysis showed a mark
 - [Team-based professional development is associated with shifts toward more student-centered teaching in qualitative studies, but not in one quantitative online-training study](team-pd-teaching-approach-shift.md) — a broader claim this one bears on
 - [Longer-serving clinical faculty show lower preference for teacher-centeredness, suggesting teaching conceptions shift with experience](longer-serving-faculty-less-teacher-centered.md) — related
 - [Clinical faculty initially describe effective teaching in transmission terms but prefer apprenticeship and nurturing perspectives when introduced to them through vignettes](faculty-prefer-apprenticeship-nurturing-when-introduced.md) — related
-- [A one-year PD program emphasizing IBI significantly increased middle school science teachers' overall belief about IBI from pre- to post-survey.](pd-increased-teacher-beliefs-ibi.md) — related
+- A one-year PD program emphasizing IBI significantly increased middle school science teachers' overall belief about IBI from pre- to post-survey. — related

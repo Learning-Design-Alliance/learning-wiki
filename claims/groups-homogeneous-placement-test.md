@@ -50,13 +50,13 @@ Homogeneity check using the Oxford/Cambridge placement test before instruction; 
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [Baseline English proficiency (ACCESS) showed no significant treatment-control difference among ELLs, but a small effect size (0.13) favored controls](ic-access-baseline-null-small-disadvantage.md) — related
 - [No significant pre-test difference existed between the two groups' entry listening knowledge](no-pretest-listening-difference-groups.md) — related
-- [Experimental and control groups were statistically equivalent in mathematics self-efficacy perceptions before the intervention](pretest-equivalence-experimental-control-groups.md) — related
+- Experimental and control groups were statistically equivalent in mathematics self-efficacy perceptions before the intervention — related
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related
-- [Co-taught and single-taught groups were statistically equivalent in general English proficiency before treatment](pretest-homogeneity-coteaching-groups-iran.md) — related
+- Co-taught and single-taught groups were statistically equivalent in general English proficiency before treatment — related
 - [The experimental and control groups were homogeneous in English proficiency before the intervention](celt-homogeneity-portfolio-writing-study.md) — related
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
 - [The two groups did not differ significantly in age or psychology pretest scores before the treatment](pretest-equivalence-cooperative-learning-groups.md) — related
-- [Mode of teaching idioms has a statistically significant effect on EFL learners’ idiomatic competence](teaching-mode-significant-effect-idiomatic-competence.md) — related
+- Mode of teaching idioms has a statistically significant effect on EFL learners’ idiomatic competence — related
 - [Before treatment, focused, unfocused, and control groups did not differ significantly in accuracy for either structure type](pretest-accuracy-group-equivalence.md) — related
 - [The audio-visual and audio-only groups were homogeneous in general L2 proficiency before treatment](pet-homogeneity-av-a-groups.md) — related
 - [A one-way ANOVA found no significant difference in writing proficiency among the five pre-test groups](pretest-anova-five-groups-no-difference.md) — related
@@ -68,7 +68,7 @@ Homogeneity check using the Oxford/Cambridge placement test before instruction; 
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [The two classes were equivalent in writing competence and thematic structure before instruction](pretest-equivalence-theme-theory-study.md) — related
 - [Topic preparation produced the highest listening comprehension scores among the four treatment groups](topic-preparation-highest-listening-scores.md) — related
-- [An audio-visual intervention program produces significantly higher post-test language development, listening comprehension and vocabulary in preschool children than no treatment](av-intervention-improves-preschool-language-development.md) — related
+- An audio-visual intervention program produces significantly higher post-test language development, listening comprehension and vocabulary in preschool children than no treatment — related
 - [Pre-treatment reading comprehension of the two groups was statistically equivalent (Levene sig. 0.247; F = 3.959, sig. 0.051)](circ-pretest-groups-equivalent-homogeneity.md) — related
 - [Captioning mode significantly affected listening comprehension, with full captions outperforming keyword captions and both outperforming no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — related
 - [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — related

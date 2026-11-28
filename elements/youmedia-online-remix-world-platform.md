@@ -17,7 +17,7 @@ sources:
 # YOUmedia online: a closed social networking site with Remix dollar incentives and feedback systems
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 against) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 YOUmedia online is a closed social networking site built on the Remix World platform, accessible 24 hours a day, where teens create personal pages, join groups, post and comment on multimedia, and message peers. Unlike other social networks, it was designed with explicit pedagogical and motivational purposes, intentionally using "culture, context, and expectations" to promote learning. Teens earn virtual currency called Remix dollars as rewards for posting original content and feedback, redeemable for items such as flash drives, gift cards, iPods, and synthesizers.
@@ -40,7 +40,6 @@ YOUmedia online is a closed social networking site built on the Remix World plat
 
 ## Claims
 
-- [The online space intended to motivate production and critique was not well utilized in Year 1](../claims/youmedia-online-space-underutilized.md) [-W]
 
 ## Related Elements
 

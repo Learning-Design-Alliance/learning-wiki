@@ -64,7 +64,7 @@ Quasi-experimental time-by-condition (gain-score) mixed-model analysis of 253 fi
 - [Fusion showed positive but nonsignificant effects on some distal measures and negative nonsignificant effects on others in the practitioner implementation](fusion-nonsignificant-distal-measure-effects.md) — related
 - [In the concurrent formal pilot study, Fusion students gained significantly more than controls on a proximal conceptual measure (g = 0.82)](fusion-greater-profusion-gains-large-effect.md) — related
 - [Pretest scores did not differ significantly by condition despite schools assigning the lowest performers to Fusion](fusion-baseline-equivalence-pretest.md) — related
-- [The Year 3 pilot is a randomized control trial assigning at-risk first graders within schools to FUSION or at-risk control, with an additional average control condition](fusion-pilot-rct-design.md) — related
+- The Year 3 pilot is a randomized control trial assigning at-risk first graders within schools to FUSION or at-risk control, with an additional average control condition — related
 - [Fusion produced no statistically significant gains on proximal procedural fluency (EN-CBM) or distal (SAT-10) measures, though effect sizes were small and positive](fusion-no-significant-gains-en-cbm-sat10.md) — related
 - [Fusion effects on distal measures were non-significant, positive on EN-CBM and SAT-10 procedures and negative on easyCBM and SAT-10 problem solving](fusion-distal-measures-non-significant-mixed-direction.md) — related
 - [District implementation of Fusion generally matched research recommendations but varied across sites in timing, group size, and lessons covered](fusion-enacted-implementation-matched-recommendations-with-variation.md)

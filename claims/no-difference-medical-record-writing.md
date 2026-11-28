@@ -47,6 +47,6 @@ In the randomized three-group study, individually scored medical record writing 
 ## Related Claims
 - [A one-way ANOVA found no significant difference in writing proficiency among the five pre-test groups](pretest-anova-five-groups-no-difference.md) — related
 - [Conventional and web-based delivery of prewriting strategy instruction do not differ significantly in their effect on EFL writing quantity](conventional-versus-web-based-prewriting-no-significant-difference.md) — related
-- [The three groups were equivalent on EPT pre-test scores before the intervention](equivalent-pretest-scores-three-electricity-groups.md) — related
+- The three groups were equivalent on EPT pre-test scores before the intervention — related
 - [Peer role-play groups report more favorable teamwork attitudes than TSP, while overall course attitude and clinical-skills attitudes show no group differences](rpr-teamwork-attitude-advantage.md) — related
 - [Scripted peer role-play yields the most complete history taking, with TSP lowest, driven by etiology, symptom-characteristics, and accompanying-symptoms items](sprp-most-complete-history-taking.md) — related

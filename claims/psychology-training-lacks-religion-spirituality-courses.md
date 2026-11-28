@@ -46,5 +46,5 @@ The article reports, citing Vieten and Lukoff (2022), that multiple studies of p
 
 
 ## Related Claims
-- [Schools have historically neglected the education of the emotions for three stated reasons](schools-neglect-emotions-three-reasons.md) — related
+- Schools have historically neglected the education of the emotions for three stated reasons — related
 - [Twelve factors are significantly associated with nurses' spiritual care competency (p < 0.01)](twelve-factors-influence-nurse-spiritual-care-competency.md) — related

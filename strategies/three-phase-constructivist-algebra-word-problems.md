@@ -17,7 +17,7 @@ sources:
 # Teach algebra word problems through the three-phase sequence of modeling, scaffolding, and collaboration
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's treatment recipe for each algebra word problem: first modeling, in which the trained teacher solved the problem "using loud thinking technique so that learners can observe and imitate" how to convert the word problem into an equation; second scaffolding through step-by-step teaching, two-way questioning, discussion, and audio-visual aids; third collaboration, with the class divided into six groups of no more than four students, each containing at least one bright student, brainstorming for five minutes, solving collaboratively, and presenting. The article reports this sequence produced significantly better outcomes than one-way teaching.
@@ -43,8 +43,6 @@ The article's treatment recipe for each algebra word problem: first modeling, in
 ## Claims
 
 - [Grade-7 students taught algebra through Vygotsky's social constructivist approach achieved statistically significantly better posttest outcomes than students taught through traditional one-way teaching](../claims/social-constructivist-algebra-posttest-significant.md) [+W]
-- [Posttest score distributions differed qualitatively: the control group showed an either-or pattern while the treatment group showed a gradual trend of broader gains](../claims/constructivist-treatment-broader-gain-distribution.md) [+W]
-- [Pretest analysis showed the control and treatment groups of 7th graders were parallel in previous algebra knowledge](../claims/pretest-parallel-groups-algebra-jamshoro.md) [+W]
 
 ## Related Strategies
 

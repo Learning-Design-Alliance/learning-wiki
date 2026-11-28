@@ -45,9 +45,9 @@ The author describes his own large-scale testing procedure in New Orleans during
 
 
 ## Related Claims
-- [Modified versions of the Springfield list used in city surveys differ from the original list, making rigid comparisons with the published 1,000-word scale questionable](springfield-list-variations-comparisons-questionable.md) — related
-- [A word list used for measuring school attainments becomes unreliable once children become accustomed to spelling the particular words of the scale](spelling-list-unreliable-when-children-accustomed.md) — related
-- [Spelling scores of large groups of white and colored children taught in separate buildings are contrasted in the compiled results](spelling-scores-white-colored-children-contrasted.md) — related
+- Modified versions of the Springfield list used in city surveys differ from the original list, making rigid comparisons with the published 1,000-word scale questionable — related
+- A word list used for measuring school attainments becomes unreliable once children become accustomed to spelling the particular words of the scale — related
+- Spelling scores of large groups of white and colored children taught in separate buildings are contrasted in the compiled results — related
 - [Results of the uniform-sentence administration were tabulated by trained assistants and compiled by grade, sex, and race as a basis for tentative standardization](spelling-results-tabulated-trained-assistants.md) — related
-- [Grades overlap massively in spelling: on average 20.8% of pupils reach or exceed the median of the next grade above](grade-overlapping-in-spelling.md) — related
+- Grades overlap massively in spelling: on average 20.8% of pupils reach or exceed the median of the next grade above — related
 - [Median work rises almost uniformly from fourth to eighth grade, but about a quarter of pupils overlap between fourth and eighth grades](grade-differences-with-overlapping-arithmetic.md) — related

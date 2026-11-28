@@ -17,7 +17,7 @@ sources:
 # Identify students' cognitive style before choosing between inquiry and conventional teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that elementary science teachers first diagnose students' cognitive-style tendency and then adapt their teaching model accordingly: "The teacher should always identify the tendency in the cognitive style, that the students have before starting to teach. In this way the teacher can modify the method or model of teaching based on the student cognitive styles." The MFFT is the instrument the study used for this diagnosis, classifying students as reflective or impulsive from response time and accuracy.
@@ -40,10 +40,6 @@ The article recommends that elementary science teachers first diagnose students'
 
 ## Claims
 
-- [Guided inquiry's advantage over conventional teaching holds for reflective but not impulsive students](../claims/guided-inquiry-advantage-reflective-only.md) [+M]
-- [Guided inquiry learning yields higher fifth-grade science achievement than conventional teaching](../claims/guided-inquiry-beats-conventional-science-achievement.md) [+M]
-- [Reflective students outperform impulsive students in science learning achievement](../claims/reflective-style-higher-science-achievement.md) [+M]
-- [Teaching model and cognitive style interact significantly in their effect on science achievement](../claims/teaching-model-cognitive-style-interaction.md) [+M]
 
 ## Related Strategies
 

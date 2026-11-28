@@ -75,4 +75,4 @@ The article states, citing its own prior study (reference 1), that "The IC-MD sh
 - [IC-MD admission admits applicants with GPAs up to 3.0 who would not have received places in the grade-based quotas](ic-md-admits-gpa-up-to-3-0.md) — related
 - [Correlations between HAM-Nat and GPA are extremely low, indicating discriminant validity supporting use of both predictors](ham-nat-gpa-discriminant-validity.md) — related
 - [Admission routes weighting non-cognitive criteria are independently associated with lower M1 performance relative to the grade-based quota](non-cognitive-admission-route-lower-m1.md) — related
-- [Casper shows weak but significant correlations with cognitive admission criteria including Abitur grade, TMS, and HAM-Nat logical reasoning, but not with science knowledge or arithmetic subtests](casper-german-pilot-discriminant-validity-cognitive.md) — related
+- Casper shows weak but significant correlations with cognitive admission criteria including Abitur grade, TMS, and HAM-Nat logical reasoning, but not with science knowledge or arithmetic subtests — related

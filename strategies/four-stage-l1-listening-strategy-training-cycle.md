@@ -17,7 +17,7 @@ sources:
 # Four-stage L1 listening strategy training cycle per session
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A repeatable session structure for listening strategy instruction drawn from Vandergrift (1997) and used in the intervention. Each 32-40 minute cycle comprises: i) introducing/explaining the listening strategy (8-10 minutes); ii) modelling the listening strategy through an example or two (8-10 minutes); iii) giving students a chance to discuss/practise the listening strategy with their peers (8-10 minutes); and iv) evaluating students' listening strategy through spot checking (8-10 minutes).
@@ -38,11 +38,6 @@ A repeatable session structure for listening strategy instruction drawn from Van
 
 ## Claims
 
-- [Teaching five listening strategies in L1 (Persian) significantly improves lower-intermediate EFL listening comprehension versus traditional instruction](../claims/l1-delivered-listening-strategy-instruction-improves-efl-listening.md) [+W]
-- [Guessing and making-inference strategy instruction in L1 significantly improves EFL listening comprehension](../claims/l1-guessing-inference-strategy-improves-listening.md) [+W]
-- [Identifying-topic strategy instruction in L1 significantly improves EFL listening comprehension](../claims/l1-identifying-topic-strategy-improves-listening.md) [+W]
-- [Note-taking strategy instruction in L1 shows no statistically significant effect on EFL listening comprehension](../claims/l1-note-taking-strategy-no-significant-effect.md) [-W]
-- [Repetition strategy instruction in L1 shows no statistically significant effect on EFL listening comprehension](../claims/l1-repetition-strategy-no-significant-effect.md) [-W]
 
 ## Related Strategies
 - 

@@ -12,8 +12,8 @@ newest_evidence: 1917
 recheck_by: 1922
 sources:
   - id: monroe-1917
-    resource: "https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests"
-    title: "Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests"
+    resource: "https://doi.org/10.1037/h0073610"
+    title: "Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests [doi:10.1037/h0073610](https://doi.org/10.1037/h0073610)"
     author: Monroe, W. S.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Monroe 1917
 
-Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests
+Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests [doi:10.1037/h0073610](https://doi.org/10.1037/h0073610)
 
 `q2 · i?` · `associational · r1`
 
@@ -52,4 +52,4 @@ Administrative report on statewide test use by the Bureau of Educational Measure
 - [Rate of silent reading rises most rapidly in grades 2, 3 and 4, while quality of silent reading increases at about the same rate throughout the grades.](rate-versus-quality-progress-curves.md) — related
 - [Twelve-year-old pupils score a median of 23 on all three test forms](wilson-twelve-year-old-median-23-all-forms.md) — related
 - [The Kansas Silent Reading Tests appear to measure quality of silent reading (comprehension) rather than rate.](kansas-tests-measure-comprehension-not-rate.md) — related
-- [86% of Detroit prevocational pupils fall below the third-grade level in silent reading](detroit-prevocational-silent-reading-below-grade-3.md) — a narrower finding that bears on this claim
+- 86% of Detroit prevocational pupils fall below the third-grade level in silent reading — a narrower finding that bears on this claim

@@ -46,4 +46,4 @@ The author reports his prior textual analysis of 57 senior-level nuclear physics
 
 ## Related Claims
 - [The author argues empathy, in Rosenberg's sense, is a useful approach to the conflict at the heart of nuclear physics education](empathy-approach-to-nuclear-education-conflict.md) — related
-- [A majority consensus of sixty secondary-school physics teachers holds that the physics teacher should have preparation through the Master's degree in physics](hall-1910-physics-teacher-preparation-consensus.md) — related
+- A majority consensus of sixty secondary-school physics teachers holds that the physics teacher should have preparation through the Master's degree in physics — related

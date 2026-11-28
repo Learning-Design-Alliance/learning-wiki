@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: turkmen-2015
-    resource: "https://eric.ed.gov/?id=EJ1105340"
-    title: "Turkmen, H. & Buyukaltay, D. (2015). Which one is better? Jigsaw II versus Jigsaw IV on the subject of the building blocks of matter and atom. Journal of Education in Science, Environment and Health (JESEH), 1(2), 88-94. https://eric.ed.gov/?id=EJ1105340"
+    resource: "https://doi.org/10.21891/jeseh.43349"
+    title: "Turkmen, H. & Buyukaltay, D. (2015). Which one is better? Jigsaw II versus Jigsaw IV on the subject of the building blocks of matter and atom. Journal of Education in Science, Environment and Health (JESEH), 1(2), 88-94. https://eric.ed.gov/?id=EJ1105340 [doi:10.21891/jeseh.43349](https://doi.org/10.21891/jeseh.43349)"
     author: "Turkmen, H. & Buyukaltay, D."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Turkmen 2015
 
-Turkmen, H. & Buyukaltay, D. (2015). Which one is better? Jigsaw II versus Jigsaw IV on the subject of the building blocks of matter and atom. Journal of Education in Science, Environment and Health (JESEH), 1(2), 88-94. https://eric.ed.gov/?id=EJ1105340
+Turkmen, H. & Buyukaltay, D. (2015). Which one is better? Jigsaw II versus Jigsaw IV on the subject of the building blocks of matter and atom. Journal of Education in Science, Environment and Health (JESEH), 1(2), 88-94. https://eric.ed.gov/?id=EJ1105340 [doi:10.21891/jeseh.43349](https://doi.org/10.21891/jeseh.43349)
 
 `q2 · i?` · `causal · r1`
 

@@ -47,7 +47,7 @@ Descriptive analysis of the full archival data set of 195860 grades across six c
 ## Related Claims
 - [In Statistics, Humanities, Human Development, and History, elementary education majors generally earned lower grades than business and STEM majors and higher grades than arts & communications and social science majors](eled-grades-pattern-non-science-gen-ed-courses.md) — related
 - [Initial FAB levels differ sharply across subject groups, with social sciences lowest and mathematics‐intensive and PE highest](initial-fab-levels-differ-by-subject-group.md) — related
-- [Effect sizes differ significantly by course, with the highest effects in science learning, English, and computer courses and the lowest in religion.](moderator-course-effect.md) — related
+- Effect sizes differ significantly by course, with the highest effects in science learning, English, and computer courses and the lowest in religion. — related
 - [In Biology, elementary education majors earned grades similar to STEM majors, lower than business majors, and higher than all other major types](eled-biology-grades-similar-to-stem.md) — related
 - [In Physical Science, elementary education majors earned lower grades than business and STEM majors but higher grades than all other major types](eled-physical-science-grades-lower-than-stem.md) — related
 - [Elementary education majors entered with lower ACT scores but higher high school GPAs than students in other major types](eled-lower-act-higher-hs-gpa-than-other-majors.md) — related

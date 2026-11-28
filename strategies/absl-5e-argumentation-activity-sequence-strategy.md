@@ -17,7 +17,7 @@ sources:
 # Implement ABSL lessons through structured argumentation activities sequenced within the 5E instructional model
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (5 for, 2 mixed) · 3 studies (3 causal), `q1`–`q2` · 1 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The article's implementation strategy organizes ABSL teaching as a weekly plan of argumentation activities — concept cartoons, competing theories, predict-observe-explain, expressions tables, news, and a migration story — delivered within the "5E model steps (i.e., Engage, Explore, Explain, Extend, and Evaluate)". Materials and the implementation process were planned with the ADDIE instructional design model, students worked in groups of five, and a mysterious event activity opened lessons to raise interest before subject teaching began.
@@ -49,8 +49,6 @@ The article's implementation strategy organizes ABSL teaching as a weekly plan o
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](../claims/absl-social-studies-pretest-equivalence.md) [+W]
 - [Students reported difficulties with the ABSL implementation, most commonly problems in the discussion process and difficulties creating arguments in concept cartoon and migration story activities](../claims/absl-student-views-difficulties.md) [~W]
 - [Students reported that ABSL activities helped them understand subjects better, learn permanently, become more active, and increased their interest and attitudes towards social studies](../claims/absl-student-views-positive-outcomes.md) [+W]
-- [Students' group communication during concept cartoon© lessons depended mainly on the teaching topic, and scientific terms were never used](../claims/concept-cartoons-student-communication-topic-dependent.md) [~W]
-- [Students' written opinions indicated they enjoyed concept-cartoon lessons, attended more, and came to believe they could understand mathematics](../claims/student-opinions-concept-cartoon-lessons.md) [+W]
 
 ## Related Strategies
 

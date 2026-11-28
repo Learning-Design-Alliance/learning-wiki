@@ -23,7 +23,7 @@ sources:
 # PATHS (Promoting Alternative THinking Strategies)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 10 claims (9 for, 1 against) · 4 studies (3 causal, 1 theoretical), `q2`–`q4` · 1 of 4 report an effect size · 10 claims rest on one study
+> **Evidence** · 9 claims (9 for) · 3 studies (2 causal, 1 theoretical), `q2`–`q4` · 1 of 3 report an effect size · 9 claims rest on one study
 
 ## Description
 The Promoting Alternative THinking Strategies (PATHS) curriculum is a classroom-delivered social-emotional learning program developed for teaching emotional understanding, communication, friendship skills, self-control, and social problem solving.
@@ -46,7 +46,6 @@ The Promoting Alternative THinking Strategies (PATHS) curriculum is a classroom-
 - [Within-lesson sequencing in the PATHS Feelings and Relationships Unit proceeds from cognitive to behavioral to affective and from external to internal](../claims/paths-within-lesson-cognitive-to-affective-sequencing.md) [+W]
 - [PATHS topical sequencing follows a general-to-detailed continuum, the Simplifying Conditions Method, and synonymous and antonymous relationships](../claims/paths-topical-sequencing-four-guidelines.md) [+W]
 - [PATHS macro-level sequencing combines spiral and topical sequencing patterns](../claims/paths-macro-sequencing-spiral-topical-combination.md) [+W]
-- [PATHS did not improve academic attainment in a UK cluster-randomised trial, with one significant negative effect on Year 6 English favouring control schools](../claims/paths-no-academic-attainment-impact-uk-rct.md) [-M]
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](../claims/paths-primary-effect-teacher-rated-secchi.md) [+M]
 
 ## Related Products and Programmes

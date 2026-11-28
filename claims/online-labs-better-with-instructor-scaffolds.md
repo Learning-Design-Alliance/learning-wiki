@@ -56,7 +56,7 @@ Student interviews and focus groups in the course case studies. "Online lab exer
 - [Personalized ChatGPT-supported feedback in an augmented-reality quantum physics laboratory improved learning outcomes and directed visual attention](chatgpt-ar-lab-feedback-improves-outcomes.md) — related
 - [Teachers who focused on knowledge-building principles showed deeper understanding than those focused on surface procedures or technical aspects](principle-focused-teachers-deeper-understanding.md) — related
 - [Disclosing personal histories related to course topics tends to lead to longer and deeper discussion threads, especially when instructors encourage such identity presence](identity-presence-deeper-discussion-threads.md) — related
-- [Visual presentation, especially motion pictures, dispenses largely with the teacher's personal influence and the group's social interaction](visual-presentation-reduces-teacher-influence.md) — related
+- Visual presentation, especially motion pictures, dispenses largely with the teacher's personal influence and the group's social interaction — related
 - [Instructors who visibly promoted iHelp and the peer help model seemed to engender greater student engagement](ihelp-instructor-promotion-engagement.md) — related
 - [Online learners reported stronger directed attention but also more giving up when comprehension failed, compared with traditional classroom learners](directed-attention-differences-online-traditional.md) — related
 - [Students valued HoloLens for shared, instructor-guided collaborative learning, especially synchronized faculty pointing at structures](hololens-shared-instructor-guided-learning.md) — related

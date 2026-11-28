@@ -49,10 +49,10 @@ Paired-samples t-test on the control group's pre- and post-test speaking scores 
 - [The experimental group gained substantially in speaking scores from pre-test to post-test](experimental-group-pre-post-speaking-gain.md) — related
 - [The control group also made statistically significant pretest-to-posttest gains in speaking and writing, so improvement was not exclusive to the short-stories treatment](control-group-also-improved-significantly.md) — reports the opposite
 - [Pictorial aids improve intermediate EFL learners' speaking proficiency compared with traditional instruction](pictorial-aids-improve-efl-speaking-proficiency.md) — related
-- [Unsupported low-achieving students showed only a slight achievement increase (d = 0.19) under traditional instruction](not-supported-slight-gain-d-019.md) — related
+- Unsupported low-achieving students showed only a slight achievement increase (d = 0.19) under traditional instruction — related
 - [Traditional Iranian speaking instruction produced no significant short-term or long-term speaking gains](traditional-speaking-instruction-no-gains.md) — related
 - [Tutored problem-based learning through cognition-based tasks significantly increased Iranian intermediate EFL learners' speaking proficiency from pretest to posttest](pbl-cognition-tasks-increase-speaking-proficiency.md) — related
 - [Second Life speaking activities increase EFL learners' speaking achievement](sl-speaking-activities-increase-achievement.md) — related
-- [Traditional speaking activities increase EFL learners' speaking achievement](traditional-speaking-activities-increase-achievement.md) — reports the opposite
-- [SL and traditional groups did not differ significantly in speaking achievement at post-test](no-significant-posttest-difference-sl-traditional.md) — related
+- Traditional speaking activities increase EFL learners' speaking achievement — reports the opposite
+- SL and traditional groups did not differ significantly in speaking achievement at post-test — related
 - [The traditional instruction group showed only slight, statistically non-significant gains across all questionnaire domains](traditional-group-non-significant-gains.md) — related

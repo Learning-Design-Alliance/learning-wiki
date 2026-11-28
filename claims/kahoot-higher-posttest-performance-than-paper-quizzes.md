@@ -49,11 +49,11 @@ Quasi-experimental study of two intact sections (38 experimental, 39 control) of
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Students taught with Kahoot reported significantly higher learning motivation than students taught with paper quizzes](kahoot-higher-motivation-than-paper-quizzes.md) — related
+- Students taught with Kahoot reported significantly higher learning motivation than students taught with paper quizzes — related
 - [The authors observed higher engagement, enthusiasm, and peer study-group use in the Kahoot group than in the control group](kahoot-engagement-peer-study-groups-observed.md) — related
 - [A course section that reviewed with Kahoot no-stakes quizzes differed significantly in high-stakes multiple-choice exam scores from a section that reviewed with a study guide and lecture, a difference the authors report as improvement without printing group means](kahoot-testing-effect-higher-exam-scores.md) — related
-- [EFL students taught grammar and vocabulary with Pixton comic strips scored significantly higher on a post-test than control students taught without Pixton](pixton-comic-strips-improve-efl-grammar-vocabulary-posttest.md) — a narrower finding that bears on this claim
+- EFL students taught grammar and vocabulary with Pixton comic strips scored significantly higher on a post-test than control students taught without Pixton — a narrower finding that bears on this claim
 - [Task-based language assessment quizzes produced significantly higher posttest vocabulary scores than traditional assessment quizzes in a quasi-experimental Iranian EFL study](tbla-washback-higher-vocabulary-posttest.md) — related
-- [Weekly grammar cloze testing produced no significant difference in grammar knowledge compared with weekly grammar multiple-choice testing among Iranian pre-university EFL students](cloze-vs-multiple-choice-grammar-testing-null-difference.md) — related
+- Weekly grammar cloze testing produced no significant difference in grammar knowledge compared with weekly grammar multiple-choice testing among Iranian pre-university EFL students — related
 - [Vocabulary instruction with the educational marble game produced significantly higher adjusted post-test scores than traditional instruction in a German second-foreign-language course](marble-game-higher-vocabulary-posttest-than-traditional.md) — related
 - [Formative assessment during listening instruction produced a significantly higher post-test score than traditional instruction in Iranian EFL learners](formative-assessment-improves-efl-listening-posttest.md) — related

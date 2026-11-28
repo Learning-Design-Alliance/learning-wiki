@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: inuwa-2018
-    resource: "https://eric.ed.gov/?id=EJ1191665"
-    title: "Inuwa, U., Abdullah, Z., & Hassan, H. (2018). A Mixed-Method Study of the Effect of the Demonstration Method on Students' Achievement in Financial Accounting. International Journal of Instruction, 11(4), 577-592. https://eric.ed.gov/?id=EJ1191665"
+    resource: "https://doi.org/10.12973/iji.2018.11436a"
+    title: "Inuwa, U., Abdullah, Z., & Hassan, H. (2018). A Mixed-Method Study of the Effect of the Demonstration Method on Students' Achievement in Financial Accounting. International Journal of Instruction, 11(4), 577-592. https://eric.ed.gov/?id=EJ1191665 [doi:10.12973/iji.2018.11436a](https://doi.org/10.12973/iji.2018.11436a)"
     author: "Inuwa, U., Abdullah, Z., & Hassan, H."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Inuwa 2018
 
-Inuwa, U., Abdullah, Z., & Hassan, H. (2018). A Mixed-Method Study of the Effect of the Demonstration Method on Students' Achievement in Financial Accounting. International Journal of Instruction, 11(4), 577-592. https://eric.ed.gov/?id=EJ1191665
+Inuwa, U., Abdullah, Z., & Hassan, H. (2018). A Mixed-Method Study of the Effect of the Demonstration Method on Students' Achievement in Financial Accounting. International Journal of Instruction, 11(4), 577-592. https://eric.ed.gov/?id=EJ1191665 [doi:10.12973/iji.2018.11436a](https://doi.org/10.12973/iji.2018.11436a)
 
 `q3 · i?` · `causal · r2`
 
@@ -50,8 +50,8 @@ Descriptive statistics (Table 2) from the same experiment: demonstration group M
 - [Before treatment, demonstration-method and conventional-approach students show no significant difference in financial accounting achievement](no-pretest-difference-demonstration-conventional-financial-accounting.md) — related
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — related
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](analogy-strategy-improves-organic-chemistry-achievement.md) — related
-- [Students taught with ICT obtained higher mean Economics Achievement Test scores than control students](ict-higher-mean-scores-than-control-economics.md) — related
-- [Treatment-group students scored a mean of 70.12 versus 48.03 for conventionally taught students on the Literature-in-English Achievement Test](lat-descriptive-means-treatment-control.md) — related
+- Students taught with ICT obtained higher mean Economics Achievement Test scores than control students — related
+- Treatment-group students scored a mean of 70.12 versus 48.03 for conventionally taught students on the Literature-in-English Achievement Test — related
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — related
 - [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](discussion-method-beats-lecture-chemistry-achievement.md) — related
 - [Cooperative learning students significantly outperformed conventional-approach students in financial accounting achievement after a four-week treatment](cooperative-learning-improves-financial-accounting-achievement.md) — related

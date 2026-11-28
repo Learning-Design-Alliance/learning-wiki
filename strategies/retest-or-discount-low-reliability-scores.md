@@ -17,7 +17,7 @@ sources:
 # When reliability is too low, first improve the causes and retest; otherwise discount the scores' weight in decisions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (3 theoretical), `q1` · 0 of 3 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 theoretical), `q1` · 0 of 2 report an effect size · 1 claim rests on one study
 
 ## Description
 The module recommends a sequence for handling unreliable scores: "the first priority should be to correct or improve the factors that contributed to the low reliability and then retest." If retesting is impractical, discount the scores by allocating less weight in decisionmaking than planned, or combine them with a revised test administration. The user must weigh discounting against the risk that discounted content (e.g., higher order skills) becomes misleadingly underrepresented.
@@ -39,7 +39,6 @@ The module recommends a sequence for handling unreliable scores: "the first prio
 ## Claims
 
 - [Reliability is a property of a set of test scores, not of the test itself](../claims/reliability-context-dependent-not-static.md) [+W]
-- [Three factors make for overlapping between grades — test unreliability, unimportance of the function tested, and improper classification — and improper classification can be established only when the first two are ruled out](../claims/kelley-three-factors-overlapping.md) [+W]
 - [Teacher-made tests tend to yield score reliabilities averaging about .50, while published standardized tests yield reliabilities of .85-.95](../claims/teacher-made-reliability-about-50-vs-standardized-85-95.md) [~W]
 
 ## Related Strategies

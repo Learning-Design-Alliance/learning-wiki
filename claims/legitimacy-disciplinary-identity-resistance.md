@@ -49,7 +49,7 @@ Qualitative theme from interview accounts: multiple participants named ego and c
 - [In gamers' interview reports, sustained gaming engagement appeared closely related to controlling an optimal level of challenge: games too hard were often abandoned and games too easy lost their interest](optimal-challenge-sustains-gaming-engagement.md) — related
 - [Students avoided a district's learning centers because of stigma that the centers were only for struggling students](learning-center-stigma-discouraged-use.md) — a narrower finding that bears on this claim
 - [Preferences for visualizing predictions with metaphors were a matter of personal choice, with students wanting to choose their own metaphor](metaphor-preference-personal-choice.md) — related
-- [Some higher-ability pupils found the VEFP too easy and teachers felt such pupils should not have been in the study](vefp-higher-ability-pupils-found-programme-too-easy.md) — related
+- Some higher-ability pupils found the VEFP too easy and teachers felt such pupils should not have been in the study — related
 - [Drawing and haptic-visual observation activities helped students visualize and notice anatomical details, though some found household objects insufficiently contextualized](exploring-3d-anatomy-compartmental-conceptual-cognition.md) — related
 - [The program fostered professional legitimacy, including influence over the educational environment and perceived career advantage.](pedagogical-internship-track-professional-legitimacy.md) — related
 - [A common lack of respect for the learning activity negatively influences learning even when the group interacts well](lack-respect-learning-activity-harms-learning.md) — related

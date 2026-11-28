@@ -47,13 +47,13 @@ Descriptive group-comparison analysis of 2206 Binet records from clinic and inst
 
 
 ## Related Claims
-- [Neurotic, psychopathic and delinquent groups show no consistent excess of scattering, and great scattering cannot be elevated to a pathognomonic sign of psychopathy](scattering-not-sign-of-psychopathy-or-instability.md) — related
+- Neurotic, psychopathic and delinquent groups show no consistent excess of scattering, and great scattering cannot be elevated to a pathognomonic sign of psychopathy — related
 - [Scattering is considerably greater on the Stanford-Binet than on the earlier Binet-Simon scales, so conclusions about scattering differ according to the scale used](scattering-varies-by-binet-scale-version.md) — related
 - [The amount of advance credit earned on the Binet scale depends on the extent of testing, not the grade of intelligence of the pupils](binet-credits-depend-on-extent-of-testing.md) — related
-- [Sex differences in scattering reverse across scales: girls scatter more on the 1908 scale, boys on the 1911 and Stanford scales](sex-differences-in-binet-scattering-reverse-by-scale.md) — related
-- [Scattering varies with intelligence-age level: smallest at the lowest mental ages and possibly largest in the middle range, with age-level differences exceeding diagnostic-category differences](scattering-varies-with-mental-age-level.md) — related
+- Sex differences in scattering reverse across scales: girls scatter more on the 1908 scale, boys on the 1911 and Stanford scales — related
+- Scattering varies with intelligence-age level: smallest at the lowest mental ages and possibly largest in the middle range, with age-level differences exceeding diagnostic-category differences — related
 - [Because many delinquent girls learned quickly and accurately, the article concludes moral defects must be partially explained on grounds other than inferior mentality](delinquency-not-fully-explained-by-mentality.md) — related
-- [The author predicts the six elemental tests will not vary with age in children old enough to apply themselves, roughly five to ten years](prediction-no-age-variation-children-elemental-tests.md) — related
+- The author predicts the six elemental tests will not vary with age in children old enough to apply themselves, roughly five to ten years — related
 - [The Binet-Simon scale is a valuable diagnostic tool for classifying defective children when used by a trained examiner but dangerous in untrained hands](binet-simon-scale-valuable-trained-dangerous-untrained.md) — related
 - [In Goddard's Vineland examination of 1547 pupils, only about half of mentally over-age and under-age pupils show corresponding advancement or retardation in school grading](goddard-binet-mental-age-vs-pedagogical-age.md) — related
 - [Grouping pupils by mental age is not a reliable means of ensuring proper educational treatment](mental-age-grouping-unreliable-for-educational-treatment.md) — related

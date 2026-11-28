@@ -45,5 +45,5 @@ Authors' interpretation in the Discussion, not a tested result: the study did no
 
 
 ## Related Claims
-- [The authors interpret the experimental group's score increase as larger than the control group's, suggesting a possible but unsatisfied effect of error correction](experimental-gain-larger-than-control-interpretation.md) — related
+- The authors interpret the experimental group's score increase as larger than the control group's, suggesting a possible but unsatisfied effect of error correction — related
 - [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related

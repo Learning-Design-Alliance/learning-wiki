@@ -46,4 +46,4 @@ The article reports the authors' multi-year evaluation of semantic matchers for 
 
 
 ## Related Claims
-- [In a case study, LLM-generated assessment conversations handled common student speech acts more naturalistically than RegExp/LSA conversations](llm-cba-more-naturalistic-than-regexp-lsa.md) — related
+- In a case study, LLM-generated assessment conversations handled common student speech acts more naturalistically than RegExp/LSA conversations — related

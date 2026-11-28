@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2021
 sources:
   - id: yıldız-2021
-    resource: "https://eric.ed.gov/?id=EJ1285162"
-    title: "Yıldız, M. (2021). Language choices of language teachers and learners: Meta-synthesis of qualitative research. Journal of Language and Linguistic Studies, 17(Special Issue 1), 472-492. https://eric.ed.gov/?id=EJ1285162"
+    resource: "https://doi.org/10.17263/jlls.903481"
+    title: "Yıldız, M. (2021). Language choices of language teachers and learners: Meta-synthesis of qualitative research. Journal of Language and Linguistic Studies, 17(Special Issue 1), 472-492. https://eric.ed.gov/?id=EJ1285162 [doi:10.17263/jlls.903481](https://doi.org/10.17263/jlls.903481)"
     author: Yıldız, M.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Yıldız 2021
 
-Yıldız, M. (2021). Language choices of language teachers and learners: Meta-synthesis of qualitative research. Journal of Language and Linguistic Studies, 17(Special Issue 1), 472-492. https://eric.ed.gov/?id=EJ1285162
+Yıldız, M. (2021). Language choices of language teachers and learners: Meta-synthesis of qualitative research. Journal of Language and Linguistic Studies, 17(Special Issue 1), 472-492. https://eric.ed.gov/?id=EJ1285162 [doi:10.17263/jlls.903481](https://doi.org/10.17263/jlls.903481)
 
 `q2 · i?` · `review · r2`
 
@@ -45,7 +45,7 @@ Synthesis finding across studies including Sali (2014), Al Masaeed (2016), Bilgi
 
 
 ## Related Claims
-- [Observation of CLIL science lessons showed meaningful language use, teacher scaffolding, code-switching, and development of both social and academic language](clil-lesson-observation-processes.md) — related
+- Observation of CLIL science lessons showed meaningful language use, teacher scaffolding, code-switching, and development of both social and academic language — related
 - [L1-induced errors persist in advanced learners and risk fossilization if learners rely on compensatory communication strategies](l1-interference-errors-fossilization-risk.md) — related
 - [BICS and CALP intersect developmentally but are not identical or reducible one to the other](bics-calp-intersect-not-identical.md) — related
 - [The article reports that L1 proficiency level is posited to predict L2 proficiency (developmental interdependence)](l1-proficiency-predicts-l2-proficiency-interdependence.md) — related

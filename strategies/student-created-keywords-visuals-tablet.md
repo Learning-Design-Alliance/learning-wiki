@@ -17,7 +17,7 @@ sources:
 # Have students create their own keywords, definitions, and visuals with technology
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the study results, the authors recommend that "instead of learning with ready-made keywords, students can create their own keywords, definitions, and visuals via a tablet and use different mnemonic strategies together". They also recommend planning studies in which students with SLD and their typically developing peers participate together.
@@ -38,10 +38,6 @@ Based on the study results, the authors recommend that "instead of learning with
 
 ## Claims
 
-- [Keyword strategy instruction significantly improves science concept scores of middle school students with SLD compared to control instruction](../claims/keyword-strategy-improves-science-concepts-sld.md) [+W]
-- [Students with SLD taught with the keyword strategy reach science concept performance similar to typically developing peers](../claims/keyword-strategy-sld-peer-level-performance.md) [+W]
-- [Students with SLD express positive opinions about science concept instruction based on the keyword strategy](../claims/positive-social-validity-keyword-strategy.md) [+W]
-- [Science concept gains from keyword strategy instruction are retained six weeks after instruction ends](../claims/keyword-strategy-gains-retained-six-weeks.md) [+W]
 
 ## Related Strategies
 

@@ -46,5 +46,5 @@ Qualitative and descriptive analysis of mother quality assurance questionnaires 
 
 ## Related Claims
 - [In one group measured from pre-test to post-test, 79% of mothers self-reported more positive child behaviour after the group intervention, describing changes in communication, listening, respect, self-confidence and responsibility](mothers-report-more-positive-child-behaviour-after-groups.md) — related
-- [Intervention parents interviewed in the process evaluation reported liking the SPOKES programme and believing it improved their children's reading](spokes-parents-positive-perceptions.md) — related
+- Intervention parents interviewed in the process evaluation reported liking the SPOKES programme and believing it improved their children's reading — related
 - [Nearly all participating families reported using the Splash and Bubbles for Parents app and found it helpful for supporting children's science learning](splash-bubbles-app-high-uptake-perceived-learning-support.md) — related

@@ -17,7 +17,7 @@ sources:
 # Pause the eye gaze at crucial points of CRR videos (holding the focus spot while playing the audio explanation) instead of showing a continuous loop
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Student feedback on the EYE-ECG video suggested a concrete modification: several students proposed "pausing eye gaze (as opposed to pausing the entire video track) at crucial points instead of showing a continuous loop", i.e. holding the focus spot in place while the corresponding auditory explanation plays. This would give learners more time to retrace and comprehend the visual information being referred to. The authors call this an exciting strategy to be investigated as the next step in a follow-up study.
@@ -42,7 +42,6 @@ Student feedback on the EYE-ECG video suggested a concrete modification: several
 ## Claims
 
 - [Student feedback on the EYE-ECG2 video was largely positive or neutral, with 74% of intervention students responding](../claims/student-feedback-mostly-positive-neutral.md) [+W]
-- [The 9-minute EYE-ECG eye-tracking video with CRR commentary produced a small, statistically non-significant additional skill gain compared to training as usual](../claims/eye-ecg-video-small-nonsignificant-advantage.md) [~W]
 - [The synchronised EYE-ECG2 video produced a moderate but nonsignificant tendency toward better ECG interpretation performance than training as usual](../claims/eye-ecg2-video-nonsignificant-tendency.md) [~W]
 
 ## Related Strategies

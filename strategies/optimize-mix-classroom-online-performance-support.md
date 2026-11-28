@@ -17,7 +17,7 @@ sources:
 # Optimise the mix of classroom instruction with online learning and performance support tools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article concludes that "the blend itself will focus on optimizing the mix of classroom instruction with online learning, and performance support tools that can maximize the total impact on students learning experiences in Indian context". It recommends that blended learning design combine the classroom segment's role plays, case studies, and discovery learning procedures exploring higher order thinking about real-life issues with technology-enhanced online components, sustaining the shift from teacher-centred to student-centred learning culture.
@@ -42,9 +42,6 @@ The article concludes that "the blend itself will focus on optimizing the mix of
 
 ## Claims
 
-- [The review reports that a blended learning model contributed more to high school students' biology achievement than traditional teaching methods](../claims/blended-learning-beats-traditional-biology-achievement-review.md) [+W]
-- [Blended learning poses challenges for students and institutions, including unrealistic expectations, isolation, and technology and support issues](../claims/blended-learning-challenges-students-institutions.md) [~W]
-- [The review reports that students' views of the blended learning process differ according to their learning styles](../claims/blended-learning-views-differ-by-learning-style-review.md) [~W]
 
 ## Related Strategies
 

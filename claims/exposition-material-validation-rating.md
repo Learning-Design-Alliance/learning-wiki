@@ -46,4 +46,4 @@ Validation proceeded in three rounds: expert lecturer review, experienced high-s
 
 ## Related Claims
 - [Students taught with the developed exposition-text learning material scored higher on a Bahasa Indonesia achievement post-test than students taught with the ordinary book](exposition-material-higher-achievement-posttest.md) — related
-- [Expert validators rated the Corel VideoStudio Pro X7-based media very valid (97.7% material expert, 76.5% media expert) and a limited trial group rated it 93.06%](corel-videostudio-media-expert-validation-ratings.md) — related
+- Expert validators rated the Corel VideoStudio Pro X7-based media very valid (97.7% material expert, 76.5% media expert) and a limited trial group rated it 93.06% — related

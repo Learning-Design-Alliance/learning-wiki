@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1997
 sources:
   - id: renkl-1997
-    resource: "https://www.cogsci.org/journal/21-1"
-    title: "Renkl, A. (1997). Learning from Worked-Out Examples: A Study on Individual Differences. Cognitive Science, 21(1), 1-29. https://www.cogsci.org/journal/21-1"
+    resource: "https://doi.org/10.1016/s0364-0213(99)80017-2"
+    title: "Renkl, A. (1997). Learning from Worked-Out Examples: A Study on Individual Differences. Cognitive Science, 21(1), 1-29. https://www.cogsci.org/journal/21-1 [doi:10.1016/s0364-0213(99)80017-2](<https://doi.org/10.1016/s0364-0213(99)80017-2>)"
     author: Renkl, A.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Renkl 1997
 
-Renkl, A. (1997). Learning from Worked-Out Examples: A Study on Individual Differences. Cognitive Science, 21(1), 1-29. https://www.cogsci.org/journal/21-1
+Renkl, A. (1997). Learning from Worked-Out Examples: A Study on Individual Differences. Cognitive Science, 21(1), 1-29. https://www.cogsci.org/journal/21-1 [doi:10.1016/s0364-0213(99)80017-2](<https://doi.org/10.1016/s0364-0213(99)80017-2>)
 
 `q2 · i?` · `associational · r2`
 
@@ -45,6 +45,6 @@ Logarithmic regression analyses comparing power function to linear models showed
 
 
 ## Related Claims
-- [Tokenizer vocabulary size exhibits a concave-down (Goldilocks) relationship with LLM scoring agreement, with diminishing returns beyond moderate sizes](vocab-size-concave-scoring-agreement.md) — related
+- Tokenizer vocabulary size exhibits a concave-down (Goldilocks) relationship with LLM scoring agreement, with diminishing returns beyond moderate sizes — related
 - [Mean final course grade rises quadratically with the logarithm of term-aggregated practice-study volume, with an overall gain of 0.77±0.12 grade points between 1 and 1000 questions](log-quadratic-grade-gain-practice-volume.md) — related
 - [In Experiment 1, the relationship between criterion level and final test performance was curvilinear (power function better than linear), showing diminishing returns](criterion-level-diminishing-returns-curvilinear.md) — related

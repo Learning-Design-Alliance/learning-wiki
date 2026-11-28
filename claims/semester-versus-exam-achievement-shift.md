@@ -46,7 +46,7 @@ Paired t-tests comparing semester and state-exam marks in the 287-student cohort
 
 ## Related Claims
 - [Anxiety weakly positively correlated with semester achievement in all subjects, but at the state exam only for Latvian language](weak-positive-anxiety-semester-correlation.md) — related
-- [Foreign language classroom anxiety correlates negatively with English exam performance among Thai secondary students](flca-negative-correlation-english-performance-thai-secondary.md) — related
+- Foreign language classroom anxiety correlates negatively with English exam performance among Thai secondary students — related
 - [Girls scored significantly higher than boys in Latvian language and mathematics, but not in foreign language](gender-differences-latvian-mathematics-marks.md) — related
 - [School type consistently predicted academic achievement, with gymnasium students outperforming regular-school students in all three subjects](school-type-predicts-latvian-achievement.md) — related
 - [Level of anxiety was not associated with academic achievement in fully adjusted regression models at either time point](anxiety-not-predicting-achievement-latvia.md) — related

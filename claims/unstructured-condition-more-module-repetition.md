@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1990
 sources:
   - id: stanton-1990
-    resource: "https://eric.ed.gov/?id=EJ414518"
-    title: "Stanton, N. A. and Stammers, R. B. (1990). A comparison of structured and unstructured navigation through a CBT package. https://eric.ed.gov/?id=EJ414518"
+    resource: "https://doi.org/10.1016/b978-0-08-040249-9.50027-1"
+    title: "Stanton, N. A. and Stammers, R. B. (1990). A comparison of structured and unstructured navigation through a CBT package. https://eric.ed.gov/?id=EJ414518 [doi:10.1016/b978-0-08-040249-9.50027-1](https://doi.org/10.1016/b978-0-08-040249-9.50027-1)"
     author: Stanton, N. A. and Stammers, R. B.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Stanton 1990
 
-Stanton, N. A. and Stammers, R. B. (1990). A comparison of structured and unstructured navigation through a CBT package. https://eric.ed.gov/?id=EJ414518
+Stanton, N. A. and Stammers, R. B. (1990). A comparison of structured and unstructured navigation through a CBT package. https://eric.ed.gov/?id=EJ414518 [doi:10.1016/b978-0-08-040249-9.50027-1](https://doi.org/10.1016/b978-0-08-040249-9.50027-1)
 
 `q2 · i?` · `causal · r1`
 

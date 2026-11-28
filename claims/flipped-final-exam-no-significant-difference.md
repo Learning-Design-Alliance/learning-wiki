@@ -45,6 +45,6 @@ Final-exam comparison in the same 2020/21 cohort; the article reports means of 1
 
 
 ## Related Claims
-- [No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals](no-significant-difference-midterm-journal-combined.md) — related
-- [Flipped courses show no reduction in academic performance compared with lecture-based courses.](flipped-courses-no-performance-reduction.md) — a broader claim this one bears on
+- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
+- Flipped courses show no reduction in academic performance compared with lecture-based courses. — a broader claim this one bears on
 - [Undergraduate students taught Neurosurgery with a flipped classroom obtained a significantly higher mean exam score than students taught by traditional lecture in the same academic year](fc-neurosurgery-higher-mean-score.md) — related

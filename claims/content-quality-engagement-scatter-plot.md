@@ -49,6 +49,6 @@ A numerical/plotted result shown in Fig. 1, where the horizontal axis reflects c
 
 ## Related Claims
 - [Enhancing information with visual data and stories is associated with a statistically significant difference in engagement levels in quantum computing education](visual-narrative-engagement-significant-difference.md) — possibly the same claim (merge candidate)
-- [Students were observed to be engaged throughout the story-based lesson, beginning discussion before being prompted](anecdotal-engagement-story-based-lesson.md) — related
+- Students were observed to be engaged throughout the story-based lesson, beginning discussion before being prompted — related
 - [Multimedia design was a frequently reported facilitator, and one study found e-modules with more sophisticated visual and interactive features led to stronger learning outcomes](multimedia-design-facilitator-sophisticated-features.md) — related
 - [Students preferred taking tests with technology and showed favorability toward the technology-enhanced performance task, citing interactivity and animations that help visualize and work through problems](students-prefer-technology-enhanced-task-interactivity-animation.md) — related

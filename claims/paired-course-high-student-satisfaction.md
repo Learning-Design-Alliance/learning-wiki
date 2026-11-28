@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: shaffer-2015
-    resource: "https://www.youtube.com/watch?v=gK5I_68g0X8"
-    title: "Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8"
+    resource: "https://doi.org/10.46504/10201507sh"
+    title: "Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8 [doi:10.46504/10201507sh](https://doi.org/10.46504/10201507sh)"
     author: "Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Shaffer 2015
 
-Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8
+Shaffer, S. C., Eshbach, B. E., & Santiago-Blay, J. A. (2015). A Dual Approach to Fostering Under-Prepared Student Success: Focusing on Doing and Becoming. InSight: A Journal of Scholarly Teaching, 10. https://www.youtube.com/watch?v=gK5I_68g0X8 [doi:10.46504/10201507sh](https://doi.org/10.46504/10201507sh)
 
 `q2 · i?` · `design · r2`
 

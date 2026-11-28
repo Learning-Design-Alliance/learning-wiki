@@ -45,14 +45,14 @@ Independent-samples t-test of overall pre-test scores of the experimental and co
 
 
 ## Related Claims
-- [The experimental and control groups did not differ significantly on the pre test](microsoft-mathematics-pretest-equivalence.md) — a broader claim this one bears on
-- [The experimental and control groups differed significantly on the pre-test before the intervention](kahoot-study-unequal-pretest-scores.md) — related
-- [The experimental and control classes were statistically equivalent before the intervention on prior economics achievement](laps-study-class-equivalence-normality-homogeneity.md) — related
-- [Before the cooperative strategy was applied, the experimental and control groups showed no significant difference in laboratory report scores](baseline-equivalence-cooperative-chemistry-lab-groups.md) — related
+- The experimental and control groups did not differ significantly on the pre test — a broader claim this one bears on
+- The experimental and control groups differed significantly on the pre-test before the intervention — related
+- The experimental and control classes were statistically equivalent before the intervention on prior economics achievement — related
+- Before the cooperative strategy was applied, the experimental and control groups showed no significant difference in laboratory report scores — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
 - [The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge](tuce-pretest-equivalence-controversy-lecture.md) — related
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related
 - [Before teaching, the two departments showed equivalent mathematical performance on a written pre-test](pre-test-equivalent-departments.md) — related
-- [Pretest scores showed the two groups were statistically equivalent before the intervention](pretest-equivalence-objectivist-constructivist-groups.md) — related
+- Pretest scores showed the two groups were statistically equivalent before the intervention — related
 - [No statistically significant difference in mathematics achievement between objectivist-based and constructivist-based teaching strategies](no-significant-difference-objectivist-constructivist-online-math.md) — related

@@ -17,7 +17,7 @@ sources:
 # Scientific inquiry learning model based on conceptual change as a four-phase instructional framework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The scientific inquiry learning model based on conceptual change is a learning model that focuses on changing students' concepts by involving them in genuine problems of inquiry. It guides students through four phases: first, an area of investigation is posed to students (elicit and confirm current ideas); second, students structure the problem (exposure to conflicting evidence); third, students identify the problem in the investigation (construct new explanations); fourth, students speculate on ways to clear up the difficulty (apply and evaluate new explanations and review change in ideas and explanations). The model aims to help students discard naive concepts in favor of scientifically accurate explanations by explicitly recognizing discrepancies between current beliefs and scientific ones.
@@ -43,7 +43,6 @@ The scientific inquiry learning model based on conceptual change is a learning m
 
 ### Claims
 - Scientific Inquiry Conceptual Change Improves Physics Cognitive Competence [+M]
-- [Scientific Inquiry Conceptual Change Improves Science Process Skills](../claims/scientific-inquiry-conceptual-change-improves-science-process-skills.md) [+M]
 
 ## Related Designs
 

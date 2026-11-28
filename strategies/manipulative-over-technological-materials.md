@@ -17,7 +17,7 @@ sources:
 # Practicing language should be face-to-face through touching, doing, and experiencing with manipulative rather than technological materials.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Despite being a digital-native, the teacher believed that practicing language should be face-to-face through touching, doing, and experiencing because she observed that the pupils were more interested in the games played with manipulative materials than computer games. She attributed learners' increased interests to the kinesthetic aspect of manipulative materials, emphasizing that learners spend less energy pressing the button or clicking the mouse.
@@ -38,10 +38,8 @@ Despite being a digital-native, the teacher believed that practicing language sh
 
 ## Claims
 
-- [Multisensory materials increased pupils' willingness to be actively involved in stimulating and challenging activities.](../claims/mslt-increases-willingness-engagement.md) [+W]
 - [Multisensory language teaching improves post-test reading achievement in young English learners compared with mainstream coursebook instruction.](../claims/mslt-improves-post-test-reading-achievement.md) [+M]
 - [Multisensory language teaching improves reading retention in young English learners a month after treatment, with a large effect size.](../claims/mslt-improves-reading-retention.md) [+M]
-- [Manipulative materials foster pupils' love for reading more than visual materials, despite pupils being predominantly visual learners.](../claims/manipulative-materials-foster-reading-love.md) [+W]
 
 ## Related Strategies
 

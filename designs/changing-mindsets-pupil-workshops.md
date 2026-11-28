@@ -17,7 +17,7 @@ sources:
 # Changing Mindsets pupil workshops intervention
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A six-week course of mentoring and workshops for Year 5 pupils, delivered in schools by trained university students employed as project support assistants (PSAs), followed by four further weeks of sessions and visits delivered by the Education Business Partnership and Pompey Study Centre. The workshops "taught pupils about the malleable nature of intelligence, and sought to help pupils develop a growth mindset", including hands-on maths and literacy work demonstrating how not giving up and exploring different strategies helps find solutions. Workshops ran for two hours weekly with a 3/15 staff/pupil ratio.
@@ -38,7 +38,6 @@ A six-week course of mentoring and workshops for Year 5 pupils, delivered in sch
 - Attainment in English and maths
 
 ### Claims
-- [Pupil Mindset Workshops Two Months Progress Not Significant](../claims/pupil-mindset-workshops-two-months-progress-not-significant.md) [+M]
 
 ## Related Designs
 - 

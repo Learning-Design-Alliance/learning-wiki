@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: ceylan-2018
-    resource: "https://eric.ed.gov/?id=EJ1205414"
-    title: "Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?id=EJ1205414"
+    resource: "https://doi.org/10.33828/sei.v29.i4.6"
+    title: "Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?id=EJ1205414 [doi:10.33828/sei.v29.i4.6](https://doi.org/10.33828/sei.v29.i4.6)"
     author: "Ceylan, Ö., & Yiğit, E. A."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ceylan 2018
 
-Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?id=EJ1205414
+Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?id=EJ1205414 [doi:10.33828/sei.v29.i4.6](https://doi.org/10.33828/sei.v29.i4.6)
 
 `q2 · i?` · `causal · r2`
 
@@ -48,4 +48,4 @@ Mann–Whitney U-test on achievement post-test scores in the semi-experimental p
 - [Experimental-group students taught with concept cartoons showed significant gains on all four flow map parameters, including correctness (misconception reduction)](concept-cartoons-improve-all-flowmap-parameters.md) — related
 - [Experimental and control 7th-grade students did not differ significantly on achievement pre-test scores before the particulate nature of matter unit](concept-cartoon-study-pretest-equivalence.md) — related
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](concept-cartoons-increase-cct-x-experimental-group.md) — related
-- [Preservice chemistry teachers' scientifically appropriate classifications of particulate drawings rose significantly from pretest to posttest after multiple-representations instruction, in one uncontrolled pre-post study](multiple-representations-instruction-increased-appropriate-classifications.md) — related
+- Preservice chemistry teachers' scientifically appropriate classifications of particulate drawings rose significantly from pretest to posttest after multiple-representations instruction, in one uncontrolled pre-post study — related

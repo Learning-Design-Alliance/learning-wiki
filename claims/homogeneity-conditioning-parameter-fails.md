@@ -12,8 +12,8 @@ newest_evidence: 1963
 recheck_by: 1966
 sources:
   - id: suppes-1963
-    resource: "https://psycnet.apa.org/journals/rev/70/2/139"
-    title: "Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139"
+    resource: "https://doi.org/10.1037/h0040894"
+    title: "Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139 [doi:10.1037/h0040894](https://doi.org/10.1037/h0040894)"
     author: "Suppes, P., & Ginsberg, R."
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Suppes 1963
 
-Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139
+Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139 [doi:10.1037/h0040894](https://doi.org/10.1037/h0040894)
 
 `q2 · i?` · `theoretical · r3`
 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: donnelly-2011
-    resource: "https://hdl.handle.net/10344/2340"
-    title: "Donnelly, D., McGarr, O. and O'Reilly, J. (2011). A Framework for Teachers' Integration of ICT Into Their Classroom Practice. Computers and Education;57(2), 1469-1483. https://hdl.handle.net/10344/2340"
+    resource: "https://doi.org/10.1016/j.compedu.2011.02.014"
+    title: "Donnelly, D., McGarr, O. and O'Reilly, J. (2011). A Framework for Teachers' Integration of ICT Into Their Classroom Practice. Computers and Education;57(2), 1469-1483. https://hdl.handle.net/10344/2340 [doi:10.1016/j.compedu.2011.02.014](https://doi.org/10.1016/j.compedu.2011.02.014)"
     author: "Donnelly, D., McGarr, O. and O'Reilly, J."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Donnelly 2011
 
-Donnelly, D., McGarr, O. and O'Reilly, J. (2011). A Framework for Teachers' Integration of ICT Into Their Classroom Practice. Computers and Education;57(2), 1469-1483. https://hdl.handle.net/10344/2340
+Donnelly, D., McGarr, O. and O'Reilly, J. (2011). A Framework for Teachers' Integration of ICT Into Their Classroom Practice. Computers and Education;57(2), 1469-1483. https://hdl.handle.net/10344/2340 [doi:10.1016/j.compedu.2011.02.014](https://doi.org/10.1016/j.compedu.2011.02.014)
 
 `q2 · i?` · `qualitative · r2`
 

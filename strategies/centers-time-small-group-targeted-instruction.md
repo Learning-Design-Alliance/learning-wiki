@@ -17,7 +17,7 @@ sources:
 # Deliver targeted small-group instruction to low-scoring children during existing centers time with counterbalanced teacher assignment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's implementable delivery model: in each classroom, the eight lowest-scoring children were randomly assigned two each to patterning, reading, mathematics, and social studies instruction for 15 minutes three times per week during centers time from November through April. Because "each classroom teacher had the same number of children in each condition, teacher and classroom effects were controlled," and all children received useful instruction, which the authors say controlled Hawthorne effects. The design requires no special staffing beyond the classroom teacher.
@@ -39,9 +39,6 @@ The article's implementable delivery model: in each classroom, the eight lowest-
 
 ## Claims
 
-- [Patterning and mathematics groups outperformed the other groups on Woodcock-Johnson Mathematics Concepts, and patterning exceeded the other groups on all Key Math scales except Geometry and Multiplication](../claims/patterning-boosts-math-concepts-scales.md) [+W]
-- [Patterning and reading groups both scored higher than mathematics and social studies groups on TOWRE Word and TERA reading measures, and patterning exceeded mathematics and social studies on the GORT](../claims/patterning-boosts-some-reading-measures.md) [+W]
-- [Patterning instruction produced significantly better performance than reading, mathematics, or social studies instruction on the patterning posttest and far generalization test](../claims/patterning-instruction-beats-controls-on-patterning-tests.md) [+W]
 
 ## Related Strategies
 

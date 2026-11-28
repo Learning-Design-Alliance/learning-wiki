@@ -17,7 +17,7 @@ sources:
 # Use the PANORAMA reading strategy to structure explicit vocabulary instruction in ESP reading
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 PANORAMA (Edwards, 1973) is an eight-stage reading strategy — Purpose, Adaptability, Need to pose questions, Overview, Read and relate, Annotate, Memorize, and Assess — that the authors used to deliver explicit vocabulary instruction in the EVI group. It organizes reading into pre-reading, whilst-reading, and post-reading stages, with each stage specifying concrete classroom actions such as posing questions before reading and summarizing or mind-mapping afterwards. In this study it served as the procedural vehicle for teacher-directed, explicit vocabulary teaching in ESP reading lessons.
@@ -40,9 +40,6 @@ PANORAMA (Edwards, 1973) is an eight-stage reading strategy — Purpose, Adaptab
 ## Claims
 
 - [Explicit vocabulary instruction produced higher ESP reading comprehension posttest scores than implicit vocabulary instruction](../claims/explicit-vocabulary-instruction-higher-esp-reading-comprehension-than-implicit.md) [+W]
-- [Field dependent students scored higher under explicit than under implicit vocabulary instruction](../claims/fd-students-higher-under-explicit-than-implicit-instruction.md) [+W]
-- [Field independent students scored higher under explicit than under implicit vocabulary instruction](../claims/fi-students-higher-under-explicit-than-implicit-instruction.md) [+W]
-- [Vocabulary instruction type and cognitive style interacted in ESP reading comprehension, with FI students highest overall](../claims/interaction-vocabulary-instruction-cognitive-style-esp-reading.md) [~W]
 
 ## Related Strategies
 

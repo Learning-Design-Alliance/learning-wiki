@@ -47,11 +47,11 @@ Two intact fourth-grade classes with similar pre-test scores were randomly assig
 
 ## Related Claims
 - [Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills](cartoon-pbl-improves-problem-solving-perceptions.md) — related
-- [Cartoon-supported PBL reduces avoidance, a negative aspect of problem-solving, in the experimental group](cartoon-pbl-reduces-avoidance.md) — related
-- [Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science](concept-cartoons-posttest-advantage-quasi-experiment.md) — related
-- [Using cartoons in social studies lessons significantly increases grade 4 students' awareness of water issues compared with traditional teaching](cartoons-increase-water-awareness-grade4.md) — related
-- [Gains in problem-solving self-confidence and self-control persist at retention test, but avoidance and total inventory scores regress](cartoon-pbl-retention-subdimensions.md) — related
+- Cartoon-supported PBL reduces avoidance, a negative aspect of problem-solving, in the experimental group — related
+- Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science — related
+- Using cartoons in social studies lessons significantly increases grade 4 students' awareness of water issues compared with traditional teaching — related
+- Gains in problem-solving self-confidence and self-control persist at retention test, but avoidance and total inventory scores regress — related
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](concept-cartoons-increase-cct-x-experimental-group.md) — related
-- [Fourth-grade students using the interactive web-based workbook scored significantly higher on the academic success test than the control group at posttest](interactive-workbook-higher-academic-success.md) — related
-- [The control group showed no significant change in problem-solving perceptions or achievement over the seven-week period](control-group-no-change-social-studies.md) — related
+- Fourth-grade students using the interactive web-based workbook scored significantly higher on the academic success test than the control group at posttest — related
+- The control group showed no significant change in problem-solving perceptions or achievement over the seven-week period — related
 - [Students in a large biochemistry course using tutor-less PBL showed a statistically significant ~13% improvement in generic problem-solving test scores over one term, while control courses without PBL showed no significant change](tutor-less-pbl-large-classroom-improves-generic-problem-solving.md) — related

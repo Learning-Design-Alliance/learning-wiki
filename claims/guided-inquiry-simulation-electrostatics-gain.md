@@ -47,6 +47,6 @@ Study II: 37 AP physics students completed a 10-question electrostatics pre/post
 ## Related Claims
 - [Guided inquiry with electric field simulations significantly improves AP physics students' electric field content performance](guided-inquiry-simulation-electric-fields-gain.md) — a narrower finding that bears on this claim
 - [Guided inquiry with wave simulations significantly improves AP physics students' wave characteristics content performance](guided-inquiry-simulation-wave-characteristics-gain.md) — related
-- [Tenth-grade students taught electrical charging with real experiments or PhET simulations gave more correct posttest answers on a like-charge interaction question than students taught by traditional direct teaching](real-and-simulated-experiments-beat-direct-teaching-charging-posttest.md) — related
-- [The article concludes there is no significant difference between knowledge acquired through real experiments and through computer-simulated experiments](no-significant-difference-real-versus-simulated-experiments.md) — related
-- [Electrostatic induction questions produced the lowest achievement of all six situations, and the Real group outperformed the Sim group despite the simulation's ability to visualize charge redistribution](induction-questions-lowest-sim-did-not-help.md) — related
+- Tenth-grade students taught electrical charging with real experiments or PhET simulations gave more correct posttest answers on a like-charge interaction question than students taught by traditional direct teaching — related
+- The article concludes there is no significant difference between knowledge acquired through real experiments and through computer-simulated experiments — related
+- Electrostatic induction questions produced the lowest achievement of all six situations, and the Real group outperformed the Sim group despite the simulation's ability to visualize charge redistribution — related

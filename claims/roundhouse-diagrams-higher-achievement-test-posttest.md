@@ -45,10 +45,10 @@ Quasi-experimental pretest-posttest control-group study in a Diyarbakır high sc
 
 
 ## Related Claims
-- [Experimental group students held positive views about Roundhouse Diagrams, though about a quarter reported difficulty writing in their own words and being creative](positive-student-views-roundhouse-diagrams.md) — related
-- [Within-group gains on the multiple-choice achievement test were significant only for the Roundhouse Diagram group, not the control group](roundhouse-gain-significant-control-not.md) — related
-- [The Roundhouse Diagram group also scored higher on the short-answer concept test posttest than the control group](roundhouse-diagrams-higher-short-answer-posttest.md) — related
-- [Roundhouse Diagrams helped reveal student misconceptions, which students generally reflected in the visuals they drew](roundhouse-diagrams-reveal-misconceptions.md) — related
+- Experimental group students held positive views about Roundhouse Diagrams, though about a quarter reported difficulty writing in their own words and being creative — related
+- Within-group gains on the multiple-choice achievement test were significant only for the Roundhouse Diagram group, not the control group — related
+- The Roundhouse Diagram group also scored higher on the short-answer concept test posttest than the control group — related
+- Roundhouse Diagrams helped reveal student misconceptions, which students generally reflected in the visuals they drew — related
 - [Both groups showed statistically significant pretest-posttest gains on the short-answer questions test](both-groups-gain-short-answer-test.md) — related
-- [ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion](ict-narratives-posttest-achievement-advantage.md) — a broader claim this one bears on
+- ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion — a broader claim this one bears on
 - [Writing poems as a writing-to-learn activity produced significantly higher Force and Motion achievement than conventional instruction in fifth-grade students](writing-poems-improves-force-motion-achievement.md) — a broader claim this one bears on

@@ -48,4 +48,4 @@ Post-intervention seven-point Likert feasibility survey administered to ONTRAC c
 ## Related Claims
 - [ONTRAC training improves response inhibition and Stroop interference relative to control, while sustained attention and short-term memory show nonsignificant improvement trends](ontrac-cognitive-gains-inhibition-stroop.md) — related
 - [ONTRAC completers' ADHD symptom ratings normalized to the healthy-children range at follow-up](ontrac-symptom-normalization-healthy-children.md) — related
-- [Only 57% of intervention parents attended the five or more sessions judged necessary to count as programme completers](spokes-low-parent-attendance-57-percent.md) — related
+- Only 57% of intervention parents attended the five or more sessions judged necessary to count as programme completers — related

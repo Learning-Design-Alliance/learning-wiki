@@ -46,7 +46,7 @@ Propensity score matching analysis with common support checking and balance test
 
 ## Related Claims
 - [Students with low self-esteem (RSES < 25) score 0.14 SD lower on standardized math tests](low-self-esteem-0-14-sd-lower-math-rural-china.md) — possibly the same claim (merge candidate)
-- [Math club participation is positively associated with high school math GPA, with a medium standardized relationship that persists after propensity score matching](math-club-participation-higher-math-gpa.md) — related
-- [Math club participation is associated with higher odds of declaring a STEM major in college, remaining significant after propensity score matching](math-club-participation-stem-college-major.md) — related
+- Math club participation is positively associated with high school math GPA, with a medium standardized relationship that persists after propensity score matching — related
+- Math club participation is associated with higher odds of declaring a STEM major in college, remaining significant after propensity score matching — related
 - [A one-SD increase in RSES self-esteem score is associated with a 0.12 SD higher standardized math score among rural Chinese students](rses-one-sd-increase-0-12-sd-math-rural-china.md) — related
 - [Rural Chinese students show lower mean self-esteem and higher prevalence of low self-esteem than similarly aged students in urban China and internationally](rural-china-lower-self-esteem-than-urban-international.md) — related

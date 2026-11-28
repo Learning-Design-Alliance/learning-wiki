@@ -46,8 +46,8 @@ Comparison of final academic performance between the two cohorts; course evaluat
 
 
 ## Related Claims
-- [The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance)](gamification-higher-attendance-programming-course.md) — related
-- [Gamified students downloaded reference material more consistently (1.7 vs 1.2 files per student weekly) without exam-period spikes](gamification-weekly-downloads-reference-material.md) — related
+- The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance) — related
+- Gamified students downloaded reference material more consistently (1.7 vs 1.2 files per student weekly) without exam-period spikes — related
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related

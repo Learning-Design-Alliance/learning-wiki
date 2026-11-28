@@ -45,5 +45,5 @@ Semi-structured interviews with a purposive sample of 10 supervising field instr
 
 
 ## Related Claims
-- [The editorial asserts that public education is still dominated by traditional aims and accomplishes little in inculcating the scientific temper of thought.](education-dominated-by-traditional-aims-1915.md) — related
+- The editorial asserts that public education is still dominated by traditional aims and accomplishes little in inculcating the scientific temper of thought. — related
 - [AI-section students framed the AI as a collaborative partner even when logs showed one-shot imperatives and rapid acceptance (Illusion of Dialogue)](illusion-of-dialogue-partnership-framing.md) — related

@@ -13,7 +13,7 @@ generated:
 # Parole vocabulary learning software with multimedia study boards
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Parole is a computer-based vocabulary-learning program developed by Yelbay Yılmaz to support university EFL learners' deliberate foreign-language vocabulary study through multimedia study boards.
@@ -23,10 +23,6 @@ Parole is a computer-based vocabulary-learning program developed by Yelbay Yılm
 
 ### Claims
 
-- [Parole users retained more vocabulary twelve weeks after instruction than control students](../claims/parole-software-improves-vocabulary-retention.md) [+W]
-- [Students using the Parole vocabulary software learned more words than control students over eight weeks](../claims/parole-software-improves-vocabulary-learning.md) [+W]
-- [Students report that Parole makes vocabulary learning permanent but time-consuming](../claims/parole-user-perceptions-permanence-and-time-cost.md) [+W]
-- [Longer time spent in the Parole software correlates with more words learned and retained](../claims/parole-study-duration-correlates-with-vocabulary-outcomes.md) [+W]
 
 ## Related Products and Programmes
 -

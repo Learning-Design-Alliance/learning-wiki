@@ -47,5 +47,5 @@ In spring 2005, half the class graded as individuals and half in structured hete
 ## Related Claims
 - [The student-professional grading gap increases later in the term, tracking rising question difficulty](grading-gap-increases-late-in-term.md) — related
 - [Students grading practice exams award significantly more points than a professional grader, about 25% more overall](peer-graders-more-lenient-than-professional.md) — related
-- [All pairwise comparisons of grouping compositions differ significantly on individual achievement, including the heterogeneous group versus each homogeneous group](pairwise-achievement-comparisons-grouping.md) — related
+- All pairwise comparisons of grouping compositions differ significantly on individual achievement, including the heterogeneous group versus each homogeneous group — related
 - [Ability-grouping composition in reciprocal teaching of collaborative learning significantly affects individual achievement, with the high homogeneous group showing the largest mean gain (19.5) and the low homogeneous group the smallest (11.75)](ability-grouping-affects-individual-achievement-rt.md) — related

@@ -17,7 +17,7 @@ sources:
 # Establish an Austrian-wide Competency Catalog for clinical training with supervisor accountability
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors propose that each student "must successfully complete a defined number of case-based competencies by the end of their training, specific for each medical field and department", trained in patient contact using evidence-based clinical methods. A physician supervisor takes responsibility for each student's completion of the catalog, and an Austrian-wide catalog would standardize training practices and ameliorate skill deficits. It is offered as a systematic framework to ameliorate the low-rated subcategories of supervision and team integration.
@@ -42,7 +42,6 @@ The authors propose that each student "must successfully complete a defined numb
 
 - [Only 36.3% of surveyed students had a dedicated supervisor during clinical training](../claims/only-36-percent-dedicated-supervisor-clinical-training.md) [+W]
 - [Integration into the clinical team and supervision are the worst-rated aspects of clinical training, while improvement of clinical knowledge is the best rated](../claims/team-integration-and-supervision-worst-rated-subcategories.md) [+W]
-- [Supervisor judgement of training goal completion increases over training, runs parallel to self-judgement, and shows less variance](../claims/supervisor-judgement-parallel-self-judgement-less-variance.md) [+W]
 
 ## Related Strategies
 

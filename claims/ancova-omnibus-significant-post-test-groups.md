@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: aldalalah-and-fong-2010
-    resource: "https://www.ccsenet.org/ies"
-    title: "Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong. (2010). Effects of Modality and Redundancy Principles on the Learning and Attitude of a Computer-Based Music Theory Lesson among Jordanian Primary Pupils. International Education Studies, 3(3). https://www.ccsenet.org/ies"
+    resource: "https://doi.org/10.5539/ies.v3n3p52"
+    title: "Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong. (2010). Effects of Modality and Redundancy Principles on the Learning and Attitude of a Computer-Based Music Theory Lesson among Jordanian Primary Pupils. International Education Studies, 3(3). https://www.ccsenet.org/ies [doi:10.5539/ies.v3n3p52](https://doi.org/10.5539/ies.v3n3p52)"
     author: "Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong"
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Aldalalah and Fong 2010
 
-Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong. (2010). Effects of Modality and Redundancy Principles on the Learning and Attitude of a Computer-Based Music Theory Lesson among Jordanian Primary Pupils. International Education Studies, 3(3). https://www.ccsenet.org/ies
+Osamah (Mohammad Ameen) Ahmad Aldalalah & Soon Fook Fong. (2010). Effects of Modality and Redundancy Principles on the Learning and Attitude of a Computer-Based Music Theory Lesson among Jordanian Primary Pupils. International Education Studies, 3(3). https://www.ccsenet.org/ies [doi:10.5539/ies.v3n3p52](https://doi.org/10.5539/ies.v3n3p52)
 
 `q3 · i?` · `causal · r2`
 
@@ -49,4 +49,4 @@ Omnibus ANCOVA of post-test scores among the three treatment groups (N = 405), u
 - [Third-grade pupils using the audio-and-image (AI) mode attained significantly higher music theory post-test scores than pupils using the text-and-image (TI) mode](ai-mode-outperformed-ti-mode-music-theory.md) — a narrower finding that bears on this claim
 - [There was no significant difference in music theory post-test scores between pupils using the text-and-image (TI) mode and the audio-image-text (AIT) mode](ti-vs-ait-no-significant-difference.md) — a narrower finding that bears on this claim
 - [There were no significant differences in pupils' attitude scores toward the courseware across the three presentation modes](no-attitude-differences-three-modes.md) — related
-- [Pre-test achievement significantly predicted post-test achievement in the ANCOVA model](pretest-covariate-significant-arabic-grammar.md) — related
+- Pre-test achievement significantly predicted post-test achievement in the ANCOVA model — related

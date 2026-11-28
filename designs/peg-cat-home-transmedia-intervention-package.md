@@ -17,7 +17,7 @@ sources:
 # PEG+CAT curated home transmedia intervention package with parent supports
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 12-week series of 12 approximately 30-minute opportunities for children and families to engage with PEG+CAT episodes, video clips, online games, a tablet app, and print activities across multiple devices. Materials focused on patterns, geometry, measurable attributes, ordinal numbers, and counting, plus ATL skills, and "The intervention included a series of supports for parents" covering co-viewing, math talk, and problem solving and persistence.
@@ -38,7 +38,6 @@ A 12-week series of 12 approximately 30-minute opportunities for children and fa
 - approaches to learning such as flexible problem solving, persistence, and productive collaboration
 
 ### Claims
-- [Peg Cat Home Media Ordinal Spatial 3D Gains](../claims/peg-cat-home-media-ordinal-spatial-3d-gains.md) [+M]
 - Peg Cat Parents More Joint Media Engagement [+M]
 
 ## Related Designs

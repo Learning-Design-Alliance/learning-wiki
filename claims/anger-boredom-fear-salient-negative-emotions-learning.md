@@ -12,8 +12,8 @@ newest_evidence: 2018
 recheck_by: 2023
 sources:
   - id: rowe-anna-d-fitness-julie-2018
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5836010/"
-    title: "Rowe Anna D.; Fitness Julie. (2018). Understanding the Role of Negative Emotions in Adult Learning and Achievement: A Social Functional Perspective. Behavioral Sciences. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5836010/"
+    resource: "https://doi.org/10.3390/bs8020027"
+    title: "Rowe Anna D.; Fitness Julie. (2018). Understanding the Role of Negative Emotions in Adult Learning and Achievement: A Social Functional Perspective. Behavioral Sciences. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5836010/ [doi:10.3390/bs8020027](https://doi.org/10.3390/bs8020027)"
     author: Rowe Anna D.; Fitness Julie
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Rowe Anna D.; Fitness Julie 2018
 
-Rowe Anna D.; Fitness Julie. (2018). Understanding the Role of Negative Emotions in Adult Learning and Achievement: A Social Functional Perspective. Behavioral Sciences. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5836010/
+Rowe Anna D.; Fitness Julie. (2018). Understanding the Role of Negative Emotions in Adult Learning and Achievement: A Social Functional Perspective. Behavioral Sciences. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5836010/ [doi:10.3390/bs8020027](https://doi.org/10.3390/bs8020027)
 
 `q2 · i?` · `qualitative · r3`
 
@@ -49,4 +49,4 @@ Qualitative interview study of 36 university staff and students at an Australian
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related
 - [Negative emotions are perceived to have either positive or negative impacts on learning, with faculty more likely than students to recognize their functional benefits](negative-emotions-dual-impact-faculty-see-benefits.md) — related
 - [Students perceive pleasure—positive emotions during learning and the active minimization of boredom and displeasure—as an element of fun in learning](pleasure-positive-emotion-fun-element.md) — related
-- [The Control group course scored worst on sadness and boredom, with the majority of students feeling happy and stimulated in all three designs](control-worst-sadness-boredom.md) — a narrower finding that bears on this claim
+- The Control group course scored worst on sadness and boredom, with the majority of students feeling happy and stimulated in all three designs — a narrower finding that bears on this claim

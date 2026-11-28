@@ -47,7 +47,7 @@ Mann-Whitney U analysis of the 31-student experimental group (15 female, 16 male
 ## Related Claims
 - [The experimental group showed significantly more positive attitudes towards learning English than the control group on the post-test attitude scale](e-mind-maps-attitude-posttest-advantage.md) — related
 - [Posttest attitude differences did not vary by family income level](mesnevi-values-education-no-income-difference.md) — related
-- [Case-study instruction affected male and female students' environmental attitudes at the same level](case-study-attitudes-no-gender-difference.md) — related
+- Case-study instruction affected male and female students' environmental attitudes at the same level — related
 - [Male participants rated TQM applicability higher than female participants in all scale dimensions](gender-difference-tqm-perceptions-male-higher.md) — related
 - [Novices and experienced participants rated the simulator similarly with no significant differences in perceptions](similar-simulator-perceptions-novice-experienced.md) — related
 - [Knowledge improvement after the SDL package does not differ significantly by gender](no-gender-difference-sdl-ecg-knowledge-gain.md) — related

@@ -12,7 +12,7 @@ generated:
 # Cautious interpretation of site-specific impact-estimate distributions under low reliability
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The paper's stated purpose is "to provide cautionary guidance regarding the interpretation of distributions of site-specific impact estimates in multi-site experiments". Because within-site sample sizes in typical multi-site RCTs are small and reliabilities low, visualized distributions of fixed or random effect estimates reflect normal sampling error rather than the true distribution of impacts. Researchers should therefore not read shape features (skewness, outliers, modality) of such plots as features of true site-level impact variation.
@@ -22,7 +22,6 @@ The paper's stated purpose is "to provide cautionary guidance regarding the inte
 - **Interpret visualizations of site-specific impact estimates in multi-site experiments with caution, because low reliability forces them toward normality**: The paper's stated purpose is "to provide cautionary guidance regarding the interpretation of distributions of site-specific impact estimates in multi-site experiments". Because within-site sample sizes in typical multi-site RCTs are small and reliabilities low, visualized distributions of fixed or random effect estimates reflect normal sampling error rather than the true distribution of impacts. Researchers should therefore not read shape features (skewness, outliers, modality) of such plots as features of true site-level impact variation. (Henry May (2014))
 
 ### Claims
-- [The Central Limit Theorem explains the normal-shape distortion: when reliability of site-specific estimates is low (r < .50), normal sampling error dominates the shape of the distribution of estimates](../claims/clt-reliability-explains-normal-shape-distortion.md) [+W]
 
 ## Related Research Methods
 -

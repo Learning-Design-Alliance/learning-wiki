@@ -17,7 +17,7 @@ sources:
 # Incorporate Advance Organizers into primary poetry lessons and teacher preparation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that the AO strategy "may be incorporated in teaching poetry in primary schools" and that "Teachers need to be encouraged to use AO in the learning of poetry in English to enhance achievement". It further recommends that Curriculum Support Staff (TAC tutors) assist teachers in preparing and using AO, that AO be made part of poetry content as ICT is integrated into the primary curriculum, and that teacher training institutions include AO strategy in their content.
@@ -42,9 +42,6 @@ The article recommends that the AO strategy "may be incorporated in teaching poe
 
 ## Claims
 
-- [Pupils taught poetry with Advance Organizers achieved significantly higher post-test scores than pupils taught with conventional teaching methods](../claims/advance-organizers-improve-poetry-achievement.md) [+W]
-- [The non-pretested Advance Organizer group (E2) scored significantly higher than the pretested one (E1) on the post-test](../claims/e2-outperformed-e1-posttest.md) [+W]
-- [Tukey post-hoc comparisons show each Advance Organizer group significantly outperformed each control group on the poetry post-test](../claims/tukey-ao-groups-beat-controls-poetry.md) [+W]
 
 ## Related Strategies
 - 

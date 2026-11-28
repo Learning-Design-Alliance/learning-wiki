@@ -13,7 +13,7 @@ generated:
 # Zimmerman's 100-case comparative dataset of Binet-Simon and Yerkes Point Scale examinations
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A historical case-level dataset compiled by Zimmerman containing 100 children's results from comparative Binet-Simon and Yerkes Point Scale examinations, including demographic, age, score, and classification data.
@@ -23,7 +23,6 @@ A historical case-level dataset compiled by Zimmerman containing 100 children's 
 
 ### Claims
 
-- [Status differences between the two scales are small for most cases, with eight of 100 identical](../claims/scale-status-differences-distribution.md) [+W]
 - [The Binet-Simon and Yerkes Point Scale ratings of children run parallel and are practically identical up to age ten](../claims/binet-point-scale-parallel-to-age-ten.md) [+W]
 - [Most referred children in the sample rated below their chronological age on both scales](../claims/referred-cases-below-age-both-scales.md) [+W]
 

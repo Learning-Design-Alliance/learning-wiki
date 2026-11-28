@@ -17,7 +17,7 @@ sources:
 # Methodology for preparing ninth-grade students for school qualifying standards and Presidential physical fitness tests
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the detected regularities and experimental results, the authors developed a preparation methodology whose components they enumerate: "a) the use of game like method as the main one in terms of student motivation development; b) improvement of the students' independent work; c) rationalization of the sequence content of planning documents and providing cumulative effect as regards the implementation of the program material; g) effective use of different forms of physical training (in this case, three PE classes per week + two section classes per week + independent physical exercises); e) the use of student achievement cards." The authors state this methodology was tested through the pedagogical experiment and can be used in modern teaching practice.
@@ -39,11 +39,6 @@ Based on the detected regularities and experimental results, the authors develop
 
 ## Claims
 
-- [The game-like method is more favourable than the traditional method for developing speed-strength qualities](../claims/game-like-method-favors-speed-strength.md) [+W]
-- [The game-like method is more favourable than the traditional method for developing strength (pull-ups)](../claims/game-like-method-favors-strength.md) [+W]
-- [School test results differ from Presidential physical fitness test results, and high percentages of excellent/good school grades are associated with effective Presidential test results](../claims/school-versus-presidential-test-regularities.md) [+W]
-- [A higher study load (three classes plus two sectional classes per week) yields the greatest stamina development, and three classes alone are insufficient for Presidential standards](../claims/study-load-three-plus-sectional-classes-stamina.md) [~W]
-- [Traditional curriculum-based physical training is more favourable than the game-like method for developing stamina in ninth-grade students](../claims/traditional-method-favors-stamina-development.md) [-W]
 
 ## Related Strategies
 - 

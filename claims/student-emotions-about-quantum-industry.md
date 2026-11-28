@@ -46,7 +46,7 @@ Emergent thematic coding across interviews, reflections, and photovoice data. Ni
 
 
 ## Related Claims
-- [Learning qualitative research initially involves considerable anxiety, frustration, and confusion for students, alongside positive emotions such as excitement, surprise, and humility](affective-dimension-anxiety-frustration-excitement-qualitative-research.md) — related
+- Learning qualitative research initially involves considerable anxiety, frustration, and confusion for students, alongside positive emotions such as excitement, surprise, and humility — related
 - [Most K-12 teachers who attended quantum professional learning workshops expressed excitement about and interest in teaching quantum](teacher-enthusiasm-quantum-k12.md) — related
 - [Nearly all students were excited by the single-photon experiments, but optical alignment time detracted for some](student-excitement-alignment-detractor.md) — related
 - [Students' affective responses to project struggles and successes are complex, making POS emotive scale responses difficult to interpret](complex-affect-complicates-emotive-scales.md) — related

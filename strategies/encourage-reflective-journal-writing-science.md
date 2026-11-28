@@ -17,7 +17,7 @@ sources:
 # Encourage reflective journal writing in science teaching and build it into science textbooks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study recommends that "reflective journal -writing should be encouraged by sci ence teachers and in science textbooks", and that textbooks could use the Figure 1 model to encourage writing and reflection. The authors also suggest smartphone note-taking applications such as Endnote and OneNote to make journal writing more interactive, allowing photos, videos, sketches, and instant teacher comments.
@@ -38,10 +38,6 @@ The study recommends that "reflective journal -writing should be encouraged by s
 
 ## Claims
 
-- [Student journal reflections surfaced comprehension difficulties that the teacher then addressed in instruction](../claims/journal-reflections-reveal-comprehension-difficulties.md) [+W]
-- [Reflective journal writing significantly improved the learning strategies subscale of self-regulation](../claims/journal-writing-improves-learning-strategies-subscale.md) [+W]
-- [Reflective journal writing significantly improved the motivation subscale of self-regulation strategies](../claims/journal-writing-improves-motivation-subscale.md) [+W]
-- [Tenth-grade students who wrote structured reflective science journals significantly outperformed control students on overall self-regulation strategies](../claims/reflective-journal-writing-improves-self-regulation-strategies.md) [+W]
 
 ## Related Strategies
 

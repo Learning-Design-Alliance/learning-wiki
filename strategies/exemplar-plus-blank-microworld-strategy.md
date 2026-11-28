@@ -17,7 +17,7 @@ sources:
 # Provide both a pre-populated exemplar microworld and a blank microworld to lower the entry barrier
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 To facilitate the low floor and ease-of-access that are pedagogic characteristics of the microworlds-based approach, learners were provided with two versions of the microworld. The first "provided a working exemplar of the microworld pre-populated with sample poetic structures and words"; learners were then given blocks in a blank microworld to encourage experimentation. This sequencing lets learners inspect a working program before building their own grammar structures and poem generators.
@@ -41,8 +41,6 @@ To facilitate the low floor and ease-of-access that are pedagogic characteristic
 
 ## Claims
 
-- [A microworld-based intervention produced a modestly greater gain in computational thinking than comparison teaching, with a modest-to-moderate effect size (d = 0.50) that was not statistically significant](../claims/microworld-intervention-ct-gain-d050.md) [+W]
-- [A microworld-based intervention produced a modestly greater gain in poetic thinking than comparison teaching, with a modest effect size (d = 0.46) that was not statistically significant](../claims/microworld-intervention-poetic-thinking-gain.md) [+W]
 
 ## Related Strategies
 

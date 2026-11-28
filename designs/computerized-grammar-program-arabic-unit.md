@@ -17,7 +17,7 @@ sources:
 # Computerized Grammar Program for seventh-grade Arabic grammar unit
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-designed computerized instructional program covering one unit from the seventh-grade Arabic grammar textbook, built with computer applications. It "includes a set of general and specific unit objectives, new concepts,  activities, educational games, and evaluation", with "sequential steps from easy to difficult and immediate feedback". Validity was checked by university professors and supervisors from Jordan and Iraq, whose comments led to modifications of objectives and activities.
@@ -38,7 +38,6 @@ A researcher-designed computerized instructional program covering one unit from 
 - Arabic language grammar achievement
 
 ### Claims
-- [Computerized Program Arabic Grammar Achievement Iraq](../claims/computerized-program-arabic-grammar-achievement-iraq.md) [+M]
 
 ## Related Designs
 - 

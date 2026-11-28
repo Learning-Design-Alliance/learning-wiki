@@ -49,6 +49,6 @@ Qualitative interview study of 11 theoretical physics faculty; interviewees said
 - [Stable Dispositions such as conscientiousness predict academic success partly through effort, with some independence from cognitive ability](stable-dispositions-predict-academic-success-through-effort.md) — a broader claim this one bears on
 - [Pilot interviews: students perceived perseverance as the main predictor of academic success and saw empathy as a pre-existing trait medical school cannot teach](interviews-perseverance-empathy-perceptions.md) — related
 - [Field-specific ability beliefs are consensual cultural beliefs, acquired by early elementary school, that associate brilliance with fields like math more than language fields](fabs-consensual-early-acquired.md) — related
-- [Pupil attitude toward studies is claimed to matter greatly for school success, per retardation and elimination studies](pupil-attitude-important-for-school-success.md) — related
+- Pupil attitude toward studies is claimed to matter greatly for school success, per retardation and elimination studies — related
 - [Health sciences students experience emotional intelligence as self-awareness and emotional regulation that develops over time rather than as an innate trait](ei-self-awareness-regulation-developmental-qualitative.md) — related
 - [Theorists perceive that students and even colleagues hold misconceptions that theoretical physics is more glamorous and produces routine breakthroughs](theory-career-glamor-misconception.md) — related

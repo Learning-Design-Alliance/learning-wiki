@@ -48,4 +48,4 @@ Second-hand citation from the discussion section; the article reports this findi
 - [Physicians engage in SDL programs more when they perceive the content as useful and relevant to their clinical practice](perceived-content-relevance-drives-sdl-engagement.md) — a broader claim this one bears on
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Course-integrated implementations of active learning more often reported sustained skill development, while one-off sessions more often reported engagement and perceived relevance gains](course-integrated-vs-one-off-outcome-patterns.md) — related
-- [Only 44% of teachers believe they have proper training to use ICT in teaching practice, and only 14.8% believe their peers are trained properly for the Escuela 2.0 program.](escuela2-teacher-training-inadequate.md) — related
+- Only 44% of teachers believe they have proper training to use ICT in teaching practice, and only 14.8% believe their peers are trained properly for the Escuela 2.0 program. — related

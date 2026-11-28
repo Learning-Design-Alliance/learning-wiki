@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: ji-hye-shin-peggy-albers-2015
-    resource: "https://eric.ed.gov/?id=EJ1083964"
-    title: "Ji Hye Shin & Peggy Albers. (2015). An Analysis of the Effect of a Cyber Home Learning System on Korean Secondary School Students' English Language Achievement and Attitude. TESL Canada Journal/Revue TESL du Canada, 32(2). https://eric.ed.gov/?id=EJ1083964"
+    resource: "https://doi.org/10.18806/tesl.v32i2.1207"
+    title: "Ji Hye Shin & Peggy Albers. (2015). An Analysis of the Effect of a Cyber Home Learning System on Korean Secondary School Students' English Language Achievement and Attitude. TESL Canada Journal/Revue TESL du Canada, 32(2). https://eric.ed.gov/?id=EJ1083964 [doi:10.18806/tesl.v32i2.1207](https://doi.org/10.18806/tesl.v32i2.1207)"
     author: "Ji Hye Shin & Peggy Albers"
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ji Hye Shin & Peggy Albers 2015
 
-Ji Hye Shin & Peggy Albers. (2015). An Analysis of the Effect of a Cyber Home Learning System on Korean Secondary School Students' English Language Achievement and Attitude. TESL Canada Journal/Revue TESL du Canada, 32(2). https://eric.ed.gov/?id=EJ1083964
+Ji Hye Shin & Peggy Albers. (2015). An Analysis of the Effect of a Cyber Home Learning System on Korean Secondary School Students' English Language Achievement and Attitude. TESL Canada Journal/Revue TESL du Canada, 32(2). https://eric.ed.gov/?id=EJ1083964 [doi:10.18806/tesl.v32i2.1207](https://doi.org/10.18806/tesl.v32i2.1207)
 
 `q3 · i?` · `causal · r2`
 

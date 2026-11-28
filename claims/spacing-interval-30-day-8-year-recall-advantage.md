@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1987
 sources:
   - id: bahrick-1987
-    resource: "https://psycnet.apa.org/journal/xlm/13/2/344"
-    title: "Bahrick, H. P., & Phelps, E. (1987). Retention of Spanish Vocabulary Over 8 Years. Journal of Experimental Psychology: Learning, Memory, and Cognition, 13(2), 344-349. https://psycnet.apa.org/journal/xlm/13/2/344"
+    resource: "https://doi.org/10.1037/0278-7393.13.2.344"
+    title: "Bahrick, H. P., & Phelps, E. (1987). Retention of Spanish Vocabulary Over 8 Years. Journal of Experimental Psychology: Learning, Memory, and Cognition, 13(2), 344-349. https://psycnet.apa.org/journal/xlm/13/2/344 [doi:10.1037/0278-7393.13.2.344](https://doi.org/10.1037/0278-7393.13.2.344)"
     author: "Bahrick, H. P., & Phelps, E."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Bahrick 1987
 
-Bahrick, H. P., & Phelps, E. (1987). Retention of Spanish Vocabulary Over 8 Years. Journal of Experimental Psychology: Learning, Memory, and Cognition, 13(2), 344-349. https://psycnet.apa.org/journal/xlm/13/2/344
+Bahrick, H. P., & Phelps, E. (1987). Retention of Spanish Vocabulary Over 8 Years. Journal of Experimental Psychology: Learning, Memory, and Cognition, 13(2), 344-349. https://psycnet.apa.org/journal/xlm/13/2/344 [doi:10.1037/0278-7393.13.2.344](https://doi.org/10.1037/0278-7393.13.2.344)
 
 `q3 · i?` · `causal · r1`
 

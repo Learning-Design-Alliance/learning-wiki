@@ -17,7 +17,7 @@ sources:
 # Implement FCI in university EFL writing classes and provide instructor development and institutional support
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Based on their findings, the authors recommend implementing FCI in writing classes as an effective way of improving Iraqi EFL learners' writing skills, and urge "a reconsideration of universi ty funds and structure to enable such a teaching method at universities". They also call for more conferences and opportunities for EFL instructors to acquire knowledge regarding FCI and similar approaches, and for a more prominent, directed use of technology among university students.
@@ -45,8 +45,6 @@ Based on their findings, the authors recommend implementing FCI in writing class
 ## Claims
 
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](../claims/fci-improves-iraqi-efl-writing-posttest.md) [+W]
-- [Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction](../claims/positive-learner-attitudes-fci-iraq.md) [+W]
-- [Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability](../claims/fci-pretest-equivalence-iraqi-efl.md) [+W]
 
 ## Related Strategies
 

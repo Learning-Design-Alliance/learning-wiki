@@ -92,7 +92,7 @@ Ngo et al. (2024) support this claim for ASR-based training, with a large pooled
 - [Profy practice shows larger observed pronunciation-intelligibility improvement than elicited imitation, with non-overlapping pre/post confidence intervals](profy-intelligibility-gain-over-elicited-imitation.md) — related
 - [ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced](asr-diagnostic-identification-pronunciation-errors.md) — a narrower finding that bears on this claim
 - [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but intonation does not differ](ai-gfca-english-speaking-skills.md) — a narrower finding that bears on this claim
-- [Third-grade EFL students taught pronunciation with ASR software significantly outperformed peers taught with regular instruction](asr-outperforms-regular-pronunciation-instruction.md) — a narrower finding that bears on this claim
+- Third-grade EFL students taught pronunciation with ASR software significantly outperformed peers taught with regular instruction — a narrower finding that bears on this claim
 - [No group improved in perception of French /y/, so production-focused ASR training did not transfer to perception](asr-production-training-no-perception-gains.md) — related
 - [Instruction mode differentially affected suprasegmental but not segmental gains across the three groups](instruction-mode-affects-suprasegmental-gains.md) — a narrower finding that bears on this claim
 - [Software-only instruction produced significantly greater gains on segmental than on suprasegmental pronunciation aspects](software-gains-segmental-over-suprasegmental.md) — related

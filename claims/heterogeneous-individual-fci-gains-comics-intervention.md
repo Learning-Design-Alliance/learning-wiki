@@ -48,7 +48,7 @@ Per-student analysis of FCI pre/post scores (Figures 1 and 2); the dispersion in
 - [FCI scores for items aligned with the comic intervention rose from pre-test to post-test, with normalized gain ⟨g⟩ ≈ 0.23, while non-intervention items rose from pre-test to post-test, with ⟨g⟩ ≈ 0.19, in one uncontrolled pre-post study](comics-intervention-items-gain-023-vs-019.md) — related
 - [High between-study heterogeneity exists in pooled FCI gender gap estimates (Q = 215.36, I² = 91.3%, τ² = 0.0620)](fci-gender-gap-high-heterogeneity.md) — related
 - [Effect sizes across the included studies are highly heterogeneous (I² = 91.37%), indicating moderating factors](high-heterogeneity-innovative-models-critical-thinking.md) — related
-- [Effect size estimates for hands-on science interventions are highly heterogeneous across studies](hands-on-effect-sizes-high-heterogeneity.md) — related
+- Effect size estimates for hands-on science interventions are highly heterogeneous across studies — related
 - [Effect sizes for gender differences in L2 achievement are highly heterogeneous across studies (I² = 89.82%)](high-heterogeneity-l2-gender-effect-sizes.md) — related
 - [Effects of game-based learning in STEM education vary substantially across studies, with prediction intervals spanning trivial-to-negative through very strong effects](games-stem-substantial-heterogeneity-prediction-intervals.md) — related
 - [Mean FCI scores differ significantly between male and female students at a moderate magnitude favoring male students (g = 0.61) across international PER studies](fci-gender-gap-moderate-favoring-males.md) — related

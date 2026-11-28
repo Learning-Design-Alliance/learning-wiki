@@ -47,4 +47,4 @@ A 2×2 between-subject experiment (N=90 university students) manipulated agent a
 ## Related Claims
 - [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — a broader claim this one bears on
 - [2D pedagogical agents tended to be more effective than 3D agents (g+ = 0.38 vs. g+ = 0.11), as predicted by the redundancy effect and the coherence principle](2d-agents-tend-more-effective-than-3d.md) — related
-- [Coherent instruction is theorized to promote achievement by supporting connected learning experiences and student motivation](coherence-theory-student-learning-motivation.md) — a broader claim this one bears on
+- Coherent instruction is theorized to promote achievement by supporting connected learning experiences and student motivation — a broader claim this one bears on

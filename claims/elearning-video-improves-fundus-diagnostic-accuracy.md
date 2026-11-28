@@ -49,7 +49,7 @@ Randomized controlled trial in which 104 fifth-year medical students were assign
 - [Face-to-face lecture teaching alone produced no statistically significant pre-to-post gain in funduscopic diagnostic accuracy](f2f-lecture-no-accuracy-gain.md) — related
 - [Flexible e-learning video teaching raises medical students' confidence in performing funduscopic examination more than a face-to-face lecture](elearning-video-raises-fundus-confidence.md) — related
 - [Flexible e-learning video teaching raises medical students' motivation to learn fundus examination more than a face-to-face lecture](elearning-video-raises-fundus-motivation.md) — related
-- [Undergraduate students taught SQL face-to-face performed significantly higher on the SQL Final Test than students taught with a blended learning method over a two-week experiment](f2f-outperformed-blended-sql-final-test-pilot.md) — related
+- Undergraduate students taught SQL face-to-face performed significantly higher on the SQL Final Test than students taught with a blended learning method over a two-week experiment — related
 - [First-year medical students who completed an integrated blended-learning course scored higher on a video-based shoulder examination than students in a lecture-and-self-study control group](integrated-blended-learning-improves-shoulder-exam-performance.md) — related
 - [Blended learning raises medical students' communication knowledge by roughly 17 points over a face-to-face lecture alone](blended-learning-raises-communication-knowledge-rct.md) — related
 - [Focus-group content analysis finds flexible e-learning video students describe cognition at four revised Bloom's taxonomy levels versus three for lecture students](elearning-video-bloom-taxonomy-levels.md) — related

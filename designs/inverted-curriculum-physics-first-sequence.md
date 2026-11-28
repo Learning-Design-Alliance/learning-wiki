@@ -17,7 +17,7 @@ sources:
 # Inverted curriculum: sequencing high school science physics-chemistry-biology to build from simple to complex
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The inverted curriculum reverses the traditional biology-chemistry-physics sequence so that physics is taken first and biology last. The article states that rather than the traditional sequence, "the inverted curriculum follows a physics–chemistry–biology sequence", resting on the logic that understanding fundamental biology mechanisms depends on previously mastered physical and chemical concepts. Physics lays conceptual groundwork in matter, motion, forces, energy and waves; chemistry constructs an explicit particle model; biology applies these models to molecular interactions at the cellular level.
@@ -37,7 +37,6 @@ The inverted curriculum reverses the traditional biology-chemistry-physics seque
 - deeper, richer integrated understanding of science concepts across physics, chemistry, and biology
 
 ### Claims
-- [College Readiness Increase Treatment Groups](../claims/college-readiness-increase-treatment-groups.md) [+M]
 
 ## Related Designs
 - 

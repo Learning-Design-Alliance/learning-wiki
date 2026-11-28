@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2004
 sources:
   - id: jonah-e-rockoff-2004
-    resource: "https://www.jstor.org/stable/3592891"
-    title: "Jonah E. Rockoff. (2004). The Impact of Individual Teachers on Student Achievement: Evidence from Panel Data. The American Economic Review, 94(2), 247-252. https://www.jstor.org/stable/3592891"
+    resource: "https://doi.org/10.1257/0002828041302244"
+    title: "Jonah E. Rockoff. (2004). The Impact of Individual Teachers on Student Achievement: Evidence from Panel Data. The American Economic Review, 94(2), 247-252. https://www.jstor.org/stable/3592891 [doi:10.1257/0002828041302244](https://doi.org/10.1257/0002828041302244)"
     author: Jonah E. Rockoff
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Jonah E. Rockoff 2004
 
-Jonah E. Rockoff. (2004). The Impact of Individual Teachers on Student Achievement: Evidence from Panel Data. The American Economic Review, 94(2), 247-252. https://www.jstor.org/stable/3592891
+Jonah E. Rockoff. (2004). The Impact of Individual Teachers on Student Achievement: Evidence from Panel Data. The American Economic Review, 94(2), 247-252. https://www.jstor.org/stable/3592891 [doi:10.1257/0002828041302244](https://doi.org/10.1257/0002828041302244)
 
 `q3 · i?` · `associational · r3`
 
@@ -47,6 +47,6 @@ Experience-function estimates for math subjects plotted in Figure 2 from the pan
 ## Related Claims
 - [In a North Carolina high school study with teacher fixed effects, achievement returns to experience rose up to 20 years, from about 0.06 SD at 1–2 years to about 0.27 SD beyond 27 years](north-carolina-high-school-returns-twenty-years.md) — reports the opposite
 - [In a North Carolina middle school study, a teacher with 12 years of experience raised scores 0.08 SD in ELA and 0.18 SD in math versus a novice teacher, with returns persisting through 21–27 years](ladd-sorensen-middle-school-experience-returns.md) — reports the opposite
-- [First- and second-year teachers' students gain roughly 20 percent of a standard deviation less than students of more experienced teachers](novice-teacher-gains-lower-20-percent-sd.md) — reports the opposite
+- First- and second-year teachers' students gain roughly 20 percent of a standard deviation less than students of more experienced teachers — reports the opposite
 - [Teaching experience significantly raises student test scores, particularly in reading](teaching-experience-raises-reading-scores.md) — related
 - [A one-standard-deviation increase in teacher quality raises reading and math test scores by about 0.1 standard deviations on the national scale](one-sd-teacher-quality-raises-scores-0-1-sd.md) — related

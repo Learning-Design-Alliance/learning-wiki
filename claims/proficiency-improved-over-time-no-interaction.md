@@ -66,4 +66,4 @@ The time-by-intervention-group interaction term on the two-way mixed ANOVA was n
 ## Related Claims
 - [Two-way repeated measures ANOVA showed significant improvement over time in both confidence and competency, with no significant differences between applications and no time × application interaction](pocus-time-application-anova-no-interaction.md) — related
 - [Group×time interactions were significant for all four outcomes in two-way repeated measures ANOVA](snpcohs-group-time-interaction-significant.md) — reports the opposite
-- [A 2×2 mixed ANOVA showed a significant time-by-group interaction in narrative writing scores favoring DS-integrated instruction over traditional writing instruction](ds-integrated-writing-instruction-interaction-advantage.md) — reports the opposite
+- A 2×2 mixed ANOVA showed a significant time-by-group interaction in narrative writing scores favoring DS-integrated instruction over traditional writing instruction — reports the opposite

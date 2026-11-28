@@ -12,8 +12,8 @@ newest_evidence: 2011
 source_checked: 2026-10-20
 sources:
   - id: geers-ann-e-2011
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3157037/"
-    title: "Geers Ann E., Sedey Allison L. (2011). Language and Verbal Reasoning Skills in Adolescents with 10 or More Years of Cochlear Implant Experience. Ear and Hearing. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3157037/"
+    resource: "https://doi.org/10.1097/aud.0b013e3181fa41dc"
+    title: "Geers Ann E., Sedey Allison L. (2011). Language and Verbal Reasoning Skills in Adolescents with 10 or More Years of Cochlear Implant Experience. Ear and Hearing. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3157037/ [doi:10.1097/aud.0b013e3181fa41dc](https://doi.org/10.1097/aud.0b013e3181fa41dc)"
     author: Geers Ann E., Sedey Allison L.
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Geers Ann E. 2011
 
-Geers Ann E., Sedey Allison L. (2011). Language and Verbal Reasoning Skills in Adolescents with 10 or More Years of Cochlear Implant Experience. Ear and Hearing. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3157037/
+Geers Ann E., Sedey Allison L. (2011). Language and Verbal Reasoning Skills in Adolescents with 10 or More Years of Cochlear Implant Experience. Ear and Hearing. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3157037/ [doi:10.1097/aud.0b013e3181fa41dc](https://doi.org/10.1097/aud.0b013e3181fa41dc)
 
 `q3 · i?` · `associational · r2`
 

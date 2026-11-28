@@ -49,4 +49,4 @@ In the same Mann-Whitney analysis of the six-section engineering graphics quasi-
 - [Converger students earn significantly higher final course grades in synchronous online engineering graphics instruction than Converger face-to-face students](converger-higher-final-grades-synchronous-online.md) — related
 - [Synchronous online students' learning performance scores were greater than face-to-face students' scores for all learner categories except Convergers was not statistically significant](online-advantage-nonsignificant-nonconvergers.md) — reports the opposite
 - [The Converging learning style dominates among mechanical engineering graphics students in both synchronous online and face-to-face sections](converging-style-dominates-engineering-graphics.md) — related
-- [Synchronous online learning was statistically comparable to face-to-face learning for both cognitive and affective outcomes](sol-face-to-face-no-difference.md) — a broader claim this one bears on
+- Synchronous online learning was statistically comparable to face-to-face learning for both cognitive and affective outcomes — a broader claim this one bears on

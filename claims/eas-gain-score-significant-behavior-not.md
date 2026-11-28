@@ -65,9 +65,9 @@ Same gain-score analysis on the behavior sub-scale. The article reports "no sign
 
 ## Related Claims
 - [Both groups improved in achievement from pretest to post-test, but only the experimental group showed significant attitude gains](within-group-prepost-gains.md) — related
-- [Students taught with the e-learning module showed a significantly larger gain in attitudes from pre-test to post-test than students taught by the conventional method](elearning-module-gain-attitudes-transistors.md) — related
-- [Descriptive gains show the experimental group's attitude change exceeded the control group's, and pretesting had no effect on the intervention](pi-attitude-gain-pretesting-null.md) — related
+- Students taught with the e-learning module showed a significantly larger gain in attitudes from pre-test to post-test than students taught by the conventional method — related
+- Descriptive gains show the experimental group's attitude change exceeded the control group's, and pretesting had no effect on the intervention — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — reports the opposite
-- [The experimental and control groups were equivalent on all four environmental literacy dimensions at pre-test](pretest-equivalence-environmental-literacy-groups.md) — related
-- [Within the experimental group, AAT, EIS and EAS scores rose significantly from pre-test to post-test](experimental-group-prepost-gains.md) — related
+- The experimental and control groups were equivalent on all four environmental literacy dimensions at pre-test — related
+- Within the experimental group, AAT, EIS and EAS scores rose significantly from pre-test to post-test — related
 - [Four of five attitude dimensions rose significantly from pre-test to post-test, but the responsibility dimension did not change significantly, in one single-group pre-test–post-test study](responsibility-attitude-dimension-unchanged.md) — related

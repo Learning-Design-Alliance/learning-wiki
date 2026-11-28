@@ -13,7 +13,7 @@ generated:
 # Concept Cat programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q4` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 30-week whole-class early-years intervention developed by the Concept Cat team that teaches one early conceptual vocabulary word per week through whole-class instruction, play, home activities, and review.
@@ -23,8 +23,6 @@ A 30-week whole-class early-years intervention developed by the Concept Cat team
 - **Concept Cat delivery cost: £1,206.80 per setting or £30.94 per pupil per year over three years**: The EEF cost rating for Concept Cat is very low (five pound signs). The report states "The average cost of delivering Concept Cat was £1,206.80 per setting or £30.94 per pupil per year over three years", assuming all children aged three to four in a setting participate each year. Costs include direct training costs, staff cover for training, physical resources, and Concept Cat coach visits. (Miguel Subosa et al. (2025))
 
 ### Claims
-- [Concept Cat improves early conceptual vocabulary in three- to four-year-olds by two months' additional progress (effect size 0.18) compared to business-as-usual control settings](../claims/concept-cat-improves-early-conceptual-vocabulary-two-months.md) [+M]
-- [Concept Cat improves early numeracy development by two months' additional progress compared to control settings](../claims/concept-cat-improves-early-numeracy-two-months.md) [+M]
 
 ## Related Products and Programmes
 -

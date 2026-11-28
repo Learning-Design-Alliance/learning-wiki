@@ -48,4 +48,4 @@ Gender comparison of SJT scores among the analysed sample of 198 participants us
 - [An integrity-based SJT score correlates significantly with the HEXACO honesty-humility dimension among medical school MMI candidates](integrity-sjt-correlates-honesty-humility.md) — related
 - [IC-MD performance is fair regarding age and gender, but native German speakers and applicants with ≥ 6 months healthcare work experience score significantly higher](ic-md-fairness-language-work-experience.md) — related
 - [Female students achieved higher observed communication scores than male students in both years](female-students-higher-communication-ratings.md) — related
-- [Casper performance favors female participants and participants without a migration background, with native language explaining the migration-background effect](casper-german-pilot-subgroup-differences.md) — related
+- Casper performance favors female participants and participants without a migration background, with native language explaining the migration-background effect — related

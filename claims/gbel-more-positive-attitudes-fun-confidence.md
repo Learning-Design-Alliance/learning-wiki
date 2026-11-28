@@ -47,9 +47,9 @@ Secondary outcome measured with a three-question questionnaire on a 4-point Like
 ## Related Claims
 - [Game-based e-learning produced significantly higher cognitive learning outcome than script-based instruction for medical students learning phase contrast microscopic urinalysis](gbel-urinalysis-higher-cognitive-outcome-than-script.md) — related
 - [Instrumental-variable (ITT-AT) analysis corrected for non-compliance shows an even larger effect of the game than standard ITT](itt-at-analysis-larger-gbel-effect.md) — related
-- [Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall](positive-student-attitudes-toward-kahoot-gamification.md) — related
+- Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall — related
 - [Students using real programmable robots enjoyed learning more and found the material less difficult than control students](robot-learning-enjoyment-difficulty.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
-- [Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course](no-attitude-difference-game-versus-powerpoint.md) — related
+- Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course — related
 - [Teachers of the involved classes reported student enjoyment and stated they would reuse the course materials and Kahoot! with their pupils](teachers-reuse-intent-kahoot-materials.md) — related
 - [Students receiving personality-tailored learning materials scored significantly higher on JavaScript learning gains than controls in a small randomized experiment](personality-tailored-materials-improve-programming-gains.md) — related

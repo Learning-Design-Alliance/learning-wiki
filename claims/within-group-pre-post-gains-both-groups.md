@@ -45,7 +45,7 @@ Within-group pre/post comparison on a 24-item multiple-choice achievement test a
 
 
 ## Related Claims
-- [Experimental-group students taught through the e-content package showed a significant pre-to-post gain in IUPAC nomenclature achievement](e-content-prepost-gain-iupac-nomenclature.md) — related
-- [Experimental group shows significant pre-to-post achievement gains under mutual learning](mutual-learning-pre-post-gains-experimental-group.md) — related
+- Experimental-group students taught through the e-content package showed a significant pre-to-post gain in IUPAC nomenclature achievement — related
+- Experimental group shows significant pre-to-post achievement gains under mutual learning — related
 - [Paired-samples t-tests show a significant mean-score gain from pre- to post-test in the VHPI group but not in the conventional-instruction group](vhpi-significant-mean-score-gain-paired-ttest.md) — reports the opposite
-- [The CBI experimental group improved significantly from pretest to both post-tests](cbi-experimental-group-pre-post-gains.md) — related
+- The CBI experimental group improved significantly from pretest to both post-tests — related

@@ -50,15 +50,15 @@ Second preparatory regression on the 63 kindergarteners with the three estimatio
 - [Operations and Place Value](../learner-variables/operations-and-place-value.md) — outcome: instruction changes it
 
 ## Related Claims
-- [The three estimation tasks do not represent the same construct in young children and should not be combined into composites](estimation-tasks-not-same-construct-kindergarten.md) — related
-- [Expressive language in kindergarten explains 24% of the variance in kindergarten arithmetic controlling for number naming and procedural counting knowledge](expressive-language-explains-24-percent-kindergarten-arithmetic-variance.md) — related
+- The three estimation tasks do not represent the same construct in young children and should not be combined into composites — related
+- Expressive language in kindergarten explains 24% of the variance in kindergarten arithmetic controlling for number naming and procedural counting knowledge — related
 - [Nonsymbolic exact addition is predicted by the VSSP plus the CE and symbolic number line estimation, suggesting an alternate transcoding to the symbolic code](alternate-transcoding-nonsymbolic-exact-addition.md) — related
 - [Number line estimation and numerical magnitude comparison correlate with mathematics achievement (r = .24 to .44), with number line estimation more strongly related in older children](number-sense-tasks-correlate-with-math-achievement.md) — related
 - [Both numerical magnitude processing tasks correlate positively with arithmetic fact retrieval, more strongly for symbolic](nmp-correlates-fact-retrieval-symbolic-stronger.md) — related
-- [Procedural and conceptual counting knowledge each predict kindergarten arithmetic, together explaining about 25% of variance](procedural-conceptual-counting-predict-kindergarten-arithmetic.md) — related
+- Procedural and conceptual counting knowledge each predict kindergarten arithmetic, together explaining about 25% of variance — related
 - [The relation between kindergarten spatial orientation and arithmetic is partially mediated by number line estimation](number-line-estimation-partially-mediates-spatial-orientation-arithmetic.md) — reports the opposite
 - [A combination of specific mathematical cognition measures predicts subsequent mathematics achievement better than prior mathematics achievement scores alone](cognition-measures-beat-prior-achievement.md) — related
 - [The most important kindergarten predictors of Grade 6 MD are RAN, spatial relations, arithmetic skills, number concepts, attention-orientation, and counting](top-predictors-md-ran-spatial-attention.md) — related
 - [Kindergarten counting, arithmetic, and letter-knowledge measures correlate with Grade 6 arithmetic fluency (r up to .45)](kindergarten-measures-correlate-grade6-math.md) — related
 - [Whole-number and fraction number line estimation are weakly correlated, suggesting they represent different estimation skills](whole-number-fraction-number-line-distinct-skills.md) — related
-- [Kindergarteners frequently placed integers on the wrong side of zero, and less successful students either spanned the whole line or clustered placements](wrong-side-of-zero-error-patterns.md) — related
+- Kindergarteners frequently placed integers on the wrong side of zero, and less successful students either spanned the whole line or clustered placements — related

@@ -17,7 +17,7 @@ sources:
 # Project curriculum theory: each phase of school work should be as far as possible a replica of a life activity
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The organizing theory of Wells' project curriculum holds that "each phase of school work shall be so far as posible a replica of a life activity". Children are organized as families, the year's work is dramatized, and doll families provide motivation even for arithmetic. Proponents extend this to seeking life activities through which all skills, information, problem-solving training, and attitudes are developed.
@@ -40,8 +40,6 @@ The organizing theory of Wells' project curriculum holds that "each phase of sch
 - fundamental attitudes
 
 ### Claims
-- [Wells Project Curriculum Outcomes Unmeasured](../claims/wells-project-curriculum-outcomes-unmeasured.md) [-M]
-- [Wells Project Curriculum Year Long Projects Grades 1 6](../claims/wells-project-curriculum-year-long-projects-grades-1-6.md) [+S]
 
 ## Related Designs
 - 

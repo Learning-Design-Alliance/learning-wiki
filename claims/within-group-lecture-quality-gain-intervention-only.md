@@ -47,4 +47,4 @@ Paired comparison of pre- and post-intervention student quality ratings within e
 ## Related Claims
 - [After peer review plus a 20-day revision period, intervention-group lectures received significantly higher student quality ratings than control-group lectures (86 vs 73; p = 0.001)](peer-review-higher-post-intervention-lecture-quality.md) — related
 - [At baseline, peer reviewers rated lectures more critically (lower) than students did; this student–peer gap reduced after the intervention](peers-rate-lectures-more-critically-than-students.md) — related
-- [The control group improved more than the intervention group on only two items, instructor enthusiasm and helpful feedback, without surpassing intervention post-ratings](control-group-gains-enthusiasm-feedback.md) — related
+- The control group improved more than the intervention group on only two items, instructor enthusiasm and helpful feedback, without surpassing intervention post-ratings — related

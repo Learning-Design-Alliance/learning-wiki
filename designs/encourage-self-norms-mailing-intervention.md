@@ -17,7 +17,7 @@ sources:
 # Encourage + Self + Norms attendance mailing intervention and four-condition experimental design
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A mailed-communication intervention tested in a major metropolitan district (about 200 schools, about 30,000 students). Households were randomly assigned to one of four conditions: a no-outreach Control, an Encourage mail stressing attendance importance and parental efficacy, an Encourage + Self mail adding the student's number of missed days, and an Encourage + Self + Norms mail adding comparison to "the typical student in their school and grade". The design tests the added impact of each component, since Norms cannot be evaluated without implicitly measuring Encourage and Self.
@@ -37,7 +37,6 @@ A mailed-communication intervention tested in a major metropolitan district (abo
 - Reduced student absences through improved guardian information and engagement
 
 ### Claims
-- [Norms Component No Additional Reduction](../claims/norms-component-no-additional-reduction.md) [+M]
 
 ## Related Designs
 - 

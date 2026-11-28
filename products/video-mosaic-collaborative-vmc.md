@@ -13,7 +13,7 @@ generated:
 # Video Mosaic Collaborative (VMC)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An openly accessible research-based database maintained by the Video Mosaic Collaborative containing searchable videos of students' mathematical reasoning, associated tasks, and related resources for teacher education and professional development.
@@ -22,7 +22,6 @@ An openly accessible research-based database maintained by the Video Mosaic Coll
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Teachers in VCM video-and-task interventions showed higher post-assessment growth in describing students' mathematical arguments than comparison teachers (growth rates 17% to 52% vs. 4%)](../claims/vmc-video-intervention-teacher-growth-argument-recognition.md) [+M]
 
 ## Related Products and Programmes
 -

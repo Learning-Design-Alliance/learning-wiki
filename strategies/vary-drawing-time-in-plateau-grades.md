@@ -17,7 +17,7 @@ sources:
 # Experiment with unequal weekly drawing time in grades four and five where natural development plateaus
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 An administrative recommendation arising from the observed plateau in drawing development after grade three. The author asks why a system with several sections in the fourth and fifth grades should not "assign one section thirty minutes weekly for drawing, another sixty, another ninety, another one hundred twenty," with testing at the beginning and end of a half year or year to determine each group's progress. If less time produces equal results, the surplus time could go to subjects where added time yields rapid progress.
@@ -40,8 +40,6 @@ An administrative recommendation arising from the observed plateau in drawing de
 ## Claims
 
 - [Children's drawing development shows a long plateau after grade three, consistent with earlier studies reporting non-development from ages nine or ten to adolescence](../claims/drawing-plateau-after-grade-three.md) [+W]
-- [Learning-curve plateaus were caused by learners' failure to overcome specific difficulties at critical stages, not by the order in which habits developed](../claims/plateaus-caused-by-unovercome-difficulties.md) [+W]
-- [New adaptations in skill learning were made unintentionally and required intense, carefully applied effort under favorable conditions](../claims/higher-order-adaptations-unintentional-effort-driven.md) [+W]
 
 ## Related Strategies
 - 

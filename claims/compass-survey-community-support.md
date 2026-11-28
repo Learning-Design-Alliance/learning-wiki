@@ -48,5 +48,5 @@ Longitudinal interview and survey study of students from the 2010 summer program
 ## Related Claims
 - [Families particularly valued meeting education staff early, familiarizing themselves with school layout and routines, and building social connections with other families](transition-program-valued-early-staff-contact-routines-social-connections.md) — related
 - [Social isolation was a recurring experience for hybrid students attending live-streamed lectures, including unawareness of remote students by some lecturers](hybrid-student-social-isolation.md) — related
-- [Financial and logistical pressures precluded low-income students from anticipatory socialization for college](summer-tasks-preclude-anticipatory-socialization.md) — related
+- Financial and logistical pressures precluded low-income students from anticipatory socialization for college — related
 - [Surveyed former Compass students reported feeling supported as whole people, with most citing community, friendship, or meeting people](compass-survey-whole-person-support.md) — possibly the same claim (merge candidate)

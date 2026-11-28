@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: sinaga-2015
-    resource: "https://eric.ed.gov/?id=EJ1085295"
-    title: "Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295"
+    resource: "https://doi.org/10.12973/iji.2015.812a"
+    title: "Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295 [doi:10.12973/iji.2015.812a](https://doi.org/10.12973/iji.2015.812a)"
     author: "Sinaga, P., Suhandi, A., & Liliasari"
     q: 2
     i: 3
@@ -33,7 +33,7 @@ sources:
 
 ### Sinaga 2015
 
-Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295
+Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295 [doi:10.12973/iji.2015.812a](https://doi.org/10.12973/iji.2015.812a)
 
 `q2 · i3` · `causal · r1`
 
@@ -49,5 +49,5 @@ Quasi-experimental comparison of experimental vs. control class post-test scores
 - [Multiple representation ability scores rose from pre-test to post-test in one group, with mixed gains: medium for waves and optics (d = 0.97) and low for electromagnetism (d = 0.80)](multiple-representation-mixed-gains-by-topic.md) — related
 - [Scaffolding produced a medium-effect improvement in pre-service teachers' conceptual understanding of electromagnetism and waves and optics](scaffolding-medium-effect-conceptual-understanding.md) — related
 - [Scores for translation among modes of representation rose from pre-test to post-test, with low normalized gains and large effect sizes on both topics, in one uncontrolled pre-post study](translation-among-modes-low-gain-large-effect.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [GBSRI significantly improved Thai undergraduates' overall English paragraph writing scores after eight weeks](gbsri-improves-thai-undergraduate-writing-scores.md) — related

@@ -47,14 +47,14 @@ Described functionality of KERMIT: it observes students' actions within the prob
 
 
 ## Related Claims
-- [Constraint-Based Modelling can support students learning open-ended design tasks, not only procedural domains](cbm-supports-design-tasks.md) — related
+- Constraint-Based Modelling can support students learning open-ended design tasks, not only procedural domains — related
 - [Intelligent tutoring systems with dynamic student modeling increase learning gains over regular instruction](its-dynamic-modeling-effective.md) — a broader claim this one bears on
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Intelligent tutoring systems can improve learning outcomes, particularly with immediate actionable feedback](its-improve-learning-outcomes-with-actionable-feedback.md) — a broader claim this one bears on
 - [Multi-agent tutoring architectures show superior behaviour modelling and feedback compared to single-agent or rule-based tutors](multi-agent-tutoring-superior-single-agent.md) — related
 - [Meta-analytic evidence reviewed reports medium-to-large positive effects of AI-enabled adaptive learning on cognitive outcomes (g = 0.50–0.70)](ai-adaptive-learning-medium-large-effects-reviewed.md) — a broader claim this one bears on
-- [KERMIT was effective in two evaluation studies with university database-course students](kermit-evaluation-studies-effective.md) — related
-- [Students enjoyed KERMIT's adaptability and found it a valuable asset to their learning](kermit-students-enjoyed-adaptability.md) — related
+- KERMIT was effective in two evaluation studies with university database-course students — related
+- Students enjoyed KERMIT's adaptability and found it a valuable asset to their learning — related
 - [Students using KERMIT achieved significantly higher learning gains than a limited-feedback control group, with effect size d = 0.63 after about 66 minutes of use](kermit-evaluation-learning-gains-d063.md) — related
 - [Open student models in e-KERMIT had a positive effect on learning, and most students explored the expanded open student model](open-student-model-positive-effect-ekermit.md) — related
 - [A preregistered experiment with 330 participants demonstrated the intelligent tutor is highly effective at improving planning in partially observable environments](tutor-improves-human-planning-partially-observable.md) — related

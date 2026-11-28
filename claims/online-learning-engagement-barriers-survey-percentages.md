@@ -49,5 +49,5 @@ The chapter reports survey-based statistics on student engagement barriers in on
 - [Technical difficulties were the most frequently reported implementation limitation, mentioned in ten of the thirteen studies](pepper-technical-difficulties-most-reported-limitation.md) — related
 - [First-year students' critical discourse identifies decontextualized knowledge, poor pedagogy, lack of critical thinking, and isolation from faculty in a traditional preclinical curriculum](critical-discourse-four-lines-reasoning.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
-- [Lack of technology access was the most commonly reported barrier to integrating the mathematics products](technology-access-greatest-integration-barrier.md) — related
+- Lack of technology access was the most commonly reported barrier to integrating the mathematics products — related
 - [Linguistic and cultural barriers are the most frequently mentioned challenges CALD students face in SBL](linguistic-cultural-barriers-sbl-cald-students.md) — related

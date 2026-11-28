@@ -47,9 +47,9 @@ Null descriptive finding from the coded subset of 14 students in the Emma study.
 ## Related Claims
 - [Male response patterns show bimodal distributions, with a small subset of males reporting high or very high comfort](bimodal-male-comfort-distributions.md) — related
 - [Female participants tended to outperform male participants in online SRL, while no substantial age differences were found](gender-difference-online-srl-females.md) — related
-- [Male pre-service teachers provided more total feedback than females in this study, contrary to previous research](males-provided-more-feedback-than-females.md) — related
+- Male pre-service teachers provided more total feedback than females in this study, contrary to previous research — related
 - [Group-level performance differences between white vs non-white and male vs female UK graduates cannot be explained by a subset of unfair questions](group-differences-not-explained-by-unfair-questions.md) — related
 - [Most notable DIF concerned sex rather than ethnicity: white UK graduates were advantaged in both ethnicity cases, while female graduates tended to be advantaged in the sex cases](sex-vs-ethnicity-dif-direction-pattern.md) — related
-- [In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students](gender-difference-prior-objectives-not-significant.md) — related
+- In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students — related
 - [Sample 1 female students earned somewhat higher course grades than male students despite lower FCI scores](fci-female-course-grades-higher.md) — related
 - [Female gifted students slightly outperformed males on creative thinking posttests in both groups, with no group-by-gender interaction](six-hats-gender-difference-females-creative-thinking.md) — related

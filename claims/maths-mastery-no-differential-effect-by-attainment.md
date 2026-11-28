@@ -46,5 +46,5 @@ Quantile regression re-estimation of the main RCT model across the achievement d
 
 ## Related Claims
 - [Quantile regression estimates show little evidence of heterogeneous Mathematics Mastery treatment effects across the post-test score distribution](mathematics-mastery-quantile-regression-little-heterogeneity.md) — possibly the same claim (merge candidate)
-- [The effect of Mathematics Mastery did not differ significantly between children with different levels of prior achievement](mathematics-mastery-no-differential-effect-by-prior-achievement.md) — possibly the same claim (merge candidate)
-- [An additional analysis using Key Stage 2 administrative test scores also found indeterminate, close-to-zero effects for Year 6 pupils.](hampshire-hundreds-ks2-indeterminate-effect.md) — related
+- The effect of Mathematics Mastery did not differ significantly between children with different levels of prior achievement — possibly the same claim (merge candidate)
+- An additional analysis using Key Stage 2 administrative test scores also found indeterminate, close-to-zero effects for Year 6 pupils. — related

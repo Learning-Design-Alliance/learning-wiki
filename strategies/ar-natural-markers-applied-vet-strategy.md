@@ -17,7 +17,7 @@ sources:
 # Use AR applications with natural hardware markers for applied assembly and practice topics in vocational courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends AR as an alternative for topics requiring learner application and practice: "thanks to simultaneous interaction it provides, AR offers an important alternative for topics that need learner application and practice". Using the hardware units themselves as natural markers lets learners see assembly steps directly on the parts rather than switching between a separate manual and the workpiece, which the authors link to shorter assembly time and less requested help.
@@ -43,7 +43,6 @@ The article recommends AR as an alternative for topics requiring learner applica
 - [AR instruction has no significant effect on motherboard assembly skills self-efficacy](../claims/ar-no-effect-assembly-skills-self-efficacy.md) [~W]
 - [AR instruction has no significant effect on motherboard assembly theoretical-knowledge self-efficacy](../claims/ar-no-effect-theoretical-self-efficacy.md) [~W]
 - [AR-supported learners complete motherboard assembly in shorter time and with less help than print-material learners](../claims/ar-shorter-assembly-less-help.md) [+M]
-- [Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted](../claims/positive-student-ratings-mobile-ar-application.md) [+M]
 - [AR-based instruction increases computer hardware course achievement compared to print materials in vocational education](../claims/ar-increases-vet-hardware-achievement.md) [+W]
 
 ## Related Strategies

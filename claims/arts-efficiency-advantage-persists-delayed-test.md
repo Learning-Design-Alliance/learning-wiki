@@ -64,5 +64,5 @@ ANOVA on time-based efficiency (items learned per minute) with factors of condit
 
 
 ## Related Claims
-- [ARTS yields greater trial-based learning efficiency than Atkinson's (1972) scheduling algorithm in adult geography learning](arts-greater-trial-efficiency-than-atkinson.md) — related
+- ARTS yields greater trial-based learning efficiency than Atkinson's (1972) scheduling algorithm in adult geography learning — related
 - [ARTS yields higher post-test accuracy than the Atkinson algorithm apart from trials invested](arts-higher-posttest-accuracy-than-atkinson.md) — related

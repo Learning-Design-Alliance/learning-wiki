@@ -13,7 +13,7 @@ generated:
 # Vocabulary Knowledge Scale (VKS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (4 causal), `q2`–`q3` · 1 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (3 causal), `q2` · 1 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 A researcher-developed vocabulary knowledge assessment created by Paribakht and Wesche to track learners’ acquisition and development of targeted words.
@@ -26,7 +26,6 @@ A researcher-developed vocabulary knowledge assessment created by Paribakht and 
 
 ### Claims
 - [Classroom experiments test whether instructional procedures that increase the salience and cognitive processing of targeted words in reading texts can support L2 vocabulary acquisition](../claims/vocabulary-enhancement-activities-support-reading-acquisition.md) [+M] (word knowledge tracked with the VKS)
-- [Both subtitle and no-subtitle groups improved significantly on the VKS from pre-test to post-test after watching cartoons](../claims/both-groups-significant-vks-gains.md) [+M]
 - [Graphic-organizer instruction produces higher productive word knowledge (VKS Stage 4) than the C(2)QU contextual process](../claims/gos-instruction-higher-vks-stage-4-word-knowledge.md) [+M]
 - [Explicit instruction combined with an intentional learning environment produced higher self-reported receptive knowledge of target vocabulary in fifth-grade ESL learners than the same lesson taught by another teacher](../claims/explicit-instruction-intentional-learning-improve-vocabulary-reception.md) [+M]
 - [After regular instruction on Unit 1, the class's receptive knowledge of the prescribed vocabulary was partial, averaging 14.23 out of 40 on the VKS](../claims/partial-reception-unit1-vks-average.md) [+M]

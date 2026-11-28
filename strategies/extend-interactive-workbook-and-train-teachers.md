@@ -17,7 +17,7 @@ sources:
 # Extend interactive workbook development to other grades and domains and train teachers in its use
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's suggestions section recommends preparing multimedia-supported web-based workbooks for other classes and learning domains, ensuring schools' computer and internet infrastructure, and preparing in-service trainings so teachers "use such materials efficiently." It also proposes future studies on permanence of effects, comparisons using the recorded answer database, and gathering teacher opinions about the software.
@@ -40,10 +40,6 @@ The article's suggestions section recommends preparing multimedia-supported web-
 
 ## Claims
 
-- [Control group showed no significant pretest-to-posttest change except a decline in attitude toward the internet](../claims/control-group-within-group-null-results.md) [+W]
-- [Experiment group showed significant pretest-to-posttest gains in computer, internet, social studies attitudes and academic success](../claims/experiment-group-within-group-gains.md) [+W]
-- [Experiment group students developed more positive attitudes toward computers and toward social studies than control group students](../claims/interactive-workbook-computer-social-attitudes.md) [+W]
-- [Fourth-grade students using the interactive web-based workbook scored significantly higher on the academic success test than the control group at posttest](../claims/interactive-workbook-higher-academic-success.md) [+W]
 
 ## Related Strategies
 

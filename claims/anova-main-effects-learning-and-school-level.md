@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: widyatiningtyas-et-al-2015
-    resource: "https://www.google.com/search?q=%22IndoMS-JME%2C+Volume+6%2C+No.+2%2C+July+2015%2C+pp.+30-38%22"
-    title: "Reviandari Widyatiningtyas, Yaya S. Kusumah, Utari Sumarmo, Jozua Sabandar. (2015). The Impact of Problem-Based Learning Approach to Senior High School Students' Mathematics Critical Thinking Ability. IndoMS-JME, Volume 6, No. 2, July 2015, pp. 30-38. https://www.google.com/search?q=%22IndoMS-JME%2C+Volume+6%2C+No.+2%2C+July+2015%2C+pp.+30-38%22"
+    resource: "https://doi.org/10.22342/jme.6.2.2165.107-116"
+    title: "Reviandari Widyatiningtyas, Yaya S. Kusumah, Utari Sumarmo, Jozua Sabandar. (2015). The Impact of Problem-Based Learning Approach to Senior High School Students' Mathematics Critical Thinking Ability. IndoMS-JME, Volume 6, No. 2, July 2015, pp. 30-38. https://www.google.com/search?q=%22IndoMS-JME%2C+Volume+6%2C+No.+2%2C+July+2015%2C+pp.+30-38%22 [doi:10.22342/jme.6.2.2165.107-116](https://doi.org/10.22342/jme.6.2.2165.107-116)"
     author: Reviandari Widyatiningtyas, Yaya S. Kusumah, Utari Sumarmo, Jozua Sabandar
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Widyatiningtyas et al. 2015
 
-Reviandari Widyatiningtyas, Yaya S. Kusumah, Utari Sumarmo, Jozua Sabandar. (2015). The Impact of Problem-Based Learning Approach to Senior High School Students' Mathematics Critical Thinking Ability. IndoMS-JME, Volume 6, No. 2, July 2015, pp. 30-38. https://www.google.com/search?q=%22IndoMS-JME%2C+Volume+6%2C+No.+2%2C+July+2015%2C+pp.+30-38%22
+Reviandari Widyatiningtyas, Yaya S. Kusumah, Utari Sumarmo, Jozua Sabandar. (2015). The Impact of Problem-Based Learning Approach to Senior High School Students' Mathematics Critical Thinking Ability. IndoMS-JME, Volume 6, No. 2, July 2015, pp. 30-38. https://www.google.com/search?q=%22IndoMS-JME%2C+Volume+6%2C+No.+2%2C+July+2015%2C+pp.+30-38%22 [doi:10.22342/jme.6.2.2165.107-116](https://doi.org/10.22342/jme.6.2.2165.107-116)
 
 `q2 · i?` · `causal · r1`
 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: pyle-2017
-    resource: "https://eric.ed.gov/?id=ED583708"
-    title: "Pyle, K. K., & Fabiano, G. A. (2017). Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies. Manuscript submitted to Exceptional Children October 2016; accepted March 2017. https://eric.ed.gov/?id=ED583708"
+    resource: "https://doi.org/10.1177/0014402917706370"
+    title: "Pyle, K. K., & Fabiano, G. A. (2017). Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies. Manuscript submitted to Exceptional Children October 2016; accepted March 2017. https://eric.ed.gov/?id=ED583708 [doi:10.1177/0014402917706370](https://doi.org/10.1177/0014402917706370)"
     author: "Pyle, K. K., & Fabiano, G. A."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Pyle 2017
 
-Pyle, K. K., & Fabiano, G. A. (2017). Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies. Manuscript submitted to Exceptional Children October 2016; accepted March 2017. https://eric.ed.gov/?id=ED583708
+Pyle, K. K., & Fabiano, G. A. (2017). Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies. Manuscript submitted to Exceptional Children October 2016; accepted March 2017. https://eric.ed.gov/?id=ED583708 [doi:10.1177/0014402917706370](https://doi.org/10.1177/0014402917706370)
 
 `q3 · i?` · `quant-synthesis · r2`
 
@@ -51,5 +51,5 @@ Fully conditional HLM model with student-level moderators. The quote reports "Ag
 - [In single-case DRC data, after reversal students showed faster change from baseline to intervention, and goal type (on-task versus disruptive) did not differentially affect outcomes](drc-hlm-order-and-goal-type-effects.md) — related
 - [Home-school communication was not significantly related to DRC outcomes for students with ADHD, contrary to a prior meta-analysis](drc-home-school-communication-null-moderation.md) — related
 - [Non-overlap-based effect sizes averaging 0.59 to 0.94 support the DRC as a moderate- to highly-effective stand-alone intervention for students with ADHD](drc-nonoverlap-effect-sizes-059-to-094.md) — related
-- [Number relationships instruction shows no differential benefit by gender](no-gender-moderation-number-relationships.md) — related
+- Number relationships instruction shows no differential benefit by gender — related
 - [Age and gender showed no statistical influence on students' ratings of clinical training](age-gender-no-influence-on-training-ratings.md) — related

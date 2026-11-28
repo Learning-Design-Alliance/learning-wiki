@@ -45,6 +45,6 @@ Descriptive comparison of final course grades in the same comparative study (N=5
 
 
 ## Related Claims
-- [Nursing students who participated in POGIL group scenario exercises scored significantly higher on the ATI standardized national exam than non-participants](pogil-higher-ati-standardized-exam-nursing.md) — related
-- [Prior GPA did not differ significantly between the POGIL participant and non-participant groups](pogil-groups-equivalent-prior-gpa.md) — related
+- Nursing students who participated in POGIL group scenario exercises scored significantly higher on the ATI standardized national exam than non-participants — related
+- Prior GPA did not differ significantly between the POGIL participant and non-participant groups — related
 - [Students in POGIL classrooms have roughly twice the odds of passing a course as students in standard lecture classrooms (OR = 2.02)](pogil-doubles-course-pass-odds.md) — related

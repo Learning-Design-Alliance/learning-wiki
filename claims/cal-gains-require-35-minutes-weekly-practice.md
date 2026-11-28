@@ -53,5 +53,5 @@ Further analysis of the two field experiments finds the gains are concentrated a
 - [In the reviewed RCT, students averaged 21.8 hours of DreamBox usage, below the developer's recommended 90 minutes per week](dreambox-usage-21-8-hours-below-recommended-dose.md) — related
 - [Students used their assigned ed-tech tools far below recommended levels, and usage declined over the summer](low-declining-summer-edtech-usage.md) — related
 - [Odyssey® Math usage varied across classrooms in the DiLeo (2007) trial, partly because of differential access to technology](odyssey-math-usage-varied-with-technology-access.md) — a narrower finding that bears on this claim
-- [The e-learning group needed far less time for reading and learning than the traditional group](ecme-less-learning-time.md) — related
-- [Teachers used the comparison materials less than once a week on average, well below the requested twice-weekly dosage](low-implementation-fidelity-comparison-materials.md) — related
+- The e-learning group needed far less time for reading and learning than the traditional group — related
+- Teachers used the comparison materials less than once a week on average, well below the requested twice-weekly dosage — related

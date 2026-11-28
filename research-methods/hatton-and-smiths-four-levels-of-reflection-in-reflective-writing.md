@@ -12,7 +12,7 @@ generated:
 # Hatton and Smith's four levels of reflection in reflective writing
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article presents Hatton & Smith's (1995) hierarchy of four levels of reflection in pre-service teachers' journal writing as background for measuring reflective thinking. "The lowest level, descriptive writing, is not reflective at all, but involves a pure description of a situation or an issue." Above it, descriptive reflection gives justifications based on personal judgment and experience; dialogue reflection explores and considers differing reasons; and critical reflection considers broader historical, social and political contexts of reasoning.
@@ -22,7 +22,6 @@ The article presents Hatton & Smith's (1995) hierarchy of four levels of reflect
 - **Hatton and Smith's four levels of reflection in pre-service teachers' journal writing**: The article presents Hatton & Smith's (1995) hierarchy of four levels of reflection in pre-service teachers' journal writing as background for measuring reflective thinking. "The lowest level, descriptive writing, is not reflective at all, but involves a pure description of a situation or an issue." Above it, descriptive reflection gives justifications based on personal judgment and experience; dialogue reflection explores and considers differing reasons; and critical reflection considers broader historical, social and political contexts of reasoning. (Dr. Saleh Mohammad Abu Jado (2015))
 
 ### Claims
-- [Using learning journals in an educational psychology course produces statistically significant gains in pre-service teachers' reflective thinking relative to traditional instruction](../claims/learning-journals-improve-reflective-thinking.md) [+M]
 
 ## Related Research Methods
 -

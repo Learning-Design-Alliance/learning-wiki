@@ -47,7 +47,7 @@ Mann-Whitney tests on the five submitted programming assignments in the 24-pair 
 ## Related Claims
 - [After one school year of implementation (first cohort), the curricula produced no statistically significant positive impacts, and four statistically significant negative impacts were observed.](year-one-curricula-no-positive-impacts-four-negative.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
-- [Seventh-grade students taught statistics through project-based learning achieved higher learning outcomes than students taught with conventional learning](pbl-higher-statistics-outcomes-than-conventional.md) — related
-- [Both project-based groups (magazine and wall newspaper) significantly outperformed the control group on reading comprehension, with the largest mean difference between the wall newspaper group and the control group](tukey-both-project-groups-beat-control.md) — reports the opposite
+- Seventh-grade students taught statistics through project-based learning achieved higher learning outcomes than students taught with conventional learning — related
+- Both project-based groups (magazine and wall newspaper) significantly outperformed the control group on reading comprehension, with the largest mean difference between the wall newspaper group and the control group — reports the opposite
 - [Project-method learners significantly outperformed control learners on the final test's reproduction-level questions](project-method-reproduction-level-final-test.md) — reports the opposite
 - [Structured collaboration did not influence assignment completion time compared to free collaboration](structured-dpp-no-completion-time-effect.md) — related

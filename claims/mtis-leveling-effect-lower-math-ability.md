@@ -45,5 +45,5 @@ Descriptive statistics from the quasi-experimental study (Table 1): experimental
 
 
 ## Related Claims
-- [Descriptive means showed a small decrease in the flipped group's scores and a small increase in the control group's scores](fc-descriptive-mean-shifts.md) — related
+- Descriptive means showed a small decrease in the flipped group's scores and a small increase in the control group's scores — related
 - [The MTIS treatment significantly improves the mathematics ability of preservice agricultural education teachers, with a large effect size](mtis-treatment-improves-preservice-mathematics-ability.md) — related

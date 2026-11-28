@@ -12,8 +12,8 @@ newest_evidence: 2019
 recheck_by: 2022
 sources:
   - id: karimi-2019
-    resource: "https://eric.ed.gov/?id=EJ1201326"
-    title: "Karimi, P., Lotfi, A. R., & Biria, R. (2019). Enhancing Pilot’s Aviation English Learning, Attitude and Motivation through the Application of Content and Language Integrated Learning. International Journal of Instruction, 12(1), 751-766. https://eric.ed.gov/?id=EJ1201326"
+    resource: "https://doi.org/10.29333/iji.2019.12148a"
+    title: "Karimi, P., Lotfi, A. R., & Biria, R. (2019). Enhancing Pilot’s Aviation English Learning, Attitude and Motivation through the Application of Content and Language Integrated Learning. International Journal of Instruction, 12(1), 751-766. https://eric.ed.gov/?id=EJ1201326 [doi:10.29333/iji.2019.12148a](https://doi.org/10.29333/iji.2019.12148a)"
     author: "Karimi, P., Lotfi, A. R., & Biria, R."
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Karimi 2019
 
-Karimi, P., Lotfi, A. R., & Biria, R. (2019). Enhancing Pilot’s Aviation English Learning, Attitude and Motivation through the Application of Content and Language Integrated Learning. International Journal of Instruction, 12(1), 751-766. https://eric.ed.gov/?id=EJ1201326
+Karimi, P., Lotfi, A. R., & Biria, R. (2019). Enhancing Pilot’s Aviation English Learning, Attitude and Motivation through the Application of Content and Language Integrated Learning. International Journal of Instruction, 12(1), 751-766. https://eric.ed.gov/?id=EJ1201326 [doi:10.29333/iji.2019.12148a](https://doi.org/10.29333/iji.2019.12148a)
 
 `q3 · i?` · `causal · r2`
 
@@ -46,7 +46,7 @@ Reliability analysis of the 30-item questionnaire based on Gardner's Attitude & 
 
 
 ## Related Claims
-- [The self-assessment questionnaire measuring cognition, skill, and attitude showed good validity and reliability in this sample](self-assessment-questionnaire-csa-validity-reliability.md) — related
+- The self-assessment questionnaire measuring cognition, skill, and attitude showed good validity and reliability in this sample — related
 - [The DIGISOC questionnaire shows acceptable validity and reliability, including CFA data and favorable Cronbach's alpha coefficients](digisoc-acceptable-validity-reliability.md) — related
 - [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related
 - [The post-interaction reflection instrument showed satisfactory internal consistency (Cronbach's α = .863)](ai-reflection-instrument-alpha-863.md) — related

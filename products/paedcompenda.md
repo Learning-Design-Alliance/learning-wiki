@@ -13,7 +13,7 @@ generated:
 # PaedCompenda
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 PaedCompenda is a digital, competency-based postgraduate curriculum for primary care pediatrics, implemented through participating German pediatric practices with institutionalized supervision and feedback.
@@ -22,7 +22,6 @@ PaedCompenda is a digital, competency-based postgraduate curriculum for primary 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Physician trainees trained at practices following the PaedCompenda curriculum developed a distinctly more positive perception of supervision and feedback as a teaching and learning method](../claims/paedcompenda-trainees-more-positive-feedback-perception.md) [+M]
 
 ## Related Products and Programmes
 -

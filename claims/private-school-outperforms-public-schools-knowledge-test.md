@@ -47,4 +47,4 @@ ANOVA of knowledge test scores across the four institutions (100 students each);
 ## Related Claims
 - [School type is significantly correlated with the learning methods used: active methods cluster in the private school and the dogmatic method in the three public schools](school-type-correlates-with-learning-methods.md) — related
 - [A four-week intervention using active methods and local environmental problems raised the percentage of first-year middle school students reaching the average on an environmental knowledge test from 1.64% to 98%](local-environmental-intervention-improves-environmental-knowledge.md) — related
-- [Educational trips produced higher adjusted environmental knowledge scores than service learning, which in turn exceeded control](educational-trips-most-effective-environmental-knowledge.md) — related
+- Educational trips produced higher adjusted environmental knowledge scores than service learning, which in turn exceeded control — related

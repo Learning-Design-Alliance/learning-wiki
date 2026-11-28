@@ -47,5 +47,5 @@ Experiment 3 merged pairs of original skills (e.g., Circle-area and Circle-radiu
 
 ## Related Claims
 - [LFA-discovered cognitive models outperformed both original in-use and best hand-generated models in all eleven DataShop datasets](lfa-discovered-models-beat-hand-generated-eleven-datasets.md) — a broader claim this one bears on
-- [A hypothesis-driven KC model splitting forward/backward only for circle and square area items predicts student performance best on the novel dataset](sqrt-skill-cir-sq-distinct-best-fit.md) — related
+- A hypothesis-driven KC model splitting forward/backward only for circle and square area items predicts student performance best on the novel dataset — related
 - [LFA discovered that backward application of the circle area formula is a distinct, harder skill with no transfer from forward application](lfa-circle-area-backward-separate-skill.md) — related

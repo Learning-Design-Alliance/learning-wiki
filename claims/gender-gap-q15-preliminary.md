@@ -49,6 +49,6 @@ Preliminary gender analysis of the current dataset reported by the authors; "stu
 
 ## Related Claims
 - [Multiple-choice and free-text versions of FCI car-truck questions Q15 and Q16 produce similar patterns of student responses](fci-mc-free-text-similar-response-patterns-q15-q16.md) — related
-- [Male students taught with the Target-Task Model significantly outperformed female students on the PTCE](target-task-gender-difference-males-outperform.md) — related
+- Male students taught with the Target-Task Model significantly outperformed female students on the PTCE — related
 - [Male students report far more interest in physics outside school than female students (about 80% vs 46%)](masterclass-male-female-physics-interest-outside-school-gap.md) — related
 - [Male students show higher interest in astronomy than female students, but no gender difference appears in the public sample](astronomy-interest-gender-gap-students-only.md) — related

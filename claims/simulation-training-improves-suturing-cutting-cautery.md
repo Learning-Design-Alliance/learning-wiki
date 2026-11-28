@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: vanderbilt-allison-a-2015
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4493882/"
-    title: "Vanderbilt Allison A., Grover Amelia C., Pastis Nicholas J., Feldman Moshe, Granados Deborah Diaz, Murithi Lydia K., Mainous Arch G. III. (2015). Randomized Controlled Trials: A Systematic Review of Laparoscopic Surgery and Simulation-Based Training. Global Journal of Health Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4493882/"
+    resource: "https://doi.org/10.5539/gjhs.v7n2p310"
+    title: "Vanderbilt Allison A., Grover Amelia C., Pastis Nicholas J., Feldman Moshe, Granados Deborah Diaz, Murithi Lydia K., Mainous Arch G. III. (2015). Randomized Controlled Trials: A Systematic Review of Laparoscopic Surgery and Simulation-Based Training. Global Journal of Health Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4493882/ [doi:10.5539/gjhs.v7n2p310](https://doi.org/10.5539/gjhs.v7n2p310)"
     author: Vanderbilt Allison A., Grover Amelia C., Pastis Nicholas J., Feldman Moshe, Granados Deborah Diaz, Murithi Lydia K., Mainous Arch G. III
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Vanderbilt Allison A. 2015
 
-Vanderbilt Allison A., Grover Amelia C., Pastis Nicholas J., Feldman Moshe, Granados Deborah Diaz, Murithi Lydia K., Mainous Arch G. III. (2015). Randomized Controlled Trials: A Systematic Review of Laparoscopic Surgery and Simulation-Based Training. Global Journal of Health Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4493882/
+Vanderbilt Allison A., Grover Amelia C., Pastis Nicholas J., Feldman Moshe, Granados Deborah Diaz, Murithi Lydia K., Mainous Arch G. III. (2015). Randomized Controlled Trials: A Systematic Review of Laparoscopic Surgery and Simulation-Based Training. Global Journal of Health Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4493882/ [doi:10.5539/gjhs.v7n2p310](https://doi.org/10.5539/gjhs.v7n2p310)
 
 `q3 · i?` · `review · r2`
 

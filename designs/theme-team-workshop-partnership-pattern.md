@@ -17,7 +17,7 @@ sources:
 # Theme-team workshops as a mechanism for spawning cross-institution research partnerships
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A reusable organizational pattern in which national workshops convene experts around designated theme areas, and the collaborations formed there are converted into funded partnership projects across institutions. The article reports "first-year progress in d+ning a set of CILT partnership projects with many other institutions that came out $our national theme-team workshops." The pattern links agenda-setting (choosing themes where research is likely to yield major gains) to concrete multi-institution projects.
@@ -39,7 +39,6 @@ A reusable organizational pattern in which national workshops convene experts ar
 
 ### Claims
 
-- [CILT's first-year partnership projects emerged from national theme-team workshops](../claims/cilt-theme-team-workshop-partnership-projects.md) [+W]
 
 ## Related Designs
 - 

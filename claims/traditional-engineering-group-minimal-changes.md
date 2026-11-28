@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: singer-2015
-    resource: "https://www.cluteinstitute.com/ojs/index.php/AJEE/article/view/9603"
-    title: "Singer, K. P., Foutz, T., Navarro, M., & Thompson, S. (2015). Investigating The Extent That An Integrative Learning Module Broadens The Perception Of First-Year Students About The Engineering Profession. American Journal of Engineering Education, 6(2), 99-110. https://www.cluteinstitute.com/ojs/index.php/AJEE/article/view/9603"
+    resource: "https://doi.org/10.19030/ajee.v6i2.9505"
+    title: "Singer, K. P., Foutz, T., Navarro, M., & Thompson, S. (2015). Investigating The Extent That An Integrative Learning Module Broadens The Perception Of First-Year Students About The Engineering Profession. American Journal of Engineering Education, 6(2), 99-110. https://www.cluteinstitute.com/ojs/index.php/AJEE/article/view/9603 [doi:10.19030/ajee.v6i2.9505](https://doi.org/10.19030/ajee.v6i2.9505)"
     author: "Singer, K. P., Foutz, T., Navarro, M., & Thompson, S."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Singer 2015
 
-Singer, K. P., Foutz, T., Navarro, M., & Thompson, S. (2015). Investigating The Extent That An Integrative Learning Module Broadens The Perception Of First-Year Students About The Engineering Profession. American Journal of Engineering Education, 6(2), 99-110. https://www.cluteinstitute.com/ojs/index.php/AJEE/article/view/9603
+Singer, K. P., Foutz, T., Navarro, M., & Thompson, S. (2015). Investigating The Extent That An Integrative Learning Module Broadens The Perception Of First-Year Students About The Engineering Profession. American Journal of Engineering Education, 6(2), 99-110. https://www.cluteinstitute.com/ojs/index.php/AJEE/article/view/9603 [doi:10.19030/ajee.v6i2.9505](https://doi.org/10.19030/ajee.v6i2.9505)
 
 `q2 · i?` · `causal · r1`
 

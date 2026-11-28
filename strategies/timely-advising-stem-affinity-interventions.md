@@ -17,7 +17,7 @@ sources:
 # Time advising interventions using predicted attrition risk and modeled STEM-affinity transitions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends using attrition prediction and STEM-affinity modeling to time university advising outreach. It argues that "Identifying students who are likely to change their academic interests provides a wealth of opportunity to develop interventions for identifying struggling students and preventing them from dropping out", and that knowing when students may attrite "can be crucial to providing students assistance in a timely manner".
@@ -42,13 +42,6 @@ The article recommends using attrition prediction and STEM-affinity modeling to 
 
 ## Claims
 
-- [STEM attrition is predictable from first-year registrar transcript data, with four ML models reaching AUROCs between 0.87 and 0.89 and logistic regression performing slightly better](../claims/first-year-transcript-data-predicts-stem-attrition.md) [+M]
-- [Performance in math courses supplies five of the ten best single predictors of STEM attrition, including the four most predictive](../claims/math-course-performance-top-single-predictor.md) [+W]
-- [High school performance and standardized test scores showed little signal for predicting STEM attrition, in contrast to previous research](../claims/pre-college-measures-weak-signal-stem-attrition.md) [~W]
-- [Pre-engineering students tended to shift into economics rather than psychology, unlike most other graduating STEM non-completer groups](../claims/pre-engineering-students-favor-economics-business.md) [~W]
-- [About 60% of STEM non-completers graduated with non-STEM degrees, most frequently in psychology, with social-science fields dominating](../claims/psychology-most-frequent-non-stem-degree-stem-ncs.md) [~W]
-- [The STEM-affinity graphical model's final-quarter intention classification matches actual STEM graduation with accuracy 0.896, recall 0.999, and precision 0.670](../claims/stem-affinity-model-final-quarter-validation.md) [+W]
-- [STEM intention switching concentrates early in students' careers, with the share of STEM-trajectory students sharply dropping during the second year and a switching spike after the fourth quarter](../claims/stem-intention-switching-peaks-second-year.md) [+M]
 
 ## Related Strategies
 

@@ -66,6 +66,6 @@ Table 4 reports the intervention group's pre-to-post health belief change with w
 ## Related Claims
 - [The PBL-KAP-AI model improves health behaviors in breast cancer patients more than conventional health education](pbl-kap-ai-improves-health-behaviors.md) — related
 - [The PBL-KAP-AI spiral health education model improves quality of life in breast cancer patients more than conventional health education](pbl-kap-ai-improves-quality-of-life-breast-cancer.md) — related
-- [All Health Belief Model subscale scores increased significantly after the educational intervention (p=0.000)](bse-education-improved-health-belief-subscales.md) — related
-- [Perceived susceptibility and seriousness of breast cancer did not differ by teaching method, remaining parallel across groups after the intervention and at follow-up](susceptibility-seriousness-parallel-across-teaching-methods.md) — reports the opposite
-- [Knowledge and belief gains decayed from immediate post-test to 4-week follow-up regardless of teaching condition](post-test-to-follow-up-decay-regardless-of-condition.md) — related
+- All Health Belief Model subscale scores increased significantly after the educational intervention (p=0.000) — related
+- Perceived susceptibility and seriousness of breast cancer did not differ by teaching method, remaining parallel across groups after the intervention and at follow-up — reports the opposite
+- Knowledge and belief gains decayed from immediate post-test to 4-week follow-up regardless of teaching condition — related

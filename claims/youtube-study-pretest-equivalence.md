@@ -45,9 +45,9 @@ Independent-sample t-test on pre-test Vocabulary Knowledge Scale scores before t
 
 
 ## Related Claims
-- [The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test](blended-vocabulary-pretest-equivalence.md) — possibly the same claim (merge candidate)
-- [The treatment and control groups had equivalent vocabulary sizes at pre-test](equivalent-vocabulary-sizes-at-pretest.md) — possibly the same claim (merge candidate)
+- The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test — possibly the same claim (merge candidate)
+- The treatment and control groups had equivalent vocabulary sizes at pre-test — possibly the same claim (merge candidate)
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — possibly the same claim (merge candidate)
-- [The flipped and control groups did not differ significantly on pre-test achievement scores](fc-pretest-equivalence-t-test.md) — related
+- The flipped and control groups did not differ significantly on pre-test achievement scores — related
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related

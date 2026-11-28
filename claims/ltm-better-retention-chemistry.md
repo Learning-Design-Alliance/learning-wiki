@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: badeleh-2011
-    resource: "https://eric.ed.gov/?id=EJ1102743"
-    title: "Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and Traditional Method on Knowledge, Comprehension, Application, Skills-Components of Achievement, Total Achievement and Retention Level in Chemistry. i-manager's Journal of School Educational Technology, Vol. 7, No. 1. https://eric.ed.gov/?id=EJ1102743"
+    resource: "https://doi.org/10.26634/jsch.7.1.1516"
+    title: "Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and Traditional Method on Knowledge, Comprehension, Application, Skills-Components of Achievement, Total Achievement and Retention Level in Chemistry. i-manager's Journal of School Educational Technology, Vol. 7, No. 1. https://eric.ed.gov/?id=EJ1102743 [doi:10.26634/jsch.7.1.1516](https://doi.org/10.26634/jsch.7.1.1516)"
     author: Alireza Badeleh
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Badeleh 2011
 
-Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and Traditional Method on Knowledge, Comprehension, Application, Skills-Components of Achievement, Total Achievement and Retention Level in Chemistry. i-manager's Journal of School Educational Technology, Vol. 7, No. 1. https://eric.ed.gov/?id=EJ1102743
+Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and Traditional Method on Knowledge, Comprehension, Application, Skills-Components of Achievement, Total Achievement and Retention Level in Chemistry. i-manager's Journal of School Educational Technology, Vol. 7, No. 1. https://eric.ed.gov/?id=EJ1102743 [doi:10.26634/jsch.7.1.1516](https://doi.org/10.26634/jsch.7.1.1516)
 
 `q2 · i?` · `causal · r1`
 
@@ -46,7 +46,7 @@ Delayed post-test administered after a one-month gap to both groups; independent
 
 ## Related Claims
 - [Students taught with the reform-based instructional method retained significantly more mathematics knowledge than those taught with the traditional method](reform-based-method-better-math-retention.md) — a broader claim this one bears on
-- [GSP-taught students retained significantly more geometry learning one month after instruction than traditionally taught students](gsp-dynamic-geometry-higher-retention-one-month.md) — related
+- GSP-taught students retained significantly more geometry learning one month after instruction than traditionally taught students — related
 - [Component-level retention shows the same pattern: LTM superior except knowledge, where the traditional method is superior](ltm-component-retention-pattern.md) — related
 - [LTM-taught students achieve significantly higher overall chemistry achievement than traditionally taught students](ltm-higher-overall-chemistry-achievement.md) — related
 - [Undergraduate chemistry students taught the reformed TC course showed significant improvement, with approximately two-thirds learning new knowledge](tc-course-36-students-significant-improvement.md) — related

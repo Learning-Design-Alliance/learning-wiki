@@ -64,5 +64,5 @@ Critique of compensatory-effect arguments (e.g., Karbach et al., 2015): baseline
 
 
 ## Related Claims
-- [The number of far failures — cycles ended by incorrect collection and/or time running out — was negatively correlated with pre-post learning gains in Progenitor X](far-failure-negatively-correlated-with-learning.md) — related
+- The number of far failures — cycles ended by incorrect collection and/or time running out — was negatively correlated with pre-post learning gains in Progenitor X — related
 - [Mindfulness correlates with far transfer performance but not near transfer performance](mindfulness-correlates-far-transfer-only.md) — related

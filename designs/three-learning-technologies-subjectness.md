@@ -17,7 +17,7 @@ sources:
 # Three learning technologies matched to a pupil's degree of subjectness: 'I want to learn', 'I can learn', 'I know how to learn'
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article defines a learning technology as "a system of actions of a pupil aiming at achieveing personally and socially important aims" and works out three technologies matched to pupils' degree of subjectness. 'I want to learn' targets low-motivated pupils with teacher-initiator/pupil-performer interaction and a staged sequence from self-estimation to subjective aim-setting. 'I can learn' targets pupils with intermittent positive attitudes, making the pupil a co-manager of education quality via personal aiming and choice situations. 'I know how to learn' targets pupils with formed learning skills, where the teacher acts as consultant to an individual educational program.
@@ -37,7 +37,6 @@ The article defines a learning technology as "a system of actions of a pupil aim
 - self-analysis, self-goal-setting, self-planning, self-organization, self-control, self-assessing, self-correction
 
 ### Claims
-- [Learning Technologies Higher Complex Assessment Experimental Group](../claims/learning-technologies-higher-complex-assessment-experimental-group.md) [+M]
 
 ## Related Designs
 - 

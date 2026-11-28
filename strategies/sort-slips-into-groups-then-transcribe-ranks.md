@@ -17,7 +17,7 @@ sources:
 # Use a fold-and-tear carbon duplicate form so judges sort name slips into rank order and then transcribe ranks onto the original list
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article prescribes an implementable rating procedure: fold the sheet on the center perforation, insert carbon paper, enter names on the left; the judge tears off the duplicate slips and arranges them "by first arranging them into groups, each group to be later classified within itself." The judge may "re-arrange the names as often as he wishes, without erasing," then writes rank numbers opposite each name on the original alphabetical list. The original list is mailed or taken to its destination while slips are rearranged for other traits or discarded.
@@ -38,9 +38,6 @@ The article prescribes an implementable rating procedure: fold the sheet on the 
 
 ## Claims
 
-- [The card list elicits ranking from judges unwilling to write names in order of merit](../claims/cardlist-elicits-ranking-from-reluctant-judges.md) [+W]
-- [Card-slip ranking produces more careful order-of-merit ratings than writing rank numbers beside names on a list](../claims/cardlist-more-careful-rating-than-list-ranking.md) [+W]
-- [Card-slip ranking yields a wider spread of ranks than list-based ranking typically produces](../claims/cardlist-wider-spread-of-ranks.md) [+W]
 
 ## Related Strategies
 

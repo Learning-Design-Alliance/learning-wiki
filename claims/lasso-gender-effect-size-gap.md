@@ -49,5 +49,5 @@ HLM gender model (model 3), each variable compared against male; table prints n 
 
 ## Related Claims
 - [Syntea usage rates differ slightly by gender, with female students (59.05%) higher than male students (54.94%)](syntea-usage-gender-differences.md) — related
-- [Female students give a higher average global satisfaction rating to e-learning courses than male students](female-students-more-satisfied-e-learning.md) — related
+- Female students give a higher average global satisfaction rating to e-learning courses than male students — related
 - [Female students' good grades improved significantly in both software years versus the control year, while male students' year-wise comparison showed no significance](female-year-wise-gains-significant-males-not.md) — related

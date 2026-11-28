@@ -50,6 +50,6 @@ Quasi-experimental nonequivalent comparison groups study of 45 fourth-grade pupi
 
 ## Related Claims
 - [Multisensory language teaching improves reading retention in young English learners a month after treatment, with a large effect size.](mslt-improves-reading-retention.md) — a narrower finding that bears on this claim
-- [Multisensory materials increased pupils' willingness to be actively involved in stimulating and challenging activities.](mslt-increases-willingness-engagement.md) — related
+- Multisensory materials increased pupils' willingness to be actively involved in stimulating and challenging activities. — related
 - [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related

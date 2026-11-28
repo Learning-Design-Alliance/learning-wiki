@@ -45,7 +45,7 @@ Wilcoxon Signed Rank test on the experimental group's (n = 17) pre- and post-adm
 
 
 ## Related Claims
-- [Weekly journal writing as a self-assessment technique significantly increased Iranian EFL learners' intrinsic motivation over a semester](journal-writing-self-assessment-increased-intrinsic-motivation.md) — related
+- Weekly journal writing as a self-assessment technique significantly increased Iranian EFL learners' intrinsic motivation over a semester — related
 - [The podcast group significantly outperformed the control group on the listening comprehension post-test](podcast-group-outperformed-control-listening-posttest.md) — related
 - [Participants held predominantly positive perceptions of podcasts as learning tools](positive-learner-perceptions-podcasts.md) — related
 - [Listening to podcasts improved EFL students' self-regulation more than listening to radio programs](podcasts-improved-efl-self-regulation.md) — related

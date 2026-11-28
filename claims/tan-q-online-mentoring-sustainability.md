@@ -47,5 +47,5 @@ This is a program description (type d/e) from the Tan-Q framework section of the
 ## Related Claims
 - [Tan-Q students progress to university study and return as mentors, which the authors cite as evidence of the program's educational success](tan-q-students-return-as-mentors.md) — related
 - [Passive-mentored students rarely initiated mentor contact despite assigned availability](passive-mentoring-students-rarely-seek-contact.md) — related
-- [Teacher training with mentoring produced the greatest and most consistent improvement in teacher performance and procedural integrity compared with training without mentoring](mentored-vsm-training-greatest-improvement.md) — related
+- Teacher training with mentoring produced the greatest and most consistent improvement in teacher performance and procedural integrity compared with training without mentoring — related
 - [Active mentoring did not significantly increase self-reflection or introspection compared with passive mentoring over an 8-week rotation](active-mentoring-no-effect-self-reflection-fyms.md) — related

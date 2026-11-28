@@ -46,4 +46,4 @@ Nonparametric Mann-Whitney U test on grade 3 posttests (control n = 30, experime
 
 ## Related Claims
 - [At-risk grade 2 students taught word problems with the Problem Patterns approach scored significantly higher on the posttest than control students taught traditionally](pp-approach-grade2-posttest-significant.md) — related
-- [Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's](razalas-within-between-posttest-differences.md) — related
+- Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's — related

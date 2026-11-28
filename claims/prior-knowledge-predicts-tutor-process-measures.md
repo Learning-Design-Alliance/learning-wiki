@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1999
 sources:
   - id: wood-1999
-    resource: "https://www.elsevier.com/locate/compedu"
-    title: "Wood, H., & Wood, D. (1999). Help seeking, learning and contingent tutoring. Computers & Education, 33, 153-169. https://www.elsevier.com/locate/compedu"
+    resource: "https://doi.org/10.1016/s0360-1315(99)00030-5"
+    title: "Wood, H., & Wood, D. (1999). Help seeking, learning and contingent tutoring. Computers & Education, 33, 153-169. https://www.elsevier.com/locate/compedu [doi:10.1016/s0360-1315(99)00030-5](<https://doi.org/10.1016/s0360-1315(99)00030-5>)"
     author: "Wood, H., & Wood, D."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Wood 1999
 
-Wood, H., & Wood, D. (1999). Help seeking, learning and contingent tutoring. Computers & Education, 33, 153-169. https://www.elsevier.com/locate/compedu
+Wood, H., & Wood, D. (1999). Help seeking, learning and contingent tutoring. Computers & Education, 33, 153-169. https://www.elsevier.com/locate/compedu [doi:10.1016/s0360-1315(99)00030-5](<https://doi.org/10.1016/s0360-1315(99)00030-5>)
 
 `q2 · i?` · `associational · r2`
 

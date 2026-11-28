@@ -14,7 +14,7 @@ generated:
 # Lectures
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 20 claims (10 for, 6 mixed, 4 against) · 33 studies (10 causal, 9 review, 7 quant-synthesis, 3 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 8 of 33 report an effect size · 14 claims rest on one study
+> **Evidence** · 19 claims (10 for, 6 mixed, 3 against) · 32 studies (9 causal, 9 review, 7 quant-synthesis, 3 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 8 of 32 report an effect size · 13 claims rest on one study
 
 ## Description
 A lecture is an instructor-led presentation that delivers content in a structured, sequenced format to a group of learners. It functions as an efficient means of transmitting foundational knowledge — explaining concepts, modeling reasoning, and organizing material — but its effectiveness depends on how attention is managed and how actively learners process the presented content.
@@ -78,7 +78,6 @@ Lectures can efficiently build foundational knowledge when content is well-organ
 - [During early COVID-19, surveyed K-12 teachers most often used video lectures and reading materials (65.4% each), with 45% describing their approach as learner-centered](../claims/k12-online-strategies-tools-covid-survey.md) [+W]
 - [Objective nutrition knowledge increased significantly after the 'Eat This!' online lecture series](../claims/eat-this-objective-knowledge-increase-significant.md) [+W] — attached 2026-10-31 from Stock-Schröer B et al. (2026), which proposed "Eat This! — interactive synchronous online nutrition-medicine lecture series for medical students".
 - [Dramatization alone produced immediate posttest scores equal to lecture followed by dramatization in first-year medical students](../claims/dramatization-alone-equals-lecture-plus-dramatization-posttest.md) [~W]
-- [In the frontal-instruction control lesson, teacher attention concentrated on the student at the blackboard and most students remained passive](../claims/frontal-lesson-blackboard-attention-passive-students.md) [-W]
 - [Lecturer-generated summaries spliced into online video lectures improve student recall of lecture content on quizzes](../claims/lecturer-generated-summaries-improve-video-recall.md) [+W]
 - [A one-hour presentation intervention shifts first-year university students toward a more incremental theory of intelligence in the short term](../claims/one-hour-intervention-shifts-incremental-theory-short-term.md) [+W] — attached 2026-11-03 from Skipper (2015), which proposed "One-hour brain plasticity presentation intervention with memory-based control".
 - [Only 25% of students were actively attentive for most of instruction](../claims/low-active-attention-novice-lessons.md) [-W]

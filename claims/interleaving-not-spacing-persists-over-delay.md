@@ -83,4 +83,4 @@ Twenty-four fourth-graders (aged 10–11) were randomly assigned to interleaved 
 - [Interleaved practice yields lasting learning effects at delayed posttests in spelling and second-language grammar](interleaving-lasting-learning-delayed-posttests.md) — a narrower finding that bears on this claim
 - [Interleaving benefits on criterial tests cannot be attributed to increased study time](interleaving-benefit-not-study-time.md) — related
 - [The interleaving effect on delayed test scores remained significant in a multilevel model controlling for teacher effects, with no teacher-by-condition interaction](interleaving-significant-hlm-teacher-controlled.md) — related
-- [SMART Spaces content showed a significant benefit over a no spaces/materials control, with ES g = 0.19](smart-spaces-significant-benefit-over-no-spaces-control-g019.md) — related
+- SMART Spaces content showed a significant benefit over a no spaces/materials control, with ES g = 0.19 — related

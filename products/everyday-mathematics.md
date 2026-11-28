@@ -18,7 +18,7 @@ sources:
 # Everyday Mathematics®
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (3 causal), `q2`–`q3` · 2 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 2 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Everyday Mathematics® is a comprehensive pre-K–6 mathematics curriculum developed by the University of Chicago School Mathematics Project, combining teacher guides, student materials, manipulatives, games, technology, and repeated exposure to mathematical content.
@@ -33,7 +33,6 @@ Everyday Mathematics® is a comprehensive pre-K–6 mathematics curriculum devel
 ### Claims
 - [Everyday Mathematics® has potentially positive effects on mathematics achievement for primary students, with a substantively important but statistically non-significant effect size of 0.27](../claims/everyday-mathematics-potentially-positive-primary-math-achievement.md) [+W]
 - [Everyday Mathematics® showed positive effects on TAAS math subtests (Concepts, Operations, Problem Solving) with effect sizes of 0.25 to 0.31 that were not statistically significant after clustering correction](../claims/everyday-mathematics-taas-subtest-effects-nonsignificant.md) [+W]
-- [School-level assignment to Everyday Mathematics does not produce a statistically significant impact on elementary students' math achievement relative to business-as-usual control after one or two years of implementation at scale](../claims/em-scale-up-no-significant-overall-impact.md) [+M]
 
 ## Related Products and Programmes
 -

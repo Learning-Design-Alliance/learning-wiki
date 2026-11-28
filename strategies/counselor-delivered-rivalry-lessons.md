@@ -17,7 +17,7 @@ sources:
 # Deliver rivalry curriculum through school counselors in small-group or one-on-one settings
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 mixed, 2 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that curriculum and story developers consult with school counselors rather than classroom teachers to deliver the Sport Rivalry Man lessons. Counselors meet students regularly in individual or small group settings, allowing in-depth conversation about the stories' outcomes and tailoring of lessons; a smaller number of trained professionals also permits "a more consistent, efficient, and ultimately effective feedback loop" between developers and implementers.
@@ -41,9 +41,6 @@ The authors recommend that curriculum and story developers consult with school c
 
 ## Claims
 
-- [Exposure to rivalry comic strips and cartoons significantly influences fan rival perceptions overall (MANCOVA)](../claims/comics-cartoons-influence-rival-perceptions-mancova.md) [~W]
-- [Students exposed to rivalry comics experienced less satisfaction when their favorite team beat the rival](../claims/comics-exposure-less-satisfaction-beating-rival.md) [-W]
-- [Students exposed to rivalry comics rated rival fan behavior (Out-Group Sportsmanship) more negatively than controls](../claims/comics-exposure-more-negative-rival-sportsmanship.md) [-W]
 
 ## Related Strategies
 - 

@@ -17,7 +17,7 @@ sources:
 # Make SEL measurement narrower in focus but broader in context and depth, choosing specific measures guided by development and skill trajectories
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's third recommendation addresses measurement practice for middle childhood: "The measurement of skills in middle childhood should grow narrower in focus but broader in context and depth." Narrower means moving away from expansive measurements of SEL outcomes toward measures that are more specific and guided by knowledge of development and skill trajectories. Broader means expanding measurement to classroom-, school-, and adult-level contexts and expanding data sources, for example by collecting data from teachers and school staff about their experiences with the program. The article also recommends caution when interpreting effects when data were analyzed at the child level but randomization occurred at the classroom or school level, since such analyses can overestimate program effects.
@@ -39,7 +39,6 @@ The article's third recommendation addresses measurement practice for middle chi
 ## Claims
 
 - [Measuring SEL involves a tradeoff between measuring narrower discrete skills and measuring broader competencies](../claims/sel-measurement-narrow-skills-versus-broad-competency-tradeoff.md) [+W]
-- [Apparent variation in SEL program impacts may be an artifact of imprecise program targets misaligned with too-general outcome measures](../claims/sel-target-measure-misalignment-thesis.md) [+W]
 
 ## Related Strategies
 

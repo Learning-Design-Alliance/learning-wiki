@@ -45,7 +45,7 @@ HLM Level 2 model testing classroom-level predictors of the pretest quartile slo
 
 
 ## Related Claims
-- [SSIS-CIP effects on teacher-rated outcomes are moderated by class-level pretest, favoring lower-pretest classrooms](ssis-cip-class-pretest-moderation.md) — related
+- SSIS-CIP effects on teacher-rated outcomes are moderated by class-level pretest, favoring lower-pretest classrooms — related
 - [Science-enhanced CTE instruction produced a statistically significant positive impact on posttest science achievement for students in the second, third, and fourth quartiles on pretest science achievement](science-in-cte-positive-impact-quartiles-2-4.md) — related
 - [The magnitude of the Science-in-CTE intervention effect increased with each quartile increase in pretest science achievement, from d = .15 in the second quartile to d = .45 in the fourth](science-in-cte-effect-size-increases-by-pretest-quartile.md) — related
 - [Relative to the control group, the Science-in-CTE intervention appeared to have no impact on students in the first (lowest) quartile on pretest science achievement](science-in-cte-no-impact-lowest-quartile.md) — a narrower finding that bears on this claim

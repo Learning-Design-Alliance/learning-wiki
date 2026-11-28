@@ -47,5 +47,5 @@ Paired-sample t-tests run separately for the online (df 26, p=.242) and in-class
 ## Related Claims
 - [Learning style and form of teaching show no statistically significant interaction effect on university students' academic achievement](no-learning-style-form-interaction-on-achievement.md) — related
 - [Presentation condition does not differentially affect microstructure comprehension over five weeks, though VNT and NT groups improved while the text-only group did not](mics-pre-post-no-group-differential-effect.md) — related
-- [The three groups were equivalent on EPT pre-test scores before the intervention](equivalent-pretest-scores-three-electricity-groups.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
+- The three groups were equivalent on EPT pre-test scores before the intervention — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related

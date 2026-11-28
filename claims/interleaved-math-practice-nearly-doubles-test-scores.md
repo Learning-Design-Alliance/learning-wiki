@@ -45,7 +45,7 @@ Classroom-based controlled experiment at a large public middle school in Tampa, 
 
 
 ## Related Claims
-- [The experiment used a counterbalanced crossover design in which the same practice problems were rearranged into blocked and interleaved versions](counterbalanced-crossover-interleaved-design.md) — related
+- The experiment used a counterbalanced crossover design in which the same practice problems were rearranged into blocked and interleaved versions — related
 - [A pilot study with 83 seventh graders found a large interleaving benefit (d = 0.97) preceding the main trial](interleaving-pilot-study-large-effect.md) — related
 - [Mostly interleaved mathematics practice outscored mostly blocked practice on an unannounced delayed test in a large cluster randomized classroom trial](interleaved-practice-beats-blocked-delayed-test-rohrer-2019.md) — related
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — related

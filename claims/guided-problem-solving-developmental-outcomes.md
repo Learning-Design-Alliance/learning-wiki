@@ -49,5 +49,5 @@ The conclusion section lists four categories of outcomes the author states the a
 
 ## Related Claims
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
-- [The hybrid approach produced a significant advantage in the problem-solving domain but not in the conceptual-understanding domain](hybrid-approach-problem-solving-domain-advantage.md) — related
+- The hybrid approach produced a significant advantage in the problem-solving domain but not in the conceptual-understanding domain — related
 - [The review reports, citing Karamustafaoğlu and Pektaş (2023), that inquiry-based STEM activities significantly enhance students' problem-solving skills and STEM awareness](inquiry-based-stem-activities-enhance-problem-solving-reported.md) — related

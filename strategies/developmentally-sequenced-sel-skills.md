@@ -17,7 +17,7 @@ sources:
 # Sequence SEL intervention content by developmental stage, targeting skills most salient to each grade or age that serve as building blocks for later complex skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that SEL interventions target and measure skills in a manner consistent with developmental principles rather than taking a one-size-fits-all approach across the elementary years. Its recommendation is to "Focus on skills most salient to each grade or age that serve as building blocks for more complex skills later." The strategy works by matching program content to stage-salient skills: simple cognitive regulation and emotion skills in the very early grades, planning and organizing in second and third grade, and perspective taking and conflict resolution in fourth and fifth grade. Studies of SEL programs should also articulate a series of reasonable short- and long-term goals or expectations.
@@ -41,7 +41,6 @@ The article recommends that SEL interventions target and measure skills in a man
 
 ## Claims
 
-- [Apparent variation in SEL program impacts may be an artifact of imprecise program targets misaligned with too-general outcome measures](../claims/sel-target-measure-misalignment-thesis.md) [+W]
 
 ## Related Strategies
 

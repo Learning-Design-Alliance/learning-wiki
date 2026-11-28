@@ -17,7 +17,7 @@ sources:
 # GIS-based instruction unit built in ArcGIS 10.0 for the topic 'The Distribution of the Forests and Wildlife in the World'
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 An eight-lesson GIS-based instruction unit designed using ArcGIS 10.0 software, delivered in a computer laboratory for eight weeks with one 80-minute lesson weekly, plus two extra lessons introducing the GIS software. The article states the unit "focused on the topic of 'The Distribution of the Forests and Wildlife in the World'". Lesson activities focused on creating data, inserting hyperlinks, tracing forest areas, and comparing and labelling forest areas on world maps, with induction sets, classroom exercises, and question-and-answer segments.
@@ -39,7 +39,6 @@ An eight-lesson GIS-based instruction unit designed using ArcGIS 10.0 software, 
 - Mastery goal orientation toward learning Geography
 
 ### Claims
-- [Gis Teaching Higher Achievement Underachievers](../claims/gis-teaching-higher-achievement-underachievers.md) [+M]
 - [Gis Teaching Higher Mastery Goal Underachievers](../claims/gis-teaching-higher-mastery-goal-underachievers.md) [+M]
 
 ## Related Designs

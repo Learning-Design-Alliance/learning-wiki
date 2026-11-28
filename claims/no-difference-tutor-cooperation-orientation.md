@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1995
 sources:
   - id: moust-1995
-    resource: "https://link.springer.com/journal/11251"
-    title: "Moust, J. C. & Schmidt, H. G. (1995). Facilitating small-group learning: a comparison of student and staff tutors' behavior. Instructional Science 22: 287-301. https://link.springer.com/journal/11251"
+    resource: "https://doi.org/10.1007/bf00891782"
+    title: "Moust, J. C. & Schmidt, H. G. (1995). Facilitating small-group learning: a comparison of student and staff tutors' behavior. Instructional Science 22: 287-301. https://link.springer.com/journal/11251 [doi:10.1007/bf00891782](https://doi.org/10.1007/bf00891782)"
     author: "Moust, J. C. & Schmidt, H. G."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Moust 1995
 
-Moust, J. C. & Schmidt, H. G. (1995). Facilitating small-group learning: a comparison of student and staff tutors' behavior. Instructional Science 22: 287-301. https://link.springer.com/journal/11251
+Moust, J. C. & Schmidt, H. G. (1995). Facilitating small-group learning: a comparison of student and staff tutors' behavior. Instructional Science 22: 287-301. https://link.springer.com/journal/11251 [doi:10.1007/bf00891782](https://doi.org/10.1007/bf00891782)
 
 `q3 · i?` · `associational · r1`
 

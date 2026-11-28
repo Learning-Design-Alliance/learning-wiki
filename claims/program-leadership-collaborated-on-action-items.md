@@ -47,4 +47,4 @@ Methods section describing the researcher-leadership collaboration for RQ2. Them
 
 ## Related Claims
 - [Cross-sector leadership programs were widely viewed as the most successful collaboration grant activities, while limited grant time period and scope and lack of goal clarity hindered implementation](leadership-programs-most-successful-grant-activities.md) — related
-- [The Children's University intervention was feasible to run with school-leader support, but seven schools withdrew citing performance-target pressures and limited time](cu-implementation-feasibility-and-withdrawals.md) — related
+- The Children's University intervention was feasible to run with school-leader support, but seven schools withdrew citing performance-target pressures and limited time — related

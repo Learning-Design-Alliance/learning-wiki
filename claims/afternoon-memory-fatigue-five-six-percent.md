@@ -49,14 +49,14 @@ Controlled two-group comparison after equal practice: two initially equal groups
 - [About one in seven boys in the afternoon group ceased to improve and tended downwards, compared with one in the morning group](afternoon-group-cessation-improvement.md) — related
 - [Improvement by practice continues in both morning and afternoon groups, but the morning group improves faster across weeks](practice-continues-faster-mornings.md) — related
 - [Exception: the top section of afternoon workers did better work than the corresponding morning section](top-section-afternoon-superiority.md) — related
-- [In a London boys' school class, the group working problematic arithmetic later in the morning improved about 5 per cent more than the group working it early](later-morning-group-improves-more-boys-school.md) — related
+- In a London boys' school class, the group working problematic arithmetic later in the morning improved about 5 per cent more than the group working it early — related
 - [In one class of 13-year-old boys, memory scores were kept to a steady rank order by repeated practice (successive tests correlating +.87 to +.90) before fatigue testing began](steady-practice-before-fatigue-tests.md) — related
 - [Psychological methods of fatigue measurement afford useful average values and reliable information about the course and effect of fatigue (Offner)](psychological-methods-useful-fatigue-information.md) — a broader claim this one bears on
-- [During the final fatigue test, time per problem rose gradually, then markedly, with no obvious correlation between time and accuracy](fatigue-time-rise-no-accuracy-correlation.md) — related
-- [In a boys' school where three-fourths of pupils rose early for work, the earlier-working group (9.40 A.M.) improved more (about 14 per cent) than the later-working group (11.30 A.M., 9 per cent).](working-boys-earlier-morning-advantage.md) — related
+- During the final fatigue test, time per problem rose gradually, then markedly, with no obvious correlation between time and accuracy — related
+- In a boys' school where three-fourths of pupils rose early for work, the earlier-working group (9.40 A.M.) improved more (about 14 per cent) than the later-working group (11.30 A.M., 9 per cent). — related
 - [Settling on final age-range or universal test scales is premature while competing test systems correlate over 90 per cent](premature-universal-test-scales-high-correlations.md) — related
-- [Late-afternoon immediate memory work shows about 2 per cent relative inefficiency compared with early morning work in 11-year-old boys](afternoon-memory-inefficiency-two-percent-winch-1911.md) — related
-- [A minority of children cease to improve and deteriorate during repeated memory tests, deterioration being concentrated among afternoon workers](individual-deterioration-afternoon-workers-winch-1911.md) — related
+- Late-afternoon immediate memory work shows about 2 per cent relative inefficiency compared with early morning work in 11-year-old boys — related
+- A minority of children cease to improve and deteriorate during repeated memory tests, deterioration being concentrated among afternoon workers — related
 - [Course grades are marginally higher for afternoon-only courses than morning-only courses, a difference the authors consider probably not meaningful](afternoon-course-grades-marginally-higher.md) — related
 - [Students with morning classes on more days of the week have a lower grade point average](more-morning-class-days-lower-gpa.md) — related
 - [Adult talk to children is higher during structured morning center time, while peer and child talk are higher during unstructured afternoon free play](classroom-task-shapes-cds-source.md) — related

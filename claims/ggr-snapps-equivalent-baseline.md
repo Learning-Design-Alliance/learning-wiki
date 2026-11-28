@@ -49,7 +49,7 @@ Baseline comparison in the quasi-experimental study (table 4 prints pretest over
 - [GGR outperforms SNAPPS in data acquisition, problem presentation and hypothesis generation, but not in illness script comparison or diagnosis](ggr-domain-specific-advantages.md) — related
 - [GGR group achieves higher postintervention clinical reasoning scores than SNAPPS with moderate effect size (d=0.43)](ggr-higher-posttest-than-snapps.md) — related
 - [Both GGR and SNAPPS significantly improve overall clinical reasoning scores in final-year MBBS students (p<0.001)](ggr-snapps-both-improve-clinical-reasoning.md) — related
-- [The two intervention groups were equivalent at baseline except in practical reasoning, where group 1 scored higher](baseline-equivalence-except-practical-reasoning.md) — related
+- The two intervention groups were equivalent at baseline except in practical reasoning, where group 1 scored higher — related
 - [Experimental and control groups of pre-school children did not differ in pattern recognition skills at pre-test](preschool-pattern-groups-equivalent-at-pretest.md) — related
-- [Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention](no-pretest-difference-between-scp-and-tp-groups.md) — related
-- [The experiment and control groups were equivalent on the triangles achievement test before instruction](triangles-pretest-equivalence-groups.md) — related
+- Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention — related
+- The experiment and control groups were equivalent on the triangles achievement test before instruction — related

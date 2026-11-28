@@ -17,7 +17,7 @@ sources:
 # Teachers apply project-based learning to other mathematics topics, optionally combined with technology-assisted learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on their finding that PBL was effective in statistical learning, the authors recommend that "teachers apply PBL on other mathematics topics so students can be enthusiastic in mathematics learning in the class". They further suggest that "teachers can use PBL with technology -assisted learning to make learning more interesting for students". They also propose future experimental studies comparing individual work with group work and varying the technologies used.
@@ -38,11 +38,6 @@ Based on their finding that PBL was effective in statistical learning, the autho
 
 ## Claims
 
-- [Seventh-grade students taught statistics through project-based learning achieved higher learning outcomes than students taught with conventional learning](../claims/pbl-higher-statistics-outcomes-than-conventional.md) [+W]
-- [In the PBL class all students reached the minimum standard score on statistics outcomes, while fewer than half did in the conventional class](../claims/pbl-statistics-mastery-100-percent-vs-control.md) [+W]
-- [Student responses to PBL statistics learning were positive, and more positive than responses to conventional learning](../claims/pbl-statistics-positive-student-responses.md) [+W]
-- [Students in the PBL statistics class were active at every observed interval, while some conventional-class students engaged in irrelevant activities](../claims/pbl-statistics-student-activity-effective.md) [+W]
-- [Students' initial ability influenced their statistics learning outcomes in both the experimental and control classes](../claims/initial-ability-influences-statistics-outcomes.md) [~W]
 
 ## Related Strategies
 

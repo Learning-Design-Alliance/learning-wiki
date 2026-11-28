@@ -13,7 +13,7 @@ generated:
 # Edge Hill University Lesson Study programme with Talk for Learning
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 qualitative), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A teacher professional-development programme run by Edge Hill University in which small teacher teams co-plan, observe, and review research lessons focused on pupil learning and classroom talk.
@@ -22,8 +22,6 @@ A teacher professional-development programme run by Edge Hill University in whic
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [One year of the Edge Hill Lesson Study programme shows no evidence of improving KS2 maths and reading attainment compared to control](../claims/lesson-study-no-impact-ks2-cohort1.md) [-M]
-- [Teachers valued Lesson Study as professional development and reported changes to their practice despite null pupil outcomes](../claims/lesson-study-teachers-valued-pd.md) [+M]
 
 ## Related Products and Programmes
 -

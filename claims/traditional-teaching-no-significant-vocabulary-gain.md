@@ -48,8 +48,8 @@ Paired-samples t-test of the control group's (n = 25) pretest and posttest score
 - [The CL class improved significantly from pretest to posttest while the traditional-taught class did not](cl-gain-significant-control-null.md) — possibly the same claim (merge candidate)
 - [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — reports the opposite
 - [The experimental group showed a statistically significant vocabulary gain from pretest to posttest under the flash card treatment](vfc-experimental-group-significant-pre-post-gain.md) — related
-- [Explicit instruction alone produced no statistically significant pretest-to-posttest gain in conditional sentences (p=.18)](explicit-instruction-no-significant-gain-conditionals.md) — related
-- [The control group, continuing the regular preschool program, also showed significant pretest-to-posttest vocabulary gains](control-group-regular-program-vocabulary-gains.md) — reports the opposite
+- Explicit instruction alone produced no statistically significant pretest-to-posttest gain in conditional sentences (p=.18) — related
+- The control group, continuing the regular preschool program, also showed significant pretest-to-posttest vocabulary gains — reports the opposite
 - [Intensive exposure to EFL classes alone produced no statistically significant literacy gains in adult learners lacking basic literacy](intensive-exposure-alone-no-literacy-gain.md) — related
 - [Both strategies produced gains in vocabulary knowledge over the course of the treatment](both-strategies-improved-vocabulary-knowledge.md) — reports the opposite
 - [Traditional vocabulary techniques alone produced no statistically significant pretest-to-posttest gain in the control group](traditional-techniques-no-significant-gain.md) — possibly the same claim (merge candidate)

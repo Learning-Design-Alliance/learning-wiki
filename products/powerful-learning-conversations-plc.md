@@ -13,7 +13,7 @@ generated:
 # Powerful Learning Conversations (PLC)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Youth Sport Trust and University of Exeter programme that trains school teachers, using sports-coaching techniques and cascade dissemination, to provide focused feedback conversations to secondary pupils.
@@ -23,9 +23,6 @@ A Youth Sport Trust and University of Exeter programme that trains school teache
 
 ### Claims
 
-- [The pilot detected a positive but insecure effect of PLC on Maths attainment (ES=0.49)](../claims/plc-pilot-insecure-positive-maths-effect.md) [+M]
-- [PLC was implemented in different ways and with different levels of understanding across schools, and was judged not ready for a large-scale trial](../claims/plc-varied-implementation-not-ready-for-full-trial.md) [~M]
-- [The evaluation found no differential impact of PLC for pupils eligible for free school meals or with low prior attainment](../claims/plc-no-differential-impact-fsm-low-prior-attainment.md) [~W]
 
 ## Related Products and Programmes
 -

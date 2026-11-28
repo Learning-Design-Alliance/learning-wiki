@@ -48,9 +48,9 @@ Omnibus two-way ANCOVA interaction terms in the 90-student quasi-experiment: pos
 - [The advantage of the modified-plus-abstract pictured letters method persisted on a follow-up test administered after two weeks without intervention](pictured-letters-mnemonics-follow-up-retention.md) — related
 - [In the post-test, teaching method significantly affected learning of similar English letters among students with learning disabilities, favoring the modified-plus-abstract pictured letters method over traditional teaching](pictured-letters-mnemonics-post-test-method-effect.md) — related
 - [No statistically significant gender differences in learning similar English letters were found on the post-test or follow-up test](pictured-letters-no-gender-effect.md) — related
-- [No statistically significant interaction between teaching method and gender on Arabic grammar achievement](no-gender-method-interaction-arabic-grammar.md) — related
+- No statistically significant interaction between teaching method and gender on Arabic grammar achievement — related
 - [No statistically significant interaction between gender and teaching strategy on acquiring religious concepts](no-gender-strategy-interaction-kwl.md) — related
 - [Literacy achievement differences showed no statistically significant effect of gender or of the method-by-gender interaction](no-gender-effect-systemic-approach-literacy.md) — related
 - [No statistically significant difference in reading achievement due to the interaction between gender and teaching strategy](no-gender-strategy-interaction-achievement.md) — related
-- [No statistically significant interaction between teaching method and gender on post-achievement](no-method-gender-interaction-third-grade-science.md) — related
+- No statistically significant interaction between teaching method and gender on post-achievement — related
 - [Gender, personality structure, and technology readiness showed no difference on the primary outcome, and no modifying gender-by-group effect](no-gender-personality-techreadiness-moderators-pocus-training.md) — related

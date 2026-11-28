@@ -13,7 +13,7 @@ generated:
 # Incredible Years Teacher Classroom Management (IY TCM) program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (8 for) · 4 studies (4 causal), `q3` · 2 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (3 causal), `q3` · 2 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 A six-day universal teacher-training and coaching programme developed by The Incredible Years for elementary teachers, focused on teacher–student and teacher–parent relationships and effective classroom management.
@@ -25,11 +25,7 @@ A six-day universal teacher-training and coaching programme developed by The Inc
 
 ### Claims
 - [IY TCM intervention teachers were more likely to rate parents in the most adaptive involvement profiles at follow-up compared to control teachers](../claims/iy-tcm-increases-adaptive-parent-involvement-profiles.md) [+M]
-- [IY TCM improves elementary students' emotional regulation](../claims/iytcm-improves-emotional-regulation.md) [+M]
-- [IY TCM improves elementary students' social competence](../claims/iytcm-improves-social-competence.md) [+M]
 - [IY TCM teachers implement higher rates of proactive classroom management strategies over time than control teachers](../claims/iytcm-teachers-more-proactive-strategies.md) [+M]
-- [IYT produced significantly greater improvement in classroom Positive Climate than control over time in grades K-2](../claims/iyt-improved-classroom-positive-climate.md) [+M]
-- [IYT improved STAR Reading growth in first grade but not second grade](../claims/iyt-improved-first-grade-reading-growth.md) [+M]
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](../claims/iy-tcm-reduced-emotional-dysregulation.md) [+M]
 - [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 each)](../claims/iy-tcm-increased-prosocial-and-social-competence.md) [+M]
 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: bailey-2015
-    resource: "https://eric.ed.gov/?id=ED562173"
-    title: "Bailey, D. H., Nguyen, T., Jenkins, J. M., Domina, T., Clements, D. H., Sarama, J., Wolfe, C. B., & Spitler, M. E. (2015). Fadeout in an Early Mathematics Intervention: Same Old Schools or Underlying Skills? SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562173"
+    resource: "https://doi.org/10.1037/dev0000188"
+    title: "Bailey, D. H., Nguyen, T., Jenkins, J. M., Domina, T., Clements, D. H., Sarama, J., Wolfe, C. B., & Spitler, M. E. (2015). Fadeout in an Early Mathematics Intervention: Same Old Schools or Underlying Skills? SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562173 [doi:10.1037/dev0000188](https://doi.org/10.1037/dev0000188)"
     author: "Bailey, D. H., Nguyen, T., Jenkins, J. M., Domina, T., Clements, D. H., Sarama, J., Wolfe, C. B., & Spitler, M. E."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Bailey 2015
 
-Bailey, D. H., Nguyen, T., Jenkins, J. M., Domina, T., Clements, D. H., Sarama, J., Wolfe, C. B., & Spitler, M. E. (2015). Fadeout in an Early Mathematics Intervention: Same Old Schools or Underlying Skills? SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562173
+Bailey, D. H., Nguyen, T., Jenkins, J. M., Domina, T., Clements, D. H., Sarama, J., Wolfe, C. B., & Spitler, M. E. (2015). Fadeout in an Early Mathematics Intervention: Same Old Schools or Underlying Skills? SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562173 [doi:10.1037/dev0000188](https://doi.org/10.1037/dev0000188)
 
 `q3 · i?` · `causal · r1`
 

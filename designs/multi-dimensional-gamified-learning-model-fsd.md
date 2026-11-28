@@ -16,7 +16,7 @@ sources:
 # Multi-dimensional gamified learning model combining instructor feedback, scored quizzes, and live coding
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's learning model integrates three interlocking game-based components: Kahoot! formative-assessment cycles (micro-lecture, game, discussion), a collaborative WWTBAM revision seminar, and Codecademy's interactive Python exercises with points, badges, and leaderboards. The authors describe it as "a gamified, multi -dimensional, problem-based learning approach" applied to an entry-level Python course, grounded in Self-Determination Theory principles of relatedness, competence, and autonomy. It was designed to counter declining lecture attention spans by delivering "a fully interactive learning experience" similar to a quality game experience.
@@ -40,8 +40,6 @@ The article's learning model integrates three interlocking game-based components
 - problem solving, critical thinking, and collaboration skills
 
 ### Claims
-- [Gamification Higher Attendance Programming Course](../claims/gamification-higher-attendance-programming-course.md) [+M]
-- [Gamification Survey Fun Engagement Leaderboards](../claims/gamification-survey-fun-engagement-leaderboards.md) [+M]
 
 ## Related Designs
 - 

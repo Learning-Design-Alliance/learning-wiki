@@ -45,6 +45,6 @@ Follow-up univariate test from the repeated measures MANCOVA showed a significan
 
 
 ## Related Claims
-- [The Respecting Diversity program significantly increased students' self-respect, awareness of others, and respect for others, while control students decreased in these factors.](rd-program-increased-self-respect-awareness-of-others-and-respect-for-others.md) — related
-- [Interest and self-concept measures decrease between pre- and post-tests regardless of intervention, making a control group essential for interpretation](questionnaire-effect-decreases-require-control-group.md) — related
+- The Respecting Diversity program significantly increased students' self-respect, awareness of others, and respect for others, while control students decreased in these factors. — related
+- Interest and self-concept measures decrease between pre- and post-tests regardless of intervention, making a control group essential for interpretation — related
 - [In Study 1 the treatment group's self-assessed meeting-deadlines skill decreased while the control group's increased, suggesting calibration of overconfidence](meeting-deadlines-self-assessment-calibration.md) — related

@@ -16,7 +16,7 @@ sources:
 # Effective use of e-teaching materials requires attention to students' needs and motivation, cognitive independence, and control and diagnostics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article grounds organizational and methodological conditions for the effective use of e-teaching materials in future teachers' training, naming "students' needs and motivation, cognitive independence, control and diagnostics." In practice this meant identical tests for experimental and control groups introduced at the same stages of studying material, with electronic tests as a module of the e-teaching materials for experimental groups, and multi-level integrative tasks ensuring independent fulfillment of operations with the materials.
@@ -36,7 +36,6 @@ The article grounds organizational and methodological conditions for the effecti
 - effective use of e-teaching materials in subject and methodological training
 
 ### Claims
-- [E Teaching Materials Raise Assimilation Motivation History Teachers](../claims/e-teaching-materials-raise-assimilation-motivation-history-teachers.md) [+M]
 
 ## Related Designs
 

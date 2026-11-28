@@ -66,6 +66,6 @@ Tukey HSD post-hoc comparisons on the immediate post-test located the difference
 ## Related Claims
 - [Length of exposure to CALL (15 vs 30 minutes) shows no significant difference in immediate grammar gain but favours the longer-exposure group on the delayed post-test](call-exposure-length-delayed-advantage.md) — related
 - [The three intact classes were equivalent in general proficiency before treatment, supporting comparability of groups](pretest-homogeneity-three-intact-classes.md) — related
-- [EFL learners doing CALL-based tasks outperform learners doing written-question tasks on a grammar post-test](call-based-tasks-beat-written-question-tasks-grammar.md) — related
-- [Weekly grammar cloze testing produced no significant difference in grammar knowledge compared with weekly grammar multiple-choice testing among Iranian pre-university EFL students](cloze-vs-multiple-choice-grammar-testing-null-difference.md) — related
+- EFL learners doing CALL-based tasks outperform learners doing written-question tasks on a grammar post-test — related
+- Weekly grammar cloze testing produced no significant difference in grammar knowledge compared with weekly grammar multiple-choice testing among Iranian pre-university EFL students — related
 - [Content-Based Instruction was more effective than Problem-Based Learning for teaching EFL writing in a quasi-experimental comparison](cbi-more-effective-than-pbl-efl-writing.md) — related

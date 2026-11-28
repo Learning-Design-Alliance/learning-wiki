@@ -47,5 +47,5 @@ Qualitative evaluation of group circuit diagrams from 11 pairs, with post-test d
 ## Related Claims
 - [A four-hour e-textile workshop significantly increased young novices' ability to draw a functional circuit, from 12 of 22 (55%) at pre-test to 19 of 22 (86%) at post-test](four-hour-etextile-workshop-functional-circuit-gain.md) — a broader claim this one bears on
 - [Diagram-comprehension scores were already high before the treatment and showed no significant pre-to-post increase](visigarp-diagram-prepost-null.md) — related
-- [Students showed significant content-knowledge gains from pre-test to post-test after the Digital World level](engage-binary-tasks-pretest-posttest-gain.md) — related
+- Students showed significant content-knowledge gains from pre-test to post-test after the Digital World level — related
 - [All ten multimedia treatment conditions produced significant pre-to-post achievement gains with medium or high effect sizes](all-treatments-produced-significant-gains.md) — related

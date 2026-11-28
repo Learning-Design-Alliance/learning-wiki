@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2026
 sources:
   - id: gupta-nidhi-2026
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13020853/"
-    title: "Gupta Nidhi, Sunil Sruthi, Ali Kamran, Fink Trine, Du Xiangyun. (2026). Learner agency in a problem-based learning curriculum: A qualitative study on perspectives of undergraduate dental students. PLOS One. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13020853/"
+    resource: "https://doi.org/10.1371/journal.pone.0346079"
+    title: "Gupta Nidhi, Sunil Sruthi, Ali Kamran, Fink Trine, Du Xiangyun. (2026). Learner agency in a problem-based learning curriculum: A qualitative study on perspectives of undergraduate dental students. PLOS One. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13020853/ [doi:10.1371/journal.pone.0346079](https://doi.org/10.1371/journal.pone.0346079)"
     author: Gupta Nidhi, Sunil Sruthi, Ali Kamran, Fink Trine, Du Xiangyun
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Gupta Nidhi 2026
 
-Gupta Nidhi, Sunil Sruthi, Ali Kamran, Fink Trine, Du Xiangyun. (2026). Learner agency in a problem-based learning curriculum: A qualitative study on perspectives of undergraduate dental students. PLOS One. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13020853/
+Gupta Nidhi, Sunil Sruthi, Ali Kamran, Fink Trine, Du Xiangyun. (2026). Learner agency in a problem-based learning curriculum: A qualitative study on perspectives of undergraduate dental students. PLOS One. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13020853/ [doi:10.1371/journal.pone.0346079](https://doi.org/10.1371/journal.pone.0346079)
 
 `q2 · i?` · `qualitative · r3`
 
@@ -48,9 +48,9 @@ Focus group thematic analysis; participants recalled feeling overwhelmed during 
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Teachers perceived the Task-First Approach as building student persistence through productive uncertainty](task-first-builds-persistence.md) — related
+- Teachers perceived the Task-First Approach as building student persistence through productive uncertainty — related
 - [Working with a GPT-4-based virtual patient e-learning tool improved dental students' self-perceived confidence to perform endodontic diagnostics independently](ai-virtual-patient-improved-endodontic-diagnostic-confidence.md) — related
-- [Teachers perceived the Teach-First Approach as better supporting less confident and lower-achieving students to be successful](teach-first-supports-lower-achievers.md) — related
+- Teachers perceived the Teach-First Approach as better supporting less confident and lower-achieving students to be successful — related
 - [Use of the AI virtual patient tool was associated with improved self-perceived structured diagnostic approach, initial-diagnosis confidence, and patient-explanation confidence](ai-virtual-patient-structured-approach-gains.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Undergraduate dental students perceive institutional structures such as organized learning weeks and skill practice opportunities as supporting agency, while limited access to resources and high-stakes grading create strain](pbl-institutional-support-strain-perceptions.md) — related

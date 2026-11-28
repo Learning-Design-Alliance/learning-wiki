@@ -49,7 +49,7 @@ Random effects meta-analysis of 33 randomized experiments (k = 33) comparing rea
 - [The screen disadvantage in reading performance is limited to expository texts; no reliable difference for narrative texts](genre-moderates-screen-paper-performance.md) — related
 - [Reading comprehension is slightly worse on handheld devices than in print in between-participants studies (g = -.113)](handheld-print-gap-between-participants-meta-analysis.md) — related
 - [The negative effect of screens on reading performance does not vary by reader age (child vs adult)](age-not-moderator-screen-paper-performance.md) — related
-- [Reading text and presenting graphics on handheld screens are more difficult than on paper, and interactivity may be compromised](small-screen-usability-limitations.md) — related
+- Reading text and presenting graphics on handheld screens are more difficult than on paper, and interactivity may be compromised — related
 - [Readers have better calibrated (more accurate) judgement of their performance when reading from paper compared to screens (g = .20)](paper-better-calibration-metacognition.md) — related
 - [No reliable difference in reading time between screens and paper (g = .08, p = .45)](no-reading-time-difference-medium.md) — related
 - [Reading comprehension is significantly better on paper than on digital devices in between-participants comparisons (Hedges' g = -0.21)](paper-advantage-between-participants-meta-analysis.md) — related

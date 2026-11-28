@@ -49,7 +49,7 @@ Interpretation of the retest change distribution from the 126-case institutional
 - [The distribution of IQ changes among mental defectives does not differ from Terman's curve for unselected school children, indicating mental defectives are not more variable than normal subjects](mental-defectives-iq-variability-similar-to-normal.md) — related
 - [On retest, institutionalized mental defectives as a group show no IQ deterioration, with a mean change of +1.28 points and a standard deviation of 5.83](mental-defectives-retest-iq-no-group-deterioration.md) — related
 - The study's conclusions rest on only sixty-five individually tested unretarded cases, limiting generalization — related
-- [Children whose low first IQs reflected linguistic or environmental deficiency showed substantial IQ gains after gaining command of English or schooling](iq-gains-after-linguistic-environmental-remediation.md) — a narrower finding that bears on this claim
+- Children whose low first IQs reflected linguistic or environmental deficiency showed substantial IQ gains after gaining command of English or schooling — a narrower finding that bears on this claim
 - [Clinic cases retested within less than a month to 15 months show a median IQ difference of 3.5 points, with only four cases above 5 points](clinic-case-iq-differences-median-35.md) — reports the opposite
 - [The question of the constancy of IQ is not settled; further studies with regular intervals and repeated tests of the same cases over a number of years are needed](iq-constancy-question-not-settled.md) — a broader claim this one bears on
 - [One-year Binet retest gains average one year of mental rank, with defectives gaining about half a year (Berry)](binet-retest-one-year-gain-berry.md) — related

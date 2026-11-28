@@ -45,7 +45,7 @@ Post-survey result of the randomized trial on a five-point Likert scale (Table 4
 
 
 ## Related Claims
-- [Students reported significantly higher satisfaction with clinical educator teaching than with peer teaching despite equivalent outcome scores](higher-satisfaction-with-educator-than-peer-teaching.md) — related
+- Students reported significantly higher satisfaction with clinical educator teaching than with peer teaching despite equivalent outcome scores — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related
 - [Knowledge test scores did not differ significantly between online and hands-on groups after ocular POCUS training](knowledge-test-no-group-difference-ocular-pocus.md) — related

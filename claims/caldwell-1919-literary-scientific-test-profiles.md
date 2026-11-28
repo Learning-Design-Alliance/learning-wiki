@@ -45,4 +45,4 @@ Exploratory subgroup analysis from Downey's data as reported in this article: pe
 
 
 ## Related Claims
-- [In Root's study, superior children (IQ 135+ younger, 120+ older) excelled normal children on all administered tests](superior-children-excelled-normal-on-all-tests.md) — related
+- In Root's study, superior children (IQ 135+ younger, 120+ older) excelled normal children on all administered tests — related

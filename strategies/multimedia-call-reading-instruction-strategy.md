@@ -17,7 +17,7 @@ sources:
 # Use multimedia CALL software with pictures, audio and dictionaries to support L2 reading instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on their findings, the authors recommend that foreign language syllabus designers, curriculum planners and language instructors incorporate computer-assisted language learning into reading instruction. The treatment combined picture-supported texts, read-aloud audio, one-click dictionary lookup and motion pictures, and the article states the findings "carry important implications for foreign language syllabus designers, curriculum planners, and language instructors".
@@ -38,7 +38,6 @@ Based on their findings, the authors recommend that foreign language syllabus de
 
 ## Claims
 
-- [Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages](../claims/call-improves-reading-comprehension-iranian-efl.md) [+M]
 
 ## Related Strategies
 

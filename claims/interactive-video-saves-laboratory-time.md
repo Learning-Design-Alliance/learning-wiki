@@ -48,5 +48,5 @@ Comparative design: experimental group attended six-hour laboratory days after w
 ## Related Claims
 - [Interactive educational video is as effective as traditional demonstration for nursing students' knowledge of oral medication administration](interactive-video-as-effective-as-demonstration-knowledge.md) — related
 - [Interactive educational video is as effective as traditional demonstration for nursing students' skill competency in oral medication administration](interactive-video-as-effective-as-demonstration-skill.md) — related
-- [Physicians learning CPR via IBL required substantially less time than the six-hour traditional lecture](ibl-time-savings-cpr-cme.md) — related
-- [The e-learning group needed far less time for reading and learning than the traditional group](ecme-less-learning-time.md) — related
+- Physicians learning CPR via IBL required substantially less time than the six-hour traditional lecture — related
+- The e-learning group needed far less time for reading and learning than the traditional group — related

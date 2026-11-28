@@ -53,7 +53,7 @@ Fixed-effects meta-analysis of country-specific bivariate correlations from PISA
 - [SES moderates relationships between other variables and student learning](ses-as-moderator-of-other-relationships.md) — related
 - [Self-efficacy showed a slightly negative meta-analytic mediation effect, with negative mediation in some countries and positive in others](self-efficacy-negative-mediation-effect.md) — related
 - [SES longitudinally predicts later reading (r = 0.24), and phonological awareness and vocabulary jointly explain about 45% of that association](longitudinal-ses-predicts-reading-linguistic-skills-explain-variance.md) — related
-- [Composite SES indices predict phonological awareness more strongly than single SES indicators](composite-ses-index-stronger-predictor-phonological-awareness.md) — related
-- [Age moderates the vocabulary-to-reading paths (effects increase with age) but not the fluency model or any SES paths](age-moderates-vocabulary-reading-paths-not-ses-paths.md) — related
+- Composite SES indices predict phonological awareness more strongly than single SES indicators — related
+- Age moderates the vocabulary-to-reading paths (effects increase with age) but not the fluency model or any SES paths — related
 - [Children's self-perceptions jointly and separately partially mediate the SES–reading achievement association, explaining additional ΔR² = 0.105](self-perceptions-partially-mediate-ses-reading-achievement.md) — related
 - [Across countries, the effect sizes of student SES and school SES on achievement are negatively correlated (r = −0.21 mathematics; r = −0.13 science)](student-school-ses-effect-negative-correlation.md) — related

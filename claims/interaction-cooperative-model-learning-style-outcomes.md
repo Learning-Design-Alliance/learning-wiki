@@ -49,7 +49,7 @@ ANOVA of the 2x2 quasi-experiment (Table 4) shows the interaction source with JK
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — moderator: an effect differed by reported style in this study; matching to style is not supported overall
 
 ## Related Claims
-- [Students taught Basics of Political Science with the GI cooperative learning model achieved higher learning results than students taught with STAD](gi-higher-learning-results-than-stad-political-science.md) — related
+- Students taught Basics of Political Science with the GI cooperative learning model achieved higher learning results than students taught with STAD — related
 - [Accommodator-style students learned Basics of Political Science better with GI than with STAD](accommodators-higher-with-gi-than-stad.md) — related
 - [Assimilator-style students learned Basics of Political Science better with STAD than with GI](assimilators-higher-with-stad-than-gi.md) — related
 - [The effect of learning-styles-tailored instruction on academic achievement does not differ significantly by learning style model](achievement-effect-independent-of-learning-style-model.md) — related

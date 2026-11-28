@@ -13,7 +13,7 @@ generated:
 # Transitional Bilingual Observation Protocol (TBOP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A web-based classroom observation protocol developed for transitional bilingual, structured English immersion, and dual-language settings to record pedagogical and ESL instructional strategies.
@@ -23,7 +23,6 @@ A web-based classroom observation protocol developed for transitional bilingual,
 - **Transitional Bilingual Observation Protocol (TBOP) for observing pedagogy and ESL strategies**: TBOP is a web-based classroom observation protocol based on a four-dimensional pedagogical theory developed by Lara-Alecio and Parker (1994). Originally designed for transitional bilingual settings, it has been used in structured English immersion and dual language environments and was modified to include an ESL strategies component. In this study it served "as a fidelity check to capture teachers' pedagogical delivery, and to compare such delivery between treatment and control classrooms", with trained observers recording instructional events every 20 seconds. (Irby et al. (2018))
 
 ### Claims
-- [Treatment teachers implemented ESL strategies significantly more than control teachers during observed sixth-grade science instruction](../claims/treatment-teachers-more-esl-strategies-observation.md) [+M]
 
 ## Related Products and Programmes
 

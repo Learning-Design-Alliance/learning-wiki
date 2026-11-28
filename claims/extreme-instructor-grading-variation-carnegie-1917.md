@@ -65,7 +65,7 @@ Continuation of the Plate III instructor-level analysis of assigned grades. The 
 
 
 ## Related Claims
-- [Most evaluators rated consistently, but about 3 percent were muted and 5 percent erratic, and about 10 percent of a sampled subset were extremely severe or lenient](reach-evaluator-consistency-and-severity.md) — a broader claim this one bears on
+- Most evaluators rated consistently, but about 3 percent were muted and 5 percent erratic, and about 10 percent of a sampled subset were extremely severe or lenient — a broader claim this one bears on
 - [Instructor-confirmed grading errors occurred at roughly 0.02–0.04% of rubric line items across the term](lata-instructor-confirmed-error-rate.md) — related
 - [Circulating a report urging uniform grade distribution produced little or no change in instructors' grading practices](grading-report-little-effect-on-practice.md) — related
 - [Academic subjects were graded to a markedly higher standard than shop subjects, with far larger shares of grades below passing](academic-vs-shop-grading-standards.md) — related

@@ -17,7 +17,7 @@ sources:
 # Design feedback conditions in which students feel understood, respected, and invited to actively process feedback, supporting emotion regulation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that teachers and instructors consciously design feedback conditions supporting both cognitive and emotional processing: feedback should focus on the task and process, emphasize what is going well, provide suggestions for improvement, and avoid an aggressive, disrespectful, or fatalistic tone. It stresses dialogue so students "feel understood and respected," teacher empathy, giving feedback a functional role, and allowing students space to make sense of it, creating "shared responsibility" between teachers and students.
@@ -44,10 +44,6 @@ The article recommends that teachers and instructors consciously design feedback
 
 ## Claims
 
-- [Students' decisions about feedback diverge by agreement and emotion type: agreeing with negative feedback with deactivating emotions lowered self-esteem and produced defensive behaviors, while disagreeing led to mastery-proving or defeatist resistance depending on whether emotions were activating or deactivating](../claims/feedback-decision-agreement-emotion-paths.md) [+W]
-- [The type and intensity of emotions students experience in feedback situations depend on feedback focus (task vs person) and valence, in interplay with context and student characteristics](../claims/feedback-focus-and-valence-shape-emotions.md) [+W]
-- [Students regulate feedback emotions through a three-step process: experiencing emotion, reconnecting to the profession, and processing emotion and information](../claims/three-step-emotion-regulation-feedback.md) [+W]
-- [Nursing students experience a wide range of achievement emotions, including joy, hope, pride, gratitude, surprise, contentment, disappointment, shame, anxiety, anger, sadness and hopelessness, during internship feedback situations](../claims/nursing-students-range-achievement-emotions-internship-feedback.md) [+W]
 
 ## Related Strategies
 

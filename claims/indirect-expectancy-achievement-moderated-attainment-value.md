@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: putwain-2018
-    resource: "https://www.gov.uk/government/publications/key-stage-2-tests-2016-mathematics-test-materials"
-    title: "Putwain, D. W., Nicholson, L. J., Pekrun, R., Becker, S., & Symes, W. (2018). Expectancy of Success, Attainment Value, Engagement, and Achievement: A Moderated Mediation Analysis. https://www.gov.uk/government/publications/key-stage-2-tests-2016-mathematics-test-materials"
+    resource: "https://doi.org/10.1016/j.learninstruc.2018.11.005"
+    title: "Putwain, D. W., Nicholson, L. J., Pekrun, R., Becker, S., & Symes, W. (2018). Expectancy of Success, Attainment Value, Engagement, and Achievement: A Moderated Mediation Analysis. https://www.gov.uk/government/publications/key-stage-2-tests-2016-mathematics-test-materials [doi:10.1016/j.learninstruc.2018.11.005](https://doi.org/10.1016/j.learninstruc.2018.11.005)"
     author: "Putwain, D. W., Nicholson, L. J., Pekrun, R., Becker, S., & Symes, W."
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Putwain 2018
 
-Putwain, D. W., Nicholson, L. J., Pekrun, R., Becker, S., & Symes, W. (2018). Expectancy of Success, Attainment Value, Engagement, and Achievement: A Moderated Mediation Analysis. https://www.gov.uk/government/publications/key-stage-2-tests-2016-mathematics-test-materials
+Putwain, D. W., Nicholson, L. J., Pekrun, R., Becker, S., & Symes, W. (2018). Expectancy of Success, Attainment Value, Engagement, and Achievement: A Moderated Mediation Analysis. https://www.gov.uk/government/publications/key-stage-2-tests-2016-mathematics-test-materials [doi:10.1016/j.learninstruc.2018.11.005](https://doi.org/10.1016/j.learninstruc.2018.11.005)
 
 `q3 · i?` · `associational · r3`
 

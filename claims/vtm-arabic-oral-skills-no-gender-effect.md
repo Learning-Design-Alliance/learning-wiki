@@ -51,20 +51,20 @@ ANCOVA on the same 48-student quasi-experiment tested the gender main effect on 
 ## Related Claims
 - [No statistically significant gender difference in achievement among ninth graders taught with practical presentations](no-gender-difference-practical-presentations-achievement.md) — related
 - [No significant interaction between teaching method and gender on Arabic oral skills achievement](vtm-method-gender-interaction-null.md) — related
-- [No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method](no-gender-difference-organic-chemistry-achievement.md) — related
-- [Gender shows no significant difference in inferring word meanings between experimental and control groups](no-gender-difference-inferring-word-meanings.md) — related
-- [There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement](no-method-gender-interaction-igbo-reading-comprehension.md) — related
-- [No significant difference in achievement between male and female students taught Technical Drawing with PowerPoint presentation](ppt-gender-friendly-technical-drawing.md) — related
+- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
+- Gender shows no significant difference in inferring word meanings between experimental and control groups — related
+- There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement — related
+- No significant difference in achievement between male and female students taught Technical Drawing with PowerPoint presentation — related
 - [Kindergarten children taught Arabic with Mind Maps showed a statistically significant pre-to-post reduction in lack of attention scores over four months](mind-maps-reduce-lack-of-attention-kindergarten-arabic.md) — related
-- [No statistically significant gender difference in first graders' scientific concepts acquisition](no-gender-difference-game-based-concept-acquisition.md) — related
-- [Post-test achievement did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found](no-gender-gpa-achievement-effects.md) — related
-- [Motivation did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found for motivation](no-gender-gpa-motivation-effects.md) — related
-- [No statistically significant main effect of gender on Arabic grammar achievement](no-gender-main-effect-arabic-grammar-achievement.md) — related
-- [No statistically significant interaction between teaching method and gender on Arabic grammar achievement](no-gender-method-interaction-arabic-grammar.md) — related
+- No statistically significant gender difference in first graders' scientific concepts acquisition — related
+- Post-test achievement did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found — related
+- Motivation did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found for motivation — related
+- No statistically significant main effect of gender on Arabic grammar achievement — related
+- No statistically significant interaction between teaching method and gender on Arabic grammar achievement — related
 - [No significant difference was found in drawing-skill acquisition between male and female students taught with two- and three-dimensional visual objects](no-gender-difference-drawing-visual-objects.md) — related
 - [The article infers male students performed better than female students using WBI, although its reported gender comparison was not statistically significant](wbi-gender-difference-inference-unsupported.md) — related
 - [No statistical gender difference appeared in pre-test or comparison scores in either control group](no-gender-difference-vocabulary-test-controls.md) — related
-- [Gender has no significant main effect on gifted students' post-test achievement in the study](gender-no-significant-main-effect-gifted-achievement.md) — related
-- [No significant difference in mathematics achievement due to gender among third graders](no-gender-effect-maths-achievement-blended-study.md) — related
-- [No statistically significant difference in reading comprehension due to gender alone](no-gender-main-effect-reading-comprehension.md) — related
+- Gender has no significant main effect on gifted students' post-test achievement in the study — related
+- No significant difference in mathematics achievement due to gender among third graders — related
+- No statistically significant difference in reading comprehension due to gender alone — related
 - [No statistically significant interaction effects by gender or socioeconomic status in improvement of geospatial skills or atmospheric science knowledge](no-gender-ses-interaction-gst-learning-gains.md) — related

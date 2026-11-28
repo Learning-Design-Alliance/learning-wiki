@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: feil-2016
-    resource: "https://eric.ed.gov/?id=ED581149"
-    title: "Feil, E. G., Small, J. W., Seeley, J. R., Walker, H. M., Golly, A., Frey, A., & Forness, S. R. (2016). Early intervention for preschoolers at risk for attention-deficit/hyperactivity disorder: Preschool First Step to Success. Behavioral Disorders, 41(2), 95-106. https://eric.ed.gov/?id=ED581149"
+    resource: "https://doi.org/10.17988/0198-7429-41.2.95"
+    title: "Feil, E. G., Small, J. W., Seeley, J. R., Walker, H. M., Golly, A., Frey, A., & Forness, S. R. (2016). Early intervention for preschoolers at risk for attention-deficit/hyperactivity disorder: Preschool First Step to Success. Behavioral Disorders, 41(2), 95-106. https://eric.ed.gov/?id=ED581149 [doi:10.17988/0198-7429-41.2.95](https://doi.org/10.17988/0198-7429-41.2.95)"
     author: "Feil, E. G., Small, J. W., Seeley, J. R., Walker, H. M., Golly, A., Frey, A., & Forness, S. R."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Feil 2016
 
-Feil, E. G., Small, J. W., Seeley, J. R., Walker, H. M., Golly, A., Frey, A., & Forness, S. R. (2016). Early intervention for preschoolers at risk for attention-deficit/hyperactivity disorder: Preschool First Step to Success. Behavioral Disorders, 41(2), 95-106. https://eric.ed.gov/?id=ED581149
+Feil, E. G., Small, J. W., Seeley, J. R., Walker, H. M., Golly, A., Frey, A., & Forness, S. R. (2016). Early intervention for preschoolers at risk for attention-deficit/hyperactivity disorder: Preschool First Step to Success. Behavioral Disorders, 41(2), 95-106. https://eric.ed.gov/?id=ED581149 [doi:10.17988/0198-7429-41.2.95](https://doi.org/10.17988/0198-7429-41.2.95)
 
 `q3 · i?` · `causal · r2`
 

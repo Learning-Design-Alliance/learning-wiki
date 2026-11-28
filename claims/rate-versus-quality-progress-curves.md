@@ -12,8 +12,8 @@ newest_evidence: 1917
 recheck_by: 1922
 sources:
   - id: monroe-1917
-    resource: "https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests"
-    title: "Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests"
+    resource: "https://doi.org/10.1037/h0073610"
+    title: "Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests [doi:10.1037/h0073610](https://doi.org/10.1037/h0073610)"
     author: Monroe, W. S.
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Monroe 1917
 
-Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests
+Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests [doi:10.1037/h0073610](https://doi.org/10.1037/h0073610)
 
 `q1 · i?` · `associational · r2`
 
@@ -51,4 +51,4 @@ Curves of progress from the Gray Silent Reading Tests shown in Figs. 2 and 3 for
 ## Related Claims
 - [Median scores on the Kansas Silent Reading Tests are available for more than 100,000 pupils across 160 cities, organized by grade and region.](kansas-silent-reading-norms-100000-pupils.md) — related
 - [Daily speed drills produced an 18.7% relative gain in silent reading speed among grade 4-6 pupils without injuriously affecting quality of reproduction](speed-drills-raise-reading-speed-without-quality-loss.md) — related
-- [Comprehension (ideas recalled) shows very little difference across slow, normal, and rapid silent reading rates](reading-rate-little-comprehension-difference.md) — related
+- Comprehension (ideas recalled) shows very little difference across slow, normal, and rapid silent reading rates — related

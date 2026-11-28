@@ -12,8 +12,8 @@ newest_evidence: 2022
 recheck_by: 2027
 sources:
   - id: lichtenfeld-2022
-    resource: "https://osf.io/ywt8q/"
-    title: "Lichtenfeld, S., Pekrun, R., Marsh, H. W., Nett, U., & Reiss, K. (2022). Achievement Emotions and Elementary School Children’s Academic Performance: Longitudinal Models of Developmental Ordering. Journal of Educational Psychology, in press. https://osf.io/ywt8q/"
+    resource: "https://doi.org/10.1037/edu0000748"
+    title: "Lichtenfeld, S., Pekrun, R., Marsh, H. W., Nett, U., & Reiss, K. (2022). Achievement Emotions and Elementary School Children’s Academic Performance: Longitudinal Models of Developmental Ordering. Journal of Educational Psychology, in press. https://osf.io/ywt8q/ [doi:10.1037/edu0000748](https://doi.org/10.1037/edu0000748)"
     author: "Lichtenfeld, S., Pekrun, R., Marsh, H. W., Nett, U., & Reiss, K."
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Lichtenfeld 2022
 
-Lichtenfeld, S., Pekrun, R., Marsh, H. W., Nett, U., & Reiss, K. (2022). Achievement Emotions and Elementary School Children’s Academic Performance: Longitudinal Models of Developmental Ordering. Journal of Educational Psychology, in press. https://osf.io/ywt8q/
+Lichtenfeld, S., Pekrun, R., Marsh, H. W., Nett, U., & Reiss, K. (2022). Achievement Emotions and Elementary School Children’s Academic Performance: Longitudinal Models of Developmental Ordering. Journal of Educational Psychology, in press. https://osf.io/ywt8q/ [doi:10.1037/edu0000748](https://doi.org/10.1037/edu0000748)
 
 `q3 · i?` · `associational · r2`
 

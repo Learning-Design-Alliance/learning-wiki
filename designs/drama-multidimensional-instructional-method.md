@@ -17,7 +17,7 @@ sources:
 # Drama as a multidimensional, student-centered instructional method for communication development
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article frames drama as a modern instructional method that is student-centered, learner-activated, hands-on, and entertaining, drawing on theatre techniques such as role playing, improvisation, role cards, and dramatization. It treats drama as "a mult i-dimensional concept" spanning education, visual arts, and psychological treatment, and argues that through drama activities students achieve thinking, speaking, listening, and narrative skills, with group interaction improving language skills naturally.
@@ -39,8 +39,6 @@ The article frames drama as a modern instructional method that is student-center
 - reduction of speech anxiety
 
 ### Claims
-- [Drama Instruction Beats Conventional Turkish Verbal Skills](../claims/drama-instruction-beats-conventional-turkish-verbal-skills.md) [+M]
-- [Drama Instruction Reduces Speech Anxiety More Than Conventional](../claims/drama-instruction-reduces-speech-anxiety-more-than-conventional.md) [+M]
 
 ## Related Designs
 - 

@@ -47,4 +47,4 @@ Tukey post-hoc comparison in the same quasi-experiment: mean score 19.1111 for t
 ## Related Claims
 - [Low-motivation students taught with TGT show learning outcomes not significantly lower than conventional students, though the two cells differ significantly](tgt-low-motivation-not-significantly-lower.md) — related
 - [Students taught with the TGT cooperative learning model achieve higher physics learning outcomes overall than students taught with conventional learning models](tgt-higher-physics-outcomes-than-conventional.md) — a broader claim this one bears on
-- [Grade VIII students taught mathematics with the TGT web-based game technique showed a significant pretest-to-posttest achievement gain over three weeks](tgt-significant-achievement-gain-grade-eight.md) — related
+- Grade VIII students taught mathematics with the TGT web-based game technique showed a significant pretest-to-posttest achievement gain over three weeks — related

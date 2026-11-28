@@ -51,4 +51,4 @@ Descriptive prevalence analysis (Table 2) of the 28,651-student sample. The arti
 - [Always skippers differ socio-demographically: poorer health, higher sadness and worries, less frequent good sleep, less educated parents and more disadvantaged areas](always-skippers-sociodemographic-profile.md) — related
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](breakfast-skipping-poor-mathematics-performance.md) — related
 - [Regular breakfast consumption is consistently associated with good academic performance across clusters](breakfast-consumption-academic-performance-association.md) — related
-- [Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students](breakfast-consumption-associated-academic-performance-ethiopia.md) — related
+- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — related

@@ -17,7 +17,7 @@ sources:
 # Provide in-service training equipping mathematics teachers with game- and poem-based teaching skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that government bodies and the National Mathematical Centre run in-service training so mathematics teachers acquire game- and poem-based instructional skills. It states the NMC and government "should embark on in-service training for mathematics teachers to equip them with new skills, such as games and poems needed for effective teaching." It also recommends that curriculum developers include games and poems as activities in the mathematics curriculum and that textbook authors write books of mathematical poems.
@@ -38,10 +38,6 @@ The article recommends that government bodies and the National Mathematical Cent
 
 ## Claims
 
-- [Instructional strategy has a significant main effect on primary students’ posttest interest in mathematics](../claims/instructional-strategy-main-effect-interest-mathematics.md) [+W]
-- [Poem-enhanced instruction produced higher posttest interest than game-enhanced and modified lecture instruction](../claims/peis-beats-geis-and-mlis-interest.md) [+W]
-- [Treatment and verbal ability interact significantly in their effect on students’ interest in mathematics](../claims/treatment-verbal-ability-interaction-interest.md) [~W]
-- [Verbal ability has a significant main effect on primary students’ interest in mathematics, with higher verbal ability groups scoring higher](../claims/verbal-ability-main-effect-interest-mathematics.md) [~W]
 
 ## Related Strategies
 

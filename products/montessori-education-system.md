@@ -13,7 +13,7 @@ generated:
 # Montessori education system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (7 for) · 4 studies (2 review, 1 causal, 1 theoretical), `q1`–`q2` · 0 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 3 studies (2 review, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 6 claims rest on one study
 
 ## Description
 An educational programme developed by Maria Montessori that uses mixed-age groupings, prepared environments, specialized materials, and trained teachers to support self-directed learning from birth through adolescence.
@@ -33,7 +33,6 @@ An educational programme developed by Maria Montessori that uses mixed-age group
 - [Practical life materials introduced into conventional kindergartens improve children's fine motor control relative to conventional materials](../claims/practical-life-materials-fine-motor.md) [+M]
 - [Montessori maths materials embed error feedback through in-built control of error, e.g., the Spindle Box's fixed count of 55 spindles](../claims/montessori-materials-error-feedback-control-of-error.md) [+W]
 - [Consolidation in the Montessori maths curriculum is achieved through cumulative material sequences, repetition and automatisation, with progressively less concrete representations](../claims/montessori-consolidation-cumulative-sequence.md) [+W]
-- [Montessori classroom conversion improved personal-social development in displaced refugee children](../claims/montessori-personal-social-gains-refugee-children.md) [+M]
 
 ## Related Products and Programmes
 -

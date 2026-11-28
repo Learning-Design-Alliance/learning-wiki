@@ -48,4 +48,4 @@ Correlational analysis of final course averages against total post QR scores. In
 - [In Study 2, the performance-task section showed significant pre/post improvement in total quantitative-reasoning scores while the No PT section did not](study2-pt-section-total-score-gains.md) — related
 - [Substituting open-ended performance tasks alone produced no significant quantitative-reasoning gains in Study 1](study1-performance-tasks-alone-no-qr-gains.md) — related
 - [Time spent on the pre/post assessment correlated positively with most QR rubric scores, suggesting motivation contributes to scores](time-on-task-correlates-qr-scores.md) — related
-- [Across the total sample, exam scores correlated only weakly with total course points earned in learning activities (r = 0.30), suggesting grades did not strictly follow assessed learning](weak-correlation-exam-scores-course-points.md) — related
+- Across the total sample, exam scores correlated only weakly with total course points earned in learning activities (r = 0.30), suggesting grades did not strictly follow assessed learning — related

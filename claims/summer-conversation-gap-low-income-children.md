@@ -12,8 +12,8 @@ newest_evidence: 2013
 recheck_by: 2018
 sources:
   - id: gershenson-2013
-    resource: "http://www.bls.gov/tus/"
-    title: "Gershenson, S. (2013). Do summer time-use gaps vary by socioeconomic status? American University. http://www.bls.gov/tus/"
+    resource: "https://doi.org/10.3102/0002831213502516"
+    title: "Gershenson, S. (2013). Do summer time-use gaps vary by socioeconomic status? American University. http://www.bls.gov/tus/ [doi:10.3102/0002831213502516](https://doi.org/10.3102/0002831213502516)"
     author: Gershenson, S.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Gershenson 2013
 
-Gershenson, S. (2013). Do summer time-use gaps vary by socioeconomic status? American University. http://www.bls.gov/tus/
+Gershenson, S. (2013). Do summer time-use gaps vary by socioeconomic status? American University. http://www.bls.gov/tus/ [doi:10.3102/0002831213502516](https://doi.org/10.3102/0002831213502516)
 
 `q2 · i?` · `associational · r2`
 
@@ -50,4 +50,4 @@ Tobit interaction-effect estimates from APSCC children's time diaries on time sp
 - [Summer-SES time-use gaps are larger among children of married parents, suggesting results are not driven by single-parent households](summer-gaps-robust-to-household-structure.md) — related
 - [The parental summer education gap is largely college-educated parents spending more time facilitating children's summer activities](college-parents-facilitate-summer-activities.md) — related
 - [The number of conversational turns is more closely associated with children's language skills and language-related brain function than the raw number of words heard, regardless of family income or education.](conversational-turns-predict-language-development.md) — related
-- [Financial and logistical pressures precluded low-income students from anticipatory socialization for college](summer-tasks-preclude-anticipatory-socialization.md) — related
+- Financial and logistical pressures precluded low-income students from anticipatory socialization for college — related

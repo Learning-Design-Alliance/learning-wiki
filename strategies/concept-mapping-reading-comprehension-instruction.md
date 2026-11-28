@@ -17,7 +17,7 @@ sources:
 # Concept mapping instruction for reading comprehension
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a procedure in which the teacher introduces concept maps through explanation and modeling, has students brainstorm related words around a central concept, and guides them to connect related concepts graphically using color pencils. Students then produce concept maps for short stories individually and share them with classmates. The teacher observes and helps with vocabulary as needed, and students add missed concepts after discussion.
@@ -41,7 +41,6 @@ The article describes a procedure in which the teacher introduces concept maps t
 
 ## Claims
 
-- [Concept mapping and paraphrasing instruction produced no significant difference in EFL learners' reading comprehension post-test scores](../claims/concept-mapping-paraphrasing-no-significant-difference.md) [~W]
 
 ## Related Strategies
 

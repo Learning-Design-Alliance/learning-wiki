@@ -48,4 +48,4 @@ One-way ANOVA on Year 2 time spent online with Group as predictor, followed by p
 ## Related Claims
 - [Flipped classroom shifts study time toward pre-class preparation and away from post-class review, with no difference in total studying time](fc-study-time-reallocation-total-equal.md) — related
 - [Simulation-group residents report greater behaviour change and spend more time on self-learning than lecture-group residents](simulation-group-greater-behaviour-change-and-self-learning-time.md) — related
-- [Log-file analysis links the greatest post-Opener gains to revisiting an evidence page and spending more time revising initial work](revisiting-evidence-after-opener-predicts-gains.md) — related
+- Log-file analysis links the greatest post-Opener gains to revisiting an evidence page and spending more time revising initial work — related

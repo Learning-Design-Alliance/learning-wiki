@@ -45,6 +45,6 @@ The article asserts, citing a 2008 meta-analysis of SJT subgroup differences (Wh
 
 
 ## Related Claims
-- [German medical school applicants evaluate the open-ended online SJT Casper favorably, rating it fair and less stressful than other exams](casper-german-pilot-acceptable-test-takers.md) — related
+- German medical school applicants evaluate the open-ended online SJT Casper favorably, rating it fair and less stressful than other exams — related
 - [The piloted SJT demonstrated good internal consistency (Cronbach's alpha 0.80 and 0.81) across two applicant cohorts](sjt-pilot-internal-consistency-alpha-080-081.md) — related
 - [Applicants rated the selection tests and the overall procedure as representative, with mean agreement of 3.9 (V-SJT), 3.4 (WAT), and 3.6 (overall) on five-point Likert scales.](applicant-post-selection-questionnaire-representativeness-ratings.md) — related

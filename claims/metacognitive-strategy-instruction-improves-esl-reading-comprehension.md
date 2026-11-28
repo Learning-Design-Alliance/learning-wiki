@@ -51,6 +51,6 @@ Quasi-experimental pre-test/post-test study with 48 Malaysian ESL undergraduates
 - [Explicit instruction of four reading comprehension strategies with short stories yields higher reading comprehension post-test scores than regular syllabus instruction in EFL preparatory students](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Explicit instruction in reading strategies was essential to bring about increased use of reading strategies by experimental-group learners](explicit-instruction-increases-reading-strategy-use.md) — related
 - [Perceived reading strategy use positively affected reading comprehension among Grade 11 ESL learners](strategy-use-positively-affects-comprehension-grade11-esl.md) — related
-- [Metacognitive strategy instruction improves EFL student-teachers' listening comprehension relative to traditional instruction](metacognitive-strategy-instruction-improves-listening-comprehension.md) — related
+- Metacognitive strategy instruction improves EFL student-teachers' listening comprehension relative to traditional instruction — related
 - [Activating prior knowledge with Preview-and-Predict and K-W-L strategies raises English comprehension achievement in junior secondary students](prior-knowledge-activation-raises-english-achievement.md) — related
-- [ESL learners trained in metacognitive strategies hold more positive views of the strategies' effectiveness than untrained peers](trained-esl-learners-positive-views-metacognitive-strategies.md) — related
+- ESL learners trained in metacognitive strategies hold more positive views of the strategies' effectiveness than untrained peers — related

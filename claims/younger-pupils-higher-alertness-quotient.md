@@ -45,5 +45,5 @@ Age-grade scores for one large city (table VI) were inspected by age within each
 
 
 ## Related Claims
-- [Pupils designated retarded by their teachers score below grade-and-sex standards on the alertness tests](teacher-retarded-pupils-below-standard.md) — related
-- [The relative difficulty of the two tasks reverses from fifth to seventh grade, with seventh graders scoring distinctly lower on the exercise test](seventh-grade-test-two-reversal.md) — related
+- Pupils designated retarded by their teachers score below grade-and-sex standards on the alertness tests — related
+- The relative difficulty of the two tasks reverses from fifth to seventh grade, with seventh graders scoring distinctly lower on the exercise test — related

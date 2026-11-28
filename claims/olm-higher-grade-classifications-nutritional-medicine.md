@@ -48,4 +48,4 @@ Grade conversion of the 40-point single-choice knowledge test in the same random
 - [Self-reported attention, concentration, and involvement did not differ between OLM and IPL students](no-difference-attention-concentration-involvement-olm-ipl.md) — related
 - [Medical students taught via an asynchronous online learning module achieved significantly higher knowledge test scores than students taught via an in-person lecture in nutritional medicine](olm-higher-test-scores-than-ipl-nutritional-medicine.md) — possibly the same claim (merge candidate)
 - [Students rated the OLM more favorably than the IPL on content delivery, overall course evaluation, and exam preparation](olm-more-favorable-perceptions-content-delivery-exam-prep.md) — related
-- [Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's](razalas-within-between-posttest-differences.md) — related
+- Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's — related

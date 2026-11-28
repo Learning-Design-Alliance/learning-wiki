@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
 sources:
   - id: basoz-2016
-    resource: "http://sproc.org/ojs/index.php/cjes/"
-    title: "Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/"
+    resource: "https://doi.org/10.18844/cjes.v11i1.266"
+    title: "Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/ [doi:10.18844/cjes.v11i1.266](https://doi.org/10.18844/cjes.v11i1.266)"
     author: "Basoz, T. & Can, T., D."
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Preschool children taught the same 20 target words through traditional vocabulary instruction improved significantly from pre-test to post-test, with a large eta squared effect. [→ Basoz 2016](#basoz-2016)
@@ -34,7 +33,7 @@ sources:
 
 ### Basoz 2016
 
-Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/
+Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/ [doi:10.18844/cjes.v11i1.266](https://doi.org/10.18844/cjes.v11i1.266)
 
 `q2 · i?` · `causal · r2`
 

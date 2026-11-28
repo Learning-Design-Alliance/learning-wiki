@@ -48,6 +48,6 @@ Subgroup analysis of the 16 measurements divided by primary, secondary, and univ
 - [The achievement effect of cooperative learning differs significantly across student grade levels, largest at university level (d+ = 1.33)](cooperative-learning-achievement-grade-moderator.md) — related
 - [Effect of learning stations differs significantly by course type, highest in science and technology](learning-stations-course-type-moderator.md) — related
 - [The effect of digital technology-assisted STEM education on academic achievement differs significantly by education level, largest at high school and smallest at primary school](stem-digital-effect-varies-by-education-level.md) — related
-- [Effect sizes differ significantly by educational level, with the highest effect at university level (ES = 2.254) and the lowest at primary level (ES = 0.936).](moderator-educational-level-effect.md) — related
+- Effect sizes differ significantly by educational level, with the highest effect at university level (ES = 2.254) and the lowest at primary level (ES = 0.936). — related
 - [RME effects at university level are significantly smaller than at primary and secondary levels](rme-effect-smaller-at-university-level.md) — related
 - [Effectiveness of educational materials does not differ significantly across educational levels (primary, secondary, university)](material-effect-no-difference-education-level.md) — related

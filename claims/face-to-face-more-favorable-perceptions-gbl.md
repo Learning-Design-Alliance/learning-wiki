@@ -47,7 +47,7 @@ Questionnaire (9 Likert items, Cronbach α = 0.84, KMO = 0.91) completed by both
 
 ## Related Claims
 - [Paramedics' preferred online learning format depends on the format they most recently experienced](format-preference-follows-experienced-format.md) — related
-- [Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation](kahoot-fun-engaging-positive-experience.md) — related
+- Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation — related
 - [Seventy percent of surveyed students believed they learned better from the gaming format than from didactic lectures, and most favored reward points for game activities](students-prefer-games-over-lectures-points.md) — related
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](students-perceive-gamification-useful-motivating-enjoyable.md) — related
 - [Knowledge acquisition with teacher-authored educational video games is similar in face-to-face and online formats (no significant difference)](gbl-knowledge-gains-similar-face-to-face-online.md) — related

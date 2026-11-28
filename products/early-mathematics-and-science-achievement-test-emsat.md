@@ -13,7 +13,7 @@ generated:
 # Early Mathematics and Science Achievement Test (EMSAT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 40-item, individually administered kindergarten assessment developed to measure young children's early mathematical competence and related science understanding.
@@ -22,9 +22,6 @@ A 40-item, individually administered kindergarten assessment developed to measur
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Preschool pupils taught science and mathematics with ICT scored significantly higher than traditionally taught pupils at post-test](../claims/ict-preschool-post-test-advantage.md) [+M]
-- [The ICT-taught experimental group improved significantly from pre-test to post-test](../claims/ict-group-pre-post-gain.md) [+M]
-- [The traditionally taught control group also improved significantly from pre-test to post-test](../claims/control-group-pre-post-gain.md) [+M]
 
 ## Related Products and Programmes
 -

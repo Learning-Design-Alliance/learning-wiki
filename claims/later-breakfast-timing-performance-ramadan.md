@@ -45,9 +45,9 @@ Multivariable logistic regression in the 922-student survey (Table 6). Note the 
 
 
 ## Related Claims
-- [Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students](breakfast-consumption-associated-academic-performance-ethiopia.md) — related
+- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — related
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — related
 - [Higher physical and mental fatigue are associated with lower odds of high academic performance in fasting medical students](fatigue-negatively-associated-academic-performance-ramadan.md) — related
-- [Minimum dietary diversity is associated with approximately three times better academic performance in Ethiopian primary school children](dietary-diversity-associated-academic-performance-ethiopia.md) — related
+- Minimum dietary diversity is associated with approximately three times better academic performance in Ethiopian primary school children — related
 - [Stress/anxiety and sleep disturbances are counterintuitively associated with better academic performance in fasting students](stress-sleep-disturbance-better-performance-ramadan.md) — related
 - [Eating breakfast at least 4 days per week is associated with higher subjective academic achievement among university students](breakfast-four-days-higher-saas.md) — related

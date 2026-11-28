@@ -17,7 +17,7 @@ sources:
 # Future research agenda: detailed implementation data, qualitative study, and cross-setting comparison
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's conclusions lay out a research agenda: "future research should aim to tease apart the impact of particular elements of effective life-wide learning interventions through a focus on collecting detailed implementation data, exploring reading skill development in low-resource settings qualitatively, and studying how home and community learning environment interventions differ in effectiveness across different low-resource settings." This reflects the current study's reliance on participation indices rather than element-level implementation data.
@@ -38,9 +38,6 @@ The article's conclusions lay out a research agenda: "future research should aim
 
 ## Claims
 
-- [Participation in community reading activities is positively associated with reading gains](../claims/community-reading-activities-associated-reading-gains.md) [+W]
-- [Home literacy environment and out-of-school reading practice are positively correlated with reading growth in developed-world research](../claims/hle-correlated-reading-growth-background.md) [+W]
-- [Home literacy environment is modestly and mostly positively associated with baseline reading scores across 12 low-resource sites, though not at every site](../claims/hle-positively-associated-baseline-reading-scores.md) [+W]
 
 ## Related Strategies
 

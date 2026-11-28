@@ -46,4 +46,4 @@ ANCOVA and Kruskal-Wallis analyses of sourcing measures in the primary school ex
 
 ## Related Claims
 - [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](video-review-structured-reflective-behavior-patterns.md) — related
-- [The dual-task condition is more difficult than the single-task condition, with a condition-by-modality interaction in reaction time](dual-task-difficulty-condition-modality-interaction.md) — related
+- The dual-task condition is more difficult than the single-task condition, with a condition-by-modality interaction in reaction time — related

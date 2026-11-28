@@ -13,7 +13,7 @@ generated:
 # Nassau Supplement
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 0–9 composition-rating scale developed by Truman L. Kelley and Ernest C. Witham for evaluating the quality of students’ written compositions.
@@ -23,8 +23,6 @@ A 0–9 composition-rating scale developed by Truman L. Kelley and Ernest C. Wit
 
 ### Claims
 
-- [After studying the composition scale, normal-school students double-rated 32 seventh-grade compositions, each composition being rated by two students with the second rater rating a different set](../claims/witham-double-rating-32-compositions.md) [+W]
-- [Normal-school students rated the same composition on a percentage basis and by the Nassau Supplement on successive days, producing distributions arranged into ten groups for comparison](../claims/witham-percentage-versus-nassau-ratings.md) [+W]
 
 ## Related Products and Programmes
 -

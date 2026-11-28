@@ -17,7 +17,7 @@ sources:
 # Teach elevator breathing and guided relaxation in short school-based sessions over five weeks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 This strategy trains children in two brief relaxation techniques: elevator breathing, which "incorporates visualization for children" and uses diaphragmatic breathing to release mental and physical stress, and guided relaxation for children, which progressively tenses and relaxes major muscle groups with deep breathing. In the study, an investigator delivered training at school two days a week over a five-week period, with breathing practice lasting five minutes and guided relaxation about 8 to 10 minutes per session, with relaxing music playing in the background.
@@ -39,9 +39,6 @@ This strategy trains children in two brief relaxation techniques: elevator breat
 
 ## Claims
 
-- [Relaxation training produced a significant pre-to-post reduction in test anxiety among third-grade students in the experimental group](../claims/relaxation-training-reduces-test-anxiety-third-graders.md) [+W]
-- [Third-grade control students receiving no relaxation training showed no significant decrease in test anxiety](../claims/no-test-anxiety-decrease-without-relaxation-training.md) [-W]
-- [Post-test test-anxiety scores did not differ significantly between the relaxation-trained subgroups and the control group](../claims/post-test-experimental-control-difference-nonsignificant.md) [-W]
 
 ## Related Strategies
 

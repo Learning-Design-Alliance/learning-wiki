@@ -69,5 +69,5 @@ Factorial analysis of variance of common unit exam questions across 33 sections,
 - [Students from flipped sections have a significantly higher 3-year graduation rate (31% vs. 21%) that persists through 4- and 5-year rates](flipped-higher-three-year-graduation-rate.md) — related
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related
-- [Students in flipped sections scored significantly higher on total assessments than students in unflipped lecture-based sections](flipped-sections-higher-total-assessment-scores.md) — related
+- Students in flipped sections scored significantly higher on total assessments than students in unflipped lecture-based sections — related
 - [Pass rates and grade distributions in the general biology course itself are not significantly different between flipped and non-flipped sections](pass-rates-not-different-flipped.md) — reports the opposite

@@ -13,7 +13,7 @@ generated:
 # Tests A, B, C, and D: four diagnostic tests for the fundamental geometry abilities
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A paper-and-pencil diagnostic assessment battery developed by Minnick for high-school geometry pupils to identify weaknesses in the abilities underlying geometric proof.
@@ -25,8 +25,6 @@ A paper-and-pencil diagnostic assessment battery developed by Minnick for high-s
 ### Claims
 
 - [Teachers' geometry marks usually bear a positive relation to the four fundamental abilities](../claims/teachers-marks-relate-to-geometry-abilities.md) [+W]
-- [Extremely low school scores suggest progress in geometry is nearly impossible until the fundamental abilities are developed](../claims/low-ability-scores-block-geometry-progress.md) [+W]
-- [Teachers' marks often correlate so weakly with the four abilities that heavy instructional time on them may be hard to justify in some schools](../claims/low-correlations-undermine-time-spent.md) [-W]
 
 ## Related Products and Programmes
 -

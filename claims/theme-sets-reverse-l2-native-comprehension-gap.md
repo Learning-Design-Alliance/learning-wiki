@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: ruefman-2015
-    resource: "https://eric.ed.gov/?id=EJ1111750"
-    title: "Ruefman, D. (2015). Bridging the Gaps: Multimodal Theme-Sets in the Global Composition Classroom. The CATESOL Journal, 27(1). https://eric.ed.gov/?id=EJ1111750"
+    resource: "https://doi.org/10.5070/b5.36086"
+    title: "Ruefman, D. (2015). Bridging the Gaps: Multimodal Theme-Sets in the Global Composition Classroom. The CATESOL Journal, 27(1). https://eric.ed.gov/?id=EJ1111750 [doi:10.5070/b5.36086](https://doi.org/10.5070/b5.36086)"
     author: Ruefman, D.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ruefman 2015
 
-Ruefman, D. (2015). Bridging the Gaps: Multimodal Theme-Sets in the Global Composition Classroom. The CATESOL Journal, 27(1). https://eric.ed.gov/?id=EJ1111750
+Ruefman, D. (2015). Bridging the Gaps: Multimodal Theme-Sets in the Global Composition Classroom. The CATESOL Journal, 27(1). https://eric.ed.gov/?id=EJ1111750 [doi:10.5070/b5.36086](https://doi.org/10.5070/b5.36086)
 
 `q2 · i?` · `causal · r1`
 

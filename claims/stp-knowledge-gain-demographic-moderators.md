@@ -47,7 +47,7 @@ Secondary demographic analysis (Mann-Whitney and Kruskal-Wallis tests) of knowle
 
 ## Related Claims
 - [The STP significantly increased physiotherapists' confidence in carer education, outcome measures, goal-setting and telerehabilitation, but not in supporting patients prior to discharge](stp-confidence-gains-four-of-five-items.md) — related
-- [Female biology education students' academic achievement in DNA replication increased significantly more than male students'](female-students-greater-dna-achievement-gain.md) — related
+- Female biology education students' academic achievement in DNA replication increased significantly more than male students' — related
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — reports the opposite
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related
 - [The online STP significantly improved Saudi physiotherapists' knowledge of stroke assessment, goal-setting, self-management and telerehabilitation, but not patient education or discharge planning](stp-significant-knowledge-gains-selective-domains.md) — related

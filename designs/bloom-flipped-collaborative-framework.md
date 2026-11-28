@@ -17,7 +17,7 @@ sources:
 # Three-module conceptual framework linking Bloom's Revised Taxonomy, flipped classroom and collaborative learning
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article proposes a synthesised conceptual framework (Figure 2) consisting of "three interrelated and integrated modules that constitute a flipped classroom: learning processes, assessment processes and collaborative-learning processes". Module 1 covers online self-learning of key concepts, Module 2 covers quizzes, self-assessments and formal exams, and Module 3 covers higher-order collaborative work culminating in a marketing plan. Lower-order cognitive work occurs online independently while higher-order work occurs in class with peer and instructor support. The framework served as the blueprint for the study's course restructuring.
@@ -38,7 +38,6 @@ The article proposes a synthesised conceptual framework (Figure 2) consisting of
 - higher-order thinking skills of applying, analysing, evaluating and creating
 
 ### Claims
-- [Flipped Sections Higher Total Assessment Scores](../claims/flipped-sections-higher-total-assessment-scores.md) [+M]
 
 ## Related Designs
 

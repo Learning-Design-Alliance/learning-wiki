@@ -17,7 +17,7 @@ sources:
 # Provide procedural and technical information before philosophical and theoretical information, and incorporate experiential learning at the outset of qualitative research courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 This strategy implements the article's grounded theory of inductive qualitative research education. The authors recommend providing students with procedural and technical information they require in order to conduct qualitative data collection prior to delving into philosophical and theoretical information, which they say will enhance the positive affective and cognitive experiences of learning qualitative research and minimize the negative aspects. Once students have some confidence in the skills required, they will be more receptive to considering relevant theoretical aspects.
@@ -42,11 +42,6 @@ This strategy implements the article's grounded theory of inductive qualitative 
 
 ## Claims
 
-- [Learning qualitative research initially involves considerable anxiety, frustration, and confusion for students, alongside positive emotions such as excitement, surprise, and humility](../claims/affective-dimension-anxiety-frustration-excitement-qualitative-research.md) [+W]
-- [A blend of learning activities works best: students find learning by doing essential but not exclusively experiential learning](../claims/blend-of-learning-activities-works-best-qualitative-research.md) [+W]
-- [Students consistently discover they need to learn qualitative research by doing: learning coding by coding, interviewing by interviewing, and themes by developing themes](../claims/learning-by-doing-central-experiential-qualitative-research.md) [+W]
-- [Postponing the conducting of research has led to student anxiety over the practice of qualitative research, and early experiential learning helps students understand the subject better and overcome fears](../claims/postponing-research-increases-student-anxiety-qualitative-research.md) [+W]
-- [Students' primary objective in studying qualitative research is learning how to do it, and instructors are recommended to respect this motivation and focus on skills first](../claims/skills-first-respect-student-motivation-qualitative-research.md) [+W]
 
 ## Related Strategies
 - 

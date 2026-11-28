@@ -12,8 +12,8 @@ newest_evidence: 2013
 recheck_by: 2016
 sources:
   - id: desimone-and-buzza-2013
-    resource: "https://eric.ed.gov/?id=EJ1054187"
-    title: "Frank DeSimone and John Buzza. (2013). Experiential Learning: Improving The Efficacy Of An Undergraduate Business Degree. American Journal Of Business Education, 6(1). https://eric.ed.gov/?id=EJ1054187"
+    resource: "https://doi.org/10.19030/ajbe.v6i1.7479"
+    title: "Frank DeSimone and John Buzza. (2013). Experiential Learning: Improving The Efficacy Of An Undergraduate Business Degree. American Journal Of Business Education, 6(1). https://eric.ed.gov/?id=EJ1054187 [doi:10.19030/ajbe.v6i1.7479](https://doi.org/10.19030/ajbe.v6i1.7479)"
     author: Frank DeSimone and John Buzza
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### DeSimone and Buzza 2013
 
-Frank DeSimone and John Buzza. (2013). Experiential Learning: Improving The Efficacy Of An Undergraduate Business Degree. American Journal Of Business Education, 6(1). https://eric.ed.gov/?id=EJ1054187
+Frank DeSimone and John Buzza. (2013). Experiential Learning: Improving The Efficacy Of An Undergraduate Business Degree. American Journal Of Business Education, 6(1). https://eric.ed.gov/?id=EJ1054187 [doi:10.19030/ajbe.v6i1.7479](https://doi.org/10.19030/ajbe.v6i1.7479)
 
 `q2 · i?` · `causal · r1`
 
@@ -47,4 +47,4 @@ Descriptive prompt-order analysis within the Wagner College study; the article a
 
 ## Related Claims
 - [Monmouth entrepreneurial program: two of three prompt comparisons rose significantly from beginning to end, one fell significantly, and the combined 7.39% change was not significant, in one uncontrolled pre-post study](monmouth-mixed-prompt-results.md) — related
-- [In story recall, boys' memory power culminated about the beginning of high school, girls recalled more of the story than boys across parallel grades, and earlier parts of the story were recalled better than later parts](story-recall-boys-peak-early-girls-higher-primacy.md) — related
+- In story recall, boys' memory power culminated about the beginning of high school, girls recalled more of the story than boys across parallel grades, and earlier parts of the story were recalled better than later parts — related

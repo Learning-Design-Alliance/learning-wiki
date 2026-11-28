@@ -47,6 +47,6 @@ Error-pattern analysis of verbatim response records in the 48-student study: hig
 
 ## Related Claims
 - The study's conclusions rest on only sixty-five individually tested unretarded cases, limiting generalization — related
-- [Teachers' classifications of pupils as good, fair, or poor agree only weakly with digit memory-test standing](teacher-standing-ratings-weakly-match-memory-test-standing.md) — related
+- Teachers' classifications of pupils as good, fair, or poor agree only weakly with digit memory-test standing — related
 - [Test-retest correlations of memory span are low, questioning the validity of a single memory span test](low-memory-span-retest-correlations.md) — related
 - [The digit memory-span increases with age rather than with grade-promotion measures of intelligence, reaching a limit of six digits for most grammar and high school pupils](memory-span-increases-with-age-not-intelligence.md) — related

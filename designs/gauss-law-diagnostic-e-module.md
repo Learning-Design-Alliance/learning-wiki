@@ -16,7 +16,7 @@ sources:
 # Diagnostic e-module for Symmetry and Gauss's Law with about 650 tagged True/False questions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 3 studies (2 design, 1 associational), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A diagnostic e-module that divides Symmetry and Gauss's Law into concept categories and tests each with randomly drawn True/False questions. The article states "In our diagnostic module there are about 650 questions with at least 50 questions in each concept category", so repeated attempts present fresh question sets and prevent memorization. Questions are presented one at a time with immediate feedback, and a student must answer all seven drawn questions in a category correctly to be diagnosed as understanding it.
@@ -40,7 +40,6 @@ A diagnostic e-module that divides Symmetry and Gauss's Law into concept categor
 
 - [Seven Tf Questions Per Category Guessing Below One Percent](../claims/seven-tf-questions-per-category-guessing-below-one-percent.md) [+M]
 - [MCQ format is unsatisfactory for diagnosis because fixed options combine concepts and permit erroneous inferences](../claims/mcq-unsatisfactory-for-diagnosis.md) [+W]
-- [No method of presenting true-false questions (oral, oral-and-visual, or visual) shows superiority in criterion correlation](../claims/true-false-presentation-method-no-superiority.md) [~W]
 - [Participants found the true/false quizzes relatively easy but the detailed descriptions difficult because they contained many technical words, and sentences were too long](../claims/ebm-elearning-quizzes-easy-explanations-technical-words-difficult.md) [~W]
 
 ## Related Designs

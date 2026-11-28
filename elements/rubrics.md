@@ -14,7 +14,7 @@ generated:
 # Rubrics
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 56 claims (27 for, 24 mixed, 5 against) · 49 studies (20 causal, 12 design, 7 review, 5 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 49 report an effect size · 53 claims rest on one study
+> **Evidence** · 53 claims (25 for, 23 mixed, 5 against) · 46 studies (17 causal, 12 design, 7 review, 5 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 46 report an effect size · 50 claims rest on one study
 
 ## Description
 Rubrics are the element in which criteria and performance levels are made explicit to guide quality work and evaluation.
@@ -54,7 +54,6 @@ Rubrics are the element in which criteria and performance levels are made explic
 - [Removing detailed rubric explanations from prompts improved grading accuracy across all approaches in an ablation study](../claims/simplified-prompts-outperform-detailed-rubrics.md) [-W]
 - [Within-judge variance of the repeated LLM-judge rubric is negligible, but cross-model-family agreement remains untested](../claims/within-judge-stability-llm-rubric.md) [~W]
 - [Rubric performance level order shapes visual reading patterns—students attend most to the level presented first—but does not affect verbal references or performance](../claims/rubric-level-order-shapes-visual-reading-patterns.md) [~W]
-- [Using the Hillegas Scale reduces the standard deviations of judgments on all but two of the twenty-five compositions](../claims/hillegas-scale-reduces-judgment-sd.md) [+W]
 - [Law students overestimated their writing performance when self-assessing against the formal rubric](../claims/law-students-overestimate-rubric-self-assessment.md) [~W]
 - [Research-informed and ML-based rubrics assess students' mechanistic reasoning comparably, supporting ML techniques in rubric development](../claims/ml-and-research-informed-rubrics-assess-comparably.md) [~W]
 - [Text-based rubrics alone provide insufficient contextual, dynamic and procedural information to support rich mental model development of complex skills](../claims/text-rubrics-lack-contextual-dynamic-procedural-information.md) [~W] — attached 2026-10-28 from Kevin Ackermans et al. (2019), which proposed "Video Enhanced Rubric (VER): a digital multimedia application combining video-modeling examples with analytic rubrics".
@@ -65,8 +64,6 @@ Rubrics are the element in which criteria and performance levels are made explic
 - [Training reviewers and using rubrics reduces inconsistent evaluation and bias in CBA/HA](../claims/reviewer-training-rubrics-reduce-bias.md) [+W]
 - [Rubric-guided grading pipelines can approach human-level agreement when explicit rubrics, exemplars, and calibration are used](../claims/rubric-guided-grading-human-agreement.md) [~W]
 - [Year-averaged classroom observation scores provided reliable information to distinguish overall teacher performance (reliabilities .53–.61 and .70–.77), but dimension-level differences had limited reliability (.35–.43 and .18–.30)](../claims/observation-scores-reliable-overall-not-dimension.md) [~W]
-- [Rubric use liberated students from the narrow grammar-based perception of writing but not from the teacher's authority](../claims/rubrics-liberate-from-grammar-not-authority.md) [~W]
-- [Essay scoring showed substantial inter-rater agreement, with Cohen's kappa of 0.78, 0.70, 0.81, and 0.83 across the four rubric criteria](../claims/statecraft-x-essay-kappa-agreement.md) [+W]
 - [Study 2 PT-section gains appeared on the evidence, conclusion, and completeness rubric dimensions but not on alternatives](../claims/study2-dimension-level-gains.md) [~W]
 - [Inter-rater reliability of the GOALS total score was good (ICC = 0.795) in blinded porcine cholecystectomy assessment](../claims/goals-good-inter-rater-reliability-porcine-model.md) [+W]
 - [Model choice, prompting configuration, and rubric component all significantly affect LLM-human agreement, with significant interactions](../claims/mixed-effects-model-significant-main-and-interaction-effects.md) [~W]

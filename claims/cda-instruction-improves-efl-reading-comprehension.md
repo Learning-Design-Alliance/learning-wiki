@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: javadi-2019
-    resource: "https://eric.ed.gov/?id=EJ1201136"
-    title: "Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136"
+    resource: "https://doi.org/10.29333/iji.2019.1213a"
+    title: "Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136 [doi:10.29333/iji.2019.1213a](https://doi.org/10.29333/iji.2019.1213a)"
     author: "Javadi, J., & Mohammadi, M."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Javadi 2019
 
-Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136
+Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136 [doi:10.29333/iji.2019.1213a](https://doi.org/10.29333/iji.2019.1213a)
 
 `q2 · i?` · `causal · r2`
 
@@ -49,4 +49,4 @@ Pre-test/post-test experimental study with repeated-measures ANOVA on 112 Irania
 - [CDA-based reading instruction does not differ significantly between male and female EFL students](cda-instruction-no-gender-difference.md) — related
 - [CDA-based instruction is associated with high self-reported motivation, attitude change, and interest in text analysis among EFL students](cda-instruction-increases-student-motivation.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' reading comprehension compared to lecturing](debate-improves-efl-reading-comprehension.md) — related
-- [Overall analytical reading practices improved significantly after CDA instruction compared with traditional teaching](cda-overall-analytical-reading-gain.md) — related
+- Overall analytical reading practices improved significantly after CDA instruction compared with traditional teaching — related

@@ -47,5 +47,5 @@ Practice-readiness section of the survey administered to graduating 5th-year stu
 
 ## Related Claims
 - [Only about one third of dietetic supervised practice directors rate their graduates 'very prepared' to provide nutrition care for patients with obesity](dietetic-directors-graduates-not-very-prepared-obesity-care.md) — related
-- [Hospital-based post-graduate feedback experiences were predominantly problematic or absent, and trainees developed coping strategies that cemented non-acceptance of supervision and feedback](hospital-feedback-problematic-coping-strategies.md) — related
+- Hospital-based post-graduate feedback experiences were predominantly problematic or absent, and trainees developed coping strategies that cemented non-acceptance of supervision and feedback — related
 - [Most students preferred rotary instrumentation over manual, but 26.4% did not feel confident to perform molar RCT without supervision](student-preference-rotary-confidence-gap.md) — related

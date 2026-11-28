@@ -17,7 +17,7 @@ sources:
 # Twenty-session six-hats training program for pivotal thinking
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study's experimental intervention is a training program defined as "a set of a ctivities and strategies of training consisting of (20) formed a lecture", each lecture a 50-minute training session. It was validated by 10 arbitrators in educational and psychological sciences, with adjustments made from their recommendations. Training covered each hat in individual sessions, merged the six hats in comprehensive application sessions, and ended with a discussion session and post-test administration.
@@ -37,7 +37,6 @@ The study's experimental intervention is a training program defined as "a set of
 - pivotal thinking skills and achievement in Islamic concepts
 
 ### Claims
-- [Six Hats Program Improves Islamic Concepts Achievement](../claims/six-hats-program-improves-islamic-concepts-achievement.md) [+M]
 
 ## Related Designs
 - 

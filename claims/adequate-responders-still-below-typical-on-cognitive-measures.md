@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: cho-eunsoo-2015
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4793275/"
-    title: "Cho Eunsoo, Roberts Garrett J., Capin Philip, Roberts Greg, Miciak Jeremy, Vaughn Sharon. (2015). Cognitive Attributes, Attention, and Self-Efficacy of Adequate and Inadequate Responders in a Fourth Grade Reading Intervention. Learning Disabilities Research & Practice. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4793275/"
+    resource: "https://doi.org/10.1111/ldrp.12088"
+    title: "Cho Eunsoo, Roberts Garrett J., Capin Philip, Roberts Greg, Miciak Jeremy, Vaughn Sharon. (2015). Cognitive Attributes, Attention, and Self-Efficacy of Adequate and Inadequate Responders in a Fourth Grade Reading Intervention. Learning Disabilities Research & Practice. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4793275/ [doi:10.1111/ldrp.12088](https://doi.org/10.1111/ldrp.12088)"
     author: Cho Eunsoo, Roberts Garrett J., Capin Philip, Roberts Greg, Miciak Jeremy, Vaughn Sharon
     q: 3
     i: 3
@@ -33,7 +33,7 @@ sources:
 
 ### Cho Eunsoo 2015
 
-Cho Eunsoo, Roberts Garrett J., Capin Philip, Roberts Greg, Miciak Jeremy, Vaughn Sharon. (2015). Cognitive Attributes, Attention, and Self-Efficacy of Adequate and Inadequate Responders in a Fourth Grade Reading Intervention. Learning Disabilities Research & Practice. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4793275/
+Cho Eunsoo, Roberts Garrett J., Capin Philip, Roberts Greg, Miciak Jeremy, Vaughn Sharon. (2015). Cognitive Attributes, Attention, and Self-Efficacy of Adequate and Inadequate Responders in a Fourth Grade Reading Intervention. Learning Disabilities Research & Practice. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4793275/ [doi:10.1111/ldrp.12088](https://doi.org/10.1111/ldrp.12088)
 
 `q3 · i3` · `associational · r2`
 

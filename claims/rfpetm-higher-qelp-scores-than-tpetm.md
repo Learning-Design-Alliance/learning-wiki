@@ -51,4 +51,4 @@ Quasi-experimental comparison of 130 TPETM and 129 RFPETM students using QELP; t
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — a broader claim this one bears on
 - [PBL pharmacy students perform better on midterm examinations than students in traditional learning groups](pbl-better-midterm-exam-pharmacy.md) — a broader claim this one bears on
 - [The review attributes to a meta-analysis that PBL pharmacy students performed better on midterm (OR = 1.46) and final examinations (OR = 1.60) than traditional-learning students, with no difference in subjective evaluations](meta-analysis-pbl-pharmacy-exam-performance-advantage.md) — a broader claim this one bears on
-- [College students assigned free online games as homework scored significantly higher on the midterm than students given traditional assignments](online-games-homework-higher-midterm-personal-finance.md) — related
+- College students assigned free online games as homework scored significantly higher on the midterm than students given traditional assignments — related

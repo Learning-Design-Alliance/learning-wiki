@@ -45,6 +45,6 @@ Findings on continuatives, conjunctions and conjunctive adjuncts (Table 6) in CE
 
 
 ## Related Claims
-- [Instruction in thematic choice produced positive effects on Chinese college students' use of topical Themes, interpersonal Themes, unmarked Themes, and conjunctive adjuncts in academic English writing](thematic-choice-instruction-improves-chinese-college-writing.md) — a broader claim this one bears on
-- [After instruction, the experimental group used more temporal conjunctive adjuncts and fewer additive and adversative conjunctive adjuncts](conjunctive-adjunct-subtypes-shift-after-instruction.md) — related
-- [After instruction, the experimental group used fewer temporal and spatial marked Themes and more manner and cause marked Themes](marked-theme-subtypes-shift-after-instruction.md) — related
+- Instruction in thematic choice produced positive effects on Chinese college students' use of topical Themes, interpersonal Themes, unmarked Themes, and conjunctive adjuncts in academic English writing — a broader claim this one bears on
+- After instruction, the experimental group used more temporal conjunctive adjuncts and fewer additive and adversative conjunctive adjuncts — related
+- After instruction, the experimental group used fewer temporal and spatial marked Themes and more manner and cause marked Themes — related

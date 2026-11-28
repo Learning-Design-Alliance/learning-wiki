@@ -12,8 +12,8 @@ newest_evidence: 2010
 recheck_by: 2015
 sources:
   - id: záhorec-2010
-    resource: "https://eric.ed.gov/?id=EJ1064255"
-    title: "Záhorec, J., Hašková, A., & Munk, M. (2010). Impact of Electronic Teaching Materials on Process of Education – Results of an Experiment. Informatics in Education, 9(2), 261–281. https://eric.ed.gov/?id=EJ1064255"
+    resource: "https://doi.org/10.15388/infedu.2010.19"
+    title: "Záhorec, J., Hašková, A., & Munk, M. (2010). Impact of Electronic Teaching Materials on Process of Education – Results of an Experiment. Informatics in Education, 9(2), 261–281. https://eric.ed.gov/?id=EJ1064255 [doi:10.15388/infedu.2010.19](https://doi.org/10.15388/infedu.2010.19)"
     author: "Záhorec, J., Hašková, A., & Munk, M."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Záhorec 2010
 
-Záhorec, J., Hašková, A., & Munk, M. (2010). Impact of Electronic Teaching Materials on Process of Education – Results of an Experiment. Informatics in Education, 9(2), 261–281. https://eric.ed.gov/?id=EJ1064255
+Záhorec, J., Hašková, A., & Munk, M. (2010). Impact of Electronic Teaching Materials on Process of Education – Results of an Experiment. Informatics in Education, 9(2), 261–281. https://eric.ed.gov/?id=EJ1064255 [doi:10.15388/infedu.2010.19](https://doi.org/10.15388/infedu.2010.19)
 
 `q2 · i?` · `causal · r1`
 

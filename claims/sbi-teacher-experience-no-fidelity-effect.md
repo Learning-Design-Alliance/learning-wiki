@@ -47,7 +47,7 @@ Quasi-experimental cluster design comparing 31 experienced (Cohort 1) and 42 nov
 ## Related Claims
 - [Students in experienced-teacher (Cohort 1) classrooms reported significantly higher satisfaction with SBI than students in novice-teacher (Cohort 2) classrooms](sbi-student-satisfaction-cohort-difference.md) — related
 - [Cohort (teacher experience with SBI) was not a significant predictor of proportional problem-solving posttest or delayed posttest scores](sbi-cohort-no-pps-effect.md) — related
-- [Implementation fidelity and instructional quality ratings were not significantly associated with student outcome gains in treatment classrooms, with mixed positive and negative associations](fidelity-quality-null-associations-gains.md) — related
+- Implementation fidelity and instructional quality ratings were not significantly associated with student outcome gains in treatment classrooms, with mixed positive and negative associations — related
 - [Teacher satisfaction with SBI did not differ significantly between experienced and novice implementer cohorts](sbi-teacher-satisfaction-no-difference.md) — related
 - [Fidelity checks confirmed program differentiation: SBI elements were implemented substantially more in treatment classrooms while general instructional quality was similar](sbi-fidelity-program-differentiation.md) — related
 - [Treatment teachers implemented proportional problem solving instruction with substantially higher fidelity to SBI practices than control teachers](sbi-fidelity-implementation-differences.md) — related

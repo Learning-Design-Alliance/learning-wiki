@@ -47,5 +47,5 @@ Pilot study with 24 biology students (19 at pretest, 15 at posttest) in a one-gr
 
 ## Related Claims
 - [TBL effects on theoretical knowledge and practical skills are larger in interventions lasting more than 4 weeks](tbl-effect-larger-interventions-over-four-weeks.md) — a broader claim this one bears on
-- [The authors argue the two-week experiment was too short for participants to acquire SQL skills, explaining the blended group's lower performance](short-experiment-duration-constraint-sql-skill-learning.md) — related
+- The authors argue the two-week experiment was too short for participants to acquire SQL skills, explaining the blended group's lower performance — related
 - [In a one-group pretest–posttest study of physiotherapy students, self-reported intrinsic motivation, identified regulation, perceived competence, and perceived autonomy support rose from the lecture period to the TBL period](tbl-increases-autonomous-motivation-competence.md) — related

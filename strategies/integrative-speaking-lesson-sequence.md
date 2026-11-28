@@ -17,7 +17,7 @@ sources:
 # Open an integrated speaking lesson with theme questions, hypothesis-building, key words, and lecturer–student discussion
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a concrete implementation sequence for integrative teaching in a speaking lesson. First, "Lecturers provide the questions that had to do with the title or theme of the material to be discussed" as an introduction recalling concepts mastered through the four skills. Then "the students were asked to create hypotheses and determine the title of the theme in question and also determine the key words", followed by discussions between lecturers and students to transfer cognitive structure.
@@ -41,8 +41,6 @@ The article describes a concrete implementation sequence for integrative teachin
 
 ## Claims
 
-- [German speaking-skill learning outcomes rose from pre-test to post-test after integrative teaching techniques in a single-group pre-post study with no comparison group](../claims/integrative-techniques-improve-german-speaking-outcomes.md) [+W]
-- [The author attributes the speaking gains to increased enthusiasm, openness and reduced boredom under integrative teaching](../claims/integrative-teaching-motivation-interpretation.md) [+W]
 
 ## Related Strategies
 - 

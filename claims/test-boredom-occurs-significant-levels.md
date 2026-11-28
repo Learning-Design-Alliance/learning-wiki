@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2023
 sources:
   - id: goetz-2023
-    resource: "https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86"
-    title: "Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86"
+    resource: "https://doi.org/10.1037/edu0000807"
+    title: "Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86 [doi:10.1037/edu0000807](https://doi.org/10.1037/edu0000807)"
     author: "Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R."
     q: 3
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Goetz 2023
 
-Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86
+Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86 [doi:10.1037/edu0000807](https://doi.org/10.1037/edu0000807)
 
 `q3 · i2` · `associational · r2`
 

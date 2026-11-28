@@ -13,7 +13,7 @@ generated:
 # Pupils' Poetry Achievement Test (PPAT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-constructed 15-item objective test developed by Mary Muiruri et al. to measure Kenyan class-seven pupils' achievement in English poetry before and after instruction.
@@ -22,7 +22,6 @@ A researcher-constructed 15-item objective test developed by Mary Muiruri et al.
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Pupils taught poetry with Advance Organizers achieved significantly higher post-test scores than pupils taught with conventional teaching methods](../claims/advance-organizers-improve-poetry-achievement.md) [+M]
 
 ## Related Products and Programmes
 -

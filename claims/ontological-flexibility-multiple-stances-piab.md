@@ -69,7 +69,7 @@ End of the results section. The authors summarize the two episodes as showing 'm
 - [Classical particle reasoning about the particle in a box appears generative, with a bouncing-particle gesture leading a student to ask whether the particle slows down at the edges](classical-reasoning-generative-piab-speed.md) — related
 - [A student builds a hybrid classical-quantum argument, using a classical definite-position assumption as input to the uncertainty principle to argue zero energy is impossible](hybrid-classical-quantum-zero-energy-argument.md) — a narrower finding that bears on this claim
 - [Some students spontaneously hold a mixed wave-particle (pilot-wave-like) ontology without awareness of formal pilot-wave interpretations](spontaneous-pilot-wave-mixed-ontology-students.md) — related
-- [Experts' ontological choices about the same physical phenomenon are context-dependent](expert-ontological-choices-context-dependent.md) — related
+- Experts' ontological choices about the same physical phenomenon are context-dependent — related
 - [Introductory quantum students have difficulty attributing mass or charge to an electron without also ascribing a localized position (classical attribute inheritance)](classical-attribute-inheritance-electrons.md) — related
 - [Students fail to coordinate the multiple, ontologically conflicting descriptions embedded in physicists' language, which may produce patterns interpreted as misconceptions](students-fail-to-coordinate-conflicting-descriptions.md) — related
 - [Students bridge between particle and wave descriptions of electrons, switching within and across contexts](students-bridge-particle-wave-descriptions.md) — related

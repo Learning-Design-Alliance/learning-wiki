@@ -9,11 +9,10 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
 sources:
   - id: yusnaeni-2017
-    resource: "http://www.e-iji.net/dosyalar/iji_2017_2_16.pdf"
-    title: "Yusnaeni, Corebima, A. D., Susilo, H. & Zubaidah, S. (2017). Creative Thinking of Low Academic Student Undergoing Search Solve Create and Share Learning Integrated with Metacognitive Strategy. International Journal of Instruction, 10(2), 245-262. http://www.e-iji.net/dosyalar/iji_2017_2_16.pdf"
+    resource: "https://doi.org/10.12973/iji.2017.10216a"
+    title: "Yusnaeni, Corebima, A. D., Susilo, H. & Zubaidah, S. (2017). Creative Thinking of Low Academic Student Undergoing Search Solve Create and Share Learning Integrated with Metacognitive Strategy. International Journal of Instruction, 10(2), 245-262. http://www.e-iji.net/dosyalar/iji_2017_2_16.pdf [doi:10.12973/iji.2017.10216a](https://doi.org/10.12973/iji.2017.10216a)"
     author: "Yusnaeni, Corebima, A. D., Susilo, H. & Zubaidah, S."
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Low academic students undergoing SSCS+MS improved creative thinking 36.18% more than high academic students. [→ Yusnaeni 2017](#yusnaeni-2017)
@@ -34,7 +33,7 @@ sources:
 
 ### Yusnaeni 2017
 
-Yusnaeni, Corebima, A. D., Susilo, H. & Zubaidah, S. (2017). Creative Thinking of Low Academic Student Undergoing Search Solve Create and Share Learning Integrated with Metacognitive Strategy. International Journal of Instruction, 10(2), 245-262. http://www.e-iji.net/dosyalar/iji_2017_2_16.pdf
+Yusnaeni, Corebima, A. D., Susilo, H. & Zubaidah, S. (2017). Creative Thinking of Low Academic Student Undergoing Search Solve Create and Share Learning Integrated with Metacognitive Strategy. International Journal of Instruction, 10(2), 245-262. http://www.e-iji.net/dosyalar/iji_2017_2_16.pdf [doi:10.12973/iji.2017.10216a](https://doi.org/10.12973/iji.2017.10216a)
 
 `q2 · i?` · `causal · r1`
 

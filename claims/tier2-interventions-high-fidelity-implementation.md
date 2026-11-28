@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: foorman-2018
-    resource: "https://www.journals.uchicago.edu/journals/esj"
-    title: "Foorman, B. R., Herrera, S., & Dombek, J. (2018). The relative impact of aligning Tier 2 intervention materials with classroom core reading materials in grades K–2. The Elementary School Journal, 118(3). https://www.journals.uchicago.edu/journals/esj"
+    resource: "https://doi.org/10.1086/696021"
+    title: "Foorman, B. R., Herrera, S., & Dombek, J. (2018). The relative impact of aligning Tier 2 intervention materials with classroom core reading materials in grades K–2. The Elementary School Journal, 118(3). https://www.journals.uchicago.edu/journals/esj [doi:10.1086/696021](https://doi.org/10.1086/696021)"
     author: "Foorman, B. R., Herrera, S., & Dombek, J."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Foorman 2018
 
-Foorman, B. R., Herrera, S., & Dombek, J. (2018). The relative impact of aligning Tier 2 intervention materials with classroom core reading materials in grades K–2. The Elementary School Journal, 118(3). https://www.journals.uchicago.edu/journals/esj
+Foorman, B. R., Herrera, S., & Dombek, J. (2018). The relative impact of aligning Tier 2 intervention materials with classroom core reading materials in grades K–2. The Elementary School Journal, 118(3). https://www.journals.uchicago.edu/journals/esj [doi:10.1086/696021](https://doi.org/10.1086/696021)
 
 `q3 · i?` · `causal · r3`
 
@@ -48,5 +48,5 @@ Fidelity observations of each intervention group in fall and spring using checkl
 - [PFS was implemented with high coach and teacher fidelity and child compliance, but parent compliance was low](pfs-implementation-fidelity-high-parent-compliance-low.md) — related
 - [Implementation fidelity was defined as at least 85 percent student enrollment and at least 50 percent grade-level content coverage in ST Math](st-math-fidelity-definition-85-enrollment-50-coverage.md) — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
-- [Fidelity of implementation in year one was moderately high (3.9 on a scale from 1 to 5 across six components), with 96 percent of sites meeting the moderate-to-high fidelity standard](cpc-fidelity-moderately-high-year-one.md) — related
-- [Parents in the intervention implemented reading strategies far more than control parents, who seldom used them spontaneously](parent-strategy-implementation-fidelity-summer-reading.md) — related
+- Fidelity of implementation in year one was moderately high (3.9 on a scale from 1 to 5 across six components), with 96 percent of sites meeting the moderate-to-high fidelity standard — related
+- Parents in the intervention implemented reading strategies far more than control parents, who seldom used them spontaneously — related

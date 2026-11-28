@@ -46,5 +46,5 @@ Independent samples t-test on twelve weekly assignment scores showed the hybrid 
 
 ## Related Claims
 - [Hybrid students significantly outperformed online students on the second major assignment](hybrid-outperform-second-major-assignment.md) — related
-- [Web-facilitated section students earned significantly higher final exam means than both hybrid and online section students in an undergraduate exercise psychology course](web-facilitated-higher-final-exam-than-hybrid-online.md) — related
-- [No significant difference between online and hybrid students on the first major assignment](no-significant-difference-first-major-assignment.md) — related
+- Web-facilitated section students earned significantly higher final exam means than both hybrid and online section students in an undergraduate exercise psychology course — related
+- No significant difference between online and hybrid students on the first major assignment — related

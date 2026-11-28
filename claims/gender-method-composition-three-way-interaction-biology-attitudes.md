@@ -51,5 +51,5 @@ Three-way ANOVA in the Results section on nonmajor biology students’ attitude 
 ## Related Claims
 - [Nonmajor biology men show significantly higher positive attitudes in CL than TL classes, with a larger effect in mixed-gender classes](nonmajor-men-cl-mixed-gender-attitude-gain.md) — a narrower finding that bears on this claim
 - [Nonmajor women’s attitudes improve in single-gender CL groups but decline in mixed-gender CL groups relative to TL](nonmajor-women-single-gender-cl-benefit-mixed-gender-decline.md) — a narrower finding that bears on this claim
-- [Significant three-way interaction effect of treatment, gender and style of categorisation on students' attitudes toward mathematics](three-way-interaction-treatment-gender-sct-attitudes.md) — related
-- [Significant interaction effect of treatment and style of categorisation on students' attitudes toward mathematics](treatment-sct-interaction-attitudes.md) — related
+- Significant three-way interaction effect of treatment, gender and style of categorisation on students' attitudes toward mathematics — related
+- Significant interaction effect of treatment and style of categorisation on students' attitudes toward mathematics — related

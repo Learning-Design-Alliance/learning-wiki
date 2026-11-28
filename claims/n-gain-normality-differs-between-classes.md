@@ -47,4 +47,4 @@ Normality testing (Shapiro-Wilk) of N-gain scores in the quasi-experiment: exper
 ## Related Claims
 - [Students taught Elementary Algebra with e-books showed significantly higher mathematical critical thinking gains than students taught with conventional textbooks](ebooks-higher-critical-thinking-gain-than-textbooks.md) — related
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — related
-- [The experimental and control classes were statistically equivalent before the intervention on prior economics achievement](laps-study-class-equivalence-normality-homogeneity.md) — related
+- The experimental and control classes were statistically equivalent before the intervention on prior economics achievement — related

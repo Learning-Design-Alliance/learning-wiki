@@ -17,7 +17,7 @@ sources:
 # Use adaptive math CAI as a low-intensity, teacher-free supplemental prevention program
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (3 causal), `q3`–`q4` · 3 of 3 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 2 studies (2 causal), `q3`–`q4` · 2 of 2 report an effect size
 
 ## Description
 The article recommends supplemental use of Building Blocks Software as a prevention program for children at risk of school failure. It notes that "supplemental use of Building Blocks Software does not require teachers, does not interrupt children's regular mathematics classroom instruction, and does not interfere with other academic programming", making it implementable alongside existing programming.
@@ -38,8 +38,6 @@ The article recommends supplemental use of Building Blocks Software as a prevent
 
 ## Claims
 
-- [Supplemental Building Blocks Software CAI improves distal broad math achievement (WJ-III Applied Problems) at kindergarten posttest](../claims/building-blocks-cai-improves-distal-applied-problems.md) [+W]
-- [Supplemental Building Blocks Software CAI improves proximal numeracy outcomes in kindergarten children from Title 1 schools](../claims/building-blocks-cai-improves-proximal-numeracy-kindergarten.md) [+W]
 - [In a large-scale 106-classroom cluster randomized trial, Building Blocks raised end-of-intervention REMA scores with an effect size of 0.48 (improvement index +18)](../claims/building-blocks-clements-2011-scale-up-effect.md) [+M]
 
 ## Related Strategies

@@ -50,6 +50,6 @@ All students (35 users, 18 non-users) took the mandatory OSCE with history-takin
 - [Voluntary use of NESTOR was significantly linked to students' pre-existing use of the hosting LMS Blackboard](nestor-use-linked-to-lms-blackboard-use.md) — related
 - [Students showed high satisfaction with and acceptance of the blended learning concept and NESTOR](high-student-acceptance-blended-learning-nestor.md) — related
 - [Blended teaching outperformed traditional offline teaching on every individual OSCE station, with the largest gaps in physical examination and disinfection & draping](blended-teaching-osce-item-differences.md) — reports the opposite
-- [Virtual and traditionally taught nursing groups showed no significant difference in practical skills measured by OSCE](osce-no-difference-virtual-traditional-nursing.md) — related
+- Virtual and traditionally taught nursing groups showed no significant difference in practical skills measured by OSCE — related
 - [Blended teaching produced higher total OSCE scores than traditional offline teaching in a clinical skills training course](blended-teaching-higher-osce-total-clinical-skills.md) — reports the opposite
 - [Integrated simulation-and-clinical-practice teaching produced no statistically significant difference in clinical basic skills or theory exam scores compared with traditional teaching](integrated-simulation-clinical-practice-no-score-difference.md) — related

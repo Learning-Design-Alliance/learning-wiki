@@ -17,7 +17,7 @@ sources:
 # Recommend future studies develop a common concept or unity of terminology for educational digital games
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because the word analysis found the same meaning attached to different concepts (teaching game, educational game, edutainment game), the article recommends that "future studies on this topic focus on developing a common concept or unity of terminology, or seek to determine whether these terms are used accurately". This is a direct author recommendation grounded in the terminology-diversity finding.
@@ -38,7 +38,6 @@ Because the word analysis found the same meaning attached to different concepts 
 
 ## Claims
 
-- [Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept](../claims/edgc-diverse-terminology-word-analysis.md) [+W]
 
 ## Related Strategies
 

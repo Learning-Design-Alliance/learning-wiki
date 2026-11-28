@@ -47,4 +47,4 @@ Adjusted SEM among 395 school-age children with background characteristics contr
 ## Related Claims
 - [HAZ score, BAZ score, and dietary diversity score showed no direct, indirect, or total effects on academic performance](haz-baz-dds-no-effect-academic-performance.md) — reports the opposite
 - [40% of school-age children had low dietary diversity and 60% adequate dietary diversity](dietary-diversity-proportion-school-age-children.md) — related
-- [Minimum dietary diversity is associated with approximately three times better academic performance in Ethiopian primary school children](dietary-diversity-associated-academic-performance-ethiopia.md) — reports the opposite
+- Minimum dietary diversity is associated with approximately three times better academic performance in Ethiopian primary school children — reports the opposite

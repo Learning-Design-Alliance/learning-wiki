@@ -17,7 +17,7 @@ sources:
 # Extra-credit exposure-and-learning program with note-taking and guided discussion
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study's treatment was worked into normal class structure: students could earn extra credit by reading or watching and summarizing eight comic strips or cartoons (three historical, five Sport Rivalry Man). To foster comprehension and retention, the class first watched one story of each type together and was "led in a brief discussion of rivalry and the stories." Notes required describing characters and scenarios and explaining in their own words what the comics meant.
@@ -39,7 +39,6 @@ The study's treatment was worked into normal class structure: students could ear
 - modeling appropriate behavior toward out-group members
 
 ### Claims
-- [Comics Cartoons Influence Rival Perceptions Mancova](../claims/comics-cartoons-influence-rival-perceptions-mancova.md) [+W]
 
 ## Related Designs
 - 

@@ -17,7 +17,7 @@ sources:
 # Analyze terminal behavior and objectives before manipulating teaching methods in instructional design
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 34 claims (20 for, 13 mixed, 1 against) · 35 studies (21 causal, 9 associational, 2 design, 2 theoretical, 1 review), `q1`–`q3` · 3 of 35 report an effect size · 33 claims rest on one study
+> **Evidence** · 28 claims (17 for, 10 mixed, 1 against) · 29 studies (16 causal, 8 associational, 2 design, 2 theoretical, 1 review), `q1`–`q3` · 3 of 29 report an effect size · 27 claims rest on one study
 
 ## Description
 Glaser's design orientation sets a task sequence: specify the terminal performance standard, determine student entry characteristics and prerequisites, construct procedures and materials to move the learner from one state to the other with provisions for motivation, and assess achieved competence against criteria. He argues analysis of behavior has been neglected yet has been the most influential element in recent instructional improvements, more so than manipulations of teaching method.
@@ -54,19 +54,13 @@ Glaser's design orientation sets a task sequence: specify the terminal performan
 - [Latent profile analysis of pre-service teachers' CT skills identifies three profiles (Novice, Developing, Proficient), revealing heterogeneous, non-linear skill acquisition](../claims/three-ct-profiles-preservice-teachers-lpa.md) [+W]
 - [Advanced-placement students outperformed vocational-school students on most learner characteristics, with large effect sizes except interest](../claims/school-track-differences-learner-characteristics.md) [~W]
 - [Baseline reading and untaught Grade 2 vocabulary scores correlated moderately with near-, mid-, and far-transfer comprehension outcomes](../claims/baseline-reading-and-untaught-vocabulary-correlations-transfer.md) [~W]
-- [Extremely low school scores suggest progress in geometry is nearly impossible until the fundamental abilities are developed](../claims/low-ability-scores-block-geometry-progress.md) [~W]
 - [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](../claims/prior-math-ability-mixed-moderator.md) [~W]
 - [The three study groups differed significantly in prior knowledge of electrochemical cells before instruction, with the CLMG group starting highest](../claims/pretest-differences-electrochemical-groups.md) [~W]
 - [Students' mathematical prior knowledge strongly influences MLTA: the higher the MPK, the higher the MLTA and its N-gain in both teaching approaches](../claims/mpk-influences-mlta.md) [+W]
 - [Pre-intervention math skill does not moderate first-grade arithmetic intervention effects on any outcome for either contrast](../claims/pre-intervention-math-skill-no-moderation-first-grade-intervention.md) [-W]
-- [Students of different sports specializations enter swimming courses with different initial levels and sport-specific technique errors, complicating instruction under limited allocated hours](../claims/sport-specialization-specific-swimming-errors.md) [~W]
-- [FTF and blended groups were equivalent in prior music knowledge and attitudes before instruction](../claims/blended-ftf-groups-equivalent-prior-knowledge-attitudes.md) [+W]
 - [Before teaching, the two departments showed equivalent mathematical performance on a written pre-test](../claims/pre-test-equivalent-departments.md) [+W]
 - [Prior mathematical ability had a significant main effect on mathematics critical thinking ability](../claims/pma-significant-main-effect-critical-thinking.md) [+W]
-- [The three groups did not differ significantly in vocabulary knowledge at pretest, supporting group homogeneity](../claims/pretest-homogeneity-three-vocabulary-groups.md) [~W]
-- [At baseline only about a third of first-year students showed a high level of adaptability, with technical and mathematical disciplines most problematic](../claims/baseline-only-third-first-years-high-adaptability.md) [+W]
 - [Pre-test analysis showed participants across all four groups had inadequate knowledge of English classified ads rules, writing simple sentences instead of omitting articles, conjunctions, prepositions, verbs, and pronouns.](../claims/pretest-inadequate-classified-ads-rules.md) [+W]
-- [Prior knowledge measures were strong predictors of both algebra outcomes](../claims/prior-knowledge-strong-predictor-algebra-outcomes.md) [+W]
 - [Most second-year dental students had no or limited prior exposure to space management concepts before the module.](../claims/limited-prior-exposure-space-management.md) [~W]
 - [On a pre-course test, residency trainees in a nuclear medicine course scored above 90% on some conceptual items but below 65% on several treatment-application items, with wide variation across items](../claims/pre-course-test-reveals-application-deficit-traditional-teaching.md) [~W]
 - [Baseline knowledge did not differ between early and mid academic year residents, suggesting routine exposure is inadequate](../claims/no-baseline-difference-academic-year.md) [+W]

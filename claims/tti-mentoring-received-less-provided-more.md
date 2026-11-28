@@ -46,7 +46,7 @@ Randomized comparison using the Teacher Background Survey (Figure ES.2) reports 
 
 ## Related Claims
 - [Treatment teachers received significantly more intensive mentoring activities than control teachers](cti-treatment-more-intensive-mentoring.md) — related
-- [Treatment teachers received significantly more mentors than control teachers in the CTI randomized trial](cti-treatment-more-mentors.md) — related
+- Treatment teachers received significantly more mentors than control teachers in the CTI randomized trial — related
 - [The report measures intermediate impacts on collaboration, student assignment, mentoring, and leadership roles](tti-intermediate-impact-measures.md) — a broader claim this one bears on
 - [Comprehensive induction significantly increased beginning teachers' receipt of induction support during the treatment years](comprehensive-induction-increased-support-receipt.md) — reports the opposite
 - [Time spent on specific mentoring activities varied widely, with some teachers never observed by mentors and others observed an hour or more a month](mentoring-activity-time-varied-widely.md) — related

@@ -17,7 +17,7 @@ sources:
 # Phase-dependent use of extrinsic rewards and external support to start up and then protect the self-rewarding learning cycle
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 9 studies (4 review, 2 quant-synthesis, 2 theoretical, 1 causal), `q1`–`q4` · 1 of 9 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 8 studies (3 review, 2 quant-synthesis, 2 theoretical, 1 causal), `q1`–`q4` · 1 of 8 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends that extrinsic incentives or external supports can help "start-up" the knowledge-acquisition system when students are in the initial stage and do not yet feel sufficient reward value, but once students are deeply engaged the feedback loop generates internal rewards and extrinsic rewards may shift attention away and break the self-rewarding cycle. Effectiveness of extrinsic rewards therefore depends on the phase of students' task engagement, and educators should make appropriate adjustments with slightly more belief in students' capacity to self-sustain engagement.
@@ -47,7 +47,6 @@ The article recommends that extrinsic incentives or external supports can help "
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](../claims/rewards-undermine-intrinsic-motivation.md) [+S]
 - [The article argues extrinsic rewards such as grades can reduce intrinsic motivation and should be phased out](../claims/extrinsic-rewards-undermine-intrinsic-motivation-argument.md) [+W]
 - [Extrinsic rewards deplete intrinsic motivation for already-motivated activities once the rewards are removed](../claims/extrinsic-rewards-deplete-intrinsic-motivation.md) [+W]
-- [Rewards cause people to lose interest in whatever they were rewarded for doing, undermining intrinsic motivation](../claims/rewards-undermine-intrinsic-interest.md) [+W]
 
 ## Related Strategies
 

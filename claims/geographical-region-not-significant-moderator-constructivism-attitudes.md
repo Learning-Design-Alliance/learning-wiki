@@ -46,7 +46,7 @@ Moderator analysis across seven regions (Table 6): effect sizes ranged from 0,12
 
 ## Related Claims
 - [Educational level does not significantly moderate the effect of constructivism on attitudes towards lessons](education-level-not-significant-moderator-constructivism-attitudes.md) — related
-- [The effect of CAME on mathematics achievement varies significantly by region of implementation (QB = 13.2191; p = .0162; I2 = 62.1759%)](came-effect-varies-by-region.md) — related
+- The effect of CAME on mathematics achievement varies significantly by region of implementation (QB = 13.2191; p = .0162; I2 = 62.1759%) — related
 - [RME is more effective in Indonesia, Malaysia, Turkey, and Thailand than in Greece and the United States](rme-effect-varies-by-country.md) — related
 - [Geographical region significantly moderates AI literacy intervention effects, with Europe and East Asia outperforming North America](geographic-region-moderates-ai-literacy-effects.md) — related
 - [The effect of traditional methods does not differ significantly by learning domain, department, grade, or geographical region](no-moderator-differences-categorical.md) — related

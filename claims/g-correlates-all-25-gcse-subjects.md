@@ -65,4 +65,4 @@ Same correlational analysis of the matched CAT–GCSE dataset, reporting g's ass
 
 ## Related Claims
 - [Latent general intelligence at age 11 correlates 0.81 with latent educational achievement at age 16](g-latent-correlation-0-81-gcse.md) — related
-- [Pupil standing in one school subject correlates with standing in other subjects, most perfectly among the highest- and lowest-ranked pupils and least among pupils of medium ability](cross-subject-correlation-of-excellence-1912.md) — related
+- Pupil standing in one school subject correlates with standing in other subjects, most perfectly among the highest- and lowest-ranked pupils and least among pupils of medium ability — related

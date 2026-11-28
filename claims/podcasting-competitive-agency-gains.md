@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2009
 sources:
   - id: lazzari-2009
-    resource: "http://hdl.handle.net/10446/22717"
-    title: "Lazzari, Marco. (2009). Creative use of podcasting in higher education and its effect on competitive agency. COMPUTERS & EDUCATION. http://hdl.handle.net/10446/22717"
+    resource: "https://doi.org/10.1016/j.compedu.2008.06.002"
+    title: "Lazzari, Marco. (2009). Creative use of podcasting in higher education and its effect on competitive agency. COMPUTERS & EDUCATION. http://hdl.handle.net/10446/22717 [doi:10.1016/j.compedu.2008.06.002](https://doi.org/10.1016/j.compedu.2008.06.002)"
     author: Lazzari, Marco
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Lazzari 2009
 
-Lazzari, Marco. (2009). Creative use of podcasting in higher education and its effect on competitive agency. COMPUTERS & EDUCATION. http://hdl.handle.net/10446/22717
+Lazzari, Marco. (2009). Creative use of podcasting in higher education and its effect on competitive agency. COMPUTERS & EDUCATION. http://hdl.handle.net/10446/22717 [doi:10.1016/j.compedu.2008.06.002](https://doi.org/10.1016/j.compedu.2008.06.002)
 
 `q2 · i?` · `causal · r1`
 

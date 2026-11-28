@@ -17,7 +17,7 @@ sources:
 # Structure experimental work so students discover physics rules, keeping them in a loop of higher-order thinking
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article argues that experimental work yields more quality knowledge only when structured so students discover physics rules themselves. Students first analyze the situation, synthesize and create a research procedure, evaluate it, then return to analyzing results, synthesizing formulas or laws, and evaluating what they obtained, cycling repeatedly through higher-order thinking levels of Bloom's taxonomy.
@@ -38,8 +38,6 @@ The article argues that experimental work yields more quality knowledge only whe
 
 ## Claims
 
-- [The article concludes there is no significant difference between knowledge acquired through real experiments and through computer-simulated experiments](../claims/no-significant-difference-real-versus-simulated-experiments.md) [+W]
-- [Tenth-grade students taught electrical charging with real experiments or PhET simulations gave more correct posttest answers on a like-charge interaction question than students taught by traditional direct teaching](../claims/real-and-simulated-experiments-beat-direct-teaching-charging-posttest.md) [+W]
 
 ## Related Strategies
 

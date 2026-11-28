@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2020
 sources:
   - id: feil-2020
-    resource: "https://journals.sagepub.com/home/ecx"
-    title: "Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx"
+    resource: "https://doi.org/10.1177/0014402920924848"
+    title: "Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx [doi:10.1177/0014402920924848](https://doi.org/10.1177/0014402920924848)"
     author: "Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Feil 2020
 
-Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx
+Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx [doi:10.1177/0014402920924848](https://doi.org/10.1177/0014402920924848)
 
 `q3 · i?` · `causal · r2`
 
@@ -54,6 +54,6 @@ Process measures collected from intervention-condition participants at the end o
 - [Teachers and parents reported high satisfaction with First Step, and coach-teacher alliance was high, supporting social acceptability](first-step-satisfaction-alliance-asd-subsample.md) — possibly the same claim (merge candidate)
 - [Subjects reported high satisfaction with the computer-based mapping training](high-satisfaction-concept-map-training.md) — related
 - [Participants rated the VOC training highly on means efficacy, usefulness, and satisfaction, suggesting strong perceived value of the tool.](voc-training-high-means-efficacy-satisfaction.md) — related
-- [Teachers and parents rated the LINK training and materials very positively, and parents reported increased reading time and child engagement](link-social-validity-parent-teacher-perceptions.md) — related
-- [Parents report high satisfaction with the transition program content and delivery](parent-transition-program-high-satisfaction.md) — related
+- Teachers and parents rated the LINK training and materials very positively, and parents reported increased reading time and child engagement — related
+- Parents report high satisfaction with the transition program content and delivery — related
 - [Coached surgeons report improved CVS understanding and compliance and high satisfaction with the AI coaching program](smartcoach-satisfaction-and-cvs-perception.md) — related

@@ -46,7 +46,7 @@ Content analysis in a quasi-experiment comparing two sections of a child develop
 
 
 ## Related Claims
-- [Students observing remotely via live video rate instructor comments, peer discussion, and question-asking as more beneficial than onsite observers do](wave1-lvo-perceptions-favor-lvo.md) — related
+- Students observing remotely via live video rate instructor comments, peer discussion, and question-asking as more beneficial than onsite observers do — related
 - [Students who experienced both methods rate live video observation as less distracting for children and more convenient than onsite observation](wave2-paired-lvo-advantages.md) — related
-- [Limited camera views and poor sound quality are the two main weaknesses of live video observation](lvo-weaknesses-limited-view-poor-sound.md) — related
-- [After experiencing only live video observations, students rate nearly all aspects of the experience significantly positively except seeing and hearing everything in the classroom](wave3-lvo-ratings-significant-except-see-hear.md) — related
+- Limited camera views and poor sound quality are the two main weaknesses of live video observation — related
+- After experiencing only live video observations, students rate nearly all aspects of the experience significantly positively except seeing and hearing everything in the classroom — related

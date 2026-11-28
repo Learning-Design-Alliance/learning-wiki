@@ -49,9 +49,9 @@ Quasi-experimental comparison of two successive cohorts in six junior-level busi
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Capitalization errors increased significantly in the post-LSA group (p < 0.01)](lsa-increased-capitalization-errors.md) — a narrower finding that bears on this claim
-- [Comma errors were significantly lower in the post-LSA group (p < 0.01)](lsa-reduced-comma-errors.md) — a narrower finding that bears on this claim
-- [Misspelled word errors were significantly lower in the post-LSA group (p < 0.01)](lsa-reduced-misspelled-word-errors.md) — a narrower finding that bears on this claim
-- [Run-on sentence errors were significantly lower in the post-LSA group (p < 0.01)](lsa-reduced-run-on-sentence-errors.md) — a narrower finding that bears on this claim
-- [Sentence fragment errors were marginally lower in the post-LSA group (p < 0.10)](lsa-reduced-sentence-fragment-errors-marginal.md) — a narrower finding that bears on this claim
-- [Status-marking errors (nonstandard verb forms, subject-verb agreement, double negatives, object pronouns as subject) were rare in both groups](status-marking-errors-rare-both-groups.md) — a narrower finding that bears on this claim
+- Capitalization errors increased significantly in the post-LSA group (p < 0.01) — a narrower finding that bears on this claim
+- Comma errors were significantly lower in the post-LSA group (p < 0.01) — a narrower finding that bears on this claim
+- Misspelled word errors were significantly lower in the post-LSA group (p < 0.01) — a narrower finding that bears on this claim
+- Run-on sentence errors were significantly lower in the post-LSA group (p < 0.01) — a narrower finding that bears on this claim
+- Sentence fragment errors were marginally lower in the post-LSA group (p < 0.10) — a narrower finding that bears on this claim
+- Status-marking errors (nonstandard verb forms, subject-verb agreement, double negatives, object pronouns as subject) were rare in both groups — a narrower finding that bears on this claim

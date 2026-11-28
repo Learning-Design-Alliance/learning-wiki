@@ -17,7 +17,7 @@ sources:
 # Three-phase challenge-understanding-reflection technology for forming critical thinking
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article presents an algorithm for forming critical thinking among students based on the educational development technology of critical thinking developed by American educators J. Steele, K. Meredith and Ch. Temple. Step 1 is a challenge phase challenging existing knowledge and activating motivation; Step 2 is understanding while working with new information; Step 3 is reflection, the creative processing and analysis of the studied information.
@@ -43,8 +43,6 @@ The article presents an algorithm for forming critical thinking among students b
 
 ## Claims
 
-- [Experimental group students showed a higher degree of assimilation of history teaching methods after the implementation stage](../claims/experimental-group-higher-assimilation-teaching-methods.md) [+W]
-- [All 23 experimental group students demonstrated the desire and ability to realize innovative approaches](../claims/experimental-group-innovative-approaches.md) [+W]
 - [Phase 1 needs assessment found mathematics teaching concentrated on traditional content-based approaches and did not foster creative thinking](../claims/phase1-teachers-lack-creative-thinking-strategies.md) [+W]
 
 ## Related Strategies

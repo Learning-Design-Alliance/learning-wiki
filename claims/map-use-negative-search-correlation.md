@@ -46,6 +46,6 @@ Correlational analysis of log-file data from 22 high school students using the t
 
 ## Related Claims
 - [Nearly a third of students never used the navigation map and overall task-test performance was mediocre](map-nonuse-and-task-test-performance.md) — related
-- [Students who spent the longest time looking at the map found the least relevant information](map-time-lowest-search-group.md) — related
-- [Frequent map users showed higher orientation and access ratios, yet orientation and access remained the weakest performance ratios](map-use-orientation-access-correlations.md) — related
-- [Groups differing in frequency of map visits differed on orientation and access ratios but not significantly on task-test scores](map-visit-frequency-group-differences.md) — related
+- Students who spent the longest time looking at the map found the least relevant information — related
+- Frequent map users showed higher orientation and access ratios, yet orientation and access remained the weakest performance ratios — related
+- Groups differing in frequency of map visits differed on orientation and access ratios but not significantly on task-test scores — related

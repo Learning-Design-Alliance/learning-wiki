@@ -17,7 +17,7 @@ sources:
 # Two-workshop, 40-hour critical thinking faculty development intervention
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A faculty development program of two workshops (total 40 hours of direct contact) held 14 weeks apart, developed by a multidisciplinary team of nursing, basic sciences, and English language educators. It targeted knowledge, skills, and attitude dimensions of critical thinking, using Bloom's taxonomy for writing objectives and generating higher-order questions, plus active strategies such as "group work, games, concept maps, debate, and reflections". Between workshops, participants submitted reflections on applying their learning, and the second workshop critiqued participants' course grids for curriculum alignment.
@@ -39,9 +39,6 @@ A faculty development program of two workshops (total 40 hours of direct contact
 - facilitation skills for promoting student critical thinking
 
 ### Claims
-- [Ct Workshop Increases Higher Order Questions](../claims/ct-workshop-increases-higher-order-questions.md) [+M]
-- [Ct Workshop Improves Facilitation Items](../claims/ct-workshop-improves-facilitation-items.md) [+M]
-- [Ct Workshop Active Strategies Not Significant](../claims/ct-workshop-active-strategies-not-significant.md) [~M]
 
 ## Related Designs
 

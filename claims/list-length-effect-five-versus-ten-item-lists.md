@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1962
 sources:
   - id: underwood-1962
-    resource: "https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior"
-    title: "Underwood, B. J., & Keppel, G. (1962). One-Trial Learning? Journal of Verbal Learning and Verbal Behavior, 1, 1-13. https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior"
+    resource: "https://doi.org/10.1016/s0022-5371(62)80013-9"
+    title: "Underwood, B. J., & Keppel, G. (1962). One-Trial Learning? Journal of Verbal Learning and Verbal Behavior, 1, 1-13. https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior [doi:10.1016/s0022-5371(62)80013-9](<https://doi.org/10.1016/s0022-5371(62)80013-9>)"
     author: "Underwood, B. J., & Keppel, G."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Underwood 1962
 
-Underwood, B. J., & Keppel, G. (1962). One-Trial Learning? Journal of Verbal Learning and Verbal Behavior, 1, 1-13. https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior
+Underwood, B. J., & Keppel, G. (1962). One-Trial Learning? Journal of Verbal Learning and Verbal Behavior, 1, 1-13. https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior [doi:10.1016/s0022-5371(62)80013-9](<https://doi.org/10.1016/s0022-5371(62)80013-9>)
 
 `q2 · i?` · `causal · r?`
 
@@ -46,5 +46,5 @@ Data from two conditions of a larger experiment by the senior author's students 
 
 ## Related Claims
 - [Experiment II: E1 subjects outperformed E2 subjects on shortened lists even though E2's re-paired lists were easier, consistent with incremental theory](experiment-two-repaired-lists-easier-e1-recalled-more.md) — related
-- [Unintentional learning of word associations occurs when items co-occur in the focus of attention](focus-of-attention-incidental-binding.md) — related
+- Unintentional learning of word associations occurs when items co-occur in the focus of attention — related
 - [Incidental association formation occurs between items concurrently in the focus of attention, better for short than long lists](focus-of-attention-binding-incidental-learning.md) — related

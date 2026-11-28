@@ -49,4 +49,4 @@ Attendance at the four in-person group sessions was registered with reasons for 
 
 ## Related Claims
 - [Only 23.1% of registrants attended all four sessions, with a 26.6% dropout rate](low-completion-voluntary-course.md) — related
-- [The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance)](gamification-higher-attendance-programming-course.md) — related
+- The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance) — related

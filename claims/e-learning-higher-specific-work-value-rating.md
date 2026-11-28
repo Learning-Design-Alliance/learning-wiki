@@ -48,6 +48,6 @@ Post-course evaluation by the randomised groups: usefulness for daily work rated
 - [Classroom teaching is superior to e-learning for nurses with weak pretest drug dose calculation knowledge](classroom-superior-low-pretest-knowledge-nurses.md) — related
 - [E-learning and classroom teaching produce no overall difference in drug dose calculation learning outcome in nurses](e-learning-classroom-no-overall-difference-drug-dose-calculations.md) — related
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
-- [Female students give a higher average global satisfaction rating to e-learning courses than male students](female-students-more-satisfied-e-learning.md) — related
-- [Female students assign significantly higher ratings than male students to specific e-learning aspects, including planning, presential sessions, content, self-evaluation, tutor contribution and illustrations](female-higher-ratings-specific-aspects.md) — related
-- [Solving practical cases influences female students' global satisfaction but not male students', despite similar ratings of that aspect](practical-cases-influence-female-satisfaction.md) — related
+- Female students give a higher average global satisfaction rating to e-learning courses than male students — related
+- Female students assign significantly higher ratings than male students to specific e-learning aspects, including planning, presential sessions, content, self-evaluation, tutor contribution and illustrations — related
+- Solving practical cases influences female students' global satisfaction but not male students', despite similar ratings of that aspect — related

@@ -46,5 +46,5 @@ Post-project questionnaire with 70 answers (m=42, f=28) collected April-June 202
 
 
 ## Related Claims
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
-- [Project based learning has a positive effect on students' attitudes towards classification of organisms](pbl-positive-attitude-classification.md) — related
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
+- Project based learning has a positive effect on students' attitudes towards classification of organisms — related

@@ -45,5 +45,5 @@ Internship prototyping for the Astro-Animation exhibition: activities were liste
 
 
 ## Related Claims
-- [Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development](expert-validation-suggestopedia-prototype.md) — related
+- Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development — related
 - [Informal exhibition surveys showed strong public engagement, with appreciation for guides' pedagogical skills and interactive elements](exhibition-surveys-show-strong-engagement.md) — related

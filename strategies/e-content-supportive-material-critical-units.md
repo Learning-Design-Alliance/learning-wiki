@@ -17,7 +17,7 @@ sources:
 # Use e-content packages as supportive material for teaching critical units in science courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend deploying e-content packages alongside or in place of conventional teaching for difficult, critical units of a course. They report that "e-content act as a good supportive material for teaching various critical units" and that teaching and learning were more effective through technology-centric instruction. The strategy is grounded in their finding that e-content teaching produced higher post-test and retention scores than conventional methods.
@@ -39,10 +39,6 @@ The authors recommend deploying e-content packages alongside or in place of conv
 
 ## Claims
 
-- [Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods](../claims/e-content-package-posttest-advantage-iupac-nomenclature.md) [+W]
-- [Experimental-group students taught through the e-content package showed a significant pre-to-post gain in IUPAC nomenclature achievement](../claims/e-content-prepost-gain-iupac-nomenclature.md) [+W]
-- [Retention of IUPAC nomenclature learning was significantly better for the e-content group than the control group](../claims/e-content-retention-advantage-iupac-nomenclature.md) [+W]
-- [Control-group students taught by conventional methods showed a significant pre-to-post gain in IUPAC nomenclature achievement](../claims/conventional-method-prepost-gain-iupac-nomenclature.md) [-W]
 
 ## Related Strategies
 - 

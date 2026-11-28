@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 1999
 sources:
   - id: chen-1999
-    resource: "https://www.jstor.org/stable/1132052"
-    title: "Zhe Chen and David Klahr. (1999). All Other Things Being Equal: Acquisition and Transfer of the Control of Variables Strategy. Child Development, 70(5), 1098-1120. https://www.jstor.org/stable/1132052"
+    resource: "https://doi.org/10.1111/1467-8624.00081"
+    title: "Zhe Chen and David Klahr. (1999). All Other Things Being Equal: Acquisition and Transfer of the Control of Variables Strategy. Child Development, 70(5), 1098-1120. https://www.jstor.org/stable/1132052 [doi:10.1111/1467-8624.00081](https://doi.org/10.1111/1467-8624.00081)"
     author: Zhe Chen and David Klahr
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Chen 1999
 
-Zhe Chen and David Klahr. (1999). All Other Things Being Equal: Acquisition and Transfer of the Control of Variables Strategy. Child Development, 70(5), 1098-1120. https://www.jstor.org/stable/1132052
+Zhe Chen and David Klahr. (1999). All Other Things Being Equal: Acquisition and Transfer of the Control of Variables Strategy. Child Development, 70(5), 1098-1120. https://www.jstor.org/stable/1132052 [doi:10.1111/1467-8624.00081](https://doi.org/10.1111/1467-8624.00081)
 
 `q3 · i?` · `causal · r2`
 

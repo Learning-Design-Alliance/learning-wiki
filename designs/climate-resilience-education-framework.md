@@ -17,7 +17,7 @@ sources:
 # Climate resilience education as a framework for preparing, anticipating and strengthening student responses to climate change
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article defines climate resilience education as an effort to prepare, anticipate and strengthen student responses to climate change and its impacts, directed at increasing adaptation capacity through understanding, changing habits, and developing practical skills. It incorporates social science and behavioral principles into climate science and offers students the opportunity to identify possible interventions with direct and long-lasting impacts. In higher education it is positioned as a transformer of society, building disaster response attitudes and adaptability that students transfer to communities.
@@ -40,7 +40,6 @@ The article defines climate resilience education as an effort to prepare, antici
 - caring attitudes toward the environment
 
 ### Claims
-- [Meta Analysis Groups Climate Resilience Education Into Content Methods Goals Actions](../claims/meta-analysis-groups-climate-resilience-education-into-content-methods-goals-actions.md) [+M]
 
 ## Related Designs
 

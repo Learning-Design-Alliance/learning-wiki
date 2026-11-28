@@ -48,5 +48,5 @@ Independent samples t-test on pre-studying scores in the same pilot trial. The "
 - [Students studying musculoskeletal anatomy with an interactive 3D digital model show greater pre-to-post test score improvement than students studying textbook images](3d-model-greater-score-gains-than-textbook-images.md) — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
-- [Intervention and control groups did not differ significantly in attitudes towards statistics at pre-test](pbl-statistics-attitude-no-pretest-difference.md) — related
+- Intervention and control groups did not differ significantly in attitudes towards statistics at pre-test — related
 - [Both groups reported difficulty translating their study resource to donor-image-based test questions, but textbook-image students reported this more often](translatability-difficulty-both-groups-textbook-more.md) — related

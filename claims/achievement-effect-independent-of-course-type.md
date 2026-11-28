@@ -52,4 +52,4 @@ Moderator analysis across natural science, social science, mathematics, English 
 - [Learning-styles-tailored instruction shows a large pooled effect on students' attitudes toward courses (d = 1.113)](learning-styles-instruction-large-pooled-attitude-effect.md) — related
 - [Learning-styles-tailored instruction shows a large pooled effect on retention, with inconsistent printed values (d = 1.763 in Table 7; d = 1.290 in the abstract and discussion)](learning-styles-instruction-large-pooled-retention-effect.md) — related
 - [The effect of multiple intelligence practices does not differ significantly by course type, though Social Sciences shows the highest and Physics-Chemistry the lowest value](mi-effect-no-difference-course-type.md) — related
-- [Effect sizes differ significantly by course, with the highest effects in science learning, English, and computer courses and the lowest in religion.](moderator-course-effect.md) — reports the opposite
+- Effect sizes differ significantly by course, with the highest effects in science learning, English, and computer courses and the lowest in religion. — reports the opposite

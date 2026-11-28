@@ -12,8 +12,8 @@ newest_evidence: 1992
 recheck_by: 1995
 sources:
   - id: webb-1992
-    resource: "https://eric.ed.gov/?id=ED353299"
-    title: "Webb, Noreen. (1992). Collaborative Group versus Individual Assessment in Mathematics: Group Processes and Outcomes. Review of Group Assessment Issues. Project 2.3: Enhancing the Utility of Performance Assessments: Domain-Independent R&D. National Center for Research on Evaluation, Standards, and Student Testing. https://eric.ed.gov/?id=ED353299"
+    resource: "https://doi.org/10.1037/e670282011-001"
+    title: "Webb, Noreen. (1992). Collaborative Group versus Individual Assessment in Mathematics: Group Processes and Outcomes. Review of Group Assessment Issues. Project 2.3: Enhancing the Utility of Performance Assessments: Domain-Independent R&D. National Center for Research on Evaluation, Standards, and Student Testing. https://eric.ed.gov/?id=ED353299 [doi:10.1037/e670282011-001](https://doi.org/10.1037/e670282011-001)"
     author: Webb, Noreen
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Webb 1992
 
-Webb, Noreen. (1992). Collaborative Group versus Individual Assessment in Mathematics: Group Processes and Outcomes. Review of Group Assessment Issues. Project 2.3: Enhancing the Utility of Performance Assessments: Domain-Independent R&D. National Center for Research on Evaluation, Standards, and Student Testing. https://eric.ed.gov/?id=ED353299
+Webb, Noreen. (1992). Collaborative Group versus Individual Assessment in Mathematics: Group Processes and Outcomes. Review of Group Assessment Issues. Project 2.3: Enhancing the Utility of Performance Assessments: Domain-Independent R&D. National Center for Research on Evaluation, Standards, and Student Testing. https://eric.ed.gov/?id=ED353299 [doi:10.1037/e670282011-001](https://doi.org/10.1037/e670282011-001)
 
 `q2 · i?` · `causal · r1`
 

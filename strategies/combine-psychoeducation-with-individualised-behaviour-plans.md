@@ -17,7 +17,7 @@ sources:
 # Combine psychoeducation on ADHD/ODD with individualised behaviour modification plans delivered through weekly teacher sessions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The programme consisted of 12 weekly 120-minute small-group sessions covering ADHD/ODD aetiology and management principles, behaviour modification procedures (contingent reinforcement, token economy, response cost, time-out, peer tutoring), and a discussion segment where "individual behavioural problems with students occurring during school lessons or breaks were discussed" and concrete interventions were defined. Written handouts after each session supported independent classroom implementation.
@@ -42,12 +42,6 @@ The programme consisted of 12 weekly 120-minute small-group sessions covering AD
 
 ## Claims
 
-- [The between-group ADHD treatment effect was significant when baseline scores were used as a covariate (group × time interaction)](../claims/adhd-group-time-interaction-significant.md) [+W]
-- [Within the intervention group, ADHD symptom decline during the training period significantly exceeded the baseline-period decline](../claims/adhd-slope-steeper-during-training-than-baseline.md) [+W]
-- [The control group showed significant ADHD symptom decline during baseline but a smaller-than-expected decline during the subsequent phase](../claims/control-group-slope-flattened-after-baseline.md) [+W]
-- [No between-group treatment effect was found for ODD symptoms when baseline scores were used as a covariate](../claims/no-between-group-odd-effect.md) [-W]
-- [Within the intervention group, ODD symptom decline during training significantly exceeded the baseline-period decline](../claims/odd-slope-steeper-during-training-than-baseline.md) [+W]
-- [Both intervention and control groups remained significantly more symptomatic than the normal comparison group at post-assessment](../claims/post-assessment-gap-with-normal-comparison-remains.md) [-W]
 
 ## Related Strategies
 - 

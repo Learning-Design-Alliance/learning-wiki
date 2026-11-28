@@ -46,4 +46,4 @@ Quantitative arm of a convergent mixed-methods study: paired sample t-tests on m
 
 ## Related Claims
 - [Attitude gains were significant in male students but not in female students](csas-gains-males-not-females.md) — related
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related

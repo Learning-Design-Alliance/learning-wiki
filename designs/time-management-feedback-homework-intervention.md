@@ -17,7 +17,7 @@ sources:
 # Time management intervention with skill assessment, tailored feedback, and weekly homework assignments
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A multi-week intervention for high school students built around the Abbreviated Time Management Index, which assesses six facets. Students received "feedback on three of these facets (setting goals, planning ahead, and organizing time and tasks) that was tailored to their skill level", discussed results with a school counselor, and completed weekly homework assignments (three in Study 1, five in Study 2). All students completed identical homework, so the crux of the intervention was the same for everyone.
@@ -39,8 +39,6 @@ A multi-week intervention for high school students built around the Abbreviated 
 - time management skills: setting goals, planning ahead, organizing time and tasks
 
 ### Claims
-- [Stress Decrease Time Management Intervention](../claims/stress-decrease-time-management-intervention.md) [+M]
-- [Tm Intervention No Self Reported Skill Gain](../claims/tm-intervention-no-self-reported-skill-gain.md) [~M]
 
 ## Related Designs
 - 

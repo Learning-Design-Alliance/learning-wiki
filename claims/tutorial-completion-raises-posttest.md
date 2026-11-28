@@ -46,4 +46,4 @@ Comparison in the randomized trial between the 92 protocol completers who did a 
 
 ## Related Claims
 - [Undergraduates who complete either an interactive GotS tutorial or a screencast score significantly higher on a database-searching post-test than an uninstructed control group](online-tutorials-outperform-control-database-searching.md) — a broader claim this one bears on
-- [Beginning Algebra students who completed the month-long ITS program passed at 65.6% versus 22.2% for the non-ITS control group](its-pass-rate-versus-control-beginning-algebra.md) — related
+- Beginning Algebra students who completed the month-long ITS program passed at 65.6% versus 22.2% for the non-ITS control group — related

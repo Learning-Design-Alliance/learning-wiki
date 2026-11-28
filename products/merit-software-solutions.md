@@ -13,7 +13,7 @@ generated:
 # Merit Software Solutions
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Merit Software Solutions is an integrated computer-based learning system providing individualized reading and language arts instruction for grades 5–8, developed and supplied by Merit Software.
@@ -23,7 +23,6 @@ Merit Software Solutions is an integrated computer-based learning system providi
 - **Merit Software Solutions for middle school reading and language arts**: An integrated computer-based learning system with tutorial and content modules delivering individualized reading and language arts instruction for grades 5-8. The article describes it as "an integrated computer-based learning system with tutorial and content modules arranged to deliver, on demand, basic and intermediate individualized reading and language arts instruction for grades 5-8." Modules cover reading comprehension skill sets (main idea, sequence, inference, fact-opinion, vocabulary), critical thinking within content areas, and interactive grammar exercises, with a management component giving performance feedback to students and teachers. (Securro et al. (2010))
 
 ### Claims
-- [Sixth graders receiving 24 weeks of supplemental computer-based reading instruction plus conventional instruction scored significantly higher on year-end standardized reading tests than peers receiving only conventional instruction, with an effect size of .92](../claims/computer-based-reading-software-24-week-gains-sixth-grade.md) [+M]
 
 ## Related Products and Programmes
 -

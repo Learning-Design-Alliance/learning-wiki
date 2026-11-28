@@ -47,10 +47,10 @@ End-of-year re-testing of the linguistic component, the component the authors ca
 ## Related Claims
 - [Interactive learning technologies produced greater gains in foreign language communicative competence than traditional instruction in a 54-student quasi-experiment](interactive-technologies-greater-flcc-gains-kfu.md) — a broader claim this one bears on
 - [Experimental group showed significant pre-to-post gains on vocabulary test score](experimental-group-pre-post-vocabulary-gains.md) — related
-- [The experimental group's grammar scores increased significantly from pretest to posttest after the error correction session](exp-group-significant-prepost-gain-past-tense.md) — related
-- [The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers](treatment-group-significant-prepost-vocabulary-gain.md) — related
+- The experimental group's grammar scores increased significantly from pretest to posttest after the error correction session — related
+- The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers — related
 - [Socio-cultural and strategic component scores rose substantially at re-testing (87% value ranking, 58% traditions, 86% strategies, 82% social)](retest-sociocultural-strategic-gains.md) — related
 - [Learning from interactive whiteboard lessons supported by visual materials persisted, with only a small significant decline four weeks after the post-test](iwb-visual-persistence-of-learning.md) — related
-- [The RS group scored significantly lower on grammar posttests](rs-group-significantly-lower-grammar-posttest.md) — related
+- The RS group scored significantly lower on grammar posttests — related
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — a broader claim this one bears on
-- [Experimental group exceeded control group in high-level knowledge component of communicative competence](experimental-group-higher-knowledge-component.md) — related
+- Experimental group exceeded control group in high-level knowledge component of communicative competence — related

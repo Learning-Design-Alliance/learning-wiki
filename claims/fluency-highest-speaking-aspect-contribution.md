@@ -47,4 +47,4 @@ Stepwise regression analysis of the experimental group's SOLOM speaking-aspect s
 ## Related Claims
 - [In the experimental group, vocabulary was the largest stepwise-regression contributor to writing achievement (90% partial contribution)](vocabulary-highest-writing-aspect-contribution.md) — related
 - [Debate contributed 96.1% to speaking skill achievement, with fluency the largest contributing aspect (67.4%)](debate-contribution-speaking-aspects.md) — related
-- [The Small Group Activity group outperformed the Individual Activity group on all five measured speaking aspects (vocabulary, fluency, grammar, pronunciation, comprehension)](small-group-video-all-five-speaking-aspects.md) — related
+- The Small Group Activity group outperformed the Individual Activity group on all five measured speaking aspects (vocabulary, fluency, grammar, pronunciation, comprehension) — related

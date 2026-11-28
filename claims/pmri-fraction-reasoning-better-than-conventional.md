@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: saleh-2018
-    resource: "https://eric.ed.gov/?id=EJ1173650"
-    title: "Saleh, M., Prahmana, R.C.I., Isa, M., & Murni. (2018). Improving the Reasoning Ability of Elementary School Student through the Indonesian Realistic Mathematics Education. Journal on Mathematics Education, 9(1), 41-54. https://eric.ed.gov/?id=EJ1173650"
+    resource: "https://doi.org/10.22342/jme.9.1.5049.41-54"
+    title: "Saleh, M., Prahmana, R.C.I., Isa, M., & Murni. (2018). Improving the Reasoning Ability of Elementary School Student through the Indonesian Realistic Mathematics Education. Journal on Mathematics Education, 9(1), 41-54. https://eric.ed.gov/?id=EJ1173650 [doi:10.22342/jme.9.1.5049.41-54](https://doi.org/10.22342/jme.9.1.5049.41-54)"
     author: "Saleh, M., Prahmana, R.C.I., Isa, M., & Murni"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Saleh 2018
 
-Saleh, M., Prahmana, R.C.I., Isa, M., & Murni. (2018). Improving the Reasoning Ability of Elementary School Student through the Indonesian Realistic Mathematics Education. Journal on Mathematics Education, 9(1), 41-54. https://eric.ed.gov/?id=EJ1173650
+Saleh, M., Prahmana, R.C.I., Isa, M., & Murni. (2018). Improving the Reasoning Ability of Elementary School Student through the Indonesian Realistic Mathematics Education. Journal on Mathematics Education, 9(1), 41-54. https://eric.ed.gov/?id=EJ1173650 [doi:10.22342/jme.9.1.5049.41-54](https://doi.org/10.22342/jme.9.1.5049.41-54)
 
 `q2 · i?` · `causal · r1`
 

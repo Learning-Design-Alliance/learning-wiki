@@ -17,7 +17,7 @@ sources:
 # Invest in facilitator development and interdisciplinary collaboration to scale VR-based simulation learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article suggests that investing in facilitator development is essential for scaling VR-based learning, and that collaborative development and delivery of simulations across professional programs supports facilitation quality. The article reports that "Educators who had completed a basic facilitation course reported feeling more competent in guiding reflections and applying feedback/feedforward principles", and that interdisciplinary collaboration among facilitators was perceived as enriching and resource-efficient.
@@ -39,7 +39,6 @@ The article suggests that investing in facilitator development is essential for 
 
 ## Claims
 
-- [Coherence is theorized to assist teacher effectiveness through coordinated professional development and collaborative work on clear goals](../claims/coherence-theory-teacher-effectiveness.md) [+W]
 - [VR-based dialogue simulations revealed implicit learning outcomes such as courage, emotional resilience, and the ability to give and receive feedback](../claims/vr-simulation-implicit-hidden-learning-outcomes.md) [+W]
 
 ## Related Strategies

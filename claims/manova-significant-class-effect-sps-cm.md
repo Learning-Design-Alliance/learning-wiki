@@ -47,10 +47,10 @@ MANOVA in SPSS version 22 on gain scores of both dependent variables, after Box'
 ## Related Claims
 - [Between-subjects tests show significant video effects on both gain scores separately: SPS (Sig. 0.001) and concept mastery (Sig. 0.002)](between-subjects-significant-gains-sps-and-cm.md) — a narrower finding that bears on this claim
 - [Self-assessment has a significant simultaneous effect on students' independence and writing competence together](self-assessment-simultaneous-effect-manova.md) — related
-- [MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement](manova-group-learning-testtime-interaction-math.md) — related
-- [Gain-score MANOVA shows a significant between-group difference in multiplication fact fluency favoring the control group on completion time, with a large multivariate effect size](mathletics-gain-manova-control-faster.md) — related
+- MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement — related
+- Gain-score MANOVA shows a significant between-group difference in multiplication fact fluency favoring the control group on completion time, with a large multivariate effect size — related
 - [Textbook format choice produces a significant multivariate difference in university students' motivation and self-regulated learning scores](textbook-format-manova-omnibus-difference.md) — related
 - [The four detected learning tactics differ significantly across all nine learning actions (MANOVA)](manova-significant-tactic-differences.md) — related
 - [A science learning video integrated with a local MHP plant improves junior high students' science process skills more than PowerPoint images-narration](mhp-video-improves-sps-gain.md) — possibly the same claim (merge candidate)
-- [Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal)](manova-omnibus-learning-method-personal-intelligence.md) — related
+- Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal) — related
 - [A video-feedback and questioning programme increases total and regulatory concepts in intermediate tennis players' problem representation](video-feedback-questioning-increases-problem-representation-concepts.md) — related

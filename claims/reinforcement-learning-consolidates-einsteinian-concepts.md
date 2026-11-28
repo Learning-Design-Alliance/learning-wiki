@@ -65,7 +65,7 @@ Class 1's regular teacher revised content the day after each presentation and pr
 
 
 ## Related Claims
-- [Buddy Leaders reported consolidation of their own learning, developing networks, and improved team and leadership skills as benefits of leading SBS groups](buddy-leaders-reported-consolidation-and-leadership-benefits.md) — related
+- Buddy Leaders reported consolidation of their own learning, developing networks, and improved team and leadership skills as benefits of leading SBS groups — related
 - [Students integrate educational Instagram content into self-regulated learning strategies including rapid revision, self-assessment, and consolidation](histo-embryo-instagram-supports-self-regulated-learning.md) — related
 - [After a one-day Year 11 program, mean test scores rose by a factor of 2.1 from pre-test to post-test in one group with no comparison group, but the authors judge a single day insufficient for consolidating conceptual understanding](year11-one-day-program-limited.md) — related
 - [Students report that an interprofessional facilitator team providing immediate feedback helped consolidate learning and promote clinical reasoning](interprofessional-facilitator-feedback-consolidates-learning.md) — related

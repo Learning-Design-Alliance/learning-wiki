@@ -47,4 +47,4 @@ One-way ANOVA of achievement post-test scores across the four Solomon groups (be
 ## Related Claims
 - [Using infographics as instructional materials in 10th-grade geography lessons raises academic achievement post-test scores relative to usual materials](infographics-raise-geography-achievement.md) — possibly the same claim (merge candidate)
 - [Using infographics in geography lessons improves students' attitudes towards the geography lesson relative to usual instruction](infographics-improve-geography-attitudes.md) — related
-- [Secondary school students taught chemistry through computer-based simulations achieve significantly higher post-test scores than students taught through regular teaching methods](cbs-beats-rtm-chemistry-achievement-kenya.md) — related
+- Secondary school students taught chemistry through computer-based simulations achieve significantly higher post-test scores than students taught through regular teaching methods — related

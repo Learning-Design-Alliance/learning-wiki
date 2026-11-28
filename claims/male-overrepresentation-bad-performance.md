@@ -48,4 +48,4 @@ Demographic analysis of the 10,218-child screening sample found "57.21% versus 4
 - [Children with bad academic performance have worse visual health than children with good academic performance](bad-academic-performance-worse-visual-health.md) — related
 - [Female students outperform male students academically in the studied Thai school](female-students-better-academic-performance-thai-school.md) — related
 - [The mathematics sex difference is practically non-existent among low performers and largest among high performers, where boys outnumber girls up to 2.7:1 above the 99th percentile](math-sex-difference-concentrated-at-high-end.md) — related
-- [The ASSISTments intervention raised TerraNova scores by 10.26 points and girls outscored boys by 5.21 points overall, both statistically significant](assistments-main-effects-treatment-and-gender.md) — related
+- The ASSISTments intervention raised TerraNova scores by 10.26 points and girls outscored boys by 5.21 points overall, both statistically significant — related

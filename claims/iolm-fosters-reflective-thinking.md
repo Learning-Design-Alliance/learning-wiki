@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2003
 sources:
   - id: vania-dimitrova-2003
-    resource: "https://telearn.hal.science/hal-00197312"
-    title: "Vania Dimitrova. (2003). STyLE-OLM: Interactive Open Learner Modelling. International Journal of Artificial Intelligence in Education. https://telearn.hal.science/hal-00197312"
+    resource: "https://doi.org/10.3233/irg-2003-13(1)06"
+    title: "Vania Dimitrova. (2003). STyLE-OLM: Interactive Open Learner Modelling. International Journal of Artificial Intelligence in Education. https://telearn.hal.science/hal-00197312 [doi:10.3233/irg-2003-13(1)06](<https://doi.org/10.3233/irg-2003-13(1)06>)"
     author: Vania Dimitrova
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Vania Dimitrova 2003
 
-Vania Dimitrova. (2003). STyLE-OLM: Interactive Open Learner Modelling. International Journal of Artificial Intelligence in Education. https://telearn.hal.science/hal-00197312
+Vania Dimitrova. (2003). STyLE-OLM: Interactive Open Learner Modelling. International Journal of Artificial Intelligence in Education. https://telearn.hal.science/hal-00197312 [doi:10.3233/irg-2003-13(1)06](<https://doi.org/10.3233/irg-2003-13(1)06>)
 
 `q2 · i?` · `design · r?`
 

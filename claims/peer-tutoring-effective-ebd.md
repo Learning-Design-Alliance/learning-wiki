@@ -46,5 +46,5 @@ Meta-analysis of 26 single-case design studies (Bowman-Perrott et al., 2013) app
 
 
 ## Related Claims
-- [Reading interventions including direct instruction and peer tutoring are effective for students with EBD](reading-interventions-direct-instruction-peer-tutoring-ebd.md) — related
-- [Academic interventions improve both academic and behavioral outcomes for students with or at-risk of EBD, with stronger effects on on-task behavior than disruptive behavior](academic-interventions-improve-academic-and-behavioral-outcomes-ebd.md) — a broader claim this one bears on
+- Reading interventions including direct instruction and peer tutoring are effective for students with EBD — related
+- Academic interventions improve both academic and behavioral outcomes for students with or at-risk of EBD, with stronger effects on on-task behavior than disruptive behavior — a broader claim this one bears on

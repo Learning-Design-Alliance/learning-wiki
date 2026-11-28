@@ -71,9 +71,9 @@ Fine-grained item-level repeated-measures ANOVAs on the same 59-teacher sample. 
 - [The intervention and control groups differed significantly in race, with more African American teachers in the intervention group](group-race-imbalance-nutrition-pd-study.md) — related
 - [Teacher education workshop paired with robot curriculum improves teachers' relevance and self-efficacy beliefs](teacher-workshop-improves-relevance-and-self-efficacy.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
-- [The PD effect on teacher efficacy persists at a delayed post-test, indicating the gains are not transient](pd-efficacy-gains-stable-delayed-posttest.md) — related
-- [Participation in multi-model professional development significantly raises EFL teachers' overall sense of efficacy relative to an untreated control group](pd-raises-efl-teacher-efficacy-overall.md) — related
-- [Both Blended and Behavioral professional development training significantly increased teachers' knowledge, self-efficacy, and self-reported use of instructional methods compared with a no-training control](blended-and-behavioral-pd-increase-teacher-knowledge-efficacy-use.md) — a narrower finding that bears on this claim
+- The PD effect on teacher efficacy persists at a delayed post-test, indicating the gains are not transient — related
+- Participation in multi-model professional development significantly raises EFL teachers' overall sense of efficacy relative to an untreated control group — related
+- Both Blended and Behavioral professional development training significantly increased teachers' knowledge, self-efficacy, and self-reported use of instructional methods compared with a no-training control — a narrower finding that bears on this claim
 - [Focus group discussion feedback during teaching practice raises pre-service teachers' self-efficacy perceptions more than teaching practice alone](focus-group-discussion-feedback-raises-pst-self-efficacy.md) — a narrower finding that bears on this claim
 - [Brain-based teaching significantly improves self-efficacy in young EFL learners](brain-based-teaching-improves-young-efl-self-efficacy.md) — related
 - [Teachers rated the importance of promoting a healthy lifestyle significantly higher after the workshop (d = 0.74 within the intervention group)](lq-workshop-increased-importance-of-healthy-lifestyle.md) — related

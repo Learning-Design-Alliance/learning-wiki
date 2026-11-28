@@ -17,7 +17,7 @@ sources:
 # Train teachers in the “SQP2RS via WTL” strategy and give students practice opportunities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the study’s results, the authors recommend that “training programs should be offered to train teachers on usi ng the “SQP2RS via WTL” strategy, students should b e provided with opportunities to practice the strategy, and mo re studies should be conducted on different variabl es and different populations.” The recommendation follows directly from the experimental group’s significantly higher adjusted post-test mean. It targets curriculum designers, supervisors and teachers of reading in EFL contexts.
@@ -39,7 +39,6 @@ Based on the study’s results, the authors recommend that “training programs 
 
 ## Claims
 
-- [The “SQP2RS via WTL” strategy produced significantly higher 10th-grade English reading comprehension scores than traditional teaching](../claims/sqp2rs-via-wtl-improves-reading-comprehension.md) [+W]
 
 ## Related Strategies
 - 

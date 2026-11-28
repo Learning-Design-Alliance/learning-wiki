@@ -49,5 +49,5 @@ Independent t-test comparing post-test scores of the S group (n=24, mean 26.67) 
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Asymmetrical scaffolding significantly improved EFL learners' reading comprehension scores](asymmetrical-scaffolding-improves-reading-comprehension.md) — related
-- [EFL learners' reading comprehension scores rose significantly from pre-test to post-test after symmetrical scaffolding, in one uncontrolled pre-post study](symmetrical-scaffolding-improves-reading-comprehension.md) — related
+- Asymmetrical scaffolding significantly improved EFL learners' reading comprehension scores — related
+- EFL learners' reading comprehension scores rose significantly from pre-test to post-test after symmetrical scaffolding, in one uncontrolled pre-post study — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: dietrich-el-2025
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11797536/"
-    title: "Dietrich EL, McWatt SC. (2025). Exploring perceptions of alternative assessment and grading in graduate anatomy education. Anatomical Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11797536/"
+    resource: "https://doi.org/10.1002/ase.2550"
+    title: "Dietrich EL, McWatt SC. (2025). Exploring perceptions of alternative assessment and grading in graduate anatomy education. Anatomical Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11797536/ [doi:10.1002/ase.2550](https://doi.org/10.1002/ase.2550)"
     author: Dietrich EL, McWatt SC
     q: 2
     i: "?"
@@ -51,7 +51,7 @@ sources:
 
 ### Dietrich EL 2025
 
-Dietrich EL, McWatt SC. (2025). Exploring perceptions of alternative assessment and grading in graduate anatomy education. Anatomical Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11797536/
+Dietrich EL, McWatt SC. (2025). Exploring perceptions of alternative assessment and grading in graduate anatomy education. Anatomical Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11797536/ [doi:10.1002/ase.2550](https://doi.org/10.1002/ase.2550)
 
 `q2 · i?` · `qualitative · r3`
 

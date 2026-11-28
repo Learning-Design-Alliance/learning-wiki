@@ -45,10 +45,10 @@ Three-group experiment with 60 intermediate Iranian EFL learners (20 per group) 
 
 
 ## Related Claims
-- [One-way ANOVA on posttest scores showed a statistically significant difference among the subtitle, no-subtitle, and control groups (F = 84.161, Sig. = .000)](anova-significant-difference-three-groups-vocabulary.md) — a narrower finding that bears on this claim
-- [Watching BBC World clips without English subtitles also improved intermediate EFL learners' vocabulary development relative to no treatment](unsubtitled-clips-improve-vocabulary-vs-control.md) — related
-- [Watching cartoons with English subtitles produces no statistically significant vocabulary-gain advantage over watching without subtitles among upper-intermediate ELT students](no-subtitle-advantage-cartoon-vocabulary-gains.md) — reports the opposite
-- [The three groups did not differ significantly in vocabulary knowledge at pretest, supporting group homogeneity](pretest-homogeneity-three-vocabulary-groups.md) — related
-- [Vocabulary improvement occurred incidentally regardless of subtitles, attributed to target words being contextualized in the cartoons](cartoon-context-incidental-vocabulary-learning.md) — related
+- One-way ANOVA on posttest scores showed a statistically significant difference among the subtitle, no-subtitle, and control groups (F = 84.161, Sig. = .000) — a narrower finding that bears on this claim
+- Watching BBC World clips without English subtitles also improved intermediate EFL learners' vocabulary development relative to no treatment — related
+- Watching cartoons with English subtitles produces no statistically significant vocabulary-gain advantage over watching without subtitles among upper-intermediate ELT students — reports the opposite
+- The three groups did not differ significantly in vocabulary knowledge at pretest, supporting group homogeneity — related
+- Vocabulary improvement occurred incidentally regardless of subtitles, attributed to target words being contextualized in the cartoons — related
 - [EFL students who watched YouTube clips during reading activities scored significantly higher on a vocabulary post-test than students not exposed to the videos](youtube-vocabulary-posttest-outperformed.md) — related
 - [Post-test ANOVA showed a significant difference among the three instruction groups after ten sessions](anova-posttest-significant-group-differences.md) — related

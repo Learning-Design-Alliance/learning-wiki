@@ -47,7 +47,7 @@ Descriptive comparison of learning-gain variability from the same 14-participant
 ## Related Claims
 - [A majority of Feynman Bot users reported feeling comfortable enough with the material to teach it to new learners, and over 80% preferred the bot over rewatching or rereading](feynman-bot-comfort-and-preference.md) — related
 - [The enhancement activity group showed more uniform gains (lower post-test standard deviation) than the control group](enhancement-activity-lower-score-variability.md) — related
-- [Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures](teaching-aids-lower-post-test-variability.md) — related
+- Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related
 - [Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time](feynman-bot-higher-learning-gain.md) — related
 - [Feynman Bot learners elaborated open-ended answers with scenario or case-study evidence, while every passive learner gave short answers without explanations](feynman-bot-open-ended-elaboration.md) — related
 - [Participants preferred typing over speech as input modality when conversing with the Feynman Bot, contrary to the authors' hypothesis](feynman-bot-typing-preference.md) — related

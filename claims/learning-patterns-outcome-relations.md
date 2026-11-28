@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2004
 sources:
   - id: vermunt-2004
-    resource: "https://dspacelibrary.uu.nl/handle/1874/11958"
-    title: "Vermunt, J. D. & Vermetten, Y. J. (2004). Patterns in Student Learning: Relationships Between Learning Strategies, Conceptions of Learning, and Learning Orientations. Educational Psychology Review. https://dspacelibrary.uu.nl/handle/1874/11958"
+    resource: "https://doi.org/10.1007/s10648-004-0005-y"
+    title: "Vermunt, J. D. & Vermetten, Y. J. (2004). Patterns in Student Learning: Relationships Between Learning Strategies, Conceptions of Learning, and Learning Orientations. Educational Psychology Review. https://dspacelibrary.uu.nl/handle/1874/11958 [doi:10.1007/s10648-004-0005-y](https://doi.org/10.1007/s10648-004-0005-y)"
     author: "Vermunt, J. D. & Vermetten, Y. J."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Vermunt 2004
 
-Vermunt, J. D. & Vermetten, Y. J. (2004). Patterns in Student Learning: Relationships Between Learning Strategies, Conceptions of Learning, and Learning Orientations. Educational Psychology Review. https://dspacelibrary.uu.nl/handle/1874/11958
+Vermunt, J. D. & Vermetten, Y. J. (2004). Patterns in Student Learning: Relationships Between Learning Strategies, Conceptions of Learning, and Learning Orientations. Educational Psychology Review. https://dspacelibrary.uu.nl/handle/1874/11958 [doi:10.1007/s10648-004-0005-y](https://doi.org/10.1007/s10648-004-0005-y)
 
 `q2 · i?` · `review · r2`
 

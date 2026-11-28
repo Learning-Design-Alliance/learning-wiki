@@ -17,7 +17,7 @@ sources:
 # SCORM-compatible digital image processing e-learning curriculum delivered in Moodle
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The curriculum is a SCORM-compatible content package delivered through Moodle, chosen because it is open-source and free, with logging capability the author found suitable to map learning habits. It is built on six pillars: "e-learning, the didactic template, the text of the material, the images and the animations, the demonstration programs and the evaluation system", is reachable anytime by any internet-capable device, and is customizable, interactive and multi-media. It covers topics from the human visual model through digitizing, transforms, convolution, morphology, segmentation and image formats.
@@ -37,8 +37,6 @@ The curriculum is a SCORM-compatible content package delivered through Moodle, c
 - understanding and applying digital image processing algorithms and their theoretical background using GIMP, ImageJ and MATLAB
 
 ### Claims
-- [Elearning Material Raises Regular Course Test Scores](../claims/elearning-material-raises-regular-course-test-scores.md) [+M]
-- [Elearning Gains Larger Correspondence Course](../claims/elearning-gains-larger-correspondence-course.md) [+M]
 
 ## Related Designs
 - 

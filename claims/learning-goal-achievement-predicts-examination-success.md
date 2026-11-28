@@ -45,6 +45,6 @@ Logistic prediction of examination success (dichotomized pass/fail of six obliga
 
 
 ## Related Claims
-- [Students' prior GPA positively predicts the probability of passing the class for at-risk students](prior-gpa-predicts-passing-at-risk.md) — related
+- Students' prior GPA positively predicts the probability of passing the class for at-risk students — related
 - [Mathematics preparation predicts astronomy outcomes: each math grade point raises pass odds 54%, while repeating math and developmental math enrollment lower them](mathematics-preparation-predicts-astronomy-outcomes.md) — related
 - [Female students and higher previous-year achievers were more likely to be high users of the PPES course](ppes-course-use-predictors-female-achievers.md) — related

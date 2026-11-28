@@ -46,6 +46,6 @@ Observational data from 71 CDs over 9 months; Table 2 reports mean debriefing le
 
 ## Related Claims
 - [No recorded incidents of participant harm resulted from structured clinical debriefing, and 37 of 71 teams documented it as useful](clinical-debriefing-no-recorded-harm.md) — related
-- [TeamTAG focuses debriefing content: its six CRM principles are discussed more consistently, and topic repetition is more frequent without the aid](teamtag-focuses-content-reduces-repetition.md) — related
-- [Debriefing effects on learning remain highly dependent on the individual instructor even when a structuring cognitive aid is used](debriefing-effects-dependent-on-instructor.md) — related
+- TeamTAG focuses debriefing content: its six CRM principles are discussed more consistently, and topic repetition is more frequent without the aid — related
+- Debriefing effects on learning remain highly dependent on the individual instructor even when a structuring cognitive aid is used — related
 - [In emergency department clinical debriefings, the majority of 'plus' (well-done) discussion points align with the PEARLS simulation debriefing framework domains](clinical-debriefing-plus-topics-align-pearls.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: sheridan-2017
-    resource: "https://www.elsevier.com/journals/journal-of-school-psychology/0022-4405/guide-for-authors"
-    title: "Sheridan, S. M., Witte, A. L., Holmes, S. R., Coutts, M. J., Dent, A. L., Kunza, G. M., & Wu, C. (2017). A randomized trial examining the effects of conjoint behavioral consultation in rural schools: Student outcomes and the mediating role of the teacher-parent relationship. Journal of School Psychology, 61, 33-53. https://www.elsevier.com/journals/journal-of-school-psychology/0022-4405/guide-for-authors"
+    resource: "https://doi.org/10.1016/j.jsp.2016.12.002"
+    title: "Sheridan, S. M., Witte, A. L., Holmes, S. R., Coutts, M. J., Dent, A. L., Kunza, G. M., & Wu, C. (2017). A randomized trial examining the effects of conjoint behavioral consultation in rural schools: Student outcomes and the mediating role of the teacher-parent relationship. Journal of School Psychology, 61, 33-53. https://www.elsevier.com/journals/journal-of-school-psychology/0022-4405/guide-for-authors [doi:10.1016/j.jsp.2016.12.002](https://doi.org/10.1016/j.jsp.2016.12.002)"
     author: "Sheridan, S. M., Witte, A. L., Holmes, S. R., Coutts, M. J., Dent, A. L., Kunza, G. M., & Wu, C."
     q: 3
     i: 1
@@ -33,7 +33,7 @@ sources:
 
 ### Sheridan 2017
 
-Sheridan, S. M., Witte, A. L., Holmes, S. R., Coutts, M. J., Dent, A. L., Kunza, G. M., & Wu, C. (2017). A randomized trial examining the effects of conjoint behavioral consultation in rural schools: Student outcomes and the mediating role of the teacher-parent relationship. Journal of School Psychology, 61, 33-53. https://www.elsevier.com/journals/journal-of-school-psychology/0022-4405/guide-for-authors
+Sheridan, S. M., Witte, A. L., Holmes, S. R., Coutts, M. J., Dent, A. L., Kunza, G. M., & Wu, C. (2017). A randomized trial examining the effects of conjoint behavioral consultation in rural schools: Student outcomes and the mediating role of the teacher-parent relationship. Journal of School Psychology, 61, 33-53. https://www.elsevier.com/journals/journal-of-school-psychology/0022-4405/guide-for-authors [doi:10.1016/j.jsp.2016.12.002](https://doi.org/10.1016/j.jsp.2016.12.002)
 
 `q3 · i1` · `causal · r2`
 

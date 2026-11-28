@@ -17,7 +17,7 @@ sources:
 # Adopt BOB, PICT or BO-PICT instructional strategies to improve mathematics achievement and student motivation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that teachers embrace BOB, PICT and BO-PICT whenever achievement, positive attitude and motivation are priorities, and that school administrators hold seminars and workshops on the BO-PICT strategy so teachers can adopt it for effective classroom instruction. It further recommends ministry-level campaigns and in-service training to enable teachers to use varied instructional practices in lesson delivery.
@@ -40,9 +40,6 @@ The article recommends that teachers embrace BOB, PICT and BO-PICT whenever achi
 
 ## Claims
 
-- [The combined BO-PICT strategy produced the highest mathematics achievement among the four instructional approaches](../claims/bo-pict-highest-math-achievement.md) [+M]
-- [Students taught with BOB, PICT or BO-PICT significantly outperform conventionally taught students on a mathematics achievement test](../claims/bob-pict-outperform-conventional-math-achievement.md) [+M]
-- [BOB and PICT produced statistically similar mathematics achievement, contrary to the authors' expectation that PICT would outperform BOB](../claims/bob-pict-similar-achievement.md) [+M]
 
 ## Related Strategies
 - 

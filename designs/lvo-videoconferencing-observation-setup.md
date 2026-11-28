@@ -17,7 +17,7 @@ sources:
 # Internet-based videoconferencing observation setup with remote-controlled pan-tilt-zoom cameras and omnidirectional microphone
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A low-cost, easy-to-operate videoconferencing installation enabling remote, unobtrusive classroom observation. The setup at the Child Study Center included "two remote-controlled cameras capable of panning, tilting, and zooming" and "one omnidirectional microphone," connected via Internet protocol to a campus multimedia classroom where the live feed is projected onto a large screen. Sessions can be recorded for make-up observations and to build a library of video segments.
@@ -42,7 +42,6 @@ A low-cost, easy-to-operate videoconferencing installation enabling remote, unob
 
 ### Claims
 
-- [Participants used camera zoom and translation features but rarely tilt, with long shots dominating](../claims/camera-features-used-but-not-extensively.md) [+W]
 
 ## Related Designs
 - Instructor Facilitated Collective Lvo

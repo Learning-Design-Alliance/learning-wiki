@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: kızkapan-2017
-    resource: "http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf"
-    title: "Kızkapan, O. & Bektaş, O. (2017). The Effect of Project Based Learning on Seventh Grade Students' Academic Achievement. International Journal of Instruction, 10(1), 37-54. http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf"
+    resource: "https://doi.org/10.12973/iji.2017.1013a"
+    title: "Kızkapan, O. & Bektaş, O. (2017). The Effect of Project Based Learning on Seventh Grade Students' Academic Achievement. International Journal of Instruction, 10(1), 37-54. http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf [doi:10.12973/iji.2017.1013a](https://doi.org/10.12973/iji.2017.1013a)"
     author: "Kızkapan, O. & Bektaş, O."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kızkapan 2017
 
-Kızkapan, O. & Bektaş, O. (2017). The Effect of Project Based Learning on Seventh Grade Students' Academic Achievement. International Journal of Instruction, 10(1), 37-54. http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf
+Kızkapan, O. & Bektaş, O. (2017). The Effect of Project Based Learning on Seventh Grade Students' Academic Achievement. International Journal of Instruction, 10(1), 37-54. http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf [doi:10.12973/iji.2017.1013a](https://doi.org/10.12973/iji.2017.1013a)
 
 `q3 · i?` · `causal · r1`
 
@@ -50,4 +50,4 @@ Quasi-experimental pretest-posttest control group study; 38 seventh graders (18 
 - [An educational programme based on independent activities produced significantly higher post-test grades in pedagogical subjects than classic methods for 11th-grade pedagogical-profile students](independent-activities-programme-higher-post-test-grades.md) — related
 - [PBL produced better social science learning outcomes than Direct Instruction in fourth-grade elementary students](pbl-beats-direct-instruction-social-science-elementary.md) — related
 - [No significant difference between inquiry-based and subject matter groups on the first unit posttest](no-first-unit-teaching-method-difference.md) — related
-- [Project based learning produced higher post-test achievement than traditional teaching in the ratio, proportion and percentage unit](pbl-higher-posttest-achievement-ratio-proportion.md) — related
+- Project based learning produced higher post-test achievement than traditional teaching in the ratio, proportion and percentage unit — related

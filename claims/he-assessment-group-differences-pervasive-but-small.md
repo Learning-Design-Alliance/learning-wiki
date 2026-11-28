@@ -48,7 +48,7 @@ Authors' interpretation of the full set of regression analyses across the twelve
 ## Related Claims
 - [Anonymous marking produced only negligible reductions in ethnic group mean mark differences in written examinations and coursework](anonymous-marking-negligible-reduction-ethnic-differences.md) — a narrower finding that bears on this claim
 - [Gender differences in examination and coursework marks narrowed only slightly after anonymous marking, favoring female students](anonymous-marking-small-gender-difference-reduction.md) — a narrower finding that bears on this claim
-- [Gender and ethnicity moderated the impact of self-affirmation rather than a uniform main effect](self-affirmation-moderated-by-gender-ethnicity.md) — related
+- Gender and ethnicity moderated the impact of self-affirmation rather than a uniform main effect — related
 - [Within QR placement categories, White and Asian students earned significantly more first-year units than Black/African American and Hispanic/Latino students, with gaps most pronounced in Category IV](eo1110-units-earned-racial-gaps-within-placement.md) — related
 - [The review reports that a brief values-affirmation writing assignment raised Black students' semester grades, narrowing the Black-White achievement gap](values-affirmation-grade-gains-reported.md) — related
 - [Controlling for school poverty greatly reduces but does not eliminate racial/ethnic gaps at kindergarten entry](school-poverty-controls-reduce-racial-entry-gaps.md) — related

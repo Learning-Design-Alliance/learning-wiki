@@ -50,5 +50,5 @@ Qualitative observation from the applied class with one deaf student and a sign 
 
 ## Related Claims
 - [A board game in which students draw science concepts was qualitatively judged successful as a playful complement to learning and as a cognitive assessment tool in two high school classes](drawing-science-game-successful-qualitative.md) — a broader claim this one bears on
-- [In immediate recall by school pupils, objects shown are remembered better than written words, and written words better than spoken words](objects-remembered-better-than-written-then-spoken-names.md) — related
+- In immediate recall by school pupils, objects shown are remembered better than written words, and written words better than spoken words — related
 - [Students reported that the game favored teamwork, inclusion, interpretation discussions, and consolidation of classroom learning](student-reported-teamwork-inclusion-gains.md) — related

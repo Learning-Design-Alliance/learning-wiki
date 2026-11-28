@@ -49,7 +49,7 @@ Statistical test (STATA) on the decade of UC Davis physics course grade data; th
 
 ## Related Claims
 - [Behavioral zeros can lower course grades substantially for students who otherwise perform well](behavioral-zeros-lower-grades-of-strong-students.md) — related
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — related
+- Achievement differences favor females over males under both teaching conditions, with a small effect — related
 - [Male and female students taught algebra with problem-based learning show no statistically significant difference in retention scores](pbl-no-gender-retention-difference.md) — related
 - [Male and female students taught algebra with problem-based learning show no statistically significant difference in achievement scores](pbl-no-gender-achievement-difference.md) — related
 - [Female students reported lower challenge emotions than male students after controlling for other variables](female-lower-challenge-emotions-genai.md) — related

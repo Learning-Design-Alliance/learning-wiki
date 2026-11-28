@@ -13,7 +13,7 @@ generated:
 # PAIKEM: active, innovative, creative, effective, and exciting learning framework
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An Indonesian Ministry-endorsed instructional framework that organizes classroom learning around active student participation, innovation, creativity, effectiveness, and engaging learning experiences.
@@ -23,7 +23,6 @@ An Indonesian Ministry-endorsed instructional framework that organizes classroom
 - **PAIKEM: active, innovative, creative, effective, and exciting learning framework**: PAIKEM is an Indonesian Ministry-endorsed instructional model whose name abbreviates "Active, Innovative, Creative, Effective, and Exciting Learning". Active means the teacher creates an atmosphere where "students feel free to actively ask and tell their ideas". The Ministry of National Education lists six benefits, including making students learn more thoroughly, developing children to become more critical and creative, and providing varied learning environments and experiences. Figure 1 presents the main components of PAIKEM, and the model was implemented as the experimental treatment in this study. (Priyono (2018))
 
 ### Claims
-- [Fifth-graders taught with PAIKEM achieved higher mathematics learning results than those taught with conventional methods](../claims/paikem-outperforms-conventional-mathematics-outcomes.md) [+M]
 
 ## Related Products and Programmes
 -

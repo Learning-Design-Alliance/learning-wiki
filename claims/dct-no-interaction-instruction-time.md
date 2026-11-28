@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: takimoto-2014
-    resource: "https://iafor.org/journal-of-language-learning"
-    title: "Takimoto, M. (2014). Evaluating the Effects of Input-based Approaches to the Teaching of Pragmalinguistics and Sociopragmatics in Second Language Pragmatics: A Case of English Request Hedges. The IAFOR Journal of Language Learning, I(I). https://iafor.org/journal-of-language-learning"
+    resource: "https://doi.org/10.22492/ijll.1.1.01"
+    title: "Takimoto, M. (2014). Evaluating the Effects of Input-based Approaches to the Teaching of Pragmalinguistics and Sociopragmatics in Second Language Pragmatics: A Case of English Request Hedges. The IAFOR Journal of Language Learning, I(I). https://iafor.org/journal-of-language-learning [doi:10.22492/ijll.1.1.01](https://doi.org/10.22492/ijll.1.1.01)"
     author: Takimoto, M.
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Takimoto 2014
 
-Takimoto, M. (2014). Evaluating the Effects of Input-based Approaches to the Teaching of Pragmalinguistics and Sociopragmatics in Second Language Pragmatics: A Case of English Request Hedges. The IAFOR Journal of Language Learning, I(I). https://iafor.org/journal-of-language-learning
+Takimoto, M. (2014). Evaluating the Effects of Input-based Approaches to the Teaching of Pragmalinguistics and Sociopragmatics in Second Language Pragmatics: A Case of English Request Hedges. The IAFOR Journal of Language Learning, I(I). https://iafor.org/journal-of-language-learning [doi:10.22492/ijll.1.1.01](https://doi.org/10.22492/ijll.1.1.01)
 
 `q3 · i?` · `causal · r1`
 

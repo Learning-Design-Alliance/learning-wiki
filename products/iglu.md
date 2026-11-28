@@ -13,7 +13,7 @@ generated:
 # IGLU
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 IGLU is a web-based interactive visualization software package developed by Bai et al. for supplementary or flipped undergraduate fuel-cell systems instruction.
@@ -22,7 +22,6 @@ IGLU is a web-based interactive visualization software package developed by Bai 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Engineering students' course learning motivation increased significantly after using the IGLU web-based modules, cross-validated across two samples](../claims/iglu-modules-increase-engineering-student-motivation.md) [+M]
 
 ## Related Products and Programmes
 -

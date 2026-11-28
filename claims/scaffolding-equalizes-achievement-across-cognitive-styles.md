@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: valencia-vallejo-et-al-2017
-    resource: "https://eric.ed.gov/?id=EJ1168944"
-    title: "Nilson Valencia-Vallejo, Omar López-Vargas, Luis Sanabria-Rodríguez. (2017). Effect of Motivational Scaffolding on E-Learning Environments: Self-Efficacy, Learning Achievement, and Cognitive Style. Journal of Educators Online. https://eric.ed.gov/?id=EJ1168944"
+    resource: "https://doi.org/10.9743/jeo2018.15.1.5"
+    title: "Nilson Valencia-Vallejo, Omar López-Vargas, Luis Sanabria-Rodríguez. (2017). Effect of Motivational Scaffolding on E-Learning Environments: Self-Efficacy, Learning Achievement, and Cognitive Style. Journal of Educators Online. https://eric.ed.gov/?id=EJ1168944 [doi:10.9743/jeo2018.15.1.5](https://doi.org/10.9743/jeo2018.15.1.5)"
     author: Nilson Valencia-Vallejo, Omar López-Vargas, Luis Sanabria-Rodríguez
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Valencia-Vallejo et al. 2017
 
-Nilson Valencia-Vallejo, Omar López-Vargas, Luis Sanabria-Rodríguez. (2017). Effect of Motivational Scaffolding on E-Learning Environments: Self-Efficacy, Learning Achievement, and Cognitive Style. Journal of Educators Online. https://eric.ed.gov/?id=EJ1168944
+Nilson Valencia-Vallejo, Omar López-Vargas, Luis Sanabria-Rodríguez. (2017). Effect of Motivational Scaffolding on E-Learning Environments: Self-Efficacy, Learning Achievement, and Cognitive Style. Journal of Educators Online. https://eric.ed.gov/?id=EJ1168944 [doi:10.9743/jeo2018.15.1.5](https://doi.org/10.9743/jeo2018.15.1.5)
 
 `q3 · i?` · `causal · r2`
 
@@ -50,4 +50,4 @@ A complementary ANOVA within the scaffolding group (n = 31) found no significant
 ## Related Claims
 - [Without scaffolding, field-independent students outperform field-dependent students in learning achievement](control-group-field-independent-outperform-field-dependent.md) — related
 - [Cognitive style in the FDI dimension shows no significant main effect on self-efficacy or achievement when the scaffolding condition is pooled](fdi-cognitive-style-no-main-effect-pooled.md) — related
-- [No significant main effect of style of categorisation on students' attitudes toward mathematics](no-main-effect-style-categorisation-attitudes.md) — related
+- No significant main effect of style of categorisation on students' attitudes toward mathematics — related

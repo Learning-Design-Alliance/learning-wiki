@@ -65,10 +65,10 @@ ANCOVA on post-test scores with pre-test as covariate (Table 2) showed a signifi
 
 
 ## Related Claims
-- [Concept mapping instruction produces significantly higher basic science achievement than conventional teaching among Nigerian junior secondary students](concept-mapping-beats-conventional-basic-science-achievement.md) — related
+- Concept mapping instruction produces significantly higher basic science achievement than conventional teaching among Nigerian junior secondary students — related
 - [Scheffe post-hoc comparisons ranked concept mapping highest, followed by cooperative learning, then conventional teaching, with all pairwise differences significant](scheffe-posthoc-concept-mapping-highest-trigonometry.md) — possibly the same claim (merge candidate)
 - [Gender did not significantly interact with concept mapping to affect achievement, but a significant interaction of group and method emerged for cooperative learning](gender-method-interaction-effects-trigonometry.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [Under concept mapping instruction, male students achieved significantly better than female students in trigonometry](concept-mapping-gender-advantage-males-trigonometry.md) — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — related
 - [Descriptive post-test means numerically favoured the spider concept mapping group, though not significantly](spider-concept-map-descriptive-mean-advantage.md) — related
@@ -79,9 +79,9 @@ ANCOVA on post-test scores with pre-test as covariate (Table 2) showed a signifi
 - [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](posttest-descriptive-means-cooperative-vs-control.md) — possibly the same claim (merge candidate)
 - [Undergraduate students taught circular and rotational motion with concept mapping achieved significantly higher post-test scores than students taught with tutorial sheets](concept-mapping-outperforms-tutorial-sheets-achievement.md) — a narrower finding that bears on this claim
 - [Cooperative learning reduced test anxiety relative to lecture-based teaching](cooperative-learning-lower-test-anxiety.md) — related
-- [Form four students taught linear programming with the origin test and extreme points technique achieved significantly higher post-test scores than students taught with conventional methods](pbl-origin-test-extreme-points-higher-achievement.md) — related
+- Form four students taught linear programming with the origin test and extreme points technique achieved significantly higher post-test scores than students taught with conventional methods — related
 - Post-hoc tests found no significant difference between the cooperative and competitive groups, both differing significantly from the control group — related
-- [Descriptive mean gains favoured Experimental group B (33.7) over Experimental group A (26.5) and the control group (22.1)](mean-gains-by-treatment-descriptive.md) — related
+- Descriptive mean gains favoured Experimental group B (33.7) over Experimental group A (26.5) and the control group (22.1) — related
 - [The dictogloss group earned the highest posttest mean (32.20), with discussion (29.15) and control (27.65) groups not significantly different from each other](dictogloss-highest-posttest-mean.md) — a narrower finding that bears on this claim
 - [Cooperative learning swimming teaching produced the best social adaptability outcomes, especially peer interaction and collective integration](cooperative-learning-swimming-social-adaptability.md) — related
 - [In a two-class comparison experiment, groups using the MBCL platform earned statistically higher cooperative learning grades than groups using the conventional hand-raising interaction method](mbcl-groups-outperform-conventional-method-cooperative-learning.md) — a narrower finding that bears on this claim

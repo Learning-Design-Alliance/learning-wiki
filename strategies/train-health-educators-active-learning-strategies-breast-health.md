@@ -17,7 +17,7 @@ sources:
 # Train health educators to teach breast health using active learning strategies including simulation, cooperative learning, peer teaching, practice, and discussion groups
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that because most health education curricula lack breast-health-specific content, educators be trained to incorporate active learning/teaching strategies "such as: simulation, using cooperative learning , peer teaching, practice, and discussion groups." It argues incorporating active learning is more likely to increase knowledge retention and addresses different learning styles, and suggests professional development days, empowerment workshops, and instructional coaches as delivery mechanisms.
@@ -40,10 +40,6 @@ The article recommends that because most health education curricula lack breast-
 
 ## Claims
 
-- [Interactive learning produced a larger immediate gain in perceived benefits of breast self-awareness, but the comparison group sustained its gain over the treatment group by follow-up](../claims/interactive-learning-benefits-of-breast-self-awareness.md) [+W]
-- [Adolescent females taught breast health with interactive learning using simulated breast models gained more knowledge and sustained the gain longer than the comparison group](../claims/interactive-learning-breast-health-knowledge-retention.md) [+W]
-- [Interactive learning lowered adolescent females' perceived barriers to breast self-examination immediately after the program](../claims/interactive-learning-lower-perceived-barriers-bse.md) [+W]
-- [Knowledge and belief gains decayed from immediate post-test to 4-week follow-up regardless of teaching condition](../claims/post-test-to-follow-up-decay-regardless-of-condition.md) [-W]
 - [Hybrid simulation of breast examination produces better lesion reporting and malignant-feature identification than traditional teaching](../claims/hybrid-breast-exam-simulation-beats-tabletop-model.md) [+W]
 
 ## Related Strategies

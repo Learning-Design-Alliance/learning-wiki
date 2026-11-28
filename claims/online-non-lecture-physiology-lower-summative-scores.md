@@ -47,6 +47,6 @@ Prospective cohort with historical control comparing 299 pre-COVID students with
 ## Related Claims
 - [The COVID-year performance gap remained significant after ANCOVA adjustment for baseline characteristics (mean difference 4.99±0.58%, P < 0.01)](ancova-adjusted-performance-gap-persists.md) — related
 - [Summative examination quality was equivalent between the two academic years in difficulty, discrimination, and minimal passing level](equivalent-exam-quality-between-years.md) — related
-- [Medical students who completed physiology practical classes face-to-face scored significantly higher on the final written exam than students who completed them online, with a small effect size](ftf-physiology-practical-higher-exam-score-than-online.md) — related
-- [Face-to-face students outperformed online students on 14 of 15 randomized physiology topics, with significant differences only for nerve, pH regulation and muscle, and a reversed non-significant difference for EEG](ftf-better-on-14-topics-mixed-significance.md) — related
-- [On the non-randomized circulation topic, the 182 students taught on site answered the exam questions significantly better than the 16 students taught online](circulation-topic-onsite-outperformed-online.md) — related
+- Medical students who completed physiology practical classes face-to-face scored significantly higher on the final written exam than students who completed them online, with a small effect size — related
+- Face-to-face students outperformed online students on 14 of 15 randomized physiology topics, with significant differences only for nerve, pH regulation and muscle, and a reversed non-significant difference for EEG — related
+- On the non-randomized circulation topic, the 182 students taught on site answered the exam questions significantly better than the 16 students taught online — related

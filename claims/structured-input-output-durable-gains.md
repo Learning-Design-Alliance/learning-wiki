@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: adem-soruç-2017
-    resource: "http://dx.doi.org/1018806/tesl.v34i2.1262"
-    title: "Adem Soruç, Jingjing Qin, YouJin Kim. (2017). Comparing the Effectiveness of Processing Instruction and Production-Based Instruction on L2 Grammar Learning: The Role of Explicit Information. TESL Canada Journal/Revue TESL du Canada, 34(2), 49–70. http://dx.doi.org/1018806/tesl.v34i2.1262"
+    resource: "https://doi.org/10.18806/tesl.v34i2.1266"
+    title: "Adem Soruç, Jingjing Qin, YouJin Kim. (2017). Comparing the Effectiveness of Processing Instruction and Production-Based Instruction on L2 Grammar Learning: The Role of Explicit Information. TESL Canada Journal/Revue TESL du Canada, 34(2), 49–70. http://dx.doi.org/1018806/tesl.v34i2.1262 [doi:10.18806/tesl.v34i2.1266](https://doi.org/10.18806/tesl.v34i2.1266)"
     author: Adem Soruç, Jingjing Qin, YouJin Kim
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Adem Soruç 2017
 
-Adem Soruç, Jingjing Qin, YouJin Kim. (2017). Comparing the Effectiveness of Processing Instruction and Production-Based Instruction on L2 Grammar Learning: The Role of Explicit Information. TESL Canada Journal/Revue TESL du Canada, 34(2), 49–70. http://dx.doi.org/1018806/tesl.v34i2.1262
+Adem Soruç, Jingjing Qin, YouJin Kim. (2017). Comparing the Effectiveness of Processing Instruction and Production-Based Instruction on L2 Grammar Learning: The Role of Explicit Information. TESL Canada Journal/Revue TESL du Canada, 34(2), 49–70. http://dx.doi.org/1018806/tesl.v34i2.1262 [doi:10.18806/tesl.v34i2.1266](https://doi.org/10.18806/tesl.v34i2.1266)
 
 `q3 · i?` · `causal · r2`
 

@@ -46,7 +46,7 @@ A follow-up task in the revision-based assessment: students wrote a 125-word fir
 
 ## Related Claims
 - [Draconian halving revision assignments produce content reorganization, while simple shortening yields only revision by excision](halving-revision-produces-reorganization-excision-otherwise.md) — related
-- [The no-feedback control group also significantly improved grammatical accuracy from drafts to revisions](control-group-improves-without-wcf-in-revision.md) — reports the opposite
+- The no-feedback control group also significantly improved grammatical accuracy from drafts to revisions — reports the opposite
 - [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — reports the opposite
 - [In this experiment, drafts—human-written or AI-generated—anchored the final essay, with AI-generated drafts revised somewhat more but underlying phrases largely retained across conditions.](drafts-anchor-final-essay-text.md) — related
 - [Developmental writing students' rubric-scored drafts improved significantly from first to revised draft across all feedback groups](drafts-improved-significantly-raters-scores.md) — reports the opposite

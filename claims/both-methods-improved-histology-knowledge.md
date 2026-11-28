@@ -47,7 +47,7 @@ Paired t-tests within each of the two groups (50 students each) in the quasi-exp
 
 ## Related Claims
 - [Within-group knowledge gains from pre-test to post-test are statistically significant in both the intervention and control groups](within-group-knowledge-gains-both-groups-immunohematology.md) — a broader claim this one bears on
-- [Both IBL and TCL groups show significant pre-to-post knowledge increases in CPR learning](significant-pre-post-gains-both-formats.md) — related
+- Both IBL and TCL groups show significant pre-to-post knowledge increases in CPR learning — related
 - [Both conditions improved Java knowledge from pre- to post-test, with no difference in learning outcomes between structured and free collaboration](dpp-pre-post-knowledge-gains.md) — related
 - [The traditional lecture-only method's pre-to-post gain was small and its significance is inconsistently reported](control-group-small-pre-post-gain.md) — related
 - [A blended flipped classroom produced statistically significantly higher post-test scores than traditional teaching in one included histology study (p < 0.0001)](blended-flipped-classroom-higher-posttest-scores.md) — related

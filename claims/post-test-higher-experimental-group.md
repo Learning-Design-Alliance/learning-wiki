@@ -49,4 +49,4 @@ Table 2 of the controlled study reports the between-group Mann-Whitney U compari
 - [Students receiving ChatGPT-4o personalized feedback rate it higher than control students rate correct/incorrect feedback on clarity, usefulness, motivation and satisfaction](satisfaction-higher-personalized-feedback.md) — related
 - [At the end of the programme, the trained experimental group differed significantly from the control group in argumentation competence](posttest-experimental-beats-control-argumentation.md) — related
 - [After 8 weeks, the AWT experimental group scored significantly higher than the control group on all five writing criteria, with lower error count](awt-posttest-outperforms-traditional-writing.md) — related
-- [Web-assisted conceptual change texts produced significantly higher three-month permanency test scores than classic texts (U = 67, p = 0.011)](web-assisted-cct-significant-permanency-advantage.md) — related
+- Web-assisted conceptual change texts produced significantly higher three-month permanency test scores than classic texts (U = 67, p = 0.011) — related

@@ -47,9 +47,9 @@ Intervention adherence assessed using platform-generated learning records and in
 
 ## Related Claims
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
-- [Intervention fidelity was high, with 100% adherence to allocated topic time and 78% of students attending all five lectures](high-fidelity-attendance-metalinguistic-coursework.md) — related
+- Intervention fidelity was high, with 100% adherence to allocated topic time and 78% of students attending all five lectures — related
 - [The 93-hour PD was implemented with high fidelity, with 96 percent of Intel Math hours and 100 percent of the school-year components delivered](pd-implemented-with-high-fidelity.md) — related
-- [Implementation fidelity and global instructional quality were high across the intervention's instructional components](high-fidelity-vocabulary-self-regulation-tutoring.md) — related
+- Implementation fidelity and global instructional quality were high across the intervention's instructional components — related
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](minimally-trained-tutors-high-fidelity.md) — related
 - [The 93-hour PD was implemented with high fidelity, and treatment teachers received 95 more hours of math-related PD than controls](pd-implemented-with-high-fidelity-95-hour-contrast.md) — related
 - [The 93-hour PD was implemented with high fidelity and high teacher participation, creating a 95-hour contrast in math-related PD versus control](pd-high-fidelity-and-participation.md) — related

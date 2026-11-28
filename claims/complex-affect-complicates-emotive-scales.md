@@ -48,7 +48,7 @@ Authors' interpretation of coded reflection excerpts, including one student desc
 
 ## Related Claims
 - [80% of students described positive self-efficacy at least twice during the project](80-percent-self-efficacy-reflections.md) — related
-- [Learning qualitative research initially involves considerable anxiety, frustration, and confusion for students, alongside positive emotions such as excitement, surprise, and humility](affective-dimension-anxiety-frustration-excitement-qualitative-research.md) — a broader claim this one bears on
+- Learning qualitative research initially involves considerable anxiety, frustration, and confusion for students, alongside positive emotions such as excitement, surprise, and humility — a broader claim this one bears on
 - [Students' emotions vary before, during and after simulation, unfolding in a rollercoaster from negatively to positively loaded across the session](emotional-rollercoaster-during-simulation.md) — related
 - [During the course, curiosity, enjoyment, confusion and anxiety decreased over time, boredom increased, and surprise and frustration remained stationary.](time-trends-epistemic-emotions-decline-course.md) — related
 - [Positive emotive scales of the POS show neutral responses and lower agreement than research-based biology courses, conflicting with items 1-10](pos-emotive-scales-neutral-conflicting.md) — related

@@ -12,7 +12,7 @@ generated:
 # Baseline covariate adjustment in education randomized trials
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 5 studies (3 associational, 2 theoretical), `q2`–`q3` · 1 of 5 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (3 for, 3 mixed) · 4 studies (2 associational, 2 theoretical), `q2` · 0 of 4 report an effect size · 6 claims rest on one study
 
 ## Description
 The paper recommends that studies using student achievement outcomes generally aim to collect and use baseline data, because analyses using more than one wave of data typically have much greater statistical power than posttest-only analyses. Using prior state test results as baseline covariates can substantially reduce overall study costs, since the power improvement allows the sample size to be greatly reduced while maintaining the target power level. Baseline data also help establish treatment-control equivalence and assess potential nonresponse bias.
@@ -31,7 +31,6 @@ The paper recommends that studies using student achievement outcomes generally a
 - [In RCTs of interventions to improve student test scores, estimators including late pretests will typically be preferred to estimators excluding them or using other baseline data](../claims/late-pretest-estimators-typically-preferred.md) [+M]
 - [The late-pretest estimator preference holds as long as test score impacts do not grow very quickly early in the school year](../claims/late-pretest-preference-conditional-on-slow-early-impact-growth.md) [~M]
 - [Pretest-posttest correlation coefficients for state assessment data vary by student achievement level (low-performing, average-performing, proficient).](../claims/pretest-posttest-correlations-vary-by-achievement-level.md) [~W]
-- [Classroom-level peer engagement in the fall significantly predicts children's spring school readiness skills in preschool, especially motor and content-knowledge skills](../claims/peer-engagement-predicts-preschool-school-readiness.md) [+M]
 - [Four-year overall undergraduate GPA has very high internal-consistency reliability (.94), exceeding prior published estimates](../claims/four-year-overall-gpa-reliability-094.md) [+M]
 - [Overall GPA predicts future course grades better than limited GPAs, except for seniors, where content-limited GPAs are more valid](../claims/overall-gpa-validity-senior-exception.md) [~M]
 

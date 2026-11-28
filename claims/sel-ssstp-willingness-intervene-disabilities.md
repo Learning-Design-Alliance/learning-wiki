@@ -47,7 +47,7 @@ Wave 3 ANCOVA analysis of the RCT subsample of 123 students with disabilities (4
 
 ## Related Claims
 - [Willingness-to-intervene effect at Wave 2 was not statistically significant despite a medium effect size](wave2-willingness-intervene-nonsignificant.md) — reports the opposite
-- [Junior high students in both the STAC intervention and wait-list control groups increased knowledge and confidence to intervene in bullying, with no significant group difference, suggesting carry-over effects](stac-knowledge-confidence-increase-both-groups-carryover.md) — related
-- [STAC-trained junior high students reported a significantly greater ability to identify bullying at 30-day follow-up than wait-list control students](stac-increases-ability-identify-bullying.md) — related
+- Junior high students in both the STAC intervention and wait-list control groups increased knowledge and confidence to intervene in bullying, with no significant group difference, suggesting carry-over effects — related
+- STAC-trained junior high students reported a significantly greater ability to identify bullying at 30-day follow-up than wait-list control students — related
 - [A two-year quasi-experimental study in Hong Kong found full-implementation restorative whole-school approach students reported significantly less bullying and larger empathy and self-esteem gains than control students](rwsa-hong-kong-less-bullying-empathy-gains.md) — related
-- [STAC intervention students showed a trend toward decreased anxiety relative to wait-list control students (p = .06)](stac-anxiety-decrease-trend.md) — related
+- STAC intervention students showed a trend toward decreased anxiety relative to wait-list control students (p = .06) — related

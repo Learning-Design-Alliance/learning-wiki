@@ -47,5 +47,5 @@ Reflexive thematic analysis of one 2-hour in-person refinement workshop with a n
 ## Related Claims
 - [Teachers perceived the embedded activities to have positive impacts on pupils' mental health, engagement, learning and enjoyment in class](teacher-perceived-positive-impact.md) — related
 - [Scaling up educational innovation requires attention to breadth of use, depth of understanding, sustainability, and teachers' ability to refine the innovation](scaling-up-dimensions-breadth-depth-sustainability.md) — a broader claim this one bears on
-- [Feasibility of implementing PAL in classrooms was mixed: initial enthusiasm faded as teacher workload accumulated](pal-feasibility-mixed-enthusiasm-faded.md) — related
+- Feasibility of implementing PAL in classrooms was mixed: initial enthusiasm faded as teacher workload accumulated — related
 - [CSCL initiatives have produced sustainable educational change at classroom, school, and school-system levels](cscl-sustainable-change-three-levels.md) — related

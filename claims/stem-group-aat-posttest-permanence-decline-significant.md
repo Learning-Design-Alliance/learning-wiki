@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: sarican-2018
-    resource: "https://eric.ed.gov/?id=EJ1196043"
-    title: "Sarican, G., Akgunduz, D. (2018). The impact of integrated STEM education on academic achievement, reflective thinking skills towards problem solving and permanence in learning in science education. Cypriot Journal of Educational Sciences, 13(1), 94-113. https://eric.ed.gov/?id=EJ1196043"
+    resource: "https://doi.org/10.18844/cjes.v13i1.3372"
+    title: "Sarican, G., Akgunduz, D. (2018). The impact of integrated STEM education on academic achievement, reflective thinking skills towards problem solving and permanence in learning in science education. Cypriot Journal of Educational Sciences, 13(1), 94-113. https://eric.ed.gov/?id=EJ1196043 [doi:10.18844/cjes.v13i1.3372](https://doi.org/10.18844/cjes.v13i1.3372)"
     author: Sarican, G., Akgunduz, D.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Sarican 2018
 
-Sarican, G., Akgunduz, D. (2018). The impact of integrated STEM education on academic achievement, reflective thinking skills towards problem solving and permanence in learning in science education. Cypriot Journal of Educational Sciences, 13(1), 94-113. https://eric.ed.gov/?id=EJ1196043
+Sarican, G., Akgunduz, D. (2018). The impact of integrated STEM education on academic achievement, reflective thinking skills towards problem solving and permanence in learning in science education. Cypriot Journal of Educational Sciences, 13(1), 94-113. https://eric.ed.gov/?id=EJ1196043 [doi:10.18844/cjes.v13i1.3372](https://doi.org/10.18844/cjes.v13i1.3372)
 
 `q2 · i?` · `causal · r1`
 
@@ -48,6 +48,6 @@ Dependent-group t-tests within each group of the 44-student quasi-experiment: EG
 - [Integrated STEM education and constructivist teaching did not differ significantly on one-year academic achievement permanence, with higher means in the STEM group](integrated-stem-aat-permanence-no-significant-difference.md) — related
 - [The experimental group showed no significant score decline between post-test and four-week retention test, while the control group declined significantly](smart-board-group-retention-stable-control-declined.md) — related
 - [Neither group showed a significant change in reflective thinking skills towards problem solving from post-test to one-year permanence test](rtssps-posttest-permanence-no-within-group-change.md) — related
-- [The control group's geometry achievement did not change significantly between posttest and one-month retention test](control-group-no-posttest-retention-change.md) — related
-- [The experimental group's geometry achievement did not change significantly between posttest and one-month retention test](gsp-group-no-posttest-retention-change.md) — reports the opposite
+- The control group's geometry achievement did not change significantly between posttest and one-month retention test — related
+- The experimental group's geometry achievement did not change significantly between posttest and one-month retention test — reports the opposite
 - [Achievement declined significantly from post-test to one-month follow-up in both groups, with no significant between-group difference in the decline](jigsaw-followup-decline-no-between-group-difference.md) — reports the opposite

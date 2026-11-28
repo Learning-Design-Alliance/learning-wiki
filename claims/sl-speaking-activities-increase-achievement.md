@@ -65,8 +65,8 @@ In the experimental group, grammar, intelligibility, fluency and task achievemen
 
 
 ## Related Claims
-- [SL and traditional groups did not differ significantly in speaking achievement at post-test](no-significant-posttest-difference-sl-traditional.md) — related
-- [Traditional speaking activities increase EFL learners' speaking achievement](traditional-speaking-activities-increase-achievement.md) — related
+- SL and traditional groups did not differ significantly in speaking achievement at post-test — related
+- Traditional speaking activities increase EFL learners' speaking achievement — related
 - [The experimental group gained substantially in speaking scores from pre-test to post-test](experimental-group-pre-post-speaking-gain.md) — possibly the same claim (merge candidate)
 - [Control group showed only slight speaking gains from pre-test to post-test](control-group-slight-speaking-gain.md) — related
-- [SL and traditional groups were equivalent in speaking achievement at pre-test](equivalent-pretest-groups.md) — related
+- SL and traditional groups were equivalent in speaking achievement at pre-test — related

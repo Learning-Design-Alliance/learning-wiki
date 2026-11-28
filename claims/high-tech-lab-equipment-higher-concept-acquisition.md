@@ -46,10 +46,10 @@ Controlled comparative experiment with 287 second-year students (144 experimenta
 
 ## Related Claims
 - [Cognitive and creative results were 12% higher at the university with better laboratory equipment than at the two comparison universities](better-equipment-12-percent-higher-results.md) — related
-- [Seventh-grade pupils taught chemical content with a virtual laboratory acquired more knowledge than pupils taught without dynamic visualization](virtual-laboratory-improves-chemical-knowledge-acquisition.md) — related
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](combined-simulation-laboratory-beats-either-alone-electricity.md) — related
+- Seventh-grade pupils taught chemical content with a virtual laboratory acquired more knowledge than pupils taught without dynamic visualization — related
+- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
 - [First graders taught science with educational games achieved higher scientific concepts acquisition than those taught by traditional method](educational-games-improve-first-grade-concept-acquisition.md) — related
-- [Pupils taught with the learning technologies reached a higher complex assessment of educational skills than control pupils (63.4% vs 50.4% of maximum)](learning-technologies-higher-complex-assessment-experimental-group.md) — related
+- Pupils taught with the learning technologies reached a higher complex assessment of educational skills than control pupils (63.4% vs 50.4% of maximum) — related
 - [Block teaching students reported higher self-assessed application of basic statistical methods, but not for analysis of variance or nonparametric tests](block-teaching-self-assessed-statistical-ability.md) — related
 - [Implementing the Python electric-field simulator in electromagnetism theory and laboratory classes at three universities improved the learning experience of students accustomed to traditional teaching methods](python-simulator-improved-electromagnetism-learning-experience.md) — related
 - [A review of 50 empirical studies found virtual laboratory learning outcomes equal or better than traditional labs](virtual-labs-outcomes-equal-or-better-50-study-review.md) — related

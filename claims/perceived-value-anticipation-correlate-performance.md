@@ -64,8 +64,8 @@ Exploratory correlation between pre-simulation topic awareness and VR2 performan
 
 
 ## Related Claims
-- [Self-reported understanding of climate change correlates only weakly with measured climate science knowledge](weak-correlation-self-reported-measured-climate-knowledge.md) — a broader claim this one bears on
+- Self-reported understanding of climate change correlates only weakly with measured climate science knowledge — a broader claim this one bears on
 - [Teachers' self-reported AI literacy correlates only weakly with their objectively measured performance (r = 0.07–0.24)](weak-sr-ob-correlation-ai-literacy.md) — a broader claim this one bears on
 - [Pre-service primary teachers' science teaching self-efficacy beliefs correlate weakly but positively with their ability to determine suitable taxonomy, strategy, and method-techniques](self-efficacy-weakly-correlates-objective-aligned-instructional-planning.md) — a broader claim this one bears on
-- [Observation scores are modestly positively associated with individual value-added (adjusted correlation 0.349) but only weakly associated with performance tasks (0.108) and school-wide literacy value-added (0.119)](reach-observation-value-added-correlation-0349.md) — related
+- Observation scores are modestly positively associated with individual value-added (adjusted correlation 0.349) but only weakly associated with performance tasks (0.108) and school-wide literacy value-added (0.119) — related
 - [Value-added and observation-based teacher measures correlate only weakly, while inquiry-oriented instruction positively predicts student achievement](weak-value-added-observation-correlation-inquiry-predicts-achievement.md) — related

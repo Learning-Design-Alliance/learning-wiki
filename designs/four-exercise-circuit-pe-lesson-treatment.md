@@ -17,7 +17,7 @@ sources:
 # Four-exercise circuit treatment embedded after the warm-up in physical education lessons
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The treatment was a circuit of four exercises (Shuttle Run, Burpee, Jumping Jacks, and Modified Sit-up in pairs) performed immediately after the warm-up within the regular 40-minute physical education lesson. Students rotated through three stations, and "Each exercise was done for 30 seconds with a rest interval of 30 seconds." The rest interval was shortened after week five to apply the overload principle. The exercises were chosen because they "used large muscle groups and stressed the cardio respiratory chain".
@@ -38,8 +38,6 @@ The treatment was a circuit of four exercises (Shuttle Run, Burpee, Jumping Jack
 - Health-related physical fitness, specifically cardiovascular endurance
 
 ### Claims
-- [Fitness Circuit Improved Cardiovascular Endurance Boys](../claims/fitness-circuit-improved-cardiovascular-endurance-boys.md) [+M]
-- [Fitness Circuit Improved Cardiovascular Endurance Girls](../claims/fitness-circuit-improved-cardiovascular-endurance-girls.md) [+M]
 
 ## Related Designs
 

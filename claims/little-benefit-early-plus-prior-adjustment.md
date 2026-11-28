@@ -46,5 +46,5 @@ Refitting the five models with both KS1 and KS2 achievement entered in the 2019 
 
 
 ## Related Claims
-- [In regression models, prior attainment and background explained most variation, with treatment adding little beyond pupil prior characteristics](future-foundations-regression-treatment-small.md) — related
+- In regression models, prior attainment and background explained most variation, with treatment adding little beyond pupil prior characteristics — related
 - [School value added provides very poor information for revealing principals' persistent levels of effectiveness](school-value-added-poor-information-principal-effectiveness.md) — related

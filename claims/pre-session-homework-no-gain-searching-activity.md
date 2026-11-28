@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: goetz-2015
-    resource: "https://pdxscholar.library.pdx.edu/comminfolit/"
-    title: "Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/"
+    resource: "https://doi.org/10.15760/comminfolit.2015.9.2.184"
+    title: "Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/ [doi:10.15760/comminfolit.2015.9.2.184](https://doi.org/10.15760/comminfolit.2015.9.2.184)"
     author: "Goetz, J. E., & Barber, C. R."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Goetz 2015
 
-Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/
+Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/ [doi:10.15760/comminfolit.2015.9.2.184](https://doi.org/10.15760/comminfolit.2015.9.2.184)
 
 `q2 · i?` · `causal · r2`
 
@@ -47,4 +47,4 @@ Quasi-experimental (nonequivalent control group) study of 138 M.Ed. graduate stu
 ## Related Claims
 - [Most treatment-group students successfully or partially successfully completed the pre-session homework exercise](high-completion-pre-session-homework.md) — related
 - [The pre-session homework group scored higher on posttest multiple-choice searching items, with the difference driven by a single keyword-selection question](pre-session-homework-multiple-choice-keyword-gain.md) — related
-- [The control group improved significantly in completion speed from pretest to posttest while the treatment group showed no significant speed improvement](control-group-significant-speed-gain-treatment-not.md) — related
+- The control group improved significantly in completion speed from pretest to posttest while the treatment group showed no significant speed improvement — related

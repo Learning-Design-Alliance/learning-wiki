@@ -49,11 +49,11 @@ The article states this null interaction finding in its abstract alongside the t
 
 ## Related Claims
 - [Literacy achievement differences showed no statistically significant effect of gender or of the method-by-gender interaction](no-gender-effect-systemic-approach-literacy.md) — possibly the same claim (merge candidate)
-- [Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction](pictorial-story-effect-no-gender-or-interaction-difference.md) — possibly the same claim (merge candidate)
-- [No statistically significant interaction between teaching method and gender on Arabic grammar achievement](no-gender-method-interaction-arabic-grammar.md) — related
-- [No statistically significant interaction between instructional method and gender on scientific concepts acquisition](no-method-gender-interaction-concept-acquisition.md) — related
+- Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction — possibly the same claim (merge candidate)
+- No statistically significant interaction between teaching method and gender on Arabic grammar achievement — related
+- No statistically significant interaction between instructional method and gender on scientific concepts acquisition — related
 - [No statistically significant interaction between teaching method and gender was found on the post-test or follow-up test](pictured-letters-no-method-gender-interaction.md) — related
-- [Post-test achievement did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found](no-gender-gpa-achievement-effects.md) — related
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — reports the opposite
-- [No statistically significant interaction between teaching method and gender on post-achievement](no-method-gender-interaction-third-grade-science.md) — related
+- Post-test achievement did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found — related
+- Achievement differences favor females over males under both teaching conditions, with a small effect — reports the opposite
+- No statistically significant interaction between teaching method and gender on post-achievement — related
 - [The constructivist model's effects on achievement and scientific thinking did not differ by gender](clm-effects-no-gender-difference.md) — related

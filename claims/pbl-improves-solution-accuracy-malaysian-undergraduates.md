@@ -47,4 +47,4 @@ Quasi-experimental non-equivalent control group pretest–posttest study of 50 f
 ## Related Claims
 - [PBL-treated undergraduates produced higher-quality problem solutions than non-PBL controls](pbl-improves-solution-quality-malaysian-undergraduates.md) — related
 - [Polya and Dahmus methods do not differ on the problem solution criterion](no-treatment-difference-problem-solution-criterion.md) — related
-- [Blogging improved academic performance in problem-based learning in one experimental study](blogging-improved-academic-performance-pbl.md) — related
+- Blogging improved academic performance in problem-based learning in one experimental study — related

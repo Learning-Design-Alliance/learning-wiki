@@ -17,7 +17,7 @@ sources:
 # Teacher preparation institutions should incorporate auditory training into their course contents.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that "Institutions that prepare teachers should incorporate in their course contents or units training in auditory training so as to expose both in-service teachers and regular teachers to this technique necessary for auditory training skills."
@@ -39,7 +39,6 @@ The article recommends that "Institutions that prepare teachers should incorpora
 
 ## Claims
 
-- [Auditory training improves reading comprehension achievement of children with hearing impairment.](../claims/auditory-training-improves-reading-comprehension-chi.md) [+W]
 
 ## Related Strategies
 

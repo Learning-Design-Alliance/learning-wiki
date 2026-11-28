@@ -47,6 +47,6 @@ Pre-test imbalance analysis (Fig 3) comparing IBL and CAI students on prior know
 ## Related Claims
 - [The benefit of computer-assisted instruction over inquiry-based learning was larger for students with higher working memory capacity](cai-benefit-moderated-by-working-memory.md) — related
 - [Students taught with computer-assisted instruction significantly outperformed students taught with inquiry-based learning in Science and Technology](cai-outperforms-ibl-science-technology.md) — related
-- [Both IBL and TCL groups show significant pre-to-post knowledge increases in CPR learning](significant-pre-post-gains-both-formats.md) — related
+- Both IBL and TCL groups show significant pre-to-post knowledge increases in CPR learning — related
 - [Descriptive analyses suggest game-based learning may be less beneficial for cognitive outcomes in low-SES students than high-SES students, but this is preliminary](ses-descriptive-lower-cognitive-benefit-low-ses.md) — related
 - [Prior knowledge, working memory capacity and academic self-concept positively predicted, and socioeconomic status negatively predicted, Science and Technology performance](socio-cognitive-predictors-science-performance.md) — related

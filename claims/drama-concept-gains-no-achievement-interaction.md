@@ -47,8 +47,8 @@ ANCOVA interaction test on SCT in the same 87-student quasi-experiment. Adjusted
 ## Related Claims
 - [The effect of drama-based teaching on attitudes towards science learning did not interact with achievement level](drama-attitude-gains-no-achievement-interaction.md) — related
 - [Drama-based science teaching improved seventh-grade students' understanding of scientific concepts compared with traditional teaching](drama-teaching-improved-scientific-concept-understanding.md) — related
-- [All achievement levels benefited from PowerPoint instruction, with mean gains for high, medium and low achievers alike](ppt-benefits-all-achievement-levels.md) — related
+- All achievement levels benefited from PowerPoint instruction, with mean gains for high, medium and low achievers alike — related
 - [Study performance moderated the training effect: high-achieving students benefited at posttest, low performers did not](study-performance-moderates-training-effect.md) — related
 - [Drama-based science teaching improved students' attitudes towards science learning compared with traditional teaching](drama-teaching-improved-attitudes-towards-science.md) — related
-- [Learning model interacts with student attitudes and perceptions in affecting geometry concept understanding](interaction-learning-model-attitudes-geometry-understanding.md) — related
+- Learning model interacts with student attitudes and perceptions in affecting geometry concept understanding — related
 - [The teaching-method effect on achievement was statistically alike across groups despite a significant main effect](achievement-interaction-not-significant.md) — related

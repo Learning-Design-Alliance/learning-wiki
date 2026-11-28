@@ -17,7 +17,7 @@ sources:
 # Matched 32-pupil grade-record cohort from Urbana High School (1908-1912)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A dataset of school grades for 32 pupils, 18 girls and 14 boys, who entered Urbana High School in the fall of 1908 and graduated in the spring of 1912, studied the same subjects under the same instructors, and were selected after examining "the records of the pupils for the past six years." The authors tabulated ranks and grades in algebra, civics, American history, geometry, Latin and four years of English, dividing pupils into four equal groups of eight as the unit of comparison.
@@ -38,9 +38,6 @@ A dataset of school grades for 32 pupils, 18 girls and 14 boys, who entered Urba
 
 ### Claims
 
-- [In this group the average girl's grades equal or exceed the average boy's in all six subjects, with the largest advantage in Latin](../claims/girl-boy-average-grade-comparison-1912.md) [+W]
-- [Boys are more likely than girls to rank at both the top and the bottom of the grade scale, supporting greater variability of excellence among boys](../claims/sex-variability-in-excellence-1912.md) [+W]
-- [Pupil standing in one subject is more stable across successive school years than across subjects of different nature, with 13 of 32 pupils in the same group for all four years of English](../claims/year-to-year-stability-of-standing-1912.md) [+W]
 
 ## Related Designs
 - 

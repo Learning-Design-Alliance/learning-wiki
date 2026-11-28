@@ -66,4 +66,4 @@ The review's conclusion on educational effectiveness, drawn from its synthesis o
 ## Related Claims
 - [Post-2008 studies of JMO teaching skills programs show substantial internal validity threats, with no randomised controlled trials and weak objective evidence at higher Kirkpatrick levels](post2008-jmo-teaching-studies-methodological-weakness.md) — related
 - [Assimilating and Diverging learners significantly outperform Converging and Accommodating learners on course achievement when learning via mobile Facebook](assimilating-diverging-outperform-converging-accommodating-mobile-facebook-achievement.md) — related
-- [No significant pre-test score differences existed among learning style groups before the mobile Facebook treatment](no-significant-pretest-differences-learning-style-groups-mobile-facebook.md) — related
+- No significant pre-test score differences existed among learning style groups before the mobile Facebook treatment — related

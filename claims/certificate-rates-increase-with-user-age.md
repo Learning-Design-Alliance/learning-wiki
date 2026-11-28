@@ -46,4 +46,4 @@ Analysis of self-reported age available for 93% of FUN users (Fig. 4BDF): the po
 
 ## Related Claims
 - [Returning users show no significant certificate-rate change but significantly increasing difficulty and engagement of selected courses](returning-users-engagement-difficulty-increase.md) — related
-- [First-year persistence declines with age at entry: 78.2 percent for students 20 and under, 57.8 percent for ages over 20 to 24, and 52.7 percent for students over 24](persistence-declines-with-age-at-entry-fall-2015.md) — related
+- First-year persistence declines with age at entry: 78.2 percent for students 20 and under, 57.8 percent for ages over 20 to 24, and 52.7 percent for students over 24 — related

@@ -89,13 +89,13 @@ Robustness analysis via Two-Stage Least Squares instrumental variables, using in
 
 ## Related Claims
 
-- [Chess lessons were less effective when the class teacher did not actively take part in the intervention](chess-class-teacher-engagement-effectiveness.md) — related
-- [Pupils and school staff held generally positive views of the chess intervention despite the null impact result](chess-lessons-positive-stakeholder-perceptions.md) — related
+- Chess lessons were less effective when the class teacher did not actively take part in the intervention — related
+- Pupils and school staff held generally positive views of the chess intervention despite the null impact result — related
 - [The chess intervention showed no evidence of positive impact on Key Stage 2 reading and science scores](chess-no-impact-reading-science.md) — related
-- [The null English trial result contrasts with positive chess effects reported in Italy and Denmark](chess-null-result-contrasts-italy-denmark.md) — related
-- [The chess intervention showed no evidence of a positive impact on Key Stage 2 scores for children eligible for free school meals](chess-intervention-no-impact-fsm-pupils.md) — related
-- [Nine light-touch dissemination interventions had no impact on pupils' Key Stage 2 English attainment in a large school-level RCT](literacy-octopus-no-ks2-impact.md) — related
-- [The intervention showed no evidence of impact on the Key Stage 2 reading test, a secondary outcome](tsl-no-impact-ks2-reading.md) — related
+- The null English trial result contrasts with positive chess effects reported in Italy and Denmark — related
+- The chess intervention showed no evidence of a positive impact on Key Stage 2 scores for children eligible for free school meals — related
+- Nine light-touch dissemination interventions had no impact on pupils' Key Stage 2 English attainment in a large school-level RCT — related
+- The intervention showed no evidence of impact on the Key Stage 2 reading test, a secondary outcome — related
 - [The null effect of chess instruction held across pre-specified sub-groups (gender, FSM eligibility) and across the attainment distribution](chess-effect-null-across-subgroups-and-distribution.md) — related
 - [The prior chess-instruction literature reports mostly positive effects, averaging +0.34 standard deviations, based largely on small and methodologically limited studies](prior-chess-literature-average-effect-0-34.md) — reports the opposite
 - [Pupils reported high enjoyment of the chess lessons and many continued playing months after the intervention ended](chess-lessons-high-pupil-enjoyment.md) — related

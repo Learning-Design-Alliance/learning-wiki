@@ -45,8 +45,8 @@ Pre/post parent surveys in the RCT compared intervention and BAU caregivers; rep
 
 
 ## Related Claims
-- [A 12-week home PEG+CAT media intervention improved preschoolers' ordinal numbers, spatial relationships, and 3-D shapes knowledge relative to business-as-usual peers](peg-cat-home-media-ordinal-spatial-3d-gains.md) — related
+- A 12-week home PEG+CAT media intervention improved preschoolers' ordinal numbers, spatial relationships, and 3-D shapes knowledge relative to business-as-usual peers — related
 - [Nearly all participating families reported using the Splash and Bubbles for Parents app and found it helpful for supporting children's science learning](splash-bubbles-app-high-uptake-perceived-learning-support.md) — related
 - [Parents and caregivers in the intervention group initiated more conversations before and after viewing and facilitated more science conversations than the comparison group](second-screen-app-intervention-more-science-conversations.md) — related
 - [Self-efficacy judgments correspond less well to behavior in learning settings than in performance settings](self-efficacy-accuracy-lower-in-learning-settings.md) — related
-- [A higher proportion of intervention parents reported engaging in problem-solving strategies with their children at study close](peg-cat-parent-problem-solving-strategies.md) — related
+- A higher proportion of intervention parents reported engaging in problem-solving strategies with their children at study close — related

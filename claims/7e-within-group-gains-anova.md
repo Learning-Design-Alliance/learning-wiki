@@ -55,25 +55,25 @@ One-way repeated-measures ANOVA on experiment-1's pre-test, post-test and retent
 - [MIT-based instruction produced a statistically significant post-test emotional-yield advantage over traditional instruction](mit-emotional-posttest-advantage.md) — related
 - [Both experimental and control groups improved significantly in French vocabulary over time, with no time-versus-group interaction attributable to the digital game treatment](pan-no-time-group-interaction-vocabulary.md) — related
 - [Retention scores four weeks after treatment significantly favored both experiment groups over control group 2](retention-favors-experiment-groups-over-control2.md) — related
-- [Experimental-group students showed a significant increase in attitude towards mathematics from pre-test to post-test after multimedia instruction](experimental-group-significant-attitude-gain.md) — related
+- Experimental-group students showed a significant increase in attitude towards mathematics from pre-test to post-test after multimedia instruction — related
 - [Oral linguistic performance scores on the focus of words rose significantly from pre-test to post-test among third-grade intermediate students after training in linguistic classroom activities, in one uncontrolled pre-post study, with eta squared of 0.93](linguistic-activities-words-gains.md) — related
 - [Differences between the paired experimental groups and between the paired control groups are not statistically significant on achievement or retention tests](synectics-groups-homogeneous-no-within-condition-differences.md) — related
 - [Synectics-based vocabulary teaching produces significantly higher retention of targeted vocabulary than the direct method five weeks after instruction](synectics-improves-targeted-vocabulary-retention.md) — related
-- [Repeated measures ANOVA shows a significant score change in the experimental group from pre-test to post-test](repeated-measures-anova-games-group-change.md) — related
-- [The experimental group's geometry achievement did not change significantly between posttest and one-month retention test](gsp-group-no-posttest-retention-change.md) — related
-- [Within the experimental group, van Hiele levels differed significantly across the three posttests, increasing from right to acute to obtuse angle tests](repeated-measures-increase-across-posttests-gsp.md) — a narrower finding that bears on this claim
-- [The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers](treatment-group-significant-prepost-vocabulary-gain.md) — related
-- [A 2×2 mixed ANOVA showed a significant time-by-group interaction in narrative writing scores favoring DS-integrated instruction over traditional writing instruction](ds-integrated-writing-instruction-interaction-advantage.md) — related
+- Repeated measures ANOVA shows a significant score change in the experimental group from pre-test to post-test — related
+- The experimental group's geometry achievement did not change significantly between posttest and one-month retention test — related
+- Within the experimental group, van Hiele levels differed significantly across the three posttests, increasing from right to acute to obtuse angle tests — a narrower finding that bears on this claim
+- The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers — related
+- A 2×2 mixed ANOVA showed a significant time-by-group interaction in narrative writing scores favoring DS-integrated instruction over traditional writing instruction — related
 - [Writing performance improved significantly from pre-test to post-test across the writing-instruction groups](pretest-posttest-writing-gain-significant.md) — a narrower finding that bears on this claim
 - [Experimental group showed significant pre-to-post gains on vocabulary test score](experimental-group-pre-post-vocabulary-gains.md) — related
 - [Experimental-group students showed significant pre-to-post gains in learning achievement with the CoBl model](cobl-achievement-pre-post-gains.md) — related
-- [When pre-test scores were controlled, the software had a significant effect on academic achievement, with the model explaining 44% of variance](ancova-software-achievement-effect.md) — related
+- When pre-test scores were controlled, the software had a significant effect on academic achievement, with the model explaining 44% of variance — related
 - [Both groups improved greatly from pretest to posttest and maintained performance from posttest to delayed posttest](both-groups-gained-and-maintained-over-time.md) — related
-- [Practical competencies-oriented teaching materials do not significantly improve students' problem-solving attitude](practical-materials-no-problem-solving-attitude-gain.md) — related
+- Practical competencies-oriented teaching materials do not significantly improve students' problem-solving attitude — related
 - [Both groups improved vocabulary retention from pre-test to post-test, with a larger gain in the PowerPoint group](within-group-vocabulary-gains-both-conditions.md) — related
 - [Concept mapping supports retention of science knowledge over five days](concept-mapping-supports-retention-delayed-posttest.md) — related
-- [Science concept gains from keyword strategy instruction are retained six weeks after instruction ends](keyword-strategy-gains-retained-six-weeks.md) — related
-- [Synectics workshops significantly increase perceived problem-solving skills, retained three months later](synectics-improves-problem-solving-skills-retained.md) — related
+- Science concept gains from keyword strategy instruction are retained six weeks after instruction ends — related
+- Synectics workshops significantly increase perceived problem-solving skills, retained three months later — related
 - [Students' reading and writing scores improved significantly from pre-test to post-tests in all three classes](cle-peer-teaching-reading-writing-gains.md) — related
 - [Within-group gains over time occurred in both groups for academic performance, but only the embodied learning group showed significant within-group gains in attitudes and self-efficacy.](el-within-group-gains-three-outcomes.md) — related
 - [Repeated measures ANOVA confirms significant within-group improvement over time in both intervention groups but not control](repeated-anova-within-group-improvement.md) — related

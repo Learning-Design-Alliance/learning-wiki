@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1915
 sources:
   - id: kelley-1915
-    resource: "https://www.jstor.org/journal/jeducpsych"
-    title: "Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych"
+    resource: "https://doi.org/10.1037/h0071776"
+    title: "Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych [doi:10.1037/h0071776](https://doi.org/10.1037/h0071776)"
     author: Kelley, T. L.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Kelley 1915
 
-Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych
+Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych [doi:10.1037/h0071776](https://doi.org/10.1037/h0071776)
 
 `q2 · i?` · `causal · r1`
 
@@ -45,5 +45,5 @@ Meeting-report account of Haggerty's group work on typewriting habits, based on 
 
 
 ## Related Claims
-- [Typewriting skill showed an average daily gain of eighty-five strokes on memory tests taken after a year and a half without practice, attributed to the disappearance of interfering associations rather than neural growth](typewriting-gain-after-long-rest-from-fading-interferences.md) — related
+- Typewriting skill showed an average daily gain of eighty-five strokes on memory tests taken after a year and a half without practice, attributed to the disappearance of interfering associations rather than neural growth — related
 - [Grace E. Bird advanced the thesis that emphasizing speed rather than accuracy from the start yields the most effective learning, with generalization flagged as risky](rapid-drill-speed-emphasis-thesis.md) — related

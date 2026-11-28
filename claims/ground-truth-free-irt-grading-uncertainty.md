@@ -67,5 +67,5 @@ The article emphasizes that the uncertainty measure is computed before ground tr
 ## Related Claims
 - [Psychometric measures can be used, without reference to ground truth, to iteratively improve an AI grading rubric by identifying outlier rubric items](psychometric-rubric-refinement-ai-grading.md) — a broader claim this one bears on
 - [Human Graders of Open-Ended Work Agree With Each Other Less Than Treating One Grade as Ground Truth Implies](human-graders-agree-less-than-single-grade-ground-truth-implies.md) — related
-- [Grading answers required weighted partial credit because responses varied in degrees of rightness](weighted-partial-credit-grading.md) — related
+- Grading answers required weighted partial credit because responses varied in degrees of rightness — related
 - [LLM Short-Answer Graders Agree With One Human Rater More, and the Other Less, Than the Two Raters Agree With Each Other](llm-short-answer-graders-can-reach-human-rater-agreement.md) — related

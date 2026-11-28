@@ -90,7 +90,7 @@ Metaregression (ROBUMETA) of the partialled longitudinal SES-reading relation wi
 ## Related Claims
 - [Earlier theory of mind longitudinally predicts later academic achievement (pooled r = .28), largely on zero-order associations](early-tom-predicts-later-achievement.md) — related
 - [Country SES moderates the linguistic-skill-to-reading paths, with stronger phonological-awareness and vocabulary associations in developed countries, but does not moderate the direct SES-reading paths](country-ses-moderates-skill-reading-paths-not-ses-reading.md) — related
-- [SES shows significant direct and indirect effects on each reading outcome separately, with larger indirect effects through vocabulary for comprehension](ses-effects-on-accuracy-comprehension-fluency-separately.md) — related
+- SES shows significant direct and indirect effects on each reading outcome separately, with larger indirect effects through vocabulary for comprehension — related
 - [The association between family SES and children's reading is partially mediated, statistically, in parallel by phonological awareness and vocabulary knowledge](ses-reading-partial-parallel-mediation-linguistic-skills.md) — related
 - [SES moderates relationships between other variables and student learning](ses-as-moderator-of-other-relationships.md) — related
 - [Children's self-perceptions jointly and separately partially mediate the SES–reading achievement association, explaining additional ΔR² = 0.105](self-perceptions-partially-mediate-ses-reading-achievement.md) — related

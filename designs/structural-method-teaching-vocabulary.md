@@ -17,7 +17,7 @@ sources:
 # Structural method of teaching vocabulary (SMTV)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The structural method of teaching vocabulary is an approach based on "the morphological analyses of the word", breaking words into prefixes, root and suffixes to illustrate meanings. Students analyze the word rather than the sentence, generate new words from the root form (for example forming adjectives and adverbs from nouns or verbs), and act as partners who manage their own learning, with the teacher as facilitator. In this study it was operationalized in 20 validated lesson plans and contrasted with the definitional method of looking up meanings in a dictionary or glossary or drill.
@@ -37,8 +37,6 @@ The structural method of teaching vocabulary is an approach based on "the morpho
 - English vocabulary knowledge, retention and use across listening, semantics, syntax and word formation
 
 ### Claims
-- [Smtv Outperforms Dmtv Posttest](../claims/smtv-outperforms-dmtv-posttest.md) [+M]
-- [Smtv Outperforms Dmtv Retention](../claims/smtv-outperforms-dmtv-retention.md) [+M]
 
 ## Related Designs
 

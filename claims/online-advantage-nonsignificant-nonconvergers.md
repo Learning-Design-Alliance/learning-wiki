@@ -49,4 +49,4 @@ In the six-section quasi-experiment's descriptive statistics (Tables 6 and 7), s
 - [Converger students earn significantly higher final course grades in synchronous online engineering graphics instruction than Converger face-to-face students](converger-higher-final-grades-synchronous-online.md) — reports the opposite
 - [Converger students score significantly higher on the open-ended design project in synchronous online delivery than Converger face-to-face students](converger-higher-open-ended-synchronous-online.md) — reports the opposite
 - [The Converging learning style dominates among mechanical engineering graphics students in both synchronous online and face-to-face sections](converging-style-dominates-engineering-graphics.md) — related
-- [Synchronous online learning was statistically comparable to face-to-face learning for both cognitive and affective outcomes](sol-face-to-face-no-difference.md) — related
+- Synchronous online learning was statistically comparable to face-to-face learning for both cognitive and affective outcomes — related

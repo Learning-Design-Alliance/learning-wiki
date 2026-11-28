@@ -17,7 +17,7 @@ sources:
 # Blended Oriental Music course: 50% face-to-face / 50% online with 5E lesson plans on Moodle
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The researchers designed a six-week (Grade 11) and eight-week (Grade 10) blended course proportionating "50 percent of face to face learning and 50 percent of online learning". The normal 80-minute weekly period was split into 30 minutes face-to-face instruction and 50 minutes lab instruction, with lesson exploration done through the Moodle LMS. Lesson plans followed the 5E instructional design model (Engage, Explore, Explain, Elaborate, Evaluate) and targeted competencies difficult for students, such as practical singing/playing, creative works, and performing abilities.
@@ -37,7 +37,6 @@ The researchers designed a six-week (Grade 11) and eight-week (Grade 10) blended
 - Oriental Music theory and practical competencies required at Ordinary Level
 
 ### Claims
-- [Blended Learning Improves Oriental Music Achievement Secondary](../claims/blended-learning-improves-oriental-music-achievement-secondary.md) [+M]
 
 ## Related Designs
 - 

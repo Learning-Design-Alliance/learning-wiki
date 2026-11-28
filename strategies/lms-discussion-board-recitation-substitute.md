@@ -17,7 +17,7 @@ sources:
 # Use LMS discussion boards as a low-anxiety alternative to oral recitation for L2 opinion expression
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 3 studies (2 causal, 1 qualitative), `q1` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 2 studies (1 causal, 1 qualitative), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Replace traditional classroom recitation with asynchronous discussion board activities where students "discuss, give opinion, and argue using the discussion board." Students reported they could compose responses carefully, check grammar before posting, and avoid the fear of real-time criticism that suppresses L2 learners' willingness to express opinions.
@@ -40,7 +40,6 @@ Replace traditional classroom recitation with asynchronous discussion board acti
 
 ## Claims
 
-- [Students perceive discussion boards as lowering anxiety about expressing opinions in a second language](../claims/discussion-board-lowers-l2-writing-anxiety.md) [+W]
 - [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](../claims/flca-linked-with-oral-performance-japanese-efl.md) [+W]
 - [Learners perceived face-to-face speaking tasks as more useful than asynchronous online tasks, citing lack of interaction and naturalness](../claims/learners-prefer-face-to-face-over-asynchronous-vt-tasks.md) [-W]
 

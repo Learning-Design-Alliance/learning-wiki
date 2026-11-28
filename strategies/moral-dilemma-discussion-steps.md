@@ -17,7 +17,7 @@ sources:
 # Moral dilemma discussion with structured steps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A teaching strategy in which the teacher confronts each student with a moral dilemma and gives them the opportunity to hear what other students say about the sample event. UNESCO (1986) defines five steps: definition of dilemma, students' request of answers, determination of students' positions, evaluation of ideas, and meditation on reasons leading to a decision.
@@ -38,8 +38,6 @@ A teaching strategy in which the teacher confronts each student with a moral dil
 
 ## Claims
 
-- [Values-education activities significantly improved 4th-grade students' attitudes toward being healthy compared to regular instruction](../claims/values-activities-improve-healthy-attitudes.md) [+M]
-- [Values-education activities increased students' positive health behaviours including hygiene, nutrition, and exercise](../claims/values-activities-increase-positive-health-behaviours.md) [+M]
 
 ## Related Strategies
 

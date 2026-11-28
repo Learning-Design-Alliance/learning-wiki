@@ -47,6 +47,6 @@ Pearson correlation analysis of submissions, feedback checks, ProjectHours, and 
 ## Related Claims
 - [Feedback-checking and submission activity varies by project difficulty and by college participation](feedback-activity-varies-by-project-and-college.md) — related
 - [Checking auto-grader feedback was not shown to be associated with increased time efficiency](no-evidence-feedback-checking-improves-efficiency.md) — related
-- [Time spent using MasterMaths software was positively and significantly correlated with mathematics performance improvement in Louw et al.'s (2008) study](mastermaths-time-on-task-correlated-with-mathematics-improvement.md) — a broader claim this one bears on
+- Time spent using MasterMaths software was positively and significantly correlated with mathematics performance improvement in Louw et al.'s (2008) study — a broader claim this one bears on
 - [Time spent on the pre/post assessment correlated positively with most QR rubric scores, suggesting motivation contributes to scores](time-on-task-correlates-qr-scores.md) — a broader claim this one bears on
 - [Students check auto-grader feedback almost as often as they submit, but 28% of feedback pages are never checked](students-check-feedback-almost-as-often-as-submitting.md) — related

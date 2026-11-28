@@ -12,8 +12,8 @@ newest_evidence: 2016
 recheck_by: 2021
 sources:
   - id: briseño-garzón-2016
-    resource: "https://celt.uwindsor.ca/ceelt/vol9/brisenogarzon"
-    title: "Briseño-Garzón, A., Han, A., Birol, G., Bates, S., & Whitehead, L. (2016). Faculty perceptions of challenges and enablers of effective teaching in a large research-intensive university: Preliminary findings. Collected Essays on Learning and Teaching, 9, 133-144. https://celt.uwindsor.ca/ceelt/vol9/brisenogarzon"
+    resource: "https://doi.org/10.22329/celt.v9i0.4433"
+    title: "Briseño-Garzón, A., Han, A., Birol, G., Bates, S., & Whitehead, L. (2016). Faculty perceptions of challenges and enablers of effective teaching in a large research-intensive university: Preliminary findings. Collected Essays on Learning and Teaching, 9, 133-144. https://celt.uwindsor.ca/ceelt/vol9/brisenogarzon [doi:10.22329/celt.v9i0.4433](https://doi.org/10.22329/celt.v9i0.4433)"
     author: "Briseño-Garzón, A., Han, A., Birol, G., Bates, S., & Whitehead, L."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Briseño-Garzón 2016
 
-Briseño-Garzón, A., Han, A., Birol, G., Bates, S., & Whitehead, L. (2016). Faculty perceptions of challenges and enablers of effective teaching in a large research-intensive university: Preliminary findings. Collected Essays on Learning and Teaching, 9, 133-144. https://celt.uwindsor.ca/ceelt/vol9/brisenogarzon
+Briseño-Garzón, A., Han, A., Birol, G., Bates, S., & Whitehead, L. (2016). Faculty perceptions of challenges and enablers of effective teaching in a large research-intensive university: Preliminary findings. Collected Essays on Learning and Teaching, 9, 133-144. https://celt.uwindsor.ca/ceelt/vol9/brisenogarzon [doi:10.22329/celt.v9i0.4433](https://doi.org/10.22329/celt.v9i0.4433)
 
 `q2 · i?` · `associational · r2`
 
@@ -47,7 +47,7 @@ Open-ended survey responses from 1177 faculty across 11 faculties were coded wit
 
 ## Related Claims
 - [Faculty believe teaching can be improved even without smaller class sizes, though class size remains a major challenge.](class-size-challenge-but-improvement-possible.md) — related
-- [Teachers identified time demands, class size, and curriculum coverage requirements as the main obstacles to differentiating instruction](di-obstacles-time-class-size-curriculum.md) — related
+- Teachers identified time demands, class size, and curriculum coverage requirements as the main obstacles to differentiating instruction — related
 - [Participants reported that AdaPT reduced perceived preparation workload and aligned with their natural lesson adaptation workflows](adapt-reduced-perceived-workload.md) — related
 - [Barriers to soft skills integration: time constraints, systemic obstacles, learner emotional strain, and adapting to new modalities](soft-skills-curricular-barriers-medical-education.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related

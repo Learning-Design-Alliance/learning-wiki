@@ -64,7 +64,7 @@ Multiple-group analysis by age (<30 vs ≥30) within the SEM; the habit path was
 
 
 ## Related Claims
-- [Gender moderates only the attitude–intention relationship: higher male ratio strengthens the attitude–intention correlation](gender-moderates-only-attitude-genai.md) — related
+- Gender moderates only the attitude–intention relationship: higher male ratio strengthens the attitude–intention correlation — related
 - [Age and gender are associated with baseline motivation and Session 1 performance among preservice teachers](age-gender-associated-with-preservice-motivation.md) — related
 - [About half (51.8%) of healthcare professionals in Amhara referral hospitals intend to use eLearning-based CPD](intention-elcpd-51-8-amhara.md) — related
 - [Social influence and price value do not significantly predict intention to use eLearning-based CPD](si-pv-null-predictors-elcpd.md) — related

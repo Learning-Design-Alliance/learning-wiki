@@ -17,7 +17,7 @@ sources:
 # Protect gifted children from public prodigy exhibition and one-sided premature training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 review, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Stern condemns the "child-prodigy monstrosities": infant prodigies exhibited in public — reading babies, child mnemonists, lightning calculators, and above all musical prodigies — who are often merely precocious and mature early. He argues that public dragging before audiences, pampering, one-sided development of sensational performances, and lack of quiet, harmonious general development mean "the ruin of their whole lives," and calls for public indignation against parents' avarice and the populace's enthusiasm.
@@ -38,7 +38,6 @@ Stern condemns the "child-prodigy monstrosities": infant prodigies exhibited in 
 
 ## Claims
 
-- [Conspicuous talent does not reliably succeed on its own; success requires physical energy and willpower that gifted individuals often lack](../claims/talent-not-self-realizing-without-will-and-energy.md) [+W]
 - [Even the most talented performers need around 10 years of intense involvement to reach international level](../claims/ten-year-rule-expert-performance.md) [~W]
 
 ## Related Strategies

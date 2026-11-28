@@ -12,8 +12,8 @@ newest_evidence: 2011
 recheck_by: 2014
 sources:
   - id: okuyama-ayako-2011
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3203526/"
-    title: "Okuyama Ayako, Martowirono Kartinie, Bijnen Bart. (2011). Assessing the patient safety competencies of healthcare professionals: a systematic review. BMJ Quality & Safety. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3203526/"
+    resource: "https://doi.org/10.1136/bmjqs-2011-000148"
+    title: "Okuyama Ayako, Martowirono Kartinie, Bijnen Bart. (2011). Assessing the patient safety competencies of healthcare professionals: a systematic review. BMJ Quality & Safety. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3203526/ [doi:10.1136/bmjqs-2011-000148](https://doi.org/10.1136/bmjqs-2011-000148)"
     author: Okuyama Ayako, Martowirono Kartinie, Bijnen Bart
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Okuyama Ayako 2011
 
-Okuyama Ayako, Martowirono Kartinie, Bijnen Bart. (2011). Assessing the patient safety competencies of healthcare professionals: a systematic review. BMJ Quality & Safety. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3203526/
+Okuyama Ayako, Martowirono Kartinie, Bijnen Bart. (2011). Assessing the patient safety competencies of healthcare professionals: a systematic review. BMJ Quality & Safety. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3203526/ [doi:10.1136/bmjqs-2011-000148](https://doi.org/10.1136/bmjqs-2011-000148)
 
 `q3 · i?` · `quant-synthesis · r2`
 

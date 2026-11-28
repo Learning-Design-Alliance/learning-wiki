@@ -46,6 +46,6 @@ A 2x2x2 between-groups ANCOVA on pre-post gain scores for molecular properties o
 
 ## Related Claims
 - [Static and dynamic graphics produce equivalent learning gains for children learning from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related
-- [The tutor-read advantage is more pronounced for fourth graders than for seventh graders](tutor-read-advantage-pronounced-younger-children.md) — a narrower finding that bears on this claim
+- The tutor-read advantage is more pronounced for fourth graders than for seventh graders — a narrower finding that bears on this claim
 - [Adding reciprocal peer tutoring with audio prompting to incidental exposure produced stronger vocabulary gains than incidental exposure alone for fourth-grade struggling readers](peer-tutoring-audio-prompting-vocabulary-gains.md) — related
 - [Lesson-probe data paths showed clear separation favoring the peer tutoring condition for most probes across all eight participants](probe-data-path-separation-peer-tutoring.md) — related

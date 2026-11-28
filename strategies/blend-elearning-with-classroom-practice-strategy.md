@@ -17,7 +17,7 @@ sources:
 # Blend e-delivered theoretical content with face-to-face practice to develop student teachers' teaching skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 This strategy combines e-learning tools — computers, internet lessons, lectures, and training sessions in computer laboratories and intelligent classes, with assignments delivered electronically via a learning management system — with regular face-to-face meetings. The article reports that experimental groups used "the blended E- learning in Field Education course" while meeting students "face to face in the same time every weak along the study period," and students reported that blended e-learning helped them improve their teaching skills.
@@ -44,9 +44,6 @@ This strategy combines e-learning tools — computers, internet lessons, lecture
 
 ## Claims
 
-- [Student teachers' teaching implementation skills were higher at posttest than pretest after blended e-learning, with a statistically significant difference in one uncontrolled pre-post study.](../claims/blended-learning-significant-pre-post-gains-teaching-skills.md) [+W]
-- [Significant pre-post differences favoring the posttest appeared in all three measured skill domains: planning, learning strategies and classroom management, and evaluation](../claims/blended-learning-gains-all-three-domains.md) [+W]
-- [In one group with no comparison group, scores were significantly higher at post-test than pre-test on every individual standard within the three domains](../claims/blended-learning-gains-all-standards.md) [+W]
 
 ## Related Strategies
 

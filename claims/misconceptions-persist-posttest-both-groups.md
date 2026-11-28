@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: ceylan-2018
-    resource: "https://eric.ed.gov/?id=EJ1205414"
-    title: "Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?id=EJ1205414"
+    resource: "https://doi.org/10.33828/sei.v29.i4.6"
+    title: "Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?id=EJ1205414 [doi:10.33828/sei.v29.i4.6](https://doi.org/10.33828/sei.v29.i4.6)"
     author: "Ceylan, Ö., & Yiğit, E. A."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ceylan 2018
 
-Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?id=EJ1205414
+Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?id=EJ1205414 [doi:10.33828/sei.v29.i4.6](https://doi.org/10.33828/sei.v29.i4.6)
 
 `q2 · i?` · `causal · r2`
 
@@ -46,5 +46,5 @@ Flow map analysis of the experimental group identified "atomic microscope/telesc
 
 ## Related Claims
 - [Experimental-group students taught with concept cartoons showed significant gains on all four flow map parameters, including correctness (misconception reduction)](concept-cartoons-improve-all-flowmap-parameters.md) — reports the opposite
-- [Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely](analogical-instruction-reduces-misconceptions-more.md) — related
+- Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely — related
 - [Students in computer-based inquiry environments still held misconceptions about force and energy after instruction](persistent-misconceptions-computer-based-ibl.md) — related

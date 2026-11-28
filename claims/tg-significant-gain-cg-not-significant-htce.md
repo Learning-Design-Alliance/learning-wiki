@@ -47,6 +47,6 @@ Within-group pre-post t-tests on HTCE scores in the same N = 59 pilot study. The
 ## Related Claims
 - [The largest single-item gain appeared on HTCE Item 16, where the treatment group rose from 0.5 to 0.75 (Hake's normalized gain 0.5)](item16-largest-gain-realtime-feedback.md) — related
 - [A mixed-reality holo.lab setting improves undergraduate students' gain in conceptual understanding of heat transfer and thermal conduction, with a small adjusted effect](mr-hololab-improves-heat-conduction-conceptual-gain.md) — related
-- [EFL learners who listened to humorous songs gained significantly on a listening comprehension test while a control group did not, though the groups were not compared directly](humorous-song-improves-efl-listening-comprehension.md) — related
+- EFL learners who listened to humorous songs gained significantly on a listening comprehension test while a control group did not, though the groups were not compared directly — related
 - [In a quasiexperiment, the interactive simulation produced a large pretest-to-posttest improvement (Cohen's d = 1.06) while the paper-based exercise produced a small-to-moderate one (d = 0.40)](simulation-large-improvement-effect-wilsim-gc.md) — related
 - [Mixed Reality showed the largest normalized learning gain (g = .57), and only the MR group improved reliably from baseline to post-test](mr-largest-normalized-gain-within-group.md) — related

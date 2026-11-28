@@ -47,5 +47,5 @@ Control-group posttest-only experiment with 82 junior high mathematics teachers 
 ## Related Claims
 - [Learning approach and KAM show a significant interaction effect on teachers' mathematical questioning ability, though the article's text is internally inconsistent about it](learning-kam-interaction-questioning-ability.md) — related
 - [Teachers' mathematical questioning ability falls short on the non-routine and open-ended question indicators in both learning conditions](questioning-ability-weak-on-non-routine-open-ended.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [Prior mathematical ability (KAM) significantly affects teachers' mathematical questioning ability, with Good and Low KAM differing significantly](kam-affects-teacher-questioning-ability.md) — related

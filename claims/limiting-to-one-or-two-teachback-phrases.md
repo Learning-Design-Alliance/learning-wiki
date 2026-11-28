@@ -46,5 +46,5 @@ Qualitative finding from focus groups, interviews and self-reflection survey com
 
 
 ## Related Claims
-- [Some university medical students acquired the ability to select when to use certain methodological strategies and what they are good for, after tutoring sessions.](students-select-methodological-strategies-tutoring.md) — related
+- Some university medical students acquired the ability to select when to use certain methodological strategies and what they are good for, after tutoring sessions. — related
 - [A theory-informed intervention combining a 2-h Teach-Back workshop with guided self-reflection enabled experienced telenurses to use Teach-Back in a telephone helpline](telenurse-teachback-intervention-enabled-use.md) — related

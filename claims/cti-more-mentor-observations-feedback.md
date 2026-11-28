@@ -45,9 +45,9 @@ Table 3 reports times of class observation or feedback received by mentees over 
 
 
 ## Related Claims
-- [Treatment and control groups differed significantly in dosage of induction content, engagement in mentoring activities, and exposure to class observations and feedback](cti-groups-differ-content-activities-observations.md) — a broader claim this one bears on
+- Treatment and control groups differed significantly in dosage of induction content, engagement in mentoring activities, and exposure to class observations and feedback — a broader claim this one bears on
 - [Time spent on specific mentoring activities varied widely, with some teachers never observed by mentors and others observed an hour or more a month](mentoring-activity-time-varied-widely.md) — related
 - [Experimental-group trainees reported more frequent observations and more systematic, adequate feedback than control-group trainees](csm-more-observations-feedback.md) — related
 - [Treatment teachers received significantly more intensive mentoring activities than control teachers](cti-treatment-more-intensive-mentoring.md) — related
 - [Higher participation in CTI programs did not lead to superiority in teaching practices compared with control teachers](cti-participation-no-teaching-practice-advantage.md) — related
-- [The zero effect of CTI programs cannot be attributed to lower participation rates, as treatment teachers participated at an equal or higher rate than control teachers](cti-zero-effect-not-due-to-low-participation.md) — related
+- The zero effect of CTI programs cannot be attributed to lower participation rates, as treatment teachers participated at an equal or higher rate than control teachers — related

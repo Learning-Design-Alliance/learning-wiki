@@ -17,7 +17,7 @@ sources:
 # Suggestopedia-based storytelling teaching model: a four-stage procedural development pattern
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article develops a procedural teaching model — a systematic procedure to organize learning experiences to meet learning objectives — through four stages adapted from Borg and Gall: "1) preliminary research and needs analysis, 2) design and development of the model prototype, 3) limited and general trial, and 4) effectiveness test." The model combines suggestopedia with group work, socio-drama play, discussion to compose stories, and performance, with the teacher acting as facilitator rather than the center of the lesson.
@@ -37,8 +37,6 @@ The article develops a procedural teaching model — a systematic procedure to o
 - Bahasa Indonesia storytelling skill, active and creative participation, teamwork, and self-confidence
 
 ### Claims
-- [Suggestopedia Storytelling Model Higher Gain Than Conventional](../claims/suggestopedia-storytelling-model-higher-gain-than-conventional.md) [+M]
-- [Large Scale Trial Four Schools Increase](../claims/large-scale-trial-four-schools-increase.md) [+M]
 
 ## Related Designs
 - 

@@ -17,7 +17,7 @@ sources:
 # Use a simple, generalizable goal-setting strategy across academic tasks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 In the implications section the authors recommend that "teachers may be more likely to include in their instruction a relatively simple, generalizable, and efficient goal setting strategy such as the strategy employed in this study." The strategy involves students establishing a vocabulary learning goal before reading and reflecting on goal attainment afterward. The authors state it "could be applied to many different types of academic tasks (e.g., spelling, math computation)."
@@ -40,7 +40,6 @@ In the implications section the authors recommend that "teachers may be more lik
 
 ## Claims
 
-- [Fourth graders with low reading comprehension in a text-based vocabulary and reading intervention with self-regulation supports outperformed comparison students on a researcher-developed vocabulary and reading measure](../claims/text-based-vocabulary-intervention-gains-fourth-graders.md) [+M]
 
 ## Related Strategies
 

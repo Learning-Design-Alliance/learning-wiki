@@ -12,8 +12,8 @@ newest_evidence: 1917
 recheck_by: 1920
 sources:
   - id: hollingworth-1917
-    resource: "https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth"
-    title: "Hollingworth, H. L. (1917). Mentality Tests: A Symposium. https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth"
+    resource: "https://doi.org/10.1037/h0065606"
+    title: "Hollingworth, H. L. (1917). Mentality Tests: A Symposium. https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)"
     author: Hollingworth, H. L.
     q: 1
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Hollingworth 1917
 
-Hollingworth, H. L. (1917). Mentality Tests: A Symposium. https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth
+Hollingworth, H. L. (1917). Mentality Tests: A Symposium. https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)
 
 `q1 · i?` · `theoretical · r1`
 
@@ -66,6 +66,6 @@ In the same commentary, Hollingworth gives his stated reason for the prematurity
 
 ## Related Claims
 - [In one class of 13-year-old boys, memory scores were kept to a steady rank order by repeated practice (successive tests correlating +.87 to +.90) before fatigue testing began](steady-practice-before-fatigue-tests.md) — related
-- [The equal-group tests showed high test-retest and between-group correlations, supporting the reliability of the arithmetical-reasoning marking method.](high-correlations-reasoning-tests.md) — related
+- The equal-group tests showed high test-retest and between-group correlations, supporting the reliability of the arithmetical-reasoning marking method. — related
 - [Late-afternoon memory work shows relative inefficiency of about 5-6 per cent compared with early-morning work in 13-year-old boys](afternoon-memory-fatigue-five-six-percent.md) — related
 - [Vocational selection test scores correlate with later employment success, with correlations as high as .90 when testing employees whose ability is known to employers](vocational-test-employment-correlations-90.md) — related

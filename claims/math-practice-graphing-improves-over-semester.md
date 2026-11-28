@@ -47,6 +47,6 @@ Observational finding from the five-semester studies at the urban minority-servi
 ## Related Claims
 - [Student understanding of cosmology increases over a semester with relevant and engaging exercises, but lecture alone was not seen to improve it significantly](lecture-alone-insufficient-cosmology-understanding.md) — related
 - [Individual TOSLS skill categories improve significantly during a flipped classroom semester, with gains from 12.1% to 22.0%, while creating graphs and quantitative problem-solving gains do not reach significance](flipped-classroom-tosls-category-gains.md) — reports the opposite
-- [Theoretical difficulties during graphing most commonly involve connecting graphs to STEM concepts and interpreting data](theoretical-difficulties-concept-connection-interpretation.md) — related
+- Theoretical difficulties during graphing most commonly involve connecting graphs to STEM concepts and interpreting data — related
 - [Students' self-perceived scientific literacy competency increases during the flipped classroom semester, but confidence in interpreting graphical results does not](self-perceived-sl-competency-increases.md) — related
-- [Graphing instruction in K-12 STEM education is beneficial for student learning, improving both graph construction and graph interpretation skills](graphing-instruction-improves-construction-and-interpretation.md) — a broader claim this one bears on
+- Graphing instruction in K-12 STEM education is beneficial for student learning, improving both graph construction and graph interpretation skills — a broader claim this one bears on

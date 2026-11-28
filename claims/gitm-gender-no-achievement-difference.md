@@ -65,11 +65,11 @@ Descriptive results in Table 4 for the experimental group: male post-test mean 7
 
 ## Related Claims
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
-- [Male and female students differ significantly in application of Light waves, favouring males](gender-difference-application-light-waves.md) — related
-- [Male and female students show no significant difference in understanding of Light waves](no-gender-difference-understanding-light-waves.md) — related
-- [Descriptively, male students outperformed female students at all three levels of Light waves overall](males-outperform-females-descriptive-gains.md) — related
-- [Method-by-gender interaction is significant only for application of Light waves, not for understanding or analysis](method-gender-interaction-application-only.md) — related
-- [Male students taught with the Target-Task Model significantly outperformed female students on the PTCE](target-task-gender-difference-males-outperform.md) — related
-- [Guided inquiry's advantage over conventional teaching holds for reflective but not impulsive students](guided-inquiry-advantage-reflective-only.md) — related
+- Male and female students differ significantly in application of Light waves, favouring males — related
+- Male and female students show no significant difference in understanding of Light waves — related
+- Descriptively, male students outperformed female students at all three levels of Light waves overall — related
+- Method-by-gender interaction is significant only for application of Light waves, not for understanding or analysis — related
+- Male students taught with the Target-Task Model significantly outperformed female students on the PTCE — related
+- Guided inquiry's advantage over conventional teaching holds for reflective but not impulsive students — related
 - [Gender had no significant influence on performance when taught solubility with practical activities](no-gender-difference-practical-activities-solubility.md) — related
-- [Gender had no significant influence on performance when taught solubility with practical manual](no-gender-difference-practical-manual-solubility.md) — a narrower finding that bears on this claim
+- Gender had no significant influence on performance when taught solubility with practical manual — a narrower finding that bears on this claim

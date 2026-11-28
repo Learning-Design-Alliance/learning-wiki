@@ -12,8 +12,8 @@ newest_evidence: 2021
 source_checked: 2026-10-25
 sources:
   - id: mellor-2021
-    resource: "https://orcid.org/0000-0002-3125-5888"
-    title: "Mellor, D. (2021). Improving norms in research culture to incentivize transparency and rigor. Educational Psychologist, 56(2). https://orcid.org/0000-0002-3125-5888"
+    resource: "https://doi.org/10.1080/00461520.2021.1902329"
+    title: "Mellor, D. (2021). Improving norms in research culture to incentivize transparency and rigor. Educational Psychologist, 56(2). https://orcid.org/0000-0002-3125-5888 [doi:10.1080/00461520.2021.1902329](https://doi.org/10.1080/00461520.2021.1902329)"
     author: Mellor, D.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Mellor 2021
 
-Mellor, D. (2021). Improving norms in research culture to incentivize transparency and rigor. Educational Psychologist, 56(2). https://orcid.org/0000-0002-3125-5888
+Mellor, D. (2021). Improving norms in research culture to incentivize transparency and rigor. Educational Psychologist, 56(2). https://orcid.org/0000-0002-3125-5888 [doi:10.1080/00461520.2021.1902329](https://doi.org/10.1080/00461520.2021.1902329)
 
 `q2 · i?` · `theoretical · r2`
 

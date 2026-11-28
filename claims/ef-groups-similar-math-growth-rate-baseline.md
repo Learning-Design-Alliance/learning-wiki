@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2022
 sources:
   - id: sammy-f-ahmed-2022
-    resource: "https://orcid.org/0000-0003-3814-2955"
-    title: "Sammy F. Ahmed, Janelle J. Montroy, Lori E. Skibbe, Ryan P. Bowles, & Frederick J. Morrison. (2022). The Timing of Executive Function Development is Associated with Growth in Math Achievement from Preschool through Second Grade. Manuscript in-press at Learning and Instruction. https://orcid.org/0000-0003-3814-2955"
+    resource: "https://doi.org/10.1016/j.learninstruc.2022.101713"
+    title: "Sammy F. Ahmed, Janelle J. Montroy, Lori E. Skibbe, Ryan P. Bowles, & Frederick J. Morrison. (2022). The Timing of Executive Function Development is Associated with Growth in Math Achievement from Preschool through Second Grade. Manuscript in-press at Learning and Instruction. https://orcid.org/0000-0003-3814-2955 [doi:10.1016/j.learninstruc.2022.101713](https://doi.org/10.1016/j.learninstruc.2022.101713)"
     author: "Sammy F. Ahmed, Janelle J. Montroy, Lori E. Skibbe, Ryan P. Bowles, & Frederick J. Morrison"
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Sammy F. Ahmed 2022
 
-Sammy F. Ahmed, Janelle J. Montroy, Lori E. Skibbe, Ryan P. Bowles, & Frederick J. Morrison. (2022). The Timing of Executive Function Development is Associated with Growth in Math Achievement from Preschool through Second Grade. Manuscript in-press at Learning and Instruction. https://orcid.org/0000-0003-3814-2955
+Sammy F. Ahmed, Janelle J. Montroy, Lori E. Skibbe, Ryan P. Bowles, & Frederick J. Morrison. (2022). The Timing of Executive Function Development is Associated with Growth in Math Achievement from Preschool through Second Grade. Manuscript in-press at Learning and Instruction. https://orcid.org/0000-0003-3814-2955 [doi:10.1016/j.learninstruc.2022.101713](https://doi.org/10.1016/j.learninstruc.2022.101713)
 
 `q3 · i?` · `associational · r2`
 

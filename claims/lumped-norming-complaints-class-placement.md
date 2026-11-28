@@ -48,4 +48,4 @@ Opening motivational report by the authors, characterizing problems with the cus
 ## Related Claims
 - Standardizing each community separately exposes facts concealed when results are lumped together — related
 - [Teacher judgment ratings diverged from standardized test results for individual pupils](teacher-judgment-diverges-from-tests.md) — related
-- [Standardized test results showed the greatest deficiency in grammar tests among summer-school pupils](grammar-tests-greatest-deficiency-1918.md) — related
+- Standardized test results showed the greatest deficiency in grammar tests among summer-school pupils — related

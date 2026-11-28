@@ -48,4 +48,4 @@ Main study quasi-experiment (N = 111, eight class groups, four teachers) in a re
 ## Related Claims
 - [MDETs use did not outperform conventional teaching on conceptual learning in a regular high-school mechanics course](mdets-no-outperformance-conceptual-learning.md) — related
 - [Neither group showed a statistically significant pre-to-post change in Force and Motion misconceptions over the five-week unit](no-significant-prepost-fmct-change-either-group.md) — reports the opposite
-- [Think-pair-share instruction produced higher conceptual learning in classical mechanics than conventional teacher-centered teaching in a quasi-experimental physics course](tps-improves-conceptual-learning-mbt.md) — related
+- Think-pair-share instruction produced higher conceptual learning in classical mechanics than conventional teacher-centered teaching in a quasi-experimental physics course — related

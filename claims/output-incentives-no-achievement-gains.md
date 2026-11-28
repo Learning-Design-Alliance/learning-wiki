@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: roland-g-fryer-2010
-    resource: "http://www.nber.org/papers/w15898"
-    title: "Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898"
+    resource: "https://doi.org/10.3386/w15898"
+    title: "Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898 [doi:10.3386/w15898](https://doi.org/10.3386/w15898)"
     author: Roland G. Fryer, Jr
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Roland G. Fryer 2010
 
-Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898
+Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898 [doi:10.3386/w15898](https://doi.org/10.3386/w15898)
 
 `q3 · i?` · `causal · r2`
 
@@ -50,4 +50,4 @@ School-level randomized trials in NYC (fourth and seventh graders paid for inter
 - [After three years of Teacher Incentive Fund implementation, pay-for-performance bonuses had small positive impacts on student math and reading achievement in ten evaluation districts](tif-pay-for-performance-small-positive-achievement-impacts.md) — related
 - [Paying middle-school students for attendance, behavior, uniforms, and homework yields marginally significant reading gains and non-significant math gains in Washington, DC](dc-input-incentives-marginal-reading-gains.md) — related
 - [Input-based incentives produce achievement gains at lower cost than major education reforms of recent decades](input-incentives-cost-effective-comparison.md) — related
-- [Financial incentives significantly improved classwork effort across English, Maths and Science, with no secure evidence of impact on behaviour, attendance or homework](financial-incentives-improve-classwork-effort-only.md) — related
+- Financial incentives significantly improved classwork effort across English, Maths and Science, with no secure evidence of impact on behaviour, attendance or homework — related

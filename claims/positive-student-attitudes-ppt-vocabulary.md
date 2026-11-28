@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: nam-and-trinh-2012
-    resource: "https://eric.ed.gov/?id=EJ1070209"
-    title: "Ta Thanh Nam & Lap Q. Trinh. (2012). PowerPoint as a potential tool to learners' vocabulary retention: Empirical evidences from a Vietnamese secondary education setting. li-manager's Journal of English Language Teaching, Vol. 2 No. 4, October - December. https://eric.ed.gov/?id=EJ1070209"
+    resource: "https://doi.org/10.26634/jelt.2.4.2067"
+    title: "Ta Thanh Nam & Lap Q. Trinh. (2012). PowerPoint as a potential tool to learners' vocabulary retention: Empirical evidences from a Vietnamese secondary education setting. li-manager's Journal of English Language Teaching, Vol. 2 No. 4, October - December. https://eric.ed.gov/?id=EJ1070209 [doi:10.26634/jelt.2.4.2067](https://doi.org/10.26634/jelt.2.4.2067)"
     author: "Ta Thanh Nam & Lap Q. Trinh"
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Nam and Trinh 2012
 
-Ta Thanh Nam & Lap Q. Trinh. (2012). PowerPoint as a potential tool to learners' vocabulary retention: Empirical evidences from a Vietnamese secondary education setting. li-manager's Journal of English Language Teaching, Vol. 2 No. 4, October - December. https://eric.ed.gov/?id=EJ1070209
+Ta Thanh Nam & Lap Q. Trinh. (2012). PowerPoint as a potential tool to learners' vocabulary retention: Empirical evidences from a Vietnamese secondary education setting. li-manager's Journal of English Language Teaching, Vol. 2 No. 4, October - December. https://eric.ed.gov/?id=EJ1070209 [doi:10.26634/jelt.2.4.2067](https://doi.org/10.26634/jelt.2.4.2067)
 
 `q2 · i?` · `causal · r1`
 
@@ -45,6 +45,6 @@ Descriptive analysis of a 24-item Likert questionnaire (four clusters: cognitive
 
 
 ## Related Claims
-- [Students held positive attitudes toward mobile-assisted vocabulary exercises, with an overall mean of 3.98 on a five-point scale](positive-attitudes-mobile-vocabulary-exercises.md) — related
-- [Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course](no-attitude-difference-game-versus-powerpoint.md) — related
+- Students held positive attitudes toward mobile-assisted vocabulary exercises, with an overall mean of 3.98 on a five-point scale — related
+- Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course — related
 - [Grade-10 EFL students taught vocabulary with PowerPoint-enhanced lessons retained more vocabulary than students in traditional lessons](ppt-vocabulary-retention-outperforms-traditional.md) — related

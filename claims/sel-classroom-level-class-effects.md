@@ -45,7 +45,7 @@ Review finding across the three studies (Second Step, RULER, 4Rs) that included 
 
 
 ## Related Claims
-- [Apparent variation in SEL program impacts may be an artifact of imprecise program targets misaligned with too-general outcome measures](sel-target-measure-misalignment-thesis.md) — related
+- Apparent variation in SEL program impacts may be an artifact of imprecise program targets misaligned with too-general outcome measures — related
 - [SCOE supported 3,000 educators in almost 200 schools in receiving SEL training through RULER since 2019](scoe-3000-educators-ruler-sel-training.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related

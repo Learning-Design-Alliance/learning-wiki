@@ -52,9 +52,9 @@ The review reports, citing Bergman (2014), a randomly selected treatment in whic
 - [Parental focus on compliance harms homework learning, while supporting effort and process helps](parent-compliance-versus-process-support.md) — related
 - [The Tips by Text intervention did not produce significant improvements in children's early reading-related skills (YARC) relative to control](tips-by-text-no-reading-improvement.md) — related
 - [Appropriate educational technology improved home-school links and parent and teacher roles in the HOMEWORK evaluations](homework-technology-strengthened-parent-teacher-roles.md) — related
-- [Process evaluation participants perceived that Parent Academy increased parents' confidence and skills to engage with their children's learning](parent-academy-parent-confidence-engagement.md) — related
-- [Texting parents about tests, homework and lesson content produced a small positive effect on maths attainment (ES 0.067) in a cluster RCT](pep-texting-small-maths-attainment-gain.md) — related
+- Process evaluation participants perceived that Parent Academy increased parents' confidence and skills to engage with their children's learning — related
+- Texting parents about tests, homework and lesson content produced a small positive effect on maths attainment (ES 0.067) in a cluster RCT — related
 - [Assigning K–2 nonresponders to gamification plus parent text messages, rather than gamification alone, raised one fall reading-comprehension subscore; the overall MAP gain was marginal](gamification-plus-texting-beats-gamification-only.md) — related
-- [Teacher-to-parent communication did not affect teachers' assessments of student effort or in-class behavior](no-effect-teacher-effort-behavior-ratings.md) — reports the opposite
-- [Implementation of assigned communication was incomplete but high for weekly messages](communication-implementation-fidelity.md) — related
+- Teacher-to-parent communication did not affect teachers' assessments of student effort or in-class behavior — reports the opposite
+- Implementation of assigned communication was incomplete but high for weekly messages — related
 - [Email reminder messages increase average homework performance by about 4 percentage points](email-reminders-increase-homework-performance.md) — a narrower finding that bears on this claim

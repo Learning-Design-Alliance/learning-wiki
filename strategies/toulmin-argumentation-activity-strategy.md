@@ -17,7 +17,7 @@ sources:
 # Use Toulmin-based argumentation activities (developing arguments, competing theories, predict-observe-explain, expression tables, concept maps) with small-group techniques to teach science units.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The study employed seven scientific argumentation-based activity types — developing arguments, competing theories-cartoons, predict-observe-explain, competing theories-ideas and evidence, expressions table, concept maps and competing theories-stories — all based on the Toulmin model of argumentation. Activities were implemented through study sheets reviewed by science education specialists and paired with small-group techniques such as pair talk, listening triads, pairs and quadruples, ambassadors and discussions. The intervention lasted 24 class hours.
@@ -41,10 +41,6 @@ The study employed seven scientific argumentation-based activity types — devel
 
 ## Claims
 
-- [Scientific argumentation based learning improves student attitudes toward the science and technology course on the positive attitude and interest dimensions, but not on negative attitude or importance.](../claims/argumentation-improves-attitudes-partially.md) [+W]
-- [Scientific argumentation based learning significantly improves eighth-grade students' academic achievement in the unit of cell division and inheritance compared to traditional teaching.](../claims/argumentation-improves-cell-division-achievement.md) [+W]
-- [Scientific argumentation based learning improves students' understanding of the nature of scientific knowledge on five of six dimensions.](../claims/argumentation-improves-nature-of-scientific-knowledge.md) [+W]
-- [Scientific argumentation based learning increases students' willingness to participate in discussions.](../claims/argumentation-increases-willingness-to-discuss.md) [+W]
 - [Interviewed students named competing theories, news and concept cartoons as their favourite argumentation activities, giving reasons that differed by activity, chiefly easier argument creation and better expression of ideas](../claims/absl-favorite-activities-ranking.md) [+W]
 
 ## Related Strategies

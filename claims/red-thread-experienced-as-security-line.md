@@ -65,5 +65,5 @@ The authors' argument in the implications-for-faculty discussion that externally
 
 ## Related Claims
 - [A survey of first-year Engineering Physics students at Chalmers found about one third experienced the programme as stimulating and the same number as grinding](first-year-physics-survey-split-stimulating-grinding.md) — related
-- [PBL students experienced the dynamic interplay of lecture and group work as providing security and comfort, and highlighted realistic project tasks as motivating](pbl-lecture-groupwork-security.md) — related
+- PBL students experienced the dynamic interplay of lecture and group work as providing security and comfort, and highlighted realistic project tasks as motivating — related
 - [Students enact new CSCL technologies according to communication genres of the past, producing informal rather than scholarly discourse](old-genres-shape-threaded-discussion-use.md) — related

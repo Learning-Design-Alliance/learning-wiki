@@ -17,7 +17,7 @@ sources:
 # Embed art appreciation as compulsory subject content in art and design programs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that art appreciation be made a compulsory subject content in schooling for any art and design programs, and that the Ministry of Education introduce it not only in art history but in other art and design related subjects or programs. It argues that incorporating art appreciation lets students develop cognitive knowledge better and make thoughtful decisions in studio art production, and that courses emphasizing art appreciation should be structured in relation to other disciplines of art and to pedagogy.
@@ -41,9 +41,6 @@ The article recommends that art appreciation be made a compulsory subject conten
 
 ## Claims
 
-- [Undergraduate students' art appreciation test scores improved progressively across pre-test, middle-test and post-test under an Anderson's-model teaching module](../claims/anderson-module-test-score-gains.md) [+W]
-- [Students excelled in perceptual analysis, reaction and personal interpretation but performed weakest in synthesis across the five Anderson dimensions](../claims/five-dimension-uneven-performance.md) [+W]
-- [Test scores and studio art production scores showed moderate positive correlations at all three measurement points](../claims/test-production-moderate-correlations.md) [+W]
 
 ## Related Strategies
 - 

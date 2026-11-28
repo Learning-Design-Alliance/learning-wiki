@@ -17,7 +17,7 @@ sources:
 # Place television within the administrative organization of the instructional area of the college
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the college television instruction experience, the abstract recommends that television should be placed within the administrative organization of the instructional area of the college. It further reports that under the existing conditions it was feasible to offer a lecture-discussion course for 950 students and a more expensive course with a minimum of 1440 students, tying administrative placement to scale of operation.
@@ -38,7 +38,6 @@ Based on the college television instruction experience, the abstract recommends 
 
 ## Claims
 
-- [College students taught by television compared favorably with those receiving regular instruction, with attitudes differing only for the on-campus television group](../claims/televised-instruction-compared-favorably-college.md) [+W]
 
 ## Related Strategies
 

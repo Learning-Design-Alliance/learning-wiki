@@ -17,7 +17,7 @@ sources:
 # Fidelity of implementation as a latent construct with four components
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study conceptualizes implementation fidelity as a latent construct underlying four separate components: "dosage, adherence, quality of delivery, and student responsiveness." Fidelity was measured through classroom observations, interviews, and surveys with teachers and other key staff such as curriculum trainers. The framework structures the study's implementation analysis and its moderator analyses, in which class-level fidelity of implementation was examined as a potential moderator of EM's effects on math achievement.
@@ -37,7 +37,6 @@ The study conceptualizes implementation fidelity as a latent construct underlyin
 - faithful delivery of curriculum-unique and essential instructional components in mathematics
 
 ### Claims
-- [Em Low Implementation Fidelity Scale Up](../claims/em-low-implementation-fidelity-scale-up.md) [+M]
 
 ## Related Designs
 - 

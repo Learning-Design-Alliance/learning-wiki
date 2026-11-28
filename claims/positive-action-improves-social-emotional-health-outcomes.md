@@ -83,10 +83,10 @@ Student self-reported health behaviors in the Chicago trial. The article charact
 
 
 ## Related Claims
-- [Major Positive Action findings from Hawai'i were replicated in Chicago, though often with smaller effect sizes attributed to disadvantage and lower implementation](positive-action-effects-replicated-across-contexts.md) — a broader claim this one bears on
-- [Positive Action mitigated the age-related decline in social-emotional and character development skills in both trials and a third small trial](positive-action-slows-secd-decline.md) — a broader claim this one bears on
+- Major Positive Action findings from Hawai'i were replicated in Chicago, though often with smaller effect sizes attributed to disadvantage and lower implementation — a broader claim this one bears on
+- Positive Action mitigated the age-related decline in social-emotional and character development skills in both trials and a third small trial — a broader claim this one bears on
 - [The Positive Action program produced more favorable change over time in peer self-esteem among low-income urban youth](positive-action-improved-peer-self-esteem-trajectories.md) — related
 - [The Positive Action program produced more favorable change over time in school self-esteem among low-income urban youth](positive-action-improved-school-self-esteem-trajectories.md) — related
-- [Positive Action improved school quality and climate in both the Hawai'i and Chicago cluster-randomized trials](positive-action-improves-school-quality-climate.md) — related
-- [Positive Action reduced negative behaviors, including substance use, violence, bullying and disruptive behavior, in both trials](positive-action-reduces-negative-behaviors.md) — related
-- [Values-education activities increased students' positive health behaviours including hygiene, nutrition, and exercise](values-activities-increase-positive-health-behaviours.md) — related
+- Positive Action improved school quality and climate in both the Hawai'i and Chicago cluster-randomized trials — related
+- Positive Action reduced negative behaviors, including substance use, violence, bullying and disruptive behavior, in both trials — related
+- Values-education activities increased students' positive health behaviours including hygiene, nutrition, and exercise — related

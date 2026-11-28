@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2024
 sources:
   - id: knof-harald-2024
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11515314/"
-    title: "Knof Harald, Berndt Markus, Shiozawa Thomas. (2024). Prevalence of Dunning-Kruger effect in first semester medical students: a correlational study of self-assessment and actual academic performance. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11515314/"
+    resource: "https://doi.org/10.1186/s12909-024-06121-7"
+    title: "Knof Harald, Berndt Markus, Shiozawa Thomas. (2024). Prevalence of Dunning-Kruger effect in first semester medical students: a correlational study of self-assessment and actual academic performance. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11515314/ [doi:10.1186/s12909-024-06121-7](https://doi.org/10.1186/s12909-024-06121-7)"
     author: Knof Harald, Berndt Markus, Shiozawa Thomas
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Knof Harald 2024
 
-Knof Harald, Berndt Markus, Shiozawa Thomas. (2024). Prevalence of Dunning-Kruger effect in first semester medical students: a correlational study of self-assessment and actual academic performance. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11515314/
+Knof Harald, Berndt Markus, Shiozawa Thomas. (2024). Prevalence of Dunning-Kruger effect in first semester medical students: a correlational study of self-assessment and actual academic performance. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11515314/ [doi:10.1186/s12909-024-06121-7](https://doi.org/10.1186/s12909-024-06121-7)
 
 `q2 · i?` · `associational · r1`
 

@@ -58,7 +58,7 @@ Independent sample t-test comparing Fall 2016 pretest RIT means of the treatment
 - [Experimental and control pupils showed equivalent reading ability at pre-test](prior-knowledge-questions-pretest-equivalence.md) — reports the opposite
 - [Experimental and control groups did not differ significantly on the ESP reading pretest](esp-pictorial-pretest-no-difference.md) — reports the opposite
 - [At pretest the control group scored significantly higher than the treatment group on the TLC-Main Idea subtest](pretest-tlc-main-idea-group-difference.md) — related
-- [Students' initial ability influenced their statistics learning outcomes in both the experimental and control classes](initial-ability-influences-statistics-outcomes.md) — related
+- Students' initial ability influenced their statistics learning outcomes in both the experimental and control classes — related
 - [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
 - [Experimental and control groups were equivalent in short story writing before the treatment](story-mapping-groups-equivalent-pretest.md) — reports the opposite
 - [Before the intervention, experimental and control groups showed no significant difference in self-esteem pre-test scores, though descriptively favoring the control group](pre-test-self-esteem-no-significant-difference.md) — reports the opposite
@@ -66,7 +66,7 @@ Independent sample t-test comparing Fall 2016 pretest RIT means of the treatment
 - [CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores](clil-experimental-group-levels-with-control-posttest.md) — a broader claim this one bears on
 - [The experimental and control groups differed significantly in reading performance before the treatment](pretest-group-difference-pkbm-reading.md) — reports the opposite
 - [On the initial test's application section the experimental and control groups did not differ significantly](project-method-application-initial-null.md) — reports the opposite
-- [The flipped and control groups did not differ significantly on pre-test achievement scores](fc-pretest-equivalence-t-test.md) — related
+- The flipped and control groups did not differ significantly on pre-test achievement scores — related
 - [The experimental and control groups did not differ in motivation or grammar at pretest](groups-equivalent-at-pretest.md) — reports the opposite
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
 - [CLIL and non-CLIL groups were homogeneous in language and content knowledge at pretest](clil-and-non-clil-groups-homogeneous-at-pretest.md) — reports the opposite

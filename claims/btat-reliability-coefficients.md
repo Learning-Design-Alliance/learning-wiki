@@ -12,8 +12,8 @@ newest_evidence: 2014
 recheck_by: 2017
 sources:
   - id: gambari-2014
-    resource: "https://eric.ed.gov/?id=EJ1105500"
-    title: "Gambari, I. A., Balogun, S. A., & Alfa, A. S. (2014). Efficacy of Interactive Whiteboard on Psychomotor Skills Achievement of Students in Isometric and Orthographic Projection. Contemporary Educational Technology, 5(4), 316-330. https://eric.ed.gov/?id=EJ1105500"
+    resource: "https://doi.org/10.30935/cedtech/6133"
+    title: "Gambari, I. A., Balogun, S. A., & Alfa, A. S. (2014). Efficacy of Interactive Whiteboard on Psychomotor Skills Achievement of Students in Isometric and Orthographic Projection. Contemporary Educational Technology, 5(4), 316-330. https://eric.ed.gov/?id=EJ1105500 [doi:10.30935/cedtech/6133](https://doi.org/10.30935/cedtech/6133)"
     author: "Gambari, I. A., Balogun, S. A., & Alfa, A. S."
     q: 2
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### Gambari 2014
 
-Gambari, I. A., Balogun, S. A., & Alfa, A. S. (2014). Efficacy of Interactive Whiteboard on Psychomotor Skills Achievement of Students in Isometric and Orthographic Projection. Contemporary Educational Technology, 5(4), 316-330. https://eric.ed.gov/?id=EJ1105500
+Gambari, I. A., Balogun, S. A., & Alfa, A. S. (2014). Efficacy of Interactive Whiteboard on Psychomotor Skills Achievement of Students in Isometric and Orthographic Projection. Contemporary Educational Technology, 5(4), 316-330. https://eric.ed.gov/?id=EJ1105500 [doi:10.30935/cedtech/6133](https://doi.org/10.30935/cedtech/6133)
 
 `q2 · i?` · `causal · r2`
 
@@ -54,7 +54,7 @@ The BTAT, a researcher-developed instrument of 25 multiple-choice objective test
 - [The study's teacher-made tests showed high reliability and criterion validity against NELSON](teacher-made-grammar-tests-reliability-validity.md) — related
 - [The 16-item CT–PCK Survey shows internal consistency reliability around .71–.72 and person separation reliability of .69](ct-pck-reliability-internal-consistency.md) — related
 - [The objective-based AI literacy assessment demonstrates psychometric stability with high reliability (KR-20 = 0.862) and approximate unidimensionality](ob-ai-literacy-assessment-psychometrically-stable.md) — related
-- [The equal-group tests showed high test-retest and between-group correlations, supporting the reliability of the arithmetical-reasoning marking method.](high-correlations-reasoning-tests.md) — related
+- The equal-group tests showed high test-retest and between-group correlations, supporting the reliability of the arithmetical-reasoning marking method. — related
 - [Students taught isometric and orthographic projection with interactive whiteboard significantly outperformed chalkboard-taught students on psychomotor skills achievement](iwb-outperforms-chalkboard-technical-drawing.md) — related
 - [The facial nerve anatomy knowledge test showed high reliability with KR20 of 0.96 after pilot removal of two questions](facial-nerve-test-kr20-reliability.md) — related
 - [GenAI-assisted item sets showed lower KR-20 internal consistency reliability, and Spearman-Brown projections implied far more items would be needed to reach KR-20=0.70](genai-mcq-lower-reliability.md) — related

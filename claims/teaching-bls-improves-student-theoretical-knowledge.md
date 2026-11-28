@@ -46,5 +46,5 @@ Paired theoretical test analysis (Table 2): case group (n = 34) gain of 6.3 ± 2
 
 ## Related Claims
 - [Medical students who taught BLS to community members achieved superior practical performance to students reassessed before teaching](teaching-bls-improves-student-practical-skills.md) — related
-- [Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62)](blended-gain-double-traditional-gain-music.md) — related
+- Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62) — related
 - [Within both training groups, knowledge scores rose significantly from pre-test to post-test, with very large within-group effect sizes](bls-prepost-knowledge-gain-both-groups.md) — a broader claim this one bears on

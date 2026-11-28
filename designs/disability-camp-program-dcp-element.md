@@ -16,7 +16,7 @@ sources:
 # Disability Camp Program (DCP) based on Paralympic School Day principles
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The DCP is a ten-activity program (theoretical-practical) delivered over 20 consecutive days in a summer sport and leisure camp, based on Paralympic School Day principles. Activities included Human Rights, Information about Paralympic Games, Boccia, Classification, Wheelchair Rugby, Athletics, Accessibility games, Swimming, Wheelchair Basketball, and Drawing. Each activity lasted 35 minutes with children rotating through all ten.
@@ -36,8 +36,6 @@ The DCP is a ten-activity program (theoretical-practical) delivered over 20 cons
 - awareness and understanding of children with physical disabilities
 
 ### Claims
-- [Dcp Improved General Attitudes Toward Inclusion Camp](../claims/dcp-improved-general-attitudes-toward-inclusion-camp.md) [+M]
-- [Dcp Improved Sport Specific Attitudes Modifications](../claims/dcp-improved-sport-specific-attitudes-modifications.md) [+M]
 
 ## Related Designs
 - 

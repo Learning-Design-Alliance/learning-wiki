@@ -46,5 +46,5 @@ LSD post-hoc comparison following ANCOVA reported adjusted means of 21.01 (Mbio)
 
 ## Related Claims
 - [Multimedia-based biology instruction produces higher biology achievement than teacher-centred instruction](mbio-higher-achievement-than-tcbio.md) — possibly the same claim (merge candidate)
-- [The experimental group's Mathematics achievement rose significantly from pre-test to post-test after multimedia instruction](multimedia-group-significant-pre-post-gain-mathematics.md) — related
+- The experimental group's Mathematics achievement rose significantly from pre-test to post-test after multimedia instruction — related
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — a broader claim this one bears on

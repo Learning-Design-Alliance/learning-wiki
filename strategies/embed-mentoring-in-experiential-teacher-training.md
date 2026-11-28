@@ -17,7 +17,7 @@ sources:
 # Embed mentoring into experiential learning training opportunities for teachers to build foundational teaching skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend pairing experiential training components with mentoring: "We suggest that providing experiential learning training opportunities with mentoring for teachers, regardless of the population they teach, may be beneficial in supporting and building the foundational skills needed for long term effective teaching". In the study, mentoring meant a mentor present during self-scoring who provided immediate corrective feedback following a predetermined formal script and procedural checklist. The recommendation extends the findings to teacher education generally.
@@ -41,11 +41,6 @@ The authors recommend pairing experiential training components with mentoring: "
 
 ## Claims
 
-- [Learning was observed even when teachers engaged in the training alone without mentoring or feedback](../claims/antecedent-only-training-produces-learning.md) [+W]
-- [Teacher training with mentoring produced the greatest and most consistent improvement in teacher performance and procedural integrity compared with training without mentoring](../claims/mentored-vsm-training-greatest-improvement.md) [+W]
-- [All mentored teachers maintained scores above 80% over a 21-day follow-up, while non-mentored teachers' scores were variable and largely not sustained](../claims/mentoring-sustains-performance-21-days.md) [+W]
-- [A two-hour workshop alone increased learn unit and ROI performance in only half of the participating teachers](../claims/workshop-alone-insufficient-half-teachers.md) [+W]
-- [Teachers rated the experiential training package positively, describing it as effective, accountable, and revealing of actual versus perceived performance](../claims/teacher-reflection-journals-social-validity.md) [+W]
 
 ## Related Strategies
 

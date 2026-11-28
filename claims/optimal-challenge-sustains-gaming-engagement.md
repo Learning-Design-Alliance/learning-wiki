@@ -47,19 +47,19 @@ Interview finding from the 25-player subset: participants perceived difficulty a
 
 ## Related Claims
 
-- [The usefulness of the GAP depends on players being sufficiently challenged in the game](gap-usefulness-depends-on-challenge.md) — a narrower finding that bears on this claim
+- The usefulness of the GAP depends on players being sufficiently challenged in the game — a narrower finding that bears on this claim
 - [The authors concluded transfer of motivational engagement from entertainment gaming to educational contexts was unlikely](gaming-engagement-transfer-to-classroom-unlikely.md)
 - [Players decided to engage in gaming primarily for escapism and fun, social connectivity, and achievement of task-related goals through control](gaming-engagement-decision-factors.md)
 - [Task design balancing challenge and accessibility determines the success of AI-powered collaborative learning environments](task-design-challenge-accessibility-balance-ai-collaborative.md) — possibly the same claim (merge candidate)
-- [In-game willingness to solve hard levels with complex code is positively associated with posttest coding knowledge, controlling for pretest](hards-solved-complex-predicts-posttest.md) — related
+- In-game willingness to solve hard levels with complex code is positively associated with posttest coding knowledge, controlling for pretest — related
 - [EF training demands must keep increasing as children improve, or few gains will be seen](progressive-challenge-ef-training.md) — a broader claim this one bears on
-- [Relative-Hards Solved Complex, a log measure of using complex code on personally difficult levels, predicts time spent on an unsolvable challenge task](relative-hards-solved-complex-predicts-challenge-time.md) — related
-- [Downgrading to simpler code after failure on personally hard levels is negatively associated with persistence on an unsolvable task](code-downgrades-negatively-predict-challenge-time.md) — related
+- Relative-Hards Solved Complex, a log measure of using complex code on personally difficult levels, predicts time spent on an unsolvable challenge task — related
+- Downgrading to simpler code after failure on personally hard levels is negatively associated with persistence on an unsolvable task — related
 - [Students avoided metaphorical visualizations they perceived as childish or insufficiently rigorous, signaling disciplinary legitimacy concerns even when the tools could help them](legitimacy-disciplinary-identity-resistance.md) — related
 - [Learning pitched at the edge of students' current abilities — the ZPD — is more effective than learning that is too easy or too frustrating](zpd-edge-learning-english-learners.md) — related
 - [When all students follow an identical task sequence, data from an easy-to-hard sequence with learning and a flat sequence without learning can be virtually indistinguishable](ordering-bias-task-sequence-indistinguishable.md) — related
 - [Student interview themes indicated the HGCs were fun, easy to use, novel, challenging, provided choice and allowed students to develop strategies and self-regulate their efforts](student-interview-themes-hgc-engagement.md) — related
-- [Playing digital games often outside of class corresponded to significantly lower levels of Engagement, Intellectual Intensity, and Intrinsic Motivation, and higher levels of Negative Affect.](playing-digital-games-often-lower-engagement-edutorcs.md) — related
+- Playing digital games often outside of class corresponded to significantly lower levels of Engagement, Intellectual Intensity, and Intrinsic Motivation, and higher levels of Negative Affect. — related
 - [Some medical students experienced the digital escape rooms as overwhelming, with cognitive overload and a few quitting within 20–25 minutes](escape-rooms-overwhelming-cognitive-overload.md) — a narrower finding that bears on this claim
 - [The article reports that prior literature suggests that optimal rehabilitation game design includes rewards, optimal challenges, feedback, choices, clear instructions, and socialization](optimal-rehab-game-design-engagement-features.md) — a broader claim this one bears on
 - [Four game-specific barriers to students' self-directed engagement with educational games emerged, ordered from most to least common: negative perceptions of educational games, incompatible audience, incompatible difficulty, and price.](four-barriers-self-directed-engagement-educational-games.md) — related

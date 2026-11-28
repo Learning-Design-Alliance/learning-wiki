@@ -17,7 +17,7 @@ sources:
 # Recommend nutrition interventions on dietary diversity for school-age children, alongside efforts to raise mothers' educational level and economic empowerment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 against) · 2 studies (2 associational), `q2` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 against) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors recommend nutrition interventions targeting dietary diversity among school-age children, arguing these would be "crucial for increasing academic achievement", and tie the recommendation to food and nutrition policy, the national nutrition strategy, and national nutrition programme. The strategy also includes increasing mothers' educational level and economic empowerment to promote dietary diversity intake. It is offered for policymakers and stakeholders in pastoral, low-income settings.
@@ -39,8 +39,6 @@ The authors recommend nutrition interventions targeting dietary diversity among 
 
 ## Claims
 
-- [Minimum dietary diversity is associated with approximately three times better academic performance in Ethiopian primary school children](../claims/dietary-diversity-associated-academic-performance-ethiopia.md) [+W]
-- [Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia](../claims/maternal-education-associated-academic-performance-ethiopia.md) [+W]
 - [40% of school-age children had low dietary diversity and 60% adequate dietary diversity](../claims/dietary-diversity-proportion-school-age-children.md) [+W]
 - [After adjustment, dietary diversity had a negative indirect effect on academic performance (β = -0.095)](../claims/dds-negative-indirect-effect-ap.md) [-W]
 - [HAZ score, BAZ score, and dietary diversity score showed no direct, indirect, or total effects on academic performance](../claims/haz-baz-dds-no-effect-academic-performance.md) [-W]

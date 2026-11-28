@@ -45,4 +45,4 @@ Amrita Kaur, Rosna Awang Hashim & Mohammad Noman. (2014). TEACHER AUTONOMY SUPPO
 
 
 ## Related Claims
-- [Type of desist produces a significant multivariate main effect on trait inferences, while sex of rater and the sex-by-desist interaction do not](manova-desist-main-effect-no-sex-effect.md) — related
+- Type of desist produces a significant multivariate main effect on trait inferences, while sex of rater and the sex-by-desist interaction do not — related

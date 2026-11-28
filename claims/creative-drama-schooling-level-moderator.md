@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: özgür-ulubey-2018
-    resource: "https://eric.ed.gov/?id=EJ1172791"
-    title: "Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791"
+    resource: "https://doi.org/10.11114/jets.v6i4.2968"
+    title: "Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791 [doi:10.11114/jets.v6i4.2968](https://doi.org/10.11114/jets.v6i4.2968)"
     author: Özgür Ulubey
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Özgür Ulubey 2018
 
-Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791
+Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791 [doi:10.11114/jets.v6i4.2968](https://doi.org/10.11114/jets.v6i4.2968)
 
 `q3 · i?` · `quant-synthesis · r2`
 
@@ -45,11 +45,11 @@ Moderator analysis across schooling levels from pre-school to university in the 
 
 
 ## Related Claims
-- [The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement](creative-drama-effect-consistent-with-prior-meta-analyses.md) — related
-- [Effect size of creative drama on Social Studies achievement varies by grade level, largest at 8th grade (d = 2.733) and lowest at 4th grade (d = 0.709)](creative-drama-effect-varies-by-grade-level.md) — related
+- The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement — related
+- Effect size of creative drama on Social Studies achievement varies by grade level, largest at 8th grade (d = 2.733) and lowest at 4th grade (d = 0.709) — related
 - [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — related
 - [Effect size of creative drama on skills does not vary significantly by practitioner (researcher vs teacher)](creative-drama-practitioner-null-moderator.md) — related
-- [Effect sizes differ significantly by educational level, with the highest effect at university level (ES = 2.254) and the lowest at primary level (ES = 0.936).](moderator-educational-level-effect.md) — related
+- Effect sizes differ significantly by educational level, with the highest effect at university level (ES = 2.254) and the lowest at primary level (ES = 0.936). — related
 - [Effect size of creative drama does not vary significantly by skill type (social, basic language, higher thinking)](creative-drama-skill-type-null-moderator.md) — related
 - [Creative drama's effect on achievement does not significantly differ by grade level (QB = 3.75, df = 4, p > .05)](creative-drama-effect-no-grade-level-difference.md) — related
 - [Creative drama's effect on achievement does not significantly differ by subject field (p > .05), though the English-lesson effect size (ES = 3.37) was descriptively highest](creative-drama-effect-no-subject-field-difference.md) — related

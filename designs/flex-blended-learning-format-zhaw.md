@@ -17,7 +17,7 @@ sources:
 # FLEX blended learning study format with halved classroom time and video-based online self-study
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 FLEX is a blended learning study format at the Zurich University of Applied Sciences in which "on- site classroom teaching for the FLEX format was reduced by about half compared to the part -time programme, and that half was replaced with online sessions". FLEX students attend classes approximately every three weeks for two days, with self-study phases between that use Moodle and self-produced learning videos. It offers flexibility in time, place, pace, learning style and learning path, but not assessment or content.
@@ -39,9 +39,6 @@ FLEX is a blended learning study format at the Zurich University of Applied Scie
 - First-semester business administration knowledge (Introduction to Business Administration)
 
 ### Claims
-- [Flex No Significant Exam Difference Reduced Contact Time](../claims/flex-no-significant-exam-difference-reduced-contact-time.md) [+M]
-- [Flex Equivalence Test Exam Results](../claims/flex-equivalence-test-exam-results.md) [+M]
-- [Flex Students Positive Perceptions All Dimensions](../claims/flex-students-positive-perceptions-all-dimensions.md) [+M]
 
 ## Related Designs
 

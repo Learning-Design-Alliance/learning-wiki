@@ -45,6 +45,6 @@ Independent samples t-test on the 21-item SLS scale post-test in the quasi-exper
 
 
 ## Related Claims
-- [Students taught with the flipped classroom strategy scored significantly higher on a self-regulated learning skills scale than traditionally taught students](fcrs-raises-srls-versus-control.md) — reports the opposite
+- Students taught with the flipped classroom strategy scored significantly higher on a self-regulated learning skills scale than traditionally taught students — reports the opposite
 - [Flipped learning produced no statistically significant difference in post-test video-production skill and knowledge scores compared with traditional lectures](flipped-learning-no-posttest-advantage-video-production.md) — related
 - [Self-rated mastery of translation skills differed little between the flipped and traditional classes](flipped-translation-skills-mastery-small-difference.md) — related

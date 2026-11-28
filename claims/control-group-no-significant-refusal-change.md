@@ -49,4 +49,4 @@ Control group (n = 20) in the quasi-experiment received the same Spectrum dialog
 - [Implicit instruction of refusals also significantly improves pragmatic performance, but less than explicit instruction](implicit-refusal-instruction-significant-smaller-gain.md) — related
 - [Explicit instruction outperforms implicit instruction in boosting Iranian EFL learners' pragmatic performance of refusals](explicit-outperforms-implicit-refusal-instruction.md) — related
 - [Prompts raised learners' pragmatic awareness of refusals more than explicit feedback or control after a 10-week treatment](prompts-beat-explicit-feedback-refusal-awareness.md) — related
-- [Five weeks of instruction in pragmatic routines significantly improved EFL learners' pragmatic competence relative to a control group](pragmatic-routine-instruction-improves-pragmatic-competence.md) — related
+- Five weeks of instruction in pragmatic routines significantly improved EFL learners' pragmatic competence relative to a control group — related

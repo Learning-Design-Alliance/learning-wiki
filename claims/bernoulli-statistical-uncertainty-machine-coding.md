@@ -45,7 +45,7 @@ Numerical test of Eqn. 3 for the CR code: 30 values of n between 10 and 200, eac
 
 
 ## Related Claims
-- [The model's posterior confidence estimates are conservative: over 95% of predictions the model claims 90–95% confidence in are correct](peer-grading-confidence-estimates-conservative.md) — related
+- The model's posterior confidence estimates are conservative: over 95% of predictions the model claims 90–95% confidence in are correct — related
 - [Machine coding shows a systematic offset dependent on the measured prevalence EC, which can be calibrated with a best-fit function S(EC)](systematic-offset-function-of-ec-calibration.md) — related
 - [Systematic offsets are larger when machine coding data from a population different from the training population](population-shift-increases-machine-coding-systematics.md) — related
 - [Machine coding systematically over- or under-estimates code prevalence when the training set is outcome-unbalanced, with no offset at ptrain = 0.5](training-imbalance-causes-systematic-machine-coding-offset.md) — related

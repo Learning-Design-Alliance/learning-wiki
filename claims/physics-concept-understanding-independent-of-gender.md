@@ -46,8 +46,8 @@ Null result from the 2x2 factorial ANCOVA: "The adjusted F-value of Gender is .0
 
 ## Related Claims
 - [Treatment effect on physics concept understanding holds in 2x2 factorial ANCOVA controlling pretest only](cam-treatment-effect-factorial-ancova.md) — related
-- [In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students](gender-difference-prior-objectives-not-significant.md) — related
-- [No statistically significant gender difference in eighth graders' conceptual understanding of electric circuits](no-gender-difference-electric-circuits-understanding.md) — related
-- [Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender](portfolio-assessment-no-gender-difference-map-sketching.md) — related
+- In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students — related
+- No statistically significant gender difference in eighth graders' conceptual understanding of electric circuits — related
+- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
 - [Gender related to students' emotions but showed no significant effects on math grades, while intelligence and SES related positively to grades](covariates-gender-intelligence-ses-effects.md) — related
 - [Physics concept understanding is independent of intelligence when prior understanding is a covariate](physics-concept-understanding-independent-of-intelligence.md) — related

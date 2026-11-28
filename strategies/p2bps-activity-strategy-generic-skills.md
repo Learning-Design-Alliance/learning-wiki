@@ -17,7 +17,7 @@ sources:
 # Use observation, questioning, experimentation, data association, and peer communication activities to develop generic science skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's discussion recommends a set of concrete activities within P2BPS: observation tied to real-world contexts, mutual questioning with peers and teachers, experimenting (planning, designing, carrying out experiments, obtaining and processing data), associating data through classification and inference with worksheets, and communicating results orally and in writing through presentations and reports. The article states that "In P2BPS students can deve lop the ability to communicate orally and in writin g", and that activeness in finding answers arouses curiosity and motivation.
@@ -43,8 +43,6 @@ The article's discussion recommends a set of concrete activities within P2BPS: o
 
 ## Claims
 
-- [Students taught with the scientific approach based learning program (P2BPS) achieve better generic science skills than students taught conventionally in general physics II](../claims/p2bps-improves-generic-science-skills.md) [+W]
-- [Posttest generic science skills reached a high category in the P2BPS class and only a sufficient category in the control class](../claims/p2bps-posttest-category-contrast.md) [+W]
 
 ## Related Strategies
 

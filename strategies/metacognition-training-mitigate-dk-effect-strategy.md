@@ -17,7 +17,7 @@ sources:
 # Assess and train residents' metacognition to mitigate the Dunning-Kruger effect in surgical training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that further research assess different groups of surgeons, including senior residents and experienced surgeons, and evaluate the impact of training aimed at optimizing metacognition and mitigating the DK effect. They note studies have shown that "training and education can reduce the DK effect by equipping individuals with better metacognitive tools". The strategy is to build metacognitive self-assessment training into surgical education so that overconfident low performers recognize their inadequacy.
@@ -40,9 +40,6 @@ The authors recommend that further research assess different groups of surgeons,
 
 ## Claims
 
-- [The worst-performing surgical residents self-rate their performance similarly to the best-performing residents despite large objective differences, demonstrating the Dunning-Kruger effect](../claims/dk-effect-surgery-residents-laparoscopic-cholecystectomy.md) [+M]
-- [The better residents perform objectively, the more they underestimate their performance, while the worst quartile overestimates it](../claims/better-performance-more-underestimated.md) [+M]
-- [Objective performance scores differ significantly across resident performance quartiles while self-perception scores do not](../claims/objective-score-quartile-difference-self-perception-null.md) [+M]
 
 ## Related Strategies
 - 

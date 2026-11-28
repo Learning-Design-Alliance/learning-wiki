@@ -47,5 +47,5 @@ The author's workload argument in the laboratory-functions section: per-child te
 ## Related Claims
 - [Every pedagogically retarded child should receive a psycho-clinical examination to distinguish genuine subnormal development from retardation caused by late entrance, irregular attendance, illness, or poor teaching.](wallin-1911-examine-retarded-cause-diagnosis.md) — related
 - [Group scales allow examining fifty or a hundred children in an hour, whereas individual Binet testing restricts use to special cases](group-scale-throughput-versus-binet-individual.md) — related
-- [Trained assistants with extended institutional experience may differentiate feeble-minded children as well as, and sometimes better than, clinical psychologists on the Binet test](experienced-assistants-match-clinical-psychologists-at-binet-differentiation.md) — related
+- Trained assistants with extended institutional experience may differentiate feeble-minded children as well as, and sometimes better than, clinical psychologists on the Binet test — related
 - [The Binet scale can be understood and applied by the average teacher or school principal as readily as current pedagogical tests](binet-scale-usable-by-teachers-and-principals.md) — related

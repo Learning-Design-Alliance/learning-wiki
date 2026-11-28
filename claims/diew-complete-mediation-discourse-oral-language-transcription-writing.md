@@ -78,5 +78,5 @@ In the final complete mediation SEM model (Figure 6), the included language and 
 - [Inference, but not theory of mind, is independently related to writing quality after accounting for transcription skills and working memory](inference-independently-related-to-writing-quality-grade-1.md) — related
 - [Writing fluency completely mediates the relations of Grade 1 spelling and handwriting fluency to Grade 2 writing quality](fluency-completely-mediattranscription-writing-quality.md) — a narrower finding that bears on this claim
 - [Kindergarten working memory is indirectly related to Grade 2 writing fluency and quality via Grade 1 spelling, while attentional control shows no direct or indirect relation](working-memory-indirect-via-spelling-attentional-control-null.md) — related
-- [Oral language skills indicatively support writing in younger pupils and struggling writers, with oral language influence on writing partly mediated through reading](oral-language-supports-early-writing-development.md) — related
+- Oral language skills indicatively support writing in younger pupils and struggling writers, with oral language influence on writing partly mediated through reading — related
 - [The D-Casting module test score completely mediates the effect of instructing method on physical cast scores](d-casting-test-score-completes-mediation-skill-transfer.md) — related

@@ -50,7 +50,7 @@ Qualitative discourse analysis of the same collaborative essays, reported in the
 ## Related Claims
 - [L1 and L2 writers share a core set of high-frequency connectives but with strikingly different frequencies, and is nearly three times more frequent in L1 essays](shared-top-dcs-different-frequencies.md) — related
 - [Learners' overuse and misuse of discourse markers is attributed to first-language translation, and uninstructed learners may overuse DMs believing this makes text more cohesive](dm-misuse-from-l1-translation-and-overuse.md) — related
-- [Students reported rubric-driven gains in content awareness, paragraph organization, and vocabulary use, but mechanics received the least attention](rubric-category-specific-student-gains.md) — related
+- Students reported rubric-driven gains in content awareness, paragraph organization, and vocabulary use, but mechanics received the least attention — related
 - [The authors conclude that in a telecollaborative environment students feel freer to explore, discuss and add more ideas and write longer texts](telecollaborative-environment-freer-exploration-longer-texts.md) — a broader claim this one bears on
 - [Virtual collaborative writing yields higher clout, emotional tone and function-word scores than face-to-face pen-and-paper collaborative writing](telecollaborative-writing-higher-clout-tone-function-words.md) — related
 - [The AI teammate participated more and was more internally cohesive but contributed less new and less dense content than its student teammates](ai-teammate-high-volume-content-light-gca-profile.md) — related

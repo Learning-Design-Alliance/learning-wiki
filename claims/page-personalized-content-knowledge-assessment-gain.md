@@ -51,4 +51,4 @@ In-situ user study: 40 university students randomly assigned to Personalized (n=
 - [In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
 - [Ruffle&Riley, teacher QA and LLM QA chatbots and reading show no significant post-test differences in a between-subject online study](rr-no-posttest-difference-four-conditions.md) — related
 - [Learners spent significantly more time on learning materials in EDBook than with equivalent webpage content plus ChatGPT](edbook-more-time-on-learning-materials.md) — related
-- [Students post significantly more in online discussion forums when instructor posts use standard auto-generated subject titles rather than personalized subject headings](nonpersonalized-subject-headings-higher-post-quantity.md) — related
+- Students post significantly more in online discussion forums when instructor posts use standard auto-generated subject titles rather than personalized subject headings — related

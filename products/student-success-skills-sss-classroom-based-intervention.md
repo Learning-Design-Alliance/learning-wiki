@@ -13,7 +13,7 @@ generated:
 # Student Success Skills (SSS) classroom-based intervention
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A structured school-based programme delivered by trained counselors to teach elementary students goal setting, learning, social, and self-management skills, with classroom-teacher reinforcement.
@@ -22,12 +22,6 @@ A structured school-based programme delivered by trained counselors to teach ele
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Participation in the Student Success Skills program reduced the growth of test anxiety over the school year in 5th graders](../claims/sss-reduced-test-anxiety-growth-fifth-grade.md) [+M]
-- [SSS participation increased growth in classroom engagement relative to control schools](../claims/sss-increased-engagement-growth-fifth-grade.md) [+M]
-- [SSS participation prevented a rise in disruptive behavior over the school year that was observed in control students](../claims/sss-prevented-rise-in-disruptive-behavior.md) [+M]
-- [SSS participation increased growth in appropriate assertion in classroom interactions](../claims/sss-increased-assertion-growth-fifth-grade.md) [+M]
-- [SSS participation increased growth in cooperation in classroom interactions](../claims/sss-increased-cooperation-growth-fifth-grade.md) [+M]
-- [SSS showed no detectable effects on metacognitive activity, self-efficacy, self-management of learning, support of classmates' learning, self-regulation of arousal, self-efficacy for self-regulated learning, inattention, or self-control](../claims/sss-no-effect-self-regulation-scales.md) [~M]
 
 ## Related Products and Programmes
 -

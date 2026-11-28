@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: irwanto-2018
-    resource: "https://eric.ed.gov/?id=EJ1191708"
-    title: "Irwanto, Saputro, A. D., Rohaeti, E., & Prodjosantoso, A. K. (2018). Promoting Critical Thinking and Problem Solving Skills of Preservice Elementary Teachers through Process-Oriented Guided-Inquiry Learning (POGIL). International Journal of Instruction, 11(4), 777-794. https://eric.ed.gov/?id=EJ1191708"
+    resource: "https://doi.org/10.12973/iji.2018.11449a"
+    title: "Irwanto, Saputro, A. D., Rohaeti, E., & Prodjosantoso, A. K. (2018). Promoting Critical Thinking and Problem Solving Skills of Preservice Elementary Teachers through Process-Oriented Guided-Inquiry Learning (POGIL). International Journal of Instruction, 11(4), 777-794. https://eric.ed.gov/?id=EJ1191708 [doi:10.12973/iji.2018.11449a](https://doi.org/10.12973/iji.2018.11449a)"
     author: "Irwanto, Saputro, A. D., Rohaeti, E., & Prodjosantoso, A. K."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Irwanto 2018
 
-Irwanto, Saputro, A. D., Rohaeti, E., & Prodjosantoso, A. K. (2018). Promoting Critical Thinking and Problem Solving Skills of Preservice Elementary Teachers through Process-Oriented Guided-Inquiry Learning (POGIL). International Journal of Instruction, 11(4), 777-794. https://eric.ed.gov/?id=EJ1191708
+Irwanto, Saputro, A. D., Rohaeti, E., & Prodjosantoso, A. K. (2018). Promoting Critical Thinking and Problem Solving Skills of Preservice Elementary Teachers through Process-Oriented Guided-Inquiry Learning (POGIL). International Journal of Instruction, 11(4), 777-794. https://eric.ed.gov/?id=EJ1191708 [doi:10.12973/iji.2018.11449a](https://doi.org/10.12973/iji.2018.11449a)
 
 `q2 · i?` · `causal · r2`
 

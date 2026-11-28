@@ -13,7 +13,7 @@ generated:
 # BSCS 5E Instructional Model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 16 claims (15 for, 1 mixed) · 12 studies (8 causal, 3 quant-synthesis, 1 review), `q2`–`q3` · 2 of 12 report an effect size · 16 claims rest on one study
+> **Evidence** · 12 claims (11 for, 1 mixed) · 9 studies (5 causal, 3 quant-synthesis, 1 review), `q2`–`q3` · 2 of 9 report an effect size · 12 claims rest on one study
 
 ## Description
 A Biological Science Curriculum Study framework for sequencing instruction through engagement, exploration, explanation, elaboration, and evaluation.
@@ -42,13 +42,9 @@ A Biological Science Curriculum Study framework for sequencing instruction throu
 - [The 7E model showed larger science effects than the 3E model, but evidence for 7E superiority is limited by few and geographically concentrated studies](../claims/7e-larger-effects-than-3e-science.md) [+M]
 - [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](../claims/5e-model-improves-science-achievement.md) [+M]
 - [5E inquiry learning activities did not change affective attitude toward chemistry relative to lecture-based teaching](../claims/5e-inquiry-no-affective-attitude-difference.md) [~M]
-- [In one quasi-experiment with two intact senior secondary classes in Ilorin, Nigeria, students taught Civic Education with the 5Es strategy scored higher on civic literacy than a conventionally taught class](../claims/5es-higher-civic-literacy-scores.md) [+W]
-- [The 5E instructional model produced significantly higher posttest mathematics achievement than traditional instruction in a Nigerian quasi-experiment](../claims/5e-model-improves-math-achievement-nigeria.md) [+M]
-- [The 5E instructional model produced significantly higher posttest interest in mathematics than traditional instruction](../claims/5e-model-improves-math-interest-nigeria.md) [+M]
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](../claims/5e-inquiry-higher-achievement-than-traditional.md) [+M]
 - [5E-based guidance materials produced significantly better post-test conceptual understanding of \"What is the Earth's Crust Composed of?\" than the existing textbook, with no pre-test difference between groups](../claims/5e-guidance-materials-improve-earth-crust-conceptual-understanding.md) [+M]
 - [5E-model teaching of lamp brightness produced higher posttest achievement than traditional teaching in a quasi-experiment with 62 11th-grade students](../claims/5e-model-lamp-brightness-posttest-achievement.md) [+M]
-- [The three intact classes were equivalent in prior achievement and scientific attitudes before the light-unit intervention](../claims/pretest-equivalence-three-5e-groups.md) [+M]
 - [Animation-supported 5E instruction produced significantly higher post-test grammar success than the current teaching programme in 7th grade Turkish](../claims/animation-5e-higher-posttest-grammar-success.md) [+M]
 - [Animation-supported 5E instruction produced significantly higher retention scores than the current programme five weeks after implementation](../claims/animation-5e-higher-retention-scores.md) [+M]
 - [Best-evidence syntheses find inquiry-oriented approaches with teacher professional development most effective in primary science, and professional development, technology and support most effective in secondary science](../claims/best-evidence-synthesis-effective-school-science-programs.md) [+W]

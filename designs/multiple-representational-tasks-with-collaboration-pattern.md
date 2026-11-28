@@ -17,7 +17,7 @@ sources:
 # Multiple-representational tasks combined with collaborative group work, whole-class discussion, and self-reflection for restructuring teachers' conceptions of matter
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A lesson-level instructional pattern in which learners classify physical models (paper-clip arrangements), draw particulate representations of solids, liquids, gases, elements, compounds and mixtures, view dynamic animations, build play-dough models, and share and discuss representations. The article states that "multiple representational tasks, combined with collaborative group work, discussion, and self-reflection, provided preservice teachers an opportunity for generating more scientific representations of matter." The instruction lasted three class periods in two phases.
@@ -40,8 +40,6 @@ A lesson-level instructional pattern in which learners classify physical models 
 - classifying elements, compounds, pure substances, and mixtures at different representational levels
 
 ### Claims
-- [Multiple Representations Instruction Increased Appropriate Classifications](../claims/multiple-representations-instruction-increased-appropriate-classifications.md) [+M]
-- [Physical Composition Hardest Aspect Homogeneous Heterogeneous Confusion](../claims/physical-composition-hardest-aspect-homogeneous-heterogeneous-confusion.md) [~M]
 
 ## Related Designs
 - 

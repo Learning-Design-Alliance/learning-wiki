@@ -69,7 +69,7 @@ On a 4-point Likert scale, average ratings for enjoyment and perceived improveme
 - [Explicit bottom-up listening instruction improves overall listening proficiency as measured by the CASEC listening test](bu-instruction-improves-listening-proficiency.md) — related
 - [Explicit bottom-up listening instruction improves dictation test performance in lower-intermediate Japanese university EFL learners](bu-instruction-improves-dictation-scores.md) — related
 - [Treatment and contrast groups showed no significant differences in listening ability before instruction](no-pretest-group-differences.md) — related
-- [Teachers and pupils reported that P4C benefited wider outcomes such as confidence to speak, listening, and self-esteem](p4c-wider-outcomes-confidence-listening-self-esteem.md) — related
+- Teachers and pupils reported that P4C benefited wider outcomes such as confidence to speak, listening, and self-esteem — related
 - [Iranian EFL teachers hold positive attitudes toward using authentic listening materials and report enhanced listening comprehension relative to simplified materials](iranian-efl-teachers-positive-attitudes-authentic-listening.md) — related
 - [Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials](pre-intermediate-iranian-efl-learners-positive-attitudes-authentic-listening.md) — related
 - [Heritage and non-heritage learners perceive textbook listening activities in reversed ways: no HLL found them difficult and no NHLL found them easy](reversed-perceptions-textbook-listening-activities.md) — related

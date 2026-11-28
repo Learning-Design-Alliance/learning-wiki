@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2002
 sources:
   - id: ce-holdich-2002
-    resource: "http://creativecommons.org/licenses/by-nc-nd/2.5/"
-    title: "C.E. Holdich, R.G. Holdich and P.W.H. Chung. (2002). Assessing aspects of children's written grammar: automating the process. Computers and Education, Vol 39, pp37-50. http://creativecommons.org/licenses/by-nc-nd/2.5/"
+    resource: "https://doi.org/10.1016/s0360-1315(02)00021-0"
+    title: "C.E. Holdich, R.G. Holdich and P.W.H. Chung. (2002). Assessing aspects of children's written grammar: automating the process. Computers and Education, Vol 39, pp37-50. http://creativecommons.org/licenses/by-nc-nd/2.5/ [doi:10.1016/s0360-1315(02)00021-0](<https://doi.org/10.1016/s0360-1315(02)00021-0>)"
     author: C.E. Holdich, R.G. Holdich and P.W.H. Chung
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### C.E. Holdich 2002
 
-C.E. Holdich, R.G. Holdich and P.W.H. Chung. (2002). Assessing aspects of children's written grammar: automating the process. Computers and Education, Vol 39, pp37-50. http://creativecommons.org/licenses/by-nc-nd/2.5/
+C.E. Holdich, R.G. Holdich and P.W.H. Chung. (2002). Assessing aspects of children's written grammar: automating the process. Computers and Education, Vol 39, pp37-50. http://creativecommons.org/licenses/by-nc-nd/2.5/ [doi:10.1016/s0360-1315(02)00021-0](<https://doi.org/10.1016/s0360-1315(02)00021-0>)
 
 `q2 · i?` · `design · r2`
 
