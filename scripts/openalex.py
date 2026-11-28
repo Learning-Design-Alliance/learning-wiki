@@ -14,12 +14,14 @@ them:
   carries no notice for, so check_source_validity.py lists it for a person and records a retraction
   only from a Crossref notice.
 
-No request carries an email address or any other detail about the person running it. A failed
+No request carries an email address or any other detail about the person running it. When the
+environment sets OPENALEX_API_KEY (free from openalex.org) it is sent, which raises the rate limit. A failed
 request returns None or leaves a DOI out: absence of a record is never read as a verdict.
 """
 from __future__ import annotations
 
 import concurrent.futures
+import os
 import time
 
 import requests
@@ -38,6 +40,11 @@ def get(path: str, params: dict | None = None, tries: int = 7):
     """JSON for an OpenAlex path, None on 404, {"error": True} when it could not be reached.
     A 429 (OpenAlex allows about 10 requests a second) waits longer than other failures, since two
     tools sharing the limit is the usual cause."""
+    params = dict(params or {})
+    if os.environ.get("OPENALEX_API_KEY"):
+        # A free key raises the rate limit and allows cursor paging; without one, page numbers to
+        # 10,000 results a query still work. Never logged or written anywhere.
+        params["api_key"] = os.environ["OPENALEX_API_KEY"]
     for i in range(tries):
         try:
             r = SESSION.get(f"{API}{path}", params=params, timeout=60)
