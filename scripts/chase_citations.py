@@ -28,8 +28,18 @@ Decisions go to `eval/citation-chase/candidates.ndjson` (committed: what was fou
 top `--take` go to a batch queue in the `eval/runs/queues/` format for
 `run_scrape_batch.py --queue`. Nothing touches a wiki page.
 
+6. **OpenAlex** (2026-11-28, after the pilot in `eval/openalex-pilot/`): a seed's references are the
+   union of Crossref's deposited list and OpenAlex's `referenced_works` (`--refs`), which held lists
+   for 288 of 300 seeds against Crossref's 256 and found 709 co-cited works against 485. An open copy
+   is looked up on OpenAlex first and Unpaywall second.
+7. **`--forward`** reads the other way: newer works that CITE the studies the most principle, pattern
+   and design pages lean on (`--forward-top`, published from `--since`), kept only when the title
+   names a synthesis or a trial. That is where a replication or a contradiction of a load-bearing
+   claim appears. Its decisions go to `eval/citation-chase/forward.ndjson`; its queue ids start `fc-`.
+
     python3 scripts/chase_citations.py --take 400
     python3 scripts/chase_citations.py --min-seeds 3 --take 200 --queue eval/runs/queues/citation-chase.ndjson
+    python3 scripts/chase_citations.py --forward --forward-top 200 --since 2023 --open-only --take 150
 """
 import argparse
 import concurrent.futures
@@ -46,8 +56,10 @@ WIKI_ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(Path(__file__).parent))
 import evidence_rollup as er  # noqa: E402
 from find_page_syntheses import known_dois  # noqa: E402
+import openalex  # noqa: E402
 
 OUT = WIKI_ROOT / "eval" / "citation-chase" / "candidates.ndjson"
+FORWARD_OUT = WIKI_ROOT / "eval" / "citation-chase" / "forward.ndjson"
 MAILTO = "contact@learningdesignalliance.org"
 DOI = re.compile(r"10\.\d{4,9}/[^\s)\]>\"]+")
 KEEP_TYPES = {"journal-article", "report", "proceedings-article"}
@@ -146,31 +158,96 @@ def seeds() -> dict:
     return out
 
 
+def forward_seeds(top: int) -> list:
+    """The DOIs of the studies the most curated pages lean on: claims ranked by design pages citing them,
+    with a principle or pattern citation counted five times, each claim's first evidence DOI."""
+    rev = json.loads((WIKI_ROOT / "reverse-index.json").read_text(encoding="utf-8"))["edges"]["claims"]
+    weight = {s: len(v.get("designs", [])) + 5 * (len(v.get("principles", [])) + len(v.get("patterns", [])))
+              for s, v in rev.items()}
+    out = []
+    for slug in sorted(weight, key=lambda s: (-weight[s], s)):
+        if weight[slug] == 0 or len(out) >= top:
+            break
+        p = WIKI_ROOT / "claims" / f"{slug}.md"
+        if not p.exists():
+            continue
+        m = DOI.search(p.read_text(encoding="utf-8").split("## Evidence", 1)[-1])
+        if m:
+            d = m.group(0).rstrip(".,;").lower()
+            if d not in out:
+                out.append(d)
+    return out
+
+
+def open_copies(dois: list, workers: int) -> dict:
+    """{doi: open copy}: OpenAlex's best open location first, Unpaywall for the rest."""
+    found = {}
+    for d, w in openalex.works(dois, "doi,best_oa_location", workers).items():
+        oa = openalex.open_copy(w) if not w.get("error") else None
+        if oa:
+            found[d] = oa
+    rest = [d for d in dois if d not in found]
+    with concurrent.futures.ThreadPoolExecutor(workers) as ex:
+        for d, oa in zip(rest, ex.map(unpaywall, rest)):
+            if oa:
+                found[d] = oa
+    return found
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--min-seeds", type=int, default=2)
     ap.add_argument("--take", type=int, default=400)
-    ap.add_argument("--queue", default=str(WIKI_ROOT / "eval" / "runs" / "queues" / "citation-chase.ndjson"))
+    ap.add_argument("--queue", default=None,
+                    help="default eval/runs/queues/citation-chase.ndjson (forward: citation-forward.ndjson)")
     ap.add_argument("--workers", type=int, default=6)
-    ap.add_argument("--open-only", action="store_true", help="queue only works with a legal open copy (Unpaywall)")
+    ap.add_argument("--open-only", action="store_true", help="queue only works with a legal open copy")
+    ap.add_argument("--refs", choices=["both", "crossref", "openalex"], default="both",
+                    help="where a seed's reference list comes from (default: the union)")
+    ap.add_argument("--forward", action="store_true", help="newer works citing the load-bearing studies")
+    ap.add_argument("--forward-top", type=int, default=200, help="--forward: how many load-bearing studies")
+    ap.add_argument("--since", type=int, default=None, help="--forward: earliest publication year (default: 3 years ago)")
     args = ap.parse_args()
-
-    seed = seeds()
-    print(f"{len(seed)} seed studies with a DOI", flush=True)
-    cited_by = defaultdict(set)
-    with_refs = 0
-    with concurrent.futures.ThreadPoolExecutor(args.workers) as ex:
-        for doi, msg in zip(seed, ex.map(crossref, seed)):
-            refs = (msg or {}).get("reference") or []
-            if refs:
-                with_refs += 1
-            for r in refs:
-                if r.get("DOI"):
-                    cited_by[r["DOI"].lower()].add(doi)
+    out_path = FORWARD_OUT if args.forward else OUT
+    prefix = "fc" if args.forward else "cc"
+    queue = args.queue or str(WIKI_ROOT / "eval" / "runs" / "queues" /
+                              ("citation-forward.ndjson" if args.forward else "citation-chase.ndjson"))
     known = known_dois()
-    pool = [d for d, s in cited_by.items() if len(s) >= args.min_seeds and d not in known and d not in seed]
-    print(f"{with_refs} seeds have a deposited reference list; {len(cited_by)} cited DOIs; "
-          f"{len(pool)} cited by {args.min_seeds}+ seeds and not in the wiki", flush=True)
+    cited_by = defaultdict(set)
+
+    if args.forward:
+        since = args.since or time.gmtime().tm_year - 3
+        seed = forward_seeds(args.forward_top)
+        print(f"{len(seed)} load-bearing studies with a DOI; citing works from {since}", flush=True)
+        with concurrent.futures.ThreadPoolExecutor(min(args.workers, 4)) as ex:
+            for doi, works in zip(seed, ex.map(lambda d: openalex.citing(d, since), seed)):
+                for w in works or []:
+                    title = w.get("title") or ""
+                    if w.get("doi") and (SYNTHESIS.search(title) or TRIAL.search(title)):
+                        cited_by[openalex.clean_doi(w["doi"])].add(doi)
+        pool = [d for d in cited_by if d not in known and d not in seed]
+        print(f"{len(cited_by)} citing syntheses or trials; {len(pool)} not in the wiki", flush=True)
+    else:
+        seed = seeds()
+        print(f"{len(seed)} seed studies with a DOI; references from {args.refs}", flush=True)
+        with_refs = set()
+        if args.refs in ("both", "crossref"):
+            with concurrent.futures.ThreadPoolExecutor(args.workers) as ex:
+                for doi, msg in zip(seed, ex.map(crossref, seed)):
+                    refs = (msg or {}).get("reference") or []
+                    if refs:
+                        with_refs.add(doi)
+                    for r in refs:
+                        if r.get("DOI"):
+                            cited_by[r["DOI"].lower()].add(doi)
+        if args.refs in ("both", "openalex"):
+            for doi, refs in openalex.references(seed, min(args.workers, 4)).items():
+                with_refs.add(doi)
+                for r in refs:
+                    cited_by[r].add(doi)
+        pool = [d for d, s in cited_by.items() if len(s) >= args.min_seeds and d not in known and d not in seed]
+        print(f"{len(with_refs)} seeds have a reference list; {len(cited_by)} cited DOIs; "
+              f"{len(pool)} cited by {args.min_seeds}+ seeds and not in the wiki", flush=True)
 
     rows = []
     with concurrent.futures.ThreadPoolExecutor(args.workers) as ex:
@@ -186,6 +263,8 @@ def main() -> None:
             row = {"doi": doi, "title": title, "type": kind, "year": year, "authors": authors,
                    "venue": (msg.get("container-title") or [""])[0], "seeds": len(cited_by[doi]),
                    "synthesis": bool(SYNTHESIS.search(title)), "trial": bool(TRIAL.search(title))}
+            if args.forward:
+                row["cites"] = sorted(cited_by[doi])
             methods = (row["venue"].replace("&amp;", "&").lower() in METHODS_VENUES
                        or bool(METHODS_TITLE.search(title)))
             gone = retracted(msg, title)
@@ -195,33 +274,30 @@ def main() -> None:
             rows.append(row)
     kept = sorted((r for r in rows if r["kept"]),
                   key=lambda r: (-(2 * r["synthesis"] + r["trial"]), -r["seeds"], -(r["year"] or 0)))
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    with OUT.open("w", encoding="utf-8") as fh:
-        for r in sorted(rows, key=lambda r: r["doi"]):
-            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
     if args.open_only:
-        with concurrent.futures.ThreadPoolExecutor(args.workers) as ex:
-            for r, oa in zip(kept, ex.map(unpaywall, [r["doi"] for r in kept])):
-                r["open_copy"] = oa
+        oa = open_copies([r["doi"] for r in kept], args.workers)
+        for r in rows:
+            r["open_copy"] = oa.get(r["doi"])
         tried = attempted()
         kept = [r for r in kept if r.get("open_copy")]
         print(f"{len(kept)} have a legal open copy ({sum(r['doi'] in tried for r in kept)} of them failed a fetch before)")
-        by_doi = {r["doi"]: r for r in kept}
-        with OUT.open("w", encoding="utf-8") as fh:
-            for r in sorted(rows, key=lambda r: r["doi"]):
-                r.setdefault("open_copy", by_doi.get(r["doi"], {}).get("open_copy"))
-                fh.write(json.dumps(r, ensure_ascii=False) + "\n")
-    q = Path(args.queue)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with out_path.open("w", encoding="utf-8") as fh:
+        for r in sorted(rows, key=lambda r: r["doi"]):
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    q = Path(queue)
     q.parent.mkdir(parents=True, exist_ok=True)
     with q.open("w", encoding="utf-8") as fh:
         for r in kept[:args.take]:
             slug = re.sub(r"[^a-z0-9]+", "-", f"{(r['authors'] or ['anon'])[0]}-{r['year']}-{r['title']}".lower())[:70].strip("-")
-            fh.write(json.dumps({"id": f"cc-{slug}", "source": "web", "title": r["title"],
+            hint = (f"forward chase: cites {r['seeds']} load-bearing studies" if args.forward
+                    else f"citation chase: cited by {r['seeds']} strong studies")
+            fh.write(json.dumps({"id": f"{prefix}-{slug}", "source": "web", "title": r["title"],
                                  "authors": ", ".join(r["authors"]), "year": r["year"],
                                  "url": f"https://doi.org/{r['doi']}",
                                  "fetch_url": (r.get("open_copy") or {}).get("url") or f"https://doi.org/{r['doi']}",
-                                 "doi": r["doi"], "topic_hint": f"citation chase: cited by {r['seeds']} strong studies",
-                                 "list_key": f"cc-{slug}"}, ensure_ascii=False) + "\n")
+                                 "doi": r["doi"], "topic_hint": hint,
+                                 "list_key": f"{prefix}-{slug}"}, ensure_ascii=False) + "\n")
     c = Counter((r["synthesis"], r["trial"]) for r in kept)
     print(f"{len(kept)} candidates kept ({c[(True, False)] + c[(True, True)]} syntheses, "
           f"{c[(False, True)]} trials or experiments); queued {min(len(kept), args.take)} -> {q}")

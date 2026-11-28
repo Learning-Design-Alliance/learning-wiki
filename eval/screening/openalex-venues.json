@@ -1,0 +1,502 @@
+[
+{
+"id": "S144187503",
+"name": "BMC Medical Education",
+"cited": 1575
+},
+{
+"id": "S187318745",
+"name": "Educational Psychology Review",
+"cited": 559
+},
+{
+"id": "S202381698",
+"name": "PLoS ONE",
+"cited": 469
+},
+{
+"id": "S4210220735",
+"name": "npj Science of Learning",
+"cited": 446
+},
+{
+"id": "S114840262",
+"name": "Educational Technology Research and Development",
+"cited": 433
+},
+{
+"id": "S61703936",
+"name": "Journal of Educational Psychology",
+"cited": 409
+},
+{
+"id": "S171267539",
+"name": "International Journal of Artificial Intelligence in Education",
+"cited": 330
+},
+{
+"id": "S4210190682",
+"name": "Physical Review Physics Education Research",
+"cited": 314
+},
+{
+"id": "S143778727",
+"name": "Instructional Science",
+"cited": 261
+},
+{
+"id": "S4210172634",
+"name": "Computers & Education",
+"cited": 222
+},
+{
+"id": "S78398831",
+"name": "Learning and Instruction",
+"cited": 195
+},
+{
+"id": "S15239247",
+"name": "International Journal of Environmental Research and Public Health",
+"cited": 195
+},
+{
+"id": "S2764590641",
+"name": "English Language Teaching",
+"cited": 186
+},
+{
+"id": "S64184962",
+"name": "International Journal of Computer-Supported Collaborative Learning",
+"cited": 172
+},
+{
+"id": "S92895470",
+"name": "Review of Educational Research",
+"cited": 168
+},
+{
+"id": "S196734849",
+"name": "Scientific Reports",
+"cited": 147
+},
+{
+"id": "S9692511",
+"name": "Frontiers in Psychology",
+"cited": 143
+},
+{
+"id": "S13069421",
+"name": "Metacognition and Learning",
+"cited": 141
+},
+{
+"id": "S38866342",
+"name": "American Journal of Physics",
+"cited": 138
+},
+{
+"id": "S79054089",
+"name": "BMJ Open",
+"cited": 134
+},
+{
+"id": "S94345546",
+"name": "CBE\u2014Life Sciences Education",
+"cited": 128
+},
+{
+"id": "S4210212741",
+"name": "JMIR Medical Education",
+"cited": 110
+},
+{
+"id": "S104921184",
+"name": "The Physics Teacher",
+"cited": 108
+},
+{
+"id": "S118704488",
+"name": "European Journal of Physics",
+"cited": 106
+},
+{
+"id": "S43510877",
+"name": "Physics Education",
+"cited": 101
+},
+{
+"id": "S112174522",
+"name": "Medical Education Online",
+"cited": 87
+},
+{
+"id": "S47192491",
+"name": "Surgical Endoscopy",
+"cited": 86
+},
+{
+"id": "S184542645",
+"name": "Physical Review Special Topics - Physics Education Research",
+"cited": 86
+},
+{
+"id": "S168863630",
+"name": "Educational Psychologist",
+"cited": 83
+},
+{
+"id": "S2764871139",
+"name": "BMC Psychology",
+"cited": 81
+},
+{
+"id": "S17147534",
+"name": "Journal of Medical Internet Research",
+"cited": 81
+},
+{
+"id": "S42640028",
+"name": "Journal of the Learning Sciences",
+"cited": 80
+},
+{
+"id": "S2595931848",
+"name": "Frontiers in Public Health",
+"cited": 80
+},
+{
+"id": "S43764696",
+"name": "Educational Research Review",
+"cited": 74
+},
+{
+"id": "S2764687317",
+"name": "International Education Studies",
+"cited": 74
+},
+{
+"id": "S28966261",
+"name": "Medicine",
+"cited": 73
+},
+{
+"id": "S2736365441",
+"name": "Advances in Language and Literary Studies",
+"cited": 67
+},
+{
+"id": "S96095673",
+"name": "British Journal of Educational Psychology",
+"cited": 64
+},
+{
+"id": "S2737327475",
+"name": "International Journal of Instruction",
+"cited": 63
+},
+{
+"id": "S129194695",
+"name": "Advances in Health Sciences Education",
+"cited": 60
+},
+{
+"id": "S109723506",
+"name": "Child Development",
+"cited": 59
+},
+{
+"id": "S12898181",
+"name": "BMC Health Services Research",
+"cited": 55
+},
+{
+"id": "S2765036587",
+"name": "Journal of Education and Training Studies",
+"cited": 54
+},
+{
+"id": "S2738172632",
+"name": "GMS journal for medical education",
+"cited": 54
+},
+{
+"id": "S4210185822",
+"name": "Nursing Open",
+"cited": 51
+},
+{
+"id": "S75627607",
+"name": "Psychological Bulletin",
+"cited": 51
+},
+{
+"id": "S202575634",
+"name": "Cognition and Instruction",
+"cited": 51
+},
+{
+"id": "S200437886",
+"name": "BMC Public Health",
+"cited": 51
+},
+{
+"id": "S185455288",
+"name": "American Educational Research Journal",
+"cited": 51
+},
+{
+"id": "S102860129",
+"name": "Reading Research Quarterly",
+"cited": 50
+},
+{
+"id": "S58854535",
+"name": "Psychological Science",
+"cited": 49
+},
+{
+"id": "S2596526815",
+"name": "Frontiers in Education",
+"cited": 48
+},
+{
+"id": "S29984966",
+"name": "Journal of Personality and Social Psychology",
+"cited": 47
+},
+{
+"id": "S2764394011",
+"name": "Universal Journal of Educational Research",
+"cited": 46
+},
+{
+"id": "S2738799989",
+"name": "Western Journal of Emergency Medicine",
+"cited": 45
+},
+{
+"id": "S4210174909",
+"name": "MedEdPORTAL",
+"cited": 44
+},
+{
+"id": "S125754415",
+"name": "Proceedings of the National Academy of Sciences",
+"cited": 43
+},
+{
+"id": "S153257185",
+"name": "BMC Family Practice",
+"cited": 43
+},
+{
+"id": "S2764890288",
+"name": "Journal of Learning Analytics",
+"cited": 43
+},
+{
+"id": "S4210201537",
+"name": "International Journal of Educational Technology in Higher Education",
+"cited": 40
+},
+{
+"id": "S126635229",
+"name": "Developmental Psychology",
+"cited": 38
+},
+{
+"id": "S30317932",
+"name": "Journal of Educational Evaluation for Health Professions",
+"cited": 38
+},
+{
+"id": "S2738008561",
+"name": "Education Sciences",
+"cited": 37
+},
+{
+"id": "S54816476",
+"name": "Medical Education",
+"cited": 35
+},
+{
+"id": "S121323410",
+"name": "Anatomical Sciences Education",
+"cited": 34
+},
+{
+"id": "S74104863",
+"name": "Journal of Robotic Surgery",
+"cited": 34
+},
+{
+"id": "S80146597",
+"name": "American Psychologist",
+"cited": 34
+},
+{
+"id": "S56146492",
+"name": "International Journal of Medical Education",
+"cited": 34
+},
+{
+"id": "S3880285",
+"name": "Science",
+"cited": 32
+},
+{
+"id": "S60760007",
+"name": "BMC Oral Health",
+"cited": 32
+},
+{
+"id": "S2764699106",
+"name": "Perspectives on Medical Education",
+"cited": 31
+},
+{
+"id": "S163858705",
+"name": "Journal of Research on Educational Effectiveness",
+"cited": 31
+},
+{
+"id": "S194610430",
+"name": "Korean journal of medical education",
+"cited": 30
+},
+{
+"id": "S93932044",
+"name": "Exceptional Children",
+"cited": 29
+},
+{
+"id": "S108358066",
+"name": "Scandinavian Journal of Trauma Resuscitation and Emergency Medicine",
+"cited": 29
+},
+{
+"id": "S26220619",
+"name": "Journal of Learning Disabilities",
+"cited": 28
+},
+{
+"id": "S2738571837",
+"name": "International Journal of STEM Education",
+"cited": 28
+},
+{
+"id": "S55175622",
+"name": "Educational Researcher",
+"cited": 28
+},
+{
+"id": "S110785341",
+"name": "Nutrients",
+"cited": 28
+},
+{
+"id": "S4210183364",
+"name": "Computers and Education Artificial Intelligence",
+"cited": 27
+},
+{
+"id": "S84027950",
+"name": "Studies in Second Language Acquisition",
+"cited": 27
+},
+{
+"id": "S172540258",
+"name": "Journal of Nursing Management",
+"cited": 27
+},
+{
+"id": "S4210234749",
+"name": "JMIR Formative Research",
+"cited": 27
+},
+{
+"id": "S114265899",
+"name": "Memory & Cognition",
+"cited": 27
+},
+{
+"id": "S64506217",
+"name": "Contemporary Educational Psychology",
+"cited": 26
+},
+{
+"id": "S78735424",
+"name": "Cognitive Science",
+"cited": 26
+},
+{
+"id": "S35223124",
+"name": "Psychological Review",
+"cited": 26
+},
+{
+"id": "S100014455",
+"name": "BMC Research Notes",
+"cited": 26
+},
+{
+"id": "S2764769144",
+"name": "World Journal of Education",
+"cited": 26
+},
+{
+"id": "S4210194710",
+"name": "Behavioral Sciences",
+"cited": 25
+},
+{
+"id": "S94640471",
+"name": "Reading and Writing",
+"cited": 24
+},
+{
+"id": "S62013203",
+"name": "Journal of Experimental Psychology General",
+"cited": 24
+},
+{
+"id": "S2764610068",
+"name": "Simulation in Healthcare The Journal of the Society for Simulation in Healthcare",
+"cited": 24
+},
+{
+"id": "S4210239046",
+"name": "F1000Research",
+"cited": 24
+},
+{
+"id": "S2764551270",
+"name": "Journal of University Teaching and Learning Practice",
+"cited": 24
+},
+{
+"id": "S4210217848",
+"name": "JAMA Network Open",
+"cited": 23
+},
+{
+"id": "S182159023",
+"name": "The Elementary School Journal",
+"cited": 23
+},
+{
+"id": "S90670110",
+"name": "Annual Review of Psychology",
+"cited": 23
+},
+{
+"id": "S175388953",
+"name": "Educational Sciences Theory & Practice",
+"cited": 23
+},
+{
+"id": "S2738741272",
+"name": "Journal of Education and Learning",
+"cited": 23
+}
+]

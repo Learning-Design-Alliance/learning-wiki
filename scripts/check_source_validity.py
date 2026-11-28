@@ -25,7 +25,9 @@ Three checks, all mechanical, none of which edits a page:
                   another reference's title beside a DOI, so most findings are layout.
   --retractions   every DOI a content page cites, looked up on Crossref for a
                   retraction, withdrawal or expression of concern (Crossref carries
-                  Retraction Watch's data since 2023). Retracted DOIs are recorded in
+                  Retraction Watch's data since 2023), and on OpenAlex as a second source
+                  (a flag Crossref does not confirm is listed for review, never recorded).
+                  Retracted DOIs are recorded in
                   eval/source-validity/retracted.ndjson (committed), which lint reads.
 
 Findings go to eval/runs/source-validity/ (not committed: the cached texts they are
@@ -374,6 +376,33 @@ def run_retractions(only_pages: "set | None", workers: int, max_age: int = 90) -
                                          "date": n.get("date"), "title": rec.get("title"),
                                          "recorded": datetime.date.today().isoformat()}, ensure_ascii=False) + "\n")
                 recorded.add(d)
+    rows += openalex_retraction_flags(dois, cache)
+    return rows
+
+
+def openalex_retraction_flags(dois: dict, cache: dict) -> list:
+    """OpenAlex's `is_retracted`, as a second source (pilot, 2026-11-28: it found two retractions the
+    Crossref look-up had not yet seen, missed eight the wiki records, and flagged one Crossref carries no
+    notice for). A flag is never recorded in retracted.ndjson: only a Crossref notice is. A DOI OpenAlex
+    flags and Crossref has no retraction notice for is listed for a person at review level; a failed
+    OpenAlex request adds nothing."""
+    try:
+        import openalex
+        recs = openalex.works(list(dois), "doi,is_retracted")
+    except Exception:  # noqa: BLE001 - a second source must never break the first
+        return []
+    rows = []
+    for d, w in sorted(recs.items()):
+        if w.get("error") or not w.get("is_retracted") or d not in dois:
+            continue
+        notices = (cache.get(d) or {}).get("notices") or []
+        if any(n.get("type", "").lower() in ("retraction", "withdrawal", "removal") for n in notices):
+            continue
+        f = {"check": "retraction-openalex", "what": f"{d} is flagged retracted by OpenAlex; Crossref carries no "
+                                                    "retraction notice for it, so it is not recorded",
+             "text": (cache.get(d) or {}).get("title", "")}
+        rows.append({"kind": "retractions", "source": f"doi:{d}", "title": f["text"], "pages": sorted(dois[d]),
+                     "severity": "review", **f, "key": fkey(f"doi:{d}", f)})
     return rows
 
 
