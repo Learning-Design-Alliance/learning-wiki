@@ -2082,7 +2082,10 @@ work is done, not that the check is broken.</p>
   to the <em>wrong</em> paper is worse than none, because it reads as verified. <code>10.1007/978-1-4684-7562-3_3</code>
   ("Model of Causality in Social Learning Theory") was auto-applied to 69 pages as Bandura
   (1977); it took a manual audit to catch. <code>cc.titles_align()</code> guards the containment case
-  that let it through, and <code>enrich.verify_page_citations()</code> gates every newly written page.</li>
+  that let it through, and <code>enrich.verify_page_citations()</code> gates every newly written page.
+  A DOI registered with another agency (mEDRA, for one) counts when its record passes the same
+  title, first-author and year check (maintainer, 2026-11-22); <code>https://doi.org/ra/&lt;doi&gt;</code> names the
+  agency. A record with no authors cannot pass the first-author check, so its DOI is not asserted.</li>
 <li><strong><code>classify_doi</code>'s <code>error</code> status is not <code>wrong_paper</code>.</strong> A failed lookup means Crossref
   was unreachable. Stripping on <code>error</code> deletes good DOIs from every page touched during an
   outage.</li>
@@ -2118,6 +2121,25 @@ work is done, not that the check is broken.</p>
   two models judged different (<code>eval/duplicates/&lt;kind&gt;.ndjson</code>, <code>eval/claim-merges/decisions.ndjson</code>, both committed)
   is not listed again; <code>--include-judged</code> shows them. Every batch judges its new pairs, so the
   count stays near zero. It is reported, not lint-failing, on purpose.</p>
+</li>
+<li>
+<p><strong>A simulator discovery enters the wiki as a principle flagged as a hypothesis, and nothing else of the
+  simulator does</strong> (maintainer, 2026-11-27). The learning-graph simulator keeps its simulation index,
+  configurations and ensemble results in its own repository. A pattern it finds is written here as a
+  principle page carrying <code>hypothesis: simulated</code>, <code>hypothesis_status</code> (open / under-test / supported /
+  refuted), <code>simulated_by: &lt;repo&gt;@&lt;version&gt;</code> (the simulator tag anyone can check out) and <code>proposed_study</code> (the simulator's <code>experiment</code> issue,
+  or <code>pending</code>), with a second banner line saying it is a model prediction. The study that would test it
+  is filed in the simulator repository, not here. A hypothesis is never evidence: it cites no claim with a
+  <code>[+]</code> marker, is never <code>canonical: true</code>, and is never folded, auto-linked or searched for evidence by the
+  batch tools. <code>scripts/hypothesis_lib.py</code> defines the flag and every consumer calls <code>is_hypothesis()</code>;
+  <code>lint.py --type hypotheses</code> fails an incomplete flag; <code>ingest_simulator_hypothesis.py</code> writes the page from
+  the simulator's discovery record, after resolving every id. When a study settles one, its status changes and
+  a person decides whether a research-based principle is written; the flag is never removed silently.
+  <strong>The record format was agreed with the card owner on 2026-11-28</strong> (Learning-engineering-research,
+  <code>studies/simulation/whole-model/out/audit/wiki-discovery-record-format-response-2026-11-28.md</code>; the format is in
+  the script's docstring). Only a tagged simulator release whose research release is public emits one; V1 emits
+  none. A <code>discovery_id</code> is never reused, so a later record with the same id updates the existing page. A settled
+  status arrives as a record carrying <code>decided_by: human:&lt;id&gt;</code>, and the script refuses any other.</p>
 </li>
 <li>
 <p><strong>Embargoed research never enters this repository, on any branch.</strong> learning-wiki is
@@ -2286,7 +2308,10 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   unless it rests on a report from a named evaluation organisation (WWC/IES/REL, Mathematica, MDRC, AIR, RAND,
   Abt, SRI, WestEd, Westat, Child Trends, the UChicago Consortium, NWEA, LPI, Urban Institute, CRESST, CREDO;
   maintainer: "evaluation reports are useful") or a principle, pattern or 10+ design pages cite it. A kept
-  claim of the last kind carries a <code>&gt; **Evidence quality** ·</code> line saying what it rests on. New sources come
+  claim of the last kind carries a <code>&gt; **Evidence quality** ·</code> line saying what it rests on. Lint <em>warns</em>
+  (<code>claim_url_only</code>, not counted, and left out of the health counts the batch guard reads) on a claim whose
+  evidence cites a URL but no DOI and no evaluation report (maintainer, 2026-11-22: "just warn"); 7,408
+  claims were in that state when the warning was added. New sources come
   from syntheses and from <code>chase_citations.py</code>, not from ERIC or arXiv topic search.</li>
 <li><strong>A claim is kept when a design decision could change because of it</strong> (maintainer, 2026-10-13).
   That covers evidence about a design choice, the reliability of a component a design relies on
@@ -2303,6 +2328,13 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   batch. A claim about what learners know, do or achieve, or about how something is taught, is never
   out of scope; being written for a classroom does not bring a physics result in. The arXiv universe was
   rescreened on the subject alone (<code>screen_sources.py --rescope</code>); a split vote keeps a source.</li>
+<li><strong>A methods paper from outside learning is ingested only if it sets a formula or configuration in the
+  simulator</strong> (maintainer, 2026-11-24). The learning-graph simulator in Learning-engineering-research cites
+  ecology, geophysics, network-science and machine-learning methods papers in its literature notes and
+  theory pages. Such a paper comes into the wiki only when the simulator's code or configuration
+  (<code>mechanisms.yaml</code>, a <code>.py</code> module, a target table) takes a formula or setting from it, as MacKay (1992)
+  and Bedny &amp; Harris (2005) do. Otherwise it stays out, whatever the scope screen says. Papers about
+  learning, teaching or educational measurement are judged on scope as usual.</li>
 <li><strong>An arXiv preprint and its published version are one study</strong> (maintainer, 2026-11-16). At every arXiv
   hold, <code>scripts/sweep/dedupe_preprints.py --apply</code> records each unread preprint whose published version
   is already in the wiki (by the snapshot's published DOI, or by title against every non-arXiv source)
@@ -2311,7 +2343,14 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   entry by entry, preferring the published version's (Crossref, title and first author aligned, year
   within one) over the preprint's DataCite DOI, so one study carries one DOI wherever it is cited;
   <code>--upgrade</code> moves entries already citing a preprint DOI. A cited year that is not the paper's is
-  corrected to the record's, and an earlier one is kept as "Originally published YYYY".</li>
+  corrected to the record's. An earlier one is kept as "Originally published YYYY" only when the
+  article's own front matter ties that year to a publication (maintainer, 2026-11-22: check the source
+  first); a year ending a data range, a template's placeholder date, a meeting's dates, a study's name
+  ("Snowmass 2021") or a "submitted to" / "to appear" notice does not count.</li>
+<li><strong>Text extracted from a PDF that is glyph codes is never extracted from</strong> (maintainer, 2026-11-22).
+  <code>fetch_article.py</code> decodes hex glyph codes (<code>/G4A/G65</code> is "Je") and refuses text still made of codes,
+  such as old TeX font codes (<code>/CW/CT</code>), fetched or cached: decoding those loses "c" and the ligatures,
+  and a quotation taken from that text is not the article's.</li>
 <li><strong>Claims about a learner characteristic link into its <code>learner-variables/</code> page and back</strong>
   (<code>scripts/link_learner_variables.py</code>, <code>--new</code> in every batch): learning-design-spec's learner
   dimensions reach the research only through those pages. The model names the role (predictor,
@@ -3032,9 +3071,15 @@ pipeline resolves design documents against this wiki: a pattern plan names
 page's id is stable and unique within its kind</strong> — because a rename breaks a course that
 has already shipped, silently, outside this repo.</p>
 <p>So the six kinds a design document can point at carry <code>id:</code> equal to their filename:
-<strong>elements, principles, patterns, claims, learner-variables, strategies</strong>. Theories stay
-out — nothing in the spec addresses one. A page type gains an id when something <em>outside</em>
-the wiki depends on pointing at it.</p>
+<strong>elements, principles, patterns, claims, learner-variables, strategies</strong>, and since then every
+content kind. A page type gains an id when something <em>outside</em> the wiki depends on pointing at it.
+<strong>Theories gained theirs on 2026-11-23</strong> (1,326 stamped, no collisions): the simulator in
+Learning-engineering-research keeps its parameter store and its mechanism and rival cards in
+its own repo, and points each one at the wiki pages it rests on (maintainer: "the parameter
+store lives in the simulator. It just references each line to its source in the wiki"; theories,
+elements and patterns "feed one way to the mechanism and rival cards"). So the wiki's job for the
+simulator is stable addresses, every referenced source present, and each study's configuration in
+<code>observations/</code>; the model, its parameters and their filter are not written here.</p>
 <p><strong>Strategies were nearly left out, and that would have been wrong.</strong> <code>findings/0008</code>'s
 contract names only claim, pattern, element and principle slugs, and the reverse index
 reaches strategies without anyone naming them — so the first cut excluded all 2,557.
@@ -4088,6 +4133,7 @@ generated:
 <h3 id="theory">Theory<a class="headerlink" href="#theory" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>---
 type: theory
+id: [theory-slug]      # equal to the filename
 title: [Theory Name]
 description: [One-sentence summary of what this theory proposes]
 status: draft
