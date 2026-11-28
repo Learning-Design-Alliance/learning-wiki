@@ -17,7 +17,7 @@ sources:
 # Reduce the number of students per CBL session by adding classrooms, subgroups and teachers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 3 studies (2 associational, 1 qualitative), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Because a majority of students (54.4%) identified the 20-participant session size as a barrier, the authors recommend shrinking session groups. The article states: "A reduction in the number of students in each session is recommended, and this can be achieved by increasing the number of classrooms, subgroups, and teachers." It also cites research suggesting smaller groups of 4 or 5 students can increase social presence, commitment and participation.
@@ -41,7 +41,6 @@ Because a majority of students (54.4%) identified the 20-participant session siz
 
 - [A group size of twenty students per CBL session is the most cited barrier, endorsed by 54.4% of students](../claims/cbl-twenty-student-group-size-barrier.md) [+W]
 - [Faculty believe teaching can be improved even without smaller class sizes, though class size remains a major challenge.](../claims/class-size-challenge-but-improvement-possible.md) [~W]
-- [Missing facilities, infrastructure, and large class sizes impede PBL delivery](../claims/infrastructure-and-class-size-barriers-pbl-ethiopia.md) [+W]
 - [Faculty overwhelmingly value active learning but report structural barriers to implementing it.](../claims/active-learning-valued-but-barriers-exist.md) [~W]
 
 ## Related Strategies

@@ -48,5 +48,5 @@ The article's analytical discussion of challenges in teaching science at univers
 ## Related Claims
 - [Physics capacity development in Africa is constrained by lack of research facilities, low doctoral enrolment and graduates, low publication output, and few research institutes and industry opportunities.](african-physics-capacity-challenges.md) — related
 - [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — related
-- [Missing facilities, infrastructure, and large class sizes impede PBL delivery](infrastructure-and-class-size-barriers-pbl-ethiopia.md) — related
+- Missing facilities, infrastructure, and large class sizes impede PBL delivery — related
 - [Incorporating space science and technology into university-level curricula serves a dual purpose of exploiting technology benefits and revitalizing educational systems to build national capacity](space-science-curricula-dual-purpose-national-capacity.md) — a broader claim this one bears on

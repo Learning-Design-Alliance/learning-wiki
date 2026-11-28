@@ -48,4 +48,4 @@ The authors' discussion of the state of informatization of higher education inst
 - [Cost, equipment availability, maintenance and faculty training are reported implementation barriers for laparoscopic simulation, especially in resource-constrained settings](laparoscopic-simulation-implementation-barriers.md) — related
 - [Resource limitations, technical hurdles and time constraints were the primary reported barriers to implementing paediatric SBE](sbe-implementation-barriers-cost-faculty-maintenance.md) — related
 - [Implementing a VR simulation curriculum requires extensive upfront resource investment, including equipment costs, cocreation time, and ongoing software maintenance](vr-curriculum-resource-investment-barriers.md) — related
-- [Missing facilities, infrastructure, and large class sizes impede PBL delivery](infrastructure-and-class-size-barriers-pbl-ethiopia.md) — related
+- Missing facilities, infrastructure, and large class sizes impede PBL delivery — related

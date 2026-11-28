@@ -46,6 +46,6 @@ Student FGDs in the qualitative study reported that "most tutors do not use the 
 
 
 ## Related Claims
-- [Subjective assessment and lack of continuous evaluation undermine PBL](subjective-assessment-and-no-continuous-evaluation-pbl.md) — possibly the same claim (merge candidate)
+- Subjective assessment and lack of continuous evaluation undermine PBL — possibly the same claim (merge candidate)
 - [Tutor-related barriers including lack of motivation, work overload from a shortage of trained tutors, and lack of PBL training and experience impede PBL implementation](dbu-pbl-tutor-related-barriers.md) — related
 - [Student-related barriers including resistance to PBL, work overload, dominance by a few students, high expectations of tutors, and insufficient communication skills hinder PBL implementation at Debre Berhan University medical school](dbu-pbl-student-related-barriers.md) — related

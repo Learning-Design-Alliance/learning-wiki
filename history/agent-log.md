@@ -5,6 +5,26 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-11-28 · OpenAlex pilot, and two retractions it found
+
+The maintainer approved the OpenAlex pilot proposed with the pruning tiers. It measured four uses on samples
+(`scripts/openalex_pilot.py`, results and outputs in `eval/openalex-pilot/`). OpenAlex is CC0, so its derived lists
+are committed.
+
+- **Backward citations** (300 strong-study seeds): OpenAlex holds reference lists for 288 seeds against Crossref's
+  256, and gives 709 co-cited works not in the wiki against Crossref's 485, almost all of Crossref's included.
+- **Forward citations** (the 100 most-leaned-on studies): 192 newer syntheses and trials not in the wiki, mostly
+  on-topic, such as teacher professional development, growth mindset and feedback.
+- **Open copies**: 22 of the 125 failed fetches that have a DOI list an open PDF.
+- **Retractions**: OpenAlex flags 2 retractions the wiki had not recorded, and misses 8 it has. Neither source is
+  complete.
+- **The two retractions were confirmed** by `check_source_validity.py`'s Crossref look-up and recorded:
+  McLaren et al. (2016), whose only claim page is about the retraction, and a PLOS ONE (2025) study of
+  problem-based learning in Ethiopian nursing education, retracted 2026-11-10. Its eight claims rested on it alone
+  and were removed.
+- **Not built yet** (proposals in the pilot's README): OpenAlex references in `chase_citations.py`, a
+  forward-citation pass, a retry of the open PDFs, and OpenAlex as a second retraction source.
+
 ## 2026-11-28 · Tier A pruning: the 2026-10-15 no-DOI rule re-run
 
 The maintainer approved Tier A of the pruning proposal: re-run the 2026-10-15 "quality over quantity" rule, which
