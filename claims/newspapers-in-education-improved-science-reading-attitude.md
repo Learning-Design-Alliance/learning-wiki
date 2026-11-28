@@ -33,7 +33,7 @@ sources:
 
 ### Lai 2016
 
-Lai, C., & Wang, Y. (2016). Newspapers in science education: A study involving sixth grade students. Journal of Education in Science, Environment and Health (JESEH), 2(2), 98-103. https://eric.ed.gov/?id=EJ1109392
+Lai, C., & Wang, Y. (2016). Newspapers in science education: A study involving sixth grade students. Journal of Education in Science, Environment and Health (JESEH), 2(2), 98-103. https://eric.ed.gov/?id=EJ1109392 [doi:10.21891/jeseh.47744](https://doi.org/10.21891/jeseh.47744)
 
 `q2 · i?` · `causal · r1`
 

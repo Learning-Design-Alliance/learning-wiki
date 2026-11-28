@@ -33,7 +33,7 @@ sources:
 
 ### Karimi 2019
 
-Karimi, P., Lotfi, A. R., & Biria, R. (2019). Enhancing Pilot’s Aviation English Learning, Attitude and Motivation through the Application of Content and Language Integrated Learning. International Journal of Instruction, 12(1), 751-766. https://eric.ed.gov/?id=EJ1201326
+Karimi, P., Lotfi, A. R., & Biria, R. (2019). Enhancing Pilot’s Aviation English Learning, Attitude and Motivation through the Application of Content and Language Integrated Learning. International Journal of Instruction, 12(1), 751-766. https://eric.ed.gov/?id=EJ1201326 [doi:10.29333/iji.2019.12148a](https://doi.org/10.29333/iji.2019.12148a)
 
 `q3 · i0` · `causal · r2`
 

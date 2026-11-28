@@ -34,7 +34,7 @@ sources:
 
 ### Stavros Demetriadis 1999
 
-Stavros Demetriadis, Athanasios Karoulis, Andreas Pombortsis. (1999). “Graphical” Jogthrough: expert based methodology for user interface evaluation, applied in the case of an educational simulation interface. Computers and Education. https://telearn.hal.science/hal-00197391
+Stavros Demetriadis, Athanasios Karoulis, Andreas Pombortsis. (1999). “Graphical” Jogthrough: expert based methodology for user interface evaluation, applied in the case of an educational simulation interface. Computers and Education. https://telearn.hal.science/hal-00197391 [doi:10.1016/s0360-1315(99)00009-3](<https://doi.org/10.1016/s0360-1315(99)00009-3>)
 
 `q2 · i?` · `design · r2`
 

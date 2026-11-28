@@ -33,7 +33,7 @@ sources:
 
 ### Ebadi 2018
 
-Ebadi, S., & Asakereh, A. (2018). Using Voice Thread to Enhance Speaking Accuracy: A Case Study of Iranian EFL Learners. i-manager's Journal of English Language Teaching, 8(3). https://eric.ed.gov/?id=EJ1198886
+Ebadi, S., & Asakereh, A. (2018). Using Voice Thread to Enhance Speaking Accuracy: A Case Study of Iranian EFL Learners. i-manager's Journal of English Language Teaching, 8(3). https://eric.ed.gov/?id=EJ1198886 [doi:10.26634/jelt.8.3.13998](https://doi.org/10.26634/jelt.8.3.13998)
 
 `q2 · i?` · `causal · r1`
 

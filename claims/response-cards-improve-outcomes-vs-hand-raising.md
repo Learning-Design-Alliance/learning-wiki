@@ -42,7 +42,7 @@ sources:
 
 ### MacSuga-Gage 2015
 
-MacSuga-Gage, A. S., & Simonsen, B. (2015). Examining the Effects of Teacher-Directed Opportunities to Respond on Student Outcomes: A Systematic Review of the Literature. Education and Treatment of Children, 38(2), 211-240. https://eric.ed.gov/?id=EJ1070193
+MacSuga-Gage, A. S., & Simonsen, B. (2015). Examining the Effects of Teacher-Directed Opportunities to Respond on Student Outcomes: A Systematic Review of the Literature. Education and Treatment of Children, 38(2), 211-240. https://eric.ed.gov/?id=EJ1070193 [doi:10.1353/etc.2015.0009](https://doi.org/10.1353/etc.2015.0009)
 
 `q3 · i?` · `review · r2`
 

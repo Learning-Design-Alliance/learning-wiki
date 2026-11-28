@@ -42,7 +42,7 @@ sources:
 
 ### Richardson 2013
 
-Richardson, Ronald; Brouillette, Liane. (2013). Historic and Ethnic Music Found to Increase Geographic Understanding: A Quasi-Experimental Study. Journal for Learning through the Arts, 9(1). http://escholarship.org/uc/item/71g4x3cr
+Richardson, Ronald; Brouillette, Liane. (2013). Historic and Ethnic Music Found to Increase Geographic Understanding: A Quasi-Experimental Study. Journal for Learning through the Arts, 9(1). http://escholarship.org/uc/item/71g4x3cr [doi:10.21977/d99116259](https://doi.org/10.21977/d99116259)
 
 `q3 · i?` · `causal · r2`
 

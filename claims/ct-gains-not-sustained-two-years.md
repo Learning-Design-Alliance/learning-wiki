@@ -33,7 +33,7 @@ sources:
 
 ### Lee JuHee 2016
 
-Lee JuHee, Lee Yoonju, Gong SaeLom, Bae Juyeon, Choi Moonki. (2016). A meta-analysis of the effects of non-traditional teaching methods on the critical thinking abilities of nursing students. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025580/
+Lee JuHee, Lee Yoonju, Gong SaeLom, Bae Juyeon, Choi Moonki. (2016). A meta-analysis of the effects of non-traditional teaching methods on the critical thinking abilities of nursing students. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025580/ [doi:10.1186/s12909-016-0761-7](https://doi.org/10.1186/s12909-016-0761-7)
 
 `q2 · i?` · `quant-synthesis · r1`
 

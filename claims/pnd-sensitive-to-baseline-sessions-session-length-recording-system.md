@@ -33,7 +33,7 @@ sources:
 
 ### Pustejovsky 2018
 
-Pustejovsky, J. E. (2018). Procedural sensitivities of effect sizes for single-case designs with directly observed behavioral outcome measures. Psychological Methods. https://osf.io/hkzsm/
+Pustejovsky, J. E. (2018). Procedural sensitivities of effect sizes for single-case designs with directly observed behavioral outcome measures. Psychological Methods. https://osf.io/hkzsm/ [doi:10.1037/met0000179.supp](https://doi.org/10.1037/met0000179.supp)
 
 `q2 · i?` · `theoretical · r3`
 

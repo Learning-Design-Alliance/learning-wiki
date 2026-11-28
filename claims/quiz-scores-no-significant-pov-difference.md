@@ -42,7 +42,7 @@ sources:
 
 ### Katsioloudis et al. 2012
 
-Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2012). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. https://eric.ed.gov/?id=EJ1020186
+Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2012). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. https://eric.ed.gov/?id=EJ1020186 [doi:10.21061/jte.v25i1.a.5](https://doi.org/10.21061/jte.v25i1.a.5)
 
 `q2 · i?` · `causal · r1`
 

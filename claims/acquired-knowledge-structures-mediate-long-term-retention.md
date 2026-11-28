@@ -33,7 +33,7 @@ sources:
 
 ### Conway 1991
 
-Conway, M. A., Cohen, G., & Stanhope, N. (1991). On the Very Long-Term Retention of Knowledge Acquired Through Formal Education: Twelve Years of Cognitive Psychology. Journal of Experimental Psychology: General, 120(4), 395-409. https://psycnet.apa.org/record/xge120040395
+Conway, M. A., Cohen, G., & Stanhope, N. (1991). On the Very Long-Term Retention of Knowledge Acquired Through Formal Education: Twelve Years of Cognitive Psychology. Journal of Experimental Psychology: General, 120(4), 395-409. https://psycnet.apa.org/record/xge120040395 [doi:10.1037/0096-3445.120.4.395](https://doi.org/10.1037/0096-3445.120.4.395)
 
 `q2 · i?` · `associational · r2`
 

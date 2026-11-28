@@ -33,7 +33,7 @@ sources:
 
 ### Arias 2004
 
-Arias, S., & Clark, K. A. (2004). Instructional Technologies in Developing Countries: A Contextual Analysis Approach. TechTrends, 48(4), 52-55. https://link.springer.com/journal/11528
+Arias, S., & Clark, K. A. (2004). Instructional Technologies in Developing Countries: A Contextual Analysis Approach. TechTrends, 48(4), 52-55. https://link.springer.com/journal/11528 [doi:10.1007/bf02763445](https://doi.org/10.1007/bf02763445)
 
 `q1 · i?` · `theoretical · r2`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Fien 2015
 
-Fien, H., Smith, J. L. M., Smolkowski, K., Baker, S. K., Nelson, N. J., & Chaparro, E. (2015). An Examination of the Efficacy of a Multitiered Intervention on Early Reading Outcomes for First Grade Students at-Risk for Reading Difficulties. Journal of Learning Disabilities, 48, 602-621. https://eric.ed.gov/?id=ED601958
+Fien, H., Smith, J. L. M., Smolkowski, K., Baker, S. K., Nelson, N. J., & Chaparro, E. (2015). An Examination of the Efficacy of a Multitiered Intervention on Early Reading Outcomes for First Grade Students at-Risk for Reading Difficulties. Journal of Learning Disabilities, 48, 602-621. https://eric.ed.gov/?id=ED601958 [doi:10.1177/0022219414521664](https://doi.org/10.1177/0022219414521664)
 
 `q3 · i?` · `causal · r2`
 

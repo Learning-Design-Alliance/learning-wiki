@@ -42,7 +42,7 @@ sources:
 
 ### Rickard 1997
 
-Rickard, T. C. (1997). Bending the Power Law: A CMPL Theory of Strategy Shifts and the Automatization of Cognitive Skills. Journal of Experimental Psychology: General, 126(3), 288-311. https://psycnet.apa.org/record/xge126030288
+Rickard, T. C. (1997). Bending the Power Law: A CMPL Theory of Strategy Shifts and the Automatization of Cognitive Skills. Journal of Experimental Psychology: General, 126(3), 288-311. https://psycnet.apa.org/record/xge126030288 [doi:10.1037/0096-3445.126.3.288](https://doi.org/10.1037/0096-3445.126.3.288)
 
 `q3 · i?` · `causal · r1`
 

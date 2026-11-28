@@ -33,7 +33,7 @@ sources:
 
 ### Ngo 2011
 
-Ngo, C. M. & Trinh, L. Q. (2011). Lagging Behind Writing Pedagogical Developments: The Impact of Implementing Process-Based Approach on Learners' Writing in a Vietnamese Secondary Education Context. i-manager's Journal of English Language Teaching, 1(3), July-September 2011. https://eric.ed.gov/?id=EJ1071038
+Ngo, C. M. & Trinh, L. Q. (2011). Lagging Behind Writing Pedagogical Developments: The Impact of Implementing Process-Based Approach on Learners' Writing in a Vietnamese Secondary Education Context. i-manager's Journal of English Language Teaching, 1(3), July-September 2011. https://eric.ed.gov/?id=EJ1071038 [doi:10.26634/jelt.1.3.1596](https://doi.org/10.26634/jelt.1.3.1596)
 
 `q2 · i?` · `causal · r2`
 

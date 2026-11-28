@@ -34,7 +34,7 @@ sources:
 
 ### Anna Helga Jonsdottir 2014
 
-Anna Helga Jonsdottir, Gunnar Stefansson. (2014). From evaluation to learning: Some aspects of designing a cyber-university. https://arxiv.org/abs/1310.5552
+Anna Helga Jonsdottir, Gunnar Stefansson. (2014). From evaluation to learning: Some aspects of designing a cyber-university. https://arxiv.org/abs/1310.5552 [doi:10.1016/j.compedu.2014.06.017](https://doi.org/10.1016/j.compedu.2014.06.017)
 
 `q2 · i?` · `associational · r2`
 

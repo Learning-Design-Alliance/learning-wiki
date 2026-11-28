@@ -33,7 +33,7 @@ sources:
 
 ### Daniel L. Schwartz and Dylan Arena 2013
 
-Daniel L. Schwartz and Dylan Arena. (2013). Measuring What Matters Most: Choice-Based Assessments for the Digital Age. The MIT Press. http://www.macfound.org
+Daniel L. Schwartz and Dylan Arena. (2013). Measuring What Matters Most: Choice-Based Assessments for the Digital Age. The MIT Press. http://www.macfound.org [doi:10.7551/mitpress/9430.001.0001](https://doi.org/10.7551/mitpress/9430.001.0001)
 
 `q2 · i?` · `associational · r?`
 

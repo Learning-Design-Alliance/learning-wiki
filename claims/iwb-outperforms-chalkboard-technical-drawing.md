@@ -33,7 +33,7 @@ sources:
 
 ### Gambari 2014
 
-Gambari, I. A., Balogun, S. A., & Alfa, A. S. (2014). Efficacy of Interactive Whiteboard on Psychomotor Skills Achievement of Students in Isometric and Orthographic Projection. Contemporary Educational Technology, 5(4), 316-330. https://eric.ed.gov/?id=EJ1105500
+Gambari, I. A., Balogun, S. A., & Alfa, A. S. (2014). Efficacy of Interactive Whiteboard on Psychomotor Skills Achievement of Students in Isometric and Orthographic Projection. Contemporary Educational Technology, 5(4), 316-330. https://eric.ed.gov/?id=EJ1105500 [doi:10.30935/cedtech/6133](https://doi.org/10.30935/cedtech/6133)
 
 `q2 · i?` · `causal · r2`
 

@@ -34,7 +34,7 @@ sources:
 
 ### Killingsworth 2015
 
-Killingsworth, S. S., Clark, D. B., & Adams, D. M. (2015). Self-Explanation and Explanatory Feedback in Games: Individual Differences, Gameplay, and Learning. International Journal of Education in Mathematics, Science and Technology, 3(3), 162-186. https://eric.ed.gov/?id=EJ1066360
+Killingsworth, S. S., Clark, D. B., & Adams, D. M. (2015). Self-Explanation and Explanatory Feedback in Games: Individual Differences, Gameplay, and Learning. International Journal of Education in Mathematics, Science and Technology, 3(3), 162-186. https://eric.ed.gov/?id=EJ1066360 [doi:10.18404/ijemst.15600](https://doi.org/10.18404/ijemst.15600)
 
 `q3 · i3` · `causal · r2`
 

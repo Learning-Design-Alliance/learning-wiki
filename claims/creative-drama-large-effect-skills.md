@@ -33,7 +33,7 @@ sources:
 
 ### Özgür Ulubey 2018
 
-Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791
+Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791 [doi:10.11114/jets.v6i4.2968](https://doi.org/10.11114/jets.v6i4.2968)
 
 `q3 · i?` · `quant-synthesis · r3`
 

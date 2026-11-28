@@ -33,7 +33,7 @@ sources:
 
 ### Jonah E. Rockoff 2004
 
-Jonah E. Rockoff. (2004). The Impact of Individual Teachers on Student Achievement: Evidence from Panel Data. The American Economic Review, 94(2), 247-252. https://www.jstor.org/stable/3592891
+Jonah E. Rockoff. (2004). The Impact of Individual Teachers on Student Achievement: Evidence from Panel Data. The American Economic Review, 94(2), 247-252. https://www.jstor.org/stable/3592891 [doi:10.1257/0002828041302244](https://doi.org/10.1257/0002828041302244)
 
 `q3 · i?` · `associational · r2`
 

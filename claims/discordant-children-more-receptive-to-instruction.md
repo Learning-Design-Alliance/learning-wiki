@@ -33,7 +33,7 @@ sources:
 
 ### Alibali and Goldin-Meadow 1993
 
-Martha Wagner Alibali and Susan Goldin-Meadow. (1993). Gesture-Speech Mismatch and Mechanisms of Learning: What the Hands Reveal about a Child's State of Mind. Cognitive Psychology 25, 468-523. https://www.sciencedirect.com/science/article/abs/pii/001002859390017M
+Martha Wagner Alibali and Susan Goldin-Meadow. (1993). Gesture-Speech Mismatch and Mechanisms of Learning: What the Hands Reveal about a Child's State of Mind. Cognitive Psychology 25, 468-523. https://www.sciencedirect.com/science/article/abs/pii/001002859390017M [doi:10.1006/cogp.1993.1012](https://doi.org/10.1006/cogp.1993.1012)
 
 `q2 · i?` · `associational · r1`
 

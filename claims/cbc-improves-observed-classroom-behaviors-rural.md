@@ -33,7 +33,7 @@ sources:
 
 ### Sheridan 2017
 
-Sheridan, S. M., Witte, A. L., Holmes, S. R., Coutts, M. J., Dent, A. L., Kunza, G. M., & Wu, C. (2017). A randomized trial examining the effects of conjoint behavioral consultation in rural schools: Student outcomes and the mediating role of the teacher-parent relationship. Journal of School Psychology, 61, 33-53. https://www.elsevier.com/journals/journal-of-school-psychology/0022-4405/guide-for-authors
+Sheridan, S. M., Witte, A. L., Holmes, S. R., Coutts, M. J., Dent, A. L., Kunza, G. M., & Wu, C. (2017). A randomized trial examining the effects of conjoint behavioral consultation in rural schools: Student outcomes and the mediating role of the teacher-parent relationship. Journal of School Psychology, 61, 33-53. https://www.elsevier.com/journals/journal-of-school-psychology/0022-4405/guide-for-authors [doi:10.1016/j.jsp.2016.12.002](https://doi.org/10.1016/j.jsp.2016.12.002)
 
 `q3 · i?` · `causal · r2`
 

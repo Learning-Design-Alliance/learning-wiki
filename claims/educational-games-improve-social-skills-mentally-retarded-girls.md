@@ -33,7 +33,7 @@ sources:
 
 ### Shakibaei 2013
 
-Shakibaei, Z., Rahimaghaee, F., & Arish, M. (2013). Effect of Educational Games on Social Skills in Iranian Mentally Retarded Children. li-manager's Journal of Educational Psychology, 6(4). https://eric.ed.gov/?id=EJ1101771
+Shakibaei, Z., Rahimaghaee, F., & Arish, M. (2013). Effect of Educational Games on Social Skills in Iranian Mentally Retarded Children. li-manager's Journal of Educational Psychology, 6(4). https://eric.ed.gov/?id=EJ1101771 [doi:10.26634/jpsy.6.4.2183](https://doi.org/10.26634/jpsy.6.4.2183)
 
 `q2 · i?` · `causal · r1`
 

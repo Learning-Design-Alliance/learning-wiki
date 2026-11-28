@@ -33,7 +33,7 @@ sources:
 
 ### Mary Jo Billiot 2012
 
-Mary Jo Billiot, David Daniel, Sid Glandon, TerryAnn Glandon. (2012). Educational Context: Preparing Accounting Students To Identify Ethical Dilemmas. American Journal Of Business Education – May/June 2012 Volume 5, Number 3. https://clutejournals.com/index.php/AJBE
+Mary Jo Billiot, David Daniel, Sid Glandon, TerryAnn Glandon. (2012). Educational Context: Preparing Accounting Students To Identify Ethical Dilemmas. American Journal Of Business Education – May/June 2012 Volume 5, Number 3. https://clutejournals.com/index.php/AJBE [doi:10.19030/ajbe.v5i3.6998](https://doi.org/10.19030/ajbe.v5i3.6998)
 
 `q2 · i?` · `causal · r1`
 

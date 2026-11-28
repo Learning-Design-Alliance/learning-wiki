@@ -33,7 +33,7 @@ sources:
 
 ### Vaughn 2013
 
-Vaughn, S., Roberts, G., & Reutebuch, C. (2013). Collaborative Strategic Reading: Replications with Consideration of the Role of Fidelity. SREE Spring 2013 Conference Abstract. https://eric.ed.gov/?id=ED563062
+Vaughn, S., Roberts, G., & Reutebuch, C. (2013). Collaborative Strategic Reading: Replications with Consideration of the Role of Fidelity. SREE Spring 2013 Conference Abstract. https://eric.ed.gov/?id=ED563062 [doi:10.1080/19345747.2012.741661](https://doi.org/10.1080/19345747.2012.741661)
 
 `q3 · i?` · `causal · r2`
 

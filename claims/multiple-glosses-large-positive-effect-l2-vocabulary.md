@@ -41,7 +41,7 @@ sources:
 
 ### Vahideh Sadat Vahedi 2014
 
-Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. http://www.tewtjournal.org
+Vahideh Sadat Vahedi, Behzad Ghonsooly, and Reza Pishghadam. (2014). Vocabulary Glossing: A Meta-Analysis of the Relative Effectiveness of Different Gloss Types on L2 Vocabulary Acquisition. Teaching English with Technology, 16(1), 3-25. http://www.tewtjournal.org [doi:10.18052/www.scipress.com/ilshs.13.10](https://doi.org/10.18052/www.scipress.com/ilshs.13.10)
 
 `q3 · i?` · `quant-synthesis · r3`
 

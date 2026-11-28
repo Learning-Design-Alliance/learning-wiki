@@ -33,7 +33,7 @@ sources:
 
 ### Boet Sylvain 2014
 
-Boet Sylvain, Bould M. Dylan, Fung Lillia, Qosa Haytham, Perrier Laure, Tavares Walter, Reeves Scott, Tricco Andrea C. (2014). Transfer of learning and patient outcome in simulated crisis resource management: a systematic review. Canadian Journal of Anaesthesia. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4028539/
+Boet Sylvain, Bould M. Dylan, Fung Lillia, Qosa Haytham, Perrier Laure, Tavares Walter, Reeves Scott, Tricco Andrea C. (2014). Transfer of learning and patient outcome in simulated crisis resource management: a systematic review. Canadian Journal of Anaesthesia. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4028539/ [doi:10.1007/s12630-014-0143-8](https://doi.org/10.1007/s12630-014-0143-8)
 
 `q2 · i?` · `review · r3`
 

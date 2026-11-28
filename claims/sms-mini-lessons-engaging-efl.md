@@ -33,7 +33,7 @@ sources:
 
 ### Plana et al. 2012
 
-Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E. (2012). SMS as a learning tool: an experimental study. The EUROCALL Review, 20(2). https://eric.ed.gov/?id=EJ1064974
+Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E. (2012). SMS as a learning tool: an experimental study. The EUROCALL Review, 20(2). https://eric.ed.gov/?id=EJ1064974 [doi:10.4995/eurocall.2012.11376](https://doi.org/10.4995/eurocall.2012.11376)
 
 `q2 · i?` · `causal · r1`
 

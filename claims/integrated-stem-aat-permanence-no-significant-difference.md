@@ -33,7 +33,7 @@ sources:
 
 ### Sarican 2018
 
-Sarican, G., Akgunduz, D. (2018). The impact of integrated STEM education on academic achievement, reflective thinking skills towards problem solving and permanence in learning in science education. Cypriot Journal of Educational Sciences, 13(1), 94-113. https://eric.ed.gov/?id=EJ1196043
+Sarican, G., Akgunduz, D. (2018). The impact of integrated STEM education on academic achievement, reflective thinking skills towards problem solving and permanence in learning in science education. Cypriot Journal of Educational Sciences, 13(1), 94-113. https://eric.ed.gov/?id=EJ1196043 [doi:10.18844/cjes.v13i1.3372](https://doi.org/10.18844/cjes.v13i1.3372)
 
 `q2 · i?` · `causal · r2`
 

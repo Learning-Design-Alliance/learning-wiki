@@ -43,7 +43,7 @@ sources:
 
 ### Stephanie Simmons Zuilkowski & Benjamin Piper 2014
 
-Stephanie Simmons Zuilkowski & Benjamin Piper. (2014). Improving Reading Outcomes in Kenya: First-Year Effects of the PRIMR Initiative. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562806
+Stephanie Simmons Zuilkowski & Benjamin Piper. (2014). Improving Reading Outcomes in Kenya: First-Year Effects of the PRIMR Initiative. SREE Spring 2014 Conference Abstract. https://eric.ed.gov/?id=ED562806 [doi:10.1016/j.ijedudev.2014.02.006](https://doi.org/10.1016/j.ijedudev.2014.02.006)
 
 `q3 · i?` · `causal · r2`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Purwoko Haryadi Santoso 2024
 
-Purwoko Haryadi Santoso, Bayu Setiaji, Wahyudi, Johan Syahbrudin, Syamsul Bahri, Fathurrahman, A. Suci Rizky Ananda, Yusuf Sodhiqin. (2024). Exploring gender differences in the Force Concept Inventory using a random effects meta-analysis of international studies. https://arxiv.org/abs/2403.07190
+Purwoko Haryadi Santoso, Bayu Setiaji, Wahyudi, Johan Syahbrudin, Syamsul Bahri, Fathurrahman, A. Suci Rizky Ananda, Yusuf Sodhiqin. (2024). Exploring gender differences in the Force Concept Inventory using a random effects meta-analysis of international studies. https://arxiv.org/abs/2403.07190 [doi:10.1103/physrevphyseducres.20.010601](https://doi.org/10.1103/physrevphyseducres.20.010601)
 
 `q2 · i?` · `quant-synthesis · r2`
 

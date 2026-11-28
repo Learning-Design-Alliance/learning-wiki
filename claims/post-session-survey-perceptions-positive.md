@@ -33,7 +33,7 @@ sources:
 
 ### Goetz 2015
 
-Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/
+Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/ [doi:10.15760/comminfolit.2015.9.2.184](https://doi.org/10.15760/comminfolit.2015.9.2.184)
 
 `q2 · i?` · `causal · r1`
 

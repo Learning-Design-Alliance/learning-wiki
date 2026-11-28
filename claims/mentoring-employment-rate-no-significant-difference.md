@@ -33,7 +33,7 @@ sources:
 
 ### Antonelli et al. 2018
 
-Karla Antonelli, Anne Steverson, and Jamie O'Mally. (2018). College Graduates with Visual Impairments: A Report on Seeking and Finding Employment. Journal of Visual Impairment & Blindness, January-February 2018. https://eric.ed.gov/?id=EJ1172174
+Karla Antonelli, Anne Steverson, and Jamie O'Mally. (2018). College Graduates with Visual Impairments: A Report on Seeking and Finding Employment. Journal of Visual Impairment & Blindness, January-February 2018. https://eric.ed.gov/?id=EJ1172174 [doi:10.1177/0145482x1811200104](https://doi.org/10.1177/0145482x1811200104)
 
 `q2 · i?` · `causal · r2`
 

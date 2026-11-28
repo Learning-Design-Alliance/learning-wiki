@@ -34,7 +34,7 @@ sources:
 
 ### Emma Kohnky 1913
 
-Emma Kohnky, M.A. (1913). Preliminary Study of the Effect of Dental Treatment upon the Physical and Mental Efficiency of School Children. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych
+Emma Kohnky, M.A. (1913). Preliminary Study of the Effect of Dental Treatment upon the Physical and Mental Efficiency of School Children. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych [doi:10.1037/h0071108](https://doi.org/10.1037/h0071108)
 
 `q2 · i?` · `causal · r1`
 

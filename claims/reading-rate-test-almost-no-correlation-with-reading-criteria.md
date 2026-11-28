@@ -34,7 +34,7 @@ sources:
 
 ### Wyman 1921
 
-Wyman, J. B., & Wendle, M. (1921). What is Reading Ability? The Journal of Educational Psychology, 518-531. https://eric.ed.gov/?q=%22What+is+Reading+Ability%22
+Wyman, J. B., & Wendle, M. (1921). What is Reading Ability? The Journal of Educational Psychology, 518-531. https://eric.ed.gov/?q=%22What+is+Reading+Ability%22 [doi:10.1037/h0068454](https://doi.org/10.1037/h0068454)
 
 `q3 · i?` · `associational · r1`
 

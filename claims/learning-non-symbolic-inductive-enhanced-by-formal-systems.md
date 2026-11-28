@@ -34,7 +34,7 @@ sources:
 
 ### Jelke van Der Pal 1999
 
-Jelke van Der Pal, Tessa Eysink. (1999). Balancing situativity and formality: the importance of relating a formal language to interactive graphics in logic instruction. Learning and Instruction, 9 (4), pp.327-341. https://telearn.hal.science/hal-00197363
+Jelke van Der Pal, Tessa Eysink. (1999). Balancing situativity and formality: the importance of relating a formal language to interactive graphics in logic instruction. Learning and Instruction, 9 (4), pp.327-341. https://telearn.hal.science/hal-00197363 [doi:10.1016/s0959-4752(98)00050-4](<https://doi.org/10.1016/s0959-4752(98)00050-4>)
 
 `q1 · i?` · `causal · r?`
 

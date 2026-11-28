@@ -42,7 +42,7 @@ sources:
 
 ### Imundo 2024
 
-Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles
+Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles [doi:10.31234/osf.io/xaysc](https://doi.org/10.31234/osf.io/xaysc)
 
 `q3 · i2` · `causal · r3`
 

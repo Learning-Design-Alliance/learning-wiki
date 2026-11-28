@@ -33,7 +33,7 @@ sources:
 
 ### Felix Sachs 1913
 
-Felix Sachs. (1913). Preliminary Study of the Relative Efficiency of Inductive and Deductive Teaching of Logical Reasoning. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsyc
+Felix Sachs. (1913). Preliminary Study of the Relative Efficiency of Inductive and Deductive Teaching of Logical Reasoning. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsyc [doi:10.1037/h0072498](https://doi.org/10.1037/h0072498)
 
 `q2 · i?` · `causal · r1`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Sandra Katz 2003
 
-Sandra Katz, David Allbritton, John Connelly. (2003). Going Beyond the Problem Given: How Human Tutors Use Post-Solution Discussions to Support Transfer. International Journal of Artificial Intelligence in Education, 13, pp.79-116. https://telearn.hal.science/hal-00197313
+Sandra Katz, David Allbritton, John Connelly. (2003). Going Beyond the Problem Given: How Human Tutors Use Post-Solution Discussions to Support Transfer. International Journal of Artificial Intelligence in Education, 13, pp.79-116. https://telearn.hal.science/hal-00197313 [doi:10.3233/irg-2003-13(1)07](<https://doi.org/10.3233/irg-2003-13(1)07>)
 
 `q2 · i?` · `qualitative · r?`
 

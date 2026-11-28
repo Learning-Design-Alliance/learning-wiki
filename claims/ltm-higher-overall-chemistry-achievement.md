@@ -33,7 +33,7 @@ sources:
 
 ### Badeleh 2011
 
-Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and Traditional Method on Knowledge, Comprehension, Application, Skills-Components of Achievement, Total Achievement and Retention Level in Chemistry. i-manager's Journal of School Educational Technology, Vol. 7, No. 1. https://eric.ed.gov/?id=EJ1102743
+Alireza Badeleh. (2011). The Effect of Laboratory Training Model of Teaching and Traditional Method on Knowledge, Comprehension, Application, Skills-Components of Achievement, Total Achievement and Retention Level in Chemistry. i-manager's Journal of School Educational Technology, Vol. 7, No. 1. https://eric.ed.gov/?id=EJ1102743 [doi:10.26634/jsch.7.1.1516](https://doi.org/10.26634/jsch.7.1.1516)
 
 `q2 · i?` · `causal · r2`
 

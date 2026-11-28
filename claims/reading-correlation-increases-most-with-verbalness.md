@@ -33,7 +33,7 @@ sources:
 
 ### Arthur I. Gates 1923
 
-Arthur I. Gates. (1923). The correlations of achievement in school subjects with intelligence tests and other variables (Continued). The Journal of Educational Psychology. https://psycnet.apa.org/record/1923-02675-001
+Arthur I. Gates. (1923). The correlations of achievement in school subjects with intelligence tests and other variables (Continued). The Journal of Educational Psychology. https://psycnet.apa.org/record/1923-02675-001 [doi:10.1037/h0067942](https://doi.org/10.1037/h0067942)
 
 `q2 · i?` · `associational · r2`
 

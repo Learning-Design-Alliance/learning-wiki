@@ -33,7 +33,7 @@ sources:
 
 ### Marquez 2014
 
-Marquez, B., Marquez, J., Vincent, C. G., Pennefather, J., Sprague, J. R., Smolkowski, K., & Yeaton, P. (2014). The Iterative Development and Initial Evaluation of We Have Skills!, an Innovative Approach to Teaching Social Skills to Elementary Students. Education and Treatment of Children, 37(1), 137-161. https://eric.ed.gov/?id=EJ1070194
+Marquez, B., Marquez, J., Vincent, C. G., Pennefather, J., Sprague, J. R., Smolkowski, K., & Yeaton, P. (2014). The Iterative Development and Initial Evaluation of We Have Skills!, an Innovative Approach to Teaching Social Skills to Elementary Students. Education and Treatment of Children, 37(1), 137-161. https://eric.ed.gov/?id=EJ1070194 [doi:10.1353/etc.2014.0000](https://doi.org/10.1353/etc.2014.0000)
 
 `q3 · i2` · `causal · r2`
 

@@ -42,7 +42,7 @@ sources:
 
 ### Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira 2025
 
-Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira. (2025). Characteristic competencies for effective teachers in healthcare education. Einstein (Sao Paulo). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/
+Iahn-Aun Marina; Aun Marcelo Vivolo; Pereira Welbert Oliveira. (2025). Characteristic competencies for effective teachers in healthcare education. Einstein (Sao Paulo). https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12539862/ [doi:10.31744/einstein_journal/2025rw1360](https://doi.org/10.31744/einstein_journal/2025rw1360)
 
 `q2 · i?` · `review · r?`
 

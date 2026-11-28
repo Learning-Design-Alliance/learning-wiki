@@ -33,7 +33,7 @@ sources:
 
 ### Muslem 2017
 
-Muslem, A., & Abbas, M. (2017). The Effectiveness of Immersive Multimedia Learning with Peer Support on English Speaking and Reading Aloud. International Journal of Instruction, 10(1). http://www.e-iji.net/dosyalar/iji_2017_1_13.pdf
+Muslem, A., & Abbas, M. (2017). The Effectiveness of Immersive Multimedia Learning with Peer Support on English Speaking and Reading Aloud. International Journal of Instruction, 10(1). http://www.e-iji.net/dosyalar/iji_2017_1_13.pdf [doi:10.12973/iji.2017.10113a](https://doi.org/10.12973/iji.2017.10113a)
 
 `q2 · i?` · `causal · r1`
 

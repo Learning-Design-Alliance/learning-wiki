@@ -34,7 +34,7 @@ sources:
 
 ### McCaughtry N 2011
 
-McCaughtry N, Fahlman M, Martin JJ, Shen B. (2011). Influences of constructivist-oriented nutrition education on urban middle school students' nutrition knowledge, self-efficacy, and behaviors. Am J Health Educ. 2011; 42(5):276-285. https://eric.ed.gov/?id=EJ944012
+McCaughtry N, Fahlman M, Martin JJ, Shen B. (2011). Influences of constructivist-oriented nutrition education on urban middle school students' nutrition knowledge, self-efficacy, and behaviors. Am J Health Educ. 2011; 42(5):276-285. https://eric.ed.gov/?id=EJ944012 [doi:10.1080/19325037.2011.10599198](https://doi.org/10.1080/19325037.2011.10599198)
 
 `q3 · i?` · `causal · r1`
 

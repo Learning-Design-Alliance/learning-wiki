@@ -33,7 +33,7 @@ sources:
 
 ### Lehto Tuomas MSc 2011
 
-Lehto Tuomas MSc, Oinas-Kukkonen Harri PhD. (2011). Persuasive Features in Web-Based Alcohol and Smoking Interventions: A Systematic Review of the Literature. Journal of Medical Internet Research. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3222186/
+Lehto Tuomas MSc, Oinas-Kukkonen Harri PhD. (2011). Persuasive Features in Web-Based Alcohol and Smoking Interventions: A Systematic Review of the Literature. Journal of Medical Internet Research. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3222186/ [doi:10.2196/jmir.1559](https://doi.org/10.2196/jmir.1559)
 
 `q3 · i2` · `review · r2`
 

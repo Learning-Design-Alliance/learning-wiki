@@ -34,7 +34,7 @@ sources:
 
 ### Surman Craig B. H. 2013
 
-Surman Craig B. H., Biederman Joseph, Spencer Thomas, Miller Carolyn A., McDermott Katie M., Faraone Stephen V. (2013). Understanding deficient emotional self-regulation in adults with attention deficit hyperactivity disorder: a controlled study. Attention deficit and hyperactivity disorders. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009378/
+Surman Craig B. H., Biederman Joseph, Spencer Thomas, Miller Carolyn A., McDermott Katie M., Faraone Stephen V. (2013). Understanding deficient emotional self-regulation in adults with attention deficit hyperactivity disorder: a controlled study. Attention deficit and hyperactivity disorders. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4009378/ [doi:10.1007/s12402-012-0100-8](https://doi.org/10.1007/s12402-012-0100-8)
 
 `q3 · i3` · `associational · r2`
 

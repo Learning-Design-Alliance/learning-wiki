@@ -34,7 +34,7 @@ sources:
 
 ### Ashraf 2017
 
-Ashraf, H., Ahmadi, F., & Hosseinnia, M. (2017). Integrating 21st Century Skills into Teaching English: Investigating its Effect on Listening and Speaking Skills. i-manager's Journal on English Language Teaching, 7(4). https://eric.ed.gov/?id=EJ1173769
+Ashraf, H., Ahmadi, F., & Hosseinnia, M. (2017). Integrating 21st Century Skills into Teaching English: Investigating its Effect on Listening and Speaking Skills. i-manager's Journal on English Language Teaching, 7(4). https://eric.ed.gov/?id=EJ1173769 [doi:10.26634/jelt.7.4.13766](https://doi.org/10.26634/jelt.7.4.13766)
 
 `q2 · i?` · `causal · r1`
 

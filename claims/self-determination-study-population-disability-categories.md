@@ -32,7 +32,7 @@ sources:
 
 ### Shogren 2007
 
-Shogren, K.A., Wehmeyer, M.L, et al. (2007) Examining individual and ecological predictors of the self-determination of students with disabilities. Exceptional Children, 73(4), 488-509. https://hdl.handle.net/1808/10983
+Shogren, K.A., Wehmeyer, M.L, et al. (2007) Examining individual and ecological predictors of the self-determination of students with disabilities. Exceptional Children, 73(4), 488-509. https://hdl.handle.net/1808/10983 [doi:10.1177/001440290707300406](https://doi.org/10.1177/001440290707300406)
 
 `q2 · i?` · `associational · r?`
 

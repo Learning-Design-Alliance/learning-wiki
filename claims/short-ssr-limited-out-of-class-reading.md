@@ -33,7 +33,7 @@ sources:
 
 ### McLean 2018
 
-McLean, S., & Poulshock, J. (2018). Increasing reading self-efficacy and reading amount in EFL learners with word-targets. Reading in a Foreign Language, 30(1), 76–91. http://nflrc.hawaii.edu/rfl
+McLean, S., & Poulshock, J. (2018). Increasing reading self-efficacy and reading amount in EFL learners with word-targets. Reading in a Foreign Language, 30(1), 76–91. http://nflrc.hawaii.edu/rfl [doi:10.64152/10125/66739](https://doi.org/10.64152/10125/66739)
 
 `q2 · i?` · `causal · r2`
 

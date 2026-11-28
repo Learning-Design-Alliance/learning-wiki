@@ -52,7 +52,7 @@ sources:
 
 ### W. H. Winch 1910
 
-W. H. Winch. (1910). Accuracy in school children. Does improvement in numerical accuracy 'transfer'? The Journal of Educational Psychology. https://eric.ed.gov/?q=Winch+accuracy+school+children
+W. H. Winch. (1910). Accuracy in school children. Does improvement in numerical accuracy 'transfer'? The Journal of Educational Psychology. https://eric.ed.gov/?q=Winch+accuracy+school+children [doi:10.1037/h0072557](https://doi.org/10.1037/h0072557)
 
 `q2 · i?` · `causal · r2`
 

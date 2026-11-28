@@ -42,7 +42,7 @@ sources:
 
 ### Joanne Eaves 2018
 
-Joanne Eaves, Nina Attridge, Camilla Gilmore. (2018). Increasing the use of conceptually-derived strategies in arithmetic: using inversion problems to promote the use of associativity shortcuts. Learning and Instruction. https://figshare.com/s/230ee9491e0b67d9d3f3
+Joanne Eaves, Nina Attridge, Camilla Gilmore. (2018). Increasing the use of conceptually-derived strategies in arithmetic: using inversion problems to promote the use of associativity shortcuts. Learning and Instruction. https://figshare.com/s/230ee9491e0b67d9d3f3 [doi:10.1016/j.learninstruc.2019.01.004](https://doi.org/10.1016/j.learninstruc.2019.01.004)
 
 `q3 · i?` · `causal · r3`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Watowicz Rosanna P. 2024
 
-Watowicz Rosanna P., Krishnan Varsha, Butsch W. Scott. (2024). A cross-sectional survey benchmarking the coverage and importance of obesity-related competencies in U.S. dietetic supervised practice programs. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11622600/
+Watowicz Rosanna P., Krishnan Varsha, Butsch W. Scott. (2024). A cross-sectional survey benchmarking the coverage and importance of obesity-related competencies in U.S. dietetic supervised practice programs. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11622600/ [doi:10.1186/s12909-024-06433-8](https://doi.org/10.1186/s12909-024-06433-8)
 
 `q2 · i?` · `associational · r1`
 

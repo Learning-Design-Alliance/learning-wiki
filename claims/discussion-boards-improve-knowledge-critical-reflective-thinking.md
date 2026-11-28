@@ -33,7 +33,7 @@ sources:
 
 ### Mącznik Aleksandra K. 2015
 
-Mącznik Aleksandra K., Ribeiro Daniel Cury, Baxter G. David. (2015). Online technology use in physiotherapy teaching and learning: a systematic review of effectiveness and users’ perceptions. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4587774/
+Mącznik Aleksandra K., Ribeiro Daniel Cury, Baxter G. David. (2015). Online technology use in physiotherapy teaching and learning: a systematic review of effectiveness and users’ perceptions. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4587774/ [doi:10.1186/s12909-015-0429-8](https://doi.org/10.1186/s12909-015-0429-8)
 
 `q3 · i?` · `review · r3`
 

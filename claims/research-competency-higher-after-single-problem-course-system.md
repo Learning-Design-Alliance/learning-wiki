@@ -33,7 +33,7 @@ sources:
 
 ### Kozlo 2018
 
-Kozlo, A. V., & Shemshurina, S. A. (2018). Fostering Creativity in Engineering Universities: Research Activity and Curriculum Policy. International Journal of Instruction, 11(4), 93-106. https://eric.ed.gov/?id=EJ1191553
+Kozlo, A. V., & Shemshurina, S. A. (2018). Fostering Creativity in Engineering Universities: Research Activity and Curriculum Policy. International Journal of Instruction, 11(4), 93-106. https://eric.ed.gov/?id=EJ1191553 [doi:10.12973/iji.2018.1147a](https://doi.org/10.12973/iji.2018.1147a)
 
 `q2 · i?` · `causal · r1`
 

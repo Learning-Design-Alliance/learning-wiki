@@ -34,7 +34,7 @@ sources:
 
 ### Rowe Anna D.; Fitness Julie 2018
 
-Rowe Anna D.; Fitness Julie. (2018). Understanding the Role of Negative Emotions in Adult Learning and Achievement: A Social Functional Perspective. Behavioral Sciences. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5836010/
+Rowe Anna D.; Fitness Julie. (2018). Understanding the Role of Negative Emotions in Adult Learning and Achievement: A Social Functional Perspective. Behavioral Sciences. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5836010/ [doi:10.3390/bs8020027](https://doi.org/10.3390/bs8020027)
 
 `q2 · i?` · `qualitative · r3`
 

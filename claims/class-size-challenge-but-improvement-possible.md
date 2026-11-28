@@ -41,7 +41,7 @@ sources:
 
 ### Briseño-Garzón 2016
 
-Briseño-Garzón, A., Han, A., Birol, G., Bates, S., & Whitehead, L. (2016). Faculty perceptions of challenges and enablers of effective teaching in a large research-intensive university: Preliminary findings. Collected Essays on Learning and Teaching, 9, 133-144. https://celt.uwindsor.ca/ceelt/vol9/brisenogarzon
+Briseño-Garzón, A., Han, A., Birol, G., Bates, S., & Whitehead, L. (2016). Faculty perceptions of challenges and enablers of effective teaching in a large research-intensive university: Preliminary findings. Collected Essays on Learning and Teaching, 9, 133-144. https://celt.uwindsor.ca/ceelt/vol9/brisenogarzon [doi:10.22329/celt.v9i0.4433](https://doi.org/10.22329/celt.v9i0.4433)
 
 `q2 · i?` · `qualitative · r2`
 

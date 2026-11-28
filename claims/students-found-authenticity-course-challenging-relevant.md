@@ -33,7 +33,7 @@ sources:
 
 ### Roche 2010
 
-Maree Roche. (2010). Learning Authentic Leadership In New Zealand: A Learner-Centred Methodology And Evaluation. American Journal of Business Education, Volume 3, Number 3. https://clutejournals.com/index.php/AJBE
+Maree Roche. (2010). Learning Authentic Leadership In New Zealand: A Learner-Centred Methodology And Evaluation. American Journal of Business Education, Volume 3, Number 3. https://clutejournals.com/index.php/AJBE [doi:10.19030/ajbe.v3i3.401](https://doi.org/10.19030/ajbe.v3i3.401)
 
 `q2 · i?` · `design · r2`
 

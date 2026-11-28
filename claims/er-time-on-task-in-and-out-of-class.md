@@ -41,7 +41,7 @@ sources:
 
 ### Mermelstein 2015
 
-Mermelstein, A. D. (2015). Improving EFL learners’ writing through enhanced extensive reading. Reading in a Foreign Language, 27(2), 182–198. http://nflrc.hawaii.edu/rfl
+Mermelstein, A. D. (2015). Improving EFL learners’ writing through enhanced extensive reading. Reading in a Foreign Language, 27(2), 182–198. http://nflrc.hawaii.edu/rfl [doi:10.64152/10125/66890](https://doi.org/10.64152/10125/66890)
 
 `q2 · i?` · `causal · r2`
 

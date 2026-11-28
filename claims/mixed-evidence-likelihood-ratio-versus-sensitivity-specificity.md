@@ -33,7 +33,7 @@ sources:
 
 ### Whiting Penny F 2015
 
-Whiting Penny F, Davenport Clare, Jameson Catherine, Burke Margaret, Sterne Jonathan A C, Hyde Chris, Ben-Shlomo Yoav. (2015). How well do health professionals interpret diagnostic information? A systematic review. BMJ Open. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4521525/
+Whiting Penny F, Davenport Clare, Jameson Catherine, Burke Margaret, Sterne Jonathan A C, Hyde Chris, Ben-Shlomo Yoav. (2015). How well do health professionals interpret diagnostic information? A systematic review. BMJ Open. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4521525/ [doi:10.1136/bmjopen-2015-008155](https://doi.org/10.1136/bmjopen-2015-008155)
 
 `q2 · i?` · `review · r3`
 

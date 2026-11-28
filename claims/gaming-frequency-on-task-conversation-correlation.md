@@ -33,7 +33,7 @@ sources:
 
 ### Baker et al. 2004
 
-Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger, Angela Z. Wagner. (2004). Off-Task Behavior in the Cognitive Tutor Classroom: When Students "Game the System". CHI 2004, Vienna, Austria. https://telearn.hal.science/hal-00190176v1
+Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger, Angela Z. Wagner. (2004). Off-Task Behavior in the Cognitive Tutor Classroom: When Students "Game the System". CHI 2004, Vienna, Austria. https://telearn.hal.science/hal-00190176v1 [doi:10.1145/985692.985741](https://doi.org/10.1145/985692.985741)
 
 `q3 · i3` · `associational · r2`
 

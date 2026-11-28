@@ -33,7 +33,7 @@ sources:
 
 ### Eyüp Yurt & Seyat Polat 2015
 
-Eyüp Yurt & Seyat Polat. (2015). The Effectiveness of Multiple Intelligence Applications on Academic Achievement: A Meta-Analysis. Journal of Social Studies Education Research 6(1), 84-122. https://eric.ed.gov/?id=EJ1105368
+Eyüp Yurt & Seyat Polat. (2015). The Effectiveness of Multiple Intelligence Applications on Academic Achievement: A Meta-Analysis. Journal of Social Studies Education Research 6(1), 84-122. https://eric.ed.gov/?id=EJ1105368 [doi:10.17499/jsser.75161](https://doi.org/10.17499/jsser.75161)
 
 `q3 · i?` · `quant-synthesis · r2`
 

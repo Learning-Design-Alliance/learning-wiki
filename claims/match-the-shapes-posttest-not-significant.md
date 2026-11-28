@@ -33,7 +33,7 @@ sources:
 
 ### Tupe 2015
 
-Tupe, N. (2015). Multimedia Scenario Based Learning Programme for Enhancing the English Language Efficiency among Primary School Students. International Journal of Instruction, 8(2). https://eric.ed.gov/?id=EJ1085304
+Tupe, N. (2015). Multimedia Scenario Based Learning Programme for Enhancing the English Language Efficiency among Primary School Students. International Journal of Instruction, 8(2). https://eric.ed.gov/?id=EJ1085304 [doi:10.12973/iji.2015.8210a](https://doi.org/10.12973/iji.2015.8210a)
 
 `q2 · i?` · `causal · r1`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Kalaian 2018
 
-Kalaian, S. A., Kasim, R. M., & Nims, J. K. (2018). Effectiveness of Small-Group Learning Pedagogies in Engineering and Technology Education: A Meta-Analysis. Journal of Technology Education, 29(2). https://scholar.lib.vt.edu/ejournals/JTE/
+Kalaian, S. A., Kasim, R. M., & Nims, J. K. (2018). Effectiveness of Small-Group Learning Pedagogies in Engineering and Technology Education: A Meta-Analysis. Journal of Technology Education, 29(2). https://scholar.lib.vt.edu/ejournals/JTE/ [doi:10.21061/jte.v29i2.a.2](https://doi.org/10.21061/jte.v29i2.a.2)
 
 `q3 · i3` · `quant-synthesis · r1`
 

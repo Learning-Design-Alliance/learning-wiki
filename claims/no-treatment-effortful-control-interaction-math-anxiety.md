@@ -33,7 +33,7 @@ sources:
 
 ### Sharma 2016
 
-Sharma, Y. (2016). Alleviating mathematics anxiety of elementary school students: A situated perspective. International Journal of Research in Education and Science (IJRES), 2(2), 509-517. https://eric.ed.gov/?id=EJ1110268
+Sharma, Y. (2016). Alleviating mathematics anxiety of elementary school students: A situated perspective. International Journal of Research in Education and Science (IJRES), 2(2), 509-517. https://eric.ed.gov/?id=EJ1110268 [doi:10.21890/ijres.47008](https://doi.org/10.21890/ijres.47008)
 
 `q2 · i?` · `causal · r1`
 

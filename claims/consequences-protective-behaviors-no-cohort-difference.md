@@ -42,7 +42,7 @@ sources:
 
 ### Glassman T 2010
 
-Glassman T, Dodd V, Kenzik K, Miller EM, Sheu JJ. (2010). Social norms vs. risk reduction approaches to 21st birthday celebrations. Am J Health Educ. 2010;41(1):38-45. https://eric.ed.gov/?id=EJ871144
+Glassman T, Dodd V, Kenzik K, Miller EM, Sheu JJ. (2010). Social norms vs. risk reduction approaches to 21st birthday celebrations. Am J Health Educ. 2010;41(1):38-45. https://eric.ed.gov/?id=EJ871144 [doi:10.1080/19325037.2010.10599125](https://doi.org/10.1080/19325037.2010.10599125)
 
 `q3 · i?` · `causal · r2`
 

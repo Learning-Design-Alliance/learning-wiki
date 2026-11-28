@@ -34,7 +34,7 @@ sources:
 
 ### Christina Merten and Cristina Conati 2005
 
-Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca
+Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)
 
 `q2 · i?` · `design · r2`
 

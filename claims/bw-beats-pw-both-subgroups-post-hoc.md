@@ -42,7 +42,7 @@ sources:
 
 ### Fontenot 2015
 
-Fontenot, J., Carney, K. J., & Hansen, K. (2015). Conspicuous Strategies in Teaching Expressive Writing: A Quantitative Study Comparing Two Approaches to Process Writing. Journal of Instructional Research, 4. https://eric.ed.gov/?id=EJ1127709
+Fontenot, J., Carney, K. J., & Hansen, K. (2015). Conspicuous Strategies in Teaching Expressive Writing: A Quantitative Study Comparing Two Approaches to Process Writing. Journal of Instructional Research, 4. https://eric.ed.gov/?id=EJ1127709 [doi:10.9743/jir.2015.14](https://doi.org/10.9743/jir.2015.14)
 
 `q2 · i?` · `causal · r1`
 

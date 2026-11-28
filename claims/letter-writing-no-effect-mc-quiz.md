@@ -33,7 +33,7 @@ sources:
 
 ### Bersamin 2013
 
-Bersamin, M., Zamboanga, B.L. & Orsak-Neff, N. (2013). Understanding course content through letter writing: Do informal writing assignments improve grades? Psychology Teaching Review, 19(1). https://www.bps.org.uk/journal/psychology-teaching-review
+Bersamin, M., Zamboanga, B.L. & Orsak-Neff, N. (2013). Understanding course content through letter writing: Do informal writing assignments improve grades? Psychology Teaching Review, 19(1). https://www.bps.org.uk/journal/psychology-teaching-review [doi:10.53841/bpsptr.2013.19.1.50](https://doi.org/10.53841/bpsptr.2013.19.1.50)
 
 `q3 · i?` · `causal · r2`
 

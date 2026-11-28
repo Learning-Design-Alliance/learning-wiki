@@ -34,7 +34,7 @@ sources:
 
 ### P. van den Broek 2001
 
-P. van den Broek, R. F. Lorch, Jr., T. Linderholm, & M. Gustafson. (2001). The effects of readers' goals on inference generation and memory for texts. Memory & Cognition, 29(8), 1081-1087. https://link.springer.com/journal/13414
+P. van den Broek, R. F. Lorch, Jr., T. Linderholm, & M. Gustafson. (2001). The effects of readers' goals on inference generation and memory for texts. Memory & Cognition, 29(8), 1081-1087. https://link.springer.com/journal/13414 [doi:10.3758/bf03206376](https://doi.org/10.3758/bf03206376)
 
 `q3 · i?` · `causal · r2`
 

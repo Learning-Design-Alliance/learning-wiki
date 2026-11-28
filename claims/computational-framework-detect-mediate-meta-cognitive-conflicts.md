@@ -34,7 +34,7 @@ sources:
 
 ### Patricia Azevedo Tedesco 2003
 
-Patricia Azevedo Tedesco. (2003). MArCo: Building an Artificial Conflict Mediator to Support Group Planning Interactions. International Journal of Artificial Intelligence in Education, 13, 117-155. https://telearn.hal.science/hal-00197314
+Patricia Azevedo Tedesco. (2003). MArCo: Building an Artificial Conflict Mediator to Support Group Planning Interactions. International Journal of Artificial Intelligence in Education, 13, 117-155. https://telearn.hal.science/hal-00197314 [doi:10.3233/irg-2003-13(1)08](<https://doi.org/10.3233/irg-2003-13(1)08>)
 
 `q1 · i?` · `design · r1`
 

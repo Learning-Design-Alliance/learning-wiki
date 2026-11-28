@@ -33,7 +33,7 @@ sources:
 
 ### Basarkod 2023
 
-Basarkod, G., Marsh, H. W., Guo, J., Parker, P. D., Dicke, T., & Pekrun, R. (2023). The Happy-Fish-Little-Pond Effect on Enjoyment: Generalizability Across Multiple Domains and Countries. https://osf.io/kb29h/
+Basarkod, G., Marsh, H. W., Guo, J., Parker, P. D., Dicke, T., & Pekrun, R. (2023). The Happy-Fish-Little-Pond Effect on Enjoyment: Generalizability Across Multiple Domains and Countries. https://osf.io/kb29h/ [doi:10.35542/osf.io/9kj8p](https://doi.org/10.35542/osf.io/9kj8p)
 
 `q3 · i?` · `associational · r2`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Fordham University 1953
 
-Fordham University. (1953). Training by Television: the Comparative Effectiveness of Instruction by Television, Television Recordings, and Conventional Classroom Procedures. Special Devices Center, Port Washington, L. I., New York. https://eric.ed.gov/?id=ED000002
+Fordham University. (1953). Training by Television: the Comparative Effectiveness of Instruction by Television, Television Recordings, and Conventional Classroom Procedures. Special Devices Center, Port Washington, L. I., New York. https://eric.ed.gov/?id=ED000002 [doi:10.1007/bf02713172](https://doi.org/10.1007/bf02713172)
 
 `q2 · i?` · `causal · r1`
 

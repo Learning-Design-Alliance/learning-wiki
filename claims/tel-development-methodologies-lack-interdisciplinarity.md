@@ -33,7 +33,7 @@ sources:
 
 ### Niall Winters 2007
 
-Niall Winters, Yishay Mor. (2007). IDR: a participatory methodology for interdisciplinary design in technology enhanced learning. Computers and Education. https://telearn.hal.science/hal-00190043
+Niall Winters, Yishay Mor. (2007). IDR: a participatory methodology for interdisciplinary design in technology enhanced learning. Computers and Education. https://telearn.hal.science/hal-00190043 [doi:10.1016/j.compedu.2007.09.015](https://doi.org/10.1016/j.compedu.2007.09.015)
 
 `q2 · i?` · `design · r2`
 

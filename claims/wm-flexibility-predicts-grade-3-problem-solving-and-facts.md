@@ -33,7 +33,7 @@ sources:
 
 ### Viterbori 2015
 
-Viterbori, P.; Usai, M. C.; Traverso, L.; De Franchis, V. (2015). How preschool executive functioning predicts several aspects of math achievement in Grades 1 and 3: A longitudinal study. https://hdl.handle.net/11567/813133
+Viterbori, P.; Usai, M. C.; Traverso, L.; De Franchis, V. (2015). How preschool executive functioning predicts several aspects of math achievement in Grades 1 and 3: A longitudinal study. https://hdl.handle.net/11567/813133 [doi:10.1016/j.jecp.2015.06.014](https://doi.org/10.1016/j.jecp.2015.06.014)
 
 `q3 · i?` · `associational · r?`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Hall and Mahoney 2013
 
-Carol Hall, Jamie Mahoney. (2013). Response To Intervention: Research And Practice. Contemporary Issues In Education Research, 6(3). https://eric.ed.gov/?id=EJ1073194
+Carol Hall, Jamie Mahoney. (2013). Response To Intervention: Research And Practice. Contemporary Issues In Education Research, 6(3). https://eric.ed.gov/?id=EJ1073194 [doi:10.19030/cier.v6i3.7939](https://doi.org/10.19030/cier.v6i3.7939)
 
 `q2 · i?` · `causal · r1`
 

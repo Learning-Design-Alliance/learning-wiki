@@ -33,7 +33,7 @@ sources:
 
 ### Fei Gao 2013
 
-Fei Gao. (2013). Exploring the Use of Discussion Strategies and Labels in Asynchronous Online Discussion. https://eric.ed.gov/?id=EJ1043164
+Fei Gao. (2013). Exploring the Use of Discussion Strategies and Labels in Asynchronous Online Discussion. https://eric.ed.gov/?id=EJ1043164 [doi:10.24059/olj.v18i3.460](https://doi.org/10.24059/olj.v18i3.460)
 
 `q2 · i?` · `causal · r1`
 

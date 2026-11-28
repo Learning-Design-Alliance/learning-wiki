@@ -34,7 +34,7 @@ sources:
 
 ### Dupéré 2014
 
-Dupéré, V., Leventhal, T., Dion, E., Crosnoe, R., Archambault, I., & Janosz, M. (2014). Stressors and Turning Points in High School and Dropout: A Stress Process, Life Course Framework. https://eric.ed.gov/?q=Stressors+and+Turning+Points+in+High+School+and+Dropout
+Dupéré, V., Leventhal, T., Dion, E., Crosnoe, R., Archambault, I., & Janosz, M. (2014). Stressors and Turning Points in High School and Dropout: A Stress Process, Life Course Framework. https://eric.ed.gov/?q=Stressors+and+Turning+Points+in+High+School+and+Dropout [doi:10.3102/0034654314559845](https://doi.org/10.3102/0034654314559845)
 
 `q2 · i?` · `review · r2`
 

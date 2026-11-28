@@ -33,7 +33,7 @@ sources:
 
 ### Lin 2012
 
-Lin, H. (2012). The Effectiveness of Computer-Mediated Communication on SLA: A Meta-Analysis and Research Synthesis. In L. Bradley & S. Thouësny (Eds.), CALL: Using, Learning, Knowing, EUROCALL Conference, Gothenburg, Sweden, Proceedings. Research-publishing.net. https://eric.ed.gov/?id=ED574920
+Lin, H. (2012). The Effectiveness of Computer-Mediated Communication on SLA: A Meta-Analysis and Research Synthesis. In L. Bradley & S. Thouësny (Eds.), CALL: Using, Learning, Knowing, EUROCALL Conference, Gothenburg, Sweden, Proceedings. Research-publishing.net. https://eric.ed.gov/?id=ED574920 [doi:10.14705/rpnet.2012.000048](https://doi.org/10.14705/rpnet.2012.000048)
 
 `q3 · i2` · `quant-synthesis · r2`
 

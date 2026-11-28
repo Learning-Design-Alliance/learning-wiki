@@ -33,7 +33,7 @@ sources:
 
 ### Knof Harald 2024
 
-Knof Harald, Berndt Markus, Shiozawa Thomas. (2024). Prevalence of Dunning-Kruger effect in first semester medical students: a correlational study of self-assessment and actual academic performance. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11515314/
+Knof Harald, Berndt Markus, Shiozawa Thomas. (2024). Prevalence of Dunning-Kruger effect in first semester medical students: a correlational study of self-assessment and actual academic performance. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11515314/ [doi:10.1186/s12909-024-06121-7](https://doi.org/10.1186/s12909-024-06121-7)
 
 `q3 · i?` · `associational · r1`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Behjat 2013
 
-Behjat, F. (2013). Joint Book Reading: How Do Blogs Foster Collaborative Comprehension? i-manager's Journal of English Language Teaching, Vol. 3 No. 2, April-June. https://eric.ed.gov/?id=EJ1068891
+Behjat, F. (2013). Joint Book Reading: How Do Blogs Foster Collaborative Comprehension? i-manager's Journal of English Language Teaching, Vol. 3 No. 2, April-June. https://eric.ed.gov/?id=EJ1068891 [doi:10.26634/jelt.3.2.2297](https://doi.org/10.26634/jelt.3.2.2297)
 
 `q2 · i?` · `causal · r1`
 

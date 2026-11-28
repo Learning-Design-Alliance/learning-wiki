@@ -33,7 +33,7 @@ sources:
 
 ### Kartal and Yangineksi 2018
 
-Galip Kartal, Gonca Yangin Eksi. (2018). The Effects of Using Corpus Tools on EFL Student Teachers' Learning and Production of Verb-Noun Collocations. PASAA, Vol. 55. https://so04.tci-thaijo.org/index.php/pasaa
+Galip Kartal, Gonca Yangin Eksi. (2018). The Effects of Using Corpus Tools on EFL Student Teachers' Learning and Production of Verb-Noun Collocations. PASAA, Vol. 55. https://so04.tci-thaijo.org/index.php/pasaa [doi:10.58837/chula.pasaa.55.1.5](https://doi.org/10.58837/chula.pasaa.55.1.5)
 
 `q2 · i?` · `causal · r2`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Bruggen 2002
 
-Bruggen, J.M.; Kirschner, P.A.; Jochems, W. (2002). External representation of argumentation in CSCL and the management of cognitive load. https://dspace.library.uu.nl/handle/1874/16871
+Bruggen, J.M.; Kirschner, P.A.; Jochems, W. (2002). External representation of argumentation in CSCL and the management of cognitive load. https://dspace.library.uu.nl/handle/1874/16871 [doi:10.1016/s0959-4752(01)00019-6](<https://doi.org/10.1016/s0959-4752(01)00019-6>)
 
 `q1 · i?` · `theoretical · r2`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Sirpa Kärkkäinen 2014
 
-Sirpa Kärkkäinen, Jari Kukkonen and Tuula Keinonen. (2014). Scaffolding in a Medicine Education Intervention for Student Teachers Based on the PROFILES Three Stage Model. ceps Journal, Vol. 4, No. 1. https://eric.ed.gov/?id=EJ1129505
+Sirpa Kärkkäinen, Jari Kukkonen and Tuula Keinonen. (2014). Scaffolding in a Medicine Education Intervention for Student Teachers Based on the PROFILES Three Stage Model. ceps Journal, Vol. 4, No. 1. https://eric.ed.gov/?id=EJ1129505 [doi:10.26529/cepsj.215](https://doi.org/10.26529/cepsj.215)
 
 `q2 · i?` · `causal · r1`
 

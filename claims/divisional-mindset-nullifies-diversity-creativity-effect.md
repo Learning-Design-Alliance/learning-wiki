@@ -33,7 +33,7 @@ sources:
 
 ### Vezzali 2016
 
-Vezzali, L., Goclowska, M., Crisp, R. J., & Stathi, S. (2016). On the Relationship between Cultural Diversity and Creativity in Education: The Moderating Role of Communal versus Divisional Mindset. http://creativecommons.org/licenses/by-nc-nd/4.0/
+Vezzali, L., Goclowska, M., Crisp, R. J., & Stathi, S. (2016). On the Relationship between Cultural Diversity and Creativity in Education: The Moderating Role of Communal versus Divisional Mindset. http://creativecommons.org/licenses/by-nc-nd/4.0/ [doi:10.1016/j.tsc.2016.07.001](https://doi.org/10.1016/j.tsc.2016.07.001)
 
 `q3 · i?` · `causal · r2`
 

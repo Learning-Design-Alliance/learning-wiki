@@ -33,7 +33,7 @@ sources:
 
 ### Prima 2018
 
-Prima, E. C., Putri, A. R., & Rustaman, N. (2018). Learning Solar System using PhET Simulation to Improve Students' Understanding and Motivation. Journal of Science Learning, 1(2), 60-70. https://jurnal.uns.ac.id/science-learning
+Prima, E. C., Putri, A. R., & Rustaman, N. (2018). Learning Solar System using PhET Simulation to Improve Students' Understanding and Motivation. Journal of Science Learning, 1(2), 60-70. https://jurnal.uns.ac.id/science-learning [doi:10.17509/jsl.v1i2.10239](https://doi.org/10.17509/jsl.v1i2.10239)
 
 `q2 · i?` · `causal · r1`
 

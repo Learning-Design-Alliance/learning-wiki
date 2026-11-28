@@ -33,7 +33,7 @@ sources:
 
 ### Rhodes 2018
 
-Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/
+Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/ [doi:10.1037/edu0000294](https://doi.org/10.1037/edu0000294)
 
 `q3 · i?` · `associational · r2`
 

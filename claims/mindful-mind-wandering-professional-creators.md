@@ -33,7 +33,7 @@ sources:
 
 ### Preiss David D 2022
 
-Preiss David D. (2022). Metacognition, Mind Wandering, and Cognitive Flexibility: Understanding Creativity. Journal of Intelligence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500634/
+Preiss David D. (2022). Metacognition, Mind Wandering, and Cognitive Flexibility: Understanding Creativity. Journal of Intelligence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500634/ [doi:10.3390/jintelligence10030069](https://doi.org/10.3390/jintelligence10030069)
 
 `q1 · i?` · `theoretical · r3`
 

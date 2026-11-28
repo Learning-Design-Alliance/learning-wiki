@@ -33,7 +33,7 @@ sources:
 
 ### PERKINS 1989
 
-D. N. Perkins and Gavriel Salomon. (1989). Are Cognitive Skills Context-Bound? Educational Researcher, 16-23. https://www.jstor.org/stable/1176259
+D. N. Perkins and Gavriel Salomon. (1989). Are Cognitive Skills Context-Bound? Educational Researcher, 16-23. https://www.jstor.org/stable/1176259 [doi:10.2307/1176006](https://doi.org/10.2307/1176006)
 
 `q2 · i?` · `review · r2`
 

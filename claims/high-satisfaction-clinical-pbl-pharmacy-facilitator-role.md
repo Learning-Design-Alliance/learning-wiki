@@ -33,7 +33,7 @@ sources:
 
 ### Khumsikiew et al. 2015
 
-Jeerisuda Khumsikiew, Sisira Donsamak, and Manit Saeteaw. (2015). A Model of Small-Group Problem-Based Learning In Pharmacy Education: Teaching in the Clinical Environment. The IAFOR Journal of Education, Volume III - Issue II - Summer 2015. https://iafor.org/journals
+Jeerisuda Khumsikiew, Sisira Donsamak, and Manit Saeteaw. (2015). A Model of Small-Group Problem-Based Learning In Pharmacy Education: Teaching in the Clinical Environment. The IAFOR Journal of Education, Volume III - Issue II - Summer 2015. https://iafor.org/journals [doi:10.22492/ije.3.2.06](https://doi.org/10.22492/ije.3.2.06)
 
 `q2 · i?` · `causal · r1`
 

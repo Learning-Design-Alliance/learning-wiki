@@ -35,7 +35,7 @@ sources:
 
 ### Anna Widlund 2023
 
-Anna Widlund, Markku Niemivirta, Heta Tuominen, Johan Korhonen. (2023). Growth Trajectories of Self-Concept and Interest in Mathematics and Language – Individual Differences and Cross-Domain Relations. Preprint version 1. https://orcid.org/0000-0001-5563-5044
+Anna Widlund, Markku Niemivirta, Heta Tuominen, Johan Korhonen. (2023). Growth Trajectories of Self-Concept and Interest in Mathematics and Language – Individual Differences and Cross-Domain Relations. Preprint version 1. https://orcid.org/0000-0001-5563-5044 [doi:10.31234/osf.io/wzqa2_v1](https://doi.org/10.31234/osf.io/wzqa2_v1)
 
 `q2 · i?` · `associational · r2`
 

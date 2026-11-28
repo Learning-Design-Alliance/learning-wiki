@@ -33,7 +33,7 @@ sources:
 
 ### Sweller and & Cooper 1985
 
-John Sweller and Graham A. Cooper. (1985). The Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra. Cognition and Instruction, 2(1), 59-89. https://www.jstor.org/stable/3233555
+John Sweller and Graham A. Cooper. (1985). The Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra. Cognition and Instruction, 2(1), 59-89. https://www.jstor.org/stable/3233555 [doi:10.1207/s1532690xci0201_3](https://doi.org/10.1207/s1532690xci0201_3)
 
 `q3 · i?` · `causal · r2`
 

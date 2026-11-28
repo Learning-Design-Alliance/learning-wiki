@@ -33,7 +33,7 @@ sources:
 
 ### Hsu 2015
 
-Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885
+Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885 [doi:10.1080/19404476.2015.11641185](https://doi.org/10.1080/19404476.2015.11641185)
 
 `q1 · i?` · `causal · r1`
 

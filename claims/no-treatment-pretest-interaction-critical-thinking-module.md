@@ -33,7 +33,7 @@ sources:
 
 ### Abdullah et al. 2010
 
-Abdul Ghani Kanesan Abdullah, Naser Jamil Alzaidiyeen, Ng Mooi Yee. (2010). The Practices of Critical Thinking Component and Its Impact in Malaysian Nurses Health Education. International Education Studies, 3(1). https://journals.ccsenet.org/index.php/ies
+Abdul Ghani Kanesan Abdullah, Naser Jamil Alzaidiyeen, Ng Mooi Yee. (2010). The Practices of Critical Thinking Component and Its Impact in Malaysian Nurses Health Education. International Education Studies, 3(1). https://journals.ccsenet.org/index.php/ies [doi:10.5539/ies.v3n1p73](https://doi.org/10.5539/ies.v3n1p73)
 
 `q2 · i?` · `causal · r2`
 

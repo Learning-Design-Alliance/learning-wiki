@@ -33,7 +33,7 @@ sources:
 
 ### Valencia-Vallejo et al. 2017
 
-Nilson Valencia-Vallejo, Omar López-Vargas, Luis Sanabria-Rodríguez. (2017). Effect of Motivational Scaffolding on E-Learning Environments: Self-Efficacy, Learning Achievement, and Cognitive Style. Journal of Educators Online. https://eric.ed.gov/?id=EJ1168944
+Nilson Valencia-Vallejo, Omar López-Vargas, Luis Sanabria-Rodríguez. (2017). Effect of Motivational Scaffolding on E-Learning Environments: Self-Efficacy, Learning Achievement, and Cognitive Style. Journal of Educators Online. https://eric.ed.gov/?id=EJ1168944 [doi:10.9743/jeo2018.15.1.5](https://doi.org/10.9743/jeo2018.15.1.5)
 
 `q3 · i?` · `causal · r2`
 

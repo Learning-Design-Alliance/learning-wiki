@@ -33,7 +33,7 @@ sources:
 
 ### Javadi 2019
 
-Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136
+Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136 [doi:10.29333/iji.2019.1213a](https://doi.org/10.29333/iji.2019.1213a)
 
 `q2 · i?` · `causal · r2`
 

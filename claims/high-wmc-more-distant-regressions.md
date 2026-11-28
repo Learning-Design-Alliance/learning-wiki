@@ -33,7 +33,7 @@ sources:
 
 ### Sanchez 2006
 
-Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. Memory & Cognition, 34(2), 344-355. https://link.springer.com/journal/13421
+Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. Memory & Cognition, 34(2), 344-355. https://link.springer.com/journal/13421 [doi:10.3758/bf03193412](https://doi.org/10.3758/bf03193412)
 
 `q2 · i3` · `causal · r2`
 

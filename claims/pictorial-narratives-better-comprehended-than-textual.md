@@ -42,7 +42,7 @@ sources:
 
 ### Markus Huff 2025
 
-Markus Huff, Natalia Gagarina, Ekaterina Varkentin, Irina R. Brich. (2025). Education, Not Age, Linked to Narrative Comprehension. https://aspredicted.org/WT9_TK6
+Markus Huff, Natalia Gagarina, Ekaterina Varkentin, Irina R. Brich. (2025). Education, Not Age, Linked to Narrative Comprehension. https://aspredicted.org/WT9_TK6 [doi:10.1016/j.learninstruc.2025.102102](https://doi.org/10.1016/j.learninstruc.2025.102102)
 
 `q3 · i1` · `causal · r3`
 

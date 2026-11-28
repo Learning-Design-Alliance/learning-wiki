@@ -33,7 +33,7 @@ sources:
 
 ### Jemma Kim & Christina H. Kimm 2017
 
-Jemma Kim & Christina H. Kimm. (2017). Functional Technology for Individuals with Intellectual Disabilities: Meta-Analysis of Mobile Device-Based Interventions. The Journal of Special Education Apprenticeship, 6(1). https://eric.ed.gov/?id=EJ1149575
+Jemma Kim & Christina H. Kimm. (2017). Functional Technology for Individuals with Intellectual Disabilities: Meta-Analysis of Mobile Device-Based Interventions. The Journal of Special Education Apprenticeship, 6(1). https://eric.ed.gov/?id=EJ1149575 [doi:10.58729/2167-3454.1058](https://doi.org/10.58729/2167-3454.1058)
 
 `q2 · i?` · `quant-synthesis · r2`
 

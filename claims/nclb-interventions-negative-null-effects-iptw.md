@@ -33,7 +33,7 @@ sources:
 
 ### Lee 2013
 
-Lee, J., Shin, H. & Amo, L. C. (2013). Evaluating the impact of NCLB school interventions in New York state: Does one size fit all? Education Policy Analysis Archives, 21 (67). http://epaa.asu.edu/ojs/article/view/1122
+Lee, J., Shin, H. & Amo, L. C. (2013). Evaluating the impact of NCLB school interventions in New York state: Does one size fit all? Education Policy Analysis Archives, 21 (67). http://epaa.asu.edu/ojs/article/view/1122 [doi:10.14507/epaa.v21n67.2013](https://doi.org/10.14507/epaa.v21n67.2013)
 
 `q3 · i?` · `causal · r2`
 

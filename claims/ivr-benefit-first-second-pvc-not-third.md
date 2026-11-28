@@ -33,7 +33,7 @@ sources:
 
 ### Andersen NL 2021
 
-Andersen NL, Jensen RO, Posth S, Laursen CB, Jørgensen R, Graumann O. (2021). Teaching ultrasound-guided peripheral venous catheter placement through immersive virtual reality: An explorative pilot study. Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8270624/
+Andersen NL, Jensen RO, Posth S, Laursen CB, Jørgensen R, Graumann O. (2021). Teaching ultrasound-guided peripheral venous catheter placement through immersive virtual reality: An explorative pilot study. Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8270624/ [doi:10.1097/md.0000000000026394](https://doi.org/10.1097/md.0000000000026394)
 
 `q3 · i?` · `causal · r2`
 

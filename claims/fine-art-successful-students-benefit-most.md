@@ -33,7 +33,7 @@ sources:
 
 ### Brezovnik 2015
 
-Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://eric.ed.gov/?id=EJ1128967
+Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://eric.ed.gov/?id=EJ1128967 [doi:10.26529/cepsj.125](https://doi.org/10.26529/cepsj.125)
 
 `q2 · i?` · `causal · r1`
 

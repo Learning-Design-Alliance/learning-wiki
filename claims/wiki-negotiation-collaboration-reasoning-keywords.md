@@ -34,7 +34,7 @@ sources:
 
 ### Pifarré 2011
 
-Pifarré, M. & Kleine Staarman, J. (2011). Wiki-supported collaborative learning in primary education: How a dialogic space is created for thinking together. International Journal of Computer Supported Collaborative Learning, 6(2), 187-205. https://www.springer.com/journal/11412
+Pifarré, M. & Kleine Staarman, J. (2011). Wiki-supported collaborative learning in primary education: How a dialogic space is created for thinking together. International Journal of Computer Supported Collaborative Learning, 6(2), 187-205. https://www.springer.com/journal/11412 [doi:10.1007/s11412-011-9116-x](https://doi.org/10.1007/s11412-011-9116-x)
 
 `q2 · i?` · `qualitative · r2`
 

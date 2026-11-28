@@ -34,7 +34,7 @@ sources:
 
 ### Hertzog C 2011
 
-Hertzog C, Dunlosky J. (2011). Metacognition in Later Adulthood: Spared Monitoring Can Benefit Older Adults' Self-regulation. Current Directions in Psychological Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3903298/
+Hertzog C, Dunlosky J. (2011). Metacognition in Later Adulthood: Spared Monitoring Can Benefit Older Adults' Self-regulation. Current Directions in Psychological Science. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3903298/ [doi:10.1177/0963721411409026](https://doi.org/10.1177/0963721411409026)
 
 `q2 · i?` · `review · r2`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Wang 2010
 
-Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. http://www.ccsenet.org/elt
+Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. http://www.ccsenet.org/elt [doi:10.5539/elt.v3n2p162](https://doi.org/10.5539/elt.v3n2p162)
 
 `q2 · i?` · `causal · r1`
 

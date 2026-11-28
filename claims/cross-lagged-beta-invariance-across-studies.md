@@ -42,7 +42,7 @@ sources:
 
 ### Martin 2026
 
-Martin, A. J., Malmberg, L.-E., Holliman, A. J., Teig, N., Putwain, D. W., Collie, R. J., Burns, E. C., Bostwick, K. C. P., Kennett, R., & Pearson, J. (2026). Academic buoyancy and adaptability: A multi-sample study of reciprocal effects—Supplementary materials. Journal of Educational Psychology. https://psycnet.apa.org/journals/edu/
+Martin, A. J., Malmberg, L.-E., Holliman, A. J., Teig, N., Putwain, D. W., Collie, R. J., Burns, E. C., Bostwick, K. C. P., Kennett, R., & Pearson, J. (2026). Academic buoyancy and adaptability: A multi-sample study of reciprocal effects—Supplementary materials. Journal of Educational Psychology. https://psycnet.apa.org/journals/edu/ [doi:10.1037/edu0001073](https://doi.org/10.1037/edu0001073)
 
 `q2 · i?` · `associational · r?`
 

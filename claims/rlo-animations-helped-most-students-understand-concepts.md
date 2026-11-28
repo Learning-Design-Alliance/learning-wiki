@@ -33,7 +33,7 @@ sources:
 
 ### Bath-Hextall Fiona 2011
 
-Bath-Hextall Fiona, Wharrad Heather, Leonardi-Bee Jo. (2011). Teaching tools in Evidence Based Practice: evaluation of reusable learning objects (RLOs) for learning about Meta-analysis. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3123313/
+Bath-Hextall Fiona, Wharrad Heather, Leonardi-Bee Jo. (2011). Teaching tools in Evidence Based Practice: evaluation of reusable learning objects (RLOs) for learning about Meta-analysis. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3123313/ [doi:10.1186/1472-6920-11-18](https://doi.org/10.1186/1472-6920-11-18)
 
 `q2 · i?` · `design · r2`
 

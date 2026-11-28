@@ -31,7 +31,7 @@ sources:
 
 ### Nelson 2004
 
-Nelson, J.R., Benner, G.J., Lane, K.L. & Smith, B.W. (2004) Academic Achievement of K-12 Students With Emotional and Behavioral Disorders. Exceptional Children, 71 (1), 59-73. https://hdl.handle.net/1808/10968
+Nelson, J.R., Benner, G.J., Lane, K.L. & Smith, B.W. (2004) Academic Achievement of K-12 Students With Emotional and Behavioral Disorders. Exceptional Children, 71 (1), 59-73. https://hdl.handle.net/1808/10968 [doi:10.1177/001440290407100104](https://doi.org/10.1177/001440290407100104)
 
 `q3 · i?` · `associational · r2`
 

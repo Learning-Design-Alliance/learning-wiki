@@ -33,7 +33,7 @@ sources:
 
 ### Schenck 2024
 
-Schenck, A. (2024). Learning How to Use Input-Based and Output-Based Form-Focused Instruction: A Meta-Analytic Comparison of Persian EFL Learners. Journal of Second Language Acquisition and Teaching, 30. https://eric.ed.gov/?id=EJ1457419
+Schenck, A. (2024). Learning How to Use Input-Based and Output-Based Form-Focused Instruction: A Meta-Analytic Comparison of Persian EFL Learners. Journal of Second Language Acquisition and Teaching, 30. https://eric.ed.gov/?id=EJ1457419 [doi:10.2458/jslat.5947](https://doi.org/10.2458/jslat.5947)
 
 `q2 · i2` · `quant-synthesis · r1`
 

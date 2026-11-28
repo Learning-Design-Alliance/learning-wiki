@@ -33,7 +33,7 @@ sources:
 
 ### Pandey A 2018
 
-Pandey A, Hale D, Das S, Goddings A-L, Blakemore S-J, Viner RM. (2018). Effectiveness of Universal Self-regulation–Based Interventions in Children and Adolescents: A Systematic Review and Meta-analysis. JAMA Pediatrics. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6059379/
+Pandey A, Hale D, Das S, Goddings A-L, Blakemore S-J, Viner RM. (2018). Effectiveness of Universal Self-regulation–Based Interventions in Children and Adolescents: A Systematic Review and Meta-analysis. JAMA Pediatrics. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6059379/ [doi:10.1001/jamapediatrics.2018.0232](https://doi.org/10.1001/jamapediatrics.2018.0232)
 
 `q3 · i?` · `quant-synthesis · r2`
 

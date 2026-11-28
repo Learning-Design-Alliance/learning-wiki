@@ -43,7 +43,7 @@ sources:
 
 ### Hollingworth 1917
 
-Hollingworth, H. L. (1917). Mentality Tests: A Symposium. https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth
+Hollingworth, H. L. (1917). Mentality Tests: A Symposium. https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)
 
 `q1 · i?` · `theoretical · r1`
 

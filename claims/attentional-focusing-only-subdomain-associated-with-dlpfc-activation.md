@@ -33,7 +33,7 @@ sources:
 
 ### Quiñones-Camacho Laura E. 2019
 
-Quiñones-Camacho Laura E., Fishburn Frank A., Camacho M. Catalina, Wakschlag Lauren S., Perlman Susan B. (2019). Cognitive flexibility-related prefrontal activation in preschoolers: A biological approach to temperamental effortful control. Developmental Cognitive Neuroscience. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6969345/
+Quiñones-Camacho Laura E., Fishburn Frank A., Camacho M. Catalina, Wakschlag Lauren S., Perlman Susan B. (2019). Cognitive flexibility-related prefrontal activation in preschoolers: A biological approach to temperamental effortful control. Developmental Cognitive Neuroscience. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6969345/ [doi:10.1016/j.dcn.2019.100651](https://doi.org/10.1016/j.dcn.2019.100651)
 
 `q3 · i?` · `associational · r2`
 

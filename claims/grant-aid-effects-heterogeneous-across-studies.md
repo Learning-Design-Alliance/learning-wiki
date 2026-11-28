@@ -33,7 +33,7 @@ sources:
 
 ### Nguyen 2018
 
-Nguyen, T.D., Kramer, J.W., & Evans, B.J. (2018). The Effects of Grant Aid on Student Persistence and Degree Attainment: A Systematic Review and Meta-Analysis of the Causal Evidence (CEPA Working Paper No. 18-04). Stanford Center for Education Policy Analysis. http://cepa.stanford.edu/wp18-04
+Nguyen, T.D., Kramer, J.W., & Evans, B.J. (2018). The Effects of Grant Aid on Student Persistence and Degree Attainment: A Systematic Review and Meta-Analysis of the Causal Evidence (CEPA Working Paper No. 18-04). Stanford Center for Education Policy Analysis. http://cepa.stanford.edu/wp18-04 [doi:10.3102/0034654319877156](https://doi.org/10.3102/0034654319877156)
 
 `q3 · i?` · `quant-synthesis · r3`
 

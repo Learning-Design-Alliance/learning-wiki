@@ -33,7 +33,7 @@ sources:
 
 ### Mayer 2014
 
-Mayer, Richard E. (2014). Computer Games for Learning: An Evidence-Based Approach. The MIT Press. http://direct.mit.edu/books/monograph/4028/bookpreview-pdf/2362507
+Mayer, Richard E. (2014). Computer Games for Learning: An Evidence-Based Approach. The MIT Press. http://direct.mit.edu/books/monograph/4028/bookpreview-pdf/2362507 [doi:10.7551/mitpress/9427.001.0001](https://doi.org/10.7551/mitpress/9427.001.0001)
 
 `q2 · i?` · `causal · r?`
 

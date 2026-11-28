@@ -33,7 +33,7 @@ sources:
 
 ### Jerrim 2017
 
-Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117
+Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117 [doi:10.3368/jhr.53.4.0516.7952r](https://doi.org/10.3368/jhr.53.4.0516.7952r)
 
 `q1 · i1` · `causal · r3`
 

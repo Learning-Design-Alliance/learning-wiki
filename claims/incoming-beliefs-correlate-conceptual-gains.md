@@ -33,7 +33,7 @@ sources:
 
 ### Adrian Madsen 2014
 
-Adrian Madsen, Sarah B. McKagan, and Eleanor C. Sayre. (2014). How physics instruction impacts students' beliefs about learning physics: A meta-analysis of 24 studies. https://arxiv.org/abs/1403.6522
+Adrian Madsen, Sarah B. McKagan, and Eleanor C. Sayre. (2014). How physics instruction impacts students' beliefs about learning physics: A meta-analysis of 24 studies. https://arxiv.org/abs/1403.6522 [doi:10.1103/physrevstper.11.010115](https://doi.org/10.1103/physrevstper.11.010115)
 
 `q2 · i2` · `quant-synthesis · r1`
 

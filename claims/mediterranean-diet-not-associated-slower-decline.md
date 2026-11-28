@@ -33,7 +33,7 @@ sources:
 
 ### Keenan Tiarnán D. 2020
 
-Keenan Tiarnán D., Agrón Elvira, Mares Julie A., Clemons Traci E., van Asten Freekje, Swaroop Anand, Chew Emily Y.; AREDS and AREDS2 Research Groups. (2020). Adherence to a Mediterranean diet and cognitive function in the Age-Related Eye Disease Studies 1 & 2. Alzheimer's & Dementia. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328271/
+Keenan Tiarnán D., Agrón Elvira, Mares Julie A., Clemons Traci E., van Asten Freekje, Swaroop Anand, Chew Emily Y.; AREDS and AREDS2 Research Groups. (2020). Adherence to a Mediterranean diet and cognitive function in the Age-Related Eye Disease Studies 1 & 2. Alzheimer's & Dementia. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8328271/ [doi:10.1002/alz.12077](https://doi.org/10.1002/alz.12077)
 
 `q3 · i?` · `associational · r2`
 

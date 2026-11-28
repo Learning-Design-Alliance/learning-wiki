@@ -33,7 +33,7 @@ sources:
 
 ### Roland G. Fryer 2010
 
-Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898
+Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898 [doi:10.3386/w15898](https://doi.org/10.3386/w15898)
 
 `q3 · i?` · `causal · r2`
 

@@ -42,7 +42,7 @@ sources:
 
 ### İlter 2016
 
-İlter, İ. (2016). The Power of Graphic Organizers: Effects on Students' Word-Learning and Achievement Emotions in Social Studies. Australian Journal of Teacher Education, 41(1). http://ro.ecu.edu.au/ajte/vol41/iss1/3
+İlter, İ. (2016). The Power of Graphic Organizers: Effects on Students' Word-Learning and Achievement Emotions in Social Studies. Australian Journal of Teacher Education, 41(1). http://ro.ecu.edu.au/ajte/vol41/iss1/3 [doi:10.14221/ajte.2016v41n1.3](https://doi.org/10.14221/ajte.2016v41n1.3)
 
 `q2 · i1` · `causal · r1`
 

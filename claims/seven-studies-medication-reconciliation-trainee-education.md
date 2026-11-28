@@ -33,7 +33,7 @@ sources:
 
 ### Ramjaun Aliya 2015
 
-Ramjaun Aliya, Sudarshan Monisha, Patakfalvi Laura, Tamblyn Robyn, Meguerditchian Ari N. (2015). Educating medical trainees on medication reconciliation: a systematic review. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4373246/
+Ramjaun Aliya, Sudarshan Monisha, Patakfalvi Laura, Tamblyn Robyn, Meguerditchian Ari N. (2015). Educating medical trainees on medication reconciliation: a systematic review. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4373246/ [doi:10.1186/s12909-015-0306-5](https://doi.org/10.1186/s12909-015-0306-5)
 
 `q3 · i?` · `review · r2`
 

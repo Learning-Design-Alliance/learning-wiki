@@ -43,7 +43,7 @@ sources:
 
 ### Yu Yibo 2022
 
-Yu Yibo, Tang Qiaomei, Shi Haifei, Chen Ting, Wang Yaping, Hu Hanguang, Yao Ke. (2022). The impact of the COVID-19 pandemic on the mental health and academic performance of medical postgraduates. Frontiers in Public Health. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521680/
+Yu Yibo, Tang Qiaomei, Shi Haifei, Chen Ting, Wang Yaping, Hu Hanguang, Yao Ke. (2022). The impact of the COVID-19 pandemic on the mental health and academic performance of medical postgraduates. Frontiers in Public Health. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521680/ [doi:10.3389/fpubh.2022.948710](https://doi.org/10.3389/fpubh.2022.948710)
 
 `q3 · i?` · `associational · r2`
 

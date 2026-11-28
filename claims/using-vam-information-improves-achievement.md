@@ -33,7 +33,7 @@ sources:
 
 ### Koedel 2015
 
-Koedel, C., Mihaly, K., & Rockoff, J. E. (2015). Value-Added Modeling: A Review. Preprint, forthcoming at Economics of Education Review. https://eric.ed.gov/?q=Value-Added+Modeling+A+Review+Koedel
+Koedel, C., Mihaly, K., & Rockoff, J. E. (2015). Value-Added Modeling: A Review. Preprint, forthcoming at Economics of Education Review. https://eric.ed.gov/?q=Value-Added+Modeling+A+Review+Koedel [doi:10.1016/j.econedurev.2015.01.006](https://doi.org/10.1016/j.econedurev.2015.01.006)
 
 `q2 · i?` · `review · r3`
 

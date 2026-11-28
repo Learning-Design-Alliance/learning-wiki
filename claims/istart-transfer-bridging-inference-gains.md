@@ -33,7 +33,7 @@ sources:
 
 ### McCarthy 2017
 
-McCarthy, K. S., Jacovina, M. E., Snow, E. L., Guerrero, T. A., & McNamara, D. S. (2017). iSTART therefore I understand: But metacognitive supports did not enhance comprehension gains. Proceedings of the 18th International Conference on Artificial Intelligence in Education, Wuhan, China: Springer. https://eric.ed.gov/?id=ED577122
+McCarthy, K. S., Jacovina, M. E., Snow, E. L., Guerrero, T. A., & McNamara, D. S. (2017). iSTART therefore I understand: But metacognitive supports did not enhance comprehension gains. Proceedings of the 18th International Conference on Artificial Intelligence in Education, Wuhan, China: Springer. https://eric.ed.gov/?id=ED577122 [doi:10.1007/978-3-319-61425-0_17](https://doi.org/10.1007/978-3-319-61425-0_17)
 
 `q3 · i1` · `causal · r2`
 

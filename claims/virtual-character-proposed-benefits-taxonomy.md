@@ -33,7 +33,7 @@ sources:
 
 ### Agneta Gulz 2004
 
-Agneta Gulz. (2004). Benefits of Virtual Characters in Computer Based Learning Environments: Claims and Evidence. International Journal of Artificial Intelligence in Education, 14, pp. 313-334. https://telearn.hal.science/hal-00197309
+Agneta Gulz. (2004). Benefits of Virtual Characters in Computer Based Learning Environments: Claims and Evidence. International Journal of Artificial Intelligence in Education, 14, pp. 313-334. https://telearn.hal.science/hal-00197309 [doi:10.3233/irg-2004-14(3-4)04](<https://doi.org/10.3233/irg-2004-14(3-4)04>)
 
 `q2 · i?` · `review · r?`
 

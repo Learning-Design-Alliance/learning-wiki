@@ -43,7 +43,7 @@ sources:
 
 ### Chen et al. 2015
 
-Chin-Chih Chen, Jill V. Hamm, Thomas W. Farmer, Kerrylin Lambert, & Meera Mehtaji. (2015). Exceptionality and Peer Victimization Involvement in Late Childhood: Subtypes, Stability, and Social Marginalization. Remedial and Special Education, 36(5). https://eric.ed.gov/?id=ED588091
+Chin-Chih Chen, Jill V. Hamm, Thomas W. Farmer, Kerrylin Lambert, & Meera Mehtaji. (2015). Exceptionality and Peer Victimization Involvement in Late Childhood: Subtypes, Stability, and Social Marginalization. Remedial and Special Education, 36(5). https://eric.ed.gov/?id=ED588091 [doi:10.1177/0741932515579242](https://doi.org/10.1177/0741932515579242)
 
 `q3 · i?` · `associational · r3`
 

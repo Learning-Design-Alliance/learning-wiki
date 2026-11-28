@@ -42,7 +42,7 @@ sources:
 
 ### DeSimone and Buzza 2013
 
-Frank DeSimone and John Buzza. (2013). Experiential Learning: Improving The Efficacy Of An Undergraduate Business Degree. American Journal Of Business Education, 6(1). https://eric.ed.gov/?id=EJ1054187
+Frank DeSimone and John Buzza. (2013). Experiential Learning: Improving The Efficacy Of An Undergraduate Business Degree. American Journal Of Business Education, 6(1). https://eric.ed.gov/?id=EJ1054187 [doi:10.19030/ajbe.v6i1.7479](https://doi.org/10.19030/ajbe.v6i1.7479)
 
 `q2 · i?` · `causal · r1`
 

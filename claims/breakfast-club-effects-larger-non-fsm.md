@@ -33,7 +33,7 @@ sources:
 
 ### Crawford 2016
 
-Crawford, C., Edwards, A., Farquharson, C., Greaves, E., Trevelyan, G., Wallace, E., & White, C. (2016). Magic Breakfast: Evaluation report and executive summary. Education Endowment Foundation. http://www.isrctn.com/ISRCTN14385822
+Crawford, C., Edwards, A., Farquharson, C., Greaves, E., Trevelyan, G., Wallace, E., & White, C. (2016). Magic Breakfast: Evaluation report and executive summary. Education Endowment Foundation. http://www.isrctn.com/ISRCTN14385822 [doi:10.1920/re.ifs.2024.0452](https://doi.org/10.1920/re.ifs.2024.0452)
 
 `q4 · i1` · `causal · r3`
 

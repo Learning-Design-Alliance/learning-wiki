@@ -42,7 +42,7 @@ sources:
 
 ### Temel 2014
 
-Senar Temel. (2014). The effects of problem-based learning on pre-service teachers’ critical thinking dispositions and perceptions of problem-solving ability. South African Journal of Education, 34(1), Art. #769. https://eric.ed.gov/?id=EJ1136398
+Senar Temel. (2014). The effects of problem-based learning on pre-service teachers’ critical thinking dispositions and perceptions of problem-solving ability. South African Journal of Education, 34(1), Art. #769. https://eric.ed.gov/?id=EJ1136398 [doi:10.15700/201412120936](https://doi.org/10.15700/201412120936)
 
 `q3 · i?` · `causal · r2`
 

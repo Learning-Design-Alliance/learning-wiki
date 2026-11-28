@@ -33,7 +33,7 @@ sources:
 
 ### Hale Caleb 2021
 
-Hale Caleb, Crocker Jonathan, Vanka Anita, Ricotta Daniel N, McSparron Jakob I, Huang Grace C. (2021). Cohort study of hospitalists' procedural skills: baseline competence and durability after simulation-based training. BMJ Open. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8370503/
+Hale Caleb, Crocker Jonathan, Vanka Anita, Ricotta Daniel N, McSparron Jakob I, Huang Grace C. (2021). Cohort study of hospitalists' procedural skills: baseline competence and durability after simulation-based training. BMJ Open. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8370503/ [doi:10.1136/bmjopen-2020-045600](https://doi.org/10.1136/bmjopen-2020-045600)
 
 `q1 · i?` · `causal · r1`
 

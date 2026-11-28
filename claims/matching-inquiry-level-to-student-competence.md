@@ -33,7 +33,7 @@ sources:
 
 ### Hardianti 2017
 
-Hardianti, T. & Kuswanto, H. (2017). Difference among Levels of Inquiry: Process Skills Improvement at Senior High School in Indonesia. International Journal of Instruction, 10(2), 119-130. http://www.e-iji.net/dosyalar/iji_2017_2_8.pdf
+Hardianti, T. & Kuswanto, H. (2017). Difference among Levels of Inquiry: Process Skills Improvement at Senior High School in Indonesia. International Journal of Instruction, 10(2), 119-130. http://www.e-iji.net/dosyalar/iji_2017_2_8.pdf [doi:10.12973/iji.2017.1028a](https://doi.org/10.12973/iji.2017.1028a)
 
 `q1 · i?` · `causal · r1`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Nam and Trinh 2012
 
-Ta Thanh Nam & Lap Q. Trinh. (2012). PowerPoint as a potential tool to learners' vocabulary retention: Empirical evidences from a Vietnamese secondary education setting. li-manager's Journal of English Language Teaching, Vol. 2 No. 4, October - December. https://eric.ed.gov/?id=EJ1070209
+Ta Thanh Nam & Lap Q. Trinh. (2012). PowerPoint as a potential tool to learners' vocabulary retention: Empirical evidences from a Vietnamese secondary education setting. li-manager's Journal of English Language Teaching, Vol. 2 No. 4, October - December. https://eric.ed.gov/?id=EJ1070209 [doi:10.26634/jelt.2.4.2067](https://doi.org/10.26634/jelt.2.4.2067)
 
 `q2 · i?` · `causal · r1`
 

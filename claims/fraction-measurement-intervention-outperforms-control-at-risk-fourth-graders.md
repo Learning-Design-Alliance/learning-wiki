@@ -33,7 +33,7 @@ sources:
 
 ### Fuchs et al. 2016
 
-Lynn S. Fuchs, Robin F. Schumacher, Jessica Long, Jessica Namkung, Amelia S. Malone, Amber Wang, Carol L. Hamlett, Nancy C. Jordan, Robert S. Siegler, and Paul Changas. (2016). Effects of Intervention to Improve At-Risk Fourth Graders' Understanding, Calculations, and Word Problems with Fractions. Elementary School Journal. https://eric.ed.gov/?id=ED566704
+Lynn S. Fuchs, Robin F. Schumacher, Jessica Long, Jessica Namkung, Amelia S. Malone, Amber Wang, Carol L. Hamlett, Nancy C. Jordan, Robert S. Siegler, and Paul Changas. (2016). Effects of Intervention to Improve At-Risk Fourth Graders' Understanding, Calculations, and Word Problems with Fractions. Elementary School Journal. https://eric.ed.gov/?id=ED566704 [doi:10.1086/686303](https://doi.org/10.1086/686303)
 
 `q3 · i2` · `causal · r2`
 

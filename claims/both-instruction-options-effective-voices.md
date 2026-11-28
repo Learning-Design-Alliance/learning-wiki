@@ -33,7 +33,7 @@ sources:
 
 ### Bielak et al. 2013
 
-Jakub Bielak, Mirosųaw Pawlak, Anna Mystkowska-Wiertelak. (2013). Teaching the English active and passive voice with the help of cognitive grammar: An empirical study. Studies in Second Language Learning and Teaching 3 (4). https://eric.ed.gov/?id=EJ1135829
+Jakub Bielak, Mirosųaw Pawlak, Anna Mystkowska-Wiertelak. (2013). Teaching the English active and passive voice with the help of cognitive grammar: An empirical study. Studies in Second Language Learning and Teaching 3 (4). https://eric.ed.gov/?id=EJ1135829 [doi:10.14746/ssllt.2013.3.4.7](https://doi.org/10.14746/ssllt.2013.3.4.7)
 
 `q2 · i?` · `causal · r1`
 

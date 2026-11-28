@@ -34,7 +34,7 @@ sources:
 
 ### Morris Marie C. 2012
 
-Morris Marie C., Gallagher Tom K., Ridgway Paul F. (2012). Tools used to assess medical students competence in procedural skills at the end of a primary medical degree: a systematic review. Medical Education Online. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3427596/
+Morris Marie C., Gallagher Tom K., Ridgway Paul F. (2012). Tools used to assess medical students competence in procedural skills at the end of a primary medical degree: a systematic review. Medical Education Online. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3427596/ [doi:10.3402/meo.v17i0.18398](https://doi.org/10.3402/meo.v17i0.18398)
 
 `q3 · i?` · `quant-synthesis · r1`
 

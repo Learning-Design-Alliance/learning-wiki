@@ -33,7 +33,7 @@ sources:
 
 ### Jan D. Vermunt 1999
 
-Jan D. Vermunt, Nico Verloop. (1999). Congruence and friction between learning and teaching. Learning and Instruction 9, 257–280. http://hdl.handle.net/1874/18753
+Jan D. Vermunt, Nico Verloop. (1999). Congruence and friction between learning and teaching. Learning and Instruction 9, 257–280. http://hdl.handle.net/1874/18753 [doi:10.1016/s0959-4752(98)00028-0](<https://doi.org/10.1016/s0959-4752(98)00028-0>)
 
 `q2 · i?` · `theoretical · r2`
 

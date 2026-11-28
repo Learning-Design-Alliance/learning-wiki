@@ -33,7 +33,7 @@ sources:
 
 ### Swanson et al. 2013
 
-H. Lee Swanson, Michael J. Orosco, Cathy Lussier. (2013). Does Cognitive Strategy Training on Word Problems Compensate for Working Memory Capacity in Children with Math Difficulties? SREE Spring 2013 Conference. https://eric.ed.gov/?id=ED563039
+H. Lee Swanson, Michael J. Orosco, Cathy Lussier. (2013). Does Cognitive Strategy Training on Word Problems Compensate for Working Memory Capacity in Children with Math Difficulties? SREE Spring 2013 Conference. https://eric.ed.gov/?id=ED563039 [doi:10.1037/a0035838](https://doi.org/10.1037/a0035838)
 
 `q2 · i?` · `causal · r2`
 

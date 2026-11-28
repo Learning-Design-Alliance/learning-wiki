@@ -43,7 +43,7 @@ sources:
 
 ### Ramsburg 2015
 
-Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22
+Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22 [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)
 
 `q2 · i2` · `causal · r?`
 

@@ -34,7 +34,7 @@ sources:
 
 ### Ziyan Xu 2022
 
-Ziyan Xu, Xinqiao Gao, Jun Wei, Huiqin Liu, & Yu Zhang. (2022). Adolescent user behaviors on short video application, cognitive functioning and academic performance. https://www.statista.com/statistics/1095186/tiktok-us-users-age/
+Ziyan Xu, Xinqiao Gao, Jun Wei, Huiqin Liu, & Yu Zhang. (2022). Adolescent user behaviors on short video application, cognitive functioning and academic performance. https://www.statista.com/statistics/1095186/tiktok-us-users-age/ [doi:10.31234/osf.io/2mkqw](https://doi.org/10.31234/osf.io/2mkqw)
 
 `q2 · i3` · `associational · r2`
 

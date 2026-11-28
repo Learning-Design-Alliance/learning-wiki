@@ -11,18 +11,18 @@ evidence_strength: moderate
 newest_evidence: 2012
 recheck_by: 2017
 sources:
-  - id: what-is-working-memory-an-introduction-and-review-2012
-    resource: "https://en.wikipedia.org/wiki/Working_memory"
-    title: "What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory"
-    author: What is Working Memory? An Introduction and Review
+  - id: cowan-2014
+    resource: "https://doi.org/10.1007/s10648-013-9246-y"
+    title: "Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)"
+    author: Cowan
     q: 2
     i: "?"
     kind: review
     rigour: "?"
-  - id: what-is-working-memory-an-introduction-and-review-2012-2
-    resource: "https://en.wikipedia.org/wiki/Working_memory"
-    title: "What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory"
-    author: What is Working Memory? An Introduction and Review
+  - id: cowan-2014-2
+    resource: "https://doi.org/10.1007/s10648-013-9246-y"
+    title: "Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)"
+    author: Cowan
     q: 2
     i: "?"
     kind: review
@@ -36,14 +36,14 @@ sources:
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` In memory for spoken sentences, first-grade children accessed fewer sentences than sixth-grade children even though sentence-completion knowledge was equal across ages. [→ What is Working Memory? An Introduction and Review 2012](#what-is-working-memory-an-introduction-and-review-2012)
-`q2 i?` The review concludes tentatively that knowledge differences cannot account for the age difference in working memory capacity. [→ What is Working Memory? An Introduction and Review 2012 (2)](#what-is-working-memory-an-introduction-and-review-2012-2)
+`q2 i?` In memory for spoken sentences, first-grade children accessed fewer sentences than sixth-grade children even though sentence-completion knowledge was equal across ages. [→ Cowan 2014](#cowan-2014)
+`q2 i?` The review concludes tentatively that knowledge differences cannot account for the age difference in working memory capacity. [→ Cowan 2014 (2)](#cowan-2014-2)
 
 ## Evidence
 
-### What is Working Memory? An Introduction and Review 2012
+### Cowan 2014
 
-What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory
+Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)
 
 `q2 · i?` · `review · r?`
 
@@ -51,9 +51,9 @@ Review reports the Gilchrist, Cowan, and Naveh-Benjamin study of memory for unre
 
 > "Nevertheless, the number of sentences accessed was considerably smaller in first-grade children than in sixth-grade children (about 2.5 sentences vs. 4 sentences)."
 
-### What is Working Memory? An Introduction and Review 2012 (2)
+### Cowan 2014 (2)
 
-What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory
+Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)
 
 `q2 · i?` · `review · r?`
 

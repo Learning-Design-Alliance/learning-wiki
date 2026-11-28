@@ -33,7 +33,7 @@ sources:
 
 ### Lefèvre 2024
 
-Lefèvre, E., Law, J. M., Prado, J., Anders, R., & Cavalli, E. (2024). Reading Comprehension Resiliency in Adolescents with and without Dyslexia relates to Vocabulary, Listening Comprehension and Socioeconomic Status. https://osf.io/fzyeh/?view_only=84fc51248a0d48ba9a505835e525efdc
+Lefèvre, E., Law, J. M., Prado, J., Anders, R., & Cavalli, E. (2024). Reading Comprehension Resiliency in Adolescents with and without Dyslexia relates to Vocabulary, Listening Comprehension and Socioeconomic Status. https://osf.io/fzyeh/?view_only=84fc51248a0d48ba9a505835e525efdc [doi:10.1016/j.learninstruc.2025.102081](https://doi.org/10.1016/j.learninstruc.2025.102081)
 
 `q3 · i3` · `associational · r2`
 

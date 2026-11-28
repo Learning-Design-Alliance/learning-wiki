@@ -33,7 +33,7 @@ sources:
 
 ### Kok Maryse C 2014
 
-Kok Maryse C, Dieleman Marjolein, Taegtmeyer Miriam, Broerse Jacqueline EW, Kane Sumit S, Ormel Hermen, Tijm Mandy M, de Koning Korrie AM. (2014). Which intervention design factors influence performance of community health workers in low- and middle-income countries? A systematic review. Health Policy and Planning. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4597042/
+Kok Maryse C, Dieleman Marjolein, Taegtmeyer Miriam, Broerse Jacqueline EW, Kane Sumit S, Ormel Hermen, Tijm Mandy M, de Koning Korrie AM. (2014). Which intervention design factors influence performance of community health workers in low- and middle-income countries? A systematic review. Health Policy and Planning. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4597042/ [doi:10.1093/heapol/czu126](https://doi.org/10.1093/heapol/czu126)
 
 `q2 · i?` · `quant-synthesis · r2`
 

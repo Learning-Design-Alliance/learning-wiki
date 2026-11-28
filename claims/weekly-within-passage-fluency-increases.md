@@ -35,7 +35,7 @@ sources:
 
 ### Still 2012
 
-Still, K. L., & Flynt, C. A. (2012). Does Repeated Reading Improve Reading Fluency and Comprehension for Struggling Adolescent Readers? JAASEP, Winter 2012. https://eric.ed.gov/?id=EJ1135781
+Still, K. L., & Flynt, C. A. (2012). Does Repeated Reading Improve Reading Fluency and Comprehension for Struggling Adolescent Readers? JAASEP, Winter 2012. https://eric.ed.gov/?id=EJ1135781 [doi:10.64546/jaasep.172](https://doi.org/10.64546/jaasep.172)
 
 `q2 · i?` · `causal · r1`
 

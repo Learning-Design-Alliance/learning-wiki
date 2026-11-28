@@ -33,7 +33,7 @@ sources:
 
 ### Vembye 2022
 
-Vembye, M. H., Weiss, F., & Bhat, B. H. (2022). The Effects of Co-Teaching and Related Collaborative Models of Instruction on Student Achievement: A Systematic Review and Meta-Analysis. https://osf.io/ur2bs
+Vembye, M. H., Weiss, F., & Bhat, B. H. (2022). The Effects of Co-Teaching and Related Collaborative Models of Instruction on Student Achievement: A Systematic Review and Meta-Analysis. https://osf.io/ur2bs [doi:10.31222/osf.io/mq5v7](https://doi.org/10.31222/osf.io/mq5v7)
 
 `q3 · i?` · `quant-synthesis · r3`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Isham Shah bin Hassan 2011
 
-Isham Shah bin Hassan, Ramlee Mustafa & Mohd Arif Ismail. (2011). Mobile Technology and CAD Technology Integration in Teaching Architectural Design Process for Producing Creative Product. i-manager's Journal of Educational Technology, 8(1). https://eric.ed.gov/?id=EJ1102114
+Isham Shah bin Hassan, Ramlee Mustafa & Mohd Arif Ismail. (2011). Mobile Technology and CAD Technology Integration in Teaching Architectural Design Process for Producing Creative Product. i-manager's Journal of Educational Technology, 8(1). https://eric.ed.gov/?id=EJ1102114 [doi:10.26634/jet.8.1.1469](https://doi.org/10.26634/jet.8.1.1469)
 
 `q2 · i?` · `causal · r1`
 

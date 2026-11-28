@@ -33,7 +33,7 @@ sources:
 
 ### Moust 1995
 
-Moust, J. C. & Schmidt, H. G. (1995). Facilitating small-group learning: a comparison of student and staff tutors' behavior. Instructional Science 22: 287-301. https://link.springer.com/journal/11251
+Moust, J. C. & Schmidt, H. G. (1995). Facilitating small-group learning: a comparison of student and staff tutors' behavior. Instructional Science 22: 287-301. https://link.springer.com/journal/11251 [doi:10.1007/bf00891782](https://doi.org/10.1007/bf00891782)
 
 `q3 · i?` · `associational · r2`
 

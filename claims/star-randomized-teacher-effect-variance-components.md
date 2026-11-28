@@ -34,7 +34,7 @@ sources:
 
 ### Nye 2004
 
-Nye, B., Konstantopoulos, S., & Hedges, L. V. (2004). How Large Are Teacher Effects? Educational Evaluation and Policy Analysis, 26(3), 237-257. https://eric.ed.gov/?q=How+Large+Are+Teacher+Effects
+Nye, B., Konstantopoulos, S., & Hedges, L. V. (2004). How Large Are Teacher Effects? Educational Evaluation and Policy Analysis, 26(3), 237-257. https://eric.ed.gov/?q=How+Large+Are+Teacher+Effects [doi:10.3102/01623737026003237](https://doi.org/10.3102/01623737026003237)
 
 `q3 · i?` · `causal · r3`
 

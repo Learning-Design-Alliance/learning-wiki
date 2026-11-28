@@ -33,7 +33,7 @@ sources:
 
 ### Orawiwatnakul 2011
 
-Orawiwatnakul, W., & Wichadee, S. (2011). A Comparison Of Students' Outcomes In Two Classes: Business Administration Students VS Communication Arts Students Based On Self-Directed Learning Activities. Contemporary Issues In Education Research, 4(5). https://eric.ed.gov/?id=EJ1072831
+Orawiwatnakul, W., & Wichadee, S. (2011). A Comparison Of Students' Outcomes In Two Classes: Business Administration Students VS Communication Arts Students Based On Self-Directed Learning Activities. Contemporary Issues In Education Research, 4(5). https://eric.ed.gov/?id=EJ1072831 [doi:10.19030/cier.v4i5.4235](https://doi.org/10.19030/cier.v4i5.4235)
 
 `q2 · i?` · `causal · r1`
 

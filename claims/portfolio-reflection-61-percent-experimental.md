@@ -33,7 +33,7 @@ sources:
 
 ### Oliva Parera 2015
 
-Oliva Parera, P. M., & Núñez Delgado, M. P. (2015). An Approach to Integration: The Integration of Language and Content to promote L2 Learner Autonomy at the College Level. Gist Education and Learning Research Journal, 10, 92-112. https://portal.issn.org/resource/ISSN/1692-5777
+Oliva Parera, P. M., & Núñez Delgado, M. P. (2015). An Approach to Integration: The Integration of Language and Content to promote L2 Learner Autonomy at the College Level. Gist Education and Learning Research Journal, 10, 92-112. https://portal.issn.org/resource/ISSN/1692-5777 [doi:10.26817/16925777.269](https://doi.org/10.26817/16925777.269)
 
 `q2 · i?` · `causal · r1`
 

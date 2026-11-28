@@ -33,7 +33,7 @@ sources:
 
 ### James Wakefield & Jessica K. Frawley 2020
 
-James Wakefield & Jessica K. Frawley. (2020). How does students’ general academic achievement moderate the implications of social networking on specific levels of learning performance? Computers & Education. https://www.sciencedirect.com/science/article/pii/S0360131519302477?via%3Dihub
+James Wakefield & Jessica K. Frawley. (2020). How does students’ general academic achievement moderate the implications of social networking on specific levels of learning performance? Computers & Education. https://www.sciencedirect.com/science/article/pii/S0360131519302477?via%3Dihub [doi:10.1016/j.compedu.2019.103694](https://doi.org/10.1016/j.compedu.2019.103694)
 
 `q2 · i?` · `associational · r2`
 

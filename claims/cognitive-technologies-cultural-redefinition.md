@@ -33,7 +33,7 @@ sources:
 
 ### Roy D. Pea 1985
 
-Roy D. Pea. (1985). Beyond Amplification: Using the Computer to Reorganize Mental Functioning. Educational Psychologist, 20(4), pp.167-182. https://telearn.hal.science/hal-00190536
+Roy D. Pea. (1985). Beyond Amplification: Using the Computer to Reorganize Mental Functioning. Educational Psychologist, 20(4), pp.167-182. https://telearn.hal.science/hal-00190536 [doi:10.1207/s15326985ep2004_2](https://doi.org/10.1207/s15326985ep2004_2)
 
 `q1 · i?` · `theoretical · r?`
 

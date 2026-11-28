@@ -43,7 +43,7 @@ sources:
 
 ### Rothstein 2008
 
-Rothstein, Jesse. (2008). Teacher Quality in Educational Production: Tracking, Decay, and Student Achievement. NBER Working Paper No. 14442. http://www.nber.org/papers/w14442
+Rothstein, Jesse. (2008). Teacher Quality in Educational Production: Tracking, Decay, and Student Achievement. NBER Working Paper No. 14442. http://www.nber.org/papers/w14442 [doi:10.3386/w14442](https://doi.org/10.3386/w14442)
 
 `q2 · i0` · `associational · r3`
 

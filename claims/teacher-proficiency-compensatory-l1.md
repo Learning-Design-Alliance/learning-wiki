@@ -33,7 +33,7 @@ sources:
 
 ### Yıldız 2021
 
-Yıldız, M. (2021). Language choices of language teachers and learners: Meta-synthesis of qualitative research. Journal of Language and Linguistic Studies, 17(Special Issue 1), 472-492. https://eric.ed.gov/?id=EJ1285162
+Yıldız, M. (2021). Language choices of language teachers and learners: Meta-synthesis of qualitative research. Journal of Language and Linguistic Studies, 17(Special Issue 1), 472-492. https://eric.ed.gov/?id=EJ1285162 [doi:10.17263/jlls.903481](https://doi.org/10.17263/jlls.903481)
 
 `q2 · i?` · `review · r3`
 

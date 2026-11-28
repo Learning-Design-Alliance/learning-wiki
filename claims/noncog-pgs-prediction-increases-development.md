@@ -33,7 +33,7 @@ sources:
 
 ### Malanchini Margherita 2024
 
-Malanchini Margherita, Allegrini Andrea G., Nivard Michel G., Biroli Pietro, Rimfeld Kaili, Cheesman Rosa, von Stumm Sophie, Demange Perline A., van Bergen Elsje, Grotzinger Andrew D., Raffington Laurel, De la Fuente Javier, Pingault Jean-Baptiste, Tucker-Drob Elliot M., Harden K. Paige, Plomin Robert. (2024). Genetic associations between non-cognitive skills and academic achievement over development. Nature Human Behaviour. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11493678/
+Malanchini Margherita, Allegrini Andrea G., Nivard Michel G., Biroli Pietro, Rimfeld Kaili, Cheesman Rosa, von Stumm Sophie, Demange Perline A., van Bergen Elsje, Grotzinger Andrew D., Raffington Laurel, De la Fuente Javier, Pingault Jean-Baptiste, Tucker-Drob Elliot M., Harden K. Paige, Plomin Robert. (2024). Genetic associations between non-cognitive skills and academic achievement over development. Nature Human Behaviour. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11493678/ [doi:10.1038/s41562-024-01967-9](https://doi.org/10.1038/s41562-024-01967-9)
 
 `q2 · i1` · `associational · r3`
 

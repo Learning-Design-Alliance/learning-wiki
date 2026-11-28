@@ -42,7 +42,7 @@ sources:
 
 ### Neubauer 2022
 
-Neubauer, A. B., Schmidt, A., Schmiedek, F., & Dirk, J. (2022). Dynamic Reciprocal Relations of Achievement Goals with Daily Experiences of Academic Success and Failure: An Ambulatory Assessment Study. https://osf.io/gfvja/?view_only=b87fe179cf134471948726cb0e482a80
+Neubauer, A. B., Schmidt, A., Schmiedek, F., & Dirk, J. (2022). Dynamic Reciprocal Relations of Achievement Goals with Daily Experiences of Academic Success and Failure: An Ambulatory Assessment Study. https://osf.io/gfvja/?view_only=b87fe179cf134471948726cb0e482a80 [doi:10.1016/j.learninstruc.2022.101617](https://doi.org/10.1016/j.learninstruc.2022.101617)
 
 `q2 · i0` · `associational · r2`
 

@@ -42,7 +42,7 @@ sources:
 
 ### Taylor et al. 2018
 
-Jonte C. Taylor, Ching-mei Tseng, Brian Hand, Angelique Murillo, William Therrien. (2018). Using Argument-based Science Inquiry to Improve Science Achievement for Students with Disabilities in Inclusive Classrooms. Journal of Science Education for Students with Disabilities, Vol. 21, No. 1. http://scholarworks.rit.edu/jsesd/vol21/iss1/2
+Jonte C. Taylor, Ching-mei Tseng, Brian Hand, Angelique Murillo, William Therrien. (2018). Using Argument-based Science Inquiry to Improve Science Achievement for Students with Disabilities in Inclusive Classrooms. Journal of Science Education for Students with Disabilities, Vol. 21, No. 1. http://scholarworks.rit.edu/jsesd/vol21/iss1/2 [doi:10.14448/jsesd.10.0001](https://doi.org/10.14448/jsesd.10.0001)
 
 `q2 · i?` · `causal · r1`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Blumenfeld Henrike K.; Marian Viorica 2011
 
-Blumenfeld Henrike K.; Marian Viorica. (2011). Bilingualism influences inhibitory control in auditory comprehension. Cognition. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3582323/
+Blumenfeld Henrike K.; Marian Viorica. (2011). Bilingualism influences inhibitory control in auditory comprehension. Cognition. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3582323/ [doi:10.1016/j.cognition.2010.10.012](https://doi.org/10.1016/j.cognition.2010.10.012)
 
 `q3 · i3` · `associational · r2`
 

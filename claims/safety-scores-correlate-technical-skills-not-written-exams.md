@@ -33,7 +33,7 @@ sources:
 
 ### Okuyama Ayako 2011
 
-Okuyama Ayako, Martowirono Kartinie, Bijnen Bart. (2011). Assessing the patient safety competencies of healthcare professionals: a systematic review. BMJ Quality & Safety. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3203526/
+Okuyama Ayako, Martowirono Kartinie, Bijnen Bart. (2011). Assessing the patient safety competencies of healthcare professionals: a systematic review. BMJ Quality & Safety. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3203526/ [doi:10.1136/bmjqs-2011-000148](https://doi.org/10.1136/bmjqs-2011-000148)
 
 `q2 · i3` · `review · r3`
 

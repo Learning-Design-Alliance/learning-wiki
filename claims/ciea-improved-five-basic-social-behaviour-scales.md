@@ -35,7 +35,7 @@ sources:
 
 ### Robi Kroflič and Helena Smrtnik Vitulić 2015
 
-Robi Kroflič and Helena Smrtnik Vitulić. (2015). The Effects of the Comprehensive Inductive Educational Approach on the Social Behaviour of Preschool Children in Kindergarten. c e p s Journal, Vol.5, No1. https://journals.cepsj.si/index.php/cepsj
+Robi Kroflič and Helena Smrtnik Vitulić. (2015). The Effects of the Comprehensive Inductive Educational Approach on the Social Behaviour of Preschool Children in Kindergarten. c e p s Journal, Vol.5, No1. https://journals.cepsj.si/index.php/cepsj [doi:10.26529/cepsj.154](https://doi.org/10.26529/cepsj.154)
 
 `q2 · i2` · `causal · r1`
 

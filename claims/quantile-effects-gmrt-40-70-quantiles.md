@@ -33,7 +33,7 @@ sources:
 
 ### Wanzek et al. 2016
 
-Jeanne Wanzek, Yaacov Petscher, Stephanie Al Otaiba, Shawn C. Kent, Christopher Schatschneider, Martha Haynes, Brenna K. Rivas, Francesca G. Jones. (2016). Examining the Average and Local Effects of a Standardized Treatment for Fourth Graders with Reading Difficulties. https://eric.ed.gov/?id=ED577133
+Jeanne Wanzek, Yaacov Petscher, Stephanie Al Otaiba, Shawn C. Kent, Christopher Schatschneider, Martha Haynes, Brenna K. Rivas, Francesca G. Jones. (2016). Examining the Average and Local Effects of a Standardized Treatment for Fourth Graders with Reading Difficulties. https://eric.ed.gov/?id=ED577133 [doi:10.1080/19345747.2015.1116032](https://doi.org/10.1080/19345747.2015.1116032)
 
 `q2 · i1` · `causal · r3`
 

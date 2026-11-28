@@ -33,7 +33,7 @@ sources:
 
 ### Salem Saleh Khalaf Ibnian 2010
 
-Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt
+Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt [doi:10.5539/elt.v3n4p181](https://doi.org/10.5539/elt.v3n4p181)
 
 `q2 · i2` · `causal · r2`
 

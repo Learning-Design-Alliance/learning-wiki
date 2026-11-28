@@ -52,7 +52,7 @@ sources:
 
 ### Seo S-M 2018
 
-Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. https://creativecommons.org/licenses/by-nc-nd/4.0/
+Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. https://creativecommons.org/licenses/by-nc-nd/4.0/ [doi:10.1589/jpts.30.324](https://doi.org/10.1589/jpts.30.324)
 
 `q3 · i3` · `associational · r1`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Inuwa 2018
 
-Inuwa, U., Abdullah, Z., & Hassan, H. (2018). A Mixed-Method Study of the Effect of the Demonstration Method on Students' Achievement in Financial Accounting. International Journal of Instruction, 11(4), 577-592. https://eric.ed.gov/?id=EJ1191665
+Inuwa, U., Abdullah, Z., & Hassan, H. (2018). A Mixed-Method Study of the Effect of the Demonstration Method on Students' Achievement in Financial Accounting. International Journal of Instruction, 11(4), 577-592. https://eric.ed.gov/?id=EJ1191665 [doi:10.12973/iji.2018.11436a](https://doi.org/10.12973/iji.2018.11436a)
 
 `q2 · i?` · `qualitative · r2`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Luchembe et al. 2014
 
-Dennis Luchembe, Kaumba Chinyama, Jack Jumbe. (2014). The Effect of Using Concept Mapping on Student's Attitude and Achievement When Learning the Physics Topic of Circular and Rotational Motion. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068159
+Dennis Luchembe, Kaumba Chinyama, Jack Jumbe. (2014). The Effect of Using Concept Mapping on Student's Attitude and Achievement When Learning the Physics Topic of Circular and Rotational Motion. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068159 [doi:10.20308/ejpe.21138](https://doi.org/10.20308/ejpe.21138)
 
 `q2 · i?` · `causal · r2`
 

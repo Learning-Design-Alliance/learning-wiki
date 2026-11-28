@@ -33,7 +33,7 @@ sources:
 
 ### Marchessault and Larwin 2013
 
-Jennifer Kohart Marchessault, Karen H. Larwin. (2013). Structured Read-Aloud In Middle School: The Potential Impact On Reading Achievement. Contemporary Issues In Education Research, Volume 6, Number 2. https://eric.ed.gov/?id=EJ1073207
+Jennifer Kohart Marchessault, Karen H. Larwin. (2013). Structured Read-Aloud In Middle School: The Potential Impact On Reading Achievement. Contemporary Issues In Education Research, Volume 6, Number 2. https://eric.ed.gov/?id=EJ1073207 [doi:10.19030/cier.v6i2.7734](https://doi.org/10.19030/cier.v6i2.7734)
 
 `q2 · i?` · `causal · r1`
 

@@ -34,7 +34,7 @@ sources:
 
 ### J. K. W. Wallin 1911
 
-J. K. W. Wallin. (1911). The New Clinical Psychology and the Psycho-Clinicist. Part II. The Psychological Clinic and the Public Schools. The Journal of Educational Psychology. https://psycnet.apa.org/journal/edu
+J. K. W. Wallin. (1911). The New Clinical Psychology and the Psycho-Clinicist. Part II. The Psychological Clinic and the Public Schools. The Journal of Educational Psychology. https://psycnet.apa.org/journal/edu [doi:10.1037/h0070108](https://doi.org/10.1037/h0070108)
 
 `q2 · i?` · `theoretical · r2`
 

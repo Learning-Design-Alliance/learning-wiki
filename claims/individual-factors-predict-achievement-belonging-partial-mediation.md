@@ -42,7 +42,7 @@ sources:
 
 ### Seol 2013
 
-Seol, K. O., & Jung, S. W. (2013). School Belonging as a Mediator of the Relationship Between Individual and Parental Factors and Academic Achievement of Elementary School Students. The Korean Journal of School Psychology, 10(1), 41-58. https://koreapsych.org
+Seol, K. O., & Jung, S. W. (2013). School Belonging as a Mediator of the Relationship Between Individual and Parental Factors and Academic Achievement of Elementary School Students. The Korean Journal of School Psychology, 10(1), 41-58. https://koreapsych.org [doi:10.16983/kjsp.2013.10.1.41](https://doi.org/10.16983/kjsp.2013.10.1.41)
 
 `q2 · i2` · `associational · r?`
 

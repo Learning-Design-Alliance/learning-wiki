@@ -34,7 +34,7 @@ sources:
 
 ### deNoyelles 2015
 
-deNoyelles, A., & Reyes-Foster, B. (2015). Using Word Clouds in Online Discussions to Support Critical Thinking and Engagement. Online Learning, 19(4). https://olj.onlinelearningconsortium.org/index.php/olj/article/view/478
+deNoyelles, A., & Reyes-Foster, B. (2015). Using Word Clouds in Online Discussions to Support Critical Thinking and Engagement. Online Learning, 19(4). https://olj.onlinelearningconsortium.org/index.php/olj/article/view/478 [doi:10.24059/olj.v19i4.528](https://doi.org/10.24059/olj.v19i4.528)
 
 `q2 · i2` · `causal · r2`
 

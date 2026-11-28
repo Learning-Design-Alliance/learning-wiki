@@ -33,7 +33,7 @@ sources:
 
 ### Boshuizen 1995
 
-Boshuizen, H. P. A., Schmidt, H. G., Custers, E. J. F. M., & van de Wiel, M. W. (1995). Knowledge Development and Restructuring in the Domain of Medicine: The Role of Theory and Practice. Learning and Instruction. https://www.sciencedirect.com/journal/learning-and-instruction
+Boshuizen, H. P. A., Schmidt, H. G., Custers, E. J. F. M., & van de Wiel, M. W. (1995). Knowledge Development and Restructuring in the Domain of Medicine: The Role of Theory and Practice. Learning and Instruction. https://www.sciencedirect.com/journal/learning-and-instruction [doi:10.1016/0959-4752(95)00019-4](<https://doi.org/10.1016/0959-4752(95)00019-4>)
 
 `q3 · i?` · `causal · r2`
 

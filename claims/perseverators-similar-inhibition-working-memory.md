@@ -34,7 +34,7 @@ sources:
 
 ### Chevalier N. 2012
 
-Chevalier N., Sheffield T. D., Nelson J. M., Clark C. A. C., Wiebe S. A., Espy K. A. (2012). Underpinnings of the Costs of Flexibility in Preschool Children: The Roles of Inhibition and Working Memory. Developmental Neuropsychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3308575/
+Chevalier N., Sheffield T. D., Nelson J. M., Clark C. A. C., Wiebe S. A., Espy K. A. (2012). Underpinnings of the Costs of Flexibility in Preschool Children: The Roles of Inhibition and Working Memory. Developmental Neuropsychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3308575/ [doi:10.1080/87565641.2011.632458](https://doi.org/10.1080/87565641.2011.632458)
 
 `q3 · i?` · `associational · r2`
 

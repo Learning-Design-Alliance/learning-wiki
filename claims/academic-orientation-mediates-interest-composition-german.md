@@ -34,7 +34,7 @@ sources:
 
 ### Kopatz 2025
 
-Kopatz, M., Wagner, W., Neuendorf, C., Trautwein, U., Nagengast, B., and Bardach, L. (2025). Class Composition Effects in Achievement and Interest and the Role of the Learning Environment Revisited: A Conceptual Replication and Extension of Lavrijsen et al. (2022). Preprint. https://osf.io/n5xur/?view_only=48daea427ab44c9abd13b21b1e2b42f6
+Kopatz, M., Wagner, W., Neuendorf, C., Trautwein, U., Nagengast, B., and Bardach, L. (2025). Class Composition Effects in Achievement and Interest and the Role of the Learning Environment Revisited: A Conceptual Replication and Extension of Lavrijsen et al. (2022). Preprint. https://osf.io/n5xur/?view_only=48daea427ab44c9abd13b21b1e2b42f6 [doi:10.31234/osf.io/zkg9r_v1](https://doi.org/10.31234/osf.io/zkg9r_v1)
 
 `q3 · i?` · `associational · r?`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Gupta Nidhi 2026
 
-Gupta Nidhi, Sunil Sruthi, Ali Kamran, Fink Trine, Du Xiangyun. (2026). Learner agency in a problem-based learning curriculum: A qualitative study on perspectives of undergraduate dental students. PLOS One. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13020853/
+Gupta Nidhi, Sunil Sruthi, Ali Kamran, Fink Trine, Du Xiangyun. (2026). Learner agency in a problem-based learning curriculum: A qualitative study on perspectives of undergraduate dental students. PLOS One. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13020853/ [doi:10.1371/journal.pone.0346079](https://doi.org/10.1371/journal.pone.0346079)
 
 `q2 · i?` · `qualitative · r3`
 

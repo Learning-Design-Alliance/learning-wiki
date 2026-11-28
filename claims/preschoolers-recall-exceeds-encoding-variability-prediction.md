@@ -33,7 +33,7 @@ sources:
 
 ### Thomas C. Toppino and William DiGeorge 1984
 
-Thomas C. Toppino and William DiGeorge. (1984). The spacing effect in free recall emerges with development. Memory & Cognition, 12(2), 118-122. https://scholar.google.com/scholar?q=The+spacing+effect+in+free+recall+emerges+with+development+Memory+%26+Cognition+1984
+Thomas C. Toppino and William DiGeorge. (1984). The spacing effect in free recall emerges with development. Memory & Cognition, 12(2), 118-122. https://scholar.google.com/scholar?q=The+spacing+effect+in+free+recall+emerges+with+development+Memory+%26+Cognition+1984 [doi:10.3758/bf03198425](https://doi.org/10.3758/bf03198425)
 
 `q2 · i?` · `causal · r1`
 

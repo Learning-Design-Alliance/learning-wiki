@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2012
 sources:
-  - id: what-is-working-memory-an-introduction-and-review-2012
-    resource: "https://en.wikipedia.org/wiki/Working_memory"
-    title: "What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory"
-    author: What is Working Memory? An Introduction and Review
+  - id: cowan-2014
+    resource: "https://doi.org/10.1007/s10648-013-9246-y"
+    title: "Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)"
+    author: Cowan
     q: 2
     i: "?"
     kind: review
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In an incidental task, same-list pair recognition was better for words from 3-item lists (about 59%) than from 6- or 9-item lists (about 53%), supporting binding in the focus of attention. [→ What is Working Memory? An Introduction and Review 2012](#what-is-working-memory-an-introduction-and-review-2012)
+`q2 i?` In an incidental task, same-list pair recognition was better for words from 3-item lists (about 59%) than from 6- or 9-item lists (about 53%), supporting binding in the focus of attention. [→ Cowan 2014](#cowan-2014)
 
 ## Evidence
 
-### What is Working Memory? An Introduction and Review 2012
+### Cowan 2014
 
-What is Working Memory? An Introduction and Review. (2012). https://en.wikipedia.org/wiki/Working_memory
+Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)
 
 `q2 · i?` · `review · r?`
 

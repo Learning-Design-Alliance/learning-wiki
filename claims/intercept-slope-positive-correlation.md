@@ -33,7 +33,7 @@ sources:
 
 ### Angel Blanch 2015
 
-Angel Blanch. (2015). Evaluating fluid and crystallized abilities in the performance of an educational process. Springer Verlag. http://hdl.handle.net/10459.1/48328
+Angel Blanch. (2015). Evaluating fluid and crystallized abilities in the performance of an educational process. Springer Verlag. http://hdl.handle.net/10459.1/48328 [doi:10.1007/s11251-015-9345-x](https://doi.org/10.1007/s11251-015-9345-x)
 
 `q2 · i?` · `associational · r1`
 

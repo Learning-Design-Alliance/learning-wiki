@@ -33,7 +33,7 @@ sources:
 
 ### Liu 2011
 
-Liu, T.-C., Lin, Y.-C., Tsai, M.-J., & Paas, F. (2011). Split-attention and redundancy effects on mobile learning in physical environments. Computers & Education. https://ro.uow.edu.au/edupapers/784
+Liu, T.-C., Lin, Y.-C., Tsai, M.-J., & Paas, F. (2011). Split-attention and redundancy effects on mobile learning in physical environments. Computers & Education. https://ro.uow.edu.au/edupapers/784 [doi:10.1016/j.compedu.2011.08.007](https://doi.org/10.1016/j.compedu.2011.08.007)
 
 `q2 · i?` · `causal · r2`
 

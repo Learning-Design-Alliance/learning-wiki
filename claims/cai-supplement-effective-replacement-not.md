@@ -33,7 +33,7 @@ sources:
 
 ### Karen Larwin & David Larwin 2011
 
-Karen Larwin & David Larwin. (2011). A Meta-Analysis Examining the Impact of Computer-Assisted Instruction on Postsecondary Statistics Education: 40 Years of Research. Journal of Research on Technology in Education, 43(3), 253–278. https://eric.ed.gov/?id=EJ918907
+Karen Larwin & David Larwin. (2011). A Meta-Analysis Examining the Impact of Computer-Assisted Instruction on Postsecondary Statistics Education: 40 Years of Research. Journal of Research on Technology in Education, 43(3), 253–278. https://eric.ed.gov/?id=EJ918907 [doi:10.1080/15391523.2011.10782572](https://doi.org/10.1080/15391523.2011.10782572)
 
 `q3 · i?` · `quant-synthesis · r3`
 

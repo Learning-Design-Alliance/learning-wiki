@@ -43,7 +43,7 @@ sources:
 
 ### Ger Ebru 2023
 
-Ger Ebru, Roebers Claudia M. (2023). The Relationship between Executive Functions, Working Memory, and Intelligence in Kindergarten Children. Journal of Intelligence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10143737/
+Ger Ebru, Roebers Claudia M. (2023). The Relationship between Executive Functions, Working Memory, and Intelligence in Kindergarten Children. Journal of Intelligence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10143737/ [doi:10.3390/jintelligence11040064](https://doi.org/10.3390/jintelligence11040064)
 
 `q3 · i3` · `associational · r2`
 

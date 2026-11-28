@@ -33,7 +33,7 @@ sources:
 
 ### Rodriguez 2003
 
-Michael C. Rodriguez. (2003). Construct Equivalence of Multiple-Choice and Constructed-Response Items: A Random Effects Synthesis of Correlations. Journal of Educational Measurement, 40(2). https://www.jstor.org/stable/1435344
+Michael C. Rodriguez. (2003). Construct Equivalence of Multiple-Choice and Constructed-Response Items: A Random Effects Synthesis of Correlations. Journal of Educational Measurement, 40(2). https://www.jstor.org/stable/1435344 [doi:10.1111/j.1745-3984.2003.tb01102.x](https://doi.org/10.1111/j.1745-3984.2003.tb01102.x)
 
 `q2 · i?` · `quant-synthesis · r2`
 

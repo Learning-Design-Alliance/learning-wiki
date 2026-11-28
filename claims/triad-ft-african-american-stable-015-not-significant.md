@@ -33,7 +33,7 @@ sources:
 
 ### Douglas H. Clements 2013
 
-Douglas H. Clements, Julie Sarama, Carolyn Layzer, Fatih Unlu, Christopher B. Wolfe, Mary Elaine Spitler. (2013). Longitudinal evaluation of a scale-up model for teaching mathematics with trajectories and technologies: Persistence of effects three years after the treatment. SREE Spring 2013 Conference Abstract. https://eric.ed.gov/?id=ED563385
+Douglas H. Clements, Julie Sarama, Carolyn Layzer, Fatih Unlu, Christopher B. Wolfe, Mary Elaine Spitler. (2013). Longitudinal evaluation of a scale-up model for teaching mathematics with trajectories and technologies: Persistence of effects three years after the treatment. SREE Spring 2013 Conference Abstract. https://eric.ed.gov/?id=ED563385 [doi:10.3102/0002831212469270](https://doi.org/10.3102/0002831212469270)
 
 `q3 · i0` · `causal · r2`
 

@@ -33,7 +33,7 @@ sources:
 
 ### Bedny 2005
 
-Bedny, G. Z., & Harris, S. R. (2005). The Systemic-Structural Theory of Activity: Applications to the Study of Human Work. Mind, Culture and Activity, 12(2), 128-147. https://portal.issn.org/resource/ISSN/1074-9039
+Bedny, G. Z., & Harris, S. R. (2005). The Systemic-Structural Theory of Activity: Applications to the Study of Human Work. Mind, Culture and Activity, 12(2), 128-147. https://portal.issn.org/resource/ISSN/1074-9039 [doi:10.1207/s15327884mca1202_4](https://doi.org/10.1207/s15327884mca1202_4)
 
 `q1 · i?` · `theoretical · r3`
 

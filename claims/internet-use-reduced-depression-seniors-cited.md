@@ -33,7 +33,7 @@ sources:
 
 ### Harvey J. GINSBURG 2016
 
-Harvey J. GINSBURG, Rebecca CAMERON, Roque V. MENDEZ & Michael WESTHOFF. (2016). Helping others use social media: age stereotypes when estimating learner's success. Psychology, Society, & Education, 8(1), 1-12. https://eric.ed.gov/?id=EJ1123456
+Harvey J. GINSBURG, Rebecca CAMERON, Roque V. MENDEZ & Michael WESTHOFF. (2016). Helping others use social media: age stereotypes when estimating learner's success. Psychology, Society, & Education, 8(1), 1-12. https://eric.ed.gov/?id=EJ1123456 [doi:10.25115/psye.v8i1.456](https://doi.org/10.25115/psye.v8i1.456)
 
 `q2 · i?` · `associational · r?`
 

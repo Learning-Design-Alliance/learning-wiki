@@ -33,7 +33,7 @@ sources:
 
 ### Underwood 1962
 
-Underwood, B. J., & Keppel, G. (1962). One-Trial Learning? Journal of Verbal Learning and Verbal Behavior, 1, 1-13. https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior
+Underwood, B. J., & Keppel, G. (1962). One-Trial Learning? Journal of Verbal Learning and Verbal Behavior, 1, 1-13. https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior [doi:10.1016/s0022-5371(62)80013-9](<https://doi.org/10.1016/s0022-5371(62)80013-9>)
 
 `q1 · i?` · `causal · r2`
 

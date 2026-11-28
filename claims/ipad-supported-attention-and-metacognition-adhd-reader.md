@@ -33,7 +33,7 @@ sources:
 
 ### McClanahan 2012
 
-McClanahan, B., Williams, K., Kennedy, E., & Tate, S. (2012). A Breakthrough for Josh: How Use of an iPad Facilitated Reading Improvement. TechTrends, 56(3). https://link.springer.com/journal/11528
+McClanahan, B., Williams, K., Kennedy, E., & Tate, S. (2012). A Breakthrough for Josh: How Use of an iPad Facilitated Reading Improvement. TechTrends, 56(3). https://link.springer.com/journal/11528 [doi:10.1007/s11528-012-0572-6](https://doi.org/10.1007/s11528-012-0572-6)
 
 `q1 · i?` · `qualitative · r2`
 

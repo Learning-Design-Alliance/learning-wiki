@@ -33,7 +33,7 @@ sources:
 
 ### Dixon and Wu 2014
 
-L. Quentin Dixon & Shuang Wu. (2014). Understanding Language Learning: Review of the Application of the Interaction Model in Foreign Language Contexts. Malaysian Journal of Learning and Instruction, 11, 23-39. https://eric.ed.gov/?id=EJ1137251
+L. Quentin Dixon & Shuang Wu. (2014). Understanding Language Learning: Review of the Application of the Interaction Model in Foreign Language Contexts. Malaysian Journal of Learning and Instruction, 11, 23-39. https://eric.ed.gov/?id=EJ1137251 [doi:10.32890/mjli2014.11.2](https://doi.org/10.32890/mjli2014.11.2)
 
 `q2 · i?` · `associational · r?`
 

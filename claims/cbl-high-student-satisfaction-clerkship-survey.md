@@ -33,7 +33,7 @@ sources:
 
 ### Salaheldin 2024
 
-Salaheldin, G.M., Hamza, I.M.H., Abdelmoniem, A.W., Mohamed, H.I., Abdelrhim, A.I. (2024). Medical students’ perceptions towards implementing case-based learning in the clinical teaching and clerkship training. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10900817/
+Salaheldin, G.M., Hamza, I.M.H., Abdelmoniem, A.W., Mohamed, H.I., Abdelrhim, A.I. (2024). Medical students’ perceptions towards implementing case-based learning in the clinical teaching and clerkship training. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10900817/ [doi:10.1186/s12909-024-05183-x](https://doi.org/10.1186/s12909-024-05183-x)
 
 `q2 · i?` · `associational · r1`
 

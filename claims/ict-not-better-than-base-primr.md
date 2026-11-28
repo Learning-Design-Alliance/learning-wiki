@@ -33,7 +33,7 @@ sources:
 
 ### Piper 2015
 
-Piper, B., Jepkemei, E., Kwayumba, D., & Kibukho, K. (2015). Kenya's ICT Policy in Practice: The Effectiveness of Tablets and E-readers in Improving Student Outcomes. FIRE: Forum for International Research in Education, 2(1). http://preserve.lehigh.edu/fire/vol2/iss1/2
+Piper, B., Jepkemei, E., Kwayumba, D., & Kibukho, K. (2015). Kenya's ICT Policy in Practice: The Effectiveness of Tablets and E-readers in Improving Student Outcomes. FIRE: Forum for International Research in Education, 2(1). http://preserve.lehigh.edu/fire/vol2/iss1/2 [doi:10.18275/fire201502011025](https://doi.org/10.18275/fire201502011025)
 
 `q2 · i?` · `causal · r2`
 

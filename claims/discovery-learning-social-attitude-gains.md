@@ -33,7 +33,7 @@ sources:
 
 ### Hanafi 2016
 
-Hanafi. (2016). The Effect of Discovery Learning Method Application on Increasing Students' Listening Outcome and Social Attitude. Dinamika Ilmu, Vol. 16 No. 2. https://portal.issn.org/resource/ISSN/1411-3031
+Hanafi. (2016). The Effect of Discovery Learning Method Application on Increasing Students' Listening Outcome and Social Attitude. Dinamika Ilmu, Vol. 16 No. 2. https://portal.issn.org/resource/ISSN/1411-3031 [doi:10.21093/di.v16i2.552](https://doi.org/10.21093/di.v16i2.552)
 
 `q2 · i3` · `causal · r1`
 

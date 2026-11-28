@@ -42,7 +42,7 @@ sources:
 
 ### Chandler 1991
 
-Chandler, P. & Sweller, J. (1991). Cognitive Load Theory and the Format of Instruction. Cognition and Instruction, 8(4). http://ro.uow.edu.au/edupapers/128
+Chandler, P. & Sweller, J. (1991). Cognitive Load Theory and the Format of Instruction. Cognition and Instruction, 8(4). http://ro.uow.edu.au/edupapers/128 [doi:10.1207/s1532690xci0804_2](https://doi.org/10.1207/s1532690xci0804_2)
 
 `q3 · i?` · `causal · r2`
 

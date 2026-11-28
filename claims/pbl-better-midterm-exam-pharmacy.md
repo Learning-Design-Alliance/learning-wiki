@@ -34,7 +34,7 @@ sources:
 
 ### Galvao Tais F. 2014
 
-Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G. (2014). Problem-Based Learning in Pharmaceutical Education: A Systematic Review and Meta-Analysis. The Scientific World Journal. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/
+Galvao Tais F., Silva Marcus T., Neiva Celiane S., Ribeiro Laura M., Pereira Mauricio G. (2014). Problem-Based Learning in Pharmaceutical Education: A Systematic Review and Meta-Analysis. The Scientific World Journal. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3950357/ [doi:10.1155/2014/578382](https://doi.org/10.1155/2014/578382)
 
 `q3 · i1` · `quant-synthesis · r1`
 

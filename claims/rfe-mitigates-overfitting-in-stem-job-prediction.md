@@ -34,7 +34,7 @@ sources:
 
 ### Yeung 2018
 
-Yeung, C.-K., Lin, Z., Yang, K., & Yeung, D.-Y. (2018). Incorporating Features Learned by an Enhanced Deep Knowledge Tracing Model for STEM/Non-STEM Job Prediction. arXiv preprint arXiv:1806.03256. https://arxiv.org/abs/1806.03256
+Yeung, C.-K., Lin, Z., Yang, K., & Yeung, D.-Y. (2018). Incorporating Features Learned by an Enhanced Deep Knowledge Tracing Model for STEM/Non-STEM Job Prediction. arXiv preprint arXiv:1806.03256. https://arxiv.org/abs/1806.03256 [doi:10.1007/s40593-019-00175-1](https://doi.org/10.1007/s40593-019-00175-1)
 
 `q2 · i?` · `associational · r1`
 

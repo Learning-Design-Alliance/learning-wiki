@@ -33,7 +33,7 @@ sources:
 
 ### Cancela J 2019
 
-Cancela J, Burgo H, Sande E. (2019). Physical fitness and executive functions in adolescents: cross-sectional associations with academic achievement. J. Phys. Ther. Sci. 31: 556–562. https://www.jstage.jst.go.jp/article/jpts/31/7/31_17-478/_article
+Cancela J, Burgo H, Sande E. (2019). Physical fitness and executive functions in adolescents: cross-sectional associations with academic achievement. J. Phys. Ther. Sci. 31: 556–562. https://www.jstage.jst.go.jp/article/jpts/31/7/31_17-478/_article [doi:10.1589/jpts.31.556](https://doi.org/10.1589/jpts.31.556)
 
 `q3 · i?` · `associational · r2`
 

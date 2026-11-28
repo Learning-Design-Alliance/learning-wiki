@@ -33,7 +33,7 @@ sources:
 
 ### Gehlbach 2021
 
-Gehlbach, H., Mascio, B., & McIntyre, J. (2021). Social perspective taking: A professional development induction to improve teacher-student relationships and student learning. Journal of Educational Psychology (in press). https://osf.io/suhvj/
+Gehlbach, H., Mascio, B., & McIntyre, J. (2021). Social perspective taking: A professional development induction to improve teacher-student relationships and student learning. Journal of Educational Psychology (in press). https://osf.io/suhvj/ [doi:10.35542/osf.io/yvcdb](https://doi.org/10.35542/osf.io/yvcdb)
 
 `q3 · i0` · `causal · r3`
 

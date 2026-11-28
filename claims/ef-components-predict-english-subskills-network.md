@@ -34,7 +34,7 @@ sources:
 
 ### Ma 2023
 
-Ma, C., Song, M., & Zhao, X. (2023). The impact of executive functions on English academic performance among Chinese primary school students: A network analysis. https://www.nwnu.edu.cn
+Ma, C., Song, M., & Zhao, X. (2023). The impact of executive functions on English academic performance among Chinese primary school students: A network analysis. https://www.nwnu.edu.cn [doi:10.31234/osf.io/yf92p](https://doi.org/10.31234/osf.io/yf92p)
 
 `q2 · i?` · `associational · r2`
 

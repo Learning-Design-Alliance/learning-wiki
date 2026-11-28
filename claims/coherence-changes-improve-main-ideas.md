@@ -33,7 +33,7 @@ sources:
 
 ### Vidal-Abarca 1998
 
-Vidal-Abarca, E., & Sanjosé, V. (1998). Levels of comprehension of scientific prose: The role of text variables. Learning and Instruction, 8(3), 215-233. https://www.sciencedirect.com/science/article/abs/pii/S0959475297000200
+Vidal-Abarca, E., & Sanjosé, V. (1998). Levels of comprehension of scientific prose: The role of text variables. Learning and Instruction, 8(3), 215-233. https://www.sciencedirect.com/science/article/abs/pii/S0959475297000200 [doi:10.1016/s0959-4752(97)00020-0](<https://doi.org/10.1016/s0959-4752(97)00020-0>)
 
 `q2 · i?` · `causal · r2`
 

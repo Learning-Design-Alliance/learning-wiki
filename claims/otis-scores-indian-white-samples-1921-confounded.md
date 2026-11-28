@@ -42,7 +42,7 @@ sources:
 
 ### Gates 1921
 
-Gates, A. I. (1921). Educational Psychology at the Chicago Meetings of Scientific Societies. The Journal of Educational Psychology, 12(2). https://psycnet.apa.org/journal/edu
+Gates, A. I. (1921). Educational Psychology at the Chicago Meetings of Scientific Societies. The Journal of Educational Psychology, 12(2). https://psycnet.apa.org/journal/edu [doi:10.1037/h0068729](https://doi.org/10.1037/h0068729)
 
 `q1 · i?` · `associational · r1`
 

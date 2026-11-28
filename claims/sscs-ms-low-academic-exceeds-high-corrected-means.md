@@ -33,7 +33,7 @@ sources:
 
 ### Yusnaeni 2017
 
-Yusnaeni, Corebima, A. D., Susilo, H. & Zubaidah, S. (2017). Creative Thinking of Low Academic Student Undergoing Search Solve Create and Share Learning Integrated with Metacognitive Strategy. International Journal of Instruction, 10(2), 245-262. http://www.e-iji.net/dosyalar/iji_2017_2_16.pdf
+Yusnaeni, Corebima, A. D., Susilo, H. & Zubaidah, S. (2017). Creative Thinking of Low Academic Student Undergoing Search Solve Create and Share Learning Integrated with Metacognitive Strategy. International Journal of Instruction, 10(2), 245-262. http://www.e-iji.net/dosyalar/iji_2017_2_16.pdf [doi:10.12973/iji.2017.10216a](https://doi.org/10.12973/iji.2017.10216a)
 
 `q2 · i?` · `causal · r2`
 

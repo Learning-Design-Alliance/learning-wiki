@@ -34,7 +34,7 @@ sources:
 
 ### Wendi Mizer Stachler 2013
 
-Wendi Mizer Stachler, R. Brent Young, Mari Borr. (2013). Sustainability of professional development to enhance student achievement: A shift in the professional development paradigm. Journal of Agricultural Education, 54(4), 13-30. https://eric.ed.gov/?id=EJ1122391
+Wendi Mizer Stachler, R. Brent Young, Mari Borr. (2013). Sustainability of professional development to enhance student achievement: A shift in the professional development paradigm. Journal of Agricultural Education, 54(4), 13-30. https://eric.ed.gov/?id=EJ1122391 [doi:10.5032/jae.2013.13](https://doi.org/10.5032/jae.2013.13)
 
 `q2 · i?` · `associational · r1`
 

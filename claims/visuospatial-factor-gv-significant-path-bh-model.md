@@ -33,7 +33,7 @@ sources:
 
 ### Gray Shelley 2016
 
-Gray Shelley, Green Samuel, Alt Mary, Hogan Tiffany P., Kuo Trudy, Brinkley Shara, Cowan Nelson. (2016). The Structure of Working Memory in Young Children and Its Relation to Intelligence. Journal of Memory and Language. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5157932/
+Gray Shelley, Green Samuel, Alt Mary, Hogan Tiffany P., Kuo Trudy, Brinkley Shara, Cowan Nelson. (2016). The Structure of Working Memory in Young Children and Its Relation to Intelligence. Journal of Memory and Language. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5157932/ [doi:10.1016/j.jml.2016.06.004](https://doi.org/10.1016/j.jml.2016.06.004)
 
 `q3 · i?` · `associational · r2`
 

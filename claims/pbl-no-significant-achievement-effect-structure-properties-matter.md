@@ -33,7 +33,7 @@ sources:
 
 ### Kızkapan 2017
 
-Kızkapan, O. & Bektaş, O. (2017). The Effect of Project Based Learning on Seventh Grade Students' Academic Achievement. International Journal of Instruction, 10(1), 37-54. http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf
+Kızkapan, O. & Bektaş, O. (2017). The Effect of Project Based Learning on Seventh Grade Students' Academic Achievement. International Journal of Instruction, 10(1), 37-54. http://www.e-iji.net/dosyalar/iji_2017_1_3.pdf [doi:10.12973/iji.2017.1013a](https://doi.org/10.12973/iji.2017.1013a)
 
 `q3 · i?` · `causal · r1`
 

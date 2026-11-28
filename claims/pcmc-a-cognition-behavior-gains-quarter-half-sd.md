@@ -33,7 +33,7 @@ sources:
 
 ### Pakulak 2013
 
-Pakulak, E., Stevens, C., Bell, T. A., Fanning, J., Klein, S., Isbell, E., & Neville, H. (2013). Family-based training program improves brain function, cognition, and behavior in lower socioeconomic status preschoolers. SREE Fall 2013 Conference Abstract. https://eric.ed.gov/?id=ED563293
+Pakulak, E., Stevens, C., Bell, T. A., Fanning, J., Klein, S., Isbell, E., & Neville, H. (2013). Family-based training program improves brain function, cognition, and behavior in lower socioeconomic status preschoolers. SREE Fall 2013 Conference Abstract. https://eric.ed.gov/?id=ED563293 [doi:10.1073/pnas.1304437110](https://doi.org/10.1073/pnas.1304437110)
 
 `q3 · i?` · `causal · r2`
 

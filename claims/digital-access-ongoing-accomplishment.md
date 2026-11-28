@@ -35,7 +35,7 @@ sources:
 
 ### Smythe 2017
 
-Smythe, S., & Breshears, S. (2017). Complicating Access: Digital Inequality And Adult Learning In A Public-Access Computing Space. The Canadian Journal for the Study of Adult Education, 29(1), 67-81. https://eric.ed.gov/?id=EJ1139334
+Smythe, S., & Breshears, S. (2017). Complicating Access: Digital Inequality And Adult Learning In A Public-Access Computing Space. The Canadian Journal for the Study of Adult Education, 29(1), 67-81. https://eric.ed.gov/?id=EJ1139334 [doi:10.56105/cjsae.v29i1.5362](https://doi.org/10.56105/cjsae.v29i1.5362)
 
 `q2 · i?` · `qualitative · r2`
 

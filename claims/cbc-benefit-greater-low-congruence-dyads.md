@@ -51,7 +51,7 @@ sources:
 
 ### S. Andrew Garbacz 2015
 
-S. Andrew Garbacz, Susan M. Sheridan, Natalie A. Koziol, Kyongboon Kwon, Shannon R. Holmes. (2015). Congruence in Parent–Teacher Communication: Implications for the Efficacy of CBC for Students With Behavioral Concerns. School Psychology Review, 44(2), 150–168. https://www.nasponline.org/publications/periodicals/spr
+S. Andrew Garbacz, Susan M. Sheridan, Natalie A. Koziol, Kyongboon Kwon, Shannon R. Holmes. (2015). Congruence in Parent–Teacher Communication: Implications for the Efficacy of CBC for Students With Behavioral Concerns. School Psychology Review, 44(2), 150–168. https://www.nasponline.org/publications/periodicals/spr [doi:10.17105/spr-14-0035.1](https://doi.org/10.17105/spr-14-0035.1)
 
 `q3 · i3` · `causal · r2`
 

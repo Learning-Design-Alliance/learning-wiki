@@ -33,7 +33,7 @@ sources:
 
 ### Kirk M. Lundblade 2025
 
-Kirk M. Lundblade. (2025). What Video Games Have Taught Us: Two Decades of Gaming and Learning. In Historiographies of Game Studies (Punctum Books). https://www.jstor.org/stable/jj.31913371.9
+Kirk M. Lundblade. (2025). What Video Games Have Taught Us: Two Decades of Gaming and Learning. In Historiographies of Game Studies (Punctum Books). https://www.jstor.org/stable/jj.31913371.9 [doi:10.53288/0441.1.08](https://doi.org/10.53288/0441.1.08)
 
 `q1 · i?` · `qualitative · r2`
 

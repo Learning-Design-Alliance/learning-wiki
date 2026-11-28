@@ -33,7 +33,7 @@ sources:
 
 ### Daniel P. Kelly and Teomara Rutherford 2017
 
-Daniel P. Kelly and Teomara Rutherford. (2017). Khan Academy as Supplemental Instruction: A Controlled Study of a Computer-Based Mathematics Intervention. International Review of Research in Open and Distributed Learning, 18(4). https://eric.ed.gov/?id=EJ1146230
+Daniel P. Kelly and Teomara Rutherford. (2017). Khan Academy as Supplemental Instruction: A Controlled Study of a Computer-Based Mathematics Intervention. International Review of Research in Open and Distributed Learning, 18(4). https://eric.ed.gov/?id=EJ1146230 [doi:10.19173/irrodl.v18i4.2984](https://doi.org/10.19173/irrodl.v18i4.2984)
 
 `q2 · i3` · `causal · r1`
 

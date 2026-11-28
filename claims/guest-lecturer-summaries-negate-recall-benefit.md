@@ -42,7 +42,7 @@ sources:
 
 ### Fanguy 2017
 
-Fanguy, M., Costley, J., & Baldwin, M. (2017). Pinch Hitter: The Effectiveness of Content Summaries Delivered by a Guest Lecturer in Online Course Videos. International Review of Research in Open and Distributed Learning, 18(7). http://www.irrodl.org/index.php/irrodl/article/view/3210
+Fanguy, M., Costley, J., & Baldwin, M. (2017). Pinch Hitter: The Effectiveness of Content Summaries Delivered by a Guest Lecturer in Online Course Videos. International Review of Research in Open and Distributed Learning, 18(7). http://www.irrodl.org/index.php/irrodl/article/view/3210 [doi:10.19173/irrodl.v18i7.3208](https://doi.org/10.19173/irrodl.v18i7.3208)
 
 `q3 · i?` · `causal · r2`
 

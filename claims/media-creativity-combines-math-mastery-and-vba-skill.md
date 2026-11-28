@@ -33,7 +33,7 @@ sources:
 
 ### Rohaeti 2019
 
-Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive learning media for school level mathematics through open-ended approach aided by Visual Basic application for Excel. Journal on Mathematics Education, 10(1), 59-68. https://eric.ed.gov/?id=EJ1204890
+Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive learning media for school level mathematics through open-ended approach aided by Visual Basic application for Excel. Journal on Mathematics Education, 10(1), 59-68. https://eric.ed.gov/?id=EJ1204890 [doi:10.22342/jme.10.1.5391.59-68](https://doi.org/10.22342/jme.10.1.5391.59-68)
 
 `q1 · i?` · `causal · r1`
 

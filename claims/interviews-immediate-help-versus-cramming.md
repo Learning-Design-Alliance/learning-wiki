@@ -33,7 +33,7 @@ sources:
 
 ### Sun and Wu 2015
 
-Sun and Wu. (2015). Analysis of Learning Achievement and Teacher–Student Interactions in Flipped and Conventional Classrooms. http://www.oeconsortium.org/about-oec/
+Sun and Wu. (2015). Analysis of Learning Achievement and Teacher–Student Interactions in Flipped and Conventional Classrooms. http://www.oeconsortium.org/about-oec/ [doi:10.19173/irrodl.v17i1.2116](https://doi.org/10.19173/irrodl.v17i1.2116)
 
 `q1 · i?` · `causal · r1`
 

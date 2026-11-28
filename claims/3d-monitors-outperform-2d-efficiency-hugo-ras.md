@@ -33,7 +33,7 @@ sources:
 
 ### Østdal TB 2024
 
-Østdal TB, Tang DHY, Olsen RG, Olsen LM, Konge L, Bjerrum F. (2024). 3D monitors improve performance on the HUGO™ RAS system: a randomised trial. Surgical Endoscopy. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11615040/
+Østdal TB, Tang DHY, Olsen RG, Olsen LM, Konge L, Bjerrum F. (2024). 3D monitors improve performance on the HUGO™ RAS system: a randomised trial. Surgical Endoscopy. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11615040/ [doi:10.1007/s00464-024-11275-y](https://doi.org/10.1007/s00464-024-11275-y)
 
 `q3 · i?` · `causal · r2`
 
