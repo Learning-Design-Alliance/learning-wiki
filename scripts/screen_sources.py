@@ -378,6 +378,15 @@ def settled_ids():
         ids.add(e.get("id"))
         if e.get("doi"):
             dois.add(str(e["doi"]).lower())
+    # A study a claim's evidence already cites is in the wiki, whatever the manifest says: many were
+    # ingested before the manifest recorded DOIs, or reached the wiki through another source. 627 of the
+    # 3,214 members of the OpenAlex universe were (2026-11-28), and screening them again would ingest them
+    # twice.
+    doi_re = re.compile(r"10\.\d{4,9}/[^\s)\]>\"<]+")
+    for p in (WIKI_ROOT / "claims").glob("*.md"):
+        ev = p.read_text(encoding="utf-8", errors="replace").split("\n## Evidence", 1)
+        if len(ev) == 2:
+            dois.update(m.rstrip(".,;:").lower() for m in doi_re.findall(ev[1]))
     return ids, dois
 
 
