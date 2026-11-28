@@ -13,7 +13,7 @@ generated:
 # LIT programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A literacy intervention programme that implements reciprocal teaching through staff training and structured lesson plans to develop reading comprehension and metacognitive strategy use.
@@ -24,8 +24,6 @@ A literacy intervention programme that implements reciprocal teaching through st
 
 ### Claims
 
-- [A meta-analysis cited as background found reciprocal teaching effects of 0.32 SD on reading tests and 0.88 SD on experimenter-developed tests](../claims/reciprocal-teaching-meta-analysis-background-effects.md) [+M]
-- [Groups of 5–6 children led by experienced staff worked best according to programme users](../claims/lit-small-groups-experienced-staff-best.md) [+W]
 
 ## Related Products and Programmes
 

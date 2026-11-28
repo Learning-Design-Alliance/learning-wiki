@@ -64,6 +64,6 @@ ANCOVA with continuous pre-test covariate and robust standard errors compared ad
 
 
 ## Related Claims
-- [No significant instructional-group effects were detected at the six-month follow-up assessment](no-follow-up-group-effects.md) — related
+- No significant instructional-group effects were detected at the six-month follow-up assessment — related
 - [Paired pre-post comparison of the whole sample showed a statistically significant increase in clinical decision-making scores (P < 0.001).](atls-prepost-paired-t-significant-increase-overall.md) — related
 - [AI-assisted training did not significantly improve undergraduate dental students' diagnostic scores for proximal caries extension compared with conventional radiology training](ai-training-no-gain-dental-caries-diagnostic-scores.md) — related

@@ -46,4 +46,4 @@ Extreme groups comparison in the same 265-student cohort for the motor activity 
 
 ## Related Claims
 - [High verbal performance experience (theatre, debate, vocal music) is associated with significantly better first-OSCE results than zero experience (effect size 0.44)](verbal-performance-extreme-groups-osce-effect.md) — related
-- [Baerwald's study of motor imagery finds no relation between development of musical performance skill and degree of native motor endowment](musical-skill-not-dependent-native-motor-endowment.md) — related
+- Baerwald's study of motor imagery finds no relation between development of musical performance skill and degree of native motor endowment — related

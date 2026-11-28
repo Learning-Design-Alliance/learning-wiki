@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: david-miller-and-matthew-schraeder-2015
-    resource: "https://eric.ed.gov/?id=EJ1085089"
-    title: "David Miller and Matthew Schraeder. (2015). Research on Group Learning and Cognitive Science: A Study of Motivation, Knowledge, and Self-Regulation in a Large Lecture College Algebra Class. The Mathematics Educator, Vol. 24, No. 2, 27-55. https://eric.ed.gov/?id=EJ1085089"
+    resource: "https://doi.org/10.63301/tme.v24i2.2002"
+    title: "David Miller and Matthew Schraeder. (2015). Research on Group Learning and Cognitive Science: A Study of Motivation, Knowledge, and Self-Regulation in a Large Lecture College Algebra Class. The Mathematics Educator, Vol. 24, No. 2, 27-55. https://eric.ed.gov/?id=EJ1085089 [doi:10.63301/tme.v24i2.2002](https://doi.org/10.63301/tme.v24i2.2002)"
     author: David Miller and Matthew Schraeder
     q: 3
     i: "?"
@@ -45,6 +45,6 @@ Old ACT math exam (60 questions) administered pre and post as a prior-knowledge 
 
 
 ## Related Claims
-- [Control and experimental groups were equivalent at pre-test but differed significantly at post-test in mathematics achievement](cooperative-learning-pretest-equivalence-posttest-difference.md) — related
-- [CAI-taught LD students narrow but do not close the gap with normal-group students](cai-narrows-gap-with-normal-group.md) — related
+- Control and experimental groups were equivalent at pre-test but differed significantly at post-test in mathematics achievement — related
+- CAI-taught LD students narrow but do not close the gap with normal-group students — related
 - [Prior AI tool use and end-of-semester course scores did not differ between groups, supporting attribution of the score difference to chatbot use](baseline-ai-use-and-course-scores-comparable.md) — related

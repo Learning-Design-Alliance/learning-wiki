@@ -47,4 +47,4 @@ Correlational analysis in the same survey using actual end-of-first-year GPA ret
 ## Related Claims
 - [Self-report academic threat appraisal predicts progression to second year at first attempt, but explains only a small share of variance](threat-appraisal-predicts-progression.md) — related
 - [Challenge state correlates positively with academic self-efficacy, resilience, grit, and growth mindset](challenge-state-correlates-noncognitive.md) — related
-- [Latent correlations show threat appraisal flips from positive to negative with attainment value between T1 and T3](latent-correlations-appraisals-value-efficacy.md) — related
+- Latent correlations show threat appraisal flips from positive to negative with attainment value between T1 and T3 — related

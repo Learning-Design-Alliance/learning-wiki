@@ -45,10 +45,10 @@ Mini-meta-analysis of pedagogical intervention subtypes within the 60-study revi
 
 
 ## Related Claims
-- [Pedagogical interventions have an average effect size 0.862 standard deviations higher than any other intervention type](pedagogical-interventions-0-862-sd-higher.md) — related
-- [Comprehensive equity interventions, instructional time increases, and pedagogical interventions have the strongest pooled effects on learning in Sub-Saharan Africa](ssa-highest-effect-intervention-types.md) — a broader claim this one bears on
+- Pedagogical interventions have an average effect size 0.862 standard deviations higher than any other intervention type — related
+- Comprehensive equity interventions, instructional time increases, and pedagogical interventions have the strongest pooled effects on learning in Sub-Saharan Africa — a broader claim this one bears on
 - [Student-led inquiry-based investigation is identified as the least effective instructional element in PISA 2015 analyses](student-led-inquiry-least-effective-instructional-element.md) — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — reports the opposite
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — reports the opposite
-- [Across education interventions in Sub-Saharan Africa, the overall pooled effect size on student learning is 0.16 with very high heterogeneity (I2 = 80.1%)](ssa-meta-analysis-overall-effect-0-16.md) — related
+- Across education interventions in Sub-Saharan Africa, the overall pooled effect size on student learning is 0.16 with very high heterogeneity (I2 = 80.1%) — related
 - [Hands-on activities are the school science activities meeting the highest degree of learner interest](hands-on-activities-highest-science-interest.md) — related

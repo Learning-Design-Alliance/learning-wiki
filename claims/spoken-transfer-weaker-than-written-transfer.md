@@ -48,6 +48,6 @@ The article's summary of its experimental findings: transfer occurred to near-tr
 - [Mini-game-supported controlled L2 practice transfers to written productive use, with higher accuracy on a written discourse completion test](mini-game-practice-transfers-to-written-productive-wdct.md) — related
 - [Time spent on mini-game practice predicts oral elicited imitation accuracy for learners aware of the grammar focus](practice-time-predicts-oeit-accuracy-aware-group.md) — related
 - [Spoken–written advantages are larger for retention outcomes and multiple-choice test formats than for transfer or mixed formats](outcome-constructs-test-formats-moderate-redundancy.md) — related
-- [Pragmatic routine instruction showed no effect on learners' spoken production three weeks into treatment](pragmatic-instruction-no-effect-spoken-production.md) — related
+- Pragmatic routine instruction showed no effect on learners' spoken production three weeks into treatment — related
 - [Testing effects are stronger when practice and final test formats are identical (g = 0.63) than dissimilar (g = 0.53), supporting transfer-appropriate processing](tap-identical-formats-stronger-effect.md) — related
 - [Mini-game-supported controlled L2 practice improves accuracy and response times on a timed grammaticality judgment test relative to a control group](mini-game-controlled-practice-improves-tgjt-accuracy-and-speed.md) — related

@@ -46,4 +46,4 @@ Post-test only pilot trial analysis of the secondary outcome, measured via the I
 
 ## Related Claims
 - [A responsive PAL does not improve learner attitudes toward the agent, and competency and interaction type show no significant interaction](responsive-pal-no-attitude-benefit-no-interaction.md) — related
-- [The PAL pilot found no differences in literacy or numeracy attainment between intervention and control pupils at post-test](pal-pilot-no-attainment-differences.md) — related
+- The PAL pilot found no differences in literacy or numeracy attainment between intervention and control pupils at post-test — related

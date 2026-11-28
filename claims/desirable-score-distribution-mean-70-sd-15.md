@@ -46,5 +46,5 @@ Analytical derivation (Section 4.3) using conditional expectations of a normal d
 
 ## Related Claims
 - [Under normally distributed marks, CLO attainment is a linear function of questions' average marks and composite student achievement stays constant up to the 70% passing threshold](attainment-linear-achievement-constant-below-threshold.md) — related
-- [The P.E. (median deviation) serves as an equal-step unit of difficulty, defined as the distance cutting off 25% of measures next the median](pe-unit-equal-steps-difficulty.md) — related
+- The P.E. (median deviation) serves as an equal-step unit of difficulty, defined as the distance cutting off 25% of measures next the median — related
 - [ExamGAN generates exam scripts closer to desirable difficulty, validity, rationality, and distinguishability values than RSF, GA, and ExamVAE baselines on three benchmark datasets](examgan-outperforms-baselines-exam-quality.md) — a narrower finding that bears on this claim

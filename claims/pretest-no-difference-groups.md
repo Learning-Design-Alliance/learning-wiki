@@ -46,9 +46,9 @@ Pre-test t-test on grammar success scores comparing the two groups (25 analysed 
 
 ## Related Claims
 - [Animation-supported 5E instruction produced significantly higher post-test grammar success than the current teaching programme in 7th grade Turkish](animation-5e-higher-posttest-grammar-success.md) — related
-- [The control and experimental groups were statistically equivalent on the ESP pre-test before the clicker implementation](esp-pretest-group-equivalence.md) — related
+- The control and experimental groups were statistically equivalent on the ESP pre-test before the clicker implementation — related
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [Before the intervention, experimental and control groups showed no significant difference in self-esteem pre-test scores, though descriptively favoring the control group](pre-test-self-esteem-no-significant-difference.md) — related
 - [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
-- [Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability](fci-pretest-equivalence-iraqi-efl.md) — related
+- Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability — related
 - [IEGI and DEGI produced no significant difference in using English tenses in a pre-defined (receptive) grammar-test context](iegi-degi-no-difference-predefined-context.md) — related

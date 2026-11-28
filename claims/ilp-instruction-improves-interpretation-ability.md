@@ -50,4 +50,4 @@ Quasi-experimental study of 30 undergraduate translation students split into con
 - [The authors interpret their results as showing that explicit metapragmatic instruction provides input enhancement that facilitates interlanguage pragmatic development](input-enhancement-facilitates-pragmatic-development.md) — related
 - [Explicit metapragmatic instruction on requests raises request speech act awareness of intermediate EFL learners relative to regular institute instruction](explicit-metapragmatic-instruction-improves-request-awareness.md) — a broader claim this one bears on
 - [Prompts raised learners' pragmatic awareness of refusals more than explicit feedback or control after a 10-week treatment](prompts-beat-explicit-feedback-refusal-awareness.md) — a broader claim this one bears on
-- [Treatment groups also significantly outperformed controls on categorizing pragmatic routines by function, with a medium effect size](routine-function-categorization-post-test-gain.md) — related
+- Treatment groups also significantly outperformed controls on categorizing pragmatic routines by function, with a medium effect size — related

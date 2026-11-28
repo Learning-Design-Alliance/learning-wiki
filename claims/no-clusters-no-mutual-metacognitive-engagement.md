@@ -46,7 +46,7 @@ Within-episode coding analysis of episodes lacking clusters across the eight pai
 
 ## Related Claims
 - [Shifts from the blue to the green behavioral cluster correspond to shifts from completing the worksheet to discussing ideas](blue-green-shift-marks-framing-shift.md) — related
-- [A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore](behavioral-bids-for-frame-change.md) — related
+- A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore — related
 - [Pairs of students engage in socially mediated metacognition while collaboratively troubleshooting a malfunctioning electric circuit](pairs-engage-smm-collaborative-circuit-troubleshooting.md) — related
 - [Reciprocated metacognitive dialogue (clusters) arose when students were collectively strategizing about measurements or reaching a shared understanding of circuit behavior](clusters-arise-collective-strategizing-shared-understanding.md) — related
 - [Discrepant output episodes yielded the largest diversity of metacognitive and transactive moves and the highest frequency of clusters across groups](discrepant-output-episodes-richest-smm.md) — reports the opposite

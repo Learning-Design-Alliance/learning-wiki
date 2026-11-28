@@ -47,7 +47,7 @@ Comparison of unscaled cumulative final exam scores between pre-story years (201
 ## Related Claims
 - [Scores on two functional-knowledge final exam questions were significantly higher after the story, but a multipart ATP question showed no significant change](functional-knowledge-exam-questions-mixed.md) — related
 - [Quiz-and-reflection and extended-quiz conditions show no significant difference in final exam performance after controlling for prior exam scores](quiz-reflection-vs-extended-quiz-final-exam-no-difference.md) — related
-- [Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course](active-learning-higher-final-exam-scores-writing-research.md) — related
+- Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course — related
 - [Student self-reported negative-emotion responses about metabolism decreased and positive responses increased from week 4 to week 16 in a course using an illustrated story, in one uncontrolled pre-post study](storytelling-improved-metabolism-attitudes.md) — related
 - [Students perceived their understanding of metabolism as significantly improved over the semester](storytelling-improved-perceived-understanding.md) — related
 - [A compressed 6.5-week integrated anatomy course maintained final course grades and was associated with higher USMLE Step 1 anatomy sub-scores relative to the prior 16-week course](compressed-anatomy-course-maintained-outcomes.md) — related

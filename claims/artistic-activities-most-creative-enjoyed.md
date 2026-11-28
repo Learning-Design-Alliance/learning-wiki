@@ -45,7 +45,7 @@ Qualitative dimension of the study: two-dimensioned artistic activities and aest
 
 
 ## Related Claims
-- [Online research was associated with higher creativity in student artwork, with OLC students producing more novel work with a more distinct artistic voice](olc-online-research-creativity.md) — related
+- Online research was associated with higher creativity in student artwork, with OLC students producing more novel work with a more distinct artistic voice — related
 - [Students found Myartspace easy to use and reported the visit was more engaging than traditional museum visits](myartspace-easy-to-use-and-engaging.md) — related
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Museum education activities at a natural history museum significantly increased fourth-grade students' knowledge about the Maraş elephant and its existence in Turkey](museum-education-increased-maras-elephant-knowledge.md) — related

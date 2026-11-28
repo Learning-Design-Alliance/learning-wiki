@@ -49,5 +49,5 @@ Tukey post-hoc comparisons between the two experimental groups showed significan
 - [The program significantly improved pupils' use of language learning strategies versus control](childrens-literature-program-improves-language-learning-strategies.md) — related
 - [The program significantly improved linguistic life skills (oral interpersonal communication) versus control](childrens-literature-program-improves-oral-communication.md) — related
 - [The program significantly improved personal and social life skills versus control](childrens-literature-program-improves-personal-social-skills.md) — related
-- [Tatar-school teachers in course groups taught with communicatively developing methods scored higher than control groups on eight oral-speech characteristics, with no sample size or statistical test reported](communicatively-developing-methods-improve-teacher-coherent-speech.md) — related
+- Tatar-school teachers in course groups taught with communicatively developing methods scored higher than control groups on eight oral-speech characteristics, with no sample size or statistical test reported — related
 - [Pupils' life skills and language learning strategies improved significantly from pre-test to post-test within both experimental groups](within-group-pre-post-gains-life-skills-strategies.md) — related

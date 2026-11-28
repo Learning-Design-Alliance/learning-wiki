@@ -17,7 +17,7 @@ sources:
 # Mother-tongue-first bilingual model: begin schooling in the native language and introduce the second language alongside it
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Drawing on first-language and bilingual programs in Peru, Bolivia, and the United States, the review recommends that students begin schooling in their native tongue and be introduced to the second language while continuing to use their mother tongue. In this model learning of new material is not deferred until students become proficient in the second language; the world language serves as a secondary language for accessing advanced education and resources. The monograph presents this as a workable alternative to Haiti's French-only system.
@@ -38,7 +38,6 @@ Drawing on first-language and bilingual programs in Peru, Bolivia, and the Unite
 
 ## Claims
 
-- [The review reports that students acquire literacy most efficiently in their native language and that expecting literacy in a foreign language hampers academic achievement](../claims/literacy-most-efficient-native-language.md) [+W]
 
 ## Related Strategies
 

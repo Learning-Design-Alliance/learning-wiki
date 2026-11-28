@@ -47,12 +47,12 @@ Theoretical argument in a conceptual article: the author lists five advantages o
 ## Related Claims
 - [E-learning in Nigeria is argued to offer increased access, convenience of time and place, varied resources and individualised learning, but few universities use ICT](e-learning-nigeria-access-benefits-low-adoption.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
-- [Pupils taught with a virtual laboratory solved tasks involving visualization elements more successfully than control-group pupils](virtual-laboratory-improves-visualization-task-performance.md) — related
-- [The virtual-laboratory advantage did not hold on all visualization tasks: task 11 showed no statistically significant group difference](virtual-laboratory-no-difference-task-eleven.md) — related
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — related
-- [The experimental group outperformed the control group on every one of the five visualization tasks individually](experimental-group-more-successful-all-five-visualization-tasks.md) — related
-- [Seventh-grade pupils taught chemical content with a virtual laboratory acquired more knowledge than pupils taught without dynamic visualization](virtual-laboratory-improves-chemical-knowledge-acquisition.md) — related
-- [Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods](e-content-package-posttest-advantage-iupac-nomenclature.md) — related
+- Pupils taught with a virtual laboratory solved tasks involving visualization elements more successfully than control-group pupils — related
+- The virtual-laboratory advantage did not hold on all visualization tasks: task 11 showed no statistically significant group difference — related
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
+- The experimental group outperformed the control group on every one of the five visualization tasks individually — related
+- Seventh-grade pupils taught chemical content with a virtual laboratory acquired more knowledge than pupils taught without dynamic visualization — related
+- Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
 - [Active teacher engagement in designing and implementing laboratory-based learning paths is an essential step toward changing current physics teaching practice](teacher-engagement-in-lab-design-essential-for-practice-change.md) — related
 - [Individualized per-student simulator parameters promoted independent laboratory work in distance learning, making use of another student's results immediately obvious](individualized-simulator-parameters-promote-independence.md) — related
 - [The authors assert that VR laboratory simulation democratizes learning opportunities at a fraction of the cost](vr-labs-democratize-access-assertion.md) — related

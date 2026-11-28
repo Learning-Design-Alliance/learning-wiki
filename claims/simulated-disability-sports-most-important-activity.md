@@ -45,5 +45,5 @@ This is the authors' interpretation rather than a directly tested result. They r
 
 
 ## Related Claims
-- [A three-week Disability Camp Program significantly improved general attitudes of campers without disabilities toward including a peer with a physical disability in a summer sport and leisure activity camp](dcp-improved-general-attitudes-toward-inclusion-camp.md) — related
-- [The DCP significantly improved sport-specific attitudes toward rule and game modifications for basketball, contrasting with prior studies showing decreased sport-specific attitudes](dcp-improved-sport-specific-attitudes-modifications.md) — related
+- A three-week Disability Camp Program significantly improved general attitudes of campers without disabilities toward including a peer with a physical disability in a summer sport and leisure activity camp — related
+- The DCP significantly improved sport-specific attitudes toward rule and game modifications for basketball, contrasting with prior studies showing decreased sport-specific attitudes — related

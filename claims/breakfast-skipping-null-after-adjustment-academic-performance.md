@@ -48,7 +48,7 @@ In the cross-sectional survey, univariate analysis showed skipping breakfast "OR
 - [Breakfast eating frequency is significantly associated with academic performance among Chinese medical and dental students](breakfast-frequency-academic-performance-medical-dental.md) — reports the opposite
 - [Tablet in the bedroom was associated with poor sleep quality in univariate analysis (86.1% vs 71.7%), but this association did not persist in the multivariable model](tablet-bedroom-association-not-persistent.md) — related
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — reports the opposite
-- [Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students](breakfast-consumption-associated-academic-performance-ethiopia.md) — reports the opposite
+- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — reports the opposite
 - [Breakfast skipping is associated with poor academic performance among Ethiopian students (pooled effect size 3.47)](breakfast-skipping-poor-academic-performance-ethiopia.md) — reports the opposite
 - [Gender, socioeconomic status, stress level and DREEM atmosphere score were not significant independent predictors of performance](null-multivariate-predictors-gender-ses-stress-atmosphere.md) — related
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](breakfast-skipping-poor-mathematics-performance.md) — reports the opposite

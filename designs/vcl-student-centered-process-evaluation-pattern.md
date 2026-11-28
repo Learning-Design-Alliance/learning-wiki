@@ -17,7 +17,7 @@ sources:
 # VCL lesson pattern pairing student-centered experiment design with process evaluation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Table 2 enumerates the design characteristics the authors built into the VCL: configuration information that inquires into prior knowledge and adapts lab experiences to daily life; student-centered learning through individual or group decision making, open-ended questions during experiments, and interactive experimentation; a teacher role of starting with an interesting question; planning through multimedia with students selecting inventory and equipment; and evaluation by comparing students' prior knowledge with the experiment result at the end. Free science experiments can be done in class or at home using VCL.
@@ -39,7 +39,6 @@ Table 2 enumerates the design characteristics the authors built into the VCL: co
 - Relating experiments to daily life
 
 ### Claims
-- [Vcl Lab Lessons Rated More Constructivist Than Real Lab](../claims/vcl-lab-lessons-rated-more-constructivist-than-real-lab.md) [+M]
 
 ## Related Designs
 - 

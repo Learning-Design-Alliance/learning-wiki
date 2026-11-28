@@ -17,7 +17,7 @@ sources:
 # Use rubric-scored feedback plus self-assessment and satisfaction checks to develop critical-appraisal skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A concrete teaching strategy the article employed: instructors provide "essential feedback was provided through assessment scores using rubric scores, facilitating reflections on student work" alongside student self-assessment before and after instruction and a satisfaction questionnaire. The strategy positions instructors as coaches and ties feedback to re-evaluation of new clinical studies.
@@ -42,9 +42,6 @@ A concrete teaching strategy the article employed: instructors provide "essentia
 
 ## Claims
 
-- [Instructor feedback on individual CASP-based RCT assignments significantly improved fifth-year pharmacy students' RCT evaluation scores](../claims/feedback-improves-pharmacy-rct-evaluation-scores.md) [+W]
-- [Students reported highest satisfaction with the feedback process in the CASP-based teaching format](../claims/satisfaction-feedback-process-casp-teaching.md) [+W]
-- [Students' self-assessed knowledge of RCT evaluation improved from 36.67% to 80.00% after CASP-based instruction](../claims/self-assessed-rct-knowledge-gains-casp.md) [+W]
 
 ## Related Strategies
 

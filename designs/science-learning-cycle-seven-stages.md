@@ -17,7 +17,7 @@ sources:
 # Science Learning Cycle (SLC) model with seven stages of investigation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 SLC is a learning approach that "use science literature including reflection journals, class notes, the inquiry data, and other artifacts of learning that reflect the stages of a scientific investigation", represented through discussion between group roles. It consists of three interconnected components — organizing the science record, role on literacy cycles, and student-made artifacts — and proceeds through seven stages: questions, prediction, planning, observation, conclusions, new questions or ideas, and conclusion journal. The article applies it in grade-11 physics on Direct Current Electricity.
@@ -40,8 +40,6 @@ SLC is a learning approach that "use science literature including reflection jou
 - independent learning skills
 
 ### Claims
-- [Slc Better Conceptual Understanding Gain](../claims/slc-better-conceptual-understanding-gain.md) [+M]
-- [Slc Higher Learning Independence Scores](../claims/slc-higher-learning-independence-scores.md) [+M]
 
 ## Related Designs
 - 

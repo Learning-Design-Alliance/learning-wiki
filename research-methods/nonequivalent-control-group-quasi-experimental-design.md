@@ -12,7 +12,7 @@ generated:
 # Nonequivalent control group quasi-experimental design
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article adapts Campbell and Stanley's nonequivalent control group design to standalone library instruction: treatment and control sections are pre-existing course sections rather than individually randomized, and an in-class pretest strengthens evidence that the groups are similar. The librarian retains control of administering and collecting pretests, posttests and surveys within the single session. The authors frame this as a site-specific methodological strategy for evaluating pre-session homework independently of identical in-class instruction.
@@ -24,7 +24,6 @@ The article adapts Campbell and Stanley's nonequivalent control group design to 
 - **Pretest–posttest quasi-experimental design with intact classes and pretest as covariate**: The study used a "non- randomized pretest – posttest experimental design in two in tact classes" with two experimental groups, one taught with practical activities and one with practical manual. The pretest was administered to test entry behaviour "and was also used a s covariate in assessing the performance of student s on solubility after treatment". A reshuffled version of the SPT served as posttest after three weeks of treatment. (Rebecca et al. (2017))
 
 ### Claims
-- [Initial physics ability differed between the two experimental groups before treatment](../claims/initial-ability-difference-between-groups.md) [~M]
 
 ## Related Research Methods
 -

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: cunningham-2025
-    resource: "https://hdl.handle.net/10446/299265"
-    title: "Cunningham, Anna J.; Baikousi, Violeta; Eyre, Emma; Duncan, Michael; Crotti, Matteo; Martins, Ricardo; Wood, Clare. (2025). A movement and story-telling intervention improves language and fundamental movement skills and is feasible for delivery by teachers in the first year of school. LEARNING AND INSTRUCTION. https://hdl.handle.net/10446/299265"
+    resource: "https://doi.org/10.1016/j.learninstruc.2025.102110"
+    title: "Cunningham, Anna J.; Baikousi, Violeta; Eyre, Emma; Duncan, Michael; Crotti, Matteo; Martins, Ricardo; Wood, Clare. (2025). A movement and story-telling intervention improves language and fundamental movement skills and is feasible for delivery by teachers in the first year of school. LEARNING AND INSTRUCTION. https://hdl.handle.net/10446/299265 [doi:10.1016/j.learninstruc.2025.102110](https://doi.org/10.1016/j.learninstruc.2025.102110)"
     author: Cunningham, Anna J.; Baikousi, Violeta; Eyre, Emma; Duncan, Michael; Crotti, Matteo; Martins, Ricardo; Wood, Clare
     q: 3
     i: 1

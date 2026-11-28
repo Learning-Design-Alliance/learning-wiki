@@ -17,7 +17,7 @@ sources:
 # Four-part realization procedure for communicatively developing technology in retraining courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article prescribes a concrete procedure for realizing the communicatively developing technology in advanced-training courses. As printed, "The procedure of communicatively developing technology realization must include: 1. Case study of orthoepy and speech culture. 2. Case study – “communicative core” the analysis of texts and connected speech fragments. 3. Seminar-discussion (“rhetoric duel”) on psychological and pedagogic themes. 4. Speech control (correction of IAT listeners` speech activity)." It pairs case-based text analysis with discussion formats and ongoing speech correction.
@@ -39,9 +39,6 @@ The article prescribes a concrete procedure for realizing the communicatively de
 
 ## Claims
 
-- [Tatar-school teachers in course groups taught with communicatively developing methods scored higher than control groups on eight oral-speech characteristics, with no sample size or statistical test reported](../claims/communicatively-developing-methods-improve-teacher-coherent-speech.md) [+W]
-- [Baseline analysis of 600 teacher monologue utterances found most trainees made few mistakes, pointing to need for systematic work on oral text](../claims/baseline-600-utterances-teacher-speech-mistakes.md) [+M]
-- [Group form of orthoepic practicum work is reported as better than frontal form for trainees' individual recording and collective activity](../claims/group-practicum-better-than-frontal-for-speech-training.md) [+W]
 - [Early realization of a shared object/motive bonds adult course participants into a quasi-community](../claims/quasi-community-shared-object-motive.md) [+W]
 
 ## Related Strategies

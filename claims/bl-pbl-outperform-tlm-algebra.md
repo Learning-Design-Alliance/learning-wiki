@@ -47,12 +47,12 @@ Bonferroni post-hoc comparison of treatment groups' adjusted mean scores on the 
 
 ## Related Claims
 - [Descriptive gains in algebra achievement were largest for the blended learning group, followed by PBL and then TLM](bl-largest-descriptive-gain-algebra.md) — related
-- [Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance](bonferroni-corrected-means-blended-vs-traditional.md) — reports the opposite
+- Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance — reports the opposite
 - [Sidak post hoc tests showed blended learning and e-learning each significantly outperformed traditional teaching, but did not differ significantly from each other](sidak-posthoc-blended-elearning-traditional.md) — related
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test researcher-designed higher-order test than students taught with the traditional method](pbl-beats-traditional-method-rdt-further-mathematics.md) — related
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test teacher-made test than students taught with the traditional method](pbl-beats-traditional-method-tmt-further-mathematics.md) — related
 - [Instructional strategy has a statistically significant main effect on senior secondary students' achievement in algebra, with a large partial eta squared of .136](treatment-main-effect-algebra-achievement.md) — related
 - [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
-- [Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions](pbis-highest-adjusted-math-achievement.md) — related
+- Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related
 - [Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students](bpbl-greater-knowledge-gain.md) — related

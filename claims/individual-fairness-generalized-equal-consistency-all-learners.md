@@ -46,5 +46,5 @@ Theoretical/definitional argument in the Problem Formulation. The authors contra
 
 ## Related Claims
 - [A post-processing re-ranking approach balancing personalization and equality of recommended opportunities leads to higher equality with negligible loss in personalization, as reported by the authors](postprocessing-reranking-higher-equality-negligible-personalization-loss.md) — related
-- [The lifelong learning paradigm, introduced in the 1972 Faure report, links learning to equal opportunity and democratisation of education](lifelong-learning-paradium-equal-opportunity-unesco-2013.md) — related
+- The lifelong learning paradigm, introduced in the 1972 Faure report, links learning to equal opportunity and democratisation of education — related
 - [When demographic groups have different base rates, no method can satisfy calibration, equalized odds, and statistical parity simultaneously](impossibility-fairness-metrics-base-rates.md) — related

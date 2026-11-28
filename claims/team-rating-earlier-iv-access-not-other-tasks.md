@@ -68,4 +68,4 @@ Null secondary outcomes from the same adjusted mixed-effects models in the 85-ca
 - [Higher TEAM global ratings are associated with shorter cumulative no-flow time during mechanical CPR deployment in real-world resuscitations](team-global-rating-shorter-mcpr-no-flow-time.md) — related
 - [Higher TEAM global ratings are associated with shorter mechanical CPR deployment duration](team-rating-shorter-mcpr-deployment-duration.md) — related
 - [Leadership is the only TEAM subdimension significantly associated with cumulative no-flow time during MCPR deployment](leadership-only-team-subdimension-associated-no-flow.md) — related
-- [Other timed ACLS actions (first pulse check, compressions, defibrillation, epinephrine, antiarrhythmic) did not differ significantly between RCDP and IS groups, though trends favored RCDP](rcdp-other-timed-acls-metrics-null.md) — related
+- Other timed ACLS actions (first pulse check, compressions, defibrillation, epinephrine, antiarrhythmic) did not differ significantly between RCDP and IS groups, though trends favored RCDP — related

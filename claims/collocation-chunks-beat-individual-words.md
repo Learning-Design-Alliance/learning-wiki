@@ -54,4 +54,4 @@ The review reports this corpus-based collocation instruction study, attributing 
 - [Corpus-based lexical instruction using the Wikipedia Corpus produced significantly higher lexical gains than conventional instruction for medium-level (Level II) learners.](wikipedia-corpus-medium-level-learners-significant-gains.md) — related
 - [Corpus-tool instruction produces no statistically significant advantage over traditional instruction on EFL student teachers' verb-noun collocation knowledge](corpus-tools-no-significant-collocation-knowledge-gain.md) — related
 - [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
-- [Corpus-based collocation findings align with prior concordancing and data-driven learning studies](corpus-collocation-findings-consistent-with-prior-ddl-research.md) — related
+- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — related

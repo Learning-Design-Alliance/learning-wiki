@@ -9,11 +9,10 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2012
-source_checked: 2026-11-05
 sources:
   - id: lin-2012
-    resource: "https://eric.ed.gov/?id=ED574920"
-    title: "Lin, H. (2012). The Effectiveness of Computer-Mediated Communication on SLA: A Meta-Analysis and Research Synthesis. In L. Bradley & S. Thouësny (Eds.), CALL: Using, Learning, Knowing, EUROCALL Conference, Gothenburg, Sweden, Proceedings. Research-publishing.net. https://eric.ed.gov/?id=ED574920"
+    resource: "https://doi.org/10.14705/rpnet.2012.000048"
+    title: "Lin, H. (2012). The Effectiveness of Computer-Mediated Communication on SLA: A Meta-Analysis and Research Synthesis. In L. Bradley & S. Thouësny (Eds.), CALL: Using, Learning, Knowing, EUROCALL Conference, Gothenburg, Sweden, Proceedings. Research-publishing.net. https://eric.ed.gov/?id=ED574920 [doi:10.14705/rpnet.2012.000048](https://doi.org/10.14705/rpnet.2012.000048)"
     author: Lin, H.
     q: 3
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The meta-analysis found that CMC's effectiveness differed by language skill, with outcomes coded into listening, speaking, reading and writing categories. [→ Lin 2012](#lin-2012)

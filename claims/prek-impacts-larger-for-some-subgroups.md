@@ -45,6 +45,6 @@ Subgroup analyses within the same regression-discontinuity study of 2,018 childr
 
 
 ## Related Claims
-- [Head Start impacts on externalizing behavior differed statistically significantly by students' academic quartile, special needs status, and gender](head-start-externalizing-impacts-vary-by-subgroups.md) — related
+- Head Start impacts on externalizing behavior differed statistically significantly by students' academic quartile, special needs status, and gender — related
 - [The prekindergarten program produced small impacts on children's executive functioning and a measure of emotion recognition](prek-small-impacts-executive-function-emotion-recognition.md) — related
 - [A public prekindergarten program combining targeted curricula and coaching produced moderate-to-large impacts on children's language, literacy, numeracy, and mathematics skills](prek-moderate-large-impacts-language-literacy-math.md) — related

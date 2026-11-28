@@ -98,13 +98,13 @@ The authors' meta-analysis of 29 studies (N = 3765) using rigorous pre-post desi
 - [Working memory training shows short-term near-transfer gains but no compelling evidence of consistent long-term academic achievement gains](working-memory-training-no-long-term-academic-gains.md) — related
 - [Transfer-outcome format can favor symbolic controls over manipulative conditions (transfer-appropriate processing), potentially explaining inconsistent transfer findings](transfer-appropriate-processing-manipulatives-inconsistent-transfer.md) — related
 - [Trained students outperformed controls at selecting the more reliable of two contradictory texts, at both post-tests](sourcing-intervention-near-transfer-accuracy.md) — related
-- [The article argues that chemistry offers opportunities for mental training in manipulation, directed observation, correlation of ideas, and logical reasoning beyond its factual content.](chemistry-mental-training-opportunities.md) — related
+- The article argues that chemistry offers opportunities for mental training in manipulation, directed observation, correlation of ideas, and logical reasoning beyond its factual content. — related
 - [Spatial skill-mathematics associations may be particularly strong for lower-SES children, suggesting spatial instruction could promote equity](spatial-instruction-equity-lower-ses.md) — a narrower finding that bears on this claim
 - [The g = 0.28 effect of spatial training on mathematics compares favorably to average effects of other educational and mathematics interventions](spatial-training-effect-compares-favorably-to-other-interventions.md) — related
 - [Not all spatial interventions are equivalent: concrete-material training yields larger math gains than computer-based training, and effects increase with age](spatial-training-moderators-concrete-materials-and-age.md) — possibly the same claim (merge candidate)
 - [Spatial language training improves children's numerical magnitude understanding (number words comparison)](spatial-language-training-improves-magnitude-understanding.md) — related
 - [Action video game training causally improves cognitive skills relative to active control training (small effect, g = 0.30)](avg-training-causal-improvement-g-030.md) — related
 - [Media scaffolding helped students investigate geometry properties, form mental concrete shapes, and complete geometry tasks](media-scaffolding-three-helps-geometry.md) — a narrower finding that bears on this claim
-- [A single session of mental rotation training improves math calculation performance in 6- to 8-year-olds](mental-rotation-training-improves-math-calculation-children.md) — a narrower finding that bears on this claim
-- [Mental rotation training did not generalize to a broader spatial relations test](no-transfer-spatial-relations-pma.md) — related
-- [Spatial training's math effect is concentrated in missing term problems](spatial-training-missing-term-problems.md) — a narrower finding that bears on this claim
+- A single session of mental rotation training improves math calculation performance in 6- to 8-year-olds — a narrower finding that bears on this claim
+- Mental rotation training did not generalize to a broader spatial relations test — related
+- Spatial training's math effect is concentrated in missing term problems — a narrower finding that bears on this claim

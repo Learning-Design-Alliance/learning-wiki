@@ -53,8 +53,8 @@ Moderation analysis within the same longitudinal panel study examined treatment 
 - [The planning-prompt effect on MOOC completion is largest for students enrolled in traditional schools](planning-prompt-effect-larger-traditional-school-students.md) — related
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — related
 - [Student test effort differs substantially across student gender and racial subgroups](test-effort-differs-across-gender-racial-subgroups.md) — related
-- [The OCR program shows a positive differential impact for Hispanic students](ocr-positive-differential-impact-hispanic-students.md) — reports the opposite
-- [Gender and ethnicity moderated the impact of self-affirmation rather than a uniform main effect](self-affirmation-moderated-by-gender-ethnicity.md) — related
+- The OCR program shows a positive differential impact for Hispanic students — reports the opposite
+- Gender and ethnicity moderated the impact of self-affirmation rather than a uniform main effect — related
 - [No significant treatment by demographic interactions were detected in moderation analyses](no-significant-treatment-demographic-interactions.md) — related
 - [The lab–grade correlation shrinks similarly across demographic subgroups, with no subgroup showing a distinct lab benefit](lab-effect-no-subgroup-differences.md) — related
 - [Problem Project scores show moderate positive correlations with final exam scores across all demographic subgroups](problem-project-correlates-with-final-exam.md) — related

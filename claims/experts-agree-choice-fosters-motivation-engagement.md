@@ -44,7 +44,7 @@ Survey and interview findings from this expert study. The authors report that ex
 
 ## Related Claims
 - [In Pilot District 3, majorities of students agreed that Compact Writing Assignments gave them topic choice and that autonomy and varied expression formats improved engagement and writing quality](compact-writing-assignments-student-choice-engagement.md) — a narrower finding that bears on this claim
-- [OLC students reported more favorable attitudes toward art and technology, particularly feeling more choice in what they learned](olc-more-favorable-attitudes-choice.md) — related
+- OLC students reported more favorable attitudes toward art and technology, particularly feeling more choice in what they learned — related
 - [The authors attribute the motivation decrease to researcher-selected applications limiting autonomy, low technological literacy undermining competence, and weak relatedness](sdt-explanation-motivation-decrease-digital-workshop.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
 - [Experts showed strongest agreement with statements about topics not represented on the state literacy initiative website](experts-strongest-agreement-topics-missing-from-website.md) — related

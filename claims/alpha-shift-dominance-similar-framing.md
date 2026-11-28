@@ -47,6 +47,6 @@ Authors' interpretation of the alpha-shift majority in the video-corpus analysis
 ## Related Claims
 - [Of 180 within-group frame shifts in upper-division E&M group problem solving, 55% are gamma shifts (to/from non-framing activities), 40% alpha shifts and 5% beta shifts](group-shift-type-distribution-alpha-beta-gamma.md) — reports the opposite
 - [Frame transitions are brief, on the order of a few seconds, and can be triggered by instructor feedback or groupmate disagreement](brief-frame-transitions-triggered-externally.md) — reports the opposite
-- [A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore](behavioral-bids-for-frame-change.md) — related
+- A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore — related
 - [Productive problem solving can occur in any epistemological frame provided students transition appropriately between frames](productive-solving-any-frame-with-appropriate-transitions.md) — related
 - [When the instructor's frame precedes the students', follow-the-leader behavior dominates (52% of transitions, versus about 20% if frames were uncorrelated)](instructor-leads-follow-the-leader-dominant.md) — related

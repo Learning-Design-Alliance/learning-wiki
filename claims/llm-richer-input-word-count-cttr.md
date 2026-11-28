@@ -65,6 +65,6 @@ Descriptive distributions of the same input measures reported in the results tex
 
 ## Related Claims
 - [GPT-assisted writing shows higher lexical diversity, richness, and noun/non-stopword ratios, while independently authored writing shows higher adverb ratio and sentence-length variability](stylometric-feature-differences-gpt-vs-human.md) — related
-- [Feature operationalization can reverse the direction of the relationship with essay score, as with document length and TTR variants](feature-operationalization-reverses-score-relationship.md) — related
-- [The most predictive linguistic features differ across datasets, overlapping only in lexical diversity measures](aes-predictive-features-not-generalizable-across-corpora.md) — related
+- Feature operationalization can reverse the direction of the relationship with essay score, as with document length and TTR variants — related
+- The most predictive linguistic features differ across datasets, overlapping only in lexical diversity measures — related
 - [Post-learning essays show no significant difference in text complexity or structural measures between LLM and search conditions](no-essay-text-difference-llm-search.md) — related

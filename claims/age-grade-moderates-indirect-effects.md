@@ -52,7 +52,7 @@ Multi-group path analyses across lower elementary (k = 13, N = 1,711), upper ele
 
 ## Related Claims
 - [Morphological awareness has significant indirect effects on reading comprehension via word reading (β = .140) and vocabulary knowledge (β = .190)](ma-indirect-effects-via-word-reading-vocabulary.md) — related
-- [SES shows significant direct and indirect effects on each reading outcome separately, with larger indirect effects through vocabulary for comprehension](ses-effects-on-accuracy-comprehension-fluency-separately.md) — related
+- SES shows significant direct and indirect effects on each reading outcome separately, with larger indirect effects through vocabulary for comprehension — related
 - [Bilingual readers showed a smaller indirect effect of MA on reading comprehension via word reading than monolinguals](bilingual-smaller-indirect-effect-via-word-reading.md) — related
 - [The correlation between morphological awareness and reading comprehension is r = .536 in school-aged readers of English](ma-reading-comprehension-correlation.md) — related
 - [No significant subgroup difference was found in the magnitude of the direct effect of MA on reading comprehension for any moderator (except lower elementary non-significance)](no-subgroup-difference-direct-effect.md) — related

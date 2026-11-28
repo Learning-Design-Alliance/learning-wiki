@@ -49,4 +49,4 @@ Quasi-experimental two-group pretest-posttest study of sixty freshman anesthetic
 - [Schema-based instruction produced significantly higher structure knowledge than translation-based instruction](sbi-significantly-higher-structure-knowledge.md) — a narrower finding that bears on this claim
 - [Schema-based instruction produced significantly higher reading comprehension than translation-based instruction](sbi-significantly-higher-reading-comprehension.md) — a narrower finding that bears on this claim
 - [Schema-based instruction significantly outperformed translation-based instruction on the schema-based cloze posttest while groups were homogeneous at pretest](sbi-outperforms-tbi-sbcmcit-posttest.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related

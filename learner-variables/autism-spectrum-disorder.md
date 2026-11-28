@@ -14,7 +14,7 @@ generated:
 # Autism Spectrum Disorder
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 41 claims (22 show a difference, 14 mixed, 5 no difference) · 22 studies (5 causal, 5 review, 5 associational, 4 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q3` · 6 of 22 report an effect size · 40 claims rest on one study
+> **Evidence** · 36 claims (19 show a difference, 13 mixed, 4 no difference) · 19 studies (5 associational, 4 quant-synthesis, 4 review, 3 causal, 2 theoretical, 1 qualitative), `q1`–`q3` · 5 of 19 report an effect size · 35 claims rest on one study
 
 ## How to read this page
 
@@ -52,10 +52,10 @@ In the research autism appears as a population a design targets (communication s
 - [Most lower secondary students with ASD sought help from teachers at least once in both general and resource class contexts, but interpersonal differences were observed](../claims/asd-students-help-seeking-both-contexts.md) [~M] — learners who differ on it differ in outcomes
 - [Students with ASD always used verbal means to solicit help, plus nonverbal and verbal means to draw teachers' attention](../claims/asd-help-seeking-verbal-and-nonverbal-means.md) [+M] — learners who differ on it differ in outcomes
 - [Students with ASD used new help-seeking categories — ambiguous and organizational help seeking — beyond traditional instrumental help seeking and confirmation-asking](../claims/ambiguous-organizational-help-seeking-asd.md) [+M] — learners who differ on it differ in outcomes
-- [Baseline adaptive skills moderated the ASD-symptom outcome, with children lowest in adaptive skills showing greater symptom reduction](../claims/adaptive-skills-moderate-srs2-outcome.md) [~M] — instruction changes it
-- [Demographics, child IQ, language, ASD diagnostic symptoms, and school SES did not moderate schoolMAX treatment outcomes on any of the three measures](../claims/schoolmax-no-moderation-demographics-iq-language-ses.md) [-M] — an instructional effect differs with it
-- [The schoolMAX intervention was superior to services-as-usual on emotion recognition, ASD symptoms, and social/communication skills in the prior cluster RCT](../claims/schoolmax-superior-to-sau-primary-outcomes.md) [+M] — instruction changes it
-- [Children with Autism Spectrum Disorder who had not received formal reading instruction were capable of improving word recognition ability in preparation for future reading](../claims/asd-children-capable-word-recognition-gains.md) [+M] — learners who differ on it differ in outcomes
+- Baseline adaptive skills moderated the ASD-symptom outcome, with children lowest in adaptive skills showing greater symptom reduction [~M] — instruction changes it
+- Demographics, child IQ, language, ASD diagnostic symptoms, and school SES did not moderate schoolMAX treatment outcomes on any of the three measures [-M] — an instructional effect differs with it
+- The schoolMAX intervention was superior to services-as-usual on emotion recognition, ASD symptoms, and social/communication skills in the prior cluster RCT [+M] — instruction changes it
+- Children with Autism Spectrum Disorder who had not received formal reading instruction were capable of improving word recognition ability in preparation for future reading [+M] — learners who differ on it differ in outcomes
 - [In a responder analysis, 38% of intervention versus 7% of control children recovered or improved on parent-reported autism symptoms, a non-significant difference](../claims/first-step-responder-analysis-asd-risk.md) [-M] — instruction changes it
 - [Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium-to-large but non-significant effects on communication and cooperation](../claims/first-step-parent-reported-asd-outcomes.md) [+M] — instruction changes it
 - [Preschool First Step reduced teacher-reported ASD symptoms and problem behaviors in children at risk for ASD, with Hedges' g from -0.65 to -1.12](../claims/first-step-reduces-teacher-reported-asd-symptoms.md) [+M] — instruction changes it
@@ -92,7 +92,7 @@ Notes for reading these: the processing-speed findings come from two samples (ve
 - [Parents more often report initial difficulty accepting AAC than continued difficulty after time has passed](../claims/aac-acceptance-difficulty-declines-over-time.md) [~W] — population: instruction studied with autistic learners
 - [Self-monitoring interventions produce strong effects for students with ASD across behavioral targets and school settings (overall Tau-U = .83)](../claims/self-monitoring-strong-effects-asd-tau-u-083.md) [+M] — population: instruction studied with autistic learners
 - [Parent Implemented Intervention Improves Outcomes](../claims/parent-implemented-intervention-improves-outcomes.md) [+S] — population: instruction studied with autistic learners
-- [Twenty participants aged 3 to 14 with varying disabilities all demonstrated literacy gains through shared story reading](../claims/twenty-participants-literacy-gains-shared-story-reading.md) [+W] — population: extensive support needs, autism among them
+- Twenty participants aged 3 to 14 with varying disabilities all demonstrated literacy gains through shared story reading [+W] — population: extensive support needs, autism among them
 - [In a pilot randomized trial, children whose parents received Parental Friendship Coaching were reported by parents and by blind teachers to show better social behaviors and greater peer acceptance than control children](../claims/pfc-parent-coaching-pilot-gains.md) [~W] — carried over from the folded principle page; the trial was with children with ADHD, not autistic children, so it is not evidence about autism
 
 Notes for reading these: the AAC effects rest mainly on one meta-analysis of single-case studies ([Ganz et al. 2012](https://doi.org/10.1007/s10803-011-1212-2)) and one overview of reviews ([Nam et al. 2018](https://eric.ed.gov/?id=EJ1185374)); single-case designs show change within a few individuals, and no numeric effect is recorded here. The parent survey (75 families in Nablus) reports perceived benefits and barriers, not measured communication. Self-monitoring rests on 16 single-case studies with 28 students. Parent-mediated intervention rests on two meta-analyses of randomised trials with small pooled effects (g about 0.23 for young children). The shared-story-reading review's 20 participants include learners with intellectual, physical and visual disabilities as well as autism.

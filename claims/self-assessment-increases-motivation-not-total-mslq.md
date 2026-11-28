@@ -66,7 +66,7 @@ The same paired t-test analysis (Table 2, n = 65) shows the motivation post mean
 ## Related Claims
 - [Self-assessment correlates medium-to-strongly with self-regulated learning (MSLQ) in the PBL tutorial context](self-assessment-correlates-srl-pbl.md) — related
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](ssc-motivation-changes-test-anxiety-self-efficacy.md) — related
-- [Reflective journal writing significantly improved the learning strategies subscale of self-regulation](journal-writing-improves-learning-strategies-subscale.md) — related
+- Reflective journal writing significantly improved the learning strategies subscale of self-regulation — related
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
 - [Motivational strategy use differed little between blended and didactic learning, and test anxiety, time management and effort regulation showed no group differences](motivational-strategies-little-difference-bl-dt.md) — related
 - [AR and non-AR groups showed no significant difference in motivation (intrinsic value, task anxiety, self-regulated learning) on the MSLQ-based survey](mslq-motivation-no-group-differences.md) — reports the opposite

@@ -12,8 +12,8 @@ newest_evidence: 2012
 recheck_by: 2015
 sources:
   - id: christopher-2012
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3360115/"
-    title: "Christopher, M. E., Miyake, A., Keenan, J. M., Pennington, B., DeFries, J. C., Wadsworth, S. J., Willcutt, E., & Olson, R. K. (2012). Predicting Word Reading and Comprehension with Executive Function and Speed Measures Across Development: A Latent Variable Analysis. Journal of Experimental Psychology: General. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3360115/"
+    resource: "https://doi.org/10.1037/a0027375"
+    title: "Christopher, M. E., Miyake, A., Keenan, J. M., Pennington, B., DeFries, J. C., Wadsworth, S. J., Willcutt, E., & Olson, R. K. (2012). Predicting Word Reading and Comprehension with Executive Function and Speed Measures Across Development: A Latent Variable Analysis. Journal of Experimental Psychology: General. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3360115/ [doi:10.1037/a0027375](https://doi.org/10.1037/a0027375)"
     author: "Christopher, M. E., Miyake, A., Keenan, J. M., Pennington, B., DeFries, J. C., Wadsworth, S. J., Willcutt, E., & Olson, R. K."
     q: 3
     i: "?"

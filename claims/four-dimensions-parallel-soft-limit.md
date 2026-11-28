@@ -68,5 +68,5 @@ Small survey of academic staff and graduate students experienced in interpreting
 - [Conceptual chunking recodes concepts into fewer dimensions, saving capacity at the cost of making some relations temporarily inaccessible](conceptual-chunking-reduces-dimensions-inaccessible-relations.md) — related
 - [Two subsets of rational-number CCS items demand working memory capacities of 4 or 5 units respectively](rational-number-item-subsets-capacity-demands.md) — related
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](chunking-reduces-working-memory-load.md) — related
-- [Chunking via prior knowledge can massively increase the information processed in working memory](chunking-increases-effective-working-memory.md) — related
+- Chunking via prior knowledge can massively increase the information processed in working memory — related
 - [Deliberate practice can expand short-term memory capacity beyond the conventional seven-item limit](deliberate-practice-expands-memory-capacity.md) — reports the opposite

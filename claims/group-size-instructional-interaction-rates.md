@@ -46,5 +46,5 @@ Independent-samples t tests on COSTI-M direct observations of ROOTS instruction,
 
 
 ## Related Claims
-- [Preliminary COSTI observations suggest students in ROOTS-small (2:1) groups received rates of practice opportunities greater than or equal to peers in ROOTS-large (5:1) groups](roots-small-group-practice-rates.md) — related
+- Preliminary COSTI observations suggest students in ROOTS-small (2:1) groups received rates of practice opportunities greater than or equal to peers in ROOTS-large (5:1) groups — related
 - [In the authors' kindergarten efficacy trial, classrooms with higher rates of student practice opportunities produced substantively important mathematics gains](higher-practice-opportunity-rates-linked-to-gains.md) — a broader claim this one bears on

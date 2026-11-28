@@ -47,6 +47,6 @@ Structural equation modelling among 395 school-age children tested DDS, HAZ and 
 ## Related Claims
 - [After adjustment, dietary diversity had a negative indirect effect on academic performance (β = -0.095)](dds-negative-indirect-effect-ap.md) — reports the opposite
 - [Being female and having a literate mother were negatively associated with academic performance, while child age was positively associated](sociodemographic-direct-effects-academic-performance.md) — related
-- [Minimum dietary diversity is associated with approximately three times better academic performance in Ethiopian primary school children](dietary-diversity-associated-academic-performance-ethiopia.md) — reports the opposite
+- Minimum dietary diversity is associated with approximately three times better academic performance in Ethiopian primary school children — reports the opposite
 - [In the adjusted model, height-for-age (HAZ) nutritional status did not statistically predict academic performance among urban primary school children in northern Ethiopia](haz-nutritional-status-not-predicting-academic-performance-ethiopia.md) — a narrower finding that bears on this claim
 - [Dietary diversity score is a significant positive predictor of academic performance in mathematics and French among Moroccan adolescents](dds-significant-predictor-academic-performance-moroccan-adolescents.md) — reports the opposite

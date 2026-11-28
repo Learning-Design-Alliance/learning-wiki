@@ -46,9 +46,9 @@ Careful spelling tests at several colleges conducted over the past three years, 
 
 
 ## Related Claims
-- [College students who recalled any spelling rule averaged 85 per cent on the whole test versus 81 per cent for those who recalled none](rule-recall-small-accuracy-advantage-college.md) — related
+- College students who recalled any spelling rule averaged 85 per cent on the whole test versus 81 per cent for those who recalled none — related
 - [76 per cent of spelling errors are attributed to the chaotic condition of English spelling's failure to represent speech](chaotic-spelling-causes-majority-errors.md) — related
-- [The questionnaire method failed to reach the views of the laggard students themselves, with only about one in six replying](questionnaire-low-response-from-laggards.md) — related
-- [No single rule was professed to be known by half the university students despite all having been taught the rules the previous winter](rule-recall-miserable-half-known.md) — related
-- [The final-y rule showed a 3 per cent advantage in the university group but lost an equal amount with the academy students](final-y-rule-advantage-reversed-academy.md) — related
+- The questionnaire method failed to reach the views of the laggard students themselves, with only about one in six replying — related
+- No single rule was professed to be known by half the university students despite all having been taught the rules the previous winter — related
+- The final-y rule showed a 3 per cent advantage in the university group but lost an equal amount with the academy students — related
 - [Carelessness accounts for 23 per cent of spelling errors in college students' written themes](carelessness-23-percent-spelling-errors.md) — related

@@ -55,9 +55,9 @@ Qualitative interviews with ten randomly selected students after post-testing, p
 - [MI-based instruction significantly improved the vocabulary sub-skill of General English relative to traditional instruction](mi-instruction-improves-vocabulary-subskill.md) — related
 - [MI-based instruction significantly improved the structure sub-skill of General English relative to traditional instruction](mi-instruction-improves-structure-subskill.md) — related
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
-- [Student interviews were consistent with the quantitative findings: experiment group students reported excitement and goal achievement, while two control group students reported being unable to achieve their learning goal](interviews-consistent-gis-mastery-goal.md) — related
-- [Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction](cami-learning-satisfaction-chinese-instruments.md) — possibly the same claim (merge candidate)
-- [Experimental group students reported higher attention and concept understanding during activity-based lessons](abl-attention-understanding-ratings.md) — related
+- Student interviews were consistent with the quantitative findings: experiment group students reported excitement and goal achievement, while two control group students reported being unable to achieve their learning goal — related
+- Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction — possibly the same claim (merge candidate)
+- Experimental group students reported higher attention and concept understanding during activity-based lessons — related
 - [Seventh graders taught with a Multiple Intelligences strategy developed more positive environmental attitudes than peers taught by traditional methods](mi-strategy-higher-environmental-attitude.md) — related
 - [Students reported positive attitudes toward QMP-based automated formative evaluations](qmp-student-satisfaction-positive-attitudes.md) — related
 - [Students consistently report enjoying the observing sessions and learning that measurements can be made from their own images](students-report-enjoyment-and-measurement-learning.md) — related

@@ -45,6 +45,6 @@ Spearman Rho correlations between age and cultural competence constructs in the 
 
 
 ## Related Claims
-- [Demographic characteristics (gender, age, SES, school type, race/ethnicity) were only small correlates of high school students' school feelings, explaining less than 9% of variance in positive and less than 6% in negative feelings](demographics-small-correlates-school-feelings.md) — related
+- Demographic characteristics (gender, age, SES, school type, race/ethnicity) were only small correlates of high school students' school feelings, explaining less than 9% of variance in positive and less than 6% in negative feelings — related
 - [Non-White PA students report higher ethnic identity, multicultural experiences, and ethnocultural empathy, and lower colorblindness, than White students](ethnic-group-differences-cultural-competence-pa-students.md) — related
 - [Cultural competence constructs intercorrelate as expected, supporting the battery as a cohesive but multidimensional measure](construct-intercorrelations-support-cultural-competence-battery.md) — related

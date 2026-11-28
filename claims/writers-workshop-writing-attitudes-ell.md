@@ -45,7 +45,7 @@ Patricia's action research project in a first-grade Title I predominantly Latino
 
 
 ## Related Claims
-- [Students reported rubric-driven gains in content awareness, paragraph organization, and vocabulary use, but mechanics received the least attention](rubric-category-specific-student-gains.md) — related
+- Students reported rubric-driven gains in content awareness, paragraph organization, and vocabulary use, but mechanics received the least attention — related
 - [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) — a broader claim this one bears on
 - [Skilled EFL writers possess audience awareness, keeping readers in mind to judge whether their writing is understandable and coherent.](skilled-writers-audience-awareness.md) — related
 - [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — a broader claim this one bears on

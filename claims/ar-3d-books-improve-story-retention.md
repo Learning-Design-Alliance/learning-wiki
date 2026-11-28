@@ -46,5 +46,5 @@ Same within-subject study with 22 children; teacher-scored written summaries (ac
 
 ## Related Claims
 - [AR 3D books significantly increase children's interest compared with paper books](ar-3d-books-increase-children-interest.md) — related
-- [Children's adoption of book language in retellings varied by school site rather than by book type, with ULS retelling scores significantly higher while HS scores showed no significant change](book-language-varies-by-school-site.md) — related
-- [No significant differences between groups were found on story-telling complexity (rubric item No. 9), contrary to the authors' hypothesis](no-group-difference-story-complexity.md) — related
+- Children's adoption of book language in retellings varied by school site rather than by book type, with ULS retelling scores significantly higher while HS scores showed no significant change — related
+- No significant differences between groups were found on story-telling complexity (rubric item No. 9), contrary to the authors' hypothesis — related

@@ -46,6 +46,6 @@ The article reports, citing Hwang's randomized controlled trial in Taiwan [17], 
 
 ## Related Claims
 - [Adult family members of included children reported improved expectations, family activities, and social outcomes, with 71% reporting regular best-friend play and visitation](family-quality-of-life-inclusive-placement.md) — related
-- [REDI-P improved supportive parenting primarily among parents who initially had poorer supportive skills, and only on structured tasks, not at home](redip-support-gains-limited-to-low-support-parents-tasks.md) — related
+- REDI-P improved supportive parenting primarily among parents who initially had poorer supportive skills, and only on structured tasks, not at home — related
 - [Taiwanese professionals with less experience and those receiving job-embedded professional development shifted their mindsets more after RBM training](rbm-training-mindset-shifts-taiwan.md) — related
 - [Spanish early intervention visits were reported to spend an average of 75% of visit time in direct service to the child, motivating interest in the RBM](spain-direct-service-visit-proportion.md) — related

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2013
 sources:
   - id: portolese-dias-2013
-    resource: "https://eric.ed.gov/?id=EJ1033260"
-    title: "Portolese Dias, L., & Trumpy, R. (2013). Online Instructor's Use of Audio Feedback to Increase Social Presence and Student Satisfaction. https://eric.ed.gov/?id=EJ1033260"
+    resource: "https://doi.org/10.9743/jeo.2014.2.5"
+    title: "Portolese Dias, L., & Trumpy, R. (2013). Online Instructor's Use of Audio Feedback to Increase Social Presence and Student Satisfaction. https://eric.ed.gov/?id=EJ1033260 [doi:10.9743/jeo.2014.2.5](https://doi.org/10.9743/jeo.2014.2.5)"
     author: "Portolese Dias, L., & Trumpy, R."
     q: 1
     i: "?"

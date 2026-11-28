@@ -66,5 +66,5 @@ Table 5 post-instruction row: negative attitude "37.15 ± 5.98" versus "37.33 ±
 ## Related Claims
 - [The 7E instructional model improved empathy ability in nursing probation students across viewpoint acquisition, emotional care and transposition thinking](7e-model-empathy-nursing-students.md) — related
 - [Nursing students taught with the 7E instructional model during clinical probation earned higher theoretical knowledge, practical skills and total course scores than students taught with traditional teaching](7e-model-higher-course-grades-nursing-probation.md) — related
-- [Descriptive gains show the experimental group's attitude change exceeded the control group's, and pretesting had no effect on the intervention](pi-attitude-gain-pretesting-null.md) — related
+- Descriptive gains show the experimental group's attitude change exceeded the control group's, and pretesting had no effect on the intervention — related
 - [The 7E instructional model raised self-regulated learning ability in nursing probation students, with gains in motivation, cooperation and information literacy but no significant difference in independent learning ability](7e-model-self-regulated-learning-nursing.md) — related

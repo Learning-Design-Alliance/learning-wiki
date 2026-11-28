@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: feller-et-al-2014
-    resource: "https://eric.ed.gov/?id=ED562722"
-    title: "Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page. (2014). Compared to what? Estimating Causal Effects for Latent Subgroups to Understand Variation in the Impacts of Head Start by Alternate Child Care Setting. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562722"
+    resource: "https://doi.org/10.2139/ssrn.2534811"
+    title: "Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page. (2014). Compared to what? Estimating Causal Effects for Latent Subgroups to Understand Variation in the Impacts of Head Start by Alternate Child Care Setting. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562722 [doi:10.2139/ssrn.2534811](https://doi.org/10.2139/ssrn.2534811)"
     author: Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page
     q: 2
     i: "?"
@@ -48,9 +48,9 @@ Secondary analysis of the HSIS randomized trial using a principal stratification
 - [Suggestive evidence of no beneficial effect of Head Start relative to other center care](no-benefit-head-start-versus-center-care.md) — related
 - [Head Start shows larger effects on cognitive outcomes relative to non-center care than relative to center care, with non-zero effects only for Non-Center Compliers](head-start-larger-effect-noncenter-compliers.md) — a narrower finding that bears on this claim
 - [For Non-Center Compliers, the Head Start effect on PPVT appears to persist moderately, while WJ-III effects show little persistence](ppvt-persists-wj3-does-not-noncenter-compliers.md) — related
-- [The original Head Start Impact Study threshold-variable method conflates low quality with missing data and discards continuous variance](threshold-variable-conflates-missing-and-low-quality.md) — related
-- [Head Start impacts on children's PPVT receptive vocabulary scores are larger in communities with lower availability of non-Head Start child care options](child-care-availability-moderates-head-start-ppvt-impact.md) — a narrower finding that bears on this claim
+- The original Head Start Impact Study threshold-variable method conflates low quality with missing data and discards continuous variance — related
+- Head Start impacts on children's PPVT receptive vocabulary scores are larger in communities with lower availability of non-Head Start child care options — a narrower finding that bears on this claim
 - [Head Start's vocabulary impacts are concentrated among children who would otherwise receive home-based care, with no average advantage over other center-based alternatives](counterfactual-care-type-moderates-head-start-impacts.md) — a narrower finding that bears on this claim
 - [The HSIS baseline special needs imbalance was concentrated in informal care settings and among higher-incidence disabilities, supporting an access-to-diagnosis mechanism](hs-imbalance-informal-care-higher-incidence.md) — related
 - [Estimated intent-to-treat effects of Head Start for children with special needs are sensitive to how the subgroup is defined, with consistently larger cognitive effects under the IEP definition](hs-itt-effects-sensitive-subgroup-definition.md) — related
-- [Head Start impacts on externalizing behavior differed statistically significantly by students' academic quartile, special needs status, and gender](head-start-externalizing-impacts-vary-by-subgroups.md) — related
+- Head Start impacts on externalizing behavior differed statistically significantly by students' academic quartile, special needs status, and gender — related

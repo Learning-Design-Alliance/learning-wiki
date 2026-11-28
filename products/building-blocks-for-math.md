@@ -23,7 +23,7 @@ sources:
 # Building Blocks for Math
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 12 claims (9 for, 3 mixed) · 7 studies (6 causal, 1 quant-synthesis), `q3`–`q4` · 7 of 7 report an effect size · 11 claims rest on one study
+> **Evidence** · 10 claims (7 for, 3 mixed) · 6 studies (5 causal, 1 quant-synthesis), `q3`–`q4` · 6 of 6 report an effect size · 9 claims rest on one study
 
 ## Description
 A preschool mathematics curriculum from SRA Real Math that sequences instruction and software tasks along empirically based learning trajectories linking children's informal mathematical knowledge to formal concepts.
@@ -50,8 +50,6 @@ A preschool mathematics curriculum from SRA Real Math that sequences instruction
 - [Building Blocks has a potentially positive effect on preschool mathematics achievement, with a pooled effect size of 0.58 across three studies meeting WWC standards](../claims/building-blocks-potentially-positive-preschool-math-effect.md) [+M]
 - [The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through](../claims/triad-building-blocks-legacy-positive-effects.md) [+M]
 - [TRIAD's pre-K and follow-through effects show no persistent impact on the full sample in children's fourth-grade year](../claims/triad-no-persistent-full-sample-impact-fourth-grade.md) [~M]
-- [Supplemental Building Blocks Software CAI improves proximal numeracy outcomes in kindergarten children from Title 1 schools](../claims/building-blocks-cai-improves-proximal-numeracy-kindergarten.md) [+M]
-- [Supplemental Building Blocks Software CAI improves distal broad math achievement (WJ-III Applied Problems) at kindergarten posttest](../claims/building-blocks-cai-improves-distal-applied-problems.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -49,4 +49,4 @@ Survey responses from the end-of-semester technology and infrastructure survey i
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related
 - [Device shapes tool use: Instagram and WhatsApp on phones, creation tools on laptops and tablets, and limited laptop use on public transport](device-shapes-tool-use-across-spaces.md) — related
 - [Studies report both positive and negative effects of classroom screen use: tablets and interactive whiteboards can support learning and academic performance, but teachers report difficulty supervising children's screen activity.](classroom-screen-use-positive-and-negative-effects.md) — related
-- [Students found the tablet PC lesson difficult to attend to and doubted they would remember its content, while rating it as innovative](student-perceptions-tablet-attention-difficulty.md) — related
+- Students found the tablet PC lesson difficult to attend to and doubted they would remember its content, while rating it as innovative — related

@@ -17,7 +17,7 @@ sources:
 # Devise language interventions using naturalistic teaching for acquisition with progression to contrived approaches for generalization
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 2 studies (2 quant-synthesis), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's future-directions recommendation inverts the common clinical sequence. Many interventions begin with contrived teaching during acquisition and move to naturalistic approaches for generalization, but the meta-analysis results suggest this method is not optimal. The authors instead propose that "it would be more effective to devise language interventions utilizing naturalistic teaching approaches for acquisition with a progression to more contrived approaches to train for generalization."
@@ -38,9 +38,6 @@ The article's future-directions recommendation inverts the common clinical seque
 
 ## Claims
 
-- [Contrived approaches show greater generalization of spoken language skills than naturalistic approaches in children with autism](../claims/contrived-approaches-greater-generalization-pnd.md) [-W]
-- [Naturalistic approaches show higher mean PND than contrived approaches for maintenance of language skills](../claims/naturalistic-approaches-higher-maintenance-pnd.md) [+W]
-- [Naturalistic language interventions produce higher mean PND than contrived interventions during intervention conditions for children with autism](../claims/naturalistic-intervention-higher-pnd-than-contrived-autism.md) [+W]
 - [Conducting maintenance and generalization phases was significantly associated with higher PND scores than treatment-only cases](../claims/maintenance-generalization-phases-associated-with-pnd.md) [+W]
 
 ## Related Strategies

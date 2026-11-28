@@ -12,8 +12,8 @@ newest_evidence: 1993
 recheck_by: 1996
 sources:
   - id: maria-araceli-ruiz-primo-1993
-    resource: "https://onlinelibrary.wiley.com/journal/17453984"
-    title: "Maria Araceli Ruiz-Primo, Gail P. Baxter, and Richard J. Shavelson. (1993). On the Stability of Performance Assessments. Journal of Educational Measurement, 30(1), 41-53. https://onlinelibrary.wiley.com/journal/17453984"
+    resource: "https://doi.org/10.1111/j.1745-3984.1993.tb00421.x"
+    title: "Maria Araceli Ruiz-Primo, Gail P. Baxter, and Richard J. Shavelson. (1993). On the Stability of Performance Assessments. Journal of Educational Measurement, 30(1), 41-53. https://onlinelibrary.wiley.com/journal/17453984 [doi:10.1111/j.1745-3984.1993.tb00421.x](https://doi.org/10.1111/j.1745-3984.1993.tb00421.x)"
     author: Maria Araceli Ruiz-Primo, Gail P. Baxter, and Richard J. Shavelson
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Maria Araceli Ruiz-Primo 1993
 
-Maria Araceli Ruiz-Primo, Gail P. Baxter, and Richard J. Shavelson. (1993). On the Stability of Performance Assessments. Journal of Educational Measurement, 30(1), 41-53. https://onlinelibrary.wiley.com/journal/17453984
+Maria Araceli Ruiz-Primo, Gail P. Baxter, and Richard J. Shavelson. (1993). On the Stability of Performance Assessments. Journal of Educational Measurement, 30(1), 41-53. https://onlinelibrary.wiley.com/journal/17453984 [doi:10.1111/j.1745-3984.1993.tb00421.x](https://doi.org/10.1111/j.1745-3984.1993.tb00421.x)
 
 `q2 · i?` · `associational · r1`
 

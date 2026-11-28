@@ -12,8 +12,8 @@ newest_evidence: 2014
 recheck_by: 2019
 sources:
   - id: temel-2014
-    resource: "https://eric.ed.gov/?id=EJ1136398"
-    title: "Senar Temel. (2014). The effects of problem-based learning on pre-service teachers’ critical thinking dispositions and perceptions of problem-solving ability. South African Journal of Education, 34(1), Art. #769. https://eric.ed.gov/?id=EJ1136398"
+    resource: "https://doi.org/10.15700/201412120936"
+    title: "Senar Temel. (2014). The effects of problem-based learning on pre-service teachers’ critical thinking dispositions and perceptions of problem-solving ability. South African Journal of Education, 34(1), Art. #769. https://eric.ed.gov/?id=EJ1136398 [doi:10.15700/201412120936](https://doi.org/10.15700/201412120936)"
     author: Senar Temel
     q: 3
     i: "?"

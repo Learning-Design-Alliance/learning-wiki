@@ -45,6 +45,6 @@ Theoretical argument in the section on genuine education in the digital society:
 
 
 ## Related Claims
-- [Teaching science and mathematics through human modeling and collaborative cross-border projects can serve the purpose of developing tolerance and international understanding](science-teaching-modeling-international-understanding.md) — a narrower finding that bears on this claim
-- [MAAS 2.0 replaces the summative numeric rating scale with a formative 4-point scale without grade-related classification](maas-2-0-formative-scale-replaces-summative-numeric-scale.md) — related
+- Teaching science and mathematics through human modeling and collaborative cross-border projects can serve the purpose of developing tolerance and international understanding — a narrower finding that bears on this claim
+- MAAS 2.0 replaces the summative numeric rating scale with a formative 4-point scale without grade-related classification — related
 - [Instructional design models are rarely tested against outcomes; their credibility comes from practitioners finding them useful.](instructional-design-models-are-validated-by-adoption-not-testing.md) — related

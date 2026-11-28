@@ -52,4 +52,4 @@ Quasi-experimental post-test-only control group study of 48 prospective science 
 - [Students' GPA shows a high positive correlation with their SLPAT physics achievement scores](gpa-slpat-positive-correlation.md) — related
 - [Jigsaw cooperative learning produced higher laboratory material recognition post-test scores than traditional instruction in General Physics Laboratory-I](jigsaw-higher-material-recognition-posttest.md) — related
 - [Students taught with jigsaw reported positive views, rating it highly effective, student-centered, and achievement-enhancing](jigsaw-opinions-erzurum-7th-grade.md) — related
-- [The Jigsaw and control groups differed significantly in scientific process skills before treatment](spst-pretest-group-difference.md) — related
+- The Jigsaw and control groups differed significantly in scientific process skills before treatment — related

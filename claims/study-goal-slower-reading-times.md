@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2001
 sources:
   - id: p-van-den-broek-2001
-    resource: "https://link.springer.com/journal/13414"
-    title: "P. van den Broek, R. F. Lorch, Jr., T. Linderholm, & M. Gustafson. (2001). The effects of readers' goals on inference generation and memory for texts. Memory & Cognition, 29(8), 1081-1087. https://link.springer.com/journal/13414"
+    resource: "https://doi.org/10.3758/bf03206376"
+    title: "P. van den Broek, R. F. Lorch, Jr., T. Linderholm, & M. Gustafson. (2001). The effects of readers' goals on inference generation and memory for texts. Memory & Cognition, 29(8), 1081-1087. https://link.springer.com/journal/13414 [doi:10.3758/bf03206376](https://doi.org/10.3758/bf03206376)"
     author: "P. van den Broek, R. F. Lorch, Jr., T. Linderholm, & M. Gustafson"
     q: 2
     i: "?"

@@ -58,7 +58,7 @@ These four outcomes (problem-solving, self-directed learning, communication skil
 - [Students report higher teaching interest and satisfaction in PBL than in traditional teaching in orthopaedics education](pbl-higher-interest-satisfaction-orthopaedics.md) — related
 - [PBL teaching improves problem-solving, independent learning, teamwork, communication and clinical reasoning abilities more than traditional teaching in orthopaedics education](pbl-improves-process-abilities-orthopaedics.md) — related
 - [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
-- [Students perceived PBL as providing significant benefits to presentation skills, teamwork, leadership and ability to use IT](pbl-significant-perceived-skill-benefits.md) — related
+- Students perceived PBL as providing significant benefits to presentation skills, teamwork, leadership and ability to use IT — related
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — related
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related

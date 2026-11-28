@@ -72,9 +72,9 @@ Thematic analysis of interviews across the pilot districts identified four barri
 - [Leadership commitment to adaptive learning was identified by both panels as a prerequisite, strengthened by strategy alignment and communication of empirical results](leadership-commitment-prerequisite-implementation.md) — related
 - [Leadership support and stakeholder connectivity support sustainability of innovations](leadership-connectivity-support-sustainability.md) — related
 - [Qualitative findings across four studies describe improved leadership knowledge, skills, beliefs, attitudes, and stakeholder engagement](qualitative-improvements-leadership-competencies.md) — related
-- [Where schools implemented changes after engaging with the interventions, this occurred through in-school collaboration, further enquiry, trying out and embedding approaches, often driven by a research champion](implementation-mechanisms-evidence-based-change.md) — related
+- Where schools implemented changes after engaging with the interventions, this occurred through in-school collaboration, further enquiry, trying out and embedding approaches, often driven by a research champion — related
 - [Six factors complicate implementing inclusive innovations and their perception by teachers, including lack of skills, diagnostic mechanisms and resources](six-barriers-inclusive-innovation-implementation.md) — related
-- [Teachers in the project increased expertise and improved internal motivation through self-reflection and consultations.](clil-teacher-expertise-motivation.md) — related
+- Teachers in the project increased expertise and improved internal motivation through self-reflection and consultations. — related
 - [Leadership is reported as a crucial factor in both barriers to and enablers of ED simulation programmes](leadership-crucial-ed-sbt.md) — related
 - [Sustained PAL implementation depends on whole-school buy-in, senior leadership support and is shaped by external policy and parent factors](whole-school-leadership-external-factors-pal.md) — related
 - [Lack of staff time was the most significant barrier to implementing the e-learning and care-planning intervention](staff-time-barrier-implementation.md) — related

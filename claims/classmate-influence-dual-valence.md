@@ -65,6 +65,6 @@ In the same interview study, language barriers and social grouping between Afric
 
 ## Related Claims
 - [International medical students in China were pushed by high cost and competitive admission at home and pulled by recommendations, perceived education quality, and safety](china-mbbs-push-pull-motivation.md) — related
-- [Videogame play in class fostered peer competition, peer support, and student attention and immersion](videogame-peer-collaboration-attention.md) — related
+- Videogame play in class fostered peer competition, peer support, and student attention and immersion — related
 - [Pre-med aspiration, excitement about learning, and competitiveness each predict higher engagement; gender, race, and most pre-college measures do not](motivation-and-background-predictors-engagement.md) — related
 - [The effectiveness of gamification in medical education is context-dependent, with design choices such as competition versus collaboration and personalization moderating outcomes](gamification-effectiveness-context-dependent.md) — a broader claim this one bears on

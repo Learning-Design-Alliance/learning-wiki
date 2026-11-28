@@ -47,9 +47,9 @@ The review's implementation analysis of feasibility reports from included studie
 ## Related Claims
 - [Implementation of co-regulation strategies was shaped by classroom context, facilitator experience and mindset, and varied in ease across strategies](co-regulation-implementation-factors-context-experience-strategy-ease.md) — related
 - [Competing priorities for instructional time (environmental context) was the most salient barrier to teachers' implementation of a supplemental language curriculum](competing-time-priorities-dominant-barrier-language-curriculum.md) — related
-- [Feasibility of implementing PAL in classrooms was mixed: initial enthusiasm faded as teacher workload accumulated](pal-feasibility-mixed-enthusiasm-faded.md) — related
+- Feasibility of implementing PAL in classrooms was mixed: initial enthusiasm faded as teacher workload accumulated — related
 - [Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation](macro-demanding-curriculum-hinders-implementation.md) — related
-- [Lack of support and infrastructure at the school level hinders curricular change implementation](meso-lack-support-infrastructure-hinders-implementation.md) — related
+- Lack of support and infrastructure at the school level hinders curricular change implementation — related
 - [Implementation of the OMP was hindered mainly by lack of time and workload, and facilitated by alignment with existing practice, workplace atmosphere and laminated reminder cards](omp-implementation-barriers-facilitators.md) — related
 - [Strength of commitment was not significantly correlated with probability of realization, which participants attributed to workplace factors](commitment-strength-realization-null-correlation.md) — related
 - [Feedback from teachers, parents and students across MEU trials converged on five common parameters, including high engagement and program effectiveness](meu-stakeholder-feedback-five-parameters.md) — related

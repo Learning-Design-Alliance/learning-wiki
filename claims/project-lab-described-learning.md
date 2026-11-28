@@ -45,6 +45,6 @@ Deductive thematic coding of the learning prompt found students "reported thre e
 
 
 ## Related Claims
-- [In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems](interview-categories-ar-benefits-and-technical-problems.md) — related
+- In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems — related
 - [Interviewed students named the project's freedom as its exclusive feature and reported enhanced schedule-planning and communication skills](student-freedom-exclusive-project-feature.md) — related
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related

@@ -17,7 +17,7 @@ sources:
 # Accompany blended learning activities with immediate formative feedback and mode-appropriate activity variety
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 quant-synthesis, 1 causal), `q2`–`q3` · 2 of 3 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 2 studies (2 quant-synthesis), `q3` · 2 of 2 report an effect size
 
 ## Description
 Based on their findings, the researchers recommend that when using blended learning, "emphasis should be focused on activities", that various activities should suit face-to-face and online modes respectively, and that "Activities should be accompanied by immediate formative feedback". They also recommend that higher education institutions consider activity-based blended learning and that teachers be equipped with implementation skills through pre-service and in-service programs.
@@ -40,8 +40,6 @@ Based on their findings, the researchers recommend that when using blended learn
 ## Claims
 
 - [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+M]
-- [Prospective teachers taught with an activity-based blended learning strategy scored significantly higher on post-test achievement than those taught with conventional blended learning](../claims/abl-achievement-beats-conventional-blended.md) [+W]
-- [Prospective teachers taught with an activity-based blended learning strategy reported significantly higher motivation than those taught with conventional blended learning](../claims/abl-motivation-beats-conventional-blended.md) [+W]
 
 ## Related Strategies
 

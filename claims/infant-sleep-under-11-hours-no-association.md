@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: taveras-elsie-m-md-2017
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5545152/"
-    title: "Taveras Elsie M. MD, MPH; Rifas-Shiman Sheryl L. MPH; Bub Kristen L. EdD; Gillman Matthew W. MD, SM; Oken Emily MD, MPH. (2017). Prospective Study of Insufficient Sleep and Neurobehavioral Functioning among School-Age Children. Academic Pediatrics. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5545152/"
+    resource: "https://doi.org/10.1016/j.acap.2017.02.001"
+    title: "Taveras Elsie M. MD, MPH; Rifas-Shiman Sheryl L. MPH; Bub Kristen L. EdD; Gillman Matthew W. MD, SM; Oken Emily MD, MPH. (2017). Prospective Study of Insufficient Sleep and Neurobehavioral Functioning among School-Age Children. Academic Pediatrics. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5545152/ [doi:10.1016/j.acap.2017.02.001](https://doi.org/10.1016/j.acap.2017.02.001)"
     author: Taveras Elsie M. MD, MPH; Rifas-Shiman Sheryl L. MPH; Bub Kristen L. EdD; Gillman Matthew W. MD, SM; Oken Emily MD, MPH
     q: 3
     i: "?"

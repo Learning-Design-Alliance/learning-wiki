@@ -12,8 +12,8 @@ newest_evidence: 2019
 recheck_by: 2024
 sources:
   - id: kuhfeld-2019
-    resource: "http://www.edworkingpapers.com/ai19-137"
-    title: "Kuhfeld, Megan, Soland, James, Pitts, Christine, & Burchinal, Margaret. (2019). Trends in Children's Academic Skills at School Entry: 2010 to 2017. EdWorkingPaper No. 19-137, Annenberg Institute at Brown University. http://www.edworkingpapers.com/ai19-137"
+    resource: "https://doi.org/10.3102/0013189x20931078"
+    title: "Kuhfeld, Megan, Soland, James, Pitts, Christine, & Burchinal, Margaret. (2019). Trends in Children's Academic Skills at School Entry: 2010 to 2017. EdWorkingPaper No. 19-137, Annenberg Institute at Brown University. http://www.edworkingpapers.com/ai19-137 [doi:10.3102/0013189x20931078](https://doi.org/10.3102/0013189x20931078)"
     author: "Kuhfeld, Megan, Soland, James, Pitts, Christine, & Burchinal, Margaret"
     q: 2
     i: "?"
@@ -56,5 +56,5 @@ Regression-estimated standardized gaps by year and subject using weighted MAP Gr
 - Simulations of closing Black-Hispanic-White gaps in educational participation project increased net public benefits of $20.2 to $72.6 billion per year. — related
 - [Kindergarteners in 2017 had moderately lower math and reading skills at school entry than kindergarteners in 2010](kindergarten-entry-skills-lower-2017-than-2010.md) — related
 - [Children's academic achievement at kindergarten entry has declined, per the article's abstract](declining-achievement-kindergarten-entry.md) — related
-- [Self-affirmation eliminated the Hispanic students' reading and mathematics deficit observed in the comparison group](self-affirmation-erased-hispanic-test-score-gap.md) — related
+- Self-affirmation eliminated the Hispanic students' reading and mathematics deficit observed in the comparison group — related
 - [A deep learning model predicted the White-Black racial achievement gap with moderate fit (R2 0.574), and higher student achievement scores were associated with a larger achievement gap](georgia-racial-achievement-gap-model-findings.md) — related

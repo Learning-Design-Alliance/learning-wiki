@@ -17,7 +17,7 @@ sources:
 # Develop materials that explicitly distinguish expansion-contraction from flexibility and mass change
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that future studies develop materials emphasising the distinction between flexibility/mass change and expansion/contraction, since these were the most persistent alternative concepts. It states: "For future studies, development of materials which emphasise the distinction between the concepts of flexibility and mass change and the concepts of expansion and contraction are suggested."
@@ -42,7 +42,6 @@ The article recommends that future studies develop materials emphasising the dis
 - [Students widely hold the alternative concept that expansion-contraction involves mass change](../claims/mass-change-alternative-concept-expansion-contraction.md) [+W]
 - [Interviews show fire-context instruction eliminated alternative concepts among experiment group students](../claims/fire-context-interviews-eliminate-alternative-concepts.md) [+W]
 - [Fire-context REACT materials improve 5th graders' conceptual understanding of expansion-contraction](../claims/fire-context-react-improves-expansion-contraction-understanding.md) [+W]
-- [Some alternative conceptions persisted or newly emerged after instruction, including conceptions not seen in pre-tests](../claims/alternative-conceptions-persist-emerge-posttest.md) [+W]
 
 ## Related Strategies
 - 

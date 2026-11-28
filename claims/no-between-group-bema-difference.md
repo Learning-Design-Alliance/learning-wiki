@@ -46,4 +46,4 @@ Between-group comparisons in the quasi-experiment used the Student's T test for 
 
 ## Related Claims
 - [Mean of Individual Gains on the BEMA was significantly higher in the experimental group than in the control group](individual-gains-higher-eg.md) — related
-- [Group differences in correct ideas were largest in electricity (EG 94% vs CG 65%) and motion of the Earth (EG 76% vs CG 53%)](concept-cartoons-electricity-earth-motion-differences.md) — related
+- Group differences in correct ideas were largest in electricity (EG 94% vs CG 65%) and motion of the Earth (EG 76% vs CG 53%) — related

@@ -17,7 +17,7 @@ sources:
 # School counselors set up peer-led small groups where trained students teach STAC strategies to their peers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Building on observed carry-over effects, the authors recommend that school counselors "set up a formal structure where students trained in the program can teach their peers how to stop bullying by utilizing the STAC strategies." Student leaders from different social groups facilitate small group meetings during the academic year in which peers discuss situations where they used the strategies, brainstorm more effective defending, and build accountability for continued strategy use.
@@ -39,9 +39,6 @@ Building on observed carry-over effects, the authors recommend that school couns
 
 ## Claims
 
-- [Junior high students in both the STAC intervention and wait-list control groups increased knowledge and confidence to intervene in bullying, with no significant group difference, suggesting carry-over effects](../claims/stac-knowledge-confidence-increase-both-groups-carryover.md) [+W]
-- [STAC-trained junior high students reported a significantly greater ability to identify bullying at 30-day follow-up than wait-list control students](../claims/stac-increases-ability-identify-bullying.md) [+W]
-- [No significant differences between STAC intervention and control groups in frequency of using the STAC strategies at 30-day follow-up](../claims/stac-strategy-use-no-group-differences.md) [-W]
 
 ## Related Strategies
 

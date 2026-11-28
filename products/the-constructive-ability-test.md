@@ -13,7 +13,7 @@ generated:
 # The Constructive Ability Test
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A standardized block-building performance test developed by Kelley to assess children's constructive and executive ability, initiative, and manipulative skill through objectively graded self-directed structures.
@@ -22,7 +22,6 @@ A standardized block-building performance test developed by Kelley to assess chi
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The 40-sample stereoscopic grading scale is highly reliable: sample grades correlate .98 with values from other judges, and individual placement correlates .92 with true scale placement](../claims/merit-scale-reliability-98-and-92.md) [+M]
 
 ## Related Products and Programmes
 -

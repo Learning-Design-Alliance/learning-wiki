@@ -9,11 +9,10 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-11-05
 sources:
   - id: nam-and-trinh-2012
-    resource: "https://eric.ed.gov/?id=EJ1070209"
-    title: "Ta Thanh Nam & Lap Q. Trinh. (2012). PowerPoint as a potential tool to learners' vocabulary retention: Empirical evidences from a Vietnamese secondary education setting. li-manager's Journal of English Language Teaching, Vol. 2 No. 4, October - December. https://eric.ed.gov/?id=EJ1070209"
+    resource: "https://doi.org/10.26634/jelt.2.4.2067"
+    title: "Ta Thanh Nam & Lap Q. Trinh. (2012). PowerPoint as a potential tool to learners' vocabulary retention: Empirical evidences from a Vietnamese secondary education setting. li-manager's Journal of English Language Teaching, Vol. 2 No. 4, October - December. https://eric.ed.gov/?id=EJ1070209 [doi:10.26634/jelt.2.4.2067](https://doi.org/10.26634/jelt.2.4.2067)"
     author: "Ta Thanh Nam & Lap Q. Trinh"
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After the study, the experimental group's vocabulary retention post-test mean was significantly higher than the control group's. [→ Nam and Trinh 2012](#nam-and-trinh-2012)
@@ -50,10 +49,10 @@ Two-group pre-test/post-test study of 68 grade-10 students (34 per group; the 68
 
 ## Related Claims
 - [Students held positive attitudes toward the use of PowerPoint in vocabulary lessons](positive-student-attitudes-ppt-vocabulary.md) — related
-- [Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally](joke-telling-improves-retention-equivocal-words.md) — related
-- [Meaning-focused listening input significantly enhances productive vocabulary size of Iranian intermediate EFL learners compared with traditional instruction](meaning-focused-listening-input-productive-vocabulary-gains.md) — related
-- [PBL-taught learners showed significantly higher vocabulary retention on delayed post-tests in all modules except module 3](pbl-improves-efl-vocabulary-retention.md) — related
-- [EFL students using Web 2.0 learner-created content scored significantly higher on a vocabulary post-test than a lecture-based control group](web2-learner-content-vocabulary-posttest-gain.md) — related
+- Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally — related
+- Meaning-focused listening input significantly enhances productive vocabulary size of Iranian intermediate EFL learners compared with traditional instruction — related
+- PBL-taught learners showed significantly higher vocabulary retention on delayed post-tests in all modules except module 3 — related
+- EFL students using Web 2.0 learner-created content scored significantly higher on a vocabulary post-test than a lecture-based control group — related
 - [PowerPoint-enhanced teaching (visual input) produced significantly better listening comprehension post-test scores than traditional teaching for Iranian intermediate EFL learners](powerpoint-visual-input-improves-efl-listening-comprehension.md) — related
 - [Both groups improved vocabulary retention from pre-test to post-test, with a larger gain in the PowerPoint group](within-group-vocabulary-gains-both-conditions.md) — related
 - [Students taught with an eclectic learning approach retained significantly more English content than students taught with a traditional learning approach.](eclectic-approach-higher-english-retention.md) — related

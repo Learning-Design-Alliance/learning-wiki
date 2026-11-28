@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2022
 sources:
   - id: preiss-david-d-2022
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500634/"
-    title: "Preiss David D. (2022). Metacognition, Mind Wandering, and Cognitive Flexibility: Understanding Creativity. Journal of Intelligence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500634/"
+    resource: "https://doi.org/10.3390/jintelligence10030069"
+    title: "Preiss David D. (2022). Metacognition, Mind Wandering, and Cognitive Flexibility: Understanding Creativity. Journal of Intelligence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500634/ [doi:10.3390/jintelligence10030069](https://doi.org/10.3390/jintelligence10030069)"
     author: Preiss David D.
     q: 2
     i: "?"

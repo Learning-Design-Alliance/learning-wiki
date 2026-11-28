@@ -47,4 +47,4 @@ Inductive thematic analysis of focus group interviews with eleven students (five
 ## Related Claims
 - [During the course, curiosity, enjoyment, confusion and anxiety decreased over time, boredom increased, and surprise and frustration remained stationary.](time-trends-epistemic-emotions-decline-course.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
-- [Learning qualitative research initially involves considerable anxiety, frustration, and confusion for students, alongside positive emotions such as excitement, surprise, and humility](affective-dimension-anxiety-frustration-excitement-qualitative-research.md) — related
+- Learning qualitative research initially involves considerable anxiety, frustration, and confusion for students, alongside positive emotions such as excitement, surprise, and humility — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: anna-helga-jonsdottir-2014
-    resource: "https://arxiv.org/abs/1310.5552"
-    title: "Anna Helga Jonsdottir, Gunnar Stefansson. (2014). From evaluation to learning: Some aspects of designing a cyber-university. https://arxiv.org/abs/1310.5552"
+    resource: "https://doi.org/10.1016/j.compedu.2014.06.017"
+    title: "Anna Helga Jonsdottir, Gunnar Stefansson. (2014). From evaluation to learning: Some aspects of designing a cyber-university. https://arxiv.org/abs/1310.5552 [doi:10.1016/j.compedu.2014.06.017](https://doi.org/10.1016/j.compedu.2014.06.017)"
     author: Anna Helga Jonsdottir, Gunnar Stefansson
     q: 2
     i: "?"

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: prima-2018
-    resource: "https://jurnal.uns.ac.id/science-learning"
-    title: "Prima, E. C., Putri, A. R., & Rustaman, N. (2018). Learning Solar System using PhET Simulation to Improve Students' Understanding and Motivation. Journal of Science Learning, 1(2), 60-70. https://jurnal.uns.ac.id/science-learning"
+    resource: "https://doi.org/10.17509/jsl.v1i2.10239"
+    title: "Prima, E. C., Putri, A. R., & Rustaman, N. (2018). Learning Solar System using PhET Simulation to Improve Students' Understanding and Motivation. Journal of Science Learning, 1(2), 60-70. https://jurnal.uns.ac.id/science-learning [doi:10.17509/jsl.v1i2.10239](https://doi.org/10.17509/jsl.v1i2.10239)"
     author: "Prima, E. C., Putri, A. R., & Rustaman, N."
     q: 2
     i: "?"
@@ -46,7 +46,7 @@ Motivation questionnaire (20 statements adapted from CAQ, Science Motivation Que
 
 ## Related Claims
 - [Learning the Solar System with PhET simulation produced significantly higher normalized-gain improvement in conceptual understanding than learning with PowerPoint slides](phet-solar-system-higher-understanding-gain.md) — related
-- [Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course](no-attitude-difference-game-versus-powerpoint.md) — related
+- Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course — related
 - [The understanding (C2) cognitive domain showed the smallest but still favorable gain favoring PhET, with experimental N-gain 0.49 versus control 0.31](phet-cognitive-domain-c2-gain.md) — related
 - [Students' conceptual understanding and motivation correlate moderately (score correlation 0.46) when learning the Solar System with PhET simulation](phet-understanding-motivation-correlation.md) — related
 - [Students hold moderately positive attitudes toward physics learning (65.69%) but learning effort averages only 62.02%](positive-attitudes-low-effort-physics-survey.md) — related

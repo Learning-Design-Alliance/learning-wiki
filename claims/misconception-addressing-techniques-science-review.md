@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 2023
 sources:
   - id: courtney-hattan-2023
-    resource: "https://scholar.google.com/scholar?q=Leveraging+What+Students+Know+to+Make+Sense+of+Texts+Prior+Knowledge+Activation"
-    title: "Courtney Hattan, Patricia A. Alexander, and Sarah M. Lupo. (2023). Leveraging What Students Know to Make Sense of Texts: What the Research Says About Prior Knowledge Activation. Review of Educational Research. https://scholar.google.com/scholar?q=Leveraging+What+Students+Know+to+Make+Sense+of+Texts+Prior+Knowledge+Activation"
+    resource: "https://doi.org/10.31219/osf.io/q5cjy"
+    title: "Courtney Hattan, Patricia A. Alexander, and Sarah M. Lupo. (2023). Leveraging What Students Know to Make Sense of Texts: What the Research Says About Prior Knowledge Activation. Review of Educational Research. https://scholar.google.com/scholar?q=Leveraging+What+Students+Know+to+Make+Sense+of+Texts+Prior+Knowledge+Activation [doi:10.31219/osf.io/q5cjy](https://doi.org/10.31219/osf.io/q5cjy)"
     author: Courtney Hattan, Patricia A. Alexander, and Sarah M. Lupo
     q: 2
     i: "?"
@@ -56,7 +56,7 @@ The review's coding found misconception-addressing work concentrated in science,
 - [Inaccurate prior beliefs undermine readers' ability to question online misinformation](inaccurate-beliefs-undermine-misinformation-questioning.md) — related
 - [Prior knowledge can hinder credibility evaluation through selective attention and overconfidence](prior-knowledge-can-hinder-credibility-evaluation.md) — related
 - [Cognitive conflict induced by refutational texts and conflicting perspectives may promote epistemic belief change in student teachers](cognitive-conflict-interventions-change-epistemic-beliefs.md) — related
-- [Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely](analogical-instruction-reduces-misconceptions-more.md) — a narrower finding that bears on this claim
+- Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely — a narrower finding that bears on this claim
 - [Using analogies to teach general relativity entails a considerable risk of misconception formation](gr-analogies-misconception-risk.md) — related
 - [Students engaged in self-directed learning with the simulation, customizing the roller coaster and addressing their own misconceptions](self-directed-learning-remixed-simulation.md) — a narrower finding that bears on this claim
 - [Learning effectiveness of analogies is assessed mainly with multiple-choice and oral tests, student-created analogies, and verbal reasoning about conceptual change](analogy-learning-assessment-methods.md) — related

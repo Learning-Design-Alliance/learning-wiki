@@ -12,8 +12,8 @@ newest_evidence: 2004
 recheck_by: 2007
 sources:
   - id: molenaar-2004
-    resource: "https://www.fmg.uva.nl/ml/publicaties_ml.cfm"
-    title: "Molenaar, P. C. M. (2004). A Manifesto on Psychology as Idiographic Science: Bringing the Person Back Into Scientific Psychology, This Time Forever. Measurement, 2(4), 201-218. https://www.fmg.uva.nl/ml/publicaties_ml.cfm"
+    resource: "https://doi.org/10.1207/s15366359mea0204_1"
+    title: "Molenaar, P. C. M. (2004). A Manifesto on Psychology as Idiographic Science: Bringing the Person Back Into Scientific Psychology, This Time Forever. Measurement, 2(4), 201-218. https://www.fmg.uva.nl/ml/publicaties_ml.cfm [doi:10.1207/s15366359mea0204_1](https://doi.org/10.1207/s15366359mea0204_1)"
     author: Molenaar, P. C. M.
     q: 1
     i: "?"
@@ -48,6 +48,6 @@ Theoretical argument built on a close reading of Lord and Novick (1968): the ori
 
 ## Related Claims
 - [For nonergodic processes, the structure of interindividual variation differs from the analogous structure of intraindividual variation, so IEV results do not generalize to single cases](nonergodic-iev-iav-non-generalizability.md) — a broader claim this one bears on
-- [Cross-sectional measurements of children of the same age may yield spurious growth facts because of great individual differences](cross-sectional-growth-facts-may-be-spurious-individual-differences.md) — a broader claim this one bears on
+- Cross-sectional measurements of children of the same age may yield spurious growth facts because of great individual differences — a broader claim this one bears on
 - [Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — related
 - [The standard deviation of true scores equals the square root of the reliability coefficient times the standard deviation of obtained scores](otis-1922-true-score-sd-formula.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use structured hints graduated from implicit to explicit during DA mediation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article demonstrates a step-by-step hint procedure during DA mediation, illustrated in Figure 1 with four graduated hints (H1–H4) for a vocabulary item about 'permeability.' Hints progress from simple rejection (H1) through contextual clues (H2, H3) to explicit answer revelation (H4). The article states that "through some preordained hints, the researchers tried to dynamically assess every single item of the pretest."
@@ -42,7 +42,6 @@ The article demonstrates a step-by-step hint procedure during DA mediation, illu
 
 - [DA mediation using structured hints raises mean vocabulary scores from 16.94 to 19.26 out of 20.](../claims/da-hints-raise-mean-vocabulary-scores.md) [+M]
 - [Dynamic assessment significantly improves ESP learners' incidental vocabulary learning.](../claims/da-improves-esp-incidental-vocabulary.md) [+M]
-- [Learners' reciprocity patterns shifted from other-regulation toward self-regulation across the G-DA course](../claims/reciprocity-shifted-toward-self-regulation.md) [+W]
 
 ## Related Strategies
 

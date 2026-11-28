@@ -46,8 +46,8 @@ Intent-to-treat HLM analyses for the Infant 1 and 2 survey version of the cluste
 
 
 ## Related Claims
-- [Standards 4-6 students assigned to CREST showed a statistically significant multivariate main treatment effect on the joint profile of positive youth development outcomes](crest-multivariate-effect-standards-4-6.md) — related
-- [The CREST treatment produced a statistically significant main treatment effect on the Engage composite for Standards 1-3 students in Belize City primary schools](crest-significant-engage-effect-standards-1-3.md) — related
-- [For Standards 1-3, the omnibus CREST score showed a positive but statistically non-significant treatment effect, and the mirrored Feel composite showed no significant effect](crest-null-omnibus-feel-standards-1-3.md) — related
-- [Post hoc univariate HLM analyses on Standards 4-6 composites revealed no statistically significant treatment effects despite the significant multivariate effect](crest-null-univariate-standards-4-6.md) — related
-- [Two standard Research Use factor measures tested in the E4F baseline and follow-up surveys showed mixed results with low reliability and need further development before use in a future trial](e4f-research-use-measures-mixed-low-reliability.md) — related
+- Standards 4-6 students assigned to CREST showed a statistically significant multivariate main treatment effect on the joint profile of positive youth development outcomes — related
+- The CREST treatment produced a statistically significant main treatment effect on the Engage composite for Standards 1-3 students in Belize City primary schools — related
+- For Standards 1-3, the omnibus CREST score showed a positive but statistically non-significant treatment effect, and the mirrored Feel composite showed no significant effect — related
+- Post hoc univariate HLM analyses on Standards 4-6 composites revealed no statistically significant treatment effects despite the significant multivariate effect — related
+- Two standard Research Use factor measures tested in the E4F baseline and follow-up surveys showed mixed results with low reliability and need further development before use in a future trial — related

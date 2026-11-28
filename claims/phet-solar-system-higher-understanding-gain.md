@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: prima-2018
-    resource: "https://jurnal.uns.ac.id/science-learning"
-    title: "Prima, E. C., Putri, A. R., & Rustaman, N. (2018). Learning Solar System using PhET Simulation to Improve Students' Understanding and Motivation. Journal of Science Learning, 1(2), 60-70. https://jurnal.uns.ac.id/science-learning"
+    resource: "https://doi.org/10.17509/jsl.v1i2.10239"
+    title: "Prima, E. C., Putri, A. R., & Rustaman, N. (2018). Learning Solar System using PhET Simulation to Improve Students' Understanding and Motivation. Journal of Science Learning, 1(2), 60-70. https://jurnal.uns.ac.id/science-learning [doi:10.17509/jsl.v1i2.10239](https://doi.org/10.17509/jsl.v1i2.10239)"
     author: "Prima, E. C., Putri, A. R., & Rustaman, N."
     q: 2
     i: "?"
@@ -47,7 +47,7 @@ Quasi-experiment with matching pretest-posttest design; two classes of 8th grade
 ## Related Claims
 - [The understanding (C2) cognitive domain showed the smallest but still favorable gain favoring PhET, with experimental N-gain 0.49 versus control 0.31](phet-cognitive-domain-c2-gain.md) — a narrower finding that bears on this claim
 - [Students' conceptual understanding and motivation correlate moderately (score correlation 0.46) when learning the Solar System with PhET simulation](phet-understanding-motivation-correlation.md) — related
-- [Tenth-grade students taught electrical charging with real experiments or PhET simulations gave more correct posttest answers on a like-charge interaction question than students taught by traditional direct teaching](real-and-simulated-experiments-beat-direct-teaching-charging-posttest.md) — related
+- Tenth-grade students taught electrical charging with real experiments or PhET simulations gave more correct posttest answers on a like-charge interaction question than students taught by traditional direct teaching — related
 - [A science learning video integrated with a local MHP plant improves junior high students' concept mastery more than PowerPoint images-narration](mhp-video-improves-concept-mastery-gain.md) — related
 - [Students learning with PhET simulation reported slightly higher motivation than the PowerPoint control group on computer-attitude and self-determination aspects](phet-solar-system-motivation-gain.md) — related
 - [The exploratory simulation task produced a higher average normalized gain than the traditional laboratory experiment in Study I](exploratory-task-higher-normalized-gain.md) — related

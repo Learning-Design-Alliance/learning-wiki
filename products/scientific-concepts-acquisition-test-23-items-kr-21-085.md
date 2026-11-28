@@ -13,7 +13,7 @@ generated:
 # Scientific concepts acquisition test (23 items, KR-21 = 0.85)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A 23-item first-grade test developed by Mohammad Hasan Al-Tarawneh to measure acquisition of five-senses scientific concepts across knowledge, comprehension, and application.
@@ -23,9 +23,7 @@ A 23-item first-grade test developed by Mohammad Hasan Al-Tarawneh to measure ac
 
 ### Claims
 
-- [No statistically significant gender difference in first graders' scientific concepts acquisition](../claims/no-gender-difference-game-based-concept-acquisition.md) [~W]
 - [First graders taught science with educational games achieved higher scientific concepts acquisition than those taught by traditional method](../claims/educational-games-improve-first-grade-concept-acquisition.md) [+W]
-- [No statistically significant interaction between instructional method and gender on scientific concepts acquisition](../claims/no-method-gender-interaction-concept-acquisition.md) [~W]
 
 ## Related Products and Programmes
 -

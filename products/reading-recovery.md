@@ -30,7 +30,7 @@ sources:
 # Reading Recovery
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 12 claims (10 for, 2 mixed) · 8 studies (5 causal, 2 quant-synthesis, 1 review), `q2`–`q3` · 3 of 8 report an effect size · 12 claims rest on one study
+> **Evidence** · 11 claims (9 for, 2 mixed) · 7 studies (4 causal, 2 quant-synthesis, 1 review), `q2`–`q3` · 3 of 7 report an effect size · 11 claims rest on one study
 
 ## Description
 Reading Recovery is a one-to-one early-literacy tutoring programme for low-achieving first-grade readers, delivered by specially trained teachers through daily individual lessons and progress monitoring.
@@ -57,7 +57,6 @@ Reading Recovery is a one-to-one early-literacy tutoring programme for low-achie
 - [Reading Recovery has potentially positive effects on alphabetics for beginning readers](../claims/reading-recovery-potentially-positive-alphabetics.md) [+W]
 - [Reading Recovery has potentially positive effects on comprehension, with mixed findings across two trials](../claims/reading-recovery-potentially-positive-comprehension.md) [+W]
 - [Reading Recovery has potentially positive effects on reading fluency, from a single randomized trial](../claims/reading-recovery-potentially-positive-reading-fluency.md) [+W]
-- [The Reading Recovery i3 multi-site RCT finds large positive overall effects on reading outcomes with substantial variation in impacts across sites](../claims/reading-recovery-i3-large-positive-effects-site-variation.md) [+M]
 
 ## Related Products and Programmes
 -

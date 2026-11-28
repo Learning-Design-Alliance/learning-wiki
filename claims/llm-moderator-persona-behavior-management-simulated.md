@@ -85,5 +85,5 @@ Simulated-persona conversation analysis (Section VI.B): supportive scaffolding (
 
 ## Related Claims
 - [In a simulated four-persona discussion, the GPT-4o moderator achieved a mean response latency of 1.84 seconds across nine interactions](llm-moderator-mean-latency-1-84-seconds-simulated.md) — related
-- [In a case study, LLM-generated assessment conversations handled common student speech acts more naturalistically than RegExp/LSA conversations](llm-cba-more-naturalistic-than-regexp-lsa.md) — related
+- In a case study, LLM-generated assessment conversations handled common student speech acts more naturalistically than RegExp/LSA conversations — related
 - [The framework generated personalized post-discussion feedback tailored to each simulated student's behavior pattern](llm-session-feedback-tailored-to-behavior.md) — related

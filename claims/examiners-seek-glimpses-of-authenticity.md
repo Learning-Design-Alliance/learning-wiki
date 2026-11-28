@@ -46,5 +46,5 @@ Second theme ('looking for glimpses of truth') from thematic analysis of the 31 
 
 ## Related Claims
 - [OSCE raters perceive the examination as fundamentally inauthentic, including its scenarios, simulated patients and marking systems](raters-perceive-osces-inauthentic.md) — related
-- [Mental tests are useful for appraising an individual only when the examiner can psychologize about the results and establish rapport with the subject](rapport-and-psychologizing-conditions-for-test-use.md) — related
+- Mental tests are useful for appraising an individual only when the examiner can psychologize about the results and establish rapport with the subject — related
 - [Less experienced OSCE raters judge more stringently and adhere rigidly to instructions, while experienced raters deviate and rely on gestalt](rater-experience-stringency-and-deviation.md) — related

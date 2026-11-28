@@ -74,7 +74,7 @@ Meta-analytic lag analyses binning accuracy differences and absolute accuracy by
 - [Distributed practice benefits L2 learning, and one review argues that spreading it over years can be worse than over months](distributed-practice-limits-l2.md) — related
 - [Proportional measurement of relearning intervals poses a scaling problem for mapping optimal relearning schedules](relearning-interval-scaling-measurement-problem.md) — related
 - [Longer retention intervals between pre- and post-test weaken the effect of mental simulation](ms-retention-interval-negative.md) — related
-- [Earlier studies reported that quicker recall accompanied better memory results, but with little supporting evidence](earlier-studies-quicker-recall-better-results.md) — related
+- Earlier studies reported that quicker recall accompanied better memory results, but with little supporting evidence — related
 - [The more the substitution practice was distributed over days, the larger the practice gains and the more pronounced the negative transfer effects](kline-distributed-practice-amplifies-transfer-effects.md) — related
 - [Meta-analysis attributes a medium effect of ICT use on learning that dissipates and vanishes in studies assessing intervals longer than a year](ict-learning-medium-effect-vanishes-beyond-one-year.md) — related
 - [Cognitive psychology reviews show spacing effects are robust and the optimal inter-study interval scales with the retention interval](optimal-isi-scales-with-retention-interval-cognitive-reviews.md) — possibly the same claim (merge candidate)

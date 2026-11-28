@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: behjat-2013
-    resource: "https://eric.ed.gov/?id=EJ1068891"
-    title: "Behjat, F. (2013). Joint Book Reading: How Do Blogs Foster Collaborative Comprehension? i-manager's Journal of English Language Teaching, Vol. 3 No. 2, April-June. https://eric.ed.gov/?id=EJ1068891"
+    resource: "https://doi.org/10.26634/jelt.3.2.2297"
+    title: "Behjat, F. (2013). Joint Book Reading: How Do Blogs Foster Collaborative Comprehension? i-manager's Journal of English Language Teaching, Vol. 3 No. 2, April-June. https://eric.ed.gov/?id=EJ1068891 [doi:10.26634/jelt.3.2.2297](https://doi.org/10.26634/jelt.3.2.2297)"
     author: Behjat, F.
     q: 2
     i: "?"
@@ -52,8 +52,8 @@ Descriptive comparison of mean gain scores by group and gender in the same 62-st
 - [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
 - [Post-treatment gain-score differences were concentrated between male control students and blog-group students, while within-condition gender contrasts were not significant](scheffe-gain-pairwise-blog-reading.md) — related
 - [Male and female experimental and control students were homogeneous in reading comprehension before the treatment](pretest-homogeneity-blog-reading-study.md) — related
-- [Gender shows no significant difference in reading comprehension achievement between experimental and control groups in the Ekiti quasi-experiment](no-gender-difference-reading-comprehension-ekiti.md) — reports the opposite
-- [Students' reading comprehension post-test scores differed significantly by monthly amount of pages read, favouring the heaviest readers](monthly-pages-read-relates-to-comprehension.md) — related
+- Gender shows no significant difference in reading comprehension achievement between experimental and control groups in the Ekiti quasi-experiment — reports the opposite
+- Students' reading comprehension post-test scores differed significantly by monthly amount of pages read, favouring the heaviest readers — related
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — reports the opposite
-- [Scores rose from pre-test to post-test in one group with no comparison group](null-hypothesis-rejected-pre-post-english.md) — related
-- [Gender did not significantly affect free active vocabulary scores](gender-no-effect-free-active-vocabulary.md) — reports the opposite
+- Scores rose from pre-test to post-test in one group with no comparison group — related
+- Gender did not significantly affect free active vocabulary scores — reports the opposite

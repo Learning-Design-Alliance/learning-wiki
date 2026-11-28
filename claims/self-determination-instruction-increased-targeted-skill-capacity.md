@@ -12,8 +12,8 @@ newest_evidence: 2004
 source_checked: 2026-10-20
 sources:
   - id: palmer-2004
-    resource: "https://hdl.handle.net/1808/10978"
-    title: "Palmer, Susan B.; Wehmeyer, Michael L.; Gipson, Krista; Agran, Martin. (2004). Promoting access to the general curriculum by teaching self-determination skills. Exceptional Children, 70(4), 427-439. https://hdl.handle.net/1808/10978"
+    resource: "https://doi.org/10.1177/001440290407000403"
+    title: "Palmer, Susan B.; Wehmeyer, Michael L.; Gipson, Krista; Agran, Martin. (2004). Promoting access to the general curriculum by teaching self-determination skills. Exceptional Children, 70(4), 427-439. https://hdl.handle.net/1808/10978 [doi:10.1177/001440290407000403](https://doi.org/10.1177/001440290407000403)"
     author: Palmer, Susan B.; Wehmeyer, Michael L.; Gipson, Krista; Agran, Martin
     q: 2
     i: "?"

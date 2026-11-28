@@ -52,12 +52,12 @@ Descriptive comparison of final-test means from the results section, with 31 res
 - ChatGPT-enhanced instruction produced significantly higher overall post-test achievement in Grade 12 Quantum Theory than traditional teaching, with a large effect size (η² > 0.14) — related
 - [In a 16-week quasi-experiment, A-Level STEM students receiving high-frequency automated marking scored 16.8 percentage points higher on a blind-graded final mock exam than control students with human marking](automated-marking-16-point-mock-gain-a-level-stem.md) — related
 - [Studies report experiment classes using JAS achieve higher average study results than control classes](jas-experiment-class-higher-than-control.md) — related
-- [Conversational AI shows moderate effectiveness in elementary STEM (d=0.45-0.70 where reported), but only 34% of studies report standardized effect sizes](conversational-ai-moderate-effect-d-045-070.md) — related
-- [Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures](teaching-aids-lower-post-test-variability.md) — related
+- Conversational AI shows moderate effectiveness in elementary STEM (d=0.45-0.70 where reported), but only 34% of studies report standardized effect sizes — related
+- Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related
 - [Experimental-class students scored higher on average (78 vs 70) on the science process skills test](recycle-practicum-higher-average-score.md) — related
 - [Score distributions differed: the experimental class majority scored in the 80–90 range (49%) while the control class majority scored in the 70–80 range (64%)](recycle-practicum-score-distribution-shift.md) — related
-- [The experimental class XI AP1 averaged 90 on the posttest after using the media, versus 79.7 for control class XI AP2](corel-videostudio-posttest-experimental-90-control-79-7.md) — related
-- [Twelfth-grade students taught Access databases with Moodle-based educational software obtained significantly higher final-test grades than a comparable control class](moodle-access-software-higher-final-test-grades.md) — related
+- The experimental class XI AP1 averaged 90 on the posttest after using the media, versus 79.7 for control class XI AP2 — related
+- Twelfth-grade students taught Access databases with Moodle-based educational software obtained significantly higher final-test grades than a comparable control class — related
 - [Experimental groups outperformed control groups on post-experiment test by 6.45%](culture-activities-posttest-gain-6-45-percent.md) — related
 - [Block cohort exam scores were higher than traditional cohort scores (69.49 vs. 65.32 on a hundred-mark system)](block-cohort-higher-exam-scores.md) — related
 - [Students whose TA used ChatGPT with structured prompts scored 16.50 points higher on average than students in traditional TA-only instruction](ta-chatgpt-hybrid-16-point-score-gain.md) — related

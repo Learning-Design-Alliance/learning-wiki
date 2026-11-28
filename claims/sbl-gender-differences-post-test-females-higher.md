@@ -51,10 +51,10 @@ Independent samples t-tests comparing males (N = 174) and females (N = 366) in t
 - [Gender is associated with healthcare leaders' digital competence, with females' computer and patient monitoring system knowledge lower than males'](gender-associated-leaders-digital-competence.md) — related
 - [Female participants exposed to goal-setting training scored significantly higher in English language post-test than male participants](gender-difference-english-posttest-goal-setting.md) — related
 - [Within the brainstorming-taught experimental group, female students significantly outperformed male students on the English grammar post-test](brainstorming-grammar-achievement-gender-females-outperform.md) — related
-- [Male and female clicker users did not differ significantly in ESP post-test scores, but only males improved significantly from pre-test to post-test](gender-differences-clicker-esp-gains.md) — related
+- Male and female clicker users did not differ significantly in ESP post-test scores, but only males improved significantly from pre-test to post-test — related
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related
 - [Male and female experimental and control students were homogeneous in reading comprehension before the treatment](pretest-homogeneity-blog-reading-study.md) — related
-- [Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students](females-outperform-males-group-learning-math.md) — related
+- Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students — related
 - [Female medical students scored higher than male students on both pre-test and post-test knowledge measures in the escape room evaluation](escape-room-gender-knowledge-correlation.md) — related
 - [Male students outperform female students across all four competence domains in self-rated emergency response competence](sex-difference-competence-males-higher.md) — reports the opposite
 - [Collaborative practice develops students' interprofessional communication competency, including conflict resolution and adapting language to patients](ipe-develops-communication-competency.md) — related

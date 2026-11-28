@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: rach-2013
-    resource: "http://hdl.handle.net/10481/27879"
-    title: "Rach, S., Ufer, S., & Heinze, A. (2013). Learning from errors: effects of teachers’ training on students’ attitudes towards and their individual use of errors. PNA, 8(1), 21-30. http://hdl.handle.net/10481/27879"
+    resource: "https://doi.org/10.30827/pna.v8i1.6122"
+    title: "Rach, S., Ufer, S., & Heinze, A. (2013). Learning from errors: effects of teachers’ training on students’ attitudes towards and their individual use of errors. PNA, 8(1), 21-30. http://hdl.handle.net/10481/27879 [doi:10.30827/pna.v8i1.6122](https://doi.org/10.30827/pna.v8i1.6122)"
     author: "Rach, S., Ufer, S., & Heinze, A."
     q: 2
     i: "?"

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: mccormick-2016
-    resource: "https://eric.ed.gov/?id=ED567204"
-    title: "McCormick, M. P., Cappella, E., O'Connor, E. E., Hill, J., & McClowry, S. G. (2016). Do Effects of Social-Emotional Learning Programs Vary by Level of Parent Participation? Evidence from a Randomized Trial. SREE Spring 2016 Conference Abstract. https://eric.ed.gov/?id=ED567204"
+    resource: "https://doi.org/10.1080/19345747.2015.1105892"
+    title: "McCormick, M. P., Cappella, E., O'Connor, E. E., Hill, J., & McClowry, S. G. (2016). Do Effects of Social-Emotional Learning Programs Vary by Level of Parent Participation? Evidence from a Randomized Trial. SREE Spring 2016 Conference Abstract. https://eric.ed.gov/?id=ED567204 [doi:10.1080/19345747.2015.1105892](https://doi.org/10.1080/19345747.2015.1105892)"
     author: "McCormick, M. P., Cappella, E., O'Connor, E. E., Hill, J., & McClowry, S. G."
     q: 3
     i: "?"

@@ -17,7 +17,7 @@ sources:
 # Use a special session independent of regular group routine for remedying specific defects rather than marking time
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that a special instructional session, independent of regular group routine, be used as an opportunity for remedying specific defects diagnosed through testing. It states "This should be an oppor- tunity for remedying specific defects rather than marking time." The strategy rests on detailed study of individual needs suggesting remedial measures, and constructive planning meeting analyzed specific errors.
@@ -39,8 +39,6 @@ The article recommends that a special instructional session, independent of regu
 ## Claims
 
 - [Individual records revealed contrasting specific disabilities within the same pupil across arithmetic operations](../claims/individual-records-specific-disabilities.md) [+W]
-- [Comparison with standard scores suggested three groupings of pupils with distinct instructional needs](../claims/three-groupings-from-standard-scores.md) [+W]
-- [Specific arithmetic problems were identified as troublesome through percentage analysis of test solutions](../claims/troublesome-arithmetic-problems-identified.md) [+W]
 
 ## Related Strategies
 

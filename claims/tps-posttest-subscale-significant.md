@@ -46,8 +46,8 @@ Table 4 reports posttest subscale comparisons between the TPS and Non-TPS groups
 
 ## Related Claims
 - [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — related
-- [TPS and Non-TPS groups did not differ significantly on pretest CT scores but did differ significantly on posttest overall CT scores](tps-posttest-ct-significant-pretest-null.md) — related
-- [TPS students showed significantly larger pretest-to-posttest gains than Non-TPS students on all five CT subscales](tps-subscale-gains-significant.md) — related
-- [No significant pretest differences existed between TPS and Non-TPS groups on any of the five CT subscales](tps-pretest-subscale-null.md) — related
+- TPS and Non-TPS groups did not differ significantly on pretest CT scores but did differ significantly on posttest overall CT scores — related
+- TPS students showed significantly larger pretest-to-posttest gains than Non-TPS students on all five CT subscales — related
+- No significant pretest differences existed between TPS and Non-TPS groups on any of the five CT subscales — related
 - [Non-traditional teaching methods significantly improve critical thinking skills in nursing students compared to control groups](non-traditional-methods-improve-ct-skills.md) — a broader claim this one bears on
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related

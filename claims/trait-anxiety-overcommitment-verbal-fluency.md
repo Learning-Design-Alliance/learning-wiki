@@ -66,7 +66,7 @@ Correlation analysis of Regensburger word fluency test subtests against STAI-T; 
 ## Related Claims
 - [Depressiveness and test anxiety correlate strongly with perceived effort-reward imbalance](depressiveness-correlates-with-effort-reward-imbalance.md) — related
 - [Test anxiety does not correlate with depressiveness in early-year medical students](test-anxiety-uncorrelated-with-depressiveness.md) — related
-- [Higher trait depression, anxiety, and negative emotionality are associated with setting higher baseline goals (Study 1)](trait-negative-emotionality-higher-goal-levels.md) — related
+- Higher trait depression, anxiety, and negative emotionality are associated with setting higher baseline goals (Study 1) — related
 - [Trait anxiety in the sample was elevated (mean 49.03 ± 12.05; 22.8% classified as high)](elevated-trait-anxiety-first-year-cohort.md) — related
-- [Trait depression, anxiety, and negative emotionality correlate with baseline emotion parameters but not with temporal dynamics (Study 1)](trait-emotions-correlate-baseline-not-dynamics.md) — related
+- Trait depression, anxiety, and negative emotionality correlate with baseline emotion parameters but not with temporal dynamics (Study 1) — related
 - [Academic achievement correlated inversely with depression, anxiety, stress, and hyperarousal, most strongly with stress (r = −0.632)](inverse-correlation-mental-health-gpa-wartime-students.md) — related

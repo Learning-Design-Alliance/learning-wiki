@@ -17,7 +17,7 @@ sources:
 # Incorporate measures of abilities and their accessory factors into a single group test
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend, as a forward-looking design idea, building one group test that measures mental abilities together with the factors accessory to them. They suggest a "shock-absorber" for the intelligence test based on the Downey tension idea, with material copied at normal and full speed scored by amount copied, and incorporating Rosanoff High Standard Frequency material into the information test, so that "it seems highly possible to incorporate within a single group test material to measure both mental abilities and the chief factors accessory to those abilities."
@@ -39,9 +39,6 @@ The authors recommend, as a forward-looking design idea, building one group test
 
 ## Claims
 
-- [Most students show small discrepancies between intelligence percentile and scholarship percentile, but a substantial minority show large ones](../claims/alpha-scholarship-percentile-discrepancy-distribution.md) [+W]
-- [Directional correlations between test scores and discrepancy direction are low but suggest tension tests track scholarship superiority and assimilation tests track intelligence superiority](../claims/low-directional-correlations-tension-versus-assimilation.md) [+W]
-- [The Rosanoff High Standard Frequency Test, but not writing-speed measures, diverges sharply between high-discrepancy and control students](../claims/rosanoff-frequency-test-diverges-between-discrepancy-groups.md) [+W]
 
 ## Related Strategies
 - 

@@ -79,7 +79,7 @@ Another student comment in the same theme, noting the virtual lab hastened learn
 - [Wavelength (and analogously voltage) is a difficult concept for learners: most show no improvement and some regress, even under systematic inquiry](wavelength-voltage-hard-to-learn-simulations.md) — related
 - [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](phase-appropriate-guidance-benefits-inquiry-labs.md) — related
 - The virtual and remote labs literature to 2015 can be characterized by its most influential publications, most researched topics, and evolving topic interest — related
-- [Control group students showed score improvement attributed to after-lecture worksheets, with some showing less improvement](control-group-worksheets-improvement.md) — related
+- Control group students showed score improvement attributed to after-lecture worksheets, with some showing less improvement — related
 - [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
 - [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with the worksheet-supported exam question answered about two-thirds correctly versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — reports the opposite
 - [A single Sage worksheet resource can combine theoretical information with interactive examples of its practical application](sage-worksheet-theory-plus-interactive-examples.md) — related

@@ -17,7 +17,7 @@ sources:
 # Lecture Method Supplemented with Music (LMM)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 LMM is a teaching strategy in which the traditional lecture method is supplemented with music-centered lessons where songs are used to teach chemistry content. The article describes that "The teacher either composes or downloads the music from the internet; and either gives the students the pre-recoreded music to listen before or during the lesson", requiring no musical skill from the teacher. Students regularly sing the lyrics, promoting active involvement and engagement.
@@ -38,10 +38,6 @@ LMM is a teaching strategy in which the traditional lecture method is supplement
 
 ## Claims
 
-- [Students taught electrochemistry with lecture method supplemented with music (LMM) had significantly higher retention scores than students taught with lecture method supplemented with computer animation (LMC).](../claims/lmm-higher-retention-than-lmc-electrochemistry.md) [+M]
-- [There was no significant interaction effect of instructional strategy and gender on students' mean retention scores in electrochemistry.](../claims/no-significant-strategy-gender-interaction-retention.md) [~M]
-- [Female students had significantly higher electrochemistry retention scores than male students.](../claims/females-higher-retention-than-males-electrochemistry.md) [~M]
-- [Within-gender comparisons showed males taught with LMM scored slightly higher than males taught with LMC, while females taught with LMM scored higher than females taught with LMC.](../claims/within-gender-lmm-lmc-retention-comparisons.md) [+M]
 
 ## Related Strategies
 

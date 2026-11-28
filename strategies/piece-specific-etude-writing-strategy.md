@@ -17,7 +17,7 @@ sources:
 # Write new etudes that target difficulties unique to the specific piece rather than relying on general technique methods
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that instructors create small, functional etudes from Turkish Music pieces for their own students, and that future etudes be piece-specific. It states that "any etudes that are written should aim at enabling the student to perform musical pieces by helping them overcome difficulties unique to the piece in terms of technique, musicality, and style." It further recommends studies on other Turkish Music genres to address performance difficulties on cello and other instruments.
@@ -39,9 +39,6 @@ The article recommends that instructors create small, functional etudes from Tur
 
 ## Claims
 
-- [Practicing piece-specific preparatory etudes raised posttest performance ratings above a control group practicing the pieces directly, according to two of three expert evaluators](../claims/cello-etudes-posttest-higher-than-control.md) [+W]
-- [One of three expert evaluators did not find the preparatory etudes successful, rating the control group higher at both pretest and posttest](../claims/expert-one-disagreement-etude-effectiveness.md) [-W]
-- [Both groups improved from pretest to posttest at the individual level, with the article attributing the experimental group's larger gains to the etudes](../claims/individual-gains-etudes-more-effective-than-traditional.md) [+W]
 
 ## Related Strategies
 - 

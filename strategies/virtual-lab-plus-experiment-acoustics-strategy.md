@@ -17,7 +17,7 @@ sources:
 # Combine a virtual laboratory with a physical experimental system so students develop their own understanding of the phenomenon
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's core didactic approach is to pair a COMSOL-based virtual laboratory with a low-cost experimental levitator. "We believe that the combination of a virtual laboratory with an experimental system provides students with the means to develop their own understanding of the processes they are learning." Students first explore the simulated pressure field, changing frequency and distance parameters and observing levitation points, then compare those simulated node positions with what they observe in the physical levitator. The simulation additionally visualizes acoustic pressure fields that are not appreciable experimentally, letting students corroborate the physical conditions.
@@ -38,8 +38,6 @@ The article's core didactic approach is to pair a COMSOL-based virtual laborator
 
 ## Claims
 
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](../claims/combined-simulation-laboratory-beats-either-alone-electricity.md) [+M]
-- [Seventh-grade pupils taught chemical content with a virtual laboratory acquired more knowledge than pupils taught without dynamic visualization](../claims/virtual-laboratory-improves-chemical-knowledge-acquisition.md) [+W]
 
 ## Related Strategies
 

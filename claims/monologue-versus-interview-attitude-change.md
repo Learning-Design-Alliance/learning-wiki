@@ -47,4 +47,4 @@ Four versions of a dummy radio program were recorded and presented to 8 classes 
 ## Related Claims
 - [Disguised attitude measures can detect propaganda effects](disguised-attitude-measures-propaganda-effects.md) — related
 - [An early-semester presentation on fluency and feeling of learning improved students' attitudes toward active learning](early-fluency-intervention-improved-attitudes.md) — related
-- [An experiment compared one-sided and two-sided propaganda presentations for preparing high school students to resist subsequent counter-propaganda](one-sided-vs-two-sided-propaganda-resistance-design.md) — related
+- An experiment compared one-sided and two-sided propaganda presentations for preparing high school students to resist subsequent counter-propaganda — related

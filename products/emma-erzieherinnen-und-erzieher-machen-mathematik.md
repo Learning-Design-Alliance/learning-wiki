@@ -13,7 +13,7 @@ generated:
 # EmMa (Erzieherinnen und Erzieher machen Mathematik)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 EmMa is a year-long continuous professional development programme run for in-service early childhood teachers to develop early-mathematics content and pedagogical-content knowledge through module-based instruction, classroom application, documentation, cooperation, and reflection.
@@ -24,7 +24,6 @@ EmMa is a year-long continuous professional development programme run for in-ser
 
 ### Claims
 - [The EmMa continuous professional development course significantly improved early childhood teachers' mathematical pedagogical content knowledge](../claims/emma-improves-mpck-early-childhood-teachers.md) [+M]
-- [The EmMa course significantly reduced early childhood teachers' static orientation towards mathematics](../claims/emma-reduces-static-orientation-beliefs.md) [+M]
 
 ## Related Products and Programmes
 -

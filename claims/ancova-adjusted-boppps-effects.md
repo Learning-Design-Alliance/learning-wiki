@@ -48,8 +48,8 @@ ANCOVA validation analysis conducted "with post-test scores as dependent variabl
 ## Related Claims
 - [After baseline adjustment, the BOPPPS group scored significantly higher than controls on all three pre-anesthesia care skill subscales](boppps-skill-subscale-posttest-gains.md) — related
 - [BOPPPS-CBL instruction is associated with significantly higher adjusted post-test knowledge scores than lecture-based learning in undergraduate HAI education](boppps-cbl-higher-adjusted-posttest-hai-knowledge.md) — related
-- [ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences.](ancova-confirms-multimedia-speaking-advantage.md) — related
-- [The CBS advantage over RTM in chemistry achievement persists after adjusting post-test scores for prior attainment using KCPE as covariate](cbs-ancova-adjusted-achievement-advantage.md) — related
+- ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences. — related
+- The CBS advantage over RTM in chemistry achievement persists after adjusting post-test scores for prior attainment using KCPE as covariate — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
 - [Nurse anesthesia students taught with the BOPPPS model outperform traditionally taught peers on post-test knowledge and clinical skills in pre-anesthesia care](boppps-posttest-knowledge-skills-superiority.md) — a broader claim this one bears on

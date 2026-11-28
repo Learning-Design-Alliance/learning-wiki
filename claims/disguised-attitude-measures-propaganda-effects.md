@@ -49,5 +49,5 @@ The article states a purpose was "To study propaganda effectiveness thru the use
 - [Interview-type radio presentation compared with monologue for attitude change](monologue-versus-interview-attitude-change.md) — related
 - [Male and female subjects responded differently, confounding interpretation](sex-differences-confound-attitude-change.md) — related
 - [Impartial presentation of both sides moderates attitudinal position](impartial-presentation-moderates-attitudes.md) — related
-- [An experiment compared one-sided and two-sided propaganda presentations for preparing high school students to resist subsequent counter-propaganda](one-sided-vs-two-sided-propaganda-resistance-design.md) — related
+- An experiment compared one-sided and two-sided propaganda presentations for preparing high school students to resist subsequent counter-propaganda — related
 - [In debate situations subjects move toward their pre-existing bias](debate-moves-toward-preexisting-bias.md) — related

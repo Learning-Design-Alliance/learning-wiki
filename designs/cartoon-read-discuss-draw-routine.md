@@ -17,7 +17,7 @@ sources:
 # Cartoon-based lesson routine: read, interpret, debate, and draw cartoons about a local issue
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The experimental treatment followed a recurring lesson pattern: students worked in subgroups of 5-6 to read cartoons, explain what they understood, express views on the presented issue, consider why it was presented that way, voice agreement or disagreement with the artist, and relate the issue to their local area. Students then "were asked to draw their own cartoons about water issue", with an award for the best cartoon. This combines interpretation, argumentation and creative production around a controversial topic.
@@ -39,7 +39,6 @@ The experimental treatment followed a recurring lesson pattern: students worked 
 - Expressing and debating views
 
 ### Claims
-- [Cartoons Increase Water Awareness Grade4](../claims/cartoons-increase-water-awareness-grade4.md) [+M]
 
 ## Related Designs
 - 

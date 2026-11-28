@@ -13,7 +13,7 @@ generated:
 # testSTRAT dual-task computation strategy assessment instrument
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed dual-task assessment by Moser Opitz et al. that measures Grade-2 students' computation strategies as counting, decomposition, or retrieval while they solve problems and maintain a tapping rhythm.
@@ -22,7 +22,6 @@ A researcher-developed dual-task assessment by Moser Opitz et al. that measures 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Persistent counters were defined as students solving more than five problems with counting strategies at pretest, with a mean of 10.0 counting strategies](../claims/persistent-counters-selection-criteria.md) [+M]
 
 ## Related Products and Programmes
 -

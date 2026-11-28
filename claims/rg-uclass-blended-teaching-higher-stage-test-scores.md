@@ -47,5 +47,5 @@ Quasi-experimental comparison of two intact classes (intervention n = 51, contro
 ## Related Claims
 - [The performance gap between blended-teaching and control groups widens significantly over the course of the intervention](rg-uclass-performance-gap-widens-over-time.md) — related
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related
-- [The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test](tablet-etextbook-outperformed-traditional-posttest.md) — related
-- [Pre-service teachers taught probability with the ABSL approach achieved significantly higher post-test scores than those taught with traditional methods](absl-probability-achievement-advantage.md) — related
+- The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test — related
+- Pre-service teachers taught probability with the ABSL approach achieved significantly higher post-test scores than those taught with traditional methods — related

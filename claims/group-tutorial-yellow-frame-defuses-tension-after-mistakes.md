@@ -66,7 +66,7 @@ Frame analysis of the group condition, where the Yellow frame largely coexisted 
 ## Related Claims
 - [Students rate the AcePhysics QIS tutorial experience overwhelmingly positively in both solo and group modalities](acephysics-qis-tutorial-positively-rated-both-modalities.md) — related
 - [Solo AcePhysics tutorial users tend toward self-critical negative self-talk after mistakes, a newly proposed Purple frustration frame not observed in group work](purple-frustration-frame-solo-tutorials-negative-self-talk.md) — related
-- [The yellow behavioral cluster corresponds to a joking frame in which ambiguous tone protects students who venture risky ideas](yellow-cluster-joking-frame-protects-ideas.md) — related
+- The yellow behavioral cluster corresponds to a joking frame in which ambiguous tone protects students who venture risky ideas — related
 - [Shifts from the blue to the green behavioral cluster correspond to shifts from completing the worksheet to discussing ideas](blue-green-shift-marks-framing-shift.md) — related
 - [Epistemological humor (“because math”) temporarily relieved social tension and pivoted group discussion toward new resources](because-math-epistemological-humor-escape-hatch.md) — related
 - [Members of a tutorial group occupy shared behavior modes, indicating an emergent group-level framing](group-shared-behavior-modes-emergent-framing.md) — a broader claim this one bears on

@@ -64,7 +64,7 @@ Comparison of Public Exam versions to identify which problems changed during rev
 
 
 ## Related Claims
-- [Approximately 82.1% of web-facilitated section students completed an extra credit assignment compared to about 37.5% of online section students](extra-credit-completion-web-facilitated-vs-online.md) — related
+- Approximately 82.1% of web-facilitated section students completed an extra credit assignment compared to about 37.5% of online section students — related
 - [IL-enrolled biology students showed higher academic engagement than biology-only students in attendance, extra-credit submission, and exam-prep attendance](il-biology-engagement-higher.md) — related
 - [Performance increases monotonically with the number of practice exams following a slightly concave learning curve without considerable kinks](performance-increases-monotonically-with-practice-exams-concave-curve.md) — related
 - [Hybrid-section students earned significantly fewer extra-credit points, and attendance correlated with total points across the cohort](engagement-measures-extra-credit-attendance.md) — related

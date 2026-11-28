@@ -49,8 +49,8 @@ Quasi-experimental posttest-only control study with 58 students (29 experimental
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Learning model interacts with student attitudes and perceptions in affecting geometry concept understanding](interaction-learning-model-attitudes-geometry-understanding.md) — related
-- [High versus low student attitudes and perceptions show no significant difference in geometry concept understanding](no-significant-attitude-perception-difference-geometry-understanding.md) — related
+- Learning model interacts with student attitudes and perceptions in affecting geometry concept understanding — related
+- High versus low student attitudes and perceptions show no significant difference in geometry concept understanding — related
 - [Students taught with structured inquiry report more favourable attitudes and perceptions than conventionally taught students](structured-inquiry-favourable-student-attitudes-perceptions.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Learning physics with the interactive Motion and Vector Analysis software produced higher conceptual understanding than traditional instruction in a quasi-experiment with XI-grade students](interactive-motion-vector-software-improves-conceptual-understanding.md) — related

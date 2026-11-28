@@ -46,4 +46,4 @@ Pearson correlation analysis of 516 valid questionnaires using SPSS, reported in
 
 ## Related Claims
 - [Most students (492 of 516) expressed willingness to engage in online courses during their spare time, and 511 were satisfied with course content selection](high-acceptance-hybrid-sim-lab-course.md) — related
-- [Project satisfaction strongly positively correlated with instruction ratings (0.50 < r < 0.70)](project-satisfaction-correlates-instruction-ratings.md) — related
+- Project satisfaction strongly positively correlated with instruction ratings (0.50 < r < 0.70) — related

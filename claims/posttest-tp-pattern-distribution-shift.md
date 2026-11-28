@@ -45,10 +45,10 @@ Descriptive analysis of post-test compositions (Table 7): experimental class 287
 
 
 ## Related Claims
-- [After instruction, the experimental group used significantly more linear progressions and fewer new Themes than the control group](tp-instruction-experimental-beats-control-post.md) — related
-- [Instruction in thematic progression significantly reduced Chinese college students' use of new Themes between pre- and post-essays](tp-instruction-reduces-new-themes.md) — related
-- [Instruction in thematic progression significantly increased Chinese college students' use of linear progressions between pre- and post-essays](tp-instruction-increases-linear-progressions.md) — related
-- [After TP instruction, the experimental group's linear progression use no longer differed significantly from native speakers'](tp-instruction-closes-linear-gap-to-native-speakers.md) — related
-- [The experimental group moved closer to native speakers in constant progression, though less significantly than in linear progression or new Themes](tp-instruction-constant-progression-partial-convergence.md) — related
-- [Before instruction, Chinese college students used fewer progression-forming Themes and more new and contextual Themes than native speakers](chinese-learners-deviate-from-ns-tp-patterns.md) — related
+- After instruction, the experimental group used significantly more linear progressions and fewer new Themes than the control group — related
+- Instruction in thematic progression significantly reduced Chinese college students' use of new Themes between pre- and post-essays — related
+- Instruction in thematic progression significantly increased Chinese college students' use of linear progressions between pre- and post-essays — related
+- After TP instruction, the experimental group's linear progression use no longer differed significantly from native speakers' — related
+- The experimental group moved closer to native speakers in constant progression, though less significantly than in linear progression or new Themes — related
+- Before instruction, Chinese college students used fewer progression-forming Themes and more new and contextual Themes than native speakers — related
 - [Sample analysis indicates good compositions are distinguished by varied, well-linked theme choices and thematic progression patterns](theme-choice-distinguishes-good-compositions.md) — related

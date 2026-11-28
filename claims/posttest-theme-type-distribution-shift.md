@@ -64,4 +64,4 @@ Same Table 6 analysis: textual themes were 26.6% in the experimental class versu
 
 
 ## Related Claims
-- [Instruction in thematic choice produced positive effects on Chinese college students' use of topical Themes, interpersonal Themes, unmarked Themes, and conjunctive adjuncts in academic English writing](thematic-choice-instruction-improves-chinese-college-writing.md) — related
+- Instruction in thematic choice produced positive effects on Chinese college students' use of topical Themes, interpersonal Themes, unmarked Themes, and conjunctive adjuncts in academic English writing — related

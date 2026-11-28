@@ -17,7 +17,7 @@ sources:
 # Add references and suggestive problems at the end of textbook chapters to support normal school students
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The reviewer recommends that textbooks designed for normal school students include references and problems at chapter ends, stating these "would have been of distinct help to the normal school student, for which it is designed". The recommendation is made because the reviewed text lacks them, tending to discuss many important movements in only a paragraph.
@@ -39,7 +39,6 @@ The reviewer recommends that textbooks designed for normal school students inclu
 
 ## Claims
 
-- [O'Shea's 1921 textbook interprets mental development for classroom problems and adds over one hundred pages of problem material for practice in thinking](../claims/oshea-textbook-mental-development-practice-problems.md) [+W]
 
 ## Related Strategies
 - 

@@ -12,7 +12,7 @@ generated:
 # Infrared time-lapse photography for unobtrusive audience-reaction observation
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report developed a practical means of recording audience reactions in a darkened room using infrared photographs, so that reactions can be related to film content. The technique "made use of high speed infrared film, time lapse photography on 16 mm films at one frame a second, infrared reflector heat lamps with ruby glass, mirror reflection of the picture on the screen for synchronization purposes, and a special projector for analyzing the scenes." Counting persons watching the screen yields a measure presumably related to a sequence's effectiveness, replacing time-consuming test administration.
@@ -24,7 +24,6 @@ The report developed a practical means of recording audience reactions in a dark
 
 ### Claims
 
-- [Counting screen-watching persons in infrared records provides a measure presumably related to the effectiveness of a film sequence](../claims/screen-watching-count-as-effectiveness-measure.md) [+W]
 
 ## Related Research Methods
 -

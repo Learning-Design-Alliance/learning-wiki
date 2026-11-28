@@ -17,7 +17,7 @@ sources:
 # XERTE-built Solar System Educational Resource with interactive multimedia activities
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An Educational Resource on the Solar System was built with XERTE, an open-source authoring tool from the University of Nottingham described as "a flexible template for creating interactive learning objects". It incorporated videos, MP3 sound effects for pictures, click-to-reveal and drag-and-drop activities, and formative exercises (matching, quiz, true/false, MCQ, closed test, classifying) with immediate feedback, guided by Kemp's Instructional Design Model and Gagne's Nine Events of Instruction.
@@ -38,7 +38,6 @@ An Educational Resource on the Solar System was built with XERTE, an open-source
 
 ### Claims
 
-- [Pupils taught with the IWB and XERTE resource scored no better on post-tests than pupils taught traditionally](../claims/iwb-no-significant-score-difference-mauritius.md) [-W]
 
 ## Related Designs
 

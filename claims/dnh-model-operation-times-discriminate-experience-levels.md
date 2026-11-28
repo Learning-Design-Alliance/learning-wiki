@@ -54,7 +54,7 @@ Single-center simulation study in which 5 experts, 5 attending physicians, and 5
 - [MBOSATS scores on the 3D-printed LRYGB model differentiate surgical expertise levels, with scores decreasing and operation times increasing from experts to intermediates to residents](mbosats-construct-validity-3d-lrygb-model.md) — a broader claim this one bears on
 - [Technical-step realism was uneven: marking and circumferential incision scored higher than submucosal injection and dissection](dnh-model-step-realism-uneven.md) — related
 - [Dissection time decreases across the three models, with significantly shorter time on fresh-frozen bone than the transparent 3D model (p = 0.002)](dissection-time-decreases-across-models.md) — related
-- [Dissection time, gallbladder removal time and total operative time differ significantly across performance quartiles](operative-time-quartile-differences.md) — related
+- Dissection time, gallbladder removal time and total operative time differ significantly across performance quartiles — related
 - [Validated PVA-hydrogel synthetic organ models for urological robotic procedures demonstrate face, content and construct validity, and a perfused prostatectomy model objectively discriminated experts from novices](pva-hydrogel-urology-models-validated.md) — related
 - [A PVA-hydrogel robotic myomectomy model showed promising early validity, with 94% of resident surgeons and 83% of attending surgeons rating it a useful training tool](gyn-myomectomy-model-survey-validity.md) — related
 - [ESGE ESD training curriculum prescribes a stepwise pathway (at least 20 animal-model ESDs, then observation and supervised human cases) with quality benchmarks of 90% en bloc resection and <3% perforation](esge-esd-training-curriculum.md) — related

@@ -53,8 +53,8 @@ Documentary comparison of testing-inclusion rules plus Figures 3 and 4 showing 2
 - The share of CPS students whose test scores were included in public reporting declined through the 1990s, reaching 74.2 percent in 2000 — possibly the same claim (merge candidate)
 - [ISAT scores are not comparable over time: students with identical earlier and later test scores earned different seventh-grade ISAT scores depending on the year tested](isat-scores-noncomparable-over-time.md) — related
 - [ITBS and ISAT scores are highly correlated among CPS students in reading (r = 0.83 to 0.85) and mathematics (r = 0.86 to 0.87)](itbs-isat-highly-correlated-cps.md) — related
-- [Changes in CPS bilingual education testing policy drove drops in test-score inclusion, especially the fourth-grade inclusion drop in 1999 and the third-grade drop in 1997](bilingual-policy-changes-drove-inclusion-drops.md) — related
+- Changes in CPS bilingual education testing policy drove drops in test-score inclusion, especially the fourth-grade inclusion drop in 1999 and the third-grade drop in 1997 — related
 - After adjustments for inclusion-rule changes, CPS elementary test scores continued to improve through 1999, with long-term math gains across all grades but slowing reading improvement at ages 9, 11, and 12 — related
-- [CPS sharply reduced the number of non-graded (grade 20) special education students of grades 3-8 age, from 6,180 in 1992 to 773 in 1999](cps-grade-20-special-education-reclassification-1992-1999.md) — related
+- CPS sharply reduced the number of non-graded (grade 20) special education students of grades 3-8 age, from 6,180 in 1992 to 773 in 1999 — related
 - The percentage of CPS elementary students whose ITBS scores count in accountability reporting fell from 82.3 percent in 1992 to 73.9 percent in 1999, with the lowest inclusion in third grade — related
 - [Publicly reported school accountability statistics are not useful for measuring achievement trends over time](publicly-reported-statistics-not-useful-for-trends.md) — a broader claim this one bears on

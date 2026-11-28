@@ -61,7 +61,7 @@ This is the review's framing statement about the dual scope of AI's influence �
 - [Teachers have far more power to shape what happens to students than investors or scouts, partly through their opinions of each child](teachers-shape-student-outcomes-through-opinions.md) — related
 - [Personalization and differentiated instruction are rare in blended learning designs](personalization-limited-blended-designs.md) — reports the opposite
 - [AIED offers opportunities for personalized, efficient online teaching but teachers lack readiness to use it](aied-opportunities-teacher-readiness-gap.md) — related
-- [Four forces place traditional teaching practices under increasing stress, making design-based strategies necessary](four-drivers-stress-traditional-teaching.md) — related
+- Four forces place traditional teaching practices under increasing stress, making design-based strategies necessary — related
 - [Integration of educational technology and digital tools enhances teaching and enables rapid feedback in virtual university environments](educational-technology-integration-enhances-teaching-feedback.md) — a broader claim this one bears on
 - [ISM model positions Automated Feedback and Evaluation and Data-Driven Analytics and Curriculum Improvement as foundational root opportunities](root-opportunities-feedback-analytics-foundational.md) — related
 - [Learning environments have a decisive impact on teaching processes and students' own learning.](enhanced-learning-environments-positive-impact.md) — related

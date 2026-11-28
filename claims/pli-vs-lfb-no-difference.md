@@ -66,4 +66,4 @@ Two-sample t tests on the one-week follow-up test between the randomized groups:
 ## Related Claims
 - [E-learning modules with digitized brainstem cross-sections significantly improved anatomical knowledge immediately and after one week](elearning-brainstem-sections-significant-gains.md) — related
 - [Interviews revealed three themes: e-learning structure and control, the need of technical background information, and mnemonic strategies including PLI color visualization](brainstem-elearning-interview-themes.md) — related
-- [The web-based ITS did not significantly influence retention one month after instruction](web-its-no-retention-effect.md) — related
+- The web-based ITS did not significantly influence retention one month after instruction — related

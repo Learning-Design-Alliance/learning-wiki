@@ -11,6 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2004
 sources:
   - id: nelson-2004
+    resource: "https://doi.org/10.1177/001440290407100104"
     title: Nelson 2004
     q: 3
     i: "?"

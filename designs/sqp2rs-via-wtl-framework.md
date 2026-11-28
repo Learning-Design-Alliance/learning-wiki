@@ -17,7 +17,7 @@ sources:
 # SQP2RS six-step reading strategy framework integrated with Writing to Learn
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The SQP2RS strategy, introduced by Vogt (2002) within the SIOP model, is a multi-step instructional framework for teaching reading whose steps are surveying, questioning, predicting, reading, responding and summarizing. The article describes how each step works — for example, in the survey step “the teacher leads students through whatever text is to be read by modeling their own thinking process,” and in the summarize step students work in pairs or groups to summarize the text’s key concepts using key vocabulary. The researchers integrated Writing to Learn (WTL) into all steps so students take notes, answer questions and write summaries, and prepared a teacher’s guide of activities applying the combined strategy to the tenth-grade English curriculum in Palestine.
@@ -38,7 +38,6 @@ The SQP2RS strategy, introduced by Vogt (2002) within the SIOP model, is a multi
 - English reading comprehension of content-area texts
 
 ### Claims
-- [Sqp2Rs Via Wtl Improves Reading Comprehension](../claims/sqp2rs-via-wtl-improves-reading-comprehension.md) [+M]
 
 ## Related Designs
 - 

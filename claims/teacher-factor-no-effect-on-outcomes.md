@@ -46,4 +46,4 @@ One-way ANOVA across the four experimental groups, one taught by the students' s
 
 ## Related Claims
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
-- [The three groups were equivalent on EPT pre-test scores before the intervention](equivalent-pretest-scores-three-electricity-groups.md) — related
+- The three groups were equivalent on EPT pre-test scores before the intervention — related

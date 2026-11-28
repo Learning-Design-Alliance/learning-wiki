@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: vani-2015
-    resource: "https://www.teachingenglish.org.uk/article/peer-observation"
-    title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation"
+    resource: "https://doi.org/10.26634/jelt.5.3.3562"
+    title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation [doi:10.26634/jelt.5.3.3562](https://doi.org/10.26634/jelt.5.3.3562)"
     author: V. Vijaya Vani
     q: 2
     i: "?"
@@ -69,7 +69,7 @@ Case illustration from the second spell: Karthik, whose first-spell presentation
 - [K-12 students across five schools valued CyberScholar's detailed, specific, rubric-aligned feedback as helpful for identifying areas to revise](students-value-detailed-rubric-aligned-genai-feedback.md) — related
 - [Students reported feeling more comfortable giving technical seminars before peers than before teachers](students-more-comfortable-presenting-to-peers.md) — related
 - [Unstructured peer observation without guidance produces vague, negative feedback that is unhelpful to presenters](unstructured-peer-feedback-vague-negative.md) — related
-- [Qualitative evaluation identified per-format conditions: rubrics improved feedback transparency, summative peer assessment was judged infeasible, and video was seen as complementary to live observation](qualitative-conditions-rubrics-peer-assessment-video.md) — related
+- Qualitative evaluation identified per-format conditions: rubrics improved feedback transparency, summative peer assessment was judged infeasible, and video was seen as complementary to live observation — related
 - [Dual formative feedback operates bidirectionally at provider and organizational levels](ohl-mini-cex-dual-feedback.md) — related
 - [Participants reported markedly improved feedback skills as the most tangible improvement from the program.](pedagogical-internship-track-feedback-skills.md) — related
 - [Video-feedback interventions that structure annotations with an observation form show larger effects on communication skills than unstructured formats, according to a cited meta-analysis](observation-form-structures-video-annotation-effects.md) — related

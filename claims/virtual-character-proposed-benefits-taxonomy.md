@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2004
 sources:
   - id: agneta-gulz-2004
-    resource: "https://telearn.hal.science/hal-00197309"
-    title: "Agneta Gulz. (2004). Benefits of Virtual Characters in Computer Based Learning Environments: Claims and Evidence. International Journal of Artificial Intelligence in Education, 14, pp. 313-334. https://telearn.hal.science/hal-00197309"
+    resource: "https://doi.org/10.3233/irg-2004-14(3-4)04"
+    title: "Agneta Gulz. (2004). Benefits of Virtual Characters in Computer Based Learning Environments: Claims and Evidence. International Journal of Artificial Intelligence in Education, 14, pp. 313-334. https://telearn.hal.science/hal-00197309 [doi:10.3233/irg-2004-14(3-4)04](<https://doi.org/10.3233/irg-2004-14(3-4)04>)"
     author: Agneta Gulz
     q: 2
     i: "?"

@@ -17,7 +17,7 @@ sources:
 # Provide explicit listening strategy training for EFL learners
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that teachers give explicit training in listening strategies because reflection reports revealed that students focus on every single word and believe they must understand each word to comprehend. The author states that "An explicit listening strategy training might also help students be better at listening in English as a lack of strategy training is clear from the reflection reports." This is a forward-looking recommendation grounded in the qualitative findings, not a tested intervention.
@@ -39,8 +39,6 @@ The article recommends that teachers give explicit training in listening strateg
 
 ## Claims
 
-- [Students associate length difficulty with forgetting beginning content by the end of long listening texts](../claims/length-difficulty-linked-to-forgetting.md) [+W]
-- [Turkish B1 students report focusing on single words and fast speech as more frequent listening difficulties than text length](../claims/single-words-and-speech-rate-outweigh-length.md) [+W]
 
 ## Related Strategies
 

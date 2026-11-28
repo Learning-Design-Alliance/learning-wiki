@@ -46,4 +46,4 @@ Bonferroni post-hoc inter-group comparison of marks across assessment periods in
 
 ## Related Claims
 - [Remedial Training Improved Formative Summative Biochemistry Scores](remedial-training-improved-formative-summative-biochemistry-scores.md)
-- [No significant instructional-group effects were detected at the six-month follow-up assessment](no-follow-up-group-effects.md) — related
+- No significant instructional-group effects were detected at the six-month follow-up assessment — related

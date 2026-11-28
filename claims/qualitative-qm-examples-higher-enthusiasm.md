@@ -47,5 +47,5 @@ Instructors' own classroom observation, reported in the conclusions, of teaching
 
 ## Related Claims
 - [Teacher observations and student opinions indicated relatively positive attitudes toward using animations in vocabulary learning](positive-attitudes-toward-animation-vocabulary-learning.md) — related
-- [Interns observed extremely high enthusiasm for ASL vocabulary learning, including home practice and increased self-confidence](asl-sight-word-instruction-high-enthusiasm-qualitative.md) — related
+- Interns observed extremely high enthusiasm for ASL vocabulary learning, including home practice and increased self-confidence — related
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related

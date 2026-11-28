@@ -122,6 +122,6 @@ The report describes a randomized experiment in which middle school math teacher
 - [School culture changes during turnaround coincided with suspension rates falling from roughly one in four students suspended per year to zero suspensions](perry-street-suspension-reduction-culture-turnaround.md) — a narrower finding that bears on this claim
 - Oakland Unified gradually reduced out-of-school suspension rates for girls after policy changes — related
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — related
-- [In a four-wave MOOC intervention study, statistically significant first-wave findings failed to replicate in subsequent preregistered waves](mooc-intervention-first-wave-findings-failed-to-replicate.md) — related
+- In a four-wave MOOC intervention study, statistically significant first-wave findings failed to replicate in subsequent preregistered waves — related
 - [Recess Before Lunch policies show perceived improvements in student behavior and reduced discipline referrals, with very high risk of bias](rbl-perceived-behavior-improvements.md) — related
-- [Brief behavioral science interventions offer an opportunity to develop generalizable theories of treatment effect heterogeneity that whole-school reform does not](brief-interventions-enable-heterogeneity-theory.md) — a broader claim this one bears on
+- Brief behavioral science interventions offer an opportunity to develop generalizable theories of treatment effect heterogeneity that whole-school reform does not — a broader claim this one bears on

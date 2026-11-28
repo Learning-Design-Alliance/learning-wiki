@@ -47,4 +47,4 @@ Study protocol hypothesis for aim 1 of the planned cluster randomized trial, wit
 ## Related Claims
 - [Protocol hypothesizes three possible exnovation outcomes when a new technology is introduced: full, partial, or no exnovation of existing practices](exnovation-three-outcomes-hypothesis.md) — related
 - [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related
-- [The schoolMAX intervention was superior to services-as-usual on emotion recognition, ASD symptoms, and social/communication skills in the prior cluster RCT](schoolmax-superior-to-sau-primary-outcomes.md) — related
+- The schoolMAX intervention was superior to services-as-usual on emotion recognition, ASD symptoms, and social/communication skills in the prior cluster RCT — related

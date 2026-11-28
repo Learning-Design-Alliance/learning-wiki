@@ -67,5 +67,5 @@ The same class survey asked about usability; the article reports "64 of 71 (90%)
 ## Related Claims
 - [Students reported considerable satisfaction with the online program, with over 85% agreeing it was interactive and educational](student-satisfaction-online-case-program.md) — related
 - [Over 90% of students reported satisfaction with online learning resources and completion of online assignments in the blended PET course](high-online-self-learning-satisfaction-blended-pet.md) — related
-- [Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction](cami-learning-satisfaction-chinese-instruments.md) — related
+- Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction — related
 - [Novice users rate WriteSim TCExam easy to use and report improved understanding of manuscript subsections and content placement](usersim-survey-users-rate-writesim-usable-and-informative.md) — related

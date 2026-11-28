@@ -13,7 +13,7 @@ generated:
 # Computer Assisted Learning Package (CALP) on physics
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A standalone computer-assisted physics learning package developed by Gambari et al. using Dreamweaver, Fireworks, and Flash, with sequenced lessons, simulations, drill-and-practice questions, and mastery-gated progression.
@@ -26,7 +26,6 @@ A standalone computer-assisted physics learning package developed by Gambari et 
 - [Both Jigsaw II and ICI groups improved from pre-test to post-test, indicating both benefited from computer-assisted instruction.](../claims/both-groups-improved-cai.md) [+W]
 - [All three groups gained from pretest to posttest, with the computer-assisted STAD group showing the highest mean gain score in physics achievement](../claims/stad-highest-mean-gain-achievement.md) [+W]
 - [Computer-assisted Jigsaw II cooperative learning produced significantly higher physics post-test achievement than individualized computer instruction.](../claims/caj2-achievement-gains-over-ici.md) [+W]
-- [No significant achievement difference between male and female students taught physics with computer-assisted Learning Together](../claims/no-gender-difference-cai-ltm-achievement.md) [+W]
 
 ## Related Products and Programmes
 -

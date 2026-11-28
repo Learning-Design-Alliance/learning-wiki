@@ -46,9 +46,9 @@ A quasi-experimental pedagogical study with 122 learners in the control group an
 
 ## Related Claims
 - [Students learning with the software showed higher learning motivation at post-test than students taught by traditional method](motion-vector-software-raises-learning-motivation.md) — related
-- [Activity-based teaching produced significantly higher post-test achievement than traditional lecture instruction in a higher-secondary education course](abl-higher-posttest-achievement-than-lecture.md) — a broader claim this one bears on
+- Activity-based teaching produced significantly higher post-test achievement than traditional lecture instruction in a higher-secondary education course — a broader claim this one bears on
 - [Form two physics students taught through intensive practical activities significantly outperformed students taught by conventional lecture-based methods on a post-test of chosen topics](intensive-practical-work-beats-conventional-physics-teaching.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [Cooperative learning reduced test anxiety relative to lecture-based teaching](cooperative-learning-lower-test-anxiety.md) — related
-- [Using scientists' biographies in physics teaching raises the level of the emotional component of learners' cognitive activity](biographic-materials-raise-emotional-component-cognitive-activity.md) — related
-- [Using e-teaching materials in future humanities teachers' training raised knowledge assimilation, assimilation quality and motivation relative to traditional teaching](e-teaching-materials-raise-assimilation-motivation-history-teachers.md) — related
+- Using scientists' biographies in physics teaching raises the level of the emotional component of learners' cognitive activity — related
+- Using e-teaching materials in future humanities teachers' training raised knowledge assimilation, assimilation quality and motivation relative to traditional teaching — related

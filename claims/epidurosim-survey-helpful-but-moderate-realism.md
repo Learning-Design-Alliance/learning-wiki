@@ -64,6 +64,6 @@ Same questionnaire: realism items (similarity to real anatomy and to actual epid
 
 
 ## Related Claims
-- [Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest](positive-perception-preclinical-maternity-simulation.md) — a broader claim this one bears on
+- Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — a broader claim this one bears on
 - [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — a broader claim this one bears on
 - [Manikins show anatomical discrepancies against human imaging data, yet may still support effective skill acquisition, suggesting educational fidelity can matter more than anatomical replication](anatomical-discrepancy-does-not-preclude-skill-acquisition.md) — related

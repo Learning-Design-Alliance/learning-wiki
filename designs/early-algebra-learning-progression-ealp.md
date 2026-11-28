@@ -16,7 +16,7 @@ sources:
 # Early Algebra Learning Progression (EALP) organized around five big ideas
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Early Algebra Learning Progression is a curricular framework the authors developed from research findings, curricular resources, and standards documents in early algebra. It is "organi]ed aroXnd five ³big ideas´": Generalized Arithmetic; Equations, Expressions, Equality, and Inequality; Functional Thinking; Proportional Reasoning; and Variable. In this study it structured a year-long classroom teaching experiment whose functional-thinking strand is evaluated here.
@@ -36,8 +36,6 @@ The Early Algebra Learning Progression is a curricular framework the authors dev
 - algebraic thinking, functional thinking, covariational reasoning, correspondence rules
 
 ### Claims
-- [Ealp Intervention Improves Function Table Construction Grades 3 4](../claims/ealp-intervention-improves-function-table-construction-grades-3-4.md) [+M]
-- [Ealp Intervention Improves Correspondence Rules Words And Symbols](../claims/ealp-intervention-improves-correspondence-rules-words-and-symbols.md) [+M]
 
 ## Related Designs
 - 

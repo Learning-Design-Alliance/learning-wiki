@@ -13,7 +13,7 @@ generated:
 # The English Access Microscholarship Program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A U.S. Department of State-funded two-year after-school English-language programme for socio-economically disadvantaged youth, delivered through local providers in countries worldwide.
@@ -22,7 +22,6 @@ A U.S. Department of State-funded two-year after-school English-language program
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [After one year, Access Program students significantly outperform public school students who had also qualified for the program on a diagnostic English test](../claims/access-program-outperforms-public-schools-elt-posttest.md) [+M]
 
 ## Related Products and Programmes
 -

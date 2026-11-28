@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: denoyelles-2015
-    resource: "https://olj.onlinelearningconsortium.org/index.php/olj/article/view/478"
-    title: "deNoyelles, A., & Reyes-Foster, B. (2015). Using Word Clouds in Online Discussions to Support Critical Thinking and Engagement. Online Learning, 19(4). https://olj.onlinelearningconsortium.org/index.php/olj/article/view/478"
+    resource: "https://doi.org/10.24059/olj.v19i4.528"
+    title: "deNoyelles, A., & Reyes-Foster, B. (2015). Using Word Clouds in Online Discussions to Support Critical Thinking and Engagement. Online Learning, 19(4). https://olj.onlinelearningconsortium.org/index.php/olj/article/view/478 [doi:10.24059/olj.v19i4.528](https://doi.org/10.24059/olj.v19i4.528)"
     author: "deNoyelles, A., & Reyes-Foster, B."
     q: 2
     i: "?"

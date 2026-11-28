@@ -13,7 +13,7 @@ generated:
 # Multiple-Choice Discourse Completion Test (MCDCT) for Spanish compliment sequences
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A ten-item multiple-choice discourse-completion assessment created by Bachelor et al. to measure heritage and beginner L2 Spanish learners’ recognition of pragmatically appropriate compliment sequences in formal and informal situations.
@@ -22,8 +22,6 @@ A ten-item multiple-choice discourse-completion assessment created by Bachelor e
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Heritage learners of Spanish enter Spanish courses with high pragmatic competence in recognizing appropriate compliment strategies](../claims/heritage-learners-high-compliment-pragmatic-competence.md) [+M]
-- [Pragmatic lessons on compliments produce statistically significant, very large gains in beginner L2 learners' recognition of compliment strategies](../claims/pragmatic-lessons-large-gains-l2-learners.md) [+M]
 
 ## Related Products and Programmes
 -

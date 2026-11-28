@@ -47,8 +47,8 @@ Correlational check between ethnic identity scales and WNV IQ scores in the 674-
 ## Related Claims
 - [Ethnic constancy and knowledge are associated with better adaptive behavior at home, with no moderation by gender or ethnicity](ethnic-constancy-knowledge-better-adaptive-behavior-home.md) — related
 - [Exploratory subgroup and correlation analyses show mostly no significant differences in benefit or experience scores by child and family characteristics](aac-perceptions-null-subgroup-associations.md) — related
-- [Diversity and matching associations with kindergarten achievement vary by child race/ethnicity, with academic benefits concentrated among White students](composition-achievement-benefits-concentrated-white-students.md) — reports the opposite
+- Diversity and matching associations with kindergarten achievement vary by child race/ethnicity, with academic benefits concentrated among White students — reports the opposite
 - [Most young Latino children show emerging ethnic identity, with self-identification most prevalent (75%) and knowledge least prevalent (about 20%)](young-latino-children-emerging-ethnic-identity-prevalence.md) — related
-- [Bicultural identity and integration-type acculturation attitudes are most conducive to minority students' school success, with weak or inconsistent associations for ethnic identification alone](bicultural-identity-integration-school-success.md) — related
+- Bicultural identity and integration-type acculturation attitudes are most conducive to minority students' school success, with weak or inconsistent associations for ethnic identification alone — related
 - [At school, ethnic constancy and knowledge predict better adaptive behavior, and constancy predicts fewer externalizing and internalizing problems](ethnic-constancy-school-protective-adaptive-externalizing-internalizing.md) — related
 - [No gender differences emerged in the associations between family ethnic socialization and ethnic identity](no-gender-differences-ethnic-socialization-identity.md) — related

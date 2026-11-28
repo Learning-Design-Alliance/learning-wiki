@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: song-a-an-2015
-    resource: "https://eric.ed.gov/?id=EJ1107839"
-    title: "Song A. An, and Daniel A. Tillman. (2015). Music activities as a meaningful context for teaching elementary students mathematics: a quasi-experiment time series design with random assigned control group. European Journal of Science and Mathematics Education, 3(1), 45-60. https://eric.ed.gov/?id=EJ1107839"
+    resource: "https://doi.org/10.30935/scimath/9420"
+    title: "Song A. An, and Daniel A. Tillman. (2015). Music activities as a meaningful context for teaching elementary students mathematics: a quasi-experiment time series design with random assigned control group. European Journal of Science and Mathematics Education, 3(1), 45-60. https://eric.ed.gov/?id=EJ1107839 [doi:10.30935/scimath/9420](https://doi.org/10.30935/scimath/9420)"
     author: Song A. An, and Daniel A. Tillman
     q: 3
     i: 3

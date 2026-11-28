@@ -59,5 +59,5 @@ Publication-bias assessment within the three-level model: funnel plots showed no
 - Funnel plot asymmetry for openness, extraversion, and neuroticism appears attributable to reasons other than publication bias — related
 - Publication-bias evidence differs by subset: significant funnel-plot asymmetry for course-embedded spacing studies but no strong evidence of bias for isolated-material studies. — related
 - [Higher caregiver salary is associated with higher interactive skills, though causality cannot be determined](salary-interactive-skills-positive-association.md) — related
-- [Interest as well as association may partly account for the correlation between accuracy in computation and reasoning](interest-association-computation-reasoning-correlation.md) — related
+- Interest as well as association may partly account for the correlation between accuracy in computation and reasoning — related
 - Publication bias tests found no statistically significant evidence of publication bias — reports the opposite

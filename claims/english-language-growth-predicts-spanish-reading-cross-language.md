@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: davison-2011
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3138808/"
-    title: "Davison, Megan Dunn; Hammer, Carol; Lawrence, Frank R. (2011). Associations between Preschool Language and First Grade Reading Outcomes in Bilingual Children. Journal of Communication Disorders. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3138808/"
+    resource: "https://doi.org/10.1016/j.jcomdis.2011.02.003"
+    title: "Davison, Megan Dunn; Hammer, Carol; Lawrence, Frank R. (2011). Associations between Preschool Language and First Grade Reading Outcomes in Bilingual Children. Journal of Communication Disorders. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3138808/ [doi:10.1016/j.jcomdis.2011.02.003](https://doi.org/10.1016/j.jcomdis.2011.02.003)"
     author: Davison, Megan Dunn; Hammer, Carol; Lawrence, Frank R.
     q: 3
     i: "?"

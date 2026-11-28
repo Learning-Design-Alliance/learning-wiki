@@ -19,7 +19,7 @@ sources:
 # ParentCorps
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 associational), `q3` · 2 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 ParentCorps is a family-engagement and social-emotional learning program that equips early-childhood educators and families through structured professional development, materials, and facilitator support, including the ParentCorps Portal.
@@ -32,7 +32,6 @@ ParentCorps is a family-engagement and social-emotional learning program that eq
 
 ### Claims
 - [ParentCorps improves family engagement measures (Inclusive Leadership, Trust in School Leader, Communication and Trust in Teacher) in a 61-school trial](../claims/parentcorps-family-engagement-school-survey.md) [+W]
-- [Classroom-level peer engagement in the fall significantly predicts children's spring school readiness skills in preschool, especially motor and content-knowledge skills](../claims/peer-engagement-predicts-preschool-school-readiness.md) [+M]
 
 ## Related Products and Programmes
 

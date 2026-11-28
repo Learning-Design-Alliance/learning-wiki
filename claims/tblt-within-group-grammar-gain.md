@@ -51,7 +51,7 @@ Paired-samples t-test within the experimental group (n=40) comparing pretest and
 - [TBLT produced higher grammar posttest scores than traditional instruction among Iranian junior high EFL students](tblt-improves-grammar-achievement-iranian-junior-high.md) — related
 - [The control group's grammar scores also rose significantly from pretest to posttest under traditional instruction](control-group-grammar-gain-significant.md) — related
 - [Task-based language teaching with pre-writing planning significantly improved Iranian EFL learners' correct use of resumptive pronouns in writing from pretest to posttest](tblt-improves-resumptive-pronoun-writing.md) — related
-- [The control group's grammar scores also increased significantly from pretest to posttest without any error correction session](control-group-significant-prepost-gain.md) — related
-- [The experimental group's grammar scores increased significantly from pretest to posttest after the error correction session](exp-group-significant-prepost-gain-past-tense.md) — related
+- The control group's grammar scores also increased significantly from pretest to posttest without any error correction session — related
+- The experimental group's grammar scores increased significantly from pretest to posttest after the error correction session — related
 - [The task-based writing class improved significantly from pretest to posttest while the control class showed no significant change](tbl-writing-within-group-gains.md) — related
-- [The experimental group showed a significant pretest-to-posttest gain in writing scores](gda-pretest-posttest-gain-experimental.md) — related
+- The experimental group showed a significant pretest-to-posttest gain in writing scores — related

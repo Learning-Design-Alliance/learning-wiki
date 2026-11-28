@@ -48,6 +48,6 @@ In the same quasi-experimental pretest-posttest study (n = 25 per group), One-Wa
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Both teaching methods improved students' post-test scores over their pre-test scores in mathematics learning achievement and problem solving ability.](both-methods-improved-post-test-scores.md) — related
+- Both teaching methods improved students' post-test scores over their pre-test scores in mathematics learning achievement and problem solving ability. — related
 - [Students taught through the STAD model of cooperative learning achieved significantly higher mathematics learning achievement than students taught through problem-based learning.](stad-cooperative-learning-higher-math-achievement-than-pbl.md) — related
-- [The STAD group showed a larger descriptive gain in problem solving ability than the PBL group.](stad-larger-descriptive-gain-problem-solving.md) — related
+- The STAD group showed a larger descriptive gain in problem solving ability than the PBL group. — related

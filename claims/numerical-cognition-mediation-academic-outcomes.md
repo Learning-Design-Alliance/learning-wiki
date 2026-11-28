@@ -61,7 +61,7 @@ Path analysis mediation model (final pruned model) fitted to longitudinal data f
 - [Different domain-general factors uniquely account for variation in different arithmetic skills](domain-general-factors-skill-specific.md) — related
 - [In a cross-sectional model, math anxiety has both a direct negative path and a WM-mediated indirect path to children's verbal Math Reasoning, but only an indirect path to Numerical Operations](math-anxiety-direct-effect-verbal-math-reasoning.md) — related
 - [Visuospatial skill improvement does not mediate intervention effects on classroom behavior](vs-improvement-does-not-mediate-behavior.md) — related
-- [Grade 5 academic and non-cognitive skills are positive predictors of grade 8 mathematics scores](grade-5-skills-predict-grade-8-math-achievement.md) — related
+- Grade 5 academic and non-cognitive skills are positive predictors of grade 8 mathematics scores — related
 - [The association between inhibition and first-grade achievement in math, reading, and writing is fully mediated by LRBs](lrb-full-mediation-inhibition-achievement.md) — related
 - [Arithmetic and algebra fundamentals must be over-learned to automaticity for well-structured science problem solving, and calculator-free computational fluency predicts general chemistry success](computation-automaticity-overlearning-required-science-problem-solving.md) — related
 - [Cross-domain correlations fail a falsification test: early math predicts later reading almost as strongly as later math beyond first grade](cross-domain-falsification-math-reading.md) — related

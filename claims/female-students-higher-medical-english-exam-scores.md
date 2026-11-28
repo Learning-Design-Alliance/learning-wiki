@@ -49,7 +49,7 @@ Between-group and within-group comparisons of final exam scores by sex in the sa
 
 ## Related Claims
 - [Male students entered with lower English entrance exam scores than female students in both teaching module groups](male-students-lower-english-entrance-exam-scores.md) — related
-- [The female class section scored significantly higher than the male section on all four writing aspects of the post-test after WhatsApp-based instruction, though not on the total score; sex and class section coincide, so the difference cannot be attributed to gender](females-outperform-males-whatsapp-writing-posttest.md) — related
+- The female class section scored significantly higher than the male section on all four writing aspects of the post-test after WhatsApp-based instruction, though not on the total score; sex and class section coincide, so the difference cannot be attributed to gender — related
 - [Within the VSE group, female students outperformed male students on several skill dimensions, though the cause cannot be attributed to VSE](vse-gender-skill-differences.md) — related
 - [Female medical students scored higher than male students on both pre-test and post-test knowledge measures in the escape room evaluation](escape-room-gender-knowledge-correlation.md) — related
 - [The Smart Class teaching module and the Traditional Class teaching module produced no statistically significant difference in medical English exam scores among first-year physiotherapy students](smart-class-traditional-class-similar-medical-english-exam-scores.md) — a broader claim this one bears on

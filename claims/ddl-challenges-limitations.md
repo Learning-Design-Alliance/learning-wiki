@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: rasikawati-2019
-    resource: "https://eric.ed.gov/?id=EJ1245249"
-    title: "Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249"
+    resource: "https://doi.org/10.53308/ide.v6i2.61"
+    title: "Ira Rasikawati (2019). Corpus-Based Data-Driven Learning to Augment L2 Students’ Vocabulary Repertoire. International Dialogues on Education, 6(2), 83-98. https://eric.ed.gov/?id=EJ1245249 [doi:10.53308/ide.v6i2.61](https://doi.org/10.53308/ide.v6i2.61)"
     author: Ira Rasikawati
     q: 2
     i: "?"
@@ -46,5 +46,5 @@ The article synthesizes challenges reported across studies (Liu & Lei 2017; Boul
 
 ## Related Claims
 - [Sufficient training time led to better vocabulary acquisition results in DDL programs for secondary students](ddl-secondary-training-time.md) — a narrower finding that bears on this claim
-- [Corpus-based collocation findings align with prior concordancing and data-driven learning studies](corpus-collocation-findings-consistent-with-prior-ddl-research.md) — related
+- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — related
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — related

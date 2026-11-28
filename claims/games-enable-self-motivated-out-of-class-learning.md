@@ -48,7 +48,7 @@ Authors' observation from the Discussion section: a student brought her own game
 ## Related Claims
 - [The authors report that game-based activities develop students' visual thinking and visualization skills in physics](games-develop-visual-thinking-skills.md) — related
 - [In one extreme case, two sixth-graders with a choice-rich, ungraded STEAM infrastructure extended a game-design challenge into a year-long self-directed project well beyond its designed scope](choice-rich-infrastructure-supports-productive-deviation-and-learning.md) — related
-- [Playing digital games often outside of class corresponded to significantly lower levels of Engagement, Intellectual Intensity, and Intrinsic Motivation, and higher levels of Negative Affect.](playing-digital-games-often-lower-engagement-edutorcs.md) — reports the opposite
+- Playing digital games often outside of class corresponded to significantly lower levels of Engagement, Intellectual Intensity, and Intrinsic Motivation, and higher levels of Negative Affect. — reports the opposite
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) — related
 - [Teacher-guided matching activities and peer scaffolding during grid and path games advanced preschool children's one-to-one correspondence and counting skills](guided-matching-and-peer-scaffolding-build-correspondence.md) — related
 - [Real-world case studies in forensic physics enhance student engagement and motivation at the undergraduate level](real-world-forensic-cases-enhance-engagement.md) — related

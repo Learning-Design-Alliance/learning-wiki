@@ -53,5 +53,5 @@ Table 2 shows sentence length as broad focus in nine LREs and connecting clauses
 - [Mean sentence length indicates both insecure and secure full-stop use, with roughly 12 to 16 words per sentence the aim for mature narrative writing](mean-sentence-length-indicates-full-stop-use.md) — related
 - [Reflecting on vocabulary and sentence revision during the composing stage temporarily degraded children's use of full stops and basic connectives](composing-stage-reflection-degrades-punctuation.md) — related
 - [G-DA interactions diagnosed learners' sources of writing difficulty and fostered intersubjectivity and collective scaffolding](gda-diagnosed-difficulties-intersubjectivity.md) — related
-- [Needs-improvement sentences differ from positive sentences in actionability, out-of-class focus, and length](needs-improvement-sentence-qualities.md) — related
+- Needs-improvement sentences differ from positive sentences in actionability, out-of-class focus, and length — related
 - [Pre-test analysis showed participants across all four groups had inadequate knowledge of English classified ads rules, writing simple sentences instead of omitting articles, conjunctions, prepositions, verbs, and pronouns.](pretest-inadequate-classified-ads-rules.md) — related

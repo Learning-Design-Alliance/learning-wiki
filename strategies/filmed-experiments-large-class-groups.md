@@ -17,7 +17,7 @@ sources:
 # Use filmed experiments in geography lessons to explain course material and save time, especially for large class groups
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 All teachers were positive about the use of a filmed experiment in the learning path and would use the film in their usual lessons because it explains the course material, gives extra insight, saves time, and students were attentive. Teachers think that students in small class groups could conduct the experiment themselves, especially in small research projects, while for large class groups the experiment on film is seen as a solution.
@@ -38,12 +38,6 @@ All teachers were positive about the use of a filmed experiment in the learning 
 
 ## Claims
 
-- [Learning gains in the tablet PC condition are significantly lower than in the traditional and experiment-based conditions on posttest gain scores](../claims/tablet-pc-gains-lower-than-other-formats.md) [+M]
-- [The tablet PC condition's disadvantage relative to the traditional lecture persists at retention test, but its difference from the experiment condition disappears](../claims/tablet-retention-disadvantage-persists-vs-traditional.md) [+M]
-- [All three lecture formats significantly improve global test scores on cloud and wind formation from pretest to posttest and retention test](../claims/three-lecture-formats-improve-cloud-wind-scores.md) [+M]
-- [Students found the tablet PC lesson difficult to attend to and doubted they would remember its content, while rating it as innovative](../claims/student-perceptions-tablet-attention-difficulty.md) [+M]
-- [Misconceptions about cloud and wind formation remain robust after instruction in all three conditions](../claims/misconceptions-remain-robust-after-instruction.md) [~M]
-- [The cloud formation experiment strengthened the misconception that clouds always arise above a water surface in the experiment and tablet conditions](../claims/experiment-strengthens-water-surface-misconception.md) [~M]
 
 ## Related Strategies
 - 

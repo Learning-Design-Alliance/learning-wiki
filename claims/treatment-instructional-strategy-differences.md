@@ -45,8 +45,8 @@ Pairwise category comparisons within the instructional strategies domain from th
 
 
 ## Related Claims
-- [Treatment teachers devoted the largest observed shares of time to collaborative grouping, questioning, manipulatives/realia, and academic language scaffolding, while control teachers spent over 50% of time on no ESL strategies](esl-strategy-time-allocation-percentages-sixth-grade.md) — related
-- [Treatment teachers implemented ESL strategies significantly more than control teachers during observed sixth-grade science instruction](treatment-teachers-more-esl-strategies-observation.md) — a broader claim this one bears on
+- Treatment teachers devoted the largest observed shares of time to collaborative grouping, questioning, manipulatives/realia, and academic language scaffolding, while control teachers spent over 50% of time on no ESL strategies — related
+- Treatment teachers implemented ESL strategies significantly more than control teachers during observed sixth-grade science instruction — a broader claim this one bears on
 - [Treatment teachers more often evaluated student understanding via leveled questions, while control teachers more often monitored student performance](treatment-leveled-questions-vs-control-monitoring.md) — related
 - [Treatment teachers provided more opportunities for student pairs to collaborate than control teachers](treatment-more-student-pair-collaboration.md) — related
 - [In an RCT, VPD+VMC treatment teachers differed significantly from control teachers in observed time allocation across five of six POP observation domains](vpd-vmc-rct-time-allocation-differences.md) — a broader claim this one bears on

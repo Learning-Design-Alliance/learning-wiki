@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2020
 sources:
   - id: jansen-2020
-    resource: "https://nbn-resolving.org/urn:nbn:de:0111-pedocs-220459"
-    title: "Jansen, M., Becker, M., & Neumann, M. (2020). Dimensional Comparison Effects on (Gendered) Educational Choices. The Journal of Educational Psychology, 113(2), 330-350. https://nbn-resolving.org/urn:nbn:de:0111-pedocs-220459"
+    resource: "https://doi.org/10.1037/edu0000524"
+    title: "Jansen, M., Becker, M., & Neumann, M. (2020). Dimensional Comparison Effects on (Gendered) Educational Choices. The Journal of Educational Psychology, 113(2), 330-350. https://nbn-resolving.org/urn:nbn:de:0111-pedocs-220459 [doi:10.1037/edu0000524](https://doi.org/10.1037/edu0000524)"
     author: "Jansen, M., Becker, M., & Neumann, M."
     q: 2
     i: "?"

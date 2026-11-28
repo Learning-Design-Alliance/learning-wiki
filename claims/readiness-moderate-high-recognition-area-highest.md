@@ -47,7 +47,7 @@ Descriptive statistics from the cross-sectional survey (Table 1, n = 553) on the
 
 ## Related Claims
 - [First-year nursing students before clinical practice reported mild-to-moderate overall stress, highest for education-related stressors](first-year-nursing-stress-mild-moderate-education-highest.md) — related
-- [Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest](positive-perception-preclinical-maternity-simulation.md) — related
+- Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
 - [Readiness for clinical transition is the highest-rated SBL perception item (mean 4.53) while realism is the lowest (mean 3.81)](readiness-clinical-transition-highest-realism-lowest-sbl-items.md) — related
 - [All four stressor domains negatively and significantly predict first-year nursing students' readiness for clinical practice, together explaining 73.5% of its variance](stressors-negatively-predict-nursing-clinical-readiness.md) — related
 - [Most nurse interns are moderately ready for practice, with 22.3% at a low readiness level](nurse-interns-moderate-practice-readiness-level.md) — related

@@ -17,7 +17,7 @@ sources:
 # Provide a sufficient dose of 44-80 hours of intensive instruction as a general target for at-risk reading interventions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q1`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Drawing from tutoring programs such as Reading Recovery and Success for All, the authors used "the recommended margin of 44-80 hours of instruction as a general target" in designing their reading intervention. Their tutored students received an average of 47.33 hours (SD = 4.58) of one-on-one tutoring, which falls within this recommended range said to substantially reduce the incidence of reading failure by accelerating at-risk students' reading proficiency to average levels.
@@ -38,10 +38,7 @@ Drawing from tutoring programs such as Reading Recovery and Success for All, the
 
 ## Claims
 
-- [At-risk first graders who received 47 hours of one-on-one tutoring read significantly more proficiently than matched at-risk non-tutored peers](../claims/one-on-one-tutoring-improves-at-risk-first-grade-reading.md) [+W]
-- [At-risk tutored students gained nearly 20 NCE points while non-tutored at-risk peers declined from fall to spring](../claims/nce-growth-tutored-versus-non-tutored-decline.md) [+W]
 - [The authors judge insufficient instructional intensity (dosage) as the primary factor behind the null result of learning strategies instruction in adult education](../claims/insufficient-dosage-primary-factor-null-strategy-outcome.md) [+W]
-- [An achievement gap remained between tutored at-risk students and typically developing peers despite significant tutoring gains](../claims/achievement-gap-remains-despite-tutoring-gains.md) [+W]
 
 ## Related Strategies
 

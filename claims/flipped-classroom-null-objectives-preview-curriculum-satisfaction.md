@@ -48,5 +48,5 @@ Questionnaire comparison of the two groups of 16 students on five-point Likert i
 - [HFPS based on life-threatening scenarios shows no significant difference from other teaching methods on nursing students' self-confidence](hfps-no-significant-self-confidence-difference.md) — related
 - [HFPS based on life-threatening scenarios shows no significant difference from other teaching methods on nursing students' satisfaction](hfps-no-significant-satisfaction-difference.md) — related
 - [Repetition of input yielded higher scores than previewing questions, but the two supports did not differ significantly in this study](repetition-versus-previewing-listening.md) — related
-- [Vocabulary pre-teaching was less effective than other forms of listening support in prior studies](vocabulary-preteaching-less-effective-than-other-support.md) — related
+- Vocabulary pre-teaching was less effective than other forms of listening support in prior studies — related
 - [The majority of students perceived vodcasts as improving understanding of lecture material both as preview and revision tools.](positive-student-perceptions-of-vodcasts-preview-and-revision.md) — related

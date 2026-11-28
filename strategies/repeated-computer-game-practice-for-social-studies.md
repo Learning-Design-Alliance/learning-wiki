@@ -17,7 +17,7 @@ sources:
 # Use repeated computer-based map-game play as an engaging practice routine for social studies achievement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends computer-based geography games as classroom tools: "The use of Sheppardsoftware.com to teach the 50 states proved an extremely effective tool that may be used in the classroom or by students at home," and concludes such games "should be considered for use in the social studies classroom." The routine is nine trials of game play across three consecutive days, with students recording and saving scores after each set of trials.
@@ -38,10 +38,6 @@ The article recommends computer-based geography games as classroom tools: "The u
 
 ## Claims
 
-- [Repeated play of computer-based geography games over nine trials significantly improves percent correct, distance error, and completion time for seventh-graders](../claims/repeated-map-game-play-improves-accuracy-error-and-speed.md) [+M]
-- [Students rated both map games favorably, with an overall weighted mean of 2.34 on the writing prompt](../claims/students-rate-map-games-favorably.md) [+W]
-- [Students with disabilities improved on the map games in both conditions, with the experimental group gaining 28.33 percentage points in percent correct](../claims/students-with-disabilities-gain-from-map-games.md) [+W]
-- [Students initially struggled with game questions but acquired the concepts through repeated play](../claims/repeated-game-play-overcomes-initial-difficulty.md) [+W]
 
 ## Related Strategies
 

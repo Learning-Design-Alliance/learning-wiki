@@ -47,4 +47,4 @@ Binomial and ordinal mixed models on the same course dataset. Friend was the sin
 ## Related Claims
 - [Students who more strongly agree they are comfortable in their group perform better on post-tests, controlling for pre-score and topic](group-comfort-predicts-higher-post-test-performance.md) — related
 - [Demographics and prior tourniquet experience do not significantly impact post-training outcomes](prior-experience-no-effect-on-post-training-scores.md) — related
-- [PBL students experienced the dynamic interplay of lecture and group work as providing security and comfort, and highlighted realistic project tasks as motivating](pbl-lecture-groupwork-security.md) — related
+- PBL students experienced the dynamic interplay of lecture and group work as providing security and comfort, and highlighted realistic project tasks as motivating — related

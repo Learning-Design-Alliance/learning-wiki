@@ -46,8 +46,8 @@ Dependent t-test analysis (Table 4) of interest scores of male (n = 59) and fema
 
 ## Related Claims
 - [Round-robin instructional strategy produces higher student interest in electrochemistry than conventional teaching among Nigerian senior secondary students](round-robin-raises-electrochemistry-interest.md) — related
-- [No significant difference in listening performance between male and female students taught with suggestopedia](suggestopedia-listening-no-gender-difference.md) — related
-- [No significant difference in achievement between male and female students taught with the demonstration method](no-gender-difference-demonstration-method.md) — related
-- [No significant difference in achievement between male and female students taught basic science with concept mapping](no-gender-difference-concept-mapping-achievement.md) — related
-- [No significant performance difference between male and female students taught with the Polya Problem-Solving Model](polya-model-no-gender-difference.md) — related
-- [Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction](gender-not-significant-in-entrepreneurial-attitudes.md) — related
+- No significant difference in listening performance between male and female students taught with suggestopedia — related
+- No significant difference in achievement between male and female students taught with the demonstration method — related
+- No significant difference in achievement between male and female students taught basic science with concept mapping — related
+- No significant performance difference between male and female students taught with the Polya Problem-Solving Model — related
+- Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction — related

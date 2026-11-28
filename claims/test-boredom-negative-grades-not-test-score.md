@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2023
 sources:
   - id: goetz-2023
-    resource: "https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86"
-    title: "Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86"
+    resource: "https://doi.org/10.1037/edu0000807"
+    title: "Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86 [doi:10.1037/edu0000807](https://doi.org/10.1037/edu0000807)"
     author: "Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R."
     q: 3
     i: "?"
@@ -54,5 +54,5 @@ Study 1 latent correlations with achievement outcomes (math test score and inver
 - [Emotions measured early in the semester longitudinally predict cumulative grades and exam scores, with negative deactivating emotions (hopelessness, boredom) showing stronger coefficients than activating negative emotions](emotions-longitudinally-predict-achievement.md) — related
 - [Enjoyment correlates positively (r = .31), and boredom, mathematics anxiety and test anxiety negatively (r = −.23 to −.28), with mathematics achievement](achievement-emotions-and-anxiety-correlate-with-math-achievement.md) — related
 - [Mathematics achievement correlates more strongly with learners' knowledge, skills and cognitive abilities than with their personality traits, goals or emotions](math-achievement-relates-more-to-knowledge-and-abilities-than-personality.md) — a broader claim this one bears on
-- [A single boredom item correlated strongly with the full TBS-S scale in both the easy and difficult test parts](single-item-boredom-part-whole-correlations.md) — related
+- A single boredom item correlated strongly with the full TBS-S scale in both the easy and difficult test parts — related
 - Residual covariances were specified between specific item pairs in the Study 1 measurement-invariance test of the TBS-S across difficult and easy test parts — related

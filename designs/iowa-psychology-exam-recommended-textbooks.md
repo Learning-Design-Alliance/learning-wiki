@@ -17,7 +17,7 @@ sources:
 # Recommended list of ten psychology textbooks with Elementary and Advanced requirements
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 To secure a uniform basis for the examinations, the committee recommends ten texts, including Betts, Angell, Kirkpatrick, James, Seashore, Judd, Dewey, Titchener, Calkins, and Thorndike, each annotated (e.g., Seashore's is "A manual of experiments not requiring any laboratory"). The article states "In the Elementary examination, three of these are required; in the Advanced, six." Special books are Kirkpatrick, Seashore, and Dewey; the others are general introductions. A supplementary reference list for public libraries is also given.
@@ -38,8 +38,6 @@ To secure a uniform basis for the examinations, the committee recommends ten tex
 
 ### Claims
 
-- [The Advanced examination is calibrated at six semester hours, about three hundred hours of work, and about three thousand pages of reading](../claims/advanced-exam-six-semester-hours-300-hours.md) [+W]
-- [The Elementary examination represents three semester hours, half the Advanced requirement](../claims/elementary-exam-half-of-advanced.md) [+W]
 
 ## Related Designs
 

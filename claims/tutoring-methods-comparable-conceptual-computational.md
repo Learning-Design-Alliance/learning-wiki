@@ -47,6 +47,6 @@ Post-test between-group analysis in the three-group experiment. "all groups achi
 ## Related Claims
 - [Physics-STAR LLM tutoring produced higher post-test scores on information-based physics questions than generic LLM tutoring or teacher lecture](physics-star-higher-information-question-scores.md) — related
 - [Introductory physics students taught with Just-in-Time Teaching showed larger overall Force Concept Inventory gains (37.6%±2.0%) than students in traditional lecture courses (17.9%±2.5%)](jitt-larger-fci-gains-than-lecture.md) — related
-- [Tenth-grade students taught electrical charging with real experiments or PhET simulations gave more correct posttest answers on a like-charge interaction question than students taught by traditional direct teaching](real-and-simulated-experiments-beat-direct-teaching-charging-posttest.md) — related
+- Tenth-grade students taught electrical charging with real experiments or PhET simulations gave more correct posttest answers on a like-charge interaction question than students taught by traditional direct teaching — related
 - [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — related
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related

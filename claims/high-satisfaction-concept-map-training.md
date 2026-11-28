@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: foster-2016
-    resource: "https://scholar.lib.vt.edu/ejournals/JTE/v28n1/"
-    title: "Foster, W. T., Shahhosseini, A. M., & Maughan, G. (2016). Advancing Diagnostic Skills for Technology and Engineering Undergraduates: A Summary of the Validation Data. Journal of Technology Education, 28(1). https://scholar.lib.vt.edu/ejournals/JTE/v28n1/"
+    resource: "https://doi.org/10.21061/jte.v28i1.a.1"
+    title: "Foster, W. T., Shahhosseini, A. M., & Maughan, G. (2016). Advancing Diagnostic Skills for Technology and Engineering Undergraduates: A Summary of the Validation Data. Journal of Technology Education, 28(1). https://scholar.lib.vt.edu/ejournals/JTE/v28n1/ [doi:10.21061/jte.v28i1.a.1](https://doi.org/10.21061/jte.v28i1.a.1)"
     author: "Foster, W. T., Shahhosseini, A. M., & Maughan, G."
     q: 2
     i: "?"

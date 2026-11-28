@@ -17,7 +17,7 @@ sources:
 # Familiarize teachers with convergent task techniques through pre-service and in-service training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that teacher training centers and institutions introduce convergent task techniques to English teachers through both pre-service and in-service courses. The authors state that "teacher training centers and institutions obviously play a considerable role in familiarizing teachers with such techniques," and that training "could be done both for teachers who are being trained to become teachers or those already engaged in the practice of pedagogy in the form of in-service courses."
@@ -38,8 +38,6 @@ The article recommends that teacher training centers and institutions introduce 
 
 ## Claims
 
-- [Convergent tasks improve EFL learners' writing significantly more than divergent tasks](../claims/convergent-tasks-improve-efl-writing-more-than-divergent.md) [+W]
-- [Convergent and divergent tasks do not differ significantly in improving EFL learners' motivation](../claims/convergent-divergent-tasks-no-motivation-difference.md) [~W]
 
 ## Related Strategies
 

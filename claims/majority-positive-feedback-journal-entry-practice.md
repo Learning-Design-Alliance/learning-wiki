@@ -45,8 +45,8 @@ Qualitative assessment via compositions assigned to Group B after 14 sessions; t
 
 
 ## Related Claims
-- [A majority (65.5%) of the experimental group gave positive remarks that VRS exposure helped their actual practice, most often citing learning proper sequence (94.7%)](vrs-students-positive-remarks-proper-sequence.md) — related
+- A majority (65.5%) of the experimental group gave positive remarks that VRS exposure helped their actual practice, most often citing learning proper sequence (94.7%) — related
 - [AI and peer feedback differed in complementary ways: AI gave general, rubric-driven, actionable feedback while peers gave more specific, contextual feedback](ai-and-peer-feedback-complementary.md) — related
-- [In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems](interview-categories-ar-benefits-and-technical-problems.md) — related
+- In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems — related
 - [100% of ChatGPT's coding comments are positive while experts mix positive and negative comments](chatgpt-overly-positive-comments.md) — related
 - [Among RFETM-group students, 95.85% gave positive open-ended feedback, 3.63% neutral or uncertain, and 0.52% negative](rfetm-open-ended-comments-mostly-positive.md) — related

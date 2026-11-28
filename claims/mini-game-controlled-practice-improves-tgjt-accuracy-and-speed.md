@@ -46,7 +46,7 @@ Between-subjects experiment with one control group (N=61) and two treatment grou
 
 ## Related Claims
 - [Mini-game-supported controlled L2 practice transfers to written productive use, with higher accuracy on a written discourse completion test](mini-game-practice-transfers-to-written-productive-wdct.md) — related
-- [Explicit form focus instruction with metalinguistic corrective feedback significantly improves adult ESL learners' implicit grammatical knowledge](metalinguistic-feedback-improves-implicit-knowledge-esl.md) — related
+- Explicit form focus instruction with metalinguistic corrective feedback significantly improves adult ESL learners' implicit grammatical knowledge — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [Time spent on mini-game practice predicts oral elicited imitation accuracy for learners aware of the grammar focus](practice-time-predicts-oeit-accuracy-aware-group.md) — related
 - [Transfer from mini-game practice to spoken production is smaller than transfer to written tasks](spoken-transfer-weaker-than-written-transfer.md) — related

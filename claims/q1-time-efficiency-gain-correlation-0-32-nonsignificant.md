@@ -49,4 +49,4 @@ Correlational analysis (Fig. 4) relating each participant's Gain SCORE/TIME to s
 - [Post-test scores correlate with motivation, response time, reading time and in-game accuracy](correlations-post-test-game-measures.md) — related
 - [The relationship between time on task and posttest score differs by condition: essentially uncorrelated for Proof Blocks but moderately correlated for hybrid and written-proof activities](time-on-task-posttest-correlation-by-condition.md) — related
 - [No significant correlation between total platform usage time and score improvement](cataract-vsim-usage-time-no-correlation.md) — related
-- [Time spent using MasterMaths software was positively and significantly correlated with mathematics performance improvement in Louw et al.'s (2008) study](mastermaths-time-on-task-correlated-with-mathematics-improvement.md) — related
+- Time spent using MasterMaths software was positively and significantly correlated with mathematics performance improvement in Louw et al.'s (2008) study — related

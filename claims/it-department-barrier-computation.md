@@ -47,7 +47,7 @@ Interview evidence on the IT barrier: an instructor implemented "the original Ju
 ## Related Claims
 - [Instructor time remains a barrier to computation integration, compounded because instructors may need to design entirely new computational materials rather than reuse existing ones](instructor-time-barrier-computation.md) — related
 - [Technology implementation in higher education depends on individual initiative rather than institutional systems, with governance structures rarely including those responsible for implementation](implementation-depends-on-individual-initiative-not-systems.md) — related
-- [Technical problems with computers and networks are a downside of e-learning implementation](technical-problems-downside-elearning.md) — related
+- Technical problems with computers and networks are a downside of e-learning implementation — related
 - [Computation integration requires choosing an accessible, affordable platform, a barrier specific to computation because no universal physics coding language exists](accessible-platform-barrier-computation.md) — related
 - [Departmental and individual faculty support facilitates Sim-IPE, but the absence of formal administrative policies hinders it](sim-ipe-support-and-policy-gap.md) — related
 - [The article claims current educational systems do not teach students how to learn effectively and are unsafe for teaching experimentation](current-systems-unsafe-for-experimentation.md) — related

@@ -58,7 +58,7 @@ Content analysis of semi-structured focus-group interviews with 30 undergraduate
 - [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related
 - [Lack of practice ranks fourth among speaking anxiety sources, which the authors suggest may be due to teacher-centered Iranian classrooms](lack-of-practice-teacher-centered-anxiety.md) — related
-- [EFL learners rank speaking as the skill most urgently needing improvement, with pragmatic routines the top speaking sub-skill](efl-learners-rank-speaking-and-pragmatic-routines-top-needs.md) — related
+- EFL learners rank speaking as the skill most urgently needing improvement, with pragmatic routines the top speaking sub-skill — related
 - [Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL](cl-interviews-anxiety-participation.md) — related
 - [The authors report that humorous instruction changed students' mood, encouraged oral participation and reduced hesitation in speaking English](humour-instruction-improves-classroom-mood-and-speaking-confidence.md) — related
 - [Interviewed Spaceteam ESL players said they spoke more English during play, and one said he stopped attending to his nervousness; the authors suggest motivation may explain a non-significant fluency trend](spaceteam-interviews-motivation-anxiety.md) — related
@@ -66,7 +66,7 @@ Content analysis of semi-structured focus-group interviews with 30 undergraduate
 - [Play rehearsal and performance were perceived as the most exciting and enjoyable RSA stages, building confidence in speaking English](rsa-acting-confidence-enjoyment.md) — related
 - [Interview participants attributed speaking gains to small groups, relaxed environment, and non-interrupting instructor mentoring](interviews-attribute-gains-to-relaxed-small-group-format.md) — related
 - [Students report culture-based activities create an enjoyable and comfortable atmosphere](culture-activities-enjoyable-atmosphere.md) — related
-- [Pair interaction reportedly reduces anxiety and increases confidence and motivation](pair-interaction-reduces-anxiety-increases-motivation.md) — related
+- Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
 - [Australian families interviewed after RBI bootcamp training described the interview as cathartic, beneficial, and relaxing, with functional goal development most valuable](rbi-family-interviews-noahs-ark.md) — related
 - [Students attributed the program's community-building benefits to its relaxed, voluntary, low-stakes atmosphere, while the required time commitment was the biggest deterrent to participating again](phasrs-relaxed-atmosphere-community-time-cost.md) — related
 - [Interview participants reported that low-stakes AI speaking practice improved communicative confidence, though automated feedback was sometimes too general for academic content](eap-talk-low-stakes-confidence-theme.md) — related

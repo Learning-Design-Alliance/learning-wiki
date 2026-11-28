@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: snow-2014
-    resource: "https://eric.ed.gov/?id=ED571513"
-    title: "Catherine E. Snow. (2014). Extended discourse in first and second language acquisition: A challenge and an opportunity! Journal of Japanese Linguistics 30. https://eric.ed.gov/?id=ED571513"
+    resource: "https://doi.org/10.1515/jjl-2014-0102"
+    title: "Catherine E. Snow. (2014). Extended discourse in first and second language acquisition: A challenge and an opportunity! Journal of Japanese Linguistics 30. https://eric.ed.gov/?id=ED571513 [doi:10.1515/jjl-2014-0102](https://doi.org/10.1515/jjl-2014-0102)"
     author: Catherine E. Snow
     q: 2
     i: "?"

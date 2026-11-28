@@ -68,9 +68,9 @@ Total-test row of the delayed-test ANOVA table (Table 8) prints F = 43.09, signi
 - [Educational games-based iPad applications produced statistically significant higher post-test social studies achievement than traditional teaching in a quasi-experiment with 48 sixth graders](ipad-games-post-achievement-significant.md) — related
 - [The formative-assessment-embedded group retained higher NOS and SK scores than the control group on a retention test four weeks after the intervention](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) — related
 - [Delayed-posttest retention scores did not significantly differ by digital storytelling, though experimental-group means were higher](digital-storytelling-math-delayed-posttest-no-significant-difference.md) — related
-- [In the first six weeks, comprehension gains on the Checkpoints measure did not differ significantly between intervention and comparison groups](checkpoints-no-six-week-difference.md) — related
+- In the first six weeks, comprehension gains on the Checkpoints measure did not differ significantly between intervention and comparison groups — related
 - [Descriptive posttest gains favored the PàN group (M=14.24 vs 9.23) but the difference was not deemed significant](pan-posttest-descriptive-gains-not-significant.md) — related
 - [Retention scores four weeks after treatment significantly favored both experiment groups over control group 2](retention-favors-experiment-groups-over-control2.md) — related
 - [Journal writing showed no statistically significant effect on learning retention three weeks after the unit](journal-writing-wtl-no-retention-effect.md) — related
 - [The iPad intervention used researcher-built educational software with Google Earth, Keynote, YouTube and educational games over six weeks](ipad-social-studies-educational-software-element.md) — related
-- [Educational technology innovations produce significant pre-to-post gains at each of the four cognitive achievement levels (remembering, understanding, application, analysis)](edtech-gains-four-cognitive-levels.md) — related
+- Educational technology innovations produce significant pre-to-post gains at each of the four cognitive achievement levels (remembering, understanding, application, analysis) — related

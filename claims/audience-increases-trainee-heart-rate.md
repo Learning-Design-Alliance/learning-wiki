@@ -45,6 +45,6 @@ In the same randomized crossover trial of 49 residents, heart rate was monitored
 
 
 ## Related Claims
-- [Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories](stress-measures-negative-correlation-performance.md) — related
+- Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories — related
 - [Stress affects performance in an inverted-U fashion, so increased stress does not necessarily impair performance](stress-performance-inverted-u.md) — related
 - [Presence of a five-person audience does not significantly change time to successful neonatal mannequin intubation by novice trainees](audience-no-effect-intubation-time.md) — related

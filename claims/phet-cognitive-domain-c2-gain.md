@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: prima-2018
-    resource: "https://jurnal.uns.ac.id/science-learning"
-    title: "Prima, E. C., Putri, A. R., & Rustaman, N. (2018). Learning Solar System using PhET Simulation to Improve Students' Understanding and Motivation. Journal of Science Learning, 1(2), 60-70. https://jurnal.uns.ac.id/science-learning"
+    resource: "https://doi.org/10.17509/jsl.v1i2.10239"
+    title: "Prima, E. C., Putri, A. R., & Rustaman, N. (2018). Learning Solar System using PhET Simulation to Improve Students' Understanding and Motivation. Journal of Science Learning, 1(2), 60-70. https://jurnal.uns.ac.id/science-learning [doi:10.17509/jsl.v1i2.10239](https://doi.org/10.17509/jsl.v1i2.10239)"
     author: "Prima, E. C., Putri, A. R., & Rustaman, N."
     q: 2
     i: "?"
@@ -45,7 +45,7 @@ Descriptive comparison of average N-gain per revised-Bloom cognitive domain from
 
 
 ## Related Claims
-- [The hybrid approach produced a significant advantage in the problem-solving domain but not in the conceptual-understanding domain](hybrid-approach-problem-solving-domain-advantage.md) — related
+- The hybrid approach produced a significant advantage in the problem-solving domain but not in the conceptual-understanding domain — related
 - [Learning the Solar System with PhET simulation produced significantly higher normalized-gain improvement in conceptual understanding than learning with PowerPoint slides](phet-solar-system-higher-understanding-gain.md) — a broader claim this one bears on
 - [Students learning with PhET simulation reported slightly higher motivation than the PowerPoint control group on computer-attitude and self-determination aspects](phet-solar-system-motivation-gain.md) — related
 - [Students' conceptual understanding and motivation correlate moderately (score correlation 0.46) when learning the Solar System with PhET simulation](phet-understanding-motivation-correlation.md) — related

@@ -46,8 +46,8 @@ Statistical analysis of final semester examination scores (Table 4): the coopera
 
 ## Related Claims
 - [Students taught with a cooperative learning strategy scored significantly higher on laboratory reports than students taught with an individualistic strategy in a general chemistry laboratory course](cooperative-learning-higher-lab-report-scores-chemistry.md) — related
-- [Before the cooperative strategy was applied, the experimental and control groups showed no significant difference in laboratory report scores](baseline-equivalence-cooperative-chemistry-lab-groups.md) — related
+- Before the cooperative strategy was applied, the experimental and control groups showed no significant difference in laboratory report scores — related
 - [In a semester-long crossover experiment with a real teacher, learning scores under jigsaw were not higher than under teaching-as-usual in physics and chemistry](jigsaw-vs-tau-null-semester-e3a.md) — related
-- [Students in the cooperative group reported positive perceptions of cooperative learning, with 90% wanting to help, get help, and mutually discuss experiments with partners](positive-student-perceptions-cooperative-chemistry-lab.md) — related
+- Students in the cooperative group reported positive perceptions of cooperative learning, with 90% wanting to help, get help, and mutually discuss experiments with partners — related
 - [Mastery learning instruction produced significantly higher post-test achievement in quantitative chemistry than conventional teaching among Senior Secondary 2 students](mastery-learning-higher-quantitative-chemistry-posttest.md) — related
-- [A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group](reflective-writing-significant-posttest-gain-chemistry-lab.md) — related
+- A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group — related

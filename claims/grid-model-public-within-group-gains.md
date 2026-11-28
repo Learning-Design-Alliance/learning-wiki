@@ -49,7 +49,7 @@ Dependent-sample t-tests for experimental group I (n = 19 per Table 7, Sd = 18):
 
 ## Related Claims
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — reports the opposite
-- [Teaching with concept cartoons produced a statistically significant increase in 7th graders' mathematics self-efficacy perceptions within the experimental group](concept-cartoons-increase-math-self-efficacy-experimental-group.md) — related
+- Teaching with concept cartoons produced a statistically significant increase in 7th graders' mathematics self-efficacy perceptions within the experimental group — related
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
 - [The three teaching methods showed no significant post-test differences on the other five SMTML motivation dimensions](no-between-group-differences-other-motivation-dimensions.md) — related
 - [Grid Model-based science curriculum raises 4th graders' internal goal orientation post-test scores relative to the general curriculum](grid-model-raises-internal-goal-orientation.md) — a broader claim this one bears on

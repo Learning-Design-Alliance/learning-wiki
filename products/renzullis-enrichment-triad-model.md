@@ -13,7 +13,7 @@ generated:
 # Renzulli's Enrichment Triad Model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A gifted-education framework developed by Joseph Renzulli that organizes enrichment activities into awareness-building, process-skill development, and independent real-problem investigation leading to products.
@@ -22,7 +22,6 @@ A gifted-education framework developed by Joseph Renzulli that organizes enrichm
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Instructional strategy (Enrichment Triad, Self-Directed, or conventional) has a significant effect on gifted students' post-test academic achievement](../claims/treatment-effect-gifted-achievement-enrichment-triad-self-directed.md) [+M]
 
 ## Related Products and Programmes
 -

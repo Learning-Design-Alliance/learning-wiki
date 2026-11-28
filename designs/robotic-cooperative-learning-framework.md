@@ -17,7 +17,7 @@ sources:
 # Robotic cooperative learning framework: hands-on robotics within cooperative learning cultivates STEM interest and self-efficacy
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article proposes a framework in which robotics used as a mechanical platform inside cooperative learning pedagogy creates a nurturing instructional environment that builds positive attitudes toward STEM. Its core ideology is that "students learn difficult concepts when they can play", implemented as a curriculum that is "90% hands-on laboratory classroom style". Hands-on activity is argued to promote self-efficacy, which sustains interest and supports further STEM pursuit, connecting critical thinking, STEM interest, and self-efficacy.
@@ -44,8 +44,6 @@ The article proposes a framework in which robotics used as a mechanical platform
 - collaboration
 
 ### Claims
-- [Rcl Critical Thinking Posttest Higher Than Pbl](../claims/rcl-critical-thinking-posttest-higher-than-pbl.md) [+M]
-- [Rcl Pbl No Difference Drill Practice](../claims/rcl-pbl-no-difference-drill-practice.md) [~M]
 
 ## Related Designs
 - 

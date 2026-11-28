@@ -45,5 +45,5 @@ Descriptive questionnaire data from students in the paired- and single-presentat
 
 
 ## Related Claims
-- [Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies](fc-out-of-class-study-time-strategies.md) — related
+- Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies — related
 - [Students emphasising rehearsal and memorisation techniques showed lower conceptual understanding and less DLC interaction](rehearsal-negative-concept-dlc-interaction.md) — related

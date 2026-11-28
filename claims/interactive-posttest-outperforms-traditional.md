@@ -47,7 +47,7 @@ Randomized between-subjects experiment with 50 students per group in a computer 
 
 ## Related Claims
 - [The BOPPPS advantage in knowledge and skills remained statistically significant after ANCOVA adjustment for baseline scores](ancova-adjusted-boppps-effects.md) — related
-- [ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences.](ancova-confirms-multimedia-speaking-advantage.md) — related
+- ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences. — related
 - [After baseline adjustment, the BOPPPS group scored significantly higher than controls on all three pre-anesthesia care skill subscales](boppps-skill-subscale-posttest-gains.md) — related
 - [Nurse anesthesia students taught with the BOPPPS model outperform traditionally taught peers on post-test knowledge and clinical skills in pre-anesthesia care](boppps-posttest-knowledge-skills-superiority.md) — related
 - [Embodied learning instruction produced large, baseline-adjusted improvements in nursing students' attitudes toward educational measurement compared to traditional lectures.](el-attitudes-large-ancova-effect-nursing.md) — related

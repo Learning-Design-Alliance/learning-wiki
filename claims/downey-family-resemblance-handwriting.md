@@ -46,5 +46,5 @@ Downey's preliminary study of family resemblance in handwriting, summarized by t
 
 
 ## Related Claims
-- [Better adult writers show slightly greater temporal regularity in handwriting strokes, with the total stroke period showing the least variability](better-writers-more-temporally-regular-total-stroke-least-variability.md) — related
+- Better adult writers show slightly greater temporal regularity in handwriting strokes, with the total stroke period showing the least variability — related
 - [Prephonological spellers produce letter strings that statistically resemble the writing of their language rather than random strings](prephonological-spellers-match-language-letter-statistics.md) — related

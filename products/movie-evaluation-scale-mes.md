@@ -13,7 +13,7 @@ generated:
 # Movie Evaluation Scale (MES)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Movie Evaluation Scale is a researcher-developed, expert-validated instrument used by Karadeniz et al. to collect trainee teachers' personal and professional reflections on multicultural themes in films.
@@ -22,7 +22,6 @@ The Movie Evaluation Scale is a researcher-developed, expert-validated instrumen
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Written movie reflections become progressively more positive across successive movies](../claims/movie-reflections-increasingly-positive-across-movies.md) [+W]
 
 ## Related Products and Programmes
 -

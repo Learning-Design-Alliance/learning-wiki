@@ -46,6 +46,6 @@ Authors' observation during the September 2019 classroom sequence with 12-year-o
 
 ## Related Claims
 - [In the enacted overtaking activity, the concept of alignment with the Sun emerged from the learners themselves](alignment-concept-emerged-from-learners-overtaking.md) — related
-- [Departmental grading rules forced one gamified course to run a dual grading structure, and gamifying the course alone appeared to sustain engagement even without tying marks to game points](department-rules-dual-grading-gamified-course.md) — a broader claim this one bears on
+- Departmental grading rules forced one gamified course to run a dual grading structure, and gamifying the course alone appeared to sustain engagement even without tying marks to game points — a broader claim this one bears on
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](students-perceive-gamification-useful-motivating-enjoyable.md) — a broader claim this one bears on
 - [In one observed session, six five-year-olds composing text with their teacher as scribe exercised autonomy of composition and judgement and stayed on task for 240 turns](co-construction-scribe-teacher-fosters-composition-autonomy.md) — related

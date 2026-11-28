@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: özgür-ulubey-2018
-    resource: "https://eric.ed.gov/?id=EJ1172791"
-    title: "Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791"
+    resource: "https://doi.org/10.11114/jets.v6i4.2968"
+    title: "Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791 [doi:10.11114/jets.v6i4.2968](https://doi.org/10.11114/jets.v6i4.2968)"
     author: Özgür Ulubey
     q: 3
     i: "?"
@@ -45,7 +45,7 @@ Moderator analysis across the three skill categories (social f=22, basic languag
 
 
 ## Related Claims
-- [The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement](creative-drama-effect-consistent-with-prior-meta-analyses.md) — related
+- The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement — related
 - [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — related
 - [Effect size of creative drama on skills does not vary significantly by practitioner (researcher vs teacher)](creative-drama-practitioner-null-moderator.md) — related
 - Effect size of creative drama on skills varies significantly by publication type, with theses showing larger effects than articles — related

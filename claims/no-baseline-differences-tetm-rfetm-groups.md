@@ -47,4 +47,4 @@ Demographic comparison of the two class groups before RFETM teaching, evaluating
 ## Related Claims
 - [The two groups were comparable in gender, age, and educational background before instruction](3d-visualization-pbl-groups-comparable-baseline.md) — possibly the same claim (merge candidate)
 - [At baseline, the intervention and control groups showed no statistically significant differences in demographics, evaluation location, or referral type, and comparable low pre-intervention Mini-CEX scores](serious-game-burn-trial-baseline-equivalence.md) — related
-- [The two intervention groups were equivalent at baseline except in practical reasoning, where group 1 scored higher](baseline-equivalence-except-practical-reasoning.md) — related
+- The two intervention groups were equivalent at baseline except in practical reasoning, where group 1 scored higher — related

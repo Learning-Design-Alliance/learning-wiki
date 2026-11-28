@@ -13,7 +13,7 @@ generated:
 # Audience Analysis
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 51 claims (27 for, 23 mixed, 1 against) · 59 studies (18 causal, 17 associational, 10 review, 5 theoretical, 4 qualitative, 3 quant-synthesis, 2 design), `q1`–`q4` · 5 of 59 report an effect size · 46 claims rest on one study
+> **Evidence** · 48 claims (24 for, 23 mixed, 1 against) · 56 studies (17 causal, 17 associational, 9 review, 5 theoretical, 3 quant-synthesis, 3 qualitative, 2 design), `q1`–`q4` · 5 of 56 report an effect size · 43 claims rest on one study
 
 ## Description
 Audience analysis (often called learner analysis) is the systematic investigation of who the learners are — their prior knowledge, skills, motivations, language proficiency, demographics, and learning context — conducted before designing instruction. It functions as the evidence base for decisions about sequencing, vocabulary, examples, pacing, and support, replacing designer assumptions with data about the actual audience.
@@ -78,16 +78,13 @@ Audience analysis improves learning primarily by aligning instruction with learn
 - [A Spring 2020 pre-course survey of 48 RDS students found mostly masters-level technical majors, about half with little to no prior knowledge of legal studies or social science, and a majority holding that data science and AI should reflect ethical principles](../claims/rds-precourse-survey-background.md) [+W]
 - [Latent class analysis of pretest strategy-use identifies two subgroups of children, analogical and non-analogical reasoners, of roughly equal size](../claims/lca-two-strategy-classes-analogical-reasoners.md) [~W]
 - [Cluster analysis identified three exploratory response profiles among workshop participants — reluctant, intermediate, and enthusiastic — with the reluctant profile showing low technical familiarity alongside favorable perceptions of several pedagogical applications](../claims/three-response-profiles-reluctant-intermediate-enthusiastic.md) [+W]
-- [Prior studies report low understanding of climate change among students and pre-service or early-career teachers](../claims/low-student-climate-change-understanding-prior-studies.md) [+W]
 - [Only a minority of included SBST programs tailored training to pre-existing skill levels or explicitly assessed learner motivation](../claims/dp-sbst-tailoring-and-motivation-rarely-assessed.md) [-W]
 - [The food safety training audience spans a wide educational range, with most employees reporting a high school diploma or some high school as their highest education](../claims/food-safety-trainee-education-range.md) [+W]
-- [Teachers perceived Literacy Plus and Sounds-Write as less appropriate or less essential than VEIP, with Sounds-Write aimed at a younger audience than Year 7](../claims/vefp-teacher-perceptions-components-less-appropriate.md) [+W]
 - [Students' attitudes towards error-handling cluster into three characteristic learner types](../claims/three-learner-types-error-attitudes.md) [~W]
 - [Latent class analysis using three comprehension measures identified 180 of 233 students as below-average or well-below-average comprehenders](../claims/lca-identified-180-low-comprehenders-from-233.md) [+W]
 - [Teachers rank language level, student interests, and student needs as top criteria for selecting authentic listening materials](../claims/teacher-criteria-selecting-authentic-listening-materials.md) [+W]
 - [The PD's spring impact on teacher knowledge was larger for teachers with higher baseline knowledge and not significant for those 1 SD below average](../claims/pd-knowledge-impact-varies-by-baseline-knowledge.md) [~W]
 - [Prior interest in programming was higher in the control group than in the experimental group before the treatment](../claims/prior-programming-interest-group-difference.md) [~W]
-- [At baseline only about a third of first-year students showed a high level of adaptability, with technical and mathematical disciplines most problematic](../claims/baseline-only-third-first-years-high-adaptability.md) [+W]
 - [Student background variables significantly affect learning motivation and demographic variables significantly affect learning achievement](../claims/background-demographic-variables-affect-motivation-achievement.md) [~W]
 - [Pre-test analysis showed participants across all four groups had inadequate knowledge of English classified ads rules, writing simple sentences instead of omitting articles, conjunctions, prepositions, verbs, and pronouns.](../claims/pretest-inadequate-classified-ads-rules.md) [+W]
 - [20% of students described as advanced-level learners were in fact no more than intermediate-high on the ACTFL scale](../claims/twenty-percent-claimed-advanced-actually-intermediate-high.md) [~W]

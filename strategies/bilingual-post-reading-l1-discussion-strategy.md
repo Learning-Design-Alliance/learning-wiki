@@ -17,7 +17,7 @@ sources:
 # Use bilingual teaching strategies and encourage strategic L1 use in post-reading group discussions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors recommend that teachers use bilingual teaching strategies and encourage the strategic use of the L1 in the L2 classroom, specifically by allowing post-reading group discussions in learners' L1 before written recalls. In their study this let learners discuss longer, in greater depth, and access higher-order L1 reading strategies.
@@ -44,11 +44,7 @@ The authors recommend that teachers use bilingual teaching strategies and encour
 
 ## Claims
 
-- [Collaborative group discussion in general improved detail and comprehension of L2 texts relative to no discussion](../claims/group-discussion-facilitates-comprehension.md) [+W]
-- [L1 discussion groups showed the greatest awareness of textual genre in written recalls](../claims/l1-discussion-genre-awareness.md) [+W]
 - [L1 post-reading group discussions lead to greater mention of reading comprehension strategies and constituent elements in L2 written recalls than L2 discussion or no discussion](../claims/l1-discussion-greater-strategy-recall.md) [+W]
-- [Only the L1 discussion group showed higher-order processing such as comprehension monitoring, autobiographical connections, and questioning textual reliability](../claims/l1-discussion-higher-order-processing.md) [+W]
-- [L1 discussion groups spoke longer and produced more discussion words than L2 discussion groups](../claims/l1-discussion-longer-more-words.md) [+W]
 
 ## Related Strategies
 - 

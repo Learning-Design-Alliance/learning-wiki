@@ -66,7 +66,7 @@ Dunn's post-hoc analysis of the same conceptual-question scores reported adjuste
 
 ## Related Claims
 - [AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scores than physical laboratory work, but the advantage did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) — possibly the same claim (merge candidate)
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](combined-simulation-laboratory-beats-either-alone-electricity.md) — related
+- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
 - [Taking a stand-alone introductory electricity and magnetism lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — related
 - [In a large-scale college introductory physics course, simulated equipment (PhET) improved students' mastery of physics concepts better than assembling real circuits](phet-simulation-better-than-real-circuits.md) — related
 - [Question-by-question analysis of the conceptual questions was mostly consistent with the omnibus result, except that prebuilt-simulation students were more likely to answer CQ4 correctly than AI-group students.](question-by-question-conceptual-analysis-consistent-with-omnibus.md) — a narrower finding that bears on this claim

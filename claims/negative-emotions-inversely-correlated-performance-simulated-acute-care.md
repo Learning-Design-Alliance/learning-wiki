@@ -52,7 +52,7 @@ The review reports that among nine simulated/educational studies, "In five of th
 - [The effects of emotions on non-procedural skills in real-world clinical settings were inconclusive, with contrasting findings on stress and performance](stress-nonprocedural-skills-real-world-inconclusive.md) — related
 - [Work context, via acute stress and cognitive load, is a major moderator of emotional competence's impact on clinical reasoning](work-context-acute-stress-moderates-ec-cr.md) — related
 - [Several studies found no relationship between emotions and performance in simulated contexts](no-emotion-performance-relationship-some-simulated-studies.md) — related
-- [Impaired performance under simulation stress is concentrated among healthcare students and junior residents, with rising perceived anxiety, cognitive load and stress linked to poorer performance](stress-impairment-junior-learners-anxiety.md) — related
+- Impaired performance under simulation stress is concentrated among healthcare students and junior residents, with rising perceived anxiety, cognitive load and stress linked to poorer performance — related
 - [Learner anxiety affects self-assessment but not expert evaluation of technical skill](anxiety-affects-sa-not-ee.md) — a narrower finding that bears on this claim
 - [Stress and anxiety are the predominant emotions reported in simulation-based education research and affect academic outcomes mainly in an obstructive way](stress-anxiety-predominant-sbe-review.md) — a broader claim this one bears on
 - [Increased perceived stress correlated negatively with results in the most challenging exam, physiology](stress-inversely-related-physiology-exam.md) — a narrower finding that bears on this claim

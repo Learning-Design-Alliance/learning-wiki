@@ -47,18 +47,18 @@ Affective sub-theme of the multimedia-group interview analysis: "'motivating tow
 
 ## Related Claims
 - [Interviewed experimental students overwhelmingly reported liking formative evaluation and improved learning, and no longer feared tests](interviews-students-favor-formative-evaluation.md) — related
-- [Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction](positive-learner-attitudes-fci-iraq.md) — related
+- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [Students hold generally positive attitudes toward Gen AI-assisted problem posing, with a minority mixed or negative](generally-positive-attitudes-gen-ai-problem-posing.md) — related
-- [In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems](interview-categories-ar-benefits-and-technical-problems.md) — related
+- In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems — related
 - [Students report that daily-life WebQuest tasks made learning fun and that group work strengthened solutions and motivation](student-opinions-webquest-daily-life-groupwork.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Short stories as classroom tools improved motivation toward L2 reading for most but not all EFL students](short-stories-mixed-motivation-efl-reading.md) — related
-- [All six interviewed experimental-group preservice teachers said visual materials changed their outlook on global warming and made them follow related news more attentively](interviews-visual-materials-changed-outlook.md) — related
+- All six interviewed experimental-group preservice teachers said visual materials changed their outlook on global warming and made them follow related news more attentively — related
 - [Students in the multimedia group reported that the tool provided an easy learning environment, concretion and visuality](mbio-students-report-easy-environment-concretion-visuality.md) — related
-- [The teacher and researcher judged the individualized tablet-group students more motivated than the control group, but report this as a subjective opinion](subjective-higher-motivation-individualized-group.md) — related
-- [Students' attitudes toward life made gradual progress across the ten weekly themes of the course](gradual-attitude-progress-across-weekly-themes.md) — related
-- [Students in the Twitter-supported blended course reported positive attitudes at the technological, individual, and community levels of activity theory](twitter-attitudes-three-activity-theory-levels.md) — related
-- [Students show deficiencies in improving school performance, group work, problem solving and communication in learning activities with ICT, despite positive attitudes toward technology.](escuela2-students-deficiencies-higher-order.md) — related
+- The teacher and researcher judged the individualized tablet-group students more motivated than the control group, but report this as a subjective opinion — related
+- Students' attitudes toward life made gradual progress across the ten weekly themes of the course — related
+- Students in the Twitter-supported blended course reported positive attitudes at the technological, individual, and community levels of activity theory — related
+- Students show deficiencies in improving school performance, group work, problem solving and communication in learning activities with ICT, despite positive attitudes toward technology. — related
 - [Students formed positive views and attitudes toward teaching with tablets](students-positive-attitudes-tablets-ar-lessons.md) — related
-- [Intermediate EFL students hold positive attitudes toward e-portfolio use across awareness, work/activity, and pros and cons](ep-positive-student-attitudes.md) — related
+- Intermediate EFL students hold positive attitudes toward e-portfolio use across awareness, work/activity, and pros and cons — related
 - [Introducing an end-of-session Performance Grade has been positively experienced as guiding a larger percentage of students towards a positive working attitude in experimental physics](performance-grade-positive-experience.md) — related

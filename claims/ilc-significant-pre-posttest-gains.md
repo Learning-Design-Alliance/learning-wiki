@@ -46,5 +46,5 @@ Paired pretest-posttest analysis in two of the four ILCs (liver function tests, 
 
 ## Related Claims
 - [Both groups showed statistically significant pretest-posttest gains on the short-answer questions test](both-groups-gain-short-answer-test.md) — a broader claim this one bears on
-- [Both experimental and control groups improved their proportional reasoning scores from pretest to posttest](both-groups-pretest-posttest-prt-gains.md) — a broader claim this one bears on
+- Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — a broader claim this one bears on
 - [All three learning groups' knowledge scores rose significantly from pre-test to post-test after watching the online video, with change measured within each group](significant-within-group-knowledge-gain-all-three-video-groups.md) — a broader claim this one bears on

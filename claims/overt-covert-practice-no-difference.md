@@ -52,5 +52,5 @@ Comparison within the eight-group film experiment between groups that spoke thei
 - [Overt retrieval practice produces higher delayed recall of definitions than covert retrieval practice for learners studying declarative concepts](overt-beats-covert-retrieval-definitions.md) — reports the opposite
 - [Overt retrieval also outperforms covert retrieval for key terms, but with a smaller advantage than for definitions](overt-beats-covert-retrieval-key-terms-smaller.md) — reports the opposite
 - [Overt student behavior is an unreliable proxy for covert cognitive engagement and instructional effectiveness](overt-behavior-unreliable-proxy-engagement.md) — related
-- [Practice between or during film demonstrations did not aid perceptual-motor learning](practice-during-film-demonstrations-no-aid.md) — related
+- Practice between or during film demonstrations did not aid perceptual-motor learning — related
 - [Announcing an upcoming test did not significantly change learning from the participation film](test-announcement-no-learning-effect.md) — related

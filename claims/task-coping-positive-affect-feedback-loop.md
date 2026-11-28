@@ -52,4 +52,4 @@ Latent cross-lagged panel model of 489 German university teachers surveyed at T1
 - [Emotion-oriented coping (rumination) predicts increases in negative affect and decreases in positive affect and job satisfaction over time](emotion-coping-predicts-wellbeing-declines.md) — related
 - [Test performance predicts subsequent enjoyment, boredom, and anxiety in primary school students, but only anxiety relates reciprocally to performance](performance-predicts-subsequent-emotions.md) — related
 - [Math achievement and math anxiety show reciprocal longitudinal relationships in primary school children: achievement at T1 predicts anxiety at T2 and anxiety at T1 predicts achievement at T2](reciprocal-theory-math-anxiety-achievement-primary-school.md) — related
-- [Positive feedback loops: wellbeing mediates reappraisal stability and reappraisal mediates wellbeing stability over 12 months](reappraisal-wellbeing-feedback-loops.md) — related
+- Positive feedback loops: wellbeing mediates reappraisal stability and reappraisal mediates wellbeing stability over 12 months — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: piper-2015
-    resource: "http://preserve.lehigh.edu/fire/vol2/iss1/2"
-    title: "Piper, B., Jepkemei, E., Kwayumba, D., & Kibukho, K. (2015). Kenya's ICT Policy in Practice: The Effectiveness of Tablets and E-readers in Improving Student Outcomes. FIRE: Forum for International Research in Education, 2(1). http://preserve.lehigh.edu/fire/vol2/iss1/2"
+    resource: "https://doi.org/10.18275/fire201502011025"
+    title: "Piper, B., Jepkemei, E., Kwayumba, D., & Kibukho, K. (2015). Kenya's ICT Policy in Practice: The Effectiveness of Tablets and E-readers in Improving Student Outcomes. FIRE: Forum for International Research in Education, 2(1). http://preserve.lehigh.edu/fire/vol2/iss1/2 [doi:10.18275/fire201502011025](https://doi.org/10.18275/fire201502011025)"
     author: "Piper, B., Jepkemei, E., Kwayumba, D., & Kibukho, K."
     q: 3
     i: "?"
@@ -52,5 +52,5 @@ Descriptive gain comparison across the three treatment groups in the Kisumu Coun
 - [All three PRIMR ICT interventions (TAC tutor tablets, teacher tablets, and pupil e-readers) produced statistically significant literacy gains over the control group in grade 2](primr-ict-three-interventions-significant-literacy-gains.md) — related
 - [The impacts of the three PRIMR ICT interventions were not statistically significantly different from one another](primr-ict-intervention-impacts-not-different.md) — related
 - [Frequency of TAC tutors' classroom visits was positively associated with learning outcomes, though the relationship is noncausal](tac-tutor-visit-frequency-associated-with-outcomes.md) — related
-- [The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type.](primr-positive-impact-kenya-literacy.md) — related
+- The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type. — related
 - [Liberia's LTTP II cohort 1 improved oral reading fluency from 4.8 to 14.2 correct words per minute (0.3 SD), but gains were not sustained](lttp2-oral-reading-fluency-gains-not-sustained.md) — related

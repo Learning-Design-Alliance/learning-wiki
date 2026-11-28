@@ -47,9 +47,9 @@ Independent-samples t-test on the posttest of 20 experimental and 20 control par
 ## Related Claims
 - [Advanced EFL learners reported positive perceptions of learning formulaic sequences through TV series, valuing visual context](positive-learner-perceptions-fs-tv-series.md) — related
 - [Advanced EFL learners exposed to TV-series video clips retained formulaic sequences at a significantly higher rate than learners receiving explicit instruction only](tv-clips-improve-fs-retention.md) — related
-- [Humorous video clips improve Iranian undergraduate EFL learners' idiom achievement compared with conventional instruction without clips](humorous-video-clips-improve-efl-idiom-achievement.md) — related
+- Humorous video clips improve Iranian undergraduate EFL learners' idiom achievement compared with conventional instruction without clips — related
 - [Instructional video clips improved macroeconomics test scores relative to control](instructional-video-clips-improve-macroeconomics-test-scores.md) — related
 - [Noticing formulaic sequences without production practice does not yield spontaneous use, per the reviewed literature](noticing-fs-without-practice-insufficient.md) — related
-- [Judicious use of technology, video, film and TV with captions can support FL learning, but technology use for its own sake is not advantageous](judicious-technology-use-fl-learning.md) — related
-- [Explicit instruction on academic formulaic sequences significantly improved EFL college learners' FS test performance from pretest to posttest.](explicit-fs-instruction-improves-fs-test-performance.md) — related
+- Judicious use of technology, video, film and TV with captions can support FL learning, but technology use for its own sake is not advantageous — related
+- Explicit instruction on academic formulaic sequences significantly improved EFL college learners' FS test performance from pretest to posttest. — related
 - [Combining instructional video and self-study immediately before testing yields equally high scores regardless of sequence](immediate-video-self-study-combination-sequence-null.md) — related

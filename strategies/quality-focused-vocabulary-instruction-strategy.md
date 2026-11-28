@@ -17,7 +17,7 @@ sources:
 # Focus on the quality of vocabulary instruction tasks rather than relying on authentic input sources when program constraints limit efficiency
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Drawing on Laufer (2009), the article recommends that when problems limit the efficiency of a vocabulary program, "teachers focus on the quality of their selected approach of vocabulary instruction rather than relying on authentic sources to provide new lexical items". This means prioritizing different tasks, word elaboration, and frequent exposures over the source of input itself. The article pairs this with engaging meaning-focused input and tasks with increasing numbers of repeated exposures.
@@ -38,7 +38,6 @@ Drawing on Laufer (2009), the article recommends that when problems limit the ef
 
 ## Claims
 
-- [Meaning-focused listening input significantly enhances productive vocabulary size of Iranian intermediate EFL learners compared with traditional instruction](../claims/meaning-focused-listening-input-productive-vocabulary-gains.md) [+W]
 
 ## Related Strategies
 

@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2012
-source_checked: 2026-11-05
 sources:
   - id: still-2012
-    resource: "https://eric.ed.gov/?id=EJ1135781"
-    title: "Still, K. L., & Flynt, C. A. (2012). Does Repeated Reading Improve Reading Fluency and Comprehension for Struggling Adolescent Readers? JAASEP, Winter 2012. https://eric.ed.gov/?id=EJ1135781"
+    resource: "https://doi.org/10.64546/jaasep.172"
+    title: "Still, K. L., & Flynt, C. A. (2012). Does Repeated Reading Improve Reading Fluency and Comprehension for Struggling Adolescent Readers? JAASEP, Winter 2012. https://eric.ed.gov/?id=EJ1135781 [doi:10.64546/jaasep.172](https://doi.org/10.64546/jaasep.172)"
     author: "Still, K. L., & Flynt, C. A."
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Still 2012: the intervention came bundled with another change (read from the study by two models, 2026-11-01)
 
 ## Subclaims
@@ -52,6 +51,6 @@ Weekly Monday/Friday progress-monitoring fluency charts for the treatment group 
 
 ## Related Claims
 - [Students with LD made statistically significant gains in oral reading fluency on off-grade-level passages but no significant gains on word reading or comprehension standard scores](resource-room-orf-gains-only-off-grade-level.md) — related
-- [Both RT and regular remedial instruction significantly improved underachievers' oral reading fluency over 15 weeks](both-remedial-forms-improved-oral-fluency.md) — related
+- Both RT and regular remedial instruction significantly improved underachievers' oral reading fluency over 15 weeks — related
 - [Repeated peer reading did not produce transferable fluency gains on the AIMSweb posttest for most struggling adolescent readers](repeated-reading-no-fluency-transfer-adolescents.md) — related
 - [Treatment group participants showed larger comprehension gains than control group participants, with six increasing by at least 50 lexiles](repeated-reading-comprehension-gains-lexiles.md) — related

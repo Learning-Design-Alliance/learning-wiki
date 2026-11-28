@@ -46,7 +46,7 @@ Independent t-test of CASP-rubric critique scores, double-rated (Cohen's kappa a
 
 ## Related Claims
 - [A blended, peer-led, AI-integrated research methods curriculum produced significantly higher overall student satisfaction than traditional lecture-based instruction in postgraduate dental students](blended-ai-curriculum-higher-satisfaction-postgraduate-dental.md) — related
-- [Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance](bonferroni-corrected-means-blended-vs-traditional.md) — related
+- Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance — related
 - [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related

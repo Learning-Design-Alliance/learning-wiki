@@ -48,4 +48,4 @@ Pre-test comparison of the two groups of 22 students each before the month-long 
 - [No significant difference in metacognitive awareness listening strategy use between online and traditional classroom learners](no-significant-difference-malq-strategies.md) — related
 - [No significant pre-test difference existed between the two groups' entry listening knowledge](no-pretest-listening-difference-groups.md) — related
 - [CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment](cavi-tvi-pretest-equivalence.md) — related
-- [The control and experimental groups did not differ significantly on the pre-test](analogy-study-pretest-homogeneity.md) — related
+- The control and experimental groups did not differ significantly on the pre-test — related

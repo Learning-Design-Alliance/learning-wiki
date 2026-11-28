@@ -17,7 +17,7 @@ sources:
 # Vary test types in grammar classes to reduce monotony and foster learner autonomy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the null finding, the article recommends that teachers not rely on a single test format. It states teachers "can concentrate and embark upon more tests in order to change the serious and boring mood of grammar classes", and that using cloze passages with grammatical deletions adds diversity, encourages students to be more autonomous and self-confident, and can also support reading comprehension and vocabulary exercises at the students' level.
@@ -40,7 +40,6 @@ Based on the null finding, the article recommends that teachers not rely on a si
 
 ## Claims
 
-- [Weekly grammar cloze testing produced no significant difference in grammar knowledge compared with weekly grammar multiple-choice testing among Iranian pre-university EFL students](../claims/cloze-vs-multiple-choice-grammar-testing-null-difference.md) [+W]
 
 ## Related Strategies
 

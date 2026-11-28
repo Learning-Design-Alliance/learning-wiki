@@ -17,7 +17,7 @@ sources:
 # Five-cycle WebQuest intervention pattern: surf, teamwork, information exchange, teaching and feedback
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The intervention pattern organized instruction into five cycles of four 120-minute sessions each, preceded by an orientation session on the WebQuest. In each cycle "participants were required to choose one lesson from the WebQuest and prepare a lesson plan to peer-teach at the end of the cycle." Session 1 was surfing the WebQuest in the university lab, Session 2 teamwork within sub-groups, Session 3 exchanging of information in one big circle, and Session 4 teaching and feedback with a post conference assessing performance against the WebQuest's evaluation rubric. Target teaching skills were rotated among sub-groups across cycles.
@@ -37,7 +37,6 @@ The intervention pattern organized instruction into five cycles of four 120-minu
 - planning, implementation and evaluation of PE lessons; information gathering and synthesis from Internet resources
 
 ### Claims
-- [Webquest Outperforms Lecture Pe Teaching Performance](../claims/webquest-outperforms-lecture-pe-teaching-performance.md) [+M]
 
 ## Related Designs
 - 

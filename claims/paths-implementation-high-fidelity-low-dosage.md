@@ -50,4 +50,4 @@ Structured observations of PATHS lessons in treatment schools, rated on 0–10 i
 ## Related Claims
 - [Teachers reported insufficient time to deliver PATHS at the recommended frequency, with on average only half of lessons delivered](paths-dosage-shortfall-time.md) — possibly the same claim (merge candidate)
 - [Teachers implemented Preschool PATHS with high fidelity and positive engagement in the trial](paths-preschool-high-implementation-fidelity.md) — related
-- [Teachers used the comparison materials less than once a week on average, well below the requested twice-weekly dosage](low-implementation-fidelity-comparison-materials.md) — related
+- Teachers used the comparison materials less than once a week on average, well below the requested twice-weekly dosage — related

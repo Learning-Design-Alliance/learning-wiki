@@ -17,7 +17,7 @@ sources:
 # Adapt textbook exercises into open-ended, realistic word problems with higher-level reasoning questions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article outlines a process for creating lesson problems from existing materials. "Typically information was added to the textbook tasks to make it realistic. Finally, additional questions that required higher-level reasoning skills, such as analysis and evaluation, were included." The instructor examined state standards, drew on textbook tasks, and consulted students about contexts they perceived as realistic. Problems were expected to be solvable in more than one way.
@@ -43,9 +43,6 @@ The article outlines a process for creating lesson problems from existing materi
 
 ## Claims
 
-- [TTPS intervention students improved their problem-solving performance from pretest to posttest while comparison students did not](../claims/ttps-improves-problem-solving-within-group.md) [+W]
-- [After controlling for pretest, TTPS intervention students solved more problems on the posttest than comparison peers](../claims/ttps-posttest-ancova-advantage.md) [+W]
-- [Comparison students outperformed TTPS intervention students on the unit test of unit-specific content](../claims/ttps-unit-test-disadvantage.md) [-W]
 
 ## Related Strategies
 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: angel-blanch-2015
-    resource: "http://hdl.handle.net/10459.1/48328"
-    title: "Angel Blanch. (2015). Evaluating fluid and crystallized abilities in the performance of an educational process. Springer Verlag. http://hdl.handle.net/10459.1/48328"
+    resource: "https://doi.org/10.1007/s11251-015-9345-x"
+    title: "Angel Blanch. (2015). Evaluating fluid and crystallized abilities in the performance of an educational process. Springer Verlag. http://hdl.handle.net/10459.1/48328 [doi:10.1007/s11251-015-9345-x](https://doi.org/10.1007/s11251-015-9345-x)"
     author: Angel Blanch
     q: 2
     i: "?"

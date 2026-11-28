@@ -48,4 +48,4 @@ Survey of the 51 teachers who completed the online module, rated on 15 statement
 - [Teacher acceptability of the Taste & Learn vegetable education program was good, with all but one item rated at or near 4 on a 5-point scale](teacher-acceptability-taste-and-learn-good.md) — related
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
 - [Training intensity (low digital vs. high with face-to-face) did not affect teacher acceptability ratings of the program or the online module](training-intensity-no-effect-teacher-acceptability.md) — related
-- [Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration](icm-periodontology-module-high-student-satisfaction.md) — related
+- Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration — related

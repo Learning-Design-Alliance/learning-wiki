@@ -45,8 +45,8 @@ Effect-size calculation from the T-test values using Rosenthal and Rosnow's equa
 
 
 ## Related Claims
-- [University students taught with a Blackboard-Mashup flipped classroom strategy scored significantly higher on an achievement test than students taught traditionally](fcrs-achievement-beats-traditional-instruction.md) — related
-- [Students taught with the flipped classroom strategy scored significantly higher on a self-regulated learning skills scale than traditionally taught students](fcrs-raises-srls-versus-control.md) — related
+- University students taught with a Blackboard-Mashup flipped classroom strategy scored significantly higher on an achievement test than students taught traditionally — related
+- Students taught with the flipped classroom strategy scored significantly higher on a self-regulated learning skills scale than traditionally taught students — related
 - [Experimental-group students' self-regulated learning skills scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-srls-gain.md) — related
 - [Experimental-group students' achievement scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-achievement-gain.md) — related
 - [Flipped classrooms in higher education show a medium overall positive effect on student outcomes compared with traditional lecture-based classrooms](flipped-classroom-medium-overall-effect-higher-education.md) — reports the opposite

@@ -47,6 +47,6 @@ Qualitative analysis of the Experiment I corpus, reported as a diversity examina
 ## Related Claims
 - [Speech detection showed preliminary success but remained challenging in noisy settings, particularly for speaker differentiation, children's voices, and diverse dialects](speech-detection-preliminary-success-noisy-settings.md) — related
 - [Educators report ASR features can be inaccurate for learners' diverse accents, dialects, and speech patterns](asr-inaccuracy-diverse-accents.md) — related
-- [Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept](edgc-diverse-terminology-word-analysis.md) — related
+- Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept — related
 - [Crowdsourced videos produced statistically significantly higher learning gains than a control video (0.105 versus 0.045)](crowdsourced-videos-beat-control-learning-gains.md) — related
 - [Crowdsourcing full-fledged tutorial videos from ordinary people is feasible: 66 teachers produced 399 logarithm videos (~100/week) at $5 per video](teachersourcing-log-tutorial-videos-feasible.md) — related

@@ -50,4 +50,4 @@ Same randomised Year 5 experiment (N = 64); the transfer component (maximum scor
 - [The relationship between learners' prior knowledge and the optimal instructional sequence may not be straightforward](prior-knowledge-sequence-relationship-not-straightforward.md) — related
 - [For biochemistry students with relatively higher topic-specific prior knowledge, instruction-first (I-PS) outperformed problem-solving-first (PS-I) on a near-transfer test](i-ps-beats-ps-i-near-transfer-higher-prior-knowledge.md) — related
 - [Experiment 2: with element interactivity increased, explicit instruction first was superior on both similar and transfer questions](exp2-explicit-first-superior-similar-and-transfer.md) — related
-- [On camera doctor defect-diagnosis questions the conditions did not differ overall, but DAA students generated better malfunction explanations](daa-camera-doctor-description-advantage.md) — related
+- On camera doctor defect-diagnosis questions the conditions did not differ overall, but DAA students generated better malfunction explanations — related

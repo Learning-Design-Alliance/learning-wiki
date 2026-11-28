@@ -64,7 +64,7 @@ Teacher-report Child Behavior Scale data analyzed via repeated measures MANCOVA 
 
 
 ## Related Claims
-- [In control schools, problem behaviors decreased and prosocial behaviors increased significantly over time, while GPA showed no significant growth](control-school-natural-growth-trajectories.md) — reports the opposite
-- [Students in treatment schools had higher baseline problem behaviors than control students, while baseline GPA and prosocial behaviors did not differ](second-step-baseline-group-differences.md) — related
-- [No statistically significant difference was found between treatment and control schools in the growth rate of prosocial school behaviors](second-step-no-effect-prosocial-behavior-growth.md) — reports the opposite
-- [The Respecting Diversity program significantly increased students' self-respect, awareness of others, and respect for others, while control students decreased in these factors.](rd-program-increased-self-respect-awareness-of-others-and-respect-for-others.md) — related
+- In control schools, problem behaviors decreased and prosocial behaviors increased significantly over time, while GPA showed no significant growth — reports the opposite
+- Students in treatment schools had higher baseline problem behaviors than control students, while baseline GPA and prosocial behaviors did not differ — related
+- No statistically significant difference was found between treatment and control schools in the growth rate of prosocial school behaviors — reports the opposite
+- The Respecting Diversity program significantly increased students' self-respect, awareness of others, and respect for others, while control students decreased in these factors. — related

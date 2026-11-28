@@ -47,8 +47,8 @@ Qualitative interview phase (formal teacher-led and informal interviews) address
 ## Related Claims
 - [Contemplative teaching with transformative instruction significantly improved EFL reading comprehension compared with a conventional reading program](contemplative-teaching-improves-reading-comprehension.md) — related
 - [Experimental participants report positive attitudes toward timed reading, citing better concentration, confidence, and motivation to read more](timed-reading-positive-attitudes.md) — related
-- [Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction](positive-learner-attitudes-fci-iraq.md) — related
-- [Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning](positive-attitudes-animated-sitcom-grammar.md) — related
+- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
+- Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning — related
 - [All experimental group EFL students expressed positive perspectives on explicit instruction of reading comprehension strategies](efl-students-positive-views-explicit-strategy-instruction.md) — related
 - [Participants held positive attitudes toward Web-based reading strategy instruction](positive-attitudes-toward-web-based-strategy-instruction.md) — related
 - [Interviewed students held positive attitudes toward syntactic parsing instruction and reported benefits including faster reading and greater confidence with long complex sentences](positive-attitudes-toward-syntactic-parsing-instruction.md) — related

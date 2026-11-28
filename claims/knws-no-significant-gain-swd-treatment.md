@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: delisio-2018
-    resource: "https://eric.ed.gov/?id=EJ1185372"
-    title: "Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372"
+    resource: "https://doi.org/10.58729/2167-3454.1069"
+    title: "Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372 [doi:10.58729/2167-3454.1069](https://doi.org/10.58729/2167-3454.1069)"
     author: "Delisio, L. A., Bukaty, C. A., & Taylor, M."
     q: 2
     i: "?"
@@ -48,4 +48,4 @@ Dependent t-test on curriculum-based measure scores for SWD in the treatment gro
 - [Two of three students with ASD declined in word problem solving performance from pretest to posttest after the intervention](asd-students-declined-post-intervention.md) — related
 - [SWD in both treatment and control groups showed a statistically significant pretest-to-posttest improvement on question 8](item-analysis-question-8-significant-gain.md) — related
 - [No statistically significant difference was found between posttest scores of SWD in the treatment group and SWD in the control group](knws-no-significant-difference-treatment-vs-control-swd.md) — related
-- [TTPS intervention students improved their problem-solving performance from pretest to posttest while comparison students did not](ttps-improves-problem-solving-within-group.md) — related
+- TTPS intervention students improved their problem-solving performance from pretest to posttest while comparison students did not — related

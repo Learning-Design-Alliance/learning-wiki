@@ -45,4 +45,4 @@ Descriptive degree-group comparison from the museum survey, per question in Figu
 
 
 ## Related Claims
-- [A 933-pupil survey of ancient-history recall provided the data for scaling question difficulty](ancient-history-scale-933-papers.md) — related
+- A 933-pupil survey of ancient-history recall provided the data for scaling question difficulty — related

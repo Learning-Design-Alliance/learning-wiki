@@ -46,4 +46,4 @@ Author's summary of tangible results in the Final Thoughts section, drawing on r
 
 ## Related Claims
 - [Treatment-group learners sustained high on-task reading in class (94%) and reported reading outside class 4.41 days per week](er-time-on-task-in-and-out-of-class.md) — possibly the same claim (merge candidate)
-- [Adult ESL treatment participants reacted positively to graded readers and scaffolded silent reading, reporting perceived vocabulary and comprehension growth](positive-attitudes-graded-readers-scsr.md) — related
+- Adult ESL treatment participants reacted positively to graded readers and scaffolded silent reading, reporting perceived vocabulary and comprehension growth — related

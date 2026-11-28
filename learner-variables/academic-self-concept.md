@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 218 claims (152 show a difference, 49 mixed, 17 no difference) · 117 studies (59 associational, 32 causal, 12 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 31 of 117 report an effect size · 215 claims rest on one study
+> **Evidence** · 215 claims (149 show a difference, 49 mixed, 17 no difference) · 115 studies (59 associational, 30 causal, 12 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 30 of 115 report an effect size · 212 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -160,9 +160,9 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [Family SES moderated the pandemic effect on reading self-concept, with stronger negative effects for below-average SES students](../claims/ses-moderates-reading-selfconcept-pandemic.md) [~W] — instruction changes it
 - [Pandemic schooling produced negative average effects on first-grade students' intrinsic value and self-concept in reading and writing, but not in math](../claims/covid-grade1-motivation-decline-language.md) [~W] — instruction changes it
 - [An SEL program with mindfulness training (MindUP) improved diurnal cortisol slopes and social-emotional, self-concept, and math outcomes versus an active control](../claims/mindup-cortisol-randomized-trial.md) [+M] — instruction changes it
-- [Academic self-concept components increased under CPS-ALM, with the self-view-toward-future component rising most (59.38%)](../claims/self-concept-component-increases-cps-alm.md) [+W] — instruction changes it
-- [CPS-ALM instruction produces greater statistical self-concept enhancement (medium category, N-gain 0.33) than expository learning (low category, N-gain 0.16)](../claims/cps-alm-self-concept-n-gain-medium-vs-low.md) [+W] — instruction changes it
-- [Experimental-class students rated their own knowledge and discussion abilities significantly higher on a 12-question self-assessment](../claims/discussion-week-higher-self-assessment.md) [+M] — instruction changes it
+- Academic self-concept components increased under CPS-ALM, with the self-view-toward-future component rising most (59.38%) [+W] — instruction changes it
+- CPS-ALM instruction produces greater statistical self-concept enhancement (medium category, N-gain 0.33) than expository learning (low category, N-gain 0.16) [+W] — instruction changes it
+- Experimental-class students rated their own knowledge and discussion abilities significantly higher on a 12-question self-assessment [+M] — instruction changes it
 - [Programming self-concept developed significantly in the robot group while remaining stable in the control group](../claims/robot-programming-self-concept-gain.md) [+M] — instruction changes it
 - [53% of experimental students considered themselves sufficient at describing terms, most often citing ability of expressing](../claims/orchetaboo-self-sufficiency-expressing.md) [+M] — instruction changes it
 - [Explicit strategy instruction did not significantly enhance self-assessed language progress in mixed-ability groups](../claims/explicit-strategy-instruction-no-self-assessment-effect.md) [-M] — instruction changes it

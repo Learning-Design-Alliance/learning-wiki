@@ -13,7 +13,7 @@ generated:
 # EduTorcs
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 EduTorcs is a modified version of the open-source TORCS driving game created by B. D. Coller and colleagues for undergraduate mechanical-engineering students to practice dynamic-systems and feedback-control design through code-driven gameplay.
@@ -23,7 +23,6 @@ EduTorcs is a modified version of the open-source TORCS driving game created by 
 - **EduTorcs video game for learning dynamic systems and control**: EduTorcs is a driving game created by making substantial modifications to the open-source game TORCS, in which students normally drive the car or bike by devising algorithms that take information about the vehicle and its dynamic state and calculate how much to step on the gas, apply the brakes, and turn the steering wheel. Students code their algorithms in C and compile their program, and the game links to the students' programs at run time. Students get immediate feedback as to whether their ideas work. At the time of writing, EduTorcs was not available to the public at large. (B. D. Coller et al. (2011))
 
 ### Claims
-- [Students were significantly more engaged in Year 3 when working on game-based homework and labwork, compared to students in Year 1, whose coursework was not game based.](../claims/students-significantly-more-engaged-game-based-homework-labwork.md) [+M]
 
 ## Related Products and Programmes
 -

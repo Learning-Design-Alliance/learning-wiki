@@ -46,4 +46,4 @@ Analytical refutation in Section IV of the misconception analysis of Section III
 
 ## Related Claims
 - [Substantial fractions of students hold specific circuit misconceptions: 28% show current/voltage confusion and 17% cannot identify a short](direct-distracter-misconception-percentages.md) — related
-- [Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely](analogical-instruction-reduces-misconceptions-more.md) — related
+- Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely — related

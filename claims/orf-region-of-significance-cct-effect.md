@@ -46,7 +46,7 @@ Regions-of-significance procedures in Mplus conditioned the treatment effect on 
 
 ## Related Claims
 - [The CCT intervention produced statistically significant main effects favoring CCT on reading comprehension (ES = 0.14), TOSREC (ES = 0.28), and taught vocabulary (ES = 0.43), but not on SWE or ORF](cct-main-effects-comprehension-tosrec-vocabulary.md) — related
-- [In the year 3 longitudinal comparison, the CCT effect was not significant with pretest controlled (ES = 0.13) but significant without it (ES = 0.19)](cct-year3-longitudinal-null-with-pretest.md) — related
+- In the year 3 longitudinal comparison, the CCT effect was not significant with pretest controlled (ES = 0.13) but significant without it (ES = 0.19) — related
 - [Pretest oral reading fluency moderated the effects of the CCT intervention on reading comprehension, with greater benefits for students with lower pretest fluency](pretest-orf-moderates-cct-comprehension-effects.md) — possibly the same claim (merge candidate)
 - [The CCT intervention showed no statistically significant effect on posttest oral reading fluency, including within the low-fluency region of significance](cct-no-posttest-orf-effect.md) — related
 - [Intervention effects on WJIII passage comprehension were moderated by pretest: only students starting at or above the 60th percentile benefited](pretest-moderation-wjiii-passage-comprehension.md) — related

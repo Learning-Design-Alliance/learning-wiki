@@ -49,9 +49,9 @@ Multi-site cluster randomized trial in 39 classrooms (20 SSIS-CIP, 19 control) i
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [SSIS-CIP positively impacts teacher-rated academic motivation and engagement, with a student-level pretest interaction on motivation](ssis-cip-academic-motivation-engagement-effects.md) — a narrower finding that bears on this claim
-- [SSIS-CIP effects on teacher-rated outcomes are moderated by class-level pretest, favoring lower-pretest classrooms](ssis-cip-class-pretest-moderation.md) — related
-- [SSIS-CIP shows no effects on directly observed positive social behavior or observed engaged time](ssis-cip-no-observed-behavior-effects.md) — related
+- SSIS-CIP positively impacts teacher-rated academic motivation and engagement, with a student-level pretest interaction on motivation — a narrower finding that bears on this claim
+- SSIS-CIP effects on teacher-rated outcomes are moderated by class-level pretest, favoring lower-pretest classrooms — related
+- SSIS-CIP shows no effects on directly observed positive social behavior or observed engaged time — related
 - [Treatment reduced the percentage of children in the clinical or borderline range on the SSIS-RS Problem Behavior subscale (SRD = −.186)](best-in-class-reduced-ssis-problem-behavior.md) — related
 - [PTR-YC reduces preschool children's problem behavior more than business-as-usual, as measured by the SSIS problem behavior subscale](ptr-yc-reduces-ssis-problem-behavior-vs-bau.md) — related
 - [PTR-YC increases preschool children's directly observed engaged time more than business-as-usual](ptr-yc-increases-engaged-time-vs-bau.md) — related

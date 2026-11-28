@@ -46,5 +46,5 @@ The review reports this comparison from the book's psychological testing of the 
 
 
 ## Related Claims
-- [Women delinquents studied in New York State showed very low educational attainment, with a mean grade reached of 4.5](women-delinquents-low-educational-attainment-1920.md) — related
-- [Goddard's book endorses educational and vocational placement by tested intelligence levels, predicting increased efficiency and reduced delinquency](goddard-placement-by-intelligence-levels.md) — related
+- Women delinquents studied in New York State showed very low educational attainment, with a mean grade reached of 4.5 — related
+- Goddard's book endorses educational and vocational placement by tested intelligence levels, predicting increased efficiency and reduced delinquency — related

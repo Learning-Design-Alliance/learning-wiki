@@ -46,10 +46,10 @@ Mixed-design ANOVA in the two-section quasi-experiment (SCALE-UP n = 34; Traditi
 
 ## Related Claims
 - [Students taught with identical flipped active-learning instruction show no performance difference between a SCALE-UP–type classroom and a traditional lecture hall](scale-up-classroom-no-performance-advantage.md) — possibly the same claim (merge candidate)
-- [CPS sections showed larger pre-posttest gains than the control group despite lower pretest preparedness](cps-larger-preposttest-gains.md) — related
+- CPS sections showed larger pre-posttest gains than the control group despite lower pretest preparedness — related
 - [Both traditional and MIT-based Technology instruction produce statistically significant pre-to-post gains in emotional and knowledge scores](both-methods-significant-pre-post-gains.md) — related
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
-- [A 2×2 mixed ANOVA showed a significant time-by-group interaction in narrative writing scores favoring DS-integrated instruction over traditional writing instruction](ds-integrated-writing-instruction-interaction-advantage.md) — related
+- A 2×2 mixed ANOVA showed a significant time-by-group interaction in narrative writing scores favoring DS-integrated instruction over traditional writing instruction — related
 - [Individual and group effort did not differ between students in the SCALE-UP–type and Traditional classrooms](effort-comparable-across-classroom-types.md) — related
 - [Students in both sections believed SCALE-UP infrastructure would enhance their performance even though measured performance did not differ](students-prefer-scale-up-perceptions.md) — related
 - [Self-efficacy increased significantly over the semester in both sections, with no significant difference between cooperative and individual treatments.](self-efficacy-increases-both-sections-no-peer-effect.md) — related

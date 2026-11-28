@@ -47,5 +47,5 @@ The article's characterization of Berland and Hammer's (2012) case study of thre
 ## Related Claims
 - [Confirmation framing can support productive disciplinary engagement, including troubleshooting, when students encounter discrepant data](confirmation-framing-supports-productive-engagement.md) — related
 - [An instructor's falsification pitch shifted five of seven lab groups into falsification-oriented frames for roughly half the activity](falsification-pitch-shifted-predictions-five-of-seven-groups.md) — related
-- [A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore](behavioral-bids-for-frame-change.md) — related
+- A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore — related
 - [A teaching assistant's arrival shifts group behavior to the red cluster, corresponding to framing the activity as listening to the TA](ta-arrival-shifts-framing-to-listening.md) — related

@@ -17,7 +17,7 @@ sources:
 # Early identification of undernutrition, especially stunting, followed by timely prevention strategies and community-based feeding and agricultural skills interventions at schools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 3 studies (3 associational), `q2`–`q3` · 0 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (2 associational), `q2`–`q3` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 The article recommends identifying undernutrition early, especially stunting, and implementing timely prevention strategies during early childhood. It further urges empowering mothers, daycare mothers, and teachers in lower SES environments with nutrition knowledge, and pursuing "learning agricultural skills... at rural schools in cooperation with community-based feeding interventions" with follow-up strategies to evaluate these interventions.
@@ -45,7 +45,6 @@ The article recommends identifying undernutrition early, especially stunting, an
 - [Stunted primary school girls performed significantly poorer academically than normal-weight girls at each time point and over the six-year follow-up period](../claims/stunting-poorer-academic-performance-girls-longitudinal.md) [+W]
 - [Undernutrition categories each affected at least 20% of the girls at baseline, and stunting affected 17.4% over the follow-up period](../claims/undernutrition-prevalence-primary-school-girls.md) [+W]
 - [Undernutrition burden was high among the sampled urban primary school children, with wasting at 34.0%, underweight at 24.0%, stunting at 23.8% and overweight at 4.3%](../claims/malnutrition-prevalence-urban-primary-schools-northern-ethiopia.md) [+W]
-- [About 56% of first-cycle primary students in North Shoa Zone showed good academic performance, with widespread undernutrition and low breakfast consumption](../claims/academic-performance-undernutrition-prevalence-north-shoa.md) [+M]
 - [Thinness showed no significant academic differences from normal weight over time, with significance reached only in grade 1 GPA](../claims/thinness-no-significant-academic-differences-over-time.md) [+W]
 - [No interaction effects between nutrition groups were found for academic performance over time](../claims/no-interaction-effects-nutrition-groups-academic.md) [+W]
 

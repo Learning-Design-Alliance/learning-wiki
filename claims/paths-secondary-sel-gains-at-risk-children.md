@@ -49,4 +49,4 @@ Subgroup (secondary-effect) analyses of the cluster RCT among children classifie
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](paths-primary-effect-teacher-rated-secchi.md) — related
 - [Usual school provision outperformed PATHS on cooperation and conduct problems among children classified as at-risk at baseline](paths-secondary-effects-favoring-usual-provision-at-risk.md) — related
 - [First Step Next significantly improves pro-social behavior in at-risk preschoolers, with Hedges' g effect sizes from .34 to .91](fsn-prosocial-gains-preschool-rct.md) — related
-- [PATHS produced no differential gains in academic attainment for children eligible for free school meals](paths-no-fsm-differential-gains.md) — related
+- PATHS produced no differential gains in academic attainment for children eligible for free school meals — related

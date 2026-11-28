@@ -17,7 +17,7 @@ sources:
 # Implement location-based game design as a long-term cross-subject project with the teacher acting as facilitator
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a concrete implementation recipe: over 12 weeks, external professionals led four workshop sessions in which students brainstormed the theme, defined educational goals, wrote the narrative, spotted locations and GPS coordinates, wrote location-based interviews, and produced audio-visual and encyclopaedia content, with the classroom teacher supporting between workshops. The teacher reported that "creating location-based game was very easy to implement into our school curricula, especially of these subjects: ICT, English, Czech, Geography and according to chosen topic also History."
@@ -41,10 +41,6 @@ The article describes a concrete implementation recipe: over 12 weeks, external 
 
 ## Claims
 
-- [Student designers reported gaining soft skills such as teamwork, text comprehension and map reading from the game-design project](../claims/designers-reported-soft-skills-gains.md) [+W]
-- [Learning by designing an educational location-based game produced greater knowledge acquisition than learning by playing one, with significant effects on five of nine knowledge questions](../claims/designing-location-based-game-knowledge-acquisition.md) [+M]
-- [No significant difference between designers and players in subjectively perceived interest in the game topic](../claims/no-interest-difference-designers-players.md) [~W]
-- [Group membership showed weak negative Pearson correlations with knowledge score and perceived interest](../claims/weak-negative-correlations-group-membership.md) [~W]
 
 ## Related Strategies
 - 

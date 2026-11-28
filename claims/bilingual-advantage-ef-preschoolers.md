@@ -50,6 +50,6 @@ The report reviews a study of 50 kindergarteners comparing native Spanish/Englis
 ## Related Claims
 - [After propensity score matching, no bilingual-monolingual differences appear on performance-based measures of working memory or cognitive flexibility in kindergarten](psm-no-bilingual-advantage-performance-based-ef.md) — reports the opposite
 - [After propensity score matching, bilingual kindergarteners show greater teacher-rated inhibitory control than matched monolinguals, and this effect is robust to unmeasured confounds](psm-bilingual-advantage-teacher-rated-inhibitory-control.md) — related
-- [After propensity score matching, bilingual kindergarteners show greater teacher-rated attentional focus than matched monolinguals, but this effect is not robust to unmeasured confounds](psm-bilingual-advantage-attentional-focus-not-robust.md) — related
+- After propensity score matching, bilingual kindergarteners show greater teacher-rated attentional focus than matched monolinguals, but this effect is not robust to unmeasured confounds — related
 - [Bilingual 8-year-olds show smaller inhibitory-control costs than monolinguals on the faces task](bilingual-children-inhibitory-control-advantage-faces-task.md) — related
 - [No bilingual advantage in executive control or working memory in Experiment 2](no-bilingual-advantage-executive-control.md) — reports the opposite

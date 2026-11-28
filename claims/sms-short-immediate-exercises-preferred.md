@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2012
 sources:
   - id: plana-et-al-2012
-    resource: "https://eric.ed.gov/?id=EJ1064974"
-    title: "Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E. (2012). SMS as a learning tool: an experimental study. The EUROCALL Review, 20(2). https://eric.ed.gov/?id=EJ1064974"
+    resource: "https://doi.org/10.4995/eurocall.2012.11376"
+    title: "Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E. (2012). SMS as a learning tool: an experimental study. The EUROCALL Review, 20(2). https://eric.ed.gov/?id=EJ1064974 [doi:10.4995/eurocall.2012.11376](https://doi.org/10.4995/eurocall.2012.11376)"
     author: Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E.
     q: 2
     i: "?"
@@ -49,10 +49,10 @@ Survey of the 13 experimental-group students rating eleven mini-lessons (Tables 
 - [Students preferred receiving SMS exercises in the afternoon or evening](sms-afternoon-evening-timing-preference.md) — related
 - [Most EFL students found SMS-based mini-lessons engaging](sms-mini-lessons-engaging-efl.md) — related
 - [University freshmen learning academic vocabulary via SMS show no significant short-term advantage over freshmen learning the same words with a dictionary](sms-vs-dictionary-no-posttest-difference.md) — related
-- [Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention](sms-vocabulary-posttest-advantage.md) — related
+- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - [Vocabulary taught via SMS is retained significantly better in the long term than vocabulary learned with a dictionary](sms-outperforms-dictionary-delayed-retention.md) — related
-- [First-year EFL students who did vocabulary exercises via SMS outperformed those doing paper-based exercises on a post-test](sms-exercises-outperform-paper-based-vocabulary.md) — related
-- [Hyper-reference dictionary users consulted vocabulary twice as often as paper-dictionary users, though comprehension did not differ significantly](hyper-reference-consultation-frequency-no-comprehension-gain.md) — related
+- First-year EFL students who did vocabulary exercises via SMS outperformed those doing paper-based exercises on a post-test — related
+- Hyper-reference dictionary users consulted vocabulary twice as often as paper-dictionary users, though comprehension did not differ significantly — related
 - [Repeated use of picture story books in a short time reduced student enthusiasm by the fifth meeting](picture-story-book-frequency-boredom-effect.md) — related
 - [Both SMS and dictionary groups gained higher mean scores on the delayed post-test than on the immediate post-test](both-groups-higher-delayed-posttest-means.md) — related
 - [Participants engaged with embedded resource links in 67% of the SMS microlearning messages](sms-microlearning-link-engagement-67-percent.md) — related

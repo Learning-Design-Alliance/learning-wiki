@@ -56,7 +56,7 @@ The dissertation reports, citing Ericsson and Pool, a digit-recall experiment in
 - [Score-access barriers push musicians with BLV toward memorization and listening-based learning, and accessible notation tools miss performance-critical details](blv-score-access-memorization-default.md) — related
 - [Normal adults typically can keep in mind only about 3 or 4 items, a limit replicated across many methods](adult-working-memory-limit-3-4-chunks.md) — reports the opposite
 - [Whether EF gains are seen depends on the amount of time children spend doggedly practicing and pushing themselves to improve](repeated-practice-key-ef-gains.md) — related
-- [Chunking via prior knowledge can massively increase the information processed in working memory](chunking-increases-effective-working-memory.md) — related
-- [Using the graspable multimedia system GraspLearn did not improve preschoolers' working memory capacity significantly more than the conventional multimedia system CLearn](grasplearn-no-wmc-gain-over-clearn.md) — related
+- Chunking via prior knowledge can massively increase the information processed in working memory — related
+- Using the graspable multimedia system GraspLearn did not improve preschoolers' working memory capacity significantly more than the conventional multimedia system CLearn — related
 - [Extended practice on a memory task can raise recall performance by 100 to 1000%, as when trained subjects increased digit span from around 7 to over 80 digits](practice-raises-digit-span-7-to-80.md) — a narrower finding that bears on this claim
 - [Humans process approximately four dimensions in parallel, a soft limit corresponding to one quaternary relation](four-dimensions-parallel-soft-limit.md) — reports the opposite

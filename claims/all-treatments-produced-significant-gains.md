@@ -58,5 +58,5 @@ Paired t-tests on pre/post achievement for each of the ten multimedia conditions
 - [Group circuit diagrams triangulated the individual gains: three pairs moved from incorrect to correct designs, seven pairs were correct at both tests, and one pair produced a flawed post-test circuit](group-circuit-diagrams-triangulate-gains.md) — related
 - [Students who used videos and 3D animations in class or as homework gave fewer incorrect answers about basic computer units after instruction (descriptive pre-post counts, no untreated control)](videos-3d-animations-remedy-misconceptions.md) — a narrower finding that bears on this claim
 - [Neither group showed a statistically significant pre-to-post change in Force and Motion misconceptions over the five-week unit](no-significant-prepost-fmct-change-either-group.md) — related
-- [Conceptual change texts produced a significant pre-to-post achievement gain in the experimental group](cct-experimental-group-significant-gain.md) — a narrower finding that bears on this claim
-- [Teachers and pupils perceived multimedia as an effective instructional medium, conditional on adequate facilities and curriculum-aligned materials](multimedia-perceived-effective-two-prerequisites.md) — related
+- Conceptual change texts produced a significant pre-to-post achievement gain in the experimental group — a narrower finding that bears on this claim
+- Teachers and pupils perceived multimedia as an effective instructional medium, conditional on adequate facilities and curriculum-aligned materials — related

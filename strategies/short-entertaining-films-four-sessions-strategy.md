@@ -17,7 +17,7 @@ sources:
 # Select short, entertaining films and allocate four sessions per theme to sustain motivation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 causal), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In the instructional reflection, the authors recommend adjusting time allocation and film choice: two hours covered films, questions, discussion and experiential activities, and one session covered blog publication and sharing. Because "Triggering the students’ motivation usually wastes too much time; therefore, the time spent watching the film was reduced," they judge that "Four sessions would be more appropriate," and that dull or long films bore students.
@@ -39,7 +39,6 @@ In the instructional reflection, the authors recommend adjusting time allocation
 
 ## Claims
 
-- [Most students enjoyed the blog-assisted life education course, favoring film watching and blog activity as instructional methods](../claims/students-favored-blog-assisted-life-education-course.md) [+W]
 - [A short animated film transmits a high density of information that cannot be learned in a single viewing and can negatively affect understanding](../claims/animation-information-density-single-viewing.md) [~W]
 
 ## Related Strategies

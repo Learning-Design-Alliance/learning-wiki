@@ -19,7 +19,7 @@ sources:
 # Opening the Doors to College
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Chicago Public Schools Department of Postsecondary Education framework specifying grade-level steps and recommendations for students preparing for college.
@@ -28,7 +28,6 @@ A Chicago Public Schools Department of Postsecondary Education framework specify
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Twelfth graders report high rates of college-preparation actions, with 80 percent at Sample School reporting they applied for financial aid versus 68 percent across CPS](../claims/twelfth-graders-financial-aid-application-rates.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -62,7 +61,6 @@ A set of guidelines developed by the CPS Department of Postsecondary Education d
 
 ## Claims
 
-- [Twelfth graders report high rates of college-preparation actions, with 80 percent at Sample School reporting they applied for financial aid versus 68 percent across CPS](../claims/twelfth-graders-financial-aid-application-rates.md) [+W]
 
 ## Related Elements
 - 

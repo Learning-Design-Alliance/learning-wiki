@@ -46,7 +46,7 @@ Wilcoxon Sign Test on the 20-student control group's pre-test and post-test scor
 
 ## Related Claims
 - [Within the flipped-classroom experimental group, engagement rose significantly from pre-test to post-test on four sub-dimensions and disengagement fell significantly](experimental-group-prepost-engagement-gain.md) — related
-- [Control-group pre-K children showed no statistically significant change on either measure over the ten-week period](control-group-no-significant-change-phonological-measures.md) — related
-- [Control group viola playing skills did not change significantly over the experimental period](control-group-viola-skills-no-significant-change.md) — related
+- Control-group pre-K children showed no statistically significant change on either measure over the ten-week period — related
+- Control group viola playing skills did not change significantly over the experimental period — related
 - [The control group showed no significant pre-test to post-test change under the current teaching program](control-group-no-pre-post-change.md) — related
 - [Experimental group gained memorization skill over time while control group did not](experimental-group-gained-memorization-skill-over-time.md) — related

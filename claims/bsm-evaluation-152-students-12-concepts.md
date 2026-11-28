@@ -12,8 +12,8 @@ newest_evidence: 2013
 recheck_by: 2016
 sources:
   - id: millán-valldeperas-2013
-    resource: "http://hdl.handle.net/10630/7068"
-    title: "Millán-Valldeperas, E.; Descalço, L.; Castillo, G.; Oliveira, P.; Diogo, S. (2013). Using Bayesian networks to improve knowledge assessment. Elsevier. http://hdl.handle.net/10630/7068"
+    resource: "https://doi.org/10.1016/j.compedu.2012.06.012"
+    title: "Millán-Valldeperas, E.; Descalço, L.; Castillo, G.; Oliveira, P.; Diogo, S. (2013). Using Bayesian networks to improve knowledge assessment. Elsevier. http://hdl.handle.net/10630/7068 [doi:10.1016/j.compedu.2012.06.012](https://doi.org/10.1016/j.compedu.2012.06.012)"
     author: Millán-Valldeperas, E.; Descalço, L.; Castillo, G.; Oliveira, P.; Diogo, S.
     q: 2
     i: "?"

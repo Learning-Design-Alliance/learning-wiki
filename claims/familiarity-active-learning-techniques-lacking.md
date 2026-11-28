@@ -48,4 +48,4 @@ Likert questionnaire item analysed descriptively and with Mann–Whitney U tests
 ## Related Claims
 - [UK and Malaysian students differ in which learning techniques they report using](campus-differences-learning-techniques.md) — related
 - [Only 67.2% of dental residents report familiarity with TDI management protocols, varying significantly by specialty](dental-residents-tdi-familiarity-specialty-gap.md) — related
-- [Students' performance on vocabulary tests is influenced by familiarity with the test type rather than the test type itself](test-familiarity-drives-vocabulary-test-performance.md) — related
+- Students' performance on vocabulary tests is influenced by familiarity with the test type rather than the test type itself — related

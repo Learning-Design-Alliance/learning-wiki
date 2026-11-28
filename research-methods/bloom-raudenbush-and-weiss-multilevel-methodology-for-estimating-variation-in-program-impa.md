@@ -12,7 +12,7 @@ generated:
 # Bloom, Raudenbush, and Weiss multilevel methodology for estimating variation in program impacts across individuals, subgroups, and sites
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article applies a new and innovative methodology for estimating sources of variation in program impacts (Bloom, 2012; Bloom, Raudenbush, & Weiss, 2013). It uses a two-level model with a random treatment-effect component across center groups, estimated with new capabilities in the HLM software, and tests cross-site impact variance with a Chi-Square test of the Q statistic used in meta-analysis. Crucially, it distinguishes variation in program effect estimates from variation in true program effects, accounting for estimation error.
@@ -22,8 +22,6 @@ The article applies a new and innovative methodology for estimating sources of v
 - **Bloom, Raudenbush, and Weiss multilevel methodology for estimating variation in program impacts across individuals, subgroups, and sites**: The article applies a new and innovative methodology for estimating sources of variation in program impacts (Bloom, 2012; Bloom, Raudenbush, & Weiss, 2013). It uses a two-level model with a random treatment-effect component across center groups, estimated with new capabilities in the HLM software, and tests cross-site impact variance with a Chi-Square test of the Q statistic used in meta-analysis. Crucially, it distinguishes variation in program effect estimates from variation in true program effects, accounting for estimation error. (Howard S. Bloom et al. (2014))
 
 ### Claims
-- [Head Start reduced individual residual outcome variance for treatment group members on receptive vocabulary and early numeracy, indicating compression of the outcome distribution](../claims/head-start-reduced-residual-variance-vocabulary-numeracy.md) [+M]
-- [Head Start impacts were statistically significantly larger for dual language learners on receptive vocabulary and early numeracy](../claims/head-start-larger-impacts-dual-language-learners.md) [+M]
 
 ## Related Research Methods
 -

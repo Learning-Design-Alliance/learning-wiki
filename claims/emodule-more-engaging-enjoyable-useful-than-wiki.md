@@ -49,5 +49,5 @@ Randomized trial with 16 students per group; perceptions measured on a five-poin
 - [Knowledge retention after eight weeks does not differ between eModule and Wikipedia-like webpage learning](no-retention-difference-eight-weeks-emodule-vs-wiki.md) — related
 - [Knowledge scores decline significantly between an immediate quiz and an eight-week quiz after both eModule and Wikipedia-like learning activities](significant-knowledge-decline-after-both-cal-activities.md) — related
 - [eModule users most often credit interactivity and clinical case studies as aiding their learning, while both groups similarly credit graphics, content and structure](interactivity-and-cases-credited-as-aiding-learning.md) — related
-- [A DAA activity is rated significantly more motivating than a lecture on perceived sense of learning, enjoyment, and helpfulness](daa-more-motivating-than-lecture.md) — a broader claim this one bears on
+- A DAA activity is rated significantly more motivating than a lecture on perceived sense of learning, enjoyment, and helpfulness — a broader claim this one bears on
 - [The virtual learning resource was feasible and perceived as more engaging than traditional teaching in a 12-student pilot](vr-resource-feasibility-pilot-engagement.md) — a broader claim this one bears on

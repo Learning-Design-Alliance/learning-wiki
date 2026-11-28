@@ -50,8 +50,8 @@ Independent samples t-test on post-test accuracy (percentage of error-free claus
 - [EFL learners taught with dictogloss tasks significantly outperform learners taught with dicto-phrase tasks on listening comprehension posttests](dictogloss-outperforms-dicto-phrase-listening.md) — related
 - [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
 - [Iranian pre-intermediate EFL learners' listening comprehension scores rose significantly from pre-test to post-test after video-based tasks, in a within-group test with no between-group comparison reported](video-based-tasks-improve-listening-comprehension.md) — related
-- [An audio-visual intervention program produces significantly higher post-test language development, listening comprehension and vocabulary in preschool children than no treatment](av-intervention-improves-preschool-language-development.md) — related
+- An audio-visual intervention program produces significantly higher post-test language development, listening comprehension and vocabulary in preschool children than no treatment — related
 - [PowerPoint-enhanced teaching (visual input) produced significantly better listening comprehension post-test scores than traditional teaching for Iranian intermediate EFL learners](powerpoint-visual-input-improves-efl-listening-comprehension.md) — related
-- [Meaning-focused listening input significantly enhances productive vocabulary size of Iranian intermediate EFL learners compared with traditional instruction](meaning-focused-listening-input-productive-vocabulary-gains.md) — related
+- Meaning-focused listening input significantly enhances productive vocabulary size of Iranian intermediate EFL learners compared with traditional instruction — related
 - [Experimental group showed greater accuracy in discourse analysis](sct-tblt-accuracy-advantage.md) — related
 - [Audio-only listening test group outperformed video-only group on overall listening comprehension scores](audio-outperforms-video-efl-listening-test.md) — reports the opposite

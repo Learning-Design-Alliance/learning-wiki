@@ -51,8 +51,8 @@ Mann-Whitney U test comparing post-test SPST scores of the experimental group (m
 - [Teaching with FACTs produces significantly better inquiry-skill post-test results than teacher-centred teaching without FACTs in upper-secondary science](facts-improve-inquiry-skills-teacher-centred.md) — related
 - [The experimental group's descriptive pre- and post-test means were higher than the control group's, but the unadjusted difference was not tested](mi-descriptive-pre-post-means.md) — related
 - [ADI-based laboratory instruction improves academic achievement in geometrical optics more than traditional laboratory instruction for pre-service science teachers](adi-lab-instruction-improves-optics-achievement.md) — related
-- [SPST pre-test and post-test scores show a moderate positive correlation](spst-pretest-posttest-correlation.md) — related
+- SPST pre-test and post-test scores show a moderate positive correlation — related
 - [Science lessons built on students' meaningful pre-inquiries produce higher total science process skills than traditional textbook lessons in 6th-grade classes](pre-inquiry-lessons-improve-science-process-skills.md) — possibly the same claim (merge candidate)
-- [Scientific inquiry learning model based on conceptual change improves science process skills better than conventional learning](scientific-inquiry-conceptual-change-improves-science-process-skills.md) — related
+- Scientific inquiry learning model based on conceptual change improves science process skills better than conventional learning — related
 - [Grade 10 biology students taught with the GIBLEI guided-inquiry laboratory approach scored significantly higher on science process skills post-tests than students taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
 - [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — a broader claim this one bears on

@@ -45,6 +45,6 @@ Anonymous midterm survey of the hybrid section (65% response rate; 61% answered 
 
 
 ## Related Claims
-- [No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals](no-significant-difference-midterm-journal-combined.md) — related
+- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
 - [Students in the hybrid section scored significantly lower than students in the traditional section on all midterm and final exams in introductory microbiology](hybrid-section-lower-exam-scores-microbiology.md) — related
 - [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](audio-visual-outperforms-audio-only-at-speed.md) — related

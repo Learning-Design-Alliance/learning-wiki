@@ -17,7 +17,7 @@ sources:
 # Use attention-attracting internet-based education programs more frequently, with infrastructure, mobile compatibility and teacher awareness
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (1 causal, 1 associational), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 From the study's results the authors recommend that "Internet-based education programs, which call and attract students' attention, must be used more frequently." They further suggest setting up sufficient infrastructure for internet-based programs, developing mobile-compatible applications so students can use them while spending time on mobiles, focusing research and development and curriculum development efforts on internet-based education, and raising teachers' awareness with practical demonstrations of the applications.
@@ -38,8 +38,6 @@ From the study's results the authors recommend that "Internet-based education pr
 
 ## Claims
 
-- [Internet-based teaching of 8th-grade triangles via the Vitamin Program produced higher post-test achievement than conventional teaching](../claims/vitamin-internet-based-triangles-higher-posttest.md) [+W]
-- [The authors interpret the Vitamin-based triangles teaching as more effective because multi-sensory materials raise attention and motivation](../claims/multisensory-materials-attention-motivation-interpretation.md) [+W]
 - [Learners used products outside class despite infrastructure limits: 65% of surveyed students reported doing software work outside class while mobile access was largely unavailable](../claims/adult-ed-out-of-class-use-mobile-gap.md) [~W]
 
 ## Related Strategies

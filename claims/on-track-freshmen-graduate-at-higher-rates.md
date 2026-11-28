@@ -102,7 +102,7 @@ Consortium analysis of CPS cohort data reports that in 2005, 40 percent of first
 - [Students on track in ninth grade were four times more likely than off-track peers to graduate high school](ninth-grade-on-track-four-times-graduation.md) — related
 - [71 percent of CCSD 8th graders were on track for graduation at the end of 9th grade in 2015/16](ccsd-71-percent-on-track-end-of-9th-grade.md) — related
 - [Bronxdale students outperformed comparison-group, borough, and city high schools on graduation rates and on-track credit indicators in 2017–18](bronxdale-outperformed-comparisons-graduation-on-track.md) — related
-- [Ninth-grade on-track ELL students in Chicago were up to 3.5 times more likely to graduate than off-track students](ell-ontrack-35-times-more-likely-graduate.md) — a narrower finding that bears on this claim
+- Ninth-grade on-track ELL students in Chicago were up to 3.5 times more likely to graduate than off-track students — a narrower finding that bears on this claim
 - [Non-core course failures in ninth grade were associated with decreases in four-year graduation rates similar to core course failures](non-core-failures-graduation-risk.md) — related
 - [Students show signs of dropout risk early in high school, and schools that reach out in the ninth-grade year can keep them on track to graduate](ninth-grade-early-outreach-keeps-students-on-track.md) — related
 - [The report treats freshman on-track status as an early indicator correlated with later graduation and dropout](on-track-early-indicator-graduation.md) — a broader claim this one bears on

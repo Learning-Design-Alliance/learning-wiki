@@ -47,6 +47,6 @@ Final exam-session results comparing pairs of experimental and reference groups 
 
 ## Related Claims
 - [Students taught via CAS-based computer modeling showed increased motivation and higher self-estimated knowledge](cas-modeling-motivation-self-attestation.md) — related
-- [Prior studies reviewed in the article consistently report achievement advantages for computer-assisted mathematics teaching over traditional methods](reviewed-studies-favor-computer-assisted-math-teaching.md) — a broader claim this one bears on
-- [First-year students taught Calculus with Microsoft Mathematics achieved higher post-test scores than students taught conventionally](microsoft-mathematics-higher-post-test-calculus.md) — related
+- Prior studies reviewed in the article consistently report achievement advantages for computer-assisted mathematics teaching over traditional methods — a broader claim this one bears on
+- First-year students taught Calculus with Microsoft Mathematics achieved higher post-test scores than students taught conventionally — related
 - [Computer-assisted mathematics instruction through a computer algebra system at the transformation level produces higher parabola achievement than traditional teaching with ICT at the replacement level](cami-cas-transformation-beats-replacement-parabola-achievement.md) — related

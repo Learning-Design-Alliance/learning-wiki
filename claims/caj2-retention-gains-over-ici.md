@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: gambari-2016
-    resource: "https://eric.ed.gov/?id=EJ1117586"
-    title: "Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Cooperative Learning Strategy on Physics Achievement and Retention. Contemporary Educational Technology, 7(4), 352-367. https://eric.ed.gov/?id=EJ1117586"
+    resource: "https://doi.org/10.30935/cedtech/6181"
+    title: "Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Cooperative Learning Strategy on Physics Achievement and Retention. Contemporary Educational Technology, 7(4), 352-367. https://eric.ed.gov/?id=EJ1117586 [doi:10.30935/cedtech/6181](https://doi.org/10.30935/cedtech/6181)"
     author: "Gambari, I. A. & Yusuf, M. O."
     q: 2
     i: "?"
@@ -66,4 +66,4 @@ Descriptive comparison of pre-test to retention-test mean gain scores in the qua
 ## Related Claims
 - [Both Jigsaw II and ICI groups improved from pre-test to post-test, indicating both benefited from computer-assisted instruction.](both-groups-improved-cai.md) — related
 - [Computer-assisted Jigsaw II cooperative learning produced significantly higher physics post-test achievement than individualized computer instruction.](caj2-achievement-gains-over-ici.md) — related
-- [Retention of physics content: the Results section reports a significant STAD-versus-ICI difference at p = 0.053, while the Discussion reports no significant difference in retention](stad-ici-retention-mixed-reporting.md) — related
+- Retention of physics content: the Results section reports a significant STAD-versus-ICI difference at p = 0.053, while the Discussion reports no significant difference in retention — related

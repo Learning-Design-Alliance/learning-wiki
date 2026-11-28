@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: vani-2015
-    resource: "https://www.teachingenglish.org.uk/article/peer-observation"
-    title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation"
+    resource: "https://doi.org/10.26634/jelt.5.3.3562"
+    title: "V. Vijaya Vani. (2015). The Impact of Peer Observation and Feedback on Technical Seminar Presentations: A Constructive Model. i-manager's Journal of English Language Teaching, Vol. 5, No. 3, July-September. https://www.teachingenglish.org.uk/article/peer-observation [doi:10.26634/jelt.5.3.3562](https://doi.org/10.26634/jelt.5.3.3562)"
     author: V. Vijaya Vani
     q: 2
     i: "?"

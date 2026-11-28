@@ -17,7 +17,7 @@ sources:
 # Use computer-based simulations to teach chemistry topics that are difficult to demonstrate, as a gender-friendly bridge of the achievement gap
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 4 studies (4 causal), `q2` · 0 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends adopting computer-based simulations for chemistry instruction where regular expository methods leave little room for thinking, and specifically for topics like electrolysis whose processes do not manifest visibly. It states "the use of CBS teaching approach is gender friend ly and is an effective instructional strategy of bridging the gender gap in chemistry achievement", and that enhanced CBS use would reduce rote learning and emphasize student-centred activities.
@@ -39,13 +39,6 @@ The article recommends adopting computer-based simulations for chemistry instruc
 
 ## Claims
 
-- [Secondary school students taught chemistry through computer-based simulations achieve significantly higher post-test scores than students taught through regular teaching methods](../claims/cbs-beats-rtm-chemistry-achievement-kenya.md) [+M]
-- [The CBS advantage over RTM in chemistry achievement persists after adjusting post-test scores for prior attainment using KCPE as covariate](../claims/cbs-ancova-adjusted-achievement-advantage.md) [+M]
-- [The pre-tested experimental group gained more on the Chemistry Achievement Test than the pre-tested control group](../claims/cbs-higher-mean-gain-than-rtm.md) [+M]
-- [No statistically significant gender difference in chemistry achievement among students taught through computer-based simulations](../claims/cbs-no-gender-difference-chemistry-achievement.md) [+M]
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](../claims/combined-simulation-laboratory-beats-either-alone-electricity.md) [+M]
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](../claims/e-classroom-outperforms-conventional-teaching.md) [+W]
-- [No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method](../claims/no-gender-difference-organic-chemistry-achievement.md) [+M]
 
 ## Related Strategies
 

@@ -48,4 +48,4 @@ Baseline comparison of written knowledge-test success rates between the two grou
 - [Success on the OSCE examination is significantly associated with assignment to the TBL with video vignettes intervention](osce-success-associated-with-video-vignette-intervention.md) — related
 - [Students in the TBL with video vignettes group score higher on the clinical-skills component of the OSCE than students in the TBL-alone group](tbl-video-vignettes-higher-clinical-skills.md) — related
 - [Fifth-year medical students taught with TBL plus scripted video vignettes achieve a higher OSCE pass rate and higher mean overall OSCE score than students taught with TBL alone](tbl-video-vignettes-higher-osce-score.md) — related
-- [The authors attribute the treatment group's higher descriptive growth to Level 1 participants, who started lower and had the most room for improvement](level1-participants-greatest-growth-difference.md) — related
+- The authors attribute the treatment group's higher descriptive growth to Level 1 participants, who started lower and had the most room for improvement — related

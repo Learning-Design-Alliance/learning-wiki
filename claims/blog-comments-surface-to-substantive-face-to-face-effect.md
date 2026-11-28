@@ -65,6 +65,6 @@ Frequency analysis of blog comments in the same pilot. The article prints that "
 
 ## Related Claims
 - [Post-instruction interviews confirmed students read the blog more than they commented, citing time constraints, and reported interest rose most when material applied to aviation](interviews-read-more-than-commented-aviation-relevance.md) — related
-- [Blog commenting promoted interaction among participants but did not achieve collaboration for social construction of knowledge or higher-order competencies such as coaching](blog-commenting-interaction-not-knowledge-construction.md) — related
+- Blog commenting promoted interaction among participants but did not achieve collaboration for social construction of knowledge or higher-order competencies such as coaching — related
 - [Pre-to-post CLASS percent favorable scores rose in every category in the blog semester, with Personal Interest the one statistically significant shift](blog-semester-class-personal-interest-significant-increase.md) — related
 - [Self-study students produced more substantive comments, a higher proportion of substantive comments, and more co-constructive turns during discussion than lecture students, though interaction-episode counts did not differ](self-study-discussion-substantive-dialogue-quality.md) — related

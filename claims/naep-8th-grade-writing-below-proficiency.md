@@ -12,8 +12,8 @@ newest_evidence: 2015
 recheck_by: 2020
 sources:
   - id: fontenot-2015
-    resource: "https://eric.ed.gov/?id=EJ1127709"
-    title: "Fontenot, J., Carney, K. J., & Hansen, K. (2015). Conspicuous Strategies in Teaching Expressive Writing: A Quantitative Study Comparing Two Approaches to Process Writing. Journal of Instructional Research, 4. https://eric.ed.gov/?id=EJ1127709"
+    resource: "https://doi.org/10.9743/jir.2015.14"
+    title: "Fontenot, J., Carney, K. J., & Hansen, K. (2015). Conspicuous Strategies in Teaching Expressive Writing: A Quantitative Study Comparing Two Approaches to Process Writing. Journal of Instructional Research, 4. https://eric.ed.gov/?id=EJ1127709 [doi:10.9743/jir.2015.14](https://doi.org/10.9743/jir.2015.14)"
     author: "Fontenot, J., Carney, K. J., & Hansen, K."
     q: 2
     i: "?"
@@ -50,4 +50,4 @@ The article reports, citing the 2011 NAEP writing assessment, that only 27% of 8
 - [Large shares of U.S. 4th and 8th graders read below the NAEP Basic level in reading comprehension](naep-2005-below-basic-reading.md) — related
 - [A large share of black fourth-graders score below NAEP Basic in reading, and the article argues many are children with undiagnosed dyslexia](naep-below-basic-black-fourth-graders-dyslexia.md) — related
 - [Percentages of students at or above NAEP Proficient were unchanged in mathematics and lower in reading since 2017 at grades 4 and 8](naep-2019-proficient-unchanged-math-lower-reading.md) — related
-- [Below Basic adults read far fewer words per minute than higher-level readers, with 49% reading at 60 wcpm or slower](below-basic-adults-slow-oral-reading.md) — related
+- Below Basic adults read far fewer words per minute than higher-level readers, with 49% reading at 60 wcpm or slower — related

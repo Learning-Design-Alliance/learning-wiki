@@ -46,7 +46,7 @@ Wu, H.-L., Weng, H.-L., & She, H.-C. (2016). Effects of scaffolds and scientific
 
 
 ## Related Claims
-- [High prior reasoning students outperform low reasoning students in generating questions, identifying variables, and making hypotheses](high-reasoning-outperforms-inquiry-steps.md) — related
+- High prior reasoning students outperform low reasoning students in generating questions, identifying variables, and making hypotheses — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — a broader claim this one bears on
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — a broader claim this one bears on
 - [PAIR-C scaffolding shows mixed evidence for deep understanding and reduced misconceptions in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related

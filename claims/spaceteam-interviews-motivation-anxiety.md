@@ -52,8 +52,8 @@ Interview comments from participants in a small study of Spaceteam ESL as a clas
 - [Fluency showed a trend toward significance for the treatment group between pre- and post-tests (p=.055), suggesting digital game pressure may push learners to speak faster](pan-fluency-trend-toward-significance.md) — related
 - [Playing Spaceteam ESL as a warm-up produced no significant difference in fluency improvement between treatment and control groups over time](spaceteam-esl-no-significant-group-difference-fluency.md) — related
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
-- [Videogame play in class fostered peer competition, peer support, and student attention and immersion](videogame-peer-collaboration-attention.md) — related
+- Videogame play in class fostered peer competition, peer support, and student attention and immersion — related
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related
 - [Play rehearsal and performance were perceived as the most exciting and enjoyable RSA stages, building confidence in speaking English](rsa-acting-confidence-enjoyment.md) — related
-- [Pair interaction reportedly reduces anxiety and increases confidence and motivation](pair-interaction-reduces-anxiety-increases-motivation.md) — related
+- Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
 - [Clinical instructors perceive SBE role-play as mitigating language barriers when teaching international students from non-English-speaking countries](sbe-language-barrier-mitigation.md) — related

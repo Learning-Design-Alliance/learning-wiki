@@ -47,7 +47,7 @@ In-class surveys from earlier tutor-web experiments, with similar comments from 
 
 ## Related Claims
 - [Students taught fallacy detection by inductive drill on concrete examples decided argument validity more accurately than students taught by the regular deductive logic course](inductive-drill-superior-validity-decisions.md) — related
-- [Science-contextualized drill practices produce higher gains in computational fluency than traditional context-free drill practices for middle and high school students](scp-higher-computational-fluency-gains-than-traditional-drill.md) — related
+- Science-contextualized drill practices produce higher gains in computational fluency than traditional context-free drill practices for middle and high school students — related
 - [ASSISTments use in grade 7 math homework produces a statistically significant long-term positive effect on grade 8 state test scores one year after the intervention ends](assistments-long-term-math-impact-grade-8.md) — related
-- [Middle school students benefit more from science-contextualized drill practices than high school students, with a very high effect size for middle school (ES=0.82) and a relatively low effect size for high school (ES=0.17)](middle-school-students-benefit-more-from-scp-than-high-school.md) — related
+- Middle school students benefit more from science-contextualized drill practices than high school students, with a very high effect size for middle school (ES=0.82) and a relatively low effect size for high school (ES=0.17) — related
 - [Students overwhelmingly favored a hybrid approach combining VDTs with cadaveric dissection over full replacement](students-favor-hybrid-vdt-cadaver-approach.md) — related

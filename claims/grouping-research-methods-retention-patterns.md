@@ -12,8 +12,8 @@ newest_evidence: 1991
 recheck_by: 1996
 sources:
   - id: conway-1991
-    resource: "https://psycnet.apa.org/record/xge120040395"
-    title: "Conway, M. A., Cohen, G., & Stanhope, N. (1991). On the Very Long-Term Retention of Knowledge Acquired Through Formal Education: Twelve Years of Cognitive Psychology. Journal of Experimental Psychology: General, 120(4), 395-409. https://psycnet.apa.org/record/xge120040395"
+    resource: "https://doi.org/10.1037/0096-3445.120.4.395"
+    title: "Conway, M. A., Cohen, G., & Stanhope, N. (1991). On the Very Long-Term Retention of Knowledge Acquired Through Formal Education: Twelve Years of Cognitive Psychology. Journal of Experimental Psychology: General, 120(4), 395-409. https://psycnet.apa.org/record/xge120040395 [doi:10.1037/0096-3445.120.4.395](https://doi.org/10.1037/0096-3445.120.4.395)"
     author: "Conway, M. A., Cohen, G., & Stanhope, N."
     q: 2
     i: "?"

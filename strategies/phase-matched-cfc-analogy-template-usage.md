@@ -17,7 +17,7 @@ sources:
 # Match each approach to its phase: analogies for abstract concepts, templates for problem solving, CFC at the start of code writing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article derives concrete usage guidance from its results: instructors should deploy the three approaches at the points in the programming process where each showed its effect. The article reports that "instructors may use analogies when teaching abstract subjects like memory and disk allocations" and that templates are best used in problem solving to refer to good solutions, while CFC belongs in the first phase of code writing to help students confirm syntax and keep writing despite errors. Instructors may also combine approaches depending on the nature of the problem.
@@ -43,10 +43,6 @@ The article derives concrete usage guidance from its results: instructors should
 
 ## Claims
 
-- [Experimental-group students taught with the hybrid CFC-analogy-template approach scored significantly higher than control-group students on the overall posttest (ProKT)](../claims/hybrid-approach-improves-introductory-programming-posttest.md) [+W]
-- [The hybrid approach produced a significant advantage in the problem-solving domain but not in the conceptual-understanding domain](../claims/hybrid-approach-problem-solving-domain-advantage.md) [+W]
-- [Classroom observations showed experimental students readily adopted the three approaches but still made mistakes with abstract concepts and problem decomposition](../claims/observations-approach-adoption-and-remaining-difficulties.md) [~W]
-- [Experimental-group students who used all three approaches in their posttest answers tended to earn higher scores](../claims/using-all-three-approaches-linked-to-higher-scores.md) [+W]
 
 ## Related Strategies
 

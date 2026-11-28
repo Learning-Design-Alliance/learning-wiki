@@ -50,4 +50,4 @@ Homogeneity check at Time 1 (Table 3; control n = 66, experimental n = 60 before
 - [Within the experimental groups, phonological memory scores rose significantly from pre-test to post-test on both measures](experimental-prepost-significant-pmc-gains.md) — related
 - [Experimental groups outperformed control groups on the nonword recognition test at post-test](nwrc-posttest-experimental-outperformed-control.md) — related
 - [Experimental groups outperformed control groups on the nonword repetition test at post-test](nwrp-posttest-experimental-outperformed-control.md) — related
-- [The control and experimental groups did not differ significantly on the pre-test](analogy-study-pretest-homogeneity.md) — possibly the same claim (merge candidate)
+- The control and experimental groups did not differ significantly on the pre-test — possibly the same claim (merge candidate)

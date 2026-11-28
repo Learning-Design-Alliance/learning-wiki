@@ -17,7 +17,7 @@ sources:
 # Provide real-time learning-process support to distant learners during case study solution
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The strategy is to give distant learners real-time support on the learning process itself, not only communication tools, while they develop a case study solution. The article reports that LeCS "accomplishes functions regarding the learning process that together give real-time support to the distant learners during the development of the case study solution." These functions complement the set of collaboration tools provided to dispersed students.
@@ -38,7 +38,6 @@ The strategy is to give distant learners real-time support on the learning proce
 
 ## Claims
 
-- [An empirical qualitative study of paired distance collaboration informed the design of LeCS](../claims/empirical-qualitative-study-informed-lecs-design.md) [+M]
 - [SAGLET's real-time learning analytics provided alerts that enabled the teacher to monitor groups and give appropriate feedback](../claims/saglet-alerts-teacher-monitoring-feedback.md) [+M]
 
 ## Related Strategies

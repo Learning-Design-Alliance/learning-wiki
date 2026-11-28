@@ -67,9 +67,9 @@ Objective outcome measure: pairs of trained, condition-blind raters visited clas
 - [An autonomy-supportive teaching intervention decreased students' autonomy dissatisfaction and frustration and increased autonomy satisfaction, while control-group dissatisfaction rose over the semester](asip-changed-three-need-states.md) — related
 - [The autonomy-supportive intervention program successfully changed teachers' instructional behavior, confirmed by both rater-scored and student-perceived manipulation checks](asip-manipulation-checks-teacher-behavior.md) — related
 - [Intervention-enabled decreases in autonomy dissatisfaction uniquely predicted decreased end-of-semester disengagement after controlling for autonomy satisfaction and frustration](dissatisfaction-unique-predictor-disengagement.md) — related
-- [Student engagement increased in the IC-JPA treatment group as disengaged behaviors declined over the intervention while remaining constant in the comparison group](icjpa-increased-student-engagement.md) — related
-- [In the IC-JPA group, teacher-delivered redirections decreased while student-to-student redirections increased, indicating growing student self-autonomy](icjpa-student-redirection-autonomy-growth.md) — related
-- [Implementing the structural-functional model with a teacher training program produced relevant experimental-group outcomes while control-group outcomes remained unchanged](project-target-model-implementation-experimental-gains.md) — related
+- Student engagement increased in the IC-JPA treatment group as disengaged behaviors declined over the intervention while remaining constant in the comparison group — related
+- In the IC-JPA group, teacher-delivered redirections decreased while student-to-student redirections increased, indicating growing student self-autonomy — related
+- Implementing the structural-functional model with a teacher training program produced relevant experimental-group outcomes while control-group outcomes remained unchanged — related
 - [Instructional communication strongly predicts perceived student engagement (β = 0.82)](ic-strongly-predicts-student-engagement.md) — related
 - [PHEEM total score increased modestly, driven by role autonomy and teaching, with no change in the social-support domain](pheem-total-increased-social-support-null.md) — related
 - [Experimental-group semester grades rose while control-group grades declined over the semester, with a significant between-group post-test difference](3d-simulation-semester-grade-gains.md) — related

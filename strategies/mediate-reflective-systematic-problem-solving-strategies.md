@@ -17,7 +17,7 @@ sources:
 # Mediate cognitive strategies by encouraging systematic, reflective problem-solving behaviour during one-to-one mediation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 During the MLE intervention the mediator works one-to-one on the processes that impair performance: "the mediatees were encouraged to develop effective thinking strategies, refrain from impulsivity, be precise and systematic in gathering of data, clearly identify and define problems, devise a plan of action and avoid trial-and-error responses, look for logical evidence and reflect before responding." The approach is process-oriented rather than content-focused, and the mediator intervenes as much as needed for the learner to complete the tasks. Aspects covered include regulation of behaviour, developing accurate perception, production of reflective and analytic insight, and provision of appropriate verbal tools.
@@ -44,9 +44,7 @@ During the MLE intervention the mediator works one-to-one on the processes that 
 
 ## Claims
 
-- [The pre-test score gap between the experimental and control groups narrowed from pre-test to post-test in favour of the experimental group](../claims/mle-gap-narrowed-favouring-experimental-group.md) [+W]
 - [Within the experimental group, RCPM scores improved significantly from pre-test to post-test following MLE intervention, while the control group showed no significant improvement](../claims/mle-intervention-significant-within-group-rcpm-gain.md) [+W]
-- [ANCOVA on post-test RCPM scores found no statistically significant difference between the experimental and control groups](../claims/mle-posttest-ancova-no-significant-group-difference.md) [-W]
 
 ## Related Strategies
 - 

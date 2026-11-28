@@ -17,7 +17,7 @@ sources:
 # Use local folk songs adjusted to the instrument in music and instrument education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that folk songs belonging to a region be analysed, adjusted to the teaching instrument, and included in individual instrument curricula, because the study found such materials contributed to performance and motivation. They write that "It must be a duty for all music educators to own this value and make it available in music education", and extend the recommendation to other provinces and to orchestra/room music arrangements.
@@ -41,11 +41,6 @@ The authors recommend that folk songs belonging to a region be analysed, adjuste
 
 ## Claims
 
-- [Viola students taught with Erzurum folk songs adjusted to viola scored significantly higher on viola playing skills at post-test than control students taught transposed works](../claims/erzurum-folk-song-viola-post-test-advantage.md) [+W]
-- [Experimental and control viola students did not differ significantly in playing skills at pre-test](../claims/erzurum-folk-song-viola-pretest-equivalence.md) [+W]
-- [The three selected Erzurum folk songs are modal works analysable into maqam structures and viola playing techniques](../claims/erzurum-folk-songs-modal-analysis-nikriz-rast.md) [+W]
-- [Experimental group's within-group pre-to-post change in viola playing skills was not statistically significant despite a large descriptive mean increase](../claims/experimental-group-within-group-change-not-significant.md) [~W]
-- [Control group viola playing skills did not change significantly over the experimental period](../claims/control-group-viola-skills-no-significant-change.md) [+W]
 
 ## Related Strategies
 - 

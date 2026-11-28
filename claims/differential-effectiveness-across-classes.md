@@ -46,5 +46,5 @@ Bayesian multilevel computation of class-wise d_s from the model in Listing 4, r
 
 
 ## Related Claims
-- [The treatment effect of Everyday Mathematics varied significantly across schools (greater than two standard deviations) and districts (greater than one standard deviation) in year one](em-treatment-effect-school-district-variation.md) — related
+- The treatment effect of Everyday Mathematics varied significantly across schools (greater than two standard deviations) and districts (greater than one standard deviation) in year one — related
 - [Normalized-learning-gain effect sizes: multilevel d_n = 1.04 (control) and d_n = 1.07 (intervention), showcasing the approach's flexibility](dn-normalized-learning-gain-effect-sizes.md) — related

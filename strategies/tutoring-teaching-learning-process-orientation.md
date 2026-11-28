@@ -17,7 +17,7 @@ sources:
 # Tutoring the teaching-learning process to orient and act multifactorially on academic performance.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Following Garbanzo (2007), the authors held tutoring sessions with participating students and list pedagogical results: observing teaching-learning more closely, orienting about values and competencies appreciated in the classroom, and acting with students with slower academic performance by assigning them representative activities valued by the group and professors. This orients action multifactorially rather than only with global exam results.
@@ -39,7 +39,6 @@ Following Garbanzo (2007), the authors held tutoring sessions with participating
 
 ## Claims
 
-- [Some university medical students acquired the ability to select when to use certain methodological strategies and what they are good for, after tutoring sessions.](../claims/students-select-methodological-strategies-tutoring.md) [+W]
 
 ## Related Strategies
 - 

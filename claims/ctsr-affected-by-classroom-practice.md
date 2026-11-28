@@ -54,4 +54,4 @@ Authors' interpretation in the conclusion, based on the single-section Spring 20
 - [Learning Assistants showed no significant increase in CTSR scores, which the authors attribute to ceiling effects from selective recruitment](la-ctsr-no-significant-increase.md) — related
 - [Only a modest fraction of elementary education students enter the program as formal reasoners on the CTSR](modest-fraction-formal-reasoners-education-majors.md) — related
 - [Classroom exposure to Thinking Science interventions changed pre-service teachers' classroom behavior, with lesson vocabulary spreading and discussions deepening](thinking-science-classroom-behavior-changes.md) — related
-- [The authors conclude that argumentation-based science teaching produces spillover benefits into Mathematics and Reading via critical thinking rather than content acquisition](swh-spillover-critical-thinking-conclusion.md) — a broader claim this one bears on
+- The authors conclude that argumentation-based science teaching produces spillover benefits into Mathematics and Reading via critical thinking rather than content acquisition — a broader claim this one bears on

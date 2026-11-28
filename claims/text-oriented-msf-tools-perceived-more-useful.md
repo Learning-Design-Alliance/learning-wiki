@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: saedon-h-2012
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432628/"
-    title: "Saedon H, Salleh S, Balakrishnan A, Imray CHE, Saedon M. (2012). The role of feedback in improving the effectiveness of workplace based assessments: a systematic review. BMC Medical Education, 12, 25. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432628/"
+    resource: "https://doi.org/10.1186/1472-6920-12-25"
+    title: "Saedon H, Salleh S, Balakrishnan A, Imray CHE, Saedon M. (2012). The role of feedback in improving the effectiveness of workplace based assessments: a systematic review. BMC Medical Education, 12, 25. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432628/ [doi:10.1186/1472-6920-12-25](https://doi.org/10.1186/1472-6920-12-25)"
     author: Saedon H, Salleh S, Balakrishnan A, Imray CHE, Saedon M.
     q: 2
     i: "?"

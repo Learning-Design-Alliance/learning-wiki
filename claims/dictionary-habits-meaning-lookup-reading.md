@@ -48,8 +48,8 @@ Questionnaire II habit items (Likert scale) showed meaning/definition lookup hig
 
 ## Related Claims
 - [Bilingual (E-P) desk dictionaries are the most frequently used type and bilingual (P-E) desk and mobile dictionaries the least favored among Iranian upper-intermediate learners](bilingual-ep-desk-dictionary-most-used.md) — related
-- [Hyper-reference dictionary users consulted vocabulary twice as often as paper-dictionary users, though comprehension did not differ significantly](hyper-reference-consultation-frequency-no-comprehension-gain.md) — related
+- Hyper-reference dictionary users consulted vocabulary twice as often as paper-dictionary users, though comprehension did not differ significantly — related
 - [Dictionary type used is significantly associated with lexical proficiency in writing among upper-intermediate Iranian EFL learners](dictionary-type-associated-lexical-proficiency-writing.md) — related
 - [Skill in dictionary use correlates strongly with lexical proficiency in writing](dictionary-use-skill-correlates-lexical-proficiency.md) — related
 - [Trainees most often checked new-word pronunciation with online dictionaries, but rarely checked words they believed they already knew](online-dictionary-pronunciation-checking.md) — related
-- [Language skills are the most frequent scope of bilingualism research, examined in 21 of the sample studies](bilingualism-research-most-common-scope-language-skills.md) — related
+- Language skills are the most frequent scope of bilingualism research, examined in 21 of the sample studies — related

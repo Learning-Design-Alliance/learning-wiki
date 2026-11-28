@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2017
 sources:
   - id: valencia-vallejo-et-al-2017
-    resource: "https://eric.ed.gov/?id=EJ1168944"
-    title: "Nilson Valencia-Vallejo, Omar López-Vargas, Luis Sanabria-Rodríguez. (2017). Effect of Motivational Scaffolding on E-Learning Environments: Self-Efficacy, Learning Achievement, and Cognitive Style. Journal of Educators Online. https://eric.ed.gov/?id=EJ1168944"
+    resource: "https://doi.org/10.9743/jeo2018.15.1.5"
+    title: "Nilson Valencia-Vallejo, Omar López-Vargas, Luis Sanabria-Rodríguez. (2017). Effect of Motivational Scaffolding on E-Learning Environments: Self-Efficacy, Learning Achievement, and Cognitive Style. Journal of Educators Online. https://eric.ed.gov/?id=EJ1168944 [doi:10.9743/jeo2018.15.1.5](https://doi.org/10.9743/jeo2018.15.1.5)"
     author: Nilson Valencia-Vallejo, Omar López-Vargas, Luis Sanabria-Rodríguez
     q: 3
     i: "?"
@@ -51,5 +51,5 @@ The MANOVA main effect of cognitive style (field-dependent, intermediate, field-
 - [Without scaffolding, field-independent students outperform field-dependent students in learning achievement](control-group-field-independent-outperform-field-dependent.md) — related
 - [With motivational scaffolding, students of different FDI cognitive styles achieve equivalent learning](scaffolding-equalizes-achievement-across-cognitive-styles.md) — related
 - [Motivational scaffolding in an e-learning environment produces a large main effect on academic self-efficacy in higher education students](motivational-scaffolding-raises-academic-self-efficacy-elearning.md) — related
-- [No significant main effect of style of categorisation on students' attitudes toward mathematics](no-main-effect-style-categorisation-attitudes.md) — related
+- No significant main effect of style of categorisation on students' attitudes toward mathematics — related
 - [Learning styles showed no effect on post-test scores or on pleasure self-assessment across either learning material](learning-styles-no-effect-scores-or-pleasure.md) — related

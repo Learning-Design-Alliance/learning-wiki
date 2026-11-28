@@ -64,7 +64,7 @@ Pairwise Tukey comparisons among the three randomized groups in the same eight-w
 
 
 ## Related Claims
-- [A focused effective-teaching seminar alone did not improve feedback frequency: the seminar-only and control groups provided similar amounts of feedback](teaching-seminar-alone-insufficient-for-feedback-frequency.md) — related
-- [Group differences in total feedback time per teaching episode were large, with partial eta-squared ranging from .256 to .707 across the eight weeks](large-partial-eta-squared-group-feedback-episodes.md) — related
-- [Male pre-service teachers provided more total feedback than females in this study, contrary to previous research](males-provided-more-feedback-than-females.md) — related
-- [Feedback provision dipped in weeks three and six across all groups, possibly because the skills taught those weeks had fewer components](feedback-dipped-weeks-three-and-six.md) — related
+- A focused effective-teaching seminar alone did not improve feedback frequency: the seminar-only and control groups provided similar amounts of feedback — related
+- Group differences in total feedback time per teaching episode were large, with partial eta-squared ranging from .256 to .707 across the eight weeks — related
+- Male pre-service teachers provided more total feedback than females in this study, contrary to previous research — related
+- Feedback provision dipped in weeks three and six across all groups, possibly because the skills taught those weeks had fewer components — related

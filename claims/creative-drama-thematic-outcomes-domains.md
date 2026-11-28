@@ -51,11 +51,11 @@ Qualitative documentary review of 14 studies of students' views on creative dram
 
 ## Related Claims
 - [Effect size of creative drama does not vary significantly by skill type (social, basic language, higher thinking)](creative-drama-skill-type-null-moderator.md) — related
-- [The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement](creative-drama-effect-consistent-with-prior-meta-analyses.md) — related
+- The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement — related
 - [Effect size of creative drama on skills varies significantly with duration of experimental application, with longer applications showing larger effects](creative-drama-duration-moderator.md) — related
-- [Effect size of creative drama on Social Studies achievement varies by grade level, largest at 8th grade (d = 2.733) and lowest at 4th grade (d = 0.709)](creative-drama-effect-varies-by-grade-level.md) — related
+- Effect size of creative drama on Social Studies achievement varies by grade level, largest at 8th grade (d = 2.733) and lowest at 4th grade (d = 0.709) — related
 - [Effect sizes of creative drama studies are heterogeneous (Q = 60.78, df = 39, p < .05), motivating moderator analyses](creative-drama-effect-sizes-heterogeneous.md) — related
-- [Several learning theories and teaching strategies have very large positive effects on academic achievement (e.g., creative drama ES = 1.453), while the surface approach to learning has a small negative effect (ES = -.366)](teaching-strategies-effects-academic-achievement-meta-review.md) — related
+- Several learning theories and teaching strategies have very large positive effects on academic achievement (e.g., creative drama ES = 1.453), while the surface approach to learning has a small negative effect (ES = -.366) — related
 - [The article identifies creative drama, cooperative learning, educational games, and animations as particularly beneficial vocabulary-teaching methods](innovative-methods-beneficial-vocabulary-acquisition.md) — related
 - [The authors interpret the drama method's effects through active, constructivist learning in which learners reconstruct and give new meanings to knowledge](creative-drama-active-reconstruction-interpretation.md) — related
 - [Thematic synthesis of qualitative studies identifies four descriptive themes: learning-teaching process, learning outcomes, motivation, and implementation suggestions/requirements](tpr-thematic-synthesis-four-themes.md) — related

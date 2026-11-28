@@ -47,4 +47,4 @@ Quasi-experimental Independent Measures pre-test/post-test comparison of two int
 ## Related Claims
 - [Control-group students taught with conventional coursebook vocabulary tasks showed a 2.8% decrease in scores over the same period](control-group-2-8-percent-decrease.md) — related
 - [Computer-assisted educational games raised 6th-grade grammar achievement more than the existing curriculum over 12 weeks](caeg-grammar-achievement-posttest-advantage.md) — related
-- [Students using the Parole vocabulary software learned more words than control students over eight weeks](parole-software-improves-vocabulary-learning.md) — related
+- Students using the Parole vocabulary software learned more words than control students over eight weeks — related

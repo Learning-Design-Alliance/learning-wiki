@@ -56,10 +56,10 @@ The one entry is a review's two-sentence report of a single 30-student, two-grou
 - [SMS use improved both vocabulary retention and reading comprehension among Iranian EFL learners relative to a control group](sms-vocabulary-retention-reading-comprehension-efl.md) — related
 - [Learners showed positive attitudes toward receiving SMS vocabulary messages, and instant messaging raised intercultural awareness](sms-positive-attitudes-intercultural-awareness.md) — related
 - [Tutor-based practice produced greater learning gains than paper-based practice on matched problem sets](tutor-practice-greater-learning-gains-than-paper.md) — related
-- [Hyper-reference dictionary users consulted vocabulary twice as often as paper-dictionary users, though comprehension did not differ significantly](hyper-reference-consultation-frequency-no-comprehension-gain.md) — related
+- Hyper-reference dictionary users consulted vocabulary twice as often as paper-dictionary users, though comprehension did not differ significantly — related
 - [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
 - [WhatsApp-based mobile instant messaging projects enhanced communicative skills and vocabulary knowledge](whatsapp-projects-communicative-skills-vocabulary.md) — related
-- [Prior SMS-based vocabulary studies reviewed found posttest advantages for mobile groups but inconsistent delayed-posttest results](sms-vocabulary-studies-posttest-advantage-mixed-delayed.md) — related
-- [Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention](sms-vocabulary-posttest-advantage.md) — related
+- Prior SMS-based vocabulary studies reviewed found posttest advantages for mobile groups but inconsistent delayed-posttest results — related
+- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - [Integrating ten mobile phone TEFL-oriented features into the EFL classroom did not produce a statistically significant difference in foundation-year students' general English achievement, though post-test means favored the experimental group](mobile-phone-features-no-significant-achievement-gain.md) — related
 - [SMS methodology is reported to enhance retrieval of memorized English language rules](sms-enhances-retrieval-memorized-rules.md) — related

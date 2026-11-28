@@ -12,8 +12,8 @@ newest_evidence: 2017
 recheck_by: 2022
 sources:
   - id: anderson-jason-r-2017
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7433257/"
-    title: "Anderson Jason R., Carroll Ian, Azcarate-Peril M. Andrea, Rochette Amber D., Heinberg Leslie J., Peat Christine, Steffen Kristine, Manderino Lisa M., Mitchell James, Gunstad John. (2017). A preliminary examination of gut microbiota, sleep, and cognitive flexibility in healthy older adults. Sleep Medicine, 38, 104-107. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7433257/"
+    resource: "https://doi.org/10.1016/j.sleep.2017.07.018"
+    title: "Anderson Jason R., Carroll Ian, Azcarate-Peril M. Andrea, Rochette Amber D., Heinberg Leslie J., Peat Christine, Steffen Kristine, Manderino Lisa M., Mitchell James, Gunstad John. (2017). A preliminary examination of gut microbiota, sleep, and cognitive flexibility in healthy older adults. Sleep Medicine, 38, 104-107. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7433257/ [doi:10.1016/j.sleep.2017.07.018](https://doi.org/10.1016/j.sleep.2017.07.018)"
     author: Anderson Jason R., Carroll Ian, Azcarate-Peril M. Andrea, Rochette Amber D., Heinberg Leslie J., Peat Christine, Steffen Kristine, Manderino Lisa M., Mitchell James, Gunstad John
     q: 2
     i: "?"

@@ -51,5 +51,5 @@ Comparative classroom study of one entanglement activity, with one group using p
 
 ## Related Claims
 - [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
-- [A DAA activity is rated significantly more motivating than a lecture on perceived sense of learning, enjoyment, and helpfulness](daa-more-motivating-than-lecture.md) — related
+- A DAA activity is rated significantly more motivating than a lecture on perceived sense of learning, enjoyment, and helpfulness — related
 - [Students articulated a strong preference for iPad work over traditional physics work and initiated out-of-class physics activity](ipad-work-preferred-over-traditional-physics-work.md) — related

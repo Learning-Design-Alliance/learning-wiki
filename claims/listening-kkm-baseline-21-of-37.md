@@ -12,8 +12,8 @@ newest_evidence: 2016
 recheck_by: 2019
 sources:
   - id: hanafi-2016
-    resource: "https://portal.issn.org/resource/ISSN/1411-3031"
-    title: "Hanafi. (2016). The Effect of Discovery Learning Method Application on Increasing Students' Listening Outcome and Social Attitude. Dinamika Ilmu, Vol. 16 No. 2. https://portal.issn.org/resource/ISSN/1411-3031"
+    resource: "https://doi.org/10.21093/di.v16i2.552"
+    title: "Hanafi. (2016). The Effect of Discovery Learning Method Application on Increasing Students' Listening Outcome and Social Attitude. Dinamika Ilmu, Vol. 16 No. 2. https://portal.issn.org/resource/ISSN/1411-3031 [doi:10.21093/di.v16i2.552](https://doi.org/10.21093/di.v16i2.552)"
     author: Hanafi
     q: 2
     i: "?"
@@ -46,4 +46,4 @@ Baseline descriptive finding from daily-test records in class X IPA 5 at Public 
 
 
 ## Related Claims
-- [In the PBL class all students reached the minimum standard score on statistics outcomes, while fewer than half did in the conventional class](pbl-statistics-mastery-100-percent-vs-control.md) — related
+- In the PBL class all students reached the minimum standard score on statistics outcomes, while fewer than half did in the conventional class — related

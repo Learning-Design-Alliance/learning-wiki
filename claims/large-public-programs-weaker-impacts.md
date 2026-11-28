@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2008
 sources:
   - id: maria-d-fitzpatrick-2008
-    resource: "http://www.bepress.com/bejeap/vol8/iss1/art46"
-    title: "Maria D. Fitzpatrick (2008). Starting School at Four: The Effect of Universal Pre-Kindergarten on Children's Academic Achievement. The B.E. Journal of Economic Analysis & Policy: Vol. 8: Iss. 1 (Advances), Article 46. http://www.bepress.com/bejeap/vol8/iss1/art46"
+    resource: "https://doi.org/10.2202/1935-1682.1897"
+    title: "Maria D. Fitzpatrick (2008). Starting School at Four: The Effect of Universal Pre-Kindergarten on Children's Academic Achievement. The B.E. Journal of Economic Analysis & Policy: Vol. 8: Iss. 1 (Advances), Article 46. http://www.bepress.com/bejeap/vol8/iss1/art46 [doi:10.2202/1935-1682.1897](https://doi.org/10.2202/1935-1682.1897)"
     author: Maria D. Fitzpatrick
     q: 1
     i: "?"

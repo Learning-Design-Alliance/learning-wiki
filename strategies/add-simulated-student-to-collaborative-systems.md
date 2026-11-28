@@ -17,7 +17,7 @@ sources:
 # Add a simulated student agent to collaborative systems to intervene in off-topic, passive, and learning-problem situations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's implementable move is to add a Simulated Student, carrying the architecture's detection features, to a collaborative synchronous learning system so that negative collaboration situations are detected and avoided. The experiment in the programming-learning system showed the agent worked correctly in the majority of situations, which the authors take as evidence the approach is adequate for avoiding negative situations.
@@ -44,8 +44,6 @@ The article's implementable move is to add a Simulated Student, carrying the arc
 
 ## Claims
 
-- [A Simulated Student architecture detects and avoids three situations that decrease the benefits of learning in collaboration](../claims/simulated-student-detects-negative-collaboration-situations.md) [+W]
-- [In an experiment, the Simulated Student worked correctly in the majority of situations when correcting the three negative situations](../claims/simulated-student-experiment-majority-correct.md) [+W]
 
 ## Related Strategies
 

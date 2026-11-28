@@ -16,7 +16,7 @@ sources:
 # Flash-based instructional software program for teaching English grammar items
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The researcher developed a computer software instructional program in Flash version to teach grammar items including "Lexis formation, Comprehension, Sentence construction and Transformation of sentence". The program "was provided with explanations and ample examples" and was constructed so that "the student can receive feedback for his achievement and he can get his scores when he finishes any exercise". English language specialists' suggestions were incorporated before administration, and by this means its reliability was confirmed.
@@ -37,11 +37,6 @@ The researcher developed a computer software instructional program in Flash vers
 
 ### Claims
 
-- [Instructional media teaching produced significantly higher lexis formation achievement than conventional teaching among teacher training students](../claims/instructional-media-higher-lexis-formation-achievement.md) [+W]
-- [Instructional media teaching produced significantly higher transformation of sentences achievement than conventional teaching among teacher training students](../claims/instructional-media-higher-transformation-achievement.md) [+W]
-- [Instructional media teaching produced significantly higher sentence construction achievement than conventional teaching among teacher training students](../claims/instructional-media-higher-sentence-construction-achievement.md) [+W]
-- [Overall grammar achievement gains were significantly higher for the instructional media group than the conventional group across all four grammar items](../claims/instructional-media-higher-overall-grammar-gains.md) [+W]
-- [Instructional media teaching produced significantly higher comprehension achievement than conventional teaching among teacher training students](../claims/instructional-media-higher-comprehension-achievement.md) [+W]
 
 ## Related Designs
 

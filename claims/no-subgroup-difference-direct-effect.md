@@ -51,6 +51,6 @@ Multi-group path analyses placed equality constraints on the direct paths across
 ## Related Claims
 - [The correlation between morphological awareness and reading comprehension is r = .536 in school-aged readers of English](ma-reading-comprehension-correlation.md) — related
 - [Older readers showed a stronger indirect effect of MA on reading comprehension via vocabulary knowledge, with a converse pattern via word reading](age-grade-moderates-indirect-effects.md) — related
-- [Age moderates the vocabulary-to-reading paths (effects increase with age) but not the fluency model or any SES paths](age-moderates-vocabulary-reading-paths-not-ses-paths.md) — related
+- Age moderates the vocabulary-to-reading paths (effects increase with age) but not the fluency model or any SES paths — related
 - [Structural paths did not differ significantly across AI usage-frequency groups, though exploratory coefficients varied numerically](no-significant-path-differences-across-usage-frequency-groups.md) — related
 - [Bilingual readers showed a smaller indirect effect of MA on reading comprehension via word reading than monolinguals](bilingual-smaller-indirect-effect-via-word-reading.md) — related

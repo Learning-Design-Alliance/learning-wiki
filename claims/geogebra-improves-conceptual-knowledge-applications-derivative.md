@@ -47,6 +47,6 @@ True experimental pre-test post-test control group study with 31 experimental an
 ## Related Claims
 - [Geogebra-assisted instruction improves overall post-test scores on applications of derivative](geogebra-improves-overall-scores-applications-derivative.md) — related
 - [Geogebra-assisted instruction shows no significant effect on procedural knowledge of applications of derivative](geogebra-no-effect-procedural-knowledge.md) — related
-- [Year 9 students learning circles with GeoGebra significantly outperformed the control group on the post test](geogebra-circles-posttest-outperformance.md) — related
+- Year 9 students learning circles with GeoGebra significantly outperformed the control group on the post test — related
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related
 - [Students learning place value with the application achieved higher post-lesson scores than students taught by the traditional method](place-value-app-beats-traditional-posttest.md) — related

@@ -45,7 +45,7 @@ Full-model HLM cross-level interaction term; the article reports the printed γ1
 
 
 ## Related Claims
-- [The teaching-method effect on achievement interacts with student sex](six-hats-achievement-sex-interaction.md) — related
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — related
+- The teaching-method effect on achievement interacts with student sex — related
+- Achievement differences favor females over males under both teaching conditions, with a small effect — related
 - [Teacher-focused ITTF instruction positively predicts engagement while student-focused CCSF negatively predicts it at the class level in Chinese universities](ittf-positive-ccsf-negative-engagement-class-level.md) — related
 - [Teaching approaches moderate the responsibility–engagement link: CCSF amplifies it while ITTF dampens it](teaching-approaches-moderate-responsibility-engagement.md) — related

@@ -16,7 +16,7 @@ sources:
 # Flipped instruction moves lecture content outside class and uses class time for active, learner-centered activities.
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The flipped or inverted classroom is defined as "the practice of moving the lecture portion of the course outside of the classroom and engaging in active learning activities during class time." Course material is disseminated before class, often through short video lectures, freeing class time for collaborative problem-solving and student-centered exercises. The model assumes good teaching limits passive knowledge transfer and promotes inquiry, collaboration, and critical thinking.
@@ -39,8 +39,6 @@ The flipped or inverted classroom is defined as "the practice of moving the lect
 
 ### Claims
 - Flipped Courses Higher Engagement Collaborative Items [+M]
-- [Flipped Courses Higher Satisfaction Instructor Availability](../claims/flipped-courses-higher-satisfaction-instructor-availability.md) [+M]
-- [Flipped Courses No Performance Reduction](../claims/flipped-courses-no-performance-reduction.md) [+M]
 
 ## Related Designs
 

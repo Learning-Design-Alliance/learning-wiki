@@ -74,12 +74,12 @@ Descriptive analysis of the control group's week-two retention results after con
 - [Both groups declined in vocabulary scores on the delayed posttest, possibly because rare off-list words were encountered too few times](delayed-posttest-vocabulary-decline-off-list-words.md) — related
 - [Learning from interactive whiteboard lessons supported by visual materials persisted, with only a small significant decline four weeks after the post-test](iwb-visual-persistence-of-learning.md) — related
 - [The advantage of dual coding elucidation for correct lexical usage persists over a four-week delay](dual-coding-lexical-effects-persist-four-weeks.md) — related
-- [The explanation assisted REACT group retains its advantage on a delayed test nine weeks after the intervention despite score decline](react-explanation-delayed-retention.md) — related
+- The explanation assisted REACT group retains its advantage on a delayed test nine weeks after the intervention despite score decline — related
 - [Experimental-group learners maintained nearly the same vocabulary scores across the two test administrations](experimental-group-stable-scores-delayed-posttest.md) — related
 - [Subtitled-video viewing outperformed traditional instruction on long-term vocabulary retention at a three-week delay](subtitled-videos-better-long-term-vocabulary-retention.md) — related
 - [Learners taught with the audiovisual method showed higher vocabulary retention in week two than learners taught with the conventional method](audiovisual-method-higher-vocabulary-retention.md) — related
 - [Second-semester French learners who received four weeks of daily audiovisual-media listening activities scored 14.18% higher than the control group on an immediate listening posttest, a medium-to-large effect (d = −0.68) that did not reach statistical significance](audiovisual-listening-instruction-immediate-posttest-advantage.md) — related
-- [After traditional supportive education, completely learned students decreased in the remembering and analysis levels of the control group](traditional-supportive-education-level-declines.md) — related
+- After traditional supportive education, completely learned students decreased in the remembering and analysis levels of the control group — related
 - [Hierarchy vocabulary exercises produced significantly better one-week word retention than copying exercises, and both groups' scores declined over the week](hierarchy-exercises-better-delayed-vocabulary-retention.md) — related
 - [Text production in text-oriented vocabulary exercises improves short-term (30-minute) retention of new GFL vocabulary](text-production-improves-short-term-vocabulary-retention.md) — related
 - [Control-group success rates mostly declined from week one to week two](control-group-success-declined-second-week.md) — related

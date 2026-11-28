@@ -13,7 +13,7 @@ generated:
 # Casper (Computer-Based Assessment for Sampling Personal Characteristics)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 associational), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Casper is an online situational judgement test developed and administered by Acuity Insights to assess personal and professional characteristics in admissions and selection.
@@ -26,8 +26,6 @@ Casper is an online situational judgement test developed and administered by Acu
 ### Claims
 - [Adding Casper to GPA improves prediction of OSCE and fieldwork performance over GPA alone (change in R2 = 3.2%) in one occupational therapy cohort](../claims/casper-incremental-validity-over-gpa-osce-fieldwork.md) [+M]
 - [Casper, but not GPA, correlates significantly with OSCE 510, OSCE 540, and multiple fieldwork competencies in placements 2 and 3](../claims/casper-significant-correlations-gpa-none.md) [+M]
-- [German medical school applicants evaluate the open-ended online SJT Casper favorably, rating it fair and less stressful than other exams](../claims/casper-german-pilot-acceptable-test-takers.md) [+M]
-- [Casper shows satisfactory internal consistency but only moderate interrater agreement and low test-retest reliability in the German pilot](../claims/casper-german-pilot-reliability-mixed.md) [~M]
 
 ## Related Products and Programmes
 -

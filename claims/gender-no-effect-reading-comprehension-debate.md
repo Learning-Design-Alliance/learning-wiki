@@ -48,6 +48,6 @@ The two-way ANOVA on RTCRCT gain scores showed no significant main effect of gen
 - [Male and female EFL learners do not differ significantly in their perception of critical thinking instruction through debate](gender-no-difference-perception-ct-instruction.md) — related
 - [Gender is not a significant factor in EFL learners' critical thinking skill gains from debate instruction](gender-no-effect-critical-thinking-debate.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' reading comprehension compared to lecturing](debate-improves-efl-reading-comprehension.md) — a broader claim this one bears on
-- [Group × gender interaction favored females in the experimental group](group-gender-interaction-favor-female-experimental.md) — reports the opposite
+- Group × gender interaction favored females in the experimental group — reports the opposite
 - [Female EFL learners attain significantly higher reading comprehension scores than male learners under question-generation strategy](female-efl-learners-outperform-males-reading-comprehension.md) — reports the opposite
 - [Jigsaw's advantage over conventional instruction held for both male and female students, with no significant main effect of treatment on gender](jigsaw-gender-neutral-attitude-effect.md) — related

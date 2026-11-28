@@ -53,7 +53,7 @@ Paired samples t-tests on TFCS within each group of the quasi-experiment. The ar
 - [CREATE does not produce a significant immediate interaction effect on flexibility, though the experimental group improved pre-to-post](create-immediate-flexibility-null-interaction.md) — related
 - [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
-- [Individual development charts show all experimental students improved their ideas, compared with 47.62% of control students](individual-conceptual-change-development-charts.md) — related
+- Individual development charts show all experimental students improved their ideas, compared with 47.62% of control students — related
 - [Patient-rated communication shows no significant change over time and no significant group × time difference in either simulation modality, though a nonsignificant large between-group effect favors the individual group descriptively](sbl-communication-no-change-group-trend.md) — related
 - [Within-group baseline-to-final Fair Grader 2000 score changes were not statistically significant in either residency group](fair-grader-within-group-change-not-significant.md) — a narrower finding that bears on this claim
 - [Photodocumentation completeness improved in both feedback and control groups, but gastroscopic inspection time did not improve in either](endo-adm-photodoc-improved-inspection-time-not.md) — related

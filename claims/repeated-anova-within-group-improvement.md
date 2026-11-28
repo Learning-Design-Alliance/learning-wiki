@@ -47,9 +47,9 @@ Quasi-experimental study with 90 NICU nurses. Repeated measures ANOVA across thr
 ## Related Claims
 - [Both face-to-face training and mobile learning significantly improve NICU nurses' preterm infant positioning performance one week post-intervention compared to control](f2f-and-mlearning-improve-positioning-one-week.md) — related
 - [Mobile learning shows better one-month knowledge retention than face-to-face training for NICU nurses' positioning performance](mlearning-better-one-month-retention.md) — related
-- [Repeated measures ANOVA shows a significant score change in the experimental group from pre-test to post-test](repeated-measures-anova-games-group-change.md) — related
+- Repeated measures ANOVA shows a significant score change in the experimental group from pre-test to post-test — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
-- [Both autonomy supportive and controlling teaching units produce significant pre-to-post learning gains](both-conditions-significant-learning-gains.md) — related
+- Both autonomy supportive and controlling teaching units produce significant pre-to-post learning gains — related
 - [Scores changed significantly across the three observations in both groups, with the experimental group improving and the control group declining over successive observations](divergent-trajectory-rlc-versus-control-repeated-measures.md) — reports the opposite
 - [Communication self-confidence improved significantly over time in both groups, with a significant group-by-time interaction favoring the experimental group](communication-confidence-time-effect-and-interaction.md) — related
 - [In the BLS E-learning experiment, knowledge score changes were significantly influenced by time, number of sessions, and their interactive effect](repeated-measures-anova-time-sessions-interaction-bls.md) — related

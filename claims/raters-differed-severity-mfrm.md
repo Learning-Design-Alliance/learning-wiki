@@ -75,7 +75,7 @@ MFRM analysis (FACETS) of the crossed-design rating data; Table 2 reports a rate
 - [Rubrics with parallel sentence structure, unambiguous wording and well-specified dimensions have lower grading variance, and revising rubrics decreased median grading error from 12.4% to 9.9%](rubric-wording-lower-grading-variance.md) — related
 - [Rater selection via two-facet Rasch infit filtering substantially increases inter-rater reliability (Krippendorff's alpha) on ICNALE GRA](rasch-infit-rater-selection-increases-reliability.md) — related
 - The review's corpus comprises 39 peer-reviewed articles selected via a PRISMA protocol with substantial screening agreement — related
-- [Feedback delivery method (oral, written, or combined) made no statistically significant difference in developmental writing students' rubric-scored revisions](feedback-method-no-difference-rubric-revisions.md) — related
+- Feedback delivery method (oral, written, or combined) made no statistically significant difference in developmental writing students' rubric-scored revisions — related
 - [D-studies indicate three raters suffice in a crossed design, while a nested design reaches Phi 0.83 with two raters and ten items](d-study-raters-items-phi-acls.md) — related
 - [In the G-study, the student (person) facet accounts for 20.33% of total score variance in the ACLS rubric](g-study-student-variance-20-percent.md) — related
 - [The provisional instrument achieved a person separation reliability of 0.95, discriminating at least four levels of educator feedback proficiency](fqi-person-separation-reliability-095.md) — related

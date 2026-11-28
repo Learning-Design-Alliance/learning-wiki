@@ -101,7 +101,7 @@ Thirty-eight children aged 6–11 with handwriting dysfunction were randomly ass
 - [Accuracy in retrieving orthographic and semantic information is not significantly affected by time spent handwriting or typing during learning](writing-duration-not-related-to-retrieval-accuracy.md) — related
 - [Training for speed in handwriting may be secured without considerable sacrifice of quality](speed-without-quality-sacrifice.md) — related
 - [NAT produced large gains in Chinese handwriting construction and accuracy but no significant effect on directionality was detected](nat-chinese-handwriting-construction-accuracy-gains.md) — reports the opposite
-- [The type of educational software matters: heterogeneous technology effects are not solely a product of context](software-type-matters-holding-context-constant.md) — related
+- The type of educational software matters: heterogeneous technology effects are not solely a product of context — related
 - [Practicing French vocabulary by writing or typing leads to higher spelling scores than practicing by multiple choice](writing-typing-beat-multiple-choice-spelling.md) — related
 - [Cognitive activity training significantly improved handwriting performance (MHT) in refugee children compared to controls](cat-improves-handwriting-mht.md) — related
 - [The 3-week intervention produced gains in visual perception of letters, writing, and reading fluency, with a two-fold increase in reading speed in first graders](targeted-training-doubles-reading-fluency-first-graders.md) — related

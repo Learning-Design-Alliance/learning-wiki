@@ -51,7 +51,7 @@ Descriptive analysis of charter annual-report policy data and teacher/student su
 - [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](teacher-reports-coherence-trust-increased.md) — related
 - Relational trust appears to materialize in schools regardless of vast differences in environments — related
 - [Schools with stronger college-going cultures have higher student ACT scores, regardless of student backgrounds](college-going-culture-associated-higher-act-scores.md) — related
-- [Fewer than 30 percent of high school teachers report that most or all of their students will go on to college](teachers-underestimate-students-college-plans.md) — related
+- Fewer than 30 percent of high school teachers report that most or all of their students will go on to college — related
 - Teachers are more likely to stay in schools where they perceive colleagues as collaborators, feel influence over their work environment, and trust their principal as an instructional leader — related
 - [Teachers in CHSRI schools reported statistically significantly higher perceptions of trust and collaboration than teachers in non-CHSRI schools](chrsi-teachers-higher-trust-collaboration-survey.md) — related
 - [In schools characterized by high relational trust, educators were more likely to experiment with new practices and work together with parents to advance improvements](high-relational-trust-educators-experiment-and-partner-with-parents.md) — related

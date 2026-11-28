@@ -47,7 +47,7 @@ McNemar tests comparing post-test and retention-test benchmark attainment in the
 ## Related Claims
 - [Standardized patient simulation and role-play show no statistically significant difference in nursing students' acquisition of patient-centered communication competence in older people care](no-difference-standardized-patient-simulation-role-play-pcc.md) — related
 - [Gains in patient-centered communication competence are retained at 6-week follow-up regardless of teaching method](pcc-gains-retained-six-week-follow-up.md) — a broader claim this one bears on
-- [Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test](peer-tutoring-asd-gains-retained-two-month-followup.md) — related
+- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — reports the opposite
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [CPR knowledge and technical skills remained at a sufficient level at 6-month and 1-year follow-ups, with refresher courses recommended](cpr-knowledge-skills-retention-follow-up.md) — related

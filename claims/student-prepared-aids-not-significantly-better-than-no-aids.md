@@ -46,5 +46,5 @@ Post hoc comparison from the same quasi-experimental factorial ANOVA of course e
 
 ## Related Claims
 - [Students allowed an open textbook during exams performed significantly worse than students with no aids or instructor-prepared aids](open-textbook-condition-worse-than-no-aids-and-instructor-aids.md) — related
-- [Testing condition significantly affects exam scores in introductory statistics, with student-prepared aids outperforming instructor-prepared aids and the open textbook](student-prepared-aids-beat-instructor-aids-and-open-textbook.md) — related
+- Testing condition significantly affects exam scores in introductory statistics, with student-prepared aids outperforming instructor-prepared aids and the open textbook — related
 - [Cheat sheet type was not significantly associated with exam performance on either exam, though a moderate non-significant trend favoured self-created sheets on the final](cheatsheet-type-no-significant-performance-difference.md) — related

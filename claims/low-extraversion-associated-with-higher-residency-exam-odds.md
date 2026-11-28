@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2022
 sources:
   - id: muntean-lorena-mihaela-2022
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9332223/"
-    title: "Muntean Lorena Mihaela, Nireștean Aurel, Sima-Comaniciu Andreea, Mărușteri Marius, Zăgan Cătălin Andrei, Lukacs Emese. (2022). The Relationship between Personality, Motivation and Academic Performance at Medical Students from Romania. International Journal of Environmental Research and Public Health. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9332223/"
+    resource: "https://doi.org/10.3390/ijerph19158993"
+    title: "Muntean Lorena Mihaela, Nireștean Aurel, Sima-Comaniciu Andreea, Mărușteri Marius, Zăgan Cătălin Andrei, Lukacs Emese. (2022). The Relationship between Personality, Motivation and Academic Performance at Medical Students from Romania. International Journal of Environmental Research and Public Health. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9332223/ [doi:10.3390/ijerph19158993](https://doi.org/10.3390/ijerph19158993)"
     author: Muntean Lorena Mihaela, Nireștean Aurel, Sima-Comaniciu Andreea, Mărușteri Marius, Zăgan Cătălin Andrei, Lukacs Emese
     q: 2
     i: 1
@@ -33,7 +33,7 @@ sources:
 
 ### Muntean Lorena Mihaela 2022
 
-Muntean Lorena Mihaela, Nireștean Aurel, Sima-Comaniciu Andreea, Mărușteri Marius, Zăgan Cătălin Andrei, Lukacs Emese. (2022). The Relationship between Personality, Motivation and Academic Performance at Medical Students from Romania. International Journal of Environmental Research and Public Health. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9332223/
+Muntean Lorena Mihaela, Nireștean Aurel, Sima-Comaniciu Andreea, Mărușteri Marius, Zăgan Cătălin Andrei, Lukacs Emese. (2022). The Relationship between Personality, Motivation and Academic Performance at Medical Students from Romania. International Journal of Environmental Research and Public Health. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9332223/ [doi:10.3390/ijerph19158993](https://doi.org/10.3390/ijerph19158993)
 
 `q2 · i1` · `associational · r2`
 

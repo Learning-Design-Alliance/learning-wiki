@@ -47,7 +47,7 @@ In the same quasi-experimental study, the experimental group scored significantl
 
 ## Related Claims
 - [Graphic novel instruction significantly improved EFL students' understanding of literary devices in Macbeth compared to plain text instruction](graphic-novels-improve-literary-device-comprehension.md) — related
-- [Graphic novel instruction did not significantly improve EFL students' reading comprehension, writing, or analytical reading skills compared to plain text instruction](graphic-novels-no-effect-comprehension-writing.md) — related
-- [Graphic novel instruction increased EFL students' motivation and engagement with reading literature](graphic-novels-increase-reading-motivation.md) — related
+- Graphic novel instruction did not significantly improve EFL students' reading comprehension, writing, or analytical reading skills compared to plain text instruction — related
+- Graphic novel instruction increased EFL students' motivation and engagement with reading literature — related
 - [Graphic organizer strategy instruction improved vocabulary building scores of Jordanian university EFL students compared with traditional instruction](go-strategy-improved-efl-vocabulary-building.md) — related
 - [The authors interpret the graphic-novel advantage as arising from presenting idioms through both verbal and visual modalities within a storyline](graphic-novel-advantage-attributed-dual-modality-storyline.md) — related

@@ -52,7 +52,7 @@ Qualitative analysis of 19 hour-long post-instruction interviews with volunteers
 - [Student realist perspectives on quantum mechanics are nuanced, with some students distinguishing intuition from perceived correct answers](student-realist-perspectives-nuanced-intuition-versus-authority.md) — related
 - [De-emphasizing interpretation leads to more varied student responses, with some preferring realist interpretations](de-emphasizing-interpretation-yields-varied-student-responses.md) — a narrower finding that bears on this claim
 - [Student responses to double-slit interpretation questions align with the specific interpretation taught by their instructor](student-interpretation-responses-align-with-instructor-explicit-teaching.md) — related
-- [Experts' ontological choices about the same physical phenomenon are context-dependent](expert-ontological-choices-context-dependent.md) — related
+- Experts' ontological choices about the same physical phenomenon are context-dependent — related
 - [Almost all interviewed students express distaste for deterministic ideas in quantum physics despite realist preferences](students-distaste-determinism-quantum-physics.md) — a narrower finding that bears on this claim
 - [Most every interviewed student rejected deterministic ideas in quantum physics, invoking inherent probabilistic behavior or the Uncertainty Principle](students-reject-determinism-uncertainty-principle-tool.md) — a narrower finding that bears on this claim
 - [Novice students today hold naive beliefs about movement similar to those of pre-modern scientists, including Aristotelian impetus-like intuitions](novice-students-hold-historic-naive-movement-beliefs.md) — related

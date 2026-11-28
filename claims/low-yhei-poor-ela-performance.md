@@ -46,7 +46,7 @@ Table 2 secondary exposure analysis, ELA outcome, same adjusted multilevel logis
 
 ## Related Claims
 - [Low diet quality is associated with higher odds of poor English Language Arts performance in elementary students](low-diet-quality-poor-ela-performance.md) — related
-- [Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students](breakfast-consumption-associated-academic-performance-ethiopia.md) — related
+- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — related
 - [Consuming one or more sugar-sweetened beverages per day is associated with higher odds of poor ELA performance](sugar-sweetened-beverage-poor-ela-performance.md) — related
 - [Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors](breakfast-skipping-null-after-adjustment-academic-performance.md) — related
 - [Positive attitudes towards nutrition are associated with better academic performance](nutrition-attitudes-better-academic-performance.md) — related

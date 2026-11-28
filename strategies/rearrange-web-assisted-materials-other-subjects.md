@@ -17,7 +17,7 @@ sources:
 # Re-arrange and extend the web-assisted flipped-classroom activity materials to other science subjects and disciplines
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The author recommends that the developed materials be adapted beyond the original unit: "The materials developed in the present study can also be re -arranged/modified for use in other subjects of science classes" and designed for other disciplines. Researchers studying the flipped classroom model are invited to utilize and improve the activities in new web-assisted environments.
@@ -38,9 +38,6 @@ The author recommends that the developed materials be adapted beyond the origina
 
 ## Claims
 
-- [Adding web-assisted alternative assessment activities to a flipped classroom produces significantly higher unit achievement than video lessons alone in 7th-grade science](../claims/web-assisted-activities-flipped-classroom-achievement-gain.md) [+M]
-- [Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant](../claims/within-group-gain-experimental-significant-control-not.md) [+M]
-- [Experimental-group students needed less teacher support for theoretical information than control-group students during the flipped lessons](../claims/less-teacher-support-experimental-group-observations.md) [+W]
 
 ## Related Strategies
 

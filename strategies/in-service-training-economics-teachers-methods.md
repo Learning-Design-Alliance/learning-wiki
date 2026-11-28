@@ -17,7 +17,7 @@ sources:
 # Provide economics teachers with in-service training, workshops, seminars and conferences on method selection
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that "Economics teachers should be given the opportunity for in-service training, workshops, seminars and conferences to update their knowledge in appropriate selection of learning methods that suit a specific objective." This addresses the identified teacher-related problem of inability to select effective teaching methods.
@@ -38,8 +38,6 @@ The article recommends that "Economics teachers should be given the opportunity 
 
 ## Claims
 
-- [Demonstration method was more effective than lecture method in learning economics concepts among secondary school students in Borno State](../claims/demonstration-more-effective-than-lecture-economics-borno.md) [+W]
-- [Both demonstration and lecture methods were effective in improving academic performance in economics concepts](../claims/both-methods-effective-economics-concepts.md) [+W]
 
 ## Related Strategies
 

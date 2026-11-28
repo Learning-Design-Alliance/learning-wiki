@@ -47,7 +47,7 @@ Baseline check in the same intact-class quasi-experiment: an independent-samples
 ## Related Claims
 - [Control-group learners showed no statistically significant change in Willingness to Communicate from pre-test to post-test](control-group-wtc-unchanged.md) — related
 - [The Debate and PI groups did not differ significantly in WTC at pre-test](no-pretest-wtc-group-difference.md) — related
-- [The treatment and control groups had equivalent vocabulary sizes at pre-test](equivalent-vocabulary-sizes-at-pretest.md) — related
+- The treatment and control groups had equivalent vocabulary sizes at pre-test — related
 - [Before the intervention, experimental and control groups showed no significant difference in self-esteem pre-test scores, though descriptively favoring the control group](pre-test-self-esteem-no-significant-difference.md) — related
 - [Teaching communication strategies raises EFL learners’ classroom Willingness to Communicate more than regular instruction, with a large between-group difference (eta squared = .10)](cs-training-raises-wtc-posttest.md) — related
 - [Experimental-group learners became significantly more willing to communicate after receiving communication strategy training](experimental-group-wtc-gain.md) — related

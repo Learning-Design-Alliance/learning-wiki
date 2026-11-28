@@ -17,7 +17,7 @@ sources:
 # Teachers can foster resilience in regular classrooms by providing supportive environments that develop protective factors
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article concludes that "the teacher can foster the resiliency characteristics among at -risk students by helping them acquirea protective mechanism through providing supportive environment and developing protective factors contributing towards resilience." Teachers do this by providing purposeful activities and opportunities that encourage students to apply their skills, providing explanations, encouraging students to elaborate their responses, appreciating and applauding successes, and providing support during task learning. The study demonstrated this in a three-month intervention with at-risk secondary students.
@@ -37,8 +37,6 @@ The article concludes that "the teacher can foster the resiliency characteristic
 - Academic resilience and protective factors such as self-esteem, self-efficacy and internal locus of control
 
 ### Claims
-- [Resiliency Module Improves Overall Resilience At Risk Secondary](../claims/resiliency-module-improves-overall-resilience-at-risk-secondary.md) [+M]
-- [Resiliency Module Gains All Ten Protective Factors](../claims/resiliency-module-gains-all-ten-protective-factors.md) [+M]
 
 ## Related Designs
 - 

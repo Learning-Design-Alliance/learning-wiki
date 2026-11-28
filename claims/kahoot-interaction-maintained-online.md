@@ -47,4 +47,4 @@ Authors' interpretation in the Discussion of the digital seminar conversion. Thi
 ## Related Claims
 - [The online ICM version of the seminar produced evaluation results at least as good as the previous face-to-face course, with students especially emphasizing Kahoot!](online-icm-evaluation-not-worse-than-face-to-face.md) — related
 - [Virtual-world-based teaching helped lecturers deliver courses more interactively than pure online video-based modes during the pandemic.](vw-more-interactive-than-video-only-mode.md) — related
-- [Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation](kahoot-fun-engaging-positive-experience.md) — related
+- Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation — related

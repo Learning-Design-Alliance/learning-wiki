@@ -48,5 +48,5 @@ Preregistered randomized within-subjects crossover classroom study with 123 stud
 - [Productivity gains from the Redesigned Tutor were concentrated in Unit 7.06, where students completed more steps than with the Original Tutor](unit-706-step-completion-condition-interaction.md) — related
 - [Students using the Redesigned Tutor mastered more total knowledge (more skills) but not more average mastery per skill than Original Tutor students](redesigned-tutor-total-knowledge-mastery.md) — related
 - [Students using the Redesigned Tutor spent more productive time-on-task than students using the Original Tutor, with comparable idle time](redesigned-tutor-productive-time-on-task.md) — related
-- [Students using the redesigned tutor achieved significantly higher post-test scores than control students, controlling for pre-test scores](redesigned-tutor-significant-posttest-gains.md) — reports the opposite
-- [The redesigned tutor's advantage was driven by post-test items requiring square-root application, not by items that did not](gains-driven-by-square-root-items.md) — reports the opposite
+- Students using the redesigned tutor achieved significantly higher post-test scores than control students, controlling for pre-test scores — reports the opposite
+- The redesigned tutor's advantage was driven by post-test items requiring square-root application, not by items that did not — reports the opposite

@@ -47,4 +47,4 @@ On-treatment analysis of 931 observations using lesson-observation fidelity rati
 ## Related Claims
 - [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
 - [Teachers implemented the PACT components with generally high fidelity, and PACT elements appeared only at low rates in comparison classrooms](pact-implementation-fidelity-high-limited-bau-contamination.md) — related
-- [Few, if any, schools implemented Quest as designed, with low implementation possibly diluting any impact](quest-low-implementation-fidelity.md) — related
+- Few, if any, schools implemented Quest as designed, with low implementation possibly diluting any impact — related

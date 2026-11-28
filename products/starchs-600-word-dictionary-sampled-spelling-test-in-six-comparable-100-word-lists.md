@@ -13,7 +13,7 @@ generated:
 # Starch's 600-word dictionary-sampled spelling test in six comparable 100-word lists
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A standardized dictated spelling assessment developed by Edward L. Starch from a dictionary-based sample of 600 nontechnical English words for measuring spelling attainment in elementary pupils.
@@ -22,8 +22,6 @@ A standardized dictated spelling assessment developed by Edward L. Starch from a
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Two 100-word dictionary-sampled spelling lists administered to the same pupil yield scores agreeing within a mean variation of 2.2 points](../claims/two-spelling-lists-mean-variation-2-2-points.md) [+M]
-- [The six 100-word spelling lists are practically identical in difficulty, differing from list 1 by .9 to 3.4 points](../claims/six-spelling-lists-equal-difficulty.md) [+M]
 
 ## Related Products and Programmes
 -

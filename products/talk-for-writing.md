@@ -13,7 +13,7 @@ generated:
 # Talk for Writing
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Talk for Writing is a literacy curriculum approach developed by Pie Corbett and promoted for school-wide use to teach writing through imitation, innovation, and invention.
@@ -23,7 +23,6 @@ Talk for Writing is a literacy curriculum approach developed by Pie Corbett and 
 - **The 3Is framework: imitation, innovation and invention as a developmental scaffold for writing**: The 3Is framework is the distinctive pedagogical structure of Talk for Writing, in which pupils move from learning texts by heart (imitation), to adapting known stories to create their own versions (innovation), to composing original writing (invention). The article states that "The 3Is framework entails working from (1) Imitation, to (2) Innovation, and finally to (3) Invention in children’s writing" and regards it as a way of scaffolding the writing process, with responsibility shifting from teacher to pupil. The evaluators note the first two phases are unique to the approach, while invention is common later primary practice, and question whether the framework matches the original scaffolding concept's timescales. (Julie Dockrell et al. (2015))
 
 ### Claims
-- [The literature review found strong meta-analytic support for three programme components (audience/purpose emphasis, formative assessment, shared writing) but no evidence for imitation of oral scripts, gestures or visual displays](../claims/talk-for-writing-mixed-evidence-base-components.md) [~M]
 
 ## Related Products and Programmes
 

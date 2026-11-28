@@ -12,16 +12,16 @@ newest_evidence: 1999
 recheck_by: 2002
 sources:
   - id: shavelson-et-al-1999
-    resource: "https://eric.ed.gov/?q=Note+on+Sources+of+Sampling+Variability+in+Science+Performance+Assessments"
-    title: "Richard J. Shavelson, Maria Araceli Ruiz-Primo, Edward W. Wiley. (1999). Note on Sources of Sampling Variability in Science Performance Assessments. Journal of Educational Measurement, 36(1), 61-71. https://eric.ed.gov/?q=Note+on+Sources+of+Sampling+Variability+in+Science+Performance+Assessments"
+    resource: "https://doi.org/10.1111/j.1745-3984.1999.tb00546.x"
+    title: "Richard J. Shavelson, Maria Araceli Ruiz-Primo, Edward W. Wiley. (1999). Note on Sources of Sampling Variability in Science Performance Assessments. Journal of Educational Measurement, 36(1), 61-71. https://eric.ed.gov/?q=Note+on+Sources+of+Sampling+Variability+in+Science+Performance+Assessments [doi:10.1111/j.1745-3984.1999.tb00546.x](https://doi.org/10.1111/j.1745-3984.1999.tb00546.x)"
     author: Richard J. Shavelson, Maria Araceli Ruiz-Primo, Edward W. Wiley
     q: 2
     i: "?"
     kind: associational
     rigour: 2
   - id: shavelson-et-al-1999-2
-    resource: "https://eric.ed.gov/?q=Note+on+Sources+of+Sampling+Variability+in+Science+Performance+Assessments"
-    title: "Richard J. Shavelson, Maria Araceli Ruiz-Primo, Edward W. Wiley. (1999). Note on Sources of Sampling Variability in Science Performance Assessments. Journal of Educational Measurement, 36(1), 61-71. https://eric.ed.gov/?q=Note+on+Sources+of+Sampling+Variability+in+Science+Performance+Assessments"
+    resource: "https://doi.org/10.1111/j.1745-3984.1999.tb00546.x"
+    title: "Richard J. Shavelson, Maria Araceli Ruiz-Primo, Edward W. Wiley. (1999). Note on Sources of Sampling Variability in Science Performance Assessments. Journal of Educational Measurement, 36(1), 61-71. https://eric.ed.gov/?q=Note+on+Sources+of+Sampling+Variability+in+Science+Performance+Assessments [doi:10.1111/j.1745-3984.1999.tb00546.x](https://doi.org/10.1111/j.1745-3984.1999.tb00546.x)"
     author: Richard J. Shavelson, Maria Araceli Ruiz-Primo, Edward W. Wiley
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Shavelson et al. 1999
 
-Richard J. Shavelson, Maria Araceli Ruiz-Primo, Edward W. Wiley. (1999). Note on Sources of Sampling Variability in Science Performance Assessments. Journal of Educational Measurement, 36(1), 61-71. https://eric.ed.gov/?q=Note+on+Sources+of+Sampling+Variability+in+Science+Performance+Assessments
+Richard J. Shavelson, Maria Araceli Ruiz-Primo, Edward W. Wiley. (1999). Note on Sources of Sampling Variability in Science Performance Assessments. Journal of Educational Measurement, 36(1), 61-71. https://eric.ed.gov/?q=Note+on+Sources+of+Sampling+Variability+in+Science+Performance+Assessments [doi:10.1111/j.1745-3984.1999.tb00546.x](https://doi.org/10.1111/j.1745-3984.1999.tb00546.x)
 
 `q2 · i?` · `associational · r2`
 
@@ -53,7 +53,7 @@ Retest data from a random sample of 29 students allowed computing DO-NB correlat
 
 ### Shavelson et al. 1999 (2)
 
-Richard J. Shavelson, Maria Araceli Ruiz-Primo, Edward W. Wiley. (1999). Note on Sources of Sampling Variability in Science Performance Assessments. Journal of Educational Measurement, 36(1), 61-71. https://eric.ed.gov/?q=Note+on+Sources+of+Sampling+Variability+in+Science+Performance+Assessments
+Richard J. Shavelson, Maria Araceli Ruiz-Primo, Edward W. Wiley. (1999). Note on Sources of Sampling Variability in Science Performance Assessments. Journal of Educational Measurement, 36(1), 61-71. https://eric.ed.gov/?q=Note+on+Sources+of+Sampling+Variability+in+Science+Performance+Assessments [doi:10.1111/j.1745-3984.1999.tb00546.x](https://doi.org/10.1111/j.1745-3984.1999.tb00546.x)
 
 `q2 · i?` · `associational · r2`
 

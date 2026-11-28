@@ -46,7 +46,7 @@ Theoretical argument in the chapter's Section 3, offered as a conjecture buildin
 
 ## Related Claims
 - [Inquiry activities can be especially beneficial for students in low-income schools, yet resource demands can impede equitable scaling](inquiry-benefits-low-income-equity-tension.md) — a narrower finding that bears on this claim
-- [Coherence is theorized to assist teacher effectiveness through coordinated professional development and collaborative work on clear goals](coherence-theory-teacher-effectiveness.md) — related
+- Coherence is theorized to assist teacher effectiveness through coordinated professional development and collaborative work on clear goals — related
 - [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — related
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](isolated-innovations-are-rejected-by-the-system-they-enter.md) — a broader claim this one bears on
 - [Intensive three-year professional development changed Leader Teachers' practice dramatically, but peer diffusion of reform was uneven](leader-teacher-diffusion-uneven.md) — related

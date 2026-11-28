@@ -17,7 +17,7 @@ sources:
 # Signal Corps experimental mobile color television unit
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An experimental production unit built for Army television research on color instruction. The article states: "The Signal Corps operates an experimental mobile color unit which consists of three color cameras and associated equipment mounted in an air-conditioned van." Transistor use makes the cameras lighter than predecessors though bulkier than standard image orthicons. It supported the color-versus-monochrome teaching study at Fort Monmouth and Huntsville.
@@ -38,8 +38,6 @@ An experimental production unit built for Army television research on color inst
 
 ### Claims
 
-- [Color Vs Monochrome Tv Study Nearing Completion](../claims/color-vs-monochrome-tv-study-nearing-completion.md) [+M]
-- [Using television in army training is feasible, according to the summarized research](../claims/tv-feasible-army-training.md) [+W]
 
 ## Related Designs
 - 

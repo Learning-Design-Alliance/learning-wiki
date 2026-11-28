@@ -46,10 +46,10 @@ Descriptive post-test comparison in the quasi-experiment: experimental mean 78.5
 
 ## Related Claims
 - [Teaching reading comprehension with prior knowledge questions improves primary pupils' reading comprehension performance](prior-knowledge-questions-improve-reading-comprehension.md) — possibly the same claim (merge candidate)
-- [The experimental and control groups did not differ significantly in programming knowledge at pretest](pretest-equivalence-programming-groups.md) — related
+- The experimental and control groups did not differ significantly in programming knowledge at pretest — related
 - [Post-intervention knowledge and skill scores rise 20–50% over pre-intervention scores in reviewed SBL studies](sbl-post-intervention-gains-20-50-percent.md) — a broader claim this one bears on
-- [Experimental-group students taught through the e-content package showed a significant pre-to-post gain in IUPAC nomenclature achievement](e-content-prepost-gain-iupac-nomenclature.md) — related
-- [Post-test Geography Achievement Test scores of the portfolio-assessment group were significantly higher than those of the discussion-method control group](portfolio-assessment-outperforms-discussion-method-geography.md) — related
+- Experimental-group students taught through the e-content package showed a significant pre-to-post gain in IUPAC nomenclature achievement — related
+- Post-test Geography Achievement Test scores of the portfolio-assessment group were significantly higher than those of the discussion-method control group — related
 - [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](behavioural-objectives-prior-presentation-improve-mathematics-performance.md) — related
-- [Control and experimental groups were equivalent at pre-test but differed significantly at post-test in mathematics achievement](cooperative-learning-pretest-equivalence-posttest-difference.md) — related
-- [Treatment-group students scored a mean of 70.12 versus 48.03 for conventionally taught students on the Literature-in-English Achievement Test](lat-descriptive-means-treatment-control.md) — related
+- Control and experimental groups were equivalent at pre-test but differed significantly at post-test in mathematics achievement — related
+- Treatment-group students scored a mean of 70.12 versus 48.03 for conventionally taught students on the Literature-in-English Achievement Test — related

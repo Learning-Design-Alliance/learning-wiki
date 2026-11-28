@@ -17,7 +17,7 @@ sources:
 # Teaching through problem solving (TTPS) as one of three approaches to problem-solving instruction
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article situates TTPS within Schroeder and Lester's three approaches: teaching about, for, and through problem solving. "Teaching through problem solving (TTPS) involves teaching mathematics concepts through problem-solving contexts, provides opportunities for students to develop higher-level thinking during mathematical problem solving, and takes place in an inquiry-oriented learning environment." TTPS lessons begin with word problems carrying high cognitive demand, and students must make sense of both the situation and the underlying mathematics. In this study TTPS is defined as an integration of instructor, instructional method, tasks, and learning environment.
@@ -38,9 +38,6 @@ The article situates TTPS within Schroeder and Lester's three approaches: teachi
 - mathematics content knowledge (rates, ratios, data analysis)
 
 ### Claims
-- [Ttps Improves Problem Solving Within Group](../claims/ttps-improves-problem-solving-within-group.md) [+M]
-- [Ttps Posttest Ancova Advantage](../claims/ttps-posttest-ancova-advantage.md) [+M]
-- [Ttps Unit Test Disadvantage](../claims/ttps-unit-test-disadvantage.md) [-M]
 
 ## Related Designs
 - 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: pelly-t-2021
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8251686/"
-    title: "Pelly T., Vance-Daniel J., Linder C. (2021). Characteristics of laparoscopic and open hernia repair simulation models: a systematic review. Hernia. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8251686/"
+    resource: "https://doi.org/10.1007/s10029-021-02442-4"
+    title: "Pelly T., Vance-Daniel J., Linder C. (2021). Characteristics of laparoscopic and open hernia repair simulation models: a systematic review. Hernia. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8251686/ [doi:10.1007/s10029-021-02442-4](https://doi.org/10.1007/s10029-021-02442-4)"
     author: Pelly T., Vance-Daniel J., Linder C.
     q: 3
     i: "?"

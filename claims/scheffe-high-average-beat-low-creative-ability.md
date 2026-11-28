@@ -69,6 +69,6 @@ Scheffe post-hoc comparison in the same study: the mean difference between high 
 ## Related Claims
 - [In the computer-graphics group, post-test performance ordered high > average > low creative ability despite similar gains for high and low ability students](computer-group-posttest-ordering-by-ability.md) — related
 - [Students' creative ability level has a significant main effect on post-test performance in sculpture skill development in the OAU quasi-experiment](creative-ability-main-effect-sculpture-performance.md) — a broader claim this one bears on
-- [High-interest students outperformed medium- and low-interest students, while medium- and low-interest students did not differ](high-interest-beats-medium-low-medium-equals-low.md) — related
+- High-interest students outperformed medium- and low-interest students, while medium- and low-interest students did not differ — related
 - [The interaction between instructional method and creative ability on sculpture post-test performance was not significant](instruction-method-creative-ability-interaction-null.md) — related
 - [The study reports no significant difference in sculpture creative ability between computer instructional and conventional approaches, while its ANCOVA table marks the instructional methods main effect significant](no-significant-difference-computer-versus-conventional.md) — related

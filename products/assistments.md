@@ -34,7 +34,7 @@ sources:
 # ASSISTments
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 19 claims (18 for, 1 mixed) · 11 studies (5 causal, 3 associational, 2 qualitative, 1 design), `q2`–`q3` · 4 of 11 report an effect size · 19 claims rest on one study
+> **Evidence** · 17 claims (16 for, 1 mixed) · 10 studies (4 causal, 3 associational, 2 qualitative, 1 design), `q2`–`q3` · 4 of 10 report an effect size · 17 claims rest on one study
 
 ## Description
 ASSISTments is a free web-based platform developed and operated by the ASSISTments Project for assigning mathematics practice, providing feedback, and reporting student-performance data to teachers.
@@ -68,8 +68,6 @@ ASSISTments is a free web-based platform developed and operated by the ASSISTmen
 - [Not requesting any hints in at least one problem is related to greater wheel-spinning, consistent with help avoidance](../claims/hint-avoidance-related-greater-wheel-spinning.md) [+W]
 - [Perceptions of feedback characteristics vary between researcher and teacher coders, with agreement shaped by professional background](../claims/coder-background-varies-feedback-interpretation.md) [+W]
 - [Some teacher feedback codes commonly co-occur, such as Confirmation with Positive Affect and Mathematical Suggestions with Hints](../claims/feedback-codes-co-occurrence-patterns.md) [+W]
-- [The ASSISTments homework intervention effect on TerraNova math scores varied by gender: boys benefited more, narrowing the gender gap](../claims/assistments-intervention-benefited-boys-more.md) [+M]
-- [The ASSISTments intervention raised TerraNova scores by 10.26 points and girls outscored boys by 5.21 points overall, both statistically significant](../claims/assistments-main-effects-treatment-and-gender.md) [+M]
 - [Seventh graders using ASSISTments significantly outperformed comparison students on year-end MCAS scores after adjusting for prior-year scores](../claims/assistments-year-long-use-raises-mcas-scores.md) [+M]
 - [The ASSISTments treatment effect was much larger for special education students (d = .50) than for regular students, whose difference was not significant](../claims/assistments-effect-larger-special-education.md) [+M]
 - [Teacher usage interacted with student usage: low- and non-using regular students performed better with high-usage teachers, with no overall teacher usage main effect](../claims/teacher-usage-student-usage-interaction-assistments.md) [+M]

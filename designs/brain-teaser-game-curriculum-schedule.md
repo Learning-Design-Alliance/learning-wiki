@@ -17,7 +17,7 @@ sources:
 # Brain teaser game curriculum delivered three days a week for one hour over ten weeks
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's intervention pattern is a structured play-based curriculum: the experiment group "was given the brain teaser curriculum 3 times a week for an hour each time, for 10 weeks". The curriculum comprised named strategy and construction games such as Quoridor, Katamino, Make'n Break, ColourCode, Tangram, Mangala, Jenga and Kapla, implemented by classroom teachers after researcher briefing, with reinforcing statements such as "good job" given to children during activities.
@@ -38,8 +38,6 @@ The article's intervention pattern is a structured play-based curriculum: the ex
 - attention span and concentration
 
 ### Claims
-- [Brain Teaser Curriculum Improves Attention Span Pre Post](../claims/brain-teaser-curriculum-improves-attention-span-pre-post.md) [+M]
-- [Brain Teasers Favor Experiment Group Attention](../claims/brain-teasers-favor-experiment-group-attention.md) [+M]
 
 ## Related Designs
 - 

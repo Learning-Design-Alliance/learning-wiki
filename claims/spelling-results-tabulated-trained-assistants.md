@@ -47,5 +47,5 @@ The author reports the data-processing procedure behind the published tables: "a
 
 ## Related Claims
 - [Whipple's Group Test for Grammar Grades is only tentatively standardized and its administration difficulties make its use somewhat unsatisfactory](whipple-grammar-grade-test-administration-difficulties.md) — related
-- [Spelling scores of large groups of white and colored children taught in separate buildings are contrasted in the compiled results](spelling-scores-white-colored-children-contrasted.md) — related
+- Spelling scores of large groups of white and colored children taught in separate buildings are contrasted in the compiled results — related
 - [Standardized illustrative sentences written in advance were used by all examiners when administering the Springfield spelling list to about 25,000 children in 78 schools](standardized-illustrative-sentences-spelling-administration.md) — related

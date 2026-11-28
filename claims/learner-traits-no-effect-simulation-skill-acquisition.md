@@ -47,5 +47,5 @@ Observation reported in the discussion of the 42-student three-group study: no s
 ## Related Claims
 - [Videogame practice, gender, hand dominance, perceived manual skill, and surgical career intention did not determine laparoscopic task performance](no-demographic-factors-determine-laparoscopic-skill-acquisition.md) — related
 - [Gender, age, hand dominance, and gaming experience showed no significant association with speed or quality of robotic-assisted anastomoses](no-demographic-or-gaming-effects-on-robotic-microsurgery.md) — related
-- [Simulations benefited students regardless of gender or ethnicity, though females were more satisfied and minorities more engaged](vct-benefits-across-gender-ethnicity.md) — related
+- Simulations benefited students regardless of gender or ethnicity, though females were more satisfied and minorities more engaged — related
 - [Career intention and age are not significant predictors of medical students' confidence in anatomy knowledge](career-intention-age-not-predictors-anatomy-confidence.md) — related

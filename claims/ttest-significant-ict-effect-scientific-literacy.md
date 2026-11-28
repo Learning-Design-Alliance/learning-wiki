@@ -45,6 +45,6 @@ Table 2 reports the t-test for the two-group comparison: with equal variances as
 
 
 ## Related Claims
-- [At post-test, the e-learning experimental group significantly outperformed the control group in scientific thinking](e-learning-outperforms-control-scientific-thinking.md) — related
+- At post-test, the e-learning experimental group significantly outperformed the control group in scientific thinking — related
 - [The experimental and control groups did not differ significantly in reading comprehension at pretest](pretest-equivalence-animation-reading-study.md) — related
 - [The ADI group showed significant within-group gains on demonstrated scientific literacy from pre- to post-test, while the structured-inquiry group did not](adi-within-group-sla-d-gain-comparison-null.md) — related

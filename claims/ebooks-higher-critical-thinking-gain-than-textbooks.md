@@ -48,9 +48,9 @@ Non-parametric Mann-Whitney test (SPSS 18) on N-gain scores from a nonrandomized
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — a narrower finding that bears on this claim
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — a narrower finding that bears on this claim
 - [N-gain score distributions differed in normality between classes: the experimental class's N-gain was not normally distributed while the control class's was](n-gain-normality-differs-between-classes.md) — related
-- [A debate model in yellow book learning can increase students' critical thinking skills relative to conventional learning models](debate-model-increases-critical-thinking-yellow-book.md) — related
-- [Students taught with the LAPS-Heuristic model show higher critical thinking skills than students taught conventionally on demand and supply material in vocational economics](laps-heuristic-improves-critical-thinking-vocational-economics.md) — related
-- [First-grade students taught with tablet e-textbooks showed significant pre-test to post-test improvement in core curriculum achievement](tablet-etextbook-pre-post-gains-first-grade.md) — a broader claim this one bears on
+- A debate model in yellow book learning can increase students' critical thinking skills relative to conventional learning models — related
+- Students taught with the LAPS-Heuristic model show higher critical thinking skills than students taught conventionally on demand and supply material in vocational economics — related
+- First-grade students taught with tablet e-textbooks showed significant pre-test to post-test improvement in core curriculum achievement — a broader claim this one bears on
 - [PBLCCS yields greater gains in mathematical critical thinking skill than Explicit Direct Instruction in a Number Theory course](pblccs-improves-mct-more-than-edi.md) — related
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related

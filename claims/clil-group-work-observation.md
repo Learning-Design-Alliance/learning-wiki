@@ -48,5 +48,5 @@ Structured observation across seven collaborative activities (Table 6) rated stu
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Pupils felt safe when working in groups during CLIL activities.](clil-group-work-feeling-safe.md) — related
+- Pupils felt safe when working in groups during CLIL activities. — related
 - [Students responded very positively to project-based CLIL learning](clil-positive-student-perceptions.md) — related

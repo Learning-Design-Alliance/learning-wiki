@@ -46,6 +46,6 @@ Theoretical argument in the introduction, offered as the author's diagnosis of c
 
 
 ## Related Claims
-- [Coherence is theorized to assist teacher effectiveness through coordinated professional development and collaborative work on clear goals](coherence-theory-teacher-effectiveness.md) — related
+- Coherence is theorized to assist teacher effectiveness through coordinated professional development and collaborative work on clear goals — related
 - [Institutional IT departments and policies form a barrier specific to integrating computation, as instructors may need server access and support that IT does not provide](it-department-barrier-computation.md) — related
 - [Inquiry environments are hard to scale because they are ambitious learning activity systems requiring changes in roles, participation, and system coherence](inquiry-environments-ambitious-systems-hard-to-scale.md) — related

@@ -49,6 +49,6 @@ Bonferroni multiple comparison follow-up to the ANCOVA on post-EcAT scores of th
 - [The three study groups differed significantly in prior knowledge of electrochemical cells before instruction, with the CLMG group starting highest](pretest-differences-electrochemical-groups.md) — related
 - [Students in all three instructional groups hold the misconception that no ions pass through the salt bridge to maintain load balance in a working electrochemical cell](salt-bridge-ion-passage-misconception-all-groups.md) — related
 - [Teaching electrochemical cells via STAD cooperative learning combined with models raises undergraduate achievement more than STAD alone or traditional teaching](stad-with-models-beats-stad-and-traditional-electrochemical-cells.md) — related
-- [Web-based STAD cooperative learning produces significantly higher cognitive study outcomes than text-based STAD in an Organizational Behavior course](web-based-stad-beats-text-based-stad-cognitive.md) — related
-- [Undergraduate students using a web-based ITS scored significantly higher on the post-test than students receiving traditional face-to-face instruction](ancova-posttest-its-group-effect.md) — related
+- Web-based STAD cooperative learning produces significantly higher cognitive study outcomes than text-based STAD in an Organizational Behavior course — related
+- Undergraduate students using a web-based ITS scored significantly higher on the post-test than students receiving traditional face-to-face instruction — related
 - [Students taught through the STAD model of cooperative learning achieved significantly higher mathematics learning achievement than students taught through problem-based learning.](stad-cooperative-learning-higher-math-achievement-than-pbl.md) — related

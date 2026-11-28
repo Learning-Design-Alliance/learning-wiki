@@ -45,7 +45,7 @@ The review attributes this to Blamey et al.'s programme for incoming foundation 
 
 
 ## Related Claims
-- [In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures](simulation-crossover-22-percent-increase-critically-unwell.md) — related
+- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — related
 - [Adding a tabletop exercise to lecturing produced consistently greater improvements in nurses' disaster preparedness than lecturing alone](tabletop-plus-lecture-beats-lecture-alone.md) — a broader claim this one bears on
 - [Adding simulation to online patient-safety training improved nursing students' patient safety competency, but adding classroom teaching to clinical simulation did not further improve teamwork attitudes](blended-simulation-versus-simulation-alone-mixed.md) — a broader claim this one bears on
 - [On-call simulation improves self-reported confidence and preparedness for on-call tasks immediately after the activity in medical student and newly qualified doctor cohorts](on-call-simulation-improves-self-reported-confidence.md) — related

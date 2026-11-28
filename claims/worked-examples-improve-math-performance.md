@@ -84,7 +84,7 @@ The current page supports a moderate claim about mathematics performance, not a 
 - [Example–problem pairs and examples-only are more effective than problem–example pairs for novices, with no significant difference between the first two](example-problem-ordering-novices.md) — a narrower finding that bears on this claim
 - [Worked examples result in better performance than conventional problem solving with no guidance, per prior work cited in the thesis](worked-examples-better-than-problem-solving-cited.md) — a broader claim this one bears on
 - [Studying incorrect worked examples during algebra practice did not improve post-test learning overall relative to correct worked examples or problem-solving alone](incorrect-examples-no-overall-learning-effect.md) — related
-- [Prior laboratory research shows interleaving worked examples with problems improves learning for novices](interleaved-worked-examples-novice-lab-findings.md) — related
+- Prior laboratory research shows interleaving worked examples with problems improves learning for novices — related
 - [Problem-solving teaching shows a moderately high effect size of ES = 0.61, specifically linked to math skill performance](problem-solving-teaching-moderate-high-effect.md) — related
 - [Year 3 children studying worked examples made significantly fewer incorrect attempts than children solving equivalent conventional problems](worked-examples-fewer-incorrect-attempts-young-children.md) — related
 - [Worked examples speed subsequent solution of structurally similar test problems but not dissimilar ones](worked-example-test-speed-similar-only.md) — possibly the same claim (merge candidate)

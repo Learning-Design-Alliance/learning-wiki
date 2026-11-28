@@ -17,7 +17,7 @@ sources:
 # Train teachers to develop computer-based science software with tools such as Macromedia Flash and Adobe Photoshop
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 In the suggestions section the author recommends that, given the effectiveness of the teaching package, "teachers can be asked to take part in-service training and can be taught how to use the programs such as Macromedia Flash, Macromedia Authorware, Adobe Photoshop" and "can be encouraged to develop the computer-based science and technology software". This turns the study's software-development experience into a professional-development recommendation for scaling CBI.
@@ -38,8 +38,6 @@ In the suggestions section the author recommends that, given the effectiveness o
 
 ## Claims
 
-- [Computer-based science and technology instruction produces significantly higher corrected post-test achievement than traditional teaching in the Earth, Sun and Moon unit](../claims/cbi-improves-earth-sun-moon-achievement.md) [+W]
-- [Computer-based science and technology instruction produces significantly higher corrected post-test problem solving skill scores than traditional teaching](../claims/cbi-improves-problem-solving-skills.md) [+W]
 
 ## Related Strategies
 

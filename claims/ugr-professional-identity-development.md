@@ -50,7 +50,7 @@ The article argues, citing prior work (reference 5, Hunter, Laursen and Seymour 
 ## Related Claims
 - [Curricular UGR projects ensure student sincerity because performance affects graduating grades](curricular-ugr-grade-accountability.md) — related
 - [Informal UGR requests have reached volumes that overwhelm scientists with unsolicited emails](informal-ugr-email-overload.md) — related
-- [Participation in the Alkhimia curriculum shifted intervention students' identity perceptions and their dispositions toward scientific inquiry](alkhimia-shifts-identity-and-inquiry-dispositions.md) — related
-- [The MobiLAP intervention significantly increased ninth-graders' attitudes and perceptions of self as citizen scientists (Ideas about Citizen Science subscale)](mobilap-increased-citizen-science-identity.md) — related
+- Participation in the Alkhimia curriculum shifted intervention students' identity perceptions and their dispositions toward scientific inquiry — related
+- The MobiLAP intervention significantly increased ninth-graders' attitudes and perceptions of self as citizen scientists (Ideas about Citizen Science subscale) — related
 - [Undergraduate research participation benefits STEM students in learning retention, graduation rates, and graduate program entry](ugr-benefits-retention-graduation-graduate-entry.md) — related
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](messy-radon-data-window-into-scientists-world.md) — related

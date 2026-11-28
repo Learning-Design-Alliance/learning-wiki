@@ -17,7 +17,7 @@ sources:
 # Use WhatsApp mobile learning activities only within a blended course strategy that integrates face-to-face and mobile learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's concluding recommendation directs teachers to embed WhatsApp activities inside a blended design rather than as a standalone tool. It states: "the researchers advise teachers and actors in mobile teaching and learning to use WhatsApp mobile application only to pursue learning activities in a blended course integrating both face to face learning and mobile learning." The recommendation rests on the study's finding that the blended group outperformed the fully in-class group on both achievement and attitudes.
@@ -38,8 +38,6 @@ The article's concluding recommendation directs teachers to embed WhatsApp activ
 
 ## Claims
 
-- [Students in a blended course with weekly WhatsApp-mediated learning activities achieved significantly higher post-test scores than students in a fully in-class control group](../claims/whatsapp-blended-achievement-gains.md) [+W]
-- [Students in the WhatsApp blended course expressed significantly more positive attitudes toward their learning process than the fully in-class control group](../claims/whatsapp-blended-attitude-gains.md) [+W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # All children with hearing impairment should be exposed to auditory training skills.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that "All the children with hearing impairment should be exposed to A T skills, it would improve their reading abilities significantly."
@@ -39,8 +39,6 @@ The article recommends that "All the children with hearing impairment should be 
 
 ## Claims
 
-- [Auditory training improves reading comprehension achievement of children with hearing impairment.](../claims/auditory-training-improves-reading-comprehension-chi.md) [+W]
-- [Mean gain scores in reading comprehension increased across the three auditory training groups.](../claims/mean-gain-scores-increase-across-groups.md) [+W]
 
 ## Related Strategies
 

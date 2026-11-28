@@ -47,4 +47,4 @@ Nine group research reports were scored by two professors using a nine-criterion
 
 ## Related Claims
 - [Students in an introductory CRE through PBL perceive the course structure, group work, and their learning experience positively, with all survey items averaging over 4.0 out of 5](pbl-cre-students-positive-perceptions.md) — related
-- [In the experimental group's skill rankings, search-engine searching, research proposal writing, and results interpretation ranked highest, while annotated bibliography, literature review, and introduction writing ranked lowest](experimental-group-skill-ranking-pattern.md) — related
+- In the experimental group's skill rankings, search-engine searching, research proposal writing, and results interpretation ranked highest, while annotated bibliography, literature review, and introduction writing ranked lowest — related

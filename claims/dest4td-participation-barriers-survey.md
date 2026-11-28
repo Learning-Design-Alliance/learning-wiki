@@ -46,5 +46,5 @@ Internal formative follow-up survey of DES collaboration members about DEST4TD e
 
 ## Related Claims
 - [The popularity of individual DES social media posts was unpredictable, with the most popular posts featuring science-art and popular-culture intersections and observatory photographs](des-post-popularity-unpredictable-science-art-popular-culture.md) — related
-- [Summer support take-up required active outreach; only 2% of informed control students sought help](active-outreach-needed-for-summer-support-takeup.md) — related
+- Summer support take-up required active outreach; only 2% of informed control students sought help — related
 - [Lack of time is the most cited barrier to EPO engagement, and allocated work-week time and explicit job-description recognition are the most requested enablers](epo-barrier-lack-of-time.md) — related

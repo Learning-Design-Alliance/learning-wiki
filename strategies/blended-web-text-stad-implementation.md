@@ -17,7 +17,7 @@ sources:
 # Implement STAD cooperative learning as blended learning combining web-based and text-based forms with the lecturer present
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends implementing STAD-type cooperative instruction with web-based and text-based forms used simultaneously and complementarily, because each form excelled on a different outcome aspect: web-based on cognitive results and text-based on affective results. The authors state that "Optimal learning result can be achieved by using internet as learning instrument, collaborating with conventional learning together" in blended or hybrid learning. They also caution that lecturers remain necessary to confirm learning results.
@@ -39,10 +39,6 @@ The article recommends implementing STAD-type cooperative instruction with web-b
 
 ## Claims
 
-- [The web-based and text-based STAD groups did not differ significantly on the pretest](../claims/no-pretest-difference-stad-groups.md) [+W]
-- [Text-based STAD cooperative learning produces better affective learning outcomes than web-based STAD](../claims/text-based-stad-better-affective-outcomes.md) [+W]
-- [Web-based STAD cooperative learning produces significantly higher cognitive study outcomes than text-based STAD in an Organizational Behavior course](../claims/web-based-stad-beats-text-based-stad-cognitive.md) [+W]
-- [Learning strategy and achiever motivation interact significantly on cognitive study outcomes](../claims/strategy-motivation-interaction-cognitive-outcomes.md) [~W]
 
 ## Related Strategies
 

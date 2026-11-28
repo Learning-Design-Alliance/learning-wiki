@@ -46,4 +46,4 @@ This is the article's opening premise, stated as an argument rather than a teste
 
 
 ## Related Claims
-- [Four forces place traditional teaching practices under increasing stress, making design-based strategies necessary](four-drivers-stress-traditional-teaching.md) — possibly the same claim (merge candidate)
+- Four forces place traditional teaching practices under increasing stress, making design-based strategies necessary — possibly the same claim (merge candidate)

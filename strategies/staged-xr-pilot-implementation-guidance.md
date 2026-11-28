@@ -17,7 +17,7 @@ sources:
 # Stage XR pilot implementations for elementary STEM with small cohorts, co-design, and interpretable analytics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 For institutions considering XR pilots in elementary STEM, the review prescribes a staged path: begin with small-scale deployments (1-2 classrooms, 4-6 week instructional units) aligned with existing STEM curricula, co-designing activities with classroom teachers. It advises implementing clear behavioral signal tracking from initial pilots to enable model validation, prioritizing interpretable analytics teachers can act upon, and maintaining transparent data governance with documented consent, storage, and usage policies. Evaluation should combine quantitative metrics with teacher interviews and classroom observations.
@@ -39,7 +39,6 @@ For institutions considering XR pilots in elementary STEM, the review prescribes
 
 ## Claims
 
-- [Spatial ability significantly predicts learning gains in XR anatomy training contexts, suggesting elementary XR designs need layered scaffolds for varying spatial reasoning](../claims/spatial-ability-predicts-xr-learning-gains.md) [+W]
 
 ## Related Strategies
 

@@ -48,7 +48,7 @@ Two-way ANOVA of task accuracy from the clinical reasoning task (16 easy and 16 
 - [Correct diagnoses are associated with higher diagnostic justification and test-ordering scores and fewer cognitive errors in pre-clerkship virtual patient cases](correct-diagnoses-higher-dxj-fewer-cognitive-errors.md) — related
 - [Correctly diagnosed cases involved more time on history and physical exam, fewer tests and test rounds, and fewer test-ordering penalties](correct-cases-more-time-fewer-tests-fewer-penalties.md) — related
 - [First-year students completing 20 cases outperformed second-year students completing 10 cases in all clinical reasoning metrics by end of pre-clerkship](m1-20-cases-outperform-m2-10-cases.md) — related
-- [Most students solved BioWorld cases, and successful solvers took less time and fewer actions than unsuccessful solvers](bioworld-successful-solvers-faster-fewer-actions.md) — related
+- Most students solved BioWorld cases, and successful solvers took less time and fewer actions than unsuccessful solvers — related
 - [Final-year students' ASCLIRE performance ranks between pre-clerkship students and medical experts, supporting the test's validity](asclire-performance-between-novices-and-experts.md) — related
 - [Second-year medical students showed very low absolute diagnostic accuracy (means near 0.20 on a 0–1 scale) on unfamiliar cardiovascular cases](low-absolute-diagnostic-accuracy-second-year-students.md) — related
 - [Gastroenterologists show substantially higher achalasia knowledge and diagnostic accuracy than other specialties in Türkiye](gastroenterologists-higher-achalasia-knowledge-turkiye.md) — related

@@ -17,7 +17,7 @@ sources:
 # Combine technology-based programs with outdoor activities to strengthen students’ link to nature
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 causal, 1 qualitative), `q2` · 1 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that modern technological educational programs be supported by outdoor activities, arguing that students’ susceptibility to environmental issues may only be increased by strengthening their link to nature. It suggests such combined programs can be practiced on students and examined at different levels of the educational hierarchy, balancing outdoor activities with technological education.
@@ -39,7 +39,6 @@ The article recommends that modern technological educational programs be support
 ## Claims
 
 - [Outdoor activities with parents are moderately associated with students’ interest in environmental problems](../claims/outdoor-activities-moderately-related-to-environmental-interest.md) [+W]
-- [All pre-service teachers planned to teach environmental education, but only the experimental group specified concrete student-centered methods and outdoor activities](../claims/future-teaching-plans-methods-specified-experimental-only.md) [+W]
 - [Students perceive diversity in learning—varied content, outdoor and technology-supported approaches, and physical activity—as essential to fun in learning](../claims/diversity-in-learning-fun-element.md) [+W]
 
 ## Related Strategies

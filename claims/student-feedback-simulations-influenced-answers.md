@@ -47,5 +47,5 @@ Study II post-test feedback questions across electrostatics, electric fields, an
 
 ## Related Claims
 - [Guided inquiry with wave simulations significantly improves AP physics students' wave characteristics content performance](guided-inquiry-simulation-wave-characteristics-gain.md) — related
-- [Tenth-grade students taught electrical charging with real experiments or PhET simulations gave more correct posttest answers on a like-charge interaction question than students taught by traditional direct teaching](real-and-simulated-experiments-beat-direct-teaching-charging-posttest.md) — related
-- [Electrostatic induction questions produced the lowest achievement of all six situations, and the Real group outperformed the Sim group despite the simulation's ability to visualize charge redistribution](induction-questions-lowest-sim-did-not-help.md) — related
+- Tenth-grade students taught electrical charging with real experiments or PhET simulations gave more correct posttest answers on a like-charge interaction question than students taught by traditional direct teaching — related
+- Electrostatic induction questions produced the lowest achievement of all six situations, and the Real group outperformed the Sim group despite the simulation's ability to visualize charge redistribution — related

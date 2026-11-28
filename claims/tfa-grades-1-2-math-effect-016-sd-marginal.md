@@ -52,5 +52,5 @@ The report states TFA teachers in grades 1 and 2 "had a positive effect on stude
 - [Secondary math students taught by Teach For America teachers outperformed peers taught by traditional-route teachers by 0.06 standard deviations](tfa-secondary-math-outperforms-traditional-006-sd.md) — related
 - [A randomized controlled trial found TFA secondary math teachers outperformed non-TFA comparison teachers in mathematics achievement](clark-2013-tfa-secondary-math-rct-positive.md) — related
 - [TFA secondary math teachers increase student math achievement by 0.07 standard deviations over one school year relative to other math teachers in the same schools](tfa-math-teachers-raise-achievement-007-sd.md) — related
-- [Students of certified teachers outperformed students of under-certified teachers, including TFA teachers, on all three SAT-9 subtests in low-income districts](certified-outperform-undercertified-sat9.md) — related
+- Students of certified teachers outperformed students of under-certified teachers, including TFA teachers, on all three SAT-9 subtests in low-income districts — related
 - [No statistically significant TFA impacts were found for upper elementary grades (3 through 5) in reading or math or for other examined subgroups](tfa-no-significant-impacts-upper-elementary-other-subgroups.md) — related

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: david-miller-and-matthew-schraeder-2015
-    resource: "https://eric.ed.gov/?id=EJ1085089"
-    title: "David Miller and Matthew Schraeder. (2015). Research on Group Learning and Cognitive Science: A Study of Motivation, Knowledge, and Self-Regulation in a Large Lecture College Algebra Class. The Mathematics Educator, Vol. 24, No. 2, 27-55. https://eric.ed.gov/?id=EJ1085089"
+    resource: "https://doi.org/10.63301/tme.v24i2.2002"
+    title: "David Miller and Matthew Schraeder. (2015). Research on Group Learning and Cognitive Science: A Study of Motivation, Knowledge, and Self-Regulation in a Large Lecture College Algebra Class. The Mathematics Educator, Vol. 24, No. 2, 27-55. https://eric.ed.gov/?id=EJ1085089 [doi:10.63301/tme.v24i2.2002](https://doi.org/10.63301/tme.v24i2.2002)"
     author: David Miller and Matthew Schraeder
     q: 2
     i: "?"

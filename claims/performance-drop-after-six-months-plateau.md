@@ -45,5 +45,5 @@ Pair-wise Mann-Whitney comparison between the group trained 0.5-2 years prior an
 
 
 ## Related Claims
-- [One month after simulation training for cardiac arrest, residents in the ACR group had scores that fell significantly from the initial assessment to the one-month assessment for all skill levels except defibrillation mastery, whose scores rose, in a within-group pre-post comparison](cardiac-arrest-simulation-skills-decline-one-month.md) — related
+- One month after simulation training for cardiac arrest, residents in the ACR group had scores that fell significantly from the initial assessment to the one-month assessment for all skill levels except defibrillation mastery, whose scores rose, in a within-group pre-post comparison — related
 - [Performance at 4 years after training is statistically identical to that of untrained emergency physicians, indicating total loss of the training benefit.](training-benefit-total-loss-at-four-years.md) — related

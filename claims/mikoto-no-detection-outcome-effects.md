@@ -46,7 +46,7 @@ Secondary endpoint analyses of the cluster-randomized trial (mixed-effects model
 
 ## Related Claims
 - [Procedure-related complications do not differ significantly between simulation-based and non-simulation based training groups](sbt-no-complication-difference-airway.md) — related
-- [The control group's means and standard deviations were higher than the experimental group's on five performance metrics, though not significantly](control-group-higher-descriptive-means-five-metrics.md) — related
+- The control group's means and standard deviations were higher than the experimental group's on five performance metrics, though not significantly — related
 - [Cecal intubation time decreased significantly within the mikoto group but not between groups](mikoto-within-group-cit-reduction.md) — related
 - [Patient sex, age, and colonoscopy indication significantly affected PDR-5 across all endoscopist groups](sex-age-indication-affect-pdr5.md) — related
 - [Self-reported apprehension and confidence do not differ significantly between structured-training and usual-teaching students](structured-training-no-difference-self-reported-confidence.md) — related

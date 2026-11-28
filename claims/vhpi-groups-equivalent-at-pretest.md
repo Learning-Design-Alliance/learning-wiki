@@ -67,22 +67,22 @@ Chi-square test on the 2×4 contingency table of group by van Hiele level (VHL 0
 - [Most entering pre-service teachers in the sample were at van Hiele Levels 0–2, and none attained Level 5 before or after instruction](ghanaian-pts-low-van-hiele-levels-no-level-5.md) — related
 - [Paired-samples t-tests show a significant mean-score gain from pre- to post-test in the VHPI group but not in the conventional-instruction group](vhpi-significant-mean-score-gain-paired-ttest.md) — related
 - [Before the intervention, experimental and control groups showed no significant difference in self-esteem pre-test scores, though descriptively favoring the control group](pre-test-self-esteem-no-significant-difference.md) — related
-- [Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability](fci-pretest-equivalence-iraqi-efl.md) — related
+- Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability — related
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
-- [The experimental and control groups differed significantly on the pre-test before the intervention](kahoot-study-unequal-pretest-scores.md) — reports the opposite
-- [The experimental and control groups did not differ significantly in programming knowledge at pretest](pretest-equivalence-programming-groups.md) — related
+- The experimental and control groups differed significantly on the pre-test before the intervention — reports the opposite
+- The experimental and control groups did not differ significantly in programming knowledge at pretest — related
 - [The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge](tuce-pretest-equivalence-controversy-lecture.md) — related
 - [Pre-service teachers taught with van Hiele Phase-based Instruction attained significantly higher van Hiele levels of geometric thinking than those taught with conventional instruction](vhpi-higher-geometric-thinking-levels-than-conventional.md) — related
 - [Experiment and control groups did not differ significantly on pre-test scores before the critical thinking treatment](pretest-equivalence-nursing-critical-thinking-groups.md) — related
 - [Both groups were equal on the pre-test before the teaching intervention](equal-pretest-combined-vs-control.md) — related
-- [Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention](no-pretest-difference-between-scp-and-tp-groups.md) — related
+- Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention — related
 - [VLI and TCI groups did not differ significantly in creative thinking before instruction](vli-tci-no-pretest-difference.md) — related
 - [Origami instruction yields statistically significant posttest gains in geometric knowledge for teaching shape and space relative to conventional instruction](origami-geometric-knowledge-significant-gain.md) — related
 - [Origami and conventional instruction groups showed no preexisting differences on spatial orientation, spatial visualization, or geometric knowledge before treatment](origami-groups-comparable-at-pretest.md) — related
-- [The two groups were equivalent in van Hiele level at pretest except for obtuse angles, where the control group scored significantly higher before instruction](pretest-equivalence-except-obtuse-angles.md) — related
+- The two groups were equivalent in van Hiele level at pretest except for obtuse angles, where the control group scored significantly higher before instruction — related
 - [Experimental and control groups were equivalent in oral fluency before the intervention](efl-fluency-pretest-group-equivalence.md) — related
 - [At the beginning of the experiment the experimental and control groups showed no significant differences in integrative collaboration](no-baseline-differences-integrative-collaboration.md) — a narrower finding that bears on this claim
-- [Access and public school students showed no significant difference in English scores before treatment](access-public-schools-no-pretest-difference.md) — related
-- [Experimental and control groups showed no significant difference in English achievement before the intervention.](eclectic-approach-groups-equivalent-pretest.md) — related
+- Access and public school students showed no significant difference in English scores before treatment — related
+- Experimental and control groups showed no significant difference in English achievement before the intervention. — related
 - [The control group showed no test effect, and pre-test knowledge did not differ between treatment groups or genders.](no-test-effect-control-group.md) — related
 - [No pre-treatment differences in biofuels content knowledge existed between adaptive and innovative students before the treatment](pretest-equivalence-adaptive-innovative-groups.md) — related

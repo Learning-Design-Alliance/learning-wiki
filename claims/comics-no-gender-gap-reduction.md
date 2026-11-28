@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: kerneža-and-košir-2016
-    resource: "https://eric.ed.gov/?id=EJ1129008"
-    title: "Maja Kerneža and Katja Košir. (2016). Comics as a Literary-Didactic Method and Their Use for Reducing Gender Differences in Reading Literacy at the Primary Level of Education. c e p s Journal, Vol. 6, No. 2. https://eric.ed.gov/?id=EJ1129008"
+    resource: "https://doi.org/10.26529/cepsj.91"
+    title: "Maja Kerneža and Katja Košir. (2016). Comics as a Literary-Didactic Method and Their Use for Reducing Gender Differences in Reading Literacy at the Primary Level of Education. c e p s Journal, Vol. 6, No. 2. https://eric.ed.gov/?id=EJ1129008 [doi:10.26529/cepsj.91](https://doi.org/10.26529/cepsj.91)"
     author: Maja Kerneža and Katja Košir
     q: 2
     i: "?"

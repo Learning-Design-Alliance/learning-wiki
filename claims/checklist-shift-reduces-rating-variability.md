@@ -47,6 +47,6 @@ Item-level MANOVA of the 360-ITAR sample. The article reports this decrease was 
 ## Related Claims
 - [Structural nudges to ITAR forms slightly increased the overall quality of completed reports as measured by total CCERR score](nudges-improve-overall-itar-quality.md) — related
 - [Form nudges made narrative comments more balanced and more actionable](nudges-balance-actionable-comments.md) — related
-- [MAAS 2.0 replaces the summative numeric rating scale with a formative 4-point scale without grade-related classification](maas-2-0-formative-scale-replaces-summative-numeric-scale.md) — related
+- MAAS 2.0 replaces the summative numeric rating scale with a formative 4-point scale without grade-related classification — related
 - [Global rating scales by expert practitioners are as reliable as item-specific checklists and less labour intensive to devise](global-rating-scales-as-reliable-as-checklists.md) — related
 - [Form nudges slightly increased the overall level of detail in narrative comments](nudges-increase-comment-detail.md) — related

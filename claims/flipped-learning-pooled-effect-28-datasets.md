@@ -46,6 +46,6 @@ Findings from the random effects model analysis of 28 datasets from 25 studies; 
 
 
 ## Related Claims
-- [Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713](flipped-learning-publication-bias-turkey.md) — related
+- Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713 — related
 - [Flipped learning has a medium positive effect on students' academic achievement in Turkish experimental studies after publication-bias correction (Hedges's g = 0.713)](flipped-learning-medium-effect-turkey-meta-analysis.md) — related
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — related

@@ -65,7 +65,7 @@ Same RCT, satisfaction with the shared face-to-face lecture on a 5-point scale: 
 
 ## Related Claims
 - [The ARCS + BOPPPS blended learning model significantly enhances student learning motivation across all four ARCS dimensions in Endodontics education](arcs-boppps-blended-model-enhances-learning-motivation.md) — related
-- [The e-learning group reported significantly higher motivation to learn than the lecture-based group](ecme-motivation-higher-than-lecture.md) — related
+- The e-learning group reported significantly higher motivation to learn than the lecture-based group — related
 - [A blended, peer-led, AI-integrated research methods curriculum produced significantly higher overall student satisfaction than traditional lecture-based instruction in postgraduate dental students](blended-ai-curriculum-higher-satisfaction-postgraduate-dental.md) — related
 - [OER-based blended learning with Quipper School raised grade XI physics students' attention motivation significantly higher than face-to-face classroom learning](oer-blended-quipper-attention-motivation.md) — related
 - [OER-based blended learning with Quipper School raised relevance and confidence motivation significantly higher than face-to-face classroom learning](oer-blended-quipper-relevance-confidence.md) — related

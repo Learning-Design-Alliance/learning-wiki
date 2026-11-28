@@ -17,7 +17,7 @@ sources:
 # Two-month blog-based independent reading program with eight passages, collaboration, and weekly summaries
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The treatment program consisted of eight reading comprehension passages on different fields, "from famous characters in history to legends", each followed by multiple choice questions. Students could collaborate to answer the questions and correct each other's mistakes, and at the end of each week each student wrote a summary of the two passages in their own words. The program ran for two months during the second term on a teacher's blog, with stated aims to develop students' reading skills and autonomy.
@@ -38,7 +38,6 @@ The treatment program consisted of eight reading comprehension passages on diffe
 - learner autonomy
 
 ### Claims
-- [Blog Group Prepost Reading Gains](../claims/blog-group-prepost-reading-gains.md) [+M]
 
 ## Related Designs
 - 

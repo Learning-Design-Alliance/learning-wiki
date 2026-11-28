@@ -51,7 +51,7 @@ Quantitative analysis of pre- and post-activity electronic surveys with ranking 
 
 ## Related Claims
 - [Students agreeing that virtual experiments make practical work more enjoyable tend to obtain higher module grades, and students replying that remote experiments are not effective for teaching collaboration tend to obtain lower grades](enjoyment-grade-correlation.md) — related
-- [Students found the virtual museum application enjoyable, useful, and motivating.](virtual-museum-enjoyable-useful-motivating.md) — related
+- Students found the virtual museum application enjoyable, useful, and motivating. — related
 - [In a piloted virtual reality WIL, most students reported improved crisis-problem-solving understanding and high enjoyment](vr-wil-crisis-pilot-outcomes.md) — related
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students accept a robotic telescope in place of on-site practical work when realistic activities, a stable internet connection, and at least one live video feed are present](re-acceptance-conditions.md) — related

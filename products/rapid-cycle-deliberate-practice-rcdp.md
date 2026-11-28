@@ -13,7 +13,7 @@ generated:
 # Rapid-cycle deliberate practice (RCDP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 9 claims (7 for, 1 mixed, 1 against) · 6 studies (5 causal, 1 design), `q1`–`q3` · 0 of 6 report an effect size · 9 claims rest on one study
+> **Evidence** · 8 claims (6 for, 1 mixed, 1 against) · 6 studies (5 causal, 1 design), `q1`–`q3` · 0 of 6 report an effect size · 8 claims rest on one study
 
 ## Description
 A simulation-based procedural-training framework used by clinical educators that structures repeated skill cycles with immediate targeted feedback and error correction until performance improves.
@@ -34,7 +34,6 @@ A simulation-based procedural-training framework used by clinical educators that
 - [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](../claims/rcdp-higher-immediate-forceps-scores.md) [+M]
 - [RCDP and traditional teaching show no significant difference in forceps skill scores one year after training](../claims/rcdp-no-one-year-retention-advantage.md) [-M]
 - [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](../claims/rcdp-shortens-cpr-pause-duration-vs-is.md) [+M]
-- [RCDP-trained residents rated their ability to participate in resuscitation more highly than IS-trained peers](../claims/rcdp-higher-rated-ability-to-participate.md) [+M]
 - [Junior anesthesiology residents completing an RCDP-based ACLS simulation curriculum report high satisfaction and expect improved clinical performance](../claims/rcdp-acls-residents-high-satisfaction.md) [+M]
 - [Facilitators observed improved communication, teamwork, role delegation, and defibrillator use among residents after RCDP-based ACLS simulation](../claims/rcdp-acls-facilitator-observations.md) [+W]
 

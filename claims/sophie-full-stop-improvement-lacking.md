@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2004
 sources:
   - id: ce-holdich-2004
-    resource: "https://creativecommons.org/licenses/by-nc-nd/2.5/"
-    title: "C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. https://creativecommons.org/licenses/by-nc-nd/2.5/"
+    resource: "https://doi.org/10.1016/s0360-1315(03)00052-6"
+    title: "C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. https://creativecommons.org/licenses/by-nc-nd/2.5/ [doi:10.1016/s0360-1315(03)00052-6](<https://doi.org/10.1016/s0360-1315(03)00052-6>)"
     author: C.E. Holdich, P.W.H. Chung and R.G. Holdich
     q: 1
     i: "?"

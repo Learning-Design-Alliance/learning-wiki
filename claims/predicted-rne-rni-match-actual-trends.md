@@ -60,5 +60,5 @@ Scatter-plot analysis (Figure 5) of actual vs. predicted RNE and RNI across all 
 
 ## Related Claims
 - [Fine-tuned PLMs outperform prompted LLMs in rubric-based teaching quality scoring accuracy, while LLMs better preserve score variability](plms-outperform-llms-qof-scoring-accuracy.md) — related
-- [Regression on TOEFL11SUBSET reaches a Pearson correlation of 0.8 with proficiency scores](toefl11-regression-correlation-0-8.md) — related
+- Regression on TOEFL11SUBSET reaches a Pearson correlation of 0.8 with proficiency scores — related
 - [Both fine-tuned models show regression toward the mean in score-wise bias, and error rises monotonically above score 3.0, with high scores hardest to predict](score-wise-bias-regression-to-mean-awe.md) — related

@@ -69,12 +69,12 @@ Dependent t-test within the 38 control children showed a significant pre-to-post
 
 ## Related Claims
 - [The TMPT Program improves 5-6-year-old children's social problem-solving skills relative to a control group](tmpt-program-improves-preschool-social-problem-solving.md) — related
-- [Both control and experimental sixth-grade groups made statistically significant overall gains on the Lunar Phases Concept Inventory from pre to post](earth-space-unit-lpci-overall-gains-both-groups.md) — related
-- [Both experimental and control groups improved their proportional reasoning scores from pretest to posttest](both-groups-pretest-posttest-prt-gains.md) — related
-- [Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity](target-task-model-beats-lecture-current-electricity.md) — related
+- Both control and experimental sixth-grade groups made statistically significant overall gains on the Lunar Phases Concept Inventory from pre to post — related
+- Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — related
+- Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity — related
 - [Layered Curriculum activities produced a significant pre-to-post gain in experimental students' problem solving skills scores](layered-curriculum-prepost-gain.md) — related
 - [The same intervention significantly improved learners' problem-solving, with a medium practical effect (d = 0.6)](business-simulation-intervention-improves-problem-solving.md) — related
 - [The experimental group's gains were not sustained: at post-test 2 its problem recognition was lower than both the control group and its own post-test 1, and problem-solving showed no significant change](intervention-effect-not-sustained-without-continued-implementation.md) — related
 - [Experimental group students significantly outperformed control group students on the post-test of problem solving skills](layered-curriculum-posttest-group-difference.md) — related
 - [Within the experimental group, social skill scores increased significantly from pretest to posttest and follow-up](fss-psv-experimental-group-social-skill-increase.md) — related
-- [The control group showed no significant change in problem-solving perceptions or achievement over the seven-week period](control-group-no-change-social-studies.md) — related
+- The control group showed no significant change in problem-solving perceptions or achievement over the seven-week period — related

@@ -47,5 +47,5 @@ Content analysis of the same post-application interviews (Table 12, total f=14);
 ## Related Claims
 - [Students most frequently cited increased course success as the jigsaw technique's main advantage](student-reported-jigsaw-advantages-success-and-cooperation.md) — related
 - [Experimental group students valued expert roles and group knowledge exchange but reported boredom, lack of time and uneven member preparation](jigsaw-group-opinions-expert-roles-and-drawbacks.md) — related
-- [On retrospective rating scales, US high school students reported feeling stressed 79.83% and bored 69.51% of the time, with positive feelings (46.60%) slightly exceeding negative feelings (40.67%)](retrospective-ratings-stressed-bored-highest.md) — related
-- [In open-ended responses to a national survey, about three-quarters of the feelings US high school students reported about school were negative, with tired, stressed, and bored the most frequent](high-school-open-ended-feelings-mostly-negative.md) — related
+- On retrospective rating scales, US high school students reported feeling stressed 79.83% and bored 69.51% of the time, with positive feelings (46.60%) slightly exceeding negative feelings (40.67%) — related
+- In open-ended responses to a national survey, about three-quarters of the feelings US high school students reported about school were negative, with tired, stressed, and bored the most frequent — related

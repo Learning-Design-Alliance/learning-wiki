@@ -17,7 +17,7 @@ sources:
 # Double the forty-minute learning period to eighty minutes when using the demonstration method
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article states that "the forty (40) minutes learning period was not enough. The forty minutes should be doubled to make it eighty (80) minutes when demonstration method is to be used." This is a scheduling recommendation arising from the study's observation that the standard period was inadequate for demonstration activities.
@@ -38,8 +38,6 @@ The article states that "the forty (40) minutes learning period was not enough. 
 
 ## Claims
 
-- [Both demonstration and lecture methods were effective in improving academic performance in economics concepts](../claims/both-methods-effective-economics-concepts.md) [+W]
-- [Demonstration method was more effective than lecture method in learning economics concepts among secondary school students in Borno State](../claims/demonstration-more-effective-than-lecture-economics-borno.md) [+W]
 
 ## Related Strategies
 

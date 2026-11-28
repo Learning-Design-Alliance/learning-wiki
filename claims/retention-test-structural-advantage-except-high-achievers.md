@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: malik-behlol-mohammad-munir-kaini-2011
-    resource: "http://www.ccsenet.org/elt"
-    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt"
+    resource: "https://doi.org/10.5539/elt.v4n1p90"
+    title: "Malik Behlol & Mohammad Munir Kaini. (2011). Comparative Effectiveness of Contextual and Structural Method of Teaching Vocabulary. English Language Teaching, 4(1). http://www.ccsenet.org/elt [doi:10.5539/elt.v4n1p90](https://doi.org/10.5539/elt.v4n1p90)"
     author: "Malik Behlol & Mohammad Munir Kaini"
     q: 3
     i: "?"
@@ -64,7 +64,7 @@ Retention-test comparison of high-achiever subgroups; the contextual group's hig
 
 
 ## Related Claims
-- [High, average and low achievers taught with SMTV each significantly outperformed their DMTV counterparts on the retention test](smtv-achiever-levels-retention.md) — reports the opposite
-- [PBL-taught learners showed significantly higher vocabulary retention on delayed post-tests in all modules except module 3](pbl-improves-efl-vocabulary-retention.md) — related
+- High, average and low achievers taught with SMTV each significantly outperformed their DMTV counterparts on the retention test — reports the opposite
+- PBL-taught learners showed significantly higher vocabulary retention on delayed post-tests in all modules except module 3 — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — a broader claim this one bears on
 - [Students taught with the structural method of vocabulary teaching scored significantly higher than students taught with the contextual method on the posttest](structural-method-outperforms-contextual-posttest-vocabulary.md) — related

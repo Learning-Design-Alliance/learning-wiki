@@ -48,4 +48,4 @@ The author's interpretive claim contrasting his empirical finding with Ab-Raza's
 ## Related Claims
 - [The cooperative learning component's added benefit over direct instruction alone with CIRC materials was not statistically significant on main idea identification](circ-cooperative-component-benefit-unconfirmed.md) — related
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related
-- [CTBL produced greater language proficiency gains than GI in Iranian EFL intermediate students](ctbl-outperforms-gi-language-proficiency.md) — related
+- CTBL produced greater language proficiency gains than GI in Iranian EFL intermediate students — related

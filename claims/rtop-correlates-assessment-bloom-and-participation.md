@@ -47,5 +47,5 @@ Correlational analysis across the 15 observed sections. RTOP scores correlated w
 ## Related Claims
 - [Classroom alignment between learning objective and assessment Bloom levels does not explain students' higher-order cognitive skill gains](alignment-no-effect-on-critical-thinking-gains.md) — related
 - [Greater percent teaching time allocation is associated with lower learner-centered teaching practices](teaching-time-allocation-negative-rtop.md) — related
-- [Teachers' RTOP scores correlated moderately-to-highly with their post-test content knowledge (Spearman rho = .50, p = .007)](rtop-content-knowledge-correlation.md) — related
-- [Participating teachers' classroom practice became significantly more reformed and inquiry-based over the PD year, as measured by RTOP](modeling-pd-improves-reformed-practice-rtop.md) — related
+- Teachers' RTOP scores correlated moderately-to-highly with their post-test content knowledge (Spearman rho = .50, p = .007) — related
+- Participating teachers' classroom practice became significantly more reformed and inquiry-based over the PD year, as measured by RTOP — related

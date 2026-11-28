@@ -45,9 +45,9 @@ Theoretical conclusion drawn from the experiment's results and introspections. T
 
 
 ## Related Claims
-- [Individual differences in quick visual apprehension are striking and material-specific, negating the notion of a general ability to apprehend visually](no-general-visual-apprehension-ability.md) — related
-- [Practise has a very slight effect on the range of attention, explicable by habituation and grouping tricks rather than any expansion of the range itself](practise-negligible-effect-range-of-attention.md) — related
+- Individual differences in quick visual apprehension are striking and material-specific, negating the notion of a general ability to apprehend visually — related
+- Practise has a very slight effect on the range of attention, explicable by habituation and grouping tricks rather than any expansion of the range itself — related
 - [Practice increases observers' ability to reproduce briefly exposed visual material, with final-over-initial gains ranging from 6% to 44% (average 22%).](practice-improves-visual-reproduction-6-44-percent.md) — related
 - [Practice gains are greater for nonsense material (average final gain 28%) than for sense-material (average final gain 10%).](nonsense-material-gains-exceed-sense-material.md) — related
-- [Systematic practise gives little warrant for markedly improving adults' quick visual perception; the slight poetry gain is attributed to familiarity with the poem](practise-negligible-effect-apprehension.md) — related
-- [Retroactive inhibition fails to appear when memorized syllables are merely recognized rather than actively reproduced](retroactive-inhibition-absent-for-recognition.md) — related
+- Systematic practise gives little warrant for markedly improving adults' quick visual perception; the slight poetry gain is attributed to familiarity with the poem — related
+- Retroactive inhibition fails to appear when memorized syllables are merely recognized rather than actively reproduced — related

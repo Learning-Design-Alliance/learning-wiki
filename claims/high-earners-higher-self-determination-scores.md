@@ -12,8 +12,8 @@ newest_evidence: 1997
 recheck_by: 2002
 sources:
   - id: michael-wehmeyer-1997
-    resource: "https://eric.ed.gov/?q=Self-Determination+and+Positive+Adult+Outcomes+Wehmeyer+Schwartz"
-    title: "Michael Wehmeyer, Michelle Schwartz. (1997). Self-Determination and Positive Adult Outcomes: A Follow-Up Study of Youth with Mental Retardation or Learning Disabilities. Exceptional Children, 63(2). https://eric.ed.gov/?q=Self-Determination+and+Positive+Adult+Outcomes+Wehmeyer+Schwartz"
+    resource: "https://doi.org/10.1177/001440299706300207"
+    title: "Michael Wehmeyer, Michelle Schwartz. (1997). Self-Determination and Positive Adult Outcomes: A Follow-Up Study of Youth with Mental Retardation or Learning Disabilities. Exceptional Children, 63(2). https://eric.ed.gov/?q=Self-Determination+and+Positive+Adult+Outcomes+Wehmeyer+Schwartz [doi:10.1177/001440299706300207](https://doi.org/10.1177/001440299706300207)"
     author: Michael Wehmeyer, Michelle Schwartz
     q: 3
     i: "?"

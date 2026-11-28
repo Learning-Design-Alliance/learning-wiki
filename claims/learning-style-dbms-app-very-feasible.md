@@ -46,7 +46,7 @@ Second beta test by 21 teachers in this R&D study, scored on a Likert feasibilit
 
 
 ## Related Claims
-- [Expert and student judgements rate the WEIEC application feasible, with Aiken's V of 0.80 from experts and 0.81 from students](weiec-application-feasible-aiken-v-experts-students.md) — related
+- Expert and student judgements rate the WEIEC application feasible, with Aiken's V of 0.80 from experts and 0.81 from students — related
 - [Teachers rate the application as useful for lesson planning and class management, with a usefulness score of 4.40.](teacher-usefulness-score-440.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [The Ispring Suite 8 geometry media with Google SketchUp 3D effects was judged valid by media and material experts](ispring-sketchup-geometry-media-expert-validated.md) — related

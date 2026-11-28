@@ -12,8 +12,8 @@ newest_evidence: 1915
 recheck_by: 1918
 sources:
   - id: kelley-1915
-    resource: "https://www.jstor.org/journal/jeducpsych"
-    title: "Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych"
+    resource: "https://doi.org/10.1037/h0071776"
+    title: "Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych [doi:10.1037/h0071776](https://doi.org/10.1037/h0071776)"
     author: Kelley, T. L.
     q: 2
     i: 3

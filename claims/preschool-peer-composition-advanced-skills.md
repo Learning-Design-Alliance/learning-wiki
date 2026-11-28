@@ -46,6 +46,6 @@ The synthesis panel's summary of a single study on preschool classroom compositi
 
 ## Related Claims
 - [Preschool classrooms provide few exemplars of advanced linguistic content and constrained math and science instruction, limiting learning opportunities](preschool-language-math-science-content-constrained.md) — related
-- [Children with low initial engagement in classrooms with low-engaged peers show small school readiness growth, while those in high-engagement classrooms show large growth](low-engagement-children-classroom-composition-growth.md) — related
-- [Classroom-level peer engagement in the fall significantly predicts children's spring school readiness skills in preschool, especially motor and content-knowledge skills](peer-engagement-predicts-preschool-school-readiness.md) — related
-- [The association between classroom engagement and school readiness growth is stronger for children with low initial engagement (significant child-by-classroom engagement interaction)](engagement-interaction-low-initial-benefit-most.md) — related
+- Children with low initial engagement in classrooms with low-engaged peers show small school readiness growth, while those in high-engagement classrooms show large growth — related
+- Classroom-level peer engagement in the fall significantly predicts children's spring school readiness skills in preschool, especially motor and content-knowledge skills — related
+- The association between classroom engagement and school readiness growth is stronger for children with low initial engagement (significant child-by-classroom engagement interaction) — related

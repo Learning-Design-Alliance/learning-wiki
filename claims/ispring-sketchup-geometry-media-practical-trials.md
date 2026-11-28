@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: nurwijayanti-2019
-    resource: "https://jme.ejournal.uns.ac.id/index.php/jme"
-    title: "Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme"
+    resource: "https://doi.org/10.22342/jme.10.1.5380.103-116"
+    title: "Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme [doi:10.22342/jme.10.1.5380.103-116](https://doi.org/10.22342/jme.10.1.5380.103-116)"
     author: "Nurwijayanti, A., Budiyono, & Fitriana, L."
     q: 2
     i: "?"
@@ -66,4 +66,4 @@ Limited-scale trial in one class of 35 students plus teachers. Students averaged
 ## Related Claims
 - [The Ispring Suite 8 geometry media with Google SketchUp 3D effects was judged valid by media and material experts](ispring-sketchup-geometry-media-expert-validated.md) — related
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — related
-- [Expert validators rated the Corel VideoStudio Pro X7-based media very valid (97.7% material expert, 76.5% media expert) and a limited trial group rated it 93.06%](corel-videostudio-media-expert-validation-ratings.md) — related
+- Expert validators rated the Corel VideoStudio Pro X7-based media very valid (97.7% material expert, 76.5% media expert) and a limited trial group rated it 93.06% — related

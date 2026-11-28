@@ -45,7 +45,7 @@ Hypothesis test reported in Table 2 from the quasi-experiment data: H5 was rejec
 
 
 ## Related Claims
-- [Students' learning motivation has a significant impact on their learning achievement in the system analysis unit](learning-motivation-impacts-achievement-system-analysis.md) — related
+- Students' learning motivation has a significant impact on their learning achievement in the system analysis unit — related
 - [ARCS motivation did not significantly moderate any of the tested UTAUT3 acceptance pathways](arcs-moderation-effects-null.md) — related
 - [OER-based blended learning with Quipper School raised relevance and confidence motivation significantly higher than face-to-face classroom learning](oer-blended-quipper-relevance-confidence.md) — related
 - [Student–student and teacher–teacher dialogue formats elicited significantly higher ARCS motivation than the teacher–student format](ss-tt-higher-motivation-than-ts.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: andersen-nl-2021
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8270624/"
-    title: "Andersen NL, Jensen RO, Posth S, Laursen CB, Jørgensen R, Graumann O. (2021). Teaching ultrasound-guided peripheral venous catheter placement through immersive virtual reality: An explorative pilot study. Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8270624/"
+    resource: "https://doi.org/10.1097/md.0000000000026394"
+    title: "Andersen NL, Jensen RO, Posth S, Laursen CB, Jørgensen R, Graumann O. (2021). Teaching ultrasound-guided peripheral venous catheter placement through immersive virtual reality: An explorative pilot study. Medicine. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8270624/ [doi:10.1097/md.0000000000026394](https://doi.org/10.1097/md.0000000000026394)"
     author: Andersen NL, Jensen RO, Posth S, Laursen CB, Jørgensen R, Graumann O.
     q: 3
     i: "?"

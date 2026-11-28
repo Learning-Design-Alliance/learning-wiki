@@ -52,5 +52,5 @@ Quasi-experimental pre-post analysis of the experimental group (n = 35) using t-
 - [Deaf students report high overall perception of MFTM across interest, self-confidence, persistence and motivation](high-student-perception-mftm-four-dimensions.md) — related
 - [Post-test achievement of the MFTM group significantly exceeds that of the CTM group](mftm-posttest-significantly-higher-than-ctm.md) — related
 - [Pre-test multiplication facts achievement does not differ significantly between the MFTM and CTM groups](pretest-equivalent-mftm-ctm-groups.md) — related
-- [Teaching with educational technology innovations and techniques produces statistically significant gains in total academic achievement among pre-service teachers compared with traditional methods](edtech-innovations-increase-academic-achievement-practicum.md) — a broader claim this one bears on
+- Teaching with educational technology innovations and techniques produces statistically significant gains in total academic achievement among pre-service teachers compared with traditional methods — a broader claim this one bears on
 - [Sixth-grade EFL students taught through multiple intelligences activities showed a statistically significant pre-test to post-test improvement in essay writing scores](mi-activities-significant-within-group-writing-gain.md) — a broader claim this one bears on

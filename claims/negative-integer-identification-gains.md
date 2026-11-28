@@ -45,5 +45,5 @@ Integer identification task in the first-grade pretest/posttest interviews: game
 
 
 ## Related Claims
-- [Playing a linear board game including negative integers significantly improved first graders' placement of negative integers on empty number lines](board-game-negatives-first-grade-gains.md) — related
+- Playing a linear board game including negative integers significantly improved first graders' placement of negative integers on empty number lines — related
 - [After a lesson series, two sixth graders could switch flexibly between perspectives when comparing negative integers; one distinguished number-line order from context-based absolute-value reasoning about debts](post-lesson-flexible-perspective-switching.md) — related

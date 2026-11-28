@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: jena-et-al-2015
-    resource: "https://www.google.com/search?q=%22Effects+of+Multimedia+on+Knowledge%2C+Understanding%2C+Skills%2C+Practice+and+Confidence+in+Environmental+Sustainability%22"
-    title: "Ananta Kumar Jena, Satarupa Bhattacharjee, Pimily Langthasa. (2015). Effects of Multimedia on Knowledge, Understanding, Skills, Practice and Confidence in Environmental Sustainability: A Non-equivalent Pre-test-Post-test, Quasi Experimental Design. i-manager's Journal of Educational Technology, Vol. 12 No. 3, October-December 2015. https://www.google.com/search?q=%22Effects+of+Multimedia+on+Knowledge%2C+Understanding%2C+Skills%2C+Practice+and+Confidence+in+Environmental+Sustainability%22"
+    resource: "https://doi.org/10.26634/jet.12.3.3744"
+    title: "Ananta Kumar Jena, Satarupa Bhattacharjee, Pimily Langthasa. (2015). Effects of Multimedia on Knowledge, Understanding, Skills, Practice and Confidence in Environmental Sustainability: A Non-equivalent Pre-test-Post-test, Quasi Experimental Design. i-manager's Journal of Educational Technology, Vol. 12 No. 3, October-December 2015. https://www.google.com/search?q=%22Effects+of+Multimedia+on+Knowledge%2C+Understanding%2C+Skills%2C+Practice+and+Confidence+in+Environmental+Sustainability%22 [doi:10.26634/jet.12.3.3744](https://doi.org/10.26634/jet.12.3.3744)"
     author: Ananta Kumar Jena, Satarupa Bhattacharjee, Pimily Langthasa
     q: 2
     i: "?"
@@ -47,4 +47,4 @@ Descriptive analysis of the Part I yes/no feedback questionnaire completed by 20
 ## Related Claims
 - [Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key](elearning-usability-evaluations-all-positive.md) — a broader claim this one bears on
 - [Experimental-group participants responded positively to the Digital Kitchen session: all reported enjoying it and learning new words, and most could follow the instructions](digital-kitchen-positive-participant-feedback.md) — related
-- [In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems](interview-categories-ar-benefits-and-technical-problems.md) — related
+- In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems — related

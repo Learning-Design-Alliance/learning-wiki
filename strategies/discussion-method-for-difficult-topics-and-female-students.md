@@ -17,7 +17,7 @@ sources:
 # Integrate discussion method into teaching of perceived difficult chemistry topics to support female students' performance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article proffers two linked recommendations: teachers should effectively employ the discussion method in a way that helps improve female students' performance in chemistry, since mean achievement scores significantly favoured males; and teachers should make conscientious efforts to integrate discussion method into the teaching of perceived difficult topics in chemistry, which the article says will help in diffusing the abstractness of most chemical concepts.
@@ -38,7 +38,6 @@ The article proffers two linked recommendations: teachers should effectively emp
 
 ## Claims
 
-- [Boys outperformed girls in chemistry achievement in both the discussion and lecture groups](../claims/boys-outperform-girls-both-methods.md) [-W]
 - [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](../claims/discussion-method-beats-lecture-chemistry-achievement.md) [+W]
 
 ## Related Strategies

@@ -13,7 +13,7 @@ generated:
 # Jeffries/National League for Nursing Framework for Designing, Implementing and Evaluating Simulations
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 9 claims (9 for) · 6 studies (3 causal, 3 associational), `q2`–`q3` · 1 of 6 report an effect size · 9 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 5 studies (3 associational, 2 causal), `q2`–`q3` · 1 of 5 report an effect size · 8 claims rest on one study
 
 ## Description
 A nursing-education framework developed by Jeffries and the National League for Nursing for designing, implementing, and evaluating simulation-based learning experiences.
@@ -31,7 +31,6 @@ A nursing-education framework developed by Jeffries and the National League for 
 - **Jeffries framework with INACSL standards as the structure for developing simulation scenarios**: The article operationalizes the Jeffries framework, "which consists of the following elements: Theme identification, simulation objectives, participants, scenario and debriefing process", combined with elaboration guides standardized by the International Nursing Association for Clinical Simulation in Learning. The scenario's components — objectives, resources, prebriefing, scene description, roles and checklist — follow this structure, and the authors state that knowledge of "methods, models and standardized simulation guides by teachers are fundamental aspects for its implementation in the curriculum". (Fonseca LMM et al. (2020))
 
 ### Claims
-- [Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest](../claims/positive-perception-preclinical-maternity-simulation.md) [+M]
 - [Total core competence scores of new graduate paediatric surgery nurses rose significantly after Jeffries-framework simulation training, in one uncontrolled pre/post study](../claims/jeffries-simulation-improves-core-competence-new-graduate-paediatric-nurses.md) [+W]
 - [Clinical decision-making scores of new graduate paediatric surgery nurses rose significantly after Jeffries-framework simulation training, in one uncontrolled pre/post study](../claims/jeffries-simulation-improves-clinical-decision-making-new-graduate-nurses.md) [+W]
 - [BOPPPS-integrated scenario simulation training increases circulating work quality scores of junior operating room nurses in a single-center pre-post study](../claims/boppps-simulation-improves-circulating-work-quality.md) [+W]

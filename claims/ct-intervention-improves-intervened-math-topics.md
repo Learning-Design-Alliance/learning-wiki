@@ -47,7 +47,7 @@ Quasi-experimental nonequivalent group design with 61 intervention and 47 contro
 
 ## Related Claims
 - [First-graders with mathematics difficulties receiving the Tier 2 early numeracy intervention outperformed comparison students on the aligned TEMI-PM Total Score progress-monitoring measure (g* = .50)](tier2-early-numeracy-intervention-temi-pm-total-gain.md) — a narrower finding that bears on this claim
-- [JEMP participants significantly outperformed non-participants on grade seven Pre-algebra CST scores after controlling for prior achievement](jemp-prealgebra-cst-ancova.md) — related
+- JEMP participants significantly outperformed non-participants on grade seven Pre-algebra CST scores after controlling for prior achievement — related
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — related
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
 - [Students successful in fine art (previous-year mark of 5) who received art-integrated mathematics instruction outperformed equally successful fine art students taught traditionally on all four tests](fine-art-successful-students-benefit-most.md) — related

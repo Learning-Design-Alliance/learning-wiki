@@ -46,4 +46,4 @@ Within-group pre/post t-test for the control group in the quasi-experimental stu
 
 ## Related Claims
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related

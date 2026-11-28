@@ -49,6 +49,6 @@ Self-report data from students in the two applied classes; students "reported th
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [PBL structured steps develop teamwork and communication skills in OB/GYN students](pbl-teamwork-communication-skills-obgyn.md) — related
+- PBL structured steps develop teamwork and communication skills in OB/GYN students — related
 - [Qualitative feedback indicated peer teaching helped paramedic students consolidate their own clinical skills and knowledge and increased interest in future PAL sessions](qualitative-consolidation-of-own-skills-knowledge.md) — related
 - [The inclusive game mode, using written words on small boards instead of spoken guessing, let the game proceed with its normal dynamics and the deaf student was very comfortable and even made the best drawings](inclusive-written-word-mode-deaf-student.md) — related

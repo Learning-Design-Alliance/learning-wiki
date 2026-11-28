@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2010
 sources:
   - id: roche-2010
-    resource: "https://clutejournals.com/index.php/AJBE"
-    title: "Maree Roche. (2010). Learning Authentic Leadership In New Zealand: A Learner-Centred Methodology And Evaluation. American Journal of Business Education, Volume 3, Number 3. https://clutejournals.com/index.php/AJBE"
+    resource: "https://doi.org/10.19030/ajbe.v3i3.401"
+    title: "Maree Roche. (2010). Learning Authentic Leadership In New Zealand: A Learner-Centred Methodology And Evaluation. American Journal of Business Education, Volume 3, Number 3. https://clutejournals.com/index.php/AJBE [doi:10.19030/ajbe.v3i3.401](https://doi.org/10.19030/ajbe.v3i3.401)"
     author: Maree Roche
     q: 2
     i: "?"
@@ -45,5 +45,5 @@ Secondary content analysis of the students' Best Authentic Self exercises, under
 
 
 ## Related Claims
-- [Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions](learning-stories-meaningful-learning-dimensions.md) — related
+- Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions — related
 - [Meaningful L2 learning is achieved through a conducive environment and authentic tasks and materials](authentic-tasks-meaningful-l2-learning.md) — related

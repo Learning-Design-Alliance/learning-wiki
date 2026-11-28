@@ -64,7 +64,7 @@ The same cross-sectional study's final evaluation used clinical cases with multi
 
 
 ## Related Claims
-- [IC-JPA instruction did not produce a statistically significant difference in correct academic language usage compared to traditional instruction](icjpa-no-difference-academic-language-usage.md) — related
+- IC-JPA instruction did not produce a statistically significant difference in correct academic language usage compared to traditional instruction — related
 - [The analogy group's distribution of correct answers differed radically from the traditional group's, suggesting student-centered methodologies may favor academic performance in Higher Education.](analogy-group-radically-different-curve-performance.md) — reports the opposite
 - [The review attributes to a meta-analysis that PBL pharmacy students performed better on midterm (OR = 1.46) and final examinations (OR = 1.60) than traditional-learning students, with no difference in subjective evaluations](meta-analysis-pbl-pharmacy-exam-performance-advantage.md) — related
 - [AI-powered PBL/CBL significantly improves students' knowledge acquisition compared with PBL/CBL without AI or traditional lectures](ai-pbl-cbl-improves-knowledge-acquisition.md) — related

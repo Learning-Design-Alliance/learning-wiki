@@ -45,7 +45,7 @@ Satisfaction survey responses from 437 workshop attendances; the 2023–2024 sur
 
 
 ## Related Claims
-- [Both CSTPP groups rated the system highly, with the home-based parental-participation group averaging slightly higher satisfaction](cstpp-satisfaction-both-groups-high.md) — related
+- Both CSTPP groups rated the system highly, with the home-based parental-participation group averaging slightly higher satisfaction — related
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Students rated all student-facing design principles positively, with formative assessment and learning content rated highest (above 6 on a 7-point scale)](design-principles-rated-positively-survey.md) — related
 - [Subjects reported high satisfaction with the computer-based mapping training](high-satisfaction-concept-map-training.md) — related

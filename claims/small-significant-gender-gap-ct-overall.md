@@ -59,12 +59,12 @@ Three-level random-effects meta-analysis (REML, metafor in R) of 53 studies yiel
 - [The reading sex difference favoring girls grew over the decade and was driven by very poor performance of boys at the low end](reading-gap-growing-driven-by-low-performing-boys.md) — related
 - [Males show a small overall advantage in mathematics performance (d = 0.083) across studies published 2010–2022](small-overall-male-advantage-mathematics-meta-analysis.md) — related
 - [Country significantly moderates the gender gap in L2 achievement, favoring females in China and males in Türkiye](country-moderates-l2-gender-gap-china-turkiye.md) — related
-- [The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students](method-gender-interaction-algebra-games.md) — a narrower finding that bears on this claim
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — reports the opposite
-- [Sex does not significantly influence gain in learning Voice in English Grammar in the CIM and CAI groups](sex-variable-no-effect-voice-grammar.md) — related
+- The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — a narrower finding that bears on this claim
+- Achievement differences favor females over males under both teaching conditions, with a small effect — reports the opposite
+- Sex does not significantly influence gain in learning Voice in English Grammar in the CIM and CAI groups — related
 - [Male students showed a larger descriptive effect size (ES = +0.36) than female students (ES = +0.22), but the difference was not statistically significant](air-reading-gender-difference-not-significant.md) — related
 - [Before the intervention, male students scored significantly higher than female students on the English grammar pre-test](pretest-gender-difference-males-favor-grammar.md) — a narrower finding that bears on this claim
-- [Three-way interaction of group, gender and pre-achievement favored high-achievement males in the experimental group](three-way-interaction-group-gender-level.md) — related
+- Three-way interaction of group, gender and pre-achievement favored high-achievement males in the experimental group — related
 - [Male students significantly outperformed female students in listening success in most film categories](male-students-outperform-females-listening.md) — related
 - [Female participants achieved higher diagnostic accuracy than male participants across all seven cases, with the largest gaps on the most challenging cases](female-higher-diagnostic-accuracy-oral-cases.md) — reports the opposite
 - [Gender disparity in emergency self-efficacy favors males, but the behavioral capability difference is not statistically significant](gender-gap-emergency-self-efficacy-not-capability.md) — related

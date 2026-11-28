@@ -47,4 +47,4 @@ Authors' observational account of an optional secondary-school physics class run
 ## Related Claims
 - [In a teacher training workshop, most participants chose to report on an Edaq530 demonstration experiment and expected to incorporate the material into their teaching](edaq530-teacher-workshop-uptake.md) — related
 - [Chatbot-based instruction enhanced secondary students' learning experience by enabling self-paced study with less stress, time savings, and maintained motivation](chatbot-enhances-learning-experience-self-paced.md) — related
-- [School administration viewed tablet and e-textbook teaching positively, citing ease of use and student motivation](school-administration-positive-tablet-etextbook.md) — a broader claim this one bears on
+- School administration viewed tablet and e-textbook teaching positively, citing ease of use and student motivation — a broader claim this one bears on

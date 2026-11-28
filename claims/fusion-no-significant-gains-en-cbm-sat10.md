@@ -12,8 +12,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: ben-clarke-2014
-    resource: "https://eric.ed.gov/?id=ED567775"
-    title: "Ben Clarke, Christian T. Doabler, Mari Strand Cary, Derek Kosty, Scott Baker, Hank Fien, and Keith Smolkowski. (2014). Preliminary Evaluation of a Tier 2 Mathematics Intervention for First-Grade Students: Using a Theory of Change to Guide Formative Evaluation Activities. School Psychology Review, 43(2), 160-177. https://eric.ed.gov/?id=ED567775"
+    resource: "https://doi.org/10.1080/02796015.2014.12087442"
+    title: "Ben Clarke, Christian T. Doabler, Mari Strand Cary, Derek Kosty, Scott Baker, Hank Fien, and Keith Smolkowski. (2014). Preliminary Evaluation of a Tier 2 Mathematics Intervention for First-Grade Students: Using a Theory of Change to Guide Formative Evaluation Activities. School Psychology Review, 43(2), 160-177. https://eric.ed.gov/?id=ED567775 [doi:10.1080/02796015.2014.12087442](https://doi.org/10.1080/02796015.2014.12087442)"
     author: Ben Clarke, Christian T. Doabler, Mari Strand Cary, Derek Kosty, Scott Baker, Hank Fien, and Keith Smolkowski
     q: 3
     i: "?"
@@ -70,11 +70,11 @@ Same randomized pilot trial; random-effects Condition-by-Time tests on EN-CBM an
 ## Related Claims
 
 - [At-risk first graders receiving Fusion showed significantly greater gains than control peers on the proximal conceptual-understanding measure ProFusion, with a large effect](fusion-greater-profusion-gains-large-effect.md) — related
-- [An earlier preliminary investigation of ROOTS found small-to-medium positive effects on kindergarten mathematics achievement measures](roots-preliminary-small-medium-effects.md) — related
+- An earlier preliminary investigation of ROOTS found small-to-medium positive effects on kindergarten mathematics achievement measures — related
 - [In a large RCT (n = 871), Fusion Reading produced a small significant effect on word reading efficiency (Glass Δ = 0.11) but no significant differences on reading comprehension measures](fusion-striving-readers-rct-small-effects.md) — related
 - [Fusion effects on distal measures were non-significant, positive on EN-CBM and SAT-10 procedures and negative on easyCBM and SAT-10 problem solving](fusion-distal-measures-non-significant-mixed-direction.md) — related
 - [Fusion showed positive but nonsignificant effects on some distal measures and negative nonsignificant effects on others in the practitioner implementation](fusion-nonsignificant-distal-measure-effects.md) — related
 - [The Fusion intervention produced a statistically significant positive effect on the proximal ProFusion measure in a practitioner-led quasi-experimental implementation](fusion-practitioner-implementation-significant-profusion-effect.md) — related
-- [CBM scores correlated with standardized test scores but teacher grades did not correlate with either measure](cbm-correlates-with-standardized-not-grades.md) — related
-- [CBMs detected intervention gains that standardized test scores and teacher grades did not reach significance on](cbms-detect-gains-standardized-tests-miss.md) — related
-- [Duration of observation shows a small significant association with ELM EN-CBM gains](duration-observation-significant-elm-encbm.md) — related
+- CBM scores correlated with standardized test scores but teacher grades did not correlate with either measure — related
+- CBMs detected intervention gains that standardized test scores and teacher grades did not reach significance on — related
+- Duration of observation shows a small significant association with ELM EN-CBM gains — related

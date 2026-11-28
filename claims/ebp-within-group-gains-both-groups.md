@@ -48,9 +48,9 @@ Repeated measures ANOVAs in the cluster RCT (n = 74 per group) tested change fro
 - [At post-intervention the intervention group scored significantly higher than the control group on EBP knowledge and skills](ebp-posttest-group-difference.md) — related
 - [An EBP educational program produces a statistically significant intervention-by-time interaction on undergraduate nursing students' EBP knowledge and skills](ebp-program-interaction-ebp-knowledge-skills.md) — related
 - [Repeated measures ANOVA confirms significant within-group improvement over time in both intervention groups but not control](repeated-anova-within-group-improvement.md) — related
-- [Repeated measures ANOVA shows a significant score change in the experimental group from pre-test to post-test](repeated-measures-anova-games-group-change.md) — related
+- Repeated measures ANOVA shows a significant score change in the experimental group from pre-test to post-test — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
 - [Students' reading and writing scores improved significantly from pre-test to post-tests in all three classes](cle-peer-teaching-reading-writing-gains.md) — related
 - [Communication self-confidence improved significantly over time in both groups, with a significant group-by-time interaction favoring the experimental group](communication-confidence-time-effect-and-interaction.md) — related
-- [Both autonomy supportive and controlling teaching units produce significant pre-to-post learning gains](both-conditions-significant-learning-gains.md) — related
+- Both autonomy supportive and controlling teaching units produce significant pre-to-post learning gains — related

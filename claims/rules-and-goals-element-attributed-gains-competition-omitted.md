@@ -46,7 +46,7 @@ Author interpretation in the Discussion, not a tested result: the games were des
 
 ## Related Claims
 - [Competition was a constant source of enjoyment for math circle participants, with evaluation focused on the task rather than the individual](competition-enjoyment-task-focused-evaluation.md) — reports the opposite
-- [The authors attribute CAVI's vocabulary advantage to individualised pacing, instant feedback, low-anxiety interaction and motivating game features](cavi-advantage-attributed-to-feedback-autonomy-motivation.md) — related
+- The authors attribute CAVI's vocabulary advantage to individualised pacing, instant feedback, low-anxiety interaction and motivating game features — related
 - [Immediate Elaborated Feedback in a formative assessment game significantly improved students' programming knowledge, interest, and problem-solving versus systems without immediate feedback](immediate-elaborated-feedback-improves-programming-learning.md) — related
 - [Individual and teamwork challenges (language barriers, personality, competition, skill screening, software, duration) can affect game jam learning processes](game-jam-challenges-4c-affected.md) — related
 - [The authors attribute the competition group's advantage to stimulated motivation, peer guidance, and task-reporting debriefing rather than to additional equipment or instructor time](competition-mechanism-peer-evaluation-mechanism-account.md) — related

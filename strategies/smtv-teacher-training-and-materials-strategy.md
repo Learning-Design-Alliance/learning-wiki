@@ -17,7 +17,7 @@ sources:
 # Train teachers and develop materials for the structural method of vocabulary teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (2 quant-synthesis, 1 causal), `q2`–`q3` · 1 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 2 studies (2 quant-synthesis), `q3` · 1 of 2 report an effect size
 
 ## Description
 The article recommends that Teacher Training Institutions conduct workshops focused on "the morphological analyses of the words for teaching vocabulary", that secondary English teachers be trained to design graded learning activities providing oral practice under SMTV, and that textbook boards write English textbooks on the basis of SMTV with balanced stress on the four basic skills. Libraries are to be strengthened with books on the method, and further research is recommended controlling attitude, background, intelligence and gender.
@@ -41,10 +41,6 @@ The article recommends that Teacher Training Institutions conduct workshops focu
 
 ## Claims
 
-- [High, average and low achievers taught with SMTV each significantly outperformed their DMTV counterparts on the posttest](../claims/smtv-achiever-levels-posttest.md) [+W]
-- [High, average and low achievers taught with SMTV each significantly outperformed their DMTV counterparts on the retention test](../claims/smtv-achiever-levels-retention.md) [+W]
-- [Ninth-grade students taught vocabulary with the structural method significantly outperformed students taught with the definitional method on the posttest](../claims/smtv-outperforms-dmtv-posttest.md) [+W]
-- [The SMTV group significantly outperformed the DMTV group on the delayed retention test](../claims/smtv-outperforms-dmtv-retention.md) [+W]
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](../claims/morphological-instruction-improves-literacy.md) [+M]
 
 ## Related Strategies

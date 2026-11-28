@@ -47,7 +47,7 @@ Random-effects subgroup analysis (Table 5). The four named approaches showed non
 
 ## Related Claims
 - [Effect sizes for the flipped classroom are higher in humanities studies than in STEM, but the difference should not be given too much weight](discipline-moderates-flipped-classroom-effect.md) — reports the opposite
-- [Academic achievement effects of STEM practices differ significantly by publication type and education level but not by lesson type](stem-achievement-moderators-publication-type-education-level.md) — related
+- Academic achievement effects of STEM practices differ significantly by publication type and education level but not by lesson type — related
 - [The 7E model showed larger science effects than the 3E model, but evidence for 7E superiority is limited by few and geographically concentrated studies](7e-larger-effects-than-3e-science.md) — reports the opposite
 - [STEM education integrated with teaching-learning approaches shows a large overall mean effect on learning outcomes (g = 0.88) across 33 experimental studies](seitla-overall-large-effect-learning-outcomes.md) — a broader claim this one bears on
 - [Project-based learning was the most frequently studied SEITLA approach but showed a modest significant effect (g = 0.44)](seitla-project-based-modest-effect.md) — related

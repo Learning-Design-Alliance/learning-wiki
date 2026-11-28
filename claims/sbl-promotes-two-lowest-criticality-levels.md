@@ -46,6 +46,6 @@ Authors' interpretation in the Discussion and Conclusions of the qualitative pil
 
 ## Related Claims
 - [Feedback and validation, including feedback on actions taken and provision of examples and explanations, are perceived as enabling critical thinking development in SBL using technology](feedback-validation-enabler-sbl.md) — related
-- [Students rate simulation as improving critical thinking, problem solving, reporting and recording, and decision making, with communication and nursing process rated lower](simulation-improves-self-rated-maternity-skills.md) — related
+- Students rate simulation as improving critical thinking, problem solving, reporting and recording, and decision making, with communication and nursing process rated lower — related
 - [Nursing students perceived that SBL using technology can enhance critical thinking development through opportunities for meta-cognition and reflection](metacognition-net-benefits-sbl.md) — related
 - [Engagement and motivation, including safe learning environment, immersion, and autonomy, are prominent enablers of critical thinking in technologically supported SBL](engagement-motivation-enablers-sbl.md) — related

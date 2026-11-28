@@ -46,4 +46,4 @@ Within-group pre/post comparison of the experimental group (5th A, 25 students) 
 
 ## Related Claims
 - [The control group's mean score rose 3.2 points from pre-test (3.2) to post-test (6.4) under traditional teaching](control-group-pre-post-gain-3-2-points.md) — related
-- [Primary students taught 'The Representation of the Earth' with AR scored higher on the post-test than students taught traditionally (M = 7.9 vs M = 6.4)](ar-social-science-post-test-higher-than-traditional.md) — related
+- Primary students taught 'The Representation of the Earth' with AR scored higher on the post-test than students taught traditionally (M = 7.9 vs M = 6.4) — related

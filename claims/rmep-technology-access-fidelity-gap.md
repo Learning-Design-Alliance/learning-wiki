@@ -45,4 +45,4 @@ This finding comes from the implementation study's fidelity assessment across al
 
 
 ## Related Claims
-- [Fidelity of implementation in year one was moderately high (3.9 on a scale from 1 to 5 across six components), with 96 percent of sites meeting the moderate-to-high fidelity standard](cpc-fidelity-moderately-high-year-one.md) — a broader claim this one bears on
+- Fidelity of implementation in year one was moderately high (3.9 on a scale from 1 to 5 across six components), with 96 percent of sites meeting the moderate-to-high fidelity standard — a broader claim this one bears on

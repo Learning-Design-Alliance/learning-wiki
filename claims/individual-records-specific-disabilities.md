@@ -51,7 +51,7 @@ Case analysis of one grade VII boy's Cleveland Survey Arithmetic Tests performan
 ## Related Claims
 - [DD children show operation-specific hyperactivation: greater IPS, superior parietal lobule and fusiform activity during subtraction, while during addition only the right superior parietal lobule differs (lower in DD)](dd-subtraction-specific-parietal-hyperactivation.md) — related
 - [Children with developmental dyscalculia are disproportionately impaired on subtraction accuracy relative to addition, showing a significant group × operation interaction](dd-subtraction-accuracy-deficit-interaction.md) — related
-- [Comparison with standard scores suggested three groupings of pupils with distinct instructional needs](three-groupings-from-standard-scores.md) — a broader claim this one bears on
+- Comparison with standard scores suggested three groupings of pupils with distinct instructional needs — a broader claim this one bears on
 - [Adults with dyslexia are slower than controls on single-digit arithmetic, with a larger multiplication-minus-subtraction reaction-time difference, even after controlling digit identification speed](dyslexia-slower-single-digit-arithmetic-rt.md) — related
 - [In arithmetic practice tests, pupils carry the previous operation's mental set into the next examples, and a supplementary lesson in shifting processes improves both accuracy and speed](operation-set-carryover-arithmetic-courtis.md) — related
 - [When the other operation is not controlled, subtraction models include left IPS and multiplication models include right AG](control-models-include-ips-and-ag.md) — related

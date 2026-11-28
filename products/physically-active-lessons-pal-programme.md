@@ -13,7 +13,7 @@ generated:
 # Physically Active Lessons (PAL) programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 9 claims (6 for, 1 mixed, 2 against) · 4 studies (2 causal, 2 qualitative), `q2` · 0 of 4 report an effect size · 9 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 against) · 3 studies (2 qualitative, 1 causal), `q2` · 0 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 A University of Bristol-developed primary-school programme that integrates short bouts of physical activity with literacy and numeracy instruction for UK pupils.
@@ -26,8 +26,6 @@ A University of Bristol-developed primary-school programme that integrates short
 - **Physically active academic lessons that preserve instructional time**: A lesson-level design pattern in which academic content is taught through movement rather than added as a separate activity break. The article emphasizes that "A + PAAC will alter the classroom environment by providing existing academic lessons taught using physical activity. Thus, the amount of time devoted to academic instruction is not diminished." Lessons are short (two 10-minute lessons per day, 5 days per week) and their scope is limited only by teacher creativity. (Donnelly Joseph E et al. (2013))
 
 ### Claims
-- [The PAL pilot found no differences in literacy or numeracy attainment between intervention and control pupils at post-test](../claims/pal-pilot-no-attainment-differences.md) [+M]
-- [Feasibility of implementing PAL in classrooms was mixed: initial enthusiasm faded as teacher workload accumulated](../claims/pal-feasibility-mixed-enthusiasm-faded.md) [~M]
 - [Teachers perceive that combining movement with academic content consolidates learning, particularly for practice-friendly concepts such as multiplication tables](../claims/pal-movement-academic-consolidates-learning-perceived.md) [+M]
 - [Teachers perceive that the PAL program improves student attention and focus immediately after sessions, an effect that faded over the course of the day](../claims/pal-temporary-attention-focus-benefit.md) [+M]
 - [Lack of teacher confidence and competence is a central barrier to PAL implementation](../claims/pal-teacher-confidence-competence-barrier.md) [+M]

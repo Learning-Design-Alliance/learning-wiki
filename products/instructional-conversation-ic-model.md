@@ -13,7 +13,7 @@ generated:
 # Instructional Conversation (IC) model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A CREDE-informed instructional intervention in which teachers receive professional development and ongoing coaching to implement instructional conversations, particularly for English-language learners.
@@ -24,8 +24,6 @@ A CREDE-informed instructional intervention in which teachers receive profession
 - **Instructional Conversations pair direct teaching with teacher-led open-ended group discussion**: Instructional Conversations is a discussion-centered reading approach combining explicit instruction with teacher-led group discussion. The article states that "The instructional conversation approach included both instructional and conversational elements." The teacher explicitly explains the lesson text, directly teaches reading skills, and then guides discussion with an open-ended initiating question concerning controversial issues in a text segment, offering follow-up uptake questions to prompt further discussion and clarify ambiguities. (Shen (2013))
 
 ### Claims
-- [IC treatment students outperform controls in English Language Arts across the full sample (β = .120, p<.05)](../claims/ic-treatment-ela-gain-full-sample.md) [+M]
-- [ELL students taught by IC teachers outperform ELL control students in English Language Arts by .25 (p<.001)](../claims/ic-ell-ela-outperformance.md) [+M]
 - [Discussion-based instruction improves interpretive comprehension over basal instruction in EFL college students](../claims/discussion-based-instruction-improves-interpretive-comprehension-efl.md) [+M]
 
 ## Related Products and Programmes

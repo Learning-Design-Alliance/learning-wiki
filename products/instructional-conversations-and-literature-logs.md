@@ -19,7 +19,7 @@ sources:
 # Instructional Conversations and Literature Logs
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (7 for, 1 mixed) · 3 studies (2 causal, 1 quant-synthesis), `q2`–`q3` · 1 of 3 report an effect size · 8 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (1 causal, 1 quant-synthesis), `q2` · 1 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 A programme developed by William Saunders and Claude Goldenberg for English language learners that combines teacher-facilitated small-group instructional conversations with literature-log writing and sharing.
@@ -37,8 +37,6 @@ A programme developed by William Saunders and Claude Goldenberg for English lang
 - [Instructional Conversations and Literature Logs produce statistically significant positive effects on factual and interpretive story comprehension in a short-term randomized trial with English language learners](../claims/ic-ll-significant-story-comprehension-rct.md) [+W]
 - [When implemented alone, neither Literature Logs nor Instructional Conversations produced statistically significant comprehension effects, in contrast to the combined intervention](../claims/ic-ll-single-component-effects-nonsignificant.md) [+W]
 - [The WWC improvement index is +31 percentile points for English language development and +3 percentile points for reading achievement](../claims/fast-forword-improvement-index-eld-reading.md) [+W]
-- [ELL students taught by IC teachers outperform ELL control students in English Language Arts by .25 (p<.001)](../claims/ic-ell-ela-outperformance.md) [+M]
-- [No differences between IC experimental and control non-ELL students in any content area](../claims/ic-no-effect-non-ell-students.md) [~M]
 
 ## Related Products and Programmes
 -

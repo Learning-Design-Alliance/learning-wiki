@@ -12,8 +12,8 @@ newest_evidence: 2005
 recheck_by: 2008
 sources:
   - id: kim-2005
-    resource: "https://eric.ed.gov/?q=Can+Only+Intelligent+People+Be+Creative"
-    title: "Kim, K. H. (2005). Can Only Intelligent People Be Creative? A Meta-Analysis. The Journal of Secondary Gifted Education, XVI(2/3), 57-66. https://eric.ed.gov/?q=Can+Only+Intelligent+People+Be+Creative"
+    resource: "https://doi.org/10.4219/jsge-2005-473"
+    title: "Kim, K. H. (2005). Can Only Intelligent People Be Creative? A Meta-Analysis. The Journal of Secondary Gifted Education, XVI(2/3), 57-66. https://eric.ed.gov/?q=Can+Only+Intelligent+People+Be+Creative [doi:10.4219/jsge-2005-473](https://doi.org/10.4219/jsge-2005-473)"
     author: Kim, K. H.
     q: 3
     i: "?"

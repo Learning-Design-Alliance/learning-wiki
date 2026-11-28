@@ -13,7 +13,7 @@ generated:
 # Coaching
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 38 claims (23 for, 11 mixed, 4 against) · 39 studies (11 review, 10 causal, 5 quant-synthesis, 5 qualitative, 4 design, 2 associational, 2 theoretical), `q2`–`q4` · 3 of 39 report an effect size · 30 claims rest on one study
+> **Evidence** · 35 claims (22 for, 9 mixed, 4 against) · 37 studies (10 causal, 10 review, 5 quant-synthesis, 4 qualitative, 4 design, 2 associational, 2 theoretical), `q2`–`q4` · 3 of 37 report an effect size · 27 claims rest on one study
 
 ## Description
 Coaching is the provision of individualized support and guidance while learners actively perform a task. The coach observes performance, diagnoses gaps between current and target performance, and intervenes with hints, questions, modeling, or [Feedback](feedback.md) calibrated to what the learner needs at that moment. Unlike one-time instruction, coaching is sustained and adaptive — support rises and falls with learner performance.
@@ -62,13 +62,12 @@ Coaching accelerates skill development by keeping learners in a productive strug
 - [In five scaled early learning coaching systems, coach-to-site ratios averaged about 1 coach per 22 sites, dosage varied widely, and participants perceived benefits in educator satisfaction, practice, and program quality](../claims/scaled-coaching-systems-case-study-findings.md) [~W]
 - [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing larger gains in a randomized trial](../claims/pd-coaching-expert-support-gains.md) [+W]
 - [Real-time in-session feedback remains rare among presentation-coaching systems](../claims/real-time-feedback-rare-in-coaching-systems.md) [~W]
-- [LASSI Self-Regulation cluster scores showed the greatest pre/post gain among coached students, with increasing trends in all three clusters](../claims/lassi-self-regulation-gains-adhd-coaching.md) [+W] — attached 2026-10-16 from Parker et al. (2010), which proposed "Edge Foundation coaching model"; tests this page's relationship.
-- [Participants' average semester GPA rose from 3.05 to 3.22 during the coaching semester, though most students did not attribute grade changes to coaching](../claims/gpa-trend-during-coaching-pilot.md) [~W] — attached 2026-10-16 from Parker et al. (2010), which proposed "Edge Foundation coaching model"; tests this page's relationship.
+- LASSI Self-Regulation cluster scores showed the greatest pre/post gain among coached students, with increasing trends in all three clusters [+W] — attached 2026-10-16 from Parker et al. (2010), which proposed "Edge Foundation coaching model"; tests this page's relationship.
+- Participants' average semester GPA rose from 3.05 to 3.22 during the coaching semester, though most students did not attribute grade changes to coaching [~W] — attached 2026-10-16 from Parker et al. (2010), which proposed "Edge Foundation coaching model"; tests this page's relationship.
 - [No significant differences in learning measures across teacher-coached, researcher-coached, and BioWorld-alone conditions](../claims/bioworld-coaching-condition-null-manova.md) [-W]
 - [Expert modeling, feedback, hints, and multiple strategies improve cognitive outcomes, but question prompts show no evident difference from control](../claims/scaffolding-strategy-moderator-question-prompts-null.md) [+W]
 - [Coaching and pretest effects on PISA performance were studied separately for each content domain (reading and mathematics)](../claims/pisa-coaching-effects-studied-per-content-domain.md) [~W]
 - [Student ratings of hint and feedback content trend negatively at 60% cultural density, likely linked to informal dialect](../claims/negative-ratings-60-percent-density-hints-feedback.md) [~W]
-- [Coaching systems offer advice based on an interpretation of interaction indicators](../claims/coaching-systems-offer-advice-interpreted-indicators.md) [~W]
 - [Use of a previously validated coaching model yields significantly higher change scores but not significantly higher final performance scores](../claims/validated-coaching-model-change-scores-only.md) [~W]
 - [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](../claims/vbc-higher-final-performance-scores.md) [+W]
 - [Video-based coaching produces significantly larger improvement from baseline to final assessment than control feedback](../claims/vbc-larger-change-scores-baseline.md) [+W]

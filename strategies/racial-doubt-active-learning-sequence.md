@@ -17,7 +17,7 @@ sources:
 # Sequence of active-learning exercises for raising racial doubt in race-related courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a concrete lesson sequence: students fill out the Census race question and discuss difficulty self-identifying; classify people from twenty-seven countries by nationality alone as white, not white, or not sure; discuss in small groups why they classified as they did; read key literature, watch interactive lectures and the documentary Race the Power of an Illusion, and visit the RACE exhibit; write and share personal narratives of their racial experiences; and attempt to classify photographed individuals by race. The sequence aims to make race-related issues personal and to let students "take the role of the other."
@@ -42,12 +42,6 @@ The article describes a concrete lesson sequence: students fill out the Census r
 
 ## Claims
 
-- [All racial and ethnic subgroups in the treated class shifted toward uncertainty about racial classifications after the lessons](../claims/all-racial-subgroups-shifted-toward-uncertainty.md) [+W]
-- [Students entered the courses highly confident they could identify their own and others' race and ethnicity](../claims/baseline-overconfidence-race-identification.md) [+W]
-- [Students explained their national-origin racial classifications as derived from media depictions rather than direct knowledge](../claims/media-derived-nationality-stereotypes.md) [+W]
-- [Treated students attributed their new uncertainty to personal and emotive engagement with classmates' self-identified racial narratives](../claims/personal-narratives-drove-racial-doubt.md) [+W]
-- [Both male and female students in the treated class showed statistically significant increases in uncertainty about racial classifications](../claims/sex-subgroups-significant-uncertainty-increase.md) [+W]
-- [Before the lessons, the treated and non-treated classes did not differ significantly in how they classified the twenty-seven nationalities](../claims/time1-no-baseline-difference-racial-classification.md) [+W]
 
 ## Related Strategies
 - [Active Learning](../principles/active-learning.md)

@@ -67,5 +67,5 @@ University-mandated course evaluations were scanned for story mentions across th
 - [Student self-reported negative-emotion responses about metabolism decreased and positive responses increased from week 4 to week 16 in a course using an illustrated story, in one uncontrolled pre-post study](storytelling-improved-metabolism-attitudes.md) — related
 - [Students perceived their understanding of metabolism as significantly improved over the semester](storytelling-improved-perceived-understanding.md) — related
 - [Interviewed students named competing theories, news and concept cartoons as their favourite argumentation activities, giving reasons that differed by activity, chiefly easier argument creation and better expression of ideas](absl-favorite-activities-ranking.md) — related
-- [Experimental-group students most frequently named Kahoot as what helped them prepare for the exam](kahoot-named-top-exam-prep-tool.md) — related
-- [Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation](kahoot-fun-engaging-positive-experience.md) — related
+- Experimental-group students most frequently named Kahoot as what helped them prepare for the exam — related
+- Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation — related

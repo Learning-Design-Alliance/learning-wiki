@@ -76,7 +76,7 @@ Method comparison within the same secondary review. The authors speculated that 
 - [Structured and ill-structured mCSCL teaching methods show similar effects; competitive methods (TGT, STAD) were not significant](mcscl-teaching-method-moderator.md) — related
 - [Achievement effects of cooperative learning are similar across experiment durations of 3–8, 9–14, and 15–20 weeks](cooperative-learning-achievement-duration-moderator.md) — related
 - [Achievement effects do not differ significantly across cooperative learning techniques; unstructured and STAD show the highest point estimates](cooperative-learning-technique-moderator.md) — related
-- [Students in Cooperative TGT classrooms learned to socialise while learning mathematics and became more active learners](tgt-students-socialise-while-learning-mathematics.md) — related
+- Students in Cooperative TGT classrooms learned to socialise while learning mathematics and became more active learners — related
 - [Teaching electrochemical cells via STAD cooperative learning combined with models raises undergraduate achievement more than STAD alone or traditional teaching](stad-with-models-beats-stad-and-traditional-electrochemical-cells.md) — a narrower finding that bears on this claim
 - [Evidence on cooperative learning in Asian contexts is mixed relative to Western findings](cooperative-learning-asian-context-mixed-evidence.md) — a narrower finding that bears on this claim
 - [The article reports prior studies found cooperative learning more effective than traditional methods across grades including preschool](cooperative-learning-literature-more-effective.md) — related

@@ -45,5 +45,5 @@ The abstract reports this aptitude-treatment analysis as part of the same Air Fo
 
 
 ## Related Claims
-- [Six types of Air Force training aids used with lecture showed no appreciable differences in training effectiveness](no-appreciable-differences-six-training-aids-lecture.md) — related
+- Six types of Air Force training aids used with lecture showed no appreciable differences in training effectiveness — related
 - [Students with low initial reading and math proficiency grew faster over two school years than students with higher initial proficiency, with the inverse relation stronger in math than reading](low-initial-proficiency-faster-growth-grades-1-5.md) — related

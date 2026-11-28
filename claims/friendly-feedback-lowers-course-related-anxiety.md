@@ -67,7 +67,7 @@ The time-by-group interaction was significant and post hoc tests showed the anxi
 - [Replacing formal tests with friendly feedback reduces medical students' experienced stress during the anatomy dissection course compared with weekly testing](friendly-feedback-reduces-stress-in-dissection-course.md) — possibly the same claim (merge candidate)
 - [Intrinsic motivation declines over the dissection course in all groups but stays higher under Friendly Feedback than under weekly testing at t3, t4 and t8](friendly-feedback-sustains-intrinsic-motivation.md) — related
 - [Friendly Feedback raises medical students' self-efficacy during the dissection course compared with weekly testing](friendly-feedback-raises-self-efficacy.md) — related
-- [Humorous video clips prior to a fish dissection reduce state anxiety compared to a life-history control video](humor-video-reduces-pre-dissection-anxiety.md) — related
+- Humorous video clips prior to a fish dissection reduce state anxiety compared to a life-history control video — related
 - [VDT use was associated with reduced cadaveric dissection-related anxiety, including lower pre-exam STAI scores](vdt-reduces-dissection-anxiety-stai.md) — related
 - [Positive affect declines over the dissection course in all groups, but the decline is weaker and positive affect is higher under Friendly Feedback at mid-course and late time points](friendly-feedback-preserves-positive-affect.md) — related
 - [Most students reported lower pre-exam anxiety before the collaborative whisper exam compared to traditional individual written examinations](whisper-exam-lower-perceived-stress.md) — related

@@ -47,4 +47,4 @@ Authors' stated limitation in the Discussion section; this is an interpretive st
 ## Related Claims
 - [Static balance (BESS total score) improved over six months in young ballet students regardless of mirror condition](bess-improvement-over-six-months-young-dancers.md) — related
 - [Six months of ballet lessons with a mirror did not improve static balance more than lessons without a mirror in 9–10-year-old female dancers](mirror-lessons-no-balance-benefit-young-dancers.md) — related
-- [The RAS program improved static and dynamic balance, including Berg Balance Scale score and CoP sway measures](ras-music-movement-improves-balance-cp.md) — related
+- The RAS program improved static and dynamic balance, including Berg Balance Scale score and CoP sway measures — related

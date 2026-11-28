@@ -49,5 +49,5 @@ Conference report of a correlational study presented at the Chicago meetings: Ar
 - [Alpha subtests differ in predicting grades, with correlations from .17 (Test 3) to .37 (Test 7) among seniors](alpha-subtest-correlation-range.md) — a narrower finding that bears on this claim
 - [Alpha predicts academic standing better in Agriculture (r = .54) than in Arts or Engineering, and subtest patterns vary by college](alpha-correlation-varies-by-college.md) — related
 - [Correlations between Alpha and grades vary by class standing, lowest for graduates (r = .15) and highest for seniors (r = .38)](alpha-grades-correlation-class-standing.md) — related
-- [Army Alpha scores correlate moderately with first-semester college scholarship, and correlations were higher when students took the test seriously](alpha-correlation-total-scholarship-dartmouth.md) — related
+- Army Alpha scores correlate moderately with first-semester college scholarship, and correlations were higher when students took the test seriously — related
 - [The low Alpha–school-standing correlation is difficult to explain and investigators report conflicting correlation results](low-intelligence-school-correlation-unexplained.md) — related

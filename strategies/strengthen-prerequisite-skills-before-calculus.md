@@ -17,7 +17,7 @@ sources:
 # Strengthen prerequisite skills in algebra, analytic geometry and differential calculus before Integral Calculus
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends building strong foundations in prerequisite skills, stating "there must be a strong foundations on students pre-requisite skills, specifically on algebra, analytic geometry and differential calculus". It further recommends College Algebra carry five units like Analytic Geometry and Differential Calculus, and strict implementation of student admission policy, because students' performance in Integral Calculus will remain low without this foundation.
@@ -38,7 +38,6 @@ The article recommends building strong foundations in prerequisite skills, stati
 
 ## Claims
 
-- [Students entered the Integral Calculus experiment with near-zero pretest scores, indicating weak prerequisite preparation](../claims/calculus-students-weak-prerequisite-background.md) [+M]
 
 ## Related Strategies
 

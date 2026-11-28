@@ -17,7 +17,7 @@ sources:
 # Weekly grade-level communities of instructional practice built around formative assessment evidence
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 In the MFAS intervention, treatment teachers participated in weekly community of instructional practice (CIP) meetings with members of their grade-level team, facilitated by district lead teachers. The meetings focused on implementation of MFAS-CCSS and differentiation of mathematics instruction based on the results. The authors state the findings support the benefits of teachers engaging in communities of instructional practices to discuss student work and analyze formative assessment data for differentiated instruction.
@@ -41,10 +41,6 @@ In the MFAS intervention, treatment teachers participated in weekly community of
 
 ## Claims
 
-- [MFAS produced a statistically significant positive effect of 0.24 on Grade 1 student mathematics achievement](../claims/mfas-grade1-student-effect-024.md) [+W]
-- [MFAS produced a statistically significant positive effect of 0.20 on Kindergarten student mathematics achievement](../claims/mfas-kindergarten-student-effect-020.md) [+W]
-- [MFAS showed no statistically significant effects on observed classroom formative-assessment practice on any OPFAM subscale](../claims/mfas-no-opfam-observation-effect.md) [-W]
-- [MFAS use produced a statistically significant positive effect of 0.26 on teacher mathematics content knowledge in Grades K-1](../claims/mfas-teacher-mkt-effect-026.md) [+W]
 
 ## Related Strategies
 

@@ -64,7 +64,7 @@ Item rankings aggregated across the three groups from the opinion questionnaire;
 
 
 ## Related Claims
-- [Teacher-assessed group working behavior was rated at a high level and student self-assessment at a high to highest level under Learning Together](lt-group-working-behavior-high-ratings.md) — related
+- Teacher-assessed group working behavior was rated at a high level and student self-assessment at a high to highest level under Learning Together — related
 - [Pre-service teachers who learned via SWBL reported high satisfaction with the environment](swbl-high-satisfaction-pre-service-teachers.md) — related
 - [For method satisfaction degree in TACE teaching, PBL combined with CBL was the most satisfied among students, followed by PBL alone](pbl-cbl-most-satisfied-tace-students.md) — related
 - [Learning Together technique significantly raised learning achievement in a Modern French Literature course, with the lowest pre-test students gaining the most](lt-technique-significant-achievement-gains-french-literature.md) — related

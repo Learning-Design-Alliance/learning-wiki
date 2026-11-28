@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: eyüp-yurt-seyat-polat-2015
-    resource: "https://eric.ed.gov/?id=EJ1105368"
-    title: "Eyüp Yurt & Seyat Polat. (2015). The Effectiveness of Multiple Intelligence Applications on Academic Achievement: A Meta-Analysis. Journal of Social Studies Education Research 6(1), 84-122. https://eric.ed.gov/?id=EJ1105368"
+    resource: "https://doi.org/10.17499/jsser.75161"
+    title: "Eyüp Yurt & Seyat Polat. (2015). The Effectiveness of Multiple Intelligence Applications on Academic Achievement: A Meta-Analysis. Journal of Social Studies Education Research 6(1), 84-122. https://eric.ed.gov/?id=EJ1105368 [doi:10.17499/jsser.75161](https://doi.org/10.17499/jsser.75161)"
     author: "Eyüp Yurt & Seyat Polat"
     q: 3
     i: "?"

@@ -49,4 +49,4 @@ The author's own interpretation (observation 5) of the seven-month drill experim
 
 ## Related Claims
 - [Daily speed drills produced an 18.7% relative gain in silent reading speed among grade 4-6 pupils without injuriously affecting quality of reproduction](speed-drills-raise-reading-speed-without-quality-loss.md) — related
-- [In good adult writers, maximum speed within an arc rises with radial length (Spearman rank correlation 0.96 across 33 segments), approaching a fixed limit; poorer writers and children show much lower correlation](radial-length-speed-correlation-good-writers.md) — related
+- In good adult writers, maximum speed within an arc rises with radial length (Spearman rank correlation 0.96 across 33 segments), approaching a fixed limit; poorer writers and children show much lower correlation — related

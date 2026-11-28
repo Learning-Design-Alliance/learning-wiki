@@ -45,10 +45,10 @@ Dependent-groups t-test on CCT-X scores of the 30-student control group taught w
 
 
 ## Related Claims
-- [Using cartoons in social studies lessons significantly increases grade 4 students' awareness of water issues compared with traditional teaching](cartoons-increase-water-awareness-grade4.md) — related
+- Using cartoons in social studies lessons significantly increases grade 4 students' awareness of water issues compared with traditional teaching — related
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](concept-cartoons-increase-cct-x-experimental-group.md) — related
-- [Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science](concept-cartoons-posttest-advantage-quasi-experiment.md) — related
+- Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science — related
 - [Group main effect: concept cartoon teaching explained 18% of variance in critical thinking scores between groups](group-main-effect-18-percent-variance.md) — related
 - [No significant overall change in CCT-X scores from pre-test to post-test regardless of group](measurement-main-effect-not-significant.md) — related
 - [The group-by-measurement interaction in CCT-X scores significantly favoured the concept cartoon group](group-measurement-interaction-favours-cartoons.md) — reports the opposite
-- [Within the experimental group, the modeling based science education program was followed by a statistically significant increase in critical thinking scores from pre-test to post-test](mbsep-experimental-group-prepost-gain.md) — related
+- Within the experimental group, the modeling based science education program was followed by a statistically significant increase in critical thinking scores from pre-test to post-test — related

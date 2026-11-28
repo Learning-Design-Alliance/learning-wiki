@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: ramsburg-2015
-    resource: "https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22"
-    title: "Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22"
+    resource: "https://doi.org/10.1037/edu0000050"
+    title: "Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22 [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)"
     author: "Ramsburg, J. T., & Ohlsson, S."
     q: 2
     i: 2

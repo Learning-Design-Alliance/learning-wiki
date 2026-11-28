@@ -17,7 +17,7 @@ sources:
 # Combining book access with trained parent involvement is a promising approach to improving literacy skills over the summer
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article concludes that providing access to appropriate books and maximizing the role of parents could serve as an effective approach to improving literacy skills, based on the RCT findings of gains in comprehension, fluency, and receptive vocabulary. Parents were trained in paired reading plus comprehension, fluency, and vocabulary strategies, and children received weekly interest- and level-matched books. The authors recommend school boards implement this type of intervention for children in Grades 3 to 6 after replication in larger-scale studies.
@@ -39,9 +39,6 @@ The article concludes that providing access to appropriate books and maximizing 
 - receptive vocabulary
 
 ### Claims
-- [Summer Parent Book Reading Improves Reading Comprehension](../claims/summer-parent-book-reading-improves-reading-comprehension.md) [+M]
-- [Summer Parent Book Reading Improves Reading Fluency](../claims/summer-parent-book-reading-improves-reading-fluency.md) [+M]
-- [Summer Parent Book Reading Improves Receptive Vocabulary](../claims/summer-parent-book-reading-improves-receptive-vocabulary.md) [+M]
 
 ## Related Designs
 - 

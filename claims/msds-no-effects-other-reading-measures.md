@@ -45,7 +45,7 @@ Impact analysis across the 11 reading measures in the same program-level randomi
 
 
 ## Related Claims
-- [Adults who completed supplemental basic-skills tutoring showed significant pre-to-post gains across a battery of decoding, word recognition, fluency, and comprehension measures](adult-completers-significant-gains-basic-reading.md) — related
+- Adults who completed supplemental basic-skills tutoring showed significant pre-to-post gains across a battery of decoding, word recognition, fluency, and comprehension measures — related
 - [Learners in K-3 structured decoding curricula adapted for adults (comparison group) did not differ significantly from treatment or control groups on any reading measure](k3-adapted-curricula-no-differential-gains.md) — related
 - [The MSDS structured decoding curriculum produced a small but significant effect on adult learners' pseudoword decoding (WJR Word Attack) relative to control instruction](msds-small-significant-word-attack-effect.md) — related
 - [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — related
@@ -59,12 +59,12 @@ Impact analysis across the 11 reading measures in the same program-level randomi
 - [Treatment effects on word recognition differed by native status: the curriculum was more effective for native than non-native adults, though subgroup impacts were not individually significant](treatment-native-status-interaction-word-recognition.md) — related
 - [Word-reading interventions significantly improve decoding, nonword decoding, reading comprehension, and spelling (g = 0.29-0.45) but not reading fluency](word-reading-interventions-outcome-type-effects.md) — related
 - [Word-reading interventions yield significant positive effects on adolescent literacy outcomes overall (g = 0.30)](word-reading-interventions-significant-adolescent-literacy-g030.md) — related
-- [Struggling adult readers made significant reading gains across all instructional groups, but all improvements were associated with small effect sizes](adult-literacy-significant-gains-small-effect-sizes.md) — related
+- Struggling adult readers made significant reading gains across all instructional groups, but all improvements were associated with small effect sizes — related
 - [In a reservation-school literacy assessment study, fourth-grade AI/AN students were average or above in phonemic awareness, word recognition, vocabulary, and reading rate but low in comprehension](ai-an-fourth-grade-skills-comprehension-split.md) — related
 - [A 13-week multicomponent small-group reading intervention did not produce significantly better word reading, comprehension, or fluency outcomes than typical remedial instruction for middle school students with severe reading difficulties](multicomponent-reading-intervention-null-effect-middle-school-severe-readers.md) — related
-- [Only one between-group difference emerged: the Control/Comparison, Decoding and Fluency, and DCEF groups showed stronger word attack outcomes than the Extensive Reading group](word-attack-group-differences-er-weakest.md) — related
+- Only one between-group difference emerged: the Control/Comparison, Decoding and Fluency, and DCEF groups showed stronger word attack outcomes than the Extensive Reading group — related
 - [Literacy First shows strong ESSA evidence of positive effects in phonics and related alphabetics, reading fluency, and reading comprehension for grades K–2](literacy-first-strong-evidence-phonics-fluency-comprehension.md) — related
-- [Program-specific gains appeared only in isolated t-tests: GRR on reading comprehension and RAVE-O on word-level efficiency measures](program-specific-ttest-gains.md) — related
+- Program-specific gains appeared only in isolated t-tests: GRR on reading comprehension and RAVE-O on word-level efficiency measures — related
 - [The program showed no significant overall math difference, though items on visual-spatial vocabulary and nonstandard measurement improved for the treatment condition](nico-nor-math-null-with-item-gains.md) — related
 - [The multi-component intervention produced statistically significant advantages over business-as-usual on one decoding measure (ES = 0.58) and one fluency measure (ES = 0.46), but not on reading comprehension](intervention-gains-decoding-fluency-not-comprehension.md) — related
 - [GraphoGame exposure significantly improved grade one students' ciNyanja spelling (decoding) scores relative to control in a randomized Lusaka intervention](graphogame-improves-zambian-grade1-spelling.md) — related
@@ -73,7 +73,7 @@ Impact analysis across the 11 reading measures in the same program-level randomi
 - [Struggling K–6 readers tutored twice weekly by minimally trained college students made significantly greater gains than controls in letter-word identification, word attack, and passage comprehension](structured-tutoring-gains-wlpb.md) — related
 - [In a large RCT (n = 871), Fusion Reading produced a small significant effect on word reading efficiency (Glass Δ = 0.11) but no significant differences on reading comprehension measures](fusion-striving-readers-rct-small-effects.md) — related
 - [Units of Sound showed no statistically significant effect on spelling (SWST), with a negative non-significant effect size of -0.07](units-of-sound-no-significant-spelling-effect.md) — related
-- [ATC produced no statistically significant difference from business-as-usual controls on the confirmatory Word Attack measure over two years](atc-no-significant-word-attack-impact.md) — related
+- ATC produced no statistically significant difference from business-as-usual controls on the confirmatory Word Attack measure over two years — related
 - [Native-speaker judges' fluency ratings showed no significant between-group difference (p = .051, d = 1.0)](native-speaker-fluency-ratings-not-significant.md) — related
 - [The grade-3 intervention produced significant immediate post-test effects on spelling, reading comprehension, reading speed and word decoding](immediate-posttest-effects-grade3.md) — related
 - [Five years after the intervention, no significant group differences remained on vocabulary, working memory, spelling, reading comprehension or reading speed](no-sustained-differences-other-measures.md) — related

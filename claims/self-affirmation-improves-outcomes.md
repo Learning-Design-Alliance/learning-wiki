@@ -109,7 +109,7 @@ Following an earlier successful large-scale replication in the same Midwestern s
 - [Program-based studies show mixed results: a large inquiry-curriculum study found higher achievement, while two carefully designed comparison studies found no differences](program-based-studies-mixed-results.md) — related
 - [The review reports that a brief values-affirmation writing assignment raised Black students' semester grades, narrowing the Black-White achievement gap](values-affirmation-grade-gains-reported.md) — related
 - [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — related
-- [In a four-wave MOOC intervention study, statistically significant first-wave findings failed to replicate in subsequent preregistered waves](mooc-intervention-first-wave-findings-failed-to-replicate.md) — related
+- In a four-wave MOOC intervention study, statistically significant first-wave findings failed to replicate in subsequent preregistered waves — related
 - [Self-efficacy motivational feedback messages yielded the best learning gains among three theory-based motivational interventions in Experiment 2](self-efficacy-messages-best-learning-gains.md) — related
 - [Student and teacher engagement with the values-affirmation exercise declined notably by the fourth administration](engagement-declines-by-fourth-exercise.md) — related
 - [A district-wide randomized trial of values affirmation in 7th grade produced significant but relatively modest impacts compared to prior studies](values-affirmation-district-trial-modest-impacts.md) — related
@@ -118,8 +118,8 @@ Following an earlier successful large-scale replication in the same Midwestern s
 - [The article found no evidence that theorized moderators of self-affirmation effects (implementation, individual, or social-context differences) explained the difference between cohorts.](moderators-cannot-explain-difference.md) — related
 - [The article found no evidence of greater benefits for potentially threatened students or differential effectiveness by prior academic performance in cohort 2.](no-differential-benefit-threatened-or-prior-achievement.md) — related
 - [There was no difference by experimental condition in the trajectory of GPA across terms for Black and Hispanic students in cohort 2.](no-trajectory-difference-cohort2.md) — related
-- [Self-affirmation did not close the Black-White achievement gap, contradicting earlier findings](self-affirmation-no-black-white-gap-reduction.md) — reports the opposite
-- [Self-affirmation writing showed no overall average effect on seventh-grade state test scores in a district-wide randomized trial](self-affirmation-no-overall-test-score-effect.md) — related
+- Self-affirmation did not close the Black-White achievement gap, contradicting earlier findings — reports the opposite
+- Self-affirmation writing showed no overall average effect on seventh-grade state test scores in a district-wide randomized trial — related
 - [Students facing stereotype threat show larger cortisol and blood pressure increases in evaluative situations, and values-affirmation exercises can counteract stereotype threat effects for months or years](stereotype-threat-cortisol-values-affirmation.md) — related
 - [Values affirmation substantially reduced the male-female performance and learning difference in college introductory physics (Miyake et al.)](values-affirmation-reduced-gender-gap-introductory-physics.md) — related
 - [Open access does not equalize benefit: MOOCs are disproportionately used by high-SES students, but social-belonging and value-affirmation interventions increased persistence and completion for students from less developed countries](mooc-ses-gap-belonging-intervention.md) — related

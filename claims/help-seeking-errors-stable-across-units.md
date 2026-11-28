@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2008
 sources:
   - id: koedinger-2008
-    resource: "https://learnlab.org/"
-    title: "Koedinger, K., Aleven, V., Roll, I., & Baker, R. (2008). In vivo experiments on whether supporting metacognition in intelligent tutoring systems yields robust learning. https://learnlab.org/"
+    resource: "https://doi.org/10.4324/9780203876428-29"
+    title: "Koedinger, K., Aleven, V., Roll, I., & Baker, R. (2008). In vivo experiments on whether supporting metacognition in intelligent tutoring systems yields robust learning. https://learnlab.org/ [doi:10.4324/9780203876428-29](https://doi.org/10.4324/9780203876428-29)"
     author: "Koedinger, K., Aleven, V., Roll, I., & Baker, R."
     q: 2
     i: 3

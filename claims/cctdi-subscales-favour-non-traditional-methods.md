@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: lee-juhee-2016
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025580/"
-    title: "Lee JuHee, Lee Yoonju, Gong SaeLom, Bae Juyeon, Choi Moonki. (2016). A meta-analysis of the effects of non-traditional teaching methods on the critical thinking abilities of nursing students. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025580/"
+    resource: "https://doi.org/10.1186/s12909-016-0761-7"
+    title: "Lee JuHee, Lee Yoonju, Gong SaeLom, Bae Juyeon, Choi Moonki. (2016). A meta-analysis of the effects of non-traditional teaching methods on the critical thinking abilities of nursing students. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025580/ [doi:10.1186/s12909-016-0761-7](https://doi.org/10.1186/s12909-016-0761-7)"
     author: Lee JuHee, Lee Yoonju, Gong SaeLom, Bae Juyeon, Choi Moonki
     q: 3
     i: 1
@@ -54,7 +54,7 @@ Subscale meta-analysis of CCTDI datasets using random effects model. Six subscal
 - [Non-traditional teaching methods significantly improve critical thinking dispositions in nursing students compared to control groups](non-traditional-methods-improve-ct-dispositions.md) — a broader claim this one bears on
 - [Non-traditional teaching methods significantly improve critical thinking skills in nursing students compared to control groups](non-traditional-methods-improve-ct-skills.md) — related
 - [Descriptive means moved in opposite directions: the treatment group's critical thinking disposition mean rose while the control group's fell](ctd-means-opposite-directions.md) — related
-- [No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest](no-significant-ct-disposition-differences-among-groups.md) — reports the opposite
+- No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — reports the opposite
 - [AI-enabled personalized teaching improved several CTDI-CV subdimensions but not critical thinking self-confidence or cognitive maturity](ctdi-cv-subdimension-effects-mixed.md) — related
 - [In the same RCT, the experimental group scored higher than the control group on all seven dimensions of critical thinking ability (all P < 0.05)](pbl-virtual-simulation-critical-thinking-all-dimensions-trauma-orthopedics.md) — reports the opposite
 - [Digital RPP improves critical thinking disposition more than traditional group practice](rpp-digital-platform-critical-thinking-gains.md) — related

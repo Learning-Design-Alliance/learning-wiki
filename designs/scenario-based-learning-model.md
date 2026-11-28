@@ -17,7 +17,7 @@ sources:
 # Scenario-based learning model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article defines scenario-based learning as "a learning model, based on having the student put him/herself into an actor/actress, and display the goals and behaviors for solving the problems they come across, by plotting the expected goals and behaviors within the framework of a scenario". By bringing true or likewise real-life stories into the classroom, it enables students to think about real events, transfer knowledge to them, and research solutions, so that "students come to structuring their knowledge" (Veznedaroğlu, 2005). In this study it is implemented through weekly online scenarios tied to students' school practice experiences.
@@ -38,7 +38,6 @@ The article defines scenario-based learning as "a learning model, based on havin
 - solving profession-specific problems from multiple points of view
 
 ### Claims
-- [Scenario Blended Learning Positive Teaching Attitudes](../claims/scenario-blended-learning-positive-teaching-attitudes.md) [+M]
 
 ## Related Designs
 - 

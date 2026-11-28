@@ -17,7 +17,7 @@ sources:
 # Blend repeated in-person education with digital reinforcement tools such as quizzes, video reviews and mobile reminders
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes extending repeated education through digital learning tools, noting that "blended learning approaches combining in-person education with mobile- or web-based reinforcement can enhance accessibility and retention". It suggests "offering post-session quizzes, short video reviews or mobile-based reminders may help extend the benefits of repeated education without requiring additional face-to-face time", and that "personalised learning analytics could further tailor the content to individual knowledge gaps".
@@ -42,7 +42,6 @@ The article proposes extending repeated education through digital learning tools
 
 - [ICU nurses' MDRO infection control performance scores rose from pre-test to post-test and remained elevated at 3 months after repeated education, in a one-group pre-post study](../claims/repeated-education-improved-mdro-performance-icu-nurses.md) [+W]
 - [ICU nurses' MDRO infection control knowledge scores rose from baseline to 2 weeks and remained elevated at 3 months in a one-group pre-post study of repeated education](../claims/repeated-education-increased-mdro-knowledge-icu-nurses.md) [+W]
-- [In the narrative synthesis, blended and purely online conditions within a single study generally produced similar learning outcomes, and media elements such as video or online quizzes did not appear to influence learning.](../claims/narrative-synthesis-variants-of-online-learning.md) [~W]
 
 ## Related Strategies
 

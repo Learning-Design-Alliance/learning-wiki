@@ -17,7 +17,7 @@ sources:
 # Arouse desired emotions in pupils through art, literature, history, and imitation of admired models
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 against) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A prescription favored among educational writers for training emotions through schoolwork: use art, literature, biography and history, which Horne calls 'the most effective instruments in educating the feelings' and Bagley the chief media for transmitting emotions. Its psychological basis is the law that 'to arouse any emotion, we should arouse ideas which have gone with that emotion in the past'. Imitation and suggestion extend the method, as when a teacher's visible admiration spreads to the class.
@@ -38,7 +38,6 @@ A prescription favored among educational writers for training emotions through s
 
 ## Claims
 
-- [Emotions aroused by pictures and literature are aesthetic 'pseudo-emotions' that differ from real emotions and are less fatiguing](../claims/pseudo-emotion-aesthetic-less-fatiguing.md) [-W]
 
 ## Related Strategies
 

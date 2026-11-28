@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: mehregan-2014
-    resource: "https://iafor.org/journal"
-    title: "Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://iafor.org/journal"
+    resource: "https://doi.org/10.22492/ijll.1.1.03"
+    title: "Masoumeh Mehregan. (2014). Game-Based Tasks for Foreign Language Instruction: Perspectives on Young Learners' Vocabulary Acquisition. The IAFOR Journal of Language Learning. https://iafor.org/journal [doi:10.22492/ijll.1.1.03](https://doi.org/10.22492/ijll.1.1.03)"
     author: Masoumeh Mehregan
     q: 2
     i: "?"
@@ -50,4 +50,4 @@ Independent samples T-test comparing 10 male and 10 female learners within the e
 ## Related Claims
 - [Posttest achievement under jigsaw instruction did not differ significantly by gender](no-gender-difference-posttest-jigsaw.md) — related
 - [In the task-based ESP class, male learners significantly outperformed female learners on the technical vocabulary post-test](male-outperform-female-tblt-vocabulary.md) — reports the opposite
-- [Learning achievement in game-based learning shows no significant difference between males and females](game-based-learning-achievement-no-gender-difference.md) — related
+- Learning achievement in game-based learning shows no significant difference between males and females — related

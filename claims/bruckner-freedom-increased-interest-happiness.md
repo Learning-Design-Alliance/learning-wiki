@@ -45,6 +45,6 @@ Observational report of an ongoing classroom experiment in which about thirty ch
 
 
 ## Related Claims
-- [In the Bruckner experiment, work in all subjects except arithmetic was equal to or better than that in regular classes](bruckner-achievement-equal-or-better-except-arithmetic.md) — related
+- In the Bruckner experiment, work in all subjects except arithmetic was equal to or better than that in regular classes — related
 - [Arithmetic work in the Bruckner free-order experiment was distinctly inferior to that of children with the same amount of schooling](bruckner-arithmetic-inferior.md) — related
 - [Student-level achievement positively predicts enjoyment in math, science, and reading among fourth graders](student-achievement-positively-predicts-enjoyment-three-domains.md) — related

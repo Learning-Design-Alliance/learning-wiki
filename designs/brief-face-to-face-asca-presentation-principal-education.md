@@ -17,7 +17,7 @@ sources:
 # School counselors and counselor educators should deliver brief face-to-face ASCA National Model presentations to educate principals about appropriate and inappropriate school counselor activities
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that school counselors and counselor educators use information from the ASCA National Model to create presentations educating principals about the role of school counselors. The study's intervention — a 90-minute face-to-face presentation — produced significant changes in future principals' ratings of inappropriate activities, and the authors state that "a brief face-to-face presentation on the ASCA National Model can change future principals' views regarding the role of school counselors."
@@ -41,12 +41,6 @@ The article recommends that school counselors and counselor educators use inform
 ### Claims
 
 - Asca Presentation Reduced Future Principals Scheduling Registration Ratings [+M]
-- [Asca Presentation Reduced Future Principals Discipline Ratings](../claims/asca-presentation-reduced-future-principals-discipline-ratings.md) [+M]
-- [Asca Presentation Reduced Future Principals Policy Enforcement Ratings](../claims/asca-presentation-reduced-future-principals-policy-enforcement-ratings.md) [+M]
-- [Asca Presentation Reduced Future Principals Administrative Duties Ratings](../claims/asca-presentation-reduced-future-principals-administrative-duties-ratings.md) [+M]
-- [Asca Presentation Increased Future Principals Records Interpretation Ratings](../claims/asca-presentation-increased-future-principals-records-interpretation-ratings.md) [+M]
-- [Most future principals who received the ASCA National Model presentation reported it was useful and impacted their perceptions of school counselors](../claims/future-principals-reported-asca-presentation-useful-and-impactful.md) [+W]
-- [The control group showed no statistically significant pre-post changes in ratings of any school counselor activity](../claims/control-group-no-significant-pre-post-changes-counselor-activities.md) [+W]
 
 ## Related Designs
 - 

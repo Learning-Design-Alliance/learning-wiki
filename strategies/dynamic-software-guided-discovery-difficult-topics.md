@@ -17,7 +17,7 @@ sources:
 # Use dynamic mathematics software with guided discovery for math topics students find difficult
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that instruction of mathematics subjects known to be difficult should use dynamic software that combines computer algebra systems and dynamic geometry, accompanied by guided discovery questions. GeoGebra "is able to represent functions in the forms: formula, graph, and numerical table, simultaneously", which helps students analyze parameter effects and focus on qualitative analysis instead of complicated calculations. The implementation gave students opportunities for reasoning, making discoveries, generalizing, and proving.
@@ -42,7 +42,6 @@ The article recommends that instruction of mathematics subjects known to be diff
 - [Experimental group students reached three of four quadratic functions acquisitions at the .75 criterion level while control students reached none, and neither group reached the fourth acquisition](../claims/geogebra-group-reached-three-of-four-acquisitions.md) [+M]
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](../claims/geogebra-guided-discovery-quadratic-achievement-gain.md) [+M]
 - [75% of experimental group students reached the pre-determined quadratic functions acquisitions versus 0% of control group students](../claims/seventy-five-percent-experimental-reached-acquisitions.md) [+M]
-- [Seventh graders learning geometry with GSP dynamic geometry software scored significantly higher on a geometry achievement posttest than peers taught by traditional methods](../claims/gsp-dynamic-geometry-higher-posttest-achievement.md) [+W]
 
 ## Related Strategies
 

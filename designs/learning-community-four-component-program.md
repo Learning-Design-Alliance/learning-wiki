@@ -17,7 +17,7 @@ sources:
 # One-semester learning community programs with four components: linked courses and cohorts, faculty collaboration, integrated instructional practices, and student supports
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The intervention evaluated across the six trials was a one-semester learning community built from four components, with variation in emphasis and implementation across sites. The components are linked courses and student cohorts (groups of students enrolling together in two or more courses, often scheduled back-to-back), faculty collaboration (instructors of linked courses planning and running classes together), instructional practices emphasizing integrated instruction and active and collaborative learning such as group work and hands-on assignments, and student supports such as tutors, designated counselors, or supplemental instruction. At Kingsborough some learning communities did not include developmental education classes, while at the other colleges all did.
@@ -41,7 +41,6 @@ The intervention evaluated across the six trials was a one-semester learning com
 
 ### Claims
 
-- [Short-term impacts on targeted-subject credits varied by college, with Kingsborough's estimated impacts the largest](../claims/learning-community-impacts-vary-by-college.md) [~W]
 
 ## Related Designs
 - 

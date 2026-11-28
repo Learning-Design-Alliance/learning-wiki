@@ -47,5 +47,5 @@ Paired t-test on the 28 experimental-group prospective teachers' pre-test (mean 
 ## Related Claims
 - [ANCOVA on final test scores showed a significant difference favoring the simulation-based group, with a printed effect size of 0.90](ancova-final-test-simulation-advantage.md) — related
 - [Pre-test scores showed no significant difference between the simulation-based experimental group and the paper-and-pencil control group](simulation-probability-pretest-equivalence.md) — related
-- [Pre-service teachers taught probability with the ABSL approach achieved significantly higher post-test scores than those taught with traditional methods](absl-probability-achievement-advantage.md) — related
+- Pre-service teachers taught probability with the ABSL approach achieved significantly higher post-test scores than those taught with traditional methods — related
 - [After simulation-based instruction, prospective teachers gave more flexible answers accounting for variability and revised incorrect probability ideas](simulation-post-variability-answers.md) — related

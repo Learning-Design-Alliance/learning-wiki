@@ -46,10 +46,10 @@ GLMM analysis (Gamma distribution, log link) of daily Moments of Stress from the
 
 ## Related Claims
 - [GAD-7 and PSS declined significantly over time in both groups, but treatment-by-time interactions were not significant](gad7-pss-time-decline-no-group-interaction.md) — related
-- [Within the intervention group, ADHD symptom decline during the training period significantly exceeded the baseline-period decline](adhd-slope-steeper-during-training-than-baseline.md) — related
-- [The between-group ADHD treatment effect was significant when baseline scores were used as a covariate (group × time interaction)](adhd-group-time-interaction-significant.md) — related
-- [A 12-week teacher training programme significantly reduced ADHD symptoms in students compared to a control group](teacher-training-reduces-adhd-symptoms-classroom.md) — related
+- Within the intervention group, ADHD symptom decline during the training period significantly exceeded the baseline-period decline — related
+- The between-group ADHD treatment effect was significant when baseline scores were used as a covariate (group × time interaction) — related
+- A 12-week teacher training programme significantly reduced ADHD symptoms in students compared to a control group — related
 - [In the 12-week quasi-experiment the experimental group's learning trajectory was significantly steeper than the control group's (group × time β = 0.52, 95% CI 0.31–0.73), with comparable baseline D-scores](experimental-group-steeper-learning-trajectory.md) — related
-- [The control group showed significant ADHD symptom decline during baseline but a smaller-than-expected decline during the subsequent phase](control-group-slope-flattened-after-baseline.md) — related
+- The control group showed significant ADHD symptom decline during baseline but a smaller-than-expected decline during the subsequent phase — related
 - [PHQ-8 depression scores showed no significant change over time or between groups](phq8-no-significant-depression-change.md) — related
 - Daily stress trajectories diverged over the 14-day intervention, with a significant group×time interaction (LMM p=.006) and lower VAS scores in the intervention group after day 10 — related

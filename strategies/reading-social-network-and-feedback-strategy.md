@@ -17,7 +17,7 @@ sources:
 # Establish a reading teaching social network, strengthen group discussions and feedback, and report platform errors quickly
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's suggestions section recommends three actions for instructors using cloud platforms in reading instruction: establishing a reading teaching social network to reduce the instructor's teaching load, strengthening group discussions and feedback so students obtain suggestions to increase reading comprehension, and reporting platform errors quickly to Microsoft in Taiwan so network administrators can provide immediate assistance. The article states these measures would "improve the function of the platform and thus the students can obtain better learning outcomes".
@@ -38,9 +38,6 @@ The article's suggestions section recommends three actions for instructors using
 
 ## Claims
 
-- [Cloud-platform-assisted reading instruction produced significantly higher reading effectiveness than traditional instruction](../claims/cloud-platform-assisted-reading-effectiveness-gains.md) [+W]
-- [Cloud-platform-assisted instruction significantly improved students' reading attitudes across cognitive, affective, and behavioral domains](../claims/cloud-platform-improved-reading-attitudes.md) [+W]
-- [Reading attitude, learning satisfaction, and reading effectiveness are significantly positively correlated, and reading attitude positively predicts reading effectiveness](../claims/reading-attitude-satisfaction-effectiveness-correlations.md) [+W]
 
 ## Related Strategies
 

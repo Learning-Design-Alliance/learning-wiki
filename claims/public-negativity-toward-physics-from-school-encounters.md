@@ -46,7 +46,7 @@ Theoretical argument in the paper's introduction: the author asserts, without pr
 
 
 ## Related Claims
-- [About 75% of Malaysian students felt learning physics in school is boring and found instructional methods unable to attract their attention](students-find-physics-boring-75-percent.md) — a narrower finding that bears on this claim
-- [In open-ended responses to a national survey, about three-quarters of the feelings US high school students reported about school were negative, with tired, stressed, and bored the most frequent](high-school-open-ended-feelings-mostly-negative.md) — related
-- [On retrospective rating scales, US high school students reported feeling stressed 79.83% and bored 69.51% of the time, with positive feelings (46.60%) slightly exceeding negative feelings (40.67%)](retrospective-ratings-stressed-bored-highest.md) — related
-- [In experience sampling during lessons, tired was the only feeling rated above the scale midpoint, and positive feelings (calm, happy, relaxed) ranked second to fourth, ahead of stressed and bored](esm-in-the-moment-positive-feelings-more-prominent.md) — related
+- About 75% of Malaysian students felt learning physics in school is boring and found instructional methods unable to attract their attention — a narrower finding that bears on this claim
+- In open-ended responses to a national survey, about three-quarters of the feelings US high school students reported about school were negative, with tired, stressed, and bored the most frequent — related
+- On retrospective rating scales, US high school students reported feeling stressed 79.83% and bored 69.51% of the time, with positive feelings (46.60%) slightly exceeding negative feelings (40.67%) — related
+- In experience sampling during lessons, tired was the only feeling rated above the scale midpoint, and positive feelings (calm, happy, relaxed) ranked second to fourth, ahead of stressed and bored — related

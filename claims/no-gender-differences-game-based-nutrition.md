@@ -46,11 +46,11 @@ Post-hoc ANCOVA on posttest scores of 17 males and 16 females (experimental grou
 
 ## Related Claims
 - [Game-based instruction significantly improved students' food and drink habits relative to PowerPoint instruction](game-based-instruction-improves-food-drink-habits.md) — related
-- [Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course](no-attitude-difference-game-versus-powerpoint.md) — related
+- Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course — related
 - [Cooking, taste-testing, games, role-playing, and gardening had the greatest effects on nutrition outcomes in primary school children](cooking-taste-testing-games-role-playing-gardening-effective-primary-school.md) — related
 - [Students expressed highly positive feedback toward the game-based learning approach across knowledge, attitude, habit, and viewpoint aspects](positive-student-feedback-game-based-nutrition.md) — related
-- [Male students taught algebraic expressions with games achieved significantly higher adjusted scores than female students](games-favor-male-algebra-achievement.md) — related
-- [The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students](method-gender-interaction-algebra-games.md) — related
+- Male students taught algebraic expressions with games achieved significantly higher adjusted scores than female students — related
+- The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — related
 - [Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating](experiential-learning-improves-children-healthy-eating-outcomes.md) — related
 - [Educational games significantly improve self-help for eating food in 8-12-year-old educable mentally retarded girls](educational-games-improve-self-help-eating.md) — related
-- [Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction](gender-not-significant-in-entrepreneurial-attitudes.md) — related
+- Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction — related

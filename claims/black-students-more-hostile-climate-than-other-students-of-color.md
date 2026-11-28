@@ -12,8 +12,8 @@ newest_evidence: 2020
 recheck_by: 2025
 sources:
   - id: evelyn-ezikwelu-2020
-    resource: "https://www.iastatedigitalpress.com/jctp/"
-    title: "Evelyn Ezikwelu. (2020). Institutional Racism and Campus Racial Climate: Struggles for Sense of Belonging Among Black Students in K-12 Public Schools. Journal of Critical Thought and Praxis, 10(1). https://www.iastatedigitalpress.com/jctp/"
+    resource: "https://doi.org/10.31274/jctp.11554"
+    title: "Evelyn Ezikwelu. (2020). Institutional Racism and Campus Racial Climate: Struggles for Sense of Belonging Among Black Students in K-12 Public Schools. Journal of Critical Thought and Praxis, 10(1). https://www.iastatedigitalpress.com/jctp/ [doi:10.31274/jctp.11554](https://doi.org/10.31274/jctp.11554)"
     author: Evelyn Ezikwelu
     q: 2
     i: "?"

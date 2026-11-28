@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: al-otaiba-2015
-    resource: "https://eric.ed.gov/?id=ED562485"
-    title: "Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2015). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562485"
+    resource: "https://doi.org/10.1177/0014402914532234"
+    title: "Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2015). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562485 [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234)"
     author: "Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K."
     q: 3
     i: 2

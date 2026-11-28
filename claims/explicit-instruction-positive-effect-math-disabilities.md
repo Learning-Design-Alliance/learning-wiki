@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: ben-clarke-2014
-    resource: "https://eric.ed.gov/?id=ED567775"
-    title: "Ben Clarke, Christian T. Doabler, Mari Strand Cary, Derek Kosty, Scott Baker, Hank Fien, and Keith Smolkowski. (2014). Preliminary Evaluation of a Tier 2 Mathematics Intervention for First-Grade Students: Using a Theory of Change to Guide Formative Evaluation Activities. School Psychology Review, 43(2), 160-177. https://eric.ed.gov/?id=ED567775"
+    resource: "https://doi.org/10.1080/02796015.2014.12087442"
+    title: "Ben Clarke, Christian T. Doabler, Mari Strand Cary, Derek Kosty, Scott Baker, Hank Fien, and Keith Smolkowski. (2014). Preliminary Evaluation of a Tier 2 Mathematics Intervention for First-Grade Students: Using a Theory of Change to Guide Formative Evaluation Activities. School Psychology Review, 43(2), 160-177. https://eric.ed.gov/?id=ED567775 [doi:10.1080/02796015.2014.12087442](https://doi.org/10.1080/02796015.2014.12087442)"
     author: Ben Clarke, Christian T. Doabler, Mari Strand Cary, Derek Kosty, Scott Baker, Hank Fien, and Keith Smolkowski
     q: 2
     i: 3

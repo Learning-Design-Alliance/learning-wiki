@@ -70,7 +70,7 @@ Exploratory subgroup analysis in Study 1 at the seven-day retention test; female
 - [Males scored significantly lower than females on skills scores one year after implementation, independent of other factors](males-lower-one-year-skill-scores.md) — related
 - [Male nursing students report lower perceived simulation fidelity than female students, despite no overall gender difference in perceived design features](male-students-lower-perceived-fidelity.md) — related
 - [Male faculty report modestly higher self-perceived GenAI knowledge than female faculty in TK and TPK, with small effect sizes](gender-differences-technological-genai-knowledge-small-effects.md) — related
-- [No significant difference in achievement between male and female students taught with the demonstration method](no-gender-difference-demonstration-method.md) — related
+- No significant difference in achievement between male and female students taught with the demonstration method — related
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — related
 - [Female participants reported worse self-assessments than male participants, and self-assessment–score consistency differed by sex only at one time point](gender-self-assessment-inconsistency.md) — related
 - [No significant sex differences in ComCare ratings, and no final-year advancement differences except one item rated lower late in the final year](comcare-no-sex-differences-one-advancement-item-lower.md) — related

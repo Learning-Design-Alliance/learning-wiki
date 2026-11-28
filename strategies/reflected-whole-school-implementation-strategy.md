@@ -17,7 +17,7 @@ sources:
 # Implement ReflectED as a whole-school programme and allow more than one year for it to become embedded
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 3 studies (2 causal, 1 qualitative), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Teachers in the trial suggested that ReflectED would work best as a whole-school programme: "This would enable the school to more easily embed the programme in its work; tackle issues with timetabling; and enable children to develop a reflective approach to learning earlier in school." They also indicated delivery becomes easier after the first year, so schools should plan for multi-year implementation and allow time for the approach to become embedded across year groups.
@@ -39,9 +39,6 @@ Teachers in the trial suggested that ReflectED would work best as a whole-school
 
 ## Claims
 
-- [Most teachers felt longer than two terms was needed to embed Dialogic Teaching, so observed effect sizes may underestimate potential impact](../claims/dialogic-teaching-embedding-needs-longer-than-two-terms.md) [+W]
-- [Most schools were already teaching metacognitive and reflective skills similar to those encouraged by ReflectED, which may have limited the programme's additional impact](../claims/schools-already-teaching-metacognitive-skills-limited-impact.md) [~W]
-- [Nearly a quarter of schools failed to deliver the intervention, and successful implementation required senior-leader support, dedicated space, staff time and a timetabled slot](../claims/youth-united-implementation-conditions.md) [~W]
 
 ## Related Strategies
 

@@ -13,7 +13,7 @@ generated:
 # Spirit of Čakovice
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A freely available Google Play location-based educational game, student-designed and implemented by an NGO, that teaches local WWII history through GPS/QR-triggered multimedia challenges, branching interviews, navigation, and an embedded encyclopaedia.
@@ -24,7 +24,6 @@ A freely available Google Play location-based educational game, student-designed
 ### Claims
 
 - [Team spirit motivated slower teams to persist, and the co-located classroom setting revealed the physical, face-to-face nature of teamwork](../claims/team-spirit-and-face-to-face-benefits.md) [+W]
-- [Learning by designing an educational location-based game produced greater knowledge acquisition than learning by playing one, with significant effects on five of nine knowledge questions](../claims/designing-location-based-game-knowledge-acquisition.md) [+W]
 
 ## Related Products and Programmes
 

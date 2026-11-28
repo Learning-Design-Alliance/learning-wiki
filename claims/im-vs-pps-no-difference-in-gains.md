@@ -49,8 +49,8 @@ Between-group comparison in the randomized trial (30 students per module, matche
 - [Students using the gamified interactive multimedia module report significantly higher satisfaction than those using the PowerPoint show module](im-module-higher-satisfaction.md) — related
 - [The PowerPoint show (PPS) group's competence scores rose significantly from pre-test to post-test, while the interactive multimedia (IM) group's did not](pps-module-competence-gain-im-not.md) — related
 - [Field-intermediate learners report the highest satisfaction, and both FINT and FI learners prefer the interactive multimedia module](fint-learners-highest-satisfaction-im-preferred.md) — related
-- [The experimental group showed a significant pre-test to post-test gain in communicative skill after using the Interactive Multimedia Package](multimedia-package-experimental-group-significant-gain.md) — related
+- The experimental group showed a significant pre-test to post-test gain in communicative skill after using the Interactive Multimedia Package — related
 - [Gamified ALS training produced mixed short-term findings, with lower ALS-algorithm knowledge in the gamification group in a cluster randomised trial](gamification-mixed-als-algorithm-knowledge.md) — related
 - [Simulator-based teaching produced higher overall knowledge scores than traditional PowerPoint-based teaching in medical students](simulator-teaching-higher-total-score-than-lecture.md) — related
-- [Web-based multimedia virtual simulation embedded in PowerPoint teaching increases Form Four students' achievement on the Islamic Studies pilgrimage topic compared with PowerPoint teaching without simulation](virtual-simulation-improves-pilgrimage-achievement.md) — related
+- Web-based multimedia virtual simulation embedded in PowerPoint teaching increases Form Four students' achievement on the Islamic Studies pilgrimage topic compared with PowerPoint teaching without simulation — related
 - [The eBook and PowerPoint groups did not differ in pre-test cell identification scores](no-pretest-difference-ime-tpp.md) — related

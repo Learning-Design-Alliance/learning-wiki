@@ -97,32 +97,32 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Pre-service science teachers in the inquiry group reported both positive experiences (permanent learning, active research, cooperation) and difficulties (time demands, unreliable resources)](interview-views-on-inquiry-instruction.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
-- [Laboratory lessons supported by the virtual chemistry laboratory were rated as more constructivist than the same teacher's real-laboratory lessons](vcl-lab-lessons-rated-more-constructivist-than-real-lab.md) — related
-- [A DAA activity is rated significantly more motivating than a lecture on perceived sense of learning, enjoyment, and helpfulness](daa-more-motivating-than-lecture.md) — related
-- [Intervention students reported fiction videos made instruction more interesting and helped them understand difficult concepts, but rated hands-on labs as most helpful](student-interviews-fiction-interest-labs-preferred.md) — related
-- [Test-group students showed high motivation and interest toward the interdisciplinary project in qualitative interviews](idt-test-group-motivation-interest-interviews.md) — related
+- Laboratory lessons supported by the virtual chemistry laboratory were rated as more constructivist than the same teacher's real-laboratory lessons — related
+- A DAA activity is rated significantly more motivating than a lecture on perceived sense of learning, enjoyment, and helpfulness — related
+- Intervention students reported fiction videos made instruction more interesting and helped them understand difficult concepts, but rated hands-on labs as most helpful — related
+- Test-group students showed high motivation and interest toward the interdisciplinary project in qualitative interviews — related
 - [Interviewed experimental students reported feeling themselves in thinking friendly classrooms and generally scientifically accurate understanding, with misconceptions persisting in Work, Simple Machines, and Frictional Force topics](interview-students-thinking-friendly-classroom-persistent-misconceptions.md) — related
 - [Students reflected more positively on multiple intelligences activities than on traditional instruction, reporting the lessons more interesting, enjoyable and easier to learn from](mi-activities-positive-student-reflections.md) — related
-- [Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction](cami-learning-satisfaction-chinese-instruments.md) — related
+- Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction — related
 - [Students interviewed after jumping task based on CPS lessons reported enthusiasm and found the problems challenging](interview-positive-response-jumping-task-cps.md) — related
-- [Students rated the classroom games as fun and engaging (mean 4.7/5) and did not find leaderboards intimidating (mean 1.7/5)](gamification-survey-fun-engagement-leaderboards.md) — related
-- [The authors interpret web-based virtual simulation as shifting the pilgrimage lesson from teacher-centred to student-centred learning consistent with constructivist learning theory](virtual-simulation-supports-student-centred-learning.md) — related
+- Students rated the classroom games as fun and engaging (mean 4.7/5) and did not find leaderboards intimidating (mean 1.7/5) — related
+- The authors interpret web-based virtual simulation as shifting the pilgrimage lesson from teacher-centred to student-centred learning consistent with constructivist learning theory — related
 - [Students responded favorably to the modified labs, with 76.5% preferring technology-based labs and 60.3% reporting increased interest](favorable-student-perceptions-spirometry-lab.md) — related
 - [Students respond positively to the OD3R method, reporting the course becomes more fun and laboratory reports easier to prepare](od3r-positive-student-response.md) — related
-- [Experimental group students reported higher attention and concept understanding during activity-based lessons](abl-attention-understanding-ratings.md) — related
-- [Students rated activity-based lessons as more motivational than lecture-based lessons in post-lesson surveys](abl-rated-more-motivational-post-lesson.md) — related
-- [Entertainment was the most frequently reported reason young children liked using computers, and it increased post-intervention](entertainment-main-reason-children-like-computers.md) — related
-- [Students identified teacher teaching style as the top motivator and interest as the top reason for favorite subjects](teacher-style-top-motivator-survey.md) — related
+- Experimental group students reported higher attention and concept understanding during activity-based lessons — related
+- Students rated activity-based lessons as more motivational than lecture-based lessons in post-lesson surveys — related
+- Entertainment was the most frequently reported reason young children liked using computers, and it increased post-intervention — related
+- Students identified teacher teaching style as the top motivator and interest as the top reason for favorite subjects — related
 - [Students taught with simulation methods reported satisfaction with simulation-based biology education.](simulation-biology-student-satisfaction.md) — related
 - [The classroom teacher judged the application successful and positive, recommending its extension to all lessons](mesnevi-values-education-teacher-views-positive.md) — related
 - [Students most often attributed OrCheTaboo's contribution to retention in learning, followed by fun learning, association between concepts, and increased motivation](orchetaboo-perceived-contribution-categories.md) — related
 - [Teachers observing game-based lessons reported that authentic childhood games motivated and entertained students and eased English learning, but required strong classroom management](teacher-views-authentic-childhood-games.md) — related
-- [Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development](expert-validation-suggestopedia-prototype.md) — related
+- Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development — related
 - [Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately](integrated-histology-student-feedback.md) — related
 - [Two-dimensioned artistic activities were the most creative and most enjoyed part of the museum education program, letting students express feelings and thoughts](artistic-activities-most-creative-enjoyed.md) — related
 - [Students' views on the animated 5E activities clustered around active learning, motivation and enjoyment, with time demands as the main disadvantage](student-views-animated-5e-advantages.md) — related
-- [Participation in the Alkhimia curriculum shifted intervention students' identity perceptions and their dispositions toward scientific inquiry](alkhimia-shifts-identity-and-inquiry-dispositions.md) — related
-- [Teacher interviews attributed increased motivation and engagement to the visual and interactive features of learning objects in both settings](teacher-interviews-los-motivation-both-settings.md) — related
+- Participation in the Alkhimia curriculum shifted intervention students' identity perceptions and their dispositions toward scientific inquiry — related
+- Teacher interviews attributed increased motivation and engagement to the visual and interactive features of learning objects in both settings — related
 - [Observations of the JCLS experimental group showed high rates of active hands-on practice, repeated answering attempts, joyful reactions and a hedonic atmosphere](jcls-observation-indicators-high.md) — related
 - [Focus group interviews identify motivation (fun, attractiveness, clarity) and knowledge transfer (real life, speaking) as student themes about UbD](ubd-student-views-motivation-knowledge-transfer.md) — related
 - [Pupils reported high satisfaction with the children-literature program](pupil-satisfaction-children-literature-program.md) — related

@@ -49,6 +49,6 @@ Qualitative dialogue analysis from the teaching experiment. The author reports t
 
 ## Related Claims
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — related
-- [A higher percentage of girls than boys in the robotics class scored above NYSED benchmarks, with the largest gaps in Algebra and Geometry](girls-above-benchmark-algebra-geometry.md) — related
+- A higher percentage of girls than boys in the robotics class scored above NYSED benchmarks, with the largest gaps in Algebra and Geometry — related
 - [Negative maths-anxiety–performance links persist in STEM-selected high achievers](maths-anxiety-negative-link-in-stem-selected-sample.md) — related
 - [In a scenario-based task on the Minkowskian metric, students displayed two distinct strategies: creative use of school algebra/geometry versus intuition and imagination grounded in popular myths](two-student-strategies-minkowski-scenario.md) — possibly the same claim (merge candidate)

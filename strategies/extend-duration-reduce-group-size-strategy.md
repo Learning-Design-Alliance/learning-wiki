@@ -17,7 +17,7 @@ sources:
 # Extend session duration and reduce group size in simulator practicals
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 quant-synthesis, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Based on student feedback, the authors plan to extend the practical session from 90 to 120 minutes to give students significantly more time for repeated individual simulations, and to enable work in smaller groups. This responds directly to the most common student criticism of the pilot session.
@@ -39,7 +39,6 @@ Based on student feedback, the authors plan to extend the practical session from
 ## Claims
 
 - [Insufficient session time and large group size were the main reported limitations](../claims/insufficient-time-and-group-size-limitations.md) [+W]
-- [Duration of an average PLL session (50–180 minutes) did not significantly moderate the effect on cognitive achievement; the descriptive 60-versus-120-minute advantage did not generalise across durations](../claims/session-duration-nonsignificant-moderator.md) [~W]
 
 ## Related Strategies
 

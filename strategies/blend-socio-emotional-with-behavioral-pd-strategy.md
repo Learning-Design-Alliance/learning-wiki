@@ -17,7 +17,7 @@ sources:
 # Blend socio-emotional components with behavioral approaches in professional development for teachers of students with autism
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that when the goal is to increase teaching repertoires for applying instructional methods, strategies, and learning supports to students with both mild/moderate and severe autism, professional development should blend behavioral and socio-emotional approaches rather than rely on a singular approach. It suggests "socio-emotional components when blended with behavioral approaches provide teachers with a more comprehensive repertoire of instructional methods, strategies, and learning supports to apply in the instructional setting with students with autism", because the blend offers a broader model for meeting heterogeneous learning needs.
@@ -38,11 +38,6 @@ The article recommends that when the goal is to increase teaching repertoires fo
 
 ## Claims
 
-- [Both Blended and Behavioral professional development training significantly increased teachers' knowledge, self-efficacy, and self-reported use of instructional methods compared with a no-training control](../claims/blended-and-behavioral-pd-increase-teacher-knowledge-efficacy-use.md) [+W]
-- [The Blended training group significantly outperformed the Behavioral training group on post-test application of instructional methods, strategies, and supports to hypothetical cases](../claims/blended-model-outperforms-behavioral-on-application.md) [+W]
-- [Teacher application of instructional methods did not differ significantly by autism severity level, and no treatment-by-severity interaction emerged at post-test](../claims/no-severity-difference-or-interaction-post-application.md) [+W]
-- [Post-test measures of teacher knowledge, self-efficacy, self-reported use, and application were significantly and positively intercorrelated, with the strongest link between self-efficacy and self-reported use](../claims/post-measure-correlations-positive.md) [+W]
-- [At pretest, teachers' application scores were significantly lower for severe than mild/moderate hypothetical cases, with no group differences or interaction](../claims/pretest-severity-effect-application.md) [~W]
 
 ## Related Strategies
 

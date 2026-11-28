@@ -50,19 +50,19 @@ Quasi-experimental classroom study with three experimental and three control cla
 
 ## Related Claims
 - [Interactive multimedia materials using Wondershare Quizcreator produced significantly higher posttest listening scores than audio materials in a quasi-experiment with 72 undergraduates](wondershare-quizcreator-multimedia-higher-posttest-listening.md) — related
-- [Students taught with computer-based multimedia presentation significantly outperformed students taught by the conventional method on the post-test](cbmp-outperformed-conventional-posttest.md) — related
-- [Percentage scores on all eight tested communicative skills were higher after the Interactive Multimedia Package than after conventional method](skill-wise-percentage-gains-multimedia-package.md) — related
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — a broader claim this one bears on
+- Students taught with computer-based multimedia presentation significantly outperformed students taught by the conventional method on the post-test — related
+- Percentage scores on all eight tested communicative skills were higher after the Interactive Multimedia Package than after conventional method — related
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — a broader claim this one bears on
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [Experimental and control groups did not differ significantly on the listening pretest](listening-pretest-groups-equivalent.md) — related
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — related
 - [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
 - [EFL learners taught with dictogloss tasks significantly outperform learners taught with dicto-phrase tasks on listening comprehension posttests](dictogloss-outperforms-dicto-phrase-listening.md) — related
-- [Students taught listening with suggestopedia outperformed students taught with conventional methods on a posttest of English listening ability](suggestopedia-improves-listening-skill.md) — related
+- Students taught listening with suggestopedia outperformed students taught with conventional methods on a posttest of English listening ability — related
 - [The study concludes that ICT tools/models help teachers teach effectively compared with traditional/conventional teaching methods](ict-tools-more-effective-than-conventional-methods.md) — a narrower finding that bears on this claim
 - [Traditional classroom listening instruction produced significantly higher post-test achievement than online learning after one month](traditional-classroom-outperformed-online-listening-post-test.md) — related
 - [Second-semester French learners who received four weeks of daily audiovisual-media listening activities scored 14.18% higher than the control group on an immediate listening posttest, a medium-to-large effect (d = −0.68) that did not reach statistical significance](audiovisual-listening-instruction-immediate-posttest-advantage.md) — related
 - [Students reported that multimedia learning motivated them and was more effective and interactive than traditional teaching](multimedia-learning-motivation-and-effectiveness-computer-networks.md) — related
-- [Instructional media teaching produced significantly higher comprehension achievement than conventional teaching among teacher training students](instructional-media-higher-comprehension-achievement.md) — related
-- [The review reports that digital stories significantly improved English listening comprehension of 6-year-old Spanish learners versus no multimedia lessons](digital-stories-spanish-learners-significant.md) — related
-- [A cited quasi-experimental study found no visible listening-comprehension difference for multimedia use, though experimental students were more motivated](wang-null-difference-motivation-gain.md) — reports the opposite
+- Instructional media teaching produced significantly higher comprehension achievement than conventional teaching among teacher training students — related
+- The review reports that digital stories significantly improved English listening comprehension of 6-year-old Spanish learners versus no multimedia lessons — related
+- A cited quasi-experimental study found no visible listening-comprehension difference for multimedia use, though experimental students were more motivated — reports the opposite

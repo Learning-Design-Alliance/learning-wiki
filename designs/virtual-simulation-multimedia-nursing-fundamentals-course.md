@@ -17,7 +17,7 @@ sources:
 # Virtual simulation and interactive multimedia program for the Nursing Fundamentals and Skills course
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An internet-based instructional arrangement in which theoretical subjects were taught "by using digital systems (digital libraries) and virtual animations" and practical procedures were taught with video systems and virtual animations, followed by lab practice with instructor analysis of skill difficulties. It was evaluated against conventional face-to-face teaching and moulage demonstration in a quasi-experimental study of 86 nursing students, with the final theoretical exam and OSCE held constant across groups.
@@ -37,8 +37,6 @@ An internet-based instructional arrangement in which theoretical subjects were t
 - competency-based theoretical knowledge and practical clinical skills
 
 ### Claims
-- [Virtual Multimedia Higher Theory Scores Nursing](../claims/virtual-multimedia-higher-theory-scores-nursing.md) [+M]
-- [Osce No Difference Virtual Traditional Nursing](../claims/osce-no-difference-virtual-traditional-nursing.md) [+M]
 
 ## Related Designs
 - 

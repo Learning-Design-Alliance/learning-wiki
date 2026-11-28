@@ -12,8 +12,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: ben-clarke-2014
-    resource: "https://eric.ed.gov/?id=ED567775"
-    title: "Ben Clarke, Christian T. Doabler, Mari Strand Cary, Derek Kosty, Scott Baker, Hank Fien, and Keith Smolkowski. (2014). Preliminary Evaluation of a Tier 2 Mathematics Intervention for First-Grade Students: Using a Theory of Change to Guide Formative Evaluation Activities. School Psychology Review, 43(2), 160-177. https://eric.ed.gov/?id=ED567775"
+    resource: "https://doi.org/10.1080/02796015.2014.12087442"
+    title: "Ben Clarke, Christian T. Doabler, Mari Strand Cary, Derek Kosty, Scott Baker, Hank Fien, and Keith Smolkowski. (2014). Preliminary Evaluation of a Tier 2 Mathematics Intervention for First-Grade Students: Using a Theory of Change to Guide Formative Evaluation Activities. School Psychology Review, 43(2), 160-177. https://eric.ed.gov/?id=ED567775 [doi:10.1080/02796015.2014.12087442](https://doi.org/10.1080/02796015.2014.12087442)"
     author: Ben Clarke, Christian T. Doabler, Mari Strand Cary, Derek Kosty, Scott Baker, Hank Fien, and Keith Smolkowski
     q: 2
     i: "?"
@@ -69,5 +69,5 @@ The article attributes this finding to its research team's kindergarten efficacy
 
 ## Related Claims
 
-- [Preliminary COSTI observations suggest students in ROOTS-small (2:1) groups received rates of practice opportunities greater than or equal to peers in ROOTS-large (5:1) groups](roots-small-group-practice-rates.md) — related
+- Preliminary COSTI observations suggest students in ROOTS-small (2:1) groups received rates of practice opportunities greater than or equal to peers in ROOTS-large (5:1) groups — related
 - [Two-student ROOTS groups produced higher rates of individual practice opportunities and lower rates of group practice opportunities than five-student groups, with no differences on other instructional interactions](group-size-instructional-interaction-rates.md) — a narrower finding that bears on this claim

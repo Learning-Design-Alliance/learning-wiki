@@ -9,11 +9,10 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-11-05
 sources:
   - id: cate-2015
-    resource: "https://eric.ed.gov/?id=EJ1061484"
-    title: "Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484"
+    resource: "https://doi.org/10.24059/olj.v19i1.485"
+    title: "Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484 [doi:10.24059/olj.v19i1.485](https://doi.org/10.24059/olj.v19i1.485)"
     author: "Cate, C. A., & Albright, G."
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The composite gatekeeper behavior score at 3-month follow-up compared to before VOC training was trending toward a statistically significant increase, t(257) = 1.41, p = .160. [→ Cate 2015](#cate-2015)

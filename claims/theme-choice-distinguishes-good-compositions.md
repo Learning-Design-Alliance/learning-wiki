@@ -46,9 +46,9 @@ Qualitative sample analysis of two compositions titled "Reading Extensively": th
 
 ## Related Claims
 - [After instruction, the experimental class used more thematic progression patterns and less constant-pattern predominance than the controlled class](posttest-tp-pattern-distribution-shift.md) — related
-- [Instruction in thematic progression significantly increased Chinese college students' use of linear progressions between pre- and post-essays](tp-instruction-increases-linear-progressions.md) — related
-- [Instruction in thematic progression significantly reduced Chinese college students' use of new Themes between pre- and post-essays](tp-instruction-reduces-new-themes.md) — related
-- [After instruction, the experimental group used significantly more linear progressions and fewer new Themes than the control group](tp-instruction-experimental-beats-control-post.md) — related
-- [Before instruction, Chinese college students used fewer progression-forming Themes and more new and contextual Themes than native speakers](chinese-learners-deviate-from-ns-tp-patterns.md) — related
-- [The experimental group moved closer to native speakers in constant progression, though less significantly than in linear progression or new Themes](tp-instruction-constant-progression-partial-convergence.md) — related
-- [After TP instruction, the experimental group's linear progression use no longer differed significantly from native speakers'](tp-instruction-closes-linear-gap-to-native-speakers.md) — related
+- Instruction in thematic progression significantly increased Chinese college students' use of linear progressions between pre- and post-essays — related
+- Instruction in thematic progression significantly reduced Chinese college students' use of new Themes between pre- and post-essays — related
+- After instruction, the experimental group used significantly more linear progressions and fewer new Themes than the control group — related
+- Before instruction, Chinese college students used fewer progression-forming Themes and more new and contextual Themes than native speakers — related
+- The experimental group moved closer to native speakers in constant progression, though less significantly than in linear progression or new Themes — related
+- After TP instruction, the experimental group's linear progression use no longer differed significantly from native speakers' — related

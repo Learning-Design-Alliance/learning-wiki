@@ -53,12 +53,12 @@ Paired-samples t-tests on pre- and post-SLA-D scores reported in the Results. Th
 - [Interviewed ADI students reported engaging in scientific practices such as identifying variables, finding patterns in data, and developing methods, while no comparison-group students did](interviews-adi-scientific-thinking-practices.md)
 - [ADI students scored significantly higher than structured-inquiry students on the personal epistemology of science subscale, but not on value of science or self-efficacy subscales](adi-personal-epistemology-gain-only-subscale.md) — related
 - [Scientific literacy post-test scores, critiquing performance, and inquiry performance were closely related](posttest-critique-inquiry-performance-relation.md) — related
-- [Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant](within-group-gain-experimental-significant-control-not.md) — related
-- [The control group's pre-test to post-test difference in Mathematics achievement was not statistically significant](control-group-no-significant-pre-post-difference-mathematics.md) — related
+- Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
+- The control group's pre-test to post-test difference in Mathematics achievement was not statistically significant — related
 - [Paired-samples t-tests show a significant mean-score gain from pre- to post-test in the VHPI group but not in the conventional-instruction group](vhpi-significant-mean-score-gain-paired-ttest.md) — related
 - [Differences between the paired experimental groups and between the paired control groups are not statistically significant on achievement or retention tests](synectics-groups-homogeneous-no-within-condition-differences.md) — related
-- [The experimental group's text production improved significantly from pre-test to post-test](experimental-group-pre-post-gain-significant.md) — related
+- The experimental group's text production improved significantly from pre-test to post-test — related
 - [T-test found a statistically significant difference between groups (t = -13.203, df = 242, p = 0.000)](ttest-significant-ict-effect-scientific-literacy.md) — related
 - [The formative-assessment group improved significantly from pre-test to post-test while the control group did not](formative-group-pre-post-gain-significant-control-not.md) — related
-- [The extraordinary life forms subscale showed no significant pre-test to post-test decrease (d = .03).](extraordinary-life-forms-no-significant-decrease.md) — related
+- The extraordinary life forms subscale showed no significant pre-test to post-test decrease (d = .03). — related
 - [Students using CodeTutor showed statistically significant score improvement from pre-test to final scores, while the control group did not](codetutor-significant-score-improvement.md) — related

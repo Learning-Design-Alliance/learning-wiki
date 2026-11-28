@@ -17,7 +17,7 @@ sources:
 # Use quantile regression to examine whether an intervention has uniform or differential effects across the achievement distribution
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article demonstrates quantile regression as an estimation strategy for detecting differential intervention effects across the achievement distribution. As the authors state, "An appropriate estimation procedure to investigate empirically whether interim assessments have uniform or differential effects across the achievement distribution is quantile regression." The method produces estimates at the middle and tails of the distribution, providing a more complete picture of treatment effects than mean-based analysis alone.
@@ -38,9 +38,6 @@ The article demonstrates quantile regression as an estimation strategy for detec
 
 ## Claims
 
-- [In reading, only the 10th percentile estimates were significant, providing support for a differential positive effect for low-achievers](../claims/reading-10th-percentile-significant-differential-effect.md) [+W]
-- [In grades 3-8, interim assessments produced significant positive effects in mathematics that were roughly uniform across the achievement distribution](../claims/acuity-grades-3-8-significant-math-effects-uniform.md) [+W]
-- [In the grade K-8 analysis, the mathematics treatment effect at the 10th quantile was statistically significant and nearly one-seventh of a SD](../claims/k8-math-10th-quantile-significant-effect.md) [+W]
 
 ## Related Strategies
 - 

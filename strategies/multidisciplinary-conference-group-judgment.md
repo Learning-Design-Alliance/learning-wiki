@@ -17,7 +17,7 @@ sources:
 # Use structured multi-disciplinary conferences whose returns are synthesized to replace dogmatism with unbiased group judgment on contested educational topics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The reviewed sex-education conference method pooled contributions from educators, teachers, biologists, psychologists, psycho-analysts, sociologists, physicians, and physical directors. The reviewer presents this method as indicative of trustworthiness, letting "dogmatism, prejudice, and unsupported personal opinion give way to the unbiased group judgment of a large number of conferees." It suits contested topics requiring impersonal evaluation.
@@ -38,7 +38,6 @@ The reviewed sex-education conference method pooled contributions from educators
 
 ## Claims
 
-- [The conference's General Education Section agreed that segregating sex education arouses undue consciousness and apprehension that interferes with the best emotional results](../claims/segregating-sex-education-arouses-apprehension.md) [+W]
 - [The sex-education conference's most conspicuous point of agreement was that sex education should be embedded in the whole purpose of education and life, as character education rather than a special form of education](../claims/sex-education-embedded-character-education.md) [+W]
 
 ## Related Strategies

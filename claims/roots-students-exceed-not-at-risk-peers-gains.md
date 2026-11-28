@@ -56,5 +56,5 @@ Second set of partially clustered time × condition models comparing ROOTS stude
 - [ROOTS participation reduced the achievement gap between at-risk and non-at-risk students within intervention classrooms on the TEMA](roots-closed-achievement-gap-tema.md) — related
 - [The ROOTS kindergarten mathematics intervention significantly improved fall-to-spring gains on three of six outcome measures compared with control, with positive effect sizes on all measures](roots-kindergarten-intervention-efficacy.md) — related
 - [Kindergartners at risk for mathematics difficulties who participated in the ROOTS intervention demonstrated larger informal and formal early number skills gains than control peers](roots-participation-larger-informal-formal-number-skills-gains.md) — related
-- [An achievement gap remained between tutored at-risk students and typically developing peers despite significant tutoring gains](achievement-gap-remains-despite-tutoring-gains.md) — reports the opposite
-- [At-risk tutored students gained nearly 20 NCE points while non-tutored at-risk peers declined from fall to spring](nce-growth-tutored-versus-non-tutored-decline.md) — related
+- An achievement gap remained between tutored at-risk students and typically developing peers despite significant tutoring gains — reports the opposite
+- At-risk tutored students gained nearly 20 NCE points while non-tutored at-risk peers declined from fall to spring — related

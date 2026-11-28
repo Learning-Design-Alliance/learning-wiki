@@ -45,7 +45,7 @@ End-of-term online survey data reported in Fig. 1 for SP12 (N=35) and FA11 (N=27
 
 
 ## Related Claims
-- [A majority of students rated the gamified courses enjoyable or very enjoyable, with some reporting reduced school-related stress compared with non-gamified classes](gamified-courses-majority-enjoyable-stress-relief.md) — related
+- A majority of students rated the gamified courses enjoyable or very enjoyable, with some reporting reduced school-related stress compared with non-gamified classes — related
 - [Students rated the simulations highly useful for their learning (average 4.0 of 5), and 80% of volunteered survey comments about the simulations were positive](student-perceptions-simulation-usefulness.md) — related
-- [Students in two gamified undergraduate media studies courses reported high enjoyment and that gamification held their attention at mid-course and term end](gamified-media-courses-high-enjoyment-attention.md) — related
+- Students in two gamified undergraduate media studies courses reported high enjoyment and that gamification held their attention at mid-course and term end — related
 - [Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale](fc-ebm-student-satisfaction-above-four.md) — related

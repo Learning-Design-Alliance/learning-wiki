@@ -51,5 +51,5 @@ Quasi-experimental study of 3 experimental and 3 control male students with auti
 
 ## Related Claims
 - [Experimental group's social skills scores improved significantly from pre- to post-test](pre-post-gains-social-skills-experimental-group.md) — related
-- [Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test](peer-tutoring-asd-gains-retained-two-month-followup.md) — related
+- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
 - [The Peaceful Life Skills Education Program produced higher posttest social adaptation and skills scores than the conventional curriculum in 5-year-old kindergartners](peaceful-life-skills-program-higher-posttest-social-adaptation.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use learning objects in the classroom for new concepts and in projects for previously encountered subjects
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 3 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends matching the LO setting to students' familiarity with the content: classroom use with teacher guidance for concepts students have not faced before, and project-based extracurricular use for subjects students already know something about. The authors state that "if the LOs used for the subjects which the students have not faced before; in classroom activities would be better for this case".
@@ -39,11 +39,6 @@ The article recommends matching the LO setting to students' familiarity with the
 
 ## Claims
 
-- [Classroom use of learning objects produced higher total post-test achievement than extracurricular project use in 9th-grade mathematics](../claims/classroom-los-outperform-extracurricular-los-total-achievement.md) [+M]
-- [The classroom advantage over extracurricular LO use was confined to the relations and functions domain, with no difference in numbers and sets](../claims/los-classroom-advantage-limited-to-relations-functions.md) [~M]
-- [Extracurricular project-based use of learning objects also improved achievement, supporting LO use outside the classroom](../claims/los-extracurricular-projects-positive-impact.md) [+M]
-- [High prior readiness was not required for achievement gains with learning objects, contrary to earlier findings](../claims/los-gains-not-limited-to-high-readiness-students.md) [~M]
-- [Teacher interviews attributed increased motivation and engagement to the visual and interactive features of learning objects in both settings](../claims/teacher-interviews-los-motivation-both-settings.md) [~M]
 
 ## Related Strategies
 - 

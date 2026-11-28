@@ -46,7 +46,6 @@ The article's abstract states this as the opening premise of the paper, a concep
 
 ## Related Claims
 
-- [New technologies excite creative pedagogical ideas but are rarely designed with teaching and learning in mind](new-technologies-rarely-designed-for-teaching-learning.md)
 - [Well-defined tasks and accessible materials support shared creative influence in group work](well-defined-tasks-and-accessible-materials-support-shared-creative-influence.md) — related
 - [Role-based information asymmetry with infrared beaming encourages cross-team information exchange and collaborative discussion](role-asymmetry-beaming-promotes-cross-team-exchange.md) — related
 - [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related

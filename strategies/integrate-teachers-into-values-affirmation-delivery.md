@@ -17,7 +17,7 @@ sources:
 # Integrate classroom teachers more fully into values-affirmation delivery to resolve the stealth-blindness contradiction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that future implementations integrate teachers more fully into the delivery process in order to resolve the conflict between keeping teachers blind to the experimental hypotheses on one hand and maintaining stealth and normalcy for students on the other. They argue this internal contradiction was implicated in the variation in teacher delivery observed despite detailed training, and they strongly caution that integrating these written interventions into regular curriculum must be handled carefully.
@@ -38,8 +38,6 @@ The authors recommend that future implementations integrate teachers more fully 
 
 ## Claims
 
-- [A tension between the stealth and low-stress critical components may undermine values-affirmation delivery, with teachers sometimes breaking stealth](../claims/stealth-low-stress-tension-values-affirmation.md) [+W]
-- [Significant positive impacts of values affirmation occurred despite low fidelity on some critical components, suggesting some delivery and stealth aspects may be less important than the original protocol defines them](../claims/impacts-despite-low-fidelity-components-less-critical.md) [~W]
 
 ## Related Strategies
 - 

@@ -13,7 +13,7 @@ generated:
 # Pooled correlational dataset of 288 independent samples (N = 47,121) with OSF repository
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A pooled correlation-matrix dataset of Chinese-speaking children's cognitive-linguistic skills and word-reading outcomes, released by the study authors through an OSF repository.
@@ -23,9 +23,6 @@ A pooled correlation-matrix dataset of Chinese-speaking children's cognitive-lin
 
 ### Claims
 
-- [Across grade levels, children shift from a phonology-based strategy (PA) to a meaning-based strategy (MA and vocabulary) in Chinese word reading, while RAN and OA effects remain stable](../claims/developmental-shift-phonology-to-meaning-chinese-reading.md) [+W]
-- [Children reading traditional Chinese script rely more heavily on morphological awareness for word reading than children reading simplified script](../claims/traditional-script-greater-morphological-awareness-effect.md) [+W]
-- [All five cognitive-linguistic skills (RAN, OA, PA, MA, vocabulary) significantly and independently predict Chinese word reading, with MA and vocabulary showing the largest effects](../claims/masem-five-skills-predict-chinese-word-reading.md) [+W]
 
 ## Related Products and Programmes
 -

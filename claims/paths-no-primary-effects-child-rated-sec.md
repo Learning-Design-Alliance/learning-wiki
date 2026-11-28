@@ -49,7 +49,7 @@ ITT hierarchical linear modeling of the cluster RCT found "No statistically sign
 
 ## Related Claims
 - [SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms](ssis-cip-teacher-rated-social-skills-effects.md) — related
-- [SSIS-CIP positively impacts teacher-rated academic motivation and engagement, with a student-level pretest interaction on motivation](ssis-cip-academic-motivation-engagement-effects.md) — related
+- SSIS-CIP positively impacts teacher-rated academic motivation and engagement, with a student-level pretest interaction on motivation — related
 - [The karate intervention produced no significant benefits on total psychosocial difficulties or most SDQ subscales](karate-intervention-no-psychosocial-benefits.md) — related
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](paths-primary-effect-teacher-rated-secchi.md) — related
 - [Usual school provision outperformed PATHS on the primary outcomes of teacher-rated peer problems and emotional symptoms](paths-primary-effects-favoring-usual-provision.md) — reports the opposite

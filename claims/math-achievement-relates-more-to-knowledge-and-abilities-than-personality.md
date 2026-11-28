@@ -68,7 +68,7 @@ The review compiles zero-order correlations from published meta-analyses (each w
 - [Mastery goals correlate positively (r = .17) and performance-avoidance goals negatively (r = −.17) with mathematics achievement, while performance-approach goals barely do](mastery-goals-correlate-positively-and-avoidance-goals-negatively-with-math-achievement.md)
 - [Creativity correlates strongly with mathematics achievement in school (r = .47), more so in elementary than in high school](creativity-correlates-strongly-with-math-achievement.md)
 - [Emotional intelligence correlates only weakly with mathematics achievement (r = .16), less than with achievement in the humanities](emotional-intelligence-correlates-weakly-with-math-achievement.md)
-- [State-level percentage of uncertified teachers correlates negatively with NAEP state assessment performance (r from –.40 to –.63)](uncertified-rate-negative-naep-correlation.md) — related
+- State-level percentage of uncertified teachers correlates negatively with NAEP state assessment performance (r from –.40 to –.63) — related
 - [Emotion regulation variables predict academic outcomes (GPA and academic honors) beyond Big Five personality traits and gender in high school students](era-predicts-academic-outcomes-beyond-big-five.md) — related
 - [Fluid reasoning, not trait self-control, predicts low-stakes standardized mathematics and physics test scores](fluid-reasoning-predicts-low-stakes-standardized-tests.md) — a narrower finding that bears on this claim
 - [Math anxiety's negative impact on math achievement is limited to more difficult math, emerging around late elementary school content](math-anxiety-impact-limited-to-difficult-math.md) — related
@@ -106,7 +106,7 @@ The review compiles zero-order correlations from published meta-analyses (each w
 - [Test boredom correlates negatively with math grades but not with the math test score in Study 1](test-boredom-negative-grades-not-test-score.md) — a narrower finding that bears on this claim
 - [Emotions relate to achievement most strongly within the same domain, supporting convergent and divergent validity of domain-specific emotion measures](emotions-achievement-same-domain-convergent-validity.md) — related
 - [Conscientiousness is positively associated with course grades and final examination grades in mathematics and English after controlling for covariates](conscientiousness-positively-predicts-grades-adjusted.md) — a narrower finding that bears on this claim
-- [High verbal comprehension, general reasoning, and spatial orientation characterize superior film learners](mental-abilities-superior-film-learning.md) — a narrower finding that bears on this claim
+- High verbal comprehension, general reasoning, and spatial orientation characterize superior film learners — a narrower finding that bears on this claim
 - [Student-level variables significantly predict GPA change in the control condition, with prior GPA and self-reported grades as top predictors.](student-variables-predict-control-condition-gpa-change.md) — a narrower finding that bears on this claim
 - [Cognitive abilities show the strongest correlation with academic achievement among the student-characteristic domains examined](cognitive-abilities-strongest-correlate-academic-achievement.md) — related
 - [The psychomotor-abilities association with academic achievement (r = 0.37) is preliminary, resting on a single first-order meta-analysis](psychomotor-abilities-preliminary-single-meta-analysis.md) — related

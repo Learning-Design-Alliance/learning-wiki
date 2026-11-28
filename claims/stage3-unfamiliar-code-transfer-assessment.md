@@ -46,7 +46,7 @@ Authors' interpretation of Stage 3, an individual activity analyzing a provided 
 
 ## Related Claims
 - [Computation-based activities should be integrated into laboratory tasks with appropriate scaffolding](computation-integration-lab-scaffolding.md) — related
-- [Students exposed to the heuristic approach developed invented strategies and extended knowledge to unfamiliar situations, per the author's interpretation](heuristic-students-invented-strategies-transfer-interpretation.md) — a broader claim this one bears on
+- Students exposed to the heuristic approach developed invented strategies and extended knowledge to unfamiliar situations, per the author's interpretation — a broader claim this one bears on
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Student groups seamlessly interweave science concepts into their design reasoning during ED problem-solving](students-interweave-science-concepts-into-design-reasoning.md) — related
 - [Students valued the open-ended generative task for connecting physics to real contexts but reported unfamiliarity with making assumptions](student-perceptions-of-generative-task.md) — related

@@ -50,5 +50,5 @@ Author's forward-looking research direction (type (e) interpretation), not a tes
 ## Related Claims
 - [The large gender difference in self-efficacy states occurs in physics and only in physics, across both high school and university settings, indicating physics instruction systemically harms female students' physics self-efficacy.](physics-instruction-systemically-harms-female-self-efficacy.md) — related
 - [Anxiety and toxic stress from stereotypes, bullying, and exclusionary practices impede learning by preoccupying the brain with worry and fear](toxic-stress-impedes-learning.md) — related
-- [Negative stereotype salience combined with high ethnic self-identification inhibits academic performance, while positive stereotypes facilitate it](stereotype-threat-ethnic-identity-performance.md) — related
+- Negative stereotype salience combined with high ethnic self-identification inhibits academic performance, while positive stereotypes facilitate it — related
 - [Stereotype threat in collaborative contexts can interfere with working memory and reduce meaningful contribution](stereotype-threat-undermines-collaborative-contribution.md) — related

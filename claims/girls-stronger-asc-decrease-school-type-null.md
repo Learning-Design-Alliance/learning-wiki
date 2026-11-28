@@ -54,7 +54,7 @@ Control-variable results from the final three-level model, with male as the refe
 - [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](pisa-sex-differences-math-small-reading-three-times-larger.md) — related
 - [Emotional and behavioral engagement decline during the first year of secondary school, with emotional engagement declining more strongly for boys than girls](engagement-declines-first-year-secondary-school.md) — related
 - [Boys report moderately higher academic self-concept than girls in fourth and fifth grades, but not in sixth grade](boys-higher-asc-grades-4-5-not-6.md) — related
-- [Self-affirmation eliminated the female reading advantage over boys observed in the comparison group](self-affirmation-erased-female-reading-advantage.md) — related
+- Self-affirmation eliminated the female reading advantage over boys observed in the comparison group — related
 - [Male students report slightly higher classroom engagement than female students in the sample](gender-gap-engagement-boys-higher.md) — related
 - [Adolescents' academic self-concept decreases over 1.5 years in mid-adolescence](asc-declines-over-1-5-years-mid-adolescence.md) — related
 - [Over the three years, academic performance significantly declined while cognitive control measures generally improved, with no gender difference in cognitive control change](grades-decline-cognitive-control-improves.md) — related

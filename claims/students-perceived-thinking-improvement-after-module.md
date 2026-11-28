@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2010
 sources:
   - id: abdullah-et-al-2010
-    resource: "https://journals.ccsenet.org/index.php/ies"
-    title: "Abdul Ghani Kanesan Abdullah, Naser Jamil Alzaidiyeen, Ng Mooi Yee. (2010). The Practices of Critical Thinking Component and Its Impact in Malaysian Nurses Health Education. International Education Studies, 3(1). https://journals.ccsenet.org/index.php/ies"
+    resource: "https://doi.org/10.5539/ies.v3n1p73"
+    title: "Abdul Ghani Kanesan Abdullah, Naser Jamil Alzaidiyeen, Ng Mooi Yee. (2010). The Practices of Critical Thinking Component and Its Impact in Malaysian Nurses Health Education. International Education Studies, 3(1). https://journals.ccsenet.org/index.php/ies [doi:10.5539/ies.v3n1p73](https://doi.org/10.5539/ies.v3n1p73)"
     author: Abdul Ghani Kanesan Abdullah, Naser Jamil Alzaidiyeen, Ng Mooi Yee
     q: 1
     i: "?"
@@ -52,4 +52,4 @@ Self-report from the qualitative interview sessions with 5 student nurses conduc
 - [A critical thinking module produced significantly higher post-test achievement in health education than control among Malaysian nursing students](critical-thinking-module-improves-nursing-health-education-achievement.md) — related
 - [Nursing students perceived that SBL using technology can enhance critical thinking development through opportunities for meta-cognition and reflection](metacognition-net-benefits-sbl.md) — related
 - [Non-traditional teaching methods significantly improve critical thinking skills in nursing students compared to control groups](non-traditional-methods-improve-ct-skills.md) — a broader claim this one bears on
-- [Experimental-group students reported that the discourse analysis method improved their thinking skills, including analysis, synthesis, inference and critical thinking](discourse-analysis-student-reported-thinking-gains.md) — related
+- Experimental-group students reported that the discourse analysis method improved their thinking skills, including analysis, synthesis, inference and critical thinking — related

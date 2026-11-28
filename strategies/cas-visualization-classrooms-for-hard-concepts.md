@@ -17,7 +17,7 @@ sources:
 # Equip classrooms with visualization software such as CAS and DGS so students construct their own knowledge of hard concepts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors recommend using technology to concretize mathematical concepts that are hard to learn, so that learning becomes permanent. They write that classrooms should be satisfied with computers and visualization tools such as CAS and DGS software, and that researchers can develop teaching environments that do not allow misconceptions to form in hard subjects like derivative and integration.
@@ -39,8 +39,6 @@ The authors recommend using technology to concretize mathematical concepts that 
 
 ## Claims
 
-- [Computer assisted instruction with Derive reduced misconceptions and raised understanding across all six derivative attainments](../claims/derive-instruction-reduces-derivative-misconceptions.md) [+W]
-- [Derive-based computer assisted instruction produced higher post-test understanding than traditional instruction on all attainments except the third](../claims/derive-more-effective-than-traditional-instruction.md) [+W]
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](../claims/manipulatives-require-connection-to-concept.md) [+W]
 
 ## Related Strategies

@@ -17,7 +17,7 @@ sources:
 # Combine video clips with Small Group Activity techniques, using video-support techniques such as slowing playback, pre- and post-viewing comprehension sessions, and repeating or pausing scenes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that speaking teachers use video clips as supportive learning media together with Small Group Activity teaching-learning, because that combination produced the better speaking results in their study. It also lists concrete video-handling techniques: "slowing down the speed of the videos, having comprehension sessions pre- and post-viewing and repeating important scenes and/or pausing screenings" to help students understand the language in each video.
@@ -38,9 +38,6 @@ The article recommends that speaking teachers use video clips as supportive lear
 
 ## Claims
 
-- [Both groups improved their speaking scores from pre-test to post-test, but the Small Group Activity group's mean gain (25.35) was larger than the Individual Activity group's (11.64)](../claims/both-groups-improved-speaking-video-clips.md) [+W]
-- [The Small Group Activity group outperformed the Individual Activity group on all five measured speaking aspects (vocabulary, fluency, grammar, pronunciation, comprehension)](../claims/small-group-video-all-five-speaking-aspects.md) [+W]
-- [Video clips combined with Small Group Activities produced significantly higher EFL speaking post-test scores than video clips combined with Individual Activities for young learners](../claims/video-clips-small-group-beats-individual-speaking.md) [+W]
 
 ## Related Strategies
 

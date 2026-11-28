@@ -50,5 +50,5 @@ Anonymous online Survey Monkey questionnaire administered after final exam resul
 - [Six of seven students found the VR environment interactive and collaborative and recommended future MHW use, and most agreed it could be a game changer in pharmacology education](mhw-tbl-recommended-future-pharmacology-use.md) — related
 - [Most students (84%) endorse continuing the BPM Essentials module in future curricula, with PA students rating it more favorably](student-endorsement-bpm-module.md) — related
 - [Most role-play-group students report the activity improved their history-taking skills and confidence communicating with real patients](role-play-student-questionnaire-perceived-benefits.md) — related
-- [Most experimental-group pre-service teachers viewed the project-based HNOS course positively and recommended carrying it out through project activities](participants-endorse-pbhnos.md) — related
+- Most experimental-group pre-service teachers viewed the project-based HNOS course positively and recommended carrying it out through project activities — related
 - [Trainees report high satisfaction with simulation-based training and willingness to continue using simulators](trainees-satisfied-sbt-lapsim.md) — related

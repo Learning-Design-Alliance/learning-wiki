@@ -13,7 +13,7 @@ generated:
 # Vitamin Program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Vitamin Program is an internet-based curriculum-aligned educational software service developed by SEBİT in cooperation with the Turkish Ministry of National Education and Turk Telekom, providing multimedia lessons, interactive activities, simulations, experiments, worked examples, assessments, and supplementary resources.
@@ -23,7 +23,6 @@ Vitamin Program is an internet-based curriculum-aligned educational software ser
 - **Vitamin Program internet-based education software**: Vitamin Program is a computer software education support service used over the internet, developed by SEBİT according to the Turkish Ministry of National Education curriculum and offered through cooperation among SEBİT, Turk Telekom and the Ministry. It provides prepared presentations, book contents, "interactive activities with 3D model type", animations, simulations, experiments, worked examples, question-and-answer activities, screening and pilot tests, and additional resources. In this study it delivered the triangles lesson content to the experiment group over the internet in classroom settings. (Deniz KAYA et al. (2013))
 
 ### Claims
-- [Internet-based teaching of 8th-grade triangles via the Vitamin Program produced higher post-test achievement than conventional teaching](../claims/vitamin-internet-based-triangles-higher-posttest.md) [+M]
 
 ## Related Products and Programmes
 -

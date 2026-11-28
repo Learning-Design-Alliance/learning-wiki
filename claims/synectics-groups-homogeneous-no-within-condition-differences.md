@@ -49,7 +49,7 @@ Independent t-tests comparing the two experimental groups and the two control gr
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [The ADI group showed significant within-group gains on demonstrated scientific literacy from pre- to post-test, while the structured-inquiry group did not](adi-within-group-sla-d-gain-comparison-null.md) — related
 - [Paired-samples t-tests show a significant mean-score gain from pre- to post-test in the VHPI group but not in the conventional-instruction group](vhpi-significant-mean-score-gain-paired-ttest.md) — related
-- [Both ITS and traditionally instructed groups improved significantly from pre-test to post-test](both-groups-pre-post-gains.md) — related
+- Both ITS and traditionally instructed groups improved significantly from pre-test to post-test — related
 - [Synectics-based teaching produces significantly higher retention of indirectly learned vocabulary than the direct method](synectics-improves-indirect-vocabulary-retention.md) — related
 - [Synectics-based vocabulary teaching produces significantly higher retention of targeted vocabulary than the direct method five weeks after instruction](synectics-improves-targeted-vocabulary-retention.md) — related
 - [Synectics-based teaching leads students to learn far more words indirectly during the process, with significantly higher learning levels of those words](synectics-increases-indirectly-learned-vocabulary.md) — related

@@ -13,7 +13,7 @@ generated:
 # Microsoft Mathematics
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Microsoft Mathematics is free mathematical software from Microsoft Corporation for entering and manipulating expressions, symbolic calculation, graphing, visualization, step-by-step problem solving, exploration, and answer checking.
@@ -24,7 +24,6 @@ Microsoft Mathematics is free mathematical software from Microsoft Corporation f
 - **Microsoft Mathematics as a free computational mathematics tool for Calculus learning**: Microsoft Mathematics is free software made by Microsoft Corporation with a symbolic computing system that works on mathematical expressions. The article states "This software provides users to perform computational mathematics", including writing, calculating and manipulating expressions, 2D and 3D graphical visualization and animation, and step-by-step solutions. In the study it was used during first-year Calculus lectures for problem solving, calculation, visualization, graphing, exploration and confirmation of answers. (Rina Oktaviyanthi (2015))
 
 ### Claims
-- [First-year Calculus students taught with Microsoft Mathematics showed a larger pre-to-post test gain than conventionally taught controls](../claims/microsoft-mathematics-larger-pre-post-gain-calculus.md) [+M]
 
 ## Related Products and Programmes
 

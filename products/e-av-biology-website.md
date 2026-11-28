@@ -13,7 +13,7 @@ generated:
 # e-AV Biology Website
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A multimedia biology-learning website developed by Nugraini et al. for Indonesian senior high school students, combining bilingual video lessons, animations, articles, assignments, quizzes, and discussion features.
@@ -22,10 +22,6 @@ A multimedia biology-learning website developed by Nugraini et al. for Indonesia
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The e-AV Biology website significantly improved biology knowledge for high achievers compared with conventional teaching](../claims/eav-biology-website-improved-knowledge-high-achievers.md) [+M]
-- [The e-AV Biology website significantly improved biology knowledge for low achievers compared with conventional teaching](../claims/eav-biology-website-improved-knowledge-low-achievers.md) [+M]
-- [The e-AV Biology website significantly improved students' interest in biology for high achievers compared with conventional teaching](../claims/eav-biology-website-improved-interest-high-achievers.md) [+M]
-- [The e-AV Biology website significantly improved students' interest in biology for low achievers compared with conventional teaching](../claims/eav-biology-website-improved-interest-low-achievers.md) [+M]
 
 ## Related Products and Programmes
 -

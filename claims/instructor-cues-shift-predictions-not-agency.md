@@ -48,6 +48,6 @@ Interaction analysis of Group A (three students) in the mechanism testing activi
 - [An instructor's falsification pitch shifted five of seven lab groups into falsification-oriented frames for roughly half the activity](falsification-pitch-shifted-predictions-five-of-seven-groups.md) — related
 - [TA spent roughly 60% of interaction time cuing falsification-oriented frames and never cued confirmation frames, but once cued the Hoops frame](ta-interaction-time-frame-cues-distribution.md) — related
 - [An instructor cue responsive to a group's current framing briefly shifted that group into the Discovery frame](responsive-cue-shifted-group-b-to-discovery.md) — related
-- [A TA's intervention that incrementally added epistemic distancing to his questions shifted a dismissive group into sensemaking with a lasting effect](ta-epistemic-distancing-intervention-silver-group.md) — related
+- A TA's intervention that incrementally added epistemic distancing to his questions shifted a dismissive group into sensemaking with a lasting effect — related
 - [Lab groups that did not problematize a designed data-model inconsistency primarily framed the activity as confirming expected models or as jumping through hoops to finish quickly](non-problematizing-groups-confirmation-hoops-frames.md) — related
 - [The instructor's introduction of epistemic distancing helped the group switch from a dismissive approach to deep inquiry](distancing-switches-group-to-inquiry.md) — related

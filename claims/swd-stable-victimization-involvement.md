@@ -12,8 +12,8 @@ newest_evidence: 2015
 recheck_by: 2020
 sources:
   - id: chen-et-al-2015
-    resource: "https://eric.ed.gov/?id=ED588091"
-    title: "Chin-Chih Chen, Jill V. Hamm, & Thomas W. Farmer. (2015). Exceptionality and Peer Victimization Involvement in Late Childhood: Subtypes, Stability, and Social Marginalization. Remedial and Special Education, 36(5). https://eric.ed.gov/?id=ED588091"
+    resource: "https://doi.org/10.1177/0741932515579242"
+    title: "Chin-Chih Chen, Jill V. Hamm, & Thomas W. Farmer. (2015). Exceptionality and Peer Victimization Involvement in Late Childhood: Subtypes, Stability, and Social Marginalization. Remedial and Special Education, 36(5). https://eric.ed.gov/?id=ED588091 [doi:10.1177/0741932515579242](https://doi.org/10.1177/0741932515579242)"
     author: "Chin-Chih Chen, Jill V. Hamm, & Thomas W. Farmer"
     q: 3
     i: "?"

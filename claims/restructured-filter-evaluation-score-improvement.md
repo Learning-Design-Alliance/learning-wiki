@@ -45,4 +45,4 @@ Comparison in Section 3.1 of students' previous evaluations (C1, C2) with the re
 
 
 ## Related Claims
-- [Experimental class outperforms control class across all Bloom's taxonomy cognitive process categories in physics](experimental-class-outperforms-across-bloom-categories-physics.md) — related
+- Experimental class outperforms control class across all Bloom's taxonomy cognitive process categories in physics — related

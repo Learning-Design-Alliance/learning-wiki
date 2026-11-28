@@ -48,5 +48,5 @@ Subset moderator analyses within the three-level meta-analysis, examining genera
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Incidental word learning from context occurred equally from a narrative text and an expository text](context-learning-equal-narrative-expository.md) — related
+- Incidental word learning from context occurred equally from a narrative text and an expository text — related
 - [Background knowledge has a greater impact on comprehension of expository texts than narrative texts for primary children](knowledge-impact-greater-expository-narrative.md) — related

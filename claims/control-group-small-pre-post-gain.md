@@ -48,7 +48,7 @@ Paired-samples t-test on the control group (N = 20) reported in Tables 4 and 5: 
 - [Post-test scores were significantly higher for the combined-method group than the lecture-only group](combined-method-outperformed-lecture-posttest.md) — related
 - [Traditional instruction also significantly improves Iranian EFL learners' writing ability from pre-test to post-test](ti-significant-pre-post-writing-gain-iranian-efl.md) — related
 - [Control-group children taught by the traditional method also showed a small but statistically significant pre-to-post change in lack of attention scores](control-group-small-prepost-las-change.md) — related
-- [Control-group LD students taught by traditional lecture show no significant pre-test to post-test difference](lecture-no-significant-gain-ld-students.md) — reports the opposite
+- Control-group LD students taught by traditional lecture show no significant pre-test to post-test difference — reports the opposite
 - [The combined (traditional plus active learning) teaching method significantly improved pre-to-post knowledge scores](combined-method-significant-pre-post-gain.md) — related
 - [The control group taught by the traditional method showed no significant pre-test to post-test improvement](traditional-group-no-vocabulary-gain.md) — reports the opposite
 - [Pre-post score correlations were near-perfect in the experimental group (r = .990) and moderate in the control group (r = .63)](paired-correlations-experimental-control-groups.md) — related

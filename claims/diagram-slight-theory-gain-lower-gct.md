@@ -46,4 +46,4 @@ Group comparison within the Naval base electricity training study: the abstract 
 
 ## Related Claims
 - [Neither the wiring board nor the diagram improved learning of basic principles of electricity, supporting the conclusion that manifestations of electrical phenomena are not necessary to learn Ohm's law](phenomena-not-necessary-ohms-law.md) — reports the opposite
-- [A wiring board and a diagram method each failed to improve learning how to solve electrical problems, while both improved learning how to use meters to an equal extent](wiring-board-diagram-no-gain-problem-solving.md) — related
+- A wiring board and a diagram method each failed to improve learning how to solve electrical problems, while both improved learning how to use meters to an equal extent — related

@@ -46,9 +46,9 @@ In the exploratory Spearman's correlation analysis, "no significant correlation 
 
 ## Related Claims
 - [Prior cross-sectional between-group research on the platform found a positive usage–test-score relationship but could not rule out unobserved confounding](prior-cross-sectional-platform-usage-achievement-link.md) — reports the opposite
-- [Time spent using MasterMaths software was positively and significantly correlated with mathematics performance improvement in Louw et al.'s (2008) study](mastermaths-time-on-task-correlated-with-mathematics-improvement.md) — reports the opposite
+- Time spent using MasterMaths software was positively and significantly correlated with mathematics performance improvement in Louw et al.'s (2008) study — reports the opposite
 - [Longitudinal within-student analysis of a mathematics mastery learning platform replicates positive effects on standardized math test scores](mastery-platform-longitudinal-positive-effects.md) — reports the opposite
-- [Homework system use and performance showed weak positive correlations (.2 < r < .4) with TerraNova scaled scores, and 65% of variance in homework time was accounted for by schools](weak-correlations-homework-use-achievement.md) — related
+- Homework system use and performance showed weak positive correlations (.2 < r < .4) with TerraNova scaled scores, and 65% of variance in homework time was accounted for by schools — related
 - [RM-CC5 usage metrics correlated positively with achievement, and together accounted for an additional 7.3% of variance in Grade 5 scores beyond prior achievement, though causality and relative contributions could not be inferred](rm-cc5-usage-metrics-achievement-correlation.md) — related
 - [Checklist scores correlated positively with GRS but not with total procedure time](checklist-grs-correlation-afio.md) — related
 - [Knowledge, skill and ITU changes did not correlate significantly with usage time or number of learning units completed](epa-coach-outcomes-no-usage-correlation.md) — related

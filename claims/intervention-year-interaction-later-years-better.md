@@ -12,8 +12,8 @@ newest_evidence: 2013
 recheck_by: 2016
 sources:
   - id: lee-2013
-    resource: "http://epaa.asu.edu/ojs/article/view/1122"
-    title: "Lee, J., Shin, H. & Amo, L. C. (2013). Evaluating the impact of NCLB school interventions in New York state: Does one size fit all? Education Policy Analysis Archives, 21 (67). http://epaa.asu.edu/ojs/article/view/1122"
+    resource: "https://doi.org/10.14507/epaa.v21n67.2013"
+    title: "Lee, J., Shin, H. & Amo, L. C. (2013). Evaluating the impact of NCLB school interventions in New York state: Does one size fit all? Education Policy Analysis Archives, 21 (67). http://epaa.asu.edu/ojs/article/view/1122 [doi:10.14507/epaa.v21n67.2013](https://doi.org/10.14507/epaa.v21n67.2013)"
     author: "Lee, J., Shin, H. & Amo, L. C."
     q: 3
     i: "?"

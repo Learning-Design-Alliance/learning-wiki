@@ -49,4 +49,4 @@ Test-score analysis in the same cross-sectional workshop study: pre-training var
 - [Most participating Nigerian health workers had no previous formal spirometry training](majority-no-prior-spirometry-training.md) — related
 - [A one-day hands-on spirometry training workshop significantly improved health workers' spirometry knowledge scores](one-day-spirometry-workshop-improved-knowledge.md) — related
 - [Years of professional practice did not affect spirometry test scores before or after training](years-practice-no-effect-test-scores.md) — related
-- [CTBL class became more homogeneous in proficiency while the GI class remained heterogeneous](ctbl-homogenizes-team-proficiency.md) — related
+- CTBL class became more homogeneous in proficiency while the GI class remained heterogeneous — related

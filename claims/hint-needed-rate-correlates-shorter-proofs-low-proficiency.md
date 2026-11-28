@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2020
 sources:
   - id: mehak-maniktala-2020
-    resource: "https://arxiv.org/abs/2009.13371"
-    title: "Mehak Maniktala, Christa Cody, Tiffany Barnes, Min Chi. (2020). Avoiding Help Avoidance: Using Interface Design Changes to Promote Unsolicited Hint Usage in an Intelligent Tutor. https://arxiv.org/abs/2009.13371"
+    resource: "https://doi.org/10.1007/s40593-020-00213-3"
+    title: "Mehak Maniktala, Christa Cody, Tiffany Barnes, Min Chi. (2020). Avoiding Help Avoidance: Using Interface Design Changes to Promote Unsolicited Hint Usage in an Intelligent Tutor. https://arxiv.org/abs/2009.13371 [doi:10.1007/s40593-020-00213-3](https://doi.org/10.1007/s40593-020-00213-3)"
     author: Mehak Maniktala, Christa Cody, Tiffany Barnes, Min Chi
     q: 3
     i: 3

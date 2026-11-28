@@ -64,6 +64,6 @@ Course-level comparison from Plate II analysis of grades by subject, day and nig
 
 
 ## Related Claims
-- [University scholarship ratings ran about 16 per cent below high-school ratings for the same students, ranking them only two-thirds as high per hour of study, a gap the authors link to discouragement and withdrawal](grade-drop-high-school-to-university-discourages.md) — related
+- University scholarship ratings ran about 16 per cent below high-school ratings for the same students, ranking them only two-thirds as high per hour of study, a gap the authors link to discouragement and withdrawal — related
 - [Day and night course grade distributions differ consistently from year to year, suggesting the two groups should be graded on different standards](day-night-grading-standards-differ.md) — related
 - [Instructor grading practices vary extremely, with some instructors awarding no honor grades and others awarding honor grades to over half their students](extreme-instructor-grading-variation-carnegie-1917.md) — related

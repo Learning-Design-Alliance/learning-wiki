@@ -17,7 +17,7 @@ sources:
 # Three-stage metacognitive listening instruction model (planning, listening, post-listening)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article operationalizes metacognitive strategy instruction in listening comprehension as three stages. The planning stage uses "planning and directed attention" with pre-questioning advance organizers; the listening stage has students hear the task three times in pairs, applying selective attention, monitoring, problem solving and self-management; the post-listening stage is a self-assessment stage using class discussion, a check back system, learning logs and reflection and evaluation strategies.
@@ -38,7 +38,6 @@ The article operationalizes metacognitive strategy instruction in listening comp
 - metacognitive awareness of listening strategies
 
 ### Claims
-- [Metacognitive Strategy Instruction Improves Listening Comprehension](../claims/metacognitive-strategy-instruction-improves-listening-comprehension.md) [+M]
 
 ## Related Designs
 

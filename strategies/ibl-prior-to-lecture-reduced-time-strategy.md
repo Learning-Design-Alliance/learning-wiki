@@ -17,7 +17,7 @@ sources:
 # Use IBL material prior to traditional lecture to reduce lecture time and increase learner satisfaction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 3 studies (1 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend deploying well-designed Internet-based material before or alongside classroom instruction: "Use of IBL material prior to TCL could result in reduced lecture time, increased learner satisfaction to participate during instruction." They also suggest exploring blended approaches combining asynchronous and synchronous formats for Internet-based CME delivery, and note learners can set their own time and place to learn, saving learners and institutions time and money.
@@ -38,10 +38,6 @@ The authors recommend deploying well-designed Internet-based material before or 
 
 ## Claims
 
-- [Physicians in Internet-based CPR CME report significantly higher satisfaction than physicians in traditional classroom lecture](../claims/ibl-higher-satisfaction-than-tcl-cpr-cme.md) [+W]
-- [Internet-based learning and traditional lecture produce no significant difference in CPR knowledge gains for physicians](../claims/ibl-tcl-no-knowledge-difference-cpr.md) [+W]
-- [Physicians learning CPR via IBL required substantially less time than the six-hour traditional lecture](../claims/ibl-time-savings-cpr-cme.md) [+W]
-- [Both IBL and TCL groups show significant pre-to-post knowledge increases in CPR learning](../claims/significant-pre-post-gains-both-formats.md) [+W]
 - [Flipped classroom instruction is associated with higher student satisfaction than traditional instruction in medical education (SMD 0.82), but a trim-and-fill adjustment for publication bias reduces it to SMD 0.07](../claims/flipped-classroom-higher-student-satisfaction-medical-education.md) [+W]
 - [Evidence on flipped-classroom effectiveness is inconsistent across disciplines, with some studies showing no gains in satisfaction, motivation, or exam results](../claims/flipped-classroom-evidence-inconsistent.md) [~M]
 

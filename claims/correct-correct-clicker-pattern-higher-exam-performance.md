@@ -68,8 +68,8 @@ Post hoc contrast from the same vote-pattern model on isomorphic exam questions;
 - [Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — related
 - [Clicker vote patterns show no significant effect on homework explanation quality, though correct-correct students tended to explain best](clicker-vote-patterns-null-on-homework-explanations.md) — related
 - [Clicker participation and homework completion each significantly predict performance on isomorphic exam questions, with no synergistic interaction](clicker-participation-and-homework-completion-predict-exam-performance.md) — related
-- [Experimental-group students who used all three approaches in their posttest answers tended to earn higher scores](using-all-three-approaches-linked-to-higher-scores.md) — related
+- Experimental-group students who used all three approaches in their posttest answers tended to earn higher scores — related
 - [Descriptive patterns trend toward the Clicker Group, with higher score variability suggesting clickers may benefit some learners more than others](clicker-group-descriptive-trend-individual-differences.md) — related
-- [During clicker implementation, students' average answering time decreased for both correct and incorrect answers while accuracy stayed nearly stable](clicker-answering-time-decreased-accuracy-stable.md) — related
+- During clicker implementation, students' average answering time decreased for both correct and incorrect answers while accuracy stayed nearly stable — related
 - [Perceived deepening of knowledge and confidence in answers did not significantly predict exam scores](participation-perceptions-not-predicting-exam-scores.md) — related
 - [Answer accuracy rose from pre-discussion to post-discussion across classes and question difficulty levels in one uncontrolled pre-post study](peer-discussion-improves-accuracy-pre-to-post.md) — related

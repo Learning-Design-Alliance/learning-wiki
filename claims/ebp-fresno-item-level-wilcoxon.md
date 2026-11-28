@@ -45,4 +45,4 @@ Item-by-item Wilcoxon signed-rank tests within each group of the cluster RCT. It
 
 
 ## Related Claims
-- [In the experimental group's skill rankings, search-engine searching, research proposal writing, and results interpretation ranked highest, while annotated bibliography, literature review, and introduction writing ranked lowest](experimental-group-skill-ranking-pattern.md) — related
+- In the experimental group's skill rankings, search-engine searching, research proposal writing, and results interpretation ranked highest, while annotated bibliography, literature review, and introduction writing ranked lowest — related

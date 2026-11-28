@@ -48,7 +48,7 @@ ANCOVA table row for the Method * Gender interaction in the quasi-experiment; th
 - [Gender](../learner-variables/gender.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- [No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method](no-gender-difference-organic-chemistry-achievement.md) — related
+- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
 - [No significant interaction between teaching method and gender on Arabic oral skills achievement](vtm-method-gender-interaction-null.md) — related
-- [The interaction effect of gender and instructional analogy strategy on acquisition of organic chemistry concepts is not significant](no-gender-by-analogy-interaction-organic-chemistry.md) — related
-- [There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement](no-method-gender-interaction-igbo-reading-comprehension.md) — related
+- The interaction effect of gender and instructional analogy strategy on acquisition of organic chemistry concepts is not significant — related
+- There is no significant interaction between teaching method and gender on Igbo language reading comprehension achievement — related

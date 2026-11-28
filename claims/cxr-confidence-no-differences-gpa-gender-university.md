@@ -50,6 +50,6 @@ Null result from the same survey's chi-square analyses of confidence levels: "No
 ## Related Claims
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
 - [No significant gender differences were found on any model variable](no-gender-differences-model-variables.md) — related
-- [Post-test achievement did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found](no-gender-gpa-achievement-effects.md) — related
-- [Motivation did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found for motivation](no-gender-gpa-motivation-effects.md) — related
+- Post-test achievement did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found — related
+- Motivation did not differ significantly by gender or GPA, and no interactions among teaching strategy, gender and GPA were found for motivation — related
 - [Total diagnostic score differed significantly by university but was not related to GPA or gender](cxr-score-varies-by-university-not-gpa-or-gpa.md) — related

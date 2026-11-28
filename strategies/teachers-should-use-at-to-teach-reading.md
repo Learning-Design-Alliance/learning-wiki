@@ -17,7 +17,7 @@ sources:
 # Teachers of children with hearing impairment should use auditory training to teach reading.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that "Teachers of CHI should be able to use A T to teach the children reading." This is a specific, implementable teaching activity recommendation based on the study's findings.
@@ -38,8 +38,6 @@ The article recommends that "Teachers of CHI should be able to use A T to teach 
 
 ## Claims
 
-- [Auditory training improves reading comprehension achievement of children with hearing impairment.](../claims/auditory-training-improves-reading-comprehension-chi.md) [+W]
-- [Mean gain scores in reading comprehension increased across the three auditory training groups.](../claims/mean-gain-scores-increase-across-groups.md) [+W]
 
 ## Related Strategies
 

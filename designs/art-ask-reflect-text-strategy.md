@@ -17,7 +17,7 @@ sources:
 # The Ask, Reflect, Text (ART) strategy: art-based pre-writing planning structured by story-content cue questions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 ART is a three-step mnemonic strategy for story writing in which students first Ask themselves the WWW, W=2, H=2 cue questions to think about story content, then Reflect by illustrating their ideas with art media such as markers, watercolor paints, or play dough, and finally use their aesthetic story plan to generate sentences for their story's Text. The article states that "the Ask, Reflect, Text (ART) Strategy includes three steps" and tests it in the randomized control trial against T3 and control conditions.
@@ -41,8 +41,6 @@ ART is a three-step mnemonic strategy for story writing in which students first 
 - number of words written
 
 ### Claims
-- [Art T3 Effect Sizes Comparison](../claims/art-t3-effect-sizes-comparison.md) [+M]
-- [Art T3 Significant Differences Story Content Quality](../claims/art-t3-significant-differences-story-content-quality.md) [+M]
 
 ## Related Designs
 - 

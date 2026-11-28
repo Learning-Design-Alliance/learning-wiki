@@ -17,7 +17,7 @@ sources:
 # Use mental tests as supplementary evidence of pupils' abilities in dealing with the apparently bright and the apparently stupid
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 3 studies (3 associational), `q1`–`q2` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 associational), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's practical recommendation is that group mental tests give teachers, principals and superintendents "supplementary evidence of pupils' abilities," especially for pupils whose apparent ability is misleading. Apparent dullness may reflect circumstances, laziness, or study habits, and apparent brightness may reflect unusually favorable opportunities, so all available information should be used in teaching and advancing pupils.
@@ -38,12 +38,8 @@ The article's practical recommendation is that group mental tests give teachers,
 
 ## Claims
 
-- [Mental differences between bright and dull pupils can be ascertained by means of simple group tests](../claims/group-tests-ascertain-bright-dull-differences.md) [+W]
-- [Completion, word-building, logical memory and controlled association tests are most valuable for separating dull from bright pupils](../claims/most-valuable-tests-bright-dull-separation.md) [+W]
-- [Substantial overlap exists between bright and dull groups: 48 per cent of poor pupils match the lowest good-group record](../claims/overlap-bright-dull-groups-48-percent.md) [+W]
 - [Brighter pupils tend to work below capacity: the authors argue the greatest wastage exists among the brightest children, who may keep up to group averages while working under their ability](../claims/bright-children-below-capacity.md) [+W]
 - [The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments](../claims/binet-simon-grades-individual-differences.md) [+W]
-- [Cases with Differences of minus 9 or below — 21.5 per cent of the standardization sample — are described as marked cases of wasted intelligence whose ability is not being utilized](../claims/wasted-intelligence-minus-nine-below.md) [+W]
 
 ## Related Strategies
 

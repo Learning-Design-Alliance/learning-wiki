@@ -50,7 +50,7 @@ A repeated-measures comparison of NASA-TLX total scores for a 10-person naval C2
 - [Low- and high-fidelity simulation settings do not produce different results regarding situation awareness.](no-sa-difference-between-fidelity-settings.md) — related
 - [No significant difference in cognitive workload between novices and experienced participants across NASA-TLX domains](no-nasa-tlx-difference-novice-experienced.md) — related
 - [Global cognitive load (NASA TLX) change did not differ between training groups](nasa-tlx-global-change-no-group-difference.md) — related
-- [Under NASA TLX, AR-group students felt more frustrated but believed they performed relatively better, with nearly equal overall workload scores](nasa-tlx-frustration-perceived-performance-ar.md) — related
+- Under NASA TLX, AR-group students felt more frustrated but believed they performed relatively better, with nearly equal overall workload scores — related
 - [App-guided ALS support shows no clear improvement in overall perceived workload compared with standard practice](app-guided-als-no-overall-workload-difference.md) — related
 - [Teacher perceived workload did not differ significantly across conditions on any NASA-TLX subscale, though the experimental condition was descriptively lower on most subscales](aied-u-no-significant-workload-difference.md) — related
 - [Perceived mental workload (NASA-TLX) was significantly higher at baseline for high-fidelity simulation than for procedural simulation](nasa-tlx-higher-hf-than-ps-simulation.md) — related

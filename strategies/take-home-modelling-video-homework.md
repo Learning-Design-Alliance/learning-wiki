@@ -17,7 +17,7 @@ sources:
 # Assign take-home copies of modelling videos for periodic review over two months
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends giving participants take-home copies of modelling videos to review at home over two months, which produced stronger and more sustained self-efficacy gains than workshop viewing alone. The authors state that "homework assignments focusing on contemplation and preparation can also further enhance self-efficacy," even when participants watch less often than recommended.
@@ -38,10 +38,6 @@ The article recommends giving participants take-home copies of modelling videos 
 
 ## Claims
 
-- [Take-home video review produced the strongest self-efficacy gains](../claims/take-home-video-review-boosts-self-efficacy.md) [+W]
-- [Watching video models of successful weight loss increased weight loss self-efficacy over two months](../claims/video-modelling-increases-weight-loss-self-efficacy.md) [+W]
-- [Weight class did not significantly moderate the modelling effect, though heavy-weight participants trended toward greatest gains](../claims/weight-class-moderation-not-significant.md) [~W]
-- [Physical activity did not increase and was unrelated to self-efficacy changes](../claims/no-physical-activity-increase-despite-efficacy-gains.md) [~W]
 
 ## Related Strategies
 

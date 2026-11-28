@@ -66,14 +66,14 @@ The authors' interpretation of the same feedback themes, stating the prototype "
 
 ## Related Claims
 - [Low-fidelity prototype evaluation found initial UI options overwhelming and checkbox selections unintuitive](paper-prototype-overwhelming-options-feedback.md) — related
-- [Reading text and presenting graphics on handheld screens are more difficult than on paper, and interactivity may be compromised](small-screen-usability-limitations.md) — a broader claim this one bears on
+- Reading text and presenting graphics on handheld screens are more difficult than on paper, and interactivity may be compromised — a broader claim this one bears on
 - [Reviewer free-text comments identified synthetic voice, slide–narration reveal timing, and slide layout as the main remaining quality issues](bespoke-free-text-voice-reveal-layout-issues.md) — related
 - [CS students who learned CT concepts through the iThinkSmart VR game-based application demonstrated significantly better CT competency scores than students in the control group](ithinksmart-vr-better-ct-competency-scores.md) — related
 - [Students who played iThinkSmart VR mini games gained higher CT cognitive benefits than students learning through the traditional lecture method](ithinksmart-vr-higher-cognitive-benefits.md) — related
 - [Students who played iThinkSmart VR mini games reported higher interest in learning CT concepts than students who did not use the educational game](ithinksmart-vr-higher-learning-interest.md) — related
 - [Interviewed students appreciated NNG 4's improved graphics and design, supporting the role of aesthetics in serious game experience](nng4-aesthetics-appreciated-interviews.md) — related
-- [Children are capable of more complex graphical interaction than most current software permits](children-capable-complex-graphical-interaction.md) — related
-- [Follow-up qualitative content analysis found no negative comments about the VR in a classroom instructional setting and nine suggestions for additions that would add visual and navigational complexity](classroom-qualitative-followup-no-negative-comments-complexity-suggestions.md) — related
+- Children are capable of more complex graphical interaction than most current software permits — related
+- Follow-up qualitative content analysis found no negative comments about the VR in a classroom instructional setting and nine suggestions for additions that would add visual and navigational complexity — related
 - [Free-text feedback was dominated by praise (71.3% of 384 comments), with improvement suggestions including more interactive cases, more algorithms, and less text-heavy content](espe-cme-free-text-feedback-themes.md) — related
 - [Most participants express interest in interacting with other students within the virtual reality simulation](virtual-doc-multiplayer-interest.md) — related
 - [Most Movement Simulation Reality items required revision, and students flagged 18 items overall versus nine for workers](movement-reality-items-require-revision.md) — related

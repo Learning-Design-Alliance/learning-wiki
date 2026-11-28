@@ -47,7 +47,7 @@ The authors' synthesis of prior research on reading difficulty profiles, citing 
 
 ## Related Claims
 - [A single reading behaviour with a common proximal cause may have multiple different distal causes](multiple-distal-causes-one-reading-behaviour.md) — related
-- [Correlations among reading and reading-related measures were much lower than expected, indicating poor integration of skills in struggling adult readers](poor-integration-low-correlations-adult-readers.md) — related
+- Correlations among reading and reading-related measures were much lower than expected, indicating poor integration of skills in struggling adult readers — related
 - [Pseudoword decoding, orthographic knowledge, and phonological awareness show moderate relationships with adult reading comprehension (rs .34–.42)](moderate-metalinguistic-pseudoword-adult-comprehension.md) — related
 - [Six component reading skills show strong average relationships with reading comprehension in struggling adult readers (rs ≥ .50)](six-strong-component-skills-adult-reading-comprehension.md) — related
 - [Elementary students with reading difficulties constitute two distinct latent profiles: one with higher basic language and cognitive skills and lower attention, the other with stronger attention and lower basic language and cognitive skills](two-latent-profiles-rd-language-attention.md) — a narrower finding that bears on this claim

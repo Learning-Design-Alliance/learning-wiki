@@ -45,9 +45,9 @@ Cost analysis conducted with the Accelerate cost analysis tool, assuming 17 week
 
 
 ## Related Claims
-- [Delivering the Tutor Trust programme cost approximately £185 per pupil, based on groups of three pupils receiving 25 tuition sessions](tutor-trust-cost-185-per-pupil.md) — related
-- [Year 11 pupils receiving Tutor Trust mathematics tuition achieved slightly higher mathematics GCSE scores than comparison pupils, but this difference cannot be attributed to the tuition](tutor-trust-maths-gcse-slightly-higher-not-attributable.md) — related
-- [Year 11 pupils receiving Tutor Trust English tuition achieved lower English GCSE scores than comparison pupils (effect size −0.16), but this difference cannot be attributed to the tuition](tutor-trust-english-gcse-lower-not-attributable.md) — related
-- [The cost of Butterfly Phonics as delivered in the trial was estimated at £108.50 per pupil, assuming eight pupils per class](butterfly-phonics-cost-per-pupil.md) — related
+- Delivering the Tutor Trust programme cost approximately £185 per pupil, based on groups of three pupils receiving 25 tuition sessions — related
+- Year 11 pupils receiving Tutor Trust mathematics tuition achieved slightly higher mathematics GCSE scores than comparison pupils, but this difference cannot be attributed to the tuition — related
+- Year 11 pupils receiving Tutor Trust English tuition achieved lower English GCSE scores than comparison pupils (effect size −0.16), but this difference cannot be attributed to the tuition — related
+- The cost of Butterfly Phonics as delivered in the trial was estimated at £108.50 per pupil, assuming eight pupils per class — related
 - [The cost-effectiveness ratio of ASSISTments is approximately $462.30 per student per standard deviation of long-term math achievement gain](assistments-cer-462-per-sd.md) — related
 - [The 3-hour difficult airway management simulation program cost an estimated 17,892€ overall, approximately 406€ per resident](dam-simulation-program-cost-406-euros-per-resident.md) — related

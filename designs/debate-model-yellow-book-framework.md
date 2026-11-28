@@ -17,7 +17,7 @@ sources:
 # Debate learning model for yellow book study combining independent guidance, classroom activities, and dormitory activity
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article proposes a debate model for yellow book learning structured in three linked components: guidance independent, activities in the classroom, and activity in dormitory, culminating in outputs of new knowledge, professional attitude, and readiness to teach or preach. The classroom strand runs from information communication of learning readiness through developing strategies, implementation, monitoring, formative and summative evaluation, and revision. The authors state the model's purpose is "to train the model debate learners in order to seek a strong argument in solving a problem is controversial". It is grounded in behaviorist, cognitivist, and constructivist learning theory.
@@ -42,8 +42,6 @@ The article proposes a debate model for yellow book learning structured in three
 - Discovering implicit and explicit knowledge in yellow book study
 
 ### Claims
-- [Debate Model Increases Critical Thinking Yellow Book](../claims/debate-model-increases-critical-thinking-yellow-book.md) [+M]
-- [Posttest Only Control Group Debate Rd](../claims/posttest-only-control-group-debate-rd.md) [+M]
 
 ## Related Designs
 - 

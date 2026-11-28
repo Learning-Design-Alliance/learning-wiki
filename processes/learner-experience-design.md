@@ -14,7 +14,7 @@ grain_size: course
 # Learner Experience Design (LXD)
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 37 claims (21 for, 14 mixed, 2 against) · 44 studies (15 causal, 11 design, 9 review, 3 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 4 of 44 report an effect size · 33 claims rest on one study
+> **Evidence** · 36 claims (21 for, 13 mixed, 2 against) · 43 studies (15 causal, 11 design, 8 review, 3 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 4 of 43 report an effect size · 32 claims rest on one study
 
 ## Description
 Learner Experience Design imports the methods of user-centred design — user research, personas and scenarios, prototyping, usability testing, heuristic evaluation — into instructional design, and makes one substantive claim while doing it: **usability is not polish applied after the instruction, it is part of the instruction.**
@@ -90,7 +90,6 @@ LXD inherits the empathize-and-test moves from [Design Thinking](design-thinking
 - [User-friendly XR systems are accessible to trainees with various levels of expertise (effort expectancy)](../claims/xr-effort-expectancy-user-friendly-systems.md) [+W]
 - [Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key](../claims/elearning-usability-evaluations-all-positive.md) [+W]
 - [93% of students rated usability and control as important to their learning](../claims/usability-and-control-rated-important-by-93-percent.md) [+W]
-- [Reviews of eduXR experiences reveal human interface issues, motion sickness, and problems with interaction affordances](../claims/eduxr-reviews-reveal-interface-motion-sickness-affordances.md) [~W]
 - [Mobile access to the Voice Thread application resolved participants' initial difficulties uploading voice entries](../claims/mobile-app-resolved-vt-upload-difficulties.md) [~W]
 - [Exploratory correlations showed moderate to strong descriptive associations between selected user experience and cognitive load dimensions](../claims/incarne-ux-cognitive-load-correlations.md) [~W]
 - [After usability testing and refinement, the simulation was piloted with 23 residents without unanticipated technical problems](../claims/pilot-23-residents-no-implementation-issues.md) [+W]

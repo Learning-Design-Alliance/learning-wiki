@@ -17,7 +17,7 @@ sources:
 # Genre-teaching routine combining memorable experiences with SRSD elements including the IPEELL mnemonic
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 This instructional pattern pairs memorable experiences (such as trips to local landmarks or visits from World War II veterans) with a fixed set of SRSD teaching elements used whenever a specific genre is taught. Teachers were asked to include discussion about the genre, pre-assessment, mnemonics, graphic organisers, self-scoring and graphing, self-talk, peer scoring and final assessment. The recommended mnemonic was IPEELL: "I= Introductory paragraph; P= Points; E = Examples/elaboration; E=End; L= Links (connectives, openers); L = Language (wow words, genre specific vocabulary, punctuation)". The American practice of self-talk was Anglicised using the terms positive talk and motivational messages.
@@ -37,7 +37,6 @@ This instructional pattern pairs memorable experiences (such as trips to local l
 - Writing in specific genres, including persuasive and informative writing
 
 ### Claims
-- [Srsd Memorable Experiences Improve Transition Writing](../claims/srsd-memorable-experiences-improve-transition-writing.md) [+M]
 
 ## Related Designs
 - 

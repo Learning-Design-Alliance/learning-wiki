@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: menzies-2016
-    resource: "https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
-    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf"
+    resource: "https://doi.org/10.1177/1365480216659733"
+    title: "Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A. (2016). Project Based Learning: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/public/files/Projects/EEF_Project_Protocol_ProjectBasedLearning.pdf [doi:10.1177/1365480216659733](https://doi.org/10.1177/1365480216659733)"
     author: Menzies, V., Hewitt, C., Kokotsaki, D., Collyer, C. and Wiggins, A.
     q: 3
     i: 1
@@ -46,5 +46,5 @@ A two-armed cluster RCT with 12 intervention and 12 control schools measured lit
 
 ## Related Claims
 - [The trial found a statistically significant negative literacy impact for FSM-eligible pupils, treated with caution](pbl-negative-fsm-literacy-impact.md) — related
-- [EEF-funded interventions improved FSM pupils' literacy outcomes with a pooled effect size of 0.06, equivalent to about one month's progress](eef-interventions-fsm-literacy-pooled-006.md) — a broader claim this one bears on
-- [The Literacy and Morphemes programme had no significant impact on Year 2 pupils' literacy ability overall](literacy-morphemes-no-literacy-impact.md) — related
+- EEF-funded interventions improved FSM pupils' literacy outcomes with a pooled effect size of 0.06, equivalent to about one month's progress — a broader claim this one bears on
+- The Literacy and Morphemes programme had no significant impact on Year 2 pupils' literacy ability overall — related

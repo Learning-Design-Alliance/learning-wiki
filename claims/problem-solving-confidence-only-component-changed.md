@@ -51,5 +51,5 @@ Component-level paired-sample t-tests within the same 173-student study. The art
 - [Well-structured PS instruction improved learners' PS perceptions on PSI total, Problem Solving Confidence and Approach-Avoidance Style, but not Personal Control](ps-instruction-improved-psi-perceptions.md) — related
 - [Improvement spans all problem-solving subcategories: personal control, avoidance/approach, and confidence](psi-subcategories-all-improved-high-tech.md) — related
 - [Simulation-based training significantly improved problem-solving skills among Vietnamese nursing students, measured as a significant decrease in Problem-Solving Inventory scores](simulation-training-improved-problem-solving-nursing-vietnam.md) — a broader claim this one bears on
-- [Gains in problem-solving self-confidence and self-control persist at retention test, but avoidance and total inventory scores regress](cartoon-pbl-retention-subdimensions.md) — related
+- Gains in problem-solving self-confidence and self-control persist at retention test, but avoidance and total inventory scores regress — related
 - [Teaching problem solving skills significantly decreased nursing students' self-handicapping scores within the intervention group, while the control group showed no significant change](problem-solving-training-decreases-self-handicapping-nursing-students.md) — related

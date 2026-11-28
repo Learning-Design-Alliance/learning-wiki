@@ -46,7 +46,7 @@ Authors' discussion of the survey and coded open-question data (Atlas.ti categor
 
 
 ## Related Claims
-- [Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction](positive-learner-attitudes-fci-iraq.md) — related
+- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [Students perceived insufficient time for solving in-class problems in the flipped statistics course](flipped-inclass-time-pressure-perception.md) — related
 - [Students rated all questionnaire items higher in the combined flipped classroom + PBL group, with significant advantages in motivation, interaction and multiple self-perceived abilities](flipped-pbl-higher-perceptions-and-competence-ratings.md) — related
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related

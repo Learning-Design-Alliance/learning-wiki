@@ -17,7 +17,7 @@ sources:
 # Strengthen future FYS/LC evaluations with propensity score analysis, engagement and satisfaction measures, and multi-cohort follow-up
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends several improvements to future evaluations of FYS and FYS/LC interventions: more deliberate experimental designs using propensity score analysis to define the value added of the LC component, adding engagement and satisfaction measures, and following multiple cohorts through to graduation. The authors note that "evaluation over multiple years may be more revealing" and that interventions "need time to show fruit."
@@ -40,10 +40,6 @@ The article recommends several improvements to future evaluations of FYS and FYS
 
 ## Claims
 
-- [The FYS produced the highest GPA and good-standing outcomes while the FYS/LC produced the highest retention, suggesting differential intervention effects](../claims/differential-fys-vs-fys-lc-outcomes.md) [+W]
-- [Fall-to-spring and fall-to-fall retention rates did not differ significantly between intervention and control undecided students](../claims/no-significant-retention-difference-interventions.md) [~W]
-- [Statistically significant GPA and good-standing advantages for intervention groups disappeared by fall-to-fall measurement](../claims/significant-gains-vanish-fall-to-fall.md) [~W]
-- [The three intervention sub-groups did not differ significantly on pre-matriculation at-risk characteristics](../claims/subgroups-similar-pre-matriculation.md) [+W]
 
 ## Related Strategies
 

@@ -51,4 +51,4 @@ One-way ANOVA on the image creativity dimension of posttest poster scores in the
 - [Narrative theory instruction did not significantly change expressive technique scores for poster design](narrative-theory-no-significant-expressive-technique-difference.md) — related
 - [Posttest scoring by three judges showed high inter-judge reliability across all four poster dimensions](posttest-judge-reliability-kendall-w.md) — related
 - [Students taught with activity-based posters scored significantly higher on a retention test 21 days after the post-test than the control group](activity-based-posters-higher-retention-21-days.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related

@@ -13,7 +13,7 @@ generated:
 # Electronic Works Achievement Test (EWAT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 30-item multiple-choice achievement test developed by Ogbuanya et al. to measure technical-college students’ learning of Electronic Devices and Circuits in Electronic Works.
@@ -22,7 +22,6 @@ A 30-item multiple-choice achievement test developed by Ogbuanya et al. to measu
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Reflective inquiry instructional technique produces significantly higher achievement in Electronic Works trade than conventional teaching method](../claims/reflective-inquiry-beats-conventional-electronic-works.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -71,7 +71,7 @@ Paired samples t-test for the 75 control-group pre-service teachers taught by co
 - [Most entering pre-service teachers in the sample were at van Hiele Levels 0–2, and none attained Level 5 before or after instruction](ghanaian-pts-low-van-hiele-levels-no-level-5.md) — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
 - [Pre-service teachers taught with van Hiele Phase-based Instruction attained significantly higher van Hiele levels of geometric thinking than those taught with conventional instruction](vhpi-higher-geometric-thinking-levels-than-conventional.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related
 - [The ADI group showed significant within-group gains on demonstrated scientific literacy from pre- to post-test, while the structured-inquiry group did not](adi-within-group-sla-d-gain-comparison-null.md) — related
 - [The experimental group's pre-to-post achievement gain was statistically significant (t = 9.79473, P = 0.0001)](experimental-group-significant-prepost-gain.md) — related
 - [Differences between the paired experimental groups and between the paired control groups are not statistically significant on achievement or retention tests](synectics-groups-homogeneous-no-within-condition-differences.md) — related

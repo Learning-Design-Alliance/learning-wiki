@@ -45,8 +45,8 @@ Quasi-experimental pretest–posttest study of 54 Mechatronics students at the E
 
 
 ## Related Claims
-- [Field independent students scored higher under explicit than under implicit vocabulary instruction](fi-students-higher-under-explicit-than-implicit-instruction.md) — a narrower finding that bears on this claim
-- [Field dependent students scored higher under explicit than under implicit vocabulary instruction](fd-students-higher-under-explicit-than-implicit-instruction.md) — a narrower finding that bears on this claim
+- Field independent students scored higher under explicit than under implicit vocabulary instruction — a narrower finding that bears on this claim
+- Field dependent students scored higher under explicit than under implicit vocabulary instruction — a narrower finding that bears on this claim
 - [NLP instruction significantly improves ESP reading comprehension of Iranian undergraduate EFL learners](nlp-instruction-improves-esp-reading-comprehension.md) — related
 - [Explicit instruction of metacognitive reading strategies produced significantly higher post-test reading comprehension scores than traditional instruction among low-proficiency Jordanian EFL university students](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) — related
-- [Vocabulary instruction type and cognitive style interacted in ESP reading comprehension, with FI students highest overall](interaction-vocabulary-instruction-cognitive-style-esp-reading.md) — related
+- Vocabulary instruction type and cognitive style interacted in ESP reading comprehension, with FI students highest overall — related

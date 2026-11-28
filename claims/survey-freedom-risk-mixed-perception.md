@@ -47,7 +47,7 @@ Anonymous Likert-scale survey of students who experienced the methodology. The s
 ## Related Claims
 - [Students report that the active lab methodology supports content fixation, creativity and protagonism](survey-positive-perceptions-fixation-creativity-protagonism.md) — related
 - [Student evaluation of the transformed lab was positive on the freedom of the second session but split on the logbook (20 of 50 surveyed)](student-feedback-split-on-logbook-positive-on-freedom.md) — related
-- [Most experimental-group pre-service teachers viewed the project-based HNOS course positively and recommended carrying it out through project activities](participants-endorse-pbhnos.md) — related
+- Most experimental-group pre-service teachers viewed the project-based HNOS course positively and recommended carrying it out through project activities — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
 - [Students report the activities as highly motivating and time management as essential to project success](survey-motivation-and-time-management.md) — related
 - [Student-proposed course projects turn out to be the most successful projects](student-proposed-projects-most-successful.md) — related

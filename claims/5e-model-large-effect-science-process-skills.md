@@ -48,4 +48,4 @@ Meta-analysis of 6 studies (5 articles, 1 thesis; 177 experimental and 169 contr
 ## Related Claims
 - [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](5e-model-improves-science-achievement.md) — related
 - [The 5E model shows a large pooled effect on retention scores versus traditional methods, though the article's own Z-test is reported as non-significant](5e-model-large-effect-retention.md) — related
-- [STEM educational practices have a large positive effect on students' scientific process skills (REM ES = 0.820)](stem-practices-large-scientific-process-skills-effect.md) — related
+- STEM educational practices have a large positive effect on students' scientific process skills (REM ES = 0.820) — related

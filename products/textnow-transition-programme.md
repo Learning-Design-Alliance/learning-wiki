@@ -13,7 +13,7 @@ generated:
 # TextNow Transition Programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A reading-for-pleasure transition programme developed by Unitas that combines one-to-one volunteer reading coaching with the MyChoice! online book-choice resource for pupils moving from primary to secondary school.
@@ -22,8 +22,6 @@ A reading-for-pleasure transition programme developed by Unitas that combines on
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The TextNow Transition Programme did not significantly improve reading comprehension at the primary-secondary transition; participating pupils made slightly less progress than controls](../claims/textnow-null-overall-reading-comprehension-effect.md) [+M]
-- [The programme appeared more effective when coaches were highly trained, enthusiastic and committed and when secondary schools worked closely with feeder primaries](../claims/textnow-implementation-facilitators.md) [+M]
 
 ## Related Products and Programmes
 -

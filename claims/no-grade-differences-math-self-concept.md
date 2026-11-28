@@ -48,6 +48,6 @@ ANOVAs across grades conducted for the experimental group (n = 188), reported in
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Post-test mathematics self-efficacy scores differed significantly between the experimental and control groups, in favour of the concept-cartoon group](posttest-between-group-advantage-concept-cartoons.md) — related
-- [The VIA-plus-lectures intervention did not produce a statistically significant overall improvement in SDQ self-concept scores from pretest to posttest](positive-psychology-intervention-no-significant-sdq-gain.md) — related
-- [The three groups were equivalent on EPT pre-test scores before the intervention](equivalent-pretest-scores-three-electricity-groups.md) — related
+- Post-test mathematics self-efficacy scores differed significantly between the experimental and control groups, in favour of the concept-cartoon group — related
+- The VIA-plus-lectures intervention did not produce a statistically significant overall improvement in SDQ self-concept scores from pretest to posttest — related
+- The three groups were equivalent on EPT pre-test scores before the intervention — related

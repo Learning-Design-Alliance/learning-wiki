@@ -62,6 +62,6 @@ The review attributes this to Tsai and Liu (2018), reporting that learners using
 - [Children's vocabulary acquisition benefited from the robot tutor's instruction and knowledge demonstration](robot-tutor-role-vocabulary-gains.md) — related
 - [The article identifies creative drama, cooperative learning, educational games, and animations as particularly beneficial vocabulary-teaching methods](innovative-methods-beneficial-vocabulary-acquisition.md) — related
 - [Cooperative learning, computer-supported collaborative learning, and digital games probably improve learning.](cooperative-learning-cscl-and-digital-games-probably-improve-learning.md) — a broader claim this one bears on
-- [Educational computer games are effective for vocabulary acquisition in foreign language learning, per a systematic review of six studies](computer-games-effective-vocabulary-acquisition-efl.md) — related
-- [Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept](edgc-diverse-terminology-word-analysis.md) — related
+- Educational computer games are effective for vocabulary acquisition in foreign language learning, per a systematic review of six studies — related
+- Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept — related
 - [Among the vocabulary-teaching methods used, students most often named computer games as the most enjoyable (57%), most beneficial (40%) and preferred (61%) option](students-prefer-computer-games-percentages.md) — a narrower finding that bears on this claim

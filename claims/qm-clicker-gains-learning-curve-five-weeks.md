@@ -48,6 +48,6 @@ Weekly comparison of average (GCT - ICT) gains shown in Fig. 3, averaged over al
 
 ## Related Claims
 - [In an upper-level QM course, student performance on clicker questions rose significantly from ICT to GCT in one single-group pre-post study](qm-clicker-gct-improvement-over-ict.md) — related
-- [Feedback provision dipped in weeks three and six across all groups, possibly because the skills taught those weeks had fewer components](feedback-dipped-weeks-three-and-six.md) — related
+- Feedback provision dipped in weeks three and six across all groups, possibly because the skills taught those weeks had fewer components — related
 - [Clicker non-response rates started at or above 15% in the first two weeks, declined thereafter, and were cumulatively higher on the GCT than the ICT](qm-clicker-non-response-declined-after-two-weeks.md) — related
 - [Students incorrectly use the diagonal elements of the perturbation H′ to decide whether degenerate perturbation theory is needed](students-focus-on-h-prime-diagonals-for-degeneracy.md) — related

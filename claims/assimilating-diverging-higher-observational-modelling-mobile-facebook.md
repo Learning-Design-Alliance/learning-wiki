@@ -47,5 +47,5 @@ A composite score from six observational modelling items on the Facebook Use Que
 ## Related Claims
 - [Assimilating and Diverging learners report significantly higher self-efficacy toward learning in mobile Facebook than Converging and Accommodating learners](assimilating-diverging-higher-self-efficacy-mobile-facebook.md) — related
 - [Assimilating and Diverging learners significantly outperform Converging and Accommodating learners on course achievement when learning via mobile Facebook](assimilating-diverging-outperform-converging-accommodating-mobile-facebook-achievement.md) — related
-- [Students across all learning styles found mobile Facebook convenient and easy to use for uploading, editing, and viewing ideas](mobile-facebook-convenient-easy-interface-all-learning-styles.md) — related
-- [No significant pre-test score differences existed among learning style groups before the mobile Facebook treatment](no-significant-pretest-differences-learning-style-groups-mobile-facebook.md) — related
+- Students across all learning styles found mobile Facebook convenient and easy to use for uploading, editing, and viewing ideas — related
+- No significant pre-test score differences existed among learning style groups before the mobile Facebook treatment — related

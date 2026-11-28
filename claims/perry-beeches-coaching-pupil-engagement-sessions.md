@@ -46,8 +46,8 @@ Qualitative process evaluation finding from session observations and coach inter
 
 ## Related Claims
 - [Delivery of the coaching programme varied considerably across the four schools in format, frequency, duration, and coach training and supervision](perry-beeches-coaching-delivery-variation-across-schools.md) — related
-- [Students identified coaching benefits in three broad themes (improved cognitions, behaviors, subjective well-being) and limitations including 30-minute session length and desire for more accountability](coaching-benefits-and-limitations-student-perspectives.md) — related
-- [Process evaluation found that poor behaviour and lack of pupil engagement spoiled delivery of some sessions and may have contributed to the lack of impact](chatterbooks-behaviour-engagement-problems.md) — reports the opposite
-- [The process evaluation found ThinkForward feasible to deliver, with teachers reporting benefits for intervention pupils' behaviour](thinkforward-process-evaluation-feasibility.md) — related
-- [Observations suggested pupils were engaged by and enjoyed the summer school, with the interactive poetry approach appearing to motivate writing](discover-summer-school-pupil-engagement-observations.md) — related
+- Students identified coaching benefits in three broad themes (improved cognitions, behaviors, subjective well-being) and limitations including 30-minute session length and desire for more accountability — related
+- Process evaluation found that poor behaviour and lack of pupil engagement spoiled delivery of some sessions and may have contributed to the lack of impact — reports the opposite
+- The process evaluation found ThinkForward feasible to deliver, with teachers reporting benefits for intervention pupils' behaviour — related
+- Observations suggested pupils were engaged by and enjoyed the summer school, with the interactive poetry approach appearing to motivate writing — related
 - [Using a variety of reflective modes supported learning across academic, social, and personal development planes](varied-reflective-modes-multivocality-benefits.md) — related

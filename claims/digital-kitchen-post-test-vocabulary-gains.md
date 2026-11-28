@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: nor-fadzlinda-ishak-and-paul-seedhouse-2012
-    resource: "https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
-    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
+    resource: "https://doi.org/10.14705/rpnet.2012.000041"
+    title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen [doi:10.14705/rpnet.2012.000041](https://doi.org/10.14705/rpnet.2012.000041)"
     author: Nor Fadzlinda Ishak and Paul Seedhouse
     q: 3
     i: "?"
@@ -46,10 +46,10 @@ Between-group comparison of post-minus-pre-test scores in the comparative experi
 
 ## Related Claims
 - [Both groups improved significantly from pre-test to immediate post-test after the one-hour cooking session, including the control group not exposed to the Digital Kitchen](cooking-task-within-group-vocabulary-gains.md) — related
-- [CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for intermediate Iranian EFL learners](cavi-outperforms-teacher-led-intermediate-vocabulary.md) — a broader claim this one bears on
+- CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for intermediate Iranian EFL learners — a broader claim this one bears on
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — a broader claim this one bears on
-- [CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for pre-intermediate Iranian EFL learners](cavi-outperforms-teacher-led-pre-intermediate-vocabulary.md) — a broader claim this one bears on
-- [Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages](call-improves-reading-comprehension-iranian-efl.md) — related
+- CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for pre-intermediate Iranian EFL learners — a broader claim this one bears on
+- Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [On the delayed test ten days later, the control group's actual delayed score exceeded the experimental group's, although the authors conclude the experimental group acquired more lexical items](digital-kitchen-delayed-test-inconsistency.md) — related
 - [Dynamic task-type vocabulary instruction produces significantly better vocabulary gains than static task-type instruction among intermediate EFL learners](dynamic-task-type-better-vocabulary-gains.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary test score](experimental-group-outperformed-control-vocabulary-posttest.md) — related

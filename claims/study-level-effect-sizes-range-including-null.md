@@ -45,7 +45,7 @@ Forest plot of the 19 coded studies (Figure 2), where box size reflects each stu
 
 
 ## Related Claims
-- [Individual study effect sizes ranged from 0.010 to 2.031, with two studies exceeding 2.00, and the forest plot shows a difference greater than zero in favour of the experimental group](effect-size-range-0010-to-2031-forest-plot.md) — related
+- Individual study effect sizes ranged from 0.010 to 2.031, with two studies exceeding 2.00, and the forest plot shows a difference greater than zero in favour of the experimental group — related
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — a broader claim this one bears on
 - [Effects of game-based learning in STEM education vary substantially across studies, with prediction intervals spanning trivial-to-negative through very strong effects](games-stem-substantial-heterogeneity-prediction-intervals.md) — a broader claim this one bears on
 - [Most individual 7E effect sizes were positive, but three were negative, with effect sizes ranging from -.473 to 3.953](7e-effect-sizes-wide-range-three-negative.md) — related

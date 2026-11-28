@@ -51,4 +51,4 @@ Repeated-measures ANOVA on 191 students' pretest and posttest scores across the 
 - [Gaming the system is a significant negative predictor of posttest performance in the decimals game, controlling for pretest](gaming-negative-predictor-posttest-decimals-game.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — a broader claim this one bears on
 - [Repeated measures ANOVA confirms significant within-group improvement over time in both intervention groups but not control](repeated-anova-within-group-improvement.md) — a broader claim this one bears on
-- [Repeated measures ANOVA shows a significant score change in the experimental group from pre-test to post-test](repeated-measures-anova-games-group-change.md) — a broader claim this one bears on
+- Repeated measures ANOVA shows a significant score change in the experimental group from pre-test to post-test — a broader claim this one bears on

@@ -45,7 +45,7 @@ Two items in the same student questionnaire (n = 213 for the report-preference i
 
 
 ## Related Claims
-- [A minority of students found individual written work not effective, preferring that individual productions be shared with others](individual-work-rated-ineffective-by-minority.md) — related
+- A minority of students found individual written work not effective, preferring that individual productions be shared with others — related
 - [Only about two-thirds of students reported clarity about poster presentation expectations despite lectures, supervision and a marking rubric](limited-clarity-poster-expectations.md) — related
 - [Staff judged poster presentations an efficient way to assess the research competence of a large student cohort, with no staff member proposing a more efficient alternative format](posters-efficient-large-cohort-assessment.md) — related
 - [Students perceived the poster presentation as an efficient (81%) and fair (75%) assessment method](students-perceive-poster-assessment-efficient-fair.md) — related

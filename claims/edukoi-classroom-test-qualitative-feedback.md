@@ -47,9 +47,9 @@ Qualitative class feedback from the first test at Scuola Media Don Milani with a
 ## Related Claims
 - [A BVI student found it very difficult to locate sonified areas because no spatial reference showed where the camera and screen were.](edukoi-bvi-student-spatial-reference-difficulty.md) — related
 - [First-round interviews found most students believed technology could help BVI people access science mainly by curing blindness or special glasses, with only a minority suggesting other senses.](edukoi-interviews-bvi-accessibility-ideas.md) — related
-- [Students in two gamified undergraduate media studies courses reported high enjoyment and that gamification held their attention at mid-course and term end](gamified-media-courses-high-enjoyment-attention.md) — related
+- Students in two gamified undergraduate media studies courses reported high enjoyment and that gamification held their attention at mid-course and term end — related
 - [Infant look-away follows a U-shaped pattern of information content, consistent with maintaining intermediate rates of information absorption (Goldilocks effect)](infant-goldilocks-look-away-u-shaped.md) — related
-- [A majority of students rated the gamified courses enjoyable or very enjoyable, with some reporting reduced school-related stress compared with non-gamified classes](gamified-courses-majority-enjoyable-stress-relief.md) — related
+- A majority of students rated the gamified courses enjoyable or very enjoyable, with some reporting reduced school-related stress compared with non-gamified classes — related
 - [The three-site synchronous format made spontaneous questioning difficult and divided the teacher's attention between face-to-face and online groups](synchronous-format-limited-spontaneous-questions.md) — related
 - [Middle-school students recognise colours through Edukoi sonification at near-ceiling accuracy with minimal training](edukoi-colour-recognition-effective.md) — related
 - [Using Edukoi in science classes did not significantly change students' mATSI science-attitude scores](edukoi-no-matsi-engagement-change.md) — related

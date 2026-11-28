@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1923
 sources:
   - id: arthur-i-gates-1923
-    resource: "https://psycnet.apa.org/record/1923-02675-001"
-    title: "Arthur I. Gates. (1923). The correlations of achievement in school subjects with intelligence tests and other variables (Continued). The Journal of Educational Psychology. https://psycnet.apa.org/record/1923-02675-001"
+    resource: "https://doi.org/10.1037/h0067942"
+    title: "Arthur I. Gates. (1923). The correlations of achievement in school subjects with intelligence tests and other variables (Continued). The Journal of Educational Psychology. https://psycnet.apa.org/record/1923-02675-001 [doi:10.1037/h0067942](https://doi.org/10.1037/h0067942)"
     author: Arthur I. Gates
     q: 2
     i: "?"

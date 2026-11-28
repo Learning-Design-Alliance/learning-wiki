@@ -45,4 +45,4 @@ Descriptive box-diagram analysis (Figures 5 and 6) of per-student ranking variat
 
 
 ## Related Claims
-- [Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged](kahoot-engagement-decline-leaderboard-trailing.md) — related
+- Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged — related

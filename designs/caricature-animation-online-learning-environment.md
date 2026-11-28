@@ -17,7 +17,7 @@ sources:
 # Caricature-animation-based online learning environment for 7th-grade Science and Technology
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An online learning environment built for the "Human and Environment" and "Sun and Space" units of the 7th-grade Science and Technology course, prepared in two versions with and without caricature animations. Its main page holds subject titles and sub-titles, discussion, site map, about and help menus, and "Information, video, application and caricature (caricature anim ation) activities are found under the sub-title of each subject." The system gates progress so students cannot skip activities before completing the current title's activities.
@@ -39,9 +39,6 @@ An online learning environment built for the "Human and Environment" and "Sun an
 - Science and Technology unit content: Human and Environment; Sun and Space
 
 ### Claims
-- [Caricature Animation Higher Human Environment Success](../claims/caricature-animation-higher-human-environment-success.md) [+M]
-- [Caricature Animation Higher Sun Space Success](../claims/caricature-animation-higher-sun-space-success.md) [+M]
-- [Caricature Animation No Attitude Toward Humor Effect](../claims/caricature-animation-no-attitude-toward-humor-effect.md) [~M]
 
 ## Related Designs
 - 

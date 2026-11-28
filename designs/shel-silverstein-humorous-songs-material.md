@@ -17,7 +17,7 @@ sources:
 # Shel Silverstein humorous songs as listening-treatment material
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study's treatment material was a set of humorous songs: "the poems written and sung by Shel Silverstein were chosen". Silverstein (1930-1999) was an American poet, singer-songwriter and children's author whose quirky style is described as laid-back and conversational, occasionally employing fancy and jokes. One song, "SICK", is reproduced in Appendix 3 as an example of the material learners heard.
@@ -38,8 +38,6 @@ The study's treatment material was a set of humorous songs: "the poems written a
 
 ### Claims
 
-- [EFL learners who listened to humorous songs gained significantly on a listening comprehension test while a control group did not, though the groups were not compared directly](../claims/humorous-song-improves-efl-listening-comprehension.md) [+W]
-- [Humorous-song treatment shows no significant difference between EFL learners' immediate and delayed listening recall](../claims/humorous-song-immediate-delayed-recall-null.md) [~W]
 
 ## Related Designs
 

@@ -50,6 +50,6 @@ Week 8 follow-up comparison in the RCT (n = 6 per group) using simulation-based 
 - [Residents in the scaffolded case-based learning group report maximal teaching satisfaction compared with the lecture-based group](scaffolded-cbd-teaching-satisfaction.md) — related
 - [At Week 4, only implementation ability differed significantly among clinical reasoning dimensions; knowledge acquisition showed no significant difference](scaffolded-cbd-week4-null-dimensions.md) — a narrower finding that bears on this claim
 - [Learning advantages of AI-assisted peer teaching persist at 3-month follow-up](ai-assisted-peer-teaching-retention-3-month.md) — related
-- [Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test](peer-tutoring-asd-gains-retained-two-month-followup.md) — related
+- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
 - [The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up, with a Bayesian test confirming the null](deep-prompt-advantage-fades-at-follow-up.md) — reports the opposite
 - [Learning from interactive whiteboard lessons supported by visual materials persisted, with only a small significant decline four weeks after the post-test](iwb-visual-persistence-of-learning.md) — related

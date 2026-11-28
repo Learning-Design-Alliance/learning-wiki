@@ -64,7 +64,7 @@ Exploratory sub-group analysis of the numeracy outcome using the same Group-by-G
 
 
 ## Related Claims
-- [The PAL pilot found no differences in literacy or numeracy attainment between intervention and control pupils at post-test](pal-pilot-no-attainment-differences.md) — related
+- The PAL pilot found no differences in literacy or numeracy attainment between intervention and control pupils at post-test — related
 - [The WWC Adolescent Literacy review rates PALS as having potentially positive effects on reading comprehension from one trial of students averaging 9.8 years old, with an effect size of 0.48 that is not statistically significant when adjusted for clustering](pals-potentially-positive-comprehension-effect-adolescent.md) — related
 - [Exploratory analyses found videos more beneficial for retention among boys than girls and among fifth graders more than sixth graders](modality-gender-grade-interactions.md) — related
 - [Teacher-targeted nudges showed significant negative interactions with child sex, with negative learning impacts for girls](teacher-only-nudge-negative-learning-girls.md) — related

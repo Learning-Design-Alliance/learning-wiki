@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: lehto-tuomas-msc-2011
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3222186/"
-    title: "Lehto Tuomas MSc, Oinas-Kukkonen Harri PhD. (2011). Persuasive Features in Web-Based Alcohol and Smoking Interventions: A Systematic Review of the Literature. Journal of Medical Internet Research. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3222186/"
+    resource: "https://doi.org/10.2196/jmir.1559"
+    title: "Lehto Tuomas MSc, Oinas-Kukkonen Harri PhD. (2011). Persuasive Features in Web-Based Alcohol and Smoking Interventions: A Systematic Review of the Literature. Journal of Medical Internet Research. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3222186/ [doi:10.2196/jmir.1559](https://doi.org/10.2196/jmir.1559)"
     author: Lehto Tuomas MSc, Oinas-Kukkonen Harri PhD
     q: 3
     i: 2
@@ -46,5 +46,5 @@ RCT among 261 adult Dutch problem drinkers testing a Web-based self-help interve
 
 ## Related Claims
 - [Personalized Normative Feedback Corrects Misperceived Norms](personalized-normative-feedback-corrects-misperceived-norms.md) — related
-- [Within the intervention group alcohol consumption fell significantly at 1 and 2 months but not at 4 months, while the control group significantly increased consumption at 4 months](aec-prevented-consumption-increase-control-group.md) — related
+- Within the intervention group alcohol consumption fell significantly at 1 and 2 months but not at 4 months, while the control group significantly increased consumption at 4 months — related
 - [The intervention produced a mean incremental effect of 0.73 glasses per week reduction in alcohol use and 0.49 fewer binge drinking occasions per 30 days relative to control.](alcoholic-alert-incremental-effects.md) — related

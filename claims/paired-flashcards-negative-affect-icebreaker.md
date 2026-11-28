@@ -12,8 +12,8 @@ newest_evidence: 2024
 source_checked: 2026-10-20
 sources:
   - id: imundo-2024
-    resource: "https://link.springer.com/journal/11409/articles"
-    title: "Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles"
+    resource: "https://doi.org/10.31234/osf.io/xaysc"
+    title: "Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles [doi:10.31234/osf.io/xaysc](https://doi.org/10.31234/osf.io/xaysc)"
     author: "Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C."
     q: 3
     i: 2
@@ -72,4 +72,4 @@ Experiment 2, which added a two-minute icebreaker and allowed brief comments bet
 - [Paired flashcard learners show more accurate immediate metacognitive calibration than individual learners, who overestimate by roughly 20%](paired-flashcards-improve-immediate-metacognitive-calibration.md) — related
 - [Global judgments of learning correlate moderately-to-strongly with final test performance in both individual and paired conditions](gjol-test-performance-correlations-both-conditions.md) — related
 - [In Experiment 3, individual learners showed greater forgetting over 24 hours than paired learners](condition-by-delay-interaction-experiment-3.md) — related
-- [Immediate feedback from the learning objects appeared to moderate the social interaction between paired students](immediate-feedback-moderates-pair-interaction.md) — related
+- Immediate feedback from the learning objects appeared to moderate the social interaction between paired students — related

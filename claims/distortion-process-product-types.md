@@ -47,5 +47,5 @@ The same qualitative interview study's conclusion section distinguishes the two 
 
 ## Related Claims
 - [Elementary students' internal thinking in geometry involves two types of abstraction: process and product](abstraction-process-product-types.md) — related
-- [Preservice elementary teachers reported limited and distorted perceptions of geometry, exemplified by 2-D-only examples and an algebra-dominated view of mathematics](preservice-limited-distorted-geometry-perceptions.md) — related
+- Preservice elementary teachers reported limited and distorted perceptions of geometry, exemplified by 2-D-only examples and an algebra-dominated view of mathematics — related
 - [Boys and girls in the study followed different thinking steps when representing cube nets](gender-differences-cube-net-representation.md) — related

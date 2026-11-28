@@ -17,7 +17,7 @@ sources:
 # Direct experimental research toward the materials, organization, and attention problems of visual methods
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 against) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Freeman recommends a program of experimentation in place of propaganda: determine which subject matter is best adapted to visual presentation, work out the span of attention of pupils systematically, find the best methods of securing and directing attention, study the rapidity of presentation and amount of detail, and determine how much repetition and review secures permanence of learning. He argues films must furnish intellectual stimulation and satisfaction in addition to sensory appeal, adapted to pupils' intellectual capacities, interests, and activities.
@@ -38,8 +38,6 @@ Freeman recommends a program of experimentation in place of propaganda: determin
 
 ## Claims
 
-- [McClusky's experiment with over 700 children found visual methods possess little, if any, superiority over existing presentation methods](../claims/mcclusky-visual-methods-little-superiority.md) [-W]
-- [Motion picture methods showed no advantage over older visual methods in the McClusky comparison](../claims/motion-pictures-no-advantage-over-older-visual-methods.md) [-W]
 
 ## Related Strategies
 - 

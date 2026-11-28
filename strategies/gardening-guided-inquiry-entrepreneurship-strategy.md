@@ -17,7 +17,7 @@ sources:
 # Incorporate gardening and entrepreneurship education into secondary curricula with the teacher acting at a supervisory, guided-inquiry level
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that gardening exposure improved entrepreneurial attitudes, the authors recommend that entrepreneurship education be incorporated fully into secondary school curricula as a core course rather than only as crosscutting concepts, and that teaching be designed so the teacher works at the supervisory or guidance level. They describe a guided inquiry method in which "the teacher goes round the class to ask if they need help", encouraging listening, participation, respect for others' opinions, team spirit and trust toward business productivity.
@@ -39,11 +39,6 @@ Based on the finding that gardening exposure improved entrepreneurial attitudes,
 
 ## Claims
 
-- [Students reported that gardening teaching skills promoted entrepreneurial skills acquisition to a large extent (53.30%)](../claims/gardening-promoted-entrepreneurial-skills-large-extent.md) [+W]
-- [Teaching gardening produced more positive attitudes toward entrepreneurial skills acquisition than conventional teaching of the same concepts among Nigerian senior secondary science students](../claims/gardening-teaching-improves-entrepreneurial-attitudes.md) [+W]
-- [Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction](../claims/gender-not-significant-in-entrepreneurial-attitudes.md) [+W]
-- [Students' attitudinal dispositions toward entrepreneurial skills acquisition were highly positive, with 76.00% positively disposed](../claims/students-positively-disposed-entrepreneurial-skills.md) [+W]
-- [The study's theoretical framework anchored gardening-based entrepreneurship instruction in Vygotsky's theory of social influence on cognitive development](../claims/vygotsky-framework-gardening-entrepreneurship.md) [+W]
 
 ## Related Strategies
 - 

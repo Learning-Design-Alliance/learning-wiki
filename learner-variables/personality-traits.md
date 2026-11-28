@@ -13,7 +13,7 @@ generated:
 # Personality Traits
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 194 claims (129 show a difference, 41 mixed, 24 no difference) · 94 studies (53 associational, 16 review, 13 causal, 7 quant-synthesis, 5 theoretical), `q1`–`q4` · 32 of 94 report an effect size · 194 claims rest on one study
+> **Evidence** · 191 claims (127 show a difference, 40 mixed, 24 no difference) · 91 studies (53 associational, 16 review, 10 causal, 7 quant-synthesis, 5 theoretical), `q1`–`q4` · 32 of 91 report an effect size · 191 claims rest on one study
 
 ## Description
 Personality traits are relatively stable individual differences, most often measured on the Big Five dimensions. For learning, conscientiousness (being organised, persistent and self-controlled) is the trait most consistently associated with achievement, and openness (curiosity, breadth of interests) the second; agreeableness, extraversion and neuroticism show little association. Traits correlate with other variables here, such as [self-regulation](self-regulation.md) and [need for cognition](need-for-cognition.md).
@@ -91,7 +91,7 @@ Personality traits are relatively stable individual differences, most often meas
 - [Evidence on synergistic openness–interest effects on knowledge attainment is mixed, with supporting, compensating, and zero findings reported](../claims/ofci-openness-interest-synergy-mixed.md) [~M] — learners who differ on it differ in outcomes
 - [The CONIC model proposes conscientiousness and interest can partly compensate for one another in explaining academic effort and achievement](../claims/conic-compensation-conscientiousness-interest.md) [+M] — learners who differ on it differ in outcomes
 - [Conscientiousness is a reliable meta-analytic predictor of academic achievement](../claims/conscientiousness-predicts-academic-achievement.md) [+M] — learners who differ on it differ in outcomes
-- [Eighth graders who hear a child disciplined with approval-focused desists rate that child as having less desirable personality traits than those who hear task-focused desists](../claims/approval-focused-desists-lower-target-child-trait-ratings.md) [+W] — instruction changes it
+- Eighth graders who hear a child disciplined with approval-focused desists rate that child as having less desirable personality traits than those who hear task-focused desists [+W] — instruction changes it
 - [13 of 16 adjusted associations between achievement measures and openness/conscientiousness were statistically significantly positive](../claims/thirteen-of-sixteen-adjusted-associations-positive.md) [+M] — learners who differ on it differ in outcomes
 - [Both conscientiousness (β = .25) and openness (β = .17) are positively associated with GPA in adjusted models](../claims/gpa-associated-with-conscientiousness-and-openness.md) [+M] — learners who differ on it differ in outcomes
 - [Conscientiousness is positively associated with course grades and final examination grades in mathematics and English after controlling for covariates](../claims/conscientiousness-positively-predicts-grades-adjusted.md) [+M] — learners who differ on it differ in outcomes
@@ -111,7 +111,7 @@ Personality traits are relatively stable individual differences, most often meas
 - [Neuroticism is negatively correlated with all annotation activity features](../claims/neuroticism-negatively-correlated-annotation-features.md) [+W] — learners who differ on it differ in outcomes
 - [Conscientiousness interacts with score in the use of advice: advice is given at 70% for low-conscientiousness learners but not for high-conscientiousness learners](../claims/conscientiousness-score-interaction-advice.md) [+M] — an instructional effect differs with it
 - [In the emotional stability experiment, emotional support use and slant depend on score, trait level, and their interaction](../claims/emotional-stability-affects-support-and-slant.md) [~M] — an instructional effect differs with it
-- [In the open agent condition, children's curiosity trait scores were significant positive predictors of divergent question-asking performance](../claims/curiosity-trait-predicts-qa-open-agent.md) [+M] — learners who differ on it differ in outcomes
+- In the open agent condition, children's curiosity trait scores were significant positive predictors of divergent question-asking performance [+M] — learners who differ on it differ in outcomes
 - [Conscientiousness and Extraversion positively predict chat message posting, while Extraversion positively predicts forum posting](../claims/conscientiousness-extraversion-chat-forum-posting.md) [+M] — learners who differ on it differ in outcomes
 - [Students' Big-Five personality significantly influences their usage of communication tools in a web-based learning system, with 32 of 120 behavioral features significantly affected](../claims/personality-influences-communication-tool-behavior.md) [+M] — learners who differ on it differ in outcomes
 - [Grit is negatively associated with media multitasking during lectures](../claims/grit-negative-media-multitasking.md) [+M] — learners who differ on it differ in outcomes
@@ -122,7 +122,7 @@ Personality traits are relatively stable individual differences, most often meas
 - [Students with introvert personal traits achieved higher descriptive-writing scores than students with extrovert personal traits](../claims/introverts-outscore-extroverts-descriptive-writing.md) [+M] — learners who differ on it differ in outcomes
 - [Teaching technique and personal traits interacted significantly in their effect on descriptive-writing achievement](../claims/technique-trait-interaction-descriptive-writing.md) [~M] — an instructional effect differs with it
 - [Preschoolers' social cognition correlates with age, IQ, personality factors and social adjustment](../claims/preschool-social-cognition-correlates-age-iq-personality.md) [+M] — learners who differ on it differ in outcomes
-- [Teaching type interacts with personality factors on academic achievement for all Big Five traits except neuroticism](../claims/teaching-type-personality-interaction-big-five.md) [~M] — an instructional effect differs with it
+- Teaching type interacts with personality factors on academic achievement for all Big Five traits except neuroticism [~M] — an instructional effect differs with it
 - [Agreeableness is positively associated with value/usefulness, effort/importance, and perceived competence in hybrid flipped learning](../claims/agreeableness-positive-motivation-hybrid-flipped.md) [+M] — learners who differ on it differ in outcomes
 - [Conscientiousness is positively associated with interest/enjoyment, effort/importance, and perceived competence in hybrid flipped learning](../claims/conscientiousness-positive-motivation-hybrid-flipped.md) [+M] — learners who differ on it differ in outcomes
 - [A composite neuroticism plus self-efficacy variable shows the highest negative correlation with comfort in group learning settings](../claims/composite-neuroticism-self-efficacy-highest-comfort-correlation.md) [+M] — learners who differ on it differ in outcomes

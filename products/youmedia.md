@@ -19,7 +19,7 @@ sources:
 # YOUmedia
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (7 for, 1 mixed) · 2 studies (1 associational, 1 qualitative), `q2` · 0 of 2 report an effect size · 8 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 YOUmedia Chicago is a teen digital-media learning-space programme operated by the Chicago Public Library at the Harold Washington Library, supported by the MacArthur Foundation and the Institute of Museum and Library Services, that combines technology access, informal learning space, and staff mentorship.
@@ -35,8 +35,6 @@ YOUmedia Chicago is a teen digital-media learning-space programme operated by th
 - [Participation at YOUmedia differs substantially across teens, spanning creation, homework, varied media use, and socializing](../claims/youmedia-participation-patterns-vary-substantially.md) [+W]
 - [YOUmedia cultivates a sense of community among participating teens that drives engagement with digital media](../claims/youmedia-sense-of-community-drives-digital-media-engagement.md) [+W]
 - [YOUmedia staff struggled at times to balance teen choice of activities with structured learning activities](../claims/youmedia-staff-tension-choice-versus-structured-learning.md) [~W]
-- [YOUmedia registration increased steadily across Year 1, reaching 1,593 registered teens by August 2010](../claims/youmedia-registration-increased-year-one.md) [+W]
-- [Most teens at any given time chose the hanging out space, though staff reported a substantial number also engaged in geeking out activities](../claims/youmedia-hanging-out-dominant-with-geeking-out-subgroup.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -78,8 +76,6 @@ YOUmedia Chicago, opened in the fall of 2009, is a learning center for teens at 
 - [Participation at YOUmedia differs substantially across teens, spanning creation, homework, varied media use, and socializing](../claims/youmedia-participation-patterns-vary-substantially.md) [+W]
 - [YOUmedia cultivates a sense of community among participating teens that drives engagement with digital media](../claims/youmedia-sense-of-community-drives-digital-media-engagement.md) [+W]
 - [YOUmedia staff struggled at times to balance teen choice of activities with structured learning activities](../claims/youmedia-staff-tension-choice-versus-structured-learning.md) [~W]
-- [YOUmedia registration increased steadily across Year 1, reaching 1,593 registered teens by August 2010](../claims/youmedia-registration-increased-year-one.md) [+W]
-- [Most teens at any given time chose the hanging out space, though staff reported a substantial number also engaged in geeking out activities](../claims/youmedia-hanging-out-dominant-with-geeking-out-subgroup.md) [+W]
 
 ## Related Elements
 

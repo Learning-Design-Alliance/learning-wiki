@@ -65,9 +65,9 @@ Authors' interpretation (type e) offered in the results and discussion, contrast
 
 
 ## Related Claims
-- [Students in two gamified undergraduate media studies courses reported high enjoyment and that gamification held their attention at mid-course and term end](gamified-media-courses-high-enjoyment-attention.md) — a broader claim this one bears on
-- [Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged](kahoot-engagement-decline-leaderboard-trailing.md) — related
-- [Students reported that gamified weekly challenges and presentations encouraged participation with other students and supported practical application of course concepts](gamification-encourages-participation-practical-application.md) — related
+- Students in two gamified undergraduate media studies courses reported high enjoyment and that gamification held their attention at mid-course and term end — a broader claim this one bears on
+- Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged — related
+- Students reported that gamified weekly challenges and presentations encouraged participation with other students and supported practical application of course concepts — related
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — reports the opposite
 - [Students strongly oppose preassigned teams and value autonomy in review game participation](review-game-team-autonomy.md) — reports the opposite

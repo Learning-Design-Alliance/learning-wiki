@@ -45,7 +45,7 @@ Principal stratification analysis (Feller et al., 2016; N = 4,385) using a Bayes
 
 
 ## Related Claims
-- [Head Start impacts on children's PPVT receptive vocabulary scores are larger in communities with lower availability of non-Head Start child care options](child-care-availability-moderates-head-start-ppvt-impact.md) — related
+- Head Start impacts on children's PPVT receptive vocabulary scores are larger in communities with lower availability of non-Head Start child care options — related
 - [The effect of the offer of Head Start differs by the alternative child care type a child would otherwise receive](head-start-effect-varies-by-alternative-care-type.md) — a broader claim this one bears on
 - [For Non-Center Compliers, the Head Start effect on PPVT appears to persist moderately, while WJ-III effects show little persistence](ppvt-persists-wj3-does-not-noncenter-compliers.md) — related
 - [Head Start shows larger effects on cognitive outcomes relative to non-center care than relative to center care, with non-zero effects only for Non-Center Compliers](head-start-larger-effect-noncenter-compliers.md) — related
@@ -55,7 +55,7 @@ Principal stratification analysis (Feller et al., 2016; N = 4,385) using a Bayes
 - [Head Start's impacts on receptive vocabulary are larger in urban than rural communities, while impacts on oral comprehension are larger in rural communities](urban-rural-moderation-of-head-start-impacts.md) — related
 - [The HSIS baseline special needs imbalance was concentrated in informal care settings and among higher-incidence disabilities, supporting an access-to-diagnosis mechanism](hs-imbalance-informal-care-higher-incidence.md) — related
 - [Estimated intent-to-treat effects of Head Start for children with special needs are sensitive to how the subgroup is defined, with consistently larger cognitive effects under the IEP definition](hs-itt-effects-sensitive-subgroup-definition.md) — related
-- [Head Start reduced individual residual outcome variance for treatment group members on receptive vocabulary and early numeracy, indicating compression of the outcome distribution](head-start-reduced-residual-variance-vocabulary-numeracy.md) — related
-- [Head Start had small but statistically significant average impacts on children's receptive vocabulary, early reading, early numeracy, and externalizing skills, with no average impact on oral comprehension or self-regulation](head-start-small-average-impacts-four-outcomes.md) — related
-- [An additional hour per day in Head Start increases receptive vocabulary (PPVT) scores by .062 SD for the full sample](head-start-hour-ppvt-increase.md) — related
+- Head Start reduced individual residual outcome variance for treatment group members on receptive vocabulary and early numeracy, indicating compression of the outcome distribution — related
+- Head Start had small but statistically significant average impacts on children's receptive vocabulary, early reading, early numeracy, and externalizing skills, with no average impact on oral comprehension or self-regulation — related
+- An additional hour per day in Head Start increases receptive vocabulary (PPVT) scores by .062 SD for the full sample — related
 - [Head Start teachers' education and book-reading practices are associated with children's vocabulary growth over the school year](head-start-teacher-education-book-reading-vocabulary-growth.md) — related

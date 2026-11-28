@@ -13,7 +13,7 @@ generated:
 # Researcher-developed 30-item EFL reading comprehension pre/post tests
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A researcher-developed pair of 30-item multiple-choice reading-comprehension tests for first-year Ethiopian university EFL students, used to measure reading comprehension and knowledge of metacognitive reading strategies before and after instruction.
@@ -23,7 +23,6 @@ A researcher-developed pair of 30-item multiple-choice reading-comprehension tes
 
 ### Claims
 - [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](../claims/strategy-instruction-significant-prepost-gain-efl.md) [+M]
-- [Skill-based teaching alone produced no statistically significant pre-to-post gain in reading comprehension in the control group](../claims/skill-based-teaching-no-significant-gain.md) [+M]
 
 ## Related Products and Programmes
 

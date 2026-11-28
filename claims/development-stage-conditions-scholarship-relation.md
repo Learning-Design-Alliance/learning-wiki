@@ -64,8 +64,8 @@ Chart XIII classifies the same boys by height at fourteen and period of rapid he
 
 
 ## Related Claims
-- [Tall, heavy children with good lung capacity are further along toward mental maturity as evidenced by school progress, based on 21,682 final term grades](physical-size-school-progress-relation.md) — a broader claim this one bears on
+- Tall, heavy children with good lung capacity are further along toward mental maturity as evidenced by school progress, based on 21,682 final term grades — a broader claim this one bears on
 - [When individual growth-increment curves are correlated with scholarship without reference to body size or stage of development, no decided relation between scholarship and physical growth appears](growth-increment-scholarship-no-decided-relation.md) — related
 - [In a same-age, same-class group of eight boys followed through high school, the higher-scholarship half averaged taller in all four years and heavier in all years except the junior year](high-scholarship-half-taller-heavier.md) — related
 - [Group averages suggest a positive relation between weight and scholarship in the elementary grades, but the relation in high school is uncertain](weight-scholarship-elementary-positive.md) — related
-- [Most high-school students made rapid or normal elementary progress, yet most fail in some high-school work, and schools appear better fitted for girls than for boys](progress-and-sex-patterns-high-school.md) — related
+- Most high-school students made rapid or normal elementary progress, yet most fail in some high-school work, and schools appear better fitted for girls than for boys — related

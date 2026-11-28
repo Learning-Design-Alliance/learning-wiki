@@ -46,6 +46,6 @@ The report recounts Gerald Holton's opening presentation on Project Physics, cit
 
 ## Related Claims
 - [Substantial content-knowledge gains are achievable for non-science majors in courses built on research-verified, active-engagement curricula](active-engagement-content-gains-non-majors.md) — related
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
 - [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
 - [Education focused on economic growth has produced upward trends in literacy and credentials alongside downward trends in agency, humanistic values, relationships, and civic engagement, motivating a shift toward human flourishing](education-economic-growth-versus-flourishing-trends.md) — related

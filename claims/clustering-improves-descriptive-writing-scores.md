@@ -49,4 +49,4 @@ Quasi-experimental study of 20 students in the clustering class at SMA HKBP 1 Ta
 - [Buzz group pre-writing technique improves descriptive writing scores more than conventional teaching](buzz-group-improves-descriptive-writing-scores.md) — related
 - [Conventional teaching produces a smaller writing score gain than either experimental technique](conventional-teaching-smaller-writing-gain.md) — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related

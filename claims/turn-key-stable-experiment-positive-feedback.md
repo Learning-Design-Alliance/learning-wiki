@@ -46,5 +46,5 @@ Qualitative feedback reported in the Results section from graduate student instr
 
 ## Related Claims
 - [All 18 assessed students obtained accurate antimony a1g phonon frequencies, and 11 of 18 obtained accurate pulse durations](students-accurate-phonon-frequencies-pulse-durations.md) — related
-- [Facilitators find TeamTAG easy to handle, clearly structured, helpful, and report it facilitates time management during debriefings](teamtag-facilitator-feasibility-time-management.md) — related
+- Facilitators find TeamTAG easy to handle, clearly structured, helpful, and report it facilitates time management during debriefings — related
 - [Open-ended feedback themes highlighted course quality, instructor teaching, hands-on experience, and requests for advanced and refresher sessions](pocus-course-feedback-themes.md) — related

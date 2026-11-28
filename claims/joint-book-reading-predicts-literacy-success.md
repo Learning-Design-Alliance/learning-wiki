@@ -146,10 +146,10 @@ This research synthesis meta-analysed 99 studies (N = 7,669) of leisure-time rea
 - [Children aged 2–4 years' home literacy experiences relate to their emergent literacy skill development](home-literacy-experiences-shape-emergent-literacy.md) — a broader claim this one bears on
 - [Orthography scores increase with years of formal education and with number of books read per year](orthography-improves-with-education-and-books-read.md) — related
 - [Preschool attendance, home learning activities, and parental support buffer the association between low SES and lower cognitive and language outcomes](preschool-home-learning-parental-support-buffer.md) — related
-- [Children whose parents received dialogic reading training acquire significantly more expressive vocabulary words from pre-test to post-test](dialogic-reading-increases-ell-children-expressive-vocabulary.md) — a narrower finding that bears on this claim
-- [Initial parental support was more strongly associated with child emergent literacy skills at time 2 for intervention families than control families](redip-initial-support-predicts-literacy-gains-more.md) — a narrower finding that bears on this claim
-- [A comprehensive summer parent-involved book reading program improved receptive vocabulary but not expressive vocabulary](summer-parent-book-reading-improves-receptive-vocabulary.md) — a narrower finding that bears on this claim
+- Children whose parents received dialogic reading training acquire significantly more expressive vocabulary words from pre-test to post-test — a narrower finding that bears on this claim
+- Initial parental support was more strongly associated with child emergent literacy skills at time 2 for intervention families than control families — a narrower finding that bears on this claim
+- A comprehensive summer parent-involved book reading program improved receptive vocabulary but not expressive vocabulary — a narrower finding that bears on this claim
 - [Head Start teachers' education and book-reading practices are associated with children's vocabulary growth over the school year](head-start-teacher-education-book-reading-vocabulary-growth.md) — a narrower finding that bears on this claim
-- [Home literacy environment and out-of-school reading practice are positively correlated with reading growth in developed-world research](hle-correlated-reading-growth-background.md) — a broader claim this one bears on
-- [Home literacy environment is modestly and mostly positively associated with baseline reading scores across 12 low-resource sites, though not at every site](hle-positively-associated-baseline-reading-scores.md) — related
+- Home literacy environment and out-of-school reading practice are positively correlated with reading growth in developed-world research — a broader claim this one bears on
+- Home literacy environment is modestly and mostly positively associated with baseline reading scores across 12 low-resource sites, though not at every site — related
 - [Parental academic support and involvement predict child academic achievement](parental-academic-support-predicts-child-achievement.md) — related

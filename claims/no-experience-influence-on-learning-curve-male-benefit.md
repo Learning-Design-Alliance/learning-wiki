@@ -69,7 +69,7 @@ Linear regression of influencing factors on clinical FNA results (age, gender, p
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
 - [Male students reported higher confidence than female students despite no performance difference](male-students-report-higher-confidence-no-performance-difference.md) — related
 - [Gender, prior digital experience, training and related factors influence digital competence](digital-competence-influencing-factors.md) — related
-- [Gender differences in prior disassembly experience and perceived competence did not affect DAA learning or transfer outcomes](daa-gender-experience-null-moderators.md) — related
+- Gender differences in prior disassembly experience and perceived competence did not affect DAA learning or transfer outcomes — related
 - [Prior ultrasound experience predicted early theoretical performance but its influence was no longer measurable after the tailored curriculum](prior-experience-influence-fades-after-curriculum.md) — related
 - [Prior vocational training as a pharmacy technician has no detectable influence on OSCE performance in this cohort](prior-pharmacy-technician-training-no-influence-osce.md) — related
 - [Gender has no significant effect on practical skill outcomes in spinal manipulation training](gender-no-effect-spinal-manipulation-outcomes.md) — related

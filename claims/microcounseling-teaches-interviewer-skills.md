@@ -45,4 +45,4 @@ The review attributes the microcounseling findings to several studies (Boyd, 197
 
 
 ## Related Claims
-- [Gaps in reflective training: 42.9 per cent of trainees had not experienced on-line collaborative talk and 42 per cent had not been asked to produce written assignments about ELT in Oman](gaps-collaborative-talk-and-written-assignments.md) — related
+- Gaps in reflective training: 42.9 per cent of trainees had not experienced on-line collaborative talk and 42 per cent had not been asked to produce written assignments about ELT in Oman — related

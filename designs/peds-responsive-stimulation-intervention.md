@@ -17,7 +17,7 @@ sources:
 # PEDS responsive stimulation intervention delivered by Lady Health Workers
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The PEDS trial was a 2x2 factorial, community-based cluster-randomized control trial with a responsive stimulation arm and an enhanced nutrition arm. Lady Health Workers delivered an adaptation of the UNICEF and WHO Care for the Child Development package, which "promotes caregivers' sensitivity and responsiveness through developmentally appropriate play activities", via home visits and monthly group community meetings until children reached age two. Caregivers tried age-appropriate activities while workers coached them and gave feedback on interaction quality.
@@ -38,8 +38,6 @@ The PEDS trial was a 2x2 factorial, community-based cluster-randomized control t
 - children's cognitive development and school readiness
 
 ### Claims
-- [Responsive Stimulation Improves Home Environment Age 2](../claims/responsive-stimulation-improves-home-environment-age-2.md) [+M]
-- [Responsive Stimulation Direct Effect Social Skills Age 4](../claims/responsive-stimulation-direct-effect-social-skills-age-4.md) [+M]
 
 ## Related Designs
 - 

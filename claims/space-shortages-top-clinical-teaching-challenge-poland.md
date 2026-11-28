@@ -48,6 +48,6 @@ Modified two-round Delphi study in six Polish medical universities; Round 2 rate
 ## Related Claims
 - [Exploratory correlation analysis of challenge ratings reveals two broad thematic patterns: space and overcrowding, and teaching methods](two-thematic-patterns-clinical-teaching-challenges.md) — related
 - [Students reported higher mean ratings of organizational challenges than academic teachers, as a descriptive pattern rather than a statistically verified difference](students-rate-challenges-higher-than-lecturers-descriptive.md) — related
-- [The study school faced contextual barriers to game-based learning: teacher shortage, low teacher pedagogic profile, minimal ICT infrastructure, remoteness, and overcrowding](rural-school-barriers-game-based-learning.md) — related
+- The study school faced contextual barriers to game-based learning: teacher shortage, low teacher pedagogic profile, minimal ICT infrastructure, remoteness, and overcrowding — related
 - [Faculty perceived that increased student admissions combined with faculty shortages compressed pedagogical space and reduced bedside teaching and supervision after the HTP](htp-student-admissions-faculty-shortages-constrained-teaching.md) — related
 - [Increased student enrolment caused overcrowding in clinical areas that challenged clinical teaching](clinical-area-overcrowding-challenges-clinical-teaching.md) — related

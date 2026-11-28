@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: cunningham-2025
-    resource: "https://hdl.handle.net/10446/299265"
-    title: "Cunningham, Anna J.; Baikousi, Violeta; Eyre, Emma; Duncan, Michael; Crotti, Matteo; Martins, Ricardo; Wood, Clare. (2025). A movement and story-telling intervention improves language and fundamental movement skills and is feasible for delivery by teachers in the first year of school. LEARNING AND INSTRUCTION. https://hdl.handle.net/10446/299265"
+    resource: "https://doi.org/10.1016/j.learninstruc.2025.102110"
+    title: "Cunningham, Anna J.; Baikousi, Violeta; Eyre, Emma; Duncan, Michael; Crotti, Matteo; Martins, Ricardo; Wood, Clare. (2025). A movement and story-telling intervention improves language and fundamental movement skills and is feasible for delivery by teachers in the first year of school. LEARNING AND INSTRUCTION. https://hdl.handle.net/10446/299265 [doi:10.1016/j.learninstruc.2025.102110](https://doi.org/10.1016/j.learninstruc.2025.102110)"
     author: Cunningham, Anna J.; Baikousi, Violeta; Eyre, Emma; Duncan, Michael; Crotti, Matteo; Martins, Ricardo; Wood, Clare
     q: 3
     i: "?"
@@ -50,5 +50,5 @@ Implementation observation of the five teachers implementing MAST, who were inte
 - [MAST significantly improves fundamental movement skills in four-to-five-year-old children (d = 0.65)](mast-improves-fundamental-movement-skills.md) — related
 - [MAST significantly improves language in four-to-five-year-old children (d = 0.2)](mast-improves-language-first-year-school.md) — related
 - [MAST shows no effect on self-regulation in four-to-five-year-old children](mast-no-effect-self-regulation.md) — related
-- [ATC was implemented with fidelity in four of five program components in both implementation years, with little cross-site variation](atc-fidelity-four-of-five-components.md) — related
+- ATC was implemented with fidelity in four of five program components in both implementation years, with little cross-site variation — related
 - [A truncated three-month pilot of the Cities Mentor Project with 17 intervention and 18 control youth indicates the intervention is feasible, usable, and appreciated by participants.](cities-mentor-pilot-feasible-usable.md) — a narrower finding that bears on this claim

@@ -17,7 +17,7 @@ sources:
 # Razalas' Method of Grouping
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (1 causal, 1 quant-synthesis), `q2`–`q4` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q4` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 An inverse grouping method used at the seatwork stage of Direct Instruction, reversing Salazar's Method: "the first stage is an individual competition and the next stages, a group member is added based on the student choice until the group has three members". Groups of three defend solutions for 5 bonus points each; the member who presented is eliminated to work individually, groups shrink to two then one, and membership must change each round. Accumulated points are ranked and added to the final examination score.
@@ -41,10 +41,6 @@ An inverse grouping method used at the seatwork stage of Direct Instruction, rev
 
 ### Claims
 
-- [Razalas Grouping Higher Gain Scores](../claims/razalas-grouping-higher-gain-scores.md) [+M]
-- [Razalas Grouping Qualitative Benefits](../claims/razalas-grouping-qualitative-benefits.md) [+M]
-- [Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's](../claims/razalas-within-between-posttest-differences.md) [+W]
-- [Students entered the Integral Calculus experiment with near-zero pretest scores, indicating weak prerequisite preparation](../claims/calculus-students-weak-prerequisite-background.md) [~W]
 - [Small-group learning improves undergraduate STEM achievement](../claims/small-group-learning-improves-stem-achievement.md) [+M]
 
 ## Related Designs

@@ -52,8 +52,8 @@ Mean sex differences in the longitudinal study of 342 adolescents (169 boys) ass
 - [The learning benefit of mathematics test practice is larger for boys than for girls](math-practice-effect-larger-for-boys.md) — related
 - [The mathematics sex difference favoring boys is more consistently found among higher-achieving nations, with considerable variability among lower-scoring countries](math-sex-difference-larger-in-higher-achieving-nations.md) — related
 - [No significant gender difference in word-problem performance on either formatted or unformatted test forms](no-gender-difference-either-test-form.md) — reports the opposite
-- [Measured by arithmetic mean or refined median, the Point Scale sex difference is slight relative to its probable error](mean-median-sex-difference-slight-versus-pe.md) — related
-- [A higher percentage of girls than boys in the robotics class scored above NYSED benchmarks, with the largest gaps in Algebra and Geometry](girls-above-benchmark-algebra-geometry.md) — reports the opposite
+- Measured by arithmetic mean or refined median, the Point Scale sex difference is slight relative to its probable error — related
+- A higher percentage of girls than boys in the robotics class scored above NYSED benchmarks, with the largest gaps in Algebra and Geometry — reports the opposite
 - [Children educated in small groups for attention deficits performed below regular-class peers in all mathematics measures, and girls performed at a lower baseline than boys](small-group-children-below-regular-classes-mathematics.md) — related
 - [No significant gender difference in math word problem performance was observed after the intervention in either grade](no-gender-difference-posttest-math-word-problems.md) — reports the opposite
 - [Boys showed higher mean intrinsic motivation and early-grade achievement than girls, with small effect sizes, and girls' motivation declined from grade 1 to 2](sex-differences-math-motivation-achievement-small-effects.md) — related

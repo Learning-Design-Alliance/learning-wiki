@@ -13,7 +13,7 @@ generated:
 # Teacher Study Group (TSG) professional development program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A school-site professional-development programme developed by Russell Gersten and colleagues in which literacy personnel facilitate recurring teacher study-group sessions using a facilitator's guide, trained facilitators, and collaborative planning to improve vocabulary instruction.
@@ -24,7 +24,6 @@ A school-site professional-development programme developed by Russell Gersten an
 
 ### Claims
 
-- [School-based facilitators implemented TSG sessions with high mean fidelity (88%) but varied more than expert facilitators](../claims/tsg-school-facilitator-fidelity-88-percent-variable.md) [+W]
 
 ## Related Products and Programmes
 -

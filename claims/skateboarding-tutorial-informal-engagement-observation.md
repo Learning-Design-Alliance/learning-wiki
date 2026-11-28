@@ -47,6 +47,6 @@ This is an informal classroom observation reported in the article's student rece
 ## Related Claims
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related
 - [The article reports that skateboarding is popular among college students, citing a 2017 national survey estimating approximately 6.3 million participants in the US, with 4.7 million aged 24 years or younger](skateboarding-popularity-college-students.md) — related
-- [The authors report that multimedia use appeared to include more students in the learning process and increase interest, motivation and participation](multimedia-engagement-observation.md) — related
+- The authors report that multimedia use appeared to include more students in the learning process and increase interest, motivation and participation — related
 - [The authors observed higher course motivation among students using the analogy-based simulations](observed-motivation-analogy-simulation-students.md) — related
 - [Students playing the quantum guessing game developed progressively more sophisticated measurement and guessing strategies](students-develop-strategies-quantum-guessing-game.md) — related

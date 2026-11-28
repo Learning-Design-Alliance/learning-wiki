@@ -53,4 +53,4 @@ Authors' concluding interpretation, based on their analysis of the three PPM lev
 - [Subjective experience on the easiest RAPM items matches that of insight problems, while difficult items resemble analytic problems](easy-rapm-items-insight-like-experience.md) — related
 - [Estimated parameters show lower-skill students have more variable performance (correlations typically from r = -0.2 to r = -0.4) and harder problems are more discriminating (r = 0.17)](parameter-correlations-skill-variability-difficulty-discrimination.md) — related
 - [The greater the reorganization of prior knowledge required, the harder new information is to acquire](reorganization-depth-difficulty-conceptual-change.md) — related
-- [High school teachers' rankings of algebra problem difficulty were uncorrelated with student performance, while middle school teachers' rankings were accurate](high-school-teacher-rankings-uncorrelated-student-performance.md) — related
+- High school teachers' rankings of algebra problem difficulty were uncorrelated with student performance, while middle school teachers' rankings were accurate — related

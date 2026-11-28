@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2013
 sources:
   - id: vaughn-2013
-    resource: "https://eric.ed.gov/?id=ED563062"
-    title: "Vaughn, S., Roberts, G., & Reutebuch, C. (2013). Collaborative Strategic Reading: Replications with Consideration of the Role of Fidelity. SREE Spring 2013 Conference Abstract. https://eric.ed.gov/?id=ED563062"
+    resource: "https://doi.org/10.1080/19345747.2012.741661"
+    title: "Vaughn, S., Roberts, G., & Reutebuch, C. (2013). Collaborative Strategic Reading: Replications with Consideration of the Role of Fidelity. SREE Spring 2013 Conference Abstract. https://eric.ed.gov/?id=ED563062 [doi:10.1080/19345747.2012.741661](https://doi.org/10.1080/19345747.2012.741661)"
     author: "Vaughn, S., Roberts, G., & Reutebuch, C."
     q: 3
     i: 1

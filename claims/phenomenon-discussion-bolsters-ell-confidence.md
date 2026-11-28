@@ -46,4 +46,4 @@ Interpretation of the single-session video case of the SEIP first-grade classroo
 
 ## Related Claims
 - [In first-grade ELL classrooms, discussions grounded in shared, tangible phenomena foster spontaneous and substantial student contributions to scientific reasoning](shared-tangible-phenomena-foster-ell-discourse-contributions.md) — a broader claim this one bears on
-- [Interns observed extremely high enthusiasm for ASL vocabulary learning, including home practice and increased self-confidence](asl-sight-word-instruction-high-enthusiasm-qualitative.md) — related
+- Interns observed extremely high enthusiasm for ASL vocabulary learning, including home practice and increased self-confidence — related

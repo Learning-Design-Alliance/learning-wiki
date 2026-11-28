@@ -52,7 +52,7 @@ Independent t-test on delayed post-test scores of the same 45 freshmen: SMS grou
 - [Both SMS and dictionary groups gained higher mean scores on the delayed post-test than on the immediate post-test](both-groups-higher-delayed-posttest-means.md) — related
 - [The SMS group's vocabulary scores rose significantly from post-test to delayed post-test four weeks later](sms-group-significant-delayed-posttest-gain.md) — related
 - [University freshmen learning academic vocabulary via SMS show no significant short-term advantage over freshmen learning the same words with a dictionary](sms-vs-dictionary-no-posttest-difference.md) — related
-- [Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention](sms-vocabulary-posttest-advantage.md) — related
-- [First-year EFL students who did vocabulary exercises via SMS outperformed those doing paper-based exercises on a post-test](sms-exercises-outperform-paper-based-vocabulary.md) — related
+- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
+- First-year EFL students who did vocabulary exercises via SMS outperformed those doing paper-based exercises on a post-test — related
 - [Knowledge retention was better for the tablets group on the delayed post-test](tablets-ar-better-knowledge-retention-delayed-posttest.md) — related
 - [Students preferred short SMS exercises answerable immediately without reference materials](sms-short-immediate-exercises-preferred.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: philip-parker-2021
-    resource: "https://www.pwc.com.au/government/government-matters/youth-unemployment.html"
-    title: "Philip Parker, Kelly-Ann Allen, Rhiannon Parker, Jiesi Guo, Herbert W Marsh, Geetanjali Basarkod, and Theresa Dicke. (2021). School Belonging Predicts whether an Emerging Adult will be Not in Education, Employment, or Training (NEET) after School. https://www.pwc.com.au/government/government-matters/youth-unemployment.html"
+    resource: "https://doi.org/10.31234/osf.io/cbwph"
+    title: "Philip Parker, Kelly-Ann Allen, Rhiannon Parker, Jiesi Guo, Herbert W Marsh, Geetanjali Basarkod, and Theresa Dicke. (2021). School Belonging Predicts whether an Emerging Adult will be Not in Education, Employment, or Training (NEET) after School. https://www.pwc.com.au/government/government-matters/youth-unemployment.html [doi:10.31234/osf.io/cbwph](https://doi.org/10.31234/osf.io/cbwph)"
     author: Philip Parker, Kelly-Ann Allen, Rhiannon Parker, Jiesi Guo, Herbert W Marsh, Geetanjali Basarkod, and Theresa Dicke
     q: 3
     i: "?"

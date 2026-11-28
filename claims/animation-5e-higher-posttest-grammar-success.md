@@ -45,7 +45,7 @@ Quasi-experimental t-test comparison of post-test scores between the experimenta
 
 
 ## Related Claims
-- [The 5E instructional model enriched with animations produced higher seventh-grade achievement on the light unit than the 5E model enriched with cooperative learning and the 5E model alone](5e-animation-enrichment-beats-cooperative-and-control-on-achievement.md) — related
+- The 5E instructional model enriched with animations produced higher seventh-grade achievement on the light unit than the 5E model enriched with cooperative learning and the 5E model alone — related
 - [Animation-supported 5E instruction produced significantly higher retention scores than the current programme five weeks after implementation](animation-5e-higher-retention-scores.md) — related
 - [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
 - [Students overwhelmingly reported that animation use positively affected their grammar success, citing permanence, repetition, understanding, interest and participation](students-report-animation-aided-success.md) — related

@@ -65,4 +65,4 @@ The authors' interpretation linking study approaches to authority: a student who
 
 ## Related Claims
 - [Student teachers' beliefs about sources of knowledge predict their learning approaches and motivation in teacher education](source-of-knowledge-beliefs-predict-learning-approaches.md) — related
-- [Teacher-researchers no longer waited for change to come from the outside and trusted themselves enough to take risks](action-research-agency-risk-taking.md) — related
+- Teacher-researchers no longer waited for change to come from the outside and trusted themselves enough to take risks — related

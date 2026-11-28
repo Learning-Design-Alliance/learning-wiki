@@ -50,4 +50,4 @@ LMM analysis of all 146 courses testing PC1 (intensity of use) quartiles against
 - [Principal component analysis of PORTAAL practices identifies a learner-centered set (volunteer/random-call answers, prompting logic, positive feedback) opposed to an instruction-centered set](portaal-pca-two-teaching-modes.md) — related
 - [Use of PORTAAL practice sets varies by STEM department, with courses tending to cluster by department](department-clustering-teaching-practices.md) — related
 - [Practice points from active-learning exercises did not inflate final grades; exam points remained the primary determinant of course grade](practice-points-did-not-inflate-grades.md) — related
-- [Across the total sample, exam scores correlated only weakly with total course points earned in learning activities (r = 0.30), suggesting grades did not strictly follow assessed learning](weak-correlation-exam-scores-course-points.md) — related
+- Across the total sample, exam scores correlated only weakly with total course points earned in learning activities (r = 0.30), suggesting grades did not strictly follow assessed learning — related

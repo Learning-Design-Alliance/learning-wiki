@@ -65,6 +65,6 @@ The same survey showed flipped students rated the course as better organized wit
 
 ## Related Claims
 - [Learning gains in flipped classrooms are most likely attributable to active learning rather than the order of instructor facilitation](active-learning-not-flipping-drives-gains.md) — related
-- [Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction](positive-learner-attitudes-fci-iraq.md) — reports the opposite
+- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — reports the opposite
 - [Flipped and nonflipped active classrooms perform equally on a comprehensive final exam, on both low-level and high-level items](flipped-vs-nonflipped-final-exam-equivalent.md) — related
 - [Students in both conditions rank in-class instructor-facilitated activities as more influential to learning than at-home work, regardless of phase](in-class-activities-ranked-more-influential-both-conditions.md) — related

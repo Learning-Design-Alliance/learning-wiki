@@ -45,7 +45,7 @@ Authors' stated limitation of the single-group, post-intervention pilot design (
 
 
 ## Related Claims
-- [Prior implementation studies and a single-case design indicate FUSION is a feasible, usable Tier 2 intervention with promise for improving student math achievement](fusion-feasible-usable-promise.md) — related
+- Prior implementation studies and a single-case design indicate FUSION is a feasible, usable Tier 2 intervention with promise for improving student math achievement — related
 - [Pilot OSCEs proved feasible despite high staffing demands and were favourable for student learning.](pj-osce-pilots-feasible-despite-staffing-demands.md) — related
 - [Healthcare professionals perceive AR smart glasses with real-time remote guidance as generally usable and acceptable in simulated pediatric bladder catheterization](ar-smart-glasses-favorable-usability-simulated-catheterization.md) — related
 - [Simulation interventions showed positive usability and feasibility, with technical preparation needs sometimes causing non-completion](usability-feasibility-technical-issues.md) — related

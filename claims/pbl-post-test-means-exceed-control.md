@@ -46,4 +46,4 @@ Descriptive comparison of post-test means on the Classification Achievement Test
 
 ## Related Claims
 - [In the 2010 posttest the experimental group averaged 57.72% versus 44.41% in the control group (N=70 each)](2010-posttest-means-experimental-vs-control.md) — related
-- [The experimental group's posttest mean (75.71) exceeded the control group's (63.72) after treatment](posttest-mean-experimental-75-71-control-63-72.md) — related
+- The experimental group's posttest mean (75.71) exceeded the control group's (63.72) after treatment — related

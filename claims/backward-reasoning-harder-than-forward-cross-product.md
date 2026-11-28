@@ -46,10 +46,10 @@ Regression analysis of 2119 coded problems from think-aloud interviews found the
 
 ## Related Claims
 - [Angle between vectors significantly impacts correctness but not response time on non-physics forward reasoning problems](angle-significant-correctness-not-response-time.md) — related
-- [In a novel dataset, forward-to-backward performance drops were specific to items requiring square-root application (circle and square area), supporting generalization of the hidden-difficulty interpretation](square-root-difficulty-generalizes-novel-dataset.md) — possibly the same claim (merge candidate)
+- In a novel dataset, forward-to-backward performance drops were specific to items requiring square-root application (circle and square area), supporting generalization of the hidden-difficulty interpretation — possibly the same claim (merge candidate)
 - [LFA discovered that backward application of the circle area formula is a distinct, harder skill with no transfer from forward application](lfa-circle-area-backward-separate-skill.md) — related
 - [The redesigned condition completed more backward circle and square area items while the control completed more forward items, a significant condition-by-item-type interaction](condition-item-type-practice-interaction.md) — related
-- [A hypothesis-driven KC model splitting forward/backward only for circle and square area items predicts student performance best on the novel dataset](sqrt-skill-cir-sq-distinct-best-fit.md) — related
+- A hypothesis-driven KC model splitting forward/backward only for circle and square area items predicts student performance best on the novel dataset — related
 - [The foresight bias has behavioral consequences: learners allocate similar study time to backward and forward pairs despite markedly lower recall for backward pairs](foresight-bias-distorts-study-time-allocation.md) — related
-- [Experts work forwards from givens while novices work backwards via means-ends analysis](experts-work-forwards-novices-means-ends.md) — related
+- Experts work forwards from givens while novices work backwards via means-ends analysis — related
 - [Physical awkwardness and plane of vectors each significantly impact correctness and response time on right-hand rule problems](orientation-comfort-plane-significant-impact.md) — related

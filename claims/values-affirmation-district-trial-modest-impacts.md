@@ -45,11 +45,11 @@ The authors' own district-wide randomized trial: 7th-grade students in an urban 
 
 
 ## Related Claims
-- [Significant positive impacts of values affirmation occurred despite low fidelity on some critical components, suggesting some delivery and stealth aspects may be less important than the original protocol defines them](impacts-despite-low-fidelity-components-less-critical.md) — related
+- Significant positive impacts of values affirmation occurred despite low fidelity on some critical components, suggesting some delivery and stealth aspects may be less important than the original protocol defines them — related
 - [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
-- [Fidelity of implementation varied substantially across schools and classrooms in the scaled-up values-affirmation trial, particularly in teacher-centered delivery](fidelity-varied-across-schools-classrooms-teacher-delivery.md) — related
+- Fidelity of implementation varied substantially across schools and classrooms in the scaled-up values-affirmation trial, particularly in teacher-centered delivery — related
 - [The intervention significantly benefited 6th-grade students but showed no significant effects for 7th or 8th graders](assistments-grade-6-differential-impact.md) — reports the opposite
 - [A policy report's narrative review states that values affirmation reduced stereotype-threat effects among middle-school students, with higher academic performance for Black students up to 7–9 years later](values-affirmation-long-term-benefits-black-students.md) — related
 - [Cohort 1 self-affirmation students received significantly higher grades in 8th grade (d=0.152), supporting persistent benefits from the prior study.](cohort-1-grade8-persistent-benefit.md) — related
-- [Self-affirmation writing showed no overall average effect on seventh-grade state test scores in a district-wide randomized trial](self-affirmation-no-overall-test-score-effect.md) — related
+- Self-affirmation writing showed no overall average effect on seventh-grade state test scores in a district-wide randomized trial — related
 - [Values affirmation substantially reduced the male-female performance and learning difference in college introductory physics (Miyake et al.)](values-affirmation-reduced-gender-gap-introductory-physics.md) — related

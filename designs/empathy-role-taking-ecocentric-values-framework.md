@@ -17,7 +17,7 @@ sources:
 # Empathy development through role-taking as the developmental tool for forming ecocentric environmental values in early childhood
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's explanatory framework holds that empathy is both an inherent and a social capacity that "requires cognitive achievements and therefore can be developed". Role-taking, especially affective role-taking, is the main precondition for empathic arousal; techniques such as children's literature, dramatization, anthropomorphism and inductive discussion cultivate the perspective of non-human others. Empathy toward nature is treated as a key variable for responsible environmental behavior and a vehicle for ascribing intrinsic value to non-human beings.
@@ -40,7 +40,6 @@ The article's explanatory framework holds that empathy is both an inherent and a
 - pro-environmental behavior
 
 ### Claims
-- [Forest Program Ecocentrism Increase Preschoolers](../claims/forest-program-ecocentrism-increase-preschoolers.md) [+M]
 - Empathic Relationship Responses Rose 10 To 35 [+M]
 
 ## Related Designs

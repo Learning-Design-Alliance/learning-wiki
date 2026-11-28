@@ -53,5 +53,5 @@ The spacing here is short (one day between sets) and the test delays are one and
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Spaced practice produces a robust small-to-medium retention advantage over massed practice for mathematics learning overall (g = 0.26).](spacing-effect-mathematics-overall-meta-analysis.md) — a broader claim this one bears on
+- Spaced practice produces a robust small-to-medium retention advantage over massed practice for mathematics learning overall (g = 0.26). — a broader claim this one bears on
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on

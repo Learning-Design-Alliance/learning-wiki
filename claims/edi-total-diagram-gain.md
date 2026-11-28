@@ -46,5 +46,5 @@ Analysis of total diagrams constructed across the five test items (Table 7), rep
 
 ## Related Claims
 - [Interviewed students responded positively to the EDI learning structure and the emphasis on diagrams](edi-student-interview-response.md) — related
-- [Both experimental and control groups improved their proportional reasoning scores from pretest to posttest](both-groups-pretest-posttest-prt-gains.md) — related
+- Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — related
 - [Diagrams improved posttest accuracy only in the read-twice condition, not in the questioning conditions](diagrams-help-posttest-only-read-twice-condition.md) — related

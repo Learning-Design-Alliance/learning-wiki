@@ -52,4 +52,4 @@ The review reports that the single first-year-focused study (Yadav et al., Nepal
 - [Student-centered innovative strategies (PBL, EBL, simulation, TBL, blended and online learning) showed positive effects in pharmaceutical care learning](innovative-strategies-positive-effects-pharmaceutical-care.md) — related
 - [The review finds flipped learning, PBL, gamification, and collaborative learning adapted to digital environments produced positive effects on motivation, participation, and transversal competences](flipped-pbl-gamification-collaborative-digital-effects.md) — related
 - [PBL is associated with perceived improvements in critical thinking and communication skills among undergraduate medical students in both resource-limited and resource-rich settings](pbl-associated-perceived-critical-thinking-communication-improvements-medical-students.md) — related
-- [PBL structured steps develop teamwork and communication skills in OB/GYN students](pbl-teamwork-communication-skills-obgyn.md) — related
+- PBL structured steps develop teamwork and communication skills in OB/GYN students — related

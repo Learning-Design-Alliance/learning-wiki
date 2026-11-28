@@ -46,6 +46,6 @@ Qualitative analysis of an FCP perception inventory completed after the module. 
 
 
 ## Related Claims
-- [Students hold favorable attitudes toward e-learning as a supplement to in-class teaching](favorable-attitudes-toward-elearning-supplement.md) — related
+- Students hold favorable attitudes toward e-learning as a supplement to in-class teaching — related
 - [Students in the generative AI-supported condition reported favorable perceptions of the instruction, with feedback for correcting mistakes rated highest](genai-geometry-favorable-perceptions.md) — related
 - [Students in the generative AI-supported condition reported favorable attitudes toward AI-supported geometry learning, with moderate confidence in technology use](genai-geometry-favorable-attitudes.md) — related

@@ -48,7 +48,7 @@ Study 2, a new sample of 60 last-year medical students with sex-stratified rando
 - [Exposure to TV-series video clips did not produce a statistically significant advantage in immediate learning of formulaic sequences](tv-clips-no-significant-fs-learning-difference.md) — related
 - [Quiz accuracy declines from immediate to 1-week delayed testing regardless of text medium](quiz-accuracy-declines-after-one-week-delay.md) — related
 - [Advanced EFL learners exposed to TV-series video clips retained formulaic sequences at a significantly higher rate than learners receiving explicit instruction only](tv-clips-improve-fs-retention.md) — related
-- [Humorous video clips improve Iranian undergraduate EFL learners' idiom achievement compared with conventional instruction without clips](humorous-video-clips-improve-efl-idiom-achievement.md) — related
+- Humorous video clips improve Iranian undergraduate EFL learners' idiom achievement compared with conventional instruction without clips — related
 - [Groups that initiated collaboration early, coordinated before problem-solving, and interacted continuously tended to achieve equal participation and higher satisfaction](early-coordination-continuous-interaction-equal-participation.md) — related
 - [An instructional video as a stand-alone first exposure yields higher practical skill scores than unsupervised self-study in last-year medical students](instructional-video-standalone-beats-self-study-first-exposure.md) — related
 - [Both discovery-then-instruction and instruction-then-discovery sequences improve otoscopy knowledge with no significant difference between groups](otoscopy-simulator-sequence-no-knowledge-difference.md) — related

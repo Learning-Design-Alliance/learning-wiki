@@ -47,7 +47,7 @@ Timing data from the methodology section of the transcript study, in which 8 gro
 
 ## Related Claims
 - [The CA-PT is feasible to administer: 90% finished within two hours with no system performance issues](ca-pt-feasible-administration.md) — related
-- [The e-learning group needed far less time for reading and learning than the traditional group](ecme-less-learning-time.md) — related
+- The e-learning group needed far less time for reading and learning than the traditional group — related
 - [Student pacing differed between laboratory and non-laboratory use of the virtual microscope, with more slides viewed per hour in lab but slightly longer per-slide viewing time outside lab](vm-viewing-pacing-in-lab-versus-out-of-lab.md) — related
 - [Open-inquiry laboratory students showed more concentrated, deep-level experiences (112 codes collapsing into 9 categories) than guided-inquiry students (99 codes in 26 categories)](open-inquiry-concentrated-deep-experience.md) — related
 - [Students experienced confusion less frequently on average in the open-inquiry experiment than in the guided-inquiry experiment](open-inquiry-less-confusion.md) — related

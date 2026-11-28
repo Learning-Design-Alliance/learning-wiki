@@ -50,9 +50,9 @@ Two paired-samples t-tests, one per group of 25, on the general listening compre
 
 ## Related Claims
 - [Explicit reduced-forms instruction improves Iranian EFL learners' overall listening comprehension more than regular listening instruction alone](reduced-forms-instruction-improves-listening-comprehension.md) — related
-- [Both RT and regular remedial instruction significantly improved underachievers' oral reading fluency over 15 weeks](both-remedial-forms-improved-oral-fluency.md) — related
+- Both RT and regular remedial instruction significantly improved underachievers' oral reading fluency over 15 weeks — related
 - [Explicit reduced-forms instruction increases EFL learners' ability to produce reduced forms in their own speech, while regular instruction alone does not](reduced-forms-instruction-improves-production.md) — related
 - [Explicit reduced-forms instruction increases EFL learners' ability to recognize reduced forms in spoken language, while regular instruction alone does not](reduced-forms-instruction-improves-recognition.md) — related
 - [Both the experimental and control classes improved significantly from pre-test to post-test in listening](otil-both-classes-significant-pre-post-gains.md) — possibly the same claim (merge candidate)
-- [EFL learners who listened to humorous songs gained significantly on a listening comprehension test while a control group did not, though the groups were not compared directly](humorous-song-improves-efl-listening-comprehension.md) — related
-- [Ten weeks of MMB instruction for L2 listening comprehension produces a statistically significant difference between pre- and post-test in primary schools, per the study's main hypothesis](mmb-listening-hypothesis-verified.md) — related
+- EFL learners who listened to humorous songs gained significantly on a listening comprehension test while a control group did not, though the groups were not compared directly — related
+- Ten weeks of MMB instruction for L2 listening comprehension produces a statistically significant difference between pre- and post-test in primary schools, per the study's main hypothesis — related

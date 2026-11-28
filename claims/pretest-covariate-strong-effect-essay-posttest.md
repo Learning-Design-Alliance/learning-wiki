@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: soltanpour-2018
-    resource: "https://eric.ed.gov/?id=EJ1185414"
-    title: "Soltanpour, F., Valizadeh, M., & Ghafarianzirak, F. (2018). Feedback-Mediated Individual and Collaborative Planning: Effects on Structural Organization and Clarity of Argumentative Essays. i-manager's Journal of English Language Teaching, 8(2), April-June 2018. https://eric.ed.gov/?id=EJ1185414"
+    resource: "https://doi.org/10.26634/jelt.8.2.14586"
+    title: "Soltanpour, F., Valizadeh, M., & Ghafarianzirak, F. (2018). Feedback-Mediated Individual and Collaborative Planning: Effects on Structural Organization and Clarity of Argumentative Essays. i-manager's Journal of English Language Teaching, 8(2), April-June 2018. https://eric.ed.gov/?id=EJ1185414 [doi:10.26634/jelt.8.2.14586](https://doi.org/10.26634/jelt.8.2.14586)"
     author: "Soltanpour, F., Valizadeh, M., & Ghafarianzirak, F."
     q: 3
     i: 3
@@ -49,7 +49,7 @@ Secondary analysis within the robust ANCOVA of the five-group experiment: the co
 
 ## Related Claims
 - [Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning](pre-task-planning-improves-essay-organization.md) — related
-- [The pretest covariate showed no significant effect on posttest statistical reasoning scores in the ANCOVA model](pretest-covariate-nonsignificant-fathom-ancova.md) — related
+- The pretest covariate showed no significant effect on posttest statistical reasoning scores in the ANCOVA model — related
 - [Collaborative pre-task planning produces better essay structural organization and clarity than individual planning](collaborative-planning-beats-individual-planning.md) — related
 - [After treatment, demonstration-method students significantly outperform conventional-approach students in financial accounting achievement, with a large effect](demonstration-method-posttest-advantage-financial-accounting.md) — related
-- [Pretest computation score was a large predictor of posttest computation competence, indicating high continuity in performance](pretest-score-large-predictor-posttest.md) — related
+- Pretest computation score was a large predictor of posttest computation competence, indicating high continuity in performance — related

@@ -46,5 +46,5 @@ Secondary outcome in the same cluster RCT, measured with the PTV subscale of a v
 
 ## Related Claims
 - [CMP2 did not have a statistically significant effect on grade 6 students' TerraNova mathematics achievement in a cluster randomized trial of Mid-Atlantic schools](cmp2-no-significant-terranova-effect.md) — related
-- [School-level assignment to Everyday Mathematics does not produce a statistically significant impact on elementary students' math achievement relative to business-as-usual control after one or two years of implementation at scale](em-scale-up-no-significant-overall-impact.md) — related
+- School-level assignment to Everyday Mathematics does not produce a statistically significant impact on elementary students' math achievement relative to business-as-usual control after one or two years of implementation at scale — related
 - [Assigning schools to use RM-CC5 as their core Grade 5 mathematics curriculum for a full year did not significantly change state assessment achievement compared with business-as-usual schools](rm-cc5-core-curriculum-null-achievement-effect.md) — related

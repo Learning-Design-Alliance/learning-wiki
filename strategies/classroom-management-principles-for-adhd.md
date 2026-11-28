@@ -17,7 +17,7 @@ sources:
 # Provide teachers with a concrete set of classroom management principles for stimulating lessons, clear instructions, routines, and strategic seating
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (3 for, 2 mixed, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The training manual included nine basic management principles: keep lessons stimulating, involve students actively, reduce complex information to key messages with short sentences and repetition, give regular immediate specific feedback, develop classwork routines, plan ahead for critical transitions, seat disruptive students near the teacher away from activity centres, help students stay organised with homework journals, and define clear rules with immediate consequences displayed on a posterboard.
@@ -39,12 +39,6 @@ The training manual included nine basic management principles: keep lessons stim
 
 ## Claims
 
-- [The between-group ADHD treatment effect was significant when baseline scores were used as a covariate (group × time interaction)](../claims/adhd-group-time-interaction-significant.md) [+W]
-- [Within the intervention group, ADHD symptom decline during the training period significantly exceeded the baseline-period decline](../claims/adhd-slope-steeper-during-training-than-baseline.md) [+W]
-- [The control group showed significant ADHD symptom decline during baseline but a smaller-than-expected decline during the subsequent phase](../claims/control-group-slope-flattened-after-baseline.md) [~W]
-- [No between-group treatment effect was found for ODD symptoms when baseline scores were used as a covariate](../claims/no-between-group-odd-effect.md) [-W]
-- [Within the intervention group, ODD symptom decline during training significantly exceeded the baseline-period decline](../claims/odd-slope-steeper-during-training-than-baseline.md) [+W]
-- [Both intervention and control groups remained significantly more symptomatic than the normal comparison group at post-assessment](../claims/post-assessment-gap-with-normal-comparison-remains.md) [~W]
 
 ## Related Strategies
 

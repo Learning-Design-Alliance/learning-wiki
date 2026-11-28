@@ -118,7 +118,7 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [Cognitive offloading to AI during early learning can stifle development of stable knowledge and skills](ai-offloading-stifles-early-development.md) — related
 - [AIxSpeed phoneme-level adaptive playback yields higher listenability ratings than constant-speed playback at matched average speed](aixspeed-adaptive-playback-higher-listenability.md) — related
 - [Disabled readers show working memory deficits at every age on the blocked listening span task](disabled-readers-lower-listening-span-all-ages.md) — a narrower finding that bears on this claim
-- [Adults who completed supplemental basic-skills tutoring showed significant pre-to-post gains across a battery of decoding, word recognition, fluency, and comprehension measures](adult-completers-significant-gains-basic-reading.md) — related
+- Adults who completed supplemental basic-skills tutoring showed significant pre-to-post gains across a battery of decoding, word recognition, fluency, and comprehension measures — related
 - [Automaticity does not predict decoding or reading comprehension in middle-school students](automaticity-not-predict-decoding-comprehension.md) — related
 - [Attention is more strongly associated with reading and cognitive measures than hyperactivity, which correlates mainly with phonemic decoding and memory](attention-more-associated-reading-than-hyperactivity.md) — related
 - [Reading and writing are similar but not symmetric processes, with writing more demanding than reading](reading-writing-asymmetric-processes.md) — related
@@ -134,7 +134,7 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [Meaning-based and prosody-focused corrective feedback benefited comprehension and multiple reading outcomes, while decoding-focused feedback mainly enhanced fluency](meaning-based-feedback-comprehension-prosody.md) — a narrower finding that bears on this claim
 - [A vocabulary instructional focus differentially benefits good readers at the expense of poor decoders and poor comprehenders over a school year](vocabulary-focus-differential-effect-good-readers.md) — related
 - [Decoding ability did not predict cognitive load directly or through interaction with modality, contradicting the hypothesis that weak decoding raises reading effort](decoding-no-cognitive-load-effect.md) — a narrower finding that bears on this claim
-- [The reviewer concludes the advantage of a wide attention span should be made available to young readers through special training in the early grades](wide-attention-span-training-early-grades.md) — related
+- The reviewer concludes the advantage of a wide attention span should be made available to young readers through special training in the early grades — related
 - [Text reading is strongly related to reading comprehension overall (r = .61)](text-reading-comprehension-overall-relation-r61.md) — related
 - [Low-performing students struggle more with working memory demands at the inferring and mapping stages of relational reasoning](low-performers-working-memory-inferring-mapping.md) — related
 - [Fluency gains from rereading follow the power law: improvement occurs up to about the fourth reading and then diminishes](power-law-four-rereadings-limit.md) — related

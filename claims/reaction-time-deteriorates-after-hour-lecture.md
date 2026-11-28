@@ -50,5 +50,5 @@ In this within-students comparison, first-year students' reaction times were rec
 - [Processing Speed](../learner-variables/processing-speed.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Condition order did not affect working-memory performance but affected the magnitude of reaction-time deterioration when tasks were difficult](order-effects-rt-deterioration-difficult-tasks.md) — related
+- Condition order did not affect working-memory performance but affected the magnitude of reaction-time deterioration when tasks were difficult — related
 - [Learners engage in mind wandering approximately 30% of the time spent in educational activities, and this is associated with deteriorated learning outcomes](mind-wandering-30-percent-educational-time.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2024
 sources:
   - id: schenck-2024
-    resource: "https://eric.ed.gov/?id=EJ1457419"
-    title: "Schenck, A. (2024). Learning How to Use Input-Based and Output-Based Form-Focused Instruction: A Meta-Analytic Comparison of Persian EFL Learners. Journal of Second Language Acquisition and Teaching, 30. https://eric.ed.gov/?id=EJ1457419"
+    resource: "https://doi.org/10.2458/jslat.5947"
+    title: "Schenck, A. (2024). Learning How to Use Input-Based and Output-Based Form-Focused Instruction: A Meta-Analytic Comparison of Persian EFL Learners. Journal of Second Language Acquisition and Teaching, 30. https://eric.ed.gov/?id=EJ1457419 [doi:10.2458/jslat.5947](https://doi.org/10.2458/jslat.5947)"
     author: Schenck, A.
     q: 2
     i: 2

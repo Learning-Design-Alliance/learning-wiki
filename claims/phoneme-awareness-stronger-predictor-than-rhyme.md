@@ -143,8 +143,8 @@ In a 2-year longitudinal study beginning at school entry (90 British children st
 - [Phonological awareness predicts irregular word spelling from Yr 2 onward but does not predict regular word or pseudoword spelling at any year group](pa-predicts-irregular-spelling-only.md) — related
 - [Phonological decoding is at the core of learning to read words in alphabetic languages, and children do not learn to read words by contextual guessing](phonological-decoding-core-of-reading.md) — related
 - [Phonemic awareness and reading fluency trainings alone are not sufficient to achieve substantial improvements in school-aged children with reading difficulties](phonemic-awareness-fluency-alone-insufficient.md) — related
-- [Pre-K children receiving explicit nursery rhyme instruction significantly improved their phonological awareness (PALS-Pre-K) scores](nursery-rhyme-instruction-improves-pals-scores.md) — related
-- [Gains from nursery rhyme training were greatest in rhyme awareness and least in beginning sound awareness](rhyme-awareness-gains-exceed-beginning-sound-gains.md) — related
+- Pre-K children receiving explicit nursery rhyme instruction significantly improved their phonological awareness (PALS-Pre-K) scores — related
+- Gains from nursery rhyme training were greatest in rhyme awareness and least in beginning sound awareness — related
 - [Reading and writing measures show moderate correlations, with stronger overlap in lower-level processes than higher-level processes](reading-writing-overlap-lower-level-processes.md) — related
 - [Phoneme Segmentation Fluency added little to predicting end-of-year Word Reading Fluency: non-significant in the multiple regressions, with one grade 1 mid-year hierarchical model at p = .032](psf-limited-predictive-value-wrf.md) — related
 - [Phoneme awareness at post-test predicted spelling and reading comprehension one year later, and reading comprehension at post-test predicted later spelling](crosslagged-phoneme-awareness-predicts-literacy.md) — related

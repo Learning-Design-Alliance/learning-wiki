@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: vijayan-santhosh-thekkoot-2025
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11846272/"
-    title: "Vijayan Santhosh Thekkoot, Kattuparambil Jithin Joshy, Mani Praveen Thichur, Chirukandath Ravindran, Antony Manoj. (2025). Juxtaposing pedagogical paradigms: the efficacy of peer-assisted learning (PAL) versus faculty-assisted learning (FAL) in the refinement of surgical proficiency. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11846272/"
+    resource: "https://doi.org/10.1186/s12909-025-06827-2"
+    title: "Vijayan Santhosh Thekkoot, Kattuparambil Jithin Joshy, Mani Praveen Thichur, Chirukandath Ravindran, Antony Manoj. (2025). Juxtaposing pedagogical paradigms: the efficacy of peer-assisted learning (PAL) versus faculty-assisted learning (FAL) in the refinement of surgical proficiency. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11846272/ [doi:10.1186/s12909-025-06827-2](https://doi.org/10.1186/s12909-025-06827-2)"
     author: Vijayan Santhosh Thekkoot, Kattuparambil Jithin Joshy, Mani Praveen Thichur, Chirukandath Ravindran, Antony Manoj
     q: 3
     i: "?"

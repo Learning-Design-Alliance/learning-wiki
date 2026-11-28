@@ -17,7 +17,7 @@ sources:
 # Use mutual learning structures as an instructional modification requiring no extra teacher time or effort
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the study's findings, the researcher recommends mutual learning structures as an easily adopted modification to ordinary instruction. The article states "Mutual learning structures can be easily used as a modification to instruction with no extra time or effort required of the teacher" and that one lesson plan using such structures "has built in peer tutoring and support within the heterogeneous class groupings," eliminating the need for several different plans to meet all students' needs.
@@ -38,8 +38,6 @@ Based on the study's findings, the researcher recommends mutual learning structu
 
 ## Claims
 
-- [Mutual learning approach outperforms conventional instruction in academic achievement among B.Ed Optional II English students](../claims/mutual-learning-outperforms-conventional-b-ed-english.md) [+W]
-- [Experimental group shows significant pre-to-post achievement gains under mutual learning](../claims/mutual-learning-pre-post-gains-experimental-group.md) [+W]
 
 ## Related Strategies
 - 

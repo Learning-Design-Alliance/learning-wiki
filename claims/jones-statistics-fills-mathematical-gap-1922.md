@@ -46,4 +46,3 @@ Expert reviewer's opinion in a 1922 Journal of Educational Psychology review sec
 
 ## Related Claims
 
-- [The reviewer asserts education is entering a second stage in the use of statistics: from blind descriptive arithmetic toward discovery of scientific law and prediction](second-stage-statistics-in-education-1922.md)

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: liu-2011
-    resource: "https://ro.uow.edu.au/edupapers/784"
-    title: "Liu, T.-C., Lin, Y.-C., Tsai, M.-J., & Paas, F. (2011). Split-attention and redundancy effects on mobile learning in physical environments. Computers & Education. https://ro.uow.edu.au/edupapers/784"
+    resource: "https://doi.org/10.1016/j.compedu.2011.08.007"
+    title: "Liu, T.-C., Lin, Y.-C., Tsai, M.-J., & Paas, F. (2011). Split-attention and redundancy effects on mobile learning in physical environments. Computers & Education. https://ro.uow.edu.au/edupapers/784 [doi:10.1016/j.compedu.2011.08.007](https://doi.org/10.1016/j.compedu.2011.08.007)"
     author: "Liu, T.-C., Lin, Y.-C., Tsai, M.-J., & Paas, F."
     q: 3
     i: "?"

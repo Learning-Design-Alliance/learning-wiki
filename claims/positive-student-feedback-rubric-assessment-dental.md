@@ -46,6 +46,6 @@ Exploratory six-item Likert questionnaire in the RCT; Table 4 shows "the highest
 
 
 ## Related Claims
-- [Qualitative evaluation identified per-format conditions: rubrics improved feedback transparency, summative peer assessment was judged infeasible, and video was seen as complementary to live observation](qualitative-conditions-rubrics-peer-assessment-video.md) — related
+- Qualitative evaluation identified per-format conditions: rubrics improved feedback transparency, summative peer assessment was judged infeasible, and video was seen as complementary to live observation — related
 - [Post-implementation survey responses after each Socratic Circles implementation cycle trended affirmative toward the team-defined outcomes](socratic-circles-surveys-trended-affirmative-outcomes.md) — related
 - [Rubric-based assessment yields significantly higher total crown preparation scores than conventional evaluation in preclinical dental training](rubric-assessment-higher-crown-preparation-total-scores.md) — related

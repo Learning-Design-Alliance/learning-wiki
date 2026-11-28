@@ -12,7 +12,7 @@ generated:
 # Three-dimensional parental scaffolding framework
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 4 studies (2 associational, 1 causal, 1 theoretical), `q1`–`q3` · 2 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 3 studies (1 causal, 1 associational, 1 theoretical), `q1`–`q3` · 2 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The article organises parental scaffolding during joint problem-solving into three aspects: "cognitive support, emotional support, and contingency". Cognitive support covers parents' provision of metacognitive information such as task management strategies and rationales; emotional support covers encouragement and rejection; contingency is the degree to which parents adjust instructional demand in response to children's ongoing evidence of task understanding, operationalised via the shift rule of raising demand after success and lowering it after failure. The framework structures the study's coding and regression analyses.
@@ -23,7 +23,6 @@ The article organises parental scaffolding during joint problem-solving into thr
 
 ### Claims
 
-- [Parental emotional support was not an independent predictor of Chinese kindergarten children's SRL, in contrast to Western findings](../claims/emotional-support-not-predictor-chinese-context.md) [~M]
 - [Maternal cognitive support was only modestly associated with emotional support and largely independent of intrusiveness and negativity](../claims/cognitive-support-largely-independent-of-emotional-support.md) [+W]
 - [AI scaffolding differs from human scaffolding in availability, feedback timing, and dynamic adjustment, making its developmental impact conditional](../claims/ai-scaffolding-developmental-impact-conditional.md) [~W]
 - [Emotion dynamics during problem-solving predict learning outcomes in a manner that depends on scaffolding design](../claims/emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) [~W]

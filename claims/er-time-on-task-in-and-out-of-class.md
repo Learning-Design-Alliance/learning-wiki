@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: mermelstein-2015
-    resource: "http://nflrc.hawaii.edu/rfl"
-    title: "Mermelstein, A. D. (2015). Improving EFL learners’ writing through enhanced extensive reading. Reading in a Foreign Language, 27(2), 182–198. http://nflrc.hawaii.edu/rfl"
+    resource: "https://doi.org/10.64152/10125/66890"
+    title: "Mermelstein, A. D. (2015). Improving EFL learners’ writing through enhanced extensive reading. Reading in a Foreign Language, 27(2), 182–198. http://nflrc.hawaii.edu/rfl [doi:10.64152/10125/66890](https://doi.org/10.64152/10125/66890)"
     author: Mermelstein, A. D.
     q: 2
     i: "?"

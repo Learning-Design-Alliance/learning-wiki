@@ -45,4 +45,4 @@ Observational implementation analysis in the same four-level models; reach was c
 
 
 ## Related Claims
-- [Higher implementation quality of PATHS was associated with better academic outcomes, with moderate (rather than high) quality showing the largest associations](paths-implementation-quality-outcomes.md) — related
+- Higher implementation quality of PATHS was associated with better academic outcomes, with moderate (rather than high) quality showing the largest associations — related

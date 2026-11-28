@@ -12,8 +12,8 @@ newest_evidence: 2012
 recheck_by: 2015
 sources:
   - id: unterrainer-2012
-    resource: "https://eric.ed.gov/?id=ED574913"
-    title: "Unterrainer, Eva Maria. (2012). Mobile Learning in Foreign Language Learning: Podcasts and Lexicon Acquisition in the Elementary Instruction of Italian. In L. Bradley & S. Thouësny (Eds.), CALL: Using, Learning, Knowing, EUROCALL Conference, Gothenburg, Sweden, 22-25 August 2012, Proceedings. https://eric.ed.gov/?id=ED574913"
+    resource: "https://doi.org/10.14705/rpnet.2012.000070"
+    title: "Unterrainer, Eva Maria. (2012). Mobile Learning in Foreign Language Learning: Podcasts and Lexicon Acquisition in the Elementary Instruction of Italian. In L. Bradley & S. Thouësny (Eds.), CALL: Using, Learning, Knowing, EUROCALL Conference, Gothenburg, Sweden, 22-25 August 2012, Proceedings. https://eric.ed.gov/?id=ED574913 [doi:10.14705/rpnet.2012.000070](https://doi.org/10.14705/rpnet.2012.000070)"
     author: Unterrainer, Eva Maria
     q: 2
     i: "?"
@@ -49,4 +49,4 @@ Written survey on vocabulary learning strategies (adapted from Neveling, 2004, o
 ## Related Claims
 - [Teaching medical vocabulary through collocations produced higher posttest scores than traditional techniques in Iranian EFL medical students](collocation-instruction-outperforms-traditional-medical-vocabulary-teaching.md) — related
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
-- [The thinking loudly strategy produced statistically significant post-test gains in analytical reading over traditional teaching among second middle grade female students](thinking-loudly-improves-analytical-reading.md) — related
+- The thinking loudly strategy produced statistically significant post-test gains in analytical reading over traditional teaching among second middle grade female students — related

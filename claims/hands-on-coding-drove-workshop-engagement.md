@@ -47,5 +47,5 @@ Teacher questionnaire responses from the full study (9 teachers). The article re
 ## Related Claims
 - [Most ILC workshop participants report that the experience influenced their curriculum, instruction, assessments, engagement, and student learning to a great extent](ilc-participants-report-practice-influence.md) — related
 - [Games and group learning are among the most frequently cited enthusiasm-generating activities for older adult digital education](games-and-group-learning-cited-for-senior-engagement.md) — related
-- [Intervention students reported fiction videos made instruction more interesting and helped them understand difficult concepts, but rated hands-on labs as most helpful](student-interviews-fiction-interest-labs-preferred.md) — related
+- Intervention students reported fiction videos made instruction more interesting and helped them understand difficult concepts, but rated hands-on labs as most helpful — related
 - [Polish trainers of older adults most frequently cite practical, hands-on methods as generating enthusiasm for digital learning](practical-methods-most-cited-geragogy-enthusiasm.md) — related

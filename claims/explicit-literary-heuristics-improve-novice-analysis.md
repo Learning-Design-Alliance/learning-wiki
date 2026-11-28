@@ -50,7 +50,7 @@ The article's narrative review of instructional intervention studies reports tha
 
 ## Related Claims
 - [General problem-solving heuristics used in controlled conscious problem solving are biologically secondary skills requiring explicit learning](secondary-heuristics-require-explicit-learning.md) — a broader claim this one bears on
-- [Literary appreciation is hardly attainable as a by-product of formal language-training instruction](appreciation-not-byproduct-of-formal-instruction.md) — related
+- Literary appreciation is hardly attainable as a by-product of formal language-training instruction — related
 - [Graphic novel instruction significantly improved EFL students' understanding of literary devices in Macbeth compared to plain text instruction](graphic-novels-improve-literary-device-comprehension.md) — a narrower finding that bears on this claim
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related

@@ -45,4 +45,4 @@ A moderation effect by school year in Experiment 1, reported in a footnote as no
 
 
 ## Related Claims
-- [The relative difficulty of the two tasks reverses from fifth to seventh grade, with seventh graders scoring distinctly lower on the exercise test](seventh-grade-test-two-reversal.md) — related
+- The relative difficulty of the two tasks reverses from fifth to seventh grade, with seventh graders scoring distinctly lower on the exercise test — related

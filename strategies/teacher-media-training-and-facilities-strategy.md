@@ -17,7 +17,7 @@ sources:
 # Build teacher media skills and classroom media facilities through training, resource centres and equipment provision
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 From its recommendations, the article proposes system-level actions to support consistent use of instructional media: introducing "variegated media sys tem to address the different course contents and teaching methods", having Educational Resource Centres acquire modern instructional materials and organise workshops and seminars to upgrade teachers' skills, and making classrooms conducive with "Facilities for both projected and non-projected media of instruction" installed. It argues educational policies should ensure teachers utilise instructional media consistently in teaching.
@@ -39,7 +39,6 @@ From its recommendations, the article proposes system-level actions to support c
 ## Claims
 
 - [Secondary students taught the human digestive system with an animated instructional DVD significantly outperformed orally taught controls at all three Bauchi locations](../claims/animated-instructional-resource-outperforms-oral-teaching-bauchi.md) [+W]
-- [The article reports that students taught with animated instructional material showed retention ability beyond those taught without it](../claims/animated-material-retention-advantage-bauchi.md) [+W]
 
 ## Related Strategies
 

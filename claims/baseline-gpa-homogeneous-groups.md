@@ -47,10 +47,10 @@ Pre-experiment ANOVA comparison of average Degree grades in IR and BA between th
 ## Related Claims
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
-- [The three groups were equivalent on EPT pre-test scores before the intervention](equivalent-pretest-scores-three-electricity-groups.md) — related
+- The three groups were equivalent on EPT pre-test scores before the intervention — related
 - [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
 - [First theoretical assessment showed no significant difference among the four groups, indicating equivalent baseline learning ability](baseline-theoretical-scores-equivalent.md) — related
-- [Before instruction, the jigsaw and traditional groups were equivalent on prior knowledge, unit pre-test, and prior grades](jigsaw-groups-equivalent-at-baseline.md) — related
+- Before instruction, the jigsaw and traditional groups were equivalent on prior knowledge, unit pre-test, and prior grades — related
 - [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
 - [The flipped classroom per se neither improves nor worsens students’ performance in hard or soft skills relative to a semi-traditional class with active learning techniques](fc-per-se-no-effect-hard-soft-skills.md) — related
 - [Before the intervention, the experimental and control groups were statistically equivalent in entering cumulative GPA](equivalent-entering-gpa-blended-flipped-quasi-experiment.md) — related

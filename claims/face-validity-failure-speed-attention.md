@@ -46,6 +46,6 @@ Authors' interpretive warning, attributed to points made by Thorndike and Courti
 
 
 ## Related Claims
-- [Directional correlations between test scores and discrepancy direction are low but suggest tension tests track scholarship superiority and assimilation tests track intelligence superiority](low-directional-correlations-tension-versus-assimilation.md) — related
+- Directional correlations between test scores and discrepancy direction are low but suggest tension tests track scholarship superiority and assimilation tests track intelligence superiority — related
 - [The increased efficiency effect threatens the validity of response-time models that presume item response time is influenced only by item time intensity, ability, and working speed](increased-efficiency-threatens-response-time-model-validity.md) — related
 - [The increased efficiency effect confounds attempts to exploit the speed-ability trade-off central to many response-time models](increased-efficiency-confounds-speed-ability-tradeoff.md) — related

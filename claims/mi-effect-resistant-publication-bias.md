@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: eyüp-yurt-seyat-polat-2015
-    resource: "https://eric.ed.gov/?id=EJ1105368"
-    title: "Eyüp Yurt & Seyat Polat. (2015). The Effectiveness of Multiple Intelligence Applications on Academic Achievement: A Meta-Analysis. Journal of Social Studies Education Research 6(1), 84-122. https://eric.ed.gov/?id=EJ1105368"
+    resource: "https://doi.org/10.17499/jsser.75161"
+    title: "Eyüp Yurt & Seyat Polat. (2015). The Effectiveness of Multiple Intelligence Applications on Academic Achievement: A Meta-Analysis. Journal of Social Studies Education Research 6(1), 84-122. https://eric.ed.gov/?id=EJ1105368 [doi:10.17499/jsser.75161](https://doi.org/10.17499/jsser.75161)"
     author: "Eyüp Yurt & Seyat Polat"
     q: 3
     i: "?"
@@ -50,12 +50,12 @@ Publication-bias assessment of the meta-analysis using funnel scatter plot, clip
 - Fail-safe N analyses (Rosenthal N = 902.2; Orwin N = 140.0) indicate the meta-analytic result is robust to unpublished conflicting studies — related
 - [The meta-analytic effect of learning stations is resistant to publication bias](learning-stations-publication-bias-resistance.md) — related
 - Publication-bias checks give mixed results: Egger's test indicates funnel-plot asymmetry while Trim and Fill and Fail-Safe N indicate no bias — related
-- [The digital story meta-analysis is resistant to publication bias by fail-safe N and trim-and-fill tests](digital-story-meta-analysis-resistant-publication-bias.md) — related
+- The digital story meta-analysis is resistant to publication bias by fail-safe N and trim-and-fill tests — related
 - The meta-analysis is resistant to publication bias by Rosenthal's fail-safe N criterion — related
 - No publication bias was detected in the set of creative drama studies on Social Studies achievement — related
 - [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
 - Publication bias tests give mixed evidence: Egger's test indicates bias, but fail-safe N calculations lead the authors to conclude no publication bias — related
-- [Publication bias is present and may inflate the overall hands-on effect size estimate](hands-on-publication-bias-inflates-estimate.md) — related
+- Publication bias is present and may inflate the overall hands-on effect size estimate — related
 - The meta-analysis shows no publication bias problem by Rosenthal's fail-safe N criterion — related
 - Fail-safe analyses indicate the meta-analysis findings are not attributable to publication bias — related
 - Fail-safe N analyses indicate the pooled effect is resistant to publication bias (Rosenthal FSN = 2139; Orwin FSN = 1048) — related

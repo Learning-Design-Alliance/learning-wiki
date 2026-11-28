@@ -52,4 +52,4 @@ Prospective single-blind RCT at Cork University Hospital; after video corruption
 - [The trial was discontinued at interim analysis because the prototype simulator's functionality was insufficient, with authors cautioning a risk of negative learning](prototype-simulator-insufficient-functionality-trial-discontinued.md) — related
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](vr-classroom-training-higher-rosats-novices.md) — related
 - [Virtual reality training reduces intraoperative error counts compared with no additional training in laparoscopic cholecystectomy](vrt-reduces-intraoperative-errors-versus-nat.md) — related
-- [In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures](simulation-crossover-22-percent-increase-critically-unwell.md) — related
+- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — related

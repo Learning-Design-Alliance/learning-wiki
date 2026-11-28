@@ -45,6 +45,6 @@ The article reports this result in the abstract without printing an instrument, 
 
 
 ## Related Claims
-- [Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning](positive-attitudes-animated-sitcom-grammar.md) — related
-- [Iranian EFL learners held predominantly positive attitudes toward blended vocabulary learning, citing flexible timing, personalized learning, and the systematic app design](positive-attitudes-memrise-blended-learning.md) — related
-- [Iranian undergraduate EFL learners taught idioms with humorous video clips hold positive attitudes toward their classroom use](positive-attitudes-toward-humorous-video-clips.md) — related
+- Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning — related
+- Iranian EFL learners held predominantly positive attitudes toward blended vocabulary learning, citing flexible timing, personalized learning, and the systematic app design — related
+- Iranian undergraduate EFL learners taught idioms with humorous video clips hold positive attitudes toward their classroom use — related

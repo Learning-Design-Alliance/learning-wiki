@@ -17,7 +17,7 @@ sources:
 # Near-age peer mentor summer outreach intervention with course counseling and financial aid assistance
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The intervention assigns recent graduates to near-age peer mentors recruited from undergraduates and graduate students at a local tier-one research university. Mentors reached out via text, phone, email, and Facebook, offering "Course Counseling and Advising" about registration, majors, placement exams, and "Financial Aid Assistance" including outstanding obligations, forms, living arrangements, and work-study. All treated students were contacted at least twice by email and phone; interested students took part in follow-up meetings in person or by phone or Skype. Mentors received one hour of training from CAP staff with templates and roadmaps for conversations.
@@ -39,7 +39,6 @@ The intervention assigns recent graduates to near-age peer mentors recruited fro
 - navigating course registration and financial aid processes
 
 ### Claims
-- [Summer Melt Vulnerable Transition Period](../claims/summer-melt-vulnerable-transition-period.md) [+M]
 
 ## Related Designs
 - 

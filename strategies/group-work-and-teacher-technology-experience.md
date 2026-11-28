@@ -17,7 +17,7 @@ sources:
 # Have learners complete tasks in small groups and build teachers' experience with technology-based instruments
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's pedagogical implications include doing tasks in groups, which the authors say can improve "not only the learners’ language skills and sub-skills, but also their social interactions", and improving teachers' experience with technology-based instruments for foreign language learning. Both groups in the study worked in six sub-groups of five students, with the researcher guiding as needed.
@@ -40,10 +40,6 @@ The article's pedagogical implications include doing tasks in groups, which the 
 
 ## Claims
 
-- [Both CALL-based and written-question tasks produce positive effects on EFL grammar learning](../claims/both-task-types-improve-grammar-learning.md) [+M]
-- [EFL learners doing CALL-based tasks outperform learners doing written-question tasks on a grammar post-test](../claims/call-based-tasks-beat-written-question-tasks-grammar.md) [+M]
-- [The authors observed higher motivation among learners doing CALL-based tasks than among those doing written-question tasks](../claims/call-tasks-higher-observed-motivation.md) [+W]
-- [The experimental and control groups were homogeneous in grammar knowledge before the intervention](../claims/pretest-homogeneity-call-grammar-study.md) [+M]
 
 ## Related Strategies
 

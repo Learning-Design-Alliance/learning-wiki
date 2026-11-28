@@ -45,8 +45,8 @@ Authors' discussion of the observation data: although teachers rewarded academic
 
 
 ## Related Claims
-- [The SSTP increased teachers' classroom use of social skills teaching techniques for students with and without special needs, and use persisted at follow-up](sstp-increases-use-of-teaching-techniques.md) — possibly the same claim (merge candidate)
-- [The SSTP raised teachers' expectations: after training, 14 social skills were rated as very important/critical for students with special needs by more than 50% of experimental teachers, versus one skill before training](sstp-raises-teacher-expectations-social-skills.md) — related
-- [Knowledge gains from the SSTP were maintained at follow-up, with a small decrease attributed to absence of coaching and feedback](sstp-knowledge-gains-maintained-follow-up.md) — related
+- The SSTP increased teachers' classroom use of social skills teaching techniques for students with and without special needs, and use persisted at follow-up — possibly the same claim (merge candidate)
+- The SSTP raised teachers' expectations: after training, 14 social skills were rated as very important/critical for students with special needs by more than 50% of experimental teachers, versus one skill before training — related
+- Knowledge gains from the SSTP were maintained at follow-up, with a small decrease attributed to absence of coaching and feedback — related
 - [The observed ratio of social skills teaching techniques used by teachers rose from 55% before training to 92% after the program](sstp-technique-use-ratio-55-to-92.md) — possibly the same claim (merge candidate)
-- [A short-term social skills teaching program increases inclusive classroom teachers' knowledge of teaching social skills](sstp-increases-teacher-social-skills-teaching-knowledge.md) — related
+- A short-term social skills teaching program increases inclusive classroom teachers' knowledge of teaching social skills — related

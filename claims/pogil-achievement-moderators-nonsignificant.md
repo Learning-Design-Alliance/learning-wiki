@@ -45,7 +45,7 @@ Meta-regression of the achievement omnibus effect by class size and discipline (
 
 
 ## Related Claims
-- [Task type significantly moderates the effect of peer-led learning: sessions where student leaders facilitate complete problem-based learning tasks yield achievement 0.30 standard deviation units higher than non-PBL sessions](pbl-facilitation-moderates-pll-effect.md) — related
+- Task type significantly moderates the effect of peer-led learning: sessions where student leaders facilitate complete problem-based learning tasks yield achievement 0.30 standard deviation units higher than non-PBL sessions — related
 - [POGIL's pass-rate advantage holds across class sizes and regardless of reported instructor training, though small-class estimates rest on very few studies](pogil-pass-rate-moderators.md) — related
 - [Substantial unexplained heterogeneity characterises short-term effects of targeted K-6 interventions](substantial-heterogeneity-short-term-effects.md) — a broader claim this one bears on
 - [POGIL's achievement effect is smaller in chemistry (g = 0.22) than in other STEM disciplines (g = 0.40)](pogil-effect-smaller-in-chemistry.md) — related

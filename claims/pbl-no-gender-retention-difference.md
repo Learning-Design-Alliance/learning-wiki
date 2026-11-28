@@ -9,11 +9,10 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
 sources:
   - id: ajai-2015
-    resource: "https://eric.ed.gov/?id=EJ1105194"
-    title: "Ajai, J.T. & Imoko, I.I. (2015). Gender differences in mathematics achievement and retention scores: A case of problem-based learning method. International Journal of Research in Education and Science (IJRES), 1(1), 45-50. https://eric.ed.gov/?id=EJ1105194"
+    resource: "https://doi.org/10.21890/ijres.76785"
+    title: "Ajai, J.T. & Imoko, I.I. (2015). Gender differences in mathematics achievement and retention scores: A case of problem-based learning method. International Journal of Research in Education and Science (IJRES), 1(1), 45-50. https://eric.ed.gov/?id=EJ1105194 [doi:10.21890/ijres.76785](https://doi.org/10.21890/ijres.76785)"
     author: "Ajai, J.T. & Imoko, I.I."
     q: 3
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Among SS1 students taught algebra using PBL, retention mean scores of male and female students did not differ significantly (t=0.508, p=.611). [→ Ajai 2015](#ajai-2015)
@@ -48,6 +47,6 @@ Retention test following the four-week PBL algebra unit in the same quasi-experi
 ## Related Claims
 - [Male and female students taught algebra with problem-based learning show no statistically significant difference in achievement scores](pbl-no-gender-achievement-difference.md) — related
 - [Under cooperative learning instruction, there was no statistically significant gender difference in trigonometry achievement, though female students scored higher on average](cooperative-learning-no-gender-difference-trigonometry.md) — related
-- [Within-gender comparisons showed males taught with LMM scored slightly higher than males taught with LMC, while females taught with LMM scored higher than females taught with LMC.](within-gender-lmm-lmc-retention-comparisons.md) — related
+- Within-gender comparisons showed males taught with LMM scored slightly higher than males taught with LMC, while females taught with LMM scored higher than females taught with LMC. — related
 - [Female students outperformed males in non-linear PBL in one of five years, with no difference in the other four](gender-differences-non-linear-pbl-one-year-only.md) — related
 - [Female students leave more problems blank than male students, a small but significant difference](females-leave-more-blanks-than-males.md) — related

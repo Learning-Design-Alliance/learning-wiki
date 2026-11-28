@@ -16,7 +16,7 @@ sources:
 # Posterior probability lesson with natural frequencies, optional diagrams, and embedded questions or elaborative interrogations
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A paper-and-pencil statistics lesson adapted from Heuer (1999) with materials from Sedlmeier and Gigerenzer's (2001) experiments, presenting "two examples of scenarios in which base rate and specificity probabilities were presented, and then the posterior probability was calculated using natural frequencies." Diagram conditions varied whether diagram information was also in the text; questioning conditions placed one question after approximately every paragraph. The lesson was evaluated in a randomized experiment with 245 undergraduates.
@@ -36,8 +36,6 @@ A paper-and-pencil statistics lesson adapted from Heuer (1999) with materials fr
 - calculating posterior probability from base rate and specificity information
 
 ### Claims
-- [Diagrams Help Pretest Correct Students Posterior Probability](../claims/diagrams-help-pretest-correct-students-posterior-probability.md) [+M]
-- [Diagram Redundant Text Benefit Pretest Incorrect Read Twice](../claims/diagram-redundant-text-benefit-pretest-incorrect-read-twice.md) [+M]
 
 ## Related Designs
 - 

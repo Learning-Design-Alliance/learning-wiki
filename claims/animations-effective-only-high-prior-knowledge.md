@@ -49,7 +49,7 @@ Meta-analysis of 17 prior-knowledge experiments (of 37 experiments from 22 publi
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Animation-based teaching positively affects both high and low spatial ability learners, so it is not effective only for high spatial ability students](animations-effective-both-spatial-ability-groups.md) — related
+- Animation-based teaching positively affects both high and low spatial ability learners, so it is not effective only for high spatial ability students — related
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related
 - [HPK students improved significantly only in the Low-Agency condition, with a large post-test advantage over HPK peers in High-Agency (d = .95)](hpk-improved-only-low-agency.md) — related
 - [Students with low prior knowledge show significantly higher proportional learning gains than students with high prior knowledge when learning with MetaTutor](lpk-higher-proportional-learning-gain-metatutor.md) — related

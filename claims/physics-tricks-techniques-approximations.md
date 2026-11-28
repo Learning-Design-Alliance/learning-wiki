@@ -65,6 +65,6 @@ Interview data on approximations: students cited Taylor series most often; one d
 
 
 ## Related Claims
-- [Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means](two-types-of-equation-confusion.md) — related
+- Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means — related
 - [In speak-aloud interviews, introductory physics students who could not solve symbolic problems often confused known and unknown symbols in the symbolic versions but not the numeric versions](interviews-known-unknown-confusion-symbolic.md) — related
 - [Most second-year electromagnetism students fail to recognise the validity limits of Ampère's law, with about one in four confusing flux with circulation](students-fail-ampere-law-validity-limits.md) — related

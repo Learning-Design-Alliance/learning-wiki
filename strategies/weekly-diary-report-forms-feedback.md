@@ -17,7 +17,7 @@ sources:
 # Use weekly diary-report forms with feedback to develop pre-service teachers' self-regulation strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 2 claims (1 mixed, 1 against) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The study implemented diary keeping within regular classroom instruction over fourteen weeks. Pre-service science teachers filled a 10-question Diary-Report Form after studying, and the researcher collected the diaries weekly and provided feedback and suggestions about the self-regulation strategies used. This combination of structured self-reporting and weekly feedback supported increases in metacognition, time management, intrinsic motivation, task value, and academic achievement.
@@ -43,10 +43,6 @@ The study implemented diary keeping within regular classroom instruction over fo
 
 ## Claims
 
-- [Diary keeping significantly increases academic achievement of pre-service science teachers](../claims/diaries-increase-academic-achievement.md) [+W]
-- [Diary keeping significantly increases intrinsic motivation and task value of pre-service science teachers](../claims/diaries-increase-intrinsic-motivation-task-value.md) [+W]
-- [Diary keeping significantly increases metacognition strategy use of pre-service science teachers](../claims/diaries-increase-metacognition-strategies.md) [+W]
-- [Diary keeping significantly increases time management strategy use of pre-service science teachers](../claims/diaries-increase-time-management-strategies.md) [+W]
 - [Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking](../claims/diaries-no-effect-cognitive-strategies.md) [~W]
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](../claims/no-academic-performance-improvement.md) [-W]
 

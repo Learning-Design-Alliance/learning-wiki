@@ -46,10 +46,10 @@ Product-moment correlations computed separately for five class-standing groups f
 
 ## Related Claims
 - [Alpha predicts academic standing better in Agriculture (r = .54) than in Arts or Engineering, and subtest patterns vary by college](alpha-correlation-varies-by-college.md) — related
-- [Army Alpha intelligence standing correlates r = +.31 with one-term school standing among 153 normal-school students](army-alpha-school-standing-correlation-31.md) — related
+- Army Alpha intelligence standing correlates r = +.31 with one-term school standing among 153 normal-school students — related
 - [IQ-grade correlation differs sharply by class standing: .69 for Juniors versus .17 for Sophomores, rising to .48 when three discrepant records are omitted](caldwell-1919-junior-sophomore-correlation-difference.md) — related
 - [Stanford Adult test results correlate .44 with college grades when Juniors and Sophomores are re-ranked as one group](caldwell-1919-iq-grades-correlation-44.md) — related
 - [Alpha subtests differ in predicting grades, with correlations from .17 (Test 3) to .37 (Test 7) among seniors](alpha-subtest-correlation-range.md) — related
-- [Median Alpha scores increase each year of high school, by about 15, 10 and 4 points across the successive year intervals](yearly-alpha-gains-15-10-4-points.md) — related
-- [Army Alpha scores correlate moderately with first-semester college scholarship, and correlations were higher when students took the test seriously](alpha-correlation-total-scholarship-dartmouth.md) — related
+- Median Alpha scores increase each year of high school, by about 15, 10 and 4 points across the successive year intervals — related
+- Army Alpha scores correlate moderately with first-semester college scholarship, and correlations were higher when students took the test seriously — related
 - [Army Alpha point scores correlate about +0.36 with academic grades among nearly 6000 college students, with correlations varying across sub-tests](army-alpha-grades-correlation-036-college.md) — related

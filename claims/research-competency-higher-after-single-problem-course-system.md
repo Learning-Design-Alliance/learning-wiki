@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: kozlo-2018
-    resource: "https://eric.ed.gov/?id=EJ1191553"
-    title: "Kozlo, A. V., & Shemshurina, S. A. (2018). Fostering Creativity in Engineering Universities: Research Activity and Curriculum Policy. International Journal of Instruction, 11(4), 93-106. https://eric.ed.gov/?id=EJ1191553"
+    resource: "https://doi.org/10.12973/iji.2018.1147a"
+    title: "Kozlo, A. V., & Shemshurina, S. A. (2018). Fostering Creativity in Engineering Universities: Research Activity and Curriculum Policy. International Journal of Instruction, 11(4), 93-106. https://eric.ed.gov/?id=EJ1191553 [doi:10.12973/iji.2018.1147a](https://doi.org/10.12973/iji.2018.1147a)"
     author: "Kozlo, A. V., & Shemshurina, S. A."
     q: 2
     i: "?"
@@ -46,4 +46,4 @@ Pedagogical experiment conducted 2013-2017 at the November Institute of Oil and 
 
 ## Related Claims
 - [Students taught with the task-based robotics methodology formed cross-professional competences at a statistically higher level than students taught traditionally](robotics-task-approach-experiment.md) — related
-- [Accounting for group and individual characteristics significantly increased students' swimming ability levels under credit-system training](individualized-approach-increased-swimming-ability.md) — related
+- Accounting for group and individual characteristics significantly increased students' swimming ability levels under credit-system training — related

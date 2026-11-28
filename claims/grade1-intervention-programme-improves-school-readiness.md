@@ -64,5 +64,5 @@ Graph 1 plots progress of both groups across all eight sub-sections of the Aptit
 
 
 ## Related Claims
-- [Pre-K children receiving explicit nursery rhyme instruction significantly improved their nursery rhyme completion scores over ten weeks](nursery-rhyme-instruction-improves-completion-scores.md) — related
-- [Control-group pre-K children showed no statistically significant change on either measure over the ten-week period](control-group-no-significant-change-phonological-measures.md) — related
+- Pre-K children receiving explicit nursery rhyme instruction significantly improved their nursery rhyme completion scores over ten weeks — related
+- Control-group pre-K children showed no statistically significant change on either measure over the ten-week period — related

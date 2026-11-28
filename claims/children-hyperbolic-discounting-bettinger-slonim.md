@@ -12,8 +12,8 @@ newest_evidence: 2014
 recheck_by: 2019
 sources:
   - id: adam-m-lavecchia-2014
-    resource: "http://www.nber.org/papers/w20609"
-    title: "Adam M. Lavecchia, Heidi Liu, and Philip Oreopoulos. (2014). Behavioral Economics of Education: Progress and Possibilities. NBER Working Paper No. 20609. http://www.nber.org/papers/w20609"
+    resource: "https://doi.org/10.3386/w20609"
+    title: "Adam M. Lavecchia, Heidi Liu, and Philip Oreopoulos. (2014). Behavioral Economics of Education: Progress and Possibilities. NBER Working Paper No. 20609. http://www.nber.org/papers/w20609 [doi:10.3386/w20609](https://doi.org/10.3386/w20609)"
     author: Adam M. Lavecchia, Heidi Liu, and Philip Oreopoulos
     q: 2
     i: "?"

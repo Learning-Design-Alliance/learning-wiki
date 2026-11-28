@@ -17,7 +17,7 @@ sources:
 # Train students in autonomous learning skills before or alongside online-based instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article concludes that "educators and institutions start training students‟ autonomous learning skills" because without them students struggle with study habits and time management needed for online learning. Teachers should act as facilitators who help students discover how their minds work and find strategies that work for themselves, rather than serving as the sole source of knowledge.
@@ -40,7 +40,6 @@ The article concludes that "educators and institutions start training students�
 
 ## Claims
 
-- [Lack of autonomous learning habits hinders success in fully online writing instruction](../claims/learner-autonomy-hindrance-online-instruction.md) [+W]
 
 ## Related Strategies
 - 

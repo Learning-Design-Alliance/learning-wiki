@@ -17,7 +17,7 @@ sources:
 # Guest speaker career narratives to broaden students' sense of physics career paths
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In the IceCube AfterSchool program, eight speakers gave guest lectures on their IceCube work, with topics ranging from neutrino oscillations to cosmic ray detection to science communication. The talks included descriptions of presenters' careers so students could appreciate the multiple paths to success and the variety of careers involving physics. Several speakers "emphasized how their career journeys shifted as they matured", encouraging interns to imagine themselves as scientists even when unsure how to get there.
@@ -39,7 +39,6 @@ In the IceCube AfterSchool program, eight speakers gave guest lectures on their 
 
 ## Claims
 
-- [In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach](../claims/pilot-positive-perceptions-student-centered-guest-lecturing.md) [+W]
 - [In the 2016 ICD, PhD students from ATLAS and IceCube presented their atmospheric muon zenith-angle data, and comparison with student measurements produced a fruitful discussion](../claims/icd-2016-atlas-icecube-muon-comparison.md) [+W]
 
 ## Related Strategies

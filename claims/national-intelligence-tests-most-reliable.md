@@ -46,7 +46,7 @@ Annotated-list entry for the National Intelligence Tests, outgrowths of the Army
 
 
 ## Related Claims
-- [A National Research Council committee secured a $25,000 General Education Board grant to develop intelligence tests for school children](nrc-committee-25000-grant-group-intelligence-tests.md) — related
-- [The NRC committee trialed some twenty tests on five thousand children and produced two series of group intelligence tests of high reliability](nrc-group-tests-tried-5000-children-two-series.md) — a narrower finding that bears on this claim
-- [The reviewer finds the tests-and-scales book's intelligence-measurement chapter useful but its least satisfactory part, criticizing the Stanford-Binet treatment and the omission of the National Tests](intelligence-chapter-least-satisfactory.md) — related
+- A National Research Council committee secured a $25,000 General Education Board grant to develop intelligence tests for school children — related
+- The NRC committee trialed some twenty tests on five thousand children and produced two series of group intelligence tests of high reliability — a narrower finding that bears on this claim
+- The reviewer finds the tests-and-scales book's intelligence-measurement chapter useful but its least satisfactory part, criticizing the Stanford-Binet treatment and the omission of the National Tests — related
 - [Whipple's Group Test for Grammar Grades is only tentatively standardized and its administration difficulties make its use somewhat unsatisfactory](whipple-grammar-grade-test-administration-difficulties.md) — related

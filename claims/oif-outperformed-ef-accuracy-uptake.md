@@ -46,7 +46,7 @@ ANCOVA on revised compositions (uptake) with pre-test as covariate, comparing th
 
 
 ## Related Claims
-- [OIF group outperformed EF group on writing accuracy at post-test (retention)](oif-outperformed-ef-accuracy-retention.md) — related
-- [OIF group outperformed EF group on writing complexity at post-test (retention)](oif-outperformed-ef-complexity-retention.md) — related
+- OIF group outperformed EF group on writing accuracy at post-test (retention) — related
+- OIF group outperformed EF group on writing complexity at post-test (retention) — related
 - [Revision after chatbot feedback predominantly results in successful uptake, indicating effective error correction](penny-feedback-successful-uptake.md) — related
-- [OIF group outperformed EF group on writing complexity in revised compositions (uptake)](oif-outperformed-ef-complexity-uptake.md) — related
+- OIF group outperformed EF group on writing complexity in revised compositions (uptake) — related

@@ -17,7 +17,7 @@ sources:
 # Rearrange existing practice problems into interleaved assignments rather than writing new materials
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors recommend that developers of mathematics instructional materials implement interleaved practice by reordering the problems they already have, rather than authoring new content. They state that "creators of mathematics texts and other instructional media can provide interleaved practice by simply rearranging practice problems," and that the intervention "could be implemented at all levels of mathematics instruction."
@@ -38,7 +38,6 @@ The authors recommend that developers of mathematics instructional materials imp
 
 ## Claims
 
-- [The experiment used a counterbalanced crossover design in which the same practice problems were rearranged into blocked and interleaved versions](../claims/counterbalanced-crossover-interleaved-design.md) [+W]
 - [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](../claims/interleaved-math-practice-nearly-doubles-test-scores.md) [+W]
 
 ## Related Strategies

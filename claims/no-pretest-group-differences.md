@@ -50,4 +50,4 @@ Pretest comparisons using independent t tests on both measures confirmed the two
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
 - [The experimental and control classes did not differ significantly on the listening pre-test](otil-pretest-equivalence-classes.md) — related
 - [Learners hold positive perceptions of explicit bottom-up listening activities and report increased listening confidence](positive-learner-perceptions-bu-activities.md) — related
-- [The treatment and control groups had equivalent vocabulary sizes at pre-test](equivalent-vocabulary-sizes-at-pretest.md) — related
+- The treatment and control groups had equivalent vocabulary sizes at pre-test — related

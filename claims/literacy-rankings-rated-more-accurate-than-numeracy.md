@@ -51,4 +51,4 @@ Chi-square analysis of the association between rating type and learning domain a
 - [Teachers perceived the ranking of male students to be more accurate than that of female students](gender-bias-in-dashboard-accuracy-ratings.md) — related
 - [Teachers rated the Grouped Dashboard as less accurate than the List Dashboard, providing significantly fewer 'yes' and more 'no' accuracy ratings](grouped-dashboard-rated-less-accurate.md) — related
 - [Teachers perceived 'practised enough' learners to be less accurately placed than learners in the other two Grouped Dashboard categories](practised-enough-group-rated-less-accurate.md) — related
-- [High school teachers' rankings of algebra problem difficulty were uncorrelated with student performance, while middle school teachers' rankings were accurate](high-school-teacher-rankings-uncorrelated-student-performance.md) — related
+- High school teachers' rankings of algebra problem difficulty were uncorrelated with student performance, while middle school teachers' rankings were accurate — related

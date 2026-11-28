@@ -71,7 +71,7 @@ The same item analysis found all item means exceeded 3, with some above 4. The a
 - [Negative affective experience items were dropped due to floor effects and poor discrimination](negative-affect-items-floor-effect-removed.md) — related
 - [Polychotomously scored IF-AT physics exam items show excellent discrimination, with a mean item-total correlation of r′ = 0.41 ± 0.13 across 45 items](if-at-integrated-testlet-items-excellent-discrimination.md) — related
 - [Independent LLM evaluators agreed on agent rankings but differed markedly in leniency, with ceiling effects compressing between-agent discrimination](llm-evaluator-leniency-ceiling-effects.md) — related
-- [Several of the group tests (Discriminating Colors, Mutilated Pictures, Tying Bowknot) showed little discriminative capacity as group tests and are slated for substitution](lowell-group-tests-low-discriminative-capacity.md) — related
+- Several of the group tests (Discriminating Colors, Mutilated Pictures, Tying Bowknot) showed little discriminative capacity as group tests and are slated for substitution — related
 - [No significant change was found in the importance of creating a safe learning environment, likely due to a ceiling effect](lq-no-change-importance-safe-environment-ceiling.md) — related
 - [The study was affected by a ceiling effect despite control measures aimed at avoiding it](msf-ceiling-effect-despite-controls.md) — related
 - [The SE-12 shows a ceiling effect in 9 of 12 items, limiting responsiveness](se-12-ceiling-effect-nine-items.md) — a narrower finding that bears on this claim

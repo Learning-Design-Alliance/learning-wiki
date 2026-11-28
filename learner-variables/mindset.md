@@ -13,7 +13,7 @@ generated:
 # Mindset
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 117 claims (68 show a difference, 39 mixed, 10 no difference) · 56 studies (29 associational, 13 causal, 7 review, 4 theoretical, 3 quant-synthesis), `q1`–`q4` · 17 of 56 report an effect size · 115 claims rest on one study
+> **Evidence** · 114 claims (66 show a difference, 38 mixed, 10 no difference) · 54 studies (29 associational, 11 causal, 7 review, 4 theoretical, 3 quant-synthesis), `q1`–`q4` · 17 of 54 report an effect size · 112 claims rest on one study
 
 ## Description
 Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset holds that ability is set, a growth mindset that it can be developed. It is measured with short self-report scales. Research tests it as a predictor of achievement, as a moderator, and above all as an outcome of brief growth-mindset interventions. Large preregistered trials and meta-analyses find that the average effect of those interventions on achievement is small and concentrated in lower-achieving students in supportive settings, and that the correlation between mindset and achievement is weak.
@@ -95,9 +95,9 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [The mediated interaction between SES and growth mindset is small but positive (about 0.006), indicating only minimal moderation of the SES effect](../claims/mediated-interaction-ses-mindset-minimal.md) [~W] — learners who differ on it differ in outcomes
 - [Prior fixed mindset was not an important predictor of intervention effectiveness despite the intervention reducing fixed mindset.](../claims/prior-mindset-not-a-key-moderator.md) [-M] — learners who differ on it differ in outcomes
 - [Growth mindset moderates the relationship between time since last NRP course and performance in an e-learning simulation game](../claims/growth-mindset-moderates-nrp-simulation-performance.md) [~M] — an instructional effect differs with it
-- [FSM-eligible pupils whose teachers received the professional development intervention gained a better understanding of the malleability of intelligence](../claims/fsm-pupils-teacher-training-malleability-understanding.md) [+M] — instruction changes it
-- [Pupils in both interventions achieved higher growth mindset scores than controls, but with low security](../claims/mindset-scores-higher-low-security.md) [~W] — instruction changes it
-- [Students in the equity-oriented pedagogy reported positive psychosocial outcomes, a growth mindset, and reduced stereotype threat](../claims/equity-pedagogy-growth-mindset-reduced-stereotype-threat.md) [+W] — instruction changes it
+- FSM-eligible pupils whose teachers received the professional development intervention gained a better understanding of the malleability of intelligence [+M] — instruction changes it
+- Pupils in both interventions achieved higher growth mindset scores than controls, but with low security [~W] — instruction changes it
+- Students in the equity-oriented pedagogy reported positive psychosocial outcomes, a growth mindset, and reduced stereotype threat [+W] — instruction changes it
 - [Grit mediates the relationship between growth mindset and mathematics achievement](../claims/grit-mediation-growth-mindset-math.md) [+M] — learners who differ on it differ in outcomes
 - [Growth mindset correlates positively with grit and grit correlates positively with mathematics achievement](../claims/growth-mindset-grit-correlations.md) [+M] — learners who differ on it differ in outcomes
 - [Growth mindset is positively associated with mastery-approach, mastery-avoidance, and performance-approach goals and negatively with performance-avoidance goals](../claims/growth-mindset-predicts-achievement-goal-orientations.md) [+M] — learners who differ on it differ in outcomes

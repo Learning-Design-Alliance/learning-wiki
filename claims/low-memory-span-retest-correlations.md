@@ -49,16 +49,16 @@ Correlational analysis of the ten-day study: 45 coefficients computed among tria
 - [Lengthening the interval between dictated digits markedly lowered children's memory span scores on one testing day](digit-pacing-change-lowered-span-scores.md) — related
 - [Individual children's memory span scores vary considerably between two testings five weeks apart](memory-span-individual-scores-vary-five-weeks.md) — related
 - [Group average memory span scores remain nearly identical across days while individual scores vary considerably](group-averages-stable-individuals-vary.md) — related
-- [The digit series used was too short, with 73 of 970 trials reaching the maximum score of ten](memory-span-ceiling-ten-digits.md) — related
+- The digit series used was too short, with 73 of 970 trials reaching the maximum score of ten — related
 - [In one class of 13-year-old boys, memory scores were kept to a steady rank order by repeated practice (successive tests correlating +.87 to +.90) before fatigue testing began](steady-practice-before-fatigue-tests.md) — related
 - [Across repeated digit tests pupils improved with practice, with large uniform increases attributed to unconscious memory of the previous day's digits, and no fatigue effect on recall was found](pupils-improve-with-practice-no-fatigue-effect.md) — related
 - [The digit memory-span increases with age rather than with grade-promotion measures of intelligence, reaching a limit of six digits for most grammar and high school pupils](memory-span-increases-with-age-not-intelligence.md) — related
 - [Psychological methods of fatigue measurement afford useful average values and reliable information about the course and effect of fatigue (Offner)](psychological-methods-useful-fatigue-information.md) — reports the opposite
-- [During the final fatigue test, time per problem rose gradually, then markedly, with no obvious correlation between time and accuracy](fatigue-time-rise-no-accuracy-correlation.md) — related
+- During the final fatigue test, time per problem rose gradually, then markedly, with no obvious correlation between time and accuracy — related
 - The study's conclusions rest on only sixty-five individually tested unretarded cases, limiting generalization — related
-- [Mental index ratings on the group test showed close correspondence over a two-year interval (r = .72, rank correlation .77) among 46 retested children](mental-index-two-year-reliability.md) — related
+- Mental index ratings on the group test showed close correspondence over a two-year interval (r = .72, rank correlation .77) among 46 retested children — related
 - [Auditory memory (digit-span) tests are overrepresented in the adult scale and depress the rankings of otherwise high-performing students](caldwell-1919-auditory-memory-overweighting.md) — related
-- [Longer letter series yield somewhat higher average scores because they offer opportunities for occasional high scores via mental grouping](longer-series-higher-scores-grouping.md) — related
+- Longer letter series yield somewhat higher average scores because they offer opportunities for occasional high scores via mental grouping — related
 - [Duplicate-form reliability coefficients placed the Spelling Test highest among the ten tests, which the author attributed to the longer tests having 50 elements versus 25 or less](duplicate-form-reliability-spelling-highest.md) — related
 - [On the seven-digit rote memory test the treated class gained 10.8% over its own first record while the untreated class gained none](treated-class-gain-seven-digit-rote-memory.md) — related
 - [The tendency to follow advice shows good test-retest reliability across two sessions (~0.73), behaving as a stable trait-like bias](advice-following-test-retest-reliability.md) — related

@@ -48,4 +48,4 @@ Pre-test comparison in the quasi-experimental action research: challenge the cha
 - [Both 'group quiz' and 'challenge the challenger' interventions significantly improved students' subjective-section understanding of variable measurements](both-interventions-improved-subjective-understanding.md) — related
 - ['Challenge the challenger' was more effective than 'group quiz' for the subjective section, but not for the objective section](ctc-more-effective-subjective-only.md) — related
 - [Both interventions significantly improved students' objective-section understanding of variable measurements](both-interventions-improved-objective-understanding.md) — related
-- [Groups E and C1 were homogeneous in entry attitudes, with no significant pre-test difference](entry-behaviour-homogeneous-groups.md) — related
+- Groups E and C1 were homogeneous in entry attitudes, with no significant pre-test difference — related

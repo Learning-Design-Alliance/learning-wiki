@@ -17,7 +17,7 @@ sources:
 # Adopt reflective inquiry instruction and institutionalise it in technical college curricula and teacher development
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on its findings, the article recommends that technical college teachers "adopt the use of the reflective inquiry instructional technique to the teaching of Electronic work trade", that the NBTE review the trade curriculum to incorporate the technique, and that ministries and college administrators organise workshops, seminars and conferences to improve teachers' knowledge and skills in its use. This is a system-level implementation recipe following the demonstrated achievement advantage.
@@ -38,10 +38,6 @@ Based on its findings, the article recommends that technical college teachers "a
 
 ## Claims
 
-- [Reflective inquiry instructional technique produces significantly higher achievement in Electronic Works trade than conventional teaching method](../claims/reflective-inquiry-beats-conventional-electronic-works.md) [+W]
-- [No significant achievement difference between high- and low-ability students taught with reflective inquiry](../claims/no-ability-level-difference-reflective-inquiry.md) [+W]
-- [No significant interaction between gender and ability level on achievement under reflective inquiry](../claims/no-gender-ability-interaction-reflective-inquiry.md) [+W]
-- [No significant interaction between instructional treatment and gender on Electronic Works achievement](../claims/no-treatment-gender-interaction-electronic-works.md) [+W]
 
 ## Related Strategies
 - 

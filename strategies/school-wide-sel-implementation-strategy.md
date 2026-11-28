@@ -17,7 +17,7 @@ sources:
 # Implementing school-wide SEL curricula such as Second Step to improve school culture, climate, engagement, and achievement in high-need schools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (3 for, 3 mixed, 1 against) · 5 studies (4 quant-synthesis, 1 causal), `q3`–`q4` · 3 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 4 studies (4 quant-synthesis), `q3`–`q4` · 3 of 4 report an effect size
 
 ## Description
 The authors conclude that "implementing programs such as Second Step in schools appears to be a worthwhile investment to improve school culture and climate to support school engagement, learning, and achievement especially for high-need or high-poverty schools". The strategy involves school-wide adoption of a comprehensive SEL curriculum over multiple consecutive semesters, supported by teacher training and systematic behavioral observation systems.
@@ -45,11 +45,6 @@ The authors conclude that "implementing programs such as Second Step in schools 
 
 ## Claims
 
-- [Students in Second Step treatment schools showed a significantly greater increase in GPA over four semesters than students in control schools](../claims/second-step-improves-gpa-growth.md) [+W]
-- [Students in Second Step treatment schools showed a significantly greater reduction in problem behaviors over four semesters than students in control schools](../claims/second-step-reduces-problem-behaviors-longitudinal.md) [+W]
-- [Students in treatment schools had higher baseline problem behaviors than control students, while baseline GPA and prosocial behaviors did not differ](../claims/second-step-baseline-group-differences.md) [~W]
-- [No statistically significant difference was found between treatment and control schools in the growth rate of prosocial school behaviors](../claims/second-step-no-effect-prosocial-behavior-growth.md) [-W]
-- [In control schools, problem behaviors decreased and prosocial behaviors increased significantly over time, while GPA showed no significant growth](../claims/control-school-natural-growth-trajectories.md) [~W]
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](../claims/sel-programs-improve-behavior-and-achievement.md) [~M]
 - [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+M]
 

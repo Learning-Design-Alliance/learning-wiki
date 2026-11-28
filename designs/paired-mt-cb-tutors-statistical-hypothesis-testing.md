@@ -17,7 +17,7 @@ sources:
 # Paired model-tracing and constraint-based tutors for statistical hypothesis testing
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's empirical artifact is a pair of intelligent tutoring systems built by the authors: "a model-tracing and constraint-based tutor for the same problem domain (statistical hypothesis testing)". Building both tutors for one domain allowed the authors to evaluate proponents' claims, contrast the two approaches, and derive guidance for other intelligent tutoring system builders.
@@ -37,7 +37,6 @@ The article's empirical artifact is a pair of intelligent tutoring systems built
 - statistical hypothesis testing skills
 
 ### Claims
-- [Model Tracing Tutor Greater Development Effort](../claims/model-tracing-tutor-greater-development-effort.md) [+M]
 
 ## Related Designs
 - 

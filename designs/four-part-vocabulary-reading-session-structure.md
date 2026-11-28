@@ -16,7 +16,7 @@ sources:
 # Four-part small-group intervention session structure combining self-monitoring, vocabulary instruction, and text-based reading
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Each of the eight 30-minute sessions was "organized according to four basic sections: introduction of self-monitoring (2-3 minutes), vocabulary instruction (10 minutes), text-based reading (15 minutes), and conclusion of self-monitoring (2-3 minutes)." The vocabulary routine introduced three new words and reviewed two previously taught words daily with simplified definitions, visuals, related words, and word-use discussion. The reading component had students re-read text to answer summarization, literal, and inferential questions, with instructors scaffolding down to paragraph, sentence, or word level.
@@ -39,7 +39,6 @@ Each of the eight 30-minute sessions was "organized according to four basic sect
 - Reading comprehension of expository text
 
 ### Claims
-- [Text Based Vocabulary Intervention Gains Fourth Graders](../claims/text-based-vocabulary-intervention-gains-fourth-graders.md) [+M]
 
 ## Related Designs
 - 

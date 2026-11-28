@@ -69,4 +69,4 @@ Paired-samples t-tests within each group show the experimental class reduced anx
 ## Related Claims
 - [Cooperative learning significantly improves EFL writing achievement compared with solitary writing](cooperative-writing-improves-efl-writing-achievement.md) — related
 - [Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL](cl-interviews-anxiety-participation.md) — related
-- [Foreign language classroom anxiety correlates negatively with English exam performance among Thai secondary students](flca-negative-correlation-english-performance-thai-secondary.md) — related
+- Foreign language classroom anxiety correlates negatively with English exam performance among Thai secondary students — related

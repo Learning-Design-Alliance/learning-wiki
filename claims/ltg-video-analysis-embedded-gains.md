@@ -45,4 +45,4 @@ Wilcoxon Signed Ranks Tests on a video analysis task administered to 66 treatmen
 
 
 ## Related Claims
-- [Treatment teachers improved on two of three mathematics-task embedded assessment questions, but not on the incorrect-student-method question](ltg-math-task-embedded-gains.md) — related
+- Treatment teachers improved on two of three mathematics-task embedded assessment questions, but not on the incorrect-student-method question — related

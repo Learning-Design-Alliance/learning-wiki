@@ -48,5 +48,5 @@ Discussion-section interpretation of the quasi-experiment's post-test results fo
 - [Iranian translation students are not successful in comprehending interlanguage pragmatic features prior to instruction](translation-students-lack-ilp-comprehension.md) — related
 - [Purely meaning-focused activity without form-focused treatment did not lead learners to improve oral accuracy](meaning-focused-only-no-accuracy-gain.md) — related
 - [Control-group students who received no intervention showed no improvements in reading fluency](control-group-no-improvement-reading-fluency.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related
 - [Teaching interlanguage pragmatic features improves Iranian translation students' interpretation ability](ilp-instruction-improves-interpretation-ability.md) — related

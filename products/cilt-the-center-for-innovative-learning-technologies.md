@@ -13,7 +13,7 @@ generated:
 # CILT — the Center for Innovative Learning Technologies
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An NSF-funded national center and multi-institutional partnership that sponsors and coordinates research and development on technology-enabled K–14 science, mathematics, engineering, and technology learning.
@@ -24,8 +24,6 @@ An NSF-funded national center and multi-institutional partnership that sponsors 
 
 ### Claims
 
-- [CILT organizes its research agenda around four theme areas chosen for likely major gains in teaching and learning](../claims/cilt-four-theme-areas.md) [+W]
-- [CILT's first-year partnership projects emerged from national theme-team workshops](../claims/cilt-theme-team-workshop-partnership-projects.md) [+W]
 
 ## Related Products and Programmes
 

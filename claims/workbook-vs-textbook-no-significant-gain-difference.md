@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: brahm-fleisch-2011
-    resource: "https://eric.ed.gov/?id=EJ1136612"
-    title: "Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire. (2011). Evaluation of Back to Basics mathematics workbooks: a randomised control trial of the Primary Mathematics Research Project. South African Journal of Education, Vol 31:488-504. https://eric.ed.gov/?id=EJ1136612"
+    resource: "https://doi.org/10.15700/saje.v31n4a466"
+    title: "Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire. (2011). Evaluation of Back to Basics mathematics workbooks: a randomised control trial of the Primary Mathematics Research Project. South African Journal of Education, Vol 31:488-504. https://eric.ed.gov/?id=EJ1136612 [doi:10.15700/saje.v31n4a466](https://doi.org/10.15700/saje.v31n4a466)"
     author: Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire
     q: 3
     i: "?"
@@ -50,4 +50,4 @@ Randomised control trial in 44 Gauteng primary schools (22 per group), Grade 6, 
 - [Control schools faced severe textbook shortages: only two of 22 audited schools had sufficient Grade 6 mathematics textbooks and around half had no copies](gauteng-control-schools-textbook-shortage.md) — related
 - [Both workbook and textbook groups made statistically significant pre-to-post gains larger than most South African interventions typically achieve](learner-materials-significant-gains-both-groups.md) — related
 - [Under the study's costing assumptions, the PM workbook materials are more expensive per learner per year than the CM textbook and teacher guide](pm-workbook-higher-annual-unit-cost.md) — related
-- [First-grade students taught with tablet e-textbooks showed significant pre-test to post-test improvement in core curriculum achievement](tablet-etextbook-pre-post-gains-first-grade.md) — reports the opposite
+- First-grade students taught with tablet e-textbooks showed significant pre-test to post-test improvement in core curriculum achievement — reports the opposite

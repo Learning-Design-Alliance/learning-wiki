@@ -17,7 +17,7 @@ sources:
 # Open the course with a psychic-powers demonstration that students critically test and eventually debunk
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Each semester began with a demonstration of psychic powers tied to a unit of introductory scientific reasoning. One instructor performed while the other "served as a confidant in these tricks", encouraging students to challenge the evidence and list changes they could make. The goal was critical thinking while the "psychic" adapted to overcome their tests; in each year students "eventually found a controlled change in the demonstration which negated the abilities". Students often reported this first-day activity made a considerable difference in their ability to think critically.
@@ -40,11 +40,6 @@ Each semester began with a demonstration of psychic powers tied to a unit of int
 
 ## Claims
 
-- [The article reports that without explicitly applying critical thinking to pseudoscientific content, students may develop strong scientific reasoning while still holding uncritical paranormal beliefs.](../claims/discipline-training-insufficient-without-explicit-pseudoscience-content.md) [+W]
-- [LC students scored significantly lower on the full Paranormal Beliefs scale than other SJFC students, but only four of seven subscale comparisons were significant.](../claims/lc-lower-than-other-sjfc-students.md) [+M]
-- [Students in the interdisciplinary learning community had significantly lower paranormal beliefs at the end of the semester than at the beginning (Cohen's d = .74 on the full scale).](../claims/lc-lowered-paranormal-beliefs-prepost.md) [+M]
-- [Without prompting, 14 students wrote on course evaluations that the course improved critical thinking, with other unprompted comments citing skepticism and scientific reasoning.](../claims/unprompted-evaluations-critical-thinking.md) [+W]
-- [The extraordinary life forms subscale showed no significant pre-test to post-test decrease (d = .03).](../claims/extraordinary-life-forms-no-significant-decrease.md) [~M]
 
 ## Related Strategies
 

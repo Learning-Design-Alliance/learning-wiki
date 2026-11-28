@@ -71,7 +71,7 @@ GEE model predicting negative valence monitoring duration from physiological mea
 - [In Scenario B, higher group-level physiological arousal is associated with greater task performance satisfaction](group-arousal-higher-task-satisfaction-scenario-b.md) — related
 - [Emotional synchrony frequency differs slightly across regulatory activities but the metric does not discriminate SSRL, cognitive, and task-execution interactions](emotional-synchrony-differs-by-regulatory-activity-limited-discrimination.md) — related
 - [Physiologically activating group states are rare but co-occur with visible emotional expressions more often than deactivating states](simultaneous-physiological-activation-with-emotional-expressions.md) — related
-- [Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories](stress-measures-negative-correlation-performance.md) — related
+- Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories — related
 - [On a multimodal transfer task, 33.1% of students recognized a deliberately reduced-valency humanitarian poster issue and linked it to an appropriate rhetorical effect](multimodal-poster-valency-rhetorical-transfer.md) — related
 - [EDA changepoint and autocorrelation values are high for PE and low for Assembly, with Assembly showing fewer SCR peaks](eda-changepoint-autocorrelation-course-differences.md) — related
 - [Programming with a human teammate produced significantly more positive and more arousing emotional change than programming with the AI teammate](human-teammate-more-positive-arousing-emotion.md) — related

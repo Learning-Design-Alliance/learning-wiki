@@ -17,7 +17,7 @@ sources:
 # Incorporate combined pre-task and on-line planning (POLP) as a fluency-enhancing option
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that, where large-scale strategic investment is impractical, "individual teachers can incorporate mixed planning condition of POLP as an alternative fluency-enhancing option". Teachers should allot sufficient time for pre-task and on-line planning before speaking activities and teach learners to use that time constructively. Curriculum developers are likewise advised to "give priority to both types of task planning" because planning helps students direct attention and exploit resources efficiently.
@@ -42,7 +42,6 @@ The article recommends that, where large-scale strategic investment is impractic
 
 ## Claims
 
-- [Combined pre-task and on-line planners achieved significantly more fluent speech than on-line-only planners](../claims/polp-outperforms-olp-fluency.md) [+W]
 
 ## Related Strategies
 - 

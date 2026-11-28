@@ -72,11 +72,11 @@ Check on judgment reliability: 215 cases under twelve were judged by both teache
 - The personal equation of the experimenters never amounted to more than one-third of the average mean variation, too small to be considered significant — related
 - The study's conclusions rest on only sixty-five individually tested unretarded cases, limiting generalization — related
 - [Against Stanford Binet criteria for 300 grade 3–6 children, the mental index correlated .47, the educational index .52, crude score with mental age .80, mental with educational index .62, and Difference with I.Q. .21](binet-agreement-correlations.md) — related
-- [Mental differences between bright and dull pupils can be ascertained by means of simple group tests](group-tests-ascertain-bright-dull-differences.md) — related
+- Mental differences between bright and dull pupils can be ascertained by means of simple group tests — related
 - [The author judges the tests reveal class members' ability to do school work almost as accurately as months of teacher observation, supporting use for borderline promotion cases](tests-match-teacher-judgment-school-work.md) — related
 - [Thorndike found correlations between Binet age and language tests higher than those between Binet age and a construction test, and therefore judged the Binet scale inadequate.](thorndike-binet-age-correlates-higher-with-language-than-construction-tests.md) — related
 - [The Binet scale can be understood and applied by the average teacher or school principal as readily as current pedagogical tests](binet-scale-usable-by-teachers-and-principals.md) — related
 - [Grouping pupils by mental age is not a reliable means of ensuring proper educational treatment](mental-age-grouping-unreliable-for-educational-treatment.md) — related
-- [Teacher reports in the New Haven survey identified 370 children (about 1.5 per cent) as mentally deficient but only 45 as mentally superior](new-haven-teacher-reports-370-deficient-45-superior.md) — related
+- Teacher reports in the New Haven survey identified 370 children (about 1.5 per cent) as mentally deficient but only 45 as mentally superior — related
 - [Group-scale scores correlate moderately with teachers' ability rankings of first- to third-grade pupils](group-scale-correlates-teacher-rankings-primary.md) — related
-- [Regular classroom-teacher use of educational measurements would in the long run mean less, easier, and more successful teaching work, and the editorial judges it the most beneficial use](teacher-routine-measurement-use-most-beneficial.md) — related
+- Regular classroom-teacher use of educational measurements would in the long run mean less, easier, and more successful teaching work, and the editorial judges it the most beneficial use — related

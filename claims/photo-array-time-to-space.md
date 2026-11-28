@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1994
 sources:
   - id: goodwin-1994
-    resource: "https://links.jstor.org/sici?sici=0002-7294%28199409%292%3A96%3A3%3C606%3APV%3E2.0.CO%3B2-1"
-    title: "Goodwin, Charles. (1994). Professional Vision. American Anthropologist 96(3):606-633. https://links.jstor.org/sici?sici=0002-7294%28199409%292%3A96%3A3%3C606%3APV%3E2.0.CO%3B2-1"
+    resource: "https://doi.org/10.1525/aa.1994.96.3.02a00100"
+    title: "Goodwin, Charles. (1994). Professional Vision. American Anthropologist 96(3):606-633. https://links.jstor.org/sici?sici=0002-7294%28199409%292%3A96%3A3%3C606%3APV%3E2.0.CO%3B2-1 [doi:10.1525/aa.1994.96.3.02a00100](https://doi.org/10.1525/aa.1994.96.3.02a00100)"
     author: Goodwin, Charles
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Goodwin 1994
 
-Goodwin, Charles. (1994). Professional Vision. American Anthropologist 96(3):606-633. https://links.jstor.org/sici?sici=0002-7294%28199409%292%3A96%3A3%3C606%3APV%3E2.0.CO%3B2-1
+Goodwin, Charles. (1994). Professional Vision. American Anthropologist 96(3):606-633. https://links.jstor.org/sici?sici=0002-7294%28199409%292%3A96%3A3%3C606%3APV%3E2.0.CO%3B2-1 [doi:10.1525/aa.1994.96.3.02a00100](https://doi.org/10.1525/aa.1994.96.3.02a00100)
 
 `q1 · i?` · `qualitative · r3`
 

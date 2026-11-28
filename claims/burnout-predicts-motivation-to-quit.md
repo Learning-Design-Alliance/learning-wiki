@@ -12,8 +12,8 @@ newest_evidence: 2025
 recheck_by: 2030
 sources:
   - id: rogers-2025
-    resource: "https://eric.ed.gov/?id=ED666666"
-    title: "Rogers, L. K., Nguyen, T. D., Timmer, M., & Samson, J. (2025). Principal Burnout: A Systematic Review. Working paper. https://eric.ed.gov/?id=ED666666"
+    resource: "https://doi.org/10.2139/ssrn.5096001"
+    title: "Rogers, L. K., Nguyen, T. D., Timmer, M., & Samson, J. (2025). Principal Burnout: A Systematic Review. Working paper. https://eric.ed.gov/?id=ED666666 [doi:10.2139/ssrn.5096001](https://doi.org/10.2139/ssrn.5096001)"
     author: "Rogers, L. K., Nguyen, T. D., Timmer, M., & Samson, J."
     q: 2
     i: "?"

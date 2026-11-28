@@ -31,7 +31,7 @@ sources:
 # Within-study comparison (WSC) methodology
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 12 claims (11 for, 1 mixed) · 10 studies (7 causal, 1 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q3` · 2 of 10 report an effect size · 11 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 8 studies (6 causal, 1 quant-synthesis, 1 theoretical), `q2`–`q3` · 2 of 8 report an effect size · 7 claims rest on one study
 
 ## Description
 A within-study comparison examines "whether and in what context nonexperimental methods can successfully replicate the results of randomized experiments." The article situates its contribution in this growing literature and applies a WSC to charter school effects on student achievement, using a randomized study with control-group crossover as the experimental benchmark.
@@ -59,11 +59,7 @@ A within-study comparison examines "whether and in what context nonexperimental 
 - [When well implemented, RD and experimental estimators produce impact estimates that are not significantly different and similar in magnitude on average](../claims/rd-well-implemented-matches-experimental-estimates.md) [+W]
 - [Participating in peer assessment causes a small but significant improvement in short-term achievement on unit quizzes in a college statistics course](../claims/peer-assessment-improves-unit-quiz-achievement.md) [+M]
 - [Brief pre-class exercise selectively enhanced mathematics-specific inhibitory control while domain-general interference control (Flanker) showed no reliable change, per Zhang et al. (2026)](../claims/brief-exercise-selective-math-inhibition-dissociation.md) [+M]
-- [The applied-science approach shows a slight advantage over the pure-science approach on pure-science-type examination grades in secondary-school zoology](../claims/applied-approach-slight-exam-grade-advantage-zoology.md) [~M]
-- [On a test of setting up experiments and interpreting phenomena, the applied-science group showed a decided advantage (60% vs 35% correct on first reports)](../claims/applied-approach-experimentation-advantage-zoology.md) [+M]
 - [Individual normalized gains of analogous students show significant low-vs-high subgroup differences, with higher gain for low-grade Physics and high-grade Electricity groups.](../claims/analogous-students-gain-subgroup-differences.md) [+M]
-- [RCT schools had lower levels of program-related characteristics associated with scale-up, and Scale-up schools showed higher effectiveness but lower fidelity ratings](../claims/rct-lower-scaleup-characteristics.md) [+M]
-- [Characteristics associated with successful adoption are higher in Scale-up schools and do not overlap with characteristics associated with student outcomes](../claims/adoption-determinants-higher-in-scaleup-nonoverlap.md) [+M]
 - [No significant main effect of participation mode (online vs face-to-face) on microscopic anatomy learning outcomes](../claims/no-significant-main-effect-participation-mode-anatomy.md) [+M]
 - [Students who first answered without ESR eGUIDE improved significantly when subsequently using it](../claims/eguide-improvement-after-unaided-first-set.md) [+M]
 - [Appropriate test selection remained stable without ESR eGUIDE after students had first used it](../claims/eguide-skills-persist-without-tool.md) [+M]

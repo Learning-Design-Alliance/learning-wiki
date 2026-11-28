@@ -12,8 +12,8 @@ newest_evidence: 2013
 recheck_by: 2018
 sources:
   - id: gershenson-2013
-    resource: "http://www.bls.gov/tus/"
-    title: "Gershenson, S. (2013). Do summer time-use gaps vary by socioeconomic status? American University. http://www.bls.gov/tus/"
+    resource: "https://doi.org/10.3102/0002831213502516"
+    title: "Gershenson, S. (2013). Do summer time-use gaps vary by socioeconomic status? American University. http://www.bls.gov/tus/ [doi:10.3102/0002831213502516](https://doi.org/10.3102/0002831213502516)"
     author: Gershenson, S.
     q: 2
     i: "?"

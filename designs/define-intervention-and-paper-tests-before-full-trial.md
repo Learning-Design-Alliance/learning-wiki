@@ -17,7 +17,7 @@ sources:
 # Before a full-scale trial, define the intervention tightly and use paper-based outcome tests
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report draws two design lessons from this feasibility pilot. First, an under-specified intervention whose "distinctive features of feedback in sport were insufficiently defined" led to inconsistent implementation, so programmes should be clearly defined and less open to teacher interpretation before efficacy testing. Second, digital testing caused server glitches and school dropouts, so the report recommends that "paper-based tests are used" in any full trial. Both lessons come from the pilot's own process and outcome data.
@@ -37,7 +37,6 @@ The report draws two design lessons from this feasibility pilot. First, an under
 - reliable measurement of attainment outcomes in evaluation trials
 
 ### Claims
-- [Plc Varied Implementation Not Ready For Full Trial](../claims/plc-varied-implementation-not-ready-for-full-trial.md) [+M]
 
 ## Related Designs
 - 

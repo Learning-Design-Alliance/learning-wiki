@@ -13,7 +13,7 @@ generated:
 # 25-item six-theme reflective-training questionnaire (Cronbach's Alpha = 0.868)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A five-point Likert questionnaire developed by Ali Al-Issa et al. to assess student teachers' and trainers' attitudes toward approaches and strategies for training teachers to reflect on their teaching.
@@ -24,7 +24,6 @@ A five-point Likert questionnaire developed by Ali Al-Issa et al. to assess stud
 
 ### Claims
 
-- [Trainee and trainer responses contradicted each other on ten questionnaire items (4, 10, 11, 14, 17, 18, 19, 21, 23, 25), suggesting a lack of coordination among trainers](../claims/trainee-trainer-response-contradiction-ten-items.md) [~W]
 
 ## Related Products and Programmes
 

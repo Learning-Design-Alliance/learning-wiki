@@ -45,7 +45,7 @@ Expert-opinion article reporting the authors' observations from mentoring dozens
 
 
 ## Related Claims
-- [Directors of pupils' project and research works report that about 50% of school children lack skills to self-dependently propose hypotheses, plan activity, search and analyze information, and present results](half-pupils-lack-self-dependent-research-skills.md) — related
+- Directors of pupils' project and research works report that about 50% of school children lack skills to self-dependently propose hypotheses, plan activity, search and analyze information, and present results — related
 - [The authors hypothesize that differences in curriculum design could explain the achievement results of the experimental study](design-differences-hypothesized-explain-achievement-results.md) — related
 - [A medium feature's affordance does not guarantee its actual cognitive effects: LOGO instruction designed to enhance conditional reasoning may not do so](affordance-does-not-guarantee-cognitive-effect.md) — related
 - [The authors hypothesize that use of good strategies when building science models is linked to better learning outcomes on science and CT concepts](good-strategies-linked-to-better-outcomes-hypothesis.md) — related

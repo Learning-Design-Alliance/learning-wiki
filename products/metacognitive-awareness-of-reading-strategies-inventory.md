@@ -19,7 +19,7 @@ sources:
 # Metacognitive Awareness of Reading Strategies Inventory
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 associational), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 MARSI is a self-report assessment developed by Mokhtari and Reichard to measure learners' awareness and use of global, problem-solving, and support reading strategies.
@@ -33,7 +33,6 @@ MARSI is a self-report assessment developed by Mokhtari and Reichard to measure 
 - [Vietnamese EFL grade-11 learners report above-average overall metacognitive strategy use in reading](../claims/efl-learners-above-average-metacognitive-strategy-use.md) [+W]
 - [Metacognitive strategy use correlates positively with EFL reading comprehension achievement (r = .54)](../claims/metacognitive-strategy-use-reading-achievement-correlation.md) [+W]
 - [Successful readers out-use less successful readers on global and support strategies but not problem-solving strategies](../claims/successful-readers-global-support-strategy-difference.md) [+W]
-- [Learners' metacognitive reading strategy type (global, problem-solving, or support) showed no statistically significant effect on reading test scores](../claims/reading-strategy-type-no-effect-test-scores.md) [+M]
 
 ## Related Products and Programmes
 

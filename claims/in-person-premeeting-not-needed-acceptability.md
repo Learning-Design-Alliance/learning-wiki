@@ -45,5 +45,5 @@ Comparison of the two rehabilitation groups (n = 10 total), one of which skipped
 
 
 ## Related Claims
-- [In the narrative synthesis, blended and purely online conditions within a single study generally produced similar learning outcomes, and media elements such as video or online quizzes did not appear to influence learning.](narrative-synthesis-variants-of-online-learning.md) — related
+- In the narrative synthesis, blended and purely online conditions within a single study generally produced similar learning outcomes, and media elements such as video or online quizzes did not appear to influence learning. — related
 - [A home-based online group pulmonary rehabilitation programme is well accepted by COPD patients across disease severity grades I–IV](online-home-pulm-rehab-acceptable-copd.md) — a broader claim this one bears on

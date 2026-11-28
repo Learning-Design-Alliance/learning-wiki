@@ -45,7 +45,7 @@ Document comparison of the study's five STEM competencies against the categories
 
 
 ## Related Claims
-- [Major 21st century skills frameworks are largely consistent, adding to P21 either highlighted subskills or areas underemphasized in its categories](frameworks-consistent-two-addition-types.md) — related
+- Major 21st century skills frameworks are largely consistent, adding to P21 either highlighted subskills or areas underemphasized in its categories — related
 - [ABET engineering criteria (2015-2016) fail to include ill-defined problem solving skills, system skills, and time/resource/knowledge management skills](abet-criteria-missing-stem-competencies.md) — related
 - [Nine skills, four knowledge types, and four work activities are relatively more important for STEM than non-STEM occupations (effect size r > 0.3)](stem-vs-nonstem-effect-size-descriptors.md) — related
-- [Critical thinking, problem solving, and decision making appear in all seven reviewed frameworks](critical-thinking-in-all-seven-frameworks.md) — related
+- Critical thinking, problem solving, and decision making appear in all seven reviewed frameworks — related

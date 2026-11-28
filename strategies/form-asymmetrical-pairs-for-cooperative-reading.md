@@ -17,7 +17,7 @@ sources:
 # Form asymmetrical pairs and build pair work into reading instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Based on their findings, the authors recommend that teachers form asymmetrical pairs instead of symmetrical pairs, implement scaffolding regularly in classroom settings, and create conversational contexts that extend one another's learning. They state: "It is suggested that teachers form AS pairs instead of S pairs." Materials developers should include substantial pair work in textbooks, and curricula should emphasize interaction between learners and tasks.
@@ -41,11 +41,7 @@ Based on their findings, the authors recommend that teachers form asymmetrical p
 
 ## Claims
 
-- [Asymmetrical scaffolding significantly improved EFL learners' reading comprehension scores](../claims/asymmetrical-scaffolding-improves-reading-comprehension.md) [+W]
 - [Asymmetrical scaffolding produced higher EFL reading comprehension post-test scores than symmetrical scaffolding](../claims/asymmetrical-scaffolding-outperforms-symmetrical-reading-comprehension.md) [+W]
-- [Learners preferred pair work and more capable partners, consistent with Vygotsky rather than Piaget](../claims/learner-attitudes-prefer-capable-partners-pair-work.md) [+W]
-- [Pair interaction reportedly reduces anxiety and increases confidence and motivation](../claims/pair-interaction-reduces-anxiety-increases-motivation.md) [+W]
-- [EFL learners' reading comprehension scores rose significantly from pre-test to post-test after symmetrical scaffolding, in one uncontrolled pre-post study](../claims/symmetrical-scaffolding-improves-reading-comprehension.md) [+W]
 
 ## Related Strategies
 

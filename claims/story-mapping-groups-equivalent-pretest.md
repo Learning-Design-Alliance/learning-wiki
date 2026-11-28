@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: salem-saleh-khalaf-ibnian-2010
-    resource: "http://www.ccsenet.org/elt"
-    title: "Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt"
+    resource: "https://doi.org/10.5539/elt.v3n4p181"
+    title: "Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt [doi:10.5539/elt.v3n4p181](https://doi.org/10.5539/elt.v3n4p181)"
     author: Salem Saleh Khalaf Ibnian
     q: 2
     i: "?"
@@ -50,7 +50,7 @@ Pre-test equivalence check on both groups (42 each) before treatment. Table 5 pr
 - [Experimental-group students improved significantly from pre-test to post-test in short story writing after story-mapping instruction](story-mapping-pretest-posttest-gain.md) — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [No significant pre-test difference existed between the two groups' entry listening knowledge](no-pretest-listening-difference-groups.md) — related
-- [Experimental and control groups were academically equivalent on the organic chemistry achievement test before the treatment](pre-test-equivalence-organic-chemistry-analogy-study.md) — related
+- Experimental and control groups were academically equivalent on the organic chemistry achievement test before the treatment — related
 - [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md) — reports the opposite
 - [Groups were equivalent in mathematics achievement before the application](digital-storytelling-math-pretest-equivalence.md) — related
 - [Story-mapping instruction produced higher short story writing post-test scores than traditional instruction in tenth-grade EFL students](story-mapping-improves-short-story-writing-posttest.md) — related

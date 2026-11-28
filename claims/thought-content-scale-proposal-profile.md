@@ -64,7 +64,7 @@ The editorial extends the proposal to diagnosis: a series of exercises across th
 
 
 ## Related Claims
-- [The editorial argues that the real task of composition work is thought building rather than refining form of expression](composition-task-is-thought-building.md) — a broader claim this one bears on
+- The editorial argues that the real task of composition work is thought building rather than refining form of expression — a broader claim this one bears on
 - [The editorial argues existing composition scales measure form on topics of artificial interest and cannot measure improvement in thought content](existing-composition-scales-miss-thought-content.md) — a broader claim this one bears on
-- [The editorial frames remediation of weak thinking fields versus intensive cultivation of strong fields, and transfer across fields, as open questions](open-questions-remediate-or-cultivate-transfer.md) — related
-- [The editorial predicts thought-content scales would amply repay their construction cost through diagnostic value and studies of higher thought processes](thought-content-scales-diagnostic-value.md) — related
+- The editorial frames remediation of weak thinking fields versus intensive cultivation of strong fields, and transfer across fields, as open questions — related
+- The editorial predicts thought-content scales would amply repay their construction cost through diagnostic value and studies of higher thought processes — related

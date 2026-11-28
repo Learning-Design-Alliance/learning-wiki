@@ -47,4 +47,4 @@ Omnibus ANOVA F test comparing mean scores of the four IT 341 sections, run afte
 
 ## Related Claims
 - [Mid-semester scores differ significantly between some pairs of the four course sections, with section 02 differing significantly from sections 01, 04 and DL](welch-t-test-section-pair-differences-it341.md) — a narrower finding that bears on this claim
-- [No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals](no-significant-difference-midterm-journal-combined.md) — reports the opposite
+- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — reports the opposite

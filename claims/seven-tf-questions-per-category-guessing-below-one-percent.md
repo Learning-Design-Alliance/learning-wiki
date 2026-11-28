@@ -47,7 +47,7 @@ Design argument in the section on designing the diagnostic module: the author re
 
 ## Related Claims
 - [Fear that reducing MCQ options increases correct answers by guessing is unfounded, because examinees engage in educated rather than blind guessing](mcq-option-reduction-guessing-concern-unfounded.md) — related
-- [No method of presenting true-false questions (oral, oral-and-visual, or visual) shows superiority in criterion correlation](true-false-presentation-method-no-superiority.md) — related
+- No method of presenting true-false questions (oral, oral-and-visual, or visual) shows superiority in criterion correlation — related
 - [MCQ format is unsatisfactory for diagnosis because fixed options combine concepts and permit erroneous inferences](mcq-unsatisfactory-for-diagnosis.md) — related
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
 - [If in doubt, progression decisions usually pass the student, and the article argues students should be regarded as incompetent until proven competent](leniency-failure-to-fail-standard-of-proof.md) — related

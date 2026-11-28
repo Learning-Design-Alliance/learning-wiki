@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: ramjaun-aliya-2015
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4373246/"
-    title: "Ramjaun Aliya, Sudarshan Monisha, Patakfalvi Laura, Tamblyn Robyn, Meguerditchian Ari N. (2015). Educating medical trainees on medication reconciliation: a systematic review. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4373246/"
+    resource: "https://doi.org/10.1186/s12909-015-0306-5"
+    title: "Ramjaun Aliya, Sudarshan Monisha, Patakfalvi Laura, Tamblyn Robyn, Meguerditchian Ari N. (2015). Educating medical trainees on medication reconciliation: a systematic review. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4373246/ [doi:10.1186/s12909-015-0306-5](https://doi.org/10.1186/s12909-015-0306-5)"
     author: Ramjaun Aliya, Sudarshan Monisha, Patakfalvi Laura, Tamblyn Robyn, Meguerditchian Ari N.
     q: 2
     i: "?"
@@ -69,6 +69,6 @@ Experimental Hospital to Home program (n=13) in which internal medicine resident
 - [A case-based workshop without an experiential patient-care component increased medical students' reported independence in conducting medication reconciliation](workshop-independence-medication-reconciliation-students.md) — reports the opposite
 - [Undergraduate medical student education combining didactic sessions, role-play and experiential learning increased confidence in medication history and reconciliation](student-confidence-increased-medication-reconciliation.md) — related
 - [Only seven studies of medication reconciliation education initiatives for medical trainees were eligible for inclusion, indicating a lack of published education initiatives](seven-studies-medication-reconciliation-trainee-education.md) — related
-- [Some university medical students acquired the ability to select when to use certain methodological strategies and what they are good for, after tutoring sessions.](students-select-methodological-strategies-tutoring.md) — related
+- Some university medical students acquired the ability to select when to use certain methodological strategies and what they are good for, after tutoring sessions. — related
 - [All but one of five studies reporting resident confidence before and after an educational intervention reported increased resident confidence.](rhinoplasty-education-interventions-increase-resident-confidence.md) — reports the opposite
 - [Discharge-medication knowledge for EV and PUD increased significantly only when all residents were combined (p = .01), not at individual PGY levels](discharge-medication-knowledge-combined-gain.md) — related

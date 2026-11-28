@@ -46,4 +46,4 @@ Observational implementation analysis from the trial's IPE using four-level hier
 
 ## Related Claims
 - [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — a broader claim this one bears on
-- [Few, if any, schools implemented Quest as designed, with low implementation possibly diluting any impact](quest-low-implementation-fidelity.md) — related
+- Few, if any, schools implemented Quest as designed, with low implementation possibly diluting any impact — related

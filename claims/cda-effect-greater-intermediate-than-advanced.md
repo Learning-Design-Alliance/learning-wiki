@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: javadi-2019
-    resource: "https://eric.ed.gov/?id=EJ1201136"
-    title: "Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136"
+    resource: "https://doi.org/10.29333/iji.2019.1213a"
+    title: "Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://eric.ed.gov/?id=EJ1201136 [doi:10.29333/iji.2019.1213a](https://doi.org/10.29333/iji.2019.1213a)"
     author: "Javadi, J., & Mohammadi, M."
     q: 2
     i: "?"

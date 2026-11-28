@@ -47,7 +47,7 @@ The review reports, citing prior literature, that self-assessment is often wrong
 ## Related Claims
 - [Self-assessed creative performance is slightly underestimated while self-assessed idea creativity is moderately overestimated](performance-underestimated-ideas-overestimated.md) — reports the opposite
 - [Bounded data (scale limits) naturally lead to overestimation by lower performers and underestimation by higher performers, a statistical constraint on interpreting the Dunning-Kruger effect](bounded-data-scale-limits-over-underestimation.md) — related
-- [The better residents perform objectively, the more they underestimate their performance, while the worst quartile overestimates it](better-performance-more-underestimated.md) — possibly the same claim (merge candidate)
+- The better residents perform objectively, the more they underestimate their performance, while the worst quartile overestimates it — possibly the same claim (merge candidate)
 - [Underconfidence-with-practice effect: learners overestimate learning after one study trial but underestimate it after repeated restudying](underconfidence-with-practice-effect-jols.md) — related
 - [Most first-semester medical students misjudge their oral anatomy exam performance: 35.5% overestimate, 46.0% underestimate, and only 18.5% assess themselves accurately](self-assessment-accuracy-distribution-first-semester.md) — related
 - [Female first-semester medical students tend to overestimate their performance while male students tend to underestimate theirs, with realistic self-assessment more common among women](gender-differences-over-underestimation-first-semester.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2026
 sources:
   - id: perdrix-yannick-2026
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13563282/"
-    title: "Perdrix Yannick, Nael Jérémy, Dionne Eric, Pinsault Nicolas. (2026). Metacognitive regulation in physical therapists’ clinical reasoning: a scoping review. International Journal of Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13563282/"
+    resource: "https://doi.org/10.5116/ijme.6a0c.4c0b"
+    title: "Perdrix Yannick, Nael Jérémy, Dionne Eric, Pinsault Nicolas. (2026). Metacognitive regulation in physical therapists’ clinical reasoning: a scoping review. International Journal of Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13563282/ [doi:10.5116/ijme.6a0c.4c0b](https://doi.org/10.5116/ijme.6a0c.4c0b)"
     author: Perdrix Yannick, Nael Jérémy, Dionne Eric, Pinsault Nicolas
     q: 3
     i: "?"

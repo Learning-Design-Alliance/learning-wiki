@@ -17,7 +17,7 @@ sources:
 # Engage students in self-learning by providing an array of technology resources, with teacher training through workshops and seminars
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that since the e-classroom promotes self learning, "teachers should endeavor to engage students in self learning by providing array of technology resources." It also recommends that curriculum planners include technology in the curriculum and that "workshops and seminars should be organised for teachers to train and retrain them in the use of technology in teaching and learning process." This addresses the observed teacher computer-literacy gap.
@@ -41,8 +41,6 @@ The article recommends that since the e-classroom promotes self learning, "teach
 
 ## Claims
 
-- [ICT resources such as computers, internet facilities and printers are not adequately available in Ekiti State secondary schools](../claims/ict-resources-inadequate-ekiti-schools.md) [~W]
-- [An information gap exists among secondary school teachers and students despite ICT provision claims](../claims/information-gap-teachers-students-ict.md) [~W]
 
 ## Related Strategies
 

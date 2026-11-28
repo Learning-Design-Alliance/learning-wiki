@@ -50,12 +50,12 @@ T-test comparing pre-test scores by gender across the whole sample (males n = 12
 ## Related Claims
 - [Within the brainstorming-taught experimental group, female students significantly outperformed male students on the English grammar post-test](brainstorming-grammar-achievement-gender-females-outperform.md) — related
 - [Gender disparities in CT education show a very small but statistically significant overall effect favoring males (g = 0.106)](small-significant-gender-gap-ct-overall.md) — a broader claim this one bears on
-- [Sex does not significantly influence gain in learning Voice in English Grammar in the CIM and CAI groups](sex-variable-no-effect-voice-grammar.md) — related
-- [In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students](gender-difference-prior-objectives-not-significant.md) — related
-- [Gender was a statistically significant source of variance in passive-voice post-test achievement](gender-significant-grammar-achievement.md) — related
+- Sex does not significantly influence gain in learning Voice in English Grammar in the CIM and CAI groups — related
+- In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students — related
+- Gender was a statistically significant source of variance in passive-voice post-test achievement — related
 - [No statistical gender difference appeared in pre-test or comparison scores in either control group](no-gender-difference-vocabulary-test-controls.md) — reports the opposite
-- [Male and female groups differed significantly on the pretest before the intervention, with females scoring higher](pretest-gender-difference-females-higher.md) — reports the opposite
-- [Post-achievement differed significantly by gender in favor of males](post-achievement-gender-difference-favoring-males.md) — related
-- [Access and public school students showed no significant difference in English scores before treatment](access-public-schools-no-pretest-difference.md) — related
+- Male and female groups differed significantly on the pretest before the intervention, with females scoring higher — reports the opposite
+- Post-achievement differed significantly by gender in favor of males — related
+- Access and public school students showed no significant difference in English scores before treatment — related
 - [Male students scored significantly higher than female students in spatial and intrapersonal intelligence](gender-differences-spatial-intrapersonal.md) — related
 - [Male and female students were statistically equivalent on English performance and psychological variables at pre-test](pretest-gender-equivalence-baseline.md) — reports the opposite

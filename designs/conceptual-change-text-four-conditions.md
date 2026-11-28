@@ -17,7 +17,7 @@ sources:
 # Conceptual change text approach: four conditions for changing conceptual errors
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes conceptual change texts as texts that "define what the conceptual errors of students are and they try to explain these errors with examples" then "prove with explanation or examples that these errors are insufficient or wrong." Drawing on Köse, Ayaş & Uşak (2006), it states changing conceptual errors requires four strategies: awareness that existing knowledge is insufficient, perceiving new knowledge as comprehensible, believing it is reasonable, and finding it useful for later problems.
@@ -37,7 +37,6 @@ The article describes conceptual change texts as texts that "define what the con
 - Replacing misconceptions with scientifically correct concepts
 
 ### Claims
-- [Web Assisted Cct Greater Error Reduction](../claims/web-assisted-cct-greater-error-reduction.md) [+M]
 
 ## Related Designs
 - 

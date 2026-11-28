@@ -17,7 +17,7 @@ sources:
 # Bartle's four player types as a design lens for appealing gamification elements
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article adopts Richard Bartle's (1996) taxonomy of game players as an explanatory framework for designing gamification layers that appeal to varied learners. As printed, "there are four main types of game player: competitors, explorers, achievers and socializers". The article argues that elements such as leaderboards and badges must appeal across these types — leaderboards suit competitors and achievers but not explorers or socializers, group or guild participation suits socializers but not competitors, and finding external resources suits explorers and competitors but not achievers or socializers — which makes gamification design for a wide variety of learners difficult and time-consuming.
@@ -37,7 +37,6 @@ The article adopts Richard Bartle's (1996) taxonomy of game players as an explan
 - student engagement with gamified course content
 
 ### Claims
-- [Gamer Non Gamer Attitude Differences](../claims/gamer-non-gamer-attitude-differences.md) [~M]
 
 ## Related Designs
 - 

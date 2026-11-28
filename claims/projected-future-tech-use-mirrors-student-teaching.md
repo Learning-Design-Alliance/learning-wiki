@@ -45,5 +45,5 @@ Qualitative analysis of open-ended responses to how candidates hope to use techn
 
 
 ## Related Claims
-- [During student teaching, teacher candidates' technology integration varied in frequency and fell into four categories of use: teacher use, effective-but-not-transformative student use, higher-level student use, and interactive whiteboard use](student-teaching-tech-use-four-categories.md) — related
-- [Teacher candidates' advice for improving technology-infused courses clustered into three themes: better instruction and instructors, more tools and practice, and focus on school-available technology](tc-advice-three-themes-infused-courses.md) — related
+- During student teaching, teacher candidates' technology integration varied in frequency and fell into four categories of use: teacher use, effective-but-not-transformative student use, higher-level student use, and interactive whiteboard use — related
+- Teacher candidates' advice for improving technology-infused courses clustered into three themes: better instruction and instructors, more tools and practice, and focus on school-available technology — related

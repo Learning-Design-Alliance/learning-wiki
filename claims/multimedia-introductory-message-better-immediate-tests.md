@@ -53,8 +53,8 @@ Field quasi-experiment in four Croatian schools; experimental group (N=97) recei
 - [MLM-script presentations fall between the other two groups: above the Textbook group but below the MLM group, as multimedia learning theory predicts](mlm-script-intermediate-between-mlm-and-textbook.md) — related
 - [A tablet-based AR app displaying real-time measurement data above circuit components aided conceptual knowledge acquisition more effectively than traditional physics lab lessons](ar-realtime-measurement-aids-conceptual-knowledge-physics.md) — related
 - [Evolved disciplinary modules produced more motivating and more efficient learning outcomes closer to employer expectations](evolved-modules-more-motivating-efficient-employer-aligned.md) — related
-- [Teaching with teaching aids produced higher post-test interest among elementary school children than teaching without teaching aids](teaching-aids-increase-elementary-children-interest.md) — related
-- [First-grade students taught with tablet e-textbooks showed significant pre-test to post-test improvement in core curriculum achievement](tablet-etextbook-pre-post-gains-first-grade.md) — related
-- [Students taught regular polyhedra with multimedia lessons scored significantly higher than traditionally taught peers at both faculties](multimedia-lessons-higher-regular-polyhedra-scores.md) — related
+- Teaching with teaching aids produced higher post-test interest among elementary school children than teaching without teaching aids — related
+- First-grade students taught with tablet e-textbooks showed significant pre-test to post-test improvement in core curriculum achievement — related
+- Students taught regular polyhedra with multimedia lessons scored significantly higher than traditionally taught peers at both faculties — related
 - [Textbook use is negatively correlated with school performance while diversification of teaching aids characterizes higher-performing schools](textbook-only-teaching-indicator-less-effective-learning.md) — related
 - [Baseline social studies learning in the two Muna elementary schools was non-contextual, with low student interest and very low social attitudes](muna-baseline-noncontextual-low-attitudes.md) — related

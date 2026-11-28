@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: frederick-2014
-    resource: "https://eric.ed.gov/?id=EJ1052936"
-    title: "Frederick, M. L., Courtney, S., & Caniglia, J. (2014). With a Little Help from My Friends: Scaffolding Techniques in Problem Solving. Investigations in Mathematics Learning, 7(2). https://eric.ed.gov/?id=EJ1052936"
+    resource: "https://doi.org/10.1080/24727466.2014.11790340"
+    title: "Frederick, M. L., Courtney, S., & Caniglia, J. (2014). With a Little Help from My Friends: Scaffolding Techniques in Problem Solving. Investigations in Mathematics Learning, 7(2). https://eric.ed.gov/?id=EJ1052936 [doi:10.1080/24727466.2014.11790340](https://doi.org/10.1080/24727466.2014.11790340)"
     author: "Frederick, M. L., Courtney, S., & Caniglia, J."
     q: 2
     i: "?"

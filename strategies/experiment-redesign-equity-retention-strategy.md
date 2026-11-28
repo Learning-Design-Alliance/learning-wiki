@@ -17,7 +17,7 @@ sources:
 # Redesign classroom experiments and assessment to reduce demographic disadvantages and test higher-order retention
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors propose five changes to their experiment design and research methodology after their null result. These include handing out experiment instructions "at least a class in advance" to minimize disadvantages for "non-native English speakers and stu- dents with learning disabilities", testing concept retention at least two weeks later instead of immediately, changing class seating by a pre-determined formula to reduce peer-group advantages in post-experiment discussion, rewriting questions to test comprehension and critical thinking per Bloom's taxonomy, and recruiting more instructors to increase sample size and test broad applicability.
@@ -38,10 +38,6 @@ The authors propose five changes to their experiment design and research methodo
 
 ## Claims
 
-- [A single experiment-based session within a lecture-dominated course produces no significant overall learning gains on a post-experiment questionnaire](../claims/no-significant-gains-single-experiment-session.md) [~W]
-- [Female students score significantly higher than male counterparts in the experiment group, but show no differential experiment-class gains in regression](../claims/female-students-significantly-higher-experiment-group.md) [~W]
-- [Kinesthetic learners in the experiment class score worse than kinesthetic learners in the non-experiment class](../claims/kinesthetic-learners-worse-off-experiment-class.md) [~W]
-- [Experiment-class students outperform control students on the question requiring application of non-rivalry and non-excludability to classify goods](../claims/experiment-class-better-goods-classification-q2.md) [+W]
 
 ## Related Strategies
 

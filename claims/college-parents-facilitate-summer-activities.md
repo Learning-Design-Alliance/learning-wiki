@@ -12,8 +12,8 @@ newest_evidence: 2013
 recheck_by: 2018
 sources:
   - id: gershenson-2013
-    resource: "http://www.bls.gov/tus/"
-    title: "Gershenson, S. (2013). Do summer time-use gaps vary by socioeconomic status? American University. http://www.bls.gov/tus/"
+    resource: "https://doi.org/10.3102/0002831213502516"
+    title: "Gershenson, S. (2013). Do summer time-use gaps vary by socioeconomic status? American University. http://www.bls.gov/tus/ [doi:10.3102/0002831213502516](https://doi.org/10.3102/0002831213502516)"
     author: Gershenson, S.
     q: 2
     i: "?"
@@ -51,6 +51,6 @@ ATUS by-activity Tobit decompositions of childcare into physical care, facilitat
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — related
 - [No statistically significant summer gap in children's reading time by parental education in the APSCC](no-significant-summer-reading-gap-apscc.md) — related
 - [Low-income children spend about 12 fewer minutes per day conversing with adults during summer, marginally significant](summer-conversation-gap-low-income-children.md) — related
-- [Children with poorer parents suffer more, and children of high school educated parents experience the largest welfare losses](ses-heterogeneity-welfare-losses-closures.md) — related
+- Children with poorer parents suffer more, and children of high school educated parents experience the largest welfare losses — related
 - [School-aged children show reduced physical activity and increased sedentary behavior during the summer break across multiple countries](summer-break-reduced-activity-increased-sedentary.md) — related
 - [Learning losses varied by parental education and parental income, on top of already existing inequalities](covid-learning-loss-inequality-parental-education-income.md) — related

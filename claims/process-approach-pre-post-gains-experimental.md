@@ -49,10 +49,10 @@ Paired t-test comparison of pre-test and post-test scores for the 40 Experimenta
 - [The Experimental group significantly outperformed the Control group on each post-test variable, including Content, Organization, Expression and Mechanical Accuracy](process-approach-posttest-all-variables.md) — related
 - [The Control and Experimental groups were homogeneous in essay-writing performance at pre-test](process-approach-pretest-homogeneity.md) — related
 - [Process Approach instruction produced significantly better overall essay-writing performance than the Product Approach in Nigerian ESL senior secondary students](process-approach-better-essay-performance-esl.md) — a broader claim this one bears on
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
-- [Students in the Statecraft X intervention class outperformed control class students on all four essay criteria in a summative writing task](statecraft-x-intervention-outperformed-control-essay.md) — related
-- [The experimental group's text production improved significantly from pre-test to post-test](experimental-group-pre-post-gain-significant.md) — related
+- Students in the Statecraft X intervention class outperformed control class students on all four essay criteria in a summative writing task — related
+- The experimental group's text production improved significantly from pre-test to post-test — related
 - [Writing performance improved significantly from pre-test to post-test across the writing-instruction groups](pretest-posttest-writing-gain-significant.md) — related
-- [Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students](online-lms-writing-instruction-equivalent-gains.md) — related
-- [EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach.](scaffolding-writing-process-improves-efl-writing.md) — related
+- Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students — related
+- EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. — related

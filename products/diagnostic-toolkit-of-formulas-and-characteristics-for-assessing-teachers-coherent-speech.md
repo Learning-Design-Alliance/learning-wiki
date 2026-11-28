@@ -13,7 +13,7 @@ generated:
 # Diagnostic toolkit of formulas and characteristics for assessing teachers' coherent speech
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed diagnostic assessment toolkit for evaluating and developing coherent Russian oral speech among teachers of Tatar schools in advanced training courses.
@@ -23,7 +23,6 @@ A researcher-developed diagnostic assessment toolkit for evaluating and developi
 
 ### Claims
 
-- [Baseline analysis of 600 teacher monologue utterances found most trainees made few mistakes, pointing to need for systematic work on oral text](../claims/baseline-600-utterances-teacher-speech-mistakes.md) [+W]
 
 ## Related Products and Programmes
 -

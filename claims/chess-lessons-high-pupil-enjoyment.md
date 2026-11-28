@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2017
 sources:
   - id: jerrim-2017
-    resource: "https://controlled-trials.com/ISRCTN33648117"
-    title: "Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117"
+    resource: "https://doi.org/10.3368/jhr.53.4.0516.7952r"
+    title: "Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117 [doi:10.3368/jhr.53.4.0516.7952r](https://doi.org/10.3368/jhr.53.4.0516.7952r)"
     author: Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M.
     q: 2
     i: "?"
@@ -45,7 +45,7 @@ Complementary process evaluation survey data from intervention schools: "92 perc
 
 
 ## Related Claims
-- [Pupils and school staff held generally positive views of the chess intervention despite the null impact result](chess-lessons-positive-stakeholder-perceptions.md) — possibly the same claim (merge candidate)
-- [Chess lessons were less effective when the class teacher did not actively take part in the intervention](chess-class-teacher-engagement-effectiveness.md) — related
+- Pupils and school staff held generally positive views of the chess intervention despite the null impact result — possibly the same claim (merge candidate)
+- Chess lessons were less effective when the class teacher did not actively take part in the intervention — related
 - [The Chess in Primary Schools programme showed no evidence of a positive impact on Key Stage 2 mathematics attainment one year after the intervention ended](chess-primary-schools-no-impact-ks2-maths.md) — related
 - [The chess intervention showed no evidence of positive impact on Key Stage 2 reading and science scores](chess-no-impact-reading-science.md) — related

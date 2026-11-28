@@ -48,5 +48,5 @@ Multiple linear regression in the cross-sectional study (n = 241) found no assoc
 - [Serum 25(OH)D level is positively associated with academic performance scores among Sudanese adolescent schoolchildren](25ohd-positive-academic-performance-sudan-adolescents.md) — related
 - [Socioeconomic conditions (father's education, mother's occupation) indirectly affect GMKT performance via psychological/personality features and BMI, with no significant direct effect](socioeconomic-indirect-gmkt-pathway.md) — related
 - [Seven nonacademic variables are selected as predictors of GMKT performance from 98 candidate nonacademic factors in Chinese medical students](seven-nonacademic-predictors-gmkt.md) — reports the opposite
-- [Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia](maternal-education-associated-academic-performance-ethiopia.md) — reports the opposite
+- Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia — reports the opposite
 - [Children of self-employed mothers had significantly lower odds of good academic performance than children of government-employed mothers](self-employed-mothers-lower-odds-good-performance.md) — reports the opposite

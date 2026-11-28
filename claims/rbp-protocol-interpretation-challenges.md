@@ -48,6 +48,6 @@ From training observations and Table I of interpretation challenges: professiona
 ## Related Claims
 - [More experienced professional monitors develop intuition for stream assessment quality, while less experienced monitors interpret protocol language literally](expert-intuition-rbp-assessment.md) — related
 - [The biggest difference between professional and volunteer stream monitors is the number of streams each group has experience evaluating, not formal background](monitor-experience-stream-count-difference.md) — related
-- [Student drawings alone can mislead teachers about students' knowledge; accompanying text or discussion can turn a carelessly drawn sketch into a correct answer](drawings-alone-insufficient-assessment.md) — related
+- Student drawings alone can mislead teachers about students' knowledge; accompanying text or discussion can turn a carelessly drawn sketch into a correct answer — related
 - [Subjective effort ratings are affected by invalid cues and only weakly valid as cues to judged learning outcomes](effort-ratings-invalid-cues-weak-validity.md) — related
 - [Expert teachers' classroom perception appears knowledge-driven while novices' appears image-driven, guided by salient visual features](knowledge-driven-vs-image-driven-classroom-perception.md) — a broader claim this one bears on

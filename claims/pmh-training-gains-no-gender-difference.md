@@ -49,4 +49,4 @@ Secondary analysis within the same RMANOVA of 374 valid responses (215 female, 1
 
 ## Related Claims
 - [Primary care physicians' knowledge of when to refer perinatal patients to a psychiatrist rose from mean 1.90 pre-test to 3.13 post-test after training, in one uncontrolled pre-post study.](pmh-training-improves-referral-knowledge.md) — related
-- [Internet-based learning and traditional lecture produce no significant difference in CPR knowledge gains for physicians](ibl-tcl-no-knowledge-difference-cpr.md) — related
+- Internet-based learning and traditional lecture produce no significant difference in CPR knowledge gains for physicians — related

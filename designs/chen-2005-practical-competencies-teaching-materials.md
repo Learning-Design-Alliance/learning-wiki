@@ -17,7 +17,7 @@ sources:
 # Chen (2005) practical competencies-oriented teaching materials and local cases for business programs
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A set of business-program teaching materials developed by Chen (2005) from practical competencies identified for technical-university graduates. The former study "invited 30 experienced supervisors and personnel from the business circle to participate in three Delphi questionnaire surveys", yielding "the 70 professional and practical competencies needed by graduates of the business program", which "had transformed the competencies into 15 courses". In this study the human resource management unit's materials and local cases were taught to the experimental group for three weeks.
@@ -37,8 +37,6 @@ A set of business-program teaching materials developed by Chen (2005) from pract
 - professional and practical competencies needed by business-program graduates in the workplace
 
 ### Claims
-- [Practical Competencies Materials Improve Learning Achievement](../claims/practical-competencies-materials-improve-learning-achievement.md) [+M]
-- [Practical Materials No Problem Solving Attitude Gain](../claims/practical-materials-no-problem-solving-attitude-gain.md) [-M]
 
 ## Related Designs
 - 

@@ -56,8 +56,8 @@ Authors' interpretation from examining test papers: "a large majority of the DM 
 - [Ninth grade algebra students solve verbally presented problems better than symbolically presented problems](students-verbal-problems-easier-than-symbolic.md)
 - [On the problem solution criterion, verbal problem solving scores do not decline over four weeks and rise on the more complex problems](verbal-problem-scores-resistant-to-forgetting.md) — related
 - [Algebra ability level differences appear on both criteria with no treatment-by-ability interaction](ability-level-differences-verbal-problem-solving.md) — related
-- [Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means](two-types-of-equation-confusion.md) — related
-- [Preliminary testing found most General Physics students could not get beyond the plan-making stage of Polya problem solving](preliminary-study-polya-stage-failure.md) — related
+- Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means — related
+- Preliminary testing found most General Physics students could not get beyond the plan-making stage of Polya problem solving — related
 - [Students often possess relevant mathematical knowledge but fail to apply or interpret it in physics problem contexts](math-knowledge-fails-to-transfer-to-physics.md) — related
 - [Some students who fail to write a differential equation can still represent the force descriptions mathematically, indicating difficulty moving from force to differential equation](difficulty-moving-from-force-to-differential-equation.md) — related
 - [The presence of even a single symbolic variable presents a significant obstacle to engineering students' algebraic reasoning, and symbolizing of proportional verbal statements shows no improvement after one semester of mechanics](single-variable-symbolizing-obstacle-introductory-physics.md) — related

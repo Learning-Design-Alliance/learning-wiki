@@ -17,7 +17,7 @@ sources:
 # Four-step scaffolded explanation sequence for comparing fraction magnitudes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 In the explaining component, tutors modeled a 4-step problem-solving sequence, gradually transferring responsibility to students while scaffolding. "In the first step, students wrote whether the fractions had the same denominator (“same D”), the same numerator (“same N”), or different numerators and denominators (“both diff”)." Students then explained why a good drawing shows equal units correctly divided and shaded, labeled each drawing with its numerical value, and in the final step "wrote a short sentence or phrase to explain why the circled fraction was greater." Tutors provided corrective feedback as needed.

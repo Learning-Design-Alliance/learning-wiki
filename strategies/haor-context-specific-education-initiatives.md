@@ -17,7 +17,7 @@ sources:
 # Context-specific school and community initiatives: awareness campaigns, stipends, counseling, gender-sensitive supports, and infrastructure improvement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 2 studies (1 associational, 1 qualitative), `q2` · 1 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 The article's respondents judged current school initiatives insufficient and recommended a set of context-specific interventions for Haor communities. These include public awareness campaigns through "yard meetings and community gatherings" engaging mosques and community organizations, increased educational stipends for male students, regular counseling and motivational services, gender-sensitive safety committees and dedicated child-protection staff, and improved classroom infrastructure. Each recommendation responds to a barrier documented in the study's own quantitative and qualitative findings.
@@ -44,7 +44,6 @@ The article's respondents judged current school initiatives insufficient and rec
 - [Family income is the strongest positive predictor of good academic performance among Haor secondary students](../claims/family-income-strongest-predictor-haor-academic-performance.md) [+W]
 - [Learning difficulties concentrate in Mathematics and English, compounded by fast, unclear teaching](../claims/haor-learning-difficulties-math-english.md) [+W]
 - [Parental education positively predicts regular attendance while school distance and limited peer help negatively predict it](../claims/parental-education-distance-peer-help-predict-attendance.md) [+M]
-- [The 2012 text-message campaign raised enrollment 7.1 percentage points in Lawrence and Springfield but had no impact in Boston](../claims/text-message-campaign-enrollment-city-context-effect.md) [+W]
 
 ## Related Strategies
 

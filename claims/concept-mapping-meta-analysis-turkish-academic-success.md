@@ -48,11 +48,11 @@ Meta-analysis combining 71 experimental studies with control groups conducted in
 - [Fixed effects model estimate of concept mapping effect on academic success was large (ES=1.047) but studies were heterogeneous](concept-mapping-fixed-effects-heterogeneity.md) — possibly the same claim (merge candidate)
 - [Creative drama-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.712)](creative-drama-large-effect-turkish.md) — related
 - [Computer-based teaching has a large, positive, significant effect on students' academic success compared with traditional teaching methods in Turkish studies from 2006-2014](cbt-large-positive-effect-academic-success-turkey-meta-analysis.md) — related
-- [The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156).](constructivist-approach-overall-effect-achievement.md) — related
+- The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156). — related
 - [Game-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.538)](game-based-learning-large-effect-turkish.md) — related
 - [Creative drama has a large significant positive effect on academic achievement (overall weighted ES = 1.68 under a random effects model across 40 studies)](creative-drama-positive-effect-academic-achievement.md) — related
 - [The drama approach has a strong positive effect on students' academic achievement in social studies courses compared with traditional teaching](drama-approach-strong-positive-effect-social-studies-achievement.md) — related
-- [STEM educational practices have a moderate positive effect on students' academic achievement compared with traditional teaching (REM ES = 0.442)](stem-practices-moderate-academic-achievement-effect.md) — related
+- STEM educational practices have a moderate positive effect on students' academic achievement compared with traditional teaching (REM ES = 0.442) — related
 - [The 5E instructional model shows a large, significant pooled effect on academic achievement versus traditional teaching methods in Turkish studies (2008-2014)](5e-model-large-effect-academic-achievement.md) — related
-- [Brain-based learning has a large positive effect on academic achievement in science education in Turkey (ES = 1.382)](bbl-large-positive-effect-achievement-turkey.md) — related
-- [IBL is a new and weak research area in Turkey, with interest increasing only since 2006](ibl-new-weak-research-area-turkey.md) — related
+- Brain-based learning has a large positive effect on academic achievement in science education in Turkey (ES = 1.382) — related
+- IBL is a new and weak research area in Turkey, with interest increasing only since 2006 — related

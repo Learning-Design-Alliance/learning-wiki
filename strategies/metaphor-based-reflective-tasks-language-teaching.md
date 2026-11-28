@@ -17,7 +17,7 @@ sources:
 # Use metaphor-based reflective tasks as a recurring part of language teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that reflection be built permanently into teaching and varied with creative methods. After the treatment, learners wrote metaphors for the pragmatic routines and their learning, which the authors say encouraged critical thinking and surfaced learners' views often absent from quantitative studies. Metaphors ranged from a car to a life buoy, coding reliably across two researchers.
@@ -39,7 +39,6 @@ The article recommends that reflection be built permanently into teaching and va
 
 ## Claims
 
-- [Learners reflected positively on pragmatic routine instruction, and most wanted more routines taught](../claims/learners-reflect-positively-on-pragmatic-routine-teaching.md) [+W]
 
 ## Related Strategies
 

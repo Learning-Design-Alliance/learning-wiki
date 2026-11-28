@@ -55,4 +55,4 @@ Educator survey findings from the 10 evaluation districts in the first year of T
 - [Teachers and principals reported satisfaction with READ 180 implementation and positive perceptions of its impacts, while recommending additional professional development](read-180-implementation-satisfaction-and-pd-recommendations.md) — related
 - [Most teachers participate in informal professional development activities, which generate more satisfaction than formal in-service days](informal-pd-more-satisfying-than-in-service.md) — related
 - [A majority of surveyed teachers (61%) reported that participating in the Verizon Innovative Learning Schools program improved their job satisfaction](vils-teachers-61-percent-improved-job-satisfaction.md) — related
-- [Teachers are more supportive of teacher perception surveys for evaluating administrators than of student perception surveys for evaluating teachers](teachers-favor-teacher-surveys-over-student-surveys.md) — related
+- Teachers are more supportive of teacher perception surveys for evaluating administrators than of student perception surveys for evaluating teachers — related

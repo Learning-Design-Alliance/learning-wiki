@@ -22,7 +22,7 @@ sources:
 # Evidence-Centered Design
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 7 claims (5 for, 2 mixed) · 5 studies (5 design), `q2` · 0 of 5 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (4 design), `q2` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 ECD is a principled assessment design framework that structures the rationales, choices, and consequences of assessment development. The article describes how the framework identifies layers and models: "These models are then glued together by (4) the assembly model and (5) the presentation model that make the assessment deliverable." Domain modeling drives the whole process, laying out the assessment argument in narrative terms before formal models are built. The authors adopt ECD as a natural bridge between the demand for high fidelity of epistemic games and the demand for rich assessment data.
@@ -48,8 +48,6 @@ ECD is a principled assessment design framework that structures the rationales, 
 ### Claims
 - [DINA models fit FCI and EMCS posttest data well but fit FMCE data only marginally](../claims/dina-fit-fci-emcs-good-fmce-marginal.md) [+M]
 - [Expert Q-matrix coding closely matched DINA-recovered structure, with only 2.7% of item-LO codings changed during validation](../claims/qmatrix-validation-low-change-rate.md) [+M]
-- [In a case study, LLM-generated assessment conversations handled common student speech acts more naturalistically than RegExp/LSA conversations](../claims/llm-cba-more-naturalistic-than-regexp-lsa.md) [+M]
-- [LLM assessment conversations can be derailed off-topic by gaming attempts, and one successful prompt revision was not demonstrated to be replicable](../claims/llm-cba-derailment-gaming-not-replicable.md) [~M]
 - [Six of seven ECD/3D-LAP-designed assessment tasks elicited evidence of all four ACER components from a majority of introductory physics students](../claims/six-of-seven-tasks-elicited-expected-acer-evidence.md) [+M]
 - [Classification accuracy is high (over 0.9) for most measured skills but low for FCI visualizations (0.79) and EMCS algebra (0.63)](../claims/skill-classification-accuracy-three-mechanics-rbas.md) [+M]
 - [Despite ECD grounding, about 20% of the LLM-generated feedback contained minor to substantial errors, which students rarely detected](../claims/llm-feedback-20-percent-errors.md) [~M]

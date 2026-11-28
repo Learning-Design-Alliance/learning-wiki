@@ -46,7 +46,7 @@ Hierarchical regression model 1 and later models (n = 139) with mean age, gender
 
 ## Related Claims
 - [Intercultural sensitivity is a stronger positive predictor of exploratory-question and cumulative-reasoning interactions than group ethnic composition](intercultural-sensitivity-strong-positive-predictor-pbl-interaction.md) — related
-- [Demographic characteristics (gender, age, SES, school type, race/ethnicity) were only small correlates of high school students' school feelings, explaining less than 9% of variance in positive and less than 6% in negative feelings](demographics-small-correlates-school-feelings.md) — related
+- Demographic characteristics (gender, age, SES, school type, race/ethnicity) were only small correlates of high school students' school feelings, explaining less than 9% of variance in positive and less than 6% in negative feelings — related
 - [Ethnic mixing reduced Chinese students' PBL interactions involving exploratory questions and cumulative reasoning, but did not affect foreign students' interactions](ethnic-mixing-reduced-chinese-students-pbl-interaction.md) — related
 - [Foreign medical students reported higher intercultural sensitivity but lower handling-conflict interaction than Chinese students](foreign-students-higher-iss-lower-conflict-scores.md) — related
 - [Neither ethnic composition nor intercultural sensitivity predicted handling-conflict interactions in PBL groups](handling-conflict-not-predicted-by-composition-or-sensitivity.md) — related

@@ -67,9 +67,9 @@ Descriptive account linking robot sensors to physics content; no measures are re
 ## Related Claims
 - [A one-day low-cost educational robotics exhibition was an alternative and innovative way to raise public high-school students' interest in science and technology in Parnaíba, Brazil](cl-low-cost-robotics-exhibition-interest.md) — related
 - [Technology programs examine discipline-related physics topics at higher cognitive levels within a disciplinary context](technology-programs-discipline-specific-physics-emphasis.md) — a broader claim this one bears on
-- [Using the mobile WEIEC application produced a significantly larger pretest-posttest gain in electric circuit interpretation ability than the control condition, with a reported 85.8% effective contribution](weiec-improves-electric-circuit-interpretation-ability.md) — related
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](combined-simulation-laboratory-beats-either-alone-electricity.md) — related
-- [Eighth graders in both conditions performed poorly on the electric-circuits pretest, confirming prevalent misconceptions](pretest-misconceptions-electric-circuits-jordan.md) — related
+- Using the mobile WEIEC application produced a significantly larger pretest-posttest gain in electric circuit interpretation ability than the control condition, with a reported 85.8% effective contribution — related
+- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
+- Eighth graders in both conditions performed poorly on the electric-circuits pretest, confirming prevalent misconceptions — related
 - [In an inquiry-based Physics by Inquiry course, more than 90% of students reported at least one cognitive conflict in each topic section](over-90-percent-report-conflict-each-pbi-section.md) — related
-- [Eighth graders taught with the Herrmann Whole Brain Teaching Method significantly outperformed conventionally taught peers on conceptual understanding of simple electric circuits](hwbtm-outperforms-conventional-electric-circuits.md) — related
+- Eighth graders taught with the Herrmann Whole Brain Teaching Method significantly outperformed conventionally taught peers on conceptual understanding of simple electric circuits — related
 - [A four-part outreach program lets high-school and early undergraduate students perform meaningful hands-on quantum circuit calculations without advanced mathematics](qist-outreach-without-advanced-math.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: bryant-2011
-    resource: "https://eric.ed.gov/?id=ED577119"
-    title: "Bryant, D. P., Bryant, B. R., Roberts, G., Vaughn, S., Pfannenstiel, K. H., Porterfield, J., & Gersten, R. (2011). Early numeracy intervention program for first-grade students with mathematics difficulties. Exceptional Children, 78(1), 7-23. https://eric.ed.gov/?id=ED577119"
+    resource: "https://doi.org/10.1177/001440291107800101"
+    title: "Bryant, D. P., Bryant, B. R., Roberts, G., Vaughn, S., Pfannenstiel, K. H., Porterfield, J., & Gersten, R. (2011). Early numeracy intervention program for first-grade students with mathematics difficulties. Exceptional Children, 78(1), 7-23. https://eric.ed.gov/?id=ED577119 [doi:10.1177/001440291107800101](https://doi.org/10.1177/001440291107800101)"
     author: "Bryant, D. P., Bryant, B. R., Roberts, G., Vaughn, S., Pfannenstiel, K. H., Porterfield, J., & Gersten, R."
     q: 3
     i: 2

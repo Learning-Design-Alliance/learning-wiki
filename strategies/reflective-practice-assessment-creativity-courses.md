@@ -17,7 +17,7 @@ sources:
 # Use reflective practice as assessment strategy in courses promoting creative problem-solving
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that in courses promoting creative problem-solving, such as leadership, entrepreneurship and project-based courses, "it is realistic to teach team creative skills and use reflective practice as assessment strategies, provided a supportive classroom environment is created to inspire creativity". Reflective retrospective ratings revealed overconfidence that single post-workshop measures would miss. Educators can cultivate novel and adaptive thinking and show graduates how to transfer skills to career, organizational and societal challenges.
@@ -40,8 +40,6 @@ The article recommends that in courses promoting creative problem-solving, such 
 
 ## Claims
 
-- [Participants overestimate their team creative skills at the initiation stage compared to retrospective reflection](../claims/overconfidence-team-creative-skills-initiation.md) [+W]
-- [Gender, study major and age group show no significant differences in team creative skills across stickiness stages](../claims/no-gender-major-age-differences-creative-skills.md) [~W]
 
 ## Related Strategies
 

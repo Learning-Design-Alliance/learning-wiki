@@ -45,7 +45,7 @@ Quasiexperimental nonrandomized control-group pretest-posttest study in GEOG 102
 
 
 ## Related Claims
-- [The control group improved significantly in completion speed from pretest to posttest while the treatment group showed no significant speed improvement](control-group-significant-speed-gain-treatment-not.md) — related
+- The control group improved significantly in completion speed from pretest to posttest while the treatment group showed no significant speed improvement — related
 - [On higher-level application questions, percentage-correct growth was 15.0% in the simulation group versus 2.6% in the paper group](simulation-gains-higher-level-thinking-questions.md) — related
 - [The instruction-by-time interaction favoring the simulation group was only marginally significant (one-tailed p = 0.085, g2 = 0.05), and the main effect of instruction was not significant](interaction-marginally-significant-instruction-time.md) — related
 - [Students generally favored the interactive simulation over the paper-based method in attitudinal survey responses](students-favor-simulation-attitudinal-survey.md) — related

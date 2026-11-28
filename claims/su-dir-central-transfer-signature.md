@@ -47,6 +47,6 @@ Preliminary investigation 2: three-coder blind ratings of 18 responses from six 
 
 ## Related Claims
 - [LA_dir and QD function as auxiliary discriminators of transfer, while EH and RL showed zero differences in all families](auxiliary-indicators-la-dir-qd.md) — related
-- [Essay scoring showed substantial inter-rater agreement, with Cohen's kappa of 0.78, 0.70, 0.81, and 0.83 across the four rubric criteria](statecraft-x-essay-kappa-agreement.md) — related
+- Essay scoring showed substantial inter-rater agreement, with Cohen's kappa of 0.78, 0.70, 0.81, and 0.83 across the four rubric criteria — related
 - [Termination Control (TC) shows family-dependent splits, suggesting transfer may take different forms across model families rather than a single phase](tc-family-dependent-split.md) — related
 - [LLM conditions in a transfer state outperform corresponding non-transfer conditions on Socratic tutoring-context indicators, with a large descriptive effect size (d = 1.27)](transfer-state-llm-socratic-tutoring-advantage.md) — related

@@ -45,17 +45,17 @@ Paired samples t-tests within the quasi-experiment: experimental group t = -30.9
 
 
 ## Related Claims
-- [Both groups improved significantly from pre test to post test, with a larger mean gain in the GeoGebra group](geogebra-circles-paired-gains.md) — related
+- Both groups improved significantly from pre test to post test, with a larger mean gain in the GeoGebra group — related
 - [Self-regulated jigsaw IV did not significantly increase students' attitudes towards the English course; the significant gain-score difference reflected a control-group decline](jigsaw-iv-attitude-no-significant-increase.md) — related
-- [Experimental-group students taught through the e-content package showed a significant pre-to-post gain in IUPAC nomenclature achievement](e-content-prepost-gain-iupac-nomenclature.md) — related
-- [Both ITS and traditionally instructed groups improved significantly from pre-test to post-test](both-groups-pre-post-gains.md) — related
+- Experimental-group students taught through the e-content package showed a significant pre-to-post gain in IUPAC nomenclature achievement — related
+- Both ITS and traditionally instructed groups improved significantly from pre-test to post-test — related
 - [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related
-- [Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant](within-group-gain-experimental-significant-control-not.md) — reports the opposite
-- [Both samples improved from pretest to post-test, with the ICT experimental sample improving faster](ict-tourism-intragroup-faster-evolution.md) — related
+- Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — reports the opposite
+- Both samples improved from pretest to post-test, with the ICT experimental sample improving faster — related
 - [Both groups improved significantly from pre- to post-test, with greater progress in the test group](pre-post-gains-both-groups-test-greater.md) — related
-- [Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62)](blended-gain-double-traditional-gain-music.md) — a narrower finding that bears on this claim
+- Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62) — a narrower finding that bears on this claim
 - [In an A2 English course, the experimental group using authentic materials and tasks within a pedagogical project achieved a slightly higher post-test gain than the control group (0.4 vs 0.3 on a 0-5 scale)](authentic-materials-project-slightly-higher-posttest-gain.md) — a narrower finding that bears on this claim
-- [Both CLIL and L1 groups improved significantly in science content knowledge within each experiment](content-knowledge-gains-both-groups.md) — possibly the same claim (merge candidate)
+- Both CLIL and L1 groups improved significantly in science content knowledge within each experiment — possibly the same claim (merge candidate)
 - [Within-group pre-to-post gains were much larger for the direct instruction group than for the traditionally taught control group](direct-instruction-larger-pre-post-gains.md) — related
 - [Within-group pre-to-post gains were larger in the blended learning group (MD = 14.327, d = 1.016) than in the comparison group (MD = 8.231, d = .408)](blended-learning-within-group-gain-math-conceptual-understanding.md) — related
 - [Low-scoring experimental-group students moved from 25% scoring below 25% at pre-test to none scoring below 25% at post-test, with scores reaching as much as 56.8%](lowest-scorers-crossed-25-percent-threshold.md) — related

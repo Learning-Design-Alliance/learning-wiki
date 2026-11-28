@@ -64,10 +64,10 @@ Review synthesis of the four experimental engagement studies. Three (Yang & Chan
 
 
 ## Related Claims
-- [Blogging activities can foster reflective practices that support student learning, though most supporting studies relied on self-reported data and lacked control groups](blogging-fosters-reflective-practice-learning.md) — related
-- [Blogging improved academic performance in problem-based learning in one experimental study](blogging-improved-academic-performance-pbl.md) — related
-- [Blogging did not improve student performance on tests and examinations once student ability was controlled in one experimental study](blog-participation-not-correlated-performance-controlled-ability.md) — related
+- Blogging activities can foster reflective practices that support student learning, though most supporting studies relied on self-reported data and lacked control groups — related
+- Blogging improved academic performance in problem-based learning in one experimental study — related
+- Blogging did not improve student performance on tests and examinations once student ability was controlled in one experimental study — related
 - [Web 2.0 technologies (wikis and blogs) show a positive, moderate pooled effect on academic performance (E++ = 0.740) across 19 quasi-experimental studies](web20-pooled-effect-academic-performance-0740.md) — related
-- [Blogging was perceived as useful for venting emotions and providing social support between peers in most studies](blogging-social-support-venting-emotions.md) — related
-- [Experimental studies found no significant increase in students' knowledge from blogging in three separate studies](experimental-studies-no-significant-knowledge-increase.md) — related
+- Blogging was perceived as useful for venting emotions and providing social support between peers in most studies — related
+- Experimental studies found no significant increase in students' knowledge from blogging in three separate studies — related
 - [Blog activities did not improve students’ interest in environmental problems](blog-activities-not-improve-environmental-interest.md) — related

@@ -65,7 +65,7 @@ Repeated measures ANOVA on achievement change across the 12-week application, re
 
 ## Related Claims
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
-- [The flipped classroom model did not significantly affect pre-service teachers' academic achievement compared with traditional blended learning over four weeks](fc-model-no-significant-achievement-effect.md) — related
+- The flipped classroom model did not significantly affect pre-service teachers' academic achievement compared with traditional blended learning over four weeks — related
 - [Descriptive post-test means favoured the 5E inquiry group (7.30 vs 6.35) over the traditional group](5e-study-descriptive-posttest-means.md) — related
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — related
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related

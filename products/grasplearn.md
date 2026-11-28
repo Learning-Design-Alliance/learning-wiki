@@ -13,7 +13,7 @@ generated:
 # GraspLearn
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 GraspLearn is a CD-ROM-based standalone graspable multimedia system developed by Kien Tsong Chau and colleagues for preschool English-as-a-second-language learning through interaction with RFID-enabled physical artefacts and corresponding virtual content.
@@ -22,7 +22,6 @@ GraspLearn is a CD-ROM-based standalone graspable multimedia system developed by
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Using the graspable multimedia system GraspLearn did not improve preschoolers' working memory capacity significantly more than the conventional multimedia system CLearn](../claims/grasplearn-no-wmc-gain-over-clearn.md) [~M]
 
 ## Related Products and Programmes
 -

@@ -45,19 +45,19 @@ Meta-analysis of 78 studies (experimental group 2,648 students, control group 2,
 
 
 ## Related Claims
-- [Computer-Assisted Mathematics Education has a large positive overall effect on academic achievement (ES = .8999) in Turkish experimental and quasi-experimental studies](came-large-positive-effect-academic-achievement.md) — related
+- Computer-Assisted Mathematics Education has a large positive overall effect on academic achievement (ES = .8999) in Turkish experimental and quasi-experimental studies — related
 - [The effect of computer-based teaching on academic success does not differ significantly by publication year of the studies](cbt-effect-no-difference-by-publication-year.md) — a narrower finding that bears on this claim
 - [The 5E instructional model shows a large, significant pooled effect on academic achievement versus traditional teaching methods in Turkish studies (2008-2014)](5e-model-large-effect-academic-achievement.md) — related
 - [Control groups taught with traditional methods in Turkish geometry and numbers theses show a large average pretest-posttest gain of about 0.83 standard deviations](traditional-methods-control-group-gain-083-sd.md) — related
-- [The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156).](constructivist-approach-overall-effect-achievement.md) — related
+- The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156). — related
 - [Game-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.538)](game-based-learning-large-effect-turkish.md) — related
 - [Creative drama-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.712)](creative-drama-large-effect-turkish.md) — related
 - [Student-centered methods have an overall positive and high-level effect on academic success in Turkish language instruction](student-centered-methods-positive-effect-turkish-instruction.md) — related
 - [Vocabulary development interventions have a large average positive effect on cognitive vocabulary outcomes (g = 1.179) compared with traditional teaching methods](vocabulary-interventions-large-average-effect-g-1179.md) — related
 - [MIT-based instruction shows a large overall positive effect on students' academic achievement in a meta-analysis of 75 Turkish experimental theses and dissertations](mit-instruction-large-overall-effect-achievement.md) — related
 - [Nearly all (97.33%) of the included studies show effect sizes in favor of MIT-based instruction over control-group instruction](mit-effect-direction-mostly-positive.md) — related
-- [The article reports that prior Turkish studies found computer-aided and simulation-supported instruction more effective than traditional methods](prior-studies-computer-aided-instruction-more-effective.md) — possibly the same claim (merge candidate)
+- The article reports that prior Turkish studies found computer-aided and simulation-supported instruction more effective than traditional methods — possibly the same claim (merge candidate)
 - [Concept mapping instruction has a very large positive effect on Turkish students' academic success compared to traditional teaching (ES=1.119)](concept-mapping-meta-analysis-turkish-academic-success.md) — related
-- [Prior studies reviewed in the article consistently report achievement advantages for computer-assisted mathematics teaching over traditional methods](reviewed-studies-favor-computer-assisted-math-teaching.md) — related
-- [Brain-based learning has a large positive effect on academic achievement in science education in Turkey (ES = 1.382)](bbl-large-positive-effect-achievement-turkey.md) — related
-- [IBL is a new and weak research area in Turkey, with interest increasing only since 2006](ibl-new-weak-research-area-turkey.md) — related
+- Prior studies reviewed in the article consistently report achievement advantages for computer-assisted mathematics teaching over traditional methods — related
+- Brain-based learning has a large positive effect on academic achievement in science education in Turkey (ES = 1.382) — related
+- IBL is a new and weak research area in Turkey, with interest increasing only since 2006 — related

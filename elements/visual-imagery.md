@@ -13,7 +13,7 @@ generated:
 # Visual Imagery
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 37 claims (22 for, 10 mixed, 5 against) · 45 studies (24 causal, 15 review, 3 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 33 claims rest on one study
+> **Evidence** · 35 claims (21 for, 9 mixed, 5 against) · 43 studies (23 causal, 15 review, 3 quant-synthesis, 1 qualitative, 1 theoretical), `q1`–`q4` · 4 of 43 report an effect size · 31 claims rest on one study
 
 ## Description
 Visual imagery is the deliberate formation of mental pictures to represent verbal or abstract content — scenes, spatial layouts, processes, or relationships. As an instructional element, it either prompts learners to generate their own images or supplies carefully chosen visuals that learners connect to the material, engaging both verbal and pictorial processing channels.
@@ -62,7 +62,6 @@ Imagery-based encoding improves recall and comprehension because information sto
 - [Explicit transfer instructions, in which trainees discuss how trained strategies could apply to a new task, produced reliable transfer of imagery and sentence-generation training to unpracticed text learning in older adults](../claims/explicit-transfer-instructions-enable-strategy-transfer.md) [+W]
 - [Imagery instructions yield more isolated concepts than discriminating-feature instructions, as shown by greater influence of nondiagnostic features on categorization accuracy](../claims/image-instructions-isolated-concepts-nondiagnostic-features.md) [-W]
 - [Concepts become more interrelated with practice under discriminate instructions, and more isolated with practice under image instructions](../claims/practice-changes-concept-interrelatedness.md) [-W]
-- [Spatial memory correlates with spatial imagery in the congenitally blind but not the sighted](../claims/spatial-memory-imagery-correlation-blind-only.md) [~W]
 - [For uncertain architectural elements, geometric contrast yielded worse memory of appearance than no visualization, stop light colors, or both visualizations](../claims/geometric-contrast-impairs-uncertain-element-memory.md) [-W]
 - [Effect sizes across drawing-support studies show significant heterogeneity for both comprehension and transfer outcomes](../claims/drawing-support-heterogeneity-significant.md) [~W]
 - [Combining drawing with mentally imagining produces a negative effect of drawing, qualified by a significant interaction](../claims/drawing-mental-imagery-negative-interaction.md) [~W]
@@ -75,7 +74,7 @@ Imagery-based encoding improves recall and comprehension because information sto
 - [Preoperative mental practice and mental imagery enhance MIS surgical performance](../claims/mental-practice-enhances-mis-performance.md) [+W]
 - [In the post-test, teaching method significantly affected learning of similar English letters among students with learning disabilities, favoring the modified-plus-abstract pictured letters method over traditional teaching](../claims/pictured-letters-mnemonics-post-test-method-effect.md) [+W] — attached 2026-11-01 from Maysoon A. Dakhiel et al. (2017), which proposed "Developed pictured-letters training program with educational plans, worksheets, and three equivalent achievement tests"; tests this page's relationship.
 - [The advantage of the modified-plus-abstract pictured letters method persisted on a follow-up test administered after two weeks without intervention](../claims/pictured-letters-mnemonics-follow-up-retention.md) [+W] — attached 2026-11-01 from Maysoon A. Dakhiel et al. (2017), which proposed "Developed pictured-letters training program with educational plans, worksheets, and three equivalent achievement tests".
-- [Teaching phrasal verbs through pictures significantly improves pre-intermediate EFL learners' active application of phrasal verbs in speaking](../claims/pictures-improve-active-phrasal-verb-use-speaking.md) [+M] — attached 2026-11-02 from Hamid Marashi (2011), which proposed "Pictorial phrasal-verb treatment: 24 phrasal verbs taught over 18 sessions with illustrator-produced pictures"; tests this page's relationship.
+- Teaching phrasal verbs through pictures significantly improves pre-intermediate EFL learners' active application of phrasal verbs in speaking [+M] — attached 2026-11-02 from Hamid Marashi (2011), which proposed "Pictorial phrasal-verb treatment: 24 phrasal verbs taught over 18 sessions with illustrator-produced pictures"; tests this page's relationship.
 - [No interaction was found between image type and test occasion in learning preposition senses with visual glosses](../claims/no-interaction-image-type-test-occasion.md) [~W]
 - [Visual memorization techniques improved structural understanding of invention themes](../claims/visual-memorization-improves-structural-understanding.md) [+W]
 - [Cognitive load did not differ significantly between lecture plus 3D courseware and lecture plus image instruction](../claims/no-cognitive-load-difference-3d-versus-image-instruction.md) [~W]

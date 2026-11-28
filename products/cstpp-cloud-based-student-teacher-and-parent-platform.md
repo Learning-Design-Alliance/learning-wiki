@@ -13,7 +13,7 @@ generated:
 # CSTPP cloud-based student, teacher, and parent platform
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A cloud-based platform developed with Han Lin Publishing Co., Ltd. that provides EFL practice, progress tracking, self-evaluation, diagnostic analysis, remedial videos, and student–teacher–parent communication.
@@ -24,10 +24,6 @@ A cloud-based platform developed with Han Lin Publishing Co., Ltd. that provides
 
 ### Claims
 
-- [Both CSTPP groups rated the system highly, with the home-based parental-participation group averaging slightly higher satisfaction](../claims/cstpp-satisfaction-both-groups-high.md) [+W]
-- [The article concludes the CSTPP is better suited to home-based self-study with close teacher-parent interaction](../claims/cstpp-better-suited-home-based-self-study.md) [+W]
-- [Students using the CSTPP in class without parental participation showed no significant pre-post change in overall attitudes to learning English](../claims/cstpp-no-parental-participation-no-attitude-change.md) [~W]
-- [Junior high school students using the CSTPP at home with parental participation showed a significant pre-post increase in attitudes toward instruction](../claims/cstpp-parental-participation-attitudes-toward-instruction-gain.md) [+W]
 
 ## Related Products and Programmes
 -

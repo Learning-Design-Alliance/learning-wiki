@@ -17,7 +17,7 @@ sources:
 # Racial doubt as a disequilibrium-based pedagogical framework for teaching about race
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's organizing framework holds that the first step in teaching race-related courses is establishing "racial doubt" that challenges students' preconceived assumptions, stereotypes, and experiences. Drawing on Piaget's "disequilibrium" between current categorical beliefs and new information, the framework holds that doubt opens students to reevaluating assumptions such as that racial categories are distinct, clearly defined, and predictable, and to broader issues like structural inequality. The study operationalizes it through active-learning exercises and measures it as reduced classification confidence.
@@ -38,8 +38,6 @@ The article's organizing framework holds that the first step in teaching race-re
 - recognizing structural inequality and racial stereotypes
 
 ### Claims
-- [Racial Doubt Lessons Reduce Classification Confidence](../claims/racial-doubt-lessons-reduce-classification-confidence.md) [+M]
-- [Baseline Overconfidence Race Identification](../claims/baseline-overconfidence-race-identification.md) [+M]
 
 ## Related Designs
 - [Cognitive Disequilibrium](../principles/cognitive-disequilibrium.md)

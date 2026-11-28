@@ -17,7 +17,7 @@ sources:
 # Incorporate formal standards-based assessments to corroborate action research findings and gain administrative support
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that given the reality of administrative pressures to demonstrate gains through high stakes testing, the incorporation of more formal and standards based assessments might serve as a viable tool for not only corroborating the findings but also gaining support. This strategy addresses the tension between qualitative documentation of change and institutional demands for quantifiable measures.
@@ -38,7 +38,6 @@ The article recommends that given the reality of administrative pressures to dem
 
 ## Claims
 
-- [Teacher-researchers shifted epistemic stances from a positivistic perspective to a more grounded framework](../claims/action-research-epistemic-shift.md) [+W]
 
 ## Related Strategies
 

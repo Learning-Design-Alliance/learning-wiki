@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2011
 sources:
   - id: maura-varley-gutiérrez-2011
-    resource: "http://education.gsu.edu/JUME"
-    title: "Maura Varley Gutiérrez, Craig Willey, & Lena L. Khisty. (2011). (In)equitable Schooling and Mathematics of Marginalized Students: Through the Voices of Urban Latinas/os. Journal of Urban Mathematics Education, 4(2), 26–43. http://education.gsu.edu/JUME"
+    resource: "https://doi.org/10.21423/jume-v4i2a112"
+    title: "Maura Varley Gutiérrez, Craig Willey, & Lena L. Khisty. (2011). (In)equitable Schooling and Mathematics of Marginalized Students: Through the Voices of Urban Latinas/os. Journal of Urban Mathematics Education, 4(2), 26–43. http://education.gsu.edu/JUME [doi:10.21423/jume-v4i2a112](https://doi.org/10.21423/jume-v4i2a112)"
     author: "Maura Varley Gutiérrez, Craig Willey, & Lena L. Khisty"
     q: 2
     i: "?"

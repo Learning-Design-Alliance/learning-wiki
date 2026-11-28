@@ -17,7 +17,7 @@ sources:
 # Teach conflict resolution experientially over an extended period with opportunities to practice skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the null results, the article recommends that conflict orientation training sessions "should cover an extended period of time with opportunities to practice the skills", and cites the view that "Positive conflict resolution is a skill learned only through practice and training need to be taught experientially (Drew, 1987)." It further recommends incorporating conflict handling training into the course of study in school settings and studying groups classified by gender, ethnicity, age and life experiences.
@@ -40,9 +40,6 @@ Based on the null results, the article recommends that conflict orientation trai
 
 ## Claims
 
-- [Conflict orientation scores decreased significantly in both trained and untrained groups, so the decrease cannot be ascribed to the training](../claims/conflict-orientation-decrease-both-groups.md) [~W]
-- [Conflict resolution skills training produced no statistically significant change in college students' conflict handling styles on any of the five MODE subscales](../claims/conflict-training-no-change-handling-styles.md) [~W]
-- [The one-week, one-time training duration was too short to produce statistically significant change in conflict handling styles](../claims/short-one-time-training-insufficient.md) [+W]
 
 ## Related Strategies
 

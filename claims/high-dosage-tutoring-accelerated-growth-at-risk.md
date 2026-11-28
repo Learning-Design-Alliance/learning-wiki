@@ -64,6 +64,6 @@ The brief's own synthesis statement, reviewing the collection of research on hig
 - [High-quality tutoring produces large learning gains cost-effectively, in person and virtually](tutoring-large-cost-effective-gains.md) — a broader claim this one bears on
 - [At the median cutoff, proactive and reactive tutoring show no significant difference in MAP growth, with proactive benefits increasing for students farther below the cutoff](didc-cutoff-null-proactive-benefit-increases-below-cutoff.md) — a narrower finding that bears on this claim
 - [Weak-minded children are capable of being taught if proper methods are employed, but the hope of improvement diminishes with age](feeble-minded-teachable-methods-age-limits.md) — related
-- [SPARK was implemented at high tutoring dosage across all six sites, though session levels differed significantly between schools](spark-implementation-high-dosage-site-differences.md) — a narrower finding that bears on this claim
-- [SPARK tutoring significantly improved early-grade reading achievement (MAP), with an overall effect of 2.8 RIT points (g = .23)](spark-improves-map-reading-achievement.md) — a narrower finding that bears on this claim
-- [Few, if any, schools implemented Quest as designed, with low implementation possibly diluting any impact](quest-low-implementation-fidelity.md) — a narrower finding that bears on this claim
+- SPARK was implemented at high tutoring dosage across all six sites, though session levels differed significantly between schools — a narrower finding that bears on this claim
+- SPARK tutoring significantly improved early-grade reading achievement (MAP), with an overall effect of 2.8 RIT points (g = .23) — a narrower finding that bears on this claim
+- Few, if any, schools implemented Quest as designed, with low implementation possibly diluting any impact — a narrower finding that bears on this claim

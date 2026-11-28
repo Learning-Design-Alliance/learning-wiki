@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2011
 sources:
   - id: blumenfeld-henrike-k-marian-viorica-2011
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3582323/"
-    title: "Blumenfeld Henrike K.; Marian Viorica. (2011). Bilingualism influences inhibitory control in auditory comprehension. Cognition. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3582323/"
+    resource: "https://doi.org/10.1016/j.cognition.2010.10.012"
+    title: "Blumenfeld Henrike K.; Marian Viorica. (2011). Bilingualism influences inhibitory control in auditory comprehension. Cognition. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3582323/ [doi:10.1016/j.cognition.2010.10.012](https://doi.org/10.1016/j.cognition.2010.10.012)"
     author: Blumenfeld Henrike K.; Marian Viorica
     q: 3
     i: "?"

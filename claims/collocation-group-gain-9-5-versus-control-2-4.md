@@ -45,7 +45,7 @@ Paired and independent t-tests on the 40-item medical collocation test: the coll
 
 
 ## Related Claims
-- [The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction](experimental-group-significant-pre-post-gain-corpus-instruction.md) — related
+- The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction — related
 - [Experimental (ABSI) group's achievement scores increased significantly from pre-test to post-test, while the control group's did not](absi-within-group-gain-significant.md) — related
-- [The suggestopedia-based storytelling teaching model produced a larger pretest-to-posttest gain in storytelling skill than conventional teaching in the effectiveness test](suggestopedia-storytelling-model-higher-gain-than-conventional.md) — related
+- The suggestopedia-based storytelling teaching model produced a larger pretest-to-posttest gain in storytelling skill than conventional teaching in the effectiveness test — related
 - [Teaching medical vocabulary through collocations produced higher posttest scores than traditional techniques in Iranian EFL medical students](collocation-instruction-outperforms-traditional-medical-vocabulary-teaching.md) — a broader claim this one bears on

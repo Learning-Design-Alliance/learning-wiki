@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2011
 sources:
   - id: j-durga-prasad-rao-raksha-singh-2011
-    resource: "https://eric.ed.gov/?id=EJ1102746"
-    title: "J. Durga Prasad Rao & Raksha Singh. (2011). Measuring effectiveness of Information, Communication and Technology (ICT) tools in teaching school children: A case study from Chattisgarh state, India. i-manager's Journal of School Educational Technology, 6(3). https://eric.ed.gov/?id=EJ1102746"
+    resource: "https://doi.org/10.26634/jsch.6.3.1376"
+    title: "J. Durga Prasad Rao & Raksha Singh. (2011). Measuring effectiveness of Information, Communication and Technology (ICT) tools in teaching school children: A case study from Chattisgarh state, India. i-manager's Journal of School Educational Technology, 6(3). https://eric.ed.gov/?id=EJ1102746 [doi:10.26634/jsch.6.3.1376](https://doi.org/10.26634/jsch.6.3.1376)"
     author: "J. Durga Prasad Rao & Raksha Singh"
     q: 1
     i: "?"

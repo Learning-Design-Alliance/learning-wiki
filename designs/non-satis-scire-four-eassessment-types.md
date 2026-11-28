@@ -17,7 +17,7 @@ sources:
 # Four e-assessment types designed and implemented in the Non satis scire project
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Non satis scire project, a Dutch national Research & Development project funded by the SURF foundation, involved teacher educators and master students from all 13 Dutch research universities in collaboratively designing, implementing and evaluating formative and summative e-assessments. As the article states, "Four e-assessment types have been addressed: 1) knowledge tests on learning and instruction, 2) providing feedback on students’ plans for research on teaching practice, 3) providing feedback on students’ web-based video clips of teaching practice and 4) digital self-assessments of student-teachers’ reflection." The types were carried out in 27 interventions across the 13 programs.
@@ -37,8 +37,6 @@ The Non satis scire project, a Dutch national Research & Development project fun
 - assessment of student-teachers' competence as new teachers against the Dutch Teacher Standard competencies
 
 ### Claims
-- [Eassessment Formative Use Procedural Outcomes](../claims/eassessment-formative-use-procedural-outcomes.md) [+M]
-- [Eassessment Interventions No Effect Teacher Educators](../claims/eassessment-interventions-no-effect-teacher-educators.md) [~M]
 
 ## Related Designs
 - 

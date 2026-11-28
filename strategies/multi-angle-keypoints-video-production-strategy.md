@@ -17,7 +17,7 @@ sources:
 # Use multiple camera angles, key points, enlargements, and replays to depict essential examination aspects
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 5 studies (3 causal, 1 review, 1 design), `q1`–`q3` · 0 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 4 studies (2 causal, 1 review, 1 design), `q1`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The video production strategy highlights essential assessment aspects through specific filming and editing choices: "Various camera angles, key points, image enlargements, and replays were used to better depict essential aspects of the assessment." Examples include a second camera perspective for reading sagittal measurements, enlarged pictures for marking reference points, and on-screen display of muscle names and key terms such as pain and referred pain.
@@ -42,7 +42,6 @@ The video production strategy highlights essential assessment aspects through sp
 ## Claims
 
 - [Students reported that videos and 3D animations facilitated conceptual understanding via concretization, pausing, slowing down, replaying, and enlarging features](../claims/video-animation-features-student-perspectives.md) [+W]
-- [Limited camera views and poor sound quality are the two main weaknesses of live video observation](../claims/lvo-weaknesses-limited-view-poor-sound.md) [+W]
 - [Increased image rotation and suboptimal camera and monitor angles degrade MIS performance](../claims/image-rotation-camera-angle-degrade-mis-performance.md) [~W]
 - [Fusing pose information from multiple camera views makes the model's pose-related ratings more robust than single-view human judgements, which are limited by participant angle and initial posture.](../claims/multiview-fusion-robust-pose-ratings.md) [+W]
 - [Recording angle alone does not affect self-reported cognitive load during video observation or task execution](../claims/recording-angle-no-cognitive-load-effect.md) [-W]

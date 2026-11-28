@@ -17,7 +17,7 @@ sources:
 # Integrate Facebook into instruction following the seven Chickering and Gamson principles to foster engagement
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article maps its Facebook instructional practices onto the seven principles for improving undergraduate education (Chickering & Gamson, 1987), arguing that "this study provides support for the 7 principles of good practices of improving engagement in undergraduate education (Chickering and Gamson, 1987) along with the Facebook platform". Facebook features extend communication, support collaborative projects, enable prompt feedback, and maximize time on task.
@@ -39,8 +39,6 @@ The article maps its Facebook instructional practices onto the seven principles 
 - student-instructor and student-student relationships
 
 ### Claims
-- [Facebook Interaction Quality Correlated With Grades](../claims/facebook-interaction-quality-correlated-with-grades.md) [+M]
-- [Facebook Activity Type Predicts Grades](../claims/facebook-activity-type-predicts-grades.md) [+M]
 
 ## Related Designs
 - 

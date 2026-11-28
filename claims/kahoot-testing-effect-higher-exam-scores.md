@@ -47,11 +47,11 @@ Pilot quasi-experimental action research study with 49 undergraduate psychology 
 
 ## Related Claims
 - [The authors observed higher engagement, enthusiasm, and peer study-group use in the Kahoot group than in the control group](kahoot-engagement-peer-study-groups-observed.md) — related
-- [Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation](kahoot-fun-engaging-positive-experience.md) — related
-- [Students taught with Kahoot reported significantly higher learning motivation than students taught with paper quizzes](kahoot-higher-motivation-than-paper-quizzes.md) — related
+- Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation — related
+- Students taught with Kahoot reported significantly higher learning motivation than students taught with paper quizzes — related
 - [In a Thai university EFL course, students revising with Kahoot achieved higher adjusted post-test grammar and vocabulary scores than students revising with paper quizzes](kahoot-higher-posttest-performance-than-paper-quizzes.md) — related
 - [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — a broader claim this one bears on
-- [Ten weeks of Kahoot! clicker use produced significantly higher ESP post-test scores than the same instruction without clickers](clicker-use-higher-esp-posttest-scores.md) — related
+- Ten weeks of Kahoot! clicker use produced significantly higher ESP post-test scores than the same instruction without clickers — related
 - [Lecturer-generated summaries spliced into online video lectures improve student recall of lecture content on quizzes](lecturer-generated-summaries-improve-video-recall.md) — related
 - [Engagement with online quizzes is associated with higher practical exam scores](quiz-engagement-linked-to-practical-exam.md) — related
 - [Mid-stake end-of-block assessment scores were significantly higher in the Kahoot!-gamified cardiovascular module than in the non-gamified respiratory module (median paired difference 4.89%, r = 0.31)](kahoot-gamified-module-higher-assessment-scores.md) — related

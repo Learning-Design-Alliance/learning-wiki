@@ -65,4 +65,4 @@ Same formative study: challenge C4 emerged from interviews, with participants no
 
 
 ## Related Claims
-- [Blog commenting promoted interaction among participants but did not achieve collaboration for social construction of knowledge or higher-order competencies such as coaching](blog-commenting-interaction-not-knowledge-construction.md) — related
+- Blog commenting promoted interaction among participants but did not achieve collaboration for social construction of knowledge or higher-order competencies such as coaching — related

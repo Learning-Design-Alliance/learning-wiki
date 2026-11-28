@@ -17,7 +17,7 @@ sources:
 # Adopt constructivist/inquiry strategies (7E and CBL) in chemistry teaching with adequate teacher preparation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Based on the findings, the article recommends that science teachers, especially chemistry teachers, "should employ modern, practical teaching strategies such as the 7E learning cycle model and case -based learning that allow students to construct their own knowledge and actively partic ipate in the learning process." It further recommends equipping teachers with the skills to create environments where all kinds of students learn meaningfully individually or in groups, reviewing the chemistry curriculum to accommodate learner-centered strategies, and providing laboratory facilities.
@@ -40,10 +40,6 @@ Based on the findings, the article recommends that science teachers, especially 
 
 ## Claims
 
-- [Case-based learning yielded the highest attitude mean score, significantly above conventional teaching, but the 7E-versus-CBL attitude difference was not significant](../claims/cbl-attitude-7e-not-significant.md) [+W]
-- [Case-based learning produced the highest chemistry achievement, followed by the 7E learning cycle model, with both exceeding conventional teaching (all pairwise differences significant)](../claims/cbl-highest-achievement-ordering.md) [+W]
-- [Treatment (7E learning cycle, case-based learning, or conventional teaching) has a significant main effect on senior secondary students' chemistry achievement](../claims/treatment-main-effect-chemistry-achievement-adesoji.md) [+W]
-- [Treatment has a significant main effect on students' attitude to chemistry](../claims/treatment-main-effect-chemistry-attitude.md) [+W]
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](../claims/7e-model-higher-science-achievement-secondary.md) [+W]
 
 ## Related Strategies

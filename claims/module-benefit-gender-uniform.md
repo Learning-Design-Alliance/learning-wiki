@@ -46,11 +46,11 @@ Gender-stratified analysis of the quasi-experiment found "significantly higher n
 
 
 ## Related Claims
-- [Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction](pictorial-story-effect-no-gender-or-interaction-difference.md) — related
+- Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction — related
 - [Jigsaw's advantage over conventional instruction held for both male and female students, with no significant main effect of treatment on gender](jigsaw-gender-neutral-attitude-effect.md) — related
 - [Post-instruction gains held across gender subgroups (male and female)](remedial-instruction-gains-by-gender.md) — related
 - [Under concept mapping instruction, male students achieved significantly better than female students in trigonometry](concept-mapping-gender-advantage-males-trigonometry.md) — related
-- [Male students held stronger attitudes toward mathematics than female students](gender-main-effect-mathematics-attitudes.md) — related
+- Male students held stronger attitudes toward mathematics than female students — related
 - [Female students scored higher than male students on the medical English exam in both teaching module groups](female-students-higher-medical-english-exam-scores.md) — related
 - [Female students outperformed males in the live lecture condition, but not in the flipped conditions](gender-difference-live-lecture-gains.md) — related
 - [Students who used the VCell meiosis online-learning module as their only instruction scored significantly higher on a meiosis assessment than students who received traditional lecture alone (d = 0.40)](vcell-meiosis-module-outperforms-lecture.md) — a broader claim this one bears on

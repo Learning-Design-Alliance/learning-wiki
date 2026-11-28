@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: putwain-2025
-    resource: "https://repository.essex.ac.uk/40904/"
-    title: "Putwain, D. W., Nicholson, L. J., & Pekrun, R. (2025). Test anxiety, emotion regulation, and achievement: Lagged and contemporaneous reciprocal relations. Journal of Educational Psychology. https://repository.essex.ac.uk/40904/"
+    resource: "https://doi.org/10.1037/edu0000975"
+    title: "Putwain, D. W., Nicholson, L. J., & Pekrun, R. (2025). Test anxiety, emotion regulation, and achievement: Lagged and contemporaneous reciprocal relations. Journal of Educational Psychology. https://repository.essex.ac.uk/40904/ [doi:10.1037/edu0000975](https://doi.org/10.1037/edu0000975)"
     author: "Putwain, D. W., Nicholson, L. J., & Pekrun, R."
     q: 2
     i: "?"

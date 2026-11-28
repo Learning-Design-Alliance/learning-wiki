@@ -50,6 +50,6 @@ Kingsborough RCT (Sommo et al., 2012; 1,534 students) assessing degree attainmen
 - [Linked learning communities produced no statistically significant or substantively important effects on credit accumulation across six studies](linked-learning-communities-credit-accumulation-no-effect.md) — related
 - [Linked learning communities show no discernible effects on any of five outcome domains for community college students in developmental education](linked-learning-communities-no-discernible-effects-five-domains.md) — a broader claim this one bears on
 - [Linked learning communities show no overall enrollment effect, but statistically significant gender-by-condition interactions on registration at Houston and substantively important differences at Hillsborough](linked-learning-communities-enrollment-gender-interactions.md) — related
-- [A one-semester learning community program at Kingsborough Community College increased six-year degree completion by 4.6 percentage points](kingsborough-learning-communities-six-year-degree-impact.md) — related
-- [Short-term impacts on targeted-subject credits varied by college, with Kingsborough's estimated impacts the largest](learning-community-impacts-vary-by-college.md) — related
-- [Experimental research on developmental education is in extreme shortage, with the Kingsborough learning communities random assignment study the most well-known example](shortage-of-experimental-research-developmental-education.md) — related
+- A one-semester learning community program at Kingsborough Community College increased six-year degree completion by 4.6 percentage points — related
+- Short-term impacts on targeted-subject credits varied by college, with Kingsborough's estimated impacts the largest — related
+- Experimental research on developmental education is in extreme shortage, with the Kingsborough learning communities random assignment study the most well-known example — related

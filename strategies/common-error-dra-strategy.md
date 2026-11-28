@@ -17,7 +17,7 @@ sources:
 # Identify common errors in the first dynamic assessment and have learners correct them in the second assessment and a written DRA
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study added a development-referenced assessment to the post-CRA by determining "the common errors that emerged in the initial DSA and having learners attempt to correct them in the second DSA". A common-error written DRA was then included in the post-CRA, and 86.4% of the common errors were corrected on it, which the authors read as a quantifiable indication of development.
@@ -40,7 +40,6 @@ The study added a development-referenced assessment to the post-CRA by determini
 
 ## Claims
 
-- [Correcting common spoken errors in a second dynamic assessment transfers to a written development-referenced assessment](../claims/common-error-correction-transfers-to-written-dra.md) [+W]
 
 ## Related Strategies
 - 

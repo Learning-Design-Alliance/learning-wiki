@@ -17,7 +17,7 @@ sources:
 # Use GeoGebra-supported pair work with teacher-as-facilitator scaffolding in circle lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that "teachers be encouraged to use GeoGebra software in teaching Mathematics", implemented through an initial instructional intervention introducing the tools, followed by pair work with a step-by-step guide while the teacher acts as facilitator. Students construct diagrams, make conjectures, and reach shared understanding through peer interaction, with GeoGebra acting as the primary scaffold toward the ZPD.
@@ -41,9 +41,6 @@ The article recommends that "teachers be encouraged to use GeoGebra software in 
 
 ## Claims
 
-- [Both groups improved significantly from pre test to post test, with a larger mean gain in the GeoGebra group](../claims/geogebra-circles-paired-gains.md) [+W]
-- [Students reported positive perceptions of GeoGebra for learning circles, with lower confidence in using the software](../claims/geogebra-circles-positive-perceptions.md) [~W]
-- [Year 9 students learning circles with GeoGebra significantly outperformed the control group on the post test](../claims/geogebra-circles-posttest-outperformance.md) [+W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Schedule within-group and between-group discussion sessions on epistemological beliefs in science lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors recommend making epistemological discussion sessions a regular feature of science teaching, since group discussion and student-teacher interaction appeared to drive belief change. Their fourth recommendation states that "within and between groups discussions conducted as part of TAM and EETAM are effective in development of epistemological beliefs. Therefore, this type of discussions sessions should find more place in science lessons." Students defended written arguments (claims, warrants, qualifiers, rebuttals) against other groups.
@@ -46,7 +46,6 @@ The authors recommend making epistemological discussion sessions a regular featu
 - [EETAM produced significantly higher epistemological belief post-test scores than the comparison group, while TAM did not differ from either the comparison group or EETAM](../claims/eetam-significant-over-comparison-tam-not.md) [+W]
 - [Interviews found epistemological belief change themes only in the EETAM group (certain knowledge, omniscient authority, innate ability), with no epistemological findings in the TAM group](../claims/qualitative-eetam-belief-change-tam-none.md) [+W]
 - [The authors interpret the six-week intervention length as insufficient for a significant TAM-versus-EETAM difference in epistemological beliefs](../claims/six-weeks-insufficient-tam-eetam-difference.md) [~W]
-- [Think-pair-share instruction produced more positive epistemological beliefs about physics and physics learning than conventional teacher-centered teaching, including on the PSG, SM/E and CU sub-scales](../claims/tps-improves-epistemological-beliefs-class.md) [+W]
 
 ## Related Strategies
 

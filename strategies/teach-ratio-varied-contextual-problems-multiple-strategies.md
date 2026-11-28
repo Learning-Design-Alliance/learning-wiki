@@ -17,7 +17,7 @@ sources:
 # Teach ratio through varied contextual problem states solved with multiple strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's recommendations for developing proportional reasoning: teaching content should use "verbal contextual problem states" so proportional operations are not perceived as procedural, bringing daily-life problem states into the classroom; different problem types and different problem-solving strategies should be included; students should not be hurried in the transition to operational states; and students should see multiplicative and additive relations and their differences. In the study this took the form of twelve ratio problems solved over six weeks using unit ratio, equivalent fraction, cross-multiplication and change-multiplier strategies, with students sharing solutions on a smart board.
@@ -40,11 +40,6 @@ The article's recommendations for developing proportional reasoning: teaching co
 
 ## Claims
 
-- [Both experimental and control groups improved their proportional reasoning scores from pretest to posttest](../claims/both-groups-pretest-posttest-prt-gains.md) [+W]
-- [Homework solutions showed experimental students using multiple strategies correctly while control students made additive errors](../claims/homework-solutions-show-strategy-and-error-differences.md) [+W]
-- [Students chose different ratio-problem strategies for different problem types, with unit ratio most frequent](../claims/strategy-choice-varies-by-problem-type.md) [+W]
-- [Teaching problem-solving strategies for ratio problems raises sixth-graders' proportional reasoning posttest scores above regular instruction](../claims/strategy-teaching-improves-proportional-reasoning-posttest.md) [+W]
-- [Strategy teaching increased students' use of problem-solving strategies and reduced error types in ratio problems](../claims/strategy-teaching-increases-strategy-use-reduces-errors.md) [+W]
 
 ## Related Strategies
 

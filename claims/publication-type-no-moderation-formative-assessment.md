@@ -50,5 +50,5 @@ Mixed-effects subgroup analysis comparing 33 effect sizes from published article
 - Effect sizes differ significantly by publication type, with master's theses and articles showing higher effects than PhD theses. — reports the opposite
 - [Effect sizes of PBL on science achievement differ significantly by publication type, with conference proceedings showing a negative effect](pbl-effect-differs-by-publication-type.md) — related
 - [Type of publication does not significantly moderate the effect of constructivism on attitudes towards lessons](publication-type-not-significant-moderator-constructivism-attitudes.md) — related
-- [Academic achievement effects of STEM practices differ significantly by publication type and education level but not by lesson type](stem-achievement-moderators-publication-type-education-level.md) — related
+- Academic achievement effects of STEM practices differ significantly by publication type and education level but not by lesson type — related
 - [Education level does not significantly moderate the effect of formative assessment on student learning](education-level-no-moderation-formative-assessment.md) — related

@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-11-05
 sources:
   - id: awofala-2014
-    resource: "https://eric.ed.gov/?id=EJ1059026"
-    title: "Awofala, A. O. A. (2014). Examining Personalisation of Instruction, Attitudes toward and Achievement in Mathematics Word Problems among Nigerian Senior Secondary School Students. International Journal of Education in Mathematics, Science and Technology, 2(4), 273-288. https://eric.ed.gov/?id=EJ1059026"
+    resource: "https://doi.org/10.18404/ijemst.91464"
+    title: "Awofala, A. O. A. (2014). Examining Personalisation of Instruction, Attitudes toward and Achievement in Mathematics Word Problems among Nigerian Senior Secondary School Students. International Journal of Education in Mathematics, Science and Technology, 2(4), 273-288. https://eric.ed.gov/?id=EJ1059026 [doi:10.18404/ijemst.91464](https://doi.org/10.18404/ijemst.91464)"
     author: Awofala, A. O. A.
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the enter-method multiple regression, all eight predictors had statistically significant predictive effects on achievement, and together explained 98% of the variance. [→ Awofala 2014](#awofala-2014)

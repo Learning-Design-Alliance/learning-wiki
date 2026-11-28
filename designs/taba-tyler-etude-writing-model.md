@@ -17,7 +17,7 @@ sources:
 # Etude-writing model adapted from the Taba-Tyler model with four programming steps
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article adapts the Taba-Tyler curriculum model into a procedure for designing piece-specific instrumental etudes. It states that "the following basic steps of programming must be followed when designing an etude": identifying requirements, identifying the distant goal and objectives, selecting and arranging content, and selecting and arranging learning experiences. In this study the steps were instantiated from expert interviews, researcher observation, and analysis of the target pieces, producing etudes that followed the 'known to unknown' and 'simple to complex' principles with written explanations under each exercise.
@@ -39,7 +39,6 @@ The article adapts the Taba-Tyler curriculum model into a procedure for designin
 - overcoming technical and musical performance difficulties in Turkish Music pieces, including coordination between the right hand and the bow, détaché bow technique, and transitions between strings
 
 ### Claims
-- [Cello Etudes Posttest Higher Than Control](../claims/cello-etudes-posttest-higher-than-control.md) [+M]
 
 ## Related Designs
 - 

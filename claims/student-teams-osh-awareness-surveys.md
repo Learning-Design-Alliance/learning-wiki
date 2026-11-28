@@ -46,5 +46,5 @@ Survey-based evaluation within the end-to-end exercise, in which "The high schoo
 
 ## Related Claims
 - [Participants' perceptions of AI in higher education shifted from 20% negative and 40% neutral pre-institute to 0% negative and 90% positive post-institute](ubridge-perception-shift-positive.md) — related
-- [Before treatment, pre-service science teachers' open-ended SUSSI responses were mostly Not Classifiable or Naïve, with few Transitional and no Informed Views](pretest-views-mostly-nc-nv.md) — related
+- Before treatment, pre-service science teachers' open-ended SUSSI responses were mostly Not Classifiable or Naïve, with few Transitional and no Informed Views — related
 - [Providers reported increased skill, knowledge, and confidence after training interventions](provider-confidence-knowledge-skill-increased-after-training.md) — related

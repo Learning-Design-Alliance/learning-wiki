@@ -57,7 +57,7 @@ The review's synthesis reports that 17 studies examined affective outcomes. Stud
 - [ICT-enabled learning may change beliefs and perceptions about girls' capacity and ICT's value](ict-changes-beliefs-perceptions-girls.md) — related
 - [Affective outcomes (satisfaction, confidence, engagement) are consistently positive across ADS modalities but rest predominantly on subjective, short-term measures](ads-affective-outcomes-consistent-subjective.md) — a broader claim this one bears on
 - [Deaf students report high overall perception of MFTM across interest, self-confidence, persistence and motivation](high-student-perception-mftm-four-dimensions.md) — a narrower finding that bears on this claim
-- [Students show deficiencies in improving school performance, group work, problem solving and communication in learning activities with ICT, despite positive attitudes toward technology.](escuela2-students-deficiencies-higher-order.md) — related
+- Students show deficiencies in improving school performance, group work, problem solving and communication in learning activities with ICT, despite positive attitudes toward technology. — related
 - [Student perceptions of AI technology may negatively influence satisfaction with synthetic voices](ai-perception-affects-satisfaction.md) — related
 - [Intervention-group students with knowledge about simulation, desire for simulation education, or belief in its usefulness reported higher satisfaction and self-confidence](simulation-attitudes-linked-satisfaction.md) — related
 - [Meta-analytic effects of PBL on expectancy-value constructs: self-efficacy/control d = 0.403, task value d = 0.587, attitude toward learning d = 0.240](pbl-meta-analysis-expectancy-value-effects.md) — related

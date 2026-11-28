@@ -47,10 +47,10 @@ ANCOVA on the Attitude Towards Social Studies Scale (35 items, reliability .88 i
 ## Related Claims
 - [Creative drama instruction produces significantly higher social studies achievement than traditional instruction when pre-test scores are controlled](creative-drama-improves-social-studies-achievement.md) — related
 - [Creative drama instruction shows no statistically significant effect on retention of social studies knowledge five weeks after instruction](creative-drama-no-significant-retention-effect.md) — related
-- [ICT-supported teaching improved pupils' attitudes toward ICT but not their attitudes toward social studies](ict-treatment-attitude-effects-split.md) — related
+- ICT-supported teaching improved pupils' attitudes toward ICT but not their attitudes toward social studies — related
 - [Descriptively, the creative drama group's retention scores were higher than the control group's despite the non-significant test](creative-drama-descriptive-retention-advantage.md) — related
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
 - [iPod inquiry teaching produced significantly more positive scientific attitudes than regular teaching for third graders](ipod-inquiry-improves-scientific-attitudes.md) — related
 - [Drama-based science teaching improved students' attitudes towards science learning compared with traditional teaching](drama-teaching-improved-attitudes-towards-science.md) — related
-- [Reciprocal teaching produced significantly more favourable attitudes towards Islamic culture than the traditional method](reciprocal-teaching-attitudes-islamic-culture.md) — related
+- Reciprocal teaching produced significantly more favourable attitudes towards Islamic culture than the traditional method — related
 - [Direct instruction strategy improves attitudes toward mathematics among students with learning difficulties](direct-instruction-improves-math-attitudes.md) — related

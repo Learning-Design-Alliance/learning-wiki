@@ -66,4 +66,4 @@ The review reports that training format was rarely reported; three of the four i
 ## Related Claims
 - [Peer supporters in peer support RCTs were primarily recruited from community organizations and required lived experience and a similar diagnosis to service recipients](peer-supporter-recruitment-community-lived-experience.md) — related
 - [Peer supporter supervision was most often weekly and consisted of reviewing fidelity ratings and discussing problems, with supervisors including experienced peers, clinicians, and research staff](peer-supporter-supervision-fidelity-review.md) — related
-- [Task type significantly moderates the effect of peer-led learning: sessions where student leaders facilitate complete problem-based learning tasks yield achievement 0.30 standard deviation units higher than non-PBL sessions](pbl-facilitation-moderates-pll-effect.md) — related
+- Task type significantly moderates the effect of peer-led learning: sessions where student leaders facilitate complete problem-based learning tasks yield achievement 0.30 standard deviation units higher than non-PBL sessions — related

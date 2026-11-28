@@ -47,5 +47,5 @@ Pre-experiment survey of 80 students with 8 YES/NO questions (Table 1). The arti
 ## Related Claims
 - [Students report culture-based activities create an enjoyable and comfortable atmosphere](culture-activities-enjoyable-atmosphere.md) — related
 - [Learners hold positive perceptions of explicit bottom-up listening activities and report increased listening confidence](positive-learner-perceptions-bu-activities.md) — related
-- [Intermediate EFL students hold positive attitudes toward e-portfolio use across awareness, work/activity, and pros and cons](ep-positive-student-attitudes.md) — related
+- Intermediate EFL students hold positive attitudes toward e-portfolio use across awareness, work/activity, and pros and cons — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related

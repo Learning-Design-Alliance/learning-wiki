@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2020
 sources:
   - id: james-wakefield-jessica-k-frawley-2020
-    resource: "https://www.sciencedirect.com/science/article/pii/S0360131519302477?via%3Dihub"
-    title: "James Wakefield & Jessica K. Frawley. (2020). How does students’ general academic achievement moderate the implications of social networking on specific levels of learning performance? Computers & Education. https://www.sciencedirect.com/science/article/pii/S0360131519302477?via%3Dihub"
+    resource: "https://doi.org/10.1016/j.compedu.2019.103694"
+    title: "James Wakefield & Jessica K. Frawley. (2020). How does students’ general academic achievement moderate the implications of social networking on specific levels of learning performance? Computers & Education. https://www.sciencedirect.com/science/article/pii/S0360131519302477?via%3Dihub [doi:10.1016/j.compedu.2019.103694](https://doi.org/10.1016/j.compedu.2019.103694)"
     author: "James Wakefield & Jessica K. Frawley"
     q: 2
     i: "?"

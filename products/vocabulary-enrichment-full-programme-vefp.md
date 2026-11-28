@@ -13,7 +13,7 @@ generated:
 # Vocabulary Enrichment Full Programme (VEFP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Bolton Local Authority literacy catch-up programme for low-attaining Year 7 pupils that combines VEIP, Sounds-Write, and Literacy Plus, with VEIP as its principal component.
@@ -22,8 +22,6 @@ A Bolton Local Authority literacy catch-up programme for low-attaining Year 7 pu
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The Vocabulary Enrichment Full Programme showed no statistically significant impact on Year 7 pupils' reading ability in a pupil-randomised controlled trial](../claims/vefp-no-significant-impact-reading-ability.md) [+M]
-- [Schools combined the three intervention components with considerable variation, and the evaluators concluded the programme would have benefited from a pilot stage](../claims/vefp-component-variation-pilot-needed.md) [~M]
 
 ## Related Products and Programmes
 -

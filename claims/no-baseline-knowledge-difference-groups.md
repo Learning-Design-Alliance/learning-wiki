@@ -46,12 +46,12 @@ Baseline comparison in the quasi-experiment using an independent samples t-test;
 
 ## Related Claims
 - [Nursing students who used a digital game-based head trauma study guide scored significantly higher on post-intervention knowledge than control students](game-based-study-guide-higher-post-knowledge-head-trauma.md) — related
-- [The experimental and control groups did not differ significantly on the pre test](microsoft-mathematics-pretest-equivalence.md) — possibly the same claim (merge candidate)
+- The experimental and control groups did not differ significantly on the pre test — possibly the same claim (merge candidate)
 - [Chatbot and search engine classes showed no significant baseline differences in science learning ability and knowledge before the intervention](class-level-baseline-equivalence-chatbot-vs-search-engine.md) — related
 - [High and low CT groups showed comparable prior coding knowledge before the AICA intervention](comparable-prior-knowledge-high-low-ct.md) — related
-- [Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention](no-pretest-difference-between-scp-and-tp-groups.md) — possibly the same claim (merge candidate)
-- [Game-based and traditional-instruction students show no significant difference in learning achievement at pre-test](game-vs-traditional-no-pretest-difference-system-analysis.md) — possibly the same claim (merge candidate)
+- Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention — possibly the same claim (merge candidate)
+- Game-based and traditional-instruction students show no significant difference in learning achievement at pre-test — possibly the same claim (merge candidate)
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — possibly the same claim (merge candidate)
-- [The two groups did not differ significantly on the pretest before instruction](ecme-pretest-no-difference.md) — possibly the same claim (merge candidate)
+- The two groups did not differ significantly on the pretest before instruction — possibly the same claim (merge candidate)
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — possibly the same claim (merge candidate)
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](no-significant-posttest-difference-elearning-vs-traditional.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: jemma-kim-christina-h-kimm-2017
-    resource: "https://eric.ed.gov/?id=EJ1149575"
-    title: "Jemma Kim & Christina H. Kimm. (2017). Functional Technology for Individuals with Intellectual Disabilities: Meta-Analysis of Mobile Device-Based Interventions. The Journal of Special Education Apprenticeship, 6(1). https://eric.ed.gov/?id=EJ1149575"
+    resource: "https://doi.org/10.58729/2167-3454.1058"
+    title: "Jemma Kim & Christina H. Kimm. (2017). Functional Technology for Individuals with Intellectual Disabilities: Meta-Analysis of Mobile Device-Based Interventions. The Journal of Special Education Apprenticeship, 6(1). https://eric.ed.gov/?id=EJ1149575 [doi:10.58729/2167-3454.1058](https://doi.org/10.58729/2167-3454.1058)"
     author: "Jemma Kim & Christina H. Kimm"
     q: 2
     i: "?"

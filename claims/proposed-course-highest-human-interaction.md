@@ -48,5 +48,5 @@ The comparison in Table 5 found the proposed course integrates synchronous and a
 - [Proposed course is the only compared course with individualized expert feedback on assignments](proposed-course-only-individualized-expert-feedback.md) — related
 - [Synchronous online discussions produce higher behavioral, emotional, and cognitive engagement than asynchronous online discussions in online math courses](synchronous-discussion-increases-engagement.md) — related
 - [LIWC analysis shows synchronous messages carry more social and emotional language while asynchronous notes carry more cognitive-processing language](liwc-social-emotional-cognitive-mode-differences.md) — related
-- [Interactive synchronous lessons yielded larger effects than lectures for affective outcomes versus asynchronous learning](interactive-lesson-moderator-sol-affective.md) — related
+- Interactive synchronous lessons yielded larger effects than lectures for affective outcomes versus asynchronous learning — related
 - [Affectively, the quasi-synchronous Discord modality showed the most positive and least negative sentiment profile of the three modalities](quasi-synchronous-discord-most-positive-affect.md) — related

@@ -47,5 +47,5 @@ Authors' interpretation (type e) in the Discussion explaining the significant su
 ## Related Claims
 - [The e-PBL program improved systematicity and self-confidence but not healthy skepticism, intellectual eagerness/curiosity, or intellectual fairness subscales](e-pbl-subscales-mixed-gains.md) — related
 - [Findings from other postgraduate specialties suggest PBL and CBL improve performance, knowledge and confidence, but overall RCT quality in this field is deemed unsatisfactory](other-postgraduate-specialty-reviews-pbl-cbl-quality-unsatisfactory.md) — a broader claim this one bears on
-- [No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest](no-significant-ct-disposition-differences-among-groups.md) — reports the opposite
-- [Gains in problem-solving self-confidence and self-control persist at retention test, but avoidance and total inventory scores regress](cartoon-pbl-retention-subdimensions.md) — related
+- No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — reports the opposite
+- Gains in problem-solving self-confidence and self-control persist at retention test, but avoidance and total inventory scores regress — related

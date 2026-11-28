@@ -52,7 +52,7 @@ Post-training comparison across the seven dimensions of the Critical Thinking Ab
 - [AI-enabled personalized teaching improved several CTDI-CV subdimensions but not critical thinking self-confidence or cognitive maturity](ctdi-cv-subdimension-effects-mixed.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - [All critical thinking subscales except inquisitiveness improved after DBSS; inquisitiveness showed no significant change](dbss-cctdi-subscales-except-inquisitiveness-improve.md) — related
-- [No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest](no-significant-ct-disposition-differences-among-groups.md) — related
+- No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — related
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [New nurses in TA+CBL teaching rounds achieve higher case analysis scores than nurses in CBL-only rounds](ta-cbl-rounds-higher-case-analysis-scores.md) — related
 - [TA+CBL teaching rounds yield higher overall critical thinking ability scores than CBL-only rounds](ta-cbl-rounds-higher-critical-thinking-total.md) — a broader claim this one bears on

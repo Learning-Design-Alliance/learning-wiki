@@ -46,4 +46,4 @@ Per-case analysis in the same controlled study (Table 1 reports OR 4.05, 95% CI 
 
 ## Related Claims
 - [Simulation-trained students were significantly more successful in approaching stab wound injury and potential great vessel injury complications](simulation-success-stab-wound-great-vessel-case.md) — related
-- [Most students solved BioWorld cases, and successful solvers took less time and fewer actions than unsuccessful solvers](bioworld-successful-solvers-faster-fewer-actions.md) — related
+- Most students solved BioWorld cases, and successful solvers took less time and fewer actions than unsuccessful solvers — related

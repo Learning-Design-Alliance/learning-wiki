@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: feller-et-al-2014
-    resource: "https://eric.ed.gov/?id=ED562722"
-    title: "Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page. (2014). Compared to what? Estimating Causal Effects for Latent Subgroups to Understand Variation in the Impacts of Head Start by Alternate Child Care Setting. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562722"
+    resource: "https://doi.org/10.2139/ssrn.2534811"
+    title: "Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page. (2014). Compared to what? Estimating Causal Effects for Latent Subgroups to Understand Variation in the Impacts of Head Start by Alternate Child Care Setting. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562722 [doi:10.2139/ssrn.2534811](https://doi.org/10.2139/ssrn.2534811)"
     author: Avi Feller, Todd Grindal, Luke Miratrix, Lindsay C. Page
     q: 2
     i: "?"
@@ -48,5 +48,5 @@ From the Findings/Results section of the HSIS latent-subgroup re-analysis. The a
 - [The effect of the offer of Head Start differs by the alternative child care type a child would otherwise receive](head-start-effect-varies-by-alternative-care-type.md) — related
 - [Head Start shows larger effects on cognitive outcomes relative to non-center care than relative to center care, with non-zero effects only for Non-Center Compliers](head-start-larger-effect-noncenter-compliers.md) — related
 - [For Non-Center Compliers, the Head Start effect on PPVT appears to persist moderately, while WJ-III effects show little persistence](ppvt-persists-wj3-does-not-noncenter-compliers.md) — related
-- [Head Start impacts on children's PPVT receptive vocabulary scores are larger in communities with lower availability of non-Head Start child care options](child-care-availability-moderates-head-start-ppvt-impact.md) — related
+- Head Start impacts on children's PPVT receptive vocabulary scores are larger in communities with lower availability of non-Head Start child care options — related
 - [Head Start's vocabulary impacts are concentrated among children who would otherwise receive home-based care, with no average advantage over other center-based alternatives](counterfactual-care-type-moderates-head-start-impacts.md) — a broader claim this one bears on

@@ -17,7 +17,7 @@ sources:
 # Same-year-level classmate peer coaching as an advantage over hierarchical senior-to-junior mentoring
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article advances a model in which Buddies and Buddy Leaders are identified within the same year group, so that peer networks "can progress throughout the entire degree" rather than being lost when senior mentors graduate, as happens in hierarchical models. The authors argue this enables students to develop networks, friendships, and close rapport with peers, stimulating a relationship based on equality, and that improved pass rates may persist beyond first year, further strengthening later retention.
@@ -39,7 +39,6 @@ The article advances a model in which Buddies and Buddy Leaders are identified w
 - retention and persistence through the degree program
 
 ### Claims
-- [Sbs Participants Higher Pass Rate Than Non Participants](../claims/sbs-participants-higher-pass-rate-than-non-participants.md) [+M]
 
 ## Related Designs
 - 

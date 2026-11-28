@@ -19,7 +19,7 @@ sources:
 # STAR
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A remedial reading programme for high-school students with serious literacy problems, offered within High School Redirection schools.
@@ -31,7 +31,6 @@ A remedial reading programme for high-school students with serious literacy prob
 - **The STAR Educational Program: a seven-part theory-based blended learning intervention for primary care antibiotic prescribing**: The STAR Educational Program is a blended learning intervention for primary care prescribers comprising online reflection on clinicians' own practice, research evidence and guidelines, a practice-based seminar on the practice's own prescribing and local urine-sample resistance data, communication skills training with videos of simulated patients, reflection on own cases, a web forum and a booster session. The article describes "a seven part, theory-based blended learning program" evaluated in a randomised controlled trial with 244 GPs and Nurse Practitioners and 68 practices. (Bekkers Marie-Jet et al. (2010))
 
 ### Claims
-- [The Edmark Reading Program produced significantly larger gains in estimated oral reading fluency than regular classroom reading instruction in third-grade students with disabilities](../claims/edmark-program-increased-orf-gains-third-grade-disabilities.md) [+M]
 - [Participants judged the research evidence and guidelines, the online communication skills examples, and practice-specific prescribing and resistance data the most influential STAR components](../claims/star-most-influential-components-evidence-communication-data.md) [+M]
 
 ## Related Products and Programmes

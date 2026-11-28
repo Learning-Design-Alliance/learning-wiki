@@ -49,4 +49,4 @@ Interview-based finding from the equity section of the case studies. The report 
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
 - [Case-study states use performance-based assessments to provide more opportunities for students to demonstrate mastery of skills and content](performance-assessments-expand-mastery-demonstration-opportunities.md) — related
 - [The literature contains a gap regarding the development of assessments based on learning styles](learning-styles-assessment-development-gap.md) — related
-- [Item-by-implementation instability is substantial: a model can be reliable on some items and unreliable on others, varying across studies and training regimes](item-implementation-instability-scoring.md) — related
+- Item-by-implementation instability is substantial: a model can be reliable on some items and unreliable on others, varying across studies and training regimes — related

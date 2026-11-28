@@ -78,7 +78,7 @@ Same longitudinal survey analysis (Lowell, 2022); the review notes confidence in
 - [Short-term creativity interventions can be effective in changing creativity positively](short-term-interventions-change-creativity.md) — related
 - [Teachers oriented towards students and changing students' conceptions are associated with students reporting deeper approaches to learning](teacher-orientation-deep-approaches.md) — related
 - [Training facilitates belief change particularly when it encourages reflection of beliefs and teachers gain practical experience in inclusive classrooms](belief-change-reflection-plus-practical-inclusive-experience.md) — related
-- [The motivation movement shifted teacher attention from textbooks and lesson plans to the learning process and pupil attitude](motivation-emphasis-shifts-teacher-attention-to-learning-process.md) — related
+- The motivation movement shifted teacher attention from textbooks and lesson plans to the learning process and pupil attitude — related
 - [Short-duration TPACK-based professional development improved teachers' ML knowledge and interest (ML4STEM)](ml4stem-teacher-pd-initial-evidence.md) — related
 - [Teachers Feel Confident to Teach AI but Many Not in the Short-Term Without Specific Training](teachers-confident-but-need-training.md) — related
 - [Preschool teachers with no coding background shifted from initial CS-related resistance to voluntary ownership of coding instruction after brief PD and curriculum implementation](teachers-shifted-resistance-to-ownership.md) — a narrower finding that bears on this claim
@@ -87,7 +87,7 @@ Same longitudinal survey analysis (Lowell, 2022); the review notes confidence in
 - [Short targeted workshops improve frailty screening use, knowledge, self-confidence, and attitudes](short-workshops-improve-frailty-screening-knowledge.md) — a narrower finding that bears on this claim
 - [Process evaluation found a shift away from teaching procedures towards problem-solving, with increased use of discussion, objects and diagrams, but wide variation across schools](maths-mastery-process-shift-to-problem-solving.md) — related
 - [Teachers' initially negative attitudes toward pre-school cooperative group work changed positively after implementation](teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) — related
-- [A one-year PD program emphasizing IBI significantly increased middle school science teachers' overall belief about IBI from pre- to post-survey.](pd-increased-teacher-beliefs-ibi.md) — a narrower finding that bears on this claim
+- A one-year PD program emphasizing IBI significantly increased middle school science teachers' overall belief about IBI from pre- to post-survey. — a narrower finding that bears on this claim
 - [Providers reported increased skill, knowledge, and confidence after training interventions](provider-confidence-knowledge-skill-increased-after-training.md) — related
 - [In one uncontrolled pre-post study, self-reported creative self-efficacy and psychological empowerment responses fell overall from pretest to posttest but rose significantly from pretest to posttest in 2023](hcd-workshop-gains-year-interaction.md) — related
 - [Longer-serving clinical faculty show lower preference for teacher-centeredness, suggesting teaching conceptions shift with experience](longer-serving-faculty-less-teacher-centered.md) — related

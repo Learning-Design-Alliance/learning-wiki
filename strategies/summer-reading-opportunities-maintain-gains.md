@@ -17,7 +17,7 @@ sources:
 # Provide summer reading and writing opportunities to maintain school-year gains for at-risk students
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors note that "in order to help maintain the progress at-risk students made during the school year, opportunities need to be provided for them to read and write during the summer months". They cite research showing students in primary and elementary grades lose much of their reading ability when they do not read during summer, and that students from lower socio-economic backgrounds suffer greater summer reading loss.
@@ -38,7 +38,6 @@ The authors note that "in order to help maintain the progress at-risk students m
 
 ## Claims
 
-- [At-risk tutored students gained nearly 20 NCE points while non-tutored at-risk peers declined from fall to spring](../claims/nce-growth-tutored-versus-non-tutored-decline.md) [~W]
 
 ## Related Strategies
 

@@ -46,5 +46,5 @@ The same thematic analysis reports that funding "accelerated the fellowship esta
 
 ## Related Claims
 - [Equity commitments in technology adoption face ongoing constraints from infrastructure, funding, and organizational capacity](equity-commitments-constrained-infrastructure-capacity.md) — related
-- [deKieffer initiated the International Fellowship Award in the 1980s to support international professional leadership in educational technology](international-fellowship-award-ect-foundation.md) — related
+- deKieffer initiated the International Fellowship Award in the 1980s to support international professional leadership in educational technology — related
 - [Programs cite lack of funding, limited simulation lab or equipment access, and lack of faculty expertise or availability as barriers to simulation implementation](simulation-barriers-funding-faculty-expertise.md) — related

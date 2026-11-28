@@ -46,7 +46,7 @@ The article reports, citing prior work [17], that "teachers reported needing mor
 
 ## Related Claims
 - [Explicitly discussing that feeling stupid is a legitimate part of science reduced educator disengagement in NITARP](nitarp-feeling-stupid-discussion-reduces-disengagement.md) — related
-- [Lack of support and infrastructure at the school level hinders curricular change implementation](meso-lack-support-infrastructure-hinders-implementation.md) — a broader claim this one bears on
+- Lack of support and infrastructure at the school level hinders curricular change implementation — a broader claim this one bears on
 - [Despite calls to connect professional development to the curriculum, there is limited guidance on how to do so](limited-guidance-connecting-pd-to-curriculum.md) — related
 - [Task design balancing challenge and accessibility determines the success of AI-powered collaborative learning environments](task-design-challenge-accessibility-balance-ai-collaborative.md) — related
 - [Competence frustration is indirectly and positively associated with teacher-rated passive disengagement via reduced subjective vitality](competence-frustration-passive-disengagement-vitality.md) — related

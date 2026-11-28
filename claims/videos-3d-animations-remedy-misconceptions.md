@@ -47,7 +47,7 @@ Quasi-experiment with two intact vocational high school classes, one using video
 
 ## Related Claims
 - [The quantity of videos and 3D animations was related to success in remedying misconceptions: where materials were quite limited, incorrect or partly true answers remained high](material-quantity-related-to-misconception-remediation.md) — a narrower finding that bears on this claim
-- [Vocational high school students held various misconceptions about basic computer system units, including processor, main board, ethernet card, video card, sound card, memory, hard disk, optical disks, and monitor](misconceptions-basic-computer-units.md) — a narrower finding that bears on this claim
+- Vocational high school students held various misconceptions about basic computer system units, including processor, main board, ethernet card, video card, sound card, memory, hard disk, optical disks, and monitor — a narrower finding that bears on this claim
 - [Students reported that videos and 3D animations facilitated conceptual understanding via concretization, pausing, slowing down, replaying, and enlarging features](video-animation-features-student-perspectives.md) — related
 - [Using videos and 3D animations in classroom activities versus as homework produced no statistically significant difference in post-test conceptual understanding scores](videos-3d-animations-classroom-vs-homework-no-difference.md) — related
 - [All ten multimedia treatment conditions produced significant pre-to-post achievement gains with medium or high effect sizes](all-treatments-produced-significant-gains.md) — a broader claim this one bears on

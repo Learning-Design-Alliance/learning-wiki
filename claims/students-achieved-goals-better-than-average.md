@@ -12,8 +12,8 @@ newest_evidence: 2004
 source_checked: 2026-10-20
 sources:
   - id: palmer-2004
-    resource: "https://hdl.handle.net/1808/10978"
-    title: "Palmer, Susan B.; Wehmeyer, Michael L.; Gipson, Krista; Agran, Martin. (2004). Promoting access to the general curriculum by teaching self-determination skills. Exceptional Children, 70(4), 427-439. https://hdl.handle.net/1808/10978"
+    resource: "https://doi.org/10.1177/001440290407000403"
+    title: "Palmer, Susan B.; Wehmeyer, Michael L.; Gipson, Krista; Agran, Martin. (2004). Promoting access to the general curriculum by teaching self-determination skills. Exceptional Children, 70(4), 427-439. https://hdl.handle.net/1808/10978 [doi:10.1177/001440290407000403](https://doi.org/10.1177/001440290407000403)"
     author: Palmer, Susan B.; Wehmeyer, Michael L.; Gipson, Krista; Agran, Martin
     q: 2
     i: "?"
@@ -52,4 +52,4 @@ Outcome finding from the same alternating-treatments study of middle school stud
 - [Middle school students with intellectual disabilities taught problem-solving or study planning skills showed significantly more capacity on the targeted skill than students in the alternating control group](self-determination-instruction-increased-targeted-skill-capacity.md) — related
 - [All four students achieved above the performance levels teachers expected on the Goal Attainment Scale, exceeding their personal goals by 10% to 20%](students-exceeded-teacher-gas-expectations.md) — possibly the same claim (merge candidate)
 - [Goal setting improves performance](goal-setting-improves-performance.md) — related
-- [The family-involved SDLMI significantly improves goal attainment in Korean language of middle school students with disabilities who exhibit problem behavior](family-involved-sdlmi-improves-goal-attainment.md) — related
+- The family-involved SDLMI significantly improves goal attainment in Korean language of middle school students with disabilities who exhibit problem behavior — related

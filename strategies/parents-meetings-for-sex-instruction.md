@@ -17,7 +17,7 @@ sources:
 # Hold parents' meetings at which a principal, doctor, or minister persuades parents to give sex instruction at home and to permit class and lecture instruction at school.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 theoretical), `q1` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 This strategy enlists administrators to educate parents directly about sex instruction. At parents' meetings, "the principal, a doctor, a minister or some other earnest and well-educated man can show the parents the need and possibility of giving their children instruction in sex in the home." The essay judges that "this sort of education of the parents can go a long way toward removing the ban on the consideration of sex," making it a root-level lever an earnest administrator can use.
@@ -39,9 +39,6 @@ This strategy enlists administrators to educate parents directly about sex instr
 
 ## Claims
 
-- [Instruction in sexual matters is held by authorities to be the best and most powerful means of prevention, though not a cure-all, and the alternative to good instruction is bad instruction rather than silence.](../claims/sex-instruction-best-means-of-prevention.md) [+W]
-- [The school is the only organized agency that can assure sex instruction reaches all children, since the home and free literature cannot be relied upon](../claims/school-only-agency-reaching-all-children-sex-instruction.md) [+W]
-- [Biology courses alone are judged inadequate for sex instruction and should be supplemented by more personal and direct means such as special lectures.](../claims/biology-courses-inadequate-alone.md) [+W]
 
 ## Related Strategies
 

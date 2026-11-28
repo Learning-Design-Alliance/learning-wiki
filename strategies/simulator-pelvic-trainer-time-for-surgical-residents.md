@@ -17,7 +17,7 @@ sources:
 # Increase residents' time on simulators, pelvic trainers and cadaver courses to build surgical skill and confidence
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends expanding simulation-based training during residency: pelvic trainer exercise and simulations are described as having "been proven to be of paramount importance", and the authors argue that "The longer is the time spent on the simulator, the greater are the surgical abilities achieved by the resident". They further suggest cadaver courses and, citing Rogers et al., an extension of the years of residency like the European model, as strategies to implement residents' surgical training.
@@ -38,9 +38,6 @@ The article recommends expanding simulation-based training during residency: pel
 
 ## Claims
 
-- [Confidence to perform hysterectomy varies sharply by surgical approach among surveyed Italian residents](../claims/hysterectomy-confidence-varies-by-approach.md) [+W]
-- [Most surveyed Italian senior residents had never performed a hysterectomy by any surgical approach, and few exceeded the 30-procedure learning-curve threshold](../claims/italian-residents-never-performed-hysterectomy-survey.md) [+W]
-- [Most surveyed Italian residents had never performed an operative vaginal delivery and do not feel confident performing one](../claims/italian-residents-operative-vaginal-delivery-inexperience.md) [+W]
 
 ## Related Strategies
 

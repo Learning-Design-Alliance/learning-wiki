@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: chappell-2015
-    resource: "https://jolt.merlot.org/2015/vol11no2.htm"
-    title: "Chappell, S., Arnold, P., Nunnery, J., & Grant, M. (2015). An Examination of an Online Tutoring Program's Impact on Low-Achieving Middle School Students' Mathematics Achievement. Online Learning, 19(5). https://jolt.merlot.org/2015/vol11no2.htm"
+    resource: "https://doi.org/10.24059/olj.v19i5.694"
+    title: "Chappell, S., Arnold, P., Nunnery, J., & Grant, M. (2015). An Examination of an Online Tutoring Program's Impact on Low-Achieving Middle School Students' Mathematics Achievement. Online Learning, 19(5). https://jolt.merlot.org/2015/vol11no2.htm [doi:10.24059/olj.v19i5.694](https://doi.org/10.24059/olj.v19i5.694)"
     author: "Chappell, S., Arnold, P., Nunnery, J., & Grant, M."
     q: 2
     i: "?"

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: quiñones-camacho-laura-e-2019
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6969345/"
-    title: "Quiñones-Camacho Laura E., Fishburn Frank A., Camacho M. Catalina, Wakschlag Lauren S., Perlman Susan B. (2019). Cognitive flexibility-related prefrontal activation in preschoolers: A biological approach to temperamental effortful control. Developmental Cognitive Neuroscience. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6969345/"
+    resource: "https://doi.org/10.1016/j.dcn.2019.100651"
+    title: "Quiñones-Camacho Laura E., Fishburn Frank A., Camacho M. Catalina, Wakschlag Lauren S., Perlman Susan B. (2019). Cognitive flexibility-related prefrontal activation in preschoolers: A biological approach to temperamental effortful control. Developmental Cognitive Neuroscience. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6969345/ [doi:10.1016/j.dcn.2019.100651](https://doi.org/10.1016/j.dcn.2019.100651)"
     author: Quiñones-Camacho Laura E., Fishburn Frank A., Camacho M. Catalina, Wakschlag Lauren S., Perlman Susan B.
     q: 3
     i: "?"

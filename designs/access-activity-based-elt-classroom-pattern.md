@@ -17,7 +17,7 @@ sources:
 # Access classroom practices: activity-based, technology-supported English teaching without examination pressure
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Access classroom combines multimedia-rich facilities (multimedia, computer, CDs, white board, UPS) with activity-based teaching and continuous rather than high-stakes assessment. Teachers "teach English language through; showing movies, role plays, group work, peer work, songs, video and board games etc. which are not common in Pakistani public schools." Teachers and students may rearrange the classroom to their needs, and both are free of pass-fail examination pressure, which the article contrasts with the chalk-and-talk, Grammar Translation Method of public schools.
@@ -37,7 +37,6 @@ The Access classroom combines multimedia-rich facilities (multimedia, computer, 
 - Development of English linguistic competence and performance across listening, speaking, reading and writing
 
 ### Claims
-- [Access Program Outperforms Public Schools Elt Posttest](../claims/access-program-outperforms-public-schools-elt-posttest.md) [+M]
 
 ## Related Designs
 - 

@@ -45,5 +45,5 @@ Theoretical argument in the Discussion, not a tested result. The authors report 
 
 
 ## Related Claims
-- [Biology courses alone are judged inadequate for sex instruction and should be supplemented by more personal and direct means such as special lectures.](biology-courses-inadequate-alone.md) — related
+- Biology courses alone are judged inadequate for sex instruction and should be supplemented by more personal and direct means such as special lectures. — related
 - [The impact of AI on learning, motivation, and meaning differs by life stage: AI functions as a supplement for those with established skills but risks bypassing foundational experiences for younger learners](ai-benefits-differ-by-developmental-stage.md) — related

@@ -17,7 +17,7 @@ sources:
 # Experiential learning-based Mathematics teaching material for fifth-grade volume of cube and beam
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A student-centered Mathematics teaching material developed on Kolb's four-stage experiential cycle, evaluated in this study against conventional material consisting only of content and questions. The conventional material the schools used was "still abstract, not accompanied by the visualization of the material". The experiential material instead starts from concrete experience with picture illustrations that "can clarify the material content, increase the attractiveness, and reduce the students' boredom", then moves through reflection, conceptualization, and application. It was tested with a 30-question multiple-choice instrument (reliability 0.730 via ITEMAN).
@@ -38,7 +38,6 @@ A student-centered Mathematics teaching material developed on Kolb's four-stage 
 
 ### Claims
 - [Experiential Material Improves Math Cognitive Ability](../claims/experiential-material-improves-math-cognitive-ability.md) [+M]
-- [Posttest Mean Experimental 75 71 Control 63 72](../claims/posttest-mean-experimental-75-71-control-63-72.md) [+M]
 
 ## Related Designs
 - 

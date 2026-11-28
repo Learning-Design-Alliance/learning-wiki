@@ -70,7 +70,7 @@ Analytical illustration from the essay (Corinne's Shibboleth): the authors descr
 
 ## Related Claims
 
-- [Experts' ontological choices about the same physical phenomenon are context-dependent](expert-ontological-choices-context-dependent.md) — a broader claim this one bears on
+- Experts' ontological choices about the same physical phenomenon are context-dependent — a broader claim this one bears on
 - [Students fail to coordinate the multiple, ontologically conflicting descriptions embedded in physicists' language, which may produce patterns interpreted as misconceptions](students-fail-to-coordinate-conflicting-descriptions.md) — related
 - [Students overextend and misapply metaphorical systems in physicists' language, and some QM difficulties can be explained as difficulties with language](students-overextend-physics-metaphors.md) — related
 - [Different disciplinary groups interpret the notation for partial derivatives differently, with physicists focusing on internal mechanics and mathematicians expecting subscript to indicate differentiation](disciplinary-notation-interpretation-differences.md) — a narrower finding that bears on this claim

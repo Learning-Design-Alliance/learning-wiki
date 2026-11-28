@@ -46,5 +46,5 @@ Quasi-experimental pre-test/post-test study with related-samples t-tests in SPSS
 
 ## Related Claims
 - [Students who played the tutor role in fixed-role peer tutoring show statistically significant Reading Self-Concept gains, whereas tutees in fixed tutoring and students in reciprocal tutoring show no significant gains](tutor-role-fixed-tutoring-rsc-significant-gains.md) — related
-- [The TextNow programme produced no statistically significant difference in enjoyment of reading or motivation to read compared with the comparison group](textnow-secondary-reading-attitudes-null.md) — related
+- The TextNow programme produced no statistically significant difference in enjoyment of reading or motivation to read compared with the comparison group — related
 - [Assignment to BookNook tutoring produces a small but statistically significant increase in reading growth on the NWEA MAP for grade 1-4 students](booknook-small-positive-map-reading-growth.md) — related

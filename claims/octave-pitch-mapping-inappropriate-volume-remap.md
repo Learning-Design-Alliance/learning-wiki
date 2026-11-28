@@ -48,4 +48,4 @@ This is the authors' interpretation following the pilot test, not a measured com
 - [In preliminary acoustic testing, stereo position was interpreted as 3D rather than 2D, and loudness and pitch differences were hardly quantifiable](acoustic-stereo-3d-misperception-loudness-pitch-hard.md) — related
 - Pitch is the most commonly used auditory dimension in astronomy sonification, while uncertainties are generally not represented and little extensive testing of sound mappings has occurred — a broader claim this one bears on
 - Multi-parameter sonification of stellar evolution maps luminosity to frequency and temperature to vibrato rate, with vibrato proving efficient for discrimination — related
-- [Prolonged practice yields no evidence of improvement in discrimination for the intensity of sound](no-practice-improvement-intensity-discrimination.md) — related
+- Prolonged practice yields no evidence of improvement in discrimination for the intensity of sound — related

@@ -17,7 +17,7 @@ sources:
 # Extend classroom observations of nonsense-syllable retention to obtain statistical evidence on long-term retention and recall
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The author recommends that instructors in educational psychology extend observations of the kind reported here across more students, in order to obtain statistical evidence about the possibilities and nature of long-term retention and recall of nonsense syllables. The strategy treats the classroom demonstration as a seed for larger, aggregable data collection rather than a one-off anecdote.
@@ -38,9 +38,6 @@ The author recommends that instructors in educational psychology extend observat
 
 ## Claims
 
-- [Follow-up testing of thirteen classmates showed variable retention: one near-complete auditory recall, one perfect reconstruction, five unable to arrange the syllables, and seven scores ranging from 2 to 48 steps](../claims/classmate-reconstruction-test-variable-retention.md) [+W]
-- [Incidental learning of nonsense syllables with no intent to secure permanence can nonetheless be retained long term](../claims/incidental-learning-no-intent-permanence-retention.md) [+W]
-- [A student spontaneously recalled a list of ten nonsense syllables some nine months after incidental learning, with only two minor auditory errors and correct order](../claims/spontaneous-nine-month-recall-nonsense-syllables.md) [+W]
 
 ## Related Strategies
 - 

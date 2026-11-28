@@ -17,7 +17,7 @@ sources:
 # Incorporate 20+ minutes of daily curricular physical activity breaks tied to academic content in elementary classrooms
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that elementary teachers embed daily physical activity breaks of 20+ minutes into academic lessons, stating "Elementary teachers should be encouraged to incorporate PA during their lessons in the classroom setting". In the pilot, breaks related to the math and reading content being taught, and the teacher received a 30-minute training plus activity break cards and web resources. The authors conclude this allotment of time does not detract from performance outcomes.
@@ -41,8 +41,6 @@ The article recommends that elementary teachers embed daily physical activity br
 
 ## Claims
 
-- [Classroom PA intervention students scored significantly higher on CBM mathematics fluency than control students at the final time point](../claims/pa-intervention-higher-cbm-math-time3.md) [+W]
-- [The PA intervention's benefit appeared in mathematics but not significantly in reading outcomes](../claims/pa-intervention-more-beneficial-for-mathematics.md) [+W]
 
 ## Related Strategies
 

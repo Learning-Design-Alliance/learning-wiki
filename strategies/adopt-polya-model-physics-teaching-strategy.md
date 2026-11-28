@@ -17,7 +17,7 @@ sources:
 # Adopt Polya problem-solving teaching in senior secondary physics and train teachers in it
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that the Polya model produced better PTCE performance "irrespective of the scoring level", the authors recommend that use of the Polya Model be encouraged in senior secondary physics teaching, that pre-service physics teachers be exposed to the model during training, and that refresher training be organized for practicing teachers. They further recommend that textbook authors incorporate problem-solving models of teaching in new editions so that both teachers and students are encouraged to use them.
@@ -41,9 +41,6 @@ Based on the finding that the Polya model produced better PTCE performance "irre
 
 ## Claims
 
-- [Senior secondary students taught current electricity with the Polya Problem-Solving Model performed better on the PTCE than students taught by lecture method](../claims/polya-model-beats-lecture-current-electricity.md) [+W]
-- [No significant performance difference between male and female students taught with the Polya Problem-Solving Model](../claims/polya-model-no-gender-difference.md) [~W]
-- [Performance under the Polya Problem-Solving Model differed significantly by scoring level, with high scorers gaining most](../claims/polya-model-scoring-level-differences.md) [~W]
 
 ## Related Strategies
 

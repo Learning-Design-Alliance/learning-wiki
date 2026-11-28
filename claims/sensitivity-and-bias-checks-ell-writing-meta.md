@@ -105,7 +105,7 @@ Publication bias assessment using funnel plots, trim-and-fill, and Egger's regre
 - Funnel plot asymmetry indicates publication bias among the STEM dissertations analyzed — related
 - Egger's regression found no statistically significant evidence of publication bias among the 28 collected studies — related
 - [Funnel-plot asymmetry suggests small studies with negative or null results may be missing from the simulation-versus-clinical meta-analysis](funnel-plot-missing-negative-studies.md) — related
-- [Trim-and-fill analyses suggest publication bias affected three of the four meta-analyses, indicating true mean effects may be lower than originally reported.](tier2-k3-publication-bias-lower-true-effects.md) — related
+- Trim-and-fill analyses suggest publication bias affected three of the four meta-analyses, indicating true mean effects may be lower than originally reported. — related
 - Sensitivity analyses found no evidence of publication bias in the meta-analysis — related
 - Publication bias tests and sensitivity analyses support the robustness of the pooled bilingual teaching effects — related
 - Pooled effects are robust in sensitivity analyses, but 10 of 13 studies carry serious risk of bias and publication bias is indicated — related

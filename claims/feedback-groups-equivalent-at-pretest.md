@@ -47,4 +47,4 @@ Pretest comparison of the two intact classes (n=15 each) on the 20-item fill-in-
 ## Related Claims
 - [Both explicit correction and or-choice feedback improved beginner EFL learners' accurate use of English tense markers over a ten-session instructional period](both-feedback-types-improve-tense-markers.md) — related
 - [Explicit correction was more effective than implicit or-choice feedback for beginner Iranian EFL learners' production of English tense markers](explicit-correction-outperforms-or-choice-tense-markers.md) — related
-- [The two groups did not differ significantly on the pretest before instruction](ecme-pretest-no-difference.md) — related
+- The two groups did not differ significantly on the pretest before instruction — related

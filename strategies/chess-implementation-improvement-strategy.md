@@ -17,7 +17,7 @@ sources:
 # Pair chess tutors with actively engaged class teachers and strengthen tutor classroom-management training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the process evaluation, the report identifies two key areas for improving the intervention: improving tutors' teaching skills so they can keep all children engaged, particularly in managing difficult behaviour and mixed-ability classes, and increasing the amount of liaison between tutors and class teachers. CSC ran one-day training courses and weekend seminars where tutors exchanged teaching methods and received classroom management tips from schoolteachers.
@@ -39,9 +39,6 @@ Based on the process evaluation, the report identifies two key areas for improvi
 
 ## Claims
 
-- [Chess lessons were less effective when the class teacher did not actively take part in the intervention](../claims/chess-class-teacher-engagement-effectiveness.md) [+W]
-- [Pupils and school staff held generally positive views of the chess intervention despite the null impact result](../claims/chess-lessons-positive-stakeholder-perceptions.md) [+W]
-- [Successful implementation of classroom chess lessons required tutors with strong class management and teaching skills](../claims/chess-tutor-class-management-implementation.md) [+W]
 
 ## Related Strategies
 

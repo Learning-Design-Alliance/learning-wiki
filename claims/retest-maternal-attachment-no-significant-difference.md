@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: tetik-metin-hatice-yiğit-feride-2025
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12486698/"
-    title: "Tetik Metin Hatice & Yiğit Feride. (2025). Comparison of the effectiveness of video and breastfeeding simulator support to mothers who could not breastfeed their babies in the neonatal intensive care unit: a randomized controlled study. BMC Pregnancy and Childbirth. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12486698/"
+    resource: "https://doi.org/10.1186/s12884-025-08025-w"
+    title: "Tetik Metin Hatice & Yiğit Feride. (2025). Comparison of the effectiveness of video and breastfeeding simulator support to mothers who could not breastfeed their babies in the neonatal intensive care unit: a randomized controlled study. BMC Pregnancy and Childbirth. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12486698/ [doi:10.1186/s12884-025-08025-w](https://doi.org/10.1186/s12884-025-08025-w)"
     author: "Tetik Metin Hatice & Yiğit Feride"
     q: 3
     i: "?"

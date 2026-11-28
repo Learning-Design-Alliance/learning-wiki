@@ -48,7 +48,7 @@ Cross-sectional study of 906 public health students using propensity score match
 - [The positive association between research participation and competency is robust to using only objective pre-treatment covariates in the propensity score model](psm-robust-objective-covariates-research-participation-competency.md) — related
 - [Hospital grade, job position, work experience, and teaching experience distinguish core competence levels](demographic-factors-core-competence-nurses.md) — related
 - [Healthcare professionals in tertiary hospitals had significantly higher odds of high knowledge-based BLS competency than those in primary hospitals.](tertiary-hospital-higher-bls-competency-than-primary.md) — related
-- [Science club participation is positively associated with high school science GPA, significant across all three propensity score matching methods](science-club-participation-higher-science-gpa.md) — related
-- [Math club participation is positively associated with high school math GPA, with a medium standardized relationship that persists after propensity score matching](math-club-participation-higher-math-gpa.md) — related
-- [Math club participation is associated with higher odds of declaring a STEM major in college, remaining significant after propensity score matching](math-club-participation-stem-college-major.md) — related
+- Science club participation is positively associated with high school science GPA, significant across all three propensity score matching methods — related
+- Math club participation is positively associated with high school math GPA, with a medium standardized relationship that persists after propensity score matching — related
+- Math club participation is associated with higher odds of declaring a STEM major in college, remaining significant after propensity score matching — related
 - [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](ksx-participation-higher-mooc-completion.md) — related

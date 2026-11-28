@@ -46,4 +46,4 @@ Section III analyzes Army data on recruits' school continuance by Alpha level (T
 
 ## Related Claims
 - [The large majority of freshmen scoring below 77.5 Alpha drop out before senior year](below-77-5-alpha-freshmen-drop-out-before-senior-year.md) — related
-- [Wartime army psychological testing of recruits stimulated popular interest in mental measurements and created a favorable opportunity to extend their use in education.](wwi-army-testing-popularized-mental-measurement.md) — related
+- Wartime army psychological testing of recruits stimulated popular interest in mental measurements and created a favorable opportunity to extend their use in education. — related

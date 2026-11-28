@@ -49,5 +49,5 @@ The authors' interpretation (in the Discussion, illustrated in Fig. 1) of their 
 - [Completion of mini-CEX written feedback components decreases with order of presentation, with only 22.9% of assessments containing all three components](mini-cex-feedback-component-completion-decreasing.md) — related
 - [Assessor seniority and computer-based mini-CEX format independently predict provision of all three feedback components](seniority-and-format-predict-full-feedback-provision.md) — related
 - [Improvements were attributable to the first intervention: comment box placement and a dedicated recommendations box, not to checklist reduction or a rubric hyperlink](comment-box-placement-recommendation-box-effective.md) — related
-- [Feedback provision dipped in weeks three and six across all groups, possibly because the skills taught those weeks had fewer components](feedback-dipped-weeks-three-and-six.md) — related
+- Feedback provision dipped in weeks three and six across all groups, possibly because the skills taught those weeks had fewer components — related
 - [Trauma surgeons provided feedback less often than emergency physicians on paper-format mini-CEXs, with no-feedback rates of 29.7% versus 5.1%](specialty-differences-feedback-provision.md) — related

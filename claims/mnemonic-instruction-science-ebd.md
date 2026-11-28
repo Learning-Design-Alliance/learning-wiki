@@ -46,4 +46,4 @@ Meta-analysis of 11 studies (Therrien et al., 2014), 3 single-case and 8 group d
 
 ## Related Claims
 - [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — a broader claim this one bears on
-- [Self-regulation and teacher-mediated interventions improve mathematics skills for students with EBD](self-regulation-teacher-mediated-math-ebd.md) — related
+- Self-regulation and teacher-mediated interventions improve mathematics skills for students with EBD — related

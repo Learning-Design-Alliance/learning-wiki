@@ -17,7 +17,7 @@ sources:
 # Class experiment pattern: a practiced class and unpracticed control classes taking identical pre- and post-tests to study practice, transfer, and interference
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article demonstrates a class experiment in which one class practices a skill (translating English into a code) for twenty-two trials while control classes take the same five tests without intervening practice, twelve working days apart. Students plot their own learning curves, compute percentage gains, compare morning and evening performances, and write discussions of transfer and interference. The design lets a class illustrate individual differences, learning-curve characteristics, correlation, and facilitation or interference, with the article noting that "An unpracticed or control group is needed in order to test this question."
@@ -37,8 +37,6 @@ The article demonstrates a class experiment in which one class practices a skill
 - understanding of practice effects, transfer, interference, and experimental method
 
 ### Claims
-- [Code Practice Partial Transfer Three Tests](../claims/code-practice-partial-transfer-three-tests.md) [+M]
-- [Code Practice No Transfer Digit Letter Substitution](../claims/code-practice-no-transfer-digit-letter-substitution.md) [+M]
 
 ## Related Designs
 - 

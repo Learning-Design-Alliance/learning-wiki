@@ -65,7 +65,7 @@ The article reports, citing Shaffer and McDermott, that 'when novices are forced
 
 ## Related Claims
 - [Students fail to coordinate the multiple, ontologically conflicting descriptions embedded in physicists' language, which may produce patterns interpreted as misconceptions](students-fail-to-coordinate-conflicting-descriptions.md) — a broader claim this one bears on
-- [Expert physicists apply matter-based predicates to non-material concepts in professional discourse](experts-use-matter-predicates-for-nonmaterial-concepts.md) — related
+- Expert physicists apply matter-based predicates to non-material concepts in professional discourse — related
 - [The water-flow analogy fails to support the current–energy (voltage) distinction because students confuse the pump's pressure with the rate of water flow](water-flow-analogy-fails-voltage-distinction.md) — related
 - [A novice undergraduate student similarly blends substance and location ontologies when reasoning about ATP hydrolysis energy](novice-substance-location-blend-energy.md) — a broader claim this one bears on
 - [No significant improvement was observed for voltage problems on parallel or mixed circuits, and students had difficulty differentiating electric potential from voltage](parallel-mixed-circuits-no-improvement.md) — related

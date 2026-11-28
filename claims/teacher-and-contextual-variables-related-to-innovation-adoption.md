@@ -53,5 +53,5 @@ Interview-derived listing of teacher and contextual variables related to adoptio
 - [Chinese teachers emphasize competition among students more than Flemish teachers, while perceived power distance and collaboration are similar across the two groups](chinese-teachers-emphasize-competition-more.md) — related
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](isolated-innovations-are-rejected-by-the-system-they-enter.md) — related
 - [A constructivist, process-oriented syllabus was suggested to be more effective than a knowledge-based approach for cross-cultural learning (Wright, 2000, as reported)](constructivist-syllabus-beats-knowledge-based-culture-teaching.md) — related
-- [Both teaching strategies are viable in the distance learning mathematics classroom](both-strategies-viable-distance-math.md) — related
+- Both teaching strategies are viable in the distance learning mathematics classroom — related
 - [The four-stage interdisciplinary online PBL task successfully transitioned from classroom to online learning with educators as facilitators](four-stage-online-pbl-successful-transition-case-study.md) — related

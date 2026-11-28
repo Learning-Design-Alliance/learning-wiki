@@ -47,4 +47,4 @@ The authors argue, citing Li et al. (2013) who showed SimStudent skill models al
 ## Related Claims
 - [Experts have reduced access to memory traces of their own cognitive processes due to automatization, and large domain knowledge can disadvantage performance on certain tasks](expert-automaticity-reduces-access-to-processes.md) — a broader claim this one bears on
 - [Apprentice learner models are domain-general: they learn expert models across eight tutor domains without specialized domain knowledge](apprentice-learner-models-domain-general.md) — related
-- [The New Math movement failed because its foundational concepts were designed to highlight the domain's organization with little regard to how it was to be learned or taught](new-math-failure-expert-designed-foundations.md) — related
+- The New Math movement failed because its foundational concepts were designed to highlight the domain's organization with little regard to how it was to be learned or taught — related

@@ -17,7 +17,7 @@ sources:
 # Provide recorded live virtual classroom sessions that students can access at any time
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends recording live virtual classroom sessions and making them available to distance students on demand. Its conclusion states that "providing the recorded live virtual classroom in distance education has positively effected on students’ success", and interviewed students named anytime access to recordings as the most important factor of their success. Recordings let students proceed at their own pace and repeat material until they gain mastery of it.
@@ -38,7 +38,6 @@ The article recommends recording live virtual classroom sessions and making them
 
 ## Claims
 
-- [Students named access to recorded live lessons at any time as the most important factor of their success](../claims/recorded-live-lessons-most-important-success-factor.md) [+W]
 
 ## Related Strategies
 

@@ -13,7 +13,7 @@ generated:
 # Perry Beeches Coaching Programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A school-based literacy catch-up programme developed and run by Perry Beeches Academy, using graduate coaches to provide tailored one-to-one or small-group tuition for underperforming Year 7 pupils.
@@ -22,8 +22,6 @@ A school-based literacy catch-up programme developed and run by Perry Beeches Ac
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The Perry Beeches Coaching Programme had a positive impact on Year 7 pupils' reading, spelling and grammar attainment, equivalent to approximately five additional months' progress](../claims/perry-beeches-coaching-positive-impact-reading-spelling-grammar.md) [+M]
-- [The coaching programme had a similar effect for FSM-eligible pupils as for their peers](../claims/perry-beeches-coaching-similar-effect-fsm-pupils.md) [+M]
 
 ## Related Products and Programmes
 -

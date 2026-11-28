@@ -50,6 +50,6 @@ Secondary analysis of the control bilingual group's pre-test scores by gender (T
 - [The article infers male students performed better than female students using WBI, although its reported gender comparison was not statistically significant](wbi-gender-difference-inference-unsupported.md) — related
 - [Male and female experimental and control students were homogeneous in reading comprehension before the treatment](pretest-homogeneity-blog-reading-study.md) — related
 - [No significant gender difference in Arabic oral skills gains when both groups are taught with VTM or traditional methods](vtm-arabic-oral-skills-no-gender-effect.md) — related
-- [Male and female groups differed significantly on the pretest before the intervention, with females scoring higher](pretest-gender-difference-females-higher.md) — related
+- Male and female groups differed significantly on the pretest before the intervention, with females scoring higher — related
 - [Control-group learning styles showed no significant difference by gender at either pre-test or post-test](control-group-no-gender-difference-pre-post.md) — related
-- [Access and public school students showed no significant difference in English scores before treatment](access-public-schools-no-pretest-difference.md) — related
+- Access and public school students showed no significant difference in English scores before treatment — related

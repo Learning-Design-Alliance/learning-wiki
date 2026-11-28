@@ -87,11 +87,10 @@ Secondhand report: the article attributes this finding to a U.S. Department of E
 
 ## Related Claims
 
-- [In the narrative synthesis, blended and purely online conditions within a single study generally produced similar learning outcomes, and media elements such as video or online quizzes did not appear to influence learning.](narrative-synthesis-variants-of-online-learning.md)
 - [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
 - [A systematic search found almost no rigorous studies contrasting online and face-to-face instruction for K–12 students: none with computable effect sizes through 2006, and only five meeting meta-analysis criteria through July 2008.](few-rigorous-k12-online-studies.md) — related
 - [Effect sizes were larger in studies where online and face-to-face conditions differed in curriculum materials and instructional approach (+0.42) than where curriculum and instruction were nearly identical (+0.20; Q = 5.40, p < .05).](curriculum-equivalence-moderates-effect-size.md) — related
-- [Students in distance-learning-only support schools performed similarly to those receiving face-to-face support, though effect sizes favoured face-to-face](units-of-sound-distance-similar-to-face-to-face.md) — related
+- Students in distance-learning-only support schools performed similarly to those receiving face-to-face support, though effect sizes favoured face-to-face — related
 - [VSO blended teaching shows no statistically significant difference in sterility awareness scores compared with video-based teaching](vso-no-sterility-awareness-difference.md) — a narrower finding that bears on this claim
 - [Online and face-to-face neurosurgery teaching produce no statistically significant difference in theory test scores](online-f2f-neurosurgery-theory-scores-no-difference.md) — a narrower finding that bears on this claim
 - [Blended learning combining online and classroom phases leads to better results than exclusively online or exclusively classroom teaching (as reported by the review)](blended-learning-beats-pure-modes-review-report.md) — related

@@ -51,6 +51,6 @@ Moderator analysis by region: southeastern Anatolia had the largest estimate (d 
 - Effect of MIT-based instruction does not differ significantly by study sample size — related
 - [Effect of MIT-based instruction does not differ significantly by duration of experimental procedure](mit-effect-homogeneous-experiment-duration.md) — related
 - [Effect of MIT-based instruction differs significantly by educational level, largest at high school (d = 1.516) and smallest at elementary (d = 0.925)](mit-effect-differs-by-educational-level.md) — related
-- [The effect of CAME on mathematics achievement varies significantly by region of implementation (QB = 13.2191; p = .0162; I2 = 62.1759%)](came-effect-varies-by-region.md) — related
+- The effect of CAME on mathematics achievement varies significantly by region of implementation (QB = 13.2191; p = .0162; I2 = 62.1759%) — related
 - [RME is more effective in Indonesia, Malaysia, Turkey, and Thailand than in Greece and the United States](rme-effect-varies-by-country.md) — related
 - [The effect of games on mathematics achievement does not differ significantly by sample size](game-math-effect-no-difference-sample-size.md) — related

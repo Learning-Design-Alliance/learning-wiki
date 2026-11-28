@@ -45,9 +45,9 @@ Single-instructor interview conducted with the participants' online annotations 
 
 
 ## Related Claims
-- [Explicit pre-reading annotations correlate positively with achievement while inexplicit annotations do not](explicit-annotations-correlate-achievement.md) — related
-- [Pre-reading with Web-based sharing annotation produced significantly higher achievement than traditional pre-reading with paper and pen](pre-reading-web-sharing-beats-paper-prereading.md) — related
+- Explicit pre-reading annotations correlate positively with achievement while inexplicit annotations do not — related
+- Pre-reading with Web-based sharing annotation produced significantly higher achievement than traditional pre-reading with paper and pen — related
 - [Inquiry-first teaching stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — a broader claim this one bears on
 - [In a five-participant user study, instructors found the emoji heat map saved time and helped identify interesting and difficult reading sections](emoji-heat-map-instructor-user-study.md) — related
-- [Students perceived the sharing annotation mechanism as useful for pre-reading and learning, and most found VPEN easy to use though some were frustrated](student-perceptions-sharing-vpen.md) — related
+- Students perceived the sharing annotation mechanism as useful for pre-reading and learning, and most found VPEN easy to use though some were frustrated — related
 - [Pre-class preparation (93.5%) and instructor debriefings (93.6%) were rated highly effective](preclass-and-debrief-ratings-pilot.md) — related

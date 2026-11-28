@@ -17,7 +17,7 @@ sources:
 # FOCUS Intervention co-requisite program with wrap-around academic support services
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The FOCUS Intervention is a comprehensive co-requisite program in which students placed into developmental mathematics bypass the traditional developmental sequence and enroll concurrently in a developmental mathematics course and the credit-bearing College Algebra course. The article states "Students enrolled in the FOCUS Intervention program were registered in a developmental mathematics course and credit-bearing mathematics course concurrently". Wrap-around services included weekly/monthly seminars, mentoring, and required tutoring; a faculty panel selected applicants based on criteria such as repeated developmental failure and first-generation status.
@@ -40,8 +40,6 @@ The FOCUS Intervention is a comprehensive co-requisite program in which students
 - Reduced time to degree
 
 ### Claims
-- [Focus Intervention Higher Grade Points Small Effect](../claims/focus-intervention-higher-grade-points-small-effect.md) [+M]
-- [Focus Intervention Lower Course Withdrawal](../claims/focus-intervention-lower-course-withdrawal.md) [+M]
 
 ## Related Designs
 

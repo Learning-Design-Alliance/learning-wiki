@@ -45,9 +45,9 @@ Qualitative teacher observation and student opinion data collected after the app
 
 
 ## Related Claims
-- [Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning](positive-attitudes-animated-sitcom-grammar.md) — related
-- [Iranian undergraduate EFL learners taught idioms with humorous video clips hold positive attitudes toward their classroom use](positive-attitudes-toward-humorous-video-clips.md) — related
-- [Interns observed extremely high enthusiasm for ASL vocabulary learning, including home practice and increased self-confidence](asl-sight-word-instruction-high-enthusiasm-qualitative.md) — related
+- Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning — related
+- Iranian undergraduate EFL learners taught idioms with humorous video clips hold positive attitudes toward their classroom use — related
+- Interns observed extremely high enthusiasm for ASL vocabulary learning, including home practice and increased self-confidence — related
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related
 - [Students preferred taking tests with technology and showed favorability toward the technology-enhanced performance task, citing interactivity and animations that help visualize and work through problems](students-prefer-technology-enhanced-task-interactivity-animation.md) — related
 - [In 4000- and 7000-level QM courses, the authors observed higher enthusiasm toward in-class and home assignments built on qualitative-methods examples than toward standard QM items](qualitative-qm-examples-higher-enthusiasm.md) — related

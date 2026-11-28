@@ -23,7 +23,7 @@ sources:
 # Drill & Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (7 for, 2 mixed, 2 against) · 6 studies (4 causal, 2 theoretical), `q1`–`q3` · 0 of 6 report an effect size · 11 claims rest on one study
+> **Evidence** · 8 claims (4 for, 2 mixed, 2 against) · 5 studies (3 causal, 2 theoretical), `q1`–`q3` · 0 of 5 report an effect size · 8 claims rest on one study
 
 ## Description
 Drill and practice is the element in which learners repeatedly perform a focused skill or response pattern until it becomes more fluent or automatic. It is useful when subskills need rapid, accurate execution to support later complex performance.
@@ -53,9 +53,6 @@ Drill and practice is the element in which learners repeatedly perform a focused
 - [Practice defined as meaningful language use plus effortful practice of difficult features is beneficial and even essential for second language acquisition](../claims/meaningful-effortful-practice-beneficial-essential-l2.md) [+W]
 - [Low-frequency or low-salience L2 elements are hard or impossible to learn through mere exposure and require extensive practice to proceduralize form-meaning mappings](../claims/low-salience-elements-need-extensive-practice.md) [+W]
 - [Adding a practice phase after instruction (PS-I + P) did not improve javelin throwing performance over PS-I alone](../claims/additional-practice-no-effect-primary-javelin.md) [-W]
-- [Second-study results corroborate the first study despite a shorter drill period of 20 versus 30 recitations](../claims/drill-results-corroborate-first-study.md) [+W]
-- [Best and poorest drill pupils both gained more than their non-drill counterparts, narrowing the within-class gap](../claims/drill-narrows-best-poorest-gap.md) [+W]
-- [Drill effect is greatest on the poorest portion of the class and decreases class variability](../claims/drill-effect-greatest-on-poorest-pupils.md) [+W]
 - [Daily speed drills produced an 18.7% relative gain in silent reading speed among grade 4-6 pupils without injuriously affecting quality of reproduction](../claims/speed-drills-raise-reading-speed-without-quality-loss.md) [+W] — attached 2026-10-24 from Peters (1916), which proposed "Daily speed drill with oral reproduction procedure"; tests this page's relationship.
 - [An anomalous third-test result was attributed to urging all pupils to read as rapidly as possible, which spurred the no-drill group more](../claims/test-exhortation-unbalanced-groups.md) [-W]
 - [Typewriting practice focused on the most frequent letter combinations produced much more rapid improvement than the usual procedure](../claims/typewriting-practice-frequent-letter-combinations.md) [~W]

@@ -17,7 +17,7 @@ sources:
 # The Boston Mental Hygiene Conference and its accompanying exhibit
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Mental Hygiene Conference was "held in Boston, March 31 to April 4, inclusive, conducted by the National Committee for Mental Hygiene and the newly formed Massachusetts Society for Mental Hygiene." In connection with it was an exhibit similar to those given at earlier hygiene congresses. The program included addresses by Dr. Paton, President-Emeritus Eliot, Dr. Putnam, President G. Stanley Hall, and other medical and institutional speakers, plus an elaborate printed program of facts and practical suggestions.
@@ -40,8 +40,6 @@ A Mental Hygiene Conference was "held in Boston, March 31 to April 4, inclusive,
 
 ### Claims
 
-- [The Boston Mental Hygiene Conference placed its emphasis on prevention and on the training of children](../claims/boston-mental-hygiene-conference-prevention-children.md) [+W]
-- [The conference program asserted that a large percentage of insanity is preventable and a considerable proportion curable](../claims/insanity-preventable-curable-assertion.md) [+W]
 
 ## Related Designs
 - 

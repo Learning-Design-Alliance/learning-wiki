@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: basoz-2016
-    resource: "http://sproc.org/ojs/index.php/cjes/"
-    title: "Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/"
+    resource: "https://doi.org/10.18844/cjes.v11i1.266"
+    title: "Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/ [doi:10.18844/cjes.v11i1.266](https://doi.org/10.18844/cjes.v11i1.266)"
     author: "Basoz, T. & Can, T., D."
     q: 2
     i: "?"

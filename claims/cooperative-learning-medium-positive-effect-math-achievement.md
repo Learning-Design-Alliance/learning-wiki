@@ -47,7 +47,7 @@ Meta-analysis of 26 experimental studies (n = 36 comparisons) from 1988–2010 w
 
 ## Related Claims
 - [Mathematical modelling produces a moderate positive effect on high school and college students' mathematics achievement compared with traditional instruction](mathematical-modelling-moderate-positive-achievement-effect.md) — related
-- [Student-centred strategies, methods and techniques produce a moderate-to-high overall effect on primary school students' mathematics achievement compared to traditional teaching (ES = 0.787, random-effects model)](student-centred-methods-math-achievement-meta-analysis-0787.md) — a broader claim this one bears on
+- Student-centred strategies, methods and techniques produce a moderate-to-high overall effect on primary school students' mathematics achievement compared to traditional teaching (ES = 0.787, random-effects model) — a broader claim this one bears on
 - [Cooperative learning has a medium positive effect (0.89) on vocational high school students' mathematics learning outcomes compared with conventional learning](cooperative-learning-vhs-math-medium-effect.md) — related
 - [Cooperative and collaborative learning show larger achievement effects than problem-based and peer-led team learning in engineering and technology classrooms](cooperative-collaborative-larger-effects-than-pbl-peer-led.md) — related
 - [Cooperative learning has a small, positive, significant effect on attitudes towards mathematics (d++ = 0.16)](cooperative-learning-small-effect-attitude-math.md) — related

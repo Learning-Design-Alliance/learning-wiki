@@ -46,4 +46,4 @@ Qualitative observational evidence from the implementation phase, based on photo
 
 ## Related Claims
 - [Teachers observing game-based lessons reported that authentic childhood games motivated and entertained students and eased English learning, but required strong classroom management](teacher-views-authentic-childhood-games.md) — related
-- [The authors report that multimedia use appeared to include more students in the learning process and increase interest, motivation and participation](multimedia-engagement-observation.md) — related
+- The authors report that multimedia use appeared to include more students in the learning process and increase interest, motivation and participation — related

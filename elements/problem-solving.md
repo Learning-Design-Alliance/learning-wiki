@@ -14,7 +14,7 @@ generated:
 # Problem Solving
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 20 claims (9 for, 9 mixed, 2 against) · 29 studies (10 causal, 6 review, 5 theoretical, 3 design, 2 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 7 of 29 report an effect size · 16 claims rest on one study
+> **Evidence** · 19 claims (9 for, 8 mixed, 2 against) · 28 studies (10 causal, 6 review, 5 theoretical, 2 quant-synthesis, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 7 of 28 report an effect size · 15 claims rest on one study
 
 ## Description
 Problem solving is the element in which learners identify, analyze, and respond to a challenge by generating and evaluating possible solutions. It is useful when the instructional goal is not only recall, but reasoned action in the face of constraints.
@@ -60,7 +60,6 @@ Problem solving is the element in which learners identify, analyze, and respond 
 - [Evaluating GenAI-generated solutions produced no significant differences on midterm scores, final exam scores, course percentages, or normalized exam change relative to solving problems directly](../claims/genai-evaluation-null-summative-algorithms.md) [~W]
 - [QR faculty on several CSU campuses are incorporating active-learning and problem-solving pedagogies into redesigned entry-level math courses](../claims/active-learning-pedagogies-qr-redesign.md) [+W]
 - [VSDR helped students reflect on and adopt alternative problem-solving approaches to tasks](../claims/vsdr-alternative-problem-solving-reflection.md) [+W]
-- [Most students solved BioWorld cases, and successful solvers took less time and fewer actions than unsuccessful solvers](../claims/bioworld-successful-solvers-faster-fewer-actions.md) [~W]
 - [Providing contrasting cases reduces the number of solution attempts students generate, both before and after instruction](../claims/contrasting-cases-reduce-solution-attempt-quantity.md) [-W]
 - [Older adults describe less effective problem-solving solutions, producing fewer relevant steps than younger adults](../claims/aging-fewer-relevant-steps-meps.md) [~W]
 - [Problem isomorphs with identical structure differ greatly in difficulty; Monster Change took 16 times as long to solve as the standard problem](../claims/isomorph-difficulty-rule-learning-working-memory.md) [~W]

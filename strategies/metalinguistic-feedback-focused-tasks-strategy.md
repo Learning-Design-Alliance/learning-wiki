@@ -17,7 +17,7 @@ sources:
 # Use metalinguistic corrective feedback during focused communicative tasks to develop both implicit and explicit grammatical knowledge
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (2 quant-synthesis, 1 causal), `q3` · 2 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 2 studies (2 quant-synthesis), `q3` · 1 of 2 report an effect size
 
 ## Description
 The article recommends that language teachers and program designers present explicit form focus instruction with explicit corrective feedback in the form of metalinguistic information. In the study, both groups learned five target structures through focused tasks designed to encourage use of particular linguistic forms; the only difference was that "the experimental group received metalinguistic feedback and the control group received no feedback", provided to the whole class or individual students at the time of learners' errors. The article also proposes interactional feedback devices such as clarification requests, comprehension checks, confirmation checks, and repetitions to draw attention to ungrammatical forms.
@@ -41,9 +41,6 @@ The article recommends that language teachers and program designers present expl
 
 ## Claims
 
-- [Experimental-group posttest means exceed control-group means on both implicit and explicit knowledge measures](../claims/adjusted-means-metalinguistic-feedback-esl.md) [+W]
-- [Explicit form focus instruction with metalinguistic corrective feedback significantly improves adult ESL learners' explicit grammatical knowledge](../claims/metalinguistic-feedback-improves-explicit-knowledge-esl.md) [+W]
-- [Explicit form focus instruction with metalinguistic corrective feedback significantly improves adult ESL learners' implicit grammatical knowledge](../claims/metalinguistic-feedback-improves-implicit-knowledge-esl.md) [+W]
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](../claims/corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) [+M]
 
 ## Related Strategies

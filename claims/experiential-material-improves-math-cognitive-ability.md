@@ -51,6 +51,6 @@ Quasi-experimental matching-only pretest-posttest control group study in two Gun
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
 - [Multimedia-supported 7E model materials produced significantly higher post-test achievement than traditional teaching in fifth-grade science](multimedia-7e-posttest-advantage.md) — related
 - [Experimental classes taught with local-wisdom-based social studies materials scored higher on knowledge than control classes after one semester](local-wisdom-materials-higher-knowledge-ttest.md) — related
-- [Fifth-graders taught with PAIKEM achieved higher mathematics learning results than those taught with conventional methods](paikem-outperforms-conventional-mathematics-outcomes.md) — related
+- Fifth-graders taught with PAIKEM achieved higher mathematics learning results than those taught with conventional methods — related
 - [Instruction through the situated learning model significantly reduces mathematics anxiety of seventh-grade students compared with traditional teaching](situated-learning-reduces-mathematics-anxiety.md) — related
-- [Second graders learning multiplication with the JCLS rated experiential learning significantly higher than peers learning with a traditional blackboard](jcls-higher-experiential-learning-than-blackboard.md) — related
+- Second graders learning multiplication with the JCLS rated experiential learning significantly higher than peers learning with a traditional blackboard — related

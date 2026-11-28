@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: richardson-2013
-    resource: "http://escholarship.org/uc/item/71g4x3cr"
-    title: "Richardson, Ronald; Brouillette, Liane. (2013). Historic and Ethnic Music Found to Increase Geographic Understanding: A Quasi-Experimental Study. Journal for Learning through the Arts, 9(1). http://escholarship.org/uc/item/71g4x3cr"
+    resource: "https://doi.org/10.21977/d99116259"
+    title: "Richardson, Ronald; Brouillette, Liane. (2013). Historic and Ethnic Music Found to Increase Geographic Understanding: A Quasi-Experimental Study. Journal for Learning through the Arts, 9(1). http://escholarship.org/uc/item/71g4x3cr [doi:10.21977/d99116259](https://doi.org/10.21977/d99116259)"
     author: Richardson, Ronald; Brouillette, Liane
     q: 3
     i: 3
@@ -47,6 +47,6 @@ Quasi-experimental study of 215 eighth-graders (84 control, 131 treatment) at on
 ## Related Claims
 - [Music workshop students developed more positive geography-related attitudes than controls (effect size=.569)](music-workshops-improve-geography-attitudes.md) — related
 - [95% of treatment students improved on the NCGE versus 32% of controls, and negative change was rarer in the treatment group](ncge-improvement-proportions-treatment-vs-control.md) — related
-- [No statistically significant difference in geographic concepts acquisition attributable to gender](no-gender-difference-web-quest-concept-acquisition.md) — related
-- [Eighth-grade students taught geography with Web Quest Strategy scored significantly higher on a geographic concepts acquisition test than students taught by the traditional method](web-quest-improves-geographic-concept-acquisition.md) — related
+- No statistically significant difference in geographic concepts acquisition attributable to gender — related
+- Eighth-grade students taught geography with Web Quest Strategy scored significantly higher on a geographic concepts acquisition test than students taught by the traditional method — related
 - [The treatment effect on attitudes held after controlling for demographic covariates, with GATE students gaining more on both measures](togra-regression-group-effect-covariates.md) — related

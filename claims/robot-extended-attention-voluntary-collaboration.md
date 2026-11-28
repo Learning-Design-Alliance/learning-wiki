@@ -72,7 +72,7 @@ An unexpected pattern in Study One: although activities were designed for one ch
 - [In one observed session, six five-year-olds composing text with their teacher as scribe exercised autonomy of composition and judgement and stayed on task for 240 turns](co-construction-scribe-teacher-fosters-composition-autonomy.md) — related
 - [In triadic robot-mediated problem solving, children spontaneously embodied early mathematics and science knowledge, using gestures and whole-body movement to represent properties, processes, and reasoning sequences](embodied-early-math-science-reasoning.md) — related
 - [The robot's bodily movement triggered children to reposition themselves, producing a fluid, mobile learning space](robot-fluid-learning-space.md) — related
-- [Videogame play in class fostered peer competition, peer support, and student attention and immersion](videogame-peer-collaboration-attention.md) — related
+- Videogame play in class fostered peer competition, peer support, and student attention and immersion — related
 - [The authors report the robotics methodology also supported social skills such as communication, collaborative work, creativity, autonomy and leadership](robotics-social-skills-interpretation.md) — related
-- [Playfulness can be induced through a variety of contextual play cues without requiring engagement](playfulness-induced-through-variety-of-play-cues.md) — related
+- Playfulness can be induced through a variety of contextual play cues without requiring engagement — related
 - [The one-hour cluster activity often took two class sessions with frequent data science scaffolding](one-hour-activity-often-took-two-sessions.md) — related

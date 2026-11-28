@@ -68,8 +68,8 @@ Because CT scores slightly deviated from normal distribution, the researcher ran
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [TPS and Non-TPS groups did not differ significantly on pretest CT scores but did differ significantly on posttest overall CT scores](tps-posttest-ct-significant-pretest-null.md) — related
-- [TPS students showed significantly larger pretest-to-posttest gains than Non-TPS students on all five CT subscales](tps-subscale-gains-significant.md) — related
-- [No significant pretest differences existed between TPS and Non-TPS groups on any of the five CT subscales](tps-pretest-subscale-null.md) — related
+- TPS and Non-TPS groups did not differ significantly on pretest CT scores but did differ significantly on posttest overall CT scores — related
+- TPS students showed significantly larger pretest-to-posttest gains than Non-TPS students on all five CT subscales — related
+- No significant pretest differences existed between TPS and Non-TPS groups on any of the five CT subscales — related
 - [TPS students scored significantly higher than Non-TPS students on posttest CT subscale scores](tps-posttest-subscale-significant.md) — related
 - [Non-traditional teaching methods significantly improve critical thinking dispositions in nursing students compared to control groups](non-traditional-methods-improve-ct-dispositions.md) — a broader claim this one bears on

@@ -13,7 +13,7 @@ generated:
 # Domain Context
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 159 claims (107 show a difference, 38 mixed, 14 no difference) · 135 studies (33 causal, 31 qualitative, 23 design, 21 review, 13 associational, 8 theoretical, 6 quant-synthesis), `q1`–`q4` · 19 of 135 report an effect size · 154 claims rest on one study
+> **Evidence** · 158 claims (106 show a difference, 38 mixed, 14 no difference) · 134 studies (33 causal, 30 qualitative, 23 design, 21 review, 13 associational, 8 theoretical, 6 quant-synthesis), `q1`–`q4` · 19 of 134 report an effect size · 153 claims rest on one study
 
 ## Description
 The sector, role or setting a scenario must be placed in before a learner recognises it as theirs. This is the course-specific dimension: what counts as a recognisable case differs by subject in a way the other dimensions do not. It changes who appears in a scenario and what a task is *about*, not how hard it is — and it is the dimension most likely to be filled with the designer's own context by default.
@@ -116,7 +116,7 @@ The sector, role or setting a scenario must be placed in before a learner recogn
 - [Physicians engage in SDL programs more when they perceive the content as useful and relevant to their clinical practice](../claims/perceived-content-relevance-drives-sdl-engagement.md) [+W] — learners who differ on it differ in outcomes
 - [Achievement in mathematics word problems correlates positively with five attitude dimensions and negatively with anxiety](../claims/attitude-achievement-correlations-word-problems.md) [+M] — learners who differ on it differ in outcomes
 - [Self-confidence, liking, usefulness, motivation, context, anxiety, male domain and treatment jointly and significantly predict achievement in mathematics word problems](../claims/attitudes-and-treatment-predict-word-problem-achievement.md) [+M] — learners who differ on it differ in outcomes
-- [Action research provided authentic, situated learning opportunities for educators in ways traditional theses do not](../claims/action-research-authentic-situated-learning.md) [+M] — measured as an outcome of the instruction studied
+- Action research provided authentic, situated learning opportunities for educators in ways traditional theses do not [+M] — measured as an outcome of the instruction studied
 - [Teachers and young people saw self-talk activities as most effective when grounded in authentic, realistic modelling, and young people rejected exaggerated positivity](../claims/self-talk-authentic-modelling.md) [~M] — an instructional effect differs with it
 - [Factors associated with PICC care knowledge differ across hospital levels: guidelines and training need were significant only in tertiary hospitals, while education and prior training were significant only in secondary/primary hospitals](../claims/hospital-level-stratified-picc-knowledge-factors.md) [~W] — an instructional effect differs with it
 - [Higher professional title, higher education, PICC care experience, workplace guidelines, prior training, self-reported training needs, and tertiary hospital employment are each significantly associated with higher PICC care knowledge scores](../claims/seven-factors-associated-with-picc-knowledge.md) [+W] — learners who differ on it differ in outcomes

@@ -47,4 +47,4 @@ Purpose-overlap analysis of the systematic review, in which the authors used Ven
 ## Related Claims
 - [At most some overlap exists between the concepts, competences, and dispositions of the 22 included frameworks and those of the IHC Framework](at-most-some-overlap-with-ihc-elements.md) — related
 - [The IHC Key Concepts Framework appears to be unique among frameworks for teaching critical thinking about treatment claims and choices](ihc-framework-appears-unique.md) — related
-- [Critical thinking, problem solving, and decision making appear in all seven reviewed frameworks](critical-thinking-in-all-seven-frameworks.md) — related
+- Critical thinking, problem solving, and decision making appear in all seven reviewed frameworks — related

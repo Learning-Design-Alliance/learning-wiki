@@ -17,7 +17,7 @@ sources:
 # Sequence simulation first, then repeat the same assignment with physical laboratory equipment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 In the combined environment, students used the analogy-based simulation and the laboratory kits for the same assignments in a fixed order: "Students were first asked to complete the assignment using the analogy-based simulation; and then they were asked to repeat the assignment with the laboratory equipment kits." This sequencing, within the same curriculum materials and inquiry-oriented worksheets, defined the experimental condition that produced the highest corrected post-test scores.
@@ -38,10 +38,6 @@ In the combined environment, students used the analogy-based simulation and the 
 
 ## Claims
 
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](../claims/combined-simulation-laboratory-beats-either-alone-electricity.md) [+W]
-- [No significant achievement difference was found between laboratory-only and analogy-based simulation-only environments](../claims/no-difference-laboratory-versus-analogy-simulation.md) [+W]
-- [All three learning environments produced statistically significant pre-test to post-test achievement gains in simple electricity](../claims/all-three-environments-significant-gains-electricity.md) [+W]
-- [The three groups were equivalent on EPT pre-test scores before the intervention](../claims/equivalent-pretest-scores-three-electricity-groups.md) [+W]
 
 ## Related Strategies
 

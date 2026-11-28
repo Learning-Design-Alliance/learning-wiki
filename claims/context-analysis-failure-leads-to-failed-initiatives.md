@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2004
 sources:
   - id: arias-2004
-    resource: "https://link.springer.com/journal/11528"
-    title: "Arias, S., & Clark, K. A. (2004). Instructional Technologies in Developing Countries: A Contextual Analysis Approach. TechTrends, 48(4), 52-55. https://link.springer.com/journal/11528"
+    resource: "https://doi.org/10.1007/bf02763445"
+    title: "Arias, S., & Clark, K. A. (2004). Instructional Technologies in Developing Countries: A Contextual Analysis Approach. TechTrends, 48(4), 52-55. https://link.springer.com/journal/11528 [doi:10.1007/bf02763445](https://doi.org/10.1007/bf02763445)"
     author: "Arias, S., & Clark, K. A."
     q: 1
     i: "?"

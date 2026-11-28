@@ -46,5 +46,5 @@ EEG metric analysis of the professor's stress readings during online Microcontro
 
 ## Related Claims
 - [Interest values stayed above the average value of 50 throughout teaching, indicating immersion](interest-above-50-indicates-immersion.md) — related
-- [Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories](stress-measures-negative-correlation-performance.md) — related
+- Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories — related
 - [Participation in neonatal simulation raises salivary cortisol, but the rise is not dependent on whether the manikin dies](cortisol-rise-simulation-not-scenario-dependent.md) — related

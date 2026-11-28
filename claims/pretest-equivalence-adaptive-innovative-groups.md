@@ -46,9 +46,9 @@ A 10-item pre-test was administered before the treatment to determine prior biof
 
 ## Related Claims
 - [Students' cognitive style (adaptive vs. innovative) did not significantly affect content knowledge scores](cognitive-style-no-effect-content-knowledge.md) — related
-- [The control and experimental groups did not differ significantly on the pre-test](analogy-study-pretest-homogeneity.md) — related
+- The control and experimental groups did not differ significantly on the pre-test — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
-- [Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability](fci-pretest-equivalence-iraqi-efl.md) — related
+- Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability — related
 - [Chatbot and search engine classes showed no significant baseline differences in science learning ability and knowledge before the intervention](class-level-baseline-equivalence-chatbot-vs-search-engine.md) — related
 - [The experimental and control groups did not differ in motivation or grammar at pretest](groups-equivalent-at-pretest.md) — related
 - [The interaction between reflection type and cognitive style did not significantly affect content knowledge scores](reflection-cognitive-style-interaction-null.md) — related

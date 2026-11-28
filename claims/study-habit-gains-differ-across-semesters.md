@@ -86,4 +86,4 @@ Paired t test on Fall 2014 pre/post survey data showed focal students increased 
 - [Quality of outlines and concept maps rose on seven of nine metrics in Fall, while outline scores rose and concept map scores did not change in Spring, in single-group pre-post studies with no comparison groups](outline-concept-map-quality-gains-semester-dependent.md) — related
 - [Changes in study habits and outline/concept map quality were only weakly and inconsistently associated with exam-score improvement, with several counterintuitive negative slopes](weak-inconsistent-predictors-of-exam-gains.md) — related
 - [Normalized change in exam scores was higher for focal students than control students across all pairs of exams in both semesters](normalized-change-higher-focal-students.md) — related
-- [THEA score gains did not differ significantly across the five semester/year administrations of the FOCUS Intervention](focus-thea-gains-no-semester-interaction.md) — related
+- THEA score gains did not differ significantly across the five semester/year administrations of the FOCUS Intervention — related

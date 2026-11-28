@@ -12,8 +12,8 @@ newest_evidence: 1911
 recheck_by: 1916
 sources:
   - id: j-k-w-wallin-1911
-    resource: "https://psycnet.apa.org/journal/edu"
-    title: "J. K. W. Wallin. (1911). The New Clinical Psychology and the Psycho-Clinicist. Part II. The Psychological Clinic and the Public Schools. The Journal of Educational Psychology. https://psycnet.apa.org/journal/edu"
+    resource: "https://doi.org/10.1037/h0070108"
+    title: "J. K. W. Wallin. (1911). The New Clinical Psychology and the Psycho-Clinicist. Part II. The Psychological Clinic and the Public Schools. The Journal of Educational Psychology. https://psycnet.apa.org/journal/edu [doi:10.1037/h0070108](https://doi.org/10.1037/h0070108)"
     author: J. K. W. Wallin
     q: 2
     i: "?"

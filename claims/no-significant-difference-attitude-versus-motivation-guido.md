@@ -47,7 +47,7 @@ ANOVA (Table 3) comparing attitude and motivation of the respondents at 0.05 sig
 ## Related Claims
 - [Engineering and technology students show no significant difference in attitudes towards learning physics](no-significant-difference-attitudes-physics-guido.md) — related
 - [Engineering and technology students show no significant difference in motivation towards learning physics](no-significant-difference-motivation-physics-guido.md) — related
-- [The null hypothesis of no attitude difference between PI-taught and conventionally taught students was rejected](pi-null-hypothesis-rejected-attitude.md) — reports the opposite
-- [Students taught Structure of the Atom and the Periodic Table with Programmed Instruction obtained higher attitude mean scores than control groups taught conventionally, in a significant four-group ANOVA with no pairwise tests](pi-higher-posttest-attitude-sapt.md) — reports the opposite
-- [Experimental-group students showed a significant increase in attitude towards mathematics from pre-test to post-test after multimedia instruction](experimental-group-significant-attitude-gain.md) — related
-- [Project based learning has a positive effect on students' attitudes towards classification of organisms](pbl-positive-attitude-classification.md) — related
+- The null hypothesis of no attitude difference between PI-taught and conventionally taught students was rejected — reports the opposite
+- Students taught Structure of the Atom and the Periodic Table with Programmed Instruction obtained higher attitude mean scores than control groups taught conventionally, in a significant four-group ANOVA with no pairwise tests — reports the opposite
+- Experimental-group students showed a significant increase in attitude towards mathematics from pre-test to post-test after multimedia instruction — related
+- Project based learning has a positive effect on students' attitudes towards classification of organisms — related

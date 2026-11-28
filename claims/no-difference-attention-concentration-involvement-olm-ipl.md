@@ -49,5 +49,5 @@ Null questionnaire finding from the randomized trial (OLM n = 39, IPL n = 38); T
 - [OLM students received significantly higher grade classifications than IPL students despite identical median grades](olm-higher-grade-classifications-nutritional-medicine.md) — related
 - [Medical students taught via an asynchronous online learning module achieved significantly higher knowledge test scores than students taught via an in-person lecture in nutritional medicine](olm-higher-test-scores-than-ipl-nutritional-medicine.md) — related
 - [OLM students reported self-paced viewing as beneficial for retention and motivation, and studied longer than the scheduled lecture time](olm-self-paced-benefits-and-study-time.md) — related
-- [The authors report that jokes helped learners pay more attention and increased concentration during class](jokes-increase-attention-concentration.md) — related
-- [Students in two gamified undergraduate media studies courses reported high enjoyment and that gamification held their attention at mid-course and term end](gamified-media-courses-high-enjoyment-attention.md) — related
+- The authors report that jokes helped learners pay more attention and increased concentration during class — related
+- Students in two gamified undergraduate media studies courses reported high enjoyment and that gamification held their attention at mid-course and term end — related

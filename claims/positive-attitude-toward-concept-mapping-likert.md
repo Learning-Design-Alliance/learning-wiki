@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: luchembe-et-al-2014
-    resource: "https://eric.ed.gov/?id=EJ1068159"
-    title: "Dennis Luchembe, Kaumba Chinyama, Jack Jumbe. (2014). The Effect of Using Concept Mapping on Student's Attitude and Achievement When Learning the Physics Topic of Circular and Rotational Motion. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068159"
+    resource: "https://doi.org/10.20308/ejpe.21138"
+    title: "Dennis Luchembe, Kaumba Chinyama, Jack Jumbe. (2014). The Effect of Using Concept Mapping on Student's Attitude and Achievement When Learning the Physics Topic of Circular and Rotational Motion. European J of Physics Education, Volume 5 Issue 4. https://eric.ed.gov/?id=EJ1068159 [doi:10.20308/ejpe.21138](https://doi.org/10.20308/ejpe.21138)"
     author: Dennis Luchembe, Kaumba Chinyama, Jack Jumbe
     q: 2
     i: "?"
@@ -47,6 +47,6 @@ A 14-item five-point Likert questionnaire administered to the 35 experimental-gr
 ## Related Claims
 - [Undergraduate students taught circular and rotational motion with concept mapping achieved significantly higher post-test scores than students taught with tutorial sheets](concept-mapping-outperforms-tutorial-sheets-achievement.md) — related
 - [Participants expressed overall agreement (positive attitudes) towards using e-Mind Maps in teaching the English curriculum, with a general mean of 2.15 out of 3.00](positive-attitudes-toward-e-mind-maps-descriptive.md) — related
-- [Student-based instruction enhanced students' attitudes toward probability relative to teacher-based instruction](student-based-instruction-enhanced-probability-attitudes.md) — related
+- Student-based instruction enhanced students' attitudes toward probability relative to teacher-based instruction — related
 - [Treatment-group pre-service teachers held positive attitudes toward peer instruction, with questionnaire item means ranging from 3.4000 to 4.5500](positive-attitudes-toward-peer-instruction-treatment-group.md) — related
 - [Nursing students held positive attitudes toward mind mapping as a teaching method (average survey score 4.13 ± 0.73)](positive-attitudes-mind-mapping-teaching-nursing.md) — related

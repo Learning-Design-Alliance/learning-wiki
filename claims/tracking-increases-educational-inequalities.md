@@ -48,7 +48,7 @@ The article synthesizes prior empirical research on school tracking, citing meta
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Out-of-field teaching is more common in high-poverty schools and lower tracks, concentrating the least qualified teachers with disadvantaged students](out-of-field-teaching-poverty-concentration.md) — a narrower finding that bears on this claim
+- Out-of-field teaching is more common in high-poverty schools and lower tracks, concentrating the least qualified teachers with disadvantaged students — a narrower finding that bears on this claim
 - [The pandemic's adverse effects on track recommendation and seventh-grade enrollment were largest for socioeconomically disadvantaged students, enlarging existing inequalities](pandemic-tracking-effects-largest-disadvantaged.md) — a narrower finding that bears on this claim
 - [Some personalization methods such as ability tracking may increase achievement gaps, though empirical evidence is mixed](personalization-methods-achievement-inequality-mixed.md) — a broader claim this one bears on
 - [The COVID-19 pandemic had small but statistically significant negative average effects on Dutch students' track recommendation (-0.068 levels) and seventh-grade track enrollment (-0.039 levels)](pandemic-small-negative-effects-track-recommendation-enrollment.md) — related

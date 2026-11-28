@@ -17,7 +17,7 @@ sources:
 # Six-level supportive education routed by WBES diagnostic reports
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 In this pattern, students first take a diagnostic test through the expert system, which reports mastery per RBT cognitive process level; the teacher then runs supportive education organized into six levels matching the RBT processes. "Each student was taken to the one that he /she was lacking, which was determined in accordance with the reports provided by the WBES system." The sequence took two weeks and was delivered by the same teacher to both groups in the study.
@@ -38,8 +38,6 @@ In this pattern, students first take a diagnostic test through the expert system
 - closing diagnosed gaps in RBT cognitive process levels for algebraic expressions
 
 ### Claims
-- [Wbes Mastery Gains Per Rbt Level](../claims/wbes-mastery-gains-per-rbt-level.md) [+M]
-- [Wbes Supportive Education Higher Academic Success](../claims/wbes-supportive-education-higher-academic-success.md) [+M]
 
 ## Related Designs
 - 

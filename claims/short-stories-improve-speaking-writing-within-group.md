@@ -50,5 +50,5 @@ Paired sample t-test on the 20-student experimental group taught through short s
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
 - [The experimental group's speaking scores improved significantly from pretest to posttest after metadiscourse instruction](experimental-group-speaking-prepost-gain.md) — related
 - [The experimental group gained substantially in speaking scores from pre-test to post-test](experimental-group-pre-post-speaking-gain.md) — related
-- [The experimental group shows significant within-group gains from pre-test to post-test in speaking skill.](experimental-group-significant-pre-post-gains.md) — related
-- [The experimental group showed a significant pretest-to-posttest gain in writing scores](gda-pretest-posttest-gain-experimental.md) — a narrower finding that bears on this claim
+- The experimental group shows significant within-group gains from pre-test to post-test in speaking skill. — related
+- The experimental group showed a significant pretest-to-posttest gain in writing scores — a narrower finding that bears on this claim

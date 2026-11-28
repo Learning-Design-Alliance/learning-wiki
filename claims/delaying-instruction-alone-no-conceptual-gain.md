@@ -49,6 +49,6 @@ ANCOVA on conceptual understanding in the randomized 2×2 experiment (N = 181). 
 - [In Experiment 1, I-PS students solved the initial problem better but PS-I students learned more from the subsequent instructional video](exp1-process-measures-problem-solving-and-quiz.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — reports the opposite
 - [Micro productive failure (problem solving before instruction) improved sixth-graders' isomorphic algebraic procedural problem solving, with the advantage stable across one-day and one-week delays](micro-productive-failure-improves-isomorphic-procedural-problems.md) — reports the opposite
-- [Most students did not fully understand staging and grading until the attendance-phase case discussions, and 79.6% invested more than one day of self-study](icm-module-self-study-burden-and-attendance-phase-understanding.md) — related
+- Most students did not fully understand staging and grading until the attendance-phase case discussions, and 79.6% invested more than one day of self-study — related
 - [The I-PS group did not outperform a no-instruction baseline, and its gains appeared only after Phase 2](i-ps-no-better-than-no-instruction-baseline.md) — related
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](solve-before-instruct-better-conceptual-knowledge.md) — reports the opposite

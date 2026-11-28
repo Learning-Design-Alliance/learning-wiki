@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1988
 sources:
   - id: ross-1988
-    resource: "http://www.jstor.org/stable/30218252"
-    title: "Ross, S. M., Morrison, G. R., & O'Dell, J. K. (1988). Obtaining More out of Less Text in CBI: Effects of Varied Text Density Levels as a Function of Learner Characteristics and Control Strategy. Educational Communication and Technology, 36(3), 131-142. http://www.jstor.org/stable/30218252"
+    resource: "https://doi.org/10.1007/bf02765460"
+    title: "Ross, S. M., Morrison, G. R., & O'Dell, J. K. (1988). Obtaining More out of Less Text in CBI: Effects of Varied Text Density Levels as a Function of Learner Characteristics and Control Strategy. Educational Communication and Technology, 36(3), 131-142. http://www.jstor.org/stable/30218252 [doi:10.1007/bf02765460](https://doi.org/10.1007/bf02765460)"
     author: "Ross, S. M., Morrison, G. R., & O'Dell, J. K."
     q: 3
     i: "?"
@@ -50,4 +50,4 @@ Follow-up univariate tests from the 2 x 2 MANOVA on achievement in the randomize
 - [High CPC students outperform low CPC students only on the delayed posttest under the chunking method](cpc-difference-delayed-posttest-only.md)
 - [Low-density text is as effective as high-density text for achievement in expository CBI and print lessons](low-density-text-equal-achievement.md) — related
 - [Students generally prefer low-density text, selecting it on about 65 percent of learner-control choices](students-prefer-low-density-text.md) — related
-- [The article reports the achievement change was statistically significant and contingently influenced by cognition, with Fo (41.92) bigger than Ft (3.99)](cbi-achievement-cognition-controlled.md) — related
+- The article reports the achievement change was statistically significant and contingently influenced by cognition, with Fo (41.92) bigger than Ft (3.99) — related

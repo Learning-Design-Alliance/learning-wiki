@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: oconnor-2014
-    resource: "https://eric.ed.gov/?id=ED562775"
-    title: "O'Connor, E. E., McCormick, M. P., Cappella, E., & McClowry, S. G. (2014). Getting a Good Start in School: Differential Effects of INSIGHTS on the Behaviors and Engagement of Children with Challenging Temperaments. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562775"
+    resource: "https://doi.org/10.1016/j.ecresq.2014.10.006"
+    title: "O'Connor, E. E., McCormick, M. P., Cappella, E., & McClowry, S. G. (2014). Getting a Good Start in School: Differential Effects of INSIGHTS on the Behaviors and Engagement of Children with Challenging Temperaments. SREE Spring 2014 Conference. https://eric.ed.gov/?id=ED562775 [doi:10.1016/j.ecresq.2014.10.006](https://doi.org/10.1016/j.ecresq.2014.10.006)"
     author: "O'Connor, E. E., McCormick, M. P., Cappella, E., & McClowry, S. G."
     q: 3
     i: "?"

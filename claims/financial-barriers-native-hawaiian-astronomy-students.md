@@ -69,7 +69,7 @@ First-person narrative account by an author who worked at restaurants throughout
 
 ## Related Claims
 - [Students in Hawai'i report little exposure to STEM career pathways in public schools and often learn of local astronomy research only late, reflecting a disconnect between communities and research institutions](community-institution-disconnect-hawaii-astronomy.md) — related
-- [Financial and informational barriers dominate students' summers and can force them to reopen college decisions](financial-informational-barriers-reopen-college-decisions.md) — related
+- Financial and informational barriers dominate students' summers and can force them to reopen college decisions — related
 - [Students often do not know which questions to ask about college until it is too late, and want colleges to anticipate their information needs](students-unknow-questions-until-too-late.md) — related
 - [Even students with stellar qualifications and strong plans can fail to enroll after career uncertainty, incomplete financial aid paperwork, and no extended adult conversation about college combine to make choice feel too risky](combined-barriers-summer-melt-marco.md) — related
 - [Students with strong qualifications took themselves out of four-year college planning, choosing early two-year enrollment as a low-risk solution when searches felt overwhelming and costly](early-two-year-low-risk-solution.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: sarican-2018
-    resource: "https://eric.ed.gov/?id=EJ1196043"
-    title: "Sarican, G., Akgunduz, D. (2018). The impact of integrated STEM education on academic achievement, reflective thinking skills towards problem solving and permanence in learning in science education. Cypriot Journal of Educational Sciences, 13(1), 94-113. https://eric.ed.gov/?id=EJ1196043"
+    resource: "https://doi.org/10.18844/cjes.v13i1.3372"
+    title: "Sarican, G., Akgunduz, D. (2018). The impact of integrated STEM education on academic achievement, reflective thinking skills towards problem solving and permanence in learning in science education. Cypriot Journal of Educational Sciences, 13(1), 94-113. https://eric.ed.gov/?id=EJ1196043 [doi:10.18844/cjes.v13i1.3372](https://doi.org/10.18844/cjes.v13i1.3372)"
     author: Sarican, G., Akgunduz, D.
     q: 2
     i: "?"
@@ -46,5 +46,5 @@ Quasi-experimental pre-test–post-test control-group study of 44 6th graders (2
 
 ## Related Claims
 - [Integrated STEM education and constructivist teaching did not differ significantly on one-year academic achievement permanence, with higher means in the STEM group](integrated-stem-aat-permanence-no-significant-difference.md) — related
-- [ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion](ict-narratives-posttest-achievement-advantage.md) — related
+- ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion — related
 - [Technology-supported teaching of global-education attainments produced higher post-test academic achievement than teacher-centered direct instruction in 6th-grade social studies](technology-supported-global-education-higher-posttest-achievement.md) — related

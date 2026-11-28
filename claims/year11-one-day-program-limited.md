@@ -46,7 +46,7 @@ Pre/post conceptual questionnaire study of 27 Year 11 National Youth Science For
 
 ## Related Claims
 - [Similar models and analogies were effective for teaching Einsteinian physics across ages 11 to 16, with all classes showing substantially improved conceptual understanding](models-analogies-effective-ages-11-16.md) — a broader claim this one bears on
-- [The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks](mbsep-short-duration-interpretation.md) — related
+- The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks — related
 - [The authors judge insufficient instructional intensity (dosage) as the primary factor behind the null result of learning strategies instruction in adult education](insufficient-dosage-primary-factor-null-strategy-outcome.md) — related
 - [Students show improved conceptual understanding of Einsteinian concepts after the Einstein-First program](einstein-first-improved-conceptual-understanding.md) — related
 - [Conceptual scores differed significantly from pre-test to post-test across Years 7-10 after a one-day Einsteinian physics intervention, in one uncontrolled pre-post study](one-day-einsteinian-intervention-conceptual-gains.md) — related

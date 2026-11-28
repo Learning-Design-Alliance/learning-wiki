@@ -46,4 +46,4 @@ Analytical computation from the correlation between Scale I and Scale II, using 
 
 
 ## Related Claims
-- [The Yerkes-Bridges Point Scale scoring method fails entirely to accomplish its stated purpose of bringing out the full value of the test material.](yerkes-bridges-point-scale-fails-stated-purpose.md) — related
+- The Yerkes-Bridges Point Scale scoring method fails entirely to accomplish its stated purpose of bringing out the full value of the test material. — related

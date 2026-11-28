@@ -17,7 +17,7 @@ sources:
 # Four-week editing and editing + dialect awareness interventions for NMAE-using elementary students
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A short 4-week intervention delivered 15–20 minutes per day, four days per week, in small groups by trained interventionists, targeting the three NMAE features most frequently used in students' writing: "the copula, plurals, and past tense". The editing + dialect awareness variant added information on home (informal) versus school (formal) language through contrastive analysis, using "the metaphor of informal versus formal clothing" and literature with formal and informal speech. Both versions required the same implementation time and interventionists.
@@ -39,8 +39,6 @@ A short 4-week intervention delivered 15–20 minutes per day, four days per wee
 - Dialect shifting to School English in writing tasks
 
 ### Claims
-- [Dialect Shifting Malleable Explicit Contrast Enhances](../claims/dialect-shifting-malleable-explicit-contrast-enhances.md) [+M]
-- [Dialect Awareness Beats Control Editing Task](../claims/dialect-awareness-beats-control-editing-task.md) [+M]
 
 ## Related Designs
 - 

@@ -17,7 +17,7 @@ sources:
 # Adopt mobile messaging applications, especially WhatsApp, across English-language teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 11 claims (8 for, 3 mixed) · 7 studies (3 causal, 3 review, 1 theoretical), `q1`–`q2` · 0 of 7 report an effect size · 11 claims rest on one study
+> **Evidence** · 6 claims (3 for, 3 mixed) · 5 studies (3 review, 1 causal, 1 theoretical), `q1`–`q2` · 0 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 The article closes with recommendations to integrate mobile applications into English teaching: "Encouraging students to use more mobile applications in learning English", making mobiles part of the teaching process for communication and home assignments, and "Adopting WhatsApp application in teaching other skills like listening and speakingthrough exchanging files between students and teachers".
@@ -38,14 +38,9 @@ The article closes with recommendations to integrate mobile applications into En
 
 ## Claims
 
-- [EFL students taught writing through a WhatsApp group outperformed textbook-taught controls on a punctuation post-test](../claims/whatsapp-group-outperformed-control-punctuation.md) [+W]
-- [EFL students taught writing through a WhatsApp group outperformed textbook-taught controls on a sentence-structure post-test](../claims/whatsapp-group-outperformed-control-sentence-structure.md) [+W]
-- [The WhatsApp experimental group improved significantly from pre-test to post-test on the overall writing measure](../claims/whatsapp-group-prepost-overall-gain.md) [+W]
-- [The WhatsApp experimental group improved significantly from pre-test to post-test in punctuation](../claims/whatsapp-group-prepost-punctuation-gain.md) [+W]
 - [Learners showed positive attitudes toward receiving SMS vocabulary messages, and instant messaging raised intercultural awareness](../claims/sms-positive-attitudes-intercultural-awareness.md) [+W]
 - [WhatsApp-based mobile instant messaging projects enhanced communicative skills and vocabulary knowledge](../claims/whatsapp-projects-communicative-skills-vocabulary.md) [+W]
 - [In one 30-student study of high-school English learners (Lu 2008, reported in a review), vocabulary learned by mobile phone showed greater gains than vocabulary learned from print](../claims/sms-vocabulary-learning-beats-paper-materials.md) [+W]
-- [The experimental group learning idioms via the mobile application outside classroom hours achieved significant within-group gains](../claims/whatsapp-mms-group-significant-within-gains.md) [+W]
 - [WhatsApp's most cited benefit is enabling learning anytime and anywhere, but intrusiveness, message volume and cognitive load impede learning](../claims/whatsapp-anytime-anywhere-benefit-intrusiveness-limit.md) [~W]
 - [Mobile devices make education more accessible anytime and anywhere, but this attractiveness comes with limitations for adoption and usage](../claims/mobile-access-anytime-anywhere-with-adoption-limits.md) [~W]
 - [Interviewed students reported increased motivation and learning support from mobile learning, alongside technical problems](../claims/mobile-learning-student-views-motivation-technical-issues.md) [~W]

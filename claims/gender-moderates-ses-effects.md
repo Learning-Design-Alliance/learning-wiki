@@ -51,4 +51,4 @@ Subgroup analysis of continuous moderators (Table 4): SES-by-gender interaction 
 ## Related Claims
 - [Students with high educational goals gain more achievement from both higher individual SES and attending higher-SES schools (interaction B = 0.02 mathematics; 0.02 and 0.01 science)](education-goal-moderates-ses-effects.md) — related
 - [Country significantly moderates the gender gap in L2 achievement, favoring females in China and males in Türkiye](country-moderates-l2-gender-gap-china-turkiye.md) — related
-- [Student prior achievement, gender, province, and school prior achievement predicted reading post-test scores, while father's education (SES) was not significant](covariates-predict-reading-achievement.md) — related
+- Student prior achievement, gender, province, and school prior achievement predicted reading post-test scores, while father's education (SES) was not significant — related

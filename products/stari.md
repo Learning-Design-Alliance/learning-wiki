@@ -19,7 +19,7 @@ sources:
 # STARI
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A supplemental, multicomponent reading intervention for struggling middle-school readers, developed by the Strategic Education Research Partnership (SERP) and delivered through thematic units during the school day.
@@ -31,7 +31,6 @@ A supplemental, multicomponent reading intervention for struggling middle-school
 - **STARI's instructional design: partner fluency cycles, small-group and partner strategy reading, and unit debates**: The intervention's daily block combines recurring activity structures: 15 minutes of leveled fluency work in partners (timed, repeated, and phrase-cued reading with partner discussion of a controversy or personal response), 30-40 minutes of novel and nonfiction reading in teacher-guided small groups and pairs with workbook prompts for "questioning, summarizing, and predicting," and debates on controversial issues for which teams gather textual evidence. Key features named by the authors are extensive themed reading, multiple talk opportunities, and personal stances. (James Kim et al. (2016))
 
 ### Claims
-- [Random assignment to STARI improved GISA scenario-based reading comprehension by 5.69 scaled score points (d = .11), marginally significant](../claims/stari-itt-improves-gisa-comprehension.md) [+M]
 
 ## Related Products and Programmes
 

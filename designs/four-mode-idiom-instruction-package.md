@@ -17,7 +17,7 @@ sources:
 # Four-mode idiom instruction package (movie clips, sentence-use, PowerPoint definitions, role-play)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study’s treatment consisted of four ways of presenting the same 100 idioms over eight one-hour sessions, with 10 to 12 idioms taught per session per group. The Movie Group watched short clips from Everyday English Idioms on YouTube and guessed meanings; the Sentence-use Group wrote sentences with corrective feedback; the Definitions Group worked through 100 PowerPoint slides showing each idiom and its definition; the Role-play Group practiced and performed short conversational stories containing the idioms. All groups received the L1 (Persian) equivalent of each idiom.
@@ -37,7 +37,6 @@ The study’s treatment consisted of four ways of presenting the same 100 idioms
 - idiomatic competence (comprehension and use of English idioms)
 
 ### Claims
-- [Teaching Mode Significant Effect Idiomatic Competence](../claims/teaching-mode-significant-effect-idiomatic-competence.md) [+M]
 
 ## Related Designs
 - 

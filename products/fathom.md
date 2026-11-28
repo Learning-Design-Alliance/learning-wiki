@@ -13,7 +13,7 @@ generated:
 # Fathom
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Fathom is dynamic statistics software developed under the direction of Bill Finzer for educational exploration, visualization, and analysis of data.
@@ -23,7 +23,6 @@ Fathom is dynamic statistics software developed under the direction of Bill Finz
 - **Fathom dynamic data software as a pedagogical tool for statistical concept development**: Fathom is dynamic statistics software developed by chief designer Bill Finzer in the mid-1990s, targeting secondary and higher education students. The article stresses that it "is a pedagogical tool designed for concept development (Finzer, 2001), rather than software designed for professional data analysis". Its design drew on research about how students learn statistical concepts, and its dynamic nature and friendly interface let students manipulate a statistical environment, produce graphs, and visualize multiple representations of data and observe the effects of their own actions. (Nanteni Ganesan et al. (2018))
 
 ### Claims
-- [Form Four students taught statistical reasoning with Fathom outperformed control-group students on posttest statistical reasoning scores after controlling for pretest](../claims/fathom-instruction-improves-statistical-reasoning-form-four.md) [+M]
 
 ## Related Products and Programmes
 

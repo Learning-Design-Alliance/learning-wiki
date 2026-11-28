@@ -17,7 +17,7 @@ sources:
 # Promote transfer through varied examples, over-learning, generalization, similarity and common components
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 6 studies (5 causal, 1 quant-synthesis), `q2`–`q4` · 3 of 6 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 5 studies (4 causal, 1 quant-synthesis), `q3`–`q4` · 3 of 5 report an effect size
 
 ## Description
 The article lists five procedures for promoting transfer of knowledge: using varieties of examples so students see common features, degree of mastery through over-learning, generalization, similarity of stimuli, and training on common components (identical elements). It states that "Generalization : This is the 'heart' of transfer. It enables a learner to apply general concept or principles to other situations." Teachers are advised to give practice in finding relationships on their own and to relate learning experiences to the new situations to which transfer is expected.
@@ -38,8 +38,6 @@ The article lists five procedures for promoting transfer of knowledge: using var
 
 ## Claims
 
-- [Guided discovery most effectively facilitates transfer of knowledge in physics, followed by demonstration, with expository least effective](../claims/guided-discovery-most-effective-physics-transfer.md) [+W]
-- [Teaching strategy has a significant main effect on Nigerian senior secondary students' transfer of knowledge in physics](../claims/teaching-strategy-significant-effect-physics-transfer.md) [+W]
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 
 ## Related Strategies

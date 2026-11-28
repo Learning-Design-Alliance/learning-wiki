@@ -17,7 +17,7 @@ sources:
 # Integrative language teaching techniques: the four language skills taught and assessed as interrelated
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Integrative language teaching techniques are an approach in which the four language skills — listening, speaking, reading and writing — are presented and assessed in an interrelated way rather than in isolation. The article defines it, citing Routman, as "an approach to learning or way of thinking that takes into account the interrelationship between the elements in the process of language including reading, writing, speaking". In the study, a speaking lesson was designed so that listening, reading and writing activities supported the speaking task, on the premise that material presented in one skill proceeds into the others.
@@ -37,7 +37,6 @@ Integrative language teaching techniques are an approach in which the four langu
 - German speaking skills, supported by integrated listening, reading and writing
 
 ### Claims
-- [Integrative Techniques Improve German Speaking Outcomes](../claims/integrative-techniques-improve-german-speaking-outcomes.md) [+M]
 
 ## Related Designs
 - 

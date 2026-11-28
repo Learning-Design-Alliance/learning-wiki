@@ -17,7 +17,7 @@ sources:
 # Instructors can revoice student questions with hedging and take tentative ideas seriously to encourage sensemaking
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's implication for instructors is to overhear a good question, revoice it with added hedging ("what do you think," "any idea"), kneel to eye level, then echo students' tentative ideas and push them toward mechanism and prediction. The TA "takes his idea seriously by echoing it back to him and asking him to be more specific" and infers a prediction ("so like if we did it again…"). This recipe is drawn from what TA Joey actually did in Episode 2.
@@ -44,8 +44,6 @@ The article's implication for instructors is to overhear a good question, revoic
 ## Claims
 
 - [An instructor's hedged, eye-level rephrasing of a student question opened space for a dismissive tutorial group to offer tentative ideas](../claims/hedged-rephrasing-opens-discussion-space.md) [+W]
-- [A TA's intervention that incrementally added epistemic distancing to his questions shifted a dismissive group into sensemaking with a lasting effect](../claims/ta-epistemic-distancing-intervention-silver-group.md) [+W]
-- [Epistemic distancing plays a critical role in student groups' construction of a safe space for collaborative sensemaking in physics tutorials](../claims/epistemic-distancing-builds-safe-space-sensemaking.md) [+W]
 
 ## Related Strategies
 

@@ -14,7 +14,7 @@ generated:
 # Self-Determined Learning Model of Instruction
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (6 for, 1 against) · 6 studies (2 causal, 1 quant-synthesis, 1 review, 1 design, 1 theoretical), `q1`–`q4` · 1 of 6 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 against) · 5 studies (1 causal, 1 quant-synthesis, 1 review, 1 design, 1 theoretical), `q1`–`q4` · 1 of 5 report an effect size · 4 claims rest on one study
 
 ## Description
 A teacher-implemented instructional model developed by Palmer et al. that guides young learners, including those with diverse learning needs, through interest investigation, choice making, and goal setting and attainment across curricular contexts.
@@ -29,8 +29,6 @@ A teacher-implemented instructional model developed by Palmer et al. that guides
 - [Self-regulated problem-solving instruction produced immediate, marked increases in target behaviors for all four students, with a mean of 2.3 training sessions to reach 80% mastery](../claims/problem-solving-instruction-increases-target-behaviors-developmental-disabilities.md) [+M]
 - [Students' baseline performance of target behaviors was low (0% to 20%) and rose to 100%, maintained by Andy, Jane, and Joan during the maintenance condition](../claims/baseline-low-performance-maintained-100-percent.md) [+M]
 - Authentic student choice of goal; a teacher-imposed goal defeats the model's purpose [Autonomy supports intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [-S]
-- [The family-involved SDLMI significantly improves academic engagement of middle school students with disabilities who exhibit problem behavior](../claims/family-involved-sdlmi-improves-academic-engagement.md) [+M]
-- [The family-involved SDLMI significantly improves goal attainment in Korean language of middle school students with disabilities who exhibit problem behavior](../claims/family-involved-sdlmi-improves-goal-attainment.md) [+M]
 
 ## Using it in practice
 <!-- The classroom recipe from the strategy page folded into this one (2026-10-20), shown here so it stays readable; the full old body is in the merged comment below. -->

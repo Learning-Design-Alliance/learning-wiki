@@ -47,6 +47,6 @@ Analysis of self-versus-supervisor score discrepancies in the MCAP 360° study; 
 ## Related Claims
 - [Peer and report (staff) assessments rated managers significantly higher than managers rated themselves on all six competencies, while only knowledge differed significantly for supervisors](peer-report-ratings-higher-than-self-all-competencies.md) — related
 - [Trainee-supervisor rating agreement improves as supervisor ratings rise, with lower-rated trainees more likely to over-rate themselves](rating-agreement-improves-with-higher-supervisor-rating.md) — related
-- [Trainees' self-assessed levels of supervision were slightly lower than supervisors' ratings, with no statistically significant difference](trainees-rate-own-supervision-level-slightly-lower.md) — related
+- Trainees' self-assessed levels of supervision were slightly lower than supervisors' ratings, with no statistically significant difference — related
 - [Divergent entrustment ratings arise when trainees weight a critical aspect supervisors do not, or when trainees are unaware of salient performance aspects or judge only the observed outcome](reasons-for-divergent-entrustment-ratings.md) — related
 - [Supervisors' identified staff training needs diverge from staff self-assessments: supervisors emphasize technical competency (24%) and management/leadership (23%), with only 14% naming quality management systems](supervisor-self-assessment-needs-incongruence.md) — related

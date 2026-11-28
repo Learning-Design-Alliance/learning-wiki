@@ -17,7 +17,7 @@ sources:
 # Have students place themselves at the distance they think the Moon would be in the model
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 To revisit knowledge of the Sun-Moon-Earth system, the teacher asks students to stand at the distance within the installation where they think the Moon would be. The article reports that 'Experience has shown that they will choose many different distance throughout the installation,' making scattered placements a visible prompt for discussion about scale.
@@ -40,7 +40,6 @@ To revisit knowledge of the Sun-Moon-Earth system, the teacher asks students to 
 ## Claims
 
 - [Students commonly misplace stars within the solar system and misinterpret parallax and stellar distances, including trainee science teachers](../claims/stars-placed-within-solar-system-misconception.md) [+W]
-- [Experimental students gained on lunar periodicity LPCI domains while only the control group gained on the phase/Sun-Earth-Moon positions domain](../claims/lpci-domain-gains-differ-by-curriculum-group.md) [~W]
 
 ## Related Strategies
 

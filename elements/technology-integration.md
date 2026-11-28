@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 200 claims (99 for, 84 mixed, 17 against) · 167 studies (45 causal, 29 review, 26 associational, 25 qualitative, 22 quant-synthesis, 15 design, 5 theoretical), `q1`–`q4` · 31 of 167 report an effect size · 197 claims rest on one study
+> **Evidence** · 184 claims (91 for, 79 mixed, 14 against) · 156 studies (36 causal, 28 review, 26 associational, 24 qualitative, 22 quant-synthesis, 15 design, 5 theoretical), `q1`–`q4` · 29 of 156 report an effect size · 181 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.
@@ -159,7 +159,6 @@ Technology integration is the element in which digital tools are used in direct 
 - [MISTT analysis revealed mismatches in teacher identity expectations which may hinder effective technology integration](../claims/mistt-identity-expectation-mismatches-hinder-technology-integration.md) [~W]
 - [Teacher-led robot curriculum with teacher education improves pupils' debugging scores relative to control](../claims/teacher-education-robot-curriculum-improves-debugging.md) [+W]
 - [The more pre-service teachers perceive the six ICT-integration strategies occurring in their teacher education, the higher their perceived ICT competence](../claims/perceived-strategy-occurrence-positively-associated-ict-competence.md) [+W]
-- [Computer-Assisted Mathematics Education has a large positive overall effect on academic achievement (ES = .8999) in Turkish experimental and quasi-experimental studies](../claims/came-large-positive-effect-academic-achievement.md) [+W]
 - [E-learning has a significant positive influence on VET learning, with an average effect size of η² = 0.344 across 18 studies](../claims/e-learning-significant-effect-vet-learning.md) [+W]
 - [Meta-analysis finds MALL intervention has a positive overall effect on EFL learning (ES = 0.425)](../claims/mall-meta-analysis-positive-overall-effect-efl.md) [+W]
 - [Success of e-learning implementation depends on facilities, management ability, learners' 21st-century technology skills, ease of use, pedagogic focus, collaboration, content quality, and user satisfaction](../claims/e-learning-success-factors-vet.md) [~W]
@@ -188,35 +187,21 @@ Technology integration is the element in which digital tools are used in direct 
 - [Educational technologies in PBL show generally positive effects on student learning in health sciences education](../claims/edtech-pbl-generally-positive-effects-health-sciences.md) [+W] — attached 2026-11-01 from Jun J (2014), which proposed "Learning software and digital learning objects as PBL interventions".
 - [ICT investments did not improve learning outcomes significantly more than the basic non-ICT PRIMR education program](../claims/ict-not-better-than-base-primr.md) [-W]
 - [The experimental group showed statistically significant pre-to-post achievement gains in the EFL teaching methods course after Blackboard-based instruction](../claims/blackboard-instruction-significant-prepost-gains-efl-methods.md) [+W]
-- [Before the intervention, most students reported little classroom technology use, but most felt motivated when teachers used technological tools](../claims/students-report-scarce-technology-use-but-motivated-by-it.md) [+W]
 - [The authors report that students' insecurities and fears toward the Ottoman Turkish lesson decreased after the AR-supported study](../claims/ar-ottoman-decreased-insecurity-fears.md) [~W]
-- [Both samples improved from pretest to post-test, with the ICT experimental sample improving faster](../claims/ict-tourism-intragroup-faster-evolution.md) [+W]
 - [Among regular students, higher ASSISTments usage predicted higher 7th-grade MCAS performance](../claims/assistments-student-usage-predicts-mcas-regular.md) [+W]
 - [Effects of ICT-based teaching persisted at retest, with results similar to the post-test stage](../claims/ict-tourism-retest-durability.md) [+W]
 - [For special education students, student usage showed no effect, but students of no-usage teachers scored lower than those of some-usage teachers](../claims/special-education-usage-null-teacher-effect.md) [~W]
 - [Smart board-supported teaching of the 7th-grade unit 'electricity in our lives' produced higher post-test achievement than the 2005 Science and Technology curriculum](../claims/smart-board-higher-posttest-achievement-electricity-unit.md) [~W]
 - [Treatment but not control instructors reported an increase in their ability to use technology for teaching mathematics after a practice semester, though not statistically significant](../claims/treatment-instructor-technology-ability-increase-nonsignificant.md) [+W]
-- [The control group made significantly larger literacy composite gains than either CAI group, but composite post-test differences were not significant](../claims/prek-cai-composite-gain-control-higher.md) [-W]
 - [Writing achievement decreased significantly in the control group but did not change significantly in the Facebook experimental group over the 14-week course](../claims/facebook-writing-achievement-control-decreased-experimental-unchanged.md) [+W]
-- [Lack of technology access was the most commonly reported barrier to integrating the mathematics products](../claims/technology-access-greatest-integration-barrier.md) [~W]
-- [Prior studies reviewed in the article consistently report achievement advantages for computer-assisted mathematics teaching over traditional methods](../claims/reviewed-studies-favor-computer-assisted-math-teaching.md) [+W]
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](../claims/corpus-tools-improve-collocation-production-writing.md) [+W] — attached 2026-11-02 from Galip Kartal (2018), which proposed "COCA and BNC corpora as free concordancing tools for collocation learning"; tests this page's relationship.
-- [Blog-assisted life education instruction significantly enhances students' information literacy and competence and course satisfaction](../claims/blog-life-education-enhances-learning-effectiveness.md) [+W]
-- [Fifth-grade elementary students' life phenomenon, harmony between nature and human beings, life meaning and value, and total life education values scores rose significantly from pre-test to post-test after blog-assisted life education instruction, in one single-group pre-post study](../claims/blog-assisted-life-education-enhances-life-values.md) [+W]
-- [Even schools with high LRS usage showed insufficient evidence of a positive effect](../claims/lrs-dose-analysis-no-effect.md) [-W]
-- [Preschool pupils taught science and mathematics with ICT scored significantly higher than traditionally taught pupils at post-test](../claims/ict-preschool-post-test-advantage.md) [+W] — attached 2026-11-02 from Oluwadare (2015), which proposed "Flash CS3 Edumode counting and science software for preschool ICT instruction"; tests this page's relationship.
+- Preschool pupils taught science and mathematics with ICT scored significantly higher than traditionally taught pupils at post-test [+W] — attached 2026-11-02 from Oluwadare (2015), which proposed "Flash CS3 Edumode counting and science software for preschool ICT instruction"; tests this page's relationship.
 - [Instructional software alone significantly improved general pronunciation quality over two weeks for young Chinese EFL learners](../claims/software-alone-improves-pronunciation-young-efl.md) [+W]
 - [Geogebra-assisted instruction improves overall post-test scores on applications of derivative](../claims/geogebra-improves-overall-scores-applications-derivative.md) [+W]
-- [Teachers and pupils perceived TEEP as having less impact on effective use of ICT than on other programme elements](../claims/teep-weaker-perceived-ict-impact.md) [~W]
 - [Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills](../claims/computer-assisted-feedback-reading-skills.md) [+W]
-- [Teaching with educational technology innovations and techniques produces statistically significant gains in total academic achievement among pre-service teachers compared with traditional methods](../claims/edtech-innovations-increase-academic-achievement-practicum.md) [+W]
 - [Supportive coaching had no direct impact on technology integration strategies due to standardized testing](../claims/coaching-no-direct-impact-tech-integration.md) [-W]
-- [Self-handicapping thoughts were the largest inhibitor of science teachers' ICT use, explaining about 38.2% of lack of utilization](../claims/self-handicapping-largest-ict-inhibitor.md) [~W]
-- [Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students](../claims/online-lms-writing-instruction-equivalent-gains.md) [~W]
 - [Material resources in schools are a necessary but non-sufficient condition for effective ICT integration; an active and dynamic methodological approach must also be implemented.](../claims/escuela2-material-resources-insufficient.md) [+W]
 - [Teachers are more likely to integrate technology into their teaching when they perceive professional development activities to be aligned with school content and relevant to their teaching.](../claims/escuela2-teacher-training-alignment-integration.md) [+W]
-- [Students show deficiencies in improving school performance, group work, problem solving and communication in learning activities with ICT, despite positive attitudes toward technology.](../claims/escuela2-students-deficiencies-higher-order.md) [-W]
-- [In the Escuela 2.0 program in Castilla-La Mancha, only about one third of teachers integrate ICT into classroom practice with active methodologies, while two thirds use technology in isolated activities or retain traditional pedagogical models.](../claims/escuela2-teacher-ict-integration-third-active.md) [~W]
 - [Most EFL students found SMS-based mini-lessons engaging](../claims/sms-mini-lessons-engaging-efl.md) [+W]
 - [Students perceived the educational value of HoloLens as dependent on usability, learner control, and curricular integration](../claims/hololens-value-depends-on-implementation.md) [~W]
 - [AI applications in clinical education enhance learner engagement, flexibility, feedback, and objective competency assessment](../claims/ai-enhances-engagement-feedback-assessment-clinical-education.md) [+W]

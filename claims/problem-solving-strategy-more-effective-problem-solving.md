@@ -51,7 +51,7 @@ Quasi-experimental comparison of the two teaching approaches on problem solving 
 - [Problem solving strategy is more effective than the scientific approach for 10th-grade students' mathematical communication ability](problem-solving-strategy-more-effective-communication.md) — related
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical creativity](problem-solving-strategy-more-effective-creativity.md) — related
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical reasoning ability](problem-solving-strategy-more-effective-reasoning.md) — related
-- [Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test](problem-solving-approach-beats-expository-secondary-math.md) — related
+- Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
 - [Sharing task based on CPS produced better problem-solving ability than conventional lecture-based instruction](sharing-task-cps-better-than-conventional.md) — related
 - [Physics students taught with the Inquiry Training model based on JITT show higher problem-solving ability than students taught with cooperative learning in General Physics II](it-jitt-higher-problem-solving-than-cooperative.md) — related
 - [Grade VIII students taught with a contextual learning model show higher increases in mathematical problem-solving ability than students taught with expository learning](contextual-learning-higher-problem-solving-gain.md) — related

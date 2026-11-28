@@ -48,4 +48,4 @@ Welch's t-test at baseline (males n = 37, M = 18.43, SD = 5.07; females n = 47, 
 - [No statistically significant post-test gender difference in English academic performance (d = −0.12)](no-posttest-gender-difference-english-performance.md) — related
 - [No statistically significant post-test gender differences emerged on any psychological variable, with only small tendencies favoring females on some measures](no-posttest-gender-differences-psychological-variables.md) — related
 - [Before the intervention, male students scored significantly higher than female students on the English grammar pre-test](pretest-gender-difference-males-favor-grammar.md) — reports the opposite
-- [Male and female experimental groups were equivalent on all writing aspects before the WhatsApp treatment](gender-groups-equivalent-pretest-writing.md) — related
+- Male and female experimental groups were equivalent on all writing aspects before the WhatsApp treatment — related

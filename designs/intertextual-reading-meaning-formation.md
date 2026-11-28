@@ -17,7 +17,7 @@ sources:
 # Intertextual reading as producing new meanings by setting relationships among texts
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article frames intertextuality as texts sharing with and cooperating with other texts, and defines intertextual reading as "producing new meanings by setting up relationships among the thoughts and ideas of the texts" (Akyol, 2010), running two or more texts at the same time to get meaning. On this account, reading involves discussing texts, and intertextual reading and meaning formation allow the reader to think intertextually and develop alternative perspectives. The study operationalizes this framework through four connection categories applied during language instruction.
@@ -39,7 +39,6 @@ The article frames intertextuality as texts sharing with and cooperating with ot
 - alternative perspectives
 
 ### Claims
-- [Intertextual Reading Originality Of Ideas](../claims/intertextual-reading-originality-of-ideas.md) [+M]
 
 ## Related Designs
 - 

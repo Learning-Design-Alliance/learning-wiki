@@ -13,7 +13,7 @@ generated:
 # Instructional Quality Assurance Model in Nursing Science
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A six-standard, 18-indicator framework developed for Thai higher-education nursing divisions to assure curriculum, instructional-support, instructor, teaching, assessment, and student/graduate quality.
@@ -24,9 +24,6 @@ A six-standard, 18-indicator framework developed for Thai higher-education nursi
 
 ### Claims
 
-- [Institutions located in Bangkok Metropolis region obtain higher means of instructional quality than institutions outside Bangkok](../claims/bangkok-region-higher-instructional-quality-means.md) [+W]
-- [Instructional quality in Thai nursing science programs is at a high level, with Standard 5 gaining the maximum mean](../claims/nursing-instructional-quality-high-level-standard5-max.md) [+W]
-- [Smaller report page counts and lower-quality institutional evaluation reports predict higher instructional quality scores](../claims/report-pages-and-quality-negative-slopes.md) [+W]
 
 ## Related Products and Programmes
 -

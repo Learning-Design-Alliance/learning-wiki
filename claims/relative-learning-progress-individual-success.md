@@ -46,6 +46,6 @@ A theoretical argument within the article's discussion of structural inequalitie
 
 ## Related Claims
 - [Kuhlmann argued the difference between mental age and chronological age does not represent the true degree of deficiency](kuhlmann-rate-of-mental-progress-over-age-difference.md) — a narrower finding that bears on this claim
-- [IQs obtained by dividing mental by chronological age remain fairly constant up to the age of 14, which supports treating yearly increments of intelligence as equal absolute units up to about age 14.](iq-constant-to-age-14.md) — related
+- IQs obtained by dividing mental by chronological age remain fairly constant up to the age of 14, which supports treating yearly increments of intelligence as equal absolute units up to about age 14. — related
 - [Yerkes-Bridges coefficients of intelligence of 1.20 or more are attained by very different percentages of children at successive ages (34.5% at ages 4-5 down to 0% at ages 16-17 and 18-on), so they do not represent the same degree of brightness at all ages.](non-comparable-brightness-coefficients-yerkes-bridges.md) — related
 - [Current cognitive load measures cannot detect overload because the critical level indicating overload is unknown](load-measures-cannot-detect-overload.md) — related

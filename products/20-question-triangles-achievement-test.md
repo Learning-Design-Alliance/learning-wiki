@@ -13,7 +13,7 @@ generated:
 # 20-question triangles achievement test
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 20-item multiple-choice achievement test developed by Deniz Kaya et al. to measure eighth-grade students’ attainment of triangle-geometry objectives in pre-test and post-test settings.
@@ -24,7 +24,6 @@ A 20-item multiple-choice achievement test developed by Deniz Kaya et al. to mea
 
 ### Claims
 
-- [The experiment and control groups were equivalent on the triangles achievement test before instruction](../claims/triangles-pretest-equivalence-groups.md) [+W]
 
 ## Related Products and Programmes
 

@@ -45,6 +45,6 @@ Pretest-posttest procedural knowledge assessments scored by trained scorers with
 
 
 ## Related Claims
-- [Approach-specific SRE instruction produced large treatment effects on the assessments aligned to each approach's purpose](sre-approach-specific-task-effects.md) — related
+- Approach-specific SRE instruction produced large treatment effects on the assessments aligned to each approach's purpose — related
 - [Fundamental-attribution-error training effects did not transfer to independent out-context posttests](fae-training-no-transfer.md) — related
-- [Both SRE approaches produced significant but small effects on basic story comprehension measures](sre-basic-comprehension-effects.md) — related
+- Both SRE approaches produced significant but small effects on basic story comprehension measures — related

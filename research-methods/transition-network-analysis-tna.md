@@ -12,7 +12,7 @@ generated:
 # Transition Network Analysis (TNA)
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (2 associational, 1 causal), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Transition Network Analysis (TNA) models learning processes as networks of discrete behavioural states connected by directed, probabilistic transitions, computed here with a web-based TNA Shiny app. Unlike frequency counts, it "maps the temporal trajectory of learner actions", operationalising the error treatment sequence in interactionist SLA. In this study it revealed the Revision and Chat Loops and enabled network-level metrics (density, reciprocity) and proficiency-group comparisons.
@@ -28,7 +28,6 @@ Transition Network Analysis (TNA) models learning processes as networks of discr
 - [EFL proficiency significantly shapes chatbot interaction: high-proficiency learners over-engage in dialogue while low-proficiency learners over-rely on feedback requests](../claims/proficiency-shapes-chatbot-interaction.md) [+M]
 - [No significant difference found across pair compositions in alternating sequences of two or three actions during CPS](../claims/no-pair-difference-alternating-action-sequences.md) [+M]
 - [Essential Olive Oil task actions T3 and A47 were conducted by few dyads, marking key difficulties in the solution path](../claims/infrequent-essential-actions-t3-a47-key-difficulties.md) [+M]
-- [Students in the experimental group with interactive animations implemented in the e-learning course kept returning to previous study lessons throughout the study period](../claims/interactive-animations-increase-return-to-previous-lessons.md) [+M]
 
 ## Related Research Methods
 

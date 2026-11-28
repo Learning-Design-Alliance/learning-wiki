@@ -17,7 +17,7 @@ sources:
 # Adopt the guided-exploration WebOPAC self-training tool in library orientation programs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that librarians replace or supplement conventional orientation methods (tours, briefings, lectures) with the WSTTG guided-exploration self-training tool for teaching WebOPAC. The authors state that "the findings should alert librarians on the need to adopt this effective learning strategy for library orientation program and to be used by both the librarians and library users for WebOPAC teaching and learning purposes." The recommendation rests on the study's finding that WSTTG outperformed both the non-guided tool and traditional instruction at both logical thinking levels.
@@ -42,10 +42,6 @@ The article recommends that librarians replace or supplement conventional orient
 
 ## Claims
 
-- [LLT students showed the largest mean-score gap relative to traditional instruction under the guided-exploration method, with the article stating LLT students taught via WSTTG benefited more than HLT students taught via the same method](../claims/llt-benefit-guided-exploration.md) [+M]
-- [No statistically significant interaction effect between instructional method and logical thinking level on information literacy skill (F=1.638, p=0.198)](../claims/no-method-logical-thinking-interaction-il.md) [~M]
-- [For both HLT and LLT students, the self-training methods (WSTTG and WSTT) each significantly outperformed traditional instruction, but did not differ significantly from each other](../claims/self-training-beats-traditional-within-ability-levels.md) [~M]
-- [Instructional method significantly affects information literacy skill, with WSTTG outperforming both WSTT and traditional instruction (F=13.409, p=0.000)](../claims/wsttg-outperforms-wstt-and-traditional-il.md) [+M]
 
 ## Related Strategies
 - Wsttg Guided Exploration Design Framework

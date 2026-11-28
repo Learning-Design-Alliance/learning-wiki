@@ -17,7 +17,7 @@ sources:
 # EPO olympiad problem design: tiered tasks, alternative solution paths, and a take-home experimental set-up
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The EPO10 problem is structured as tasks of increasing difficulty grouped by age category (S, M, L, XL), with the full experimental set-up given to every participant. The article states "Different tasks with increasing difficulty are described in the sections corresponding to each age category" and that "The age-category serves for evaluation purpose mainly." Students who cannot perform the experiment may predict the result without measurements, and mathematical analysis is recognized as an alternative solution. The set-up is given as a gift so every participant can repeat the experiment at home.
@@ -42,7 +42,6 @@ The EPO10 problem is structured as tasks of increasing difficulty grouped by age
 
 ### Claims
 - Epo10 Uv Equals Epsilon Independence [+S]
-- [Epo10 Application Task Unsolved By Participants](../claims/epo10-application-task-unsolved-by-participants.md) [~M]
 
 ## Related Designs
 - 

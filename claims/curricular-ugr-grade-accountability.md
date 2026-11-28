@@ -47,4 +47,4 @@ The article asserts, from the author's observational experience, that curricular
 ## Related Claims
 - [Agency-mediated UGR programs with large applicant pools risk selecting under-prepared students due to uneven university grading](agency-mediated-ugr-selection-risk.md) — related
 - [Undergraduate research helps students develop professional identity and become scientists](ugr-professional-identity-development.md) — related
-- [Army Alpha scores correlate moderately with first-semester college scholarship, and correlations were higher when students took the test seriously](alpha-correlation-total-scholarship-dartmouth.md) — related
+- Army Alpha scores correlate moderately with first-semester college scholarship, and correlations were higher when students took the test seriously — related

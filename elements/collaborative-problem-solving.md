@@ -13,7 +13,7 @@ generated:
 # Collaborative Problem-Solving
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 53 claims (25 for, 27 mixed, 1 against) · 46 studies (11 associational, 10 causal, 7 theoretical, 6 review, 5 quant-synthesis, 5 qualitative, 2 design), `q1`–`q4` · 5 of 46 report an effect size · 51 claims rest on one study
+> **Evidence** · 52 claims (25 for, 26 mixed, 1 against) · 45 studies (11 associational, 10 causal, 7 theoretical, 6 review, 5 quant-synthesis, 4 qualitative, 2 design), `q1`–`q4` · 5 of 45 report an effect size · 50 claims rest on one study
 
 ## Description
 Collaborative problem-solving (CPS) places a small group of learners around a problem that no single member can solve alone, requiring them to pool knowledge, divide cognitive labor, negotiate approaches, and converge on a shared solution. It functions simultaneously as a content-learning activity and as practice in the social-cognitive skills — perspective-taking, task regulation, and joint reasoning — that the OECD treats as a distinct competency domain.
@@ -68,7 +68,6 @@ CPS improves learning when the group's discussion forces learners to externalize
 - [Latent profile analysis of 2015 PISA data identifies four collaborative problem-solver profiles among Chinese 15-year-old students](../claims/four-collaborative-problem-solver-profiles-pisa.md) [~W]
 - [CSCL collaboration scripts substantially improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL](../claims/cscl-scripts-improve-learning-outcomes.md) [~W]
 - [In-service teachers used motivational regulation significantly more frequently than pre-service teachers during collaborative problem-solving](../claims/in-service-higher-motivational-regulation-frequency.md) [~W]
-- [Tutorial groups varied widely in when they first entered collaborative sensemaking, from about 13 minutes to nearly 53 minutes of tutorial time](../claims/groups-vary-first-sensemaking-timing.md) [~W]
 - [Cognitive regulation led to negotiation in the physics task, whereas in the robotics task negotiation more often preceded cognitive regulation](../claims/cognitive-regulation-negotiation-direction-reversed.md) [~W]
 - [Argumentation quality in multiplayer game chat is an attribute of group interaction, not of individual utterances](../claims/group-argumentation-attribute-of-group-interaction.md) [~W]
 - [Unrecognised prior-knowledge asymmetry and absent prior group experience negatively affect learning in complex collaborative tasks](../claims/knowledge-asymmetry-prior-experience-harm-collaboration.md) [~W]

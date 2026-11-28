@@ -56,7 +56,7 @@ ANCOVA with post-test scores as dependent variable, instructional group as fixed
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — related
 - [The pre/post-testing advantage cannot be attributed to extra training time: training time did not significantly predict final performance](training-time-null-covariate-latimier.md) — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
-- [Pre-test achievement significantly predicted post-test achievement in the ANCOVA model](pretest-covariate-significant-arabic-grammar.md) — related
+- Pre-test achievement significantly predicted post-test achievement in the ANCOVA model — related
 - [Collaborative learning with self-assessment improves geometry achievement at low and high cognitive levels relative to traditional teaching](collaborative-self-assessment-improves-geometry-achievement.md) — related
-- [When pre-test scores were controlled, the software had a significant effect on academic achievement, with the model explaining 44% of variance](ancova-software-achievement-effect.md) — related
+- When pre-test scores were controlled, the software had a significant effect on academic achievement, with the model explaining 44% of variance — related
 - [No statistically significant difference in learning gains between the AI and Excel groups at the overall level or in any domain after controlling for pre-test scores](no-learning-gain-difference-ai-vs-excel-ancova.md) — related

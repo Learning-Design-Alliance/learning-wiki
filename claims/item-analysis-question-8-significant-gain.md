@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: delisio-2018
-    resource: "https://eric.ed.gov/?id=EJ1185372"
-    title: "Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372"
+    resource: "https://doi.org/10.58729/2167-3454.1069"
+    title: "Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372 [doi:10.58729/2167-3454.1069](https://doi.org/10.58729/2167-3454.1069)"
     author: "Delisio, L. A., Bukaty, C. A., & Taylor, M."
     q: 2
     i: "?"
@@ -47,4 +47,4 @@ Item analysis of individual test questions. The article reports both groups of S
 ## Related Claims
 - [The K-N-W-S graphic organizer intervention package did not produce statistically significant pretest-to-posttest gains in word problem solving for students with disabilities in the treatment group](knws-no-significant-gain-swd-treatment.md) — related
 - [No statistically significant difference was found between posttest scores of SWD in the treatment group and SWD in the control group](knws-no-significant-difference-treatment-vs-control-swd.md) — related
-- [Both the control and treatment groups improved significantly in accuracy of multiplication fact answers from pretest to posttest](both-groups-significant-accuracy-gains.md) — related
+- Both the control and treatment groups improved significantly in accuracy of multiplication fact answers from pretest to posttest — related

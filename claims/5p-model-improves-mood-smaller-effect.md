@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: srikoon-et-al-2017
-    resource: "https://eric.ed.gov/?id=EJ1150726"
-    title: "Srikoon, S., Bunterm, T., Nethanomsak, T., & Ngang, T. K. (2017). A comparative study of the effects of the neurocognitive-based model and the conventional model on learner attention, working memory and mood. Malaysian Journal of Learning and Instruction, 14(1), 83-110. https://eric.ed.gov/?id=EJ1150726"
+    resource: "https://doi.org/10.32890/mjli2017.14.1.4"
+    title: "Srikoon, S., Bunterm, T., Nethanomsak, T., & Ngang, T. K. (2017). A comparative study of the effects of the neurocognitive-based model and the conventional model on learner attention, working memory and mood. Malaysian Journal of Learning and Instruction, 14(1), 83-110. https://eric.ed.gov/?id=EJ1150726 [doi:10.32890/mjli2017.14.1.4](https://doi.org/10.32890/mjli2017.14.1.4)"
     author: "Srikoon, S., Bunterm, T., Nethanomsak, T., & Ngang, T. K."
     q: 3
     i: 2

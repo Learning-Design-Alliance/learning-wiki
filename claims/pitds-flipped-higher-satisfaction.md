@@ -47,7 +47,7 @@ Nineteen-item 1–5 Likert satisfaction questionnaire (α 0.93, ω 0.94) compare
 ## Related Claims
 - [Across five aggregated pedagogical dimensions, flipped-cohort satisfaction rose markedly, with the largest gain in Instructional Implementation](five-dimension-satisfaction-gains-radar.md) — related
 - [Blended learning achieves higher student satisfaction than traditional lectures in practical immunohematology training](blended-learning-higher-satisfaction-immunohematology.md) — related
-- [Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability.](flipped-courses-higher-satisfaction-instructor-availability.md) — a broader claim this one bears on
+- Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability. — a broader claim this one bears on
 - [Satisfaction did not differ significantly between pre-class and post-class groups, except a marginal advantage for the pre-class group on one item](pre-post-satisfaction-no-significant-differences.md) — related
 - [Pre-service teachers in the flipped-learning group reported high satisfaction with the flipped learning activity's usefulness for video-production skills](positive-questionnaire-feedback-flipped-activity.md) — related
 - [Dental undergraduates taught with the P-I-T-D-S flipped classroom model scored significantly higher on the Dental Exam, Test, and Total Score than those taught by traditional lecture](pitds-flipped-higher-scores-than-lecture.md) — related

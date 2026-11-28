@@ -12,8 +12,8 @@ newest_evidence: 2018
 source_checked: 2026-10-20
 sources:
   - id: hartshorne-joshua-k-2018
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559801/"
-    title: "Hartshorne Joshua K., Tenenbaum Joshua B., Pinker Steven. (2018). A critical period for second language acquisition: Evidence from 2/3 million English speakers. Cognition. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559801/"
+    resource: "https://doi.org/10.1016/j.cognition.2018.04.007"
+    title: "Hartshorne Joshua K., Tenenbaum Joshua B., Pinker Steven. (2018). A critical period for second language acquisition: Evidence from 2/3 million English speakers. Cognition. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559801/ [doi:10.1016/j.cognition.2018.04.007](https://doi.org/10.1016/j.cognition.2018.04.007)"
     author: Hartshorne Joshua K., Tenenbaum Joshua B., Pinker Steven
     q: 2
     i: "?"

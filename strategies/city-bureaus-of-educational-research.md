@@ -17,7 +17,7 @@ sources:
 # Establish bureaus of educational research in city school systems to direct measurement work, as urged by Commissioner Claxton and endorsed by the editorial.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The strategy is to create, within city school systems, bureaus of educational research staffed by trained psychologists. The editorial endorses Commissioner Claxton's circular letter asserting that "every city of more than 30,000 inhabitants should have such a bureau," and points to men discharged from the army's psychological division as available directors.
@@ -43,7 +43,6 @@ The strategy is to create, within city school systems, bureaus of educational re
 
 ## Claims
 
-- [Wartime army psychological testing of recruits stimulated popular interest in mental measurements and created a favorable opportunity to extend their use in education.](../claims/wwi-army-testing-popularized-mental-measurement.md) [+W]
 
 ## Related Strategies
 - 

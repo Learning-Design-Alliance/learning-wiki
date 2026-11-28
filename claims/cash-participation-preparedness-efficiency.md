@@ -49,4 +49,4 @@ Qualitative reflection in the Results and Reflections section, attributed to the
 - [Introduction to Physical Science sections with Cash-Participation showed a smaller exam-average rise from 71.1 to 75.5](cash-participation-physical-science-exam-gain.md) — related
 - [Introductory physics sections with Cash-Participation showed exam averages of 79.1 versus 63.7 in sections without it](cash-participation-physics-exam-gain.md) — related
 - [Cash-Participation enabled quantified discrimination between levels of participation, replacing impression-based grading](cash-participation-quantifies-participation.md) — related
-- [The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance)](gamification-higher-attendance-programming-course.md) — related
+- The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance) — related

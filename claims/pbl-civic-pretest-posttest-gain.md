@@ -46,8 +46,8 @@ Limited test results reported in the Discussion section give the printed pretest
 
 ## Related Claims
 - [Civic education teaching material based on PBL improved fourth-grade students' learning outcomes in a quasi-experimental pretest-posttest study](pbl-civic-material-improves-learning-outcomes.md) — a broader claim this one bears on
-- [In one quasi-experiment with two intact senior secondary classes in Ilorin, Nigeria, students taught Civic Education with the 5Es strategy scored higher on civic literacy than a conventionally taught class](5es-higher-civic-literacy-scores.md) — related
+- In one quasi-experiment with two intact senior secondary classes in Ilorin, Nigeria, students taught Civic Education with the 5Es strategy scored higher on civic literacy than a conventionally taught class — related
 - [AI-supported PBL students obtain significantly higher posttest academic achievement scores in robotics programming than traditional-lecture students when controlling pretest scores](ai-pbl-higher-posttest-academic-achievement.md) — related
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — related
 - [The character-education thematic textbook also raises experimental-class posttest means well above pretest means](character-textbook-pretest-posttest-gain.md) — related
-- [Limited trials of the model prototype showed pretest-to-posttest increases in students' storytelling scores](limited-trial-storytelling-score-increases.md) — related
+- Limited trials of the model prototype showed pretest-to-posttest increases in students' storytelling scores — related

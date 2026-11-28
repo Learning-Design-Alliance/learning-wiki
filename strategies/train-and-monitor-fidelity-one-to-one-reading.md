@@ -17,7 +17,7 @@ sources:
 # Train delivery staff and monitor fidelity to the explicit session schedule during one-to-one reading interventions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (3 causal), `q2`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The evaluation found the intervention was delivered by teaching assistants after two days of training, but that adherence needed oversight: "There is a tendency for some staff to stray away from the explicit schedule and this is likely to reduce the programme's impact". The report concludes that regular monitoring will increase fidelity but may also increase cost, and that full training and support is required for all relevant staff.
@@ -39,8 +39,6 @@ The evaluation found the intervention was delivered by teaching assistants after
 ## Claims
 
 - [Higher adherence and lower discipline problems during delivery were associated with more positive changes in utility value](../claims/adherence-discipline-utility-value-changes.md) [+W]
-- [Nearly a quarter of schools failed to deliver the intervention, and successful implementation required senior-leader support, dedicated space, staff time and a timetabled slot](../claims/youth-united-implementation-conditions.md) [+W]
-- [Very few interviewed staff reported learners receiving the intended two 15-minute sessions a week, and they named timetabling and absence as barriers](../claims/catch-up-numeracy-fidelity-timetabling-barriers.md) [+W]
 
 ## Related Strategies
 

@@ -64,5 +64,5 @@ Paired t-test on the CTBL experimental group's pre-test (X1 = 17.6) and post-tes
 
 
 ## Related Claims
-- [CTBL produced greater language proficiency gains than GI in Iranian EFL intermediate students](ctbl-outperforms-gi-language-proficiency.md) — related
-- [Both groups improved from pre-test to post-test, but the experiment group's within-group gains in mastery goal and achievement were larger than the control group's](within-group-gains-both-teaching-methods.md) — related
+- CTBL produced greater language proficiency gains than GI in Iranian EFL intermediate students — related
+- Both groups improved from pre-test to post-test, but the experiment group's within-group gains in mastery goal and achievement were larger than the control group's — related

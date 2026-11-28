@@ -17,7 +17,7 @@ sources:
 # Expand brain-based learning research to chemistry, physics, biology and primary education using diverse methodologies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 quant-synthesis), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that brain-based learning research and application be extended beyond its current concentration in science and technology education. It states that "brain-based learning should be more widespread in the fields of chem istry, physics and biology and primary education" and that "qualitative and mixed research as well as quantitat ive research methodology should be done for obtaining reliable, valid and in-depth results in the future."
@@ -38,8 +38,6 @@ The article recommends that brain-based learning research and application be ext
 
 ## Claims
 
-- [Brain-based learning has a large positive effect on academic achievement in science education in Turkey (ES = 1.382)](../claims/bbl-large-positive-effect-achievement-turkey.md) [+W]
-- [Brain-based learning has a moderate positive effect on attitude in science education in Turkey (ES = 0.466)](../claims/bbl-moderate-positive-effect-attitude-turkey.md) [+W]
 
 ## Related Strategies
 

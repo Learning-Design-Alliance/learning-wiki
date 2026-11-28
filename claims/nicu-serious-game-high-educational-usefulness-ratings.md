@@ -47,5 +47,5 @@ Voluntary postgame Google Forms survey of 160 players of the released game, anal
 ## Related Claims
 - [Playing Spiritfarer has the potential to impact gamers' outlook, knowledge, and behaviors, especially in relation to grief, empathy, and managing loss](spiritfarer-impacts-outlook-knowledge-behaviors.md) — related
 - [Students expressed highly positive feedback toward the game-based learning approach across knowledge, attitude, habit, and viewpoint aspects](positive-student-feedback-game-based-nutrition.md) — related
-- [Students rated the classroom games as fun and engaging (mean 4.7/5) and did not find leaderboards intimidating (mean 1.7/5)](gamification-survey-fun-engagement-leaderboards.md) — related
+- Students rated the classroom games as fun and engaging (mean 4.7/5) and did not find leaderboards intimidating (mean 1.7/5) — related
 - [Participants rated the VOC training highly on means efficacy, usefulness, and satisfaction, suggesting strong perceived value of the tool.](voc-training-high-means-efficacy-satisfaction.md) — related

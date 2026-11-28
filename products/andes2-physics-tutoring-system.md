@@ -13,7 +13,7 @@ generated:
 # Andes2 physics tutoring system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (8 for) · 3 studies (1 causal, 1 review, 1 design), `q2` · 1 of 3 report an effect size · 8 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 3 studies (1 causal, 1 review, 1 design), `q2` · 1 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 Andes2 is an intelligent tutoring system for supporting students solving introductory physics homework problems, including algebraic equation solving and validity checking.
@@ -26,9 +26,6 @@ Andes2 is an intelligent tutoring system for supporting students solving introdu
 - **Andes Intelligent Tutoring System for coached physics problem solving**: Andes is an intelligent tutoring system developed at the University of Pittsburgh and the United States Naval Academy, combining the Cascade cognitive model of physics problem solving with the Olae online assessment system plus hint and feedback capacity. It uses coached problem solving in which the ITS collaborates with the student, agreeing with good steps and providing hints or feedback on errors. The interface has four panes for diagrams, equations, variable definitions, and hints, and provides immediate color-coded feedback with three-level hint sequences. (Zosia A. C. Krusberg (2007))
 
 ### Claims
-- [The subsystem checks the validity of equations students enter and determines dependence on other equations](../claims/equation-validity-and-dependence-checking.md) [+W]
-- [The subsystem handles dimensional units of physical quantities throughout, described as a new feature](../claims/algebra-subsystem-dimensional-units-throughout.md) [+W]
-- [Equation-dependence determination lets the help module model which equations the student appears to know](../claims/equation-dependence-models-student-knowledge.md) [+W]
 - [A changed meaning of equation correctness and derivation method is discussed and its effect on tutor effectiveness evaluated](../claims/changed-correctness-method-evaluated.md) [+W]
 - [Dyads instructed to jointly explain requested bottom-out hints at a lower rate than individual self-explainers in the Andes physics tutor](../claims/joint-explanation-lower-bottom-out-hint-rate.md) [+M]
 - [Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems](../claims/joint-explanation-fewer-on-demand-hints.md) [+M]

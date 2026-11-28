@@ -17,7 +17,7 @@ sources:
 # Use video feedback alongside augmented feedback to support self-efficacy when learning a new psychomotor competency skill
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that video feedback, combined with augmented or direct feedback, be used to enhance psychomotor skill learning and self-efficacy. They state "The practical implication from the results of this study is that video feedback can positively influence the self-efficacy of an ATS when learning a new PCS", and argue self-efficacy should be considered in all facets of athletic training education. They also note VFB fits van de Ridder et al.'s elements of strong feedback, including highly specific information and a plan to re-observe.
@@ -40,11 +40,6 @@ The authors recommend that video feedback, combined with augmented or direct fee
 
 ## Claims
 
-- [Group self-efficacy means increased across all five questionnaire trials, from a baseline mean of 6.14 to 9.51 post-intervention](../claims/group-self-efficacy-increased-across-five-trials.md) [+W]
-- [Individual students' self-efficacy values did not all increase across trials, with some dropping after the first real-time assessment](../claims/individual-self-efficacy-values-not-uniform-increase.md) [~W]
-- [No significant self-efficacy differences were found between trial pairs not spanning the video feedback intervention](../claims/no-significant-differences-non-intervention-trial-pairs.md) [+W]
-- [Prior student experience and possessing a professional credential did not influence students' higher self-efficacy values](../claims/prior-experience-credential-no-self-efficacy-influence.md) [+W]
-- [Video feedback intervention is associated with increased self-efficacy in athletic training students learning a psychomotor competency skill, with significant pairwise differences only between trials spanning the intervention](../claims/video-feedback-increases-self-efficacy-psychomotor-skill.md) [+W]
 
 ## Related Strategies
 

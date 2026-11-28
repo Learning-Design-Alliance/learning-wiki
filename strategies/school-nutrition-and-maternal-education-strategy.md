@@ -17,7 +17,7 @@ sources:
 # Combine school-based nutrition programs with maternal education initiatives to support academic performance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends a combined approach in which schools and communities improve children's diets while educational initiatives raise maternal education. It states that "School-based nutrition programs and community initiatives can play a crucial role in improving overall dietary habits" and that educational initiatives for mothers "can contribute to creating a supportive learning environment at home". It frames this as a holistic approach combining education, nutrition and community engagement.
@@ -38,11 +38,6 @@ The article recommends a combined approach in which schools and communities impr
 
 ## Claims
 
-- [About 56% of first-cycle primary students in North Shoa Zone showed good academic performance, with widespread undernutrition and low breakfast consumption](../claims/academic-performance-undernutrition-prevalence-north-shoa.md) [+W]
-- [Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students](../claims/breakfast-consumption-associated-academic-performance-ethiopia.md) [+W]
-- [Minimum dietary diversity is associated with approximately three times better academic performance in Ethiopian primary school children](../claims/dietary-diversity-associated-academic-performance-ethiopia.md) [+W]
-- [Maternal literacy and education are associated with better academic performance of first-cycle primary school children in North Shoa Zone, Ethiopia](../claims/maternal-education-associated-academic-performance-ethiopia.md) [+W]
-- [Normal BMI is associated with approximately four times higher academic performance compared with underweight among Ethiopian primary school students](../claims/normal-bmi-associated-academic-performance-ethiopia.md) [+W]
 
 ## Related Strategies
 

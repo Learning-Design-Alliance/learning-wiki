@@ -47,5 +47,5 @@ Repeated-measures ANOVA on MABC-2 standard scores for 25 children (intervention 
 
 ## Related Claims
 - [Manual dexterity improved from pre-test to post-test after an eight-week home training programme in first-year dental students (small effect, both hands)](home-training-improves-dental-student-dexterity.md) — related
-- [The number of game words students mastered rose significantly from week 1 to week 4 during the four-week intervention, in one uncontrolled pre-post study](mastered-game-words-increase-weekly.md) — related
+- The number of game words students mastered rose significantly from week 1 to week 4 during the four-week intervention, in one uncontrolled pre-post study — related
 - [Motor imagery training improves motor performance in DCD, with children showing the most severe initial motor deficits benefiting the most](motor-imagery-training-benefits-dcd.md) — related

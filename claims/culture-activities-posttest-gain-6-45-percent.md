@@ -48,9 +48,9 @@ Comparison of pre- and post-experiment test results across four groups (Table 3)
 - [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Using ChatGPT during technology learning produces significantly higher post-test learning outcomes than conventional learning in a quasi-experiment of two classes of 31 students](chatgpt-technology-learning-higher-outcomes.md) — related
 - [Input flood treatment improves EFL learners' collocation knowledge relative to regular instruction in both immediate and delayed post-tests](input-flood-improves-collocation-knowledge-short-and-long-term.md) — related
-- [EFL learners doing CALL-based tasks outperform learners doing written-question tasks on a grammar post-test](call-based-tasks-beat-written-question-tasks-grammar.md) — related
-- [Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention](sms-vocabulary-posttest-advantage.md) — related
+- EFL learners doing CALL-based tasks outperform learners doing written-question tasks on a grammar post-test — related
+- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - [Senior secondary Geography students taught with PowerPoint presentation scored significantly higher on post-test achievement than students taught with the lecture method](powerpoint-outperforms-lecture-geography-achievement.md) — related
-- [Twelfth-grade students taught Access databases with Moodle-based educational software obtained significantly higher final-test grades than a comparable control class](moodle-access-software-higher-final-test-grades.md) — related
-- [Post-test Geography Achievement Test scores of the portfolio-assessment group were significantly higher than those of the discussion-method control group](portfolio-assessment-outperforms-discussion-method-geography.md) — related
+- Twelfth-grade students taught Access databases with Moodle-based educational software obtained significantly higher final-test grades than a comparable control class — related
+- Post-test Geography Achievement Test scores of the portfolio-assessment group were significantly higher than those of the discussion-method control group — related
 - [Medical students using the QUESTOURnament competitive learning tool obtained significantly higher final grades than control students](questournament-higher-final-grades-medical-students.md) — related

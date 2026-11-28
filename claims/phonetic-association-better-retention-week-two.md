@@ -46,7 +46,7 @@ Second-week retention test given to the same 66 participants after a short inter
 
 ## Related Claims
 - [Turkish 6th graders taught English vocabulary by phonetic association learned words faster than a control group taught conventionally in the first week](phonetic-association-faster-initial-vocabulary-learning.md) — related
-- [Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally](joke-telling-improves-retention-equivocal-words.md) — related
+- Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally — related
 - [Most experimental-group participants improved their success rates from week one to week two](experimental-group-success-increased-second-week.md) — related
 - [Control-group success rates mostly declined from week one to week two](control-group-success-declined-second-week.md) — related
 - [Learners taught French vocabulary with an audiovisual method (listening to video pronunciation while following the written script) achieved higher learning success rates in week one than learners taught with the conventional method](audiovisual-method-higher-vocabulary-learning-success.md) — related

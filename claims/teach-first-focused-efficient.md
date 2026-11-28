@@ -45,9 +45,9 @@ Rachel's interview comment from the Addition Unit; she also reported that under 
 
 
 ## Related Claims
-- [Teachers perceived the Task-First Approach as providing an authentic assessment opportunity revealing student knowledge without scaffolding](task-first-authentic-assessment.md) — reports the opposite
-- [Teachers perceived the Task-First Approach as a highly engaging way to begin a mathematics lesson](task-first-engages-students.md) — reports the opposite
+- Teachers perceived the Task-First Approach as providing an authentic assessment opportunity revealing student knowledge without scaffolding — reports the opposite
+- Teachers perceived the Task-First Approach as a highly engaging way to begin a mathematics lesson — reports the opposite
 - [Teachers perceived that beginning a lesson with a challenging task fosters more creative and empowered mathematical thinking in students](task-first-fosters-creativity-empowerment.md) — related
-- [Teachers perceived the Teach-First Approach as better supporting less confident and lower-achieving students to be successful](teach-first-supports-lower-achievers.md) — related
-- [Teachers perceived the Task-First Approach as building student persistence through productive uncertainty](task-first-builds-persistence.md) — related
+- Teachers perceived the Teach-First Approach as better supporting less confident and lower-achieving students to be successful — related
+- Teachers perceived the Task-First Approach as building student persistence through productive uncertainty — related
 - [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) — related

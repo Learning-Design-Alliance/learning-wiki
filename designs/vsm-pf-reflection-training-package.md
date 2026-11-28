@@ -17,7 +17,7 @@ sources:
 # Experiential teacher training package combining video self-monitoring, performance feedback, and reflection
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes an experiential learning teacher/educator training package in which "Video self-monitoring (VSM) is one type of learning strategy used in experiential learning environments to develop critical thinking by building on direct experiences, performance feedback (PF), and reflection (R)". Teachers are videotaped instructing a student, score their own performance against a procedural checklist, receive corrective feedback, and complete a written reflection journal, following Haynes's steps of experiential learning. The package was applied to train teachers of children with autism on learn unit implementation and rate of effective instruction.
@@ -40,8 +40,6 @@ The article describes an experiential learning teacher/educator training package
 - critical thinking and error detection skills
 
 ### Claims
-- [Mentored Vsm Training Greatest Improvement](../claims/mentored-vsm-training-greatest-improvement.md) [+M]
-- [Teacher Reflection Journals Social Validity](../claims/teacher-reflection-journals-social-validity.md) [+M]
 
 ## Related Designs
 - 

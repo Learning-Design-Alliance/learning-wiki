@@ -31,7 +31,7 @@ sources:
 # REACH (Recognizing Educators Advancing Chicago's Students)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 32 claims (19 for, 9 mixed, 4 against) · 11 studies (9 associational, 1 design, 1 theoretical), `q1`–`q3` · 0 of 11 report an effect size · 28 claims rest on one study
+> **Evidence** · 30 claims (19 for, 7 mixed, 4 against) · 11 studies (9 associational, 1 design, 1 theoretical), `q1`–`q3` · 0 of 11 report an effect size · 26 claims rest on one study
 
 ## Description
 REACH is Chicago Public Schools' teacher-evaluation programme combining classroom observations using a modified Danielson Framework rubric with student-growth measures and evaluator certification.
@@ -51,11 +51,10 @@ REACH is Chicago Public Schools' teacher-evaluation programme combining classroo
 - [A majority of teachers believed REACH relied too heavily on standardized tests, with special education teachers especially critical](../claims/teachers-hesitant-student-growth-evaluation.md) [-W]
 - [Most teachers judged their REACH evaluators fair and able to assess instruction accurately](../claims/teachers-view-evaluator-ratings-fair-accurate.md) [+W]
 - [Under REACH fewer teachers received ratings in the top two categories than under the prior checklist system](../claims/reach-fewer-teachers-top-rating-categories-than-checklist.md) [+W] — (also cited [~W])
-- [Missed observations left 24 percent of non-tenured teachers without a REACH rating, concentrated in a smaller number of schools undergoing organizational change](../claims/reach-missed-observations-inability-to-rate.md) [~W] — (also cited [-W]); (also cited [+W])
+- Missed observations left 24 percent of non-tenured teachers without a REACH rating, concentrated in a smaller number of schools undergoing organizational change [~W] — (also cited [-W]); (also cited [+W])
 - [The Danielson Framework identified far more teachers as low-performing than the prior CPS checklist (8 percent vs 0.3 percent)](../claims/framework-identifies-more-unsatisfactory-teachers.md) [+W]
 - [REACH evaluation ratings rose over time, with nearly 9 in 10 teachers receiving one of the top two ratings by 2016-17](../claims/reach-ratings-increased-over-time.md) [+W] — (also cited [~W])
 - [Fewer non-tenured teachers were rated in the top two categories under REACH (58%) than under the previous checklist system (87%)](../claims/reach-fewer-top-two-ratings-than-checklist.md) [+W] — (also cited [~W])
-- [Only about 25 percent of teachers received an individual value-added score, with most teachers instead receiving a school-wide literacy value-added score](../claims/reach-only-quarter-individual-value-added.md) [~W]
 - [Beginning teachers are more positive about REACH than teachers with more years of experience](../claims/reach-beginning-teachers-more-positive-than-veterans.md) [+W]
 - [Teachers and principals report REACH is changing teaching practice and improving communication and collaboration](../claims/reach-changing-practice-communication-collaboration.md) [+W]
 - [Majorities of teachers and evaluators question the effort required by REACH, saying it takes more effort than the results are worth](../claims/reach-effort-questioned-more-effort-than-results-worth.md) [-W]
@@ -126,11 +125,9 @@ REACH (Recognizing Educators Advancing Chicago's Students) is CPS's teacher eval
 - [A majority of teachers believed REACH relied too heavily on standardized tests, with special education teachers especially critical](../claims/teachers-hesitant-student-growth-evaluation.md) [-W]
 - [Most teachers judged their REACH evaluators fair and able to assess instruction accurately](../claims/teachers-view-evaluator-ratings-fair-accurate.md) [+W]
 - [Under REACH fewer teachers received ratings in the top two categories than under the prior checklist system](../claims/reach-fewer-teachers-top-rating-categories-than-checklist.md) [+W]
-- [Missed observations left 24 percent of non-tenured teachers without a REACH rating, concentrated in a smaller number of schools undergoing organizational change](../claims/reach-missed-observations-inability-to-rate.md) [~W]
 - [The Danielson Framework identified far more teachers as low-performing than the prior CPS checklist (8 percent vs 0.3 percent)](../claims/framework-identifies-more-unsatisfactory-teachers.md) [+W]
 - [REACH evaluation ratings rose over time, with nearly 9 in 10 teachers receiving one of the top two ratings by 2016-17](../claims/reach-ratings-increased-over-time.md) [+W]
 - [Fewer non-tenured teachers were rated in the top two categories under REACH (58%) than under the previous checklist system (87%)](../claims/reach-fewer-top-two-ratings-than-checklist.md) [+W]
-- [Only about 25 percent of teachers received an individual value-added score, with most teachers instead receiving a school-wide literacy value-added score](../claims/reach-only-quarter-individual-value-added.md) [~W]
 
 ## Related Elements
 
@@ -183,7 +180,6 @@ REACH is Chicago Public Schools' teacher evaluation system, which "replaced the 
 - [Under REACH fewer teachers received ratings in the top two categories than under the prior checklist system](../claims/reach-fewer-teachers-top-rating-categories-than-checklist.md) [~W]
 - [Fewer non-tenured teachers were rated in the top two categories under REACH (58%) than under the previous checklist system (87%)](../claims/reach-fewer-top-two-ratings-than-checklist.md) [~W]
 - [REACH evaluation ratings rose over time, with nearly 9 in 10 teachers receiving one of the top two ratings by 2016-17](../claims/reach-ratings-increased-over-time.md) [~W]
-- [Missed observations left 24 percent of non-tenured teachers without a REACH rating, concentrated in a smaller number of schools undergoing organizational change](../claims/reach-missed-observations-inability-to-rate.md) [-W]
 
 ## Related Elements
 
@@ -231,7 +227,6 @@ REACH (Recognizing Educators Advancing Chicago Students) is Chicago Public Schoo
 - [Teachers report the REACH observation process encouraged reflection and that they used observation feedback to improve their teaching](../claims/reach-observation-process-reflection-and-feedback-use.md) [+W]
 - [Teacher and administrator perceptions of REACH changed little between Year 2 and Year 3 of implementation](../claims/reach-perceptions-stable-year-two-to-year-three.md) [+W]
 - [Teachers view classroom observations as a fair way to evaluate their performance but largely reject student growth measures as unfair](../claims/reach-teachers-fair-observations-unfair-student-growth.md) [+W]
-- [Missed observations left 24 percent of non-tenured teachers without a REACH rating, concentrated in a smaller number of schools undergoing organizational change](../claims/reach-missed-observations-inability-to-rate.md) [+W]
 
 ## Related Elements
 
@@ -282,7 +277,6 @@ REACH (Recognizing Educators Advancing Chicago's Students) is CPS's teacher eval
 - [Male teachers have lower observation and value-added scores than female teachers](../claims/male-teachers-lower-observation-and-value-added-scores.md) [+W]
 - [Minority teachers have lower observation scores than white teachers but no significant differences on value added](../claims/minority-teachers-lower-observation-no-value-added-difference.md) [+W]
 - [Observation scores have a stronger relationship with school poverty than value-added scores](../claims/observation-scores-stronger-school-poverty-relationship-than-value-added.md) [+W]
-- [Missed observations left 24 percent of non-tenured teachers without a REACH rating, concentrated in a smaller number of schools undergoing organizational change](../claims/reach-missed-observations-inability-to-rate.md) [+W]
 - [REACH evaluation ratings rose over time, with nearly 9 in 10 teachers receiving one of the top two ratings by 2016-17](../claims/reach-ratings-increased-over-time.md) [+W]
 - [Teachers rated classroom observation scores as the most accurate REACH measure of teaching effectiveness and value-added measures as the least accurate](../claims/observation-scores-rated-most-accurate-vam-least.md) [+W]
 - [Under REACH fewer teachers received ratings in the top two categories than under the prior checklist system](../claims/reach-fewer-teachers-top-rating-categories-than-checklist.md) [+W]

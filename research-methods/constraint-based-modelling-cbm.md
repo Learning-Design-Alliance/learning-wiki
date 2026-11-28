@@ -12,7 +12,7 @@ generated:
 # Constraint-Based Modelling (CBM)
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 design), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article uses "Constraint-Based Modelling (CBM) to model the domain knowledge and generate student models". The authors had previously applied CBM in tutors teaching SQL and English punctuation rules, and present KERMIT as evidence that CBM "can be used to support students learning design tasks, which are very different from domains we dealt with in earlier tutors". CBM thus functions in the paper as a reusable framework for domain and student modelling across qualitatively different task types.
@@ -25,7 +25,6 @@ The article uses "Constraint-Based Modelling (CBM) to model the domain knowledge
 - **Constraint-based modelling (CBM): student modelling via constraints on correct solutions**: CBM is a student modelling approach proposed by Ohlsson as a way to overcome limitations of earlier approaches such as bug libraries. The article states that "A constraint-based tutor only needs a set of constraints that describe features of correct solutions", eliminating the need for bug libraries and for a runnable domain module. Because CBM does not require a problem solver, it "can be applied to open-ended tasks for which there is no algorithmic solution or executable expert model". SQL-Tutor was built to test whether CBM was as promising as it seemed, and the approach was later adopted by many researchers beyond the authors' group. (Mitrovic et al. (2015))
 
 ### Claims
-- [KERMIT was effective in two evaluation studies with university database-course students](../claims/kermit-evaluation-studies-effective.md) [+M]
 - [Students using KERMIT achieved significantly higher learning gains than a limited-feedback control group, with effect size d = 0.63 after about 66 minutes of use](../claims/kermit-evaluation-learning-gains-d063.md) [+M]
 
 ## Related Research Methods

@@ -9,11 +9,10 @@ generated:
   at: 2026-11-02
 evidence_strength: mixed
 newest_evidence: 2015
-source_checked: 2026-11-06
 sources:
   - id: chen-et-al-2015
-    resource: "https://eric.ed.gov/?id=ED588091"
-    title: "Chin-Chih Chen, Jill V. Hamm, Thomas W. Farmer, Kerrylin Lambert, & Meera Mehtaji. (2015). Exceptionality and Peer Victimization Involvement in Late Childhood: Subtypes, Stability, and Social Marginalization. Remedial and Special Education, 36(5). https://eric.ed.gov/?id=ED588091"
+    resource: "https://doi.org/10.1177/0741932515579242"
+    title: "Chin-Chih Chen, Jill V. Hamm, Thomas W. Farmer, Kerrylin Lambert, & Meera Mehtaji. (2015). Exceptionality and Peer Victimization Involvement in Late Childhood: Subtypes, Stability, and Social Marginalization. Remedial and Special Education, 36(5). https://eric.ed.gov/?id=ED588091 [doi:10.1177/0741932515579242](https://doi.org/10.1177/0741932515579242)"
     author: "Chin-Chih Chen, Jill V. Hamm, Thomas W. Farmer, Kerrylin Lambert, & Meera Mehtaji"
     q: 3
     i: "?"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2015 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` There was no significant intervention effect of the SEALS program on students' peer victimization subtype placement. [→ Chen et al. 2015](#chen-et-al-2015)

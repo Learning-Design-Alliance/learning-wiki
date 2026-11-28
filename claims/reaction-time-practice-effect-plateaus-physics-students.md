@@ -47,6 +47,6 @@ In this measurement study, a practice test with ten students recorded reaction t
 
 ## Related Claims
 - [Addition efficiency drops sharply from the first to the second two-minute period, indicating initial spurt](initial-spurt-in-addition-two-minute-periods.md) — related
-- [Performance on difficult mental multiplication improves during a continuous work period of about two hours](mental-multiplication-improves-during-continuous-work.md) — reports the opposite
+- Performance on difficult mental multiplication improves during a continuous work period of about two hours — reports the opposite
 - [In ten-minute arithmetic practice tests, pupils accomplish 6–21% more work in the first minute than in the average of the later minutes](first-minute-superiority-arithmetic-practice.md) — related
 - [Mastery learning is feasible for USG-PVC training without extra time, and overtraining beyond mastery criteria does not improve performance](mastery-learning-feasible-usg-pvc-no-extra-time.md) — related

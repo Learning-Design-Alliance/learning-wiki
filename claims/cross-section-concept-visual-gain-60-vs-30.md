@@ -45,7 +45,7 @@ Per-question growth analysis in the quasiexperiment. The paper group manually co
 
 
 ## Related Claims
-- [CPS-ALM gains exceed EL gains on most statistical literacy indicators, but analyze-interpretation ability stays in the low category for both groups](cps-alm-literacy-indicator-n-gains-table3.md) — related
+- CPS-ALM gains exceed EL gains on most statistical literacy indicators, but analyze-interpretation ability stays in the low category for both groups — related
 - [Test questions reinforced by Warm Up questions or Cooperative Learning activities showed higher average normalized gains (~52%, ~60%) than questions discussed in class only (~15%)](jitt-higher-normalized-gains-reinforced-questions.md) — related
 - [On higher-level application questions, percentage-correct growth was 15.0% in the simulation group versus 2.6% in the paper group](simulation-gains-higher-level-thinking-questions.md) — related
 - [In a quasiexperiment, the interactive simulation produced a large pretest-to-posttest improvement (Cohen's d = 1.06) while the paper-based exercise produced a small-to-moderate one (d = 0.40)](simulation-large-improvement-effect-wilsim-gc.md) — a broader claim this one bears on

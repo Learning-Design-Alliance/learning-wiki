@@ -82,7 +82,7 @@ Observational analysis of 2019 data for Illinois schools plotted in Figure 1, re
 - In 2003, eighth-grade public school students in Puerto Rico averaged 212 in NAEP mathematics, 64 points lower than the national average of 276. — related
 - On the current path the U.S. will miss its 2020 graduation rate target by 310,000 students, most from low-income families — related
 - [The Berea College Promise Neighborhood serves counties with per capita income significantly lower than state and national averages](berea-pn-economically-distressed-counties.md) — related
-- [State-level percentage of uncertified teachers correlates negatively with NAEP state assessment performance (r from –.40 to –.63)](uncertified-rate-negative-naep-correlation.md) — related
+- State-level percentage of uncertified teachers correlates negatively with NAEP state assessment performance (r from –.40 to –.63) — related
 - [Four high-poverty case study schools sustained rising achievement for all subgroups for 5 to 10 years while pursuing personalization](four-equity-schools-rising-achievement-all-subgroups.md) — related
 - [Early socioeconomic math performance gaps grow over time, producing substantial differences by fourth grade](early-math-gaps-grow-by-fourth-grade.md) — related
 - [Schools with lower percentages of Proficient and Distinguished observation ratings tend to be higher-poverty schools](lower-rated-schools-tend-higher-poverty.md) — related

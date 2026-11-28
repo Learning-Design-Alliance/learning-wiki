@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2012
 sources:
   - id: plana-et-al-2012
-    resource: "https://eric.ed.gov/?id=EJ1064974"
-    title: "Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E. (2012). SMS as a learning tool: an experimental study. The EUROCALL Review, 20(2). https://eric.ed.gov/?id=EJ1064974"
+    resource: "https://doi.org/10.4995/eurocall.2012.11376"
+    title: "Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E. (2012). SMS as a learning tool: an experimental study. The EUROCALL Review, 20(2). https://eric.ed.gov/?id=EJ1064974 [doi:10.4995/eurocall.2012.11376](https://doi.org/10.4995/eurocall.2012.11376)"
     author: Gutiérrez-Colon Plana, M., Gallardo Torrano, P. and Grova, M. E.
     q: 2
     i: "?"
@@ -46,5 +46,5 @@ Timing question in the year-one survey of the 13 participants. The article repor
 
 ## Related Claims
 - [Students preferred short SMS exercises answerable immediately without reference materials](sms-short-immediate-exercises-preferred.md) — related
-- [Not all students responded to every SMS message, with students citing lack of time, though code-word returns were later collected via e-mail](sms-read-receipt-tracking-outcomes.md) — related
+- Not all students responded to every SMS message, with students citing lack of time, though code-word returns were later collected via e-mail — related
 - [Most EFL students found SMS-based mini-lessons engaging](sms-mini-lessons-engaging-efl.md) — related

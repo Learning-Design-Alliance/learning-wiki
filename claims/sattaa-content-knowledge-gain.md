@@ -46,5 +46,5 @@ Data snapshot of pre- and posttest content-knowledge scores for 18 participants,
 
 ## Related Claims
 - [Sattaa Interest Understanding Trends](sattaa-interest-understanding-trends.md)
-- [Students showed significant content-knowledge gains from pre-test to post-test after the Digital World level](engage-binary-tasks-pretest-posttest-gain.md) — related
+- Students showed significant content-knowledge gains from pre-test to post-test after the Digital World level — related
 - [Students learned chemistry content from the game-based learning session, with significant pretest-to-posttest gains](learning-occurred-cosmiclean-session.md) — related

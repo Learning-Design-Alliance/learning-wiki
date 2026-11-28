@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-05
 sources:
   - id: douglas-h-clements-2013
-    resource: "https://eric.ed.gov/?id=ED563385"
-    title: "Douglas H. Clements, Julie Sarama, Carolyn Layzer, Fatih Unlu, Christopher B. Wolfe, Mary Elaine Spitler. (2013). Longitudinal evaluation of a scale-up model for teaching mathematics with trajectories and technologies: Persistence of effects three years after the treatment. SREE Spring 2013 Conference Abstract. https://eric.ed.gov/?id=ED563385"
+    resource: "https://doi.org/10.3102/0002831212469270"
+    title: "Douglas H. Clements, Julie Sarama, Carolyn Layzer, Fatih Unlu, Christopher B. Wolfe, Mary Elaine Spitler. (2013). Longitudinal evaluation of a scale-up model for teaching mathematics with trajectories and technologies: Persistence of effects three years after the treatment. SREE Spring 2013 Conference Abstract. https://eric.ed.gov/?id=ED563385 [doi:10.3102/0002831212469270](https://doi.org/10.3102/0002831212469270)"
     author: Douglas H. Clements, Julie Sarama, Carolyn Layzer, Fatih Unlu, Christopher B. Wolfe, Mary Elaine Spitler
     q: 3
     i: 3
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2013 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The Building Blocks pre-K implementation showed a positive effect on pre-K mathematics achievement of ES=.72. [→ Douglas H. Clements 2013](#douglas-h-clements-2013)
@@ -52,6 +51,6 @@ Legacy results from the authors' earlier evaluations of the same intervention (c
 - [Pre-K Mathematics with DLM Early Childhood Express Math produces statistically significant positive effects on preschool children's math outcomes](prek-mathematics-positive-math-effects.md) — related
 - [During the treatment period, the TRIAD Follow-Through group outperformed both control and pre-K-only groups by end of first grade, while the pre-K-only group no longer differed from control](triad-follow-through-value-added-end-of-first-grade.md) — related
 - [TRIAD's pre-K and follow-through effects show no persistent impact on the full sample in children's fourth-grade year](triad-no-persistent-full-sample-impact-fourth-grade.md) — related
-- [UBC produced no significant effects on children's language, literacy, or socioemotional skills after two years](ubc-no-significant-child-outcomes.md) — related
+- UBC produced no significant effects on children's language, literacy, or socioemotional skills after two years — related
 - [The TRIAD preschool math intervention produced a large end-of-pre-K impact (.63 SD) and significant impacts on all four REMA subdomains](triad-large-initial-impacts-four-subdomains.md) — related
 - [In the project's earlier reported years, TRIAD students learned more mathematics than controls in pre-K (g = .72) and follow-through students outperformed controls in kindergarten (ITT g = .33)](triad-prek-kindergarten-effects-prior-years.md) — related

@@ -48,8 +48,8 @@ Case study of a four-student homework group videotaped while solving a French an
 - [Communication Skills](../learner-variables/communication-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Expert physicists apply matter-based predicates to non-material concepts in professional discourse](experts-use-matter-predicates-for-nonmaterial-concepts.md) — related
-- [Everyday language routinely and productively crosses ontological categories](everyday-language-crosses-ontological-categories.md) — related
+- Expert physicists apply matter-based predicates to non-material concepts in professional discourse — related
+- Everyday language routinely and productively crosses ontological categories — related
 - [Students fail to coordinate the multiple, ontologically conflicting descriptions embedded in physicists' language, which may produce patterns interpreted as misconceptions](students-fail-to-coordinate-conflicting-descriptions.md) — related
 - [Novices can and do reason across ontological categories in everyday and scientific contexts](novices-reason-across-ontological-categories.md) — related
 - [Physicists and mathematicians tend to interpret the same symbolic function differently, as shown by the coordinate-transformation 'shibboleth' problem](corinnes-shibboleth-physicist-mathematician-contrast.md) — related

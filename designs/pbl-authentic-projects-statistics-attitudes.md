@@ -17,7 +17,7 @@ sources:
 # Use project-based learning with authentic, student-defined projects in statistics courses to improve attitudes towards statistics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that statistics teaching replace textbook-based instruction with project-based learning in which students select their own variables, craft research questions, and collect and analyze their own data in small heterogeneous groups, presenting results to peers. The quasi-experiment supports this: "the project based learning increased students' attitude towards statistics in the intervention group", while the control group showed no significant change.
@@ -39,8 +39,6 @@ The article recommends that statistics teaching replace textbook-based instructi
 - Positive attitudes towards statistics, statistical literacy
 
 ### Claims
-- [Pbl Increased Attitude Towards Statistics 8Th Grade](../claims/pbl-increased-attitude-towards-statistics-8th-grade.md) [+M]
-- [Ancova Significant Posttest Attitude Difference Pbl](../claims/ancova-significant-posttest-attitude-difference-pbl.md) [+M]
 
 ## Related Designs
 - 

@@ -65,7 +65,7 @@ Chi-square test of gender against chronotype category among all 148 participants
 
 ## Related Claims
 - [Early Larks achieve slightly higher average marks than Night Owls among first-year medical students](early-larks-slightly-higher-marks.md) — related
-- [Male and female experimental groups were equivalent on all writing aspects before the WhatsApp treatment](gender-groups-equivalent-pretest-writing.md) — related
+- Male and female experimental groups were equivalent on all writing aspects before the WhatsApp treatment — related
 - [Male students scored significantly higher than female students on total knowledge score, with a negligible standardized effect](gender-difference-clinical-surgical-knowledge-syria.md) — reports the opposite
 - [Female participants reported significantly higher maths anxiety and general anxiety, while males reported higher maths self-efficacy and maths interest](sex-differences-maths-anxiety-motivation-means.md) — reports the opposite
 - [Female nursing students report greater e-learning satisfaction, higher self-efficacy, and higher perceived academic performance than male students](female-nursing-students-higher-satisfaction-self-efficacy-performance.md) — reports the opposite

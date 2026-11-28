@@ -47,7 +47,7 @@ The meta-analysis reports that the kindergarten-year achievement advantage of "a
 ## Related Claims
 - [Attending full-day kindergarten is associated with higher academic achievement than half-day kindergarten at the end of the kindergarten year (d ≈ 0.24–0.31)](fdk-achievement-advantage-end-of-kindergarten.md) — related
 - [Prior observational studies find full-day kindergarten literacy advantages that fail to persist beyond the kindergarten year](observational-full-day-advantages-fade-first-grade.md) — related
-- [Head Start impacts at the end of preschool were concentrated on language and literacy for 4-year-olds and on cognitive, social-emotional, health, and parenting outcomes for 3-year-olds, but faded by kindergarten and first grade](head-start-early-advantages-fade-by-kindergarten.md) — related
+- Head Start impacts at the end of preschool were concentrated on language and literacy for 4-year-olds and on cognitive, social-emotional, health, and parenting outcomes for 3-year-olds, but faded by kindergarten and first grade — related
 - [Evidence for a full-day kindergarten attendance advantage is small and tentative (d = 0.10 unadjusted)](fdk-attendance-small-tentative-association.md) — related
 - [Full-day kindergarten shows a positive association with children's ability to work and play with others (d ≈ 0.55–0.67)](fdk-work-play-with-others-positive-association.md) — related
 - [Assignment to full-day kindergarten raises end-of-kindergarten literacy skills by 0.31 standard deviations relative to half-day assignment within the same school](full-day-kindergarten-assignment-literacy-0-31sd.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1995
 sources:
   - id: boshuizen-1995
-    resource: "https://www.sciencedirect.com/journal/learning-and-instruction"
-    title: "Boshuizen, H. P. A., Schmidt, H. G., Custers, E. J. F. M., & van de Wiel, M. W. (1995). Knowledge Development and Restructuring in the Domain of Medicine: The Role of Theory and Practice. Learning and Instruction. https://www.sciencedirect.com/journal/learning-and-instruction"
+    resource: "https://doi.org/10.1016/0959-4752(95)00019-4"
+    title: "Boshuizen, H. P. A., Schmidt, H. G., Custers, E. J. F. M., & van de Wiel, M. W. (1995). Knowledge Development and Restructuring in the Domain of Medicine: The Role of Theory and Practice. Learning and Instruction. https://www.sciencedirect.com/journal/learning-and-instruction [doi:10.1016/0959-4752(95)00019-4](<https://doi.org/10.1016/0959-4752(95)00019-4>)"
     author: "Boshuizen, H. P. A., Schmidt, H. G., Custers, E. J. F. M., & van de Wiel, M. W."
     q: 3
     i: "?"

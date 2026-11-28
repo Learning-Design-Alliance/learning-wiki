@@ -17,7 +17,7 @@ sources:
 # A set of 7 laboratory modules combining computer simulations with experiments for calculus-based physics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article describes a complete set of laboratory classes for a 1-year calculus-based physics course, composed of "7 modules designed to bring together experiments and computer simulations". Topics include motion with drag, pendulum with arbitrary amplitude, the Magnus effect, centripetal force, a ball rolling on shaped tracks, Doppler shift with Fourier transformation, and equipotential lines. The set was taught for 2 years at Princeton International School of Mathematics and Science.
@@ -43,7 +43,6 @@ The article describes a complete set of laboratory classes for a 1-year calculus
 ### Claims
 
 - [The author argues that combining simulations with experiments helps students see the connection between them and understand their limitations](../claims/simulation-experiment-combination-builds-connection-awareness.md) [+W]
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](../claims/combined-simulation-laboratory-beats-either-alone-electricity.md) [+W]
 
 ## Related Designs
 - 

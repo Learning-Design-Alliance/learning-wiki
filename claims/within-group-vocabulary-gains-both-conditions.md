@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: nam-and-trinh-2012
-    resource: "https://eric.ed.gov/?id=EJ1070209"
-    title: "Ta Thanh Nam & Lap Q. Trinh. (2012). PowerPoint as a potential tool to learners' vocabulary retention: Empirical evidences from a Vietnamese secondary education setting. li-manager's Journal of English Language Teaching, Vol. 2 No. 4, October - December. https://eric.ed.gov/?id=EJ1070209"
+    resource: "https://doi.org/10.26634/jelt.2.4.2067"
+    title: "Ta Thanh Nam & Lap Q. Trinh. (2012). PowerPoint as a potential tool to learners' vocabulary retention: Empirical evidences from a Vietnamese secondary education setting. li-manager's Journal of English Language Teaching, Vol. 2 No. 4, October - December. https://eric.ed.gov/?id=EJ1070209 [doi:10.26634/jelt.2.4.2067](https://doi.org/10.26634/jelt.2.4.2067)"
     author: "Ta Thanh Nam & Lap Q. Trinh"
     q: 2
     i: "?"
@@ -67,4 +67,4 @@ Paired-samples t-test within the experimental group (n = 34) comparing pre-test 
 - [Grade-10 EFL students taught vocabulary with PowerPoint-enhanced lessons retained more vocabulary than students in traditional lessons](ppt-vocabulary-retention-outperforms-traditional.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [Raw post-test descriptive means rose for the PowerPoint group (59.9 to 68.4) but stayed flat for the control group (58.45 to 58.1)](ppt-listening-pre-post-descriptives.md) — reports the opposite
-- [Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant](within-group-gain-experimental-significant-control-not.md) — reports the opposite
+- Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — reports the opposite

@@ -17,7 +17,7 @@ sources:
 # Develop a series of 10 or 12 tests of signal predictive value for elective advising and prevocational aptitude indexing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article closes by proposing that a refined battery be built for course-selection guidance. It judges the current Alpha "as random an agent as the traditional campus method of selecting courses" for elective advisory purposes, but finds "positive tendencies which encourage the hope that a series of 10 or 12 tests may yet be evolved" with signal predictive value for elective advising and as a partial index of prevocational aptitudes. The strategy is to select and refine subtests toward those ends.
@@ -38,10 +38,6 @@ The article closes by proposing that a refined battery be built for course-selec
 
 ## Claims
 
-- [Army Alpha scores correlate moderately with first-semester college scholarship, and correlations were higher when students took the test seriously](../claims/alpha-correlation-total-scholarship-dartmouth.md) [+W]
-- [Mean Alpha scores rise across scholarship grades from E to A, with notable exceptions at both ends](../claims/alpha-grade-gradient-superiority.md) [+W]
-- [Alpha's correlation with first-semester performance varies widely across freshman subjects, from Spanish at 0.119 to English at 0.497](../claims/alpha-subject-correlations-vary.md) [+W]
-- [The diagnostic value of individual Alpha subtests for specific subjects is dubious, though subtest combinations show limited specificity](../claims/alpha-subtest-diagnostic-value-dubious.md) [+W]
 
 ## Related Strategies
 - 

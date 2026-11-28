@@ -47,5 +47,5 @@ Paired T-test comparison of cortisol fold increase (ratio of cortisol 10 min aft
 ## Related Claims
 - [Participation in neonatal simulation raises salivary cortisol, but the rise is not dependent on whether the manikin dies](cortisol-rise-simulation-not-scenario-dependent.md) — related
 - [Cortisol AUCg was positively related to STAI-Y score in both simulation groups, but not to NASA-TLX, sex, or (in PS) session time](cortisol-aucg-related-to-stai-y-both-groups.md) — related
-- [Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories](stress-measures-negative-correlation-performance.md) — related
+- Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories — related
 - [Medical students' state anxiety (STAI-Y) scores rose after both high-fidelity and procedural simulation sessions, with no significant difference between the two procedures](stai-y-anxiety-increased-after-both-hf-and-ps-simulation.md) — related

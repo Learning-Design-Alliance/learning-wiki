@@ -48,4 +48,4 @@ Informal interviews with seven teachers from five public schools and one private
 - [Teachers report medium-level problems related to teaching environment, with electricity supply unavailability the highest-ranked difficulty](karak-teachers-environment-problems-listening.md) — related
 - [Teachers believe varied teaching methods and authentic materials increase their desire to teach listening comprehension](varied-methods-authentic-materials-boost-teacher-motivation.md) — related
 - [Iranian EFL teachers hold positive attitudes toward using authentic listening materials and report enhanced listening comprehension relative to simplified materials](iranian-efl-teachers-positive-attitudes-authentic-listening.md) — related
-- [Iranian EFL teachers consider vocabulary instruction through meaning-focused listening input beneficial but not feasible](teachers-view-listening-vocabulary-instruction-infeasible.md) — related
+- Iranian EFL teachers consider vocabulary instruction through meaning-focused listening input beneficial but not feasible — related

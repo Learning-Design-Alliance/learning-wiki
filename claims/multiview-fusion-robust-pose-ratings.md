@@ -49,7 +49,7 @@ Authors' interpretation (qualitative exemplar analysis in the Results and discus
 - [A multiview pose-estimation deep learning model assesses overall CPR performance quality with mean absolute error comparable to expert human raters, with margins typically below 1 point on a 4-point item scale.](aqa-stgcn-mae-comparable-to-expert-raters.md) — a broader claim this one bears on
 - [The automatic CPR assessment system shows lower error than human raters on hand, arm and shoulder position items but higher error on compression depth and rate, which depend on human-object interaction the model does not capture.](aqa-pose-items-outperform-depth-rate-items.md) — related
 - [Head-pose-estimation-based proctoring systems report widely varying accuracies, from 75.6% for cheating detection to 100% for yaw-angle estimation](head-pose-proctoring-accuracy-range.md) — related
-- [Limited camera views and poor sound quality are the two main weaknesses of live video observation](lvo-weaknesses-limited-view-poor-sound.md) — related
+- Limited camera views and poor sound quality are the two main weaknesses of live video observation — related
 - [Recording angle alone does not affect self-reported cognitive load during video observation or task execution](recording-angle-no-cognitive-load-effect.md) — related
 - [Ergonomic working posture quality varies by component: students succeeded best at clock position and shoulder rest, least at neck inclination and lumbar lordosis](ergonomic-posture-component-variation.md) — related
 - [Tablet pose jerkiness on the velocity-setting sheet mediates the relationship between mean attempts and post-test score](tablet-pose-jerkiness-mediates-posttest-score.md) — related

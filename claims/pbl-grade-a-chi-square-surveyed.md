@@ -45,4 +45,4 @@ Chi-square analysis of the 264 surveyed students (Table 7, Panel A): Grade A 26 
 
 
 ## Related Claims
-- [PBL students out-performed non-PBL students in final course grades in Financial Accounting Principles, with 14% versus 6% scoring A/A- and 3% versus 9% failing](pbl-outperformed-non-pbl-accounting-grades.md) — related
+- PBL students out-performed non-PBL students in final course grades in Financial Accounting Principles, with 14% versus 6% scoring A/A- and 3% versus 9% failing — related

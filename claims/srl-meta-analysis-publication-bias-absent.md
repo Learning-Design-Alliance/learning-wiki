@@ -93,8 +93,8 @@ Publication-bias assessment of the 21-study meta-analysis using a thesis-vs-arti
 - Fail-safe N analyses (Rosenthal N = 902.2; Orwin N = 140.0) indicate the meta-analytic result is robust to unpublished conflicting studies — related
 - Publication bias in the dataset is low and unimportant: Egger's test is non-significant and the trim-and-fill adjusted effect size (ES=.76) differs from the observed value by only about .02 — related
 - Funnel plot asymmetry indicates publication bias, lowering the bias-adjusted effect size to 0.642 — reports the opposite
-- [The digital story meta-analysis is resistant to publication bias by fail-safe N and trim-and-fill tests](digital-story-meta-analysis-resistant-publication-bias.md) — related
-- [Publication bias is present and may inflate the overall hands-on effect size estimate](hands-on-publication-bias-inflates-estimate.md) — related
+- The digital story meta-analysis is resistant to publication bias by fail-safe N and trim-and-fill tests — related
+- Publication bias is present and may inflate the overall hands-on effect size estimate — related
 - Publication bias does not threaten the pooled effect estimates — related
 - [Diagnostic analyses show the pooled effect sizes for achievement, attitude and retention are robust and not attributable to publication bias](learning-styles-meta-analysis-no-publication-bias.md) — related
 - Publication bias in the meta-analysis is low, as indicated by a fail-safe N of 4860 and funnel plot inspection. — related
@@ -112,7 +112,7 @@ Publication-bias assessment of the 21-study meta-analysis using a thesis-vs-arti
 - [Funnel-plot asymmetry suggests small studies with negative or null results may be missing from the simulation-versus-clinical meta-analysis](funnel-plot-missing-negative-studies.md) — related
 - Sensitivity analyses found no evidence of publication bias in the meta-analysis — related
 - Publication bias was detected in all four meta-analytic models, so additional studies could change the results — reports the opposite
-- [Trim-and-fill analyses suggest publication bias affected three of the four meta-analyses, indicating true mean effects may be lower than originally reported.](tier2-k3-publication-bias-lower-true-effects.md) — related
+- Trim-and-fill analyses suggest publication bias affected three of the four meta-analyses, indicating true mean effects may be lower than originally reported. — related
 - Funnel-plot asymmetry in the TBL meta-analyses is not supported by formal tests of publication bias — related
 - Funnel plot and Egger's test show no statistical evidence of publication bias for the composite household-disadvantage selection effect — related
 - [No evidence of publication bias is found in the meta-analysis of LLM examination accuracy](no-publication-bias-llm-exam-accuracy.md) — related
@@ -130,6 +130,6 @@ Publication-bias assessment of the 21-study meta-analysis using a thesis-vs-arti
 - [The pooled PSU–achievement estimate is robust to outlier removal and shows no evidence of publication bias](psu-estimate-robust-no-publication-bias.md) — related
 - Publication bias tests provide mixed evidence but overall suggest bias is unlikely — related
 - [After correcting for publication bias, no evidential value remains for an effect of red color on intellectual performance](red-color-publication-bias-no-evidential-value.md) — reports the opposite
-- [Publication bias checks indicate the positive FCM effect is robust: trim-and-fill estimate 0.21619 and fail-safe number 5725.2](fcm-meta-publication-bias-robust.md) — related
+- Publication bias checks indicate the positive FCM effect is robust: trim-and-fill estimate 0.21619 and fail-safe number 5725.2 — related
 - [The positive CT instruction effect is robust to publication bias: 1,833 null-effect studies would be needed to reduce the average effect to a trivial 0.10.](ct-effect-publication-bias-robust.md) — related
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — related

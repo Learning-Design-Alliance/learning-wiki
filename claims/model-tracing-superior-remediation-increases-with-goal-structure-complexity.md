@@ -45,6 +45,6 @@ Findings from the authors' side-by-side construction and evaluation of a model-t
 
 
 ## Related Claims
-- [The extra development effort of model tracing stems from additional design requirements that are responsible for its improved remediation](model-tracing-design-requirements-explain-remediation.md) — related
+- The extra development effort of model tracing stems from additional design requirements that are responsible for its improved remediation — related
 - [Pointing during multimedia learning leads to superior comprehension and increased attentional focus compared with tracing or no hand movements](pointing-superior-comprehension-multimedia.md) — related
-- [Two characteristics of the problem domain are key in distinguishing which tutoring paradigm is appropriate for a given domain](two-domain-characteristics-distinguish-tutoring-paradigms.md) — a broader claim this one bears on
+- Two characteristics of the problem domain are key in distinguishing which tutoring paradigm is appropriate for a given domain — a broader claim this one bears on

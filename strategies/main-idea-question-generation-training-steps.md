@@ -17,7 +17,7 @@ sources:
 # Train students to generate main-idea questions via identify-then-transform steps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's training program teaches a three-step questioning procedure: "First, the students were instructed to identify the main idea of each paragraph, which would serve as the core of the questions. Second, students were given specific directions to form questions which asked for new instances of ideas and/or concepts. Last, when generating a new instance proved difficult or inappropriate, the question was to be about a concept in the text, but in a paraphrased format." Training materials included a model paragraph, practice paragraphs, experimenter-provided example questions, and a full practice passage with space to write questions.
@@ -44,11 +44,6 @@ The article's training program teaches a three-step questioning procedure: "Firs
 
 ## Claims
 
-- [Generating a good question for a topic strongly predicts answering the matching test item correctly](../claims/good-question-predicts-matching-item-correct.md) [+W]
-- [Question quality, not study time, predicted comprehension test performance among questioners](../claims/question-quality-not-time-predicts-achievement.md) [+W]
-- [Questioning-with-training produced higher posttest scores than read-reread study (Experiment 2)](../claims/questioning-with-training-beats-rereading.md) [+W]
-- [Self-questioning during study benefits low verbal ability high school students more than high verbal ability students (Experiment 1)](../claims/self-questioning-benefits-low-verbal-ability-more.md) [~W]
-- [Treatment x verbal ability interaction replicated only after excluding the high-variance middle ability group (Experiment 2)](../claims/treatment-ability-interaction-middle-group-excluded.md) [~W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Build behavior detectors in online learning systems that log gender-relevant homework behaviors to target interventions that close gender gaps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors propose follow-up studies of student behavior at action level — examining sequential patterns of help-seeking and problem-attempting, and building a dataset of login frequency and session duration by gender to predict learning — so that findings "can be informative for the development of behavior detectors in online learning systems like ASSISTments". Such detectors would let systems "provide interventions to improve learning outcomes and close gender gaps". This extends the current paper's finding that girls and boys differed in help-seeking and problem-attempting behaviors.
@@ -40,12 +40,6 @@ The authors propose follow-up studies of student behavior at action level — ex
 
 ## Claims
 
-- [The ASSISTments homework intervention effect on TerraNova math scores varied by gender: boys benefited more, narrowing the gender gap](../claims/assistments-intervention-benefited-boys-more.md) [+W]
-- [The ASSISTments intervention raised TerraNova scores by 10.26 points and girls outscored boys by 5.21 points overall, both statistically significant](../claims/assistments-main-effects-treatment-and-gender.md) [+W]
-- [Girls made significantly fewer hint requests, fewer attempts per problem, and fewer bottom-out hint requests than boys while doing online homework](../claims/girls-fewer-hint-requests-attempts-assistments.md) [+W]
-- [Among students performing proficiently or above, high-performing girls spent marginally significantly more time on homework than high-performing boys](../claims/high-performing-girls-more-homework-time.md) [+W]
-- [Assignment-completion timing showed mixed gender results across performance groups, with girls overall completing more assignments on time at only marginal significance](../claims/mixed-gender-results-assignment-completion-timing.md) [+W]
-- [Among 7th-grade ASSISTments users, there is no significant overall gender difference in homework time or number of problems completed](../claims/no-gender-difference-overall-homework-time-middle-school.md) [+W]
 
 ## Related Strategies
 

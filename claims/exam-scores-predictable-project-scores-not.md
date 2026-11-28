@@ -67,4 +67,4 @@ A secondary analysis in the 2016 ODE course attempting to predict the team proje
 ## Related Claims
 - [Previous domain knowledge accounts for most of the variance in later achievement, considerably reducing the predictive impact of IQ and WM](domain-knowledge-dominates-later-achievement.md) — a broader claim this one bears on
 - [Scaffolding level provides no consistent additional predictive information about subsequent exam performance beyond prior achievement and observed dialogue behavior](scaffolding-little-incremental-exam-prediction.md) — related
-- [In regression models, prior attainment and background explained most variation, with treatment adding little beyond pupil prior characteristics](future-foundations-regression-treatment-small.md) — related
+- In regression models, prior attainment and background explained most variation, with treatment adding little beyond pupil prior characteristics — related

@@ -47,6 +47,6 @@ Quasi-experimental pretest-posttest study of 139 second-year English-major under
 ## Related Claims
 - [Exposure to corrective feedback significantly improves EFL students' grammatical error correction ability](cf-improves-error-correction.md) — related
 - [Implicit (identification-only) and explicit (identification plus correction) corrective feedback produce comparable gains in error detection and correction](no-difference-implicit-explicit-cf.md) — related
-- [Explicit form focus instruction with metalinguistic corrective feedback significantly improves adult ESL learners' explicit grammatical knowledge](metalinguistic-feedback-improves-explicit-knowledge-esl.md) — related
+- Explicit form focus instruction with metalinguistic corrective feedback significantly improves adult ESL learners' explicit grammatical knowledge — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [Proactive intensive FFI significantly improves the grammatical knowledge of both intermediate and advanced Iranian EFL learners](proactive-intensive-ffi-improves-grammar-intermediate-advanced.md) — related

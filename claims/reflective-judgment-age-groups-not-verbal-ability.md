@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1993
 sources:
   - id: kitchener-1993
-    resource: "https://psycnet.apa.org/record/1993-98188-001"
-    title: "Kitchener, K. S., Lynch, C. L., Fischer, K. W., & Wood, P. K. (1993). Developmental Range of Reflective Judgment: The Effect of Contextual Support and Practice on Developmental Stage. Developmental Psychology, 29(5), 893-906. https://psycnet.apa.org/record/1993-98188-001"
+    resource: "https://doi.org/10.1037//0012-1649.29.5.893"
+    title: "Kitchener, K. S., Lynch, C. L., Fischer, K. W., & Wood, P. K. (1993). Developmental Range of Reflective Judgment: The Effect of Contextual Support and Practice on Developmental Stage. Developmental Psychology, 29(5), 893-906. https://psycnet.apa.org/record/1993-98188-001 [doi:10.1037//0012-1649.29.5.893](https://doi.org/10.1037//0012-1649.29.5.893)"
     author: "Kitchener, K. S., Lynch, C. L., Fischer, K. W., & Wood, P. K."
     q: 3
     i: "?"

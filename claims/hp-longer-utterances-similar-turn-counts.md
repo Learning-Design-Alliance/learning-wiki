@@ -47,6 +47,6 @@ Descriptive comparison of pilot dialogue data from six dialogues per group (firs
 ## Related Claims
 - [EasyMED practice was more flexible and sustained: sessions spread across evenings and weekends, with more dialogue turns (54 vs 47), longer durations, and ~73-fold lower per-session cost ($0.725 vs $52.95)](easymed-flexible-sustained-low-cost-practice.md) — related
 - [Human-human L2 dialogue has more and shorter turns while AI dialogue has fewer, longer turns with more words per turn](ai-dialogue-fewer-longer-turns-l2.md) — related
-- [Second Life role-play interactions show more conversational turns with shorter contributions than face-to-face role-play](sl-interaction-turn-patterns.md) — related
+- Second Life role-play interactions show more conversational turns with shorter contributions than face-to-face role-play — related
 - [Turn-taking with an AI partner shows slower responses, reduced learner floor share, and greater within-turn fluency](ai-turn-taking-latency-floor-pause.md) — related
 - [Intervention participants' dialogue utterances became longer and more numerous from initial to final assessment, with significant three-way interactions and control participants declining](utterance-length-and-number-increase-after-intervention.md) — related

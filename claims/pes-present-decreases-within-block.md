@@ -12,8 +12,8 @@ newest_evidence: 2023
 recheck_by: 2028
 sources:
   - id: ger-ebru-2023
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10143737/"
-    title: "Ger Ebru, Roebers Claudia M. (2023). The Relationship between Executive Functions, Working Memory, and Intelligence in Kindergarten Children. Journal of Intelligence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10143737/"
+    resource: "https://doi.org/10.3390/jintelligence11040064"
+    title: "Ger Ebru, Roebers Claudia M. (2023). The Relationship between Executive Functions, Working Memory, and Intelligence in Kindergarten Children. Journal of Intelligence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10143737/ [doi:10.3390/jintelligence11040064](https://doi.org/10.3390/jintelligence11040064)"
     author: Ger Ebru, Roebers Claudia M.
     q: 3
     i: 3

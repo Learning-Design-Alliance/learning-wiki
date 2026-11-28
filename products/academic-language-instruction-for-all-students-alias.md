@@ -13,7 +13,7 @@ generated:
 # Academic Language Instruction for All Students (ALIAS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q4` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q4` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A 20-week classroom-based academic-vocabulary curriculum developed by Lesaux and colleagues for linguistically diverse sixth-grade students in mainstream ELA classrooms.
@@ -25,10 +25,7 @@ A 20-week classroom-based academic-vocabulary curriculum developed by Lesaux and
 ### Claims
 
 - [Academic vocabulary instruction significantly improves word-level vocabulary knowledge in linguistically diverse middle school students](../claims/alias-academic-vocabulary-improves-word-level-vocabulary.md) [+M]
-- [Academic vocabulary instruction improves standardized written expression](../claims/alias-vocabulary-improves-written-expression.md) [+W]
-- [Students with underdeveloped initial vocabulary knowledge show greater response to the intervention](../claims/alias-greater-response-for-low-initial-vocabulary.md) [+M]
 - [Academic vocabulary instruction improves morphological awareness skills](../claims/alias-academic-vocabulary-improves-morphological-awareness.md) [+M]
-- [Intervention effects are generally larger for language minority students than for English-only students](../claims/alias-effects-larger-for-language-minority-students.md) [+W]
 
 ## Related Products and Programmes
 -

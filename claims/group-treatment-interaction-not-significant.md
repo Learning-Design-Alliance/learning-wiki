@@ -45,5 +45,5 @@ Omnibus interaction term from the same mixed-design 2×2 ANOVA of geometry score
 
 
 ## Related Claims
-- [Geometry content knowledge growth did not differ significantly between treatment and control groups despite a significant main effect of time](no-significant-grouping-interaction-geometry-growth.md) — related
+- Geometry content knowledge growth did not differ significantly between treatment and control groups despite a significant main effect of time — related
 - [Patient-rated communication shows no significant change over time and no significant group × time difference in either simulation modality, though a nonsignificant large between-group effect favors the individual group descriptively](sbl-communication-no-change-group-trend.md) — related

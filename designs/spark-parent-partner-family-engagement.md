@@ -17,7 +17,7 @@ sources:
 # SPARK parent partner family engagement component
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Each SPARK site has a parent partner who works with participating students' families to bridge the divide between school and home by translating literacy concepts, educating families about literacy activities, and validating the literacy practices already happening in the home. Parent partners stay connected through a monthly newsletter, monthly family events, phone calls, and emails; conduct home visits twice during the summer between the first and second year and as needed; connect families to services such as energy assistance; and provide students with books each month to build a home library.
@@ -41,7 +41,6 @@ Each SPARK site has a parent partner who works with participating students' fami
 - family engagement in literacy development
 
 ### Claims
-- [Spark No Attendance Impact](../claims/spark-no-attendance-impact.md) [~M]
 
 ## Related Designs
 - 

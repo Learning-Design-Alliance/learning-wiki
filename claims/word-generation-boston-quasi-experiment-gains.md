@@ -9,11 +9,10 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
 sources:
   - id: snow-2014
-    resource: "https://eric.ed.gov/?id=ED571513"
-    title: "Catherine E. Snow. (2014). Extended discourse in first and second language acquisition: A challenge and an opportunity! Journal of Japanese Linguistics 30. https://eric.ed.gov/?id=ED571513"
+    resource: "https://doi.org/10.1515/jjl-2014-0102"
+    title: "Catherine E. Snow. (2014). Extended discourse in first and second language acquisition: A challenge and an opportunity! Journal of Japanese Linguistics 30. https://eric.ed.gov/?id=ED571513 [doi:10.1515/jjl-2014-0102](https://doi.org/10.1515/jjl-2014-0102)"
     author: Catherine E. Snow
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in six volunteer schools implementing Word Generation showed significant improvement on knowledge of the academic words taught compared with pre/post-only comparison schools. [→ Snow 2014](#snow-2014)
@@ -55,4 +54,4 @@ Quasi-experimental study in Boston Public Schools: six volunteer schools impleme
 - [Both English-only and language minority students maintained and even improved knowledge of taught words over a second school year](word-generation-knowledge-retained-year-two.md) — related
 - [A WWC practice guide rests its recommendation to teach academic vocabulary intensively across several days on six studies meeting WWC standards (five RCTs, one quasi-experiment)](academic-vocabulary-intensive-instruction-strong-evidence.md) — a broader claim this one bears on
 - [In the San Francisco multisite randomized study, Word Generation students learned more words than controls, and former ELLs outperformed English-only classmates for four years after reclassification, with the gap diminishing yearly](word-generation-san-francisco-ell-advantage.md) — related
-- [Intervention effects are generally larger for language minority students than for English-only students](alias-effects-larger-for-language-minority-students.md) — a broader claim this one bears on
+- Intervention effects are generally larger for language minority students than for English-only students — a broader claim this one bears on

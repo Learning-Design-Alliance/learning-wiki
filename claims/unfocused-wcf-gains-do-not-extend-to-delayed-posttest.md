@@ -45,7 +45,7 @@ One-way between-subjects ANOVA comparing the two intact classes (experimental n 
 
 
 ## Related Claims
-- [Direct unfocused WCF leads elementary EFL students to significantly outperform a no-feedback control group when revising previously written drafts](direct-unfocused-wcf-improves-revision-accuracy.md) — related
+- Direct unfocused WCF leads elementary EFL students to significantly outperform a no-feedback control group when revising previously written drafts — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
 - [Preposition accuracy gains from written corrective feedback are retained two weeks after treatment](wcf-gains-retained-delayed-posttest.md) — related
 - [Written corrective feedback with an oral metalinguistic tutorial significantly improves Arabic EFL learners' preposition accuracy on an immediate post-test](wcf-improves-preposition-accuracy-immediate-posttest.md) — related

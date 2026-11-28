@@ -45,6 +45,6 @@ The article cites its own prior comparison study (Zimmerman et al., 2014), repor
 
 
 ## Related Claims
-- [Undergraduates taught Solar System moon content in an immersive fulldome planetarium retained a moderate gain (ES = 0.371) at delayed post-test, while non-immersive and no-visualization groups retained almost none](fulldome-immersion-greater-retention-moons.md) — possibly the same claim (merge candidate)
-- [The flat-screen visualization group matched the planetarium group's immediate gains but lost almost all of them by the delayed post-test](flat-screen-gains-lost-by-post-test.md) — related
-- [Undergraduates taught seasons with immersive planetarium visualizations show larger quiz gains (ES=0.696 Cont-Pre; ES=0.741 Post-Pre) than peers taught with the same visualizations on a flat classroom screen or with no visualizations](planetarium-seasons-larger-gains.md) — related
+- Undergraduates taught Solar System moon content in an immersive fulldome planetarium retained a moderate gain (ES = 0.371) at delayed post-test, while non-immersive and no-visualization groups retained almost none — possibly the same claim (merge candidate)
+- The flat-screen visualization group matched the planetarium group's immediate gains but lost almost all of them by the delayed post-test — related
+- Undergraduates taught seasons with immersive planetarium visualizations show larger quiz gains (ES=0.696 Cont-Pre; ES=0.741 Post-Pre) than peers taught with the same visualizations on a flat classroom screen or with no visualizations — related

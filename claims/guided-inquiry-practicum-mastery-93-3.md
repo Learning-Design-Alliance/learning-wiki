@@ -46,4 +46,4 @@ The review's effectiveness synthesis for the practicum aspect (Table 6), attribu
 
 ## Related Claims
 - [Sixth graders' pre-inquiries about 'Acid and Base' were mostly information-type questions, and 24 of 52 were selected as meaningful pre-inquiries](pre-inquiry-type-distribution-acid-base.md) — related
-- [In the PBL class all students reached the minimum standard score on statistics outcomes, while fewer than half did in the conventional class](pbl-statistics-mastery-100-percent-vs-control.md) — related
+- In the PBL class all students reached the minimum standard score on statistics outcomes, while fewer than half did in the conventional class — related

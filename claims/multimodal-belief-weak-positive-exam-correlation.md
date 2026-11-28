@@ -48,9 +48,9 @@ Spearman correlation in the cross-sectional survey among 271 students with prior
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
-- [Across the total sample, exam scores correlated only weakly with total course points earned in learning activities (r = 0.30), suggesting grades did not strictly follow assessed learning](weak-correlation-exam-scores-course-points.md) — related
+- Across the total sample, exam scores correlated only weakly with total course points earned in learning activities (r = 0.30), suggesting grades did not strictly follow assessed learning — related
 - [Positive motivational assessments of introductory activities correlate weakly with learning outcomes on near-in-time tests but not with distant exam results](motivational-assessments-correlate-weakly-near-tests.md) — related
-- [Assignment to the arousal condition correlates significantly but weakly with exam score (r = 0.176) in a correlation matrix of 846 students](arousal-condition-exam-score-correlation.md) — related
+- Assignment to the arousal condition correlates significantly but weakly with exam score (r = 0.176) in a correlation matrix of 846 students — related
 - [Students' preference levels for the four learning modalities were positively correlated, and cluster analysis separated a lower-preference group (135 students) from a higher-preference group (170 students)](learning-preferences-correlated-two-clusters.md) — related
 - [Preferred learning modality shows no significant association with exam scores among medical students](preferred-modality-no-exam-score-association.md) — related
 - [Use of additional online learning material correlated positively with examination scores but not significantly](moodle-material-use-exam-score-nonsignificant-correlation.md) — related

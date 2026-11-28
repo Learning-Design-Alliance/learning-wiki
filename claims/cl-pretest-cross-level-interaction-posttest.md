@@ -50,4 +50,4 @@ Cross-level interaction in Model 2 of the multilevel regression for posttest sco
 - [A 10-week structured intervention including cooperative learning produced no statistically significant main effects on non-counting computation competence of grade-2 persistent counters relative to a control group at posttest](structured-cooperative-intervention-no-main-effect-posttest.md) — related
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related
 - [Cooperative learning benefits higher-achieving students more on competency tests](cooperative-learning-benefits-higher-achievers.md) — reports the opposite
-- [Pretest computation score was a large predictor of posttest computation competence, indicating high continuity in performance](pretest-score-large-predictor-posttest.md) — related
+- Pretest computation score was a large predictor of posttest computation competence, indicating high continuity in performance — related

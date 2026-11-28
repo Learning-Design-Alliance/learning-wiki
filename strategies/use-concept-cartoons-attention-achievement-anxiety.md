@@ -17,7 +17,7 @@ sources:
 # Teachers use concept cartoons to draw attention, raise participation and achievement, and reduce mathematics anxiety
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the findings, the article recommends that "Teachers may make use of concept cartoons to draw students' attention to the lesson, and to ensure their active participation". Because the study found cartoons positively affected self-efficacy, and prior work links high self-efficacy to higher mathematics achievement, it suggests using them to raise achievement and attitudes. It also proposes cartoons as "an effective tool in elimination of mathematics anxiety", following Hackett and Betz's claim that low self-efficacy is the source of that anxiety.
@@ -40,9 +40,6 @@ Based on the findings, the article recommends that "Teachers may make use of con
 
 ## Claims
 
-- [Teaching with concept cartoons produced a statistically significant increase in 7th graders' mathematics self-efficacy perceptions within the experimental group](../claims/concept-cartoons-increase-math-self-efficacy-experimental-group.md) [+W]
-- [Post-test mathematics self-efficacy scores differed significantly between the experimental and control groups, in favour of the concept-cartoon group](../claims/posttest-between-group-advantage-concept-cartoons.md) [+W]
-- [Students' written opinions indicated they enjoyed concept-cartoon lessons, attended more, and came to believe they could understand mathematics](../claims/student-opinions-concept-cartoon-lessons.md) [+W]
 
 ## Related Strategies
 - 

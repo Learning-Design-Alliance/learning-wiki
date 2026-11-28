@@ -48,6 +48,6 @@ Five-point Likert user-experience ratings (motivation, fun, interactivity, engag
 - [In a pilot fNIRS study, the game-based learning group showed descriptively higher overall prefrontal ∆HbO than the video group, with no statistically significant difference](gbl-higher-pfc-hbo-pilot-fnirs.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
 - [Four of six activity groups are rated better in multimedia format, but quizzes and picture descriptions are rated equally across formats](activity-format-moderates-motivational-ratings.md) — related
-- [Students rated the classroom games as fun and engaging (mean 4.7/5) and did not find leaderboards intimidating (mean 1.7/5)](gamification-survey-fun-engagement-leaderboards.md) — related
+- Students rated the classroom games as fun and engaging (mean 4.7/5) and did not find leaderboards intimidating (mean 1.7/5) — related
 - [Motivation, participation, encouragement, fun and interest rated high during the intervention; critical thinking more modest](mbot-motivation-engagement-high.md) — related
-- [Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall](positive-student-attitudes-toward-kahoot-gamification.md) — related
+- Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall — related

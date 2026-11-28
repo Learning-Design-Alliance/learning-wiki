@@ -63,7 +63,7 @@ Focus group content analysis of the 'It talks to me' category; a participant wit
 
 
 ## Related Claims
-- [Learners' written reports identify fragmented-time use, convenience, and reminder effects as advantages of SMS vocabulary learning](sms-vocabulary-advantages-reports.md) — related
+- Learners' written reports identify fragmented-time use, convenience, and reminder effects as advantages of SMS vocabulary learning — related
 - [Developing new mobile/smartphone routines is a prerequisite for seniors' use of a digital calendar, and motivation determines whether they make that effort](new-routines-prerequisite-digital-calendar-use-seniors.md) — related
 - [Students who received study reminders did not study more frequently overall than control students who never received reminders](reminder-group-no-overall-study-increase.md) — related
 - [On days without reminders, reminded students were significantly less likely to study vocabulary than control students, suggesting overreliance on reminders](reminder-overreliance-on-no-reminder-days.md) — related

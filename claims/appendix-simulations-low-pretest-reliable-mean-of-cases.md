@@ -46,5 +46,5 @@ Further simulations (Appendix, Figs. 3-6) vary pretest and learning-rate beta pa
 
 
 ## Related Claims
-- [The Central Limit Theorem explains the normal-shape distortion: when reliability of site-specific estimates is low (r < .50), normal sampling error dominates the shape of the distribution of estimates](clt-reliability-explains-normal-shape-distortion.md) — related
+- The Central Limit Theorem explains the normal-shape distortion: when reliability of site-specific estimates is low (r < .50), normal sampling error dominates the shape of the distribution of estimates — related
 - [Unreliability in an outcome measure reduces the statistical power of treatment-control comparisons](unreliability-reduces-rct-statistical-power.md) — related

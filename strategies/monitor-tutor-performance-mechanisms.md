@@ -17,7 +17,7 @@ sources:
 # Monitor tutor performance and conduct, with schools implementing their own oversight mechanisms, to secure pupil benefit
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 To ensure pupils derive maximum benefit from external tuition, the evaluation recommends ongoing monitoring of tutors by both the tuition provider and the participating schools. The report states "it is recommended that the Tutor Trust continues to put additional mechanisms in place to monitor tutor performance and conduct and that schools also implement such mechanisms". It further suggests more formal feedback from schools could be introduced to increase the consistency of tutor quality.
@@ -38,7 +38,6 @@ To ensure pupils derive maximum benefit from external tuition, the evaluation re
 
 ## Claims
 
-- [Some tutors, particularly those less experienced with groups of primary school children, needed more guidance, and some strings workshops struggled to keep pupils on task](../claims/asp-tutors-needed-more-guidance-strings-focus.md) [+W]
 
 ## Related Strategies
 

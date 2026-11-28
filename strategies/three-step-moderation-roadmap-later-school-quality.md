@@ -17,7 +17,7 @@ sources:
 # Use a three-step process—measure selection and refinement, exogeneity confirmation, and moderation analysis—to examine moderation of early-intervention effects by later school experiences
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article proposes a roadmap for examining whether later school and classroom experiences moderate preschool intervention effects. The authors state that "The 3-step process followed in this demonstration (measure selection and refinement, confirmation that elementary school experiences can be treated as exogenous variables, and moderation analyses) will be made relevant to other applications." The first step selects measures empirically associated with child development, assessed similarly across time points and with acceptable internal consistency reliability; the second confirms exogeneity of the moderators; the third tests condition-by-quality interactions.
@@ -38,8 +38,6 @@ The article proposes a roadmap for examining whether later school and classroom 
 
 ## Claims
 
-- [The HSIS randomly assigned 2,559 3-year-olds and 2,108 4-year-olds from 84 grantee/delegate agencies to Head Start access or a control condition](../claims/hsis-random-assignment-2559-and-2108-children.md) [+W]
-- [Head Start impacts at the end of preschool were concentrated on language and literacy for 4-year-olds and on cognitive, social-emotional, health, and parenting outcomes for 3-year-olds, but faded by kindergarten and first grade](../claims/head-start-early-advantages-fade-by-kindergarten.md) [+W]
 
 ## Related Strategies
 

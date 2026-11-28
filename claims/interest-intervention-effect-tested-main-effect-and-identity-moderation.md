@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2024
 sources:
   - id: paul-a-okeefe-2024
-    resource: "https://tinyurl.com/2yjm7rf9"
-    title: "Paul A. O'Keefe, E. J. Horberg, Carol S. Dweck and Gregory M. Walton. (2024). A Growth Theory of Interest Intervention Increases Interest in Math and Science Coursework Among Liberal Arts Undergraduates. https://tinyurl.com/2yjm7rf9"
+    resource: "https://doi.org/10.1037/edu0000798"
+    title: "Paul A. O'Keefe, E. J. Horberg, Carol S. Dweck and Gregory M. Walton. (2024). A Growth Theory of Interest Intervention Increases Interest in Math and Science Coursework Among Liberal Arts Undergraduates. https://tinyurl.com/2yjm7rf9 [doi:10.1037/edu0000798](https://doi.org/10.1037/edu0000798)"
     author: "Paul A. O'Keefe, E. J. Horberg, Carol S. Dweck and Gregory M. Walton"
     q: 3
     i: "?"

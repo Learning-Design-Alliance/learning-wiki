@@ -47,4 +47,4 @@ Descriptive synthesis of US physics teacher supply, citing Meltzer et al. (2012)
 
 ## Related Claims
 - [Teachers who enter without completed preparation are typically less effective and have significantly higher turnover than prepared teachers](underprepared-teachers-less-effective-higher-turnover.md) — related
-- [A majority consensus of sixty secondary-school physics teachers holds that the physics teacher should have preparation through the Master's degree in physics](hall-1910-physics-teacher-preparation-consensus.md) — related
+- A majority consensus of sixty secondary-school physics teachers holds that the physics teacher should have preparation through the Master's degree in physics — related

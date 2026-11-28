@@ -17,7 +17,7 @@ sources:
 # Manage teacher scientific-methodical work through three organizational-pedagogical conditions: a management system, purposeful motivation, and a training system
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article proposes that efficient teacher scientific-methodical work on a project-target basis requires a complex of organizational-pedagogical conditions. As printed, "The complex of organizational -pedagogical conditions includes the management system of teacher scientific -methodical work in vocational educational institutions; purposeful motivation of teachers for scientific -methodical work" plus stimulating self-development and a complex of events raising teachers' qualification. The conditions were defined taking into account each organization's facilities and federal state educational standard requirements.
@@ -41,7 +41,6 @@ The article proposes that efficient teacher scientific-methodical work on a proj
 - professional reflexion and educational mobility of teachers
 
 ### Claims
-- [Project Target Model Implementation Experimental Gains](../claims/project-target-model-implementation-experimental-gains.md) [+W]
 
 ## Related Designs
 

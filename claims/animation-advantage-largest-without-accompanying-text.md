@@ -56,8 +56,8 @@ Moderator analysis within the random-effects meta-analysis of animated vs. stati
 - [Prior research failed to find clear evidence that animated graphics improve comprehension over static graphics](animation-research-lacks-clear-evidence-over-static.md) — reports the opposite
 - [Dynamic visualizations show a small average benefit over static visualizations, with gender among the moderators](dynamic-vs-static-visualization-meta-analysis-small-benefit.md) — related
 - [Dynamic slides did not improve knowledge acquisition compared to static slides](dynamic-slides-no-knowledge-benefit.md) — reports the opposite
-- [Student drawings alone can mislead teachers about students' knowledge; accompanying text or discussion can turn a carelessly drawn sketch into a correct answer](drawings-alone-insufficient-assessment.md) — related
-- [The article reports that students taught with animated instructional material showed retention ability beyond those taught without it](animated-material-retention-advantage-bauchi.md) — related
+- Student drawings alone can mislead teachers about students' knowledge; accompanying text or discussion can turn a carelessly drawn sketch into a correct answer — related
+- The article reports that students taught with animated instructional material showed retention ability beyond those taught without it — related
 - [Students rated dynamic visual, auditory, and still-image resources as contributing more to skill acquisition than kinesthetic simulator practice or self-written notes](multimodal-resource-contribution-rankings.md) — related
 - [Popular YouTube instructional videos share fast pace, text highlights, static images, animations, and high-definition production (as reported by the review)](popular-instructional-video-characteristics.md) — related
 - [NEA-funded evaluation finds presenting astronomy via animation highly attractive to audiences, but specific science learning benefits from an additional scientific presentation alongside the screening](astro-animation-screening-attractive-science-learning-needs-support.md) — related

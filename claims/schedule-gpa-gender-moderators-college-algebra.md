@@ -84,12 +84,12 @@ In the posttest GLM, high school GPA (estimate 4.04, p = 0.0006) and SAT Math (0
 
 
 ## Related Claims
-- [Students in emporium college algebra sections scored approximately 12 points higher on the posttest than students in traditional lecture sections](emporium-higher-posttest-college-algebra.md) — related
+- Students in emporium college algebra sections scored approximately 12 points higher on the posttest than students in traditional lecture sections — related
 - [Ninth-grade GPAs varied substantially by gender, race/ethnicity, neighborhood SES, incoming test scores, course level, and school](ninth-grade-gpa-demographic-variation.md) — related
 - [Systematic racial, ethnic and gender differences in grades persist among students with the same test scores, attendance, courses and teachers](race-gender-grade-differences-persist.md) — related
 - [A very demanding course schedule lowers core-course GPA by about 0.40 points relative to an undemanding one](demanding-schedule-gpa-penalty.md) — related
 - [Ninth-grade GPA predicts beginning-of-tenth-grade PLAN scores even after controlling for eighth-grade test scores, suggesting grades reflect new learning](ninth-grade-gpa-predicts-plan-scores.md) — related
-- [Student prior achievement, gender, province, and school prior achievement predicted reading post-test scores, while father's education (SES) was not significant](covariates-predict-reading-achievement.md) — related
+- Student prior achievement, gender, province, and school prior achievement predicted reading post-test scores, while father's education (SES) was not significant — related
 - [Female students earn lower grades than equivalently prepared male counterparts in most courses studied (β −0.021 to −0.133; up to 0.303 grade points lower)](gender-gap-upper-level-life-science-courses.md) — related
 - [Students in the reformed section had a statistically significantly lower average high school GPA (3.58 vs 3.69, p = 0.008), with no significant differences on other entrance measures](reformed-section-lower-high-school-gpa-p-0008.md) — related
 - [High-GPA elementary students cooperate more strategically, sending more cooperation to friends than low-GPA students](high-gpa-strategic-cooperation.md) — related

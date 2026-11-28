@@ -50,7 +50,7 @@ Repeated-measures ANOVA with covariates in the same study found no significant i
 ## Related Claims
 - [Students' atmospheric science knowledge improved statistically significantly across time from pretest to evaluation phase test](sts-partnership-gst-improves-atmospheric-concept-knowledge.md) — related
 - [Students' geospatial skills improved statistically significantly with instruction within an STS partnership using geospatial technologies](sts-partnership-gst-improves-geospatial-skills.md) — related
-- [Quest showed no differential effects by gender, FSM eligibility, or prior reading attainment](quest-no-subgroup-differential-effects.md) — related
+- Quest showed no differential effects by gender, FSM eligibility, or prior reading attainment — related
 - [Air Reading's benefits were broadly distributed, with no significant differential impacts by grade, gender, ethnicity, English learner status, special education status, or economic disadvantage](air-reading-no-significant-subgroup-differences.md) — related
 - [No significant gender difference in Arabic oral skills gains when both groups are taught with VTM or traditional methods](vtm-arabic-oral-skills-no-gender-effect.md) — related
 - [Gender was not a determining factor in FACT efficacy, although only males showed a significant pre-to-post gain](gender-not-determining-factor-facts.md) — related

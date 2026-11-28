@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: yeung-2018
-    resource: "https://arxiv.org/abs/1806.03256"
-    title: "Yeung, C.-K., Lin, Z., Yang, K., & Yeung, D.-Y. (2018). Incorporating Features Learned by an Enhanced Deep Knowledge Tracing Model for STEM/Non-STEM Job Prediction. arXiv preprint arXiv:1806.03256. https://arxiv.org/abs/1806.03256"
+    resource: "https://doi.org/10.1007/s40593-019-00175-1"
+    title: "Yeung, C.-K., Lin, Z., Yang, K., & Yeung, D.-Y. (2018). Incorporating Features Learned by an Enhanced Deep Knowledge Tracing Model for STEM/Non-STEM Job Prediction. arXiv preprint arXiv:1806.03256. https://arxiv.org/abs/1806.03256 [doi:10.1007/s40593-019-00175-1](https://doi.org/10.1007/s40593-019-00175-1)"
     author: "Yeung, C.-K., Lin, Z., Yang, K., & Yeung, D.-Y."
     q: 2
     i: 2

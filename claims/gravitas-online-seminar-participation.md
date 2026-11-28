@@ -48,4 +48,4 @@ Descriptive reporting of YouTube visualization counts for the Gravitas online se
 ## Related Claims
 - [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [Students rate digital simulated-person communication seminars highly, with 63% giving a very good and 37% a good overall grade](digital-sp-seminars-high-student-acceptance.md) — related
-- [Pupils attended on average just over 80% of group sessions but only 56% of individual sessions, indicating substantial partial participation](neli-partial-session-attendance.md) — related
+- Pupils attended on average just over 80% of group sessions but only 56% of individual sessions, indicating substantial partial participation — related

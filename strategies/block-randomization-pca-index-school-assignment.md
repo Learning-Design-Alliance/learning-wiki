@@ -17,7 +17,7 @@ sources:
 # Use school-level block randomization with a principal-components index to balance a diverse district sample
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study assigned schools an index score using principal components analysis with Title 1 status, percent of students who are black, percent eligible for free or reduced-price lunch, and the school-wide 2010 state assessment math score as inputs. Schools were ranked by index score and randomized into treatment or control by quartile. This block-randomization approach was chosen because of the diversity of the district, producing a well-balanced sample on prior test scores, racial composition, and lunch eligibility.
@@ -38,8 +38,6 @@ The study assigned schools an index score using principal components analysis wi
 
 ## Claims
 
-- [After one year, collaborative data use was higher among teachers in Using Data treatment schools than control schools](../claims/using-data-collaborative-data-use-increase.md) [+M]
-- [After one intervention year, fourth- and fifth-grade math achievement was no higher in Using Data treatment schools than in control schools](../claims/using-data-no-year1-math-achievement-effect.md) [+M]
 
 ## Related Strategies
 

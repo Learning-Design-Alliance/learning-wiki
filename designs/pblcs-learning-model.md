@@ -17,7 +17,7 @@ sources:
 # PBLCS: problem-based learning in a cooperative situation as a student-centered learning model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 PBLCS combines problem-based learning with cooperative learning as a student-centered model in which "the teacher gives the problem to the students" and "teachers guide students to solve the problem, either as individual or as a team". It is grounded by the authors in constructivism (Piaget, Vygotsky, including ZPD), Dewey's democratic class theory, and humanistic theory. The article applies it with a dedicated PBLCS module to mathematics teaching on differential functions, expecting gains in motivation, independence, self-confidence and social relationships.
@@ -40,8 +40,6 @@ PBLCS combines problem-based learning with cooperative learning as a student-cen
 - interpersonal and intrapersonal intelligence development
 
 ### Claims
-- [Pblcs Improves Interpersonal Intelligence](../claims/pblcs-improves-interpersonal-intelligence.md) [+M]
-- [Pblcs Improves Intrapersonal Intelligence](../claims/pblcs-improves-intrapersonal-intelligence.md) [+M]
 
 ## Related Designs
 - 

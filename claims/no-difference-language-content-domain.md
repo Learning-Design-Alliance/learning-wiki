@@ -45,7 +45,7 @@ Null chi-square result from the POP-coded RCT observations of 121 teachers; desc
 
 
 ## Related Claims
-- [Treatment teachers implemented ESL strategies significantly more than control teachers during observed sixth-grade science instruction](treatment-teachers-more-esl-strategies-observation.md) — related
+- Treatment teachers implemented ESL strategies significantly more than control teachers during observed sixth-grade science instruction — related
 - [In an RCT, VPD+VMC treatment teachers differed significantly from control teachers in observed time allocation across five of six POP observation domains](vpd-vmc-rct-time-allocation-differences.md) — related
-- [Treatment teachers devoted the largest observed shares of time to collaborative grouping, questioning, manipulatives/realia, and academic language scaffolding, while control teachers spent over 50% of time on no ESL strategies](esl-strategy-time-allocation-percentages-sixth-grade.md) — related
+- Treatment teachers devoted the largest observed shares of time to collaborative grouping, questioning, manipulatives/realia, and academic language scaffolding, while control teachers spent over 50% of time on no ESL strategies — related
 - [No significant treatment-control difference was found in students' observed communication modes](no-difference-communication-modes.md) — related

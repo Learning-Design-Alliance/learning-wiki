@@ -46,7 +46,7 @@ In this quasi-experimental study of 24 third-grade struggling readers, the treat
 
 
 ## Related Claims
-- [The experimental treatment group showed greater gains than comparison classes on benchmark and social studies assessments.](treatment-group-outperformed-comparison-classes.md) — related
+- The experimental treatment group showed greater gains than comparison classes on benchmark and social studies assessments. — related
 - [Four remedial reading interventions combined improved phonemic decoding, word reading accuracy and fluency, and reading comprehension for third-grade struggling readers one year after the interventions ended, though not on all measures](four-reading-interventions-improved-third-grade-reading-one-year-later.md) — related
 - [A 13-week multicomponent small-group reading intervention did not produce significantly better word reading, comprehension, or fluency outcomes than typical remedial instruction for middle school students with severe reading difficulties](multicomponent-reading-intervention-null-effect-middle-school-severe-readers.md) — related
 - [Scaffolded Close Reading Improves Comprehension For Struggling Readers](scaffolded-close-reading-improves-comprehension-for-struggling-readers.md) — related

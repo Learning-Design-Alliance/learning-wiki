@@ -48,5 +48,5 @@ Initial questionnaire on desire to join extracurricular public work; 177 people 
 - [Students in the experimental group showed significantly higher active participation in public work than the control group at the end of the experiment](experimental-group-higher-active-participation-civil-activity.md) — related
 - [No significant difference existed between the graphic-novel and control groups on the pre-test](no-pretest-difference-graphic-novel-control.md) — related
 - [The experimental and control groups were homogeneous in teaching methods achievement at the start of the experiment](groups-homogeneous-pretest-teaching-methods.md) — related
-- [Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention](no-pretest-difference-between-scp-and-tp-groups.md) — related
+- Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention — related
 - [The experimental and control groups did not differ significantly on the Turkish grammar pretest, establishing homogeneity before the intervention](pretest-homogeneity-personalized-turkish-groups.md) — related

@@ -19,7 +19,7 @@ sources:
 # Nature of Science Scale (NOSS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The Nature of Science Scale (NOSS), developed by Özgelen (2013), is a 30-item instrument for measuring views of the nature of science among learners and teachers.
@@ -34,7 +34,6 @@ The Nature of Science Scale (NOSS), developed by Özgelen (2013), is a 30-item i
 - [The formative-assessment-embedded group retained higher NOS and SK scores than the control group on a retention test four weeks after the intervention](../claims/formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) [+W]
 - [Neither group showed a significant decline from post-test to retention test on NOS or SK measures](../claims/no-significant-posttest-retention-decline-either-group.md) [+W]
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](../claims/pretest-equivalence-noss-sks-groups.md) [+W]
-- [Scientific argumentation based learning improves students' understanding of the nature of scientific knowledge on five of six dimensions.](../claims/argumentation-improves-nature-of-scientific-knowledge.md) [+M]
 
 ## Related Products and Programmes
 -

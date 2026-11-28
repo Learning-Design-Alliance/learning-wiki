@@ -66,7 +66,7 @@ The authors interpret this shift as possibly reflecting that citing lack of reso
 
 ## Related Claims
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
-- [Staff and parent support, recognition by the school, confidence, cohesive leader teams and time together enabled cyber leadership, while lack of staff support inhibited it](cyber-leadership-enablers-and-barriers.md) — related
+- Staff and parent support, recognition by the school, confidence, cohesive leader teams and time together enabled cyber leadership, while lack of staff support inhibited it — related
 - [Four implementation themes emerged from UK process evaluations: intervention format, policy consistency, staff buy-in, and perceived effectiveness](four-implementation-themes-exclusion-interventions.md) — related
 - [Tutor-related barriers including lack of motivation, work overload from a shortage of trained tutors, and lack of PBL training and experience impede PBL implementation](dbu-pbl-tutor-related-barriers.md) — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related

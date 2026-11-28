@@ -13,7 +13,7 @@ generated:
 # CathSim virtual reality simulator with phlebotomy module
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 CathSim is a computer-based virtual-reality simulation system with an interactive phlebotomy training module for nursing education.
@@ -22,8 +22,6 @@ CathSim is a computer-based virtual-reality simulation system with an interactiv
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [No significant difference was found between the traditional-method control group and the VRS experimental group on any of five phlebotomy performance metrics measured on actual patients](../claims/no-significant-difference-traditional-vs-vrs-phlebotomy-metrics.md) [+M]
-- [A majority (65.5%) of the experimental group gave positive remarks that VRS exposure helped their actual practice, most often citing learning proper sequence (94.7%)](../claims/vrs-students-positive-remarks-proper-sequence.md) [+M]
 
 ## Related Products and Programmes
 -

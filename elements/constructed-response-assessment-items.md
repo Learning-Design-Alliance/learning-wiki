@@ -13,7 +13,7 @@ generated:
 # Constructed-Response Assessment Items
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 94 claims (30 for, 62 mixed, 2 against) · 71 studies (23 design, 16 causal, 16 associational, 11 review, 2 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 10 of 71 report an effect size · 94 claims rest on one study
+> **Evidence** · 85 claims (27 for, 56 mixed, 2 against) · 64 studies (22 design, 14 causal, 12 associational, 11 review, 2 quant-synthesis, 2 theoretical, 1 qualitative), `q1`–`q4` · 9 of 64 report an effect size · 85 claims rest on one study
 
 ## Description
 Constructed-response items ask students to recall information and produce their own answer rather than recognize a provided one, which reduces guessing compared with [selected-response items](selected-response-assessment-items.md). Two major kinds are used: **completion/short-answer** items (answerable in a word, phrase, number, or symbol — the same underlying format whether phrased as a statement to complete or a question to answer) and **extended-response** items (answers ranging from a paragraph to several pages, often called essay questions when they run long).
@@ -72,7 +72,6 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [A construction-focused correctness rubric underperformed behavior-focused and undefined prompts for LLM scoring of code explanations](../claims/construction-rubric-underperformed-llm-scoring.md) [+W]
 - [Sentence embedding models reach only moderate agreement and need human supervision for open-ended grading](../claims/embedding-models-moderate-agreement-need-supervision.md) [+W]
 - [Equivalence failures under human evaluators were confined to five assignment-by-question-type cells, four of them on code questions](../claims/five-cells-exceeded-equivalence-margin.md) [~W]
-- [Grading time shows a sweet spot: students grading around 20 minutes (time z-score near -0.25) have significantly lower residual standard deviations than slow graders, while snap graders are unreliable and inflate grades](../claims/grading-time-sweet-spot-twenty-minutes.md) [~W]
 - [Human scoring and feedback for HDR takes about 11 minutes 30 seconds per learner, while GPT-based scoring and feedback is nearly instant](../claims/hdr-human-scoring-time-burden.md) [+W]
 - [Hint-based prompts raise ChatGPT scoring agreement with human experts to 98–100%, while no-hint prompts are unstable (Q2 precision 0.42)](../claims/hint-prompts-raise-llm-scoring-agreement.md) [+W]
 - [Human evaluators' prioritization of essential features was significantly better for low-quality essays than for average- and high-scoring essays](../claims/human-prioritization-varies-by-essay-quality.md) [~W]
@@ -93,15 +92,9 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Cognitive artifact scoring in the digital workbook achieved high intercoder reliability, with average Spearman's rho of 0.97 overall](../claims/high-intercoder-reliability-workbook-scoring.md) [+W]
 - [Grading variability: 40.7% of grade variance lies between teachers and essay quality is the largest random effect](../claims/variance-decomposition-teacher-grading.md) [+W]
 - [Experiential attitudes toward feedback predict agreement with expert criteria on weak-essay grades](../claims/feedback-attitudes-predict-expert-consensus.md) [~W]
-- [After studying the composition scale, normal-school students double-rated 32 seventh-grade compositions, each composition being rated by two students with the second rater rating a different set](../claims/witham-double-rating-32-compositions.md) [+W]
-- [Sentence units of a completion test differ greatly in completion time, ranging from 12.8% of total test time for unit 1 down to 3.4% for unit 11.](../claims/completion-test-sentence-unit-time-differences.md) [~W]
 - [Composition scores based on only two compositions are too unreliable for measurement, requiring roughly 17 compositions to match the Terman test's reliability](../claims/composition-reliability-requires-many-samples.md) [+W]
-- [Individual freshmen shifted greatly in relative rank between the two completion tests: 47 scored higher on M, 42 higher on K, and 11 the same](../claims/completion-test-individual-rank-shifts.md) [~W]
 - [Text reading relates more strongly to multiple-choice, cloze, and oral open-ended comprehension tasks than to written open-ended and retell tasks](../claims/comprehension-task-type-moderates-text-reading-relation.md) [~W]
-- [Using the Hillegas Scale reduces the standard deviations of judgments on all but two of the twenty-five compositions](../claims/hillegas-scale-reduces-judgment-sd.md) [+W]
-- [Using the Hillegas Scale reduces the range of judgments on each composition, with an average reduction of 11.5 points](../claims/hillegas-scale-reduces-judgment-range.md) [~W]
 - [The scale reduces spread on individual compositions without reducing the spread of median scores across compositions (range of medians 32 points in both conditions)](../claims/hillegas-scale-preserves-median-spread.md) [~W]
-- [A broad linguistic feature set yields 73.2% classification accuracy for three-level proficiency scoring of TOEFL11 essays](../claims/broad-linguistic-features-73-percent-toefl11-classification.md) [~W]
 - [Random Forest performed slightly better overall than SVM and Complement Naive Bayes for classifying short exam answers, with an average F-score of 0.82](../claims/random-forest-slightly-better-for-answer-classification.md) [~W]
 - [Rubric-aligned NLP features for evidence and organization outperform proxy-feature and coherence baselines and generalize across datasets](../claims/rubric-aligned-nlp-features-outperform-proxies.md) [+W]
 - [LLM grading performance is markedly worse for open-ended history and philosophy questions than for content-based astronomy and astrobiology questions](../claims/llm-grading-worse-on-open-ended-questions.md) [~W]
@@ -129,9 +122,7 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Expert graders show high agreement among themselves when scoring a written exam on first degree equations](../claims/expert-inter-rater-agreement-high-written-exam.md) [+W]
 - [LLM-generated essay scores correlated moderately to strongly with expert human assessor scores](../claims/llm-essay-scoring-correlates-with-experts.md) [~W]
 - [Global rating scales by expert practitioners are as reliable as item-specific checklists and less labour intensive to devise](../claims/global-rating-scales-as-reliable-as-checklists.md) [~W]
-- [Longer APSS responses received higher scores, particularly for the scenario-application question (r = 0.70)](../claims/response-length-score-correlation-apss.md) [~W]
 - [Inter-rater scoring of the writing tests showed good correlation-coefficient reliability](../claims/inter-rater-reliability-writing-scores.md) [+W]
-- [Essay scoring showed substantial inter-rater agreement, with Cohen's kappa of 0.78, 0.70, 0.81, and 0.83 across the four rubric criteria](../claims/statecraft-x-essay-kappa-agreement.md) [+W]
 - [The parabola achievement test used was a 27-item open-ended instrument with high internal consistency (Cronbach's alpha 0.942) and near-perfect inter-rater agreement](../claims/pat-27-item-reliable-achievement-test.md) [+W]
 - [The Algebra Achievement Test showed acceptable internal consistency and inter-rater reliability in this study](../claims/aat-reliability-k21-interrater.md) [~W]
 - [The Writing Pal automated writing evaluation achieves expert-equivalent accuracy, with 44-55% exact and 94-96% adjacent accuracy](../claims/writing-pal-awe-expert-equivalent-accuracy.md) [+W]

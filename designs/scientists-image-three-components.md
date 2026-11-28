@@ -17,7 +17,7 @@ sources:
 # "Scientist's image" framework: biographical data, scientific achievements and character traits
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article defines a "scientist's image" as a three-component construct used to structure biographic material for physics teaching. As printed, "Biographical data, scientific achievements and character traits are the components of “scientist's image”" (Figure 1). Scientific achievements are further broken into reasons prompting the study, the method of solving the problem, and difficulties of scientific research. The framework guides teachers in selecting and presenting biography content, illustrated by a full example of Maria Skłodowska-Curie.
@@ -39,7 +39,6 @@ The article defines a "scientist's image" as a three-component construct used to
 - understanding the evolution of science
 
 ### Claims
-- [Biographic Materials Raise Emotional Component Cognitive Activity](../claims/biographic-materials-raise-emotional-component-cognitive-activity.md) [+M]
 
 ## Related Designs
 

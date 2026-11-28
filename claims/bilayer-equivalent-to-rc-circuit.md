@@ -47,4 +47,4 @@ Instructional measurement activity in which students compare the model circuit (
 ## Related Claims
 - [Pre/post survey shows significant knowledge gain after the bilayer lab session](bilayer-lab-significant-knowledge-gain.md) — related
 - [Most students succeed in forming bilayers and a majority observe single-channel currents in a typical session](students-succeed-bilayer-formation-single-channel.md) — related
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](combined-simulation-laboratory-beats-either-alone-electricity.md) — related
+- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related

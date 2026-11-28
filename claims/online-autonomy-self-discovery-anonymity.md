@@ -12,8 +12,8 @@ newest_evidence: 2025
 recheck_by: 2030
 sources:
   - id: gordon-2025
-    resource: "https://osf.io/j48k5/?view_only=8b6423082746439abb4106526e953aaf"
-    title: "Gordon, C. S., Brake, N., Hammond, S. P., Picton, I., Notley, T., Rowston, K., Gutierrez, A., Basarkod, G., Costello, K., Gupta, M., West, M., & Dicke, T. (2025). Adolescent flourishing in a digitally connected world: A qualitative systematic review and meta-synthesis. Preprint. https://osf.io/j48k5/?view_only=8b6423082746439abb4106526e953aaf"
+    resource: "https://doi.org/10.31234/osf.io/crqxd_v1"
+    title: "Gordon, C. S., Brake, N., Hammond, S. P., Picton, I., Notley, T., Rowston, K., Gutierrez, A., Basarkod, G., Costello, K., Gupta, M., West, M., & Dicke, T. (2025). Adolescent flourishing in a digitally connected world: A qualitative systematic review and meta-synthesis. Preprint. https://osf.io/j48k5/?view_only=8b6423082746439abb4106526e953aaf [doi:10.31234/osf.io/crqxd_v1](https://doi.org/10.31234/osf.io/crqxd_v1)"
     author: "Gordon, C. S., Brake, N., Hammond, S. P., Picton, I., Notley, T., Rowston, K., Gutierrez, A., Basarkod, G., Costello, K., Gupta, M., West, M., & Dicke, T."
     q: 2
     i: "?"

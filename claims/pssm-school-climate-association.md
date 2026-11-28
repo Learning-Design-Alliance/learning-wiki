@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1994
 sources:
   - id: hagborg-1994
-    resource: "https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students"
-    title: "Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students"
+    resource: "https://doi.org/10.1177/073428299401200401"
+    title: "Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students [doi:10.1177/073428299401200401](https://doi.org/10.1177/073428299401200401)"
     author: Winston J. Hagborg
     q: 2
     i: 3
@@ -33,7 +33,7 @@ sources:
 
 ### Hagborg 1994
 
-Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students
+Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students [doi:10.1177/073428299401200401](https://doi.org/10.1177/073428299401200401)
 
 `q2 · i3` · `associational · r2`
 

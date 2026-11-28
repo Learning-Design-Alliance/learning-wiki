@@ -46,7 +46,7 @@ Qualitative analysis for RQ4 based on interviews with five named MA TEFL student
 
 ## Related Claims
 - [Learner-centeredness is a universal theme across SLA theories and language teaching methods](learner-centeredness-universal-theme-sla.md) — related
-- [Think-pair-share instruction produced more positive epistemological beliefs about physics and physics learning than conventional teacher-centered teaching, including on the PSG, SM/E and CU sub-scales](tps-improves-epistemological-beliefs-class.md) — related
+- Think-pair-share instruction produced more positive epistemological beliefs about physics and physics learning than conventional teacher-centered teaching, including on the PSG, SM/E and CU sub-scales — related
 - [Students value knowing class routines and report that rushed pacing, especially in Advanced Placement courses, is a barrier to mastering content](students-report-routines-help-and-rushed-pacing-hurts.md) — related
 - [Tenth-graders show few signs of global task awareness when selecting text fragments, rarely rereading or deeply processing task instructions](few-signs-global-task-awareness-selection.md) — related
 - [Easy access to AI-generated answers may reduce learners' motivation to engage deeply with material](ai-over-reliance-reduces-deep-engagement.md) — related

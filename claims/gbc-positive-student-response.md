@@ -47,4 +47,4 @@ The authors' report of student response to GBC in their courses, supported by se
 ## Related Claims
 - [GBC lets instructors revise the value of an error after all solutions are seen but before scores are distributed](gbc-deferred-scoring-flexibility.md) — related
 - [GBC gives instructors a quantitative report of common student errors, revealing class-wide misconceptions beyond per-problem averages](gbc-quantitative-error-report.md) — related
-- [Students identified design limitations of the CAPT system's feedback, including fluctuating scores, lack of constructive improvement suggestions, and monotonous practice](capt-feedback-design-limitations.md) — related
+- Students identified design limitations of the CAPT system's feedback, including fluctuating scores, lack of constructive improvement suggestions, and monotonous practice — related

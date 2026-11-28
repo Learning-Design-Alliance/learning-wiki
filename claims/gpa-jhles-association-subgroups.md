@@ -64,5 +64,5 @@ Welch's ANOVA within the 26–40 age subgroup of the same survey; the article re
 
 
 ## Related Claims
-- [Gender does not moderate the club participation–GPA relationship in math or science](gender-does-not-moderate-club-gpa-relationship.md) — related
+- Gender does not moderate the club participation–GPA relationship in math or science — related
 - [Higher GPA rankings are associated with higher JHLES scores among Chinese medical students (p < 0.001)](gpa-ranking-associated-with-jhles-scores.md) — related

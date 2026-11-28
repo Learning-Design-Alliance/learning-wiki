@@ -47,5 +47,5 @@ Forest-plot synthesis of the 35 individual effect sizes in the meta-analysis. Th
 ## Related Claims
 - [The 7E learning cycle has a very large positive overall effect on students' achievement in science teaching (random-effects Hedges's g = 1.245)](7e-learning-cycle-large-positive-effect-achievement.md) — related
 - [Publication bias does not explain the significant positive outcomes of the 7E learning cycle in this meta-analysis](7e-meta-analysis-no-publication-bias.md) — related
-- [50 of the 53 studies in the meta-analysis show positive effect sizes favoring the constructivist approach; 3 show negative effects favoring traditional teaching.](fifty-of-53-studies-positive-effect.md) — related
+- 50 of the 53 studies in the meta-analysis show positive effect sizes favoring the constructivist approach; 3 show negative effects favoring traditional teaching. — related
 - [Individual study effect sizes range from negative to very strong, with one study showing no effect](study-level-effect-sizes-range-including-null.md) — related

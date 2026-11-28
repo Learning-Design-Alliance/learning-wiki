@@ -13,7 +13,7 @@ generated:
 # Pre-/post knowledge test on interdisciplinary biology–PE content
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed, piloted pre/post knowledge test with closed, semi-open, and open items for measuring German fifth- and sixth-form students’ biology and physical-education knowledge growth and transfer.
@@ -22,7 +22,6 @@ A researcher-developed, piloted pre/post knowledge test with closed, semi-open, 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Interdisciplinary biology–PE teaching produces significantly greater knowledge growth than subject-related lessons in German sixth-form students](../claims/idt-biology-pe-greater-knowledge-growth-than-subject-related.md) [+M]
 
 ## Related Products and Programmes
 -

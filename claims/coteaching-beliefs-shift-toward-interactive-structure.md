@@ -64,7 +64,7 @@ Mid-semester interview data: MF described being convinced by student engagement 
 
 
 ## Related Claims
-- [Interviewed students reported that rubric use, though initially stressful, helped them appreciate the qualities of good writing](rubric-interviews-appreciation-good-writing.md) — related
+- Interviewed students reported that rubric use, though initially stressful, helped them appreciate the qualities of good writing — related
 - [Most students expressed appreciation for the somatic, affective, and cognitive effects of the practice, while a minority reported initial skepticism](em-practice-appreciation-skepticism.md) — related
 - [Attitudes toward science measured by the CLASS survey showed no significant differences between the concepts-first and active-learning-only sections, and neither section's scores appreciably changed](class-attitudes-no-section-differences.md) — related
 - [Co-teaching within a pre-structured reformed course led a new instructor to use research-based instructional practices immediately, with no implementation dip](coteaching-immediate-reformed-practices.md) — related

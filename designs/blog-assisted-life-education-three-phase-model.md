@@ -17,7 +17,7 @@ sources:
 # Three-phase ideal model for blog-assisted life education instruction (preparation, implementation, finish)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article proposes an ideal instructional model, shown in Figure 5, organized into three phases. In preparation, teachers design topics, become familiar with blog functions and arrange heterogeneous grouping; in implementation, film watching and experiential activities come first, followed by blog publication, cross-group reading, comments and revision; in the finish phase, "Instructional films, learning sheets, instructional data, activity photos, and portfolios are placed on the blogs for students to browse at any time."
@@ -41,7 +41,6 @@ The article proposes an ideal instructional model, shown in Figure 5, organized 
 - information literacy
 
 ### Claims
-- [Gradual Attitude Progress Across Weekly Themes](../claims/gradual-attitude-progress-across-weekly-themes.md) [+M]
 
 ## Related Designs
 

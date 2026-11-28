@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2013
 sources:
   - id: bersamin-2013
-    resource: "https://www.bps.org.uk/journal/psychology-teaching-review"
-    title: "Bersamin, M., Zamboanga, B.L. & Orsak-Neff, N. (2013). Understanding course content through letter writing: Do informal writing assignments improve grades? Psychology Teaching Review, 19(1). https://www.bps.org.uk/journal/psychology-teaching-review"
+    resource: "https://doi.org/10.53841/bpsptr.2013.19.1.50"
+    title: "Bersamin, M., Zamboanga, B.L. & Orsak-Neff, N. (2013). Understanding course content through letter writing: Do informal writing assignments improve grades? Psychology Teaching Review, 19(1). https://www.bps.org.uk/journal/psychology-teaching-review [doi:10.53841/bpsptr.2013.19.1.50](https://doi.org/10.53841/bpsptr.2013.19.1.50)"
     author: "Bersamin, M., Zamboanga, B.L. & Orsak-Neff, N."
     q: 2
     i: "?"

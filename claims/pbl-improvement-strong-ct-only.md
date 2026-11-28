@@ -47,4 +47,4 @@ Independent t-test on improvement scores (Strong-CT n = 28, Weak-CT n = 30). Tab
 ## Related Claims
 - [Strong-CT and Weak-CT students performed similarly in Early-Half PBL tutorials but differed significantly in Late-Half tutorials](ct-group-difference-emerges-late-half.md) — related
 - [Strong-CT students obtained higher PBL tutorial scores than Weak-CT students overall](strong-ct-higher-pbl-scores.md) — related
-- [After approximately 12 weeks of embedded support, underprepared students significantly outperformed college-ready peers on late-semester common questions](late-semester-underprepared-outperform-college-ready.md) — related
+- After approximately 12 weeks of embedded support, underprepared students significantly outperformed college-ready peers on late-semester common questions — related

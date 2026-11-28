@@ -17,7 +17,7 @@ sources:
 # Combining behavioural objectives with peer instruction and concept tests (BO-PICT)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 BO-PICT integrates Behavioural Objective-Based instruction with Peer Instruction enriched with Concept Tests into a single instructional sequence. The article reports that "E3 that used BO-PICT was superior to the rest of the experimental groups", achieving the highest post-test mean (66.4) and greatest gain (35.3). The pattern combines explicit behavioural objectives with interactive peer discussion and concept-based testing.
@@ -37,7 +37,6 @@ BO-PICT integrates Behavioural Objective-Based instruction with Peer Instruction
 - achievement in compound proportion and rates of work
 
 ### Claims
-- [Bo Pict Highest Math Achievement](../claims/bo-pict-highest-math-achievement.md) [+M]
 
 ## Related Designs
 - 

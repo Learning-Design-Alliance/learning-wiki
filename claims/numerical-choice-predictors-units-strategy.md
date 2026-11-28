@@ -48,4 +48,4 @@ Random-forest model trained on 148 numerical training samples with 37 test sampl
 ## Related Claims
 - [Feature-based model predictive power derives from a large and varied set of features rather than a few dominant variables](feature-importance-spread-across-many-features.md) — reports the opposite
 - [For radio-button problems, cognitive-demand metrics (Bloom level, difficulty, distinct misconceptions) are the strongest random-forest predictors of student choice](radio-choice-predictors-cognitive-demand.md) — related
-- [Adding in-game strategy features to pre-test features substantially improves LSTM-based stealth assessment accuracy](in-game-strategy-features-improve-prediction-over-pretest-only.md) — related
+- Adding in-game strategy features to pre-test features substantially improves LSTM-based stealth assessment accuracy — related

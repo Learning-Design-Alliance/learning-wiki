@@ -81,7 +81,7 @@ Critical-thinking theme: participants wanted AI to challenge them to ask better 
 - [Simulated student reasoning shifted teachers from task-solvers to teacher-reasoners who interpreted misconceptions as student logic](simulated-student-reasoning-pck-rehearsal.md) — related
 - [Interventions with high or very high significance of critical thinking applied mainly problem-solving methods and involved pupils' activity](problem-solving-high-critical-thinking-significance.md) — related
 - [Students still face obstacles applying critical thinking skills to Number Theory problems despite instruction](students-obstacles-critical-thinking-number-theory.md) — related
-- [Teachers perceived the Task-First Approach as providing an authentic assessment opportunity revealing student knowledge without scaffolding](task-first-authentic-assessment.md) — related
+- Teachers perceived the Task-First Approach as providing an authentic assessment opportunity revealing student knowledge without scaffolding — related
 - [Problem-based presentation axes such as Cry for help and My worst experience promote interaction, prior-knowledge recall and creative problem solving](problem-based-presentation-axes-promote-interaction.md) — related
 - [A case-study student solved an estimation problem by breaking it into smaller sub-problems and combining the pieces](ava-breaks-estimation-into-sub-problems.md) — related
 - [All four GenAIbots could function as agents-to-think-with, fostering critical thinking, problem-solving, concept comprehension, personalised learning, and displaying subject-matter knowledge.](genaibots-function-as-agents-to-think-with.md) — related

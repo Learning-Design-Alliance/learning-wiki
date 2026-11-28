@@ -46,7 +46,7 @@ Chi-square analysis of POP-coded observations from 121 fifth-grade science teach
 
 ## Related Claims
 - [No significant treatment-control difference was found in the language content domain of observed instruction](no-difference-language-content-domain.md) — related
-- [Treatment teachers implemented ESL strategies significantly more than control teachers during observed sixth-grade science instruction](treatment-teachers-more-esl-strategies-observation.md) — related
+- Treatment teachers implemented ESL strategies significantly more than control teachers during observed sixth-grade science instruction — related
 - [No significant treatment-control difference was found in students' observed communication modes](no-difference-communication-modes.md) — related
 - [Treatment teachers used visual scaffolding, cooperative/collaborative strategies, and leveled questions more often, while control teachers used manipulatives and realia more often](treatment-instructional-strategy-differences.md) — a narrower finding that bears on this claim
 - [Treatment teachers provided more opportunities for student pairs to collaborate than control teachers](treatment-more-student-pair-collaboration.md) — a narrower finding that bears on this claim

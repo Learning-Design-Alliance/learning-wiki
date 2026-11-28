@@ -17,7 +17,7 @@ sources:
 # Design XR interfaces for young learners with embodied tasks, direct manipulation, and layered spatial scaffolds
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 review), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The review distills evidence-based design recommendations for elementary XR STEM applications. Tasks should leverage embodied learning principles, requiring movement and physical manipulation to engage elementary students while supporting abstract concept formation. Interaction modalities should favor direct manipulation (grabbing, moving, rotating virtual objects with natural hand gestures) over abstract symbolic controls, with concise voice prompts supplementing gesture-based interaction. Because spatial ability varies across young learners, interfaces should provide layered scaffolds—visual guides, simplified representations, step-by-step procedures—enabling struggling students to access content while advanced learners explore complex spatial relationships.
@@ -39,7 +39,6 @@ The review distills evidence-based design recommendations for elementary XR STEM
 
 ## Claims
 
-- [Spatial ability significantly predicts learning gains in XR anatomy training contexts, suggesting elementary XR designs need layered scaffolds for varying spatial reasoning](../claims/spatial-ability-predicts-xr-learning-gains.md) [+W]
 - [Air Anatomy hand gestures raised recall and applied-knowledge post-test scores, with the largest benefit for students of low to moderate spatial ability](../claims/air-anatomy-gestures-posttest-gains-low-spatial-ability.md) [+W]
 
 ## Related Strategies

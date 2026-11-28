@@ -46,6 +46,6 @@ Paired t-test reported in Table (4) for the 19-student control group, which rece
 
 ## Related Claims
 - [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — a broader claim this one bears on
-- [Drama-based instruction improved Jordanian EFL eighth-grade students' overall writing performance more than traditional textbook-based instruction](drama-based-instruction-improves-efl-writing-overall.md) — related
-- [Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization](drama-instruction-significant-all-five-writing-aspects.md) — related
+- Drama-based instruction improved Jordanian EFL eighth-grade students' overall writing performance more than traditional textbook-based instruction — related
+- Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization — related
 - [The experimental group improved most in the point of view aspect, rising from a mean of 6.06 to 7.50](point-of-view-largest-gain-concept-mapping.md) — related

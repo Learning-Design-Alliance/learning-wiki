@@ -13,7 +13,7 @@ generated:
 # Youth United school-based uniformed youth group programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Youth United Foundation programme that establishes school-based units of uniformed youth organisations, combining structured practical activities, certification-oriented progression, and residential experiences for secondary pupils.
@@ -22,8 +22,6 @@ A Youth United Foundation programme that establishes school-based units of unifo
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Participation in uniformed youth groups is associated with small improvements in self-reported self-confidence and teamwork](../claims/youth-united-small-non-attainment-gains.md) [+M]
-- [School-based uniformed youth group participation showed no evidence of benefit for pupils' academic attainment, with small negative but low-quality effect estimates](../claims/youth-united-no-attainment-benefit.md) [~M]
 
 ## Related Products and Programmes
 -

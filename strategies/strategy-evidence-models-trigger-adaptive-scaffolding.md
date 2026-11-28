@@ -17,7 +17,7 @@ sources:
 # Use strategy-based evidence models to trigger adaptive scaffolding toward more productive problem-solving strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that intelligent game-based learning environments use induced evidence models to infer students' problem-solving strategies from trace data and intervene when a strategy associated with poor outcomes is detected. When the environment detects a poor-outcome strategy, "it can intervene to guide students towards more productive strategies," and evidence models can work with knowledge modeling to support knowledge scaffolding, such as timely explanations of binary digit weights.
@@ -41,7 +41,6 @@ The article recommends that intelligent game-based learning environments use ind
 
 ## Claims
 
-- [An LSTM-based strategy temporal analytics framework outperforms random forest, SVM, and majority-class baselines for stealth assessment predictive accuracy](../claims/lstm-strategy-temporal-analytics-outperforms-baselines.md) [+W]
 
 ## Related Strategies
 

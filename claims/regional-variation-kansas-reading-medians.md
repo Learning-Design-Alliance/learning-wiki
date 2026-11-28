@@ -12,8 +12,8 @@ newest_evidence: 1917
 recheck_by: 1922
 sources:
   - id: monroe-1917
-    resource: "https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests"
-    title: "Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests"
+    resource: "https://doi.org/10.1037/h0073610"
+    title: "Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests [doi:10.1037/h0073610](https://doi.org/10.1037/h0073610)"
     author: Monroe, W. S.
     q: 2
     i: "?"

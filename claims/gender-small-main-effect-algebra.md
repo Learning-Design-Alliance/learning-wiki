@@ -45,10 +45,10 @@ ANCOVA of posttest algebra scores by gender in the same quasi-experimental study
 
 
 ## Related Claims
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — reports the opposite
-- [Post-achievement differed significantly by gender in favor of males](post-achievement-gender-difference-favoring-males.md) — possibly the same claim (merge candidate)
-- [Gender has no statistically significant main effect on achievement in algebraic word problems](gender-main-effect-not-significant-word-problems.md) — related
+- Achievement differences favor females over males under both teaching conditions, with a small effect — reports the opposite
+- Post-achievement differed significantly by gender in favor of males — possibly the same claim (merge candidate)
+- Gender has no statistically significant main effect on achievement in algebraic word problems — related
 - [The article infers male students performed better than female students using WBI, although its reported gender comparison was not statistically significant](wbi-gender-difference-inference-unsupported.md) — related
-- [Gender has no significant main effect on gifted students' post-test achievement in the study](gender-no-significant-main-effect-gifted-achievement.md) — reports the opposite
+- Gender has no significant main effect on gifted students' post-test achievement in the study — reports the opposite
 - [Treatment and gender did not interact significantly in their effects on algebra achievement](no-treatment-gender-interaction-algebra.md) — related
 - [Female students leave more problems blank than male students, a small but significant difference](females-leave-more-blanks-than-males.md) — related

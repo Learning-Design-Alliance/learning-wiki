@@ -58,7 +58,7 @@ Authors' stated limitation in the Discussion: the Delphi process ensured content
 - [Deficiencies in assessment tool design and scoring consistency undermine the reliability and validity of some Assessment Center tools](ac-tool-design-gaps-undermine-reliability-validity.md) — related
 - [Construct validity of the DragonSkin model remains unestablished and requires future research](dragonskin-construct-validity-future-research.md) — related
 - [The authors state that educational effectiveness of 3DOVR-DR on clinical skills remains untested and requires quantitative assessment](3dovr-dr-effectiveness-untested-needs-quantitative-assessment.md) — related
-- [Predicting patient outcomes within developmental corridors is a largely unexplored cognitive process in intervention reasoning](developmental-corridors-prediction-unexplored.md) — related
+- Predicting patient outcomes within developmental corridors is a largely unexplored cognitive process in intervention reasoning — related
 - [Both clinical reasoning outcome measures showed limited validity: weak construct and poor predictive validity](clinical-reasoning-measures-limited-validity.md) — related
 - [The SVI's validity for predicting future performance remains debated, and critics warn it may unintentionally diminish diversity in emergency medicine](svi-validity-debated-diversity-concern.md) — related
 - [The explorative Delphi method provides an adequate opportunity for experts to assess an outcome framework's future relevance and to anticipate future trends](explorative-delphi-adequate-for-of-review.md) — related

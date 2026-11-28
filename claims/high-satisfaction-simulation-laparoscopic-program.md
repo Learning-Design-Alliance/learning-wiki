@@ -51,7 +51,7 @@ Descriptive Kirkpatrick level-1 (reaction) results from the end-of-program quest
 - [Progressive simulation-based laparoscopic training raised residents' suture test performance from 29% to 43% to 88% across three test points with significant differences between all mean scores](simulation-training-raises-laparoscopic-performance-29-43-88.md) — related
 - [Participants reported positive impressions of the training program and increased involvement in transanal surgery cases afterwards](tes-training-positive-participant-feedback.md) — related
 - [Residents reported high satisfaction with the COVID-19-adapted simulation activity](high-satisfaction-covid-simulation.md) — related
-- [Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration](icm-periodontology-module-high-student-satisfaction.md) — related
+- Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration — related
 - [Participants rated the simulation's effectiveness and performance very good or excellent, supporting content validity](vats-simulator-content-validity-rating.md) — related
 - [Learners rated the microlearning-based pharmacovigilance e-learning modules very highly, with over 90% selecting 'excellent' or 'good'](over-90-percent-rated-modules-excellent-or-good.md) — related
 - [In a randomized crossover study, surgeons rated the EndoSuture Trainer Box Simulator higher overall than a standard laparoscopic trainer for training laparoscopic skills](estbs-overall-score-higher-than-slt.md) — related

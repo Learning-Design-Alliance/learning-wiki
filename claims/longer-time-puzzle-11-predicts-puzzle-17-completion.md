@@ -45,6 +45,6 @@ Comparison of completion times (n=42) between those who did and did not complete
 
 
 ## Related Claims
-- [Log-file analysis links the greatest post-Opener gains to revisiting an evidence page and spending more time revising initial work](revisiting-evidence-after-opener-predicts-gains.md) — related
+- Log-file analysis links the greatest post-Opener gains to revisiting an evidence page and spending more time revising initial work — related
 - [Male students show a trend toward more quiz attempts, and time spent per attempt decreases with each new attempt](males-trend-more-quiz-attempts.md) — related
 - [Longer dwell time on AI suggestions is associated with better attention check performance but slightly lower task performance](dwell-time-attention-checks-versus-task-performance.md) — related

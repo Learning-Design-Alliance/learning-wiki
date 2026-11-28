@@ -17,7 +17,7 @@ sources:
 # Teaching clinical subjects using analogies in small groups of about 6 students as a student-centered alternative to traditional instruction.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 5 studies (5 causal), `q2`–`q3` · 0 of 5 report an effect size · 6 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 3 studies (3 causal), `q2`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 In an experimental cross-sectional study, the experimental group worked in small groups of 6 people each and was taught using analogies, while the control group was taught in the traditional way; both had four sessions of four hours each. Descriptive results favored the analogy group though the difference was not statistically significant. The strategy seeks to change from teacher-centered strategies to student-centered strategies.
@@ -48,8 +48,6 @@ In an experimental cross-sectional study, the experimental group worked in small
 - [The analogy group's distribution of correct answers differed radically from the traditional group's, suggesting student-centered methodologies may favor academic performance in Higher Education.](../claims/analogy-group-radically-different-curve-performance.md) [+W]
 - [Analogical instruction produced significantly higher electric concept achievement than traditional instruction in 11th-grade physics](../claims/analogical-instruction-higher-electric-concept-achievement.md) [+M]
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](../claims/analogy-strategy-improves-organic-chemistry-achievement.md) [+M]
-- [Experimental-group students taught with the hybrid CFC-analogy-template approach scored significantly higher than control-group students on the overall posttest (ProKT)](../claims/hybrid-approach-improves-introductory-programming-posttest.md) [+M]
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](../claims/combined-simulation-laboratory-beats-either-alone-electricity.md) [+M]
 
 ## Related Strategies
 

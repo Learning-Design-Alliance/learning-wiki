@@ -46,10 +46,10 @@ Paired comparison of the control group's pre-test (mean 8.03, SS = 3.28) and pos
 
 ## Related Claims
 - [Ninth-grade English students taught with activity-based posters scored significantly higher on the unit post-test than students taught with guidebook, course book and workbook](activity-based-posters-higher-posttest-achievement.md) — related
-- [Traditional teaching also produced a significant pre-to-post achievement gain in the control group](control-group-significant-gain.md) — related
+- Traditional teaching also produced a significant pre-to-post achievement gain in the control group — related
 - [The experimental group's academic achievement rose significantly from pre-test to post-test under activity-based poster teaching](poster-group-significant-pre-post-gain.md) — related
-- [The control group's academic achievement also increased significantly from pre-test to post-test under face-to-face problem-based collaborative learning](control-group-pretest-posttest-gain.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
+- The control group's academic achievement also increased significantly from pre-test to post-test under face-to-face problem-based collaborative learning — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related
 - [Control-group students also improved significantly from pre-test to post-test under the 2018 Turkish Course Curriculum, gaining about 9 points](control-group-curriculum-gain.md) — related
-- [Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant](within-group-gain-experimental-significant-control-not.md) — related
+- Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
 - [Experimental group also scored higher than control group on post-test academic achievement](experimental-higher-achievement-posttest.md) — related

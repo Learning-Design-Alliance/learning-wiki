@@ -73,7 +73,7 @@ Large-scale observational analysis of seasonal score patterns on NWEA MAP Growth
 - [Mean achievement in the studied cohort shows a saw-tooth seasonal pattern, with within-year gains followed by summer declines (summer learning loss)](sawtooth-seasonal-achievement-pattern-map-growth.md) — related
 - [Asian students generally pull ahead of White students at a faster rate during summers than during school periods](asian-white-summer-growth-advantage.md) — related
 - [Steeper summer learning losses for students with disabilities contribute to widening disparities with peers](swd-summer-loss-widens-disparities.md) — related
-- [Standardized test results showed the greatest deficiency in grammar tests among summer-school pupils](grammar-tests-greatest-deficiency-1918.md) — related
+- Standardized test results showed the greatest deficiency in grammar tests among summer-school pupils — related
 - [Students retained over 80% of learned E&M content after ~10 months without instruction, losing 9.7±2.4% (17.3±4.2% relative) between CUE midtests](cue-midtest-knowledge-decay-ten-months.md) — a narrower finding that bears on this claim
 - [Summer learning studies have produced mixed results for more than a century, with the historical record showing heterogeneous findings rather than consensus on summer loss](century-of-summer-replication-failure.md) — related
 - [Summer learning gains/losses vary dramatically across students, with summer SD-to-mean ratios (1.4–5.2 in ELA) far larger than school-year ratios](dramatic-variability-in-summer-learning-loss.md) — a narrower finding that bears on this claim

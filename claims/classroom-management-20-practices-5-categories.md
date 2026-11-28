@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2023
 sources:
   - id: patall-2023
-    resource: "https://eric.ed.gov/?id=ED631356"
-    title: "Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356"
+    resource: "https://doi.org/10.1080/00461520.2023.2274104"
+    title: "Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K. (2023). A meta-analysis of teachers’ provision of structure in the classroom and students’ academic competence beliefs, engagement, and achievement. Educational Psychologist. https://eric.ed.gov/?id=ED631356 [doi:10.1080/00461520.2023.2274104](https://doi.org/10.1080/00461520.2023.2274104)"
     author: "Patall, E. A., Yates, N., Lee, J., Chen, S., Bhat, P., Lee, K., Beretvas, S. N., Guan, S., Cohen, M., Zhai, F., Brecht-Heitz, S., DeLorenzo, D., & Gonzales, K."
     q: 2
     i: "?"

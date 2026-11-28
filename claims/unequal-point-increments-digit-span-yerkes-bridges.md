@@ -47,10 +47,10 @@ Scale-construction critique in the specific-criticism section. The article notes
 
 ## Related Claims
 - [Arbitrarily assigned point values in the Yerkes-Bridges scale yield implausible growth-rate results, such as intellectual ability increasing more than fifty per cent during the fourth year and only approximately fifteen per cent during the seventh.](binet-point-scale-growth-rate-artifact.md) — a broader claim this one bears on
-- [IQs obtained by dividing mental by chronological age remain fairly constant up to the age of 14, which supports treating yearly increments of intelligence as equal absolute units up to about age 14.](iq-constant-to-age-14.md) — related
-- [The Yerkes-Bridges Point Scale scoring method fails entirely to accomplish its stated purpose of bringing out the full value of the test material.](yerkes-bridges-point-scale-fails-stated-purpose.md) — related
+- IQs obtained by dividing mental by chronological age remain fairly constant up to the age of 14, which supports treating yearly increments of intelligence as equal absolute units up to about age 14. — related
+- The Yerkes-Bridges Point Scale scoring method fails entirely to accomplish its stated purpose of bringing out the full value of the test material. — related
 - [Yerkes-Bridges coefficients of intelligence of 1.20 or more are attained by very different percentages of children at successive ages (34.5% at ages 4-5 down to 0% at ages 16-17 and 18-on), so they do not represent the same degree of brightness at all ages.](non-comparable-brightness-coefficients-yerkes-bridges.md) — related
 - [Psychological studies of children's endowments show schools must set different aims and materials for different classes of children, and have broken up lock-step promotion](aims-and-materials-matched-to-endowments.md) — related
 - [The Binet-Simon and Yerkes Point Scale ratings of children run parallel and are practically identical up to age ten](binet-point-scale-parallel-to-age-ten.md) — related
-- [Per cent solved is a variable, not a constant unit of difficulty, and is not comparable across groups](percent-variable-unit-not-constant.md) — related
+- Per cent solved is a variable, not a constant unit of difficulty, and is not comparable across groups — related
 - [Scaling is a sine qua non for experimental use of tests, and unscaled tests interpreted as scaled do harm](scaling-sine-qua-non-experimental-use.md) — a broader claim this one bears on

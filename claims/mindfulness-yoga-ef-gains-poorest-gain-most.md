@@ -73,6 +73,6 @@ The review reports girls aged 10 and 13 randomly assigned to yoga or physical tr
 - [Children with the weakest executive functions benefit the most from EF interventions, so early training may reduce social disparities in EFs](weakest-efs-benefit-most-from-training.md) — a broader claim this one bears on
 - [School meditation studies show significant improvements on several cognitive functioning measures, though effects vary by measure and study](meditation-improves-cognitive-functioning-measures.md) — related
 - [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
-- [Drill effect is greatest on the poorest portion of the class and decreases class variability](drill-effect-greatest-on-poorest-pupils.md) — related
+- Drill effect is greatest on the poorest portion of the class and decreases class variability — related
 - Participant expectancies about intervention efficacy did not differ by intervention group — related
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — related

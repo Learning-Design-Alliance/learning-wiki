@@ -50,4 +50,4 @@ Qualitative analysis of the open-ended comment box included in the questionnaire
 - [Test-retest measurement error of GRAS-DK was acceptable apart from a few extreme outliers](gras-dk-test-retest-acceptable-with-outliers.md) — related
 - [GRAS-DK score differed slightly by gender and by highest-taxonomy-level elective, but not by age, study progression, or extracurricular activity](gras-dk-background-variable-correlates.md) — related
 - [The confirmatory factor analysis of GRAS-DK did not replicate the original three-factor model of personal reflection](gras-dk-cfa-fails-three-factor-model.md) — related
-- [Open-ended student feedback yielded four themes: PBL is acceptable, challenging but beneficial, improves soft skills, and suits only students with basic accounting knowledge](pbl-qualitative-feedback-four-themes.md) — related
+- Open-ended student feedback yielded four themes: PBL is acceptable, challenging but beneficial, improves soft skills, and suits only students with basic accounting knowledge — related

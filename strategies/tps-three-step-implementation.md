@@ -17,7 +17,7 @@ sources:
 # Implement think-pair-share through a three-step sequence: individual thinking, pair discussion, and whole-class sharing with instructor feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes TPS as an active-learning strategy in which "Students study on a question posed by the instructor, initially  individually, secondly in pairs or groups and finally together with the entire class". The instructor gives short presentations, poses concept tests, gives individual think time of 1-2 minutes, circulates among pairs listening for misconceptions, then leads whole-class sharing and gives general feedback. The article reports roughly 10 minutes per short presentation and 5-10 minutes per concept test.
@@ -43,9 +43,6 @@ The article describes TPS as an active-learning strategy in which "Students stud
 
 ## Claims
 
-- [Think-pair-share instruction produced higher conceptual learning in classical mechanics than conventional teacher-centered teaching in a quasi-experimental physics course](../claims/tps-improves-conceptual-learning-mbt.md) [+W]
-- [Think-pair-share instruction produced more positive epistemological beliefs about physics and physics learning than conventional teacher-centered teaching, including on the PSG, SM/E and CU sub-scales](../claims/tps-improves-epistemological-beliefs-class.md) [+W]
-- [Approximately 80% of voluntary TPS-group students expressed positive opinions of the strategy, citing improved understanding, participation, confidence and attitude](../claims/tps-student-opinions-mostly-positive.md) [+W]
 
 ## Related Strategies
 

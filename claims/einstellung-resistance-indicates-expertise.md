@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1985
 sources:
   - id: sweller-and-cooper-1985
-    resource: "https://www.jstor.org/stable/3233555"
-    title: "John Sweller and Graham A. Cooper. (1985). The Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra. Cognition and Instruction, 2(1), 59-89. https://www.jstor.org/stable/3233555"
+    resource: "https://doi.org/10.1207/s1532690xci0201_3"
+    title: "John Sweller and Graham A. Cooper. (1985). The Use of Worked Examples as a Substitute for Problem Solving in Learning Algebra. Cognition and Instruction, 2(1), 59-89. https://www.jstor.org/stable/3233555 [doi:10.1207/s1532690xci0201_3](https://doi.org/10.1207/s1532690xci0201_3)"
     author: John Sweller and Graham A. Cooper
     q: 3
     i: "?"

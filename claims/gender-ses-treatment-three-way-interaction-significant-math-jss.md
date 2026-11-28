@@ -48,4 +48,4 @@ Quasi-experimental study of 240 junior secondary two students in three Nigerian 
 - [Gender has no significant effect on junior secondary mathematics achievement when controlling for pretest](gender-no-significant-effect-math-achievement-jss.md) — related
 - [The interaction between socio-economic status and treatment is statistically significant for mathematics achievement](ses-treatment-interaction-significant-math-jss.md) — related
 - [Socio-economic status has no significant effect on junior secondary mathematics achievement when controlling for pretest](ses-no-significant-effect-math-achievement-jss.md) — related
-- [The audio-visual intervention program affects language development similarly across high, middle and low socio-economic status levels](av-intervention-effect-not-different-by-ses.md) — related
+- The audio-visual intervention program affects language development similarly across high, middle and low socio-economic status levels — related

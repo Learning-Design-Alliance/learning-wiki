@@ -17,7 +17,7 @@ sources:
 # Structured inquiry learning model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The structured inquiry model is a constructivist-based instructional model that "promotes the involvement of learners actively and creatively in the search for, examine, formulate concepts and principles of geometry". Learning is student-centered: students formulate hypotheses, perform experiments related to the geometry material, and draw conclusions to answer the hypotheses under teacher guidance. The article applies it to abstract three-dimensional geometry content for high-school students whose concrete-operational stage makes abstract concepts hard to grasp.
@@ -40,7 +40,6 @@ The structured inquiry model is a constructivist-based instructional model that 
 
 ### Claims
 - [Structured Inquiry Higher Geometry Concept Understanding](../claims/structured-inquiry-higher-geometry-concept-understanding.md) [+M]
-- [Interaction Learning Model Attitudes Geometry Understanding](../claims/interaction-learning-model-attitudes-geometry-understanding.md) [+M]
 
 ## Related Designs
 - 

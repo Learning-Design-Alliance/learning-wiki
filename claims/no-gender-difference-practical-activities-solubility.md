@@ -45,13 +45,13 @@ ANCOVA of the practical-activities group (53 students) classified by gender with
 
 
 ## Related Claims
-- [Gender did not significantly affect free active vocabulary scores](gender-no-effect-free-active-vocabulary.md) — related
-- [Gender had no significant influence on performance when taught solubility with practical manual](no-gender-difference-practical-manual-solubility.md) — related
-- [Students taught solubility with practical activities performed equally with those taught using a practical manual](practical-activities-equal-practical-manual-solubility.md) — related
+- Gender did not significantly affect free active vocabulary scores — related
+- Gender had no significant influence on performance when taught solubility with practical manual — related
+- Students taught solubility with practical activities performed equally with those taught using a practical manual — related
 - [Gender has no significant influence on mean achievement scores of students taught light and sound waves using guided inquiry teaching method](gitm-gender-no-achievement-difference.md) — related
-- [Among students taught Basic Technology via field trip, male and female post-test performance did not differ in the authors' conclusion, though the article also reports a significant difference](field-trip-gender-no-difference-basic-technology.md) — related
-- [Gender has no influence on performance of students taught geometry with the video-based cooperative strategy](no-gender-difference-coovip-geometry.md) — related
-- [Gender has no influence on performance under video-based individualized or conventional instruction in geometry](no-gender-difference-ivip-cvip.md) — related
+- Among students taught Basic Technology via field trip, male and female post-test performance did not differ in the authors' conclusion, though the article also reports a significant difference — related
+- Gender has no influence on performance of students taught geometry with the video-based cooperative strategy — related
+- Gender has no influence on performance under video-based individualized or conventional instruction in geometry — related
 - [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](mastery-learning-gender-no-significant-effect-mole-concept.md) — related
-- [No significant difference in achievement between male and female students taught basic science with concept mapping](no-gender-difference-concept-mapping-achievement.md) — related
+- No significant difference in achievement between male and female students taught basic science with concept mapping — related
 - [Both genders showed equal interest and enthusiasm in learning science, with no gender influence observed](equal-gender-interest-lower-primary-science.md) — related

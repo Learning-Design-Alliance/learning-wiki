@@ -45,5 +45,5 @@ Authors' interpretation in the Discussion section of the experimental study, off
 
 
 ## Related Claims
-- [Research on electronic collaborative learning environments yields no conclusive evidence about whether, where, when and why they work](inconclusive-evidence-collaborative-environments.md) — related
+- Research on electronic collaborative learning environments yields no conclusive evidence about whether, where, when and why they work — related
 - [Prompts raised learners' pragmatic awareness of refusals more than explicit feedback or control after a 10-week treatment](prompts-beat-explicit-feedback-refusal-awareness.md) — related

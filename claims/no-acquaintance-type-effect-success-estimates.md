@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: harvey-j-ginsburg-2016
-    resource: "https://eric.ed.gov/?id=EJ1123456"
-    title: "Harvey J. GINSBURG, Rebecca CAMERON, Roque V. MENDEZ & Michael WESTHOFF. (2016). Helping others use social media: age stereotypes when estimating learner's success. Psychology, Society, & Education, 8(1), 1-12. https://eric.ed.gov/?id=EJ1123456"
+    resource: "https://doi.org/10.25115/psye.v8i1.456"
+    title: "Harvey J. GINSBURG, Rebecca CAMERON, Roque V. MENDEZ & Michael WESTHOFF. (2016). Helping others use social media: age stereotypes when estimating learner's success. Psychology, Society, & Education, 8(1), 1-12. https://eric.ed.gov/?id=EJ1123456 [doi:10.25115/psye.v8i1.456](https://doi.org/10.25115/psye.v8i1.456)"
     author: "Harvey J. GINSBURG, Rebecca CAMERON, Roque V. MENDEZ & Michael WESTHOFF"
     q: 3
     i: "?"

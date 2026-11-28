@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: efendioglu-2015
-    resource: "https://eric.ed.gov/?id=EJ1070779"
-    title: "Akın Efendioglu. (2015). Problem-Based Learning Environment In Basic Computer Course: Pre-Service Teachers' Achievement And Key Factors For Learning. Journal of International Education Research, 11(3), 205-216. https://eric.ed.gov/?id=EJ1070779"
+    resource: "https://doi.org/10.19030/jier.v11i3.9372"
+    title: "Akın Efendioglu. (2015). Problem-Based Learning Environment In Basic Computer Course: Pre-Service Teachers' Achievement And Key Factors For Learning. Journal of International Education Research, 11(3), 205-216. https://eric.ed.gov/?id=EJ1070779 [doi:10.19030/jier.v11i3.9372](https://doi.org/10.19030/jier.v11i3.9372)"
     author: Akın Efendioglu
     q: 2
     i: "?"

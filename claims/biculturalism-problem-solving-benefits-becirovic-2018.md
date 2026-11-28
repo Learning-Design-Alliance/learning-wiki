@@ -48,6 +48,6 @@ The article reports, citing Buriel et al. (1998), that biculturalism is one of t
 - [Identity](../learner-variables/identity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Bicultural identity and integration-type acculturation attitudes are most conducive to minority students' school success, with weak or inconsistent associations for ethnic identification alone](bicultural-identity-integration-school-success.md) — related
+- Bicultural identity and integration-type acculturation attitudes are most conducive to minority students' school success, with weak or inconsistent associations for ethnic identification alone — related
 - [Bilingual children show a general advantage in reading acquisition, especially when learning two alphabetic languages](bilingual-advantage-reading-acquisition.md) — related
 - [Balanced bicultural identity showed no relation to working memory or inhibitory control performance in congruent and incongruent Dot Task trials](bicultural-identity-no-effect-working-memory-inhibition.md) — related

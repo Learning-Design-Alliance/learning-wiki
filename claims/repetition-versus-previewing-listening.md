@@ -45,10 +45,10 @@ Descriptive comparison between the repetition of input group and the previewing 
 
 
 ## Related Claims
-- [Group differences on the main listening test were statistically significant overall (F = 17.13), with topic preparation and repetition outperforming control](listening-support-omnibus-anova-significant.md) — related
-- [Previewing questions alone did not appear to influence learners' listening comprehension performance](previewing-questions-no-influence-listening.md) — related
-- [Group differences reached statistical significance on each of the three listening texts individually](listening-supports-per-text-anovas.md) — related
+- Group differences on the main listening test were statistically significant overall (F = 17.13), with topic preparation and repetition outperforming control — related
+- Previewing questions alone did not appear to influence learners' listening comprehension performance — related
+- Group differences reached statistical significance on each of the three listening texts individually — related
 - [Topic preparation produced the highest listening comprehension scores among the four treatment groups](topic-preparation-highest-listening-scores.md) — related
-- [Repetition strategy instruction in L1 shows no statistically significant effect on EFL listening comprehension](l1-repetition-strategy-no-significant-effect.md) — related
-- [Vocabulary pre-teaching was less effective than other forms of listening support in prior studies](vocabulary-preteaching-less-effective-than-other-support.md) — related
+- Repetition strategy instruction in L1 shows no statistically significant effect on EFL listening comprehension — related
+- Vocabulary pre-teaching was less effective than other forms of listening support in prior studies — related
 - [No statistically significant difference between groups in understanding of teaching objectives, satisfaction with the preview method, or satisfaction with the curriculum](flipped-classroom-null-objectives-preview-curriculum-satisfaction.md) — related

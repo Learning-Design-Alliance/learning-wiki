@@ -17,7 +17,7 @@ sources:
 # Extend co-operative grammar learning to other levels, subjects and languages
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Based on its findings, the article recommends broad application: "Cooperative learning can be extended to other Higher secondary schools" and "It can be utilized to improve other language learning." Further listed extensions include higher education, other subjects, teacher education, rural schools, slow learners, upper-primary quality education, communicative skills and distance education. The strategy is to transfer the same team-based activity sequence into these new settings.
@@ -39,8 +39,6 @@ Based on its findings, the article recommends broad application: "Cooperative le
 ## Claims
 
 - [Co-operative learning produces significantly higher English grammar achievement than conventional methods in secondary students](../claims/cooperative-learning-beats-conventional-english-grammar-secondary.md) [+W]
-- [The experimental group improved significantly from pre-test to post-test after co-operative learning](../claims/experimental-group-significant-pre-post-gain-grammar.md) [+W]
-- [Conventional grammar teaching produced no significant pre-to-post change in the control group](../claims/conventional-method-no-gain-control-group-grammar.md) [+W]
 
 ## Related Strategies
 

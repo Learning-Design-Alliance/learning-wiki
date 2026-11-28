@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: al-madani-2015
-    resource: "https://clutejournals.com/index.php/JIER"
-    title: "Feras Mohammed Al-Madani. (2015). The Effect Of Blended Learning Approach On Fifth Grade Students' Academic Achievement In My Beautiful Language Textbook And The Development Of Their Verbal Creative Thinking In Saudi Arabia. Journal of International Education Research, 11(4). https://clutejournals.com/index.php/JIER"
+    resource: "https://doi.org/10.19030/jier.v11i4.9459"
+    title: "Feras Mohammed Al-Madani. (2015). The Effect Of Blended Learning Approach On Fifth Grade Students' Academic Achievement In My Beautiful Language Textbook And The Development Of Their Verbal Creative Thinking In Saudi Arabia. Journal of International Education Research, 11(4). https://clutejournals.com/index.php/JIER [doi:10.19030/jier.v11i4.9459](https://doi.org/10.19030/jier.v11i4.9459)"
     author: Feras Mohammed Al-Madani
     q: 2
     i: "?"

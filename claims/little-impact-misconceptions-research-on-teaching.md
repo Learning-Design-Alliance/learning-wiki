@@ -45,6 +45,6 @@ Authors' interpretive assertion in the abstract, consistent with their literatur
 
 
 ## Related Claims
-- [The editorial asserts that public education is still dominated by traditional aims and accomplishes little in inculcating the scientific temper of thought.](education-dominated-by-traditional-aims-1915.md) — a broader claim this one bears on
+- The editorial asserts that public education is still dominated by traditional aims and accomplishes little in inculcating the scientific temper of thought. — a broader claim this one bears on
 - [Despite rapid expansion of alternative routes into teaching, little research exists to guide judgments about the effectiveness of different teacher training strategies](little-research-teacher-training-strategy-effectiveness.md) — related
 - [Prospective science teachers in both groups held conceptual misunderstandings about sound, electricity, magnetism, light and optics](prospective-teachers-physics-misconceptions-five-topics.md) — related

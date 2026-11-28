@@ -45,8 +45,8 @@ This is the authors' interpretation drawn from limited evidence including phone 
 
 
 ## Related Claims
-- [Schools with long-term Khanya computer access showed no significant difference in 2007 Matric Mathematics mean student scores compared to schools without long-term access](khanya-computer-access-no-significant-difference-matric-mathematics-scores.md) — a narrower finding that bears on this claim
-- [The Khanya intervention did not produce a statistically significant increase in the percentage of pupils enrolled in Higher Grade Mathematics](khanya-intervention-no-significant-change-higher-grade-enrolment.md) — a narrower finding that bears on this claim
-- [The Khanya intervention did not produce a statistically significant change in the percentage of pupils passing Matric Mathematics](khanya-intervention-no-significant-change-mathematics-pass-rate.md) — a narrower finding that bears on this claim
-- [Mean student scores in Khanya wave 4 and 5 schools showed no statistically significant change from before to after the computer intervention](khanya-intervention-no-significant-change-mean-student-scores.md) — a narrower finding that bears on this claim
-- [Time spent using MasterMaths software was positively and significantly correlated with mathematics performance improvement in Louw et al.'s (2008) study](mastermaths-time-on-task-correlated-with-mathematics-improvement.md) — a narrower finding that bears on this claim
+- Schools with long-term Khanya computer access showed no significant difference in 2007 Matric Mathematics mean student scores compared to schools without long-term access — a narrower finding that bears on this claim
+- The Khanya intervention did not produce a statistically significant increase in the percentage of pupils enrolled in Higher Grade Mathematics — a narrower finding that bears on this claim
+- The Khanya intervention did not produce a statistically significant change in the percentage of pupils passing Matric Mathematics — a narrower finding that bears on this claim
+- Mean student scores in Khanya wave 4 and 5 schools showed no statistically significant change from before to after the computer intervention — a narrower finding that bears on this claim
+- Time spent using MasterMaths software was positively and significantly correlated with mathematics performance improvement in Louw et al.'s (2008) study — a narrower finding that bears on this claim

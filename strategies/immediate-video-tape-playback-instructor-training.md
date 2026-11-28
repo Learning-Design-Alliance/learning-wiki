@@ -17,7 +17,7 @@ sources:
 # Use immediate video tape playback to give new instructors insight into their teaching errors
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A proposed instructor-training approach in which novice teachers review recordings of their own instruction immediately after teaching. The article states that "the immediate playback feature of video tape provides an oppor- tunity for insight into errors and defi- ciencies by new instructors not possible with other existing methods." An evaluation study was planned at Fort Monmouth and Fort Gordon.
@@ -38,7 +38,6 @@ A proposed instructor-training approach in which novice teachers review recordin
 
 ## Claims
 
-- [Immediate video tape playback is believed to give new instructors insight into their errors not possible with other existing methods](../claims/video-tape-playback-instructor-feedback.md) [+W]
 
 ## Related Strategies
 

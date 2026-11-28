@@ -17,7 +17,7 @@ sources:
 # Offer non-native teachers remedial training sessions combining recognition and production drills via the Grammar/Intonation and Audio-Articulation Models
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that non-native speakers of English, especially teachers, be offered training sessions where they remediate pitch-pattern problems through recognition and production drills. The drills were prepared via the Grammar/Intonation Model (Cauldwell & Hewings, 1996) and Audio-Articulation Model (Demirezen, 2003), delivered as a six-class-hour PowerPoint-based session with audiovisual materials. The article also urges developing "a metacognitive and meta -phonological awareness" of differences between the mother tongue and target language regarding pitch patterns.
@@ -38,10 +38,6 @@ The article recommends that non-native speakers of English, especially teachers,
 
 ## Claims
 
-- [In one single-group pre-post study, participants' recognition scores for If-clause pitch patterns rose from pre-test to post-test after a six-hour remedial training session (p < .05)](../claims/remedial-training-improves-pitch-recognition.md) [+W]
-- [Participants' oral production scores for If-clause pitch patterns rose from pre-test to post-test after remedial training, in one uncontrolled pre-post study (p = .094)](../claims/remedial-training-production-not-significant.md) [-W]
-- [Turkish pre-service teachers of English showed low baseline competency, with approximately 80% failing to recognize the pitch patterns of If-clauses on the pre-test](../claims/turkish-pre-service-teachers-low-pitch-recognition-pretest.md) [+W]
-- [In one uncontrolled pre-post study, production rose from pre-test to post-test for Type 2 and Type 3 conditionals but fell by almost 5% for Type 1 sentences](../claims/type1-production-decreased-posttest.md) [~W]
 
 ## Related Strategies
 

@@ -13,7 +13,7 @@ generated:
 # Adapted Romanian teacher and parent forms of Renzulli's Scales of Behavioral Characteristics of Superior Students
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A Romanian adaptation of Renzulli's behavioral-characteristics rating scales, completed by teachers and parents to assess primary pupils' potential giftedness across learning, mathematics and sciences, creativity, leadership, and motivation.
@@ -24,8 +24,6 @@ A Romanian adaptation of Renzulli's behavioral-characteristics rating scales, co
 
 ### Claims
 
-- [Potential giftedness, measured by teacher and parent nomination scores, enhances the effect of dynamic assessment on math achievement](../claims/potential-giftedness-enhances-dynamic-assessment-effect.md) [+M]
-- [Exposure to dynamic assessment and potential giftedness scores each correlate significantly with posttest math scores](../claims/da-and-giftedness-correlate-with-posttest-math.md) [+W]
 - [Teacher ratings of school performance and learning potential did not correlate significantly with the trained group's dynamic post-test score, suggesting dynamic testing provides teachers with new information](../claims/teacher-ratings-uncorrelated-dynamic-posttest.md) [~W]
 
 ## Related Products and Programmes

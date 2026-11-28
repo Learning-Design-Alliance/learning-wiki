@@ -47,4 +47,4 @@ Concept-test frequency analysis (Table 3). Pre-test, 6 students in each group sh
 ## Related Claims
 - [The most widely-voiced student misconception about fossils was that fossils are \"the fuel obtained from under the ground\", voiced pre-test by 4 experimental and 11 control students](fossil-fuel-misconception-prevalence.md) — related
 - [Interviewed experimental students reported feeling themselves in thinking friendly classrooms and generally scientifically accurate understanding, with misconceptions persisting in Work, Simple Machines, and Frictional Force topics](interview-students-thinking-friendly-classroom-persistent-misconceptions.md) — related
-- [Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science](concept-cartoons-posttest-advantage-quasi-experiment.md) — related
+- Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science — related

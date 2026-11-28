@@ -23,7 +23,7 @@ sources:
 # Corrective Reading
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (3 for, 3 mixed, 1 against) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 5 claims (1 for, 3 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 Corrective Reading is a scripted, structured reading intervention curriculum for upper-elementary struggling readers, focused on phonics, fluency, and comprehension.
@@ -39,8 +39,6 @@ Corrective Reading is a scripted, structured reading intervention curriculum for
 - [Corrective Reading produced statistically significant positive effects on oral reading fluency in a randomized controlled trial of third-grade struggling readers](../claims/corrective-reading-significant-fluency-effect.md) [+W]
 - [The evidence base for Corrective Reading in grades K–3 is small: one of 25 reviewed studies met WWC standards, and no studies addressed general reading achievement](../claims/corrective-reading-small-evidence-base.md) [~W]
 - [Effects of Corrective Reading varied by student subgroup: positive for students with high pretest vocabulary scores and for students not eligible for free/reduced lunch, but not for their counterparts](../claims/corrective-reading-subgroup-moderators.md) [~W]
-- [Only one between-group difference emerged: the Control/Comparison, Decoding and Fluency, and DCEF groups showed stronger word attack outcomes than the Extensive Reading group](../claims/word-attack-group-differences-er-weakest.md) [+M]
-- [Struggling adult readers made significant reading gains across all instructional groups, but all improvements were associated with small effect sizes](../claims/adult-literacy-significant-gains-small-effect-sizes.md) [+M]
 
 ## Related Products and Programmes
 -

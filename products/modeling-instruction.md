@@ -13,7 +13,7 @@ generated:
 # Modeling instruction
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 5 studies (2 causal, 2 associational, 1 design), `q2`–`q3` · 2 of 5 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (2 associational, 1 causal, 1 design), `q2`–`q3` · 1 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 A research-based, guided-inquiry science-teaching pedagogy in which students collaboratively develop, test, defend, and deploy models, supported by teacher facilitation and professional training.
@@ -28,7 +28,6 @@ A research-based, guided-inquiry science-teaching pedagogy in which students col
 - **Modeling theory of instruction: physicists reason from models, and instruction should build model-centered knowledge bases**: Modeling theory holds that expert physicists reason from mental constructs called models, built through representational tools such as graphs, diagrams, and formulae, and coordinated into general models applying to broad classes of situations. The article states that "The modeling theory of instruction is centered on the idea that physicists reason from mental constructs known as models." It extends this to instruction, designing university physics so students develop model-centered knowledge bases resembling those of practicing scientists, with declarative, procedural, and experiential knowledge attached to each model. (Eric Brewe (2006))
 
 ### Claims
-- [Students taught with modeling instruction within the inverted curriculum scored highest on the ACT science subscore (M=24.3) compared with the inverted-curriculum-alone (M=23.7) and traditional (M=23.1) contexts](../claims/modeling-inverted-curriculum-highest-act-science-mean.md) [+M]
 - [Modeling Instruction sections show significant positive CLASS attitude shifts across multiple instructors, with an aggregated effect of d = 0.45](../claims/modeling-instruction-positive-class-shifts-multi-instructor.md) [+M]
 - [Instructor-level CLASS effect sizes under Modeling Instruction range from d = 0.08 to d = 0.95, with one instructor showing no significant shift](../claims/instructor-level-class-effect-sizes-range-modeling-instruction.md) [~M]
 - [Modeling Instruction students of novice MI teachers scored about 10% higher on the FCI posttest than students in traditional lecture classrooms](../claims/modeling-instruction-fci-gains.md) [+M]

@@ -48,6 +48,6 @@ Quasi-experiment comparing an experimental group using PROMPTa's peer, mentor, a
 ## Related Claims
 - [Thematic analysis found that PROMPTa-based structured, anonymous, multifaceted feedback reduced writing anxiety and increased engagement and self-awareness](prompta-feedback-reduces-anxiety-boosts-engagement.md) — related
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
-- [The ICT-taught experimental group improved significantly from pre-test to post-test](ict-group-pre-post-gain.md) — related
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — related
-- [Preschool pupils taught science and mathematics with ICT scored significantly higher than traditionally taught pupils at post-test](ict-preschool-post-test-advantage.md) — related
+- The ICT-taught experimental group improved significantly from pre-test to post-test — related
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
+- Preschool pupils taught science and mathematics with ICT scored significantly higher than traditionally taught pupils at post-test — related

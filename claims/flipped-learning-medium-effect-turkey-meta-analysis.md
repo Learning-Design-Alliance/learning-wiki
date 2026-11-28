@@ -46,9 +46,9 @@ Meta-analysis of 25 Turkish studies (28 datasets) using CMA software and a rando
 
 ## Related Claims
 - [Flipped classroom interventions produce a small positive effect on continuous learning outcomes, around one fifth of a standard deviation after correcting for small-study bias](flipped-classroom-small-positive-learning-effect.md) — related
-- [Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713](flipped-learning-publication-bias-turkey.md) — possibly the same claim (merge candidate)
+- Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713 — possibly the same claim (merge candidate)
 - [Flipped classroom interventions show no reliable average gain in student satisfaction after bias correction](flipped-classroom-no-satisfaction-gain.md) — related
 - [Across 28 datasets, the pooled effect of flipped learning on success is positive and statistically significant, with 20 of 28 individual datasets significant](flipped-learning-pooled-effect-28-datasets.md) — related
 - [Formative assessment interventions have a significant positive effect on student learning in Turkish experimental studies (random-effects g = .72)](formative-assessment-positive-effect-turkey-meta-analysis.md) — related
 - [Student-centered methods have an overall positive and high-level effect on academic success in Turkish language instruction](student-centered-methods-positive-effect-turkish-instruction.md) — related
-- [The flipped classroom model has a positive effect on academic achievement, with a random-effects mean Hedges' g of 0.462](fcm-positive-effect-academic-achievement-meta.md) — related
+- The flipped classroom model has a positive effect on academic achievement, with a random-effects mean Hedges' g of 0.462 — related

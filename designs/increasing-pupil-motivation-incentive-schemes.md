@@ -17,7 +17,7 @@ sources:
 # Increasing Pupil Motivation loss-framed incentive schemes (financial and event)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Two incentive schemes for Year 11 pupils in deprived English secondary schools, designed by the University of Bristol project team. The financial scheme gave pupils £80 per half-term, deducted at fixed rates for missing thresholds in attendance, behaviour, classwork and homework; the event scheme used tickets lost in the same ratio, with pupils attending a pupil-chosen event if enough tickets were retained. Both were "Framed to pupils as money was 'theirs to lose'", incorporating loss aversion, and were paired with feedback letters detailing performance each half-term.
@@ -41,8 +41,6 @@ Two incentive schemes for Year 11 pupils in deprived English secondary schools, 
 - Pupil effort in attendance, behaviour, classwork and homework
 
 ### Claims
-- [Financial Effort Incentives No Gcse Attainment Impact](../claims/financial-effort-incentives-no-gcse-attainment-impact.md) [+M]
-- [Event Incentives Low Prior Attainment Maths Gain](../claims/event-incentives-low-prior-attainment-maths-gain.md) [+M]
 
 ## Related Designs
 - 

@@ -17,7 +17,7 @@ sources:
 # Expose physics students to computer-assisted STAD cooperative instruction to improve performance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Based on its findings, the article recommends that "Physics teachers should expose their students to computer-assisted STAD cooperative instructional strategy so as to improve their performance in physics." It further recommends that ministries and stakeholders organize workshops on computer-assisted cooperative learning, that teacher education programs prepare teachers in such innovative strategies, and that instructional designers develop relevant computer-assisted instructional packages for Nigerian schools.
@@ -39,7 +39,6 @@ Based on its findings, the article recommends that "Physics teachers should expo
 ## Claims
 
 - [Nigerian SS II physics students taught with computer-assisted STAD cooperative learning achieved significantly higher post-test scores than students taught with Individualized Computer Instruction](../claims/computer-assisted-stad-beats-ici-physics-achievement.md) [+W]
-- [Retention of physics content: the Results section reports a significant STAD-versus-ICI difference at p = 0.053, while the Discussion reports no significant difference in retention](../claims/stad-ici-retention-mixed-reporting.md) [~W]
 - [Nigerian secondary students taught physics with computer-assisted STAD and LTM cooperative strategies achieved significantly higher posttest scores than students taught with individualized computer instruction](../claims/cai-stad-ltm-outperform-ici-physics-achievement.md) [+W]
 - [Computer-assisted STAD and LTM cooperative settings produced significantly higher physics motivation than individualized computer instruction](../claims/cooperative-cai-higher-physics-motivation.md) [+W]
 - [All three groups gained from pretest to posttest, with the computer-assisted STAD group showing the highest mean gain score in physics achievement](../claims/stad-highest-mean-gain-achievement.md) [+W]

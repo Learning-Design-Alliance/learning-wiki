@@ -16,7 +16,7 @@ sources:
 # Model of communicatively developing technology of teachers' speech activation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article presents a model of communicatively developing technology of learning in which "the technology of communicatively developing type is assigned as the algorithm of reflexive activity of two subjects in educational process (trainer and trainee)". It rests on psychological and methodological principles such as successive formation of the communicative core, maintaining high-level difficulty, and pedagogic communication equality moving trainees from object to active subject of self-education. The model is built on activity, system-related, structural and person-centered approaches, with a controlling and a controlled cluster.
@@ -39,7 +39,6 @@ The article presents a model of communicatively developing technology of learnin
 - Oral activity activation
 
 ### Claims
-- [Tatar-school teachers in course groups taught with communicatively developing methods scored higher than control groups on eight oral-speech characteristics, with no sample size or statistical test reported](../claims/communicatively-developing-methods-improve-teacher-coherent-speech.md) [+W]
 
 ## Related Designs
 - 

@@ -46,7 +46,7 @@ Focus group thematic analysis identified phrase recognition limitations and fals
 
 
 ## Related Claims
-- [Teachers and pupils identified weaknesses in the LRS: no showing of working, mis-programmed answers, and small handsets](lrs-implementation-weaknesses.md) — related
+- Teachers and pupils identified weaknesses in the LRS: no showing of working, mis-programmed answers, and small handsets — related
 - [The AI tended to award slightly generous scores and occasionally under-emphasised mechanistic reasoning](ai-tends-generous-scores-underemphasises-mechanistic-reasoning.md) — a broader claim this one bears on
 - [GPT-4 scoring errors clustered on multiple possible answers, unrecognized vocabulary, and missed incorrect or missing answers, while faculty were overly generous graders](gpt4-faculty-error-patterns-oeq-scoring.md) — related
 - [AI grading errors concentrate in graphical tasks and include both false positives on incorrect equations and false negatives from misread sketches and labels](ai-grading-failure-modes-graphical-tasks.md) — related

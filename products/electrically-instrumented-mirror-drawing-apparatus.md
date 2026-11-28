@@ -13,7 +13,7 @@ generated:
 # Electrically instrumented mirror-drawing apparatus
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Wells (1915) psychological-laboratory apparatus that uses a mirrored star-tracing task, electrical error counting, and elapsed-time measurement to assess motor learning performance.
@@ -24,8 +24,6 @@ A Wells (1915) psychological-laboratory apparatus that uses a mirrored star-trac
 
 ### Claims
 
-- [Computing mirror-drawing errors by hand takes students more time than making the drawings](../claims/error-computation-exceeds-drawing-time.md) [+W]
-- [The apparatus gives mirror-drawing errors a constant operational definition across students and days](../claims/operational-error-definition-mirror-drawing.md) [+W]
 
 ## Related Products and Programmes
 

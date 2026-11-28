@@ -47,10 +47,10 @@ Correlational analysis of the 41-participant experiment's survey-based pre-exist
 ## Related Claims
 - [A significant positive correlation exists between OSCE performance and self-reported knowledge and skill levels](osce-correlates-self-reported-competence.md) — related
 - [Self-confidence scores show a positive but non-significant correlation with exam performance in this cohort](confidence-exam-correlation-non-significant.md) — related
-- [Assignment to the arousal condition correlates significantly but weakly with exam score (r = 0.176) in a correlation matrix of 846 students](arousal-condition-exam-score-correlation.md) — related
+- Assignment to the arousal condition correlates significantly but weakly with exam score (r = 0.176) in a correlation matrix of 846 students — related
 - [Sepsis knowledge correlates only weakly with self-rated confidence (r = .213)](weak-knowledge-confidence-correlation-sepsis.md) — related
 - [NBME exam scores correlated weakly with IUD insertion self-assessment (rho = 0.22)](nbme-iud-self-assessment-weak-correlation.md) — related
-- [Foreign language classroom anxiety correlates negatively with English exam performance among Thai secondary students](flca-negative-correlation-english-performance-thai-secondary.md) — related
+- Foreign language classroom anxiety correlates negatively with English exam performance among Thai secondary students — related
 - [Positive motivational assessments of introductory activities correlate weakly with learning outcomes on near-in-time tests but not with distant exam results](motivational-assessments-correlate-weakly-near-tests.md) — related
 - [Anxiety weakly positively correlated with semester achievement in all subjects, but at the state exam only for Latvian language](weak-positive-anxiety-semester-correlation.md) — related
 - [Pre-Quiz scores correlated only weakly and non-significantly with performance on both assessment problems, while Problem 1 and Problem 2 scores correlated strongly](weak-prequiz-problem-correlations.md) — related

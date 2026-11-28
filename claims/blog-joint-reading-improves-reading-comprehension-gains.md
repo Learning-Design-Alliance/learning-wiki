@@ -57,6 +57,6 @@ Quasi-experiment with availability (non-random) sampling: 62 Iranian EFL student
 - [Female EFL learners attain significantly higher reading comprehension scores than male learners under question-generation strategy](female-efl-learners-outperform-males-reading-comprehension.md) — related
 - [Experimental-group females significantly outperformed both control-group subgroups in post-hoc comparisons](experimental-females-outperformed-control-subgroups.md) — a narrower finding that bears on this claim
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — related
-- [The treatment-by-gender interaction on post-test achievement is not significant](treatment-gender-interaction-not-significant-gifted.md) — related
-- [The experimental blog group showed statistically significant pre-to-post gains in reading skills over the two-month treatment](blog-group-prepost-reading-gains.md) — related
+- The treatment-by-gender interaction on post-test achievement is not significant — related
+- The experimental blog group showed statistically significant pre-to-post gains in reading skills over the two-month treatment — related
 - [CDA-based reading instruction does not differ significantly between male and female EFL students](cda-instruction-no-gender-difference.md) — related

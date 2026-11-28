@@ -13,7 +13,7 @@ generated:
 # SportRivalry.com
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 SportRivalry.com is a website hosting comic strips and animated cartoons about sports rivalry, fan behavior, and in-group bias for educational use.
@@ -24,9 +24,6 @@ SportRivalry.com is a website hosting comic strips and animated cartoons about s
 
 ### Claims
 
-- [Exposure to rivalry comic strips and cartoons significantly influences fan rival perceptions overall (MANCOVA)](../claims/comics-cartoons-influence-rival-perceptions-mancova.md) [+W]
-- [Students exposed to rivalry comics experienced less satisfaction when their favorite team beat the rival](../claims/comics-exposure-less-satisfaction-beating-rival.md) [+W]
-- [Students exposed to rivalry comics rated rival fan behavior (Out-Group Sportsmanship) more negatively than controls](../claims/comics-exposure-more-negative-rival-sportsmanship.md) [+W]
 
 ## Related Products and Programmes
 -

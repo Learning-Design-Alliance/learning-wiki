@@ -17,7 +17,7 @@ sources:
 # Self-directed exploration of common concrete artefacts in ESL multimedia lessons for preschoolers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's learning procedure made exploration the core activity: "The whole learning process was designed to be self-directed." Pairs of subjects freely explored randomly-placed artefacts, paced their own lessons, and triggered content by grasping, pointing or gesturing, with topics set in advance but no explicit direction on which artefact to explore when. Artefacts were common, concrete items (office, food, fire, vehicles, gardening) chosen because they are observable near school and representable in digital multimedia, with no abstract concepts introduced.
@@ -41,8 +41,6 @@ The article's learning procedure made exploration the core activity: "The whole 
 
 ## Claims
 
-- [The effect of learning mode on preschoolers' working memory capacity did not differ by cognitive style (field-dependent vs field-independent)](../claims/grasplearn-cognitive-style-no-interaction.md) [-W]
-- [Using the graspable multimedia system GraspLearn did not improve preschoolers' working memory capacity significantly more than the conventional multimedia system CLearn](../claims/grasplearn-no-wmc-gain-over-clearn.md) [-W]
 
 ## Related Strategies
 - 

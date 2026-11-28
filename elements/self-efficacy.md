@@ -13,7 +13,7 @@ generated:
 # Self Efficacy
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 131 claims (77 for, 45 mixed, 9 against) · 114 studies (42 associational, 38 causal, 17 review, 8 quant-synthesis, 7 design, 2 qualitative), `q1`–`q4` · 34 of 114 report an effect size · 126 claims rest on one study
+> **Evidence** · 126 claims (76 for, 42 mixed, 8 against) · 109 studies (41 associational, 34 causal, 17 review, 8 quant-synthesis, 7 design, 2 qualitative), `q1`–`q4` · 32 of 109 report an effect size · 121 claims rest on one study
 
 ## Description
 Self efficacy is a learner's belief in their capability to succeed at a specific task or domain, not a general sense of self-worth. It functions as a proximal driver of learning: learners with higher efficacy set more ambitious goals, persist longer through difficulty, and recover faster from failure [Bandura, 1997]. Because it is domain-specific and malleable, it is a design target rather than a fixed learner trait.
@@ -82,7 +82,6 @@ Instructional design shapes self efficacy primarily through the four sources Ban
 - [ChatGPT use boosts university students' self-efficacy for task resolution, but self-efficacy barely tracks actual performance](../claims/chatgpt-boosts-self-efficacy-not-performance.md) [~W]
 - [Academic self-efficacy is positively associated with school satisfaction among student parents, both directly and indirectly through school-family balance](../claims/academic-self-efficacy-predicts-school-satisfaction-student-parents.md) [+W]
 - [Coping versus mastery model benefits depend on task difficulty and observers' prior success](../claims/coping-versus-mastery-models-task-difficulty.md) [~W]
-- [ESL students taught concept mapping show significantly greater gains in self-efficacy for learning from text than students taught an alternative learning strategy](../claims/concept-mapping-greater-self-efficacy-gains-esl.md) [+W]
 - [CSE partially mediates anxiety's effect on PEU: the direct ANX–PEU path remains significant but weaker](../claims/cse-partial-mediation-anx-peu-weakened.md) [+W]
 - [Reported teacher self-efficacy for teaching autistic children differs across countries, with relatively high levels in Ireland and the opposite conclusion for German teachers](../claims/country-differences-teacher-self-efficacy-autistic-children.md) [~W]
 - [Cognitive modeling raised division skill more than didactic instruction while both raised self-efficacy equally, with self-efficacy mediating treatment effects](../claims/cognitive-modeling-versus-didactic-instruction-division.md) [~W]
@@ -119,7 +118,6 @@ Instructional design shapes self efficacy primarily through the four sources Ban
 - [Students' perceived self-efficacy is positively associated with their reported time management](../claims/self-efficacy-positive-association-time-management.md) [+W]
 - [Both GLA groups showed a large, significant increase in pipetting self-efficacy, with no difference between conditions](../claims/gla-self-efficacy-increase-vr.md) [+W]
 - [Teacher burnout dimensions show the strongest correlations with CMSE among teacher-level psychometric constructs](../claims/cmse-teacher-burnout-strongest-teacher-level-correlate.md) [~W]
-- [Gender and year group are associated with fear appeal appraisals and baseline academic self-efficacy](../claims/gender-year-group-covariates-fear-appeal-appraisal.md) [~W]
 - [Self-efficacy mediates the relation between environmental antecedents and achievement emotions in e-learning, supporting the control-value theory mediation structure](../claims/self-efficacy-mediation-environmental-antecedents-emotions-e-learning.md) [+W]
 - [Gender, teaching experience, and educational level covary with TSE and burnout levels at Time 1](../claims/demographic-covariates-tse-burnout.md) [~W]
 - [In a structural equation model, self-efficacy for procedural knowledge positively predicts intended use of retrieval practice, while perceived cost negatively predicts reported use](../claims/self-efficacy-predicts-intent-cost-predicts-usage.md) [+W]
@@ -151,14 +149,11 @@ Instructional design shapes self efficacy primarily through the four sources Ban
 - [HFPS based on life-threatening scenarios shows no significant difference from other teaching methods on nursing students' self-efficacy (d=0.05)](../claims/hfps-no-significant-self-efficacy-difference.md) [-W]
 - [EBP interventions significantly increased nursing students' EBP efficacy scores from a mean of 2.30 ('a little confident') to 3.05 ('confident')](../claims/nursing-ebp-efficacy-scores-increased.md) [+W]
 - [The study hypothesized that SoS teachers would show higher engineering pedagogical content knowledge and self-efficacy than comparison teachers and significant pre-to-post gains](../claims/sos-hypothesized-teacher-knowledge-efficacy-gains.md) [~W]
-- [Control-group-I students mostly watched teacher demonstrations and reported limited self-confidence in experimenting](../claims/cg1-students-watched-demonstrations-limited-confidence.md) [-W]
-- [The authors identify open questions: cultural and social background effects and skill-specific self-efficacy effects of self-assessment remain uninvestigated](../claims/self-assessment-self-efficacy-open-questions.md) [~W]
 - [Writing self-efficacy increased significantly in both the Facebook experimental group and the control group](../claims/writing-self-efficacy-increased-both-groups.md) [+W]
 - [Intervention caregivers reported increased confidence supporting children's math learning and stronger belief that media are tools for math learning](../claims/peg-cat-parent-confidence-and-attitude-gains.md) [+W]
 - [Teaching practice itself raises pre-service teachers' self-efficacy perceptions in both experimental and control groups](../claims/teaching-practice-raises-pst-self-efficacy-both-groups.md) [+W]
 - [Reading efficacy correlated positively but weakly to moderately with reading achievement in blended learning settings](../claims/reading-efficacy-weak-moderate-correlation-blended.md) [+W]
 - [Fall mindfulness subscales significantly or marginally predict change in student engagement efficacy over the school year](../claims/mindfulness-predicts-change-student-engagement-efficacy.md) [~W]
-- [Perceived confidence showed a significant main effect favoring still images overall and a significant disordinal interaction, with LVs less confident with VR and HVs slightly more confident with VR](../claims/perceived-confidence-main-effect-and-disordinal-interaction.md) [~W]
 - [A parent-focused transition program increases parental self-efficacy to manage the transition to primary school](../claims/parent-transition-program-increases-transition-self-efficacy.md) [+W]
 - [Tertiary First Step improves parenting efficacy but not parental distress within the intervention group](../claims/tertiary-first-step-parenting-outcomes-mixed.md) [+W]
 - [Motivation and self-efficacy showed no impact on source-based essay scores in preliminary analyses](../claims/motivation-self-efficacy-no-impact-source-based-essays.md) [-W]

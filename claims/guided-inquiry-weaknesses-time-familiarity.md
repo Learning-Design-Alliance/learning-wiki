@@ -47,4 +47,4 @@ The review's synthesis of weaknesses (Table 5) across theoretical and practicum 
 ## Related Claims
 - [Guided inquiry can be applied in chemistry learning in both theoretical and practical (practicum) aspects](guided-inquiry-theoretical-practical-application.md) — related
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related
-- [Lack of support and infrastructure at the school level hinders curricular change implementation](meso-lack-support-infrastructure-hinders-implementation.md) — related
+- Lack of support and infrastructure at the school level hinders curricular change implementation — related

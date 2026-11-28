@@ -17,7 +17,7 @@ sources:
 # Use outdoor experiential activities engaging the five senses to activate adult learners' affective domain in environmental education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends rich learning environments built from outdoor environmental activities, social interaction, and activities engaging the five senses in order to develop the affective domain of adult learners. Its findings support this: "OEEE was also observed to be stronger due to the outdoor nature of its applications", and the outdoor programme activated curiosity and anxiety more than the indoor or traditional programmes. Concrete activities included observing the Ida Mountain Forest microclimate, measuring stream water features, snorkel diving to observe marine biodiversity, and catching insects used for biological pest control.
@@ -41,10 +41,6 @@ The article recommends rich learning environments built from outdoor environment
 
 ## Claims
 
-- [Anxiety about environmental issues was expressed by participants in both experiential groups but by no participants in the traditional-methods group](../claims/anxiety-experiential-groups-not-traditional.md) [+W]
-- [Curiosity was stimulated by both outdoor and indoor experiential programmes but not by traditional teaching methods, with the outdoor programme more effective](../claims/curiosity-experiential-not-traditional.md) [+W]
-- [The affective concept of interest was observed only in the indoor experiential control group, not in the outdoor experimental group](../claims/interest-only-indoor-experiential-group.md) [~W]
-- [An outdoor experiential environmental education programme produced more affective-domain expressions among adult in-service teachers than indoor experiential or traditional programmes](../claims/oeee-most-affective-expressions-experimental-group.md) [+W]
 
 ## Related Strategies
 

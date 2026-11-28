@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2024
 sources:
   - id: lefèvre-2024
-    resource: "https://osf.io/fzyeh/?view_only=84fc51248a0d48ba9a505835e525efdc"
-    title: "Lefèvre, E., Law, J. M., Prado, J., Anders, R., & Cavalli, E. (2024). Reading Comprehension Resiliency in Adolescents with and without Dyslexia relates to Vocabulary, Listening Comprehension and Socioeconomic Status. https://osf.io/fzyeh/?view_only=84fc51248a0d48ba9a505835e525efdc"
+    resource: "https://doi.org/10.1016/j.learninstruc.2025.102081"
+    title: "Lefèvre, E., Law, J. M., Prado, J., Anders, R., & Cavalli, E. (2024). Reading Comprehension Resiliency in Adolescents with and without Dyslexia relates to Vocabulary, Listening Comprehension and Socioeconomic Status. https://osf.io/fzyeh/?view_only=84fc51248a0d48ba9a505835e525efdc [doi:10.1016/j.learninstruc.2025.102081](https://doi.org/10.1016/j.learninstruc.2025.102081)"
     author: "Lefèvre, E., Law, J. M., Prado, J., Anders, R., & Cavalli, E."
     q: 2
     i: "?"
@@ -70,4 +70,4 @@ The path analysis printed a significant total indirect effect of SES on the RCR 
 - [In a double mediation path model, RCR is associated with listening comprehension, which is associated with vocabulary, with the direct vocabulary-to-RCR effect fully mediated](path-model-lc-vocabulary-rcr.md) — related
 - [The RCR index is distinct from reading comprehension level: good comprehenders do not necessarily show high RCR](rcr-index-distinct-from-comprehension.md) — related
 - [The association between family SES and children's reading is partially mediated, statistically, in parallel by phonological awareness and vocabulary knowledge](ses-reading-partial-parallel-mediation-linguistic-skills.md) — related
-- [The audio-visual intervention program affects language development similarly across high, middle and low socio-economic status levels](av-intervention-effect-not-different-by-ses.md) — reports the opposite
+- The audio-visual intervention program affects language development similarly across high, middle and low socio-economic status levels — reports the opposite

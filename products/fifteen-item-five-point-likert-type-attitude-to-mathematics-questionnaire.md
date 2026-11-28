@@ -13,7 +13,7 @@ generated:
 # Fifteen-item five-point Likert-type attitude-to-mathematics questionnaire
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed 15-item five-point Likert questionnaire for measuring senior high school students' attitudes toward mathematics before and after instruction.
@@ -22,7 +22,6 @@ A researcher-developed 15-item five-point Likert questionnaire for measuring sen
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Experimental-group students' attitudes to mathematics became significantly more positive after PA-driven instruction](../claims/pa-driven-instruction-improved-attitude.md) [+M]
 
 ## Related Products and Programmes
 

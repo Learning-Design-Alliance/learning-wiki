@@ -49,7 +49,7 @@ Per-item analysis shown in Fig. 3 comparing average scores on each of the 16 ite
 - [MC CUE scores correlate strongly with course exam scores and total course score](mc-cue-criterion-validity-exam-correlation.md) — related
 - [Scores on the multiple-choice CUE do not differ significantly from scores on the free-response version in an upper-division electrostatics course](mc-cue-scores-match-fr-cue.md) — related
 - [The MC CUE shows acceptable internal consistency and discriminatory power comparable to the FR version](mc-cue-reliability-alpha-ferguson.md) — related
-- [Test-delivery mode (computer-based vs paper-based) shows no significant effect on student achievement test scores](no-score-difference-cbt-pbt-achievement.md) — related
+- Test-delivery mode (computer-based vs paper-based) shows no significant effect on student achievement test scores — related
 - [CI responses decreased dramatically when the quiz used a Ranking Task problem requiring explicit ranking, and the straight-calculation version also showed no significant percentage of CI answers](explicit-ranking-task-reduces-ci-responses.md) — related
 - [Item difficulty differs significantly on 3 of 16 items, all easier on the CMR version](cmr-item-difficulty-three-items-easier.md) — related
 - [OSU students scored dramatically higher on multiple-choice than free-response CUE versions for some questions, with a 7-fold increase on the dipole-moment question](cue-fr-mc-score-discrepancies-osu.md) — related

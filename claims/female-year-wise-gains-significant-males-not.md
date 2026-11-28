@@ -65,9 +65,9 @@ The same year-wise analysis for the second software year shows female students s
 
 ## Related Claims
 - [Within each software-intervention year, the number of students achieving good grades was significantly higher than the number achieving average grades](good-grades-outnumber-average-within-software-years.md) — related
-- [Female students score significantly higher than male counterparts in the experiment group, but show no differential experiment-class gains in regression](female-students-significantly-higher-experiment-group.md) — related
+- Female students score significantly higher than male counterparts in the experiment group, but show no differential experiment-class gains in regression — related
 - [Gender differences in learning success differ by method: favoring females in Laban Section III and males throughout the traditional group](gender-differences-by-method.md) — related
-- [Female groups performed better than male groups when using the AR platform, reversing the gender pattern seen in the print-manual treatment](female-groups-performed-better-ar-platform.md) — related
+- Female groups performed better than male groups when using the AR platform, reversing the gender pattern seen in the print-manual treatment — related
 - [Female dental students performed significantly better than male students in all three cohort groups](female-dental-students-outperformed-males-all-groups.md) — related
 - [The between-group comparison of the three yearly cohorts revealed no statistical significance, despite a gradual increase in students scoring good grades](no-significant-between-group-difference-gradual-increase.md) — related
 - [Dental students taught with software-facilitated teaching achieved good final-examination grades more often than students who did not receive it](software-facilitated-teaching-better-final-grades-dental-morphology.md) — a broader claim this one bears on

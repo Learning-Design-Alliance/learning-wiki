@@ -16,7 +16,7 @@ sources:
 # Disability awareness programs in recreational settings should combine theoretical and practical activities including simulation, information, and interactive discussion
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's DCP combined ten theoretical-practical activities including disability simulation sports, Paralympic Games information via lectures and videos, drawing activities, and end-of-day interactive discussions. The authors state the program's multifarious nature and the camp's enjoyable environment were key to its success. They recommend such programs be implemented in recreational and educational settings.
@@ -36,8 +36,6 @@ The article's DCP combined ten theoretical-practical activities including disabi
 - positive attitudes toward inclusion of peers with disabilities
 
 ### Claims
-- [Dcp Improved General Attitudes Toward Inclusion Camp](../claims/dcp-improved-general-attitudes-toward-inclusion-camp.md) [+M]
-- [Dcp Improved Sport Specific Attitudes Modifications](../claims/dcp-improved-sport-specific-attitudes-modifications.md) [+M]
 
 ## Related Designs
 - 

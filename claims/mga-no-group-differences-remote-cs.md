@@ -46,7 +46,7 @@ Bootstrapping-based Multi-Group Analysis comparing geographic, academic-stage, g
 
 ## Related Claims
 - Internet Quality Moderates Engagement Technology Paths
-- [No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method](no-gender-difference-organic-chemistry-achievement.md) — related
-- [Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender](portfolio-assessment-no-gender-difference-map-sketching.md) — related
+- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
+- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
 - [Gender did not significantly influence achievement among students taught Geography with PowerPoint presentation](powerpoint-no-gender-difference-geography.md) — related
-- [Gender, study major and age group show no significant differences in team creative skills across stickiness stages](no-gender-major-age-differences-creative-skills.md) — related
+- Gender, study major and age group show no significant differences in team creative skills across stickiness stages — related

@@ -17,7 +17,7 @@ sources:
 # Integrate the discourse analysis method into language and literature lessons as the primary textual analysis instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends integrating the discourse analysis method into language and literature lessons so students analyse texts as wholes, in surface and deep structure, rather than paraphrasing or repeating content. The author concludes that "integration of discourse analysis method to language and literature lessons makes these lessons more interesting and attractive" and would "bring a multidirectional success". In the study it was applied to the experimental group for four months while the control group kept routine practices.
@@ -44,12 +44,6 @@ The article recommends integrating the discourse analysis method into language a
 
 ## Claims
 
-- [Eleventh-grade students taught with the discourse analysis method showed larger pretest-to-posttest gains in making discourse skill than the traditionally taught control group](../claims/discourse-analysis-improves-making-discourse.md) [+W]
-- [Eleventh-grade students taught literature with the discourse analysis method showed larger pretest-to-posttest gains in reading comprehension than the traditionally taught control group](../claims/discourse-analysis-improves-reading-comprehension.md) [+W]
-- [Eleventh-grade students taught with the discourse analysis method showed larger pretest-to-posttest gains in textual analysis skill than the traditionally taught control group](../claims/discourse-analysis-improves-textual-analysis.md) [+W]
-- [Eleventh-grade students taught with the discourse analysis method showed larger pretest-to-posttest gains in use of language skill than the traditionally taught control group](../claims/discourse-analysis-improves-use-of-language.md) [+W]
-- [Experimental-group students described literature lessons using the discourse analysis method as enjoyable and confidence-building, reporting increased interest and participation](../claims/discourse-analysis-increases-interest-and-participation.md) [+W]
-- [Experimental-group students reported that the discourse analysis method improved their thinking skills, including analysis, synthesis, inference and critical thinking](../claims/discourse-analysis-student-reported-thinking-gains.md) [+W]
 
 ## Related Strategies
 

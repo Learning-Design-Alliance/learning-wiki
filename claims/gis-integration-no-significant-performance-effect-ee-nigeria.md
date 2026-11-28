@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: adeleke-2017
-    resource: "https://iafor.org/archives/2017/ijedu/volume-5-issue-3/"
-    title: "Adeleke, A. G. (2017). Effects of Geographic Information System on the Learning of Environmental Education Concepts in Basic Computer-Mediated Classrooms in Nigeria. IAFOR Journal of Education, 5(3), 125-136. https://iafor.org/archives/2017/ijedu/volume-5-issue-3/"
+    resource: "https://doi.org/10.22492/ije.5.3.06"
+    title: "Adeleke, A. G. (2017). Effects of Geographic Information System on the Learning of Environmental Education Concepts in Basic Computer-Mediated Classrooms in Nigeria. IAFOR Journal of Education, 5(3), 125-136. https://iafor.org/archives/2017/ijedu/volume-5-issue-3/ [doi:10.22492/ije.5.3.06](https://doi.org/10.22492/ije.5.3.06)"
     author: Adeleke, A. G.
     q: 2
     i: "?"
@@ -47,4 +47,4 @@ A non-randomized pretest-posttest study of 126 pupils in four intact computer-me
 ## Related Claims
 - [GIS-integrated computer-mediated instruction showed no significant effect on pupils' retention of environmental education concepts three weeks after posttest](gis-integration-no-significant-retention-effect-ee-nigeria.md) — related
 - [Treatment groups' retention means were descriptively higher than the comparison group's despite no significant difference](descriptive-retention-mean-advantage-egis.md) — related
-- [Instructional treatment has a significant main effect on primary pupils' environmental knowledge](treatment-main-effect-environmental-knowledge.md) — reports the opposite
+- Instructional treatment has a significant main effect on primary pupils' environmental knowledge — reports the opposite

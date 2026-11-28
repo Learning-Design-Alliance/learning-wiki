@@ -46,6 +46,6 @@ Theoretical argument by Colvin in his symposium section, not an empirical test. 
 
 
 ## Related Claims
-- [Intelligence tests sometimes fail to predict college performance because character and temperament qualities play a deciding role](intelligence-tests-fail-college-performance-character.md) — related
+- Intelligence tests sometimes fail to predict college performance because character and temperament qualities play a deciding role — related
 - [Correlations between two forms of the same test (up to 0.94, averaging 0.83 in Colvin's data) far exceed between-test correlations, casting doubt that different 'general intelligence tests' measure the same element](same-form-correlations-exceed-between-test.md) — related
 - [Judd argued that mental tests aimed at concrete products rather than processes of mental development have proven futile for education](judd-processes-not-products-in-measurement.md) — related

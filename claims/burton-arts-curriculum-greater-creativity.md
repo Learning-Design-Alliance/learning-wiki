@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: brezovnik-2015
-    resource: "https://eric.ed.gov/?id=EJ1128967"
-    title: "Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://eric.ed.gov/?id=EJ1128967"
+    resource: "https://doi.org/10.26529/cepsj.125"
+    title: "Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://eric.ed.gov/?id=EJ1128967 [doi:10.26529/cepsj.125](https://doi.org/10.26529/cepsj.125)"
     author: Brezovnik, A.
     q: 1
     i: "?"

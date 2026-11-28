@@ -46,7 +46,7 @@ Authors' interpretation in the Discussion of the randomized controlled trial: th
 
 ## Related Claims
 - [The authors attribute the absent additive effect to possible cognitive overload of novice learners exposed to multiple complex modalities simultaneously](cognitive-overload-explanation-dual-modality.md) — related
-- [The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks](mbsep-short-duration-interpretation.md) — related
-- [The authors interpret the weaker individual-level effects as possibly due to the informative-only format, short duration, and highly educated sample](authors-explanations-weak-individual-effects.md) — related
+- The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks — related
+- The authors interpret the weaker individual-level effects as possibly due to the informative-only format, short duration, and highly educated sample — related
 - [The authors hypothesize that the cognitive load of complex procedures dilutes the additional visual repetitions of Peyton's 4-step approach](cognitive-load-hypothesis-peyton-complex-procedures.md) — related
 - [The authors interpret that the content topic of training and the corresponding assessment task may dominate training effects on ontology quality](topic-may-dominate-ontology-training-effects.md) — related

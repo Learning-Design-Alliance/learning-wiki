@@ -65,9 +65,9 @@ Dependent t test within the jigsaw group (n=23) one month after instruction; the
 
 ## Related Claims
 - [Knowledge gained through performing-arts teaching persisted: permanence-test scores four weeks later showed no significant drop from posttest and remained higher than the control group](performing-arts-knowledge-permanence.md) — related
-- [Experiment group vocabulary gains persisted at the five-month follow-up, with no significant posttest-to-follow-up decline](vocabulary-gains-persist-five-month-follow-up.md) — related
-- [Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test](peer-tutoring-asd-gains-retained-two-month-followup.md) — related
-- [The experimental group's geometry achievement did not change significantly between posttest and one-month retention test](gsp-group-no-posttest-retention-change.md) — related
+- Experiment group vocabulary gains persisted at the five-month follow-up, with no significant posttest-to-follow-up decline — related
+- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
+- The experimental group's geometry achievement did not change significantly between posttest and one-month retention test — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
 - [Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level](technology-supported-teaching-higher-retention-four-months.md) — related
 - [Within the integrated STEM group, academic achievement declined significantly from post-test to one-year permanence test, while the control group's decline was not significant](stem-group-aat-posttest-permanence-decline-significant.md) — reports the opposite

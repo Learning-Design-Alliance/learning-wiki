@@ -50,5 +50,5 @@ Secondary analysis in the whole-sample regression section: a t test comparing th
 ## Related Claims
 - [Hispanic/African-American and lower-ability students were overrepresented among those scoring lower individually than in groups](ethnicity-ability-predict-group-individual-drop.md) — related
 - [Racial achievement gaps persist among California middle and high school students, with Asian and White students reporting higher academic achievement than African American, American Indian, and Hispanic students](california-racial-achievement-gap-persists.md) — related
-- [Asian and white CPS students score consistently higher than Latino and African-American students in reading and math, and Asian students score significantly higher in math than white students](cps-itbs-racial-ethnic-score-gaps-1992-1999.md) — related
+- Asian and white CPS students score consistently higher than Latino and African-American students in reading and math, and Asian students score significantly higher in math than white students — related
 - [African-American students' disproportionate retention was largely explained by lower prior test scores](retention-racial-disparity-explained-by-scores.md) — related

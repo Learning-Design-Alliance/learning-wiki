@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2012
 sources:
   - id: mary-jo-billiot-2012
-    resource: "https://clutejournals.com/index.php/AJBE"
-    title: "Mary Jo Billiot, David Daniel, Sid Glandon, TerryAnn Glandon. (2012). Educational Context: Preparing Accounting Students To Identify Ethical Dilemmas. American Journal Of Business Education – May/June 2012 Volume 5, Number 3. https://clutejournals.com/index.php/AJBE"
+    resource: "https://doi.org/10.19030/ajbe.v5i3.6998"
+    title: "Mary Jo Billiot, David Daniel, Sid Glandon, TerryAnn Glandon. (2012). Educational Context: Preparing Accounting Students To Identify Ethical Dilemmas. American Journal Of Business Education – May/June 2012 Volume 5, Number 3. https://clutejournals.com/index.php/AJBE [doi:10.19030/ajbe.v5i3.6998](https://doi.org/10.19030/ajbe.v5i3.6998)"
     author: Mary Jo Billiot, David Daniel, Sid Glandon, TerryAnn Glandon
     q: 2
     i: "?"

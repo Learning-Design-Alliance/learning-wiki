@@ -17,7 +17,7 @@ sources:
 # Use narrative story structure to ease student tension and increase relevance when teaching sensitive health topics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors suggest that structuring lessons using a narrative format with the four C's may help ease student tension around difficult subject matter, make material more relevant, and provide opportunities for discussion about personal application of health-related skills. They list sensitive topics including supporting family members with chronic diseases, managing mental illness, responding to a friend diagnosed with an STI, dealing with drug addiction, and helping a friend struggling with gender and identity issues.
@@ -39,8 +39,6 @@ The authors suggest that structuring lessons using a narrative format with the f
 
 ## Claims
 
-- [Students were observed to be engaged throughout the story-based lesson, beginning discussion before being prompted](../claims/anecdotal-engagement-story-based-lesson.md) [+W]
-- [After the story-structured lesson, students' prevention ideas shifted from law enforcement and punishment toward consent and limiting alcohol](../claims/story-lesson-shifted-prevention-attitudes-toward-consent-alcohol.md) [+W]
 
 ## Related Strategies
 

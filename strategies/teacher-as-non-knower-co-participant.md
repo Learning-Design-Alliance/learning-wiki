@@ -17,7 +17,7 @@ sources:
 # Teacher acts as a non-knower co-participant who attributes boredom to the materials rather than the students
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 During EDA mediation the teacher steps out of the authority position and acts as "a non-knower co-participant in the interactions who is seeking further information from her students". When learners show signs of boredom she blames the materials or herself rather than the students, saying things like "this question might be kind of boring. Let's get through it together", and encourages persistence on difficult tasks with reassurance that the class can get through it together. The strategy keeps affective rapport intact while mediating assessment tasks.
@@ -41,8 +41,6 @@ During EDA mediation the teacher steps out of the authority position and acts as
 
 ## Claims
 
-- [EDA learners showed enthusiasm for reading tasks and reported that emotional support reduced anxiety about performance](../claims/eda-learners-enthusiasm-and-reduced-anxiety.md) [+W]
-- [Emotionalized dynamic assessment produces higher posttest trait emotional intelligence scores than pure dynamic assessment and normal instruction in intermediate EFL learners](../claims/eda-raises-trait-ei-more-than-da-and-control.md) [+W]
 
 ## Related Strategies
 

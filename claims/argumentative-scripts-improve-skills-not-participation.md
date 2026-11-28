@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: hsu-2015
-    resource: "https://eric.ed.gov/?id=EJ1074885"
-    title: "Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885"
+    resource: "https://doi.org/10.1080/19404476.2015.11641185"
+    title: "Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885 [doi:10.1080/19404476.2015.11641185](https://doi.org/10.1080/19404476.2015.11641185)"
     author: "Hsu, P.-S., Van Dyke, M., & Chen, Y."
     q: 1
     i: "?"

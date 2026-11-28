@@ -65,4 +65,4 @@ Task-test outcomes in the same study: the mean score was 57.7 out of 100, and th
 
 ## Related Claims
 - [Greater use of the navigation map is associated with less relevant searching in a hypermedia learning task](map-use-negative-search-correlation.md) — related
-- [Groups differing in frequency of map visits differed on orientation and access ratios but not significantly on task-test scores](map-visit-frequency-group-differences.md) — related
+- Groups differing in frequency of map visits differed on orientation and access ratios but not significantly on task-test scores — related

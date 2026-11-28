@@ -46,8 +46,8 @@ Primary effect test from the two-way ANOVA for mixed measures comparing the conc
 
 ## Related Claims
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](concept-cartoons-increase-cct-x-experimental-group.md) — related
-- [Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science](concept-cartoons-posttest-advantage-quasi-experiment.md) — related
-- [The teacher implementing concept cartoons© supported discussion but took over the design of verification procedures, preventing students from attaining answers by their own cognitive activities](concept-cartoons-teacher-implementation-problems.md) — related
+- Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science — related
+- The teacher implementing concept cartoons© supported discussion but took over the design of verification procedures, preventing students from attaining answers by their own cognitive activities — related
 - [Existing teaching methods produced no significant change and a descriptive decline in control group critical thinking scores](existing-methods-no-significant-cct-x-change.md) — related
 - [The group-by-measurement interaction in CCT-X scores significantly favoured the concept cartoon group](group-measurement-interaction-favours-cartoons.md) — related
 - [No significant overall change in CCT-X scores from pre-test to post-test regardless of group](measurement-main-effect-not-significant.md) — related

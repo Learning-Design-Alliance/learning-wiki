@@ -13,7 +13,7 @@ generated:
 # Programmed Learning Software (PLCD)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A menu-driven CD-ROM developed by the researchers with a software engineer to deliver self-paced, quiz-based chemistry instruction with examples, answers, and remedial help.
@@ -22,7 +22,6 @@ A menu-driven CD-ROM developed by the researchers with a software engineer to de
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Students taught Structure of the Atom and the Periodic Table with Programmed Instruction obtained higher attitude mean scores than control groups taught conventionally, in a significant four-group ANOVA with no pairwise tests](../claims/pi-higher-posttest-attitude-sapt.md) [+M]
 
 ## Related Products and Programmes
 -

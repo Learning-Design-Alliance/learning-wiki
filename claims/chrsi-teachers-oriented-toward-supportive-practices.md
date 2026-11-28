@@ -55,8 +55,8 @@ Qualitative fieldwork during the 2004-05 school year in seven CHSRI schools, inc
 - [Teachers in CHSRI small schools report significantly more supportive contexts for reform than similar teachers in other Chicago high schools](chsri-teachers-report-supportive-reform-context.md) — related
 - [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](effective-pd-seven-features.md) — related
 - [Most teacher well-being interventions target individual actions rather than community well-being](teacher-wellbeing-interventions-individual-focused.md) — related
-- [Schools that improved focused on multiple mutually-reinforcing aspects of school organization rather than a single aspect](multi-area-mutually-reinforcing-improvement-distinguishes-strong-schools.md) — related
-- [Multiple trends point to a de-professionalization of teachers in both the North and the South](de-professionalization-of-teachers-trends.md) — related
+- Schools that improved focused on multiple mutually-reinforcing aspects of school organization rather than a single aspect — related
+- Multiple trends point to a de-professionalization of teachers in both the North and the South — related
 - [In one school, well-defined instructional priorities plus deliberate leadership facilitated sustained developmental practices](developmental-practices-require-clear-priorities-and-leadership.md) — related
 - [CPD effectiveness may be fundamentally misunderstood when conceptualized as primarily an educational intervention rather than an organizational change intervention](cpd-as-organizational-change-intervention.md) — related
 - [Intentional teacher groupings with responsive regrouping during in-person PD supported the formation of informal mentorships](intentional-grouping-supports-informal-mentorship.md) — related

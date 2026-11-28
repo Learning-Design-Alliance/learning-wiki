@@ -52,4 +52,4 @@ Same one-group quasi-experiment (forty third-year English majors), measured with
 - [Speaking proficiency and speaking anxiety were significantly negatively correlated at posttest](speaking-proficiency-anxiety-negative-correlation.md) — related
 - [Speaking proficiency scores rose significantly from pretest to posttest among Egyptian EFL university students after self-regulated strategy instruction, in a one-group pre-posttest quasi-experiment](srl-strategy-instruction-improved-speaking-proficiency-egyptian-efl.md) — related
 - [Prior evidence on self-regulated learning and speaking proficiency is mixed, with one study finding significant effects and another only a weak relationship](mixed-prior-evidence-srl-speaking-proficiency.md) — related
-- [Drama instruction reduced students' speech anxiety to a lower level than conventional instruction at posttest](drama-instruction-reduces-speech-anxiety-more-than-conventional.md) — related
+- Drama instruction reduced students' speech anxiety to a lower level than conventional instruction at posttest — related

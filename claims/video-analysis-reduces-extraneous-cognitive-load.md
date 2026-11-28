@@ -50,4 +50,4 @@ Cluster-randomized controlled trial in 18 courses from 11 German secondary schoo
 - [Tablet-PC video analysis improves conceptual understanding of uniform motion relative to a reference system, but not of velocity-as-rate or velocity-as-vector sub-concepts](video-analysis-improves-reference-system-understanding.md) — related
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related
 - [Both cognitive offloading and the transient information effect reduce extraneous cognitive load by making information more accessible or less transient](shared-mechanism-reducing-extraneous-load.md) — a broader claim this one bears on
-- [Learning gains in the tablet PC condition are significantly lower than in the traditional and experiment-based conditions on posttest gain scores](tablet-pc-gains-lower-than-other-formats.md) — reports the opposite
+- Learning gains in the tablet PC condition are significantly lower than in the traditional and experiment-based conditions on posttest gain scores — reports the opposite

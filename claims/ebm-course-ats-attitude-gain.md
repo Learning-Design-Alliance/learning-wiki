@@ -45,9 +45,9 @@ Repeated-measures ANOVA on summed positive ATS scores from 29 Likert items, prec
 
 
 ## Related Claims
-- [Project-based learning significantly increased 8th grade students' attitudes towards statistics from pre-test to post-test](pbl-increased-attitude-towards-statistics-8th-grade.md) — related
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
-- [Intervention and control groups did not differ significantly in attitudes towards statistics at pre-test](pbl-statistics-attitude-no-pretest-difference.md) — related
-- [Traditional textbook-based statistics instruction produced no significant change in students' attitudes towards statistics](traditional-instruction-no-attitude-change-statistics.md) — related
+- Project-based learning significantly increased 8th grade students' attitudes towards statistics from pre-test to post-test — related
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
+- Intervention and control groups did not differ significantly in attitudes towards statistics at pre-test — related
+- Traditional textbook-based statistics instruction produced no significant change in students' attitudes towards statistics — related
 - [Students' quantitative reasoning (QRQ) scores rose by 0.63 pretest SDs from before to after an evidence-based medicine course, in a single-group pre-post comparison](ebm-course-qrq-gain-0-63-sd.md) — related
 - [The hybrid (50% online) version produced smaller gains than the face-to-face version, but pooled two-year effect sizes remained significant (0.46 and 0.42 pretest SDs)](hybrid-version-smaller-gains-pooled-significant.md) — related

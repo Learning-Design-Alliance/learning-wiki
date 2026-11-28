@@ -69,8 +69,8 @@ Random-effects meta-analysis of six psychosocial treatment studies (RCTs and QED
 
 ## Related Claims
 
-- [Only six rigorous studies of school refusal interventions exist, all testing CBT variants, and most carry high risk of performance and detection bias](school-refusal-evidence-base-sparse-high-bias.md) — related
+- Only six rigorous studies of school refusal interventions exist, all testing CBT variants, and most carry high risk of performance and detection bias — related
 - [Psychosocial interventions for school refusal behavior show a very small, nonsignificant effect on anxiety at post-test](school-refusal-interventions-anxiety-nonsignificant.md) — related
-- [Adding medication to CBT yields significant attendance gains but no significant anxiety effect relative to placebo-plus-CBT](medication-plus-cbt-school-refusal-attendance-only.md) — related
+- Adding medication to CBT yields significant attendance gains but no significant anxiety effect relative to placebo-plus-CBT — related
 - [CBT combined with medication favors medication-plus-CBT on attendance in school refusal](cbt-medication-attendance-school-refusal.md) — related
 - [Adding medication to CBT shows no significant short-term effect on anxiety in school refusal](cbt-medication-no-anxiety-effect-school-refusal.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2023
 sources:
   - id: kulakow-2023
-    resource: "https://osf.io/cyqak/?view_only=37eade9dd7c142e88fe9bef9451c125e"
-    title: "Kulakow, S., Mahlau, K., & Kocaj, A. (2023). The longitudinal relationship between internalizing and externalizing behavioral problems with academic achievement in elementary school. https://osf.io/cyqak/?view_only=37eade9dd7c142e88fe9bef9451c125e"
+    resource: "https://doi.org/10.31219/osf.io/xra2j"
+    title: "Kulakow, S., Mahlau, K., & Kocaj, A. (2023). The longitudinal relationship between internalizing and externalizing behavioral problems with academic achievement in elementary school. https://osf.io/cyqak/?view_only=37eade9dd7c142e88fe9bef9451c125e [doi:10.31219/osf.io/xra2j](https://doi.org/10.31219/osf.io/xra2j)"
     author: "Kulakow, S., Mahlau, K., & Kocaj, A."
     q: 3
     i: 1

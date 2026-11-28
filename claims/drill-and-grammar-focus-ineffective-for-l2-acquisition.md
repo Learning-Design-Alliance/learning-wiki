@@ -90,9 +90,9 @@ The packet's rationale section asserts, citing Krashen (1981a), that "repetitive
 - [Processing instruction produces significant gains in both sentence-level comprehension and production](processing-instruction-gains-comprehension-and-production.md) — related
 - [Practice defined as meaningful language use plus effortful practice of difficult features is beneficial and even essential for second language acquisition](meaningful-effortful-practice-beneficial-essential-l2.md) — reports the opposite
 - [Purely mechanical drills are of limited use because they do not train learners to conceptualize a meaning and express it linguistically](mechanical-drills-limited-use-meaning-form.md) — related
-- [Project-method proponents claim skills are acquired without specific repetition through motivated life situations, refusing compromise with demands for economical skill practice](project-method-no-specific-repetition-claim.md) — related
+- Project-method proponents claim skills are acquired without specific repetition through motivated life situations, refusing compromise with demands for economical skill practice — related
 - [CG-based form-focused instruction is at least moderately effective in fostering mostly explicit grammatical knowledge of the English present tense/progressive](cg-instruction-effective-explicit-grammar-knowledge.md) — reports the opposite
 - [Earlier writing-instruction theories (frequency, grammatical, error correction, building blocks) failed to establish improvement in students' writing](earlier-writing-theories-failed-improvement.md) — related
 - [Students in the teacher-centred group reported boredom, a need for repetition, and ineffective time management](tcbio-students-report-boredom-repetition-time-management.md) — related
 - [The authors interpret that adult linguistic gains through EMI require some focus on form and language guidance, making ICLHE more effective than content-only EMI](focus-on-form-needed-adult-emi-gains.md) — reports the opposite
-- [Focus on Form (FonF) has a place within meaning-oriented FL teaching but its effectiveness depends on teacher and learner characteristics](fonf-within-meaning-oriented-teaching.md) — reports the opposite
+- Focus on Form (FonF) has a place within meaning-oriented FL teaching but its effectiveness depends on teacher and learner characteristics — reports the opposite

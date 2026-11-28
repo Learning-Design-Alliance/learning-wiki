@@ -17,7 +17,7 @@ sources:
 # Three-phase educational trip procedure: preliminary preparation, site visit with observation, follow-up evaluation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (1 causal, 1 design), `q1`–`q3` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article details an implementable field-trip recipe: before the trip the teacher obtains factual background and skills and gives pupils an outline and purpose; during the trip teacher and pupils visit study sites such as illegal dump sites, an erosion site, and Old Oyo National Park, with each pupil writing down observations and asking questions of the teacher or community members; afterwards pupils present and discuss observations and the teacher evaluates by questioning.
@@ -38,11 +38,7 @@ The article details an implementable field-trip recipe: before the trip the teac
 
 ## Claims
 
-- [Educational trips produced higher adjusted environmental knowledge scores than service learning, which in turn exceeded control](../claims/educational-trips-most-effective-environmental-knowledge.md) [+W]
-- [Treatment and school location interact significantly: educational trips favour urban pupils while service learning favours peri-urban pupils](../claims/treatment-location-interaction-environmental-knowledge.md) [+W]
-- [Instructional treatment has a significant main effect on primary pupils' environmental knowledge](../claims/treatment-main-effect-environmental-knowledge.md) [+W]
 - [The packet's authors assert that pre-, on-site, and post-visit activities build on students' newly gained knowledge when performed in series](../claims/field-trip-activity-series-builds-knowledge.md) [+W]
-- [School location has no significant main effect on primary pupils' environmental knowledge](../claims/school-location-no-main-effect-environmental-knowledge.md) [~W]
 
 ## Related Strategies
 

@@ -51,4 +51,4 @@ Post-assignment online survey of 173 students in a fourth-year life science path
 ## Related Claims
 - [Authentic assessment designs most commonly target knowledge construction and 21st-century skills, with digital literacy rarely addressed](aa-cognitive-challenges-knowledge-and-21st-century-skills.md) — a broader claim this one bears on
 - [POG frameworks most frequently emphasize communication, critical thinking, collaboration, and perseverance/adaptability among their competencies](pog-competencies-communication-critical-thinking-most-frequent.md) — related
-- [Critical thinking, problem solving, and decision making appear in all seven reviewed frameworks](critical-thinking-in-all-seven-frameworks.md) — related
+- Critical thinking, problem solving, and decision making appear in all seven reviewed frameworks — related

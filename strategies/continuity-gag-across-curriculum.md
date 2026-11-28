@@ -17,7 +17,7 @@ sources:
 # Embed generalisation-querying games across the English curriculum with continuity of approach
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend sustaining the game's impact through "continuity in approach in the English Language class" and note the game "can be employed across the curriculum if teachers themselves are educated in the critical thinking development strategies". They also state the GAG game in its simplicity can be played in any context, at home or in social gatherings, to query statements usually taken for granted.
@@ -39,9 +39,6 @@ The authors recommend sustaining the game's impact through "continuity in approa
 
 ## Claims
 
-- [Students exposed to the Generalisation Assessment Game had significantly less ethnic prejudice than students not exposed](../claims/gag-reduced-ethnic-prejudice.md) [+W]
-- [Students exposed to the Generalisation Assessment Game had significantly less religious prejudice than students not exposed](../claims/gag-reduced-religious-prejudice.md) [+W]
-- [Within the experimental group, ethnic and religious prejudice scores improved significantly from pre-test to post-test after playing GAG](../claims/gag-within-group-pre-post-gains.md) [+W]
 
 ## Related Strategies
 

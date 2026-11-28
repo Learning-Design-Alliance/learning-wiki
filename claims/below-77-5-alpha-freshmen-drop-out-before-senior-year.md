@@ -45,8 +45,8 @@ Section III estimates elimination of the least intelligent freshmen by comparing
 
 
 ## Related Claims
-- [Academic high school freshmen show a very wide range of intelligence, but the group as a whole covers about the upper half of the population distribution](high-school-freshmen-cover-upper-half-intelligence-range.md) — related
-- [University scholarship ratings ran about 16 per cent below high-school ratings for the same students, ranking them only two-thirds as high per hour of study, a gap the authors link to discouragement and withdrawal](grade-drop-high-school-to-university-discourages.md) — related
-- [About 60 per cent of University of Texas freshmen withdrew permanently each year, based on student-history tracing of 1901–1908 freshman cohorts](texas-freshmen-60-percent-permanent-withdrawal.md) — related
-- [Freshmen rank lack of money as the leading cause of elimination, followed by ill-health; the authors attribute about 34 per cent of elimination to lack of means and 28 per cent to ill-health](money-and-health-leading-elimination-causes.md) — related
+- Academic high school freshmen show a very wide range of intelligence, but the group as a whole covers about the upper half of the population distribution — related
+- University scholarship ratings ran about 16 per cent below high-school ratings for the same students, ranking them only two-thirds as high per hour of study, a gap the authors link to discouragement and withdrawal — related
+- About 60 per cent of University of Texas freshmen withdrew permanently each year, based on student-history tracing of 1901–1908 freshman cohorts — related
+- Freshmen rank lack of money as the leading cause of elimination, followed by ill-health; the authors attribute about 34 per cent of elimination to lack of means and 28 per cent to ill-health — related
 - [School and college continuance rise steeply with Army Alpha level among World War recruits](school-continuance-rises-steeply-with-alpha-level.md) — related

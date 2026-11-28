@@ -45,6 +45,6 @@ Pre-test administered to both intact groups two weeks into the course, scored wi
 
 
 ## Related Claims
-- [The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test](blended-vocabulary-pretest-equivalence.md) — related
+- The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test — related
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
 - [CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment](cavi-tvi-pretest-equivalence.md) — related

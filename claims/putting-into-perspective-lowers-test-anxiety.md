@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: putwain-2025
-    resource: "https://repository.essex.ac.uk/40904/"
-    title: "Putwain, D. W., Nicholson, L. J., & Pekrun, R. (2025). Test anxiety, emotion regulation, and achievement: Lagged and contemporaneous reciprocal relations. Journal of Educational Psychology. https://repository.essex.ac.uk/40904/"
+    resource: "https://doi.org/10.1037/edu0000975"
+    title: "Putwain, D. W., Nicholson, L. J., & Pekrun, R. (2025). Test anxiety, emotion regulation, and achievement: Lagged and contemporaneous reciprocal relations. Journal of Educational Psychology. https://repository.essex.ac.uk/40904/ [doi:10.1037/edu0000975](https://doi.org/10.1037/edu0000975)"
     author: "Putwain, D. W., Nicholson, L. J., & Pekrun, R."
     q: 3
     i: "?"
@@ -47,4 +47,4 @@ In the CCLPM for the putting-into-perspective strategy, the adaptive CERQ strate
 ## Related Claims
 - [Contemporaneous effects modeling captures test anxiety-emotion regulation dynamics that twelve-month lagged models miss](contemporaneous-modeling-captures-er-dynamics.md) — a broader claim this one bears on
 - [Test anxiety precedes subsequent emotion regulation in unidirectional relations: positive to acceptance and self-blame, negative to refocus on planning and positive reappraisal](test-anxiety-predicts-subsequent-regulation-strategies.md) — related
-- [School-related wellbeing positively predicts subsequent cognitive reappraisal, making the relation reciprocal](school-wellbeing-predicts-reappraisal.md) — related
+- School-related wellbeing positively predicts subsequent cognitive reappraisal, making the relation reciprocal — related

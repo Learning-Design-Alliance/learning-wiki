@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: antoniou-2011
-    resource: "https://eric.ed.gov/?id=EJ1130737"
-    title: "Antoniou, P., Kyriakides, L., & Creemers, B. (2011). Investigating the Effectiveness of a Dynamic Integrated Approach to Teacher Professional Development. ceps Journal, 1(1). https://eric.ed.gov/?id=EJ1130737"
+    resource: "https://doi.org/10.26529/cepsj.439"
+    title: "Antoniou, P., Kyriakides, L., & Creemers, B. (2011). Investigating the Effectiveness of a Dynamic Integrated Approach to Teacher Professional Development. ceps Journal, 1(1). https://eric.ed.gov/?id=EJ1130737 [doi:10.26529/cepsj.439](https://doi.org/10.26529/cepsj.439)"
     author: "Antoniou, P., Kyriakides, L., & Creemers, B."
     q: 3
     i: "?"

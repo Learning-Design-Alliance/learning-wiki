@@ -17,7 +17,7 @@ sources:
 # Use equity-oriented quiz rewording and course redesigns to address gendered gain differences
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 4 studies (1 causal, 1 review, 1 design, 1 theoretical), `q1`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 3 studies (1 causal, 1 review, 1 theoretical), `q2`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The article notes phrasing matters for equity and inclusion, citing McCullough & Meltzer (2001), who reworded the Force Concept Inventory to use more daily-life or female-oriented contexts and demonstrated it elevated female scores on some questions; it also suggests avoiding mechanics questions about frictionless motion on ice at UH Hilo, where many students have no ice experience. Where a gender gap appears in gains, the authors propose redesigns: more formal values affirmation, projects connecting content to learners' majors or a community problem, and qualitative exploration of male and female experiences to guide changes.
@@ -41,7 +41,6 @@ The article notes phrasing matters for equity and inclusion, citing McCullough &
 - [Rewording FCI questions with feminine and everyday contexts does not change the gender gap, and DIF analyses show no consistent pattern of items favoring men](../claims/question-wording-not-a-gap-factor.md) [-W]
 - [Minor rewording of structurally identical change problems raises children's success from 36% to 55%](../claims/rewording-raises-change-problem-success.md) [+W]
 - [Rewording word problems (contextual, conceptual, or combined) significantly reduces seventh-grade students' problem-solving errors compared with a control group](../claims/rewording-reduces-word-problem-errors.md) [+W]
-- [Wording of test directions changed children's performance, with 'largest' failing and 'biggest' succeeding for primary-grade children](../claims/direction-wording-largest-versus-biggest.md) [+W]
 
 ## Related Strategies
 

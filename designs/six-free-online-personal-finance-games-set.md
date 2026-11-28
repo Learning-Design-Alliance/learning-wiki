@@ -17,7 +17,7 @@ sources:
 # Set of six free online games and simulations mapped to personal finance topics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The experimental group completed a curated set of free online games and one market simulation, selected for "relevancy, level of rigor, time to complete, and ease of use". Role-playing games from the Doorways to Dreams Fund (Farm Blitz, Refund Rush, Celebrity Calamity) reward desired financial behaviors such as confining spending to budgeted limits and saving regularly; Financial Football, Gen I Revolution, and the Wall Street Survivor trading simulation cover money management, consumer credit, financial services, and investing. Each role-playing game took around 30 minutes.
@@ -43,7 +43,6 @@ The experimental group completed a curated set of free online games and one mark
 - investments
 
 ### Claims
-- [Online Games Homework Higher Midterm Personal Finance](../claims/online-games-homework-higher-midterm-personal-finance.md) [+M]
 
 ## Related Designs
 - 

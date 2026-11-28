@@ -17,7 +17,7 @@ sources:
 # Combine disability simulation exercises with information, contact with persons with disabilities, and small-group debriefing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that a one-time simulation exercise be embedded in a broader, organized program: "it is recommended that the disability simulation exercise needs complements to achieve its desig nated objectives, such as, disseminating information about disabilities and simulations, contacting with persons with disabilities or their family, and/or debriefing experiences with a small group." This follows from the finding that a single use of a simulation exercise has at most medium effects, while combined formats show larger effects. Educators are advised to place particular emphasis on reducing adverse effects and improving cognitive and affective awareness of disability.
@@ -39,7 +39,6 @@ The article recommends that a one-time simulation exercise be embedded in a broa
 
 ## Claims
 
-- [The Korean meta-analysis's overall effect (.80) differs from Flower et al.'s (2007) near-zero finding, attributed to age, combined formats, and longer duration](../claims/korean-results-differ-from-flower-2007-attributed-age-format-duration.md) [+W]
 
 ## Related Strategies
 

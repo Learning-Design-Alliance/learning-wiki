@@ -50,4 +50,4 @@ Matched t-test on the experimental group's gain scores (Table 4 reports t = 5.79
 ## Related Claims
 - [The MoodleReader program produced a larger production-vocabulary effect size (0.85) than the traditional extensive reading program (0.4)](moodlereader-larger-effect-size-than-traditional-er.md) — related
 - [The experimental group's use of vocabulary learning strategies was significantly related to their production vocabulary gains](strategy-use-related-to-production-vocabulary.md) — related
-- [The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers](treatment-group-significant-prepost-vocabulary-gain.md) — related
+- The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers — related

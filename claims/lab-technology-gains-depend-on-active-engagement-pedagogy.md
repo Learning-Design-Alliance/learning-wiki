@@ -60,8 +60,8 @@ Authors' interpretation in the discussion, not a tested result: they state the i
 - [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — a broader claim this one bears on
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related
 - [Teachers in ALCs use more student-centred and collaborative pedagogies than in traditional classrooms](alc-student-centred-pedagogy.md) — related
-- [The authors report an 18% increase in performance in the experimental group attributed to use of the interaction model](performance-increase-18-percent.md) — related
-- [The authors attribute the achievement difference to continuous time-and-space-independent interaction, greater academic engagement, and more active participation in the DWT environment](dwt-interaction-engagement-explanation.md) — related
+- The authors report an 18% increase in performance in the experimental group attributed to use of the interaction model — related
+- The authors attribute the achievement difference to continuous time-and-space-independent interaction, greater academic engagement, and more active participation in the DWT environment — related
 - [The article argues that traditional teacher-centered lecturing fails to provide interaction and that active engagement is measurably more effective for understanding](traditional-lecture-fails-interaction-active-engagement-more-effective.md) — a broader claim this one bears on
 - [Active teacher engagement in designing and implementing laboratory-based learning paths is an essential step toward changing current physics teaching practice](teacher-engagement-in-lab-design-essential-for-practice-change.md) — related
 - [Stand-alone intro labs provide no added value to lecture content learning whether their goals target content reinforcement or modeling and experimentation](stand-alone-labs-no-content-value-either-goal-set.md) — related

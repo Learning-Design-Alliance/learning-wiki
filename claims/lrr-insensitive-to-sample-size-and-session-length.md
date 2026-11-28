@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: pustejovsky-2018
-    resource: "https://osf.io/hkzsm/"
-    title: "Pustejovsky, J. E. (2018). Procedural sensitivities of effect sizes for single-case designs with directly observed behavioral outcome measures. Psychological Methods. https://osf.io/hkzsm/"
+    resource: "https://doi.org/10.1037/met0000179.supp"
+    title: "Pustejovsky, J. E. (2018). Procedural sensitivities of effect sizes for single-case designs with directly observed behavioral outcome measures. Psychological Methods. https://osf.io/hkzsm/ [doi:10.1037/met0000179.supp](https://doi.org/10.1037/met0000179.supp)"
     author: Pustejovsky, J. E.
     q: 2
     i: "?"
@@ -49,4 +49,4 @@ Summary finding from the simulation study comparing the LRR (basic R1 and bias-c
 - [PEM behaves similarly to NAP: stable null value of 50%, unaffected by phase lengths, but sensitive to session length and recording procedure](pem-similar-to-nap-procedural-sensitivity.md) — related
 - [PND is sensitive to the number of baseline sessions, observation session length, and recording system, but not to the number of treatment sessions](pnd-sensitive-to-baseline-sessions-session-length-recording-system.md) — related
 - [The basic SMD estimator has small-sample bias inducing sensitivity to the number of baseline sessions; a bias-corrected estimator is examined](smd-small-sample-bias-baseline-sensitivity.md) — related
-- [Continuous duration recording and momentary time sampling directly estimate prevalence, while event counting and partial interval recording require strong additional assumptions](recording-procedure-estimator-assumptions.md) — related
+- Continuous duration recording and momentary time sampling directly estimate prevalence, while event counting and partial interval recording require strong additional assumptions — related

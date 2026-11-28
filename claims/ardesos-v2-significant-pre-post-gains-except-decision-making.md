@@ -50,9 +50,9 @@ Quasi-experimental pre-post study of 144 first-year psychology students taking A
 
 ## Related Claims
 - [Effect sizes for critical thinking gains were substantially higher in ARDESOS v.2 than in v.1, with practical reasoning (d=.83) and deduction (d=.63) the largest](ardesos-v2-larger-effect-sizes-than-v1.md) — related
-- [Both instruction groups improved significantly in deductive, inductive and practical reasoning and in decision-making after the ARDESOS-based intervention](ardesos-factor-level-prepost-gains.md) — reports the opposite
+- Both instruction groups improved significantly in deductive, inductive and practical reasoning and in decision-making after the ARDESOS-based intervention — reports the opposite
 - [The ARDESOS-DIAPROVE intervention significantly improved critical thinking skills, with higher PENCRISAL medians after intervention in the total score and all five factors](ardesos-diaprove-improves-pencrisal-scores.md) — reports the opposite
-- [The ARDESOS program produced a significant pre-post improvement in overall critical thinking scores](ardesos-significant-total-critical-thinking-gain.md) — a narrower finding that bears on this claim
+- The ARDESOS program produced a significant pre-post improvement in overall critical thinking scores — a narrower finding that bears on this claim
 - [The same intervention significantly improved learners' problem-solving, with a medium practical effect (d = 0.6)](business-simulation-intervention-improves-problem-solving.md) — a narrower finding that bears on this claim
 - [Decision making was the one critical thinking dimension that did not significantly improve under ARDESOS v.2, unlike problem solving](decision-making-not-significantly-improved-v2.md) — a narrower finding that bears on this claim
 - [Post-test performance of the v.2 sample was significantly better than the v.1 sample on the whole scale and all subfactors except decision making](v2-posttest-outperforms-v1-sample.md) — related

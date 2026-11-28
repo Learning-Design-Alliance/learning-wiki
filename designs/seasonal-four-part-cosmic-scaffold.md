@@ -17,7 +17,7 @@ sources:
 # Seasonal four-part scaffold: structuring a show as one step outward into the cosmos per Earth season
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 design), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The show was divided into four parts aligned to Earth's seasons, each simultaneously tracing a step outward from Earth into the Universe while staying anchored to Appalachian farming rhythms: Summer covered the celestial sphere and zodiac, Fall the Moon, Winter stars and planets, and Spring the Milky Way. The authors report that "the choice of scaffold is foundational to the progression of the story," helping them deconstruct a big topic into achievable goals and providing a metric for evaluating new material.
@@ -40,7 +40,6 @@ The show was divided into four parts aligned to Earth's seasons, each simultaneo
 
 ### Claims
 
-- [Undergraduates taught seasons with immersive planetarium visualizations show larger quiz gains (ES=0.696 Cont-Pre; ES=0.741 Post-Pre) than peers taught with the same visualizations on a flat classroom screen or with no visualizations](../claims/planetarium-seasons-larger-gains.md) [+W]
 - [Roughly a third of school students in synchronous online sessions show misconceptions about seasons, polar day/night, and the zenith position of the Sun](../claims/school-students-astronomy-misconceptions-online-sessions.md) [+W]
 - [A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position](../claims/general-public-astronomy-misconceptions-kahoot-2020.md) [+W]
 

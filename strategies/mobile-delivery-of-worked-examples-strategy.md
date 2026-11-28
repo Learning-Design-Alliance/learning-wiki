@@ -17,7 +17,7 @@ sources:
 # Deliver worked examples through mobile learning applications to support independent physics study
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends packaging worked examples as a mobile application so students can access structured example-problem sequences on widely available devices. It motivates this by noting the "huge percentage of mobile learning which spread out evenly across society" and that mobile learning makes learning access more affordable, personal, interactive and effective. The strategy was implemented as the WEIEC application with materials, worked example, evaluation and exam menus.
@@ -39,8 +39,6 @@ The article recommends packaging worked examples as a mobile application so stud
 
 ## Claims
 
-- [Expert and student judgements rate the WEIEC application feasible, with Aiken's V of 0.80 from experts and 0.81 from students](../claims/weiec-application-feasible-aiken-v-experts-students.md) [+W]
-- [Using the mobile WEIEC application produced a significantly larger pretest-posttest gain in electric circuit interpretation ability than the control condition, with a reported 85.8% effective contribution](../claims/weiec-improves-electric-circuit-interpretation-ability.md) [+W]
 
 ## Related Strategies
 

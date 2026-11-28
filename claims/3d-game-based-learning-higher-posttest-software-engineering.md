@@ -65,8 +65,8 @@ Within-group pre-post comparison in the same quasi-experiment: the game-based gr
 
 ## Related Claims
 - [Higher-secondary chemistry students taught with web-based instruction scored significantly higher on the post-test than students taught by traditional method](wbi-post-test-significant-advantage-chemistry.md) — related
-- [Computer-based science and technology instruction produces significantly higher corrected post-test problem solving skill scores than traditional teaching](cbi-improves-problem-solving-skills.md) — related
+- Computer-based science and technology instruction produces significantly higher corrected post-test problem solving skill scores than traditional teaching — related
 - [First graders taught science with educational games achieved higher scientific concepts acquisition than those taught by traditional method](educational-games-improve-first-grade-concept-acquisition.md) — related
 - [3D game-based simulation produces no significant difference in vital signs academic achievement compared with traditional instruction (d = 0.02)](3d-game-simulation-no-achievement-difference-vital-signs.md) — reports the opposite
 - [University students' software engineering ethics knowledge scores rose from pre-test to post-test after playing the Ethics Game, in one uncontrolled pre-post study](ethics-game-improves-se-ethics-knowledge.md) — a narrower finding that bears on this claim
-- [Reviewed Arab-world studies report statistically significant achievement differences favoring e-lab or computer-simulation groups over traditional-method groups](arab-world-e-lab-achievement-studies-favor-experimental-groups.md) — a broader claim this one bears on
+- Reviewed Arab-world studies report statistically significant achievement differences favoring e-lab or computer-simulation groups over traditional-method groups — a broader claim this one bears on

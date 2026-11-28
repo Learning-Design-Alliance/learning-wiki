@@ -47,4 +47,4 @@ Field-testing reflection in the 2019 study: only 4 study volunteers were in the 
 ## Related Claims
 - [Students in the WinterLab pilot laboratory responded positively to the platform and its automated functions during and after the sessions](winterlab-pilot-positive-student-responses.md) — related
 - [In an exploratory randomised trial, the AIDA-supported group showed a higher learning gain than the control group, though the authors caution about the small volunteer sample](aida-experimental-group-higher-learning-gain.md) — related
-- [Participation in uniformed youth groups is associated with small improvements in self-reported self-confidence and teamwork](youth-united-small-non-attainment-gains.md) — related
+- Participation in uniformed youth groups is associated with small improvements in self-reported self-confidence and teamwork — related

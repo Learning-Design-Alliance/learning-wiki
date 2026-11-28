@@ -17,7 +17,7 @@ sources:
 # Tailor CME programs to physician subgroups and add interactive, competency-based formats and online self-assessment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (1 causal, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 Based on the observed subgroup preferences, the authors recommend adapting CME/CPD programs to physician populations: "given female physicians' solid preferences for communication and interpersonal skills, CME programs could incorporate more case-based discussions, role-playing, and interactive workshops." They further recommend integrating core competencies such as patient-centred care, teamwork and evidence-based practice, competency-based training with real-life scenarios, patient simulations and feedback loops, strengthening CME for primary healthcare physicians, and "developing online self-assessment tools for CME/CPD competencies in everyday practice for physicians and program organisers."
@@ -43,7 +43,6 @@ Based on the observed subgroup preferences, the authors recommend adapting CME/C
 - [Female physicians rate all six competency domains higher than male physicians](../claims/female-physicians-higher-competency-domain-scores.md) [+W]
 - [Primary healthcare physicians prefer public health, essentials and clinical emergency domains more, while specialists and subspecialists prefer them less](../claims/primary-care-specialist-domain-preference-split.md) [+W]
 - [Physicians working in the private sector prefer communication-domain competencies more than others](../claims/private-sector-communication-domain-preference.md) [+W]
-- [Physicians in Internet-based CPR CME report significantly higher satisfaction than physicians in traditional classroom lecture](../claims/ibl-higher-satisfaction-than-tcl-cpr-cme.md) [+W]
 
 ## Related Strategies
 

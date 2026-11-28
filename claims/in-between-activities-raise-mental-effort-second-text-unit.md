@@ -45,6 +45,6 @@ In Experiment 2, a MANOVA on self-reported 9-point mental-effort ratings showed 
 
 
 ## Related Claims
-- [Learners invest more mental effort in media they perceive as difficult, so multimedia should raise perceived demand characteristics](perceived-demand-drives-invested-mental-effort.md) — related
+- Learners invest more mental effort in media they perceive as difficult, so multimedia should raise perceived demand characteristics — related
 - [Emotion affects motivation, which in turn affects mental effort investment during learning](emotion-affects-motivation-mental-effort.md) — a broader claim this one bears on
 - [Task-essentialness and productive use of new words in goal-directed activity may positively affect vocabulary learning and retention](task-essentialness-goal-directed-vocabulary-retention.md) — related

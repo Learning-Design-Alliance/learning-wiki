@@ -13,7 +13,7 @@ generated:
 # Stav central research database matching admission, sociodemographic, and study-performance data
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Studierendenauswahlverbund (stav) research project maintains a consent-based database linking medical-school admission, sociodemographic, study-performance, and related research data for evaluating admission criteria and study success.
@@ -22,7 +22,6 @@ The Studierendenauswahlverbund (stav) research project maintains a consent-based
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Casper shows weak but significant correlations with cognitive admission criteria including Abitur grade, TMS, and HAM-Nat logical reasoning, but not with science knowledge or arithmetic subtests](../claims/casper-german-pilot-discriminant-validity-cognitive.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -45,10 +45,10 @@ Post-application comparison of laboratory report scores between the cooperative 
 
 
 ## Related Claims
-- [Before the cooperative strategy was applied, the experimental and control groups showed no significant difference in laboratory report scores](baseline-equivalence-cooperative-chemistry-lab-groups.md) — related
+- Before the cooperative strategy was applied, the experimental and control groups showed no significant difference in laboratory report scores — related
 - [The cooperative group scored significantly higher than the individualistic group on the final semester examination in the general chemistry laboratory course](cooperative-group-higher-final-exam-chemistry-lab.md) — related
-- [Students in the cooperative group reported positive perceptions of cooperative learning, with 90% wanting to help, get help, and mutually discuss experiments with partners](positive-student-perceptions-cooperative-chemistry-lab.md) — related
+- Students in the cooperative group reported positive perceptions of cooperative learning, with 90% wanting to help, get help, and mutually discuss experiments with partners — related
 - [Jigsaw cooperative learning produced higher laboratory material recognition post-test scores than traditional instruction in General Physics Laboratory-I](jigsaw-higher-material-recognition-posttest.md) — related
-- [A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group](reflective-writing-significant-posttest-gain-chemistry-lab.md) — related
-- [89.19% of experimental-group students made strong statements that Cooperative Learning improved their understanding of the course material](cl-positive-course-evaluations.md) — related
-- [Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course](active-learning-higher-final-exam-scores-writing-research.md) — related
+- A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group — related
+- 89.19% of experimental-group students made strong statements that Cooperative Learning improved their understanding of the course material — related
+- Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course — related

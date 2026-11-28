@@ -45,7 +45,7 @@ Null persistence outcome from the same RCT, measured in 2015 administrative data
 
 
 ## Related Claims
-- [Neither strings nor singing workshops separately outperformed drama workshops on maths or literacy attainment](asp-strings-singing-separately-no-outperformance.md) — related
+- Neither strings nor singing workshops separately outperformed drama workshops on maths or literacy attainment — related
 - [Neither treatment nor typical-practice students with severe reading difficulties demonstrated significant standard-score growth over the 13-week study](no-significant-growth-severe-adolescent-readers-either-condition.md) — related
 - [Neither time nor the condition-by-time interaction significantly affected goal attainment over the five-week intervention](no-time-or-interaction-effect-goal-attainment.md) — related
 - [TRIAD's pre-K and follow-through effects show no persistent impact on the full sample in children's fourth-grade year](triad-no-persistent-full-sample-impact-fourth-grade.md) — related

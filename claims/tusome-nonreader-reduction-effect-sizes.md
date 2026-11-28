@@ -49,6 +49,6 @@ An external evaluation (Management Sciences International, 2017) of Kenya's nati
 
 ## Related Claims
 - [Early learning programs in six African countries produced learning gains of 0.2 to 2.57 SD where impact evaluations were completed](africa-early-learning-gains-0-2-to-2-57-sd.md) — a broader claim this one bears on
-- [Previous non-longitudinal analyses of the PRIMR dataset reported statistically significant impacts on English and Kiswahili outcomes, with impacts ranging from .3 to .5 standard deviations.](primr-prior-impacts-point-three-to-point-five-sd.md) — related
-- [The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type.](primr-positive-impact-kenya-literacy.md) — related
+- Previous non-longitudinal analyses of the PRIMR dataset reported statistically significant impacts on English and Kiswahili outcomes, with impacts ranging from .3 to .5 standard deviations. — related
+- The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type. — related
 - [PRIMR's first-year effects on reading comprehension were positive but inconsistent across language, grade, and school type](primr-comprehension-effects-mixed.md) — related

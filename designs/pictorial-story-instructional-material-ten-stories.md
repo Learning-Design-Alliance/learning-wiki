@@ -17,7 +17,7 @@ sources:
 # Set of 10 pictorial stories used as experimental instructional material over two months
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The experimental material consisted of (10) pictorial stories distributed over a period of two months in the first semester, covering topics such as long and short tide characters and the static section. In preparing them, "the elements of movement and suspense, prompt reinforcement, direct feedback, and formative evaluation were taken into consideration", and the stories were reviewed by PhD and MA specialists in Arabic, educational technology, and curriculum.
@@ -37,7 +37,6 @@ The experimental material consisted of (10) pictorial stories distributed over a
 - Arabic language skills and achievement of curriculum concepts
 
 ### Claims
-- [Pictorial Story Raises Arabic Achievement Second Grade](../claims/pictorial-story-raises-arabic-achievement-second-grade.md) [+M]
 
 ## Related Designs
 - 

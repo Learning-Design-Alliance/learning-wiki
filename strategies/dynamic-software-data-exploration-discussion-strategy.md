@@ -17,7 +17,7 @@ sources:
 # Use dynamic software so students visualize, explore and discuss data instead of only computing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that technology be used not merely to compute numbers but as a tool for exploring concepts: teachers are encouraged "to view technology use not just as a way to compute numbers, but also as a way to explore concepts and ideas and enhance student learning". In practice, students use software such as Fathom to visualize multiple representations of the same data, perform basic computations quickly, and then explain, communicate and defend their conclusions in discussion with peers and the teacher.
@@ -41,7 +41,6 @@ The article recommends that technology be used not merely to compute numbers but
 
 ## Claims
 
-- [Form Four students taught statistical reasoning with Fathom outperformed control-group students on posttest statistical reasoning scores after controlling for pretest](../claims/fathom-instruction-improves-statistical-reasoning-form-four.md) [+M]
 
 ## Related Strategies
 

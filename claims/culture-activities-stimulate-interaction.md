@@ -47,4 +47,4 @@ Observation during the study period. The article reports that "culture-based exe
 ## Related Claims
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — related
 - [Computer-assisted elaborative feedback with partner exchange sharpened Japanese EFL majors' reading skills](computer-assisted-feedback-reading-skills.md) — related
-- [Multisensory materials increased pupils' willingness to be actively involved in stimulating and challenging activities.](mslt-increases-willingness-engagement.md) — related
+- Multisensory materials increased pupils' willingness to be actively involved in stimulating and challenging activities. — related

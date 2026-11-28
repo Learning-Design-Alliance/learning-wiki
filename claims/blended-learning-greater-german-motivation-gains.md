@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: isiguzel-2014
-    resource: "https://eric.ed.gov/?id=EJ1043673"
-    title: "Isiguzel, B. (2014). The blended learning environment on the foreign language learning process: A balance for motivation and achievement. Turkish Online Journal of Distance Education-TOJDE, 15(3), Article 10. https://eric.ed.gov/?id=EJ1043673"
+    resource: "https://doi.org/10.17718/tojde.41051"
+    title: "Isiguzel, B. (2014). The blended learning environment on the foreign language learning process: A balance for motivation and achievement. Turkish Online Journal of Distance Education-TOJDE, 15(3), Article 10. https://eric.ed.gov/?id=EJ1043673 [doi:10.17718/tojde.41051](https://doi.org/10.17718/tojde.41051)"
     author: Isiguzel, B.
     q: 2
     i: "?"
@@ -46,4 +46,4 @@ Motivation was measured with the 20-item German Language Learning Motivation Sca
 
 ## Related Claims
 - [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related
-- [Prospective teachers taught with an activity-based blended learning strategy reported significantly higher motivation than those taught with conventional blended learning](abl-motivation-beats-conventional-blended.md) — related
+- Prospective teachers taught with an activity-based blended learning strategy reported significantly higher motivation than those taught with conventional blended learning — related

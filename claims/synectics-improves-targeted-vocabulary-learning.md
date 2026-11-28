@@ -51,6 +51,6 @@ True-experimental pretest-posttest study with two experimental and two control g
 - [Synectics-based teaching produces significantly higher retention of indirectly learned vocabulary than the direct method](synectics-improves-indirect-vocabulary-retention.md) — related
 - [Synectics-based vocabulary teaching produces significantly higher retention of targeted vocabulary than the direct method five weeks after instruction](synectics-improves-targeted-vocabulary-retention.md) — related
 - [Synectics-based teaching leads students to learn far more words indirectly during the process, with significantly higher learning levels of those words](synectics-increases-indirectly-learned-vocabulary.md) — related
-- [Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention](sms-vocabulary-posttest-advantage.md) — related
-- [Supplemental blended learning with the Memrise app produced significantly higher post-test vocabulary scores than face-to-face instruction in Iranian EFL learners](memrise-blended-learning-vocabulary-posttest-gain.md) — related
+- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
+- Supplemental blended learning with the Memrise app produced significantly higher post-test vocabulary scores than face-to-face instruction in Iranian EFL learners — related
 - [EFL young learners' L2 vocabulary knowledge scores rose significantly from pretest to posttest after Direct Method instruction, in one uncontrolled pre-post study](direct-method-improves-efl-childrens-vocabulary.md) — related

@@ -17,7 +17,7 @@ sources:
 # Hanging out, messing around, and geeking out: a three-level participation framework instantiated in YOUmedia's space design
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 associational, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (1 associational, 1 qualitative), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The report organizes teen digital media participation along a continuum identified through Mimi Ito et al.'s ethnographic research: "hanging out" is primarily social and friendship driven, "messing around" is where interest takes more concrete form as skills develop, and "geeking out" is the advanced level where teens develop specialized expertise. YOUmedia's 5,500-square-foot physical space was designed as an instantiation of these three forms, with lounging furniture and social gaming for hanging out, production kiosks and a recording studio for messing around, and a serious work space with conference tables and a SMART board for geeking out.
@@ -40,7 +40,6 @@ The report organizes teen digital media participation along a continuum identifi
 
 ### Claims
 
-- [Most teens at any given time chose the hanging out space, though staff reported a substantial number also engaged in geeking out activities](../claims/youmedia-hanging-out-dominant-with-geeking-out-subgroup.md) [+W]
 - [Participation at YOUmedia differs substantially across teens, spanning creation, homework, varied media use, and socializing](../claims/youmedia-participation-patterns-vary-substantially.md) [+W]
 - [In Year 1, teens left on their own did not automatically connect with structured workshops; adult mentors reaching out socially changed this](../claims/youmedia-teens-needed-mentor-outreach-to-connect.md) [+W]
 - [YOUmedia staff struggled at times to balance teen choice of activities with structured learning activities](../claims/youmedia-staff-tension-choice-versus-structured-learning.md) [~W]

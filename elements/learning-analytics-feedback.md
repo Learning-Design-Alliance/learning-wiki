@@ -13,7 +13,7 @@ generated:
 # Learning Analytics-Driven Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 92 claims (33 for, 43 mixed, 16 against) · 76 studies (24 review, 19 associational, 9 theoretical, 8 qualitative, 8 design, 7 causal, 1 quant-synthesis), `q1`–`q3` · 4 of 76 report an effect size · 89 claims rest on one study
+> **Evidence** · 89 claims (33 for, 40 mixed, 16 against) · 73 studies (23 review, 17 associational, 9 theoretical, 8 qualitative, 8 design, 7 causal, 1 quant-synthesis), `q1`–`q3` · 4 of 73 report an effect size · 86 claims rest on one study
 
 ## Description
 In face-to-face instruction, a teacher can visually notice disengagement or confusion; a distance instructor cannot, and many learners fail to recognize their own need for help or fail to seek it even when it is available ([Baker & Inventado, 2016](https://edtechbooks.org/lidtfoundations/educational_data_mining_and_learning_analytics)). Educational data mining (EDM) and learning analytics (LA) address this by mining the large amounts of interaction data online and distance courses generate — content-management, discussion-forum, gradebook, and clickstream data — to build models that predict which learners are at risk and to surface feedback that would otherwise depend on an instructor noticing in person.
@@ -89,7 +89,6 @@ These models feed three uses that benefit learners directly: **automated feedbac
 - [Dialogue act features raise regression R² but do not significantly improve outcome prediction over a prior-performance baseline](../claims/da-features-not-significant-over-baseline.md) [~W]
 - [Decision tree classifiers trained on slide interaction features predict end-of-module outcomes with high accuracy across four K-12 programming courses](../claims/dt-slide-interaction-features-predict-module-outcomes.md) [~W]
 - [Recovery-related behavioral features add only a small, unstable held-out Macro-F1 gain for final-success prediction in DTA logs (0.725 to 0.743), with negligible average window-sensitivity differences](../claims/dta-recovery-features-small-unstable-gain.md) [~W]
-- [Including grader bias and reliability as features improves prediction of future course participation from AUC 0.93 to 0.98, capturing an engagement dimension missed by assignment grade](../claims/grader-bias-reliability-predict-future-participation.md) [~W]
 - [Eight AI-driven factors positively influence learner satisfaction and engagement in online higher education](../claims/eight-ai-factors-positive-engagement-satisfaction.md) [+W]
 - [Individualised counterfactual inferences estimate whether a specific student would have performed differently under different help conditions](../claims/individual-counterfactuals-student-help-conditions.md) [~W]
 - [Random forest algorithms yielded the best classification performance in K–8 MMLA studies comparing multiple machine learning models](../claims/mmla-k8-random-forest-best-performance.md) [+W]
@@ -97,7 +96,6 @@ These models feed three uses that benefit learners directly: **automated feedbac
 - [School and district factors relate to risk identification: low income concentration correlates with repeated risk identification, and segregation modestly increases it, though some schools outperform model predictions](../claims/massachusetts-school-segregation-risk-identification.md) [~W]
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](../claims/sensor-free-disengagement-detectors-accuracy.md) [+W]
 - [Sequence analysis of online course logs found group coordination predicted successful outcomes better than raw activity levels (review-attributed to Hoppe et al., 2021)](../claims/sequence-analysis-coordination-predicts-group-outcomes.md) [+W]
-- [The single-task Random Forest achieves the best average predictive performance but is optimal for only 7 of 15 concepts](../claims/single-task-rf-best-average-not-universally-optimal.md) [~W]
 - [Tutors reason differently about effort versus progress goals in ways that mirror the target-specific feature patterns, and trust clearly defined feature-backed explanations](../claims/tutors-reason-by-target-type-mirroring-feature-patterns.md) [~W]
 - [Learning analytics tools can provide personalized feedback on students' academic writing by identifying mistakes and offering constructive suggestions (e.g., AcaWriter)](../claims/acawriter-personalized-writing-feedback.md) [+W]
 - [Warning-only LA feedback can increase mental load, whereas pairing warnings with encouragement leads to higher emotional and cognitive engagement](../claims/la-feedback-warnings-encouragement-cognitive-load.md) [~W]
@@ -115,7 +113,6 @@ These models feed three uses that benefit learners directly: **automated feedbac
 - [The ensemble learner attains the highest classification accuracy and AUC for predicting a non-repeatable grade (C or better)](../claims/ensemble-highest-classification-nonrepeatable-grade.md) [+W]
 - [Help-seeking models transfer above chance across sites but perform poorly on the Costa Rican data](../claims/help-seeking-model-transfer-mixed.md) [~W]
 - [AIED harms are relational, arising from datafication reductions and falling hardest on less privileged groups](../claims/aied-harms-relational-differential.md) [-W]
-- [Reviewed CSCL systems are further characterized by interaction data type, derivation processes, and feedback type](../claims/cscl-systems-characterized-data-processes-feedback.md) [~W]
 - [Local explanations from SHAP and LIME show feature contributions but do not indicate whether a feature value should be increased or decreased to improve the prediction.](../claims/local-explanations-lack-directional-guidance.md) [~W]
 - [The special issue reports a deep learning approach to predicting student purchasing behaviour and drop-out in MOOCs](../claims/deep-learning-predicts-mooc-dropout-purchasing.md) [~W]
 - [Interaction-based affect detectors outperformed posture-based detectors, with boredom detected best and posture detectors near chance](../claims/interaction-detectors-outperform-posture-detectors-tc3sim.md) [+W] — attached 2026-10-28 from DeFalco et al. (2018), which proposed "Interaction-based frustration detector model for TC3Sim".

@@ -53,7 +53,7 @@ Focus group thematic analysis (N = 12 students): students described preferring m
 - [Linguistically varying an instructional video into easy, moderate, and difficult versions does not significantly affect students’ expectancies of success or intrinsic task value compared with the moderate version](linguistic-condition-no-effect-expectancy-value-beliefs.md) — related
 - [Experienced effort-by-need frustration is neither a necessary requirement nor a typical concomitant of high-quality learning](need-frustration-not-necessary-for-learning.md) — related
 - [Two major challenges undermine gamification's effect on intrinsic motivation: students' lack of perceived competence and lack of perceived autonomy](gamification-challenges-competence-autonomy.md) — related
-- [Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development](expert-validation-suggestopedia-prototype.md) — related
+- Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development — related
 - [Frontal teaching keeps learners within LOTS-like activities and gives a misguided idea of context-search effort](frontal-teaching-lots-context-misguidance.md) — related
 - [Medical students perceive elearning as intrinsically lower value than face-to-face teaching, generating a sense of injustice that obstructs engagement](elearning-injustice-theme-medical-students.md) — related
 - [Authors judge the revised tiered scheme successful, with advanced tasks rewarding and learnable by choice](authors-judge-tiered-scheme-works-student-feedback.md) — a narrower finding that bears on this claim

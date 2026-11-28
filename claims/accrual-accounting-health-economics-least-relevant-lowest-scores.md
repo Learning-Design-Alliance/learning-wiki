@@ -63,7 +63,7 @@ Pretest and post-test examinations normalised to 0–100 across the fellowship c
 
 
 ## Related Claims
-- [Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest](positive-perception-preclinical-maternity-simulation.md) — related
+- Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Interest alignment was rated highest by course completers and lowest by apprenticeship completers, while economic motivations (higher pay, better benefits, increased stability) were rated highest by non-completers](interest-alignment-vs-economic-motivations-persistence.md) — related
 - [Physicians rated management competencies highest and communication competencies lowest among the six domains](domain-importance-ranking-management-highest.md) — related

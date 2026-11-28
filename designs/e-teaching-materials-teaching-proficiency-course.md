@@ -16,7 +16,7 @@ sources:
 # E-teaching materials for the 'Teaching proficiency' course with subject-oriented and methodological modules
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The developed artifact is a set of e-teaching materials for the 'Teaching proficiency' course, used in training future History and English language teachers. It "include[s] the following modules:1) subject ori ented (containing an e -textbook, consisting of theoretical, practical and control and diagnostics modules); 2) methodological (includes course steering document, methodological recommendations on e-teaching materials use, interactive assignments and manuals on e -teaching materials use)." Content is supported by text, audio, video, graphics and animation. In the experiment, tests for experimental groups were offered "in electronic form as one of the modules of e -teaching materials."
@@ -38,7 +38,6 @@ The developed artifact is a set of e-teaching materials for the 'Teaching profic
 
 ### Claims
 
-- [Using e-teaching materials in future humanities teachers' training raised knowledge assimilation, assimilation quality and motivation relative to traditional teaching](../claims/e-teaching-materials-raise-assimilation-motivation-history-teachers.md) [+W]
 
 ## Related Designs
 

@@ -48,7 +48,7 @@ Test-retest reliability sub-study within Study 2 using a small sample of 26 stud
 ## Related Claims
 - [BUSS tenacity correlates positively with grit, self-control, resilience, well-being and mind-set, supporting convergent validity](buss-convergent-validity-correlations.md) — related
 - [The self-composure factor of the BUSS showed low internal consistency in Study 1 (.595), below the sought threshold of > .80](buss-self-composure-low-internal-consistency.md) — related
-- [Mental index ratings on the group test showed close correspondence over a two-year interval (r = .72, rank correlation .77) among 46 retested children](mental-index-two-year-reliability.md) — related
+- Mental index ratings on the group test showed close correspondence over a two-year interval (r = .72, rank correlation .77) among 46 retested children — related
 - [ATSHWS scores are temporally stable over a 15-day test-retest interval (ICC 0.900; r 0.951)](atshws-test-retest-stability-15-day.md) — related
 - [The DKSCQ-N demonstrates high internal consistency (Cronbach's α = 0.906) and excellent test-retest stability (ICC = 0.829) over two weeks.](dkscqn-reliability-alpha-icc.md) — related
 - [The oral prosody test showed high test-retest reliability, with a correlation coefficient of 94% between assessment occasions](prosody-test-retest-reliability-94.md) — related

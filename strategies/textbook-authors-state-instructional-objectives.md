@@ -17,7 +17,7 @@ sources:
 # Authors of Literature-in-English texts should state the instructional objectives of each chapter or topic
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that textbook authors print the instructional objectives of each chapter or topic in Literature-in-English texts, so that students can guide their own study. The author cites Mkpa (1989), suggesting that students aware of a unit's instructional objectives can carry on with their studies in the teacher's absence and yield a better result than private study without objectives.
@@ -38,9 +38,6 @@ The article recommends that textbook authors print the instructional objectives 
 
 ## Claims
 
-- [Prior knowledge of topics and instructional objectives before instruction raises Literature-in-English achievement more than conventional teaching](../claims/prior-objectives-raise-literature-achievement.md) [+W]
-- [In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students](../claims/gender-difference-prior-objectives-not-significant.md) [~W]
-- [Treatment-group students scored a mean of 70.12 versus 48.03 for conventionally taught students on the Literature-in-English Achievement Test](../claims/lat-descriptive-means-treatment-control.md) [+W]
 
 ## Related Strategies
 

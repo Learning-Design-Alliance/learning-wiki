@@ -12,8 +12,8 @@ newest_evidence: 2020
 recheck_by: 2025
 sources:
   - id: batdi-2020
-    resource: "https://eric.ed.gov/?id=EJ1258528"
-    title: "Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528"
+    resource: "https://doi.org/10.46328/ijres.v6i3.962"
+    title: "Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528 [doi:10.46328/ijres.v6i3.962](https://doi.org/10.46328/ijres.v6i3.962)"
     author: "Batdi, V. & Elaldi, S."
     q: 2
     i: "?"
@@ -68,9 +68,9 @@ Same descriptive survey (N = 386): item 10, "I take the first step in making fri
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Gender significantly affects Electronic Works achievement, favouring boys](gender-effect-favouring-boys-electronic-works.md) — related
-- [Male and female students differ significantly in application of Light waves, favouring males](gender-difference-application-light-waves.md) — related
+- Gender significantly affects Electronic Works achievement, favouring boys — related
+- Male and female students differ significantly in application of Light waves, favouring males — related
 - [Female students are significantly more likely than male students to use AI for schoolwork and to seek advice from AI tools](females-more-ai-schoolwork-and-advice-use.md) — related
-- [The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students](method-gender-interaction-algebra-games.md) — related
-- [Significant gender difference favoring male students on the e-learning subscale](gender-difference-e-learning-subscale-males.md) — related
+- The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — related
+- Significant gender difference favoring male students on the e-learning subscale — related
 - [Second-year students and male students report higher gerontological nursing competence than first-year and female students respectively](grade-and-gender-competence-differences.md) — related

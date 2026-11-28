@@ -16,7 +16,7 @@ sources:
 # Scaffolded Reading Experience (SRE) framework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The SRE framework is "designed to assist students in comprehending individual texts", enabling a teacher to provide scaffolding that increases the likelihood students complete the reading task successfully. It rests on four instructional concepts: scaffolding, the gradual release of responsibility, the zone of proximal development, and the notion of success. It has two major phases: a planning phase, in which teachers consider the text, the purposes for reading, and students' strengths and needs, and an implementation phase of pre-, during-, and post-reading activities. In this study it served as the common instructional container that allowed fair comparison of the two teaching approaches.
@@ -37,8 +37,6 @@ The SRE framework is "designed to assist students in comprehending individual te
 - response to literature
 
 ### Claims
-- [Sre Approach Specific Task Effects](../claims/sre-approach-specific-task-effects.md) [+M]
-- [Sre Basic Comprehension Effects](../claims/sre-basic-comprehension-effects.md) [+M]
 
 ## Related Designs
 - 

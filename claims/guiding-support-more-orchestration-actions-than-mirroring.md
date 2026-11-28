@@ -57,7 +57,7 @@ Epistemic network analysis of coded teacher actions across six teachers' classro
 - [Teacher-facing dashboards that mirror or guide increase teacher awareness and targeted interventions during classroom orchestration](dashboard-conditions-increase-teacher-awareness-and-interventions.md) — a broader claim this one bears on
 - [The alerting & guiding dashboard reduced teachers' overall workload more than the mirroring dashboard in authentic settings (H2 supported)](alerting-guiding-dashboard-reduces-teacher-workload.md) — related
 - [Mirroring-condition teachers relied more on indicator views while alerting and advising teachers opened more group overviews](mirroring-teachers-rely-on-indicators-not-group-overviews.md) — related
-- [Mirroring systems display basic actions to collaborators](mirroring-systems-display-basic-actions.md) — related
+- Mirroring systems display basic actions to collaborators — related
 - [Correctness overviews alone seldom lead to real insights into how to improve learning; dashboards must present teacher-actionable information supporting goal-setting, monitoring, and planning](dashboards-need-actionable-information-beyond-correctness.md) — related
 - [Learning analytics interventions for study success include alerts enabling teachers to give more individual attention, peer-to-peer communication facilitation, and recommendations for adaptive learning materials](la-interventions-alerts-peer-adaptive.md) — related
 - [Teachers used student performance and progress data at individual, class, and school levels, often presented via color-coded dashboard visualizations](digital-data-types-teachers-use.md) — related

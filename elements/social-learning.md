@@ -13,7 +13,7 @@ generated:
 # Social Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (21 for, 12 mixed, 2 against) · 33 studies (9 causal, 9 qualitative, 5 quant-synthesis, 4 review, 3 associational, 2 theoretical, 1 design), `q1`–`q4` · 5 of 33 report an effect size · 33 claims rest on one study
+> **Evidence** · 34 claims (21 for, 11 mixed, 2 against) · 32 studies (9 causal, 8 qualitative, 5 quant-synthesis, 4 review, 3 associational, 2 theoretical, 1 design), `q1`–`q4` · 5 of 32 report an effect size · 32 claims rest on one study
 
 ## Description
 Social learning is the element in which interaction with peers, models, or communities is treated as a direct source of learning.
@@ -38,7 +38,6 @@ Social learning is the element in which interaction with peers, models, or commu
 - [Learning from a male model is more enjoyable and leads to greater willingness to receive similar instruction for male students than for female students](../claims/gender-interaction-instruction-enjoyment.md) [~W]
 - [Learners converge toward an unknown other's assumptions after seeing the other's answers and confidence, reducing the distance between their own and the partner's answers](../claims/convergence-toward-others-assumptions.md) [+M]
 - [Focus group data indicate student tutors show more social congruence, being more involved with the group and more open to student opinions](../claims/student-tutors-social-congruence-focus-group.md) [+W]
-- [International online MBA students perceived cultural differences in collaboration but reported they did not negatively affect their learning](../claims/cultural-differences-visible-not-negative-collaboration.md) [~W]
 - [Learners perceived male PALs more positively and recalled more with them than with female PALs, reflecting gender stereotypes](../claims/male-pal-favored-over-female-pal.md) [~W]
 - [Perceived collaboration among peers positively predicts academic engagement, but competitive climates can undercut collaboration](../claims/peer-collaboration-predicts-engagement.md) [+W]
 - [Perceived partner competence does not predict how often learners change the direction of their assumptions](../claims/perceived-competence-no-impact-on-adjustment.md) [~W]

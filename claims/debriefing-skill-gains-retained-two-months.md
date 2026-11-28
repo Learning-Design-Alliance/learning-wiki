@@ -45,7 +45,7 @@ Retention post-test two months after training in the same randomized trial; all 
 
 
 ## Related Claims
-- [Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test](peer-tutoring-asd-gains-retained-two-month-followup.md) — related
+- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
 - [After a 107–161 day interval, resident teams retained leadership and teamwork from simulation training, but not task management or global non-technical performance](nontechnical-skill-retention-partial-after-months.md) — related
 - [Teams' global non-technical performance improved after the first training day but did not improve further at the delayed third simulation](global-nontechnical-performance-gain-not-retained.md) — related

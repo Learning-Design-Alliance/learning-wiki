@@ -8,12 +8,12 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-28
 evidence_strength: weak
-newest_evidence: 2012
+newest_evidence: 2014
 sources:
   - id: cowan-2014
     resource: "https://doi.org/10.1007/s10648-013-9246-y"
     title: "Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)"
-    author: Cowan
+    author: Cowan, N.
     q: 2
     i: "?"
     kind: review
@@ -21,7 +21,7 @@ sources:
   - id: cowan-2014-2
     resource: "https://doi.org/10.1007/s10648-013-9246-y"
     title: "Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)"
-    author: Cowan
+    author: Cowan, N.
     q: 2
     i: "?"
     kind: associational
@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r?` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In daily-life experience sampling, low-span individuals reported more mind-wandering from tasks they were trying to focus on. [→ Cowan 2014](#cowan-2014)

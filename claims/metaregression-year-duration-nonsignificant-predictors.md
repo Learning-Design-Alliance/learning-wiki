@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: kalaian-2018
-    resource: "https://scholar.lib.vt.edu/ejournals/JTE/"
-    title: "Kalaian, S. A., Kasim, R. M., & Nims, J. K. (2018). Effectiveness of Small-Group Learning Pedagogies in Engineering and Technology Education: A Meta-Analysis. Journal of Technology Education, 29(2). https://scholar.lib.vt.edu/ejournals/JTE/"
+    resource: "https://doi.org/10.21061/jte.v29i2.a.2"
+    title: "Kalaian, S. A., Kasim, R. M., & Nims, J. K. (2018). Effectiveness of Small-Group Learning Pedagogies in Engineering and Technology Education: A Meta-Analysis. Journal of Technology Education, 29(2). https://scholar.lib.vt.edu/ejournals/JTE/ [doi:10.21061/jte.v29i2.a.2](https://doi.org/10.21061/jte.v29i2.a.2)"
     author: "Kalaian, S. A., Kasim, R. M., & Nims, J. K."
     q: 3
     i: "?"

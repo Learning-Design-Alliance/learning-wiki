@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2005
 sources:
   - id: frank-fischer-2005
-    resource: "https://telearn.hal.science/hal-00190855"
-    title: "Frank Fischer, Heinz Mandl. (2005). Knowledge Convergence in Computer-Supported Collaborative Learning: The Role of External Representation Tools. The Journal of the Learning Sciences, 14(3), pp.405-441. https://telearn.hal.science/hal-00190855"
+    resource: "https://doi.org/10.1207/s15327809jls1403_3"
+    title: "Frank Fischer, Heinz Mandl. (2005). Knowledge Convergence in Computer-Supported Collaborative Learning: The Role of External Representation Tools. The Journal of the Learning Sciences, 14(3), pp.405-441. https://telearn.hal.science/hal-00190855 [doi:10.1207/s15327809jls1403_3](https://doi.org/10.1207/s15327809jls1403_3)"
     author: Frank Fischer, Heinz Mandl
     q: 3
     i: "?"

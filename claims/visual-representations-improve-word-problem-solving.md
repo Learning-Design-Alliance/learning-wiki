@@ -64,6 +64,6 @@ Author's observational interpretation from post-task interviews and observation 
 
 
 ## Related Claims
-- [Students using physical cards took longer on average to solve the problem than the other groups, but all of them solved it.](card-model-increases-persistence-time.md) — related
-- [Students using computer-delivered virtual cards gave up at a similar rate to the traditional paper-and-pencil group despite receiving a visual representation.](computer-representation-did-not-prevent-giving-up.md) — related
+- Students using physical cards took longer on average to solve the problem than the other groups, but all of them solved it. — related
+- Students using computer-delivered virtual cards gave up at a similar rate to the traditional paper-and-pencil group despite receiving a visual representation. — related
 - [Computer simulations yield a slightly higher achievement effect than pen-and-paper modelling activities](computer-simulations-slightly-higher-effect-than-pen-and-paper.md) — related

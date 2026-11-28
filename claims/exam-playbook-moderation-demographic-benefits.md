@@ -88,7 +88,7 @@ In the moderation models, "Race did not moderate Exam Playbook effects (χ2(7) =
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — a broader claim this one bears on
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — reports the opposite
 - [Self-administered Exam Playbook use predicts higher exam scores in real-world college classes (d = 0.18)](exam-playbook-use-exam-performance.md) — related
-- [Motivation and knowledge changes did not differ by gender or ethnicity in either sample](iglu-no-gender-ethnicity-effects.md) — related
+- Motivation and knowledge changes did not differ by gender or ethnicity in either sample — related
 - [The exam-score benefit of medium learner-centered practice levels is larger for male than female students, with no gender difference at medium-high or high levels](gender-interaction-learner-centered-exam.md) — related
 - [In an upper-division TBL biochemistry course, student gender, historically marginalized status, and generational status did not statistically explain differences in exam performance.](tbl-demographics-not-explain-exam-performance.md) — related
 - [In linear regression, treatment condition significantly predicted normalized gain scores (β = 0.12, p = 0.001) while demographic variables did not](regression-treatment-condition-predicts-meiosis-gains.md) — related

@@ -12,8 +12,8 @@ newest_evidence: 2014
 source_checked: 2026-11-03
 sources:
   - id: temel-2014
-    resource: "https://eric.ed.gov/?id=EJ1136398"
-    title: "Senar Temel. (2014). The effects of problem-based learning on pre-service teachers’ critical thinking dispositions and perceptions of problem-solving ability. South African Journal of Education, 34(1), Art. #769. https://eric.ed.gov/?id=EJ1136398"
+    resource: "https://doi.org/10.15700/201412120936"
+    title: "Senar Temel. (2014). The effects of problem-based learning on pre-service teachers’ critical thinking dispositions and perceptions of problem-solving ability. South African Journal of Education, 34(1), Art. #769. https://eric.ed.gov/?id=EJ1136398 [doi:10.15700/201412120936](https://doi.org/10.15700/201412120936)"
     author: Senar Temel
     q: 3
     i: "?"
@@ -61,5 +61,5 @@ True experimental pre-test–post-test control group study; 49 pre-service teach
 - [PBL teaching did not significantly improve students' CET4 English scores compared with traditional teaching](pbl-no-effect-english-scores.md) — related
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
 - [PBL teaching significantly improves the critical thinking skills of analysis and interpretation in English-major sophomores](pbl-improves-analysis-interpretation-skills.md) — related
-- [No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest](no-significant-ct-disposition-differences-among-groups.md) — a broader claim this one bears on
+- No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — a broader claim this one bears on
 - [Digital RPP improves critical thinking disposition more than traditional group practice](rpp-digital-platform-critical-thinking-gains.md) — related

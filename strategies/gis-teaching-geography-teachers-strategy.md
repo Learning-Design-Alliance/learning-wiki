@@ -17,7 +17,7 @@ sources:
 # Adopt GIS-based teaching as an innovative method Geography teachers can use to stimulate mastery goal adoption, noting it does not require high-level technical skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's conclusion recommends GIS-based teaching as an innovative method Geography teachers can utilise to stimulate students to adopt mastery goals and to enhance underachieving students' achievement. It stresses feasibility: "the GIS integrated method used in  this study did not require a high level of technical skills, for the teachers were able to learn and use t he GIS software within two weeks of training." The recommendation rests on the study's quasi-experimental gains in mastery goal and achievement.
@@ -40,10 +40,7 @@ The article's conclusion recommends GIS-based teaching as an innovative method G
 
 ## Claims
 
-- [GIS-based teaching produced significantly higher post-test achievement scores than traditional teaching among underachieving Geography students, with a large-sized between-group effect](../claims/gis-teaching-higher-achievement-underachievers.md) [+W]
 - [GIS-based teaching produced significantly higher post-test mastery goal scores than traditional teaching among underachieving Geography students, with a medium-sized between-group effect at post-test](../claims/gis-teaching-higher-mastery-goal-underachievers.md) [+W]
-- [Student interviews were consistent with the quantitative findings: experiment group students reported excitement and goal achievement, while two control group students reported being unable to achieve their learning goal](../claims/interviews-consistent-gis-mastery-goal.md) [+W]
-- [Both groups improved from pre-test to post-test, but the experiment group's within-group gains in mastery goal and achievement were larger than the control group's](../claims/within-group-gains-both-teaching-methods.md) [+W]
 
 ## Related Strategies
 

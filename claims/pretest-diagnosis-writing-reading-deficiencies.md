@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: tupe-2015
-    resource: "https://eric.ed.gov/?id=EJ1085304"
-    title: "Tupe, N. (2015). Multimedia Scenario Based Learning Programme for Enhancing the English Language Efficiency among Primary School Students. International Journal of Instruction, 8(2). https://eric.ed.gov/?id=EJ1085304"
+    resource: "https://doi.org/10.12973/iji.2015.8210a"
+    title: "Tupe, N. (2015). Multimedia Scenario Based Learning Programme for Enhancing the English Language Efficiency among Primary School Students. International Journal of Instruction, 8(2). https://eric.ed.gov/?id=EJ1085304 [doi:10.12973/iji.2015.8210a](https://doi.org/10.12973/iji.2015.8210a)"
     author: Tupe, N.
     q: 2
     i: "?"

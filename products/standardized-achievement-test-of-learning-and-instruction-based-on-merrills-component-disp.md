@@ -13,7 +13,7 @@ generated:
 # Standardized achievement test of learning and instruction based on Merrill's Component Display Theory
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A standardized end-of-experiment achievement test developed by Mutrofin et al. to measure teacher trainees' retention and retrieval of facts, concepts, principles, and procedures in learning and instruction.
@@ -22,7 +22,6 @@ A standardized end-of-experiment achievement test developed by Mutrofin et al. t
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Group discussion was more effective than lecture-discussion in improving teacher trainees' student learning outcomes](../claims/group-discussion-more-effective-than-lecture-discussion-teacher-trainees.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -60,6 +60,6 @@ Baseline Mann–Whitney U comparisons on all three cognitive subscales for the f
 
 ## Related Claims
 - [Infants exposed to the Numbers in Nappies programme showed a statistically significant increase on the BSID (III) Cognitive Scale from before to after the intervention](numbers-in-nappies-cognitive-scale-within-group-increase.md) — related
-- [The experimental and control groups were homogeneous in grammar knowledge before the intervention](pretest-homogeneity-call-grammar-study.md) — related
+- The experimental and control groups were homogeneous in grammar knowledge before the intervention — related
 - [The Numbers in Nappies programme showed no statistically significant effect on the Language or Motor scales of the BSID (III)](numbers-in-nappies-no-language-motor-effect.md) — related
 - [Social–emotional functioning of intervention infants rose numerically from the high to the very superior range after the programme, which the authors attribute to added parent stimulation](numbers-in-nappies-social-emotional-increase.md) — related

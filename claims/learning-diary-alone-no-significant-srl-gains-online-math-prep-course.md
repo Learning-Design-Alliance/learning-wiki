@@ -78,7 +78,7 @@ Planned pre-to-post gain contrasts in the randomized four-group trial: "Groups C
 - [Reflection increased in the adaptable and non-adaptable script conditions, but only the adaptable script had positive effects on monitoring, supporting overall positive effects on self-regulation](adaptable-script-monitoring-self-regulation-effects.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related
 - [Extending mandated daily study time from three to four hours produces no significant performance gains for novices](extra-time-on-task-no-gain-novices.md) — related
-- [LASSI Self-Regulation cluster scores showed the greatest pre/post gain among coached students, with increasing trends in all three clusters](lassi-self-regulation-gains-adhd-coaching.md) — related
+- LASSI Self-Regulation cluster scores showed the greatest pre/post gain among coached students, with increasing trends in all three clusters — related
 - [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
 - [Most included studies report a significant positive metacognition–math association, with some null and mixed findings](most-studies-significant-positive-association.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — related
@@ -89,12 +89,12 @@ Planned pre-to-post gain contrasts in the randomized four-group trial: "Groups C
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [The course showed no significant pre-post interaction effects on intercultural sensitivity, with only a marginal endpoint difference on acceptance and adaptation](sis-course-no-intercultural-sensitivity-interaction.md) — related
 - [Control-group students without the tolerance course showed essentially no change in tolerance over the academic year](control-group-tolerance-unchanged-without-course.md) — related
-- [Diary keeping significantly increases academic achievement of pre-service science teachers](diaries-increase-academic-achievement.md) — related
-- [Diary keeping significantly increases time management strategy use of pre-service science teachers](diaries-increase-time-management-strategies.md) — related
+- Diary keeping significantly increases academic achievement of pre-service science teachers — related
+- Diary keeping significantly increases time management strategy use of pre-service science teachers — related
 - Students' computer self-efficacy scores declined from pre-test to post-test in both groups, and reflective diary practice did not prevent this decline. — related
-- [Online EI workshops combined with mindfulness training significantly predicted peer-assessed EI growth, while neither intervention alone did](online-ei-plus-mindfulness-significant-peer-growth.md) — related
+- Online EI workshops combined with mindfulness training significantly predicted peer-assessed EI growth, while neither intervention alone did — related
 - [Lower achieving students who wrote weekly reflective diaries during software design achieved overall course scores statistically comparable to higher achieving students who did not.](reflective-diary-comparable-overall-scores.md) — related
-- [Students who commented on daily assessments favored them approximately three-to-one](daily-assessments-favored-three-to-one.md) — related
+- Students who commented on daily assessments favored them approximately three-to-one — related
 - [The Education Management Model group showed a considerable increase in average mathematics score from pre-test to post-test, while lesson study and control groups did not.](emm-pre-post-gain-descriptive.md) — related
 - [Grade 10 students showed significant pre-to-post gains in nearly all causal attribution, self-regulation, and achievement motivation variables after an eight-session intervention, in one uncontrolled pre-post study](intervention-improves-attributions-self-regulation-motivation.md) — related
 - [Students' motivation and restedness declined significantly over the course of the online training session](motivation-restedness-decline-over-session.md) — related

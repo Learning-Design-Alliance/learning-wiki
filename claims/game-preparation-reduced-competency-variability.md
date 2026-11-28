@@ -49,9 +49,9 @@ Same pretraining scenario assessment in the quasi-experimental study (18 reading
 - [Residents preparing with the serious game spent 2.5 extra hours on self-study compared with manual-only preparation](game-preparation-increased-self-study-time.md) — related
 - [Adding a serious game to manual-based preparation improves residents' clinical emergency care competencies before classroom training (Glass's d = 0.62)](serious-game-preparation-higher-clinical-competency.md) — related
 - [Standard clinical training reduced variability of competency scores more than traditional training, suggesting homogenization of new graduate nurses' competencies](standard-training-reduces-competency-score-variability.md) — related
-- [CTBL class became more homogeneous in proficiency while the GI class remained heterogeneous](ctbl-homogenizes-team-proficiency.md) — related
+- CTBL class became more homogeneous in proficiency while the GI class remained heterogeneous — related
 - [Differentiated instruction reduced the experimental group's score standard deviation (6.30 to 4.73) while the control group's stayed nearly unchanged (6.44 to 6.47)](di-reduced-classroom-diversity-sd.md) — related
-- [The practical-work group's post-test scores were more homogeneous (SD 7.9) than the control group's (SD 9.5)](practical-work-group-converged-in-understanding.md) — related
-- [Form-focused instruction reduced individual variation in performance, with standard deviations in both experimental groups dropping markedly more than in the control group](form-focused-instruction-reduces-individual-variation.md) — related
-- [Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures](teaching-aids-lower-post-test-variability.md) — related
+- The practical-work group's post-test scores were more homogeneous (SD 7.9) than the control group's (SD 9.5) — related
+- Form-focused instruction reduced individual variation in performance, with standard deviations in both experimental groups dropping markedly more than in the control group — related
+- Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related
 - [Serious-game preparation shows no effect on communication competencies or global performance before training](no-game-effect-communication-global-performance.md) — related

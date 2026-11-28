@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: lai-2016
-    resource: "https://eric.ed.gov/?id=EJ1109392"
-    title: "Lai, C., & Wang, Y. (2016). Newspapers in science education: A study involving sixth grade students. Journal of Education in Science, Environment and Health (JESEH), 2(2), 98-103. https://eric.ed.gov/?id=EJ1109392"
+    resource: "https://doi.org/10.21891/jeseh.47744"
+    title: "Lai, C., & Wang, Y. (2016). Newspapers in science education: A study involving sixth grade students. Journal of Education in Science, Environment and Health (JESEH), 2(2), 98-103. https://eric.ed.gov/?id=EJ1109392 [doi:10.21891/jeseh.47744](https://doi.org/10.21891/jeseh.47744)"
     author: "Lai, C., & Wang, Y."
     q: 2
     i: "?"

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: shams-2014
-    resource: "https://iafor.org/journal"
-    title: "Shaila Shams. (2014). Efficacy of Online Social Networks on Language Teaching: A Bangladeshi Perspective. The IAFOR Journal of Education, Volume II - Issue II - Summer 2014. https://iafor.org/journal"
+    resource: "https://doi.org/10.22492/ije.2.2.04"
+    title: "Shaila Shams. (2014). Efficacy of Online Social Networks on Language Teaching: A Bangladeshi Perspective. The IAFOR Journal of Education, Volume II - Issue II - Summer 2014. https://iafor.org/journal [doi:10.22492/ije.2.2.04](https://doi.org/10.22492/ije.2.2.04)"
     author: Shaila Shams
     q: 2
     i: "?"
@@ -49,6 +49,6 @@ Quasi-experimental comparison of two English 101 sections (Control n=30, Experim
 - [Facebook-supplemented instruction benefited medium-skilled (50-80%) students most, while the highest-ability students improved less than traditionally taught peers](facebook-gains-concentrated-medium-skilled.md) — related
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
-- [Both ITS and traditionally instructed groups improved significantly from pre-test to post-test](both-groups-pre-post-gains.md) — a broader claim this one bears on
+- Both ITS and traditionally instructed groups improved significantly from pre-test to post-test — a broader claim this one bears on
 - [The 70-80% ability subset was the only out-of-trend result, with a sudden improvement spike in the Facebook group and uniformly positive course ratings](seventy-eighty-subset-anomaly-spike.md) — a narrower finding that bears on this claim
 - [In Physics II, gains are lower overall, but students taking any Physics Suite component more than doubled their gain over the traditional-format-only group](physics2-any-suite-component-doubled-gain.md) — related

@@ -17,7 +17,7 @@ sources:
 # Teach learning strategies through direct instruction with practice on texts two or three grades below the students' level
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article used a direct teaching approach for strategy instruction, arguing it "is effective in the teaching of what the learning strategies are and how they should be used". Implementation directives and plans followed the steps of direct teaching, and students practiced strategies on written materials drawn from ministry-approved Turkish textbooks. Following Lenz (1992), texts were chosen from 4th and 5th grade levels so that examples come from subjects two or three grades below the students' own, to reinforce the feeling of success.
@@ -41,9 +41,6 @@ The article used a direct teaching approach for strategy instruction, arguing it
 ## Claims
 
 - [Strategy instruction improves students' use of metacognitive skills, though knowledge of strategy-topic fit remains limited](../claims/strategy-instruction-improves-metacognitive-skill-use.md) [+W]
-- [Learning strategies instruction increases students' metacognitive knowledge](../claims/strategy-instruction-increases-metacognitive-knowledge.md) [+W]
-- [Learning strategies instruction increases sixth graders' awareness of learning strategies](../claims/strategy-instruction-increases-strategy-awareness.md) [+W]
-- [Strategy instruction increases Turkish course achievement, attributed by the authors to metacognitive skill use](../claims/strategy-instruction-increases-turkish-achievement.md) [+W]
 
 ## Related Strategies
 

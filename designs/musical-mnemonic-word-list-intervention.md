@@ -17,7 +17,7 @@ sources:
 # Musical mnemonic word-list intervention: 14 validated vocabulary items sung to a familiar melody
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A recorded musical mnemonic treatment in which a list of 14 unrelated vocabulary words from the coursebook Hey There 3A was harmonized to the familiar melody of "Let It Go" by Indina Menzel and recorded in a professional studio under skilled musicians' supervision. Word validity was checked by an expert panel of English teachers and musicians using Lawsh CVR (threshold above 0.42) and Waltz and Bausell CVI (acceptable index 0.79). The non-musical control heard the same words spoken at one word per second.
@@ -41,7 +41,6 @@ A recorded musical mnemonic treatment in which a list of 14 unrelated vocabulary
 
 ### Claims
 - Musical Mnemonic Improves Word Recall Efl [+M]
-- [Musical Mnemonic Improves Vocabulary Comprehension](../claims/musical-mnemonic-improves-vocabulary-comprehension.md) [+M]
 
 ## Related Designs
 - 

@@ -13,7 +13,7 @@ generated:
 # Proportional Reasoning Test (PRT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed sixth-grade assessment of proportional reasoning comprising six ratio-problem items scored using Langrall and Swafford's proportional-reasoning levels.
@@ -22,7 +22,6 @@ A researcher-developed sixth-grade assessment of proportional reasoning comprisi
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Teaching problem-solving strategies for ratio problems raises sixth-graders' proportional reasoning posttest scores above regular instruction](../claims/strategy-teaching-improves-proportional-reasoning-posttest.md) [+M]
 
 ## Related Products and Programmes
 -

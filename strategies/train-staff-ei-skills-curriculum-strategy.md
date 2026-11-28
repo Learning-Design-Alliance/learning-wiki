@@ -17,7 +17,7 @@ sources:
 # Train school staff in emotional intelligence skills and embed them in the school curriculum
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that school personnel be trained in emotional intelligence skills to address students' academic problems, and that these skills be built into schooling structures. Specifically, they recommend that 'School Principals, counsellors, Psychologist and Subject teachers should be exposed to Emotional intelligence skills' and that 'Emotional intelligence skills should be inculcated into the school curriculum', with seminars, workshops and symposium organised to train teachers.
@@ -40,10 +40,6 @@ The authors recommend that school personnel be trained in emotional intelligence
 
 ## Claims
 
-- [Instruction in emotional intelligence skills significantly improved academic self-efficacy scores of junior secondary students from pre-test to post-test](../claims/ei-training-improves-academic-self-efficacy.md) [+W]
-- [Instruction in emotional intelligence skills significantly improved locus of control scores of junior secondary students from pre-test to post-test](../claims/ei-training-improves-locus-of-control-secondary.md) [+W]
-- [Reported no gender difference in the effect of emotional intelligence training on academic self-efficacy, despite a printed significant t-test](../claims/gender-difference-ei-academic-self-efficacy-mixed.md) [+W]
-- [No significant gender difference in the effect of emotional intelligence training on locus of control](../claims/no-gender-difference-ei-locus-of-control.md) [+W]
 
 ## Related Strategies
 

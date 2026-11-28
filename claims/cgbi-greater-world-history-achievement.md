@@ -49,5 +49,5 @@ Quasi-experiment comparing two randomly selected classes (103 students aged 17-1
 - [Learning achievement under CGBI does not differ significantly between boys and girls](no-gender-achievement-difference-cgbi.md) — related
 - [Boys are significantly more motivated than girls by computer game-based instruction in both the CGBI and NCGBI classes](boys-more-motivated-than-girls.md) — related
 - [No significant differences between CGBI and NCGBI in the motivational dimensions of overall appeal and educational value](no-difference-appeal-educational-value.md) — related
-- [CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course](cami-superior-traditional-narrative-chinese-instruments.md) — a broader claim this one bears on
-- [Internet-based teaching of 8th-grade triangles via the Vitamin Program produced higher post-test achievement than conventional teaching](vitamin-internet-based-triangles-higher-posttest.md) — a broader claim this one bears on
+- CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course — a broader claim this one bears on
+- Internet-based teaching of 8th-grade triangles via the Vitamin Program produced higher post-test achievement than conventional teaching — a broader claim this one bears on

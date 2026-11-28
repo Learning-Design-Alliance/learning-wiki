@@ -13,7 +13,7 @@ generated:
 # RAISE professional development model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 RAISE (Reading Apprenticeship Improving Student Engagement) is a year-long professional-development programme that trains secondary teachers in Reading Apprenticeship literacy, metacognitive inquiry, and collaborative-learning practices through face-to-face sessions and teacher-leader on-site support.
@@ -22,7 +22,6 @@ RAISE (Reading Apprenticeship Improving Student Engagement) is a year-long profe
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [RAISE significantly improved teachers' use of core Reading Apprenticeship practices and their confidence in literacy instruction, with effect sizes from 0.41 to 0.62](../claims/raise-significant-teacher-practice-confidence-impacts.md) [+M]
 
 ## Related Products and Programmes
 -

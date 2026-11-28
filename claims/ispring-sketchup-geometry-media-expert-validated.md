@@ -12,8 +12,8 @@ newest_evidence: 2019
 recheck_by: 2022
 sources:
   - id: nurwijayanti-2019
-    resource: "https://jme.ejournal.uns.ac.id/index.php/jme"
-    title: "Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme"
+    resource: "https://doi.org/10.22342/jme.10.1.5380.103-116"
+    title: "Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme [doi:10.22342/jme.10.1.5380.103-116](https://doi.org/10.22342/jme.10.1.5380.103-116)"
     author: "Nurwijayanti, A., Budiyono, & Fitriana, L."
     q: 2
     i: "?"
@@ -69,8 +69,8 @@ Material experts' judgement with three validators. Scores of 3.16, 3.04 and 3.64
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — related
 - [Students' basic geometry skills on curved-solid objects improved after learning with the media](before-after-basic-geometry-skills-improved.md) — related
 - [Preliminary study found textbook-only teaching and students whose geometry ability was limited to the visual skill](preliminary-visual-skill-only-finding.md) — related
-- [Expert and student judgements rate the WEIEC application feasible, with Aiken's V of 0.80 from experts and 0.81 from students](weiec-application-feasible-aiken-v-experts-students.md) — related
-- [Expert validators rated the Corel VideoStudio Pro X7-based media very valid (97.7% material expert, 76.5% media expert) and a limited trial group rated it 93.06%](corel-videostudio-media-expert-validation-ratings.md) — related
+- Expert and student judgements rate the WEIEC application feasible, with Aiken's V of 0.80 from experts and 0.81 from students — related
+- Expert validators rated the Corel VideoStudio Pro X7-based media very valid (97.7% material expert, 76.5% media expert) and a limited trial group rated it 93.06% — related
 - [Two-stage expert validation raised the NGSS-oriented lesson plan assessment from 3.65 to 3.82, deeming it feasible](ngss-lesson-plan-two-stage-validation.md) — related
-- [Outside experts judged that learners' knowledge structure integrity improved after participating in the SMM approach](knowledge-structure-integrity-improved.md) — related
+- Outside experts judged that learners' knowledge structure integrity improved after participating in the SMM approach — related
 - [The learning-style database classroom-management application is rated very feasible on technical and content aspects in beta testing.](learning-style-dbms-app-very-feasible.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use online tessellation creator software (drawio, GeoGebra) in the technology stage
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 In the TECHNOLOGY stage, students download and use online tessellation creator software; the article states "In this study we use Drawio online software (visit https://app.diagrams.net) to draw the tessellation of block paving decoration." Students also browse scientific journals via ResearchGate and other online library channels to collect data related to r-dynamic coloring and tessellation shapes, and use cloud storage, MOOCs, and meeting platforms to find related research results.
@@ -39,7 +39,6 @@ In the TECHNOLOGY stage, students download and use online tessellation creator s
 
 ## Claims
 
-- [Students reported positive perceptions of GeoGebra for learning circles, with lower confidence in using the software](../claims/geogebra-circles-positive-perceptions.md) [+W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Twitter learning community blended course design (in-class learning plus weekly Twitter discussion activities)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An instructional element in which a researcher-created Twitter learning community is used for weekly discussion of the course content taught in person, with the teacher guiding students online by answering questions. The article describes the design as "continuity between in-class learning and a learning community created by the researcher on Twitter to discuss on a weekly basis the learning resource taught in person." The abstract describes the split as 75% in-class and 25% Twitter activities, while the tables describe it as 70% in person plus 30% Twitter.
@@ -39,8 +39,6 @@ An instructional element in which a researcher-created Twitter learning communit
 - social interaction around course topics
 
 ### Claims
-- [Twitter Blended Achievement Gain](../claims/twitter-blended-achievement-gain.md) [+M]
-- [Twitter Blended Attitude Gain](../claims/twitter-blended-attitude-gain.md) [+M]
 
 ## Related Designs
 - 

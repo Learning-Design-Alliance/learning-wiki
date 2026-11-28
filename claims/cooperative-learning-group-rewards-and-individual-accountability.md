@@ -174,7 +174,7 @@ The standard remedy in the cooperative learning literature is **individual accou
 - [Cooperative and collaborative learning show larger achievement effects than problem-based and peer-led team learning in engineering and technology classrooms](cooperative-collaborative-larger-effects-than-pbl-peer-led.md) — related
 - [Self-selected and randomly formed small groups show larger achievement effects than ability-based grouping, and groups of three to five students outperform pairs](group-formation-and-size-moderate-small-group-effects.md) — related
 - [Cooperative learning, computer-supported collaborative learning, and digital games probably improve learning.](cooperative-learning-cscl-and-digital-games-probably-improve-learning.md) — a broader claim this one bears on
-- [Students in Cooperative TGT classrooms learned to socialise while learning mathematics and became more active learners](tgt-students-socialise-while-learning-mathematics.md) — related
+- Students in Cooperative TGT classrooms learned to socialise while learning mathematics and became more active learners — related
 - [Structured collaboration did not significantly improve balance of student code contributions compared to free collaboration](structured-dpp-no-contribution-balance-gain.md) — related
 - [Task-based group participants prepared classified ads in groups of three and received peer and instructor feedback, supporting ZPD-based cooperative learning.](task-based-cooperative-feedback-zpd.md) — a narrower finding that bears on this claim
 - [Cooperative learning benefits both low- and high-proficiency EFL students in the Chinese context](cooperative-writing-benefits-all-proficiency-levels.md) — a narrower finding that bears on this claim

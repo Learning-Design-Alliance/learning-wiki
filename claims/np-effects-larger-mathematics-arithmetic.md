@@ -46,6 +46,6 @@ Exploratory synthesis of negative priming magnitudes across school subjects (Tab
 
 ## Related Claims
 - [Experimental evidence consistent with inhibitory control involvement spans primary school learning topics primarily in mathematics, but also science and language](inhibitory-control-evidence-spans-primary-topics-math-science-language.md) — related
-- [Children with developmental dyscalculia respond faster to simple arithmetic targets after negative than positive affective primes, across all four arithmetic operations](dd-negative-prime-facilitation-arithmetic.md) — related
-- [A significant three-way interaction of group, prime type and arithmetic operation governs arithmetic-affective priming, with DD children slower overall than controls](group-prime-operation-interaction-rt.md) — related
-- [Typically-developing children show the standard affective priming pattern, responding faster to arithmetic targets after positive than negative primes](control-positive-prime-facilitation-arithmetic.md) — related
+- Children with developmental dyscalculia respond faster to simple arithmetic targets after negative than positive affective primes, across all four arithmetic operations — related
+- A significant three-way interaction of group, prime type and arithmetic operation governs arithmetic-affective priming, with DD children slower overall than controls — related
+- Typically-developing children show the standard affective priming pattern, responding faster to arithmetic targets after positive than negative primes — related

@@ -47,7 +47,7 @@ Descriptive item analysis from Table 2 of the motivation questionnaire. The arti
 ## Related Claims
 - [The study concludes a positive relationship between students' self-efficacy and academic performance in Kazo District secondary schools, and that intrinsic motivation positively influences performance](kazo-positive-psychological-patterns-performance.md) — related
 - [Chinese college ESP learners show high amotivation-subscale, external-regulation, identified-regulation and intrinsic (knowledge, accomplishment) item means](esp-learners-mixed-motivational-propensities.md) — related
-- [Rewards cause people to lose interest in whatever they were rewarded for doing, undermining intrinsic motivation](rewards-undermine-intrinsic-interest.md) — related
+- Rewards cause people to lose interest in whatever they were rewarded for doing, undermining intrinsic motivation — related
 - [The article argues extrinsic rewards such as grades can reduce intrinsic motivation and should be phased out](extrinsic-rewards-undermine-intrinsic-motivation-argument.md) — related
 - [External rewards can undermine intrinsic motivation for learners who are already motivated](external-rewards-undermine-intrinsic-motivation-for-motivated-learners.md) — related
 - Peer influence is identified as the main factor encouraging adolescents to fight — related

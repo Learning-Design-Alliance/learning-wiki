@@ -46,6 +46,6 @@ The authors' stated limitation in the Summary and Discussion section, concerning
 
 
 ## Related Claims
-- [Prior spelling test lists (Ayres, Buckingham) are too easy for better pupils, with more than half of eighth-graders spelling all Buckingham list words correctly](prior-spelling-lists-ceiling-limitation.md) — related
-- [Grades overlap massively in spelling: on average 20.8% of pupils reach or exceed the median of the next grade above](grade-overlapping-in-spelling.md) — related
+- Prior spelling test lists (Ayres, Buckingham) are too easy for better pupils, with more than half of eighth-graders spelling all Buckingham list words correctly — related
+- Grades overlap massively in spelling: on average 20.8% of pupils reach or exceed the median of the next grade above — related
 - [A 20-item German-language TIMSS-based multiple-choice test of middle-school physics proficiency shows sufficient person-separation reliability (0.78) and excellent item-separation reliability (0.97)](german-timss-physics-test-reliability.md) — related

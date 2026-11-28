@@ -17,7 +17,7 @@ sources:
 # Use a bilingual WebQuest with authentic materials on measurement to develop ideas of new length units and conversion ways
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's implementable approach: because metric length units were already known, the PrimarWebQuest aimed to familiarise students with the US standard system and develop ways of converting in and between both systems. The author states that "Because of the authentic materials, students are expected to develop ideas of the new units of length as well as appropriate representatives". Implementation used an English- and a German-speaking teacher in a bilingual fourth grade.
@@ -44,7 +44,6 @@ The article's implementable approach: because metric length units were already k
 
 - [Bilingual mathematics classes may support acquisition of mathematical knowledge by building technical terms in two language structures](../claims/bilingual-math-classes-two-language-term-building.md) [+W]
 - [A bilingual PrimarWebQuest on lengths is being investigated for its contribution to mathematical and linguistic learning at primary level](../claims/bilingual-primarwebquest-lengths-learning-contribution.md) [+W]
-- [Comparing the US standard and metric measurement systems can deepen understanding of the metric system and support intercultural learning in bilingual classes](../claims/comparing-us-standard-metric-systems-deepens-metric-understanding.md) [+M]
 
 ## Related Strategies
 

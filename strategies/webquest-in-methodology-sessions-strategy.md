@@ -17,7 +17,7 @@ sources:
 # Incorporate WebQuest procedures into teacher-preparation methodology sessions and adapt them per sport
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's practical implications recommend incorporating WebQuests into physical education teacher preparation programs. "The procedures followed in this study can be successfully incorporated into the methodology sessions addressing different teaching skills and sub-skills." The authors add that the WebQuest can be modified according to the nature of each sport, presenting models of how to plan for a PE class, manage the class, and evaluate the outcomes of the students, and call for additional research evaluating WebQuests in various subject areas with learners of differing age groups and academic abilities.
@@ -38,9 +38,6 @@ The article's practical implications recommend incorporating WebQuests into phys
 
 ## Claims
 
-- [The conventionally instructed control group also improved significantly from pretest to posttest in all three teaching-skill domains](../claims/control-group-prepost-gains.md) [+W]
-- [The WebQuest experimental group improved significantly from pretest to posttest in planning, implementation and evaluation teaching skills](../claims/webquest-group-prepost-gains.md) [+W]
-- [PE teacher candidates taught via a WebQuest significantly outperformed lectured-and-modeled peers on posttest teaching performance in planning, implementation and evaluation skills](../claims/webquest-outperforms-lecture-pe-teaching-performance.md) [+W]
 
 ## Related Strategies
 

@@ -65,5 +65,5 @@ Provider evaluation of medication practice changes after two years of tele-educa
 
 
 ## Related Claims
-- [Intervention reasoning requires collaborative and interprofessional activities in addition to cognitive processes](intervention-reasoning-collaborative-activities.md) — a broader claim this one bears on
+- Intervention reasoning requires collaborative and interprofessional activities in addition to cognitive processes — a broader claim this one bears on
 - [In a theory-guided in-situ simulation programme, an interprofessional primary care team progressed through the expansive learning cycle from questioning current practice to consolidating new practices](simlab-expansive-learning-cycle-progression.md) — related

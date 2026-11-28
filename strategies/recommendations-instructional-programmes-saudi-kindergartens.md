@@ -17,7 +17,7 @@ sources:
 # Recommendations for adopting instructional programmes in Saudi kindergartens
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The study closes with recommendations for schools, teachers, practitioners, and the Ministry of Education. Developers should build Arabic instructional programmes for tablets, mobile devices and desktops; schools should involve parents via training and awareness sessions; teachers must be properly trained to independently use and troubleshoot the programmes; and schools must provide infrastructure so every child can be instructed using instructional programmes within the school building.
@@ -38,9 +38,7 @@ The study closes with recommendations for schools, teachers, practitioners, and 
 
 ## Claims
 
-- [Both instructional programmes improved children's literacy performance from pre-test to post-test](../claims/both-programmes-improved-literacy-pre-post.md) [+W]
 - [Educational games instruction produced significantly higher literacy skill assessment scores than TIP instruction among Saudi kindergarten children after eight weeks](../claims/educational-games-outperform-tip-kindergarten-literacy-saudi.md) [+W]
-- [The TIP and educational games groups were equivalent in prior literacy knowledge at pre-test](../claims/tip-games-groups-equivalent-pretest-literacy.md) [+W]
 
 ## Related Strategies
 - 

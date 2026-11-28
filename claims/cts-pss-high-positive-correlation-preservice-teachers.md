@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: irwanto-2018
-    resource: "https://eric.ed.gov/?id=EJ1191708"
-    title: "Irwanto, Saputro, A. D., Rohaeti, E., & Prodjosantoso, A. K. (2018). Promoting Critical Thinking and Problem Solving Skills of Preservice Elementary Teachers through Process-Oriented Guided-Inquiry Learning (POGIL). International Journal of Instruction, 11(4), 777-794. https://eric.ed.gov/?id=EJ1191708"
+    resource: "https://doi.org/10.12973/iji.2018.11449a"
+    title: "Irwanto, Saputro, A. D., Rohaeti, E., & Prodjosantoso, A. K. (2018). Promoting Critical Thinking and Problem Solving Skills of Preservice Elementary Teachers through Process-Oriented Guided-Inquiry Learning (POGIL). International Journal of Instruction, 11(4), 777-794. https://eric.ed.gov/?id=EJ1191708 [doi:10.12973/iji.2018.11449a](https://doi.org/10.12973/iji.2018.11449a)"
     author: "Irwanto, Saputro, A. D., Rohaeti, E., & Prodjosantoso, A. K."
     q: 2
     i: 3
@@ -53,5 +53,5 @@ Spearman's rho correlation across all 48 participants' scores in the quasi-exper
 - [POGIL instruction produces significantly higher posttest critical thinking skills than traditional lecture among preservice elementary teachers](pogil-raises-posttest-critical-thinking-preservice-elementary-teachers.md) — related
 - [POGIL and traditional-lecture groups showed no significant pretest differences in critical thinking or problem solving skills](pogil-study-pretest-equivalence-cts-pss.md) — related
 - [Metacognitive strategies correlate strongly with problem-solving skills, and behavioural metrics correlate with task performance](metacognition-problem-solving-correlation.md) — related
-- [Total perception score correlates positively with total outcome score (r = 0.709) and total satisfaction score (r = 0.740)](perception-correlates-outcome-satisfaction-simulation.md) — related
+- Total perception score correlates positively with total outcome score (r = 0.709) and total satisfaction score (r = 0.740) — related
 - [Critical thinking skills correlate strongly and positively with personal and professional competency perceptions among earthquake-exposed teacher candidates](ct-competency-strong-correlation-earthquake-candidates.md) — related

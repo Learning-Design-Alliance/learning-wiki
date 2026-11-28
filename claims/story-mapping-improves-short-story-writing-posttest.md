@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: salem-saleh-khalaf-ibnian-2010
-    resource: "http://www.ccsenet.org/elt"
-    title: "Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt"
+    resource: "https://doi.org/10.5539/elt.v3n4p181"
+    title: "Salem Saleh Khalaf Ibnian. (2010). The Effect of Using the Story-Mapping Technique on Developing Tenth Grade Students' Short Story Writing Skills in EFL. English Language Teaching, Vol. 3, No. 4. http://www.ccsenet.org/elt [doi:10.5539/elt.v3n4p181](https://doi.org/10.5539/elt.v3n4p181)"
     author: Salem Saleh Khalaf Ibnian
     q: 2
     i: 2
@@ -48,6 +48,6 @@ Quasi-experimental study of 84 tenth-grade male students in Amman public schools
 - [Experimental-group students improved significantly from pre-test to post-test in short story writing after story-mapping instruction](story-mapping-pretest-posttest-gain.md) — related
 - [Experimental and control groups were equivalent in short story writing before the treatment](story-mapping-groups-equivalent-pretest.md) — related
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
-- [Second-grade students taught Arabic with pictorial stories significantly outperformed traditionally taught controls on an achievement test, with a large group effect](pictorial-story-raises-arabic-achievement-second-grade.md) — related
+- Second-grade students taught Arabic with pictorial stories significantly outperformed traditionally taught controls on an achievement test, with a large group effect — related
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related
 - [Cooperative learning significantly improves EFL writing achievement compared with solitary writing](cooperative-writing-improves-efl-writing-achievement.md) — related

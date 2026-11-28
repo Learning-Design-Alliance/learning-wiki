@@ -17,7 +17,7 @@ sources:
 # Improve an evidence brokerage service by increasing answer speed, promoting the brokerage role, and encouraging teacher-researcher dialogue
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on pilot feedback, the report recommends that "providers need to focus on increasing the speed of providing answers, enhancing awareness of the brokerage role, and encouraging greater dialogue between teachers and researchers". These three improvements address the main feasibility challenges identified: users wanted faster responses, the brokerage role was not widely understood, and users wanted more direct exchange with the researchers answering their questions.
@@ -42,8 +42,6 @@ Based on pilot feedback, the report recommends that "providers need to focus on 
 
 ## Claims
 
-- [Teachers and senior leaders reported that using E4F improved their schools' approach to using research evidence and gave opportunities to discuss research, though around a fifth reported no evidence of pupil learning benefits](../claims/e4f-perceived-benefits-research-engagement.md) [+W]
-- [Demand for the E4F evidence brokerage service was at the upper end of expectations, with 192 users from 32 schools posting questions during the pilot year](../claims/e4f-pilot-demand-192-users-32-schools.md) [+W]
 
 ## Related Strategies
 - 

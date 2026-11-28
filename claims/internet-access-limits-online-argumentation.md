@@ -60,5 +60,5 @@ Descriptive analysis of interview responses; Table 6 lists the limitations theme
 - [Moodle-based online argumentation implementation improved critical thinking disposition of science teacher candidates compared with a control group](moodle-online-argumentation-critical-thinking-disposition.md) — related
 - [Most sampled MA TEFL students had sufficient computer and internet access for online learning](sample-computer-internet-access-sufficient.md) — related
 - [Students reported that internet connection instability and limited time were barriers to creating online comics](internet-and-time-barriers-online-comics.md) — related
-- [89% of teachers believe digital materials should be visible, open and free on the Internet, and 77.6% believe public administration should create and publish more online materials.](escuela2-digital-materials-open-free.md) — related
-- [Technical problems with computers and networks are a downside of e-learning implementation](technical-problems-downside-elearning.md) — related
+- 89% of teachers believe digital materials should be visible, open and free on the Internet, and 77.6% believe public administration should create and publish more online materials. — related
+- Technical problems with computers and networks are a downside of e-learning implementation — related

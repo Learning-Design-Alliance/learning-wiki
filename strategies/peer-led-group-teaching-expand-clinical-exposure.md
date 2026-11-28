@@ -17,7 +17,7 @@ sources:
 # Use peer-led small group teaching across multiple clinical sites to expand students' condition exposure without increasing educator workload
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends peer-led small group teaching as a useful adjunct to clinical teaching where sites, educators, and finances are limited. Because clinical learning was mostly peer-led, introducing weekly group sessions at all four paediatric sites expanded the health conditions students encountered "without increasing the work load of clinical educators". The strategy is supported by the finding that instructor type did not affect test scores.
@@ -40,8 +40,6 @@ The article recommends peer-led small group teaching as a useful adjunct to clin
 
 ## Claims
 
-- [Peer-led and clinical educator-led group teaching produce no significant difference in student test scores in clinical physiotherapy placements](../claims/peer-vs-educator-led-clinical-group-teaching-no-score-difference.md) [+W]
-- [Students reported significantly higher satisfaction with clinical educator teaching than with peer teaching despite equivalent outcome scores](../claims/higher-satisfaction-with-educator-than-peer-teaching.md) [~W]
 
 ## Related Strategies
 

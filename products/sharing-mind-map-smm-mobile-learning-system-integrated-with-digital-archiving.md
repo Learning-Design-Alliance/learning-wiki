@@ -13,7 +13,7 @@ generated:
 # Sharing mind map (SMM) mobile learning system integrated with digital archiving
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A mobile collaborative learning system developed by Chang et al. that supports mind-map creation and comparison, digital-archive resource access, testing, and community sharing for school learning.
@@ -22,7 +22,6 @@ A mobile collaborative learning system developed by Chang et al. that supports m
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Sharing mind map mobile learning with digital archive information improves sixth graders' learning performance compared with traditional learning](../claims/smm-mobile-learning-improves-achievement.md) [+M]
 
 ## Related Products and Programmes
 -

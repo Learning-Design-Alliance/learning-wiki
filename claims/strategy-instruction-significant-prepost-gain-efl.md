@@ -46,7 +46,7 @@ Paired-samples t-test on the experimental group (n=55) in a pretest posttest qua
 
 
 ## Related Claims
-- [Post-test comprehension scores did not differ significantly between the strategy-instruction and skill-based groups despite a higher experimental mean](between-group-posttest-not-significant.md) — related
+- Post-test comprehension scores did not differ significantly between the strategy-instruction and skill-based groups despite a higher experimental mean — related
 - [Team teaching produces significantly higher EFL eleventh-grade reading comprehension post-test scores than traditional single-teacher instruction](team-teaching-improves-efl-reading-comprehension.md) — related
 - [Explicit instruction of four reading comprehension strategies with short stories yields higher reading comprehension post-test scores than regular syllabus instruction in EFL preparatory students](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Vocabulary pre-teaching and pre-questioning produce no statistically significant difference in Saudi EFL college students' reading comprehension scores](no-difference-vocabulary-preteaching-prequestioning-saudi-efl.md) — related
@@ -65,4 +65,4 @@ Paired-samples t-test on the experimental group (n=55) in a pretest posttest qua
 - [Explicit metacognitive strategy instruction improves ESL reading comprehension performance](metacognitive-strategy-instruction-improves-esl-reading-comprehension.md) — a narrower finding that bears on this claim
 - [PBL instruction significantly improved EFL learners' English reading comprehension compared with traditional reading instruction](pbl-significantly-improves-efl-reading-comprehension-taiwan-university.md) — related
 - [Automated formative evaluations via QMP produced no statistically significant reading comprehension improvement compared to printed materials](qmp-automated-formative-evaluations-no-significant-reading-gains.md) — reports the opposite
-- [Asymmetrical scaffolding significantly improved EFL learners' reading comprehension scores](asymmetrical-scaffolding-improves-reading-comprehension.md) — related
+- Asymmetrical scaffolding significantly improved EFL learners' reading comprehension scores — related

@@ -8,13 +8,13 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-28
 evidence_strength: weak
-newest_evidence: 2012
-recheck_by: 2017
+newest_evidence: 2014
+recheck_by: 2019
 sources:
   - id: cowan-2014
     resource: "https://doi.org/10.1007/s10648-013-9246-y"
     title: "Cowan, N. (2014). Working memory underpins cognitive development, learning, and education. *Educational Psychology Review, 26*(2), 197-223. [doi:10.1007/s10648-013-9246-y](https://doi.org/10.1007/s10648-013-9246-y)"
-    author: Cowan
+    author: Cowan, N.
     q: 2
     i: "?"
     kind: review
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2017**: baselines and conditions change
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` When chunking or covert verbal rehearsal is not possible, adults typically can retain only 3 or 4 pre-existing chunks, rather than the seven chunks of Miller's classic estimate. [→ Cowan 2014](#cowan-2014)

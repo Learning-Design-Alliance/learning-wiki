@@ -45,5 +45,5 @@ Empirical learning-performance analysis (Section 5.2.2, Table 6) with 30 control
 
 
 ## Related Claims
-- [Within the experimental group, pre-post gains were significant only for attitudes and uses, while the control group showed no significant change on any dimension](within-group-prepost-gains-experimental-only-attitudes-uses.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
+- Within the experimental group, pre-post gains were significant only for attitudes and uses, while the control group showed no significant change on any dimension — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related

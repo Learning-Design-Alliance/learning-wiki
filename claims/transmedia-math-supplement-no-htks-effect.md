@@ -49,5 +49,5 @@ The HTKS, described as a validated measure of young children's behavioral self-r
 - [In first grade, students with lower fall self-regulation (HTKS) scores demonstrated weaker literacy skill gains by spring](fall-htks-predicts-literacy-gains.md) — related
 - [HTKS scores show validity evidence for first graders, associating with teacher-rated social skills and problem behavior](htks-validity-first-graders.md) — related
 - [For first graders with weak initial self-regulation, ISI is associated with greater self-regulation gains, increasing with teachers' A2i use](isi-greater-gains-weak-initial-self-regulation.md) — reports the opposite
-- [Children in the PBS KIDS Transmedia Math Supplement condition scored significantly higher on the Supplement-based Assessment than children in the Business as Usual condition](transmedia-math-supplement-sba-beats-business-as-usual.md) — related
-- [The Building Blocks condition showed sizeable early treatment effects on pretest measures collected after the school year began](bb-sizeable-early-impacts-late-pretests.md) — reports the opposite
+- Children in the PBS KIDS Transmedia Math Supplement condition scored significantly higher on the Supplement-based Assessment than children in the Business as Usual condition — related
+- The Building Blocks condition showed sizeable early treatment effects on pretest measures collected after the school year began — reports the opposite

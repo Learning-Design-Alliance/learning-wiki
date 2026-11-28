@@ -45,7 +45,7 @@ Randomised study of 203 medical students who completed a pre-test, a 3h25m unsup
 
 
 ## Related Claims
-- [Medical students' ECG interpretation scores rose from pre-test to post-test across all three outcome scores within the participating group after completing the online ECG training session](ecg-online-training-significant-pre-post-gains.md) — possibly the same claim (merge candidate)
+- Medical students' ECG interpretation scores rose from pre-test to post-test across all three outcome scores within the participating group after completing the online ECG training session — possibly the same claim (merge candidate)
 - [Newly acquired ECG interpretation skills decline significantly between post-test and retention-test at every follow-up interval](ecg-skills-decline-after-tutorial.md) — related
 - [Junior students retain more ECG interpretation skill gain than senior students when measured against baseline](junior-students-greater-pre-to-retention-gain.md) — related
 - [Access to a dedicated Google Sites ECG-learning platform added to conventional teaching improves post-rotation ECG interpretation test scores among pre-graduate medical students.](google-sites-ecg-platform-improves-interpretation-scores.md) — related

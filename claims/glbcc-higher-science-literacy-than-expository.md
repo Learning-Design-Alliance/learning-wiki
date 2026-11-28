@@ -45,7 +45,7 @@ Quasi-experimental pretest-posttest study of 167 Grade XI students across three 
 
 
 ## Related Claims
-- [Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test](problem-solving-approach-beats-expository-secondary-math.md) — a broader claim this one bears on
+- Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — a broader claim this one bears on
 - [Discovery learning produces significantly greater improvement in junior high students' mathematical analogical ability than expository teaching](discovery-learning-beats-expository-analogical-gain.md) — a broader claim this one bears on
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
-- [Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity](target-task-model-beats-lecture-current-electricity.md) — related
+- Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity — related

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1989
 sources:
   - id: perkins-1989
-    resource: "https://www.jstor.org/stable/1176259"
-    title: "D. N. Perkins and Gavriel Salomon. (1989). Are Cognitive Skills Context-Bound? Educational Researcher, 16-23. https://www.jstor.org/stable/1176259"
+    resource: "https://doi.org/10.2307/1176006"
+    title: "D. N. Perkins and Gavriel Salomon. (1989). Are Cognitive Skills Context-Bound? Educational Researcher, 16-23. https://www.jstor.org/stable/1176259 [doi:10.2307/1176006](https://doi.org/10.2307/1176006)"
     author: D. N. Perkins and Gavriel Salomon
     q: 2
     i: "?"
@@ -64,7 +64,7 @@ The review's own synthesis of the negative transfer literature, including logica
 
 
 ## Related Claims
-- [Two instances of cross-education or transference of training are offered as evidence in favor of the doctrine of formal discipline](cross-education-instances-support-formal-discipline.md) — reports the opposite
+- Two instances of cross-education or transference of training are offered as evidence in favor of the doctrine of formal discipline — reports the opposite
 - [Brain games produce statistically significant cognitive performance gains in older adults, but gains are modest and do not detect improvements over control tasks or produce far transfer](brain-gains-modest-no-far-transfer.md) — a narrower finding that bears on this claim
 - [Test-score increases occurred only for identical and near-transfer problems; no increases were found for far-transfer problems in any of the three conditions](germane-load-gains-limited-to-identical-and-near-transfer-problems.md) — a narrower finding that bears on this claim
 - [Spatial Skills Improve Through Block Building](spatial-skills-improve-through-block-building.md) — related

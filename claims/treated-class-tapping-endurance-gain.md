@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1913
 sources:
   - id: emma-kohnky-1913
-    resource: "https://www.jstor.org/journal/jeducpsych"
-    title: "Emma Kohnky, M.A. (1913). Preliminary Study of the Effect of Dental Treatment upon the Physical and Mental Efficiency of School Children. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych"
+    resource: "https://doi.org/10.1037/h0071108"
+    title: "Emma Kohnky, M.A. (1913). Preliminary Study of the Effect of Dental Treatment upon the Physical and Mental Efficiency of School Children. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych [doi:10.1037/h0071108](https://doi.org/10.1037/h0071108)"
     author: Emma Kohnky, M.A.
     q: 2
     i: "?"
@@ -48,4 +48,4 @@ Results tables for the fatigue index of the tapping test (Whipple's Test 10), co
 ## Related Claims
 - [After one school year, the dental-treatment class led in nine of ten psychological and psycho-physical tests, having led in only five of ten before treatment](dental-treatment-class-led-nine-of-ten-tests-after-treatment.md) — related
 - [The two fifth-grade classes were equivalent at baseline: Room 18 led on half of the ten non-physical tests before treatment](baseline-equivalence-two-fifth-grade-classes-before-treatment.md) — related
-- [A ten-week in-class fitness circuit intervention significantly improved cardiovascular endurance among Malaysian secondary school girls](fitness-circuit-improved-cardiovascular-endurance-girls.md) — related
+- A ten-week in-class fitness circuit intervention significantly improved cardiovascular endurance among Malaysian secondary school girls — related

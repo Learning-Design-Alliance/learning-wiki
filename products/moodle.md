@@ -13,7 +13,7 @@ generated:
 # Moodle
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (6 for, 1 mixed) · 3 studies (3 causal), `q2` · 0 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 Moodle is an open-source learning management system developed and maintained by Moodle Pty Ltd and its global community for delivering, organizing, communicating about, and assessing online learning.
@@ -27,8 +27,6 @@ Moodle is an open-source learning management system developed and maintained by 
 - **Moodle-based e-learning platform with instrument-specific QC0 courses and quizzes**: An e-learning platform built on the open-source Moodle system provides instrument-specific courses and multiple-choice quizzes for QC0 training. Each course contains modules on Paranal policies, instrument operations, and instrument-specific QC0; users study the material, answer questions with examples of real QC0 decisions, and are encouraged to discuss doubts with Instrument Scientists. (Henri M. J. Boffin et al. (2016))
 
 ### Claims
-- [Prospective teachers taught with an activity-based blended learning strategy scored significantly higher on post-test achievement than those taught with conventional blended learning](../claims/abl-achievement-beats-conventional-blended.md) [+M]
-- [Prospective teachers taught with an activity-based blended learning strategy reported significantly higher motivation than those taught with conventional blended learning](../claims/abl-motivation-beats-conventional-blended.md) [+M]
 - [Students earn significantly higher scores on interactive electronic tests than on the same tests in paper form](../claims/interactive-tests-higher-scores-than-paper.md) [+M]
 - [Interactive electronic tests take significantly longer to complete than equivalent paper tests](../claims/interactive-tests-slower-than-paper-tests.md) [~M]
 - [Frequent users of the Moodle e-learning platform significantly more often agreed that e-learning prepared them sufficiently for the ORL practical course (p = 0.001)](../claims/frequent-elearning-use-felt-better-prepared-orl-practical.md) [+W]

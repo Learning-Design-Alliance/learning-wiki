@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: markus-huff-2025
-    resource: "https://aspredicted.org/WT9_TK6"
-    title: "Markus Huff, Natalia Gagarina, Ekaterina Varkentin, Irina R. Brich. (2025). Education, Not Age, Linked to Narrative Comprehension. https://aspredicted.org/WT9_TK6"
+    resource: "https://doi.org/10.1016/j.learninstruc.2025.102102"
+    title: "Markus Huff, Natalia Gagarina, Ekaterina Varkentin, Irina R. Brich. (2025). Education, Not Age, Linked to Narrative Comprehension. https://aspredicted.org/WT9_TK6 [doi:10.1016/j.learninstruc.2025.102102](https://doi.org/10.1016/j.learninstruc.2025.102102)"
     author: Markus Huff, Natalia Gagarina, Ekaterina Varkentin, Irina R. Brich
     q: 3
     i: 1

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: aydede-yalçın-2016
-    resource: "https://eric.ed.gov/?id=EJ1104840"
-    title: "Aydede Yalçın, M. N. (2016). The effect of active learning based science camp activities on primary school students' opinions towards scientific knowledge and scientific process skills. International Electronic Journal of Environmental Education, 6(2), 108-125. https://eric.ed.gov/?id=EJ1104840"
+    resource: "https://doi.org/10.18497/iejee-green.78816"
+    title: "Aydede Yalçın, M. N. (2016). The effect of active learning based science camp activities on primary school students' opinions towards scientific knowledge and scientific process skills. International Electronic Journal of Environmental Education, 6(2), 108-125. https://eric.ed.gov/?id=EJ1104840 [doi:10.18497/iejee-green.78816](https://doi.org/10.18497/iejee-green.78816)"
     author: Aydede Yalçın, M. N.
     q: 1
     i: "?"

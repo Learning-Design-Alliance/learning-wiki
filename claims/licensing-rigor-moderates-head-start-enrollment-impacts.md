@@ -46,4 +46,4 @@ Subgroup multinomial logistic regression analysis (Connors & Friedman-Krauss, 20
 
 ## Related Claims
 - [Head Start's impacts on children's enrollment in Head Start, center-based care, and high-quality care vary substantially across sites](head-start-enrollment-impacts-vary-across-sites.md) — related
-- [Head Start impacts on children's PPVT receptive vocabulary scores are larger in communities with lower availability of non-Head Start child care options](child-care-availability-moderates-head-start-ppvt-impact.md) — related
+- Head Start impacts on children's PPVT receptive vocabulary scores are larger in communities with lower availability of non-Head Start child care options — related

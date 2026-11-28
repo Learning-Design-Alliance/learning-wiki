@@ -48,7 +48,7 @@ Independent samples t test on gender for three scores in the cross-sectional sur
 - [Male and female EFL learners do not differ significantly in their perception of critical thinking instruction through debate](gender-no-difference-perception-ct-instruction.md) — related
 - [Male interns report significantly higher self-perceived clinical confidence than females, while theoretical knowledge does not differ significantly by gender](gender-confidence-knowledge-difference-veneers.md) — related
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
-- [Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender](portfolio-assessment-no-gender-difference-map-sketching.md) — related
-- [Male and female experimental groups were equivalent on all writing aspects before the WhatsApp treatment](gender-groups-equivalent-pretest-writing.md) — related
+- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
+- Male and female experimental groups were equivalent on all writing aspects before the WhatsApp treatment — related
 - [Gender differences in OSPE competence are parameter-specific: significant for infection control and operator position, not for tray organization](gender-parameter-specific-ospe-competence.md) — related
 - [ECG quiz scores and final ECG examination scores do not differ between female and male medical students](no-gender-difference-ecg-quiz-final-scores.md) — related

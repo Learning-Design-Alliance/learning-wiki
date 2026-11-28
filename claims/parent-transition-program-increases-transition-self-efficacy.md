@@ -47,8 +47,8 @@ A cluster-randomized controlled trial of 21 primary schools in Victoria, Austral
 ## Related Claims
 - [High parental efficacy to manage transition is associated with better child social adjustment outcomes](parent-efficacy-associated-with-child-adjustment.md) — related
 - [A parent-focused transition program increases parent involvement at school during the first term](parent-transition-program-increases-school-involvement.md) — related
-- [A parent-focused transition program does not change parents' overall sense of competence in the parenting role](parent-transition-program-no-general-parenting-competence-change.md) — related
+- A parent-focused transition program does not change parents' overall sense of competence in the parenting role — related
 - [Education-focused parenting self-efficacy correlates more strongly with home-school partnership outcomes than general parenting self-efficacy](education-focused-pse-stronger-than-general.md) — related
-- [A parent-focused transition program does not improve children's adjustment to school as reported by parents and teachers](parent-transition-program-no-child-adjustment-effect.md) — related
-- [Parents report high satisfaction with the transition program content and delivery](parent-transition-program-high-satisfaction.md) — related
+- A parent-focused transition program does not improve children's adjustment to school as reported by parents and teachers — related
+- Parents report high satisfaction with the transition program content and delivery — related
 - [Parenting self-efficacy correlates most strongly with home-based participation and parental expectations and aspirations, and least with parent-teacher communication and relationships](pse-strongest-home-based-and-expectations.md) — related

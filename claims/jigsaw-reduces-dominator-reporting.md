@@ -47,4 +47,4 @@ Comparison of dominator reports after two activity types across three topics in 
 ## Related Claims
 - [Students who more strongly agree that someone dominated their group perform worse on post-tests, controlling for pre-score and topic](dominator-reporting-predicts-lower-post-test-performance.md) — related
 - [International and Asian-American students report a dominator more often than white American students, and lower course grades predict more dominator reports](demographics-predict-dominator-reporting.md) — related
-- [Dyadic pair interaction showed domination and unequal cognitive engagement, consistent with prior CSCL drawback findings](dyadic-domination-unequal-engagement.md) — related
+- Dyadic pair interaction showed domination and unequal cognitive engagement, consistent with prior CSCL drawback findings — related

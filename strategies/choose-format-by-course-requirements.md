@@ -17,7 +17,7 @@ sources:
 # Choose between online and face-to-face delivery based on the specific requirements of the course, and continuously review educational practices
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article advises that "The choice between online and face-to-face teaching should be based on the specific requirements of the course", and that it is essential to continuously review educational practices. For practical courses where hands-on experimentation matters, face-to-face delivery is favored by the exam-score findings; for content where flexibility dominates, online delivery offers advantages in location and time management. The strategy treats format choice as a per-course decision rather than a global one.
@@ -38,10 +38,6 @@ The article advises that "The choice between online and face-to-face teaching sh
 
 ## Claims
 
-- [On the non-randomized circulation topic, the 182 students taught on site answered the exam questions significantly better than the 16 students taught online](../claims/circulation-topic-onsite-outperformed-online.md) [+W]
-- [The number of face-to-face practical attendances correlates positively with exam points (Spearman r=0.236, p<.001), a small positive correlation](../claims/ftf-attendance-correlates-with-exam-points.md) [+W]
-- [Face-to-face students outperformed online students on 14 of 15 randomized physiology topics, with significant differences only for nerve, pH regulation and muscle, and a reversed non-significant difference for EEG](../claims/ftf-better-on-14-topics-mixed-significance.md) [+W]
-- [Medical students who completed physiology practical classes face-to-face scored significantly higher on the final written exam than students who completed them online, with a small effect size](../claims/ftf-physiology-practical-higher-exam-score-than-online.md) [+W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Improve audiovisual quality, connectivity, and standardized recordings before deploying live-streamed procedural teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend concrete improvements before using first-person–view live streaming for procedural skills teaching: "We recommend improvements in the audiovisual quality of the camera and a stable internet connection before performing the LS teaching method." They also suggest higher-quality recording devices, requiring all students to connect to university Wi-Fi, and providing a standardized recording of the procedure so students can review and gain confidence before performing independently.
@@ -38,7 +38,6 @@ The authors recommend concrete improvements before using first-person–view liv
 
 ## Claims
 
-- [Limited camera views and poor sound quality are the two main weaknesses of live video observation](../claims/lvo-weaknesses-limited-view-poor-sound.md) [+W]
 
 ## Related Strategies
 

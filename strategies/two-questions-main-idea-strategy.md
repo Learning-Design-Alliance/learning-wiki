@@ -17,7 +17,7 @@ sources:
 # Teach main idea identification with two repeated questions: who or what is the paragraph about, and what happens in the paragraph
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 In the intervention's third activity, the assistant reminded students what a main idea is and repeated the two questions that must be asked to identify one: "Who or what is the paragraph about?" and "What happens in the paragraph?" Students took turns rereading a paragraph, answering the questions, and formulating a sentence describing the main idea, with a drawing shown once the idea was identified. This routine was repeated for all paragraphs of the text.
@@ -39,7 +39,6 @@ In the intervention's third activity, the assistant reminded students what a mai
 
 ## Claims
 
-- [Main idea identification instruction showed a moderate effect size in students with high-functioning ASD, suggesting the strategy is feasible to teach but the approach could be improved](../claims/main-idea-instruction-moderate-effect-hfasd.md) [+W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Two-year community intervention program built on a 20-partner steering committee
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A two-year intervention in which a steering committee of 20 community partners — including faculty, parents, students, nonprofits, university representatives, city officials, law enforcement, and businesses — developed activities such as mentoring programs, afterschool clubs, and community events. Its stated goals were to "decrease school absenteeism", increase academic performance, and generate positive relationships that increase students' engagement and excitement about their school and community. Programs included school branding, pep rallies, mural painting, attendance contests, open house/field days, cooking and soccer clubs, and a career readiness program.
@@ -40,8 +40,6 @@ A two-year intervention in which a steering committee of 20 community partners �
 - Positive perceptions of school climate
 
 ### Claims
-- [Community Intervention Year One Climate Gains](../claims/community-intervention-year-one-climate-gains.md) [+M]
-- [Year Two Testing Focus Climate Decline](../claims/year-two-testing-focus-climate-decline.md) [~M]
 
 ## Related Designs
 - 

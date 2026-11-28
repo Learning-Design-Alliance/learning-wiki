@@ -17,7 +17,7 @@ sources:
 # Advising strategies for students on academic probation: validation, just-in-time resources, goal setting, and mindset dialogues
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends four advising practices informed by STAR Lite findings: validating each student's stories and intersecting identities without judgment, providing just-in-time guidance and resources throughout the semester, helping with iSMART goal setting, and cultivating growth mindsets through meaning-making dialogues. Advisors should "humanize the advising experience by demonstrating care and compassion for students." These strategies target academic proficiency enhancement for probation students.
@@ -41,11 +41,6 @@ The article recommends four advising practices informed by STAR Lite findings: v
 
 ## Claims
 
-- [Students completing all or extra STAR Lite components returned to good academic standing at higher rates than comparison students](../claims/star-lite-all-extra-higher-return-rate.md) [+W]
-- [Student engagement with the STAR Lite program increased across successive cohorts](../claims/star-lite-engagement-increased-cohorts.md) [+W]
-- [First-generation STAR Lite participants returned to good academic standing at higher rates than first-generation comparison students](../claims/star-lite-first-generation-higher-return.md) [+W]
-- [Male STAR Lite participants showed lower return-to-good-standing rates than male comparison students](../claims/star-lite-male-lower-return-rate.md) [-W]
-- [STAR Lite program participation showed no statistically significant relationship with returning to good academic standing after one semester](../claims/star-lite-no-significant-effect-good-standing.md) [~W]
 
 ## Related Strategies
 

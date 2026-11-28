@@ -17,7 +17,7 @@ sources:
 # Common themes for effective FL teaching: teacher proficiency, rich varied input across media, careful primary-to-secondary transition, balanced implicit and explicit instruction, appropriate technology, and strategy instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 3 mixed) · 3 studies (2 review, 1 quant-synthesis), `q2`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 2 studies (1 quant-synthesis, 1 review), `q2`–`q3` · 0 of 2 report an effect size
 
 ## Description
 The review distils common themes from its synthesis of updated seed-review studies on vocabulary, grammar, reading, writing and speaking/listening. These "revolve around the importance of teacher proficiency, using rich and varied methods to provide students with experience of language through a variety of media, a careful transition from primary to secondary levels of education, the careful use of both implicit and explicit instructional approaches, appropriate use of technology, and strategy instruction". Teachers and curriculum designers can use these themes as checkpoints when planning FL programmes.
@@ -38,10 +38,6 @@ The review distils common themes from its synthesis of updated seed-review studi
 
 ## Claims
 
-- [Programme characteristics and practitioner skills matter more for successful foreign language learning than the specific teaching method used](../claims/fl-delivery-and-practitioner-skills-beat-method.md) [~M]
-- [Focus on Form (FonF) has a place within meaning-oriented FL teaching but its effectiveness depends on teacher and learner characteristics](../claims/fonf-within-meaning-oriented-teaching.md) [~M]
-- [Judicious use of technology, video, film and TV with captions can support FL learning, but technology use for its own sake is not advantageous](../claims/judicious-technology-use-fl-learning.md) [+M]
-- [Meaning-oriented approaches providing rich, authentic input with high involvement load tend to be more successful in FL learning](../claims/meaning-oriented-rich-input-involvement-load.md) [+M]
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](../claims/explicit-teaching-complex-rules-only-advantage.md) [~M]
 
 ## Related Strategies

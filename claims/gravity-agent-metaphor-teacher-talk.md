@@ -67,7 +67,7 @@ The authors' predicate-analysis coding of the same Episode 1 transcript identifi
 ## Related Claims
 - [Substance-based ontological metaphors for gravity served as the source for teachers' generation of a sophisticated argument about equal gravitational acceleration](substance-ontologies-seed-sophisticated-argument.md) — a broader claim this one bears on
 - [Interventions that prematurely curb learners' linguistic or conceptual use of incorrect ontologies might be detrimental to learners' progress](premature-ontology-correction-may-be-detrimental.md) — related
-- [Expert physicists apply matter-based predicates to non-material concepts in professional discourse](experts-use-matter-predicates-for-nonmaterial-concepts.md) — a broader claim this one bears on
+- Expert physicists apply matter-based predicates to non-material concepts in professional discourse — a broader claim this one bears on
 - [Daniel's letter-grade analogy reconceived gravity as an intensive property that is not enhanced or diluted by combining or dividing objects](letter-grade-analogy-gravity-intensive-property.md) — related
 - [Students commonly attribute spiral galaxy structure to matter swirling into a central black hole](spiral-arms-black-hole-misconception.md) — related
 - [Students' conceptual metaphors about the atom mostly fell into Harrison and Treagust's simple analogy category, with some enriched and one extended analogy](cma-metaphor-classification-harrison-treagust.md) — related

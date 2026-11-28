@@ -45,8 +45,8 @@ Likert-scale usability surveys of the experimental groups: 16 respondents in Coh
 
 
 ## Related Claims
-- [With decreased TA involvement, VOLTA v3 students learned as much as TA-taught controls (Cohort 3)](volta-v3-replaces-ta-equivalent-learning.md) — related
-- [Most Cohort 3 students found VOLTA easy to use and navigate, but feature endorsement varied](volta-usability-ease-of-use-83-percent.md) — related
-- [Students taught with VOLTA v2 plus TA assistance significantly outperformed TA-only controls on gain scores (Cohort 2)](volta-v2-gain-score-advantage-cohort2.md) — related
+- With decreased TA involvement, VOLTA v3 students learned as much as TA-taught controls (Cohort 3) — related
+- Most Cohort 3 students found VOLTA easy to use and navigate, but feature endorsement varied — related
+- Students taught with VOLTA v2 plus TA assistance significantly outperformed TA-only controls on gain scores (Cohort 2) — related
 - [Students hold generally positive attitudes toward educational chatbots and agree the chatbots they used improved their knowledge and understanding](positive-student-attitudes-chatbot-knowledge-gains.md) — a broader claim this one bears on
-- [VOLTA v1 added to TA instruction produced no statistically significant gain-score difference but a medium effect size (Cohort 1)](volta-v1-cohort1-no-significant-effect.md) — related
+- VOLTA v1 added to TA instruction produced no statistically significant gain-score difference but a medium effect size (Cohort 1) — related

@@ -17,7 +17,7 @@ sources:
 # Employ CAI as an alternative or supportive strategy for teaching English grammar, with teacher training in developing textbook-based CAI packages
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that the CAI group's gain exceeded the CIM group's, the authors recommend that the investigated instructional strategy may be employed as an alternative or supportive strategy in teaching and learning English grammar in schools and open schools. They further recommend that school teachers should be given training on development of text book based CAI packages, so individualized self-instructional CAI can supplement or replace conventional instruction.
@@ -38,8 +38,6 @@ Based on the finding that the CAI group's gain exceeded the CIM group's, the aut
 
 ## Claims
 
-- [Eighth-standard students learning English grammar voice through CAI show a significantly larger mean gain score than students taught through conventional instruction](../claims/cai-gain-exceeds-cim-voice-grammar.md) [+W]
-- [The CAI group shows no statistically significant pre-test to post-test gain in learning Voice in English Grammar](../claims/cai-within-group-gain-not-significant.md) [-W]
 
 ## Related Strategies
 

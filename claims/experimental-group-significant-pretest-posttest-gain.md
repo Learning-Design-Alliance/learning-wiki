@@ -45,13 +45,13 @@ Wilcoxon Signed Ranks Test on the 44-student experimental group's pre- and post-
 
 
 ## Related Claims
-- [The experimental group's Mathematics achievement rose significantly from pre-test to post-test after multimedia instruction](multimedia-group-significant-pre-post-gain-mathematics.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
-- [Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant](within-group-gain-experimental-significant-control-not.md) — related
+- The experimental group's Mathematics achievement rose significantly from pre-test to post-test after multimedia instruction — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related
+- Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
 - [Experimental (ABSI) group's achievement scores increased significantly from pre-test to post-test, while the control group's did not](absi-within-group-gain-significant.md) — related
 - [No significant difference in achievement between ABSI and control groups on pre-test or post-test scores](absi-control-posttest-no-difference.md) — related
-- [The control group's academic achievement also increased significantly from pre-test to post-test under face-to-face problem-based collaborative learning](control-group-pretest-posttest-gain.md) — related
-- [Experimental group shows significant pre-to-post achievement gains under mutual learning](mutual-learning-pre-post-gains-experimental-group.md) — related
+- The control group's academic achievement also increased significantly from pre-test to post-test under face-to-face problem-based collaborative learning — related
+- Experimental group shows significant pre-to-post achievement gains under mutual learning — related
 - [Within the experimental group, achievement scores rose significantly from pre-test to post-test after Multiple Intelligence Theory-based instruction](mi-group-pretest-posttest-gain.md) — related
 - [The experimental group's academic achievement rose significantly from pre-test to post-test under activity-based poster teaching](poster-group-significant-pre-post-gain.md) — related
-- [The experimental group's ESP scores improved significantly from pre-test to post-test under clicker use, while the control group's did not](clicker-group-significant-pre-post-gain.md) — related
+- The experimental group's ESP scores improved significantly from pre-test to post-test under clicker use, while the control group's did not — related

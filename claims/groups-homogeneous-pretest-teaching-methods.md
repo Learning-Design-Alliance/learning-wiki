@@ -49,9 +49,9 @@ Pre-test Mann-Whitney analysis of both twenty-student groups on the EFL Teaching
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [No significant difference existed between the graphic-novel and control groups on the pre-test](no-pretest-difference-graphic-novel-control.md) — related
 - [Mann-Whitney tests found no significant difference in the number of answers between clicker and non-clicker groups in either experimental period](no-significant-clicker-nonclicker-answer-difference.md) — related
-- [Before the intervention, experimental and control groups showed no significant difference in water-cycle mental model levels](no-pretest-difference-water-cycle-drawings.md) — related
+- Before the intervention, experimental and control groups showed no significant difference in water-cycle mental model levels — related
 - [No significant difference between inverted and traditional classrooms on the Force, Momentum & Impulse topic (Test 1) in pre-university physics](inverted-classroom-no-difference-force-momentum-impulse.md) — related
 - [At the start of the experiment the experimental and control groups did not differ significantly in their stated desire to join extracurricular public work](baseline-equivalence-desire-public-work.md) — related
-- [The control and experimental groups were statistically equivalent on the ESP pre-test before the clicker implementation](esp-pretest-group-equivalence.md) — possibly the same claim (merge candidate)
+- The control and experimental groups were statistically equivalent on the ESP pre-test before the clicker implementation — possibly the same claim (merge candidate)
 - [At the beginning of the experiment the experimental and control groups showed no significant differences in integrative collaboration](no-baseline-differences-integrative-collaboration.md) — a narrower finding that bears on this claim
 - [Pre-test multiplication facts achievement does not differ significantly between the MFTM and CTM groups](pretest-equivalent-mftm-ctm-groups.md) — possibly the same claim (merge candidate)

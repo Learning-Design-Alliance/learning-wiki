@@ -45,6 +45,6 @@ Small quasi-experimental study of fifteen Japanese intermediate English students
 
 
 ## Related Claims
-- [Collaborative group discussion in general improved detail and comprehension of L2 texts relative to no discussion](group-discussion-facilitates-comprehension.md) — related
-- [L1 discussion groups showed the greatest awareness of textual genre in written recalls](l1-discussion-genre-awareness.md) — related
-- [Only the L1 discussion group showed higher-order processing such as comprehension monitoring, autobiographical connections, and questioning textual reliability](l1-discussion-higher-order-processing.md) — related
+- Collaborative group discussion in general improved detail and comprehension of L2 texts relative to no discussion — related
+- L1 discussion groups showed the greatest awareness of textual genre in written recalls — related
+- Only the L1 discussion group showed higher-order processing such as comprehension monitoring, autobiographical connections, and questioning textual reliability — related

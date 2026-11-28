@@ -137,7 +137,7 @@ This National Reading Panel meta-analysis pooled 52 peer-reviewed studies (96 tr
 - [In a systematic review of RCTs, only phonics training — a proximal intervention — produced a statistically reliable effect in poor readers](phonics-only-reliable-rct-effect-poor-readers.md) — related
 - [Teaching more text structures and including writing each increase the effect of text structure instruction](tsi-moderators-structures-and-writing.md) — related
 - [Phonemic awareness and reading fluency trainings alone are not sufficient to achieve substantial improvements in school-aged children with reading difficulties](phonemic-awareness-fluency-alone-insufficient.md) — reports the opposite
-- [The trial group improved L2 pronunciation (grapheme-phoneme decoding) significantly, driven mainly by the digraph category](phonics-prosody-course-improves-l2-pronunciation.md) — related
+- The trial group improved L2 pronunciation (grapheme-phoneme decoding) significantly, driven mainly by the digraph category — related
 - [Vocabulary-added instruction produced larger gains on taught vocabulary than phonological-awareness-and-decoding-only instruction, though differences were not statistically significant](vocab-added-larger-target-vocabulary-gains.md) — related
 - [Reading and writing measures show moderate correlations, with stronger overlap in lower-level processes than higher-level processes](reading-writing-overlap-lower-level-processes.md) — related
 - [Speechreading training shows no consistent benefit for phonological awareness, letter-sound knowledge, or word reading](speechreading-training-no-reading-phonological-benefit.md) — related

@@ -46,7 +46,7 @@ ANCOVA on post-test scores adjusted for pre-test in the RCT; Table 4 reports F =
 
 
 ## Related Claims
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
 - [Fogg model-based conflict management education yields higher post-test total attitude scores and subscale 2 and 3 scores than conventional teaching in second-year medical students](fogg-model-conflict-management-attitude-posttest.md) — related
 - [Within the intervention group, attitude increased significantly on total score, subscale 1 and subscale 2, but not on subscale 3](within-group-intervention-attitude-change.md) — related

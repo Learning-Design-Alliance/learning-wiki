@@ -47,7 +47,7 @@ Post-course self-made eight-item satisfaction questionnaire (Cronbach's alpha 0.
 ## Related Claims
 - [Participants reported high satisfaction with the progressive laparoscopic program, with 80% strongly agreeing it stimulated learning interest and 64% stating it exceeded expectations](laparoscopic-program-high-satisfaction-interest.md) — related
 - [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
-- [Students report satisfaction with simulation-based maternity sessions, agreeing simulation assisted understanding of clinical practice and should precede real practice](satisfaction-simulation-maternity-sessions.md) — related
+- Students report satisfaction with simulation-based maternity sessions, agreeing simulation assisted understanding of clinical practice and should precede real practice — related
 - [Students perceived the journal club skills as useful for future careers and reported high satisfaction and willingness to recommend the activity](journal-club-perceptions-satisfaction-future-use.md) — related
 - [In a survey of the reformed course, 94.92% of students agreed with a statement about real-world biochemistry cases (e.g., COVID-19 research ethics) and reflection on public health and ethics](biochem-ethics-cases-stimulate-ethical-reflection.md) — related
 - [The WeChat mobile learning mode helped students learn literature in interest stimulation, ability improvement, and content learning](wechat-mobile-learning-literature-benefits.md) — related

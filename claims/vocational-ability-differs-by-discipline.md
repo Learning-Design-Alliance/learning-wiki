@@ -83,7 +83,7 @@ Humanities background farmers scored lowest in practical innovation ability (2.4
 
 ## Related Claims
 - [The competency profiles differ by overall level, with all seven CIRN dimensions increasing synchronously, rather than by divergent strength-and-weakness combinations](synchronous-dimension-increases-across-profiles.md) — reports the opposite
-- [Group differences reached statistical significance on each of the three listening texts individually](listening-supports-per-text-anovas.md) — related
+- Group differences reached statistical significance on each of the three listening texts individually — related
 - [Subject scores interacted significantly with communication status, gender, income, and their four-way combination](subject-by-status-gender-ses-interactions.md) — related
 - [Most young new farmers lack formal agricultural education backgrounds, with over half having no agricultural background at all.](young-new-farmers-non-agricultural-backgrounds.md) — related
 - [K-means clustering identifies three distinct ability profiles among young new farmers, with varying overlap across competency dimensions.](kmeans-clustering-ability-profiles.md) — related

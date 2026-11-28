@@ -50,7 +50,7 @@ Anecdotal classroom report from a second-semester algebra-based physics class qu
 
 ## Related Claims
 - [Students apply physics equations without the implicit physical conditions experts supply, as in the photoelectric effect equation](photoelectric-equation-hidden-condition-errors.md) — a narrower finding that bears on this claim
-- [Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means](two-types-of-equation-confusion.md) — related
+- Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means — related
 - [Students with only the expanded form of the dielectric function erred by treating its first and second terms as the real and imaginary parts and equating them individually to zero](expanded-form-terms-treated-as-real-imaginary-parts.md) — related
 - [In a reformed introductory biology course, instructors used equations as referents for reasoning about biological systems rather than for problem-solving with precise answers, unlike typical introductory physics use](biology-equations-as-referents-not-problem-solving.md) — related
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) — related

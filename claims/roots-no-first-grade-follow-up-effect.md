@@ -50,13 +50,13 @@ Follow-up analysis of the randomized trial using the SESAT at kindergarten postt
 - [ROOTS students also had higher covariate-adjusted SESAT posttest scores than control students](roots-replication-sesat-advantage.md) — related
 - [The Boston replication reproduced significant effects on the TEMA-3, ASPENS, and RAENS and newly found significant effects on the NSB and SESAT, with effect sizes within or exceeding the Oregon study's bounds](roots-effects-replicated-boston.md) — related
 - [Kindergartners with mathematics difficulties randomly assigned to the ROOTS intervention made significantly greater fall-to-spring gains than control students on the NSB, ASPENS, TEMA-3, and RAENS](roots-replication-significant-gains-four-measures.md) — related
-- [No significant instructional-group effects were detected at the six-month follow-up assessment](no-follow-up-group-effects.md) — related
+- No significant instructional-group effects were detected at the six-month follow-up assessment — related
 - [ROOTS students made greater gains than their not-at-risk peers, reducing the achievement gap](roots-students-exceed-not-at-risk-peers-gains.md) — related
 - [At-risk kindergarten students receiving the ROOTS Tier 2 intervention made significantly greater mathematics gains than at-risk control peers on the TEMA standard score](roots-at-risk-gains-tema-significant.md) — related
 - [Student outcomes did not differ significantly between two-student and five-student ROOTS groups on any measure](no-group-size-effect-on-student-outcomes.md) — related
 - [The ROOTS kindergarten mathematics intervention significantly improved fall-to-spring gains on three of six outcome measures compared with control, with positive effect sizes on all measures](roots-kindergarten-intervention-efficacy.md) — related
 - [The intervention does not produce significant immediate or follow-up gains on generalized social communication or standardized language measures](no-significant-gains-nls-pls.md) — related
-- [CBMs detected intervention gains that standardized test scores and teacher grades did not reach significance on](cbms-detect-gains-standardized-tests-miss.md) — related
+- CBMs detected intervention gains that standardized test scores and teacher grades did not reach significance on — related
 - [Formal early number skills gains in kindergarten predict first-grade mathematics achievement, with informal gains not uniquely associated](formal-gains-predict-grade1-sat10.md) — related
 - [Relations between early number skills gains and first-grade mathematics achievement differ by intervention participation, with significant paths only for ROOTS participants](moderation-gains-achievement-by-intervention.md) — related
 - [ROOTS participants demonstrated positive intervention effects on proximal and distal mathematics measures across two cohorts](roots-positive-effects-two-cohorts.md) — related

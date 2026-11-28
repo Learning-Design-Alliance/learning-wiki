@@ -17,7 +17,7 @@ sources:
 # Teach a grammar structure by pausing and replaying subtitled short segments of an authentic animated sitcom and having students produce sentences
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's experimental treatment: show short segments of an authentic animated sitcom with English subtitles, pause and replay each time the target structure occurs to draw learners' attention to it, then have students practice and produce sentences using the structure. The authors state this was in line with Focus on Form and Consciousness-raising approaches, which direct learners' attention to formal properties of the target language.
@@ -42,11 +42,6 @@ The article's experimental treatment: show short segments of an authentic animat
 
 ## Claims
 
-- [Experimental-group EFL learners taught conditional sentences via an animated sitcom improved significantly from pretest to posttest (p=.003)](../claims/animated-sitcom-improves-conditional-sentence-learning.md) [+W]
-- [Explicit instruction alone produced no statistically significant pretest-to-posttest gain in conditional sentences (p=.18)](../claims/explicit-instruction-no-significant-gain-conditionals.md) [+W]
-- [Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning](../claims/positive-attitudes-animated-sitcom-grammar.md) [+W]
-- [Two students found the sitcom characters' speech too fast and some suggested showing short episodes, which the authors read as support for short subtitled video segments to avoid overload](../claims/short-video-segments-avoid-cognitive-overload.md) [+W]
-- [The animated-sitcom group outperformed the explicit-instruction control group on the posttest (p=.03)](../claims/sitcom-group-outperformed-explicit-instruction-posttest.md) [+W]
 
 ## Related Strategies
 

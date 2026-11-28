@@ -16,7 +16,7 @@ sources:
 # Weekly structured cross-age mentoring session format: icebreaker, connectedness lesson, snack, and group activity over nine weeks
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The modified CAMP intervention ran once weekly for nine weeks during the middle school exploratory period, facilitated by school counselors. "Weekly classroom activities included an icebreaker, a school connectedness lesson, snack, and a group activity," with mentors and mentees working in pairs and then joining a larger group. Mentors received training and followed a structured list of mentoring activities at each meeting, with activities addressing connectedness to school, teachers, peers, culturally different peers, reading, self in the future, attendance, behavior, and grades.
@@ -39,8 +39,6 @@ The modified CAMP intervention ran once weekly for nine weeks during the middle 
 - student-school belonging
 
 ### Claims
-- [Camp Self In Future Subscale Significant Increase](../claims/camp-self-in-future-subscale-significant-increase.md) [+M]
-- [Camp Nine Week Global Connectedness Non Significant](../claims/camp-nine-week-global-connectedness-non-significant.md) [~M]
 
 ## Related Designs
 - 

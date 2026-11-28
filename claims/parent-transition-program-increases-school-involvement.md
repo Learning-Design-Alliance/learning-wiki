@@ -45,6 +45,6 @@ In the same cluster-randomized trial, school-based parent involvement was measur
 
 
 ## Related Claims
-- [A parent-focused transition program does not improve children's adjustment to school as reported by parents and teachers](parent-transition-program-no-child-adjustment-effect.md) — related
+- A parent-focused transition program does not improve children's adjustment to school as reported by parents and teachers — related
 - [A parent-focused transition program increases parental self-efficacy to manage the transition to primary school](parent-transition-program-increases-transition-self-efficacy.md) — related
-- [A parent-focused transition program does not change parents' overall sense of competence in the parenting role](parent-transition-program-no-general-parenting-competence-change.md) — related
+- A parent-focused transition program does not change parents' overall sense of competence in the parenting role — related

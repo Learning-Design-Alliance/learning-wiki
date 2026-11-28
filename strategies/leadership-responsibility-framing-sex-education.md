@@ -17,7 +17,7 @@ sources:
 # Frame sex education for college men around responsibility for younger boys and leadership in others' character development
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The review reports that Galloway's handbook rests on the idea that a college man is more likely to develop a sound personal standpoint regarding sex when he takes responsibility for younger boys and prepares for leadership in their character development. This is an implementable framing strategy: position the learner as a guide for others rather than only as an individual recipient of instruction.
@@ -39,7 +39,6 @@ The review reports that Galloway's handbook rests on the idea that a college man
 
 ## Claims
 
-- [The reviewer argues that the dynamic character of appetites and desires must be considered in any thoroughgoing character-development plan](../claims/appetites-desires-character-development.md) [+W]
 
 ## Related Strategies
 - 

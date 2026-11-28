@@ -17,7 +17,7 @@ sources:
 # Train parents to use paired reading supplemented with comprehension, fluency, and vocabulary strategies during summer book reading
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 This strategy operationalizes the intervention: parents engage in daily paired reading of 5–15 minutes, ask wh-questions, retell, summarize, encourage predictions and connections, model oral reading, reread favourite passages, and support vocabulary through context inference and direct word explanations. Parents received book-specific information sheets with summaries, comprehension questions, and vocabulary definitions. The schedule and ordering of events remained constant over the eight-week period.
@@ -41,12 +41,6 @@ This strategy operationalizes the intervention: parents engage in daily paired r
 
 ## Claims
 
-- [Grade level did not moderate the efficacy of the summer parent-involved reading intervention](../claims/grade-level-no-moderation-summer-reading-intervention.md) [+W]
-- [Children in the intervention reported reading more books over the summer than control children](../claims/intervention-children-read-more-books-summer.md) [+W]
-- [Parents in the intervention implemented reading strategies far more than control parents, who seldom used them spontaneously](../claims/parent-strategy-implementation-fidelity-summer-reading.md) [+W]
-- [A comprehensive summer parent-involved book reading program improved reading comprehension in Grade 3 and 5 children](../claims/summer-parent-book-reading-improves-reading-comprehension.md) [+W]
-- [A comprehensive summer parent-involved book reading program improved oral reading fluency in Grade 3 and 5 children](../claims/summer-parent-book-reading-improves-reading-fluency.md) [+W]
-- [A comprehensive summer parent-involved book reading program improved receptive vocabulary but not expressive vocabulary](../claims/summer-parent-book-reading-improves-receptive-vocabulary.md) [+W]
 
 ## Related Strategies
 

@@ -13,7 +13,7 @@ generated:
 # Emotion Regulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 38 claims (17 for, 20 mixed, 1 against) · 41 studies (12 causal, 9 review, 7 quant-synthesis, 7 associational, 3 theoretical, 2 qualitative, 1 design), `q1`–`q4` · 11 of 41 report an effect size · 33 claims rest on one study
+> **Evidence** · 36 claims (16 for, 19 mixed, 1 against) · 39 studies (12 causal, 8 review, 7 quant-synthesis, 7 associational, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 11 of 39 report an effect size · 31 claims rest on one study
 
 ## Description
 Emotion regulation in learning design refers to the deliberate integration of strategies and supports that help learners recognize and manage their emotional responses to academic demands. Drawing on Gross's process model, regulation can target the situation (choosing or modifying tasks), attention (redirecting focus), cognition (reappraising the meaning of stress), or response (calming techniques) ([Gross, 1998](https://doi.org/10.1037/1089-2680.2.3.271)). In instructional contexts, the designer's role is to build regulation opportunities into the learning environment rather than assuming learners arrive with these skills.
@@ -64,12 +64,10 @@ Emotions are not noise around learning — they shape attention, working memory 
 - [A regulation macro script structured collaboration to support socio-cognitive and socio-emotional monitoring among teacher-education students](../claims/regulation-macro-script-monitoring-support.md) [+W]
 - [Groups reacted to the large majority of monitoring events, but negative-valence monitoring of motivation or emotion received the lowest reaction rate](../claims/negative-motivation-emotion-monitoring-lowest-reaction-rate.md) [~W]
 - [SES moderated change in emotional/motivational regulation, with lower-SES children increasing and higher-SES children slightly decreasing](../claims/ses-moderates-emotional-motivational-regulation-change.md) [~W]
-- [Coaching helped students manage daily stress and enhanced their sense of well-being and self-control](../claims/coaching-enhanced-well-being-stress-management.md) [+W]
 - [Children tailor metacognitive strategy type to emotion: changing goals most for sadness, changing thoughts most for fear](../claims/children-tailor-metacognitive-strategy-type-to-emotion.md) [~W]
 - [An emotion-control strategy is expected to lower state anxiety early in training, with a stronger negative relationship for trainees high in trait anxiety](../claims/emotion-control-lowers-state-anxiety-trait-moderation.md) [+W]
 - [Emotion regulation variables predict academic outcomes (GPA and academic honors) beyond Big Five personality traits and gender in high school students](../claims/era-predicts-academic-outcomes-beyond-big-five.md) [+W]
 - [Above-FPL children improved more in staying calm and in control as family resilience increased, but no significant FPL moderated-mediation effects emerged](../claims/fpl-moderation-calm-control-no-moderated-mediation.md) [~W]
-- [Instructed reappraisal success improves with age across ages 10-23, following linear and quadratic trends](../claims/instructed-reappraisal-success-improves-age-10-23.md) [~W]
 - [Information Seekers with Low Emotional Strain showed the highest proportion of students capable of managing affect and the most effective coping and feedback-processing strategies](../claims/information-seekers-managing-affect.md) [~W]
 - [Effortful regulation is maximized at moderate levels of emotional and physiological reactivity and declines at very low or very high levels](../claims/inverted-u-arousal-executive-function.md) [~W]
 - [The S-Reg tool prompting groups' awareness of motivational, emotional, and cognitive conditions increased co-regulation, especially early in collaboration](../claims/s-reg-tool-increased-co-regulation.md) [+W]

@@ -17,7 +17,7 @@ sources:
 # Use movies or TV series clips so learners notice how formulaic sequences are used among speakers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A classroom strategy in which instructors bring media into lessons and have learners notice formulaic sequences in authentic visual contexts. The article states: "Instructors can bring in movies or TV series and help learners notice how FSs are used among speakers." It recommends pairing frequent exposure and noticing with "multiple opporunities to practice in small groups and role-play exercises" so learners acquire and use FSs over time, and cautions that media usage should correspond to real-life usage.
@@ -46,7 +46,6 @@ A classroom strategy in which instructors bring media into lessons and have lear
 - [Advanced EFL learners reported positive perceptions of learning formulaic sequences through TV series, valuing visual context](../claims/positive-learner-perceptions-fs-tv-series.md) [+W]
 - [Advanced EFL learners exposed to TV-series video clips retained formulaic sequences at a significantly higher rate than learners receiving explicit instruction only](../claims/tv-clips-improve-fs-retention.md) [+W]
 - [Exposure to TV-series video clips did not produce a statistically significant advantage in immediate learning of formulaic sequences](../claims/tv-clips-no-significant-fs-learning-difference.md) [~W]
-- [Humorous video clips improve Iranian undergraduate EFL learners' idiom achievement compared with conventional instruction without clips](../claims/humorous-video-clips-improve-efl-idiom-achievement.md) [+W]
 
 ## Related Strategies
 

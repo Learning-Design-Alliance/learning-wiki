@@ -56,14 +56,14 @@ Authors' qualitative class observations during the treatment (students' activiti
 - [Students' mathematical representation ability differs by self-efficacy level, with high self-efficacy students scoring highest](self-efficacy-level-differentiates-mathematical-representation.md) — related
 - [Pupils taught with prior knowledge questions showed greater involvement and participation in lessons](prior-knowledge-questions-increase-engagement.md) — related
 - [The authors observed higher engagement, enthusiasm, and peer study-group use in the Kahoot group than in the control group](kahoot-engagement-peer-study-groups-observed.md) — related
-- [Interns observed extremely high enthusiasm for ASL vocabulary learning, including home practice and increased self-confidence](asl-sight-word-instruction-high-enthusiasm-qualitative.md) — related
-- [The authors observed higher motivation among learners doing CALL-based tasks than among those doing written-question tasks](call-tasks-higher-observed-motivation.md) — related
-- [Observations suggested pupils were engaged by and enjoyed the summer school, with the interactive poetry approach appearing to motivate writing](discover-summer-school-pupil-engagement-observations.md) — related
-- [The authors report that multimedia use appeared to include more students in the learning process and increase interest, motivation and participation](multimedia-engagement-observation.md) — related
+- Interns observed extremely high enthusiasm for ASL vocabulary learning, including home practice and increased self-confidence — related
+- The authors observed higher motivation among learners doing CALL-based tasks than among those doing written-question tasks — related
+- Observations suggested pupils were engaged by and enjoyed the summer school, with the interactive poetry approach appearing to motivate writing — related
+- The authors report that multimedia use appeared to include more students in the learning process and increase interest, motivation and participation — related
 - [In the creative drama group, students interacted more intensely, listened more diligently, and showed more harmonious and enthusiastic behavior than in the comparison groups](creative-drama-group-more-interaction-enthusiasm.md) — related
 - [Teacher observations and student opinions indicated relatively positive attitudes toward using animations in vocabulary learning](positive-attitudes-toward-animation-vocabulary-learning.md) — related
-- [Instructional resources increased pupil concentration, enthusiasm and class participation in observed lessons](instructional-resources-boost-concentration-participation.md) — related
-- [The author attributes the speaking gains to increased enthusiasm, openness and reduced boredom under integrative teaching](integrative-teaching-motivation-interpretation.md) — related
+- Instructional resources increased pupil concentration, enthusiasm and class participation in observed lessons — related
+- The author attributes the speaking gains to increased enthusiasm, openness and reduced boredom under integrative teaching — related
 - [Teachers reported that students were more active, more motivated, and improved their academic and social skills during differentiation-approach lessons.](teachers-report-student-engagement-and-skill-gains.md) — related
 - [Culture-based activities increase student willingness to participate](culture-activities-increase-participation.md) — related
 - [The authors attribute the competition group's advantage to stimulated motivation, peer guidance, and task-reporting debriefing rather than to additional equipment or instructor time](competition-mechanism-peer-evaluation-mechanism-account.md) — related

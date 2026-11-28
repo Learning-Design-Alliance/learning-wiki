@@ -79,11 +79,11 @@ Experiment 3 correlational observation: the two subjects whose retrieval paths c
 - [Algebra ability level differences appear on both criteria with no treatment-by-ability interaction](ability-level-differences-verbal-problem-solving.md) — reports the opposite
 - [Prior knowledge moderated the VF-process advantage over PF: the benefit of observing the process grew with prior knowledge, while in the PF condition prior knowledge showed only a small, non-significant correlation with post-test performance](prior-knowledge-moderates-vf-process-vs-pf.md) — related
 - [Previous domain knowledge did not affect e-learning text comprehension, directly or as a moderator](previous-knowledge-null-elearning-comprehension.md) — related
-- [Self-questioning during study benefits low verbal ability high school students more than high verbal ability students (Experiment 1)](self-questioning-benefits-low-verbal-ability-more.md) — related
-- [Treatment x verbal ability interaction replicated only after excluding the high-variance middle ability group (Experiment 2)](treatment-ability-interaction-middle-group-excluded.md) — related
+- Self-questioning during study benefits low verbal ability high school students more than high verbal ability students (Experiment 1) — related
+- Treatment x verbal ability interaction replicated only after excluding the high-variance middle ability group (Experiment 2) — related
 - [Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
 - [Test-taker abilities and prior knowledge show inconsistent moderating effects on multimedia testing effects](test-taker-abilities-inconsistent-moderators.md) — reports the opposite
 - [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](hierarchical-schema-instruction-transfer.md) — related
-- [Medium-ability students showed some tendency to do better in the film-based physics course](medium-ability-students-tendency-better-film-course.md) — related
+- Medium-ability students showed some tendency to do better in the film-based physics course — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
 - [The advantage of inventing over telling first does not depend on prior achievement; low-achieving students benefit as much as high-achieving students](icc-benefits-low-and-high-achievers.md) — related

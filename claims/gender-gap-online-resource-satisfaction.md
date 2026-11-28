@@ -45,7 +45,7 @@ Survey of attitudes toward online learning in a remote physics laboratory course
 
 
 ## Related Claims
-- [Female students give a higher average global satisfaction rating to e-learning courses than male students](female-students-more-satisfied-e-learning.md) — a broader claim this one bears on
+- Female students give a higher average global satisfaction rating to e-learning courses than male students — a broader claim this one bears on
 - [Gender differences in anxiety and satisfaction: female students scored higher on satisfaction (significant only in the intervention group) and male students higher on state anxiety](gender-differences-anxiety-satisfaction-simulation.md) — a broader claim this one bears on
 - [Male students and students from rural areas give lower evaluations of and are less satisfied with ongoing online education than female and urban students](gender-area-gaps-online-education-perceptions.md) — a broader claim this one bears on
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related

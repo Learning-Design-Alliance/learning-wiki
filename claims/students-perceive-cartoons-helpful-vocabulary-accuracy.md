@@ -56,7 +56,7 @@ Posttest questionnaire with one yes/no item and an open-ended question administe
 - [Students in the style-informed EFL classes reported that the teaching procedure was useful and that their interests and motivation increased](students-report-increased-motivation-style-informed-elt.md) — related
 - [Pictorial-context instruction was observed to increase student participation and interest in ESP classes](pictorial-context-increases-participation-interest.md) — related
 - [Learners attributed AWT's greatest benefits to socialization and vocabulary learning, and all 18 experimental participants found the technique helpful](awt-learner-opinions-socialization-vocabulary.md) — related
-- [Watching cartoons with English subtitles produces no statistically significant vocabulary-gain advantage over watching without subtitles among upper-intermediate ELT students](no-subtitle-advantage-cartoon-vocabulary-gains.md) — related
+- Watching cartoons with English subtitles produces no statistically significant vocabulary-gain advantage over watching without subtitles among upper-intermediate ELT students — related
 - [Experimental-group students' opinions on concept cartoons clustered into five themes: learning, applicability to other lessons, correcting missing and false information, persistence, and being funny or different](student-opinions-concept-cartoons-five-themes.md) — related
 - [Students hold highly positive attitudes toward visualisation strategies for spelling.](positive-student-attitudes-toward-visualisation-strategies.md) — related
 - [Students held positive attitudes toward the DGE, rating it helpful for learning limit concepts (3.73/5) and interesting (4.4/5)](positive-student-attitudes-toward-dge-limit-activities.md) — related

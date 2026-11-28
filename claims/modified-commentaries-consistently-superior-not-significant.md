@@ -48,10 +48,10 @@ A four-version between-group experiment in which 291 air ROTC students viewed on
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [The profile-shortened version of a film commentary produced learning equal to the longer script writers' and full versions](profile-shortened-commentary-equal-learning.md) — related
+- The profile-shortened version of a film commentary produced learning equal to the longer script writers' and full versions — related
 - [Test items based on diagrams did not produce significantly higher scores than purely verbal items](diagram-items-not-significantly-higher-than-verbal-items.md) — related
-- [Profile-based shortening removed more sentences and more presentation time than script writers' cuts](profile-cut-more-than-writers-cuts.md) — related
+- Profile-based shortening removed more sentences and more presentation time than script writers' cuts — related
 - [About 80 percent of verbal test items were answered correctly by trainees who heard the best commentary without seeing the pictures](audio-only-commentary-80-percent-verbal-items.md) — related
-- [The report projects that pre-production profile analysis could have increased Human Reproduction learning by 31 percent](profile-analysis-projection-31-percent.md) — related
+- The report projects that pre-production profile analysis could have increased Human Reproduction learning by 31 percent — related
 - [Supplementary examples in an instructional film significantly improve learning, with diminishing returns as example number increases](supplementary-examples-diminishing-returns.md) — related
 - [Announcing an upcoming test did not significantly change learning from the participation film](test-announcement-no-learning-effect.md) — related

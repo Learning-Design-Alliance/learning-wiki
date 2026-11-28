@@ -17,7 +17,7 @@ sources:
 # Use trained TA-led small-group support sessions with worked and faded worked examples
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A specific implementable recipe: required weekly support sessions led by TAs working with small groups of at most 12 students, centered on problem-solving approaches and practice problems, using worked examples and faded worked examples as the main study strategy. The article reports that "worked and faded worked examples were the main study strategy for problems utilized in the instructional support sessions," and that fading helps "students understand procedural concepts rather than memorizing a process." TAs must be properly trained for this strategy to work as described.
@@ -40,13 +40,6 @@ A specific implementable recipe: required weekly support sessions led by TAs wor
 
 ## Claims
 
-- [Underprepared students scored significantly lower on early-semester common questions, validating their need for support](../claims/early-semester-underprepared-lower-scores.md) [+W]
-- [Underprepared students in embedded-support chemistry showed no statistically significant difference from college-ready peers on overall common-question results](../claims/embedded-support-equivalent-overall-achievement.md) [+W]
-- [Entrance measures confirmed the nonequivalence of underprepared and college-ready groups](../claims/entrance-measures-confirmed-nonequivalence.md) [+W]
-- [No significant difference between underprepared and college-ready students on final exam multiple-choice questions](../claims/final-exam-multiple-choice-no-significant-difference.md) [+W]
-- [Underprepared students scored significantly higher on final exam open-ended questions than college-ready peers](../claims/final-exam-open-ended-underprepared-significantly-higher.md) [+W]
-- [Attrition from General Chemistry-IS was higher than from General Chemistry and previous fall semesters](../claims/is-course-higher-attrition-rate.md) [-W]
-- [Very few interviewed staff reported learners receiving the intended two 15-minute sessions a week, and they named timetabling and absence as barriers](../claims/catch-up-numeracy-fidelity-timetabling-barriers.md) [~W]
 
 ## Related Strategies
 

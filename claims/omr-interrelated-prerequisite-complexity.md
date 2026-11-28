@@ -64,7 +64,7 @@ The article's own theoretical argument (point b of section 3.5.1) for why OMR is
 
 
 ## Related Claims
-- [Most students found probability difficult, mainly because of difficulty grasping its fundamental concepts](students-find-probability-difficult-concept-grasp.md) — related
+- Most students found probability difficult, mainly because of difficulty grasping its fundamental concepts — related
 - [Learning difficulties concentrate in Mathematics and English, compounded by fast, unclear teaching](haor-learning-difficulties-math-english.md) — related
 - [Numerical problem difficulty lowers word-problem solution probability; both abilities raise it](numerical-difficulty-and-abilities-affect-solution-probability.md) — related
 - [Task difficulty (easy vs difficult simultaneous-equation problems) has significant main effects on intrinsic and extraneous cognitive load, but not on germane load](task-difficulty-raises-intrinsic-and-extraneous-but-not-germane-load-in-algebra.md) — related

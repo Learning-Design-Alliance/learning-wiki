@@ -50,7 +50,7 @@ ANCOVA (Table 2) of the quasi-experiment, with sex and pre-test score as covaria
 
 ## Related Claims
 - [Field-dependent and field-independent pupils differed significantly in numeracy performance, with cognitive style accounting for 12% of variation](cognitive-style-field-dependence-numeracy-variation.md) — related
-- [The PAL pilot found no differences in literacy or numeracy attainment between intervention and control pupils at post-test](pal-pilot-no-attainment-differences.md) — reports the opposite
-- [MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement](manova-group-learning-testtime-interaction-math.md) — related
+- The PAL pilot found no differences in literacy or numeracy attainment between intervention and control pupils at post-test — reports the opposite
+- MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement — related
 - [Meta-cognitive training has a significant effect on primary school pupils' performance of learned numeracy concepts in computer-mediated classrooms](metacognitive-training-significant-numeracy-effect.md) — related
 - [Sex showed no significant effect on retention of learned numeracy concepts after meta-cognitive training in computer-mediated classrooms (no interaction was tested)](sex-no-moderating-effect-numeracy-retention.md) — related

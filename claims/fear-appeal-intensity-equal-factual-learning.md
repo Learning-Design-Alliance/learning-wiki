@@ -48,4 +48,4 @@ A controlled experiment with 200 Connecticut high-school students assigned to th
 - [The minimal fear appeal produced the greatest conformity to the communication's hygiene recommendations, while the strong appeal produced no significant change in dental practices](minimal-appeal-greatest-conformity.md) — related
 - [The strong fear appeal produced a more mixed or ambivalent attitude toward the communication: rated more interesting and of high quality, yet with the greatest subjective dislike and the most complaints about content](strong-fear-appeal-ambivalent-attitude.md) — related
 - [Fear appeals of all intensities successfully aroused affective reactions in the audience](fear-appeals-aroused-affective-reactions.md) — related
-- [The two hygiene films were about equally effective in teaching shared factual content, with each film superior on facts it emphasized filmically](filmic-emphasis-determines-factual-learning.md) — related
+- The two hygiene films were about equally effective in teaching shared factual content, with each film superior on facts it emphasized filmically — related

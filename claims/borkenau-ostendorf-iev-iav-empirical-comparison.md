@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2004
 sources:
   - id: molenaar-2004
-    resource: "https://www.fmg.uva.nl/ml/publicaties_ml.cfm"
-    title: "Molenaar, P. C. M. (2004). A Manifesto on Psychology as Idiographic Science: Bringing the Person Back Into Scientific Psychology, This Time Forever. Measurement, 2(4), 201-218. https://www.fmg.uva.nl/ml/publicaties_ml.cfm"
+    resource: "https://doi.org/10.1207/s15366359mea0204_1"
+    title: "Molenaar, P. C. M. (2004). A Manifesto on Psychology as Idiographic Science: Bringing the Person Back Into Scientific Psychology, This Time Forever. Measurement, 2(4), 201-218. https://www.fmg.uva.nl/ml/publicaties_ml.cfm [doi:10.1207/s15366359mea0204_1](https://doi.org/10.1207/s15366359mea0204_1)"
     author: Molenaar, P. C. M.
     q: 2
     i: "?"

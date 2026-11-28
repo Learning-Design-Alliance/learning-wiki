@@ -16,7 +16,7 @@ sources:
 # Six-aspect project-based learning design combining authentic challenges, active exploration, and formal and informal assessment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article adopts Markham et al.'s (2003) characterization of project-based learning as a design with six aspects: "authentic, real-world challenges", rigorous academics, applying learning with high-performance skills, active exploration, interacting and making adult connections, and formal and informal assessment practices. It pairs this with PBL activities of investigating questions, proposing hypotheses and explanations, discussing ideas, and developing solutions or outcomes, and instantiates it in a statistics project on collecting and presenting school data.
@@ -37,8 +37,6 @@ The article adopts Markham et al.'s (2003) characterization of project-based lea
 - problem solving and collaboration skills
 
 ### Claims
-- [Pbl Higher Statistics Outcomes Than Conventional](../claims/pbl-higher-statistics-outcomes-than-conventional.md) [+M]
-- [Pbl Statistics Student Activity Effective](../claims/pbl-statistics-student-activity-effective.md) [+M]
 
 ## Related Designs
 - Problem Based Learning

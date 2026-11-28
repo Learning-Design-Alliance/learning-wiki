@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1983
 sources:
   - id: marsh-1983
-    resource: "https://eric.ed.gov/?id=ED243914"
-    title: "Marsh, Herbert W. (1983). Relationships Among Dimensions of Self-attribution, Dimensions of Self-concept and Academic Achievements. https://eric.ed.gov/?id=ED243914"
+    resource: "https://doi.org/10.1037/0022-0663.76.6.1291"
+    title: "Marsh, Herbert W. (1983). Relationships Among Dimensions of Self-attribution, Dimensions of Self-concept and Academic Achievements. https://eric.ed.gov/?id=ED243914 [doi:10.1037/0022-0663.76.6.1291](https://doi.org/10.1037/0022-0663.76.6.1291)"
     author: Marsh, Herbert W.
     q: 2
     i: "?"

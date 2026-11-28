@@ -50,6 +50,6 @@ Quasi-experimental pretest-posttest non-equivalent comparison-group study with 7
 - [Students in all three instructional groups hold the misconception that no ions pass through the salt bridge to maintain load balance in a working electrochemical cell](salt-bridge-ion-passage-misconception-all-groups.md) — related
 - [STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells](stad-alone-equals-traditional-teaching-electrochemical-cells.md) — related
 - [Misconceptions about matter collecting or deficit on electrode parts are less frequent in the STAD-with-models group than in the other groups](electrode-matter-misconceptions-lower-with-models.md) — related
-- [Web-based STAD cooperative learning produces significantly higher cognitive study outcomes than text-based STAD in an Organizational Behavior course](web-based-stad-beats-text-based-stad-cognitive.md) — related
+- Web-based STAD cooperative learning produces significantly higher cognitive study outcomes than text-based STAD in an Organizational Behavior course — related
 - [In secondary-school research, cooperative learning beat frontal teaching in 68% of comparisons, with STAD most and Jigsaw least successful](secondary-cooperative-learning-newmann-thompson.md) — a broader claim this one bears on
 - [Structured and ill-structured mCSCL teaching methods show similar effects; competitive methods (TGT, STAD) were not significant](mcscl-teaching-method-moderator.md) — related

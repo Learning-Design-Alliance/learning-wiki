@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: wang-2010
-    resource: "http://www.ccsenet.org/elt"
-    title: "Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. http://www.ccsenet.org/elt"
+    resource: "https://doi.org/10.5539/elt.v3n2p162"
+    title: "Yushan Wang. (2010). To Give Control to Learners or Not? A Comparative Study of Two Ways of Teaching Listening. English Language Teaching, Vol. 3, No. 2. http://www.ccsenet.org/elt [doi:10.5539/elt.v3n2p162](https://doi.org/10.5539/elt.v3n2p162)"
     author: Yushan Wang
     q: 2
     i: "?"
@@ -51,6 +51,6 @@ Paired-samples T-test on self-reported weekly listening practice time of the exp
 - [Experimental-group students' listening comprehension scores rose significantly from pre-test to post-test after interactive whiteboard instruction with visual materials](iwb-visual-within-group-gain.md) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
 - [The share of students choosing interleaved practice rose from 13% to 40% across the session, but the visual feedback prompt did not further increase interleaved practice choices](vfp-did-not-improve-strategy-choices.md) — related
-- [Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies](fc-out-of-class-study-time-strategies.md) — related
+- Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies — related
 - [PBL participants spent significantly more weekly time reading English texts than non-PBL participants during the treatment](pbl-increases-out-of-class-reading-time.md) — related
 - [Average weekly time spent in the system increased from 15 minutes to 45 minutes for languages and 25 minutes for societal and science subjects over the study period](weekly-system-time-increase-2015-2017.md) — related

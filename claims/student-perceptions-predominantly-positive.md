@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: chappell-2015
-    resource: "https://jolt.merlot.org/2015/vol11no2.htm"
-    title: "Chappell, S., Arnold, P., Nunnery, J., & Grant, M. (2015). An Examination of an Online Tutoring Program's Impact on Low-Achieving Middle School Students' Mathematics Achievement. Online Learning, 19(5). https://jolt.merlot.org/2015/vol11no2.htm"
+    resource: "https://doi.org/10.24059/olj.v19i5.694"
+    title: "Chappell, S., Arnold, P., Nunnery, J., & Grant, M. (2015). An Examination of an Online Tutoring Program's Impact on Low-Achieving Middle School Students' Mathematics Achievement. Online Learning, 19(5). https://jolt.merlot.org/2015/vol11no2.htm [doi:10.24059/olj.v19i5.694](https://doi.org/10.24059/olj.v19i5.694)"
     author: "Chappell, S., Arnold, P., Nunnery, J., & Grant, M."
     q: 2
     i: "?"
@@ -46,6 +46,6 @@ Qualitative analysis of 84 student postsession commentaries across both schools 
 
 
 ## Related Claims
-- [Year 11 pupils receiving Tutor Trust mathematics tuition achieved slightly higher mathematics GCSE scores than comparison pupils, but this difference cannot be attributed to the tuition](tutor-trust-maths-gcse-slightly-higher-not-attributable.md) — related
+- Year 11 pupils receiving Tutor Trust mathematics tuition achieved slightly higher mathematics GCSE scores than comparison pupils, but this difference cannot be attributed to the tuition — related
 - [Qualitative analysis found predominantly positive perceptions of iVR, with real-time feedback the most valued element and lack of realism the main concern](qualitative-ivr-perceptions-feedback-valued-realism-concern.md) — related
 - [Students' feedback on embedding wxMaxima and other CAS in Calculus courses was predominantly negative](student-feedback-negative-toward-cas-embedding.md) — related

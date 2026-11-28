@@ -47,7 +47,7 @@ Three-level hierarchical linear model analysis of 1994 Chicago elementary teache
 
 
 ## Related Claims
-- [Initial improvements in Annenberg schools' organizational capacity by 1999 largely disappeared by 2001, leaving little net change](annenberg-capacity-gains-eroded-by-2001.md) — related
+- Initial improvements in Annenberg schools' organizational capacity by 1999 largely disappeared by 2001, leaving little net change — related
 - [Many Annenberg schools had weak human and social resources, including low trust among teachers, limiting their capacity for school development](annenberg-schools-weak-capacity-low-trust.md) — related
-- [Annenberg elementary schools developed in small but potentially significant ways in leadership, professional community, parent and community support, and social trust, mostly mirroring citywide development patterns](annenberg-schools-small-development-gains-mirror-citywide.md) — related
+- Annenberg elementary schools developed in small but potentially significant ways in leadership, professional community, parent and community support, and social trust, mostly mirroring citywide development patterns — related
 - [High-trust schools are hypothesized to show greater teacher commitment, orientation to innovation, parent outreach, and collective responsibility](trust-linked-to-teacher-commitment-innovation-outreach.md) — related

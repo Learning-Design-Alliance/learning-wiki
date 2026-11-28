@@ -13,7 +13,7 @@ generated:
 # City Connects
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (3 causal), `q2`–`q3` · 2 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 City Connects is a systemic, tailored student-support programme run by City Connects that coordinates school and community resources to address elementary students' academic, social-emotional, health, and family needs.
@@ -27,11 +27,6 @@ City Connects is a systemic, tailored student-support programme run by City Conn
 - **Implement systematic student support in elementary school to reduce later high school dropout**: This principle holds that implementing a systematic student support system in elementary schools can reduce high school dropout, because the complex factors ultimately leading to dropout often manifest long before students reach high school. The authors state that "the results from this study provide evidence that intervening in the elementary school years can make a difference." Many policy efforts target the high school years even though dropout-related factors emerge earlier. The City Connects evidence supports addressing out-of-school barriers through tailored, coordinated support during elementary school. (Walsh et al. (2015))
 
 ### Claims
-- [City Connects participation is associated with a 0.15 SD advantage in grade 8 mathematics achievement](../claims/city-connects-015-sd-grade-8-math-advantage.md) [+M]
-- [Comparative regression discontinuity finds positive City Connects effects on Grade 3 and 5 math and reading, with Cohen's effect sizes of approximately .20 to .28](../claims/city-connects-regression-discontinuity-effects.md) [+M]
-- [City Connects shows strong positive impacts on middle school MCAS ELA, Math, and GPA in almost every grade](../claims/city-connects-middle-school-mcas-gpa-impacts.md) [+M]
-- [Elementary school City Connects exposure is associated with approximately half the odds of high school dropout relative to no exposure](../claims/city-connects-halves-high-school-dropout-odds.md) [+M]
-- [Earlier initial exposure to City Connects yields stronger dropout-reduction effects, with benefits fading after grade 3](../claims/city-connects-earlier-exposure-stronger-effects.md) [+M]
 
 ## Related Products and Programmes
 -

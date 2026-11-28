@@ -17,7 +17,7 @@ sources:
 # Use counterfactual inference models on online educational experiments to support personalized hint selection
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (3 design), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends applying ITE estimation models to online educational experiments so that an intelligent tutoring system can choose the intervention leading to the best outcome for a specific student, such as deciding between a video hint and a text hint. Randomized assignment within the platform supplies the training data, and models like RCN estimate what each student's outcome would be under each intervention.
@@ -41,10 +41,6 @@ The article recommends applying ITE estimation models to online educational expe
 
 ## Claims
 
-- [Taking individual treatment effects into account yields better intervention choices than a single uniform assignment](../claims/individual-effect-better-intervention-choice.md) [+W]
-- [Policy risk enables model comparison on real experiments where ground-truth ITE is unavailable](../claims/policy-risk-evaluation-without-ground-truth-ite.md) [+W]
-- [RCN performs the best among compared models on the IHDP dataset for estimating ITE, ATE and PEHE](../claims/rcn-best-ihdp-ite-ate-pehe.md) [+W]
-- [On the ASSISTments experiment, RCN has lower policy risk than the Treated-All and Not-Treated policies and CFR, and lower ATT error than CFR](../claims/rcn-outperforms-ta-nt-cfr-assistments.md) [+W]
 - [Individualised counterfactual inferences estimate whether a specific student would have performed differently under different help conditions](../claims/individual-counterfactuals-student-help-conditions.md) [+W]
 
 ## Related Strategies

@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 2017
 sources:
   - id: bowering-2017
-    resource: "http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12"
-    title: "Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12"
+    resource: "https://doi.org/10.5206/cjsotl-rcacea.2017.3.12"
+    title: "Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12 [doi:10.5206/cjsotl-rcacea.2017.3.12](https://doi.org/10.5206/cjsotl-rcacea.2017.3.12)"
     author: "Bowering, E. R., Mills, J., & Merritt, A."
     q: 2
     i: "?"
@@ -67,7 +67,7 @@ Practice-effect control analysis using a randomly chosen comparison section (n =
 ## Related Claims
 - [Students on academic probation showed significant pre- to post-course improvement on the LASSI learning strategies inventory after the Student Success Course](ssc-improved-lassi-learning-strategies.md) — related
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
-- [Reflective journal writing significantly improved the learning strategies subscale of self-regulation](journal-writing-improves-learning-strategies-subscale.md) — related
+- Reflective journal writing significantly improved the learning strategies subscale of self-regulation — related
 - [Students in differentiated classes grow significantly more on elaboration, critical thinking, metacognitive self-regulation and effort regulation](growth-on-learning-strategy-scales.md) — related
 - [Students reported cognitive benefits of case-based learning, with CBL2 frequencies higher but time-management problems reported](cbl-cognitive-impact-student-opinions.md) — related
 - [Quiz-and-reflection and extended-quiz conditions show no significant difference in self-reported metacognitive self-regulation](quiz-reflection-vs-extended-quiz-self-regulation-no-difference.md) — related

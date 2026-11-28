@@ -17,7 +17,7 @@ sources:
 # Seasons module alternating Earth-based and space-based reference frames with discrepant evidence
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The ALIVE seasons instructional module follows the Willard & Roseman learning progression and AAAS benchmarks, beginning with diurnal solar motion from different latitudes and times of year before introducing space-based perspectives. "The lecture on seasons intersperses Earth-bound views of the sky from different latitudes with orbital views looking back at Earth, while the instructor connects the two different sets of perspectives in the oral presentation." Discrepant information counters the distance misconception, and graphical markers (cardinal directions, meridian, altitude-azimuth grid, ecliptic line) orient the audience.
@@ -39,7 +39,6 @@ The ALIVE seasons instructional module follows the Willard & Roseman learning pr
 - length of day variation by latitude
 
 ### Claims
-- [Planetarium Seasons Larger Gains](../claims/planetarium-seasons-larger-gains.md) [+M]
 
 ## Related Designs
 

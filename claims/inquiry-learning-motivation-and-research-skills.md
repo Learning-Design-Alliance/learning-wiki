@@ -46,8 +46,8 @@ This is the article's concluding assertion, offered without any reported study, 
 
 ## Related Claims
 - [Dewey argues the scientific attitude is achieved by pupils taking a hand in the making of knowledge through inquiry](dewey-making-knowledge-through-inquiry.md) — a broader claim this one bears on
-- [The editorial holds that the formal disciplinary idea of science as developing accuracy of method dominates science instruction and underlies claims of elementary pupils' immaturity.](formal-disciplinary-ideal-dominates-science-instruction.md) — related
+- The editorial holds that the formal disciplinary idea of science as developing accuracy of method dominates science instruction and underlies claims of elementary pupils' immaturity. — related
 - [The article argues that continued simple, single-object experiments tend to make pupils unguarded and hasty in their conclusions, and that premise-testing experiments should correct this.](simple-experiments-hasty-judgments.md) — related
 - [Enrollment in the specialized 'physicists' class increased across generations, which the authors attribute to attractive curricula and enriched activities](physicists-class-enrollment-growing.md) — related
-- [Participating staff held positive perceptions of Switch-on, reporting increased pupil confidence, motivation and interest in reading](switch-on-staff-positive-perceptions.md) — related
+- Participating staff held positive perceptions of Switch-on, reporting increased pupil confidence, motivation and interest in reading — related
 - [Teaching mathematics in English using CLIL improved pupils' motivation and reduced fear of the subject.](clil-maths-motivation-fear-reduction.md) — related

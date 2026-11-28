@@ -105,11 +105,11 @@ RAND matched students in NGLC schools implementing PL practices (adaptive softwa
 - Included reports are methodologically robust overall but weak on implementation fidelity, which was assessed in only about half of the programs — related
 - [Adult learners value personalized mastery-based learning in AI-powered curricula, while some caution it can reduce exposure to new or unexpected content](personalized-mastery-based-learning-adult-ai.md) — related
 - [DP adherence varied widely across studies, with the most structured programs yielding the greatest benefits](dp-adherence-variability-influences-outcomes.md) — a narrower finding that bears on this claim
-- [Implementation fidelity to Concept Cat was moderate to high overall, but settings did not deliver the additional focus-child activities set out in the design](concept-cat-fidelity-low-for-focus-children.md) — a narrower finding that bears on this claim
+- Implementation fidelity to Concept Cat was moderate to high overall, but settings did not deliver the additional focus-child activities set out in the design — a narrower finding that bears on this claim
 - [Hypothesized chain linking implementation supports to teacher fidelity to student responsiveness to child outcomes in the MindUP trial](implementation-outcomes-hypothesized-chain.md) — a narrower finding that bears on this claim
 - [On-treatment fidelity analysis found low-fidelity schools improved outcomes relative to non-implementers, but the pattern was inconsistent across higher fidelity groups](quest-fidelity-rating-inconsistent-outcome-pattern.md) — related
 - [Implementation fidelity and dosage of PATHS were unrelated to academic outcomes in this trial](paths-fidelity-dosage-unrelated.md) — a narrower finding that bears on this claim
-- [Implementation of Paired Reading varied across schools but variations appeared unlikely to have affected dosage](paired-reading-implementation-variation-dosage-unaffected.md) — related
+- Implementation of Paired Reading varied across schools but variations appeared unlikely to have affected dosage — related
 - [The course was delivered with high fidelity: 81% of participants reported minimal problems, and objective assessment outcomes were consistent across all six sessions with a median score of 40/40.](us-pivc-course-implementation-fidelity.md) — related
 - [Care bundles implemented as a cohesive set yield better outcomes than their components applied individually, per evidence the review cites](care-bundles-cohesive-set-better-outcomes.md) — related
 - [Local implementation of PROMPT varied widely across units, including omission of core components such as fetal monitoring](heterogeneous-local-prompt-implementation.md) — a narrower finding that bears on this claim

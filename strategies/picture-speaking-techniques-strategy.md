@@ -17,7 +17,7 @@ sources:
 # Use structured picture-based speaking techniques such as picture dictation, spot the difference, and picture sequencing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The article details specific pictorial-aid techniques for oral practice, including picture dictation, in which a student "describe a picture that a student cannot see" and draws it; spot the difference with partner pictures; and sequencing pictures to tell a story in the correct order. Each technique was implemented in one of the six treatment sessions and paired with pronunciation and vocabulary support.
@@ -44,7 +44,6 @@ The article details specific pictorial-aid techniques for oral practice, includi
 - [Control group showed only slight speaking gains from pre-test to post-test](../claims/control-group-slight-speaking-gain.md) [+W]
 - [Student participation in speaking discussions increased after pictorial aids were introduced](../claims/pictorial-aids-increase-classroom-participation.md) [+W]
 - [Most students held favorable attitudes toward pictorial-aids instruction](../claims/positive-student-attitudes-pictorial-aids.md) [+W]
-- [Teaching phrasal verbs through pictures significantly improves pre-intermediate EFL learners' active application of phrasal verbs in speaking](../claims/pictures-improve-active-phrasal-verb-use-speaking.md) [+W]
 
 ## Related Strategies
 

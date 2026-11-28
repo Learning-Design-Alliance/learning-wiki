@@ -47,7 +47,7 @@ Descriptive pre/post comparison from the quasi-experimental coaching study (16 t
 
 
 ## Related Claims
-- [Intervention completers had significantly lower pretest basic reading scores and were about six years older than non-completers and non-intervention adults](completers-lower-pretest-older.md) — related
-- [LASSI Self-Regulation cluster scores showed the greatest pre/post gain among coached students, with increasing trends in all three clusters](lassi-self-regulation-gains-adhd-coaching.md) — related
+- Intervention completers had significantly lower pretest basic reading scores and were about six years older than non-completers and non-intervention adults — related
+- LASSI Self-Regulation cluster scores showed the greatest pre/post gain among coached students, with increasing trends in all three clusters — related
 - [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](psm-baseline-equivalence-mtss-study.md) — related
 - [All three instructional groups began at comparable, mostly low decision-making levels and all improved over the intervention](all-groups-improved-from-low-baseline.md) — related

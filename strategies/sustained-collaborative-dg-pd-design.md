@@ -17,7 +17,7 @@ sources:
 # Sustained, rigorous, relevant technology-centered PD with school-district support, collaborative facilitation, and lesson-plan sharing to promote faithful implementation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's PD design recipe: a weeklong summer institute followed by six half-day Saturday sessions during the school year, planned and implemented collaboratively by university faculty and school-based master teachers. Facilitators modeled the target instruction, discussed "How will you teach this content using DG software?", encouraged teachers to share insights and problems, and had teachers prepare and share lesson plans.
@@ -40,9 +40,6 @@ The article's PD design recipe: a weeklong summer institute followed by six half
 
 ## Claims
 
-- [DG-group lessons were significantly better designed for conjecture-to-proof progression and used dynamic features far more than control lessons, while other observed teaching aspects did not differ significantly](../claims/dg-classroom-implementation-fidelity-observation.md) [+W]
-- [A weeklong DG-centered summer institute improved teachers' conjecturing-proving knowledge, with a statistically significant average gain of 1.37 points (p = .003)](../claims/dg-pd-improves-teacher-conjecturing-proving-knowledge.md) [+W]
-- [DG-group teachers felt more comfortable than effective using GSP, and teacher use of GSP exceeded student hands-on use during the school year](../claims/gsp-teacher-comfort-and-use-frequency.md) [+W]
 
 ## Related Strategies
 

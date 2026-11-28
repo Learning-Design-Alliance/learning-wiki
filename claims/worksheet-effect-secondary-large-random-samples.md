@@ -46,6 +46,6 @@ Scope statement from the conclusion of the meta-analysis of 40 studies: the pool
 
 ## Related Claims
 - [Clustering effects in education random-assignment trials vary by design but are typically large, requiring large school samples](clustering-effects-large-school-samples-education-trials.md) — related
-- [A 933-pupil survey of ancient-history recall provided the data for scaling question difficulty](ancient-history-scale-933-papers.md) — related
+- A 933-pupil survey of ancient-history recall provided the data for scaling question difficulty — related
 - [The mean population correlation between worksheet use and problem-solving skills is r = 0.3705, falling within its confidence interval](worksheet-problem-solving-population-correlation-0-3705.md) — related
 - [Worksheets have a positive effect on students' problem-solving skills, with a pooled effect size of 1.281 (very high level)](worksheets-positive-effect-problem-solving-meta-analysis.md) — a broader claim this one bears on

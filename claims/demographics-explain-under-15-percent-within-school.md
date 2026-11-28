@@ -48,7 +48,7 @@ R2 estimation from conditional two- and three-level hierarchical models with stu
 ## Related Claims
 - [School-level science pretests explain more variance in science outcomes than school-level reading or mathematics pretests in every grade and state](same-subject-science-pretest-more-explanatory.md) — related
 - [The integrated model explains substantially less variance in science achievement at eleventh grade (17%) compared to fifth (41%) and eighth (38%) grades](model-variance-decreases-across-grades.md) — related
-- [Demographic characteristics (gender, age, SES, school type, race/ethnicity) were only small correlates of high school students' school feelings, explaining less than 9% of variance in positive and less than 6% in negative feelings](demographics-small-correlates-school-feelings.md) — related
+- Demographic characteristics (gender, age, SES, school type, race/ethnicity) were only small correlates of high school students' school feelings, explaining less than 9% of variance in positive and less than 6% in negative feelings — related
 - [School-level ICCs for science achievement range from 0.172 to 0.312 across three states and grades, with lower values in Texas](science-icc-range-0172-0312-two-level.md) — related
 - [In three-level models, school-level variance in science achievement exceeds district-level variance in Texas and Wisconsin but not consistently in Michigan](three-level-icc-school-exceeds-district.md) — related
 - [Demographic characteristics are less effective covariates than pretests, explaining up to one half of between-school variance but little additional variance beyond the pretest.](demographic-covariates-little-beyond-pretest.md) — related

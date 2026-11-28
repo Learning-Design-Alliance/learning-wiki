@@ -46,5 +46,5 @@ Quasi-experiment in three Bauchi schools: 189 questionnaires each to experimenta
 
 ## Related Claims
 - [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
-- [The article reports that students taught with animated instructional material showed retention ability beyond those taught without it](animated-material-retention-advantage-bauchi.md) — related
-- [Among the three Bauchi locations, location II showed the highest experimental mean performance, followed by location III and then location I](location-two-highest-mean-performance-air.md) — related
+- The article reports that students taught with animated instructional material showed retention ability beyond those taught without it — related
+- Among the three Bauchi locations, location II showed the highest experimental mean performance, followed by location III and then location I — related

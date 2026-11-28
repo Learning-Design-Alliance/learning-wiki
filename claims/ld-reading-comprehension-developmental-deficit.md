@@ -77,6 +77,6 @@ Authors' interpretation of the multiple-group model and split violin and traject
 - [Students with disabilities benefited similarly from PACT but remained about 1 standard deviation behind nondisabled peers at posttest](students-with-disabilities-similar-gains-remain-behind.md) — related
 - [When Tier 3 inadequate responders are compared with higher-responding peers, treatment groups show large negative effects, indicating they often fail to catch up](tier3-inadequate-responders-trail-responsive-peers.md) — related
 - [Ability group (AA, LA, LD) did not significantly moderate the intervention effect](ability-group-no-moderation.md) — related
-- [Students with SLD taught with the keyword strategy reach science concept performance similar to typically developing peers](keyword-strategy-sld-peer-level-performance.md) — related
+- Students with SLD taught with the keyword strategy reach science concept performance similar to typically developing peers — related
 - [Students with weak initial socio-communicative skills continue to show deficits despite communication training, per the authors' interpretation](weak-initial-interactional-skills-persist.md) — related
 - [Cognitive-academic bidirectional relations appear weaker among disadvantaged children](weaker-bidirectionality-disadvantaged-children.md) — related

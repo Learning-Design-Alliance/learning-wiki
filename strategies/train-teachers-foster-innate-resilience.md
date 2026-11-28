@@ -17,7 +17,7 @@ sources:
 # Schools should train teachers to foster students' innate resilience through communication, relationships and protective-factor activities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Based on the finding that resilience can be fostered by teachers in regular classrooms, the authors recommend that "schools should adopt strategies and train teachers to teach youth about their innate resilience, provide meaningful opportunities for communication among students and with teachers". The recommendation set also includes developing positive student-teacher relationships, promoting positive peer relations through classroom and school activities, fostering academic self-determination, confidence and feelings of competence, and promoting creativity, self-esteem, self-efficacy, internal locus of control, sense of humor, stress coping skills, autonomy and optimism.
@@ -39,10 +39,6 @@ Based on the finding that resilience can be fostered by teachers in regular clas
 
 ## Claims
 
-- [Gains were largest on self-esteem, internal locus of control, sense of humor and stress coping skills, and lowest on creativity](../claims/resilience-gains-vary-by-protective-factor.md) [+W]
-- [The intervention produced significant gains on each of the ten targeted protective factors of resilience](../claims/resiliency-module-gains-all-ten-protective-factors.md) [+W]
-- [A three-month teacher-delivered resiliency module significantly increased overall academic resilience of non-resilient at-risk secondary students compared with traditional instruction](../claims/resiliency-module-improves-overall-resilience-at-risk-secondary.md) [+W]
-- [A supportive adult acting as resilience teacher was beneficial for building resiliency skills among at-risk students](../claims/supportive-adult-resilience-teacher-beneficial.md) [+W]
 - [A close bond with at least one caring adult is the most critical protective factor for resilient children](../claims/one-caring-adult-protective-bond.md) [+W]
 
 ## Related Strategies

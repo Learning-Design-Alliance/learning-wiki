@@ -17,7 +17,7 @@ sources:
 # Optimize screen-reading environments with enriched presentations and physical adjustments
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 1 mixed, 2 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 For contexts where screen reading is used, the authors recommend arranging physical factors and enriching content. They suggest that "Screen readers should arrange surrounding environment’s physical factors like light and colour in a way which would affect the reading process positively" and that "enriched presentations with the use of animation and figures instead of plain text could be efficient for visual memory and reduce the limitations of screen reading."
@@ -39,10 +39,6 @@ For contexts where screen reading is used, the authors recommend arranging physi
 
 ## Claims
 
-- [No significant difference between screen reading and printed material on corrected posttest success scores](../claims/no-posttest-difference-screen-versus-printed-reading.md) [~W]
-- [Reading from printed out material produced significantly higher access (gain) scores than screen reading in an Introduction to Computer lesson](../claims/printed-material-higher-access-scores-than-screen-reading.md) [-W]
-- [Reading from printed out material produced significantly higher permanency (delayed) test scores than screen reading](../claims/printed-material-higher-permanency-scores-than-screen-reading.md) [-W]
-- [Screen reading is slower than reading from printed out material according to prior literature reviewed](../claims/screen-reading-slower-than-printed-reading-literature.md) [+W]
 
 ## Related Strategies
 

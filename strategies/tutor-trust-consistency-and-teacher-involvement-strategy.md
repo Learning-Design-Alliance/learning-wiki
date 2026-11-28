@@ -17,7 +17,7 @@ sources:
 # Monitor tutor performance, increase consistency of tuition, and involve classroom teachers in planning and managing tuition
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The evaluation's concluding recommendation is that "the Tutor Trust continues to monitor tutor performance and identifies mechanisms to increase the consistency of tuition", arising from reported variation in tutor quality and fidelity of delivery. It further recommends that "schools should be active participants in this process and classroom teachers need to be involved in the planning and management of tuition to ensure that in all tuition complements work in the classroom" — ensuring tuition complements rather than duplicates or diverges from classroom teaching.
@@ -38,8 +38,6 @@ The evaluation's concluding recommendation is that "the Tutor Trust continues to
 
 ## Claims
 
-- [Teachers and tutors perceived tuition as most effective when tutors had strong pedagogical skills and subject knowledge, engaged successfully with pupils, and targeted sessions appropriately](../claims/tutor-trust-perceived-effectiveness-conditions.md) [+W]
-- [Schools perceived Tutor Trust tuition as most effective when tutors had strong pedagogical skills, subject knowledge, and could engage pupils and target sessions appropriately](../claims/tutor-quality-perceived-driver-of-tuition-impact.md) [+W]
 
 ## Related Strategies
 

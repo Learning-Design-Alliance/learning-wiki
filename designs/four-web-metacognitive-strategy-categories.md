@@ -17,7 +17,7 @@ sources:
 # Four instructional strategy categories for web-based metacognitive skills training
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article integrates prior work into "four main categories, including advance organizer, concept map, scaffolding, and problem-solving strategies" for designing web-based metacognitive training. Advance organizers, drawn from Meaningful Learning Theory, help students integrate new knowledge with existing superordinate concepts; concept maps visualize relationships among concepts; scaffolding includes prompts, checklists, and procedural questions; and problem-solving strategies such as the IMPROVE method train students to raise metacognitive questions. The authors applied these categories in designing their website's four sections.
@@ -37,7 +37,6 @@ The article integrates prior work into "four main categories, including advance 
 - metacognitive skills: planning, monitoring, modifying, and evaluating learning
 
 ### Claims
-- [Ancova Self Plan Only Between Group Gain](../claims/ancova-self-plan-only-between-group-gain.md) [+M]
 
 ## Related Designs
 - 

@@ -13,7 +13,7 @@ generated:
 # Collaborative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 27 claims (14 for, 13 mixed) · 32 studies (8 causal, 7 quant-synthesis, 6 review, 4 associational, 3 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 8 of 32 report an effect size · 24 claims rest on one study
+> **Evidence** · 24 claims (13 for, 11 mixed) · 29 studies (7 quant-synthesis, 6 causal, 6 review, 4 associational, 3 theoretical, 2 qualitative, 1 design), `q1`–`q4` · 8 of 29 report an effect size · 21 claims rest on one study
 
 ## Description
 Collaborative learning organizes learners into structured teams that jointly solve problems, complete tasks, and construct shared understanding. The structure matters as much as the grouping: effective designs assign roles, interdependence, and individual accountability rather than simply seating learners together.
@@ -72,9 +72,6 @@ Collaboration supports learning when it forces learners to articulate, defend, a
 - [Small interdisciplinary teamwork was the most widely reported teaching strategy, explicitly reported in 62 articles](../claims/small-interdisciplinary-teams-62-articles.md) [+W]
 - [Post-test problem-solving mean scores were 78.35 for the jumping-task CPS class, 67.12 for the sharing-task CPS class, and 58.76 for the conventional class](../claims/post-test-means-three-classes-jumping-sharing-conventional.md) [~W]
 - [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](../claims/blog-joint-reading-improves-reading-comprehension-gains.md) [+W] — attached 2026-11-02 from Behjat (2013), which proposed "Teacher's blog with e-books and a comment section for collaborative out-of-class reading"; tests this page's relationship.
-- [Groups of 5–6 children led by experienced staff worked best according to programme users](../claims/lit-small-groups-experienced-staff-best.md) [~W]
-- [Both project-based groups (magazine and wall newspaper) significantly outperformed the control group on reading comprehension, with the largest mean difference between the wall newspaper group and the control group](../claims/tukey-both-project-groups-beat-control.md) [+W]
-- [Large study group size prevented the learning process in both communication settings](../claims/large-group-size-prevented-learning.md) [~W]
 - [Most students report that the MDT-CDIO model enhances interdisciplinary collaboration and clinical reasoning skills](../claims/mdt-cdio-students-report-enhanced-collaboration-reasoning.md) [~W]
 - [Communication skills, pharmaceutical care competencies, and collaborative skills are identified as essential for sim-IPE participation](../claims/essential-competencies-sim-ipe-participation.md) [~W]
 

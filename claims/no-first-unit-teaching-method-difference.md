@@ -48,4 +48,4 @@ ANCOVA of the first instructional period's posttest with pretest covariate: inqu
 - [Inquiry-based instruction produced higher content knowledge achievement than the subject matter approach in secondary agriscience classes on six of seven unit posttests](ibi-higher-agriscience-achievement-than-subject-matter.md) — a broader claim this one bears on
 - [Inquiry-based students' scores increased at a faster pace than subject matter students' scores over the twelve-week study](ibi-scores-increased-faster-pace-twelve-weeks.md) — related
 - [PBL produced no statistically significant post-test achievement difference compared with traditional instruction on the structure and properties of matter in seventh grade](pbl-no-significant-achievement-effect-structure-properties-matter.md) — related
-- [In the first six weeks, comprehension gains on the Checkpoints measure did not differ significantly between intervention and comparison groups](checkpoints-no-six-week-difference.md) — related
+- In the first six weeks, comprehension gains on the Checkpoints measure did not differ significantly between intervention and comparison groups — related

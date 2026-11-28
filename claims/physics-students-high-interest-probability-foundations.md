@@ -47,5 +47,5 @@ The author's anecdotal observation from giving two lectures at IQOQI in 2014: st
 
 ## Related Claims
 - [Physics education worldwide lacks a deep course in probability and randomness, which the author argues causes misunderstandings of quantum theory](physics-curricula-lack-deep-probability-course.md) — related
-- [Weak foundational mathematics knowledge limited students' responsiveness to heuristic instruction, per the researcher's observation](weak-foundational-knowledge-limits-heuristic-instruction.md) — related
+- Weak foundational mathematics knowledge limited students' responsiveness to heuristic instruction, per the researcher's observation — related
 - [The Egyptian school probability curriculum is dominated by quasi-pedagogical randomising-device tasks](egyptian-curriculum-quasi-pedagogical-dominance.md) — related

@@ -17,7 +17,7 @@ sources:
 # Embed research-community engagement: internships, guest lectures, and conference participation in a master's program
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends actively connecting students with the quantum research community as part of the program design. Mechanisms include teachers who are engaged in quantum technology research, regular guest lectures from industry experts, "opportunities for internships or placements in research institutions or quantum technology enterprises," and encouraging students to attend and present at conferences on quantum technologies.
@@ -40,7 +40,6 @@ The article recommends actively connecting students with the quantum research co
 
 ## Claims
 
-- [In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach](../claims/pilot-positive-perceptions-student-centered-guest-lecturing.md) [+W]
 
 ## Related Strategies
 

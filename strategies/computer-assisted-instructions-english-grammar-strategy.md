@@ -17,7 +17,7 @@ sources:
 # Use Computer Assisted Instructions for teaching English grammar
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the findings, the researcher recommends that "Computer Assisted Instructions can be considered as a highly desirable method for teaching English grammar". Programs help students to "carryout active learning activities which helps them develop their potentials". Teachers are also advised to "use the computerized methods more intensively and frequently" and to use different methods, techniques, ways and modes of teaching according to their students' needs and interests.
@@ -38,8 +38,6 @@ Based on the findings, the researcher recommends that "Computer Assisted Instruc
 
 ## Claims
 
-- [Overall grammar achievement gains were significantly higher for the instructional media group than the conventional group across all four grammar items](../claims/instructional-media-higher-overall-grammar-gains.md) [+W]
-- [Computer-assisted teaching of the passive voice produced significantly higher post-test achievement than traditional instruction among Jordanian first-secondary EFL pupils](../claims/call-passive-voice-beats-traditional-jordan.md) [+W]
 
 ## Related Strategies
 

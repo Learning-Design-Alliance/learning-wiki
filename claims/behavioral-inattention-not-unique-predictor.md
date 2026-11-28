@@ -56,7 +56,7 @@ In the hierarchical regression models, "behavioral inattention was not uniquely 
 - [Attention problems are more important than executive functioning for predicting first-grade calculation, while executive functioning is more important for applied problems](differential-prediction-attention-calculation-ef-applied-problems.md) — related
 - [Decoding fluency did not uniquely predict reading comprehension in any grade 4–10, though it correlated moderately with comprehension (.47–.74)](decoding-fluency-no-unique-prediction-grades-4-10.md) — related
 - [NAT significantly reduced homeroom teacher-rated inattention and hyperactivity/impulsivity relative to control](nat-teacher-rated-symptoms-improvement.md) — related
-- [Observed off-task behavior positively correlates with teacher ratings of hyperactiveness/impulsivity and attention/concentration](observed-off-task-teacher-rating-correlations.md) — related
+- Observed off-task behavior positively correlates with teacher ratings of hyperactiveness/impulsivity and attention/concentration — related
 - [Inattention symptoms, but not hyperactivity-impulsivity symptoms, predict academic performance and academic adjustment in South African first-year undergraduates](inattention-not-hyperactivity-predicts-academic-success.md) — related
 - [All CBCL symptom scales relate to lower grades when examined separately, but somatic, social, and aggressive problems lose significance once comorbid symptoms are controlled](comorbid-symptoms-confound-single-scale-findings.md) — related
 - [The inattention/hyperactivity subscale drives the association between SDB severity and school grades](inattention-hyperactivity-subscale-drives-sdb-school-grades.md) — related

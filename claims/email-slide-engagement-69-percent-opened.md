@@ -47,7 +47,7 @@ Engagement measure from the intervention arm of the chart-review study: slides w
 
 ## Related Claims
 - [A flipped-classroom email program achieved high patient engagement, with 77.1% of emails opened and education material accessed 4.6 times on average](flipped-classroom-patient-education-high-engagement.md) — related
-- [Not all students responded to every SMS message, with students citing lack of time, though code-word returns were later collected via e-mail](sms-read-receipt-tracking-outcomes.md) — related
+- Not all students responded to every SMS message, with students citing lack of time, though code-word returns were later collected via e-mail — related
 - [Contact information for district EL leaders is often incomplete, and few web-form or superintendent emails receive responses](incomplete-contact-info-few-responses.md) — related
 - [Internists document preeclampsia history far less often than traditional CVD risk factors at well-woman visits](preeclampsia-history-asked-less-than-traditional-risk-factors.md) — related
 - [In-person and emailed provider education interventions did not significantly change preeclampsia screening documentation](provider-education-no-change-preeclampsia-screening.md) — related

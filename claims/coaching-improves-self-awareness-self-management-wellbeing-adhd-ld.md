@@ -65,11 +65,11 @@ Pre/post survey analysis (S-DSS, BRIEF-A, LASSI) in a self-selected quasi-experi
 
 
 ## Related Claims
-- [Students reported coaching improved six executive functioning skills, including self-talk, emotion regulation, problem solving, planning, life balance, and task initiation](coaching-improves-executive-functioning-skills-six-ways.md) — a narrower finding that bears on this claim
-- [Coaching helped students manage daily stress and enhanced their sense of well-being and self-control](coaching-enhanced-well-being-stress-management.md) — related
+- Students reported coaching improved six executive functioning skills, including self-talk, emotion regulation, problem solving, planning, life balance, and task initiation — a narrower finding that bears on this claim
+- Coaching helped students manage daily stress and enhanced their sense of well-being and self-control — related
 - [ADHD coaching helped college students with ADHD set more specific goals broken into component steps with incremental deadlines](adhd-coaching-improved-goal-attainment-process.md) — related
-- [Students most valued the caring, accountable relationship with their coach, reporting motivation, confidence, and accountability gains](caring-accountable-coach-relationship-benefits.md) — related
-- [Students identified coaching benefits in three broad themes (improved cognitions, behaviors, subjective well-being) and limitations including 30-minute session length and desire for more accountability](coaching-benefits-and-limitations-student-perspectives.md) — related
+- Students most valued the caring, accountable relationship with their coach, reporting motivation, confidence, and accountability gains — related
+- Students identified coaching benefits in three broad themes (improved cognitions, behaviors, subjective well-being) and limitations including 30-minute session length and desire for more accountability — related
 - [ACCESS produces a small improvement in self-reported well-being relative to delayed treatment among college students with ADHD](access-improves-well-being.md) — related
 - [ACCESS does not improve self-reported interpersonal functioning relative to delayed treatment among college students with ADHD](access-no-interpersonal-gains.md) — related
-- [The time management intervention did not improve self-reported time management skills relative to control in skill-bucket analyses](tm-intervention-no-self-reported-skill-gain.md) — related
+- The time management intervention did not improve self-reported time management skills relative to control in skill-bucket analyses — related

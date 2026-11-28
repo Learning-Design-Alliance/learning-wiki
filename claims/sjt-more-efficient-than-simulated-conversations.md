@@ -49,4 +49,4 @@ This is the authors' argument, not a tested comparison: the article motivates SJ
 - [The piloted SJT demonstrated good internal consistency (Cronbach's alpha 0.80 and 0.81) across two applicant cohorts](sjt-pilot-internal-consistency-alpha-080-081.md) — related
 - [Cronbach's alpha is below 0.7 for every competency scale, which the authors attribute to the heterogeneity of SJT domains](sjt-cronbach-alpha-below-07-per-competency.md) — related
 - [Expert interviews and cognitive pretests indicate generally very good acceptance of the voLeA video-based SJT](volea-sjt-good-acceptance-pretests.md) — related
-- [Casper correlates with the German closed-ended SJT (HAM-SJT) but not with OSCE communication station performance](casper-german-pilot-convergent-validity-ham-sjt.md) — related
+- Casper correlates with the German closed-ended SJT (HAM-SJT) but not with OSCE communication station performance — related

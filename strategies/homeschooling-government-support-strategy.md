@@ -17,7 +17,7 @@ sources:
 # Effective homeschooling requires government support including materials, funding, and inspection
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The review recommends that homeschooling practices be supported by government provision of materials, financial assistance, access to public school classes, and inspection to monitor quality. It reports that "parents who wish to homeschool their children still require support from the government in term of materials, financial and chances to attend some classes in public school" and that inspections "accommodate and monitor children's learning".
@@ -39,8 +39,6 @@ The review recommends that homeschooling practices be supported by government pr
 
 ## Claims
 
-- [Homeschooling supports learning through one-to-one support, safe environments, and special-needs accommodation](../claims/homeschooling-three-learning-dimensions.md) [+W]
-- [Homeschooled adolescents fall behind academically and face more social difficulties](../claims/homeschooled-adolescents-academic-social-drawbacks.md) [-W]
 
 ## Related Strategies
 

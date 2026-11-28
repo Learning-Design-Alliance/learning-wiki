@@ -45,10 +45,10 @@ Quasi-experimental pre-test post-test non-equivalent control group study of 122 
 
 
 ## Related Claims
-- [Concept mapping instruction produces significantly higher basic science achievement than conventional teaching among Nigerian junior secondary students](concept-mapping-beats-conventional-basic-science-achievement.md) — related
-- [No significant difference in achievement between male and female students taught basic science with concept mapping](no-gender-difference-concept-mapping-achievement.md) — related
+- Concept mapping instruction produces significantly higher basic science achievement than conventional teaching among Nigerian junior secondary students — related
+- No significant difference in achievement between male and female students taught basic science with concept mapping — related
 - [The paired t-test on the two groups' achievement scores showed a statistically significant difference favouring the experimental group](paired-ttest-significant-difference-elearning-groups.md) — related
-- [Students taught chemical bonding with the demonstration method scored higher on the post-test than students taught by lecture method](demonstration-outperforms-lecture-chemistry-posttest.md) — related
+- Students taught chemical bonding with the demonstration method scored higher on the post-test than students taught by lecture method — related
 - [Peer tutoring produced significantly higher overall biology posttest achievement than lecture demonstration at secondary level](peer-tutoring-biology-posttest-achievement.md) — related
-- [Mutual learning approach outperforms conventional instruction in academic achievement among B.Ed Optional II English students](mutual-learning-outperforms-conventional-b-ed-english.md) — related
-- [Demonstration method was more effective than lecture method in learning economics concepts among secondary school students in Borno State](demonstration-more-effective-than-lecture-economics-borno.md) — related
+- Mutual learning approach outperforms conventional instruction in academic achievement among B.Ed Optional II English students — related
+- Demonstration method was more effective than lecture method in learning economics concepts among secondary school students in Borno State — related

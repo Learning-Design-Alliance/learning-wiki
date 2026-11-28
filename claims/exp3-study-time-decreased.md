@@ -45,6 +45,6 @@ Self-report time-on-task survey data from experiment 3 students, shown as raw bo
 
 
 ## Related Claims
-- [Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies](fc-out-of-class-study-time-strategies.md) — related
+- Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies — related
 - [Practicing with AI was less effortful than practicing alone, with participants spending less time and logging fewer keystrokes](ai-practice-less-effortful-fewer-keystrokes.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related

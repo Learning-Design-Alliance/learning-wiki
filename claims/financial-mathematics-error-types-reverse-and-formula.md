@@ -50,6 +50,6 @@ Error analysis of question 2.2 of the FMAT pre-test with 57 participants. The ar
 - [GPT-4's error-diagnosis accuracy varies by error type: near-perfect on correct answers, weakest on Wrong Field and multiple-error responses](gpt4-diagnosis-accuracy-varies-by-error-type.md) — related
 - [Control-flow ordering errors appeared across all UH problems (43–52% of incorrect attempts) but were only a secondary pattern at Aalto, with the conceptual barrier apparently shifting with problem structure](control-flow-ordering-errors-context-dependent.md) — related
 - [Novices and experts committed similar total error numbers but different error types in computer work](novice-expert-error-type-differences.md) — related
-- [Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means](two-types-of-equation-confusion.md) — related
+- Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means — related
 - [Thematic coding of sentence misinterpretations yields three categories: lexical confusion, structure misinterpretation, and partial recognition with wrong sequencing](thematic-categories-sentence-misinterpretation.md) — related
 - [A slight change in coordinate system on the 2007 final caused severe setup errors whose hierarchical coding hid the prevalence of boundary condition errors](coordinate-change-hides-error-prevalence.md) — related

@@ -47,6 +47,6 @@ Regression analysis of the linked school-level dataset (N = 97 schools) predicti
 ## Related Claims
 - [Health improvement activity is positively associated with attendance among high FSM schools, but organizational commitment shows a negative association with attendance in low FSM schools](health-improvement-attendance-fsm-interactions.md) — related
 - [School health improvement activity is positively associated with Key Stage 3 attainment among high FSM schools only, with significant FSM interactions](health-improvement-ks3-attainment-high-fsm-only.md) — related
-- [The intervention showed no evidence of differentially benefiting pupils eligible for free school meals in any of the schools](shine-secondaries-fsm-subgroup-no-differential-benefit.md) — related
-- [Neither intervention had a significant impact on the FSM pupil sub-group, though the literacy intervention showed a significant positive interaction with FSM status](fsm-subgroup-null-literacy-fsm-interaction.md) — related
+- The intervention showed no evidence of differentially benefiting pupils eligible for free school meals in any of the schools — related
+- Neither intervention had a significant impact on the FSM pupil sub-group, though the literacy intervention showed a significant positive interaction with FSM status — related
 - [Passive dissemination showed no evidence of improving literacy attainment for the subgroup of pupils who have ever been eligible for free school meals](passive-dissemination-no-impact-everfsm-subgroup.md) — related

@@ -65,6 +65,6 @@ McNemar's test for correlated proportions on pretest-to-final percentages for al
 
 
 ## Related Claims
-- [Pupils taught with the learning technologies reached a higher complex assessment of educational skills than control pupils (63.4% vs 50.4% of maximum)](learning-technologies-higher-complex-assessment-experimental-group.md) — related
+- Pupils taught with the learning technologies reached a higher complex assessment of educational skills than control pupils (63.4% vs 50.4% of maximum) — related
 - [Reliance on the pattern-matching misconception dropped more in the experimental group than in the control group but persisted for the majority of students](pattern-matching-misconception-persists.md) — related
-- [The experimental group outperformed the control group on every one of the five visualization tasks individually](experimental-group-more-successful-all-five-visualization-tasks.md) — reports the opposite
+- The experimental group outperformed the control group on every one of the five visualization tasks individually — reports the opposite

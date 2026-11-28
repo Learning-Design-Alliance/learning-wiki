@@ -17,7 +17,7 @@ sources:
 # Clarify the role of targeted TA-led interventions within a broader teacher-led literacy strategy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 mixed, 2 against) · 3 studies (3 causal), `q2`–`q4` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The evaluation recommends that schools implementing targeted, TA-delivered interventions clarify how they fit within whole-school literacy teaching. The report found "some class teachers had limited awareness of Switch-on" and concluded that "Clarifying the role of Switch-on as part of a broader, teacher-led literacy strategy could improve implementation". It also recommends closer developer monitoring to ensure fidelity of prescribed session content, duration and format.
@@ -39,11 +39,6 @@ The evaluation recommends that schools implementing targeted, TA-delivered inter
 
 ## Claims
 
-- [Many teaching assistants did not feel confident delivering the intervention after the initial five days of training without ongoing support, and the language comprehension component was hardest to deliver.](../claims/reach-ta-confidence-and-comprehension-delivery-difficulty.md) [~W]
-- [Very few interviewed staff reported learners receiving the intended two 15-minute sessions a week, and they named timetabling and absence as barriers](../claims/catch-up-numeracy-fidelity-timetabling-barriers.md) [~W]
-- [Implementation fidelity of Switch-on was compromised in some schools, with modifications to prescribed content, duration and format of sessions](../claims/switch-on-fidelity-compromised-scale-up.md) [~W]
-- [Switch-on Reading and Switch-on Reading and Writing produced no additional reading progress compared with business-as-usual control schools in a three-arm school-randomised effectiveness trial](../claims/switch-on-no-reading-effect-effectiveness-trial.md) [-M]
-- [Switch-on showed no effect on reading outcomes for pupils eligible for free school meals](../claims/switch-on-no-effect-fsm-pupils.md) [-M]
 
 ## Related Strategies
 

@@ -51,6 +51,6 @@ Quasi-experimental pilot with two groups of ~75 sixth-grade students: a treatmen
 
 ## Related Claims
 - [Problem based learning, with or without concept cartoons, raises sixth graders' inquiry learning skill perceptions more than the standard science programme](pbl-raises-inquiry-skill-perceptions-middle-school.md) — related
-- [The MobiLAP intervention significantly increased ninth-graders' attitudes and perceptions of self as citizen scientists (Ideas about Citizen Science subscale)](mobilap-increased-citizen-science-identity.md) — related
+- The MobiLAP intervention significantly increased ninth-graders' attitudes and perceptions of self as citizen scientists (Ideas about Citizen Science subscale) — related
 - [After the LA-supported class experience, four students were interested in declaring a middle school science specialty, and LAs' role modeling helped recruit the next LA cohort](la-experience-supports-stem-teaching-recruitment.md) — related
 - [Authentic research experiences through the Global Telescope Network increased high school interns' interest in science and science careers](gtn-interns-interest-grew.md) — related

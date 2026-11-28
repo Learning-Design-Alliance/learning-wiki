@@ -45,6 +45,6 @@ Third questionnaire item, reported in the Results section with Figura 17, which 
 
 
 ## Related Claims
-- [Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted](positive-student-ratings-mobile-ar-application.md) — related
+- Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted — related
 - [88% of students approved the Arduino as a tool for producing physics experiments](88-percent-students-approve-arduino-tool.md) — related
 - [In an anonymous survey of 63 junior-level physics students, 86% agreed InkSurvey responses gave the instructor a better understanding of their knowledge and 76% said creating responses helped their own metacognition](inksurvey-student-survey-metacognition.md) — related

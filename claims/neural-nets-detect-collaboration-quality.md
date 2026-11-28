@@ -47,6 +47,6 @@ The authors' study (Goodman et al. 2005) of small learning groups found that "ne
 
 ## Related Claims
 - [Gaze recurrence between learner pairs is an established index for estimating collaborative learning processes](gaze-recurrence-estimates-collaborative-process.md) — related
-- [A Simulated Student architecture detects and avoids three situations that decrease the benefits of learning in collaboration](simulated-student-detects-negative-collaboration-situations.md) — related
+- A Simulated Student architecture detects and avoids three situations that decrease the benefits of learning in collaboration — related
 - [On one graphical differentiation item, eye tracking data predicted students' specific difficulties as a multiclass classification problem](gaze-prediction-specific-math-difficulties-multiclass.md) — related
 - [A random forest classified flagged versus non-flagged word problems with the best accuracy of five tested models (AUC = 0.75)](random-forest-best-auc-flagged-problems.md) — related

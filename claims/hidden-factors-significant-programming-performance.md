@@ -45,5 +45,5 @@ The study’s own questionnaire-based analysis of 295 students who offered Web p
 
 
 ## Related Claims
-- [Integrating the CPS strategy into a web-based cooperative learning environment produced significantly better problem-solving attitudes than web-based cooperative learning alone or traditional lecturing in an accounting course](cps-web-based-cl-improves-problem-solving-attitudes-accounting.md) — related
+- Integrating the CPS strategy into a web-based cooperative learning environment produced significantly better problem-solving attitudes than web-based cooperative learning alone or traditional lecturing in an accounting course — related
 - [Students' perceptions of mandatory attendance are significantly below neutral and decline across academic years](attendance-perceptions-below-neutral-decline-by-year.md) — related

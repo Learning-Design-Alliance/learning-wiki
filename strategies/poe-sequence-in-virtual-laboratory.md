@@ -17,7 +17,7 @@ sources:
 # Implementing the predict-observation-explain (POE) sequence inside a virtual laboratory
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 POE is a constructivist strategy in which students first make a prediction about a prepared event, then observe the event while performing the experiment, and finally explain by resolving conflicts between predictions and observations. In the VCL this was implemented as: before beginning, students select a prediction about the subject and record the data; during the experiment they observe every detail while playing an active role and recording data; at the end, the software supports comparison of students' prior knowledge with the experiment result. The article reports this structure helped the experimental-group teacher create a constructivist learning environment.
@@ -40,8 +40,6 @@ POE is a constructivist strategy in which students first make a prediction about
 
 ## Claims
 
-- [Experimental-group students reported no difficulty, full participation, and self-confidence when performing experiments in the VCL](../claims/eg-students-no-difficulty-full-participation-vcl.md) [+W]
-- [Laboratory lessons supported by the virtual chemistry laboratory were rated as more constructivist than the same teacher's real-laboratory lessons](../claims/vcl-lab-lessons-rated-more-constructivist-than-real-lab.md) [+W]
 
 ## Related Strategies
 

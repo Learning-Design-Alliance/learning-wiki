@@ -45,5 +45,5 @@ Pre-post analysis of the 10-item infection control written test across the poole
 
 
 ## Related Claims
-- [Both groups improved from pretest to posttest, with the blended group's posttest means exceeding the control group's](pre-post-gains-blended-exceed-control.md) — related
+- Both groups improved from pretest to posttest, with the blended group's posttest means exceeding the control group's — related
 - [VRS teaching produced significantly higher posttest infection control knowledge scores than traditional teaching in undergraduate nursing students](vrs-higher-posttest-infection-control-knowledge.md) — related

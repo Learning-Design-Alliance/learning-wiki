@@ -46,13 +46,13 @@ Theoretical argument from the literature review section; the quote states the ne
 
 
 ## Related Claims
-- [In the Escuela 2.0 program in Castilla-La Mancha, only about one third of teachers integrate ICT into classroom practice with active methodologies, while two thirds use technology in isolated activities or retain traditional pedagogical models.](escuela2-teacher-ict-integration-third-active.md) — related
+- In the Escuela 2.0 program in Castilla-La Mancha, only about one third of teachers integrate ICT into classroom practice with active methodologies, while two thirds use technology in isolated activities or retain traditional pedagogical models. — related
 - [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
-- [ICT resources such as computers, internet facilities and printers are not adequately available in Ekiti State secondary schools](ict-resources-inadequate-ekiti-schools.md) — related
+- ICT resources such as computers, internet facilities and printers are not adequately available in Ekiti State secondary schools — related
 - [Most U.S. schools report teachers are not sufficiently trained to use technology, and half of teachers cite lack of training as a major obstacle](teacher-technology-training-gap.md) — related
 - [Infrastructure, connectivity or limited access is the most frequent barrier (45.2%) to digitally supported teacher education](infrastructure-access-main-barrier-digitally-supported-teacher-education.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — related
-- [62% of teachers support the one laptop per child policy and report positive feedback regarding the application of Educational Technology.](escuela2-teacher-support-62-percent.md) — related
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
+- 62% of teachers support the one laptop per child policy and report positive feedback regarding the application of Educational Technology. — related
 - [Physics teachers have not sufficiently realized ICT introduction, lack suitable electronic resources, and face a psychological barrier](physics-teachers-ict-barriers.md) — related

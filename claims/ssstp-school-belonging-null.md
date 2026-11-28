@@ -48,5 +48,5 @@ Wave 2–4 ANCOVA effect size estimates for the 18-item Psychological Sense of S
 - [Belonging](../learner-variables/belonging.md) — outcome: instruction changes it
 
 ## Related Claims
-- [In a four-wave MOOC intervention study, statistically significant first-wave findings failed to replicate in subsequent preregistered waves](mooc-intervention-first-wave-findings-failed-to-replicate.md) — a broader claim this one bears on
+- In a four-wave MOOC intervention study, statistically significant first-wave findings failed to replicate in subsequent preregistered waves — a broader claim this one bears on
 - [Empathy and caring outcomes showed no notable differences between conditions by study end](ssstp-empathy-caring-null.md) — related

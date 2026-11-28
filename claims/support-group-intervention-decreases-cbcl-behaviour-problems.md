@@ -124,6 +124,6 @@ Paired-samples t-test of mother-reported CBCL aggression in the same pretest-pos
 
 ## Related Claims
 - [Self-reported anxious/depressed and somatic complaints CBCL domain scores did not change significantly from baseline to six months in one uncontrolled pre-post study](no-significant-change-anxious-depressed-somatic-cbcl.md) — related
-- [Parent and teacher ratings of externalizing problem behaviour decreased from pre to post in both intervention and control groups, with no other significant effects](problem-scores-reduced-both-groups-diffusion.md) — related
+- Parent and teacher ratings of externalizing problem behaviour decreased from pre to post in both intervention and control groups, with no other significant effects — related
 - [Swimming training reduces parent-rated externalizing behavior problems in children with ADHD](swimming-reduces-externalizing-behavior-adhd.md) — related
 - [Children whose teachers received BEST in CLASS showed increased engagement and decreased disruptive, aggressive, and defiant behavior relative to control children](best-in-class-child-engagement-problem-behavior.md) — related

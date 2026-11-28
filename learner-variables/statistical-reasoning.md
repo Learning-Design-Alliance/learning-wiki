@@ -13,7 +13,7 @@ generated:
 # Statistical Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 91 claims (62 show a difference, 23 mixed, 6 no difference) · 56 studies (23 causal, 12 design, 6 qualitative, 5 review, 5 associational, 4 theoretical, 1 quant-synthesis), `q1`–`q3` · 4 of 56 report an effect size · 91 claims rest on one study
+> **Evidence** · 83 claims (56 show a difference, 22 mixed, 5 no difference) · 52 studies (20 causal, 12 design, 6 qualitative, 5 associational, 4 review, 4 theoretical, 1 quant-synthesis), `q1`–`q3` · 3 of 52 report an effect size · 83 claims rest on one study
 
 ## Description
 Statistical reasoning is thinking about uncertainty and building mental models of real-world phenomena from data. The Learner Variability Navigator describes it as a cycle: learners pose a question about data, decide what data they need, gather it, organise, analyse and display it, and then describe what it shows and draw inferences to answer the question. It is assessed with questionnaires on understanding of variation (in chance settings such as dice, and in data and graphs) that pair multiple-choice items with written explanations, and with the data-analysis and probability subtests of diagnostic batteries.
@@ -59,15 +59,15 @@ LVN follows it from grade 3 to grade 10. It builds on [measurement](measurement.
 - [Clair did not significantly increase deepening of reasoning (Goal 3), with the What-if talk move rarely triggered](../claims/clair-no-effect-deepening-reasoning.md) [-M] — instruction changes it
 - [Reasoning test performance was significantly lower in the red condition (Δ = -0.34), but the omnibus test across cognitive measures was not significant](../claims/red-color-reasoning-tests-effect.md) [+W] — instruction changes it
 - [Adding a brief video case improved data exploration, theory building, and theory evaluation in postgraduate PBL](../claims/video-case-improves-cognitive-metacognitive-processes.md) [+M] — instruction changes it
-- [Explicit graphing instruction developed graphing skills while all intervention conditions facilitated conceptual knowledge acquisition in one undergraduate comparison](../claims/explicit-instruction-developed-graphing-skills.md) [+M] — instruction changes it
-- [Graphing instruction in K-12 STEM education is beneficial for student learning, improving both graph construction and graph interpretation skills](../claims/graphing-instruction-improves-construction-and-interpretation.md) [+M] — instruction changes it
-- [Manual graphing practice based on experimental data outperformed provision of computer-constructed graphs in one comparison study](../claims/manual-graphing-outperformed-computer-constructed-graphs.md) [+M] — instruction changes it
+- Explicit graphing instruction developed graphing skills while all intervention conditions facilitated conceptual knowledge acquisition in one undergraduate comparison [+M] — instruction changes it
+- Graphing instruction in K-12 STEM education is beneficial for student learning, improving both graph construction and graph interpretation skills [+M] — instruction changes it
+- Manual graphing practice based on experimental data outperformed provision of computer-constructed graphs in one comparison study [+M] — instruction changes it
 - [All three PRIMR ICT interventions (TAC tutor tablets, teacher tablets, and pupil e-readers) produced statistically significant literacy gains over the control group in grade 2](../claims/primr-ict-three-interventions-significant-literacy-gains.md) [+M] — instruction changes it
-- [CPS-ALM gains exceed EL gains on most statistical literacy indicators, but analyze-interpretation ability stays in the low category for both groups](../claims/cps-alm-literacy-indicator-n-gains-table3.md) [~M] — instruction changes it
-- [CPS-ALM instruction produces greater statistical literacy enhancement than expository learning in elementary school student teachers](../claims/cps-alm-beats-expository-statistical-literacy-n-gain.md) [+M] — instruction changes it
-- [Form Four students taught statistical reasoning with Fathom outperformed control-group students on posttest statistical reasoning scores after controlling for pretest](../claims/fathom-instruction-improves-statistical-reasoning-form-four.md) [+M] — instruction changes it
-- [The pretest covariate showed no significant effect on posttest statistical reasoning scores in the ANCOVA model](../claims/pretest-covariate-nonsignificant-fathom-ancova.md) [-M] — learners who differ on it differ in outcomes
-- [The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test](../claims/tablet-etextbook-outperformed-traditional-posttest.md) [+M] — instruction changes it
+- CPS-ALM gains exceed EL gains on most statistical literacy indicators, but analyze-interpretation ability stays in the low category for both groups [~M] — instruction changes it
+- CPS-ALM instruction produces greater statistical literacy enhancement than expository learning in elementary school student teachers [+M] — instruction changes it
+- Form Four students taught statistical reasoning with Fathom outperformed control-group students on posttest statistical reasoning scores after controlling for pretest [+M] — instruction changes it
+- The pretest covariate showed no significant effect on posttest statistical reasoning scores in the ANCOVA model [-M] — learners who differ on it differ in outcomes
+- The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test [+M] — instruction changes it
 - [Pretest scores significantly predicted posttest scores, supporting the pretest as an ANCOVA covariate in this study](../claims/pretest-covariate-significant-ancova-games-study.md) [+M] — learners who differ on it differ in outcomes
 - [Post-test comparison shows the PBL group significantly outperformed the control group on analysis, openness and justice temperaments and analysis and interpretation skills](../claims/pbl-posttest-group-differences.md) [+M] — instruction changes it
 - [Within generating, students proposed hypotheses, managed discordant information, and determined final diagnoses, with wide variation in data use](../claims/generating-hypotheses-discordant-data-final-diagnoses.md) [~M] — measured as an outcome of the instruction studied

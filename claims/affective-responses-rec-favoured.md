@@ -115,4 +115,4 @@ significantly higher for the Rec-tasks than for the Pro-tasks
 - [Students rated the helpfulness of smartphones in experimental tasks comparably to Python in programming tasks, with no significant difference](use-of-technologies-no-difference.md) — related
 - [Students taught with structured inquiry report more favourable attitudes and perceptions than conventionally taught students](structured-inquiry-favourable-student-attitudes-perceptions.md) — related
 - [Affective experience during situated collaborative problem solving is organized around a stable epistemic core linking curiosity, optimism, and confusion with short-range persistence](stable-epistemic-core-curiosity-optimism-confusion-cps.md) — related
-- [Curiosity was stimulated by both outdoor and indoor experiential programmes but not by traditional teaching methods, with the outdoor programme more effective](curiosity-experiential-not-traditional.md) — related
+- Curiosity was stimulated by both outdoor and indoor experiential programmes but not by traditional teaching methods, with the outdoor programme more effective — related

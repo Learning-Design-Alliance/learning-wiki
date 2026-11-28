@@ -17,7 +17,7 @@ sources:
 # Dedicated weekly Year 7 oracy lesson curriculum built around four units culminating in a five-minute speech
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 School 21's dedicated oracy curriculum devotes one lesson a week to teaching oracy throughout Year 7, aiming to provide students with a variety of contexts in which to develop all four skill areas of the Oracy Skills Framework. Its four units are: Finding our voice (strategies and protocols for listening, talking and group work); Performance poetry (physical and social-emotional strands); Persuasive techniques (linguistic strand, formal and informal talk scenarios); and Ignite, which prepares students for a five-minute individual talk delivered without notes to an audience. Outline plans, resources and exemplar video clips are available on the Voice 21 website.
@@ -41,9 +41,6 @@ School 21's dedicated oracy curriculum devotes one lesson a week to teaching ora
 
 ## Claims
 
-- [The prototype Oracy Assessment Toolkit gave a tentative indication that the intervention positively impacted students' oracy skills](../claims/oracy-assessment-toolkit-tentative-positive-impact.md) [+W]
-- [The oracy curriculum and resources require refinement to strengthen exploratory talk and diverse formal and informal oracy opportunities](../claims/oracy-curriculum-refinement-exploratory-talk-needed.md) [~W]
-- [Committing to oracy in every lesson gave staff and students a shared language for oracy and familiarity with talk-organising approaches](../claims/oracy-in-every-lesson-shared-language.md) [+W]
 
 ## Related Strategies
 - 

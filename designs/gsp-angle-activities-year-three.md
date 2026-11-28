@@ -16,7 +16,7 @@ sources:
 # Geometer's Sketchpad angle-identification activity sequence for Year Three pupils
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The intervention consisted of six lessons in which Year Three students used two pre-constructed Geometer's Sketchpad activities per angle concept, one on visualizing the angle and one on identifying its properties. The article states the activities were important "for the students to visualize the angles and identify the properties of angles." The control group completed the same six activities without the software. Posttests followed each lesson pair.
@@ -36,8 +36,6 @@ The intervention consisted of six lessons in which Year Three students used two 
 - van Hiele Level 1 (visualizing and recognizing angles) and Level 2 (identifying properties of right, acute, and obtuse angles)
 
 ### Claims
-- [Gsp Improves Van Hiele Levels Within Experimental Group](../claims/gsp-improves-van-hiele-levels-within-experimental-group.md) [+M]
-- [No Posttest Difference Gsp Versus Traditional](../claims/no-posttest-difference-gsp-versus-traditional.md) [~M]
 
 ## Related Designs
 - 

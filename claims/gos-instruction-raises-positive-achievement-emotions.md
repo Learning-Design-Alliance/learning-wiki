@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
 sources:
   - id: ilter-2016
-    resource: "http://ro.ecu.edu.au/ajte/vol41/iss1/3"
-    title: "İlter, İ. (2016). The Power of Graphic Organizers: Effects on Students' Word-Learning and Achievement Emotions in Social Studies. Australian Journal of Teacher Education, 41(1). http://ro.ecu.edu.au/ajte/vol41/iss1/3"
+    resource: "https://doi.org/10.14221/ajte.2016v41n1.3"
+    title: "İlter, İ. (2016). The Power of Graphic Organizers: Effects on Students' Word-Learning and Achievement Emotions in Social Studies. Australian Journal of Teacher Education, 41(1). http://ro.ecu.edu.au/ajte/vol41/iss1/3 [doi:10.14221/ajte.2016v41n1.3](https://doi.org/10.14221/ajte.2016v41n1.3)"
     author: İlter, İ
     q: 2
     i: 1
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Positive emotions of enjoyment, hope and pride were significantly higher in the graphic-organizers group than in the C(2)QU comparison group after treatment, with effect sizes d = .23 to .45. [→ İlter 2016](#ilter-2016)

@@ -17,7 +17,7 @@ sources:
 # Teach equivocal words (false friends) by embedding each target term in a short humorous story that makes the false-friend reading nonsensical
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The strategy presents each confusing L2 term inside a joke or humorous anecdote in which interpreting the word with its Spanish false-friend meaning produces an absurd utterance, as when a learner orders "rape in the sailor's way" expecting adventure and receives fish. The control condition presented the same ten pairs through direct explanation without humour. The article uses this strategy as the experimental manipulation whose delayed-retention advantage it reports.
@@ -38,10 +38,6 @@ The strategy presents each confusing L2 term inside a joke or humorous anecdote 
 
 ## Claims
 
-- [Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally](../claims/joke-telling-improves-retention-equivocal-words.md) [+M]
-- [The authors report that jokes helped learners pay more attention and increased concentration during class](../claims/jokes-increase-attention-concentration.md) [+W]
-- [Within the experimental group, female participants responded better to humour-based teaching than male participants](../claims/female-participants-respond-better-humour.md) [~W]
-- [Within the experimental groups, the humour-based memory strategy operated more efficiently with older participants than with younger ones](../claims/humour-retention-older-participants.md) [~W]
 
 ## Related Strategies
 

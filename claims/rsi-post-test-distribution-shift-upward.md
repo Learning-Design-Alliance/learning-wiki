@@ -47,7 +47,7 @@ Descriptive comparison of pre-test and post-test RSI boxplots (Figure 7) with qu
 ## Related Claims
 - [RSI scores differed from pre-test to post-test in one group with no comparison group (non-parametric Wilcoxon signed-rank test, p = 0.04776)](wilcoxon-confirms-rsi-difference.md) — related
 - [Overall knowledge test score distribution shifted upward after the A-SPIRE session (U = 995.00, P < 0.05), though the median score remained unchanged](a-spire-knowledge-test-distribution-upward-shift.md) — related
-- [Speaking-skill score distribution shifted upward from pre-test to post-test in one single-group pre-post study of integrative teaching (mean 65.75 to 76.5)](german-speaking-pre-post-descriptives.md) — related
-- [The distribution of artists named per student shifts upward under coaching-method instruction (highest 22 vs 15; lowest 9-10 vs 4-5)](coaching-method-shifts-artist-naming-distribution.md) — related
+- Speaking-skill score distribution shifted upward from pre-test to post-test in one single-group pre-post study of integrative teaching (mean 65.75 to 76.5) — related
+- The distribution of artists named per student shifts upward under coaching-method instruction (highest 22 vs 15; lowest 9-10 vs 4-5) — related
 - [Figure 2 boxplots show VR-trained students with higher median preparedness, though the article reports both lower and similar variability](figure2-preparedness-distribution.md) — related
 - [Approximately 66% of participants had higher academic stress management RSI scores at post-test than at pre-test after the multicomponent program, in one uncontrolled pre-post study](sixty-six-percent-improved-stress-management.md) — related

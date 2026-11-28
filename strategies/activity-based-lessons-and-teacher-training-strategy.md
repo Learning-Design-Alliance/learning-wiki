@@ -17,7 +17,7 @@ sources:
 # Conduct lessons using activity-based teaching and train teachers in activity-based methods to develop higher-order thinking
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that lessons be conducted using activity-based teaching to develop higher-order thinking skills, and that institutions run teacher training programs on activity-based teaching. It frames ABL as "a setup where students actively participate in the learning experience rather than sit as passive listeners", built on active student roles and collaboration. It also recommends further studies across disciplines and levels to validate the results.
@@ -40,12 +40,6 @@ The article recommends that lessons be conducted using activity-based teaching t
 
 ## Claims
 
-- [Experimental group students reported higher attention and concept understanding during activity-based lessons](../claims/abl-attention-understanding-ratings.md) [+W]
-- [Activity-based teaching engaged more students than traditional teaching in post-lesson survey ratings](../claims/abl-higher-engagement-ratings.md) [+W]
-- [Activity-based teaching produced significantly higher post-test achievement than traditional lecture instruction in a higher-secondary education course](../claims/abl-higher-posttest-achievement-than-lecture.md) [+W]
-- [Students rated activity-based lessons as more motivational than lecture-based lessons in post-lesson surveys](../claims/abl-rated-more-motivational-post-lesson.md) [+W]
-- [Control group students showed score improvement attributed to after-lecture worksheets, with some showing less improvement](../claims/control-group-worksheets-improvement.md) [~W]
-- [Students identified teacher teaching style as the top motivator and interest as the top reason for favorite subjects](../claims/teacher-style-top-motivator-survey.md) [+W]
 
 ## Related Strategies
 - 

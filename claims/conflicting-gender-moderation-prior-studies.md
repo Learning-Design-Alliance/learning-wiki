@@ -46,4 +46,4 @@ The background section attributes these conflicting gender-moderation findings t
 
 ## Related Claims
 - [Benefits of practical life exercises for attention emerge for girls but not boys](practical-life-attention-gender-effect.md) — a narrower finding that bears on this claim
-- [Switch-on Reading is almost equally effective for boys and girls (+0.26 and +0.23)](switch-on-similar-effect-boys-girls.md) — related
+- Switch-on Reading is almost equally effective for boys and girls (+0.26 and +0.23) — related

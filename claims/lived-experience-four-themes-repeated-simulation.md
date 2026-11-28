@@ -46,5 +46,5 @@ Giorgi phenomenological descriptive analysis of audio-recorded face-to-face in-d
 
 ## Related Claims
 - [Qualitative analysis of 492 participant quotes suggests the observed behavioral changes resulted from sense-making emerging from five themes about the training experience](vr-training-sense-making-five-themes.md) — related
-- [Working post-graduate nursing students' reactions to forced e-learning shifted from a predominantly emotional reaction to a more rational, analytic and realistic one over six months](emotional-to-rational-reaction-shift-forced-elearning.md) — related
+- Working post-graduate nursing students' reactions to forced e-learning shifted from a predominantly emotional reaction to a more rational, analytic and realistic one over six months — related
 - [Student interviews yielded three themes: emotions, feelings of being a doctor, and interactions with simulated participants](student-interview-themes-communication-curriculum.md) — related

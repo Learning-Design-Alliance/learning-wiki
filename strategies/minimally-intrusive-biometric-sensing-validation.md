@@ -17,7 +17,7 @@ sources:
 # Design multimodal biometric sensing deployments to be minimally intrusive and validated against educational outcomes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 3 studies (1 review, 1 design, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (1 design, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The review's guidance for future multimodal sensing work is to prioritize minimally intrusive approaches: remote eye-tracking for screen-based tasks, wrist-worn sensors for physiological data, and optional EEG only when research questions justify complexity. Validation must link sensor-derived metrics to meaningful educational outcomes through careful triangulation with performance data and teacher observations. The review frames this as the condition under which multimodal sensing can fulfill its potential for understanding and supporting elementary STEM learning.
@@ -39,7 +39,6 @@ The review's guidance for future multimodal sensing work is to prioritize minima
 
 ## Claims
 
-- [Multimodal sensor fusion outperforms single sensors for detecting learner states, yet few studies integrate continuous biometric monitoring with elementary learning outcomes](../claims/multimodal-fusion-outperforms-single-sensors-lab-classroom-gap.md) [~W]
 - [Chest-worn ECG provides the strongest cardiac-sensing performance for attention-difficulty prediction, and fusing all cardiac streams does not improve upon chest ECG alone](../claims/chest-ecg-strongest-cardiac-engagement-signal.md) [+W]
 - [Predictive performance of sensor configurations does not change monotonically with the number of sensing streams; preferred configuration depends on target metric and sensing cost](../claims/sensor-stream-performance-non-monotonic.md) [+W]
 - [Metacognition assessment is shifting from self-report questionnaires toward process-oriented multimodal methods, which face validity and data-alignment challenges](../claims/process-oriented-metacognition-assessment-shift.md) [~W]

@@ -45,8 +45,8 @@ A truncated three-month pilot of the first year of the intervention with 17 inte
 
 
 ## Related Claims
-- [Prior implementation studies and a single-case design indicate FUSION is a feasible, usable Tier 2 intervention with promise for improving student math achievement](fusion-feasible-usable-promise.md) — a broader claim this one bears on
+- Prior implementation studies and a single-case design indicate FUSION is a feasible, usable Tier 2 intervention with promise for improving student math achievement — a broader claim this one bears on
 - [Simulation interventions showed positive usability and feasibility, with technical preparation needs sometimes causing non-completion](usability-feasibility-technical-issues.md) — a broader claim this one bears on
 - [First Step was implemented with high fidelity and dosage for the at-risk-for-ASD subsample, indicating feasibility](first-step-fidelity-feasibility-asd-subsample.md) — a broader claim this one bears on
 - [MAST is feasible for delivery by teachers, with four of five schools delivering all key components consistently](mast-feasible-teacher-delivery-fidelity.md) — a broader claim this one bears on
-- [The process evaluation found ThinkForward feasible to deliver, with teachers reporting benefits for intervention pupils' behaviour](thinkforward-process-evaluation-feasibility.md) — a broader claim this one bears on
+- The process evaluation found ThinkForward feasible to deliver, with teachers reporting benefits for intervention pupils' behaviour — a broader claim this one bears on

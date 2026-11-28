@@ -45,10 +45,10 @@ Theoretical hypothesis advanced from the authors' data on students and physicist
 
 
 ## Related Claims
-- [Expert physicists apply matter-based predicates to non-material concepts in professional discourse](experts-use-matter-predicates-for-nonmaterial-concepts.md) — related
-- [Everyday language routinely and productively crosses ontological categories](everyday-language-crosses-ontological-categories.md) — related
-- [Experts' ontological choices about the same physical phenomenon are context-dependent](expert-ontological-choices-context-dependent.md) — related
-- [Neither blood circulation nor diffusion has an inherent correct ontology; predicates from both direct and emergent process categories apply to each](blood-flow-diffusion-no-inherent-ontology.md) — related
+- Expert physicists apply matter-based predicates to non-material concepts in professional discourse — related
+- Everyday language routinely and productively crosses ontological categories — related
+- Experts' ontological choices about the same physical phenomenon are context-dependent — related
+- Neither blood circulation nor diffusion has an inherent correct ontology; predicates from both direct and emergent process categories apply to each — related
 - [Students overextend and misapply metaphorical systems in physicists' language, and some QM difficulties can be explained as difficulties with language](students-overextend-physics-metaphors.md) — related
 - [The authors interpret the observed difficulties as underlyingly a failure to understand how different reference values for potential energy affect the description of energy and motion](reference-value-misunderstanding-underlies-ped-difficulties.md) — related
 - [Physicists and mathematicians tend to interpret the same symbolic function differently, as shown by the coordinate-transformation 'shibboleth' problem](corinnes-shibboleth-physicist-mathematician-contrast.md) — related

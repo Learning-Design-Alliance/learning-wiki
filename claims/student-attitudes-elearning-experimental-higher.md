@@ -46,7 +46,7 @@ Two student questionnaires (12 items for the control group, 13 for the experimen
 
 ## Related Claims
 - [Cignition group tutoring produced slightly higher math confidence and enjoyment than control in an RCT](cignition-tutoring-confidence-enjoyment-gains.md) — possibly the same claim (merge candidate)
-- [Students taught with Microsoft Mathematics reported more positive mathematics and computer confidence attitudes than control students](microsoft-mathematics-positive-confidence-attitudes.md) — related
-- [Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall](positive-student-attitudes-toward-kahoot-gamification.md) — related
-- [Students with SLD express positive opinions about science concept instruction based on the keyword strategy](positive-social-validity-keyword-strategy.md) — related
+- Students taught with Microsoft Mathematics reported more positive mathematics and computer confidence attitudes than control students — related
+- Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall — related
+- Students with SLD express positive opinions about science concept instruction based on the keyword strategy — related
 - [Most students expressed positive attitudes toward ILC tasks, integration, and laboratory procedures](ilc-positive-student-perceptions.md) — related

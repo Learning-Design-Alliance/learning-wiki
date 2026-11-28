@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2023
 sources:
   - id: rogers-kaliisa-2023
-    resource: "https://laka.ub.uni-siegen.de/index.php/laka/article/view/23"
-    title: "Rogers Kaliisa, Kamila Misiejuk, Sonsoles López-Pernas, Mohammad Khalil, Mohammed Saqr. (2023). Have Learning Analytics Dashboards Lived Up to the Hype? A Systematic Review of Impact on Students' Achievement, Motivation, Participation and Attitude. Journal of Learning Analytics. https://laka.ub.uni-siegen.de/index.php/laka/article/view/23"
+    resource: "https://doi.org/10.1145/3636555.3636884"
+    title: "Rogers Kaliisa, Kamila Misiejuk, Sonsoles López-Pernas, Mohammad Khalil, Mohammed Saqr. (2023). Have Learning Analytics Dashboards Lived Up to the Hype? A Systematic Review of Impact on Students' Achievement, Motivation, Participation and Attitude. Journal of Learning Analytics. https://laka.ub.uni-siegen.de/index.php/laka/article/view/23 [doi:10.1145/3636555.3636884](https://doi.org/10.1145/3636555.3636884)"
     author: Rogers Kaliisa, Kamila Misiejuk, Sonsoles López-Pernas, Mohammad Khalil, Mohammed Saqr
     q: 2
     i: "?"

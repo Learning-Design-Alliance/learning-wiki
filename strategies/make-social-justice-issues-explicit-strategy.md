@@ -17,7 +17,7 @@ sources:
 # Make social justice issues explicit by assigning critical literature and guiding questions alongside experiential activities in teacher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that teacher educators explicitly focus students' thinking on social justice issues, since without critical readings and guiding questions many students are unlikely to encounter them. They suggest incorporating "social justice issues related specifically to the politics of language" into curriculum and using a beginning-of-course survey plus the end-of-course linguistic activity to gauge shifts in students' thinking.
@@ -40,8 +40,6 @@ The authors recommend that teacher educators explicitly focus students' thinking
 
 ## Claims
 
-- [Pre-service teachers required to read critical literature and reflect through guiding questions show greater awareness of the political aspects of language than those who are not](../claims/guided-reflection-critical-literature-raise-politics-of-language-awareness.md) [+M]
-- [Critical awareness of the politics of language did not necessarily carry over into pre-service teachers' thinking about literacy education for language minority students](../claims/politics-of-language-awareness-does-not-transfer-to-practice.md) [~M]
 
 ## Related Strategies
 

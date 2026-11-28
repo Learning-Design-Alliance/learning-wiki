@@ -46,4 +46,4 @@ Descriptive report of a follow-up in-class graphical formative assessment questi
 
 ## Related Claims
 - [Open-format formative assessment questions reveal student misconceptions and gaps in calculus fluency in an undergraduate electromagnetics course](open-format-questions-reveal-student-thinking-electromagnetics.md) — related
-- [Student drawings alone can mislead teachers about students' knowledge; accompanying text or discussion can turn a carelessly drawn sketch into a correct answer](drawings-alone-insufficient-assessment.md) — related
+- Student drawings alone can mislead teachers about students' knowledge; accompanying text or discussion can turn a carelessly drawn sketch into a correct answer — related

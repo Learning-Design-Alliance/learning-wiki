@@ -17,7 +17,7 @@ sources:
 # Affective-environment approaches: Humanistic teaching and Suggestopedia frame humor and song as anxiety-reducing aids to language learning
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article situates humor and song within two approaches that prioritize a relaxed classroom atmosphere. Humanistic teaching "tries to secure a positive atmosphere before a learner begins an effort", with eradication of anxiety as a milestone. Suggestopedia uses "a relaxation session for unconscious assimilation of the lesson materials", in which music increases self-esteem and energizes learners. The study's humorous-song treatment is framed as an application of this affective perspective, chosen because the indirect, environment-focused perspective on humor has proven more fruitful in measurable effects.
@@ -38,7 +38,6 @@ The article situates humor and song within two approaches that prioritize a rela
 - reduced language-learning anxiety and stress
 
 ### Claims
-- [EFL learners who listened to humorous songs gained significantly on a listening comprehension test while a control group did not, though the groups were not compared directly](../claims/humorous-song-improves-efl-listening-comprehension.md) [+W]
 
 ## Related Designs
 

@@ -17,7 +17,7 @@ sources:
 # Embed research methods and creative activity across physics studies to strengthen competency formation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the experiment's findings, the authors identify ways to improve the process of forming experimental research competencies of students studying physics at the undergraduate level: to continue introducing modern research methods into all academic studies including practical physics, to increase students' creative activity in learning general physics, and to ensure thematic unity of learning and research and scientific-research work of students at different courses. The strategy treats the laboratory course as one component of a broader integration of research activity into the curriculum.
@@ -40,7 +40,6 @@ Based on the experiment's findings, the authors identify ways to improve the pro
 
 ## Claims
 
-- [After the experiment, the experimental group showed higher levels of formedness of research competencies than the control group across assessment tasks](../claims/experimental-group-higher-formedness-post-experiment.md) [+W]
 
 ## Related Strategies
 

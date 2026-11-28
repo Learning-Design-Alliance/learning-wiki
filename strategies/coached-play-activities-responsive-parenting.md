@@ -17,7 +17,7 @@ sources:
 # Use coached, developmentally appropriate play activities with caregivers to promote responsive parenting in low-resource settings
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's intervention strategy has primary caregivers instructed to try an age-appropriate activity with the child while community health workers coach them and provide feedback to enhance interaction quality, reinforced through monthly group community meetings. The authors report this approach produced sustained impacts on social skills and behavior problems in the preschool period and suggest "parenting interventions can have lasting and meaningful impacts on children's school readiness, even in highly disadvantaged contexts where parents have low levels of education themselves".
@@ -39,11 +39,6 @@ The article's intervention strategy has primary caregivers instructed to try an 
 
 ## Claims
 
-- [Home environment quality mediates the intervention's effects on children's social-emotional outcomes at age four](../claims/home-environment-mediation-social-emotional-outcomes.md) [+W]
-- [Home environment quality at age four predicts children's behavior problems and social skills](../claims/home-environment-predicts-social-emotional-age-4.md) [+W]
-- [The responsive stimulation intervention is directly associated with children's social skills but not behavior problems at age four](../claims/responsive-stimulation-direct-effect-social-skills-age-4.md) [+W]
-- [A responsive stimulation intervention delivered from birth to age two is significantly associated with home environment quality at age two in rural Pakistan](../claims/responsive-stimulation-improves-home-environment-age-2.md) [+W]
-- [The zero-to-two responsive stimulation intervention shows sustained impacts on social skills and behavior problems into the preschool period despite severe disadvantage](../claims/sustained-impacts-early-intervention-preschool-period.md) [+W]
 
 ## Related Strategies
 

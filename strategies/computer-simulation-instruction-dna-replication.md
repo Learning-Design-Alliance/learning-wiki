@@ -17,7 +17,7 @@ sources:
 # Use computer simulation-based instruction to teach complex biology concepts such as DNA replication and transcription
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 3 studies (2 causal, 1 qualitative), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends Computer Simulation Instruction strategy as a tool to make difficult biology concepts easier and more concrete for learners. It states it is "pertinent to provide tools that can make teaching and learning difficult biology conce pts such as genetics easier and concrete", and implemented this by teaching undergraduate education students DNA replication and transcription concepts with computer simulations instead of blackboard lecture. The strategy was evaluated against a lecture-method control with pre- and post-tests and a semi-structured interview.
@@ -39,10 +39,6 @@ The article recommends Computer Simulation Instruction strategy as a tool to mak
 
 ## Claims
 
-- [Female biology education students' academic achievement in DNA replication increased significantly more than male students'](../claims/female-students-greater-dna-achievement-gain.md) [+M]
-- [Simulation-based teaching produced significantly higher post-test scores across fill-in-the-blanks, matching, and short-answer test sections](../claims/simulation-biology-section-level-gains.md) [+M]
-- [Education students taught DNA replication with simulation-based instruction achieved significantly higher post-test scores than students taught by traditional lecture methods](../claims/simulation-teaching-higher-dna-replication-posttest.md) [+M]
-- [Simulation-based teaching produced significantly higher retention scores in DNA replication than conventional lecture teaching](../claims/simulation-teaching-higher-dna-retention.md) [+M]
 - [Simulation-based biology teaching produced significantly higher post-test success scores than traditional teaching methods for education students.](../claims/simulation-biology-higher-posttest-success.md) [+M]
 - [Students recommend integrating computer-based simulation cases into each course to make learning more concrete](../claims/students-recommend-simulation-in-each-course.md) [+M]
 

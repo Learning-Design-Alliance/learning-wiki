@@ -17,7 +17,7 @@ sources:
 # Train teachers in computerized educational software and equip computer labs for Arabic grammar teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 In light of the study's results, the researchers recommend that education stakeholders "work on the training of teachers on new methods of teaching , such as the use of computerized educational software" to help increase student motivation, and that teachers be provided with a computer lab with special applications and devices for teaching and learning Arabic grammar. This follows from the experimental group's significantly higher adjusted achievement.
@@ -40,7 +40,6 @@ In light of the study's results, the researchers recommend that education stakeh
 
 ## Claims
 
-- [Intermediate first-grade students taught Arabic grammar with a computerized program achieved significantly higher adjusted scores than students taught the usual way](../claims/computerized-program-arabic-grammar-achievement-iraq.md) [+W]
 
 ## Related Strategies
 

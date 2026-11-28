@@ -17,7 +17,7 @@ sources:
 # Synectics-based one-day experiential workshop for team creative skills
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A one-day workshop pattern using the Synectics creative problem-solving approach: an ice breaker to create a collaborative climate, explanation of Synectics principles, split-group experiential learning exercises, and team practice with creative techniques such as "brainstorming, excursions and metaphors". Experiential learning and reflective practice are used for creative problem-solving, with opportunities for teams to practice newly acquired skills during the workshop itself.
@@ -38,9 +38,6 @@ A one-day workshop pattern using the Synectics creative problem-solving approach
 - novel and adaptive thinking
 
 ### Claims
-- [Synectics Improves Teamwork Skills Retained](../claims/synectics-improves-teamwork-skills-retained.md) [+M]
-- [Synectics Improves Problem Solving Skills Retained](../claims/synectics-improves-problem-solving-skills-retained.md) [+M]
-- [Synectics Improves Supportive Communication Skills](../claims/synectics-improves-supportive-communication-skills.md) [+M]
 
 ## Related Designs
 - 

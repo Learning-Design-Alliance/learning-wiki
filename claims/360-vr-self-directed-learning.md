@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2020
 sources:
   - id: araiza-alba-2020
-    resource: "https://www.lsv.com.au/vr"
-    title: "Araiza-Alba, P., Keane, T., Matthews, B., Simpson, K., Strugnell, G., Chen, W. S., & Kaufman, J. (2020). The potential of 360-degree Virtual Reality videos to teach water-safety skills to children. https://www.lsv.com.au/vr"
+    resource: "https://doi.org/10.35542/osf.io/4r36v"
+    title: "Araiza-Alba, P., Keane, T., Matthews, B., Simpson, K., Strugnell, G., Chen, W. S., & Kaufman, J. (2020). The potential of 360-degree Virtual Reality videos to teach water-safety skills to children. https://www.lsv.com.au/vr [doi:10.35542/osf.io/4r36v](https://doi.org/10.35542/osf.io/4r36v)"
     author: "Araiza-Alba, P., Keane, T., Matthews, B., Simpson, K., Strugnell, G., Chen, W. S., & Kaufman, J."
     q: 3
     i: "?"

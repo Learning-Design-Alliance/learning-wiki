@@ -45,8 +45,8 @@ Wilcoxon signed-rank test on the single interest item in the same 28-student one
 
 
 ## Related Claims
-- [Self-reported sympathy and interest toward mathematics on the paired interest/love items differed significantly from pre-test to post-test after Second Life-based instruction, with post-test scores favored in one uncontrolled pre-post study (z=3.01, p<.05)](sl-math-robot-interest-love-pair-increase.md) — possibly the same claim (merge candidate)
-- [Students' self-reported wishes to reserve time for and gain advanced information about mathematics were significantly higher at post-test than at pre-test after Second Life-based instruction, in one uncontrolled pre-post study (z=2.82, p<.05)](sl-math-robot-time-advanced-info-pair-increase.md) — related
-- [Students' self-rated fear of mathematics did not change significantly from pre-test to post-test after Second Life-based mathematics instruction, in one uncontrolled pre-post study (z=1.93, p>.05)](sl-math-robot-fear-item-no-effect.md) — related
-- [Self-reported answers to the paired learn/fear items did not change significantly from pre-test to post-test in one group with no comparison group after Second Life-based instruction (z=1.85, p>.05)](sl-math-robot-learn-fear-pair-no-effect.md) — related
-- [A one-group pretest-posttest study found no significant difference in total mathematics attitude scores before and after Second Life-based instruction](sl-math-robot-total-attitude-no-significant-difference.md) — related
+- Self-reported sympathy and interest toward mathematics on the paired interest/love items differed significantly from pre-test to post-test after Second Life-based instruction, with post-test scores favored in one uncontrolled pre-post study (z=3.01, p<.05) — possibly the same claim (merge candidate)
+- Students' self-reported wishes to reserve time for and gain advanced information about mathematics were significantly higher at post-test than at pre-test after Second Life-based instruction, in one uncontrolled pre-post study (z=2.82, p<.05) — related
+- Students' self-rated fear of mathematics did not change significantly from pre-test to post-test after Second Life-based mathematics instruction, in one uncontrolled pre-post study (z=1.93, p>.05) — related
+- Self-reported answers to the paired learn/fear items did not change significantly from pre-test to post-test in one group with no comparison group after Second Life-based instruction (z=1.85, p>.05) — related
+- A one-group pretest-posttest study found no significant difference in total mathematics attitude scores before and after Second Life-based instruction — related

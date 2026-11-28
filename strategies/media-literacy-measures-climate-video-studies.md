@@ -17,7 +17,7 @@ sources:
 # Incorporate media literacy measures and explicit nature-of-science instruction in climate change media studies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that future studies of climate change media incorporate an overall measure of media literacy, per Cooper (2011), to explore its role in student knowledge and attitudes, including whether interventions differentially affect media literacy for students of different worldviews given the backfire effect. They also suggest that "explicit instruction on the nature of science, specifically the role of evidence in supporting ideas, may be a helpful approach for maximizing the effectiveness of evidence-based instruction."
@@ -40,9 +40,6 @@ The authors recommend that future studies of climate change media incorporate an
 
 ## Claims
 
-- [Comedic and authoritative scientific videos produced no significant difference in students' climate change knowledge or attitudes](../claims/comedy-vs-authoritative-video-no-knowledge-attitude-difference.md) [~W]
-- [Students perceived authoritative IPCC videos as more likely to influence voting than comedic videos](../claims/ipcc-videos-perceived-more-vote-influential.md) [+W]
-- [Self-reported understanding of climate change correlates only weakly with measured climate science knowledge](../claims/weak-correlation-self-reported-measured-climate-knowledge.md) [+W]
 
 ## Related Strategies
 - 

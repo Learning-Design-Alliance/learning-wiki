@@ -12,8 +12,8 @@ newest_evidence: 2012
 recheck_by: 2017
 sources:
   - id: rowe-meredith-l-2012
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3440540/"
-    title: "Rowe Meredith L. (2012). A longitudinal investigation of the role of quantity and quality of child-directed speech in vocabulary development. Child development. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3440540/"
+    resource: "https://doi.org/10.1111/j.1467-8624.2012.01805.x"
+    title: "Rowe Meredith L. (2012). A longitudinal investigation of the role of quantity and quality of child-directed speech in vocabulary development. Child development. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3440540/ [doi:10.1111/j.1467-8624.2012.01805.x](https://doi.org/10.1111/j.1467-8624.2012.01805.x)"
     author: Rowe Meredith L.
     q: 2
     i: "?"

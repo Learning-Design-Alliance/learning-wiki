@@ -46,6 +46,6 @@ Theoretical position on the body-mind parallelism question. The author believes 
 
 ## Related Claims
 - [Physical (cephalometric) indices of intelligence have only very limited practical application despite real organ-function correlations](cephalometry-limited-intelligence-index.md) — related
-- [Cross-sectional measurements of children of the same age may yield spurious growth facts because of great individual differences](cross-sectional-growth-facts-may-be-spurious-individual-differences.md) — related
-- [Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier](average-superior-mental-curves-diverge.md) — related
-- [Physiologically accelerated children are mentally accelerated: height correlates with mental age +0.53 for 49 girls with age held constant](physiological-acceleration-mental-acceleration.md) — related
+- Cross-sectional measurements of children of the same age may yield spurious growth facts because of great individual differences — related
+- Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier — related
+- Physiologically accelerated children are mentally accelerated: height correlates with mental age +0.53 for 49 girls with age held constant — related

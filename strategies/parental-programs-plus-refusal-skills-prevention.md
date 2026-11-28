@@ -17,7 +17,7 @@ sources:
 # Combine adolescent alcohol interventions with parental educational programs and refusal-skills training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that school-based alcohol prevention pair adolescent sessions with parent-focused education and explicit refusal-skills training. It states that "the delivery of parental educational programs in conjunction with adolescent interventions may maximize the effectiveness of preventive efforts", and that parental monitoring and modelling moderate drinking shape teens' attitudes. It also suggests role-plays to practise refusal skills and booster sessions.
@@ -41,10 +41,6 @@ The article recommends that school-based alcohol prevention pair adolescent sess
 
 ## Claims
 
-- [The brief Alcohol Expectancy Challenge produced no significant between-group reductions in alcohol consumption at 1, 2 or 4 months post-intervention](../claims/aec-no-between-group-consumption-reduction.md) [+M]
-- [Within the intervention group alcohol consumption fell significantly at 1 and 2 months but not at 4 months, while the control group significantly increased consumption at 4 months](../claims/aec-prevented-consumption-increase-control-group.md) [+M]
-- [The AEC intervention significantly lowered positive alcohol expectancy scores (Scales 2, 3 and 7) relative to control immediately after and at 4 months post-intervention, but not arousal expectancies (Scale 6)](../claims/aec-reduced-positive-expectancy-scores.md) [+M]
-- [The article argues that challenging alcohol expectancies alone may be insufficient, and that drinking refusal self-efficacy is a more salient cognitive construct to target](../claims/refusal-self-efficacy-more-salient-than-expectancies.md) [+W]
 
 ## Related Strategies
 

@@ -46,7 +46,7 @@ McNemar's test comparisons of maximum-score proportions in the intervention arm 
 
 ## Related Claims
 - [After intervention, the control arm achieved significantly more maximum scores in conjunctival suturing than the intervention arm had at the same point](conjunctival-suturing-maximum-score-between-arm-difference.md) — related
-- [One month after simulation training for cardiac arrest, residents in the ACR group had scores that fell significantly from the initial assessment to the one-month assessment for all skill levels except defibrillation mastery, whose scores rose, in a within-group pre-post comparison](cardiac-arrest-simulation-skills-decline-one-month.md) — related
+- One month after simulation training for cardiac arrest, residents in the ACR group had scores that fell significantly from the initial assessment to the one-month assessment for all skill levels except defibrillation mastery, whose scores rose, in a within-group pre-post comparison — related
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Social media use rose sharply during the workshop (d = .954) but significantly declined in the following three months (d = .553), though remaining above baseline at 4 months](social-media-use-gains-not-sustained-after-training.md) — related
 - [Nursing students' knowledge of bleeding control rose from pre-training to immediately post-training and remained above pre-training levels at three months after training with a low-cost haemorrhage-control task simulator in a high-fidelity scenario, in one uncontrolled pre-post study](task-simulator-improves-bleeding-control-knowledge.md) — related

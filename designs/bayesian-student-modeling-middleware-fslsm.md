@@ -17,7 +17,7 @@ sources:
 # Bayesian student modeling middleware based on FSLSM with dynamic threshold updating
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 theoretical), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A machine-learning student modeling middleware that records "the learning scene itself, the usage of mouse and keyboard, and the period of time that the learning scene is active" as three evidence nodes and processes them with combined predictive and diagnostic reasoning in a Bayesian network. Conditional probability table values were assigned manually in parallel to simulation results with virtual students. Threshold labels for mouse–keyboard use and playtimes were initialized with four students and then dynamically updated with every student processed, addressing concept drift.
@@ -40,7 +40,6 @@ A machine-learning student modeling middleware that records "the learning scene 
 
 - [Bayesian Diagnosis 41 54 Percent](../claims/bayesian-diagnosis-41-54-percent.md) [+M]
 - [Verbal Active Learner Diagnosis Rates](../claims/verbal-active-learner-diagnosis-rates.md) [+M]
-- [Dynamic belief networks provide a theoretically-sound way to update the student model](../claims/dynamic-belief-networks-update-student-model.md) [+W]
 
 ## Related Designs
 

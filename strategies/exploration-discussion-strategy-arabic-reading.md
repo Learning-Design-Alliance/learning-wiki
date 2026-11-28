@@ -17,7 +17,7 @@ sources:
 # Use the exploration strategy: have students discuss, criticize and review ideas in the material before seeking knowledge
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The exploration strategy has the teacher treat information as a formation trial to reach new knowledge, letting students guess, shape assumptions and go beyond the presented material. In this study the researcher "gave the students the opportunity to discuss opinions, ideas and beliefs that were mentioned in the material" and to criticize and review them, which the author credits for the significant gains in analytical reading and linguistic intelligence.
@@ -39,8 +39,6 @@ The exploration strategy has the teacher treat information as a formation trial 
 
 ## Claims
 
-- [The exploration strategy produced statistically significant post-test gains in analytical reading over traditional teaching among second middle grade female students](../claims/exploration-strategy-improves-analytical-reading-najran.md) [+W]
-- [The exploration strategy produced statistically significant post-test gains in linguistic intelligence over traditional teaching among second middle grade female students](../claims/exploration-strategy-improves-linguistic-intelligence.md) [+W]
 
 ## Related Strategies
 

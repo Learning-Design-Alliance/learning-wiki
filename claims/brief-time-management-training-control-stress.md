@@ -45,6 +45,6 @@ The article reports, citing Häfner et al., small prior interventions outside th
 
 
 ## Related Claims
-- [In Study 1 the treatment group reported a significant decrease in stress while the control group reported no change](stress-decrease-time-management-intervention.md) — a narrower finding that bears on this claim
+- In Study 1 the treatment group reported a significant decrease in stress while the control group reported no change — a narrower finding that bears on this claim
 - [In Study 1 the treatment group's self-assessed meeting-deadlines skill decreased while the control group's increased, suggesting calibration of overconfidence](meeting-deadlines-self-assessment-calibration.md) — a narrower finding that bears on this claim
 - [The authors hypothesize a possible vicious cycle in which stress-induced self-control losses generate further stressful life events](stress-self-control-vicious-cycle-hypothesis.md) — related

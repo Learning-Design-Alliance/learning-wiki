@@ -46,7 +46,7 @@ Bonferroni follow-up comparisons after repeated measures ANOVA in the 36-student
 
 ## Related Claims
 - [A second training session two days later further increases reasoning accuracy beyond the first session, though less strongly](second-training-session-further-boosts-accuracy.md) — related
-- [First-pass recall accuracy rises while trials-to-criterion and exposure duration fall across the three weekly relearning sessions](relearning-session-gains-recall-trials-exposure.md) — related
+- First-pass recall accuracy rises while trials-to-criterion and exposure duration fall across the three weekly relearning sessions — related
 - [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — related
 - [Both online and offline FMA-LE training groups significantly improved overall scoring accuracy from first practice to final test](fma-le-scoring-accuracy-improves-with-training.md) — related
 - [Trainees' suture ligation times fell across three remote training sessions in a single-group pre-post study](suture-time-improves-across-sessions.md) — related

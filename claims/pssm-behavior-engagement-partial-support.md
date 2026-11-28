@@ -11,24 +11,24 @@ evidence_strength: mixed
 newest_evidence: 1994
 sources:
   - id: hagborg-1994
-    resource: "https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students"
-    title: "Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students"
+    resource: "https://doi.org/10.1177/073428299401200401"
+    title: "Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students [doi:10.1177/073428299401200401](https://doi.org/10.1177/073428299401200401)"
     author: Winston J. Hagborg
     q: 2
     i: "?"
     kind: associational
     rigour: 2
   - id: hagborg-1994-2
-    resource: "https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students"
-    title: "Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students"
+    resource: "https://doi.org/10.1177/073428299401200401"
+    title: "Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students [doi:10.1177/073428299401200401](https://doi.org/10.1177/073428299401200401)"
     author: Winston J. Hagborg
     q: 2
     i: "?"
     kind: associational
     rigour: 2
   - id: hagborg-1994-3
-    resource: "https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students"
-    title: "Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students"
+    resource: "https://doi.org/10.1177/073428299401200401"
+    title: "Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students [doi:10.1177/073428299401200401](https://doi.org/10.1177/073428299401200401)"
     author: Winston J. Hagborg
     q: 2
     i: "?"
@@ -51,7 +51,7 @@ sources:
 
 ### Hagborg 1994
 
-Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students
+Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students [doi:10.1177/073428299401200401](https://doi.org/10.1177/073428299401200401)
 
 `q2 · i?` · `associational · r2`
 
@@ -61,7 +61,7 @@ Discussion-section integration of Study 1 findings from 50 eighth-graders whose 
 
 ### Hagborg 1994 (2)
 
-Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students
+Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students [doi:10.1177/073428299401200401](https://doi.org/10.1177/073428299401200401)
 
 `q2 · i?` · `associational · r2`
 
@@ -71,7 +71,7 @@ Discussion-section summary of the two studies' correlates of school membership; 
 
 ### Hagborg 1994 (3)
 
-Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students
+Winston J. Hagborg. (1994). An Exploration of School Membership among Middle- and High-School Students. Journal of Psychoeducational Assessment. https://eric.ed.gov/?q=An+Exploration+of+School+Membership+among+Middle-+and+High-School+Students [doi:10.1177/073428299401200401](https://doi.org/10.1177/073428299401200401)
 
 `q2 · i?` · `associational · r2`
 

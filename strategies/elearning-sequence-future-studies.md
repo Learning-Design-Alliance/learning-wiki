@@ -17,7 +17,7 @@ sources:
 # Vary the sequence of traditional learning and e-learning in blended course design
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study delivered e-learning after traditional learning because e-learning "was considered as a supporting learning tool that was provided after class." The authors suggest future studies consider e-learning as a tool for course preview, so that "the sequence of the learning activities in future studies can be that e -learning comes before traditional learning," and that results from both sequences be compared and examined. This treats sequencing of blended components as a design variable worth testing.
@@ -38,11 +38,6 @@ The study delivered e-learning after traditional learning because e-learning "wa
 
 ## Claims
 
-- [Blended e-learning did not significantly affect vocational students' achievement test scores compared with traditional learning after five weeks](../claims/blended-elearning-no-achievement-test-difference.md) [+W]
-- [Blended e-learning significantly raised students' overall self-assessment scores relative to traditional learning (η2 = .129)](../claims/blended-elearning-overall-self-assessment-higher.md) [+W]
-- [Blended e-learning students reported significantly higher self-assessed cognition and skill than traditional-learning students, with no significant difference in attitude](../claims/blended-elearning-self-assessment-cognition-skill.md) [+W]
-- [Students' self-assessment scores rose significantly from before to after studying through blended e-learning, with medium-to-large gains on all three aspects](../claims/self-assessment-gains-after-blended-elearning.md) [+W]
-- [The self-assessment questionnaire measuring cognition, skill, and attitude showed good validity and reliability in this sample](../claims/self-assessment-questionnaire-csa-validity-reliability.md) [+W]
 
 ## Related Strategies
 

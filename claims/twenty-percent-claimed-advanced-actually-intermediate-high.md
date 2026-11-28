@@ -45,4 +45,4 @@ The authors assessed learner proficiency against ACTFL criteria. They report tha
 
 
 ## Related Claims
-- [Nine of ten scored treatment-group participants performed at high-intermediate or advanced ESL reading comprehension levels on the TABE-CLAS-E posttest](treatment-tabe-reading-proficiency-levels.md) — related
+- Nine of ten scored treatment-group participants performed at high-intermediate or advanced ESL reading comprehension levels on the TABE-CLAS-E posttest — related

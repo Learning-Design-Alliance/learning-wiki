@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2020
 sources:
   - id: evelyn-ezikwelu-2020
-    resource: "https://www.iastatedigitalpress.com/jctp/"
-    title: "Evelyn Ezikwelu. (2020). Institutional Racism and Campus Racial Climate: Struggles for Sense of Belonging Among Black Students in K-12 Public Schools. Journal of Critical Thought and Praxis, 10(1). https://www.iastatedigitalpress.com/jctp/"
+    resource: "https://doi.org/10.31274/jctp.11554"
+    title: "Evelyn Ezikwelu. (2020). Institutional Racism and Campus Racial Climate: Struggles for Sense of Belonging Among Black Students in K-12 Public Schools. Journal of Critical Thought and Praxis, 10(1). https://www.iastatedigitalpress.com/jctp/ [doi:10.31274/jctp.11554](https://doi.org/10.31274/jctp.11554)"
     author: Evelyn Ezikwelu
     q: 2
     i: "?"
@@ -55,5 +55,5 @@ The review reports, citing Hausmann et al. (2007), an experimental study finding
 - [Racism has negative psychological implications for Black students' sense of belonging, self-identity, and academic success in schools](racism-psychological-implications-belonging.md) — related
 - [Underrepresented racial and first-generation students systematically report fewer institutional belonging opportunities than white and continuing-generation peers](underrepresented-students-fewer-belonging-affordances.md) — related
 - [Campus symbols such as antebellum architecture signal belonging to White and high-SES students and unwelcomeness to marginalized students](campus-symbols-signal-unwelcomeness-to-marginalized-students.md) — related
-- [Racism in public schools drives African American families toward homeschooling](racism-drives-african-american-homeschooling.md) — related
+- Racism in public schools drives African American families toward homeschooling — related
 - [Peer-to-peer meetings between hybrid and on-campus students and twice-monthly on-campus days fostered students' sense of integration and inclusion](peer-to-peer-meetings-foster-integration.md) — related

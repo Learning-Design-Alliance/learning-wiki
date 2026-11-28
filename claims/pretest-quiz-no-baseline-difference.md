@@ -65,4 +65,4 @@ Within the 2017 cohort, the pre-test was analysed for bias between the video and
 
 ## Related Claims
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
-- [The experimental and control groups differed significantly on the pre-test before the intervention](kahoot-study-unequal-pretest-scores.md) — reports the opposite
+- The experimental and control groups differed significantly on the pre-test before the intervention — reports the opposite

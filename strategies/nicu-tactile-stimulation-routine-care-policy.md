@@ -17,7 +17,7 @@ sources:
 # NICUs adopt tactile stimulation as routine care policy and train pediatric nurses in its application
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's own recommendations call for institutional and workforce changes: "Health care institutions such as Neonatal Intensive Care Unit (NICU), should include in their policies neonatal stimulation especially tactile st imulation as a routine care interventions for stabl e premature infants." It further recommends educational programs to build nurses' skills, reflecting the stated nursing role of implementing tactile stimulation techniques within the comprehensive nursing care plan and providing customized stimulation based on each infant's needs.
@@ -38,7 +38,6 @@ The article's own recommendations call for institutional and workforce changes: 
 
 ## Claims
 
-- [Premature infants receiving tactile stimulation show significantly better habituation and social interactive scores than controls after 5 days and on discharge](../claims/tactile-stimulation-better-habituation-social-interactive.md) [+W]
 
 ## Related Strategies
 

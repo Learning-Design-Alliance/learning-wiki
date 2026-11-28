@@ -17,7 +17,7 @@ sources:
 # Teachers should periodically test all pupils in a wide variety of mental and physical traits to gain intimate knowledge of individual qualities and weaknesses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 4 studies (4 associational), `q2` · 1 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 The article recommends that "every teacher should, at intervals, test all the pupils in his grade in as great a variety of traits, mental and physical, as possible." Such testing yields "intimate knowledge of and correct insight into the individual qualities and weaknesses" of pupils, explaining difficulties and removing obstacles that would otherwise remain mysteries. The article's own battery shows this can be done without extensive apparatus.
@@ -44,8 +44,6 @@ The article recommends that "every teacher should, at intervals, test all the pu
 - [Seventh- and eighth-grade pupils overlap completely in ability, with no line of demarcation between grades](../claims/no-demarcation-between-school-grades.md) [+W]
 - [Ability distributions in grade-school children are non-normal, with ability clustering in the extreme ranks rather than the median](../claims/non-normal-end-heavy-ability-distributions.md) [+W]
 - [Group averages are misleading when applied to individual pupils because of extensive overlapping in weight and height across grades](../claims/group-averages-misleading-individual-overlap.md) [+W]
-- [Physiological age, as evidenced by the advent of pubescence or first menstruation, shows wide variations and low correlations with other traits](../claims/physiological-age-low-correlations-other-traits.md) [+W]
-- [Physiologically accelerated children are mentally accelerated: height correlates with mental age +0.53 for 49 girls with age held constant](../claims/physiological-acceleration-mental-acceleration.md) [+W]
 - [An extra year of school life produced no discernible improvement in the traits tested, with possible deterioration in addition and spelling](../claims/extra-school-year-no-improvement-traits.md) [+W]
 
 ## Related Strategies

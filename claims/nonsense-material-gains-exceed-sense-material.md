@@ -47,7 +47,7 @@ Three-observer practice study comparing material classes. The results section re
 
 ## Related Claims
 - [Practice increases observers' ability to reproduce briefly exposed visual material, with final-over-initial gains ranging from 6% to 44% (average 22%).](practice-improves-visual-reproduction-6-44-percent.md) — related
-- [Systematic practise gives little warrant for markedly improving adults' quick visual perception; the slight poetry gain is attributed to familiarity with the poem](practise-negligible-effect-apprehension.md) — related
-- [Delayed-recall errors greatly exceeded immediate-recall errors, more so under the orderly procedure (4.33 times) than the random procedure (2.6 times)](delayed-errors-exceed-immediate-orderly-more-than-random.md) — related
-- [In immediate recall, an orderly (fixed spatial-temporal) procedure for spelling word groups produced fewer errors than a random procedure, by 9.4%](orderly-procedure-better-immediate-spelling-recall.md) — related
+- Systematic practise gives little warrant for markedly improving adults' quick visual perception; the slight poetry gain is attributed to familiarity with the poem — related
+- Delayed-recall errors greatly exceeded immediate-recall errors, more so under the orderly procedure (4.33 times) than the random procedure (2.6 times) — related
+- In immediate recall, an orderly (fixed spatial-temporal) procedure for spelling word groups produced fewer errors than a random procedure, by 9.4% — related
 - [Practice effects in visual reproduction are specific: they transfer to new conditions only in proportion to identical ability-conditioning factors.](practice-effects-specific-to-conditions.md) — related

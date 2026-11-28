@@ -49,4 +49,4 @@ Multilevel random intercept modelling of 509 middle-school students in 48 classe
 - [Only academic self-concept showed a pre-test imbalance between the IBL and CAI groups, and it was statistically adjusted](pretest-imbalance-asc-only.md) — related
 - [Inquiry skills improved significantly only in the computer-based inquiry group, which outperformed the regular-classroom group at posttest](computer-based-ibl-inquiry-skills-gains.md) — related
 - [Middle school students in inquiry-based computer-based learning environments gain more conceptual understanding of force and energy than peers in regular inquiry-based classrooms](computer-based-ibl-greater-conceptual-understanding-gains.md) — reports the opposite
-- [Secondary students exposed to CAI in either individualised or cooperative settings outperformed students taught biology by conventional classroom instruction](cai-beats-conventional-biology-nigeria.md) — related
+- Secondary students exposed to CAI in either individualised or cooperative settings outperformed students taught biology by conventional classroom instruction — related

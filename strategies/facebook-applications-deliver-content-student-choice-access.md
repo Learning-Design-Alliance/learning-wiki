@@ -17,7 +17,7 @@ sources:
 # Use Facebook applications to deliver Islamic Studies content with student choice of access
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A strategy where the teacher delivers lesson content through Facebook social network applications such as wall, private message, chat box, and note, supplemented with uploaded video content in YouTube format. Students are given the choice to follow the lesson anywhere and any time they wish, and may ask questions, give opinion and interact among friends.
@@ -42,10 +42,6 @@ A strategy where the teacher delivers lesson content through Facebook social net
 
 ## Claims
 
-- [Islamic Studies students taught through Facebook-based learning scored significantly higher than a non-randomised control class on creativity in producing a missionary motto](../claims/facebook-based-learning-enhances-creativity-missionary-motto-islamic-studies.md) [+W]
-- [Facebook-based learning significantly enhances creativity in problem solving among Islamic Studies students compared to control group](../claims/facebook-based-learning-enhances-creativity-problem-solving-islamic-studies.md) [+W]
-- [Facebook-based learning significantly enhances creativity in writing among Islamic Studies students compared to control group](../claims/facebook-based-learning-enhances-creativity-writing-islamic-studies.md) [+W]
-- [Significant differences exist in student achievement based on creativity indicators within the Facebook-based learning treatment group](../claims/significant-differences-student-achievement-creativity-indicators-facebook-treatment.md) [+W]
 
 ## Related Strategies
 

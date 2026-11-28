@@ -17,7 +17,7 @@ sources:
 # Design PLL sessions around student leaders facilitating complete problem-based learning processes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 quant-synthesis), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that PLL designers and coordinators build sessions around student leaders facilitating a complete problem-based learning process, since this task type was the only significant moderator of the PLL effect. The authors state that "student leader facilitation of problem-based learning during PLL sessions was associated with a significant effect after controlling for the session duration and training characteristics." The strategy treats PBL tasks, in which students identify and solve problems with leader scaffolding, as the backbone of session design.
@@ -38,8 +38,6 @@ The article recommends that PLL designers and coordinators build sessions around
 
 ## Claims
 
-- [Task type significantly moderates the effect of peer-led learning: sessions where student leaders facilitate complete problem-based learning tasks yield achievement 0.30 standard deviation units higher than non-PBL sessions](../claims/pbl-facilitation-moderates-pll-effect.md) [+W]
-- [Peer-led learning is associated with higher post-secondary cognitive achievement than non-peer-led learning, with a moderate pooled effect of g = 0.36](../claims/pll-moderate-positive-effect-cognitive-achievement.md) [+W]
 
 ## Related Strategies
 - 

@@ -17,7 +17,7 @@ sources:
 # Teachers read student journals and give regular individual feedback on them
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The teacher collected journals at the start of each lesson, commented on them, and returned them. Feedback addressed negative feelings, suggested learning strategies for poorly understood concepts, corrected misconceptions, and praised innovative ideas, mentioning useful strategies in class. The article states that "the current study considers teacher’s feedback as an essential pillar for successful reflective journal-writing."
@@ -38,10 +38,6 @@ The teacher collected journals at the start of each lesson, commented on them, a
 
 ## Claims
 
-- [Student journal reflections surfaced comprehension difficulties that the teacher then addressed in instruction](../claims/journal-reflections-reveal-comprehension-difficulties.md) [+W]
-- [Reflective journal writing significantly improved the learning strategies subscale of self-regulation](../claims/journal-writing-improves-learning-strategies-subscale.md) [+W]
-- [Reflective journal writing significantly improved the motivation subscale of self-regulation strategies](../claims/journal-writing-improves-motivation-subscale.md) [+W]
-- [Tenth-grade students who wrote structured reflective science journals significantly outperformed control students on overall self-regulation strategies](../claims/reflective-journal-writing-improves-self-regulation-strategies.md) [+W]
 
 ## Related Strategies
 

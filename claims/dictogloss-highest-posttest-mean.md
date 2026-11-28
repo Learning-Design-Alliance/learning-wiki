@@ -45,7 +45,7 @@ Scheffe post hoc results (Table 3.b) report posttest means of 32.20 (dictogloss)
 
 
 ## Related Claims
-- [The video-based cooperative group outperformed competitive, individualized, and conventional groups on geometry post-test scores](coovip-outperformed-other-video-groups.md) — a broader claim this one bears on
+- The video-based cooperative group outperformed competitive, individualized, and conventional groups on geometry post-test scores — a broader claim this one bears on
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — a broader claim this one bears on
 - [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](posttest-descriptive-means-cooperative-vs-control.md) — a broader claim this one bears on
 - [Form-focused dictogloss tasks improve collocation knowledge more than meaning-focused discussion tasks or conventional instruction among intermediate EFL learners](dictogloss-outperforms-discussion-collocation.md) — possibly the same claim (merge candidate)

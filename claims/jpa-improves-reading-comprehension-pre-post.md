@@ -49,8 +49,8 @@ Quasi-experimental pre-test/post-test study: 20 Junior Secondary II students at 
 - [Activating prior knowledge with Preview-and-Predict and K-W-L strategies raises English comprehension achievement in junior secondary students](prior-knowledge-activation-raises-english-achievement.md) — related
 - [Traditional reading comprehension instruction produced no statistically significant pre-test to post-test improvement in the control group](traditional-method-no-significant-reading-gains.md) — related
 - [JPA lessons showed increased learner involvement and participation compared with passive traditional lessons](jpa-increases-learner-involvement-participation.md) — related
-- [IC-JPA instruction did not produce a statistically significant difference in correct academic language usage compared to traditional instruction](icjpa-no-difference-academic-language-usage.md) — related
-- [Team-teaching with a feedback intervention produced higher average final exam scores than traditional one-teacher teaching in a Nigerian senior secondary English language setting](team-teaching-feedback-higher-achievement-nigeria.md) — related
+- IC-JPA instruction did not produce a statistically significant difference in correct academic language usage compared to traditional instruction — related
+- Team-teaching with a feedback intervention produced higher average final exam scores than traditional one-teacher teaching in a Nigerian senior secondary English language setting — related
 - [Training on speed reading strategies (skimming and scanning) significantly improves reading comprehension among second secondary literary students in English language](speed-reading-strategies-training-improves-reading-comprehension.md) — related
-- [The experimental group's text production improved significantly from pre-test to post-test](experimental-group-pre-post-gain-significant.md) — related
+- The experimental group's text production improved significantly from pre-test to post-test — related
 - [English academic performance scores rose significantly from pre-test to post-test, with a large effect size (d = 0.93), in one group with no comparison group](intervention-improves-english-performance-large-effect.md) — related

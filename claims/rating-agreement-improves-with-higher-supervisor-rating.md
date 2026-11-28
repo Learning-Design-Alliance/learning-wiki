@@ -65,7 +65,7 @@ Chi-square testing in the results section compared over-rating frequency across 
 
 ## Related Claims
 - [No significant correlation between demographic variables and the trainee-supervisor rating difference](no-demographic-correlation-with-rating-difference.md) — related
-- [Trainees' self-assessed levels of supervision were slightly lower than supervisors' ratings, with no statistically significant difference](trainees-rate-own-supervision-level-slightly-lower.md) — related
+- Trainees' self-assessed levels of supervision were slightly lower than supervisors' ratings, with no statistically significant difference — related
 - [Trainees who overestimated themselves were rated less competent by the expert](overestimators-rated-less-competent.md) — related
 - [Divergent entrustment ratings arise when trainees weight a critical aspect supervisors do not, or when trainees are unaware of salient performance aspects or judge only the observed outcome](reasons-for-divergent-entrustment-ratings.md) — related
 - [Peer and report (staff) assessments rated managers significantly higher than managers rated themselves on all six competencies, while only knowledge differed significantly for supervisors](peer-report-ratings-higher-than-self-all-competencies.md) — related

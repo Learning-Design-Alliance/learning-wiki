@@ -46,6 +46,6 @@ Three-way (2x2x2) ANCOVA on post-test z-scores with pre-test score as covariate;
 
 ## Related Claims
 - [Doing a relevant computer tutorial in sequence with a patient encounter yields significantly higher post-test knowledge scores than doing the same tutorial out of sequence](in-sequence-tutorial-higher-posttest.md) — related
-- [Pre-test achievement significantly predicted post-test achievement in the ANCOVA model](pretest-covariate-significant-arabic-grammar.md) — related
+- Pre-test achievement significantly predicted post-test achievement in the ANCOVA model — related
 - [The in-sequence advantage reached statistical significance for the ORS topic (d = 0.85) but not for the FWS topic (d = 0.38)](in-sequence-effect-varies-by-topic.md) — related
 - [Among out-of-sequence students, whether the tutorial was done immediately after the patient encounter or later in the shift did not significantly affect post-test scores](tutorial-timing-within-shift-null.md) — a narrower finding that bears on this claim

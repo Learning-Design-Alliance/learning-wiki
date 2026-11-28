@@ -50,4 +50,4 @@ Post-hoc survey in the randomized trial: "81.4% of all participants in the inter
 ## Related Claims
 - [Music at 70 dB SPL yields the best absolute laparoscopic box-training performance, significantly faster than control in exercises (a) and (c)](70db-music-best-laparoscopic-box-training-performance.md) — related
 - [Students reported high satisfaction with the interdisciplinary TBL session](high-satisfaction-interdisciplinary-tbl.md) — related
-- [Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted](positive-student-ratings-mobile-ar-application.md) — related
+- Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted — related

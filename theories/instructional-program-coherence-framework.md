@@ -17,7 +17,7 @@ sources:
 # Instructional program coherence framework: common framework, supportive working conditions, and strategic resource allocation
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The report defines instructional program coherence through three major conditions: a common instructional framework guiding curriculum, teaching, assessment, and learning climate; staff working conditions that support implementation of the framework; and strategic allocation of resources to advance the framework and avoid diffuse improvement efforts. The framework was operationalized through 13 rubric indicators and survey items. As the report states, "A common instructional framework guides curriculum, teaching, assessment, and learning climate." It distinguishes coherence from mere alignment with external policies.
@@ -40,11 +40,6 @@ The report defines instructional program coherence through three major condition
 
 ### Claims
 
-- [Coherent instruction is theorized to promote achievement by supporting connected learning experiences and student motivation](../claims/coherence-theory-student-learning-motivation.md) [+W]
-- [Coherence is theorized to assist teacher effectiveness through coordinated professional development and collaborative work on clear goals](../claims/coherence-theory-teacher-effectiveness.md) [+W]
-- [Strong instructional program coherence is uncommon among Chicago elementary schools](../claims/strong-coherence-uncommon-chicago-schools.md) [+W]
-- [Teacher survey reports of instructional program coherence correlate strongly with researchers' field-based ratings of coherence](../claims/survey-field-rating-correlation-coherence.md) [+W]
-- [Weak instructional program coherence impairs sustained school improvement even when staff share a test-score goal](../claims/weak-coherence-impairs-improvement-wilson.md) [+W]
 - [Building a strong learning climate by supporting and guiding teacher collaboration around common goals is highlighted as a key finding](../claims/learning-climate-teacher-collaboration-common-goals.md) [+W]
 
 ## Related Theories

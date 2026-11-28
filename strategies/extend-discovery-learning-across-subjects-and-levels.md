@@ -17,7 +17,7 @@ sources:
 # Extend discovery learning across subjects, school levels, adult education and teacher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 quant-synthesis), `q2` · 2 of 2 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 2 studies (1 causal, 1 quant-synthesis), `q2` · 2 of 2 report an effect size
 
 ## Description
 In its educational implications the article recommends broadening the use of discovery learning beyond the studied setting: 'Discovery learning can be used for learning different subjects and it can be extended to secondary level and higher secondary level.' It further suggests implementation in adult education, teacher education and alternative schools, and that late bloomers can be improved by using it. The recommendation rests on the study's finding of grammar achievement gains for standard V learners.
@@ -41,7 +41,6 @@ In its educational implications the article recommends broadening the use of dis
 
 ## Claims
 
-- [Discovery learning strategies produce significant achievement gains in English grammar for standard V learners compared with conventional methods](../claims/discovery-learning-effective-english-grammar-standard-v.md) [+W]
 - [Meta-analytic evidence cited in the article: enhanced discovery learning outperforms other instruction, while unassisted discovery does not benefit learners](../claims/minimal-guidance-inquiry-inferior-explicit-instruction.md) [~W]
 
 ## Related Strategies

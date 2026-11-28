@@ -13,7 +13,7 @@ generated:
 # Mathematical Flexibility
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 30 claims (19 show a difference, 8 mixed, 3 no difference) · 27 studies (14 causal, 8 associational, 3 qualitative, 1 quant-synthesis, 1 review), `q1`–`q4` · 8 of 27 report an effect size · 28 claims rest on one study
+> **Evidence** · 28 claims (17 show a difference, 8 mixed, 3 no difference) · 25 studies (12 causal, 8 associational, 3 qualitative, 1 quant-synthesis, 1 review), `q1`–`q4` · 8 of 25 report an effect size · 26 claims rest on one study
 
 ## Description
 Mathematical flexibility is the ability to keep several representations of a number in mind (a fraction as a shaded region, a decimal, a point on a line) and several ways of solving a problem, and to move among them adaptively, choosing the strategy that suits the problem rather than always using the same one. The Learner Variability Navigator says it helps learners understand concepts more deeply and find solutions more efficiently. It is measured with tasks that test knowledge of multiple strategies for solving equations and judgement of which is most efficient.
@@ -56,8 +56,8 @@ LVN follows it from preschool to grade 10. Its general counterpart is cognitive 
 - [Strategy consistency is stable within individuals across RB and II tasks](../claims/strategy-consistency-stable-across-tasks.md) [-M] — instruction changes it
 - [Strategy type and strategy consistency relate distinctly to learning success in RB versus II tasks](../claims/strategy-consistency-success-distinct-by-task.md) [~M] — learners who differ on it differ in outcomes
 - [The positive association between flexible reactions and reversal learning is significant only in adults, with no significant age-by-flexibility interaction](../claims/flexibility-rl-relation-adults-only.md) [~M] — learners who differ on it differ in outcomes
-- [Homework solutions showed experimental students using multiple strategies correctly while control students made additive errors](../claims/homework-solutions-show-strategy-and-error-differences.md) [+W] — instruction changes it
-- [Additional time with comparison materials particularly improved students' conceptual and flexibility knowledge, not procedural knowledge](../claims/dosage-improves-conceptual-flexibility-knowledge.md) [+M] — measured as an outcome of the instruction studied
+- Homework solutions showed experimental students using multiple strategies correctly while control students made additive errors [+W] — instruction changes it
+- Additional time with comparison materials particularly improved students' conceptual and flexibility knowledge, not procedural knowledge [+M] — measured as an outcome of the instruction studied
 - [Learning behavior engagement correlates positively with operational skill outcomes, with no significant correlation for flexibility](../claims/engagement-correlates-skill-outcomes.md) [-M] — learners who differ on it differ in outcomes
 - [The authors report role reversal cultivates flexible problem-solving compared with one-way traditional teaching](../claims/role-reversal-flexible-problem-solving-claim.md) [+W] — measured as an outcome of the instruction studied
 - [Correct numeric solutions far more often began by finding an unknown in terms of known quantities (86% vs 50%), while symbolic solutions more often began with equations containing multiple unknowns (32% vs 2%)](../claims/strategy-differences-numeric-symbolic-solutions.md) [+M] — learners who differ on it differ in outcomes

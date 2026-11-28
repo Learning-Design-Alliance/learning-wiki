@@ -17,7 +17,7 @@ sources:
 # DAA activities as reverse discovery: a discovery-based pedagogy that starts with the expert artefact
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Disassemble/Analyze/Assemble (DAA) activities are described as an inherently discovery-based pedagogy that starts with the artefact, an instance of a typically well-engineered solution. Through systemized disassembly and subsequent analysis of components, students engage in an iterative process of observation and follow-up probing to understand component functions and their interconnection. The article frames DAA as overcoming a flaw of typical discovery activities, which tend to be unable to constrain students' explorations, by starting with the expert version. In engineering education, DAA is positioned as nurturing engineering thinking through interactions with artefacts.
@@ -39,8 +39,6 @@ Disassemble/Analyze/Assemble (DAA) activities are described as an inherently dis
 - motivation for engineering
 
 ### Claims
-- [Daa More Motivating Than Lecture](../claims/daa-more-motivating-than-lecture.md) [+M]
-- [Daa Transfer Variant Design Controlled Prior Knowledge](../claims/daa-transfer-variant-design-controlled-prior-knowledge.md) [+M]
 
 ## Related Designs
 - 

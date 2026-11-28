@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: swanson-2014
-    resource: "https://eric.ed.gov/?id=EJ1048482"
-    title: "Swanson, H. L., Orosco, M. J., & Lussier, C. M. (2014). The Effects of Mathematics Strategy Instruction for Children With Serious Problem-Solving Difficulties. Exceptional Children, 80(2), 149-168. https://eric.ed.gov/?id=EJ1048482"
+    resource: "https://doi.org/10.1177/001440291408000202"
+    title: "Swanson, H. L., Orosco, M. J., & Lussier, C. M. (2014). The Effects of Mathematics Strategy Instruction for Children With Serious Problem-Solving Difficulties. Exceptional Children, 80(2), 149-168. https://eric.ed.gov/?id=EJ1048482 [doi:10.1177/001440291408000202](https://doi.org/10.1177/001440291408000202)"
     author: "Swanson, H. L., Orosco, M. J., & Lussier, C. M."
     q: 3
     i: "?"

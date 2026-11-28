@@ -47,5 +47,5 @@ Descriptive analysis (Microsoft Excel) of the 7-point Likert questionnaire compl
 ## Related Claims
 - [WCCS running costs per training are lower than a commercial cerclage training system](wccs-lower-running-costs-than-commercial.md) — related
 - [Obstetricians rate the WCCS highly effective for training McDonald cerclage stitches](wccs-rated-effective-for-cerclage-training.md) — related
-- [Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest](positive-perception-preclinical-maternity-simulation.md) — related
+- Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
 - [Trainees with fewer than ten cerclage procedures reported higher satisfaction with the simulator than experts](trainees-rate-simulator-higher-than-experts.md) — related

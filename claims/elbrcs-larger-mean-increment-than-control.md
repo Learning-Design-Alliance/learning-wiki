@@ -45,12 +45,12 @@ Descriptive comparison in Table 2 (N = 45 per group): experimental means 53.26 (
 
 
 ## Related Claims
-- [The experimental group's posttest mean (75.71) exceeded the control group's (63.72) after treatment](posttest-mean-experimental-75-71-control-63-72.md) — related
+- The experimental group's posttest mean (75.71) exceeded the control group's (63.72) after treatment — related
 - [Students taught with intensive practical activities gained far more from pre-test to post-test (mean gain 26.0) than conventionally taught students (mean gain 2.8)](practical-work-mean-gain-26-versus-2-8.md) — related
 - [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — related
 - [ELBRCS intervention produced a significant group-by-interval interaction in Reading Comprehension Test scores favouring the experimental group over the control group](elbrcs-significant-interaction-rct-scores.md) — related
 - [Post-test reading comprehension means were 87.72 for the trained group versus 72.32 for the control group](speed-reading-posttest-means-87-72-vs-72-32.md) — related
-- [Students using DynEd learned 53% more than control-group students taught by teachers alone](dyned-53-percent-more-learning.md) — related
+- Students using DynEd learned 53% more than control-group students taught by teachers alone — related
 - [Experimental group mean scientific literacy score of 21.3967 versus control group mean of 11.8943](experimental-mean-21-4-versus-control-11-9.md) — related
 - [Tertiary First Step improves academic engaged time within the intervention group](tertiary-first-step-improves-academic-engaged-time.md) — related
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related

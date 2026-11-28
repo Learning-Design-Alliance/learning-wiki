@@ -49,7 +49,7 @@ Two classroom experiments with Year 7 students (11–12 years old) compared [spa
 The overconfidence finding matters for design because learners who mass their practice may judge it to have worked and choose it again. The abstract does not say whether the topics, the timing of the last practice session relative to the test, or the total practice time were equated, so read the size of the benefit from the full article.
 
 ## Related Claims
-- [Spaced practice produces a robust small-to-medium retention advantage over massed practice for mathematics learning overall (g = 0.26).](spacing-effect-mathematics-overall-meta-analysis.md) — a broader claim this one bears on
+- Spaced practice produces a robust small-to-medium retention advantage over massed practice for mathematics learning overall (g = 0.26). — a broader claim this one bears on
 - [Learners judge massed-presented items as more likely to be recalled than distributed-presented items, although their recall is worse](judgments-overconfidence-massed-items.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on

@@ -45,11 +45,11 @@ Paired-samples t-test comparing each writing-instructed group's pre- and post-te
 
 
 ## Related Claims
-- [Both ITS and traditionally instructed groups improved significantly from pre-test to post-test](both-groups-pre-post-gains.md) — a broader claim this one bears on
+- Both ITS and traditionally instructed groups improved significantly from pre-test to post-test — a broader claim this one bears on
 - [Students taught with the Process Approach improved significantly from pre-test to post-test on all essay-writing variables](process-approach-pre-post-gains-experimental.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — a broader claim this one bears on
 - [Sixth-grade EFL students taught through multiple intelligences activities showed a statistically significant pre-test to post-test improvement in essay writing scores](mi-activities-significant-within-group-writing-gain.md) — related
 - [Iranian intermediate EFL learners taught writing through backward design improved significantly from pre-test to post-test, but not significantly more than a randomly assigned forward-design control group](backward-design-improves-efl-writing-pre-post.md) — related
 - [Experimental-group students improved significantly from pre-test to post-test in short story writing after story-mapping instruction](story-mapping-pretest-posttest-gain.md) — related
 - [Processing instruction significantly improves Iranian EFL learners' writing ability from pre-test to post-test](pi-significant-pre-post-writing-gain-iranian-efl.md) — related
-- [EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach.](scaffolding-writing-process-improves-efl-writing.md) — a narrower finding that bears on this claim
+- EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. — a narrower finding that bears on this claim

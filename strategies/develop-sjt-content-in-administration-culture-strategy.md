@@ -17,7 +17,7 @@ sources:
 # Develop SJT test content in the culture and language where the test is administered and confirm psychometric properties within an actual selection procedure
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the pilot's limitations, the authors advise that "For future assessments, it is advised to develop the test content in the culture and language where the test is administered and to confirm the psychometric properties within an actual selection procedure." This strategy addresses the uncertainty about cultural differences in scenario content and the volunteer-sample motivation gap observed when a North-American test was transplanted into the German context. It applies to rater-based selection tools being adapted across countries.
@@ -39,7 +39,6 @@ Based on the pilot's limitations, the authors advise that "For future assessment
 
 ## Claims
 
-- [Casper shows satisfactory internal consistency but only moderate interrater agreement and low test-retest reliability in the German pilot](../claims/casper-german-pilot-reliability-mixed.md) [+W]
 
 ## Related Strategies
 

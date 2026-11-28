@@ -69,4 +69,4 @@ Operational comparison reported by the assessment centre: the tablet interface w
 - [Inter-station generalizability was unchanged at 0.3 across modalities, while the index of dependability varied across administrations (0.65 to 0.83)](generalizability-indices-across-modality-studies.md) — related
 - [Rasch analysis showed no relationship between rating modality and station difficulty, undermining the May exam's modality effect](rasch-no-modality-station-difficulty-relationship.md) — related
 - [Internal consistency of OSCE station scores remained high (alpha and omega above 0.8) regardless of paper or tablet rating modality](internal-consistency-stable-across-modality.md) — related
-- [When the secure electronic process worked to its full potential, examination paper transmission took approximately 4 hours with no additional cost, versus 6-8 days and £7.30 in the traditional process](secure-electronic-transmission-faster-cheaper.md) — related
+- When the secure electronic process worked to its full potential, examination paper transmission took approximately 4 hours with no additional cost, versus 6-8 days and £7.30 in the traditional process — related

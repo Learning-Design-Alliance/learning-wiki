@@ -67,5 +67,5 @@ Questionnaire item on how the amphi objective is verified. Respondents cite "la 
 - [A majority of academics who call the amphi irreplaceable nevertheless approve an exclusive cours-TD format, indicating they want the format's content changed rather than removed](amphi-content-change-tension-cours-td.md) — related
 - [Academics reject the TD format in its current practice and favour replacing it with tutoring, while approving an exclusive cours-TD modality](td-rejected-tutorat-cours-td-approved.md) — related
 - [Faculty regard bedside teaching as irreplaceable for learning empathy and communication, and students say simulation cannot fully replicate real patients](bedside-teaching-irreplaceable-empathy-communication.md) — related
-- [Secondary-school physics teachers show general agreement but little enthusiasm for greater prominence of lecture-demonstrations](hall-1910-lecture-demonstrations-little-enthusiasm.md) — related
+- Secondary-school physics teachers show general agreement but little enthusiasm for greater prominence of lecture-demonstrations — related
 - [Faculty and students view simulation as a valuable structured, risk-free precursor to real patient encounters that cannot fully replace bedside learning](simulation-valued-but-insufficient-lmic-clinical-skills.md) — related

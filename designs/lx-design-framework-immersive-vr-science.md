@@ -17,7 +17,7 @@ sources:
 # Learning experience (LX) design framework for integrating immersive VR in inquiry-based science learning
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article offers a learning experience (LX) design as an organizing framework for bringing an immersive VR simulation into an inquiry-based learning environment in Physics. The design specifies how the simulation and the inquiry process together support students' understanding of the Special Theory of Relativity. The authors "reflect on our LX design" after enactment and highlight questions for further research, positioning the design as a contribution to practice where learning designs are lacking.
@@ -38,7 +38,6 @@ The article offers a learning experience (LX) design as an organizing framework 
 - Conceptual understanding of the Special Theory of Relativity
 
 ### Claims
-- [Lx Design Immersive Vr Special Relativity 109 Students](../claims/lx-design-immersive-vr-special-relativity-109-students.md) [+M]
 
 ## Related Designs
 - 

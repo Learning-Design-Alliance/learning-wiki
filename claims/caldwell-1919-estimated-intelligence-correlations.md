@@ -49,5 +49,5 @@ Reported coefficients from Dr. Starch (unpublished) correlating Stanford Adult t
 
 ## Related Claims
 - [Stanford Adult test results correlate .44 with college grades when Juniors and Sophomores are re-ranked as one group](caldwell-1919-iq-grades-correlation-44.md) — related
-- [True-false tests correlate with intelligence ratings (.406) more highly than essays (.344) or written work (.255), and combining true-false tests raises the intelligence correlation while combining essays does not](true-false-intelligence-correlations-exceed-essay.md) — related
-- [Group intelligence scores correlated only modestly with school marks (freshmen: 0.41 Thurstone, 0.56 Brown; junior high: 0.25 Illinois, 0.32 Otis), which the author attributes to marks depending on many non-intelligence factors](intelligence-scores-school-mark-correlations.md) — related
+- True-false tests correlate with intelligence ratings (.406) more highly than essays (.344) or written work (.255), and combining true-false tests raises the intelligence correlation while combining essays does not — related
+- Group intelligence scores correlated only modestly with school marks (freshmen: 0.41 Thurstone, 0.56 Brown; junior high: 0.25 Illinois, 0.32 Otis), which the author attributes to marks depending on many non-intelligence factors — related

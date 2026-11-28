@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: adrian-madsen-2014
-    resource: "https://arxiv.org/abs/1403.6522"
-    title: "Adrian Madsen, Sarah B. McKagan, and Eleanor C. Sayre. (2014). How physics instruction impacts students' beliefs about learning physics: A meta-analysis of 24 studies. https://arxiv.org/abs/1403.6522"
+    resource: "https://doi.org/10.1103/physrevstper.11.010115"
+    title: "Adrian Madsen, Sarah B. McKagan, and Eleanor C. Sayre. (2014). How physics instruction impacts students' beliefs about learning physics: A meta-analysis of 24 studies. https://arxiv.org/abs/1403.6522 [doi:10.1103/physrevstper.11.010115](https://doi.org/10.1103/physrevstper.11.010115)"
     author: Adrian Madsen, Sarah B. McKagan, and Eleanor C. Sayre
     q: 2
     i: 2

@@ -13,7 +13,7 @@ generated:
 # Otis's absolute grade of intelligence scale with coefficient of brightness
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An intelligence assessment scale proposed by Arthur S. Otis that assigns absolute intelligence grades and age-adjusted brightness coefficients to estimate general intelligence and probable ultimate attainment.
@@ -24,7 +24,6 @@ An intelligence assessment scale proposed by Arthur S. Otis that assigns absolut
 - **The Absolute Point Scale framework and the Coefficient of Brightness: ability units defined so equal point increments equal ability increments and zero points mean absence of ability**: The framework holds that scores from different tests can be averaged fairly only after transmutation into common absolute units, or points, such that equal increments of ability receive equal increments of points. Otis defines the Coefficient of Brightness as "the quotient that would be obtained by dividing the measure of the absolute amount of mental ability of any individual by the measure of the absolute amount of mental ability which was normal for the age of that individual." The scale's zero is set so that zero points represent "just absence of ability," and the framework was applied in this study by dividing each pupil's total point score by the age norm taken from the curve of Fig. 2. (Otis (1918))
 
 ### Claims
-- [IQs obtained by dividing mental by chronological age remain fairly constant up to the age of 14, which supports treating yearly increments of intelligence as equal absolute units up to about age 14.](../claims/iq-constant-to-age-14.md) [+M]
 
 ## Related Products and Programmes
 

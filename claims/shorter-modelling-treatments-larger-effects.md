@@ -48,4 +48,4 @@ Subgroup moderator analysis of the study pool split into semester-length (8 stud
 - [Computer simulations yield a slightly higher achievement effect than pen-and-paper modelling activities](computer-simulations-slightly-higher-effect-than-pen-and-paper.md) — related
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — related
 - [High school students show a larger achievement effect from mathematical modelling than college students](modelling-effect-high-school-larger-than-college.md) — related
-- [Courses shorter than one semester showed larger synchronous-learning effect sizes than semester-or-longer courses](course-duration-moderator-sol.md) — related
+- Courses shorter than one semester showed larger synchronous-learning effect sizes than semester-or-longer courses — related

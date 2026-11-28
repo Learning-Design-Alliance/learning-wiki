@@ -17,7 +17,7 @@ sources:
 # Modeling MSP professional development program for discrete mathematics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A year-long, 135-contact-hour professional development program in which 42 teachers initially participated, built around a models and modeling perspective. It combined "two 40 -hour intensive summer workshops" with "9 additional 8-hour Saturday sessions", emphasized "modeling high cognitive demand tasks in problem -based-learning scenarios", and used simulation tools, probeware, data analysis, and graphical/visualization tools. Teachers organized into cross-school curriculum development teams designed and piloted a fourth-year discrete mathematics course, iterating lessons with videotaped practice and student work samples shared via a project Sharepoint site.
@@ -38,8 +38,6 @@ A year-long, 135-contact-hour professional development program in which 42 teach
 - Pedagogical content knowledge in mathematical modeling
 
 ### Claims
-- [Modeling Pd Improves Discrete Math Teacher Knowledge](../claims/modeling-pd-improves-discrete-math-teacher-knowledge.md) [+M]
-- [Modeling Pd Improves Reformed Practice Rtop](../claims/modeling-pd-improves-reformed-practice-rtop.md) [+M]
 
 ## Related Designs
 - 

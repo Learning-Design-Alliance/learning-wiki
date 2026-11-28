@@ -47,4 +47,4 @@ Quasi-experimental pre/post comparison of gains on the six-item interest subcons
 ## Related Claims
 - [Inquiry-based interventions show no detectable difference from control teaching on students' school science and technology self-concept](inquiry-interventions-no-self-concept-difference.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — reports the opposite
-- [Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures](teaching-aids-lower-post-test-variability.md) — related
+- Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related

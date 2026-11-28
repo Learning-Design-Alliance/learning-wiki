@@ -98,8 +98,8 @@ Systematic review of 22 peer-reviewed studies of morphological intervention with
 - [Word-reading interventions significantly improve decoding, nonword decoding, reading comprehension, and spelling (g = 0.29-0.45) but not reading fluency](word-reading-interventions-outcome-type-effects.md) — related
 - [In group design studies, effects of family-implemented literacy interventions vary by outcome type: meaning-focused outcomes (g = 0.41) show larger effects than code-focused outcomes (g = 0.28)](family-literacy-effects-vary-by-outcome-type.md) — related
 - [Morphological awareness has a significant direct effect on reading comprehension controlling for word reading and vocabulary knowledge (β = .146)](ma-direct-effect-reading-comprehension.md) — related
-- [Prior work found positive intention-to-treat STARI effects on word reading, morphological awareness, and efficiency of basic reading](stari-prior-positive-effects-reading-domains.md) — related
-- [Neither REACH variant provided confident evidence of improving reading comprehension in particular, as opposed to skills such as word recognition.](reach-no-secure-comprehension-effect.md) — related
-- [Initially lowest-performing students on phonological decoding grew more than peers regardless of condition, with the largest growth in the morphological-awareness vocabulary condition](higher-risk-students-largest-growth-ma.md) — related
+- Prior work found positive intention-to-treat STARI effects on word reading, morphological awareness, and efficiency of basic reading — related
+- Neither REACH variant provided confident evidence of improving reading comprehension in particular, as opposed to skills such as word recognition. — related
+- Initially lowest-performing students on phonological decoding grew more than peers regardless of condition, with the largest growth in the morphological-awareness vocabulary condition — related
 - [Vocabulary-added instruction produced larger gains on taught vocabulary than phonological-awareness-and-decoding-only instruction, though differences were not statistically significant](vocab-added-larger-target-vocabulary-gains.md) — a narrower finding that bears on this claim
 - [Academic vocabulary instruction improves morphological awareness skills](alias-academic-vocabulary-improves-morphological-awareness.md) — a narrower finding that bears on this claim

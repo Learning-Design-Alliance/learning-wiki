@@ -54,4 +54,4 @@ Qualitative evidence from informal interviews of Fall 2014 modders: the authors 
 - [Students who modified exam problems significantly outperformed non-modifiers on the student-sourced exam, with no pre-existing difference between the groups](problem-modders-outperform-on-student-sourced-exam.md) — related
 - [Building extensive, well-organized domain knowledge may enhance functional use of intelligence in novel problems](organized-knowledge-enhances-functional-intelligence.md) — a broader claim this one bears on
 - [Deep understanding is characterized by coherent, interconnected mental schemas that make knowledge transferable](understanding-as-connected-coherent-schemas.md) — a broader claim this one bears on
-- [Creative independence develops through three levels: copying, reproductive-and-creative, and constructive-and-creative](three-levels-creative-independence-copying-reproductive-constructive.md) — related
+- Creative independence develops through three levels: copying, reproductive-and-creative, and constructive-and-creative — related

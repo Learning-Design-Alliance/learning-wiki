@@ -45,9 +45,9 @@ Systematic literature review using meta-analysis technique of 19 quantitative m-
 
 
 ## Related Claims
-- [All six shortlisted CSFs have aggregated means above 2.5 on a 5-point Likert scale, indicating appreciable perceived influence](all-six-csfs-aggregate-means-above-2-5.md) — related
-- [Content is the CSF with the highest aggregated mean and a strong positive correlation with learner perceptions (r = 0.80454)](content-csf-ranked-highest-positive-correlation.md) — related
-- [User friendly design of content correlates highly positively with learner perceptions (r = 0.92961)](user-friendly-design-positive-correlation-learner-perceptions.md) — related
-- [Technical competence of students is negatively correlated with learner perceptions (r = -0.5595)](technical-competence-negative-correlation-learner-perceptions.md) — related
-- [Ownership and learner community development are positively correlated with learner perceptions (r = 0.6064 and r = 0.64153)](ownership-community-development-positive-correlations.md) — related
-- [Content ranked first among CSFs by mean response, followed by technical competence, user friendly design, learner community development, and ownership.](content-ranked-first-csf-influence.md) — related
+- All six shortlisted CSFs have aggregated means above 2.5 on a 5-point Likert scale, indicating appreciable perceived influence — related
+- Content is the CSF with the highest aggregated mean and a strong positive correlation with learner perceptions (r = 0.80454) — related
+- User friendly design of content correlates highly positively with learner perceptions (r = 0.92961) — related
+- Technical competence of students is negatively correlated with learner perceptions (r = -0.5595) — related
+- Ownership and learner community development are positively correlated with learner perceptions (r = 0.6064 and r = 0.64153) — related
+- Content ranked first among CSFs by mean response, followed by technical competence, user friendly design, learner community development, and ownership. — related

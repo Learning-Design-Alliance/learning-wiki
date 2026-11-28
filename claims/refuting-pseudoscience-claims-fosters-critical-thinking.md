@@ -45,8 +45,8 @@ The article's introduction cites prior research (references 5 and 6) reporting t
 
 
 ## Related Claims
-- [The article reports that without explicitly applying critical thinking to pseudoscientific content, students may develop strong scientific reasoning while still holding uncritical paranormal beliefs.](discipline-training-insufficient-without-explicit-pseudoscience-content.md) — related
-- [Without prompting, 14 students wrote on course evaluations that the course improved critical thinking, with other unprompted comments citing skepticism and scientific reasoning.](unprompted-evaluations-critical-thinking.md) — related
+- The article reports that without explicitly applying critical thinking to pseudoscientific content, students may develop strong scientific reasoning while still holding uncritical paranormal beliefs. — related
+- Without prompting, 14 students wrote on course evaluations that the course improved critical thinking, with other unprompted comments citing skepticism and scientific reasoning. — related
 - [Misconceptions were addressed in nine reviewed articles, all in science, via augmented activation, refutation texts, or analogical reasoning, though one study found activating inaccurate information may not be detrimental](misconception-addressing-techniques-science-review.md) — a broader claim this one bears on
 - [Misconceptions impair comprehension of a standard text, and both a refutation text and a think sheet compensate for this detrimental effect](refutation-text-think-sheet-compensate-misconception-comprehension.md) — a narrower finding that bears on this claim
 - [Learners with more misconceptions made more overconfident comprehension predictions after a standard text with a misconception list, an association not seen with refutation texts or think sheets](refutation-text-think-sheet-counteract-comprehension-overconfidence.md) — related

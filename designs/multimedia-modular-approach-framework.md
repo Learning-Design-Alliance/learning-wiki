@@ -17,7 +17,7 @@ sources:
 # Multimedia Modular Approach as a framework for language skill instruction
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Multimedia Modular Approach is defined as a way or method of teaching a subject or language part with the help of a module, which is a division of a selected segment into small units in accordance with the strength of the portion to be taught, through different media including text, picture, animation, graphics, audio and video. It is described as a planned and organized combination for deriving maximum output in a particular communication situation, with potential for facilitating autonomous language learning where learners become self-achieving and assess their own progress.
@@ -39,7 +39,6 @@ Multimedia Modular Approach is defined as a way or method of teaching a subject 
 - Autonomous language learning
 
 ### Claims
-- [Multimedia Modular Approach Improves Speaking Skill](../claims/multimedia-modular-approach-improves-speaking-skill.md) [+M]
 
 ## Related Designs
 

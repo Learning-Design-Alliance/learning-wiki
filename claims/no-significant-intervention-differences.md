@@ -89,7 +89,7 @@ The editorial reports that Scarborough, Sabatini, Shore, Cutting, Pugh, and Katz
 
 ## Related Claims
 
-- [Adults who completed supplemental basic-skills tutoring showed significant pre-to-post gains across a battery of decoding, word recognition, fluency, and comprehension measures](adult-completers-significant-gains-basic-reading.md) — related
+- Adults who completed supplemental basic-skills tutoring showed significant pre-to-post gains across a battery of decoding, word recognition, fluency, and comprehension measures — related
 - [Students receiving the most Scooter supplementary exercises showed significantly better learning and caught up by post-test, though there was no overall between-condition learning effect](scooter-supplementary-exercises-learning-gains.md) — related
 - [No significant differences in learning measures across teacher-coached, researcher-coached, and BioWorld-alone conditions](bioworld-coaching-condition-null-manova.md) — related
 - [Reading outcomes of struggling adolescent readers were strongly related to the instructional modality of a common reading program (Calhoon and Petscher)](adolescent-reading-outcomes-related-to-instructional-modality.md) — related

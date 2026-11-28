@@ -17,7 +17,7 @@ sources:
 # Deliver explicit nursery rhyme instruction through multisensory visual, auditory, tactile-kinesthetic and hands-on activities in short weekly sessions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's intervention gave eleven pre-K children explicit instruction on ten nursery rhymes using diverse learning styles: posters and rebus books, reciting and singing, role play and readers' theatre with props and puppets, and prop boxes and felt boards. The author reports "The phonological awareness training was conducted for 15-20 minutes once per week over a period of ten weeks," and this training produced significant gains on both measures.
@@ -41,9 +41,6 @@ The article's intervention gave eleven pre-K children explicit instruction on te
 
 ## Claims
 
-- [Pre-K children receiving explicit nursery rhyme instruction significantly improved their nursery rhyme completion scores over ten weeks](../claims/nursery-rhyme-instruction-improves-completion-scores.md) [+W]
-- [Pre-K children receiving explicit nursery rhyme instruction significantly improved their phonological awareness (PALS-Pre-K) scores](../claims/nursery-rhyme-instruction-improves-pals-scores.md) [+W]
-- [Gains from nursery rhyme training were greatest in rhyme awareness and least in beginning sound awareness](../claims/rhyme-awareness-gains-exceed-beginning-sound-gains.md) [+W]
 
 ## Related Strategies
 

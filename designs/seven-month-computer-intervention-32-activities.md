@@ -17,7 +17,7 @@ sources:
 # Seven-month integrated computer intervention with 32 activities using open-ended and close-ended software
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The intervention was a program of 32 computer activities (four software packages, eight activities each) designed by the researcher and implemented with two teachers over seven months. It followed an integration philosophy in which "the computer was 'one more centre' in the preschool class and the extension of curriculum areas was attempted". Software included open-ended programs (Paint, Kid Pix Deluxe 4) for exploring and creating, and close-ended programs (Adiboo, Putt-Putt Joins the Circus) for mouse control and curriculum-linked activities. Preschool children participated twice weekly for 20-30 minutes; preps once weekly for 45 minutes.
@@ -39,7 +39,6 @@ The intervention was a program of 32 computer activities (four software packages
 - curriculum skills such as shapes, letters, numbers and animals
 
 ### Claims
-- [Computer Intervention Increased Positive Attitudes](../claims/computer-intervention-increased-positive-attitudes.md) [+M]
 
 ## Related Designs
 - 

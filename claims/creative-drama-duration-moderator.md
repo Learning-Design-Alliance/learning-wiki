@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: özgür-ulubey-2018
-    resource: "https://eric.ed.gov/?id=EJ1172791"
-    title: "Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791"
+    resource: "https://doi.org/10.11114/jets.v6i4.2968"
+    title: "Özgür Ulubey. (2018). The Effect of Creative Drama as a Method on Skills: A Meta-analysis Study. Journal of Education and Training Studies, 6(4). https://eric.ed.gov/?id=EJ1172791 [doi:10.11114/jets.v6i4.2968](https://doi.org/10.11114/jets.v6i4.2968)"
     author: Özgür Ulubey
     q: 3
     i: "?"
@@ -49,7 +49,7 @@ Moderator analysis across the 63 studies grouped by application duration (1-10 t
 - [mCSCL effects vary significantly by intervention duration, peaking at 1–4 weeks](mcscl-intervention-duration-moderator.md) — related
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — related
 - [Teaching type, intervention duration, subject area, group size, and learning scaffold significantly moderate the effect of collaborative problem-solving on critical thinking](five-significant-moderators-cps-critical-thinking.md) — related
-- [The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement](creative-drama-effect-consistent-with-prior-meta-analyses.md) — related
+- The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement — related
 - [The creative drama method has a large positive effect on students' skill development](creative-drama-large-effect-skills.md) — related
 - [Effect size of creative drama on skills does not vary significantly by practitioner (researcher vs teacher)](creative-drama-practitioner-null-moderator.md) — related
 - [Effect size of creative drama does not vary significantly by skill type (social, basic language, higher thinking)](creative-drama-skill-type-null-moderator.md) — related
@@ -58,7 +58,7 @@ Moderator analysis across the 63 studies grouped by application duration (1-10 t
 - [Creative drama's effect on achievement does not significantly differ by subject field (p > .05), though the English-lesson effect size (ES = 3.37) was descriptively highest](creative-drama-effect-no-subject-field-difference.md) — related
 - [Thematic analysis of 14 studies of student views found creative drama produced influential outcomes across cognitive, creative/critical-thinking, learning-environment, and social-affective domains, along with negative aspects](creative-drama-thematic-outcomes-domains.md) — related
 - [Effect sizes do not differ significantly by duration of application, with 1-10 hours (g = 1.837) and 21-30 hours (g = 1.894) showing larger point estimates](no-significant-difference-by-application-duration.md) — reports the opposite
-- [For socialisation outcomes, effects hinge on sustained duration and structured pedagogy: >8-week interventions yield g = 1.204 while contextual learning yields g = 0.168](socialisation-moderators-duration-strategy.md) — related
-- [The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks](mbsep-short-duration-interpretation.md) — related
+- For socialisation outcomes, effects hinge on sustained duration and structured pedagogy: >8-week interventions yield g = 1.204 while contextual learning yields g = 0.168 — related
+- The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks — related
 - [The effect of drama on social communication skills differs significantly by implementation period, with 2-4 week interventions showing the highest effect size](drama-effect-differs-implementation-period.md) — related
 - [Short improv exposure (under 10 hours) produced gains consistent with meta-analytic findings that moderate drama instruction durations are most effective](short-exposure-sufficient-gains.md) — reports the opposite

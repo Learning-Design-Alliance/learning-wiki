@@ -17,7 +17,7 @@ sources:
 # Function-based approach to teaching algebra
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A reform approach that organizes introductory algebra concepts and skills around functions, their representations, and operations on functions, rather than around symbolic manipulation. The function is "the central concept around which algebra curriculum is meaningfully organized", treated as an underlying theme throughout a course rather than a single chapter, typically explored with graphing calculators linking symbolic, tabular and graphical representations situated in real-world contexts.
@@ -37,7 +37,6 @@ A reform approach that organizes introductory algebra concepts and skills around
 - conceptual understanding of functions, equivalence, and multiple representations of algebraic relationships
 
 ### Claims
-- [Function Based Generative Intervention Improved 2010 Algebra Gains](../claims/function-based-generative-intervention-improved-2010-algebra-gains.md) [+M]
 
 ## Related Designs
 

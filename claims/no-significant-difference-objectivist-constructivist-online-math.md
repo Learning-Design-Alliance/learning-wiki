@@ -45,9 +45,9 @@ ANCOVA with pretest as covariate compared adjusted posttest means of the two int
 
 
 ## Related Claims
-- [Both teaching strategies are viable in the distance learning mathematics classroom](both-strategies-viable-distance-math.md) — possibly the same claim (merge candidate)
-- [Pretest scores showed the two groups were statistically equivalent before the intervention](pretest-equivalence-objectivist-constructivist-groups.md) — related
-- [Pretest analysis showed the control and treatment groups of 7th graders were parallel in previous algebra knowledge](pretest-parallel-groups-algebra-jamshoro.md) — related
+- Both teaching strategies are viable in the distance learning mathematics classroom — possibly the same claim (merge candidate)
+- Pretest scores showed the two groups were statistically equivalent before the intervention — related
+- Pretest analysis showed the control and treatment groups of 7th graders were parallel in previous algebra knowledge — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Grade-7 students taught algebra through Vygotsky's social constructivist approach achieved statistically significantly better posttest outcomes than students taught through traditional one-way teaching](social-constructivist-algebra-posttest-significant.md) — reports the opposite
 - [Both groups were equal on the pre-test before the teaching intervention](equal-pretest-combined-vs-control.md) — related

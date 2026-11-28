@@ -17,7 +17,7 @@ sources:
 # Use baseline visuospatial and bimanual profiling to personalize laparoscopic simulation training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 3 studies (2 review, 1 causal), `q2`–`q3` · 1 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The authors recommend incorporating competency screening with baseline psychomotor tests (3D spatial ability, 2HAND bimanual coordination) to personalize training intensity and content, because these measures forecast learning trajectories on specific laparoscopic tasks. They suggest "enhancing visuospatial drills for CN/HE, while coupling bimanual tasks with neuromodulation when appropriate". This strategy rests on the trial's findings that baseline visuospatial ability predicted CN and HE outcomes while tDCS selectively benefited bimanual coordination.
@@ -42,7 +42,6 @@ The authors recommend incorporating competency screening with baseline psychomot
 - [Baseline visuospatial ability independently predicted final camera navigation and hand–eye coordination performance](../claims/baseline-visuospatial-ability-predicts-laparoscopic-performance.md) [+M]
 - [Male participants performed significantly better than females in final camera navigation and bimanual coordination, but not hand–eye coordination](../claims/sex-difference-laparoscopic-final-performance.md) [~W]
 - [Bihemispheric tDCS during laparoscopic simulation training selectively improved final bimanual coordination performance compared with sham stimulation](../claims/tdcs-selectively-improves-bimanual-coordination-laparoscopic-training.md) [+W]
-- [Spatial ability significantly predicts learning gains in XR anatomy training contexts, suggesting elementary XR designs need layered scaffolds for varying spatial reasoning](../claims/spatial-ability-predicts-xr-learning-gains.md) [+W]
 - [DP-informed simulation-based surgical training is associated with improved psychomotor skill acquisition in laparoscopic surgery](../claims/dp-informed-sbst-improves-laparoscopic-psychomotor-skills.md) [+M]
 
 ## Related Strategies

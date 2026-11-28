@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1922
 sources:
   - id: gates-1922
-    resource: "https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology"
-    title: "Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology"
+    resource: "https://doi.org/10.1037/h0066085"
+    title: "Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)"
     author: Gates, Arthur I.
     q: 1
     i: "?"
@@ -45,7 +45,7 @@ A thesis presented by Grace E. Bird (Rhode Island State College) in a conference
 
 
 ## Related Claims
-- [Lower-order habits persist after being superseded and resist new ways of working, requiring constant effort to overcome](law-of-habit-resistance-to-new-methods.md) — related
-- [Learning-curve plateaus were caused by learners' failure to overcome specific difficulties at critical stages, not by the order in which habits developed](plateaus-caused-by-unovercome-difficulties.md) — related
+- Lower-order habits persist after being superseded and resist new ways of working, requiring constant effort to overcome — related
+- Learning-curve plateaus were caused by learners' failure to overcome specific difficulties at critical stages, not by the order in which habits developed — related
 - [Typewriting practice focused on the most frequent letter combinations produced much more rapid improvement than the usual procedure](typewriting-practice-frequent-letter-combinations.md) — related
 - [Teaching relativity by emphasizing continuity with earlier thought, rather than its revolutionary aspects, supports easier teaching and better understanding](teach-relativity-continuity-not-revolution.md) — related

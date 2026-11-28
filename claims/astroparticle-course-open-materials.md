@@ -45,5 +45,5 @@ A descriptive statement by the course developers: seminar materials are publishe
 
 
 ## Related Claims
-- [89% of teachers believe digital materials should be visible, open and free on the Internet, and 77.6% believe public administration should create and publish more online materials.](escuela2-digital-materials-open-free.md) — a broader claim this one bears on
+- 89% of teachers believe digital materials should be visible, open and free on the Internet, and 77.6% believe public administration should create and publish more online materials. — a broader claim this one bears on
 - [Students respond positively to the Astroparticle Masterclass, especially to hands-on work with real experimental data](masterclass-positive-student-feedback-auger.md) — related

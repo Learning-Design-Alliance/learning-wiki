@@ -67,4 +67,4 @@ Mann Whitney U-test comparing post-test Science Curiosity Scale scores of the ex
 ## Related Claims
 - [Most students reported in diaries that each book in a mostly science-fiction reading set increased their science curiosity, with 24 to 29 of 30 saying so per book](diaries-report-books-pique-curiosity.md) — a narrower finding that bears on this claim
 - [Content analysis of student diaries identifies specific science concepts that arouse the most curiosity, including extra-terrestrials, celestial bodies, space vehicles, genetics, and simple machines](diary-content-analysis-curiosity-concepts.md) — related
-- [Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant](ict-narratives-within-group-achievement-gain.md) — related
+- Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related

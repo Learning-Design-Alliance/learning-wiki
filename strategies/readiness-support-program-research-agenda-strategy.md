@@ -17,7 +17,7 @@ sources:
 # Test, track and extend readiness support programs for disadvantaged children
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors close with recommendations for future work building on this study: effectiveness "should be tested with various samples", children whose readiness was supported "should be tracked throughout primary school to investigate the sustainability of the program", and new studies should examine joint effects of support programs and variables such as gender, age and time spent at the institution. They also recommend that institutions use such results to support an equal start to first grade for disadvantaged children.
@@ -38,7 +38,6 @@ The authors close with recommendations for future work building on this study: e
 
 ## Claims
 
-- [Disadvantaged 60-72-month-old children who participated in a play-supported readiness program scored significantly higher than control-group children on most MPERS sub-scales at posttest](../claims/play-supported-program-higher-readiness-posttest.md) [+W]
 
 ## Related Strategies
 

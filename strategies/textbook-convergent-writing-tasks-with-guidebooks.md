@@ -17,7 +17,7 @@ sources:
 # Include convergent writing tasks in textbooks with accompanying teacher guidebooks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that syllabus designers and materials developers produce textbooks highlighting convergent writing tasks, accompanied by teachers' guidebooks to assist application. The authors state that "syllabus designers and material developers can produce textbooks which highlight convergent writing tasks; naturally, such materials must be accompanied by teachers' guidebooks thereby assisting teachers in the their application." This gives teachers flexibility to select tasks according to learners' interests while maintaining an emphasis on creativity.
@@ -38,7 +38,6 @@ The article recommends that syllabus designers and materials developers produce 
 
 ## Claims
 
-- [Convergent tasks improve EFL learners' writing significantly more than divergent tasks](../claims/convergent-tasks-improve-efl-writing-more-than-divergent.md) [+M]
 
 ## Related Strategies
 

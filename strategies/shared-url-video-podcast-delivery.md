@@ -17,7 +17,7 @@ sources:
 # Deliver video podcasts via shared URLs for supervised self-paced learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 review), `q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q3` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The study used a delivery approach in which video files were uploaded to a website and the web address was shared with students. "The investigator shared the web address to all the experimental group students and supervised the students during the time of students' learning through Video Podcast." Corrective feedback and re-screening were provided when content was not learned.
@@ -40,7 +40,6 @@ The study used a delivery approach in which video files were uploaded to a websi
 
 - [Video podcast instruction yields higher gain scores than conventional teaching in Educational Psychology among B.Ed students](../claims/video-podcast-higher-gain-scores-bed-psychology.md) [+W]
 - [Video podcast advantage appears on knowledge and understanding objectives but not application objectives](../claims/video-podcast-knowledge-understanding-not-application.md) [+W]
-- [Groups were equivalent at pre-test but differed significantly at post-test](../claims/video-podcast-pretest-equivalent-posttest-difference.md) [+W]
 - [Websites improve practical skills performance in physiotherapy education](../claims/websites-improve-practical-skills-physiotherapy.md) [+W]
 
 ## Related Strategies

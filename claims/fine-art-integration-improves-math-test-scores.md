@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: brezovnik-2015
-    resource: "https://eric.ed.gov/?id=EJ1128967"
-    title: "Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://eric.ed.gov/?id=EJ1128967"
+    resource: "https://doi.org/10.26529/cepsj.125"
+    title: "Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://eric.ed.gov/?id=EJ1128967 [doi:10.26529/cepsj.125](https://doi.org/10.26529/cepsj.125)"
     author: Brezovnik, A.
     q: 2
     i: "?"
@@ -69,10 +69,10 @@ Tests of between-subject effects in the same pedagogical experiment show the int
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
 - [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
-- [Year 4 pupils taught two-dimensional shape properties with Logo outperformed a traditionally taught control group on the post-test](logo-posttest-outperformed-control-2d-shapes.md) — related
-- [The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test](tablet-etextbook-outperformed-traditional-posttest.md) — related
-- [Both ABSL and traditionally taught groups showed statistically significant pre-test to post-test achievement gains in probability](both-groups-pre-post-gains-probability.md) — related
-- [Pupils taught with the IWB and XERTE resource scored no better on post-tests than pupils taught traditionally](iwb-no-significant-score-difference-mauritius.md) — reports the opposite
-- [The achievement gain of the multimedia group was statistically significantly higher than the gain of the traditionally taught group](multimedia-gain-exceeds-traditional-gain.md) — related
+- Year 4 pupils taught two-dimensional shape properties with Logo outperformed a traditionally taught control group on the post-test — related
+- The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test — related
+- Both ABSL and traditionally taught groups showed statistically significant pre-test to post-test achievement gains in probability — related
+- Pupils taught with the IWB and XERTE resource scored no better on post-tests than pupils taught traditionally — reports the opposite
+- The achievement gain of the multimedia group was statistically significantly higher than the gain of the traditionally taught group — related
 - [Students receiving a computational thinking intervention significantly outperform control students on intervened mathematics topics in primary school](ct-intervention-improves-intervened-math-topics.md) — related
 - [Fourth-grade pupils taught geometry and mathematics through an integrated physical-activity program improved significantly from pre- to post-test, while the traditionally taught control group did not](integrated-pa-geometry-improvement-pre-post.md) — related

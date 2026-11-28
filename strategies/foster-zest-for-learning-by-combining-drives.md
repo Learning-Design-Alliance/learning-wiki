@@ -17,7 +17,7 @@ sources:
 # Foster a zest for learning by combining and developing pupils' drives
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 This strategy translates the mechanism-drive analysis into a forward-looking educational aim: rather than relying on native endowment, schools should actively develop and combine pupils' motivational drives. The article writes that "the possibility of combining and developing 'drives' in pupils suggests the results that might be attained by fostering a zest for learning." It is presented as a possibility suggested by the framework, not a tested procedure.
@@ -41,8 +41,6 @@ This strategy translates the mechanism-drive analysis into a forward-looking edu
 
 ## Claims
 
-- [Baerwald's study of motor imagery finds no relation between development of musical performance skill and degree of native motor endowment](../claims/musical-skill-not-dependent-native-motor-endowment.md) [+W]
-- [Musical comprehension that improves on second hearing was attributed to developing motor attitudes, with negative findings on native motor endowment](../claims/musical-illumination-attributed-motor-attitudes.md) [+W]
 
 ## Related Strategies
 - 

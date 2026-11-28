@@ -67,7 +67,7 @@ A textbook chapter by a co-author of the *Survey of Instructional Design Models*
 - [Existing approaches to evaluating higher education and school learning environments fall short when judged against contemporary approaches to teaching and learning](learning-space-evaluation-approaches-pedagogical-gaps.md) — related
 - [Very little empirical work exists on the effectiveness of strategies for developing students' evaluative judgement](little-empirical-work-evaluative-judgement-strategies.md) — a narrower finding that bears on this claim
 - [Many popular school-based prevention approaches have not been well studied to date](popular-prevention-approaches-understudied.md) — a narrower finding that bears on this claim
-- [Culture has been mostly ignored as a design construct in the field of instructional design](culture-ignored-in-id-field.md) — related
+- Culture has been mostly ignored as a design construct in the field of instructional design — related
 - [Practitioners hold that general instructional design principles are universal but must be separated from culturally specific applications](universal-principles-separated-from-applications.md) — related
 - [District teams struggled to produce rigorous, reliable evidence for assessing their improvement work](districts-struggled-with-evidence-rigor.md) — related
 - [Classroom teachers rarely consult research when making decisions about their classroom practices, citing time constraints, the vastness of research, paywalls, and perceived distance from practice](teachers-rarely-consult-research-decision-making.md) — related
@@ -75,11 +75,11 @@ A textbook chapter by a co-author of the *Survey of Instructional Design Models*
 - [The TCSA literature is sparse, with very few empirical or quantitative studies of the models' measurement properties](tcsa-literature-sparse-few-quantitative-studies.md) — a narrower finding that bears on this claim
 - [Merely modifying teaching methods in medical and dental schools has limited merit for steering students' learning approaches; no one-size-fits-all teaching method exists](teaching-method-modification-limited-merit.md) — a narrower finding that bears on this claim
 - [Unguided or minimally guided instructional approaches are popular and intuitively appealing but ignore human cognitive architecture and the empirical evidence](minimally-guided-approaches-ignore-cognitive-architecture.md) — related
-- [The mid-winter Department of Superintendence meeting serves as a clearing-house between educational theorists and practical schoolmen, with discussions grounded in proved fact](indianapolis-meeting-clearinghouse-theory-practice.md) — related
+- The mid-winter Department of Superintendence meeting serves as a clearing-house between educational theorists and practical schoolmen, with discussions grounded in proved fact — related
 - Two main sources of data exist for evaluating teaching methods: measurements of current practices and measurements of specifically controlled practices — related
 - [No systematic evaluation exists of the ICAP hypothesis that engagement modes are ordered I > C > A > P in effectiveness](no-systematic-evaluation-icap-hierarchy.md) — a narrower finding that bears on this claim
 - Standard empirical review criteria are not relevant to theoretical scholarship and may lead reviewers to reject it — related
-- [Empirical research on university teachers' habitual design practices is sparse; interview studies show design thought shaped by beliefs and pragmatic constraints](sparse-research-teacher-design-practices.md) — related
+- Empirical research on university teachers' habitual design practices is sparse; interview studies show design thought shaped by beliefs and pragmatic constraints — related
 - Reporting of the validity source consequences is largely absent from identified assessment studies — a narrower finding that bears on this claim
 - [The article concludes Relevance Theory-based reading teaching has advantages over traditional teaching but leaves evaluation questions open](relevance-theory-reading-conclusion-advantages.md) — related
 - [Existing remediation approach models explain little of the outcome variance in clinical skills, knowledge or professionalism](remediation-models-explain-little-variance.md) — a narrower finding that bears on this claim

@@ -45,5 +45,5 @@ Analysis of line 8 of the episode transcript, where Judy says the correlation is
 
 
 ## Related Claims
-- [A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore](behavioral-bids-for-frame-change.md) — a broader claim this one bears on
+- A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore — a broader claim this one bears on
 - [Leadership in collaborative learning is an interactional group phenomenon requiring bids to be taken up](leadership-interactional-group-phenomenon.md) — a broader claim this one bears on

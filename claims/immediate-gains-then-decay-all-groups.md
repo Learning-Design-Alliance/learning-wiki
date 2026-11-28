@@ -45,9 +45,9 @@ Aggregated longitudinal gain analysis (Table 2, plotted in Fig. 1) across the th
 
 
 ## Related Claims
-- [The flat-screen visualization group matched the planetarium group's immediate gains but lost almost all of them by the delayed post-test](flat-screen-gains-lost-by-post-test.md) — related
-- [Undergraduates taught Solar System moon content in an immersive fulldome planetarium retained a moderate gain (ES = 0.371) at delayed post-test, while non-immersive and no-visualization groups retained almost none](fulldome-immersion-greater-retention-moons.md) — related
-- [Undergraduates taught seasons with immersive planetarium visualizations show larger quiz gains (ES=0.696 Cont-Pre; ES=0.741 Post-Pre) than peers taught with the same visualizations on a flat classroom screen or with no visualizations](planetarium-seasons-larger-gains.md) — related
+- The flat-screen visualization group matched the planetarium group's immediate gains but lost almost all of them by the delayed post-test — related
+- Undergraduates taught Solar System moon content in an immersive fulldome planetarium retained a moderate gain (ES = 0.371) at delayed post-test, while non-immersive and no-visualization groups retained almost none — related
+- Undergraduates taught seasons with immersive planetarium visualizations show larger quiz gains (ES=0.696 Cont-Pre; ES=0.741 Post-Pre) than peers taught with the same visualizations on a flat classroom screen or with no visualizations — related
 - [Non-immersive classroom visualization shows no significant contemporaneous-gain advantage over no visualizations, and its Post-Pre advantage reverses relative to the control group](classroom-visualization-no-advantage.md) — related
-- [Knowledge and belief gains decayed from immediate post-test to 4-week follow-up regardless of teaching condition](post-test-to-follow-up-decay-regardless-of-condition.md) — related
+- Knowledge and belief gains decayed from immediate post-test to 4-week follow-up regardless of teaching condition — related
 - [Students retained over 80% of learned E&M content after ~10 months without instruction, losing 9.7±2.4% (17.3±4.2% relative) between CUE midtests](cue-midtest-knowledge-decay-ten-months.md) — related

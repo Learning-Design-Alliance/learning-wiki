@@ -46,5 +46,5 @@ T-test comparison of post-test performance-skill scores in the same 48-student q
 
 ## Related Claims
 - [Eighth-grade social studies students taught with the iPad scored significantly higher on mental skills at post-test than traditionally taught controls](ipad-posttest-mental-skills-advantage.md) — related
-- [The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test](tablet-etextbook-outperformed-traditional-posttest.md) — related
+- The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test — related
 - [Before the intervention, the iPad and control groups showed no significant differences in performance skills](ipad-pretest-performance-skills-equivalence.md) — related

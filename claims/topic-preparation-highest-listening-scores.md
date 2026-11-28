@@ -48,9 +48,9 @@ Descriptive results of a four-group classroom experiment (N = 104 Iranian high s
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Group differences on the main listening test were statistically significant overall (F = 17.13), with topic preparation and repetition outperforming control](listening-support-omnibus-anova-significant.md) — related
-- [Previewing questions alone did not appear to influence learners' listening comprehension performance](previewing-questions-no-influence-listening.md) — related
+- Group differences on the main listening test were statistically significant overall (F = 17.13), with topic preparation and repetition outperforming control — related
+- Previewing questions alone did not appear to influence learners' listening comprehension performance — related
 - [Repetition of input yielded higher scores than previewing questions, but the two supports did not differ significantly in this study](repetition-versus-previewing-listening.md) — related
 - [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
-- [Group differences reached statistical significance on each of the three listening texts individually](listening-supports-per-text-anovas.md) — related
-- [Vocabulary pre-teaching was less effective than other forms of listening support in prior studies](vocabulary-preteaching-less-effective-than-other-support.md) — related
+- Group differences reached statistical significance on each of the three listening texts individually — related
+- Vocabulary pre-teaching was less effective than other forms of listening support in prior studies — related

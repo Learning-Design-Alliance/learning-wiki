@@ -45,5 +45,5 @@ Student ratings of instructional condition were tabulated with means and standar
 
 
 ## Related Claims
-- [Primary-grade students taught perfectionism concepts through cartoon analysis and production scored significantly higher on a posttest than students taught through bibliotherapy](cartoon-condition-greater-perfectionism-concept-learning.md) — related
-- [Teacher observations indicated sustained engagement in cartoon lessons versus diminishing excitement and reported boredom in bibliotherapy lessons](cartoon-lessons-engagement-versus-bibliotherapy-boredom.md) — related
+- Primary-grade students taught perfectionism concepts through cartoon analysis and production scored significantly higher on a posttest than students taught through bibliotherapy — related
+- Teacher observations indicated sustained engagement in cartoon lessons versus diminishing excitement and reported boredom in bibliotherapy lessons — related

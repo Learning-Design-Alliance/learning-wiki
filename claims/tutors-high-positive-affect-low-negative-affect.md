@@ -67,8 +67,8 @@ PANAS negative-affect subscale across measurement points and days in the same RM
 ## Related Claims
 - [Tutors rate their courses' quality as high, and higher course quality correlates with lower subjective stress](course-quality-high-correlated-with-lower-stress.md) — related
 - [Near-peer tutors report moderate subjective stress that decreases over course sessions and days](tutor-subjective-stress-moderate-declines-over-sessions.md) — related
-- [Negative emotions, particularly anxiety and boredom, show greater day-to-day stability than positive emotions and anger during exam preparation](negative-emotions-greater-daily-stability-exam-prep.md) — related
+- Negative emotions, particularly anxiety and boredom, show greater day-to-day stability than positive emotions and anger during exam preparation — related
 - [Extraversion and resilience correlate with lower tutor stress; most other personality traits show no correlation](extraversion-resilience-protective-tutor-stress.md) — related
-- [Affective-motivational stability is higher before learning than after learning](affective-stability-higher-before-than-after-learning.md) — related
+- Affective-motivational stability is higher before learning than after learning — related
 - [Novice tutors experience more subjective stress than senior tutors, and sonography tutors more than AaLplus tutors](novice-and-sonography-tutors-more-stressed.md) — reports the opposite
 - [Students' emotions vary before, during and after simulation, unfolding in a rollercoaster from negatively to positively loaded across the session](emotional-rollercoaster-during-simulation.md) — related

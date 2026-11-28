@@ -52,6 +52,6 @@ Post-task Intrinsic Motivation Inventory comparison across the four experimental
 - [The ChatGPT group achieves significantly greater essay score improvement than the other three groups](chatgpt-greater-essay-score-improvement.md) — a narrower finding that bears on this claim
 - [Frequent generative AI use for essay writing can foster metacognitive laziness, reducing intrinsic motivation and learning autonomy](genai-metacognitive-laziness-and-autonomy.md) — related
 - [Purpose-built AI chatbot coaching is generally well received and supports short-term motivation and selected behavior change, but effects on sustained, meaningful outcomes are inconsistent](purpose-built-chatbot-coaching-short-term-benefits-inconsistent-sustained.md) — related
-- [Control-group students showed no significant change in intrinsic motivation over the same semester](control-group-no-motivation-change.md) — related
+- Control-group students showed no significant change in intrinsic motivation over the same semester — related
 - [Participants' self-rated perceptions of learning with chatbots rose from pre-test to post-test in one uncontrolled pre-post study after a guided ChatGPT session, with the largest gains in perceived competence and enjoyment of learning.](chatgpt-session-improves-chatbot-perceptions.md) — reports the opposite
 - [NeuroChat produced no significant difference in short-term learning outcomes (quiz and essay scores) compared to the control chatbot](neurochat-no-learning-outcome-difference.md) — related

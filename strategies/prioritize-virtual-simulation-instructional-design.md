@@ -17,7 +17,7 @@ sources:
 # Prioritize virtual simulation methods in teachers' instructional design, especially for practical worship topics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on its findings, the article recommends that "virtual simulation methods should be given priority in the design process of teaching teachers", and specifically suggests that Islamic Education teachers be provided with teaching materials using virtual simulation mode, especially for the topic of Worship, because worship is a practical practice that needs to be simulated in the classroom so students can understand and practice it in real life. Materials should also account for students' cognitive levels across high, medium and low achievement.
@@ -38,10 +38,6 @@ Based on its findings, the article recommends that "virtual simulation methods s
 
 ## Claims
 
-- [High-achievement students taught with web-based virtual simulation significantly outperformed high-achievement controls on the pilgrimage topic](../claims/virtual-simulation-high-achievers-significant-gain.md) [+W]
-- [Web-based multimedia virtual simulation embedded in PowerPoint teaching increases Form Four students' achievement on the Islamic Studies pilgrimage topic compared with PowerPoint teaching without simulation](../claims/virtual-simulation-improves-pilgrimage-achievement.md) [+W]
-- [Moderate-achievement students taught with web-based virtual simulation significantly outperformed moderate-achievement controls on the pilgrimage topic](../claims/virtual-simulation-moderate-achievers-significant-gain.md) [+W]
-- [The authors interpret web-based virtual simulation as shifting the pilgrimage lesson from teacher-centred to student-centred learning consistent with constructivist learning theory](../claims/virtual-simulation-supports-student-centred-learning.md) [+W]
 
 ## Related Strategies
 

@@ -45,10 +45,10 @@ Quasi-experimental pre-test/post-test control group study with 100 education stu
 
 
 ## Related Claims
-- [Simulation-based instruction produced significantly higher post-test scores across all three test sections: fill in the blanks, matching, and short answer.](simulation-biology-section-level-gains.md) — a narrower finding that bears on this claim
+- Simulation-based instruction produced significantly higher post-test scores across all three test sections: fill in the blanks, matching, and short answer. — a narrower finding that bears on this claim
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](combined-simulation-laboratory-beats-either-alone-electricity.md) — related
-- [Computer-based science and technology instruction produces significantly higher corrected post-test achievement than traditional teaching in the Earth, Sun and Moon unit](cbi-improves-earth-sun-moon-achievement.md) — related
-- [The review reports that a blended learning model contributed more to high school students' biology achievement than traditional teaching methods](blended-learning-beats-traditional-biology-achievement-review.md) — related
-- [Education students taught DNA replication with simulation-based instruction achieved significantly higher post-test scores than students taught by traditional lecture methods](simulation-teaching-higher-dna-replication-posttest.md) — a narrower finding that bears on this claim
-- [Practical competencies-oriented teaching materials with supplementary local cases produce significantly better learning achievement than traditional lecture in a Human Resource Management unit](practical-competencies-materials-improve-learning-achievement.md) — related
+- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
+- Computer-based science and technology instruction produces significantly higher corrected post-test achievement than traditional teaching in the Earth, Sun and Moon unit — related
+- The review reports that a blended learning model contributed more to high school students' biology achievement than traditional teaching methods — related
+- Education students taught DNA replication with simulation-based instruction achieved significantly higher post-test scores than students taught by traditional lecture methods — a narrower finding that bears on this claim
+- Practical competencies-oriented teaching materials with supplementary local cases produce significantly better learning achievement than traditional lecture in a Human Resource Management unit — related

@@ -83,10 +83,10 @@ Second episode analysis of the same group on an epistemological worksheet questi
 
 ## Related Claims
 
-- [A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore](behavioral-bids-for-frame-change.md) — related
+- A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore — related
 - [Precisely coordinated transitions among spatial-orientational behavioral clusters help stabilize local patterns of student thinking](behavioral-clusters-stabilize-thinking.md) — a broader claim this one bears on
 - [A teaching assistant's arrival shifts group behavior to the red cluster, corresponding to framing the activity as listening to the TA](ta-arrival-shifts-framing-to-listening.md) — related
-- [The yellow behavioral cluster corresponds to a joking frame in which ambiguous tone protects students who venture risky ideas](yellow-cluster-joking-frame-protects-ideas.md) — related
+- The yellow behavioral cluster corresponds to a joking frame in which ambiguous tone protects students who venture risky ideas — related
 - [Chaining instances cluster near transitions between worksheet and discussion frames](chaining-near-frame-transitions.md) — related
 - [Groups differ in how they frame tutorials: one group favored discussion while another favored worksheet completion](groups-vary-in-tutorial-framing.md) — related
 - [The majority of mechanistic reasoning during tutorials occurs in the animated discussion frame](mechanistic-reasoning-majority-discussion-frame.md) — related

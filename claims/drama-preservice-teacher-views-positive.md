@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2020
 sources:
   - id: batdi-2020
-    resource: "https://eric.ed.gov/?id=EJ1258528"
-    title: "Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528"
+    resource: "https://doi.org/10.46328/ijres.v6i3.962"
+    title: "Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528 [doi:10.46328/ijres.v6i3.962](https://doi.org/10.46328/ijres.v6i3.962)"
     author: "Batdi, V. & Elaldi, S."
     q: 2
     i: "?"

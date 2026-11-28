@@ -17,7 +17,7 @@ sources:
 # Future research: examine post content quality and instructor question counts rather than post quantity alone
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors propose that follow-up work explore "the content of the posts, as quantity does not assume quality," and investigate whether personalizing discussion posts reduces the number of questions instructors receive. They also recommend examining where participation is directed (instructor posts versus peer posts) when personalized versus nonpersonalized headings are used.
@@ -38,7 +38,6 @@ The authors propose that follow-up work explore "the content of the posts, as qu
 
 ## Claims
 
-- [Students post significantly more in online discussion forums when instructor posts use standard auto-generated subject titles rather than personalized subject headings](../claims/nonpersonalized-subject-headings-higher-post-quantity.md) [~W]
 
 ## Related Strategies
 

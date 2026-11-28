@@ -12,8 +12,8 @@ newest_evidence: 2023
 source_checked: 2026-10-23
 sources:
   - id: basarkod-2023
-    resource: "https://osf.io/kb29h/"
-    title: "Basarkod, G., Marsh, H. W., Guo, J., Parker, P. D., Dicke, T., & Pekrun, R. (2023). The Happy-Fish-Little-Pond Effect on Enjoyment: Generalizability Across Multiple Domains and Countries. https://osf.io/kb29h/"
+    resource: "https://doi.org/10.35542/osf.io/9kj8p"
+    title: "Basarkod, G., Marsh, H. W., Guo, J., Parker, P. D., Dicke, T., & Pekrun, R. (2023). The Happy-Fish-Little-Pond Effect on Enjoyment: Generalizability Across Multiple Domains and Countries. https://osf.io/kb29h/ [doi:10.35542/osf.io/9kj8p](https://doi.org/10.35542/osf.io/9kj8p)"
     author: "Basarkod, G., Marsh, H. W., Guo, J., Parker, P. D., Dicke, T., & Pekrun, R."
     q: 3
     i: 1
@@ -53,4 +53,4 @@ Fixed effects from the three-level multilevel models with gender coded female = 
 ## Related Claims
 - [Boys read for leisure and enjoy reading less than girls, but no sex differences appear in mental imagery](sex-differences-leisure-reading-enjoyment-not-imagery.md) — related
 - [Findings on gender differences in engagement with adaptive learning platforms are mixed, with some studies showing higher engagement among girls and others among boys](gender-engagement-adaptive-platforms-mixed.md) — related
-- [Questionnaire responses from 3,598 pupils show boys' and girls' reading interests are far from identical, with some interests increasing or declining with age](jordan-3598-pupils-sex-differences-reading-interests.md) — related
+- Questionnaire responses from 3,598 pupils show boys' and girls' reading interests are far from identical, with some interests increasing or declining with age — related

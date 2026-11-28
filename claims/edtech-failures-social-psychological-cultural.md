@@ -47,7 +47,7 @@ The commentary's interpretive argument, citing Cuban, Ames, and Reich: failures 
 ## Related Claims
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](isolated-innovations-are-rejected-by-the-system-they-enter.md) — a broader claim this one bears on
 - [Digital education innovations are an interplay of technological, pedagogical, organisational and governance-related dimensions](digital-education-innovation-four-dimension-interplay.md) — a broader claim this one bears on
-- [Primary barriers to infusing 21st century skills are psychological, political, and cultural rather than conceptual, technical, or economic](barriers-psychological-political-cultural.md) — related
+- Primary barriers to infusing 21st century skills are psychological, political, and cultural rather than conceptual, technical, or economic — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — reports the opposite
 - [Pepper's classroom operation required frequent teacher supervision in over half of the studies, mainly due to voice recognition and technical failures](pepper-requires-constant-teacher-supervision.md) — reports the opposite
 - [Technical difficulties were the most frequently reported implementation limitation, mentioned in ten of the thirteen studies](pepper-technical-difficulties-most-reported-limitation.md) — reports the opposite

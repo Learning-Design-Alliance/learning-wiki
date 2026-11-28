@@ -16,7 +16,7 @@ sources:
 # Site C intervention: five technology-enhanced, project-and-rubric-based ninth-grade language arts units
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Site C's intervention is "a set of five technology-enhanced, project-and-rubric-based ninth-grade language arts units that encourage proficiency-based teaching and learning," implemented in classrooms of seven teachers across six high schools, serving about 528 ninth-grade students. Outcomes are evaluated against student-level benchmark assessment data and attendance within the same schools, grades, and years.
@@ -37,7 +37,6 @@ Site C's intervention is "a set of five technology-enhanced, project-and-rubric-
 
 ### Claims
 
-- [Site A pilot students numbered about 651 in grades 8-9 mathematics, Site B about 2,369 in grades 9-12 social studies and ELA, and Site C about 528 ninth-grade ELA students](../claims/proficiency-pilot-populations-three-sites.md) [+W]
 
 ## Related Designs
 - 

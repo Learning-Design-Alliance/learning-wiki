@@ -62,15 +62,15 @@ Descriptive analysis of 2023/24 statewide data, reported in text and Figure 1, o
 - [GRAD-score-based At-risk identification shows larger proportional year-to-year churn than direct certification would](grad-score-churn-exceeds-direct-certification.md) — related
 - [Mastery orientation, value, belonging, self-efficacy, and SRL show small demographic differences by gender, ethnicity, and grade](demographic-correlates-identity-motivation.md) — related
 - [At-risk students are overrepresented in One-Star schools](at-risk-students-overrepresented-one-star-schools.md) — related
-- [Asian and white CPS students score consistently higher than Latino and African-American students in reading and math, and Asian students score significantly higher in math than white students](cps-itbs-racial-ethnic-score-gaps-1992-1999.md) — related
+- Asian and white CPS students score consistently higher than Latino and African-American students in reading and math, and Asian students score significantly higher in math than white students — related
 - [Retention rates for Black/African American and Hispanic/Latino students dropped more steeply between the second and third semesters than for White and Asian students in both cohorts](eo1110-retention-gaps-widen-by-ethnicity.md) — related
 - [Black/African American and Hispanic/Latino students were overrepresented in lower QR placement categories relative to their share of the 2018 CSU entering cohort](eo1110-racial-disproportionality-qr-placement.md) — related
 - [Black students report lower institutional trust, and female students report higher trust, more data-collection concern, and greater comfort with instructor data use](demographic-correlates-consent-factors.md) — related
 - [Response rates to a learning analytics consent email differ by gender and ethnicity, with Black students underrepresented and White students overrepresented among respondents](la-consent-response-gap-gender-ethnicity.md) — related
 - [Race/ethnicity was among the most important predictors of intervention effectiveness, with lower predicted effects for Black/African American students.](race-ethnicity-predicts-intervention-effectiveness.md) — related
 - [Small-group learning effects vary by classroom gender and ethnic diversity, with effects smaller in female-dominated and predominately White classrooms](diversity-composition-moderates-small-group-effects.md) — related
-- [Participants in VM-for-EBD research are disproportionately male: only 14% of gender-reporting studies' participants were female versus about 24% of the EBD population](vm-ebd-gender-underrepresentation-females.md) — related
+- Participants in VM-for-EBD research are disproportionately male: only 14% of gender-reporting studies' participants were female versus about 24% of the EBD population — related
 - [The SAT-M 600 threshold implies demographic ratios among successful Physics and Mathematics students will be highly skewed](sat-m-threshold-demographic-implications.md) — related
 - [Enrollment strategy distributions differ by gender and race/ethnicity](enrollment-strategy-differs-by-gender-and-ethnicity.md) — related
 - [No demographic or prior-knowledge risk factors for being excluded from small groups or dropping out could be identified; students with and without grades were similar](no-demographic-risk-factors-lab-dropout.md) — reports the opposite
-- [Retention disproportionately affects males, non-Hispanic Black students, and students from lower income families](retention-disproportionately-affects-at-risk-groups.md) — related
+- Retention disproportionately affects males, non-Hispanic Black students, and students from lower income families — related

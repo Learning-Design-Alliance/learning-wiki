@@ -47,5 +47,5 @@ Faculty self-report theme from the interview study, illustrating the motivation,
 ## Related Claims
 - [Fewer faculty used mental practice to rehearse the steps of a procedure or maintain technical performance](faculty-mental-practice-step-rehearsal-less-common.md) — related
 - [Academic PCCM faculty use mental practice primarily to rehearse strategies for anticipating and troubleshooting problems during procedures](faculty-mental-practice-strategy-rehearsal.md) — related
-- [Pair interaction reportedly reduces anxiety and increases confidence and motivation](pair-interaction-reduces-anxiety-increases-motivation.md) — related
+- Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
 - [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related

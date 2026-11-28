@@ -17,7 +17,7 @@ sources:
 # Adopt guided discovery and other student-centred strategies for teaching physics concepts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that physics teachers move away from expository, teacher-centred delivery toward strategies in which students actively perform mental processing tasks such as observing, classifying, measuring, predicting and inferring. It states that "Guided discovery and other student-centered teachin g strategies should be adopted for teaching various concepts in physics" so students engage in activities supporting meaningful acquisition and transfer of scientific knowledge. In the study this was implemented through researcher-prepared lesson packages on heat energy transfer delivered by trained teachers over six weeks.
@@ -38,8 +38,6 @@ The article recommends that physics teachers move away from expository, teacher-
 
 ## Claims
 
-- [Guided discovery most effectively facilitates transfer of knowledge in physics, followed by demonstration, with expository least effective](../claims/guided-discovery-most-effective-physics-transfer.md) [+W]
-- [Teaching strategy has a significant main effect on Nigerian senior secondary students' transfer of knowledge in physics](../claims/teaching-strategy-significant-effect-physics-transfer.md) [+W]
 
 ## Related Strategies
 

@@ -47,5 +47,5 @@ ANOVA across high, middle, and low particle-concept groups on macroscopic-level 
 ## Related Claims
 - [Particle-concept understanding affects the visual but not the verbal aspect of sub-microscopic understanding of changing states of matter](particle-concept-visual-not-verbal-submicro.md) — related
 - [Particle-concept understanding positively influences gains in sub-microscopic understanding of changing states of matter, with higher particle-concept mastery yielding higher sub-microscopic gains](particle-concept-predicts-submicroscopic-gains.md) — related
-- [The instruction was most effective for the physical states of matter, shifting justifications from macroscopic to submicroscopic evidence](physical-states-aspect-most-improved-submicroscopic-justifications.md) — related
-- [Classifying the physical composition of matter (pure substance vs. homogeneous vs. heterogeneous mixture) was the most difficult aspect, and confusion between homogeneous and heterogeneous mixtures persisted after instruction](physical-composition-hardest-aspect-homogeneous-heterogeneous-confusion.md) — related
+- The instruction was most effective for the physical states of matter, shifting justifications from macroscopic to submicroscopic evidence — related
+- Classifying the physical composition of matter (pure substance vs. homogeneous vs. heterogeneous mixture) was the most difficult aspect, and confusion between homogeneous and heterogeneous mixtures persisted after instruction — related

@@ -13,7 +13,7 @@ generated:
 # Sheppardsoftware.com States Level 3 and States Level 6 computer-based map games
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Sheppard Software's interactive U.S. states map games require learners to place states on a map, with Level 6 progressively removing correctly placed states as visual cues.
@@ -22,7 +22,6 @@ Sheppard Software's interactive U.S. states map games require learners to place 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Repeated play of computer-based geography games over nine trials significantly improves percent correct, distance error, and completion time for seventh-graders](../claims/repeated-map-game-play-improves-accuracy-error-and-speed.md) [+M]
 
 ## Related Products and Programmes
 -

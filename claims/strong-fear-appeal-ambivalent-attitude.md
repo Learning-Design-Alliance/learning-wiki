@@ -48,4 +48,4 @@ Experimental comparison among the three appeal-intensity groups in the dental hy
 - [Strong, moderate, and minimal fear appeals were equally effective in teaching the factual content of a dental hygiene communication and modifying beliefs about the proper kind of toothbrush](fear-appeal-intensity-equal-factual-learning.md) — related
 - [Fear appeals of all intensities successfully aroused affective reactions in the audience](fear-appeals-aroused-affective-reactions.md) — related
 - [The minimal fear appeal produced the greatest conformity to the communication's hygiene recommendations, while the strong appeal produced no significant change in dental practices](minimal-appeal-greatest-conformity.md) — related
-- [Gender and year group are associated with fear appeal appraisals and baseline academic self-efficacy](gender-year-group-covariates-fear-appeal-appraisal.md) — related
+- Gender and year group are associated with fear appeal appraisals and baseline academic self-efficacy — related

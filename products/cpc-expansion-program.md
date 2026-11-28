@@ -13,7 +13,7 @@ generated:
 # CPC Expansion Program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The CPC Expansion Program is a school-based programme run by the Child-Parent Center model that provides continuous early education and family-support services from preschool through third grade for children in high-poverty communities.
@@ -25,8 +25,6 @@ The CPC Expansion Program is a school-based programme run by the Child-Parent Ce
 - **CPC-P3 six core elements of the Midwest Child-Parent Center Expansion program**: Each CPC-P3 site implements a set of six core elements following program guidelines in the manual: a collaborative leadership team run by the Head Teacher with the principal; effective learning experiences through small classes and full-day preschool and kindergarten (classes limited to 17 in preschool and 25 in K-3 with assistants); an aligned curriculum updated annually; parent involvement and engagement via menu-based services; a professional development system with online modules and on-site follow-up; and continuity and stability of services from preschool to third grade. (Reynolds Arthur J. et al. (2017))
 
 ### Claims
-- [CPC intervention preschool sites show higher mastery across all domains at kindergarten entry compared to comparison preschool settings](../claims/cpc-prek-higher-mastery-kindergarten-entry.md) [+M]
-- [Fidelity of implementation in year one was moderately high (3.9 on a scale from 1 to 5 across six components), with 96 percent of sites meeting the moderate-to-high fidelity standard](../claims/cpc-fidelity-moderately-high-year-one.md) [+M]
 - [Midwest CPC participation is associated with higher school readiness and higher parent involvement than usual preschool in propensity-score matched comparison schools](../claims/midwest-cpc-school-readiness-effect-size.md) [+M]
 - [Full-day preschool participation in the Midwest CPC expansion is associated with higher school readiness, higher attendance, and lower chronic absence than part-day participation](../claims/cpc-full-day-preschool-higher-readiness-attendance.md) [+M]
 

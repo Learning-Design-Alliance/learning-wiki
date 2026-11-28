@@ -17,7 +17,7 @@ sources:
 # Explicit skills instruction versus implicit extensive reading as competing approaches to adult literacy instruction
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article frames adult literacy instruction as divided between two approaches. The explicit skills instruction approach "directly teaches adults how to decode and comprehend," operationalized through the SRA/McGraw-Hill Direct Instruction Corrective Reading program, which uses "a graduated sequence of steps," massed practice, immediate specific feedback, scripted lessons, and unison responding. The implicit approach "encourages students to read text that is of interest to them without directly teaching them decoding and comprehension skills," operationalized as Extensive Reading with self-selected high-interest/low-vocabulary books, sustained silent reading, teacher read-alouds, and book discussion, aligned with andragogy and self-directed learning. The study tested both approaches alone and in combination.
@@ -41,8 +41,6 @@ The article frames adult literacy instruction as divided between two approaches.
 - engagement with print
 
 ### Claims
-- [Word Attack Group Differences Er Weakest](../claims/word-attack-group-differences-er-weakest.md) [+M]
-- [Adult Literacy Significant Gains Small Effect Sizes](../claims/adult-literacy-significant-gains-small-effect-sizes.md) [+M]
 
 ## Related Designs
 - 

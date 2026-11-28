@@ -46,7 +46,7 @@ Independent-sample t-test comparison of the two randomly assigned presentation b
 
 ## Related Claims
 - [Iranian intermediate EFL learners taught writing through backward design improved significantly from pre-test to post-test, but not significantly more than a randomly assigned forward-design control group](backward-design-improves-efl-writing-pre-post.md) — related
-- [The experimental and control groups were equivalent on all four environmental literacy dimensions at pre-test](pretest-equivalence-environmental-literacy-groups.md) — related
+- The experimental and control groups were equivalent on all four environmental literacy dimensions at pre-test — related
 - [Control and experiment groups did not differ significantly in attitudes towards statistics before instruction](pretest-no-attitude-differences-control-experiment.md) — related
 - [The two training groups did not differ significantly in any flight task at baseline](baseline-equivalence-flight-tasks.md) — related
 - [No significant gender differences on any component of achievement or retention](no-gender-difference-components.md) — related

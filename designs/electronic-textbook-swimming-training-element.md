@@ -17,7 +17,7 @@ sources:
 # Electronic textbook and model curriculum for optimizing swimming instruction
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An instructional element the authors developed alongside their exercise sets: an electronic textbook plus a model curriculum and practical training programs, intended "to optimize the process of teaching and sports training" in swimming. It was used in the pedagogical experiment as part of the experimental program, and the study led the authors to amend the typical program for the discipline "Swimming with the methodology of teaching."
@@ -37,7 +37,6 @@ An instructional element the authors developed alongside their exercise sets: an
 - swimming technique acquisition and teaching methodology
 
 ### Claims
-- [Individualized Approach Increased Swimming Ability](../claims/individualized-approach-increased-swimming-ability.md) [+M]
 
 ## Related Designs
 - 

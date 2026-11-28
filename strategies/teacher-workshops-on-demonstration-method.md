@@ -17,7 +17,7 @@ sources:
 # Sponsor teachers to attend workshops and seminars on the effective use of the demonstration teaching method
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Among the article's recommendations, teachers should be sponsored by government and other educationally friendly stakeholders to attend workshops and seminars on the appropriate and effective use of the demonstration teaching method, so as to realize enhanced learning outcomes in chemistry among senior secondary school students in Kaduna state. This addresses the discussion's point that persistent failure in chemistry could be arrested if teachers were better equipped with effective strategies.
@@ -38,10 +38,6 @@ Among the article's recommendations, teachers should be sponsored by government 
 
 ## Claims
 
-- [Female students taught by demonstration method scored higher than female students taught by lecture method](../claims/demonstration-better-than-lecture-female-students.md) [+W]
-- [Male students taught by demonstration method scored higher than male students taught by lecture method](../claims/demonstration-better-than-lecture-male-students.md) [+W]
-- [Students taught chemical bonding with the demonstration method scored higher on the post-test than students taught by lecture method](../claims/demonstration-outperforms-lecture-chemistry-posttest.md) [+W]
-- [No significant difference in achievement between male and female students taught with the demonstration method](../claims/no-gender-difference-demonstration-method.md) [+W]
 
 ## Related Strategies
 

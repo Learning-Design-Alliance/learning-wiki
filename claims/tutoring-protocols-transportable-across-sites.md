@@ -45,5 +45,5 @@ Fidelity check based on audiotaped sessions sampled at 16.8%, scored by four res
 
 
 ## Related Claims
-- [ATC was implemented with fidelity in four of five program components in both implementation years, with little cross-site variation](atc-fidelity-four-of-five-components.md) — related
+- ATC was implemented with fidelity in four of five program components in both implementation years, with little cross-site variation — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related

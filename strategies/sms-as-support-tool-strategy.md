@@ -17,7 +17,7 @@ sources:
 # Use SMS as a low-requirement support tool in learning processes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends using SMS messaging as a support tool alongside regular instruction, because SMS requires minimal technology and is easy to apply, reaching large masses. The conclusion states that "SMS support can be used as a support tool in learning process", given that the SMS content was also available to control students in written form. It is implementable by sending course-aligned information messages on a schedule across the teaching period.
@@ -38,10 +38,8 @@ The article recommends using SMS messaging as a support tool alongside regular i
 
 ## Claims
 
-- [The SMS-supported experimental group's posttest achievement scores were significantly higher than its own pretest scores](../claims/sms-group-pretest-posttest-gain.md) [+W]
 - [SMS support during programming education produced significantly higher posttest achievement scores than no SMS support](../claims/sms-support-higher-posttest-programming.md) [+W]
 - [Interviewed students perceived SMS learning support as having more advantages than disadvantages](../claims/sms-perceived-more-advantages-than-disadvantages.md) [+W]
-- [Not all students responded to every SMS message, with students citing lack of time, though code-word returns were later collected via e-mail](../claims/sms-read-receipt-tracking-outcomes.md) [~W]
 
 ## Related Strategies
 

@@ -45,5 +45,5 @@ Within-group paired comparison of the 30-student experimental group's pre- and p
 
 
 ## Related Claims
-- [Case-study instruction affected male and female students' environmental attitudes at the same level](case-study-attitudes-no-gender-difference.md) — related
+- Case-study instruction affected male and female students' environmental attitudes at the same level — related
 - [Case-study-based teaching in 6th-grade social studies produces higher post-test environmental attitudes than existing-curriculum teaching](case-study-teaching-higher-environmental-attitudes.md) — related

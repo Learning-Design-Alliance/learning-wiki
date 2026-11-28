@@ -49,4 +49,4 @@ Robust regression in the same cross-sectional survey of 2,625 physicians. The ar
 - [Female physicians rate all six competency domains higher than male physicians](female-physicians-higher-competency-domain-scores.md) — related
 - [Public-sector university students show higher knowledge and more positive attitudes toward antifungal stewardship than private-sector students](public-sector-students-higher-knowledge-antifungal.md) — related
 - [Sentiment toward GenAI in university guidelines is highly positive and does not differ significantly between private and public institutions](no-sentiment-difference-private-public-genai-guidelines.md) — related
-- [Sector persistence rates for fall 2015 entrants: 81.7 percent at four-year public, 84.9 percent at four-year private, 62.7 percent at two-year public, and 55.7 percent at four-year for-profit institutions](sector-persistence-rates-fall-2015-four-sector-comparison.md) — related
+- Sector persistence rates for fall 2015 entrants: 81.7 percent at four-year public, 84.9 percent at four-year private, 62.7 percent at two-year public, and 55.7 percent at four-year for-profit institutions — related

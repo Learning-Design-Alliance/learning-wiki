@@ -17,7 +17,7 @@ sources:
 # Corpus-based group discovery of word collocations using KWIC concordance lines
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (6 for, 1 mixed) · 3 studies (3 causal), `q2` · 1 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 3 studies (3 causal), `q2` · 1 of 3 report an effect size · 6 claims rest on one study
 
 ## Description
 This is a learner-centered activity sequence in which students receive target lexical items, type a word into the corpus, display concordance lines in KWIC format, observe the lines to identify collocations, meaning, and part of speech, then discuss and report findings to the class. The article states students "become active 'digger' of vocabulary" rather than passive receivers of lexical information.
@@ -38,7 +38,6 @@ This is a learner-centered activity sequence in which students receive target le
 
 ## Claims
 
-- [The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction](../claims/experimental-group-significant-pre-post-gain-corpus-instruction.md) [+W]
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](../claims/corpus-tools-improve-collocation-production-writing.md) [+W]
 - [EFL student teachers hold positive views of concordancing for collocation learning and most intend future use](../claims/student-teachers-positive-views-concordancing.md) [+W]
 - [For advanced (Level I) learners, conventional instruction was slightly more suitable than corpus-based instruction, though the difference was not statistically significant.](../claims/wikipedia-corpus-advanced-learners-no-significant-difference.md) [+W]

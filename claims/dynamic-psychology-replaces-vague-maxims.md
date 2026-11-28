@@ -45,7 +45,7 @@ The author's characterization of research in dynamic psychology on the learning 
 
 
 ## Related Claims
-- [In natural learning, elemental and higher-order habits develop together, so the most economic method is to practice with the highest-order habits possible](habits-develop-together-natural-method.md) — a narrower finding that bears on this claim
-- [Learning-curve plateaus were caused by learners' failure to overcome specific difficulties at critical stages, not by the order in which habits developed](plateaus-caused-by-unovercome-difficulties.md) — a narrower finding that bears on this claim
+- In natural learning, elemental and higher-order habits develop together, so the most economic method is to practice with the highest-order habits possible — a narrower finding that bears on this claim
+- Learning-curve plateaus were caused by learners' failure to overcome specific difficulties at critical stages, not by the order in which habits developed — a narrower finding that bears on this claim
 - [Habits tend to override intentions primarily under unfavorable conditions such as stress, time pressure, or low self-control](habits-override-intentions-under-stress.md) — related
 - [Repeated reflective prompts may habituate, so scaffolding can replace rather than strengthen the user's own metacognitive habits](reflective-scaffolding-habituation-deskilling.md) — related

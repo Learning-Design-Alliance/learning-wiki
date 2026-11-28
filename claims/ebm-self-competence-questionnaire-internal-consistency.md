@@ -46,5 +46,5 @@ Psychometric evaluation of the pilot questionnaire in 45 respondents. Cronbach's
 
 
 ## Related Claims
-- [The self-assessment questionnaire measuring cognition, skill, and attitude showed good validity and reliability in this sample](self-assessment-questionnaire-csa-validity-reliability.md) — related
+- The self-assessment questionnaire measuring cognition, skill, and attitude showed good validity and reliability in this sample — related
 - [Medical students' self-perceived competence in EBM correlates poorly with objectively measured EBM competence in the searching domain (r = 0.13, p = 0.4)](poor-correlation-self-perceived-objective-ebm-searching.md) — related

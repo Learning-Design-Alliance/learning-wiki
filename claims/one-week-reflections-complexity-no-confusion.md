@@ -64,5 +64,5 @@ Same one-week reflection, confusion prompt: 'All students reported no additional
 
 
 ## Related Claims
-- [Follow-up qualitative content analysis found no negative comments about the VR in a classroom instructional setting and nine suggestions for additions that would add visual and navigational complexity](classroom-qualitative-followup-no-negative-comments-complexity-suggestions.md) — related
+- Follow-up qualitative content analysis found no negative comments about the VR in a classroom instructional setting and nine suggestions for additions that would add visual and navigational complexity — related
 - [Confidence-weighted microdevice physics scores significantly increase after the sticker microfluidics activity](significant-confidence-weighted-score-gains.md) — related

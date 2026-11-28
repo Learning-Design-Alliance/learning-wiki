@@ -53,9 +53,9 @@ Treatment fidelity check on peer tutoring sessions: the first and fourth authors
 - [Both included studies report high-fidelity implementation of eMINTS](emints-high-fidelity-implementation.md)
 - [Adding reciprocal peer tutoring with audio prompting to incidental exposure produced stronger vocabulary gains than incidental exposure alone for fourth-grade struggling readers](peer-tutoring-audio-prompting-vocabulary-gains.md) — related
 - [Most ERWC teachers completed required professional learning (82-99 percent), but only 0-3 percent taught the curriculum with fidelity across the three study years](erwc-high-pd-fidelity-low-curriculum-fidelity.md) — related
-- [School-based facilitators implemented TSG sessions with high mean fidelity (88%) but varied more than expert facilitators](tsg-school-facilitator-fidelity-88-percent-variable.md) — related
+- School-based facilitators implemented TSG sessions with high mean fidelity (88%) but varied more than expert facilitators — related
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](minimally-trained-tutors-high-fidelity.md) — related
 - [Teachers implemented some PACT components at medium-high fidelity but struggled with knowledge acquisition and team-based application components](pact-fidelity-component-variation.md) — related
-- [Implementation fidelity and global instructional quality were high across the intervention's instructional components](high-fidelity-vocabulary-self-regulation-tutoring.md) — related
+- Implementation fidelity and global instructional quality were high across the intervention's instructional components — related
 - [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting pairs worked well together](teacher-reported-high-fidelity-peer-tutoring-implementation.md) — related
 - [Students across repeatedly taught groups reported no significant differences in clarity of explanations and tutor preparedness](pre-session-planning-consistent-clarity-preparedness.md) — related

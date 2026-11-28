@@ -45,7 +45,7 @@ Within-group Bonferroni post hoc comparison of OSCE scores at the one-month rete
 
 
 ## Related Claims
-- [Synectics workshops significantly increase perceived teamwork skills immediately after training, with gains retained three months later](synectics-improves-teamwork-skills-retained.md) — related
+- Synectics workshops significantly increase perceived teamwork skills immediately after training, with gains retained three months later — related
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related
 - [Four weeks of e-learning on managing substance-dependent pregnant women significantly improves midwives' OSCE-assessed clinical skill performance compared with no educational intervention](e-learning-improves-midwives-clinical-skills-osce.md) — a broader claim this one bears on
 - [Four weeks of e-learning on managing substance-dependent pregnant women significantly increases midwives' knowledge compared with no educational intervention](e-learning-increases-midwives-knowledge-substance-dependent-care.md) — related

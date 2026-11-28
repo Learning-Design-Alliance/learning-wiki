@@ -45,7 +45,7 @@ Independent-samples t-test on final exam scores for 27 control and 27 experiment
 
 
 ## Related Claims
-- [The article reports a statistically significant final-exam difference in reading between the experimental and control groups](blog-group-final-exam-difference.md) — reports the opposite
+- The article reports a statistically significant final-exam difference in reading between the experimental and control groups — reports the opposite
 - [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](portfolio-assessment-improves-efl-reading-comprehension.md) — related
-- [Team-teaching with a feedback intervention produced higher average final exam scores than traditional one-teacher teaching in a Nigerian senior secondary English language setting](team-teaching-feedback-higher-achievement-nigeria.md) — related
+- Team-teaching with a feedback intervention produced higher average final exam scores than traditional one-teacher teaching in a Nigerian senior secondary English language setting — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related

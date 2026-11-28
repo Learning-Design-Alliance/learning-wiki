@@ -56,8 +56,8 @@ Delayed posttest results for dictogloss writing accuracy in the four-session exp
 - [All three groups benefited from the instructional intervention, with both experimental groups benefiting the most](all-groups-benefited-experimental-most.md) — related
 - [Most students judge written corrective feedback alone insufficient and want accompanying metalinguistic explanation](wcf-alone-insufficient-need-metalinguistic-explanation.md) — related
 - [Both feedback conditions outperformed the no-feedback control group on grammar posttest scores](feedback-groups-outperform-control-grammar-young-efl.md) — related
-- [On a paired focused communication task measuring implicit knowledge, the FCT group significantly outperformed both the control group and the CPA group at delayed posttest](fct-outperformed-cpa-paired-communication-task.md) — related
+- On a paired focused communication task measuring implicit knowledge, the FCT group significantly outperformed both the control group and the CPA group at delayed posttest — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — reports the opposite
 - [Written corrective feedback in general is inconclusive as a predictor of long-term improvement in L2 writing accuracy, with roughly 55% of studies showing positive effects](wcf-inconclusive-predictor-long-term-accuracy.md) — related
-- [The treatment's benefits on the second conditional were maintained on delayed posttests four and eight weeks after instruction](virtual-world-gains-maintained-delayed-posttests.md) — related
+- The treatment's benefits on the second conditional were maintained on delayed posttests four and eight weeks after instruction — related
 - [Written corrective feedback facilitates acquisition of both explicit and implicit knowledge of English articles among low-intermediate EFL learners.](written-cf-facilitates-explicit-and-implicit-knowledge-articles.md) — a broader claim this one bears on

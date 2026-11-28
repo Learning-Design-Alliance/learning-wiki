@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: gambari-2016
-    resource: "https://eric.ed.gov/?id=EJ1117586"
-    title: "Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Cooperative Learning Strategy on Physics Achievement and Retention. Contemporary Educational Technology, 7(4), 352-367. https://eric.ed.gov/?id=EJ1117586"
+    resource: "https://doi.org/10.30935/cedtech/6181"
+    title: "Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Cooperative Learning Strategy on Physics Achievement and Retention. Contemporary Educational Technology, 7(4), 352-367. https://eric.ed.gov/?id=EJ1117586 [doi:10.30935/cedtech/6181](https://doi.org/10.30935/cedtech/6181)"
     author: "Gambari, I. A. & Yusuf, M. O."
     q: 2
     i: "?"
@@ -64,7 +64,7 @@ Scheffe's post-hoc analysis of mean scores among achievement levels in the Jigsa
 
 
 ## Related Claims
-- [Achievement level significantly differentiated posttest performance among students taught with PowerPoint, with high achievers outperforming medium and low achievers](ppt-achievement-level-main-effect.md) — related
-- [Sidak post-hoc comparisons show high achievers significantly outperformed medium and low achievers, and medium achievers outperformed low achievers, under PowerPoint instruction](sidak-pairwise-achievement-levels-ppt.md) — related
+- Achievement level significantly differentiated posttest performance among students taught with PowerPoint, with high achievers outperforming medium and low achievers — related
+- Sidak post-hoc comparisons show high achievers significantly outperformed medium and low achievers, and medium achievers outperformed low achievers, under PowerPoint instruction — related
 - [Achievement level significantly moderated outcomes under IWB instruction, with high achievers outperforming medium and low achievers](iwb-achievement-level-moderation.md) — related
 - [Achievement groups differ significantly in Computational Concepts and Perspectives but not in Computational Practices](anova-pcts-achievement-groups.md) — related

@@ -49,12 +49,12 @@ A linear mixed-effects model for confidence as the dependent variable found male
 
 ## Related Claims
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — reports the opposite
-- [Learning achievement in game-based learning shows no significant difference between males and females](game-based-learning-achievement-no-gender-difference.md) — a broader claim this one bears on
-- [Both male and female students gained from games-based instruction, though the gain was higher for males](both-sexes-gain-from-games-males-more.md) — related
+- Learning achievement in game-based learning shows no significant difference between males and females — a broader claim this one bears on
+- Both male and female students gained from games-based instruction, though the gain was higher for males — related
 - [Maths anxiety predicted STEM career choice in males but not females, although the sex difference itself was not statistically significant](maths-anxiety-stem-choice-male-only.md) — related
 - [The article infers male students performed better than female students using WBI, although its reported gender comparison was not statistically significant](wbi-gender-difference-inference-unsupported.md) — related
-- [Female students assign significantly higher ratings than male students to specific e-learning aspects, including planning, presential sessions, content, self-evaluation, tutor contribution and illustrations](female-higher-ratings-specific-aspects.md) — related
-- [Solving practical cases influences female students' global satisfaction but not male students', despite similar ratings of that aspect](practical-cases-influence-female-satisfaction.md) — related
+- Female students assign significantly higher ratings than male students to specific e-learning aspects, including planning, presential sessions, content, self-evaluation, tutor contribution and illustrations — related
+- Solving practical cases influences female students' global satisfaction but not male students', despite similar ratings of that aspect — related
 - [Female student teachers score significantly higher on performance goal orientation than male students, with no gender differences on the other dimensions](gender-performance-goal-orientation-females-higher.md) — related
 - [Female students report higher stress than male students during hands-on artificial-tooth training, despite comparable performance](female-higher-stress-hands-on-training.md) — related
 - [Male students' self-assessment of communication is statistically higher than female students' self-assessment](male-students-higher-self-assessment.md) — related

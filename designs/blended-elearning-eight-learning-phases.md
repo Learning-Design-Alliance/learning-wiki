@@ -17,7 +17,7 @@ sources:
 # Blended e-learning activity structured across eight learning phases
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study organized its blended e-learning activity based on "the eight learning phases proposed by Baldwin-Evans (2006) and Bielawski and Metcalf (2005)": Prepare me, Tell me, Show me, Let me, Check me, Support me, Coach me, and Connect me. Weekly sessions combined two in-class lecture hours with one e-learning hour, plus after-class discussion board and email support. Paper-based and online practice and tests let students check their learning progress.
@@ -37,7 +37,6 @@ The study organized its blended e-learning activity based on "the eight learning
 - electrical machinery knowledge and skills (transformer unit)
 
 ### Claims
-- [Blended Elearning Overall Self Assessment Higher](../claims/blended-elearning-overall-self-assessment-higher.md) [+M]
 
 ## Related Designs
 - 

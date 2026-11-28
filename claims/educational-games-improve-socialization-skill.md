@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: shakibaei-2013
-    resource: "https://eric.ed.gov/?id=EJ1101771"
-    title: "Shakibaei, Z., Rahimaghaee, F., & Arish, M. (2013). Effect of Educational Games on Social Skills in Iranian Mentally Retarded Children. li-manager's Journal of Educational Psychology, 6(4). https://eric.ed.gov/?id=EJ1101771"
+    resource: "https://doi.org/10.26634/jpsy.6.4.2183"
+    title: "Shakibaei, Z., Rahimaghaee, F., & Arish, M. (2013). Effect of Educational Games on Social Skills in Iranian Mentally Retarded Children. li-manager's Journal of Educational Psychology, 6(4). https://eric.ed.gov/?id=EJ1101771 [doi:10.26634/jpsy.6.4.2183](https://doi.org/10.26634/jpsy.6.4.2183)"
     author: "Shakibaei, Z., Rahimaghaee, F., & Arish, M."
     q: 2
     i: "?"

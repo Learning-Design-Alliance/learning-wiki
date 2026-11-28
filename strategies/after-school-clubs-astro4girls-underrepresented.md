@@ -17,7 +17,7 @@ sources:
 # After-school clubs and library-based Astro 4 Girls workshops to reach under-represented students in STEM
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 From 2004-2011, Fermi, Swift and XMM-Newton E/PO programs sponsored four after-school clubs (grades 1-3, 4-6, 6-8 and 9-12) at three Sonoma county public, predominantly Hispanic schools, serving about 100 students each week during 2011. In 2011 the Astrophysics Forum began a collaborative effort "to reach middle-school girls through workshops to be held at libraries in March of each year", with two of nine 2012 venues served by Fermi-supported Educator Ambassadors. The article states the need is "well documented, as girls continue to be under-represented in STEM ﬁelds, and in NASA technical careers".
@@ -39,7 +39,6 @@ From 2004-2011, Fermi, Swift and XMM-Newton E/PO programs sponsored four after-s
 
 ## Claims
 
-- [Math club participation is associated with higher odds of declaring a STEM major in college, remaining significant after propensity score matching](../claims/math-club-participation-stem-college-major.md) [+W]
 
 ## Related Strategies
 

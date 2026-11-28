@@ -64,7 +64,7 @@ The review describes the Reciprocal Teaching intervention (modeling, guiding, gr
 
 
 ## Related Claims
-- [Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction](scientific-heuristic-outperforms-direct-instruction-posttest.md) — related
+- Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction — related
 - [Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other](active-training-best-for-problem-solving.md) — reports the opposite
 - [General heuristics act as weak methods that yield weak results in complex domains, with a power-generality tradeoff](weak-methods-power-generality-tradeoff.md) — reports the opposite
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on

@@ -47,6 +47,6 @@ Submission counts across 22 enrolled students (10 in Emily's section, 12 in Tayl
 ## Related Claims
 - [The Guided Reflection Form elicited narrative, growth, and action statements in nearly all student reflections](grf-elicits-narrative-growth-action-statements.md) — related
 - [First-year students' weekly reflections focused most on organization, collaboration, and persistence](reflections-focus-organization-collaboration-persistence.md) — related
-- [Intervention class students submit a greater proportion of interactive homework assignments than control class students](outreach-increases-homework-submissions.md) — related
+- Intervention class students submit a greater proportion of interactive homework assignments than control class students — related
 - [Students who wrote about the GRF in their unguided final reflections described favorable experiences with reflection](final-reflections-positive-on-grf.md) — related
 - [Both instructors using the GRF used all six coded response types in their written feedback to students](grf-instructors-used-all-six-response-types.md) — related

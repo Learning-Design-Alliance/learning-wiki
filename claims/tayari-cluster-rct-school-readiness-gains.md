@@ -46,4 +46,4 @@ A longitudinal tracer study following 3,000 children assessed children in Januar
 
 ## Related Claims
 - [Early learning programs in six African countries produced learning gains of 0.2 to 2.57 SD where impact evaluations were completed](africa-early-learning-gains-0-2-to-2-57-sd.md) — a broader claim this one bears on
-- [The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type.](primr-positive-impact-kenya-literacy.md) — related
+- The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type. — related

@@ -53,17 +53,22 @@ def inbound(keys: set) -> dict:
     # Related Strategies bullet or a theory's Examples bullet to a strategy is not in it (2026-11-18:
     # three such links survived two removals). Every page naming the file is checked as well;
     # strip_links resolves each link, so a page that only mentions the name changes nothing.
-    import subprocess
-    for key in keys:
-        name = key.split("/", 1)[1] + ".md"
-        found = subprocess.run(["grep", "-rlF", "--include=*.md", name, *[str(WIKI_ROOT / f) for f in okf_lib.CONTENT_FOLDERS]],
-                               capture_output=True, text=True).stdout.split()
-        for f in found:
-            p = Path(f)
-            if p.name != "index.md" and str(p.relative_to(WIKI_ROOT).with_suffix("")) not in keys:
-                lst = out.setdefault(p, [])
-                if key not in lst:
-                    lst.append(key)
+    # One pass over the content folders, not one grep per removed page: a 4,600-page removal
+    # (2026-11-28) ran 21 minutes of greps before this. Same set of pages: every page naming the
+    # file, whatever the link spelling, is checked, and strip_links resolves each link.
+    names = {key.split("/", 1)[1] + ".md": key for key in keys}
+    name_re = re.compile(r"[^\s()<>\[\]/\"']+\.md")
+    for folder in okf_lib.CONTENT_FOLDERS:
+        for p in (WIKI_ROOT / folder).glob("*.md"):
+            if p.name == "index.md" or f"{folder}/{p.stem}" in keys:
+                continue
+            text = p.read_text(encoding="utf-8")
+            for name in set(name_re.findall(unquote(text))):
+                key = names.get(name)
+                if key:
+                    lst = out.setdefault(p, [])
+                    if key not in lst:
+                        lst.append(key)
     return out
 
 

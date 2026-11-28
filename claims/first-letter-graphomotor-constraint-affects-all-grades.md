@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: danna-2021
-    resource: "https://orcid.org/0000-0002-3596-880X"
-    title: "Danna, J., Longcamp, M., Nalborczyk, L., Velay, J.-L., Commengé, C., & Jover, M. (2021). Interaction between orthographic and graphomotor constraints in learning to write. https://orcid.org/0000-0002-3596-880X"
+    resource: "https://doi.org/10.31234/osf.io/w2ke7"
+    title: "Danna, J., Longcamp, M., Nalborczyk, L., Velay, J.-L., Commengé, C., & Jover, M. (2021). Interaction between orthographic and graphomotor constraints in learning to write. https://orcid.org/0000-0002-3596-880X [doi:10.31234/osf.io/w2ke7](https://doi.org/10.31234/osf.io/w2ke7)"
     author: "Danna, J., Longcamp, M., Nalborczyk, L., Velay, J.-L., Commengé, C., & Jover, M."
     q: 2
     i: 3

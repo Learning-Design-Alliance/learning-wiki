@@ -48,9 +48,9 @@ Propensity score matched comparison (252 pairs) on direct assessments: the WJ-II
 - [Reading and Language](../learner-variables/reading-and-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Before matching, bilingual Spanish and monolingual English kindergarteners differ substantially on covariates related to executive function](pre-matching-covariate-imbalance-bilingual-monolingual.md) — related
-- [Monolingual and bilingual kindergarteners differ in English oral proficiency screening performance even after meeting the same inclusion cutoff](prelas-proficiency-distribution-differs-language-groups.md) — related
-- [After propensity score matching, bilingual kindergarteners show greater teacher-rated attentional focus than matched monolinguals, but this effect is not robust to unmeasured confounds](psm-bilingual-advantage-attentional-focus-not-robust.md) — related
+- Before matching, bilingual Spanish and monolingual English kindergarteners differ substantially on covariates related to executive function — related
+- Monolingual and bilingual kindergarteners differ in English oral proficiency screening performance even after meeting the same inclusion cutoff — related
+- After propensity score matching, bilingual kindergarteners show greater teacher-rated attentional focus than matched monolinguals, but this effect is not robust to unmeasured confounds — related
 - [After propensity score matching, bilingual kindergarteners show greater teacher-rated inhibitory control than matched monolinguals, and this effect is robust to unmeasured confounds](psm-bilingual-advantage-teacher-rated-inhibitory-control.md) — related
 - [Bilingual effect evidence appears for inhibition and cognitive flexibility but disappears for working memory in children and adolescents](bilingual-effect-inhibition-flexibility-not-working-memory.md) — related
 - [Bilingual children show advantages on EF measures compared to monolingual peers](bilingual-advantage-ef-preschoolers.md) — reports the opposite

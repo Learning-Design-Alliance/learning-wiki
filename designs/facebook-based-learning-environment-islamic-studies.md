@@ -16,7 +16,7 @@ sources:
 # Facebook-based learning environment for Islamic Studies creativity
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Facebook-based learning environment designed using the Isman Instructional Design Model to enhance creativity among Islamic Studies students. The teaching and learning is done through social network applications provided in Facebook such as wall, private message, chat box, note as well as other applications such as drama and film editing, TV documentary, and religious discussion programs uploaded in YouTube format. Students are given the choice to follow the lesson anywhere and any time they wish.
@@ -38,9 +38,6 @@ A Facebook-based learning environment designed using the Isman Instructional Des
 - creativity in producing missionary motto
 
 ### Claims
-- [Facebook Based Learning Enhances Creativity Writing Islamic Studies](../claims/facebook-based-learning-enhances-creativity-writing-islamic-studies.md) [+M]
-- [Facebook Based Learning Enhances Creativity Problem Solving Islamic Studies](../claims/facebook-based-learning-enhances-creativity-problem-solving-islamic-studies.md) [+M]
-- [Islamic Studies students taught through Facebook-based learning scored significantly higher than a non-randomised control class on creativity in producing a missionary motto](../claims/facebook-based-learning-enhances-creativity-missionary-motto-islamic-studies.md) [+W]
 
 ## Related Designs
 - 

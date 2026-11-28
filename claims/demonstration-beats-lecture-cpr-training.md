@@ -55,6 +55,6 @@ Review synthesis of modality comparisons including a randomized layperson trial 
 - [Real-time audio feedback from the CPR Tutor is followed by a short-term decrease in Error Rates across all five target CPR classes within 10 seconds](cpr-tutor-short-term-error-rate-decrease.md) — related
 - [Combining video-based feedback with verbal feedback enhanced both skill acquisition and knowledge retention](video-plus-verbal-feedback-enhances-retention.md) — related
 - [School-based CPR training effectively promotes change in CPR knowledge and skills among adolescents](school-cpr-training-improves-adolescent-knowledge-skills.md) — a broader claim this one bears on
-- [Physicians learning CPR via IBL required substantially less time than the six-hour traditional lecture](ibl-time-savings-cpr-cme.md) — related
+- Physicians learning CPR via IBL required substantially less time than the six-hour traditional lecture — related
 - [Making predictions in predict-observe-explain demonstrations is associated with more accurate outcome reporting and better retention, but causality is unisolated](poe-prediction-associated-better-reporting-retention.md) — related
 - [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective](passive-observation-demonstrations-no-learning-gain.md) — related

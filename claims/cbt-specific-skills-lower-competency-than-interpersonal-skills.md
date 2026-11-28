@@ -46,6 +46,6 @@ Item-level CFARs analysis of the same 36-case fidelity sample (Table 2 prints it
 
 ## Related Claims
 - [Trained respiratory healthcare professionals delivered the TANDEM cognitive behavioural intervention with acceptable therapeutic competency in 78% of assessed cases](tandem-facilitators-acceptable-therapeutic-competency.md) — related
-- [Guided discovery most effectively facilitates transfer of knowledge in physics, followed by demonstration, with expository least effective](guided-discovery-most-effective-physics-transfer.md) — related
+- Guided discovery most effectively facilitates transfer of knowledge in physics, followed by demonstration, with expository least effective — related
 - [Interpersonal skills, including communication, active listening, and gaining buy-in, are heavily emphasized by ID/ET professionals](interpersonal-skills-emphasized-by-id-et-professionals.md) — related
 - [Facilitator therapeutic competence trended upward over time and across sessions, though the differences were not statistically significant](therapeutic-competence-improves-over-time.md) — related

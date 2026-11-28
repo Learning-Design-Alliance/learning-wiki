@@ -17,7 +17,7 @@ sources:
 # Teachers integrate GenAI into teaching design and guide proper use, attending to gender differences
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that teachers integrate GenAI into their teaching design and guide students in using GenAI properly. Teachers can use GenAI to assist gamified learning, stimulate hedonic motivation, optimise learning experiences and improve academic emotions; as important others in students' lives, they should help students form appropriate GenAI use habits. The article also states teachers "should remain sensitive to gender differences in students' behavioural intntion to use GenAI, encouraging female students to adopt an open attitude towards new technologies."
@@ -43,7 +43,6 @@ The article recommends that teachers integrate GenAI into their teaching design 
 
 ## Claims
 
-- [Gender moderates only the attitude–intention relationship: higher male ratio strengthens the attitude–intention correlation](../claims/gender-moderates-only-attitude-genai.md) [+W]
 
 ## Related Strategies
 - 

@@ -17,7 +17,7 @@ sources:
 # Provide institutional support for educational technology in schools: ministry provision, expert training, and a utilization manual
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that the Ministry of Education provide innovations of educational technology in all schools, especially middle and secondary schools, and that experts and specialists be recruited to give training on innovations of educational technology. It further recommends developing "An educational techniques utilization manual ... to present the rules of selecting the content educational techniques as well as the rules to be considered before, during and after utilization." These strategies address the low availability and skill levels the study found in practicum schools.
@@ -40,8 +40,6 @@ The article recommends that the Ministry of Education provide innovations of edu
 
 ## Claims
 
-- [Student teachers face multiple challenges in utilizing educational technology innovations during practicum, including lack of specialists, training, and fear of abandoning traditional methods](../claims/challenges-utilizing-edtech-student-teachers.md) [+W]
-- [The availability of educational technology innovations and techniques in practicum schools is low (general mean 2.7), and student teachers' utilization skills are low (mean 1.34)](../claims/low-availability-and-skills-edtech-practicum-schools.md) [+W]
 
 ## Related Strategies
 

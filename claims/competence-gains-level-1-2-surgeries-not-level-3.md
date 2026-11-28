@@ -45,7 +45,7 @@ Questionnaire study of residents before and after training; Table 3 shows signif
 
 
 ## Related Claims
-- [Confidence to perform hysterectomy varies sharply by surgical approach among surveyed Italian residents](hysterectomy-confidence-varies-by-approach.md) — related
+- Confidence to perform hysterectomy varies sharply by surgical approach among surveyed Italian residents — related
 - [Ob/Gyn residents in the Ghanaian program reported uniformly low confidence in performing vaginal hysterectomy and other vaginal surgeries](ghana-residents-low-confidence-vaginal-surgery.md) — related
-- [Most surveyed Italian senior residents had never performed a hysterectomy by any surgical approach, and few exceeded the 30-procedure learning-curve threshold](italian-residents-never-performed-hysterectomy-survey.md) — related
+- Most surveyed Italian senior residents had never performed a hysterectomy by any surgical approach, and few exceeded the 30-procedure learning-curve threshold — related
 - [Procedure-specific didactic and low-fidelity simulation training improves adjusted overall global rating scale scores in the real operating room for junior gynecology residents](procedure-specific-simulation-improves-adjusted-overall-grs.md) — related

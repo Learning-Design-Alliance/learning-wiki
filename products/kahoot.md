@@ -13,7 +13,7 @@ generated:
 # Kahoot!
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (2 causal, 1 design), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Kahoot! is a game-based classroom response and assessment platform made by Kahoot! ASA that lets instructors deliver interactive questions, collect learner responses, provide feedback, and review performance data.
@@ -25,7 +25,6 @@ Kahoot! is a game-based classroom response and assessment platform made by Kahoo
 - **Kahoot! game-based quiz platform as used in the online physics outreach courses**: Kahoot! is a game-based learning platform the authors used as "a point-based quiz, where students have limited time to answer and, after each question, can see a partial leaderboard". Students reply "by clicking the selected option directly from their mobile phone", may use nicknames, and scoring depends on both correctness and speed. In each meeting "we used three blocks and ele ven Kahoot! questions for each meeting", setting "30 secon ds as the maximum time to answer the question". (Massimiliano Di Blasi et al. (2023))
 
 ### Claims
-- [Ten weeks of Kahoot! clicker use produced significantly higher ESP post-test scores than the same instruction without clickers](../claims/clicker-use-higher-esp-posttest-scores.md) [+M]
 - [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](../claims/team-based-kahoot-quiz-scores-higher-than-individual.md) [+M]
 - [Students reported high satisfaction and increased motivation to learn from the gamified histology course](../claims/kahoot-satisfaction-motivation-histology.md) [+M]
 - [In a lesson common to all courses, 89 .7% of students answered all Kahoot! questions and 70 .7% of their answers was correct](../claims/kahoot-quiz-participation-lesson-analysis.md) [+M]

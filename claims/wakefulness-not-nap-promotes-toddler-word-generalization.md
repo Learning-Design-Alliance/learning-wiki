@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2014
 sources:
   - id: werchan-2014
-    resource: "https://www.jstor.org/stable/24031599"
-    title: "Werchan, D. M., & Gómez, R. L. (2014). Wakefulness (Not Sleep) Promotes Generalization of Word Learning in 2.5-Year-Old Children. Child Development, 85(2), 429-436. https://www.jstor.org/stable/24031599"
+    resource: "https://doi.org/10.1111/cdev.12149"
+    title: "Werchan, D. M., & Gómez, R. L. (2014). Wakefulness (Not Sleep) Promotes Generalization of Word Learning in 2.5-Year-Old Children. Child Development, 85(2), 429-436. https://www.jstor.org/stable/24031599 [doi:10.1111/cdev.12149](https://doi.org/10.1111/cdev.12149)"
     author: "Werchan, D. M., & Gómez, R. L."
     q: 3
     i: 3

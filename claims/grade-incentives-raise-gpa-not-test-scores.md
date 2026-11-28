@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: roland-g-fryer-2010
-    resource: "http://www.nber.org/papers/w15898"
-    title: "Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898"
+    resource: "https://doi.org/10.3386/w15898"
+    title: "Roland G. Fryer, Jr. (2010). Financial Incentives and Student Achievement: Evidence from Randomized Trials. NBER Working Paper No. 15898. http://www.nber.org/papers/w15898 [doi:10.3386/w15898](https://doi.org/10.3386/w15898)"
     author: Roland G. Fryer, Jr
     q: 3
     i: "?"

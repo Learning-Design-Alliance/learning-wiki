@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: karen-larwin-david-larwin-2011
-    resource: "https://eric.ed.gov/?id=EJ918907"
-    title: "Karen Larwin & David Larwin. (2011). A Meta-Analysis Examining the Impact of Computer-Assisted Instruction on Postsecondary Statistics Education: 40 Years of Research. Journal of Research on Technology in Education, 43(3), 253–278. https://eric.ed.gov/?id=EJ918907"
+    resource: "https://doi.org/10.1080/15391523.2011.10782572"
+    title: "Karen Larwin & David Larwin. (2011). A Meta-Analysis Examining the Impact of Computer-Assisted Instruction on Postsecondary Statistics Education: 40 Years of Research. Journal of Research on Technology in Education, 43(3), 253–278. https://eric.ed.gov/?id=EJ918907 [doi:10.1080/15391523.2011.10782572](https://doi.org/10.1080/15391523.2011.10782572)"
     author: "Karen Larwin & David Larwin"
     q: 3
     i: "?"

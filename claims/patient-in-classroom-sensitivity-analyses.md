@@ -70,10 +70,10 @@ Sensitivity analyses in the same study: intention-to-treat with 20 imputations (
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [The association between structured perioperative observation and the primary outcome remained significant after adjustment for covariates in a linear mixed-effects model](mixed-effects-adjusted-structured-observation-effect.md) — related
 - [Patient-in-classroom teaching was rated higher in overall teaching quality than traditional lectures, with a large effect size](patient-in-classroom-higher-teaching-quality.md) — a broader claim this one bears on
-- [ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences.](ancova-confirms-multimedia-speaking-advantage.md) — related
-- [The CBS advantage over RTM in chemistry achievement persists after adjusting post-test scores for prior attainment using KCPE as covariate](cbs-ancova-adjusted-achievement-advantage.md) — related
+- ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences. — related
+- The CBS advantage over RTM in chemistry achievement persists after adjusting post-test scores for prior attainment using KCPE as covariate — related
 - [Terminology test advantage of tracing and pointing is not robust to adjustment for prior knowledge](tracing-pointing-terminology-not-robust-ancova.md) — related
-- [ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group](ancova-posttest-its-group-effect.md) — related
+- ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
 - [ANCOVA controlling for pre-test confirms a significant effect of metacognitive strategy treatment on post-test comprehension](ancova-metacognitive-strategy-effect.md) — related
 - [The posttest advantage of the experimental section remained significant when posttest scores were covaried against pretest scores](ancova-posttest-section-type-significant.md) — related

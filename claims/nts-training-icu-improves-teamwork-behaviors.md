@@ -60,7 +60,7 @@ Systematic review of 14 studies (11 before-and-after, one RCT, one quasi-experim
 - [SBL is associated with wider clinical performance benefits including self-confidence, self-efficacy, clinical reasoning and teamwork](sbl-wider-clinical-performance-benefits.md) — related
 - [NOTSS was the most used NTS tool with strong validity evidence, but self-assessment without validity evidence was the most frequent form of NTS assessment (n=78)](self-assessment-most-frequent-nts-assessment.md) — related
 - [Workshop, simulation, and team-review methods significantly improve teamwork behaviors, while the pooled effect of didactic education alone was not significant](didactic-education-fails-to-improve-teamwork.md) — related
-- [Students perceived PBL as providing significant benefits to presentation skills, teamwork, leadership and ability to use IT](pbl-significant-perceived-skill-benefits.md) — related
+- Students perceived PBL as providing significant benefits to presentation skills, teamwork, leadership and ability to use IT — related
 - [Multidisciplinary simulation increased nontechnical self-efficacy by 0.3 points on a 4-point scale](simulation-increased-nontechnical-self-efficacy-otolaryngology.md) — related
 - [Training significantly improved self-efficacy in situation awareness and in communication and teamwork, but not task management](splints-training-component-specific-self-efficacy.md) — a narrower finding that bears on this claim
 - [Debriefing deltas revealed a lack of leadership and gaps in ALS protocol knowledge that delayed critical tasks, alongside strong teamwork, communication, and technical performance](debriefing-deltas-leadership-als-protocol-gaps.md) — a narrower finding that bears on this claim

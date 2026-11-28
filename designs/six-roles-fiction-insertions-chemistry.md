@@ -17,7 +17,7 @@ sources:
 # Six roles for fiction insertions in chemistry instruction
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 During a pilot year the teacher employed science fiction excerpts in six distinct instructional roles: "Introduction of topics vis-à-vis discrepant fictional events", "exemplars of embodied concepts following traditional instruction", "fictional artifacts for small group student debates", complements to lecture, "venues for follow-up applications after teaching concepts", and "artifacts for student prompts facilitating formative assessments". Each fiction insertion in the intervention year was accompanied by an experiment or activity, and students were asked to critically examine the media even where depictions were scientifically inaccurate.
@@ -40,7 +40,6 @@ During a pilot year the teacher employed science fiction excerpts in six distinc
 - reaction classification (single replacement, double replacement, synthesis, decomposition)
 
 ### Claims
-- [Fiction Insertion Shifts Chemistry Discourse](../claims/fiction-insertion-shifts-chemistry-discourse.md) [+W]
 
 ## Related Designs
 - 

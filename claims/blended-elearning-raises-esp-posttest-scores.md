@@ -45,8 +45,8 @@ Quasi-experiment with 60 Thai undergraduates in a Communicative Business English
 
 
 ## Related Claims
-- [Sixth graders receiving 24 weeks of supplemental computer-based reading instruction plus conventional instruction scored significantly higher on year-end standardized reading tests than peers receiving only conventional instruction, with an effect size of .92](computer-based-reading-software-24-week-gains-sixth-grade.md) — possibly the same claim (merge candidate)
+- Sixth graders receiving 24 weeks of supplemental computer-based reading instruction plus conventional instruction scored significantly higher on year-end standardized reading tests than peers receiving only conventional instruction, with an effect size of .92 — possibly the same claim (merge candidate)
 - [Post-test scores were significantly higher for the combined-method group than the lecture-only group](combined-method-outperformed-lecture-posttest.md) — possibly the same claim (merge candidate)
 - [Technology-supported teaching of global-education attainments produced higher post-test academic achievement than teacher-centered direct instruction in 6th-grade social studies](technology-supported-global-education-higher-posttest-achievement.md) — related
-- [Students using the Parole vocabulary software learned more words than control students over eight weeks](parole-software-improves-vocabulary-learning.md) — related
+- Students using the Parole vocabulary software learned more words than control students over eight weeks — related
 - [In one study of 37 thermodynamics freshmen, a CLT-based instructional design yields higher retention and transfer scores than lecturer-designed instruction, controlling for prior knowledge and memory span](clt-instructional-design-raises-retention-transfer-thermodynamics.md) — related

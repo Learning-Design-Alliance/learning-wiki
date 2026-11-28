@@ -17,7 +17,7 @@ sources:
 # Homogeneous ability grouping by screening test for catch-up literacy sessions
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Fresh Start groups pupils for small-group teaching according to scores on its own screening assessment, so that each group is homogeneous in reading ability. The report's key conclusions state that "Pupils must be grouped according to the reading scores obtained from a Fresh Start screening test" and that "Each group has a homogeneous level in terms of pupil reading abilities". FS claims the closer the homogeneity within groups, the faster individual pupils' progress, and emphasises homogeneity more than group size, while recommending small groups and optional 20-minute one-to-one sessions.
@@ -39,7 +39,6 @@ Fresh Start groups pupils for small-group teaching according to scores on its ow
 
 ### Claims
 
-- [Fresh Start pupils made more progress in literacy than control pupils after 22 weeks, with an overall effect size of +0.24](../claims/fresh-start-22-week-effect-024.md) [+W]
 
 ## Related Designs
 - Fresh Start Phonics Catch Up Programme

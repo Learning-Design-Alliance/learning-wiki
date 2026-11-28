@@ -16,7 +16,7 @@ sources:
 # Cartoon analysis-and-creation lesson sequence for teaching affective concepts
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A reusable lesson pattern in which each session opens with discussion of printed cartoons using prompts such as 'What is happening?' and 'How does the character feel?', then progresses across lessons to completing partly-finished cartoons, small-group skits applying a cartoon's concept to a new situation, and collaborative completion of a multi-panel strip. The pattern applies academic or affective concepts to new cartoon situations, using humor, wordplay, and creative drawing to motivate students.
@@ -37,8 +37,6 @@ A reusable lesson pattern in which each session opens with discussion of printed
 - applying concepts to new situations
 
 ### Claims
-- [Cartoon Condition Greater Perfectionism Concept Learning](../claims/cartoon-condition-greater-perfectionism-concept-learning.md) [+M]
-- [Cartoon Lessons Engagement Versus Bibliotherapy Boredom](../claims/cartoon-lessons-engagement-versus-bibliotherapy-boredom.md) [+M]
 
 ## Related Designs
 - 

@@ -68,6 +68,6 @@ The same quasi-experimental study's pre-test analysis found no significant diffe
 - [Attitudes toward mathematics did not differ significantly between the VM-enriched ePBL group and the traditional PBL group after the intervention](vm-enriched-pbl-no-attitude-difference.md) — related
 - [Web records showed all fifteen virtual manipulatives were used across the three projects, with usage frequencies between 17 and 28](vm-web-records-all-fifteen-used.md) — related
 - [Interviewed students reported that VMs supported learning (understanding, quick feedback, correcting mistakes) and independence from the teacher, but also reported fatigue, stress, distraction, and repetitive examples](vm-interview-themes-positive-and-negative.md) — related
-- [Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test](problem-solving-approach-beats-expository-secondary-math.md) — related
+- Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
 - [CLIL students scored higher than non-CLIL students on a mathematics test of quadratic equations](clil-students-score-higher-math-test.md) — related
 - [Consistent and knowledgeable use of manipulatives improves students' mathematical achievement and attitudes toward mathematics](manipulatives-improve-math-achievement-and-attitudes.md) — a broader claim this one bears on

@@ -52,6 +52,6 @@ Dependent-samples t-test comparison of pretest and posttest for the 9th-grade ex
 - [The model's efficiency index was 76.25% based on achievement scores and 61.67% based on creative thinking scores](model-efficiency-index-achievement-creative-thinking.md) — related
 - [Experimental group's total creativity rose significantly from pre-test to post-test after CREACT practice](creact-experimental-prepost-total-gain.md) — related
 - [A 10-week Enriched Creative Activities Program supported with the Aytürk Technique produced a significant pretest-to-posttest increase in creativity scores of fourth-grade experimental-group students](ayturk-program-pretest-posttest-creativity-gain.md) — related
-- [Year Three students taught angles with Geometer's Sketchpad improved significantly in van Hiele level of geometric thinking from pretest to posttest on all three angle concepts](gsp-improves-van-hiele-levels-within-experimental-group.md) — related
+- Year Three students taught angles with Geometer's Sketchpad improved significantly in van Hiele level of geometric thinking from pretest to posttest on all three angle concepts — related
 - [Twenty-three 5th graders' creativity scores rise after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (effect size .71)](creact-improves-creative-thinking-drawing-arts.md) — related
 - [Both groups improved significantly from pretest to posttest, with the overall median rising from 75 to 86](pretest-posttest-gain-both-groups-ultrasound-training.md) — related

@@ -48,4 +48,4 @@ Analysis of numerical results from 18 consenting students' reports (Table 1), co
 - [Students answered discussion questions averaging 76% of available points, performing best on the signal-to-noise question](discussion-question-performance-76-percent.md) — related
 - [Instructor and student feedback indicated the experiment was turn-key, stable, and a rare undergraduate exposure to ultrafast spectroscopy](turn-key-stable-experiment-positive-feedback.md) — related
 - [Student written reports averaged 88 ± 9 and oral reports 89 ± 6 out of 100, close to the course average](student-report-scores-88-written-89-oral.md) — related
-- [Expert physicists apply matter-based predicates to non-material concepts in professional discourse](experts-use-matter-predicates-for-nonmaterial-concepts.md) — related
+- Expert physicists apply matter-based predicates to non-material concepts in professional discourse — related

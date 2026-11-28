@@ -48,5 +48,5 @@ Theoretical argument in a programmatic essay: the author lists ten outcomes of g
 ## Related Claims
 - [The article argues transfer of general powers occurs only when they are deliberately taught as general, across every school subject](deliberate-general-teaching-for-transfer.md) — related
 - [The article argues that continued simple, single-object experiments tend to make pupils unguarded and hasty in their conclusions, and that premise-testing experiments should correct this.](simple-experiments-hasty-judgments.md) — related
-- [The article argues that chemistry offers opportunities for mental training in manipulation, directed observation, correlation of ideas, and logical reasoning beyond its factual content.](chemistry-mental-training-opportunities.md) — related
+- The article argues that chemistry offers opportunities for mental training in manipulation, directed observation, correlation of ideas, and logical reasoning beyond its factual content. — related
 - [Teaching the process of science rather than factual knowledge better prepares undergraduates for diverse careers (author's argued position)](process-over-facts-science-curriculum.md) — a narrower finding that bears on this claim

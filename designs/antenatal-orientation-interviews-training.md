@@ -17,7 +17,7 @@ sources:
 # Four-week antenatal orientation interviews training delivered through home visits to prospective parent couples
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An intervention in which couples in the experimental group received orientation interviews through home visits over one month, with presentations used so the content was more understandable and information leaflets given after each session. The article states the couples in the experimental group "received orientation interviews through home visits" and that "All interviews were completed in one month." Four sessions covered pregnancy psychology, health and lifestyle during pregnancy, birth preparation and breastfeeding, and baby care, postnatal maternal and paternal psychology, and parent-baby communication.
@@ -40,10 +40,6 @@ An intervention in which couples in the experimental group received orientation 
 
 ### Claims
 
-- [Orientation Interviews Significant Family Level Pnd Decrease](../claims/orientation-interviews-significant-family-level-pnd-decrease.md) [+M]
-- [Mothers Pnd Decrease Not Significant](../claims/mothers-pnd-decrease-not-significant.md) [~M]
-- [Fathers Pnd Decrease Not Significant](../claims/fathers-pnd-decrease-not-significant.md) [~M]
-- [The authors interpret the weaker individual-level effects as possibly due to the informative-only format, short duration, and highly educated sample](../claims/authors-explanations-weak-individual-effects.md) [~W]
 
 ## Related Designs
 

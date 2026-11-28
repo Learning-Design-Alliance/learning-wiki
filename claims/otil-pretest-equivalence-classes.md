@@ -50,7 +50,7 @@ Independent-Samples T-test on pre-test means of the two intact classes (46 stude
 - [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — possibly the same claim (merge candidate)
 - [Experimental and control classes had equivalent pretest narrative writing scores before treatment](vak-study-pretest-equivalence-narrative-writing.md) — related
-- [The treatment and control groups had equivalent vocabulary sizes at pre-test](equivalent-vocabulary-sizes-at-pretest.md) — related
+- The treatment and control groups had equivalent vocabulary sizes at pre-test — related
 - [The experimental and comparison classes were equivalent in reading level before the experiment](pretest-equivalence-reading-classes.md) — related
-- [Initial physics ability differed between the two experimental groups before treatment](initial-ability-difference-between-groups.md) — related
+- Initial physics ability differed between the two experimental groups before treatment — related
 - [Treatment and contrast groups showed no significant differences in listening ability before instruction](no-pretest-group-differences.md) — related

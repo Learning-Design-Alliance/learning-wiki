@@ -46,6 +46,6 @@ Discussion-level comparison of post-intervention means in the RCT: "the average 
 
 ## Related Claims
 - [BAM game group achieved higher burn-assessment knowledge scores than the feedback lecture group](bam-game-higher-burn-assessment-knowledge.md) — related
-- [Both groups improved from pretest to posttest, with most experimental students passing the KKM threshold of 60](pretest-posttest-gains-and-kkm-passing.md) — related
+- Both groups improved from pretest to posttest, with most experimental students passing the KKM threshold of 60 — related
 - [Reading rate gains in both treatment groups were accompanied by comprehension increases during the treatment, with rates generally below the 70% threshold](rate-gains-accompanied-by-comprehension-increases.md) — related
-- [The experimental group's posttest mean (75.71) exceeded the control group's (63.72) after treatment](posttest-mean-experimental-75-71-control-63-72.md) — related
+- The experimental group's posttest mean (75.71) exceeded the control group's (63.72) after treatment — related

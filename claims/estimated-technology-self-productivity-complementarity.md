@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2007
 sources:
   - id: cunha-2007
-    resource: "http://www.nber.org/papers/w12840"
-    title: "Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840"
+    resource: "https://doi.org/10.3386/w12840"
+    title: "Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840 [doi:10.3386/w12840](https://doi.org/10.3386/w12840)"
     author: Flavio Cunha and James Heckman
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Cunha 2007
 
-Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840
+Flavio Cunha and James Heckman. (2007). The Technology of Skill Formation. NBER Working Paper No. 12840. http://www.nber.org/papers/w12840 [doi:10.3386/w12840](https://doi.org/10.3386/w12840)
 
 `q2 · i?` · `theoretical · r3`
 
@@ -45,7 +45,7 @@ The paper reports that Cunha et al. (2006b) estimate a strong endowment-by-inves
 
 
 ## Related Claims
-- [Adverse impacts of school closures are most pronounced for younger school-age children, driven by self-productivity and dynamic complementarity in human capital production](younger-children-hurt-more-by-closures.md) — related
+- Adverse impacts of school closures are most pronounced for younger school-age children, driven by self-productivity and dynamic complementarity in human capital production — related
 - [Sensitive and critical periods exist in child development: some skills are more readily acquired at certain stages, and later remediation is less effective](sensitive-periods-later-remediation-less-effective.md) — a broader claim this one bears on
 - [Early investment in disadvantaged children shows high economic returns, but its effects fade if not followed up by later investment](early-investment-high-returns-requires-followup.md) — related
 - [Simulation shows balanced investment across childhood outperforms adolescent-only remediation: 91% high school graduation and 37% college enrollment versus 35% higher cost for late-only policy](balanced-investment-beats-adolescent-remediation-simulation.md) — related

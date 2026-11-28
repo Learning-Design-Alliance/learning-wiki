@@ -67,6 +67,5 @@ The reviewers' qualitative mapping of instructional methods onto Taylor's classi
 
 - [Specific CAI learning materials and activities — case scenarios, explanatory images, self-assessment with automated feedback, and chat rooms — are associated with better ECG competence than face-to-face teaching](cai-materials-activities-subanalyses.md)
 - [Four reviewed CAs explicitly integrate pedagogical theories, including the Vygotskian perspective, the 4C/ID model, scaffolding, and gamification](four-cas-integrate-pedagogical-theories.md)
-- [DL2F aligns with social and cognitive constructivist theories of learning](dl2f-constructivist-alignment.md)
 - [Contemporary SRL models largely omit the broader social context and implicitly assume all learners are available to learn](srl-models-assume-availability-omit-context.md) — related
 - [Direct SRL promotion in observed classrooms was dominated by implicit strategy instruction, metacognitive support, and metacognitive reflection, with explicit strategy instruction rare](implicit-strategy-instruction-dominates-direct-srl-promotion.md) — related

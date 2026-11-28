@@ -48,5 +48,5 @@ Theoretical argument about the expressive instinct as 'the most generalized type
 ## Related Claims
 - [The article argues the social instinct — the craving for sympathy and appreciation — underlies speech because its full development is possible only through language](social-instinct-underlies-speech.md) — related
 - [Instinctive tendencies, particularly those evinced in play, already provide efficient machinery for children's acquaintance with the world](instinctive-play-suffices-sensory-acquaintance.md) — related
-- [The article argues that articulate utterance is due to an inherited impulse correlated with a particular phase of organic development](speech-due-to-inherited-impulse.md) — a narrower finding that bears on this claim
+- The article argues that articulate utterance is due to an inherited impulse correlated with a particular phase of organic development — a narrower finding that bears on this claim
 - [The article argues that children's play with vocal sounds develops the range of articulate sounds before proper speech is acquired](vocal-play-develops-articulation.md) — related

@@ -17,7 +17,7 @@ sources:
 # Integrated Tutorial Support (ITS) program at Grand Rapids Community College
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 ITS is a short-term developmental education intervention combining supplemental instruction with acceleration "in an accelerated format within the first month of class". Students placing in the lowest third in Beginning Algebra are identified by a first-day arithmetic survey, invited to mandatory twice-weekly tutoring in groups of up to three for the first four weeks, and must pass a Final Quiz at 80%. ALEKS-generated worksheets on whole numbers, fractions, decimals, and signed numbers guide instruction, and tutors tailor instruction to individual needs.
@@ -41,8 +41,6 @@ ITS is a short-term developmental education intervention combining supplemental 
 - Successful completion of Beginning Algebra with a C- or better
 
 ### Claims
-- [Its Pass Rate Versus Control Beginning Algebra](../claims/its-pass-rate-versus-control-beginning-algebra.md) [+M]
-- [Its Completers Average Course Grade 2 18](../claims/its-completers-average-course-grade-2-18.md) [+M]
 
 ## Related Designs
 - 

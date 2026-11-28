@@ -47,7 +47,7 @@ Observe other teachers teaching in their classrooms    71.30*** 39.35 56.74"
 
 
 ## Related Claims
-- [Treatment and control groups differed significantly in dosage of induction content, engagement in mentoring activities, and exposure to class observations and feedback](cti-groups-differ-content-activities-observations.md) — a broader claim this one bears on
-- [Treatment teachers devoted the largest observed shares of time to collaborative grouping, questioning, manipulatives/realia, and academic language scaffolding, while control teachers spent over 50% of time on no ESL strategies](esl-strategy-time-allocation-percentages-sixth-grade.md) — related
+- Treatment and control groups differed significantly in dosage of induction content, engagement in mentoring activities, and exposure to class observations and feedback — a broader claim this one bears on
+- Treatment teachers devoted the largest observed shares of time to collaborative grouping, questioning, manipulatives/realia, and academic language scaffolding, while control teachers spent over 50% of time on no ESL strategies — related
 - [Higher participation in CTI programs did not lead to superiority in teaching practices compared with control teachers](cti-participation-no-teaching-practice-advantage.md) — related
-- [The zero effect of CTI programs cannot be attributed to lower participation rates, as treatment teachers participated at an equal or higher rate than control teachers](cti-zero-effect-not-due-to-low-participation.md) — related
+- The zero effect of CTI programs cannot be attributed to lower participation rates, as treatment teachers participated at an equal or higher rate than control teachers — related

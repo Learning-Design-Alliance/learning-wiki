@@ -48,4 +48,4 @@ Authors' interpretation in the Conclusion section, offered without a test in thi
 - [Abuse and depression interact on grades: non-depressed youth reporting abuse had higher grades than non-depressed youth without abuse](abuse-depression-interaction-grades.md) — related
 - [Depressed youth show similar low grades regardless of abuse history, while non-depressed abused youth show the highest grades](grade-means-four-group-pattern.md) — related
 - [Positive developmental relationships and school connectedness protect against violence, absenteeism, and substance abuse, and increase threat reporting](positive-relationships-protect-against-violence.md) — related
-- [The literature reviewed attributes protective academic and behavioral benefits to positive school connectedness](school-connectedness-protective-factor-literature.md) — a broader claim this one bears on
+- The literature reviewed attributes protective academic and behavioral benefits to positive school connectedness — a broader claim this one bears on

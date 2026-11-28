@@ -13,7 +13,7 @@ generated:
 # My environment and energy
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A web-assisted educational software package developed by Ercan et al. that teaches environmental and energy-saving content while incorporating emotional-intelligence and empathy activities for eighth-grade students.
@@ -22,7 +22,6 @@ A web-assisted educational software package developed by Ercan et al. that teach
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Web-assisted instruction with emotional intelligence content produced higher post-test academic achievement, environmental attitudes and emotional intelligence than traditional lecture in 8th-grade energy-saving instruction](../claims/web-assisted-ei-content-posttest-advantage.md) [+M]
 
 ## Related Products and Programmes
 -

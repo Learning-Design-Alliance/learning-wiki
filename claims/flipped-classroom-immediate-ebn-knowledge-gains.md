@@ -49,6 +49,6 @@ Quasi-experimental pretest-posttest nonequivalent control group study with 151 n
 - [Flipped classroom teaching produces significantly higher immediate post-course self-efficacy in EBN practice than traditional instruction](flipped-classroom-immediate-self-efficacy-gains.md) — related
 - [The flipped classroom advantage in EBN knowledge disappears by one month after the course](flipped-classroom-knowledge-advantage-fades-one-month.md) — related
 - [The flipped classroom model in live online classes produces no significant immediate learning achievement advantage over traditional teaching](fcm-loc-no-immediate-achievement-difference.md) — reports the opposite
-- [The flipped classroom model did not significantly affect pre-service teachers' academic achievement compared with traditional blended learning over four weeks](fc-model-no-significant-achievement-effect.md) — reports the opposite
+- The flipped classroom model did not significantly affect pre-service teachers' academic achievement compared with traditional blended learning over four weeks — reports the opposite
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related

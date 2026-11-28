@@ -46,6 +46,6 @@ Analysis of the 50-question common comprehensive final in General Biology I comp
 
 ## Related Claims
 - [Students in flipped active-learning sections score significantly higher on common exam questions in general biology, with the gap widening across the semester](flipped-sections-higher-common-exam-questions.md) — a broader claim this one bears on
-- [Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course](active-learning-higher-final-exam-scores-writing-research.md) — related
-- [Flipped courses show no reduction in academic performance compared with lecture-based courses.](flipped-courses-no-performance-reduction.md) — reports the opposite
+- Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course — related
+- Flipped courses show no reduction in academic performance compared with lecture-based courses. — reports the opposite
 - [Students from flipped sections have a significantly higher 3-year graduation rate (31% vs. 21%) that persists through 4- and 5-year rates](flipped-higher-three-year-graduation-rate.md) — related

@@ -12,8 +12,8 @@ newest_evidence: 2012
 recheck_by: 2015
 sources:
   - id: satterthwaite-theodore-d-md-2012
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3358426/"
-    title: "Satterthwaite Theodore D. M.D., M.A.; Ruparel Kosha M.S.; Loughead James Ph.D; Elliott Mark A. Ph.D.; Gerraty Raphael T. B.A.; Calkins Monica E. Ph.D.; Hakonarson Hakon M.D. Ph.D.; Gur Ruben C. Ph.D.; Gur Raquel E. M.D., Ph.D.; Wolf Daniel H. M.D., Ph.D. (2012). Being Right Is Its Own Reward: Load and Performance Related Ventral Striatum Activation to Correct Responses During a Working Memory Task in Youth. Neuroimage. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3358426/"
+    resource: "https://doi.org/10.1016/j.neuroimage.2012.03.060"
+    title: "Satterthwaite Theodore D. M.D., M.A.; Ruparel Kosha M.S.; Loughead James Ph.D; Elliott Mark A. Ph.D.; Gerraty Raphael T. B.A.; Calkins Monica E. Ph.D.; Hakonarson Hakon M.D. Ph.D.; Gur Ruben C. Ph.D.; Gur Raquel E. M.D., Ph.D.; Wolf Daniel H. M.D., Ph.D. (2012). Being Right Is Its Own Reward: Load and Performance Related Ventral Striatum Activation to Correct Responses During a Working Memory Task in Youth. Neuroimage. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3358426/ [doi:10.1016/j.neuroimage.2012.03.060](https://doi.org/10.1016/j.neuroimage.2012.03.060)"
     author: Satterthwaite Theodore D. M.D., M.A.; Ruparel Kosha M.S.; Loughead James Ph.D; Elliott Mark A. Ph.D.; Gerraty Raphael T. B.A.; Calkins Monica E. Ph.D.; Hakonarson Hakon M.D. Ph.D.; Gur Ruben C. Ph.D.; Gur Raquel E. M.D., Ph.D.; Wolf Daniel H. M.D., Ph.D.
     q: 3
     i: "?"

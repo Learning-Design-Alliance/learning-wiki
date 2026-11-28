@@ -45,5 +45,5 @@ Authors' qualitative interpretation of open-ended questioning sessions with stud
 
 
 ## Related Claims
-- [The article reports that without explicitly applying critical thinking to pseudoscientific content, students may develop strong scientific reasoning while still holding uncritical paranormal beliefs.](discipline-training-insufficient-without-explicit-pseudoscience-content.md) — related
+- The article reports that without explicitly applying critical thinking to pseudoscientific content, students may develop strong scientific reasoning while still holding uncritical paranormal beliefs. — related
 - [Explicit instruction in scientific reasoning appears to produce larger reasoning gains, though observations are preliminary](explicit-reasoning-instruction-larger-gains-preliminary.md) — related

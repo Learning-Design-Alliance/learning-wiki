@@ -17,7 +17,7 @@ sources:
 # Encourage Turkish science educators to conduct more IBL research using multiple research methods rather than a single paradigm
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on their finding that IBL research in Turkey is dominated by quantitative quasi-experimental studies, the authors recommend that "Turkish science educators to direct their interest more on to the IBL studies in Turke y with more focus on using multiple methods rather than relying on only one major r esearch paradigm." They also note the renewed science curriculum encourages IBL use and that IBL is needed for a scientifically literate future population, pointing to EU projects (PATHWAY, PRIMAS, SAILS) encouraging IBL.
@@ -39,7 +39,6 @@ Based on their finding that IBL research in Turkey is dominated by quantitative 
 
 ## Claims
 
-- [IBL is a new and weak research area in Turkey, with interest increasing only since 2006](../claims/ibl-new-weak-research-area-turkey.md) [+W]
 
 ## Related Strategies
 - 

@@ -47,5 +47,5 @@ Paired-sample t-test across all 100 students comparing Vocabulary Knowledge Scal
 ## Related Claims
 - [Both the situated learning group and the traditional instruction group improved significantly from pre-test to post-test in vocational English vocabulary](both-groups-significant-pretest-posttest-gains-vocational-english.md) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
-- [The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers](treatment-group-significant-prepost-vocabulary-gain.md) — related
-- [Both SMS and paper-based exercise groups improved vocabulary scores significantly from pre-test to post-test](both-groups-improved-vocabulary-exercises.md) — related
+- The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers — related
+- Both SMS and paper-based exercise groups improved vocabulary scores significantly from pre-test to post-test — related

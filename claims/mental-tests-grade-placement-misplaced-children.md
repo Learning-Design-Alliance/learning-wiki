@@ -46,7 +46,7 @@ Annotation of Hoke (1916, Bur. of Educ. Bull. 3, 93 pp.), a study of progress of
 
 
 ## Related Claims
-- [Cases with Differences of minus 9 or below — 21.5 per cent of the standardization sample — are described as marked cases of wasted intelligence whose ability is not being utilized](wasted-intelligence-minus-nine-below.md) — related
-- [Teacher reports in the New Haven survey identified 370 children (about 1.5 per cent) as mentally deficient but only 45 as mentally superior](new-haven-teacher-reports-370-deficient-45-superior.md) — related
+- Cases with Differences of minus 9 or below — 21.5 per cent of the standardization sample — are described as marked cases of wasted intelligence whose ability is not being utilized — related
+- Teacher reports in the New Haven survey identified 370 children (about 1.5 per cent) as mentally deficient but only 45 as mentally superior — related
 - [A 2016 WWC practice guide reports, citing Scott-Clayton (2012), that 24-33% of students were misplaced at matriculation, more often into developmental courses than the reverse](misplacement-rates-24-33-percent.md) — related
 - [Within the same neighborhoods and schools, boys and Black students are more likely to be overage for grade, a proxy for prior retention](boys-black-students-more-likely-overage.md) — related

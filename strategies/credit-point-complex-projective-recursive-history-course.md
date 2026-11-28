@@ -17,7 +17,7 @@ sources:
 # Credit-point assignment complex with student-selected deliverables in a projective-recursive history of computer science course
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 In the history of computer science course at KSPU and KazNPU, learning followed the projective and recursive strategy described as "I create a didactic means and I study by means of it", combined with individual learning roadmaps. Students accumulated credit points from a menu of activities: lecture attendance and digital notes, seminar work, creating an author website on the history of computer science, building multimedia exhibits for a virtual museum, authoring test assignments in the Testosfera system or digital form, presentations, and analytical reports, each with printed point values. A student needs at least 100 points to get a credit, and lectures were broadcast online and recorded for offline viewing.
@@ -44,7 +44,6 @@ In the history of computer science course at KSPU and KazNPU, learning followed 
 
 ## Claims
 
-- [In the projective-recursive history of computer science course, 90% of senior students overcame the 100-point credit limit two weeks before the deadline, though only 5% initially planned the credit-securing website route](../claims/roadmap-history-course-90-percent-credit-limit.md) [+M]
 
 ## Related Strategies
 - 

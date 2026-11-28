@@ -16,7 +16,7 @@ sources:
 # Use brief mental rotation training with an object completion task to support early elementary math learning
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article demonstrates that a single 40-minute session of mental rotation practice using an object completion task — children "see two parts of a flat shape and then point to one of four pictures that shows the shape as a whole" — improved calculation performance in 6- to 8-year-olds. It offers an existence proof that spatial training per se can improve math, supporting instructional exploration of spatial cognition in early math.
@@ -38,8 +38,6 @@ The article demonstrates that a single 40-minute session of mental rotation prac
 - missing term problem solving
 
 ### Claims
-- [Mental Rotation Training Improves Math Calculation Children](../claims/mental-rotation-training-improves-math-calculation-children.md) [+M]
-- [Spatial Training Missing Term Problems](../claims/spatial-training-missing-term-problems.md) [+M]
 
 ## Related Designs
 - 

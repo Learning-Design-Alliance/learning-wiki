@@ -49,6 +49,6 @@ Focus group theme Teaching efficiency and effectiveness: students reported regul
 - [Nursing students experienced initial confusion followed by progressive exploration and problem-solving in the in-class flipped classroom](progressive-learning-experience-confusion-to-problem-solving.md) — related
 - [Nursing students reported that the in-class flipped classroom fostered self-directed learning capacity alongside teamwork, clinical thinking, and humanistic care](developed-abilities-self-directed-teamwork-clinical-thinking.md) — related
 - [Reform-group students perceive classroom time as insufficient compared with conventional-group students](dxr-mindmap-insufficient-class-time.md) — reports the opposite
-- [Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction](positive-learner-attitudes-fci-iraq.md) — related
+- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related
 - [Students perceived insufficient time for solving in-class problems in the flipped statistics course](flipped-inclass-time-pressure-perception.md) — reports the opposite

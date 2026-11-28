@@ -47,5 +47,5 @@ Comparison with non-participating 7th/9th grade classes in the same five schools
 ## Related Claims
 - [The SBSM curriculum significantly improved FITNESSGRAM performance, with passing rates rising from 20% to 60%](sbsm-curriculum-improved-fitnessgram-passing.md) — related
 - [The SBSM P.E. curriculum significantly increased student enjoyment of P.E. among Los Angeles inner-city adolescents](sbsm-curriculum-increased-pe-enjoyment.md) — related
-- [Both groups improved from pretest to posttest, with most experimental students passing the KKM threshold of 60](pretest-posttest-gains-and-kkm-passing.md) — related
+- Both groups improved from pretest to posttest, with most experimental students passing the KKM threshold of 60 — related
 - [Teachers rated the SBSM curriculum highly effective and observed higher student participation than prior curricula](sbsm-teachers-rated-highly-effective-higher-participation.md) — related

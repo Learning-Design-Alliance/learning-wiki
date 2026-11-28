@@ -46,4 +46,4 @@ One-sample t-tests comparing LC students (n = 43) to Tobacyk and Milford (1983) 
 
 
 ## Related Claims
-- [Students in the interdisciplinary learning community had significantly lower paranormal beliefs at the end of the semester than at the beginning (Cohen's d = .74 on the full scale).](lc-lowered-paranormal-beliefs-prepost.md) — related
+- Students in the interdisciplinary learning community had significantly lower paranormal beliefs at the end of the semester than at the beginning (Cohen's d = .74 on the full scale). — related

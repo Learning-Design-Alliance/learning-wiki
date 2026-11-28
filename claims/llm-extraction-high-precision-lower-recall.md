@@ -12,8 +12,8 @@ newest_evidence: 2025
 recheck_by: 2028
 sources:
   - id: schroeder-2025
-    resource: "https://osf.io/nraxf/?view_only=879654690be249cc9237525ed7f86ec2"
-    title: "Schroeder, N. L., Jaldi, C. D., Zhang, S., & Yamoah, K. (2025). AI-Assisted Data Extraction for Systematic Reviews in Education. https://osf.io/nraxf/?view_only=879654690be249cc9237525ed7f86ec2"
+    resource: "https://doi.org/10.1007/s11423-026-10710-2"
+    title: "Schroeder, N. L., Jaldi, C. D., Zhang, S., & Yamoah, K. (2025). AI-Assisted Data Extraction for Systematic Reviews in Education. https://osf.io/nraxf/?view_only=879654690be249cc9237525ed7f86ec2 [doi:10.1007/s11423-026-10710-2](https://doi.org/10.1007/s11423-026-10710-2)"
     author: "Schroeder, N. L., Jaldi, C. D., Zhang, S., & Yamoah, K."
     q: 2
     i: "?"

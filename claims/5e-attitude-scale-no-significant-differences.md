@@ -45,9 +45,9 @@ Independent t-tests on the 30-item Science Attitude Scale's three subfactors, ea
 
 
 ## Related Claims
-- [ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group](ancova-significant-posttest-attitude-difference-pbl.md) — related
-- [The 5E and traditional groups were statistically equivalent in achievement and interest before treatment](5e-groups-equivalent-at-pretest.md) — related
-- [The 5E instructional model produced significantly higher posttest interest in mathematics than traditional instruction](5e-model-improves-math-interest-nigeria.md) — reports the opposite
+- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
+- The 5E and traditional groups were statistically equivalent in achievement and interest before treatment — related
+- The 5E instructional model produced significantly higher posttest interest in mathematics than traditional instruction — reports the opposite
 - [5E inquiry learning activities did not change cognitive attitude toward chemistry relative to lecture-based teaching](5e-inquiry-no-cognitive-attitude-gain-difference.md) — related
 - [Neither the VR application nor the traditional lesson produced a significant positive change in pro-environmental attitudes](no-attitude-change-either-condition.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related

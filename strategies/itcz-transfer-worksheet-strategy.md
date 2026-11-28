@@ -17,7 +17,7 @@ sources:
 # Guided worksheet transferring small-scale convection findings to the Earth-scale ITCZ and Hadley cell
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Activity 3 is a question-and-answer worksheet that walks students from solar heating of the ground, through rising humid air and rain at the equator, to descending dry air near 30 degrees latitude and the Trade Winds closing the Hadley cell. The article explains that "This worksheet helps students to transfer the knowledge learnt in the first two activities to the situation on Earth, where the Sun is the main heat source". It ends by asking students to draw a schematic of the Hadley cell.
@@ -38,7 +38,6 @@ Activity 3 is a question-and-answer worksheet that walks students from solar hea
 
 ## Claims
 
-- [The experimental group achieved a higher frequency of scientifically acceptable statements than the control group in the posttest, with the largest idea shifts in thermal conductivity, vision and density](../claims/concept-cartoons-scientifically-acceptable-statements.md) [+W]
 - [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](../claims/students-criticize-inquiry-worksheets-low-thinking.md) [~W]
 
 ## Related Strategies

@@ -65,6 +65,6 @@ Descriptive comparison across school levels (Table 4): mean KIRA development 8.3
 
 
 ## Related Claims
-- [Students taught with the PBLCS model developed higher interpersonal intelligence than students taught with traditional learning strategies](pblcs-improves-interpersonal-intelligence.md) — related
-- [Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal)](manova-omnibus-learning-method-personal-intelligence.md) — related
-- [Students taught with the PBLCS model developed higher intrapersonal intelligence than students taught with traditional learning strategies](pblcs-improves-intrapersonal-intelligence.md) — related
+- Students taught with the PBLCS model developed higher interpersonal intelligence than students taught with traditional learning strategies — related
+- Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal) — related
+- Students taught with the PBLCS model developed higher intrapersonal intelligence than students taught with traditional learning strategies — related

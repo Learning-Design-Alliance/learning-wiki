@@ -49,4 +49,4 @@ Comparison of the two grades' frequency surfaces (Fig. II) across the ten traits
 - [An extra year of school life produced no discernible improvement in the traits tested, with possible deterioration in addition and spelling](extra-school-year-no-improvement-traits.md) — a narrower finding that bears on this claim
 - [Children in the same school grade show extreme ranges of ability in every physical and mental trait examined](extreme-ability-within-single-school-grades.md) — possibly the same claim (merge candidate)
 - [Group averages are misleading when applied to individual pupils because of extensive overlapping in weight and height across grades](group-averages-misleading-individual-overlap.md) — related
-- [Grades overlap massively in spelling: on average 20.8% of pupils reach or exceed the median of the next grade above](grade-overlapping-in-spelling.md) — a narrower finding that bears on this claim
+- Grades overlap massively in spelling: on average 20.8% of pupils reach or exceed the median of the next grade above — a narrower finding that bears on this claim

@@ -13,7 +13,7 @@ generated:
 # SUSSI questionnaire (Student Understanding of Science and Scientific Inquiry)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A dual-response Likert and open-ended questionnaire used to assess students' views of the nature of scientific knowledge and scientific inquiry across six aspects.
@@ -22,8 +22,6 @@ A dual-response Likert and open-ended questionnaire used to assess students' vie
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Post-test SUSSI scores of pre-service science teachers taught through project-based HNOS training are significantly higher than those of the control group taught by conventional method](../claims/pbl-hnos-higher-posttest-sussi.md) [+M]
-- [At pre-test the control group scored significantly higher than the experimental group on overall SUSSI and on the scientific theories and laws and social and cultural embeddedness aspects](../claims/pretest-sussi-favors-control.md) [+M]
 
 ## Related Products and Programmes
 -

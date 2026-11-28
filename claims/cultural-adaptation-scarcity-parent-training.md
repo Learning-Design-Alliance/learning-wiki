@@ -45,4 +45,4 @@ The article reports, citing Baumann and colleagues [50], a systematic review of 
 
 
 ## Related Claims
-- [Only six rigorous studies of school refusal interventions exist, all testing CBT variants, and most carry high risk of performance and detection bias](school-refusal-evidence-base-sparse-high-bias.md) — related
+- Only six rigorous studies of school refusal interventions exist, all testing CBT variants, and most carry high risk of performance and detection bias — related

@@ -50,5 +50,5 @@ Secondary finding from the mathematics regression in the Results section. Table 
 ## Related Claims
 - [Achievement declines from 2019 to 2022 were smaller for Asian American and White first and second graders than for Hispanic, Black, and AIAN students](early-elementary-covid-losses-racial-ethnic-disparities.md) — related
 - [Pandemic achievement declines were uneven across racial/ethnic groups, with the largest declines still apparent for Hispanic, Black, and AIAN students in spring 2022](pandemic-declines-largest-hispanic-black-aian-students.md) — related
-- [Self-affirmation eliminated the Hispanic students' reading and mathematics deficit observed in the comparison group](self-affirmation-erased-hispanic-test-score-gap.md) — related
-- [Year-two whole-grade BARR implementation further improved core credit earning and reduced Hispanic course failure](barr-year-two-whole-grade-outcomes.md) — related
+- Self-affirmation eliminated the Hispanic students' reading and mathematics deficit observed in the comparison group — related
+- Year-two whole-grade BARR implementation further improved core credit earning and reduced Hispanic course failure — related

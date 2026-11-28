@@ -17,7 +17,7 @@ sources:
 # Adopt the selective thinking strategy in mathematics teaching and train teachers in its steps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The author's post-study recommendation set: use selective thinking in mathematics teaching, extend interest in the strategy to teaching generally, include it in mathematics teaching-methods courses, and have mathematics teachers and university professors teach on the basis of the strategy's steps. The article recommends "The use of selective thinking in the teaching of mathematics because of its great benefits in achievement and the development of thinking and organizing scientific material strategy". Implementation includes practical, scientifically grounded training for students and teachers.
@@ -40,10 +40,6 @@ The author's post-study recommendation set: use selective thinking in mathematic
 
 ## Claims
 
-- [Control-group students taught by traditional methods showed no statistically significant pre-to-post change in acquiring basic mathematical concepts](../claims/control-group-no-significant-pre-post-change.md) [+W]
-- [Experimental-group gains in mathematical concepts were retained, with no significant difference between post-test and follow-up measurements](../claims/selective-thinking-gains-retained-at-follow-up.md) [+W]
-- [At post-test, students taught with the selective thinking strategy significantly outscored traditionally taught students in acquiring basic mathematical concepts](../claims/selective-thinking-outperforms-traditional-post-test.md) [+W]
-- [Classroom-teacher students taught with a selective thinking strategy showed statistically significant pre-to-post gains in acquiring basic mathematical concepts](../claims/selective-thinking-strategy-significant-pre-post-gains.md) [+W]
 
 ## Related Strategies
 

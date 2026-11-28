@@ -48,4 +48,4 @@ Matched comparison of N = 73 students' journal-checked completion in fall 2011 m
 ## Related Claims
 - [Sections of introductory physics with higher average perceived value of homework complete nearly 20% more homework per 0.5-point Likert increase](perceived-homework-value-completion-correlation.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related
-- [Intervention class students submit a greater proportion of interactive homework assignments than control class students](outreach-increases-homework-submissions.md) — related
+- Intervention class students submit a greater proportion of interactive homework assignments than control class students — related

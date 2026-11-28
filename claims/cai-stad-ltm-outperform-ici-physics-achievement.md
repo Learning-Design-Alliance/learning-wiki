@@ -65,12 +65,12 @@ Scheffe post-hoc analysis of group mean scores in the same ANCOVA study. The art
 
 ## Related Claims
 - [Computer-assisted STAD and LTM cooperative settings produced significantly higher physics motivation than individualized computer instruction](cooperative-cai-higher-physics-motivation.md) — related
-- [No significant achievement difference between male and female students taught physics with computer-assisted STAD](no-gender-difference-cai-stad-achievement.md) — related
+- No significant achievement difference between male and female students taught physics with computer-assisted STAD — related
 - [All three groups gained from pretest to posttest, with the computer-assisted STAD group showing the highest mean gain score in physics achievement](stad-highest-mean-gain-achievement.md) — related
-- [No significant achievement difference between male and female students taught physics with computer-assisted Learning Together](no-gender-difference-cai-ltm-achievement.md) — related
+- No significant achievement difference between male and female students taught physics with computer-assisted Learning Together — related
 - [Nigerian SS II physics students taught with computer-assisted STAD cooperative learning achieved significantly higher post-test scores than students taught with Individualized Computer Instruction](computer-assisted-stad-beats-ici-physics-achievement.md) — related
-- [Retention of physics content: the Results section reports a significant STAD-versus-ICI difference at p = 0.053, while the Discussion reports no significant difference in retention](stad-ici-retention-mixed-reporting.md) — related
-- [Teaching strategy has a significant main effect on Nigerian senior secondary students' transfer of knowledge in physics](teaching-strategy-significant-effect-physics-transfer.md) — related
-- [Secondary students exposed to CAI in either individualised or cooperative settings outperformed students taught biology by conventional classroom instruction](cai-beats-conventional-biology-nigeria.md) — related
-- [Students using cooperative CAI outperformed students using individualised CAI in biology post-test scores](cooperative-cai-beats-individualised-cai.md) — related
+- Retention of physics content: the Results section reports a significant STAD-versus-ICI difference at p = 0.053, while the Discussion reports no significant difference in retention — related
+- Teaching strategy has a significant main effect on Nigerian senior secondary students' transfer of knowledge in physics — related
+- Secondary students exposed to CAI in either individualised or cooperative settings outperformed students taught biology by conventional classroom instruction — related
+- Students using cooperative CAI outperformed students using individualised CAI in biology post-test scores — related
 - [Computer-assisted Jigsaw II cooperative learning produced significantly higher physics post-test achievement than individualized computer instruction.](caj2-achievement-gains-over-ici.md) — related

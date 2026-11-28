@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: ceylan-2018
-    resource: "https://eric.ed.gov/?id=EJ1205414"
-    title: "Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?id=EJ1205414"
+    resource: "https://doi.org/10.33828/sei.v29.i4.6"
+    title: "Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?id=EJ1205414 [doi:10.33828/sei.v29.i4.6](https://doi.org/10.33828/sei.v29.i4.6)"
     author: "Ceylan, Ö., & Yiğit, E. A."
     q: 2
     i: "?"
@@ -45,5 +45,5 @@ Content analysis of semi-structured interviews with experimental-group students 
 
 
 ## Related Claims
-- [Students' written opinions indicated they enjoyed concept-cartoon lessons, attended more, and came to believe they could understand mathematics](student-opinions-concept-cartoon-lessons.md) — related
+- Students' written opinions indicated they enjoyed concept-cartoon lessons, attended more, and came to believe they could understand mathematics — related
 - [Adolescent EFL learners perceive cartoon-based pictorial elucidation as helpful for accurate vocabulary use and engagement](students-perceive-cartoons-helpful-vocabulary-accuracy.md) — related

@@ -17,7 +17,7 @@ sources:
 # Involve families in the SDLMI through homework assistance, activity sheet conversations, and CICO cards
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes three concrete ways families were involved in the SDLMI: "the families helped and checked their child's homework assigned by the special education teachers," families "had conversations with their children about what they had learned in Korean language classes using the activity sheets," and families "marked on the CICO card if their children showed the target behavior at home and signed it." These strategies enabled frequent communication between families and special education teachers and helped students maintain appropriate behavior across home and school settings.
@@ -45,9 +45,6 @@ The article describes three concrete ways families were involved in the SDLMI: "
 
 ## Claims
 
-- [The family-involved SDLMI significantly improves academic engagement of middle school students with disabilities who exhibit problem behavior](../claims/family-involved-sdlmi-improves-academic-engagement.md) [+W]
-- [The family-involved SDLMI significantly improves goal attainment in Korean language of middle school students with disabilities who exhibit problem behavior](../claims/family-involved-sdlmi-improves-goal-attainment.md) [+W]
-- [Teachers and families rate the family-involved SDLMI as highly acceptable and socially valid](../claims/family-involved-sdlmi-social-validity-high-ratings.md) [+W]
 
 ## Related Strategies
 

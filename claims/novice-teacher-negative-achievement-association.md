@@ -45,4 +45,4 @@ Covariate result from the SEM of 10,281 students and 124 teachers; the printed s
 
 
 ## Related Claims
-- [Teacher variables relate to academic achievement, with teachers' judgments of students' academic achievement (ES = 1.622) and intelligence (ES = 1.540) showing very large effects and teacher-child conflicts a small negative effect (ES = -.408)](teacher-variables-effects-academic-achievement-meta-review.md) — related
+- Teacher variables relate to academic achievement, with teachers' judgments of students' academic achievement (ES = 1.622) and intelligence (ES = 1.540) showing very large effects and teacher-child conflicts a small negative effect (ES = -.408) — related

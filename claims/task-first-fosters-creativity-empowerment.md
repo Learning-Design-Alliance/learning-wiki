@@ -48,9 +48,9 @@ Qualitative interview analysis (Interpretative Phenomenological Analysis) of thr
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Teachers perceived the Task-First Approach as building student persistence through productive uncertainty](task-first-builds-persistence.md) — related
-- [Teachers perceived the Task-First Approach as a highly engaging way to begin a mathematics lesson](task-first-engages-students.md) — related
+- Teachers perceived the Task-First Approach as building student persistence through productive uncertainty — related
+- Teachers perceived the Task-First Approach as a highly engaging way to begin a mathematics lesson — related
 - [Teachers perceived the Teach-First Approach as more focused and a more efficient approach to learning](teach-first-focused-efficient.md) — related
-- [Teachers perceived the Teach-First Approach as better supporting less confident and lower-achieving students to be successful](teach-first-supports-lower-achievers.md) — related
+- Teachers perceived the Teach-First Approach as better supporting less confident and lower-achieving students to be successful — related
 - [Phase 1 needs assessment found mathematics teaching concentrated on traditional content-based approaches and did not foster creative thinking](phase1-teachers-lack-creative-thinking-strategies.md) — related
 - [Numerical exercises empower beginning quantum students to solve real problems without analytic solutions](computational-aspect-empowers-quantum-students.md) — related

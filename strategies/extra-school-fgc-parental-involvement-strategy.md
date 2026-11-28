@@ -17,7 +17,7 @@ sources:
 # Use extra-school Family Group Conferences to raise parental involvement without adding burden to schools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because teacher overload is already a relevant issue, the authors looked for extra-school interventions and chose FGCs as "a light and low cost intervention" that can be implemented without additional efforts for schools and without direct involvement of social services. Schools refer at-risk students anonymously via class coordinators using a specific form, while a local social organization and a university run the conferences.
@@ -39,9 +39,6 @@ Because teacher overload is already a relevant issue, the authors looked for ext
 
 ## Claims
 
-- [Family Group Conferences improved at-risk lower-secondary students' perceived parental involvement, relations with teachers, self-efficacy about learning and school satisfaction at one year](../claims/fgc-improves-student-wellbeing-outcomes-rct.md) [+W]
-- [FGC showed no impact on hard educational performance outcomes (failure, final marks, truancy) at the end of the school year](../claims/fgc-no-impact-hard-outcomes.md) [-W]
-- [Prior evidence on FGC outcomes is mixed and rarely based on randomization](../claims/fgc-prior-evidence-mixed-few-rcts.md) [+W]
 
 ## Related Strategies
 

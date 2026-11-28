@@ -17,7 +17,7 @@ sources:
 # Subject information environment for learning computer science
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The subject information environment (SIE) is the digital infrastructure the authors built to bring the methodological system to life. Its main element is the Interactive digital course, which includes "the methodological support of academic classes, the communication component, and the interactive check and measurement complex". Structural elements cover requirements for discipline acquisition results, an initial test, types of academic classes, modular and competency-based learning technology, and the schedule of the academic process. For independent work, reproductive, productive and creative assignments are offered at various levels, and MOOCs serve as interactive study guides on individual sections without compulsory result checking.
@@ -39,7 +39,6 @@ The subject information environment (SIE) is the digital infrastructure the auth
 - development of information and communication competency
 
 ### Claims
-- [Roadmap Blended Learning Improves Diagnostic Group Results](../claims/roadmap-blended-learning-improves-diagnostic-group-results.md) [+M]
 
 ## Related Designs
 - 

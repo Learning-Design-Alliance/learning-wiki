@@ -17,7 +17,7 @@ sources:
 # Interactive Story Reading Program: nine researcher-authored stories on scientific concepts with pre- and post-story activities
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An eight-week classroom program in which experiment group teachers, after three days of training, read nine stories on scientific concepts authored by the researchers using the interactive story reading method, with preparatory and evaluative activities. The article states teachers "had read the nine stories on scientific concepts, authored by the researchers, using the interactive story reading method, and implemented activities to prepare for and to evaluate the stories." Activities ran two days a week for 45-50 minutes a day, with the researcher providing ongoing guidance.
@@ -39,8 +39,6 @@ An eight-week classroom program in which experiment group teachers, after three 
 - scientific vocabulary acquisition
 
 ### Claims
-- [Interactive Story Reading Expressive Prepost Gains](../claims/interactive-story-reading-expressive-prepost-gains.md) [+M]
-- [Vocabulary Gains Persist Five Month Follow Up](../claims/vocabulary-gains-persist-five-month-follow-up.md) [+M]
 
 ## Related Designs
 - 

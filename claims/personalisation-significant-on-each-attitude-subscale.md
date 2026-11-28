@@ -9,11 +9,10 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
 sources:
   - id: awofala-2014
-    resource: "https://eric.ed.gov/?id=EJ1059026"
-    title: "Awofala, A. O. A. (2014). Examining Personalisation of Instruction, Attitudes toward and Achievement in Mathematics Word Problems among Nigerian Senior Secondary School Students. International Journal of Education in Mathematics, Science and Technology, 2(4), 273-288. https://eric.ed.gov/?id=EJ1059026"
+    resource: "https://doi.org/10.18404/ijemst.91464"
+    title: "Awofala, A. O. A. (2014). Examining Personalisation of Instruction, Attitudes toward and Achievement in Mathematics Word Problems among Nigerian Senior Secondary School Students. International Journal of Education in Mathematics, Science and Technology, 2(4), 273-288. https://eric.ed.gov/?id=EJ1059026 [doi:10.18404/ijemst.91464](https://doi.org/10.18404/ijemst.91464)"
     author: Awofala, A. O. A.
     q: 2
     i: "?"
@@ -41,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2014 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Univariate ANOVAs on post-treatment scores showed statistically significant differences between the personalised and non-personalised groups on each of the seven attitude subscales. [→ Awofala 2014](#awofala-2014)

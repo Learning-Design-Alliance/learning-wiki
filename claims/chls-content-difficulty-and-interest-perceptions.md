@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: ji-hye-shin-peggy-albers-2015
-    resource: "https://eric.ed.gov/?id=EJ1083964"
-    title: "Ji Hye Shin & Peggy Albers. (2015). An Analysis of the Effect of a Cyber Home Learning System on Korean Secondary School Students' English Language Achievement and Attitude. TESL Canada Journal/Revue TESL du Canada, 32(2). https://eric.ed.gov/?id=EJ1083964"
+    resource: "https://doi.org/10.18806/tesl.v32i2.1207"
+    title: "Ji Hye Shin & Peggy Albers. (2015). An Analysis of the Effect of a Cyber Home Learning System on Korean Secondary School Students' English Language Achievement and Attitude. TESL Canada Journal/Revue TESL du Canada, 32(2). https://eric.ed.gov/?id=EJ1083964 [doi:10.18806/tesl.v32i2.1207](https://doi.org/10.18806/tesl.v32i2.1207)"
     author: "Ji Hye Shin & Peggy Albers"
     q: 2
     i: "?"
@@ -47,6 +47,6 @@ Post-experiment survey of the experimental group (73 respondents, six excluded; 
 ## Related Claims
 - [Students most valued CHLS's repeatability and easy access, while difficulty concentrating and lack of relation to schoolwork were leading disadvantages](chls-advantages-disadvantages-survey.md) — related
 - [Most students would use CHLS regularly but only about a quarter saw it replacing private tutoring](chls-supplement-not-tutoring-replacement.md) — related
-- [Most students found probability difficult, mainly because of difficulty grasping its fundamental concepts](students-find-probability-difficult-concept-grasp.md) — related
+- Most students found probability difficult, mainly because of difficulty grasping its fundamental concepts — related
 - [Motivated elementary students rated the workshop difficult but interesting: over half found it difficult while all respondents found it interesting](difficult-but-interesting-workshop-ratings.md) — related
 - [High-school students liked the complex-systems videogames despite rating them difficult](complex-systems-games-liked-despite-difficulty.md) — related

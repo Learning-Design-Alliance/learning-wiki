@@ -48,5 +48,5 @@ Argument in the Ordering Bias section, illustrated by a simulation: sequences of
 - [In gamers' interview reports, sustained gaming engagement appeared closely related to controlling an optimal level of challenge: games too hard were often abandoned and games too easy lost their interest](optimal-challenge-sustains-gaming-engagement.md) — related
 - [The order of video and virtual experiments (video-virtual vs. virtual-video) does not affect conceptual understanding in remote inquiry learning](experiment-sequence-no-effect-remote-inquiry.md) — related
 - [Grade 4 children can metacognitively monitor their working memory performance, tending to be over-confident as task difficulty increases](grade4-children-monitor-working-memory-overconfident.md) — related
-- [A graded hard-opposites list of twenty-five words was selected where accuracy of response was below 69%](hard-opposites-graded-difficulty-list.md) — related
+- A graded hard-opposites list of twenty-five words was selected where accuracy of response was below 69% — related
 - [Authors report that flexibility in sim access supports student agency while students tend to explore in a productive sequence](flexibility-supports-agency-productive-sequence.md) — related

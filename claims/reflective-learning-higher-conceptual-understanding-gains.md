@@ -51,4 +51,4 @@ Quasi-experimental matched comparison of two intact classes (n=30 per group) rep
 - [Reflective learning produces significantly higher mean gains in mathematical communication skill than lecture-discussion](reflective-learning-higher-math-communication-gains.md) — related
 - [POGIL instruction produces significantly higher posttest problem solving skills than traditional lecture among preservice elementary teachers](pogil-raises-posttest-problem-solving-preservice-elementary-teachers.md) — related
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
-- [Groups were equivalent at pre-test but differed significantly at post-test](video-podcast-pretest-equivalent-posttest-difference.md) — related
+- Groups were equivalent at pre-test but differed significantly at post-test — related

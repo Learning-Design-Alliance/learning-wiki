@@ -48,9 +48,9 @@ Propensity score matching analysis of the ECLS-K:2011 kindergarten sample, match
 - [Reading and Language](../learner-variables/reading-and-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Before matching, bilingual Spanish and monolingual English kindergarteners differ substantially on covariates related to executive function](pre-matching-covariate-imbalance-bilingual-monolingual.md) — related
-- [Monolingual and bilingual kindergarteners differ in English oral proficiency screening performance even after meeting the same inclusion cutoff](prelas-proficiency-distribution-differs-language-groups.md) — related
-- [After propensity score matching, bilingual kindergarteners show greater teacher-rated attentional focus than matched monolinguals, but this effect is not robust to unmeasured confounds](psm-bilingual-advantage-attentional-focus-not-robust.md) — related
+- Before matching, bilingual Spanish and monolingual English kindergarteners differ substantially on covariates related to executive function — related
+- Monolingual and bilingual kindergarteners differ in English oral proficiency screening performance even after meeting the same inclusion cutoff — related
+- After propensity score matching, bilingual kindergarteners show greater teacher-rated attentional focus than matched monolinguals, but this effect is not robust to unmeasured confounds — related
 - [After propensity score matching, no bilingual-monolingual differences appear on performance-based measures of working memory or cognitive flexibility in kindergarten](psm-no-bilingual-advantage-performance-based-ef.md) — related
 - [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](psm-baseline-equivalence-mtss-study.md) — related
 - [Sensitivity analysis indicated medium-to-large unobserved confounding would be needed to eliminate the reported pandemic effects](unobserved-confounder-sensitivity-pandemic-effects.md) — related

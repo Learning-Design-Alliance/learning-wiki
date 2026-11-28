@@ -12,8 +12,8 @@ newest_evidence: 2020
 recheck_by: 2025
 sources:
   - id: granvik-saminathen-maria-plenty-stephanie-modin-bitte-2020
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116286/"
-    title: "Granvik Saminathen Maria; Plenty Stephanie; Modin Bitte. (2020). The Role of Academic Achievement in the Relationship between School Ethos and Adolescent Distress and Aggression: A Study of Ninth Grade Students in the Segregated School Landscape of Stockholm. Journal of Youth and Adolescence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116286/"
+    resource: "https://doi.org/10.1007/s10964-020-01199-w"
+    title: "Granvik Saminathen Maria; Plenty Stephanie; Modin Bitte. (2020). The Role of Academic Achievement in the Relationship between School Ethos and Adolescent Distress and Aggression: A Study of Ninth Grade Students in the Segregated School Landscape of Stockholm. Journal of Youth and Adolescence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116286/ [doi:10.1007/s10964-020-01199-w](https://doi.org/10.1007/s10964-020-01199-w)"
     author: Granvik Saminathen Maria; Plenty Stephanie; Modin Bitte
     q: 3
     i: "?"

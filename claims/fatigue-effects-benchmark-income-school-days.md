@@ -46,5 +46,5 @@ Benchmarking exercise using simple correlations between test score and parent in
 
 ## Related Claims
 - [District proficiency rates increase with median household income in every state examined, averaging about a 3.6% score increase per $10,000 of income](positive-income-performance-correlation-all-states.md) — related
-- [Children with poorer parents suffer more, and children of high school educated parents experience the largest welfare losses](ses-heterogeneity-welfare-losses-closures.md) — related
+- Children with poorer parents suffer more, and children of high school educated parents experience the largest welfare losses — related
 - [Children from lower-income households underperform their teachers' expectations at age 14](household-income-expectation-accuracy-ks3.md) — related

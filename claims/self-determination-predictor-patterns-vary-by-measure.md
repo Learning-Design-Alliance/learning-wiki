@@ -12,6 +12,7 @@ newest_evidence: 2007
 recheck_by: 2010
 sources:
   - id: shogren-2007
+    resource: "https://doi.org/10.1177/001440290707300406"
     title: Shogren 2007
     q: 2
     i: "?"

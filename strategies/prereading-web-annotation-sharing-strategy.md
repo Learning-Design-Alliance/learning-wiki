@@ -17,7 +17,7 @@ sources:
 # Combine pre-reading with a Web-based annotation sharing mechanism to stimulate pre-reading engagement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends integrating a Web-based annotation tool with a sharing mechanism into pre-reading activities: students annotate before class, view classmates' annotations, and repair or update their own in a repeating cycle. The authors "strongly emphasize that an integrated technology (a Web-based annotation tool with a sharing mechanism) in pre-reading was an effective way to help students prepare to learn", and report it helped form a pre-reading community that overcame the demanding, solitary nature of pre-reading.
@@ -42,12 +42,6 @@ The article recommends integrating a Web-based annotation tool with a sharing me
 
 ## Claims
 
-- [The Web-based annotation tool alone did not affect achievement, but with a sharing mechanism it produced significantly higher achievement than paper-and-pen annotation](../claims/annotation-tool-effect-only-with-sharing.md) [+W]
-- [Explicit pre-reading annotations correlate positively with achievement while inexplicit annotations do not](../claims/explicit-annotations-correlate-achievement.md) [+W]
-- [Pre-reading significantly improves sixth-grade social-course learning achievement in both phases of an 8-week quasi-experiment](../claims/pre-reading-improves-achievement-social-course.md) [+W]
-- [Pre-reading with Web-based sharing annotation produced significantly higher achievement than traditional pre-reading with paper and pen](../claims/pre-reading-web-sharing-beats-paper-prereading.md) [+W]
-- [Pre-reading classes produced more annotations, and the sharing mechanism widened the annotation-quantity gap between pre-reading and non-pre-reading classes](../claims/sharing-widens-annotation-quantity-gap.md) [+W]
-- [Students perceived the sharing annotation mechanism as useful for pre-reading and learning, and most found VPEN easy to use though some were frustrated](../claims/student-perceptions-sharing-vpen.md) [+W]
 
 ## Related Strategies
 

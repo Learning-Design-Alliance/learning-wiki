@@ -9,11 +9,10 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
 sources:
   - id: bowering-2017
-    resource: "http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12"
-    title: "Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12"
+    resource: "https://doi.org/10.5206/cjsotl-rcacea.2017.3.12"
+    title: "Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12 [doi:10.5206/cjsotl-rcacea.2017.3.12](https://doi.org/10.5206/cjsotl-rcacea.2017.3.12)"
     author: "Bowering, E. R., Mills, J., & Merritt, A."
     q: 2
     i: "?"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` GPA improved significantly from pre-SSC (M = 1.35) to post-SSC (M = 1.91), t(101) = -8.11, p < .0001. [→ Bowering 2017](#bowering-2017)

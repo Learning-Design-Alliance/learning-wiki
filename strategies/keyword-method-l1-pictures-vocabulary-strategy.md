@@ -17,7 +17,7 @@ sources:
 # Use keyword method with L1 translations and pictures for deliberate vocabulary study
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 This strategy directs learners to associate a new L2 word with a similar-sounding L1 keyword and a picture representing its meaning. The article states that "The use of the L1 and pictures to provide the meaning for words is generally more effective than the use of L2 definitions" and that mnemonic techniques help vocabulary be retained for a long period.
@@ -40,9 +40,6 @@ This strategy directs learners to associate a new L2 word with a similar-soundin
 ## Claims
 
 - [Children's L2 translation and free recall scores were higher for concrete than abstract nouns across experiments](../claims/concrete-advantage-l2-vocabulary-children.md) [~W]
-- [Students using the Parole vocabulary software learned more words than control students over eight weeks](../claims/parole-software-improves-vocabulary-learning.md) [+M]
-- [Parole users retained more vocabulary twelve weeks after instruction than control students](../claims/parole-software-improves-vocabulary-retention.md) [+M]
-- [Students report that Parole makes vocabulary learning permanent but time-consuming](../claims/parole-user-perceptions-permanence-and-time-cost.md) [~W]
 
 ## Related Strategies
 

@@ -17,7 +17,7 @@ sources:
 # Design school music programs for PSWB with small at-risk groups, private settings, sufficient length, wellbeing focus, and participatory delivery
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 From critical reflection analysis 2, the article recommends programs recruit groups of more than four and less than ten students, target at-risk participants, engage students in the program's purpose, avoid classroom delivery, use private settings, run at minimum between seven and 12 weeks, focus on wellbeing rather than curriculum, target the needs of a specific group, employ a quality facilitator, use a participatory and democratic approach, and foster the appropriation of music as a PSWB resource.
@@ -42,9 +42,6 @@ From critical reflection analysis 2, the article recommends programs recruit gro
 
 ## Claims
 
-- [A five-week school-based music therapy program for bereaved students captured no statistically significant survey benefits but well-endorsed interview-reported benefits](../claims/bereavement-group-survey-null-interview-benefits.md) [+W]
-- [Interviews after the Keys to Success program reported some PSWB benefits inconsistently, with students reporting they did not understand the program or the survey](../claims/keys-to-success-interview-inconsistent-benefits.md) [+W]
-- [A four-week classroom music program (Keys to Success) produced no statistically significant self-reported PSWB benefits in a quasi-experimental study with Year 7 students](../claims/keys-to-success-no-significant-pswb-survey-benefits.md) [+W]
 
 ## Related Strategies
 - 

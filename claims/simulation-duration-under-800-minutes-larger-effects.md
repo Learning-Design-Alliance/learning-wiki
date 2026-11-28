@@ -45,8 +45,8 @@ Moderator analysis by duration in the meta-analysis (Table 2): less than 800 min
 
 
 ## Related Claims
-- [Disability simulation shows a medium-to-large overall effect on elementary students' perception, attitudes, and behaviors in Korean studies (weighted d = .80)](disability-simulation-elementary-korea-overall-effect-d-080.md) — related
-- [No negative effects of disability simulation are found among elementary students in the Korean studies](disability-simulation-no-negative-effects-korean-studies.md) — related
-- [Behavioral outcomes show the largest effects of disability simulation, while the perception effect is not statistically significant](disability-simulation-outcome-type-moderator-behavior-largest.md) — related
-- [Effects of disability simulation are largest for grades 3-4, and the youngest group's effect is not statistically significant](disability-simulation-age-moderator-grades-3-4-largest.md) — related
-- [Duration of an average PLL session (50–180 minutes) did not significantly moderate the effect on cognitive achievement; the descriptive 60-versus-120-minute advantage did not generalise across durations](session-duration-nonsignificant-moderator.md) — related
+- Disability simulation shows a medium-to-large overall effect on elementary students' perception, attitudes, and behaviors in Korean studies (weighted d = .80) — related
+- No negative effects of disability simulation are found among elementary students in the Korean studies — related
+- Behavioral outcomes show the largest effects of disability simulation, while the perception effect is not statistically significant — related
+- Effects of disability simulation are largest for grades 3-4, and the youngest group's effect is not statistically significant — related
+- Duration of an average PLL session (50–180 minutes) did not significantly moderate the effect on cognitive achievement; the descriptive 60-versus-120-minute advantage did not generalise across durations — related

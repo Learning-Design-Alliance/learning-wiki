@@ -64,19 +64,19 @@ Mann-Whitney test on questionnaire pretest scores; mean ranks were 42.04 (experi
 
 
 ## Related Claims
-- [The experimental and control groups differed significantly on the pre-test before the intervention](kahoot-study-unequal-pretest-scores.md) — reports the opposite
-- [The experimental and control groups were homogeneous in grammar knowledge before the intervention](pretest-homogeneity-call-grammar-study.md) — possibly the same claim (merge candidate)
+- The experimental and control groups differed significantly on the pre-test before the intervention — reports the opposite
+- The experimental and control groups were homogeneous in grammar knowledge before the intervention — possibly the same claim (merge candidate)
 - [The GCR and control groups were equivalent in grammar performance before treatment](gcr-pretest-group-equivalence.md) — possibly the same claim (merge candidate)
 - [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md) — reports the opposite
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
-- [The control and experimental groups did not differ significantly on the pre-test](analogy-study-pretest-homogeneity.md) — related
+- The control and experimental groups did not differ significantly on the pre-test — related
 - [The experimental and control groups did not differ significantly on the Turkish grammar pretest, establishing homogeneity before the intervention](pretest-homogeneity-personalized-turkish-groups.md) — possibly the same claim (merge candidate)
 - [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
 - [TBLT increased EFL junior high students' motivation significantly more than traditional instruction](tblt-increases-motivation-efl-junior-high.md) — related
 - [The experimental and control groups were statistically homogeneous in speaking ability before the treatment](groups-homogeneous-speaking-pretest.md) — related
 - [Experimental and control groups were equivalent in speaking achievement before the intervention](abl-speaking-pretest-equivalence.md) — related
 - [The self-assessment and teacher-assessment groups did not differ significantly in motivation at pre-test](no-pre-test-motivation-difference-between-groups.md) — related
-- [SL and traditional groups were equivalent in speaking achievement at pre-test](equivalent-pretest-groups.md) — related
+- SL and traditional groups were equivalent in speaking achievement at pre-test — related
 - [Inductive and deductive groups were statistically equivalent on grammar pre-tests at both university and elementary levels before the experiment](pretest-equivalence-inductive-deductive-groups.md) — possibly the same claim (merge candidate)
 - [Experimental and control groups were equivalent before treatment on both annual examination and pretest scores](groups-equivalent-at-baseline.md) — related
 - [No pre-treatment differences in biofuels content knowledge existed between adaptive and innovative students before the treatment](pretest-equivalence-adaptive-innovative-groups.md) — related

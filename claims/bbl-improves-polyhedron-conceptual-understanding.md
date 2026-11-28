@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: suarsana-2018
-    resource: "https://eric.ed.gov/?id=EJ1173645"
-    title: "Suarsana, I.M., Widiasih, N.P.S., & Suparta, I.N. (2018). The effect of brain based learning on second grade junior students’ mathematics conceptual understanding on polyhedron. Journal on Mathematics Education, 9(1), 145-156. https://eric.ed.gov/?id=EJ1173645"
+    resource: "https://doi.org/10.22342/jme.9.1.5005.145-156"
+    title: "Suarsana, I.M., Widiasih, N.P.S., & Suparta, I.N. (2018). The effect of brain based learning on second grade junior students’ mathematics conceptual understanding on polyhedron. Journal on Mathematics Education, 9(1), 145-156. https://eric.ed.gov/?id=EJ1173645 [doi:10.22342/jme.9.1.5005.145-156](https://doi.org/10.22342/jme.9.1.5005.145-156)"
     author: "Suarsana, I.M., Widiasih, N.P.S., & Suparta, I.N."
     q: 2
     i: "?"
@@ -45,7 +45,7 @@ Post-test only control group quasi-experiment at SMP PGRI 8 Denpasar: 48 experim
 
 
 ## Related Claims
-- [Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method](games-enhance-algebraic-expressions-achievement-js2.md) — related
-- [Senior secondary students taught with CRAIS achieved significantly higher mathematics posttest scores than students taught with modified conventional teaching strategy](crais-improves-mathematics-achievement-nigeria-ss2.md) — related
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — related
+- Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method — related
+- Senior secondary students taught with CRAIS achieved significantly higher mathematics posttest scores than students taught with modified conventional teaching strategy — related
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
 - [Brain-based learning delivered with technology outperformed conventional teaching on the immediate post-test in application level and overall achievement](technology-brain-based-group-post-test-advantage.md) — related

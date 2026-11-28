@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: namaziandost-2018
-    resource: "https://eric.ed.gov/?id=EJ1191678"
-    title: "Namaziandost, E., Esfahani, F. R., & Hashemifarnia, A. (2018). The Impact of Using Authentic Videos on Prosodic Ability among Foreign Language Learners. International Journal of Instruction, 11(4), 375-390. https://eric.ed.gov/?id=EJ1191678"
+    resource: "https://doi.org/10.12973/iji.2018.11424a"
+    title: "Namaziandost, E., Esfahani, F. R., & Hashemifarnia, A. (2018). The Impact of Using Authentic Videos on Prosodic Ability among Foreign Language Learners. International Journal of Instruction, 11(4), 375-390. https://eric.ed.gov/?id=EJ1191678 [doi:10.12973/iji.2018.11424a](https://doi.org/10.12973/iji.2018.11424a)"
     author: "Namaziandost, E., Esfahani, F. R., & Hashemifarnia, A."
     q: 2
     i: "?"
@@ -66,5 +66,5 @@ Authors' summary of individual progress in the experimental group: "Roughly, 10%
 ## Related Claims
 - [Pronunciation gains from instruction plus monitoring are smaller in spontaneous speech than in vocabulary and sentence reading](spontaneous-speech-gains-smaller-than-reading.md) — related
 - [Native-speaker raters of Arabic-accented English speech focused more on prosodic elements (stress, rhythm, intonation, speech rate, sentence melody) than on individual sounds](ns-raters-focus-on-prosodic-elements.md) — related
-- [All three groups improved over ten weeks, with intonation gains preceding gains in timing and segmental pronunciation](intonation-gains-precede-timing-pronunciation-gains.md) — related
+- All three groups improved over ten weeks, with intonation gains preceding gains in timing and segmental pronunciation — related
 - [Music-based song instruction improves Iranian children's segmental pronunciation (vowels, consonants, diphthongs, triphthongs) more than teacher-read song instruction](music-improves-children-segmental-pronunciation.md) — related

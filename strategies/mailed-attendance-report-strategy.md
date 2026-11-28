@@ -17,7 +17,7 @@ sources:
 # Use low-cost mailed attendance reports to guardians as a scalable absence-reduction intervention
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 2 studies (1 causal, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article identifies an "easy-to-implement, extremely cost-effective way to reduce absenteeism": mailings built from existing administrative data, sent five times per school year, telling guardians the number of days their student missed. It reports the intervention "cost around $6 per incremental day of attendance it generated", versus back-of-the-envelope estimates of $50-$100 for social workers and truancy officers based on RCT evaluations of NYC's Success Mentors.
@@ -38,12 +38,6 @@ The article identifies an "easy-to-implement, extremely cost-effective way to re
 
 ## Claims
 
-- [Attendance mailings to guardians reduce student absences, with all treatment mailings pooled reducing absences by 0.9 days (a 5.3% decrease) versus control](../claims/attendance-mailings-reduce-absences-pooled.md) [+W]
-- [The Encourage component alone reduced absences by 0.6 days (a 3.5% decrease) compared to Control](../claims/encourage-component-reduces-absences.md) [+W]
-- [Self and Norms mailings produced spillover reductions in absences for non-focal students in the same household (0.8 days, 4.8%, p<.01)](../claims/household-spillover-absence-reduction.md) [+W]
-- [Attendance mailings corrected guardians' miscalibrated beliefs about their students' absences but did not change beliefs about the importance of attendance](../claims/mailings-correct-beliefs-not-importance.md) [+W]
-- [Adding social-norm comparison information (Norms) produced no additional reduction in absences beyond Encourage + Self](../claims/norms-component-no-additional-reduction.md) [+W]
-- [Adding Self information (the student's own absence total) to the Encourage mail reduced absences by an additional 0.5 days, a total of 6.2% versus Control](../claims/self-information-adds-absence-reduction.md) [+W]
 - [Family circumstances pile up to worsen preschool attendance, and parent beliefs about attendance importance are related to absence rates](../claims/family-circumstances-and-parent-beliefs-relate-to-preschool-attendance.md) [+W]
 
 ## Related Strategies

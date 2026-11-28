@@ -17,7 +17,7 @@ sources:
 # SHINE guiding principles for a creative Saturday-school curriculum
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 SHINE specifies guiding principles that host schools use to design their own Saturday curriculum: a core focus on literacy and numeracy around a termly theme; opportunities to revisit areas of struggle and extend beyond weekday subjects; hands-on project work and enrichment applying learning to real-world contexts; curricular flexibility for trips and visits to re-engage demotivated pupils; and "an emphasis on investigative and collaborative learning and research projects which encourage problem solving and independent learning". The pattern structures a 25-week enrichment-oriented catch-up programme.
@@ -41,7 +41,6 @@ SHINE specifies guiding principles that host schools use to design their own Sat
 - engagement and motivation
 
 ### Claims
-- [Shine Secondaries Process Evaluation Positive Perceptions](../claims/shine-secondaries-process-evaluation-positive-perceptions.md) [+M]
 
 ## Related Designs
 - Shine In Secondaries Programme

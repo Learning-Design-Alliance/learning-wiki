@@ -17,7 +17,7 @@ sources:
 # Use a dynamic practice session with mediated assistance, group ZPD, and collaborative engagement prior to dynamic speaking assessments
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The study used a three-class dynamic practice session prior to each DSA, in which learners practiced CRA-based dialogues "first with MA, then with a new arrangement of the GZPD and, finally, with CE". This practice sequence prepared learners for the dynamic speaking assessments and was credited with producing new, more implicit forms of mediated assistance during the DSAs themselves.
@@ -40,9 +40,6 @@ The study used a three-class dynamic practice session prior to each DSA, in whic
 
 ## Claims
 
-- [Rearranging pairs within the group zone of proximal development according to problem-solving needs enhances individual performance](../claims/gzpd-rearrangement-enhances-performance.md) [+W]
-- [Three new forms of mediated assistance emerge from a practice sequence prior to dynamic speaking assessments](../claims/new-forms-of-mediated-assistance-emerge.md) [+W]
-- [A practice sequence prior to dynamic speaking assessments produces more native-speaker-like interaction with less repetition](../claims/practice-sequence-reduces-repetition-in-dsa.md) [+W]
 - [Integrating dynamic speaking assessments with standardized criterion-referenced assessments significantly improves post-test performance](../claims/integrated-dynamic-standardized-assessment-improves-post-cra.md) [+W]
 
 ## Related Strategies

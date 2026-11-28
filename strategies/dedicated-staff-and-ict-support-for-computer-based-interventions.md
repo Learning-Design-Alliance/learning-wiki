@@ -17,7 +17,7 @@ sources:
 # Provide dedicated staff and better ICT support in schools implementing computer-based interventions like Units of Sound
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 associational), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the trial's process evaluation, the report concludes that "Schools need dedicated staff and better ICT support in their school if they are to implement UofS." Technical issues with installing the programme and accessing online tests were the most common barriers reported by teaching assistants, and coaches reported that technical problems stemmed from a lack of technical support in the school. Coaches also felt that the modelling they provided during face-to-face training was important for achieving good implementation fidelity.
@@ -40,8 +40,6 @@ Based on the trial's process evaluation, the report concludes that "Schools need
 
 ## Claims
 
-- [Despite implementation problems, teaching assistants and students rated Units of Sound positively, with 81% of surveyed students saying it helped them read better](../claims/units-of-sound-positive-perceptions.md) [~W]
-- [Nearly a quarter of schools failed to deliver the intervention, and successful implementation required senior-leader support, dedicated space, staff time and a timetabled slot](../claims/youth-united-implementation-conditions.md) [+W]
 
 ## Related Strategies
 - 

@@ -65,9 +65,9 @@ Independent-samples t-test on pre-test scores confirmed baseline equivalence bet
 
 ## Related Claims
 - [The multimedia group's adjusted post-test mean (21.01) exceeded the teacher-centred group's (15.07)](mbio-post-mean-21-vs-15.md) — possibly the same claim (merge candidate)
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](e-classroom-outperforms-conventional-teaching.md) — a broader claim this one bears on
-- [Web-based multimedia virtual simulation embedded in PowerPoint teaching increases Form Four students' achievement on the Islamic Studies pilgrimage topic compared with PowerPoint teaching without simulation](virtual-simulation-improves-pilgrimage-achievement.md) — related
+- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — a broader claim this one bears on
+- Web-based multimedia virtual simulation embedded in PowerPoint teaching increases Form Four students' achievement on the Islamic Studies pilgrimage topic compared with PowerPoint teaching without simulation — related
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
-- [Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods](e-content-package-posttest-advantage-iupac-nomenclature.md) — related
-- [The e-AV Biology website significantly improved biology knowledge for low achievers compared with conventional teaching](eav-biology-website-improved-knowledge-low-achievers.md) — related
-- [The e-AV Biology website significantly improved biology knowledge for high achievers compared with conventional teaching](eav-biology-website-improved-knowledge-high-achievers.md) — a narrower finding that bears on this claim
+- Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
+- The e-AV Biology website significantly improved biology knowledge for low achievers compared with conventional teaching — related
+- The e-AV Biology website significantly improved biology knowledge for high achievers compared with conventional teaching — a narrower finding that bears on this claim

@@ -64,5 +64,5 @@ Thematic analysis of post-intervention focus group discussions with control-grou
 
 
 ## Related Claims
-- [UDL instructor training significantly increased students' reported observation of representation-related UDL strategies in intervention sections but not control sections](udl-training-increases-representation-strategies.md) — related
+- UDL instructor training significantly increased students' reported observation of representation-related UDL strategies in intervention sections but not control sections — related
 - [Prospective teachers' qualitative feedback credited CCCT with communication, teamwork and engagement gains but noted unequal participation and time constraints](ccct-qualitative-strengths-challenges.md) — related

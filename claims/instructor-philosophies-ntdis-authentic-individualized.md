@@ -9,11 +9,10 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-24
 sources:
   - id: dietrich-el-2025
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11797536/"
-    title: "Dietrich EL, McWatt SC. (2025). Exploring perceptions of alternative assessment and grading in graduate anatomy education. Anatomical Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11797536/"
+    resource: "https://doi.org/10.1002/ase.2550"
+    title: "Dietrich EL, McWatt SC. (2025). Exploring perceptions of alternative assessment and grading in graduate anatomy education. Anatomical Sciences Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11797536/ [doi:10.1002/ase.2550](https://doi.org/10.1002/ase.2550)"
     author: Dietrich EL, McWatt SC
     q: 2
     i: "?"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-24 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Instructors valued oral, frequent, and public evaluations for real-world applicability and communication skill development. [→ Dietrich EL 2025](#dietrich-el-2025)

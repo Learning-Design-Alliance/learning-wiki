@@ -17,7 +17,7 @@ sources:
 # The Flipped Classroom Model as a two-component pedagogical model with four implementation components
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article defines the FC Model as "a new pedagogical model where the instructor shares predetermined digital resources with students through a platform outside the classroom, and related content is also taught through this outside platform asynchronously". Citing Bishop and Verleger (2013), it identifies two significant components: computer technologies such as video lectures, and interactive learning activities. It further lists four components from the Flipped Learning Network (2014): flexible environment, learner-centered detailed content teaching, intentional monitoring of progress with active learning strategies, and a professional educator who provides immediate feedback. In this study the model was implemented with Khan Academy videos out of class and Kahoot quizzes plus group presentations in class.
@@ -41,8 +41,6 @@ The article defines the FC Model as "a new pedagogical model where the instructo
 - self-regulated learning
 
 ### Claims
-- [Fc Model No Significant Achievement Effect](../claims/fc-model-no-significant-achievement-effect.md) [+M]
-- [Fc Positive Aspects Participant Opinions](../claims/fc-positive-aspects-participant-opinions.md) [+M]
 
 ## Related Designs
 - 

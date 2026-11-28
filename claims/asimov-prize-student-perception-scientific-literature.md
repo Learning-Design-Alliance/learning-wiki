@@ -45,6 +45,6 @@ This is the authors' interpretation based on their analysis of student reviews, 
 
 
 ## Related Claims
-- [The article reports that without explicitly applying critical thinking to pseudoscientific content, students may develop strong scientific reasoning while still holding uncritical paranormal beliefs.](discipline-training-insufficient-without-explicit-pseudoscience-content.md) — related
+- The article reports that without explicitly applying critical thinking to pseudoscientific content, students may develop strong scientific reasoning while still holding uncritical paranormal beliefs. — related
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](messy-radon-data-window-into-scientists-world.md) — related
 - [82%–89% of students agreed experiential learning courses gave them chances to think creatively and judge data and arguments, and improved their ability to apply knowledge to new problems](el-critical-thinking-gains-82-89-percent.md) — related

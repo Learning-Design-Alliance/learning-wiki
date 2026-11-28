@@ -17,7 +17,7 @@ sources:
 # Implement journal writing as self-assessment through a seven-step guideline set with weekly teacher feedback
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article prescribes a concrete procedure for introducing journal writing as a self-assessment technique in a writing course: introduce the concept with modeling and assurance, state objectives, sequence "what questions" before "how questions", specify assessment criteria (effort and processing of course content, not grammar), provide cheerleading, instructional and neutral feedback, set a fixed time frame of about ten minutes at the end of each session, and review sample entries.
@@ -39,9 +39,6 @@ The article prescribes a concrete procedure for introducing journal writing as a
 
 ## Claims
 
-- [Control-group students showed no significant change in intrinsic motivation over the same semester](../claims/control-group-no-motivation-change.md) [~W]
-- [Students' journal entries and observed behaviour suggested increased writing self-confidence and interest](../claims/journal-excerpts-confidence-interest.md) [+W]
-- [Weekly journal writing as a self-assessment technique significantly increased Iranian EFL learners' intrinsic motivation over a semester](../claims/journal-writing-self-assessment-increased-intrinsic-motivation.md) [+W]
 
 ## Related Strategies
 

@@ -69,10 +69,10 @@ Control group 18 28 40 18 104"
 
 ## Related Claims
 - [Experimental classes taught with the modeling-methodology task system significantly outperformed control classes on control tests](modeling-technique-experimental-classes-outperform-control.md) — related
-- [Year 4 pupils taught two-dimensional shape properties with Logo outperformed a traditionally taught control group on the post-test](logo-posttest-outperformed-control-2d-shapes.md) — related
+- Year 4 pupils taught two-dimensional shape properties with Logo outperformed a traditionally taught control group on the post-test — related
 - [Undergraduates in a blended learning environment achieved significantly higher self-regulated learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-srl-posttest-than-traditional.md) — related
 - [Undergraduates in a blended learning environment achieved significantly higher self-directed learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-sdl-posttest-than-traditional.md) — related
-- [After the experiment, the experimental group showed higher levels of formedness of research competencies than the control group across assessment tasks](experimental-group-higher-formedness-post-experiment.md) — related
+- After the experiment, the experimental group showed higher levels of formedness of research competencies than the control group across assessment tasks — related
 - [After the experimental system of specialized courses, engineering students' research competency levels were high versus their levels at the initial stage](research-competency-higher-after-single-problem-course-system.md) — related
-- [The roadmap-based blended learning methodological system is associated with statistically valid improvement in diagnostic-group results from the beginning to the end of the experiment, while control-group change was random](roadmap-blended-learning-improves-diagnostic-group-results.md) — related
+- The roadmap-based blended learning methodological system is associated with statistically valid improvement in diagnostic-group results from the beginning to the end of the experiment, while control-group change was random — related
 - [Using the developed CoCalc method produced statistically significant differences in professional competency formation levels between experimental and control groups of pre-service mathematics teachers after the forming stage](cocalc-method-significant-competency-gains.md) — related

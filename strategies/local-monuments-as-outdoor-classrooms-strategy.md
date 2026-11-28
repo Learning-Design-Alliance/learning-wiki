@@ -17,7 +17,7 @@ sources:
 # Use local ancient monuments as outdoor classrooms, chosen after surveying what pupils and teachers do not know
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends exploiting nearby, lesser-known ancient monuments rather than famous sites: initial research with a core group of four G&T students revealed that famous monuments like Stonehenge were well known while "local and equally impressive monuments were unknown". This led to selecting sites only an hour's drive from the school as outdoor classroom environments. Planning included pre-visits for risk assessment and landowner contact.
@@ -39,7 +39,6 @@ The article recommends exploiting nearby, lesser-known ancient monuments rather 
 
 ## Claims
 
-- [A 933-pupil survey of ancient-history recall provided the data for scaling question difficulty](../claims/ancient-history-scale-933-papers.md) [+W]
 - [Pupils commonly generalise the Sun's rising and setting positions to East and West, and alignment activities at Arbor Low were designed to target this misconception](../claims/sun-rising-setting-position-misconception-targeted.md) [+W]
 - [Students linked on-site ecology sampling to land use, concluding grazed pasture at Arbor Low supported fewer shrubs than the ungrazed Nine Ladies site](../claims/ecology-sampling-linked-land-use-to-flora.md) [+W]
 - [Student-chosen final presentations indicated that all predefined outcomes of the archaeo-astronomy summer school were achieved across ecology, archaeology and astronomy](../claims/summer-school-presentations-covered-all-targeted-areas.md) [+W]

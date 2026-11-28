@@ -17,7 +17,7 @@ sources:
 # Use commercially available CAVI programs to enhance learners' vocabulary
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's implications recommend that "language teachers may use such commercially available CAVI programs to enhance learners’ vocabulary", noting that computer programs present all materials for language items so teachers need not spend time preparing vocabulary materials. The study also suggests training instructors to exploit corpus tools, dictionaries software and computer technology resources.
@@ -38,10 +38,6 @@ The article's implications recommend that "language teachers may use such commer
 
 ## Claims
 
-- [The authors attribute CAVI's vocabulary advantage to individualised pacing, instant feedback, low-anxiety interaction and motivating game features](../claims/cavi-advantage-attributed-to-feedback-autonomy-motivation.md) [+W]
-- [CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for intermediate Iranian EFL learners](../claims/cavi-outperforms-teacher-led-intermediate-vocabulary.md) [+M]
-- [CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for pre-intermediate Iranian EFL learners](../claims/cavi-outperforms-teacher-led-pre-intermediate-vocabulary.md) [+M]
-- [The study's findings are limited to pre-intermediate and intermediate learners tested on paper, with abstract words, over eight sessions](../claims/cavi-study-scope-limitations.md) [~W]
 
 ## Related Strategies
 

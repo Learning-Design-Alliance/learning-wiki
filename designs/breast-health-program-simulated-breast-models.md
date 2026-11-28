@@ -17,7 +17,7 @@ sources:
 # 90-minute breast health program with hands-on BSE practice using simulated breast models
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 90-minute school-based breast health program consisting of a standardized lecture on breast cancer overview, facts, and American Cancer Society detection recommendations, a video on breast health and breast self-awareness, a BSE demonstration, and a hands-on activity in which "the participants in the treatment classrooms engaged in a hands-on activity with simulated breast models" in small groups of four, practicing BSE and identifying embedded lumps. The comparison classrooms received the same lecture and video plus a Wellness Inventory instead of the hands-on activity.
@@ -40,7 +40,6 @@ A 90-minute school-based breast health program consisting of a standardized lect
 - breast self-awareness
 
 ### Claims
-- [Interactive Learning Breast Health Knowledge Retention](../claims/interactive-learning-breast-health-knowledge-retention.md) [+M]
 
 ## Related Designs
 - 

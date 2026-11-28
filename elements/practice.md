@@ -13,7 +13,7 @@ generated:
 # Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 56 claims (34 for, 17 mixed, 5 against) · 68 studies (31 causal, 13 quant-synthesis, 13 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 14 of 68 report an effect size · 43 claims rest on one study
+> **Evidence** · 54 claims (33 for, 17 mixed, 4 against) · 66 studies (29 causal, 13 quant-synthesis, 13 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 14 of 66 report an effect size · 41 claims rest on one study
 
 ## Description
 Practice asks learners to actively apply new knowledge or skills through structured activities rather than passively receiving information. It converts exposure into fluency and retention by requiring learners to generate responses, solve problems, or perform procedures under conditions that gradually approximate the target performance.
@@ -85,8 +85,6 @@ Practice is one of the most consistently supported instructional elements: activ
 - [AI assistance that substitutes for learning activities may improve immediate performance while impeding long-term skill development](../claims/ai-substitution-impedes-long-term-skill-development.md) [+W]
 - [GenAI compresses traditional sysadmin expertise pathways by shortcutting hands-on practice, mentorship, and iterative problem solving](../claims/genai-compresses-sysadmin-expertise-pathways.md) [-W]
 - [Both directed multisensory and silent visual spelling methods produced large improvement from baseline after 40 minutes of practice spread over four days](../claims/both-spelling-methods-large-improvement-baseline.md) [+W]
-- [Pitch discrimination can be tested so elementally that it shows no improvement with practice and no significant variation with age from eight to forty](../claims/pitch-discrimination-elemental-no-age-variation.md) [-W]
-- [Feeble-minded children show the same amount of improvement with practice as normal children of the same mental age and initial ability on a form sorting task](../claims/equal-practice-improvement-feeble-minded-normal-same-mental-age.md) [+W]
 - [In School O.K., the practised group obtained higher final reasoning marks on the whole, but the section-by-section excess improvement over the non-practised group was uncertain](../claims/winch-school-ok-practised-final-reasoning-advantage.md) [+W]
 - [In School S, practice in rule sums improved numerical computation but produced no transfer to accuracy in arithmetical reasoning](../claims/winch-1910-school-s-no-transfer.md) [-W]
 - [Daily practice over three weeks reduces the first-minute advantage, with first-minute accomplishment sometimes falling below later minutes](../claims/extended-practice-reduces-initial-spurt.md) [~W]

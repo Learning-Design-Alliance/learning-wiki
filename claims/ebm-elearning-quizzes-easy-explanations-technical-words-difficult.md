@@ -47,7 +47,7 @@ Focus group interview category on efficacy: although "the figures and illustrati
 
 ## Related Claims
 - [Surface readability measures are weak predictors of question difficulty, per reviewed studies](readability-weak-difficulty-predictors.md) — related
-- [Comic passages may be more readable than general texts due to linguistically suitable words and sentences](comic-passages-higher-readability.md) — related
+- Comic passages may be more readable than general texts due to linguistically suitable words and sentences — related
 - [Four themes of difficulty in textbook listening activities emerge for both groups: speech rate, speaker's accent, word meaning, and time pressure](four-difficulty-themes-textbook-listening.md) — related
 - [Students judged the module's time scope appropriate and prior knowledge sufficient, but rated content difficulty as slightly too high](time-difficulty-ratings-radiotherapy-module.md) — related
 - [In usability testing, 76% of 25 laypersons were interested or very interested in the EBM e-learning material, 88% found it easy to follow, and 72% found it useful in daily life](ebm-elearning-usability-questionnaire-interest-easy-useful.md) — related

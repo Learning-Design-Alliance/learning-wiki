@@ -47,5 +47,5 @@ Kruskal-Wallis H test across the three study groups at pre-test in the female gr
 ## Related Claims
 - [Landscape design students’ CSES-Feelings empathy scores increased significantly from pre-test to post-test for both female and male participants](landscape-students-significant-empathy-increase-interdisciplinary-refuge-project.md) — related
 - [Nursing and architecture students showed no statistically significant pre-post change in CSES-Feelings scores, and architecture students’ empathy levels descriptively decreased](nursing-architecture-no-significant-empathy-change.md) — related
-- [Male and female groups differed significantly on the pretest before the intervention, with females scoring higher](pretest-gender-difference-females-higher.md) — related
+- Male and female groups differed significantly on the pretest before the intervention, with females scoring higher — related
 - [Female students reported significantly higher empathic care intentions than male students, but the sex difference in empathy was not significant](sex-differences-empathic-care-intentions.md) — related

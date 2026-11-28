@@ -12,8 +12,8 @@ newest_evidence: 2018
 source_checked: 2026-10-19
 sources:
   - id: seo-s-m-2018
-    resource: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-    title: "Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    resource: "https://doi.org/10.1589/jpts.30.324"
+    title: "Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. https://creativecommons.org/licenses/by-nc-nd/4.0/ [doi:10.1589/jpts.30.324](https://doi.org/10.1589/jpts.30.324)"
     author: Seo S-M.
     q: 3
     i: 3

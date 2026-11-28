@@ -46,5 +46,5 @@ Extensive test using a quasi-experimental Only Pretest-Posttest Control Group De
 
 ## Related Claims
 - [Mean student test scores rose from pretest 62.46 to posttest 81.21 after using the PBL-based civic education material](pbl-civic-pretest-posttest-gain.md) — a narrower finding that bears on this claim
-- [Seventh-grade students taught statistics through project-based learning achieved higher learning outcomes than students taught with conventional learning](pbl-higher-statistics-outcomes-than-conventional.md) — a broader claim this one bears on
+- Seventh-grade students taught statistics through project-based learning achieved higher learning outcomes than students taught with conventional learning — a broader claim this one bears on
 - [A teacher assessment of the PBL-based material in the limited test rated all aspects 85%, declared eligible for learning](pbl-civic-limited-test-teacher-assessment.md) — related

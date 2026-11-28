@@ -13,7 +13,7 @@ generated:
 # CRIJEST questionnaire
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The CRIJEST questionnaire is a self-report assessment instrument, adapted here through subconstructs measuring secondary students' interest in school science and technology and their school S&T self-concept.
@@ -24,7 +24,6 @@ The CRIJEST questionnaire is a self-report assessment instrument, adapted here t
 
 ### Claims
 
-- [Interest and self-concept measures decrease between pre- and post-tests regardless of intervention, making a control group essential for interpretation](../claims/questionnaire-effect-decreases-require-control-group.md) [+W]
 
 ## Related Products and Programmes
 -

@@ -65,6 +65,6 @@ The article reports a York University survey in which "53% of first year student
 
 
 ## Related Claims
-- [The article reports that without explicitly applying critical thinking to pseudoscientific content, students may develop strong scientific reasoning while still holding uncritical paranormal beliefs.](discipline-training-insufficient-without-explicit-pseudoscience-content.md) — related
+- The article reports that without explicitly applying critical thinking to pseudoscientific content, students may develop strong scientific reasoning while still holding uncritical paranormal beliefs. — related
 - [US adult factual knowledge of basic space science is limited: fewer than half know the length of a year and only about a third accept the Big Bang](us-adult-space-science-factual-knowledge-limited.md) — related
 - [General-education astronomy students hold widespread misconceptions about the size, structure and age of the Universe before instruction](ge-students-cosmology-misconceptions-scale-age.md) — related

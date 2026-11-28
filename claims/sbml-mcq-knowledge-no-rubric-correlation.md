@@ -46,9 +46,9 @@ Secondary correlational analysis in the same 20-resident cohort; participants av
 
 ## Related Claims
 - [Higher response time, accuracy, and motivation correlate with higher post-test scores; reading time of explanations does not](correlations-post-test-behavioral-measures.md) — related
-- [Test scores and studio art production scores showed moderate positive correlations at all three measurement points](test-production-moderate-correlations.md) — related
+- Test scores and studio art production scores showed moderate positive correlations at all three measurement points — related
 - [A significant positive correlation exists between OSCE performance and self-reported knowledge and skill levels](osce-correlates-self-reported-competence.md) — reports the opposite
-- [Group membership showed weak negative Pearson correlations with knowledge score and perceived interest](weak-negative-correlations-group-membership.md) — related
+- Group membership showed weak negative Pearson correlations with knowledge score and perceived interest — related
 - [All 20 enrolled residents completed the full simulation-based mastery learning program for nasolacrimal duct probing](sbml-nasolacrimal-probing-feasibility-completion.md) — related
 - [No significant differences in procedural time or pre- and post-practice rubric scores between participants with and without previous probing experience](sbml-probing-no-experience-difference.md) — related
 - [Video-based learning shows a weak but statistically significant positive correlation with technical skill performance (r = 0.223, p = 0.012)](weak-significant-correlation-video-technical-skills.md) — related

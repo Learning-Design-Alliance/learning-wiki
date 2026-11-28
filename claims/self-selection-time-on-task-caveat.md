@@ -46,4 +46,4 @@ Authors' interpretation in the Discussion section, not a tested result: they sup
 
 ## Related Claims
 - [Students selected through a knowledge-based exam show a more diligent profile, with higher conscientiousness, deep learning approach, and task-focused coping](knowledge-exam-selects-diligent-students.md) — related
-- [Year 11 pupils receiving Tutor Trust mathematics tuition achieved slightly higher mathematics GCSE scores than comparison pupils, but this difference cannot be attributed to the tuition](tutor-trust-maths-gcse-slightly-higher-not-attributable.md) — related
+- Year 11 pupils receiving Tutor Trust mathematics tuition achieved slightly higher mathematics GCSE scores than comparison pupils, but this difference cannot be attributed to the tuition — related

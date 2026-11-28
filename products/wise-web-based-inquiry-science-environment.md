@@ -13,7 +13,7 @@ generated:
 # WISE (Web-based Inquiry Science Environment)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 WISE is a web-based science-inquiry authoring and learning platform developed by the University of California, Berkeley, providing teacher tools for creating, managing, and assessing inquiry projects and student tools for structured collaborative investigation.
@@ -26,7 +26,6 @@ WISE is a web-based science-inquiry authoring and learning platform developed by
 
 ### Claims
 - [A Web-based collaborative inquiry project produces significant overall learning gains in science knowledge in secondary classrooms](../claims/web-based-collaborative-inquiry-significant-knowledge-gains.md) [+M]
-- [Students who had an Opener made substantially greater gains on the embedded assessment than students without an Opener](../claims/openers-double-embedded-assessment-gains.md) [+M]
 
 ## Related Products and Programmes
 

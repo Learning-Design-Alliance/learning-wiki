@@ -49,6 +49,6 @@ Spearman correlation analysis in an observational cohort of 19 hospitalists comp
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [The number of face-to-face practical attendances correlates positively with exam points (Spearman r=0.236, p<.001), a small positive correlation](ftf-attendance-correlates-with-exam-points.md) — related
+- The number of face-to-face practical attendances correlates positively with exam points (Spearman r=0.236, p<.001), a small positive correlation — related
 - [First-session operative time did not correlate with surgical skills assessment score in this cohort](no-correlation-operative-time-skills-score-first-session.md) — related
 - [Students' self-evaluations of suturing techniques correlate positively with their post-course test scores](self-evaluation-correlates-with-post-test.md) — related

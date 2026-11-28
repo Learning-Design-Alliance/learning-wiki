@@ -46,7 +46,7 @@ Paired t-tests comparing post-test and one-month follow-up scores for the 55 exp
 
 ## Related Claims
 - [Achievement declined significantly from post-test to one-month follow-up in both groups, with no significant between-group difference in the decline](jigsaw-followup-decline-no-between-group-difference.md) — related
-- [Word recognition gains from phonological awareness training were maintained at one-month follow-up with no significant decline from post-test](pa-training-gains-maintained-follow-up-asd.md) — related
-- [Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test](peer-tutoring-asd-gains-retained-two-month-followup.md) — related
-- [Experiment group vocabulary gains persisted at the five-month follow-up, with no significant posttest-to-follow-up decline](vocabulary-gains-persist-five-month-follow-up.md) — related
+- Word recognition gains from phonological awareness training were maintained at one-month follow-up with no significant decline from post-test — related
+- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
+- Experiment group vocabulary gains persisted at the five-month follow-up, with no significant posttest-to-follow-up decline — related
 - [Enrichment benefits on children's L2 vocabulary persist up to 6 months post-learning without diminishing relative to non-enriched learning](l2-enrichment-benefits-persist-six-months-classroom.md) — related

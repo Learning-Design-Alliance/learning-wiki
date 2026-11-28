@@ -54,9 +54,9 @@ The review reports, citing Duffy and Kabance (1982) among others, that a readabl
 - [Type-token ratio showed a non-monotonic relationship with predicted difficulty, with both very low and very high lexical diversity increasing predicted text difficulty](ttr-nonmonotonic-difficulty-pattern.md) — related
 - [Shallow complexity measures for word problems correlate only weakly with difficulty](shallow-complexity-weakly-correlate-difficulty.md) — related
 - [Surface readability measures are weak predictors of question difficulty, per reviewed studies](readability-weak-difficulty-predictors.md) — related
-- [Readability levels of film narrations were found to be at or near the theoretical reading level of the intended audience.](film-narration-readability-matches-audience.md) — a narrower finding that bears on this claim
-- [Film narration type (expository vs. personalized-dramatic) and listenability level effects on factual learning compared across fifth and eighth grade](film-narration-type-listenability-grade-levels.md) — related
-- [The Dale-Chall and Flesch readability formulas appear most efficient at discriminating less from more readable materials](dale-chall-flesch-most-efficient-formulas.md) — related
+- Readability levels of film narrations were found to be at or near the theoretical reading level of the intended audience. — a narrower finding that bears on this claim
+- Film narration type (expository vs. personalized-dramatic) and listenability level effects on factual learning compared across fifth and eighth grade — related
+- The Dale-Chall and Flesch readability formulas appear most efficient at discriminating less from more readable materials — related
 - [LA-driven GenAI feedback was significantly more readable than tutor feedback in an online statistics course](genai-feedback-more-readable-than-tutor.md) — related
 - [LLM-generated leveled texts skew more complex than the intended Lexile level regardless of model or prompting approach](generated-texts-skew-more-complex-than-intended.md) — related
 - [Traditional readability formulas rely on surface features and predict comprehension judgments poorly](readability-formulas-surface-limitations.md) — a broader claim this one bears on

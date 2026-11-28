@@ -48,7 +48,7 @@ Efficiency evaluation under the 80/80 standard using the E1/E2 formula with the 
 - [Operations and Place Value](../learner-variables/operations-and-place-value.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The non-pretested Advance Organizer group (E2) scored significantly higher than the pretested one (E1) on the post-test](e2-outperformed-e1-posttest.md) — related
+- The non-pretested Advance Organizer group (E2) scored significantly higher than the pretested one (E1) on the post-test — related
 - [Model effectiveness reached 76.30/77.47 on critical thinking and 76.30/76.67 on achievement](model-effectiveness-e1-e2-scores.md) — related
-- [Descriptive gains show the experimental group's attitude change exceeded the control group's, and pretesting had no effect on the intervention](pi-attitude-gain-pretesting-null.md) — related
+- Descriptive gains show the experimental group's attitude change exceeded the control group's, and pretesting had no effect on the intervention — related
 - [Pratomsuksa 1 students learning place value with the developed mobile application scored higher on the post-lesson test than the pre-lesson test](place-value-app-post-higher-than-pre.md) — related

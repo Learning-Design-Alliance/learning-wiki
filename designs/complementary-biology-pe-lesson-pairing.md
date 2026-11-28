@@ -17,7 +17,7 @@ sources:
 # Complementary interdisciplinary lesson pairing in which biology explains PE processes and PE visualises biology content
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 qualitative), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In this pattern, two subjects' lessons are designed to complement each other: "the biology lesson supplies explanations for processes occurring in PE, whereas the PE lesson provides a visualisation of the theoretical biology content". The test group received interdisciplinary block-classes of three lessons a week in the fitness studio, combining a short theoretical introduction with a practical phase in which scientific input was applied to physical perceptions, observed and reflected upon. In combination the lessons offer a physical experience and critical reflection on what was learned theoretically and practically.
@@ -39,8 +39,6 @@ In this pattern, two subjects' lessons are designed to complement each other: "t
 
 ### Claims
 
-- [Idt Biology Pe Greater Knowledge Growth Than Subject Related](../claims/idt-biology-pe-greater-knowledge-growth-than-subject-related.md) [+M]
-- [The subject-taught control group showed no significant knowledge increase while the interdisciplinary test group did](../claims/control-group-no-significant-knowledge-increase.md) [+W]
 - [Students who transferred prior-domain knowledge tended to offer correct explanations in the other domain](../claims/transfer-associated-with-correct-cross-domain-explanations.md) [+W]
 
 ## Related Designs

@@ -13,7 +13,7 @@ generated:
 # ABRACADABRA (A Balanced Approach for Children Designed to Achieve Best Results for All)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 quant-synthesis), `q3`–`q4` · 2 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q4` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 ABRACADABRA is a publicly available web-based literacy program developed for elementary students, including those with or at risk for reading difficulties, and provides customizable activities in phonological awareness, phonics, vocabulary, comprehension, and fluency.
@@ -25,9 +25,6 @@ ABRACADABRA is a publicly available web-based literacy program developed for ele
 
 ### Claims
 - [Technology-delivered literacy instruction produces a small, statistically significant positive effect on norm- or criterion-referenced literacy outcomes for K-5 students (g = 0.24)](../claims/tech-literacy-instruction-small-positive-effect-k5.md) [+M]
-- [Year 1 pupils receiving the ABRA online literacy programme made the equivalent of two months' additional progress in literacy compared with pupils receiving standard provision](../claims/abra-ict-two-months-literacy-progress.md) [+M]
-- [The non-ICT paper-and-pencil version of ABRA produced a larger literacy effect (0.231 SD, three months' progress) than the ICT version (0.138 SD)](../claims/abra-non-ict-larger-effect-than-ict.md) [+M]
-- [Both ABRA and the non-ICT intervention showed larger effects for pupils eligible for free school meals, equivalent to five months' progress](../claims/abra-fsm-subgroup-five-months-progress.md) [+M]
 
 ## Related Products and Programmes
 -

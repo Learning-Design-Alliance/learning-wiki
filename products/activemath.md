@@ -13,7 +13,7 @@ generated:
 # ActiveMath
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 ActiveMath is a web-based adaptive mathematics tutoring environment developed by Erica Melis and collaborators that provides personalized curricula, problem-solving feedback, and navigational support across mathematics topics.
@@ -23,7 +23,6 @@ ActiveMath is a web-based adaptive mathematics tutoring environment developed by
 
 ### Claims
 
-- [Adaptive navigation support is less directive and more cooperative than traditional curriculum sequencing](../claims/adaptive-navigation-support-less-directive-than-sequencing.md) [+W]
 
 ## Related Products and Programmes
 

@@ -46,13 +46,13 @@ Semi-experimental post-measure study of 120 third graders in two Irbid schools, 
 
 ## Related Claims
 - [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
-- [Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science](concept-cartoons-posttest-advantage-quasi-experiment.md) — related
+- Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science — related
 - [Teaching Arabic oral skills with a Virtual Trip Model produces significantly higher post-test achievement than traditional teaching among third graders](vtm-improves-arabic-oral-skills-post-test.md) — related
 - [Purposely teaching for higher order thinking skills enhances high school students' critical thinking compared with traditional teaching](hots-teaching-enhances-critical-thinking.md) — related
 - [K.W.L instruction produces significantly higher acquisition of religious concepts than traditional teaching among 8th-grade Jordanian students](kwl-improves-religious-concept-acquisition.md) — related
-- [No statistically significant group-by-gender interaction on science achievement](tps-no-group-gender-interaction.md) — related
-- [Think-pair-share instruction produced higher conceptual learning in classical mechanics than conventional teacher-centered teaching in a quasi-experimental physics course](tps-improves-conceptual-learning-mbt.md) — related
+- No statistically significant group-by-gender interaction on science achievement — related
+- Think-pair-share instruction produced higher conceptual learning in classical mechanics than conventional teacher-centered teaching in a quasi-experimental physics course — related
 - [Scaffolded Think-Group-Share students significantly outperformed Group Investigation and Learning Together students on all three comprehension tests, with the smallest margin against Group Investigation on the third test](stgs-outperformed-on-comprehension-tests.md) — related
 - [Using a module containing critical thinking aspects produces significantly higher academic achievement than the commonly used school module in 8th-grade human circulatory system learning](cta-module-higher-academic-achievement-circulatory.md) — a narrower finding that bears on this claim
-- [The thinking loudly strategy produced statistically significant post-test gains in analytical reading over traditional teaching among second middle grade female students](thinking-loudly-improves-analytical-reading.md) — related
+- The thinking loudly strategy produced statistically significant post-test gains in analytical reading over traditional teaching among second middle grade female students — related
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related

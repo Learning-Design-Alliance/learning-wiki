@@ -12,8 +12,8 @@ newest_evidence: 2005
 recheck_by: 2008
 sources:
   - id: christina-merten-and-cristina-conati-2005
-    resource: "https://www.cs.ubc.ca"
-    title: "Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca"
+    resource: "https://doi.org/10.1145/1111449.1111465"
+    title: "Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)"
     author: Christina Merten and Cristina Conati
     q: 2
     i: "?"

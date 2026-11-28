@@ -17,7 +17,7 @@ sources:
 # Scientific heuristic method as controlled-discovery teaching
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The scientific heuristic method is a mathematics teaching approach the article contrasts with direct instruction, in which mathematics appears as a finished body of knowledge. It is described as "concerned with those of controlled discoveries", where learning arises from students' reactions to situations and assumptions are scrutinized as further realities are revealed. The teacher acts as facilitator and participant-guide, creating an environment where students inquire and discuss freely, and students proceed at their own pace.
@@ -39,8 +39,6 @@ The scientific heuristic method is a mathematics teaching approach the article c
 - mathematical problem solving
 
 ### Claims
-- [Scientific Heuristic Outperforms Direct Instruction Posttest](../claims/scientific-heuristic-outperforms-direct-instruction-posttest.md) [+M]
-- [Higher Pass Proportion Scientific Heuristic Group](../claims/higher-pass-proportion-scientific-heuristic-group.md) [+M]
 
 ## Related Designs
 - 

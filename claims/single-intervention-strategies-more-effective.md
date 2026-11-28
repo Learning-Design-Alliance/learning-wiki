@@ -47,7 +47,7 @@ Authors' interpretation in the Discussion, contrasting their null combined-arm r
 ## Related Claims
 - [Multi-component CPD interventions outperform single-approach strategies in improving patient outcomes](multicomponent-cpd-outperforms-single-approach.md) — reports the opposite
 - [Combining teaching methods (PBL + WeChat, CBL + WeChat, PBL + CBL) achieves better academic performance than single methods in Chinese resident training](combined-methods-better-academic-performance-residents.md) — reports the opposite
-- [Regular twice-weekly 40-minute physical education alone lacked sufficient intensity to enhance cardiovascular endurance](regular-pe-insufficient-intensity-cardiovascular-endurance.md) — related
+- Regular twice-weekly 40-minute physical education alone lacked sufficient intensity to enhance cardiovascular endurance — related
 - [Two years of multicomponent fluency intervention produced greater word-reading and fluency growth than one year or control, with no comprehension differences](two-year-fluency-intervention-greater-word-reading-growth.md) — reports the opposite
-- [RAP strategy instruction combined with a multicomponent motivational system produced significant reading comprehension gains with very large effect sizes in both peer-tutoring groups](rap-peer-tutoring-motivational-system-significant-gains.md) — reports the opposite
+- RAP strategy instruction combined with a multicomponent motivational system produced significant reading comprehension gains with very large effect sizes in both peer-tutoring groups — reports the opposite
 - [Post-hoc subgroup analysis suggests task-relevant active math improves math scores while extra physical education alone does not, and combining both is most beneficial](task-relevant-versus-general-pa-math.md) — reports the opposite

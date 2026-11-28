@@ -17,7 +17,7 @@ sources:
 # Cooperative group endurance training with rotating bicycle relief and training-log self-reflection
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A concrete implementable activity recipe from the IdT project: within six weeks, "the students were to plan and implement twelve training units in run- ning groups of four both during and after school", creating individual training plans and goals in a training log and reflecting after each unit. Groups coordinated to run five and a half kilometres as quickly as possible, with "every group had one bicycle (and one helmet for safety reasons)" so an exhausted student could ride while others continued running, requiring communication and preventing over- or under-challenge in heterogeneous groups.
@@ -42,9 +42,6 @@ A concrete implementable activity recipe from the IdT project: within six weeks,
 
 ## Claims
 
-- [The subject-taught control group showed no significant knowledge increase while the interdisciplinary test group did](../claims/control-group-no-significant-knowledge-increase.md) [+W]
-- [Interdisciplinary biology–PE teaching produces significantly greater knowledge growth than subject-related lessons in German sixth-form students](../claims/idt-biology-pe-greater-knowledge-growth-than-subject-related.md) [+W]
-- [Test-group students showed high motivation and interest toward the interdisciplinary project in qualitative interviews](../claims/idt-test-group-motivation-interest-interviews.md) [+W]
 
 ## Related Strategies
 

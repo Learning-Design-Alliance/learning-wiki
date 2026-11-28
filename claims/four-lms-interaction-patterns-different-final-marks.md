@@ -48,7 +48,7 @@ Observational log analysis of a Moodle 2.0 course with 140 undergraduates; the a
 - [K-means clustering of LMS log data identified two distinct SRL profiles (high and low) among online students](two-srl-profiles-from-lms-log-clustering.md) — related
 - [Exploratory K-means clustering identifies four heterogeneous student AI-user profiles differing in experience, competence, usefulness, trust, and control, but the solution's optimality and stability are not established](exploratory-four-cluster-student-ai-profiles.md) — related
 - [K-means clustering of K–8 students' platform trace data yields seven distinct engagement profiles](seven-engagement-profiles-k8-elearning.md) — related
-- [Semester control-question results correlated positively (r = 0.5530) with final-test results, supporting the evaluation system's predictive accuracy](control-question-results-correlate-final-test.md) — related
+- Semester control-question results correlated positively (r = 0.5530) with final-test results, supporting the evaluation system's predictive accuracy — related
 - [Clustering 292 students' logs yields five SRL profiles differing in proactivity and performance](five-srl-profiles-292-students.md) — related
 - [K-means clustering of self-reported resource usage identifies four student classes, from peer-and-helproom users to students using all resources including AI everywhere](four-resource-usage-clusters-physics.md) — related
 - [About one third of enrolled students regularly engaged with the course's supportive Moodle activities](moodle-engagement-one-third.md) — related

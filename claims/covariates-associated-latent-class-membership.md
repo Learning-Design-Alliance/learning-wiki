@@ -48,7 +48,7 @@ Covariate regression of class membership on cohort, race/ethnicity, gender, FARM
 - [Latent profile analysis of baseline teacher ratings identifies four classes of children's behavioral and social-emotional risk](lpa-four-baseline-risk-classes.md) — related
 - Age, sex, faculty, programme level and campus-territory are each significantly related to mobile user type membership, though the model's pseudo R-squared is low — a broader claim this one bears on
 - [At-risk identification is demographically patterned, with Black, Hispanic, and male students more likely to be identified](at-risk-identification-demographic-patterns.md) — related
-- [No statistically significant mean differences by sleep health class on literacy, mathematics, or executive functioning after covariate adjustment](no-sleep-class-differences-literacy-math-ef.md) — related
+- No statistically significant mean differences by sleep health class on literacy, mathematics, or executive functioning after covariate adjustment — related
 - [Children with early behavioral, academic, and demographic risks are over-represented in adverse teacher-student relationship trajectories](risk-children-overrepresented-adverse-trajectories.md) — related
 - [Demographic predictors of engagement profile membership differed across language groups, with employment the only significant predictor for English-speaking parents](demographic-predictors-differ-by-language-group.md) — related
 - [Class membership is statistically significantly related to external measures of math Fluency and Interest in Math](class-membership-external-validity-fluency-interest.md) — related

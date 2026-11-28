@@ -45,14 +45,14 @@ Descriptive analysis (Table 7) of post-treatment drawing scores by gender within
 
 
 ## Related Claims
-- [Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction](gender-not-significant-in-entrepreneurial-attitudes.md) — related
+- Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction — related
 - [Teaching drawing with visual objects (2D or 3D) produces higher post-test drawing-skill scores than conventional teaching without visual objects](visual-objects-improve-drawing-skills-jss1.md) — related
 - [Three-dimensional visual objects produced higher post-test drawing performance than two-dimensional visual objects, and both experimental groups outperformed the control group](three-dimensional-objects-outperform-two-dimensional-drawing.md) — related
 - [Students taught with two- or three-dimensional visual objects identified visual objects significantly better than conventionally taught students](visual-objects-improve-object-identification.md) — related
 - [The three groups did not differ in drawing skills before treatment, supporting the pretest-posttest comparison](pretest-equivalence-drawing-groups.md) — related
-- [Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender](portfolio-assessment-no-gender-difference-map-sketching.md) — related
-- [No significant difference in achievement between male and female students taught Technical Drawing with PowerPoint presentation](ppt-gender-friendly-technical-drawing.md) — related
-- [No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method](no-gender-difference-organic-chemistry-achievement.md) — related
+- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
+- No significant difference in achievement between male and female students taught Technical Drawing with PowerPoint presentation — related
+- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
 - [No significant gender difference in Arabic oral skills gains when both groups are taught with VTM or traditional methods](vtm-arabic-oral-skills-no-gender-effect.md) — related
 - [Post-training communication skills did not differ significantly between male and female participants](cort-breadth-no-sex-difference-communication.md) — related
 - [Skill acquisition in the experimental group did not differ significantly by sex, academic year, or university major](no-demographic-differences-skill-acquisition.md) — related

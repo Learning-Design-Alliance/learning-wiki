@@ -17,7 +17,7 @@ sources:
 # Integrate mathematics content with the context of teaching in methods courses, sequencing content before pedagogy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on participants' reports that they could not relate pedagogical activities without content discussion, the article recommends that methods courses address mathematics content "in the context of teaching," present content before pedagogical discussions, and sequence topics from easier to more advanced to accommodate diverse backgrounds. The authors state teacher educators should examine participants' needs before developing learning tools, and that activities should prepare participants for higher thinking levels.
@@ -38,7 +38,6 @@ Based on participants' reports that they could not relate pedagogical activities
 
 ## Claims
 
-- [Treatment-group preservice teachers showed a statistically significant increase in geometry content knowledge after the quadrilateral activities intervention](../claims/treatment-significant-geometry-ck-growth-preservice.md) [+M]
 
 ## Related Strategies
 

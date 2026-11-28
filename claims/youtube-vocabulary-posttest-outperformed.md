@@ -46,5 +46,5 @@ Independent-sample t-test comparing post-test scores of the experimental group (
 
 ## Related Claims
 - [Teachers perceived YouTube videos as beneficial for teaching English vocabulary, and unanimously agreed they need special training to use it effectively](teacher-perceptions-youtube-beneficial-training.md) — related
-- [Humorous video clips improve Iranian undergraduate EFL learners' idiom achievement compared with conventional instruction without clips](humorous-video-clips-improve-efl-idiom-achievement.md) — related
+- Humorous video clips improve Iranian undergraduate EFL learners' idiom achievement compared with conventional instruction without clips — related
 - [Intermediate EFL learners who watched BBC World clips with bimodal English subtitles significantly outperformed the no-subtitle and control groups on a vocabulary posttest](bimodal-subtitles-outperform-vocabulary-posttest.md) — related

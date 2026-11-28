@@ -18,7 +18,7 @@ sources:
 # Causal mediation analysis of teacher practice in education randomized trials
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 theoretical), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The report defines a mediator as "an intermediate outcome that is measured after random assignment and that can be affected by the treatment." Its Figure 2.1 path model posits that intervention services improve teacher knowledge, which improves teacher practices, which improve student test scores, with an optional direct path d bypassing the teacher. The empirical focus is path ab (treatment effect on teacher practices) and path c, the "mediator effect" linking teacher practices to achievement. Teacher practice mediators are emphasized because they are expensive to collect and are key intermediate outcomes in the causal chain.
@@ -31,7 +31,6 @@ The report defines a mediator as "an intermediate outcome that is measured after
 
 ### Claims
 - [Mediator-outcome association analyses can identify teacher practice mediators most associated with student learning](../claims/mediator-analyses-identify-key-teacher-practices.md) [+W]
-- [The zero effect of CTI programs cannot be attributed to lower participation rates, as treatment teachers participated at an equal or higher rate than control teachers](../claims/cti-zero-effect-not-due-to-low-participation.md) [+M]
 
 ## Related Research Methods
 

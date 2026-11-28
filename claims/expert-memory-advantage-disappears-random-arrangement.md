@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-23
 evidence_strength: weak
-newest_evidence: 1993
+newest_evidence: 1995
 sources:
   - id: ericsson-1993
-    resource: "https://scholar.google.com/scholar?q=Long-Term+Working+Memory"
-    title: "K. Anders Ericsson and Walter Kintsch. (1993). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory"
+    resource: "https://doi.org/10.1037/0033-295x.102.2.211"
+    title: "K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)"
     author: K. Anders Ericsson and Walter Kintsch
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 1993 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1995 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Chess experts' memory advantage over novices, attributed to stored chunks, vanished for randomly arranged chess boards. [→ Ericsson 1993](#ericsson-1993)
@@ -33,7 +33,7 @@ sources:
 
 ### Ericsson 1993
 
-K. Anders Ericsson and Walter Kintsch. (1993). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory
+K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)
 
 `q2 · i?` · `theoretical · r3`
 

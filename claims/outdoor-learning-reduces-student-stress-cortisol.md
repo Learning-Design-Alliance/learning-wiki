@@ -74,7 +74,7 @@ The review reports a null result from Greenwood and Gatersleben's RCT with 120 s
 - [The TSST-G stress induction increased negative affect and cortisol relative to control](tsst-g-manipulation-check-affect-cortisol.md) — related
 - [Effects of nature exposure on divergent thinking are mixed: five of eight reviewed studies showed significant effects while others found null or partial effects](divergent-thinking-nature-effects-mixed.md) — related
 - Only a limited subset of student lifestyle-cognition studies include direct biological or psychophysiological measures — related
-- [CALM produced a steeper cortisol awakening response than control](calm-steeper-cortisol-awakening-response.md) — related
+- CALM produced a steeper cortisol awakening response than control — related
 - [Methylphenidate produces a three-way Group by Day by Treatment interaction on heart rate and blood pressure, confirming the drug's physiological effect](mph-cardiovascular-three-way-interaction.md) — related
 - [The escape room-based physical activity intervention significantly reduces perceived stress and self-imposed academic pressure in adolescents](escape-room-pa-reduces-stress-and-self-pressure.md) — related
 - [Moderate and active physical activity are associated with lower salivary cortisol and higher serum serotonin in adolescents](pa-associated-lower-cortisol-higher-serotonin.md) — related

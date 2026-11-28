@@ -27,7 +27,7 @@ sources:
 # Positive Action
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 9 claims (8 for, 1 against) · 3 studies (3 causal), `q3` · 3 of 3 report an effect size · 9 claims rest on one study
+> **Evidence** · 8 claims (7 for, 1 against) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size · 8 claims rest on one study
 
 ## Description
 A K–12 curriculum developed and delivered by Positive Action, Inc. that uses scripted lessons and optional school, family, and community components to promote positive behavior, character development, academic achievement, and social-emotional skills.
@@ -49,7 +49,6 @@ A K–12 curriculum developed and delivered by Positive Action, Inc. that uses s
 - [In the Hawaii randomized trial, Positive Action reduced serious violence among boys but not among girls](../claims/positive-action-violence-reduced-boys-not-girls.md) [+W]
 - [The Positive Action program produced more favorable change over time in school self-esteem among low-income urban youth](../claims/positive-action-improved-school-self-esteem-trajectories.md) [+M]
 - [The Positive Action program produced more favorable change over time in peer self-esteem among low-income urban youth](../claims/positive-action-improved-peer-self-esteem-trajectories.md) [+M]
-- [Positive Action improved school quality and climate in both the Hawai'i and Chicago cluster-randomized trials](../claims/positive-action-improves-school-quality-climate.md) [+M]
 
 ## Related Products and Programmes
 -

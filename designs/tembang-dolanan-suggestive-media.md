@@ -17,7 +17,7 @@ sources:
 # Tembang dolanan (Javanese nursery rhymes) as suggestive media and game in the storytelling model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Tembang dolanan are Javanese nursery rhymes familiar to students across Java and included in the Bahasa Indonesia national curriculum as 'local poetry' material. The article describes them as simple, playful and humorous songs carrying messages such as "traditions, virtues, politeness, moral lessons, ironies, hygiene, environmental issues, health and religiosity." In the model, tembang dolanan served "as both the suggestive media and the game," stimulating students to move, sing and play roles according to the rhyme lyrics.
@@ -38,7 +38,6 @@ Tembang dolanan are Javanese nursery rhymes familiar to students across Java and
 
 ### Claims
 
-- [Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development](../claims/expert-validation-suggestopedia-prototype.md) [+W]
 
 ## Related Designs
 - 

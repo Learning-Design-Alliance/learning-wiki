@@ -46,7 +46,7 @@ Narrative review statement citing the physics education research literature on m
 
 ## Related Claims
 - [Typical verbal achievement tests may underestimate students' subject-matter knowledge because of a mismatch between the test's symbolic form and students' symbolic encoding](verbal-achievement-tests-may-underestimate-via-symbolic-mismatch.md) — related
-- [Including free-body diagrams in mechanics problem statements significantly impeded first-year physics students' problem-solving performance](fbds-in-problem-statements-impede-problem-solving.md) — related
+- Including free-body diagrams in mechanics problem statements significantly impeded first-year physics students' problem-solving performance — related
 - [Self-constructed representations can be easier for students to use effectively than externally provided representations](self-constructed-beats-provided-representations.md) — related
 - [Contrasting problems show a graph can help on one problem and harm on another: verbal data reveal both more active graph use and more shallow, confident confirmation when graphs were present](graph-helpful-harmful-contrasting-cases.md) — related
 - [Frequent eye transitions between graph and problem statement were marginally associated with correct answers](graph-statement-transitions-performance.md) — related

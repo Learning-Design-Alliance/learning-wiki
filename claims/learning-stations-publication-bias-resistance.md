@@ -49,7 +49,7 @@ Publication-bias assessment using the Funnel Scatter Graph, Crop and Fill, and F
 - Fail-safe analyses indicate the meta-analysis findings are not attributable to publication bias — related
 - [The pooled effect of multiple intelligence practices is resistant to publication bias](mi-effect-resistant-publication-bias.md) — related
 - Publication bias tests give mixed evidence: Egger's test indicates bias, but fail-safe N calculations lead the authors to conclude no publication bias — related
-- [The digital story meta-analysis is resistant to publication bias by fail-safe N and trim-and-fill tests](digital-story-meta-analysis-resistant-publication-bias.md) — related
+- The digital story meta-analysis is resistant to publication bias by fail-safe N and trim-and-fill tests — related
 - Publication bias checks (funnel plot and Orwin's Fail-Safe N = 3182) found no evidence of bias in the meta-analysis — related
 - The meta-analytic result is robust to publication bias, with a fail-safe number of 33,896.6 null studies needed to nullify the observed effect — related
 - The meta-analysis is resistant to publication bias by Rosenthal's fail-safe N criterion — related

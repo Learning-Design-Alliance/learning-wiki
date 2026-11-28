@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: wilujeng-2015
-    resource: "https://journals.iafor.org/wp-content/uploads/2015/08/iafor-education-vol3-issue2.pdf"
-    title: "Wilujeng, N. C. S., & Lan, Y-J. (2015). Online Comic in Mandarin Chinese's Vocabulary Learning: A Case Study of Budi Utama Multilingual School in Yogyakarta, Indonesia. The IAFOR Journal of Education, 3(2). https://journals.iafor.org/wp-content/uploads/2015/08/iafor-education-vol3-issue2.pdf"
+    resource: "https://doi.org/10.22492/ije.3.2.02"
+    title: "Wilujeng, N. C. S., & Lan, Y-J. (2015). Online Comic in Mandarin Chinese's Vocabulary Learning: A Case Study of Budi Utama Multilingual School in Yogyakarta, Indonesia. The IAFOR Journal of Education, 3(2). https://journals.iafor.org/wp-content/uploads/2015/08/iafor-education-vol3-issue2.pdf [doi:10.22492/ije.3.2.02](https://doi.org/10.22492/ije.3.2.02)"
     author: "Wilujeng, N. C. S., & Lan, Y-J."
     q: 2
     i: "?"
@@ -49,5 +49,5 @@ Two-way ANCOVA on vocabulary performance with previous semester score as covaria
 - [Collaborative online comic creation improved Mandarin vocabulary performance significantly more than individual online comic creation or paper-based comic creation](collaborative-online-comics-improve-mandarin-vocabulary.md) — related
 - [Collaborative online comic creation produced significantly higher comic-creation scores than both individual online comic creation and paper-based comic creation](collaborative-comic-creation-outperforms-individual-and-paper.md) — related
 - [Students in the collaborative online comic group showed more positive attitudes toward comics learning than students in the individual online comic and paper-based comic groups](collaborative-comic-group-most-positive-attitudes.md) — related
-- [EFL students taught grammar and vocabulary with Pixton comic strips scored significantly higher on a post-test than control students taught without Pixton](pixton-comic-strips-improve-efl-grammar-vocabulary-posttest.md) — reports the opposite
+- EFL students taught grammar and vocabulary with Pixton comic strips scored significantly higher on a post-test than control students taught without Pixton — reports the opposite
 - [Receptive vocabulary scores rose significantly from pre-test to post-test within both paper-flashcard and digital-flashcard groups over 12 weeks](pf-df-significant-rv-gains.md) — related

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: oliva-parera-2015
-    resource: "https://portal.issn.org/resource/ISSN/1692-5777"
-    title: "Oliva Parera, P. M., & Núñez Delgado, M. P. (2015). An Approach to Integration: The Integration of Language and Content to promote L2 Learner Autonomy at the College Level. Gist Education and Learning Research Journal, 10, 92-112. https://portal.issn.org/resource/ISSN/1692-5777"
+    resource: "https://doi.org/10.26817/16925777.269"
+    title: "Oliva Parera, P. M., & Núñez Delgado, M. P. (2015). An Approach to Integration: The Integration of Language and Content to promote L2 Learner Autonomy at the College Level. Gist Education and Learning Research Journal, 10, 92-112. https://portal.issn.org/resource/ISSN/1692-5777 [doi:10.26817/16925777.269](https://doi.org/10.26817/16925777.269)"
     author: "Oliva Parera, P. M., & Núñez Delgado, M. P."
     q: 2
     i: "?"
@@ -46,6 +46,6 @@ Results of the portfolio analysis for the experimental group; reflection evidenc
 
 ## Related Claims
 - [Portfolio analysis showed 85% of experimental-group students completed all portfolio parts versus 57% of control-group students](portfolio-completion-85-versus-57.md) — related
-- [Review-reported studies: writing portfolios were valued for improving writing and reflection and reported to reduce EFL learners' test anxiety](review-reported-writing-portfolios-reduce-anxiety-build-skills.md) — a broader claim this one bears on
+- Review-reported studies: writing portfolios were valued for improving writing and reflection and reported to reduce EFL learners' test anxiety — a broader claim this one bears on
 - [Collaborative analytics-supported reflective assessment helps PSTs develop collaborative inquiry competencies for community knowledge advancement in a knowledge building course](collab-analytics-reflective-assessment-developed-pst-collaborative-inquiry-competencies.md) — related
 - [E-portfolio content analysis shows groups addressed conceptualisation, practicality, and knowledge application in CBR](eportfolios-show-conceptualisation-practicality-application.md) — related

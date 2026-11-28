@@ -13,7 +13,7 @@ generated:
 # Internet Protocol Learning Microworld (IPLM)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A computer-based networking microworld developed for networking education that lets learners configure and troubleshoot simulated IP networks through interactive problem-solving tasks.
@@ -22,8 +22,6 @@ A computer-based networking microworld developed for networking education that l
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Students exposed to the IPLM CbMW felt better prepared to solve real-world computer networking problems than students not exposed to it.](../claims/iplm-exposure-increased-perceived-preparedness.md) [+M]
-- [A statistically significant correlation was found between time spent using the IPLM and its perceived benefits.](../claims/iplm-engagement-time-correlation.md) [+M]
 
 ## Related Products and Programmes
 

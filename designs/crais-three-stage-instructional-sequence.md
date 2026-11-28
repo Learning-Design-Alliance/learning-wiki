@@ -17,7 +17,7 @@ sources:
 # Concrete–representational–abstract instructional strategy (CRAIS): a three-stage sequence from concrete materials through drawings to symbols
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 CRAIS is an instructional strategy in which each mathematics concept is taught in three sequenced stages: modelling with concrete materials, then semi-concrete drawings representing concrete objects, then symbolic notation using "only numbers, notation, and mathematical symbols". Each part builds on the previous instruction to promote learning, retention, and conceptual knowledge (Access Center, 2004). The article applies CRAIS to circles, volume of solids, and angles of elevation and depression, involving students in cutting, modelling, and drawing before symbolic representation. Its root is traced to Dale's Cone of Experience, where learners retain more by what they do.
@@ -39,7 +39,6 @@ CRAIS is an instructional strategy in which each mathematics concept is taught i
 - achievement in mathematics
 
 ### Claims
-- [Crais Improves Mathematics Achievement Nigeria Ss2](../claims/crais-improves-mathematics-achievement-nigeria-ss2.md) [+M]
 
 ## Related Designs
 

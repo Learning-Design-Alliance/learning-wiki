@@ -17,7 +17,7 @@ sources:
 # Three-lesson explicit pragmatic intervention sequence on compliment sequences
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The intervention consisted of three classroom lessons of approximately 15 minutes each, totaling 45 minutes across a semester. The first lesson gave an explicit explanation of compliment sequences followed by practice exercises; the second used video clips from the Spanish-speaking world for learners to identify compliments, responses, speaker relationships, and purposes; the third was a condensed, video-supported modification of CARLA's lesson on compliment sequences.
@@ -39,8 +39,6 @@ The intervention consisted of three classroom lessons of approximately 15 minute
 - recognizing and responding appropriately to Spanish compliment sequences
 
 ### Claims
-- [Pragmatic Lessons Large Gains L2 Learners](../claims/pragmatic-lessons-large-gains-l2-learners.md) [+M]
-- [Pragmatic Lessons No Impact Heritage Learners](../claims/pragmatic-lessons-no-impact-heritage-learners.md) [+M]
 
 ## Related Designs
 

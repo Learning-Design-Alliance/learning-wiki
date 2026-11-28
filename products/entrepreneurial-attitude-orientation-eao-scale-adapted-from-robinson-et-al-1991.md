@@ -13,7 +13,7 @@ generated:
 # Entrepreneurial Attitude Orientation (EAO) scale adapted from Robinson et al. (1991)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An adapted 21-item Likert self-report assessment used by Charity et al. to measure SS2 students' attitudes toward gardening and entrepreneurial-skills acquisition.
@@ -23,7 +23,6 @@ An adapted 21-item Likert self-report assessment used by Charity et al. to measu
 
 ### Claims
 
-- [Students' attitudinal dispositions toward entrepreneurial skills acquisition were highly positive, with 76.00% positively disposed](../claims/students-positively-disposed-entrepreneurial-skills.md) [+W]
 
 ## Related Products and Programmes
 -

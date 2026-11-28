@@ -67,10 +67,10 @@ Paired t-tests within the experimental group by gender: males' mean paired diffe
 ## Related Claims
 - [Only the designing-experiments inquiry skill improved significantly, and its gain correlates with the highest frequency of FACT use](designing-experiments-skill-significant-gain.md) — related
 - [Gender and baseline performance show no significant main effects or interactions with time on long-term training aftereffects, though descriptively the sustainability of effects was higher in the male group](gender-baseline-no-significant-moderation.md) — related
-- [Both male and female students gained from games-based instruction, though the gain was higher for males](both-sexes-gain-from-games-males-more.md) — related
+- Both male and female students gained from games-based instruction, though the gain was higher for males — related
 - [Gender had no significant main or interaction effect on post-test scores](gender-no-effect-post-test.md) — related
 - [No statistically significant difference in acquiring religious concepts attributed to students' gender](no-gender-difference-religious-concepts-kwl.md) — related
-- [Male and female clicker users did not differ significantly in ESP post-test scores, but only males improved significantly from pre-test to post-test](gender-differences-clicker-esp-gains.md) — related
+- Male and female clicker users did not differ significantly in ESP post-test scores, but only males improved significantly from pre-test to post-test — related
 - [No statistically significant interaction effects by gender or socioeconomic status in improvement of geospatial skills or atmospheric science knowledge](no-gender-ses-interaction-gst-learning-gains.md) — related
 - [Knowledge improvement after the SDL package does not differ significantly by gender](no-gender-difference-sdl-ecg-knowledge-gain.md) — related
 - [Gender and its interaction with prior fit correction skill did not significantly predict FCST post-test scores](gender-not-significant-fcst-improvement.md) — related

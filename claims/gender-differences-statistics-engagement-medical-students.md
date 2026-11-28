@@ -46,8 +46,8 @@ Group-comparison analysis (t-test or ANOVA per the methods section) of gender di
 
 ## Related Claims
 - [Female gender, higher autonomous motivation, lower prior knowledge, and higher final course grades each predict more frequent voluntary StatBot use among graduate statistics students](zinb-predictors-statbot-engagement-frequency.md) — related
-- [Post-achievement differed significantly by gender in favor of males](post-achievement-gender-difference-favoring-males.md) — reports the opposite
-- [The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students](method-gender-interaction-algebra-games.md) — reports the opposite
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — possibly the same claim (merge candidate)
+- Post-achievement differed significantly by gender in favor of males — reports the opposite
+- The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — reports the opposite
+- Achievement differences favor females over males under both teaching conditions, with a small effect — possibly the same claim (merge candidate)
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — reports the opposite
 - [No statistically significant post-test gender differences emerged on any psychological variable, with only small tendencies favoring females on some measures](no-posttest-gender-differences-psychological-variables.md) — reports the opposite

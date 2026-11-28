@@ -45,5 +45,5 @@ Small randomised controlled trial (the optimisation study) in 12 schools compari
 
 
 ## Related Claims
-- [Animal neuroscience studies show spaced stimulation produces greater long-term potentiation than massed stimulation](spaced-stimulation-greater-ltp-animal-studies.md) — related
-- [SMART Spaces content showed a significant benefit over a no spaces/materials control, with ES g = 0.19](smart-spaces-significant-benefit-over-no-spaces-control-g019.md) — related
+- Animal neuroscience studies show spaced stimulation produces greater long-term potentiation than massed stimulation — related
+- SMART Spaces content showed a significant benefit over a no spaces/materials control, with ES g = 0.19 — related

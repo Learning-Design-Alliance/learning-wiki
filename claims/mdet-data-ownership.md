@@ -45,6 +45,6 @@ The article asserts, citing Szott (2014) and Song (2014), that student-collected
 
 
 ## Related Claims
-- [Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions](learning-stories-meaningful-learning-dimensions.md) — a broader claim this one bears on
+- Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions — a broader claim this one bears on
 - [Students spontaneously set their own challenges and take ownership when exploring PhET simulations](students-self-challenges-phet-sims-ownership.md) — related
 - [Mobile sensors let students take hundreds or thousands of repeated measurements in seconds, transforming error-analysis teaching](sensors-enable-mass-repeated-measurements-error-analysis.md) — related

@@ -98,11 +98,11 @@ Sherman (1989) compared Group Investigation with individual work in two approxim
 - [The Hero Elementary playlist intervention showed no statistically significant effect on K-2 students' science knowledge (effect size 0.10, p ~ 0.38)](hero-elementary-playlists-no-significant-science-knowledge-effect.md) — related
 - [Cooperative learning reduced disparities between students' critical thinking scores, with lower performers gaining most](cooperative-learning-reduces-score-disparities.md) — related
 - [A mobile multimedia learning system improved EFL students' posttest performance, and cooperative tasks outperformed individual tasks](mmls-outperformed-conventional-efl.md) — related
-- [Cooperative TGT significantly improves Grade 11 students' mathematics understanding compared with conventional teaching over a five-week intervention](tgt-improves-mathematics-understanding.md) — related
+- Cooperative TGT significantly improves Grade 11 students' mathematics understanding compared with conventional teaching over a five-week intervention — related
 - [Gender did not significantly interact with concept mapping to affect achievement, but a significant interaction of group and method emerged for cooperative learning](gender-method-interaction-effects-trigonometry.md) — related
-- [Teaching with an interactive projector produced no significant difference in 7th-grade biology achievement compared with a general data projector](interactive-projector-no-achievement-difference.md) — related
+- Teaching with an interactive projector produced no significant difference in 7th-grade biology achievement compared with a general data projector — related
 - [Evidence on cooperative learning in Asian contexts is mixed relative to Western findings](cooperative-learning-asian-context-mixed-evidence.md) — related
-- [In the experimental group, student interaction increased over 40% compared with the first day and absence rate fell to 11% after the first seven weeks of Cooperative Learning](cl-seven-weeks-interaction-gain.md) — related
+- In the experimental group, student interaction increased over 40% compared with the first day and absence rate fell to 11% after the first seven weeks of Cooperative Learning — related
 - [Regression predicts Cooperators score 6.7 points lower on the in-class exam, a negative but unemphasized relationship](cooperation-predicts-lower-exam-score.md) — related
 - [Relationship conflict predicts lower achievement while task and process conflict predict higher achievement in team-based science courses](conflict-type-differential-achievement.md) — related
 - [In a two-class comparison experiment, groups using the MBCL platform earned statistically higher cooperative learning grades than groups using the conventional hand-raising interaction method](mbcl-groups-outperform-conventional-method-cooperative-learning.md) — related

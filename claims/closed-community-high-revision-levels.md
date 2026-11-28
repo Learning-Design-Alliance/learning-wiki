@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: brulet-a-2015
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4392552/"
-    title: "Brulet A, Llorca G, Letrilliart L. (2015). Medical Wikis Dedicated to Clinical Practice: A Systematic Review. Journal of Medical Internet Research. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4392552/"
+    resource: "https://doi.org/10.2196/jmir.3574"
+    title: "Brulet A, Llorca G, Letrilliart L. (2015). Medical Wikis Dedicated to Clinical Practice: A Systematic Review. Journal of Medical Internet Research. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4392552/ [doi:10.2196/jmir.3574](https://doi.org/10.2196/jmir.3574)"
     author: Brulet A, Llorca G, Letrilliart L.
     q: 2
     i: "?"

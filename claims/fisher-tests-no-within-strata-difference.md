@@ -45,7 +45,7 @@ Within-strata Fisher exact tests in the same pedagogical experiment (17 experime
 
 
 ## Related Claims
-- [A significantly higher proportion of students passed college algebra in the scientific heuristic group than in the direct instruction group](higher-pass-proportion-scientific-heuristic-group.md) — related
+- A significantly higher proportion of students passed college algebra in the scientific heuristic group than in the direct instruction group — related
 - [A larger proportion of game-playing students showed positive score change than control students on adaptability and resourcefulness, but not significantly on communication](proportion-positive-change-games-vs-control.md) — related
 - [Experts verbalized fewer SRL phases overall than novices during clinical reasoning, with feelings of uncertainty almost absent among experts](experts-fewer-srl-verbalizations-less-uncertainty.md) — related
 - [Using the Learner's terminological thesaurus and dictionary yields a statistically significant pooled advantage over regular instruction in lexical-skill outcomes](thesaurus-dictionary-pooled-advantage-lexical-competence.md) — related

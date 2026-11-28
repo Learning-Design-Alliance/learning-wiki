@@ -13,7 +13,7 @@ generated:
 # Second Step–Student Success Through Prevention (SS-SSTP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A Committee for Children middle-school SEL curriculum for grades 6–8 that teaches empathy, emotion regulation, communication, problem-solving, friendship, and bullying-prevention skills through structured lessons and teacher training.
@@ -26,9 +26,6 @@ A Committee for Children middle-school SEL curriculum for grades 6–8 that teac
 ### Claims
 - [Students with disabilities in SS-SSTP schools report greater willingness to intervene in bullying situations than control students after 2 years](../claims/sel-ssstp-willingness-intervene-disabilities.md) [+M]
 - [Intervention students' GPA increased by half a grade after 3 years, clinically but not statistically significant](../claims/ssstp-gpa-half-grade-increase.md) [+M]
-- [Students in Second Step treatment schools showed a significantly greater reduction in problem behaviors over four semesters than students in control schools](../claims/second-step-reduces-problem-behaviors-longitudinal.md) [+M]
-- [Students in Second Step treatment schools showed a significantly greater increase in GPA over four semesters than students in control schools](../claims/second-step-improves-gpa-growth.md) [+M]
-- [No statistically significant difference was found between treatment and control schools in the growth rate of prosocial school behaviors](../claims/second-step-no-effect-prosocial-behavior-growth.md) [~M]
 
 ## Related Products and Programmes
 -

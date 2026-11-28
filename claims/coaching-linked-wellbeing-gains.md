@@ -45,5 +45,5 @@ Qualitative thematic analysis (realised-value themes) of open-ended responses in
 
 
 ## Related Claims
-- [Students identified coaching benefits in three broad themes (improved cognitions, behaviors, subjective well-being) and limitations including 30-minute session length and desire for more accountability](coaching-benefits-and-limitations-student-perspectives.md) — related
+- Students identified coaching benefits in three broad themes (improved cognitions, behaviors, subjective well-being) and limitations including 30-minute session length and desire for more accountability — related
 - [ADHD coaching helped college students with ADHD set more specific goals broken into component steps with incremental deadlines](adhd-coaching-improved-goal-attainment-process.md) — related

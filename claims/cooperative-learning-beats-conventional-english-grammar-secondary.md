@@ -64,8 +64,8 @@ Descriptive means from the same rotational group design: the control group's pos
 
 
 ## Related Claims
-- [Conventional grammar teaching produced no significant pre-to-post change in the control group](conventional-method-no-gain-control-group-grammar.md) — related
-- [The experimental group improved significantly from pre-test to post-test after co-operative learning](experimental-group-significant-pre-post-gain-grammar.md) — related
-- [VIII standard students taught English grammar with mind mapping showed significantly higher gain scores than control-group students taught by the conventional method](mind-mapping-english-gain-scores-significant.md) — related
-- [The control group showed no significant pre-test to post-test difference under conventional teaching](conventional-method-control-group-no-gain.md) — related
-- [Discovery learning strategies produce significant achievement gains in English grammar for standard V learners compared with conventional methods](discovery-learning-effective-english-grammar-standard-v.md) — related
+- Conventional grammar teaching produced no significant pre-to-post change in the control group — related
+- The experimental group improved significantly from pre-test to post-test after co-operative learning — related
+- VIII standard students taught English grammar with mind mapping showed significantly higher gain scores than control-group students taught by the conventional method — related
+- The control group showed no significant pre-test to post-test difference under conventional teaching — related
+- Discovery learning strategies produce significant achievement gains in English grammar for standard V learners compared with conventional methods — related

@@ -13,7 +13,7 @@ generated:
 # LIT (Literacy Intervention Toolkit) programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A structured literacy intervention for Year 7 pupils with below-average literacy, developed and delivered by the Hackney Learning Trust through staff training, detailed reciprocal-teaching lesson plans, and supporting pupil and teacher materials.
@@ -22,7 +22,6 @@ A structured literacy intervention for Year 7 pupils with below-average literacy
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The LIT programme showed no statistically significant impact on reading ability at the Year 7 year-group level](../claims/lit-no-significant-year-group-impact.md) [~M]
 
 ## Related Products and Programmes
 

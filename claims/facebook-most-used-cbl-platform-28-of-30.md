@@ -45,5 +45,5 @@ Platform-use metrics and survey data collected during the year 1 CBL implementat
 
 
 ## Related Claims
-- [Students in the Facebook-integrated course used the platform heavily for course-related commenting, with females spending more daily time on Facebook than males](facebook-usage-patterns-course-integrated.md) — related
+- Students in the Facebook-integrated course used the platform heavily for course-related commenting, with females spending more daily time on Facebook than males — related
 - [Twenty-five of 30 groups used Scoop.it, with 91 students posting 704 scoops by end of year](scoop-it-usage-25-groups-91-curators.md) — related

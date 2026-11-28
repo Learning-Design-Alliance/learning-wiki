@@ -59,9 +59,8 @@ Baseline equivalency test of grade 6 EOG math scores between randomized groups. 
 - [ASSISTments use in grade 7 math homework produces a statistically significant long-term positive effect on grade 8 state test scores one year after the intervention ends](assistments-long-term-math-impact-grade-8.md) — related
 - Random assignment produced treatment and control groups balanced in mathematical preparedness before the intervention — related
 - [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md) — related
-- [A smaller share of the treatment group (50%) than the control group (70%) demonstrated reading proficiency on the 2011-2012 reading FCAT after the intervention](treatment-50-versus-control-70-proficiency.md)
-- [Students' initial ability influenced their statistics learning outcomes in both the experimental and control classes](initial-ability-influences-statistics-outcomes.md) — related
-- [Students in SWH treatment schools gained about one-tenth of a standard deviation in Mathematics scores per quarter of exposure, erasing an initial disadvantage of roughly 0.4 SD after four semesters](swh-math-scores-gain-per-quarter.md) — related
+- Students' initial ability influenced their statistics learning outcomes in both the experimental and control classes — related
+- Students in SWH treatment schools gained about one-tenth of a standard deviation in Mathematics scores per quarter of exposure, erasing an initial disadvantage of roughly 0.4 SD after four semesters — related
 - [Standardized reading and math test scores showed no treatment effect](ssstp-no-test-score-effect.md) — related
 - [Randomization checks showed no imbalance between treatment and control conditions on student characteristics](randomization-balance-no-imbalance-set-experiment.md) — related
 - [Baseline equivalence checks show treatment and control groups did not differ in prior grades or gender distribution](baseline-equivalence-checks-fa-experiment.md) — related

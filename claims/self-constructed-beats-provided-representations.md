@@ -45,8 +45,8 @@ Authors' interpretation of the randomized experiment in which the group solving 
 
 
 ## Related Claims
-- [Including free-body diagrams in mechanics problem statements significantly impeded first-year physics students' problem-solving performance](fbds-in-problem-statements-impede-problem-solving.md) — a narrower finding that bears on this claim
-- [The negative effect of provided free-body diagrams was largest and only statistically significant for problems whose diagrams showed resolution of forces into components](fbds-with-force-decomposition-impede-most.md) — related
+- Including free-body diagrams in mechanics problem statements significantly impeded first-year physics students' problem-solving performance — a narrower finding that bears on this claim
+- The negative effect of provided free-body diagrams was largest and only statistically significant for problems whose diagrams showed resolution of forces into components — related
 - [Among students not provided with diagrams, self-construction of free-body diagrams strongly and positively correlated with problem-solving performance and prior Mechanics achievement](self-constructed-fbd-correlates-with-performance.md) — related
 - [Reducing extraneous load can also remove affordances for germane processes](extraneous-load-reduction-may-remove-germane-affordances.md) — related
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on

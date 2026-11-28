@@ -46,7 +46,7 @@ Subgroup analysis by prior education: 77% of the sample came from General Lyceum
 
 ## Related Claims
 - [Greek technology-oriented undergraduates show low correct-response rates on most radiation and nuclear knowledge questions](greek-students-low-radiation-knowledge.md) — related
-- [The applied-science approach shows a slight advantage over the pure-science approach on pure-science-type examination grades in secondary-school zoology](applied-approach-slight-exam-grade-advantage-zoology.md) — related
+- The applied-science approach shows a slight advantage over the pure-science approach on pure-science-type examination grades in secondary-school zoology — related
 - [More than 80% of non-physics-major students fail to calculate the statistical uncertainty correctly in the gamma-attenuation experiment because they underestimate or ignore background radiation](students-ignore-background-in-uncertainty-calculation.md) — related
 - [Students compare radiation measurements as point numbers without the ±σ range, so overlapping successive measurements are treated as errors rather than as valid within statistical uncertainty](students-compare-measurements-as-point-numbers.md) — related
 - [The convenience public group outperformed students on general-interest radiation questions but not on curriculum questions](public-outperforms-students-general-interest-questions.md) — related

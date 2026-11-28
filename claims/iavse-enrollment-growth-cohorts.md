@@ -12,8 +12,8 @@ newest_evidence: 2026
 recheck_by: 2029
 sources:
   - id: li-a-2026
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13171472/"
-    title: "Li A, Ma L, Peng R, Shi J, Zhang M, Zheng M, Wang Y, Huang Y, Ren J. (2026). Efficacy of an Imaging Anatomy Virtual Simulation Experiment Course in Undergraduate Medical Education: Nonrandomized Controlled Trial. JMIR Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13171472/"
+    resource: "https://doi.org/10.2196/preprints.80393"
+    title: "Li A, Ma L, Peng R, Shi J, Zhang M, Zheng M, Wang Y, Huang Y, Ren J. (2026). Efficacy of an Imaging Anatomy Virtual Simulation Experiment Course in Undergraduate Medical Education: Nonrandomized Controlled Trial. JMIR Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13171472/ [doi:10.2196/preprints.80393](https://doi.org/10.2196/preprints.80393)"
     author: Li A, Ma L, Peng R, Shi J, Zhang M, Zheng M, Wang Y, Huang Y, Ren J.
     q: 2
     i: "?"

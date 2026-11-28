@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2010
 sources:
   - id: žáčok-2010
-    resource: "https://eric.ed.gov/?id=EJ1064256"
-    title: "Žáčok, L'. (2010). Research Examination of the Options to Increase the Education Effectiveness in the Technical Subjects at the 7th Grade of Elementary School Using Hypertext Educational Material. Informatics in Education, 9(2), 283–299. https://eric.ed.gov/?id=EJ1064256"
+    resource: "https://doi.org/10.15388/infedu.2010.20"
+    title: "Žáčok, L'. (2010). Research Examination of the Options to Increase the Education Effectiveness in the Technical Subjects at the 7th Grade of Elementary School Using Hypertext Educational Material. Informatics in Education, 9(2), 283–299. https://eric.ed.gov/?id=EJ1064256 [doi:10.15388/infedu.2010.20](https://doi.org/10.15388/infedu.2010.20)"
     author: "Žáčok, L'"
     q: 3
     i: "?"
@@ -45,7 +45,7 @@ Kruskal–Wallis comparison of specific-transfer task scores (task 6) between co
 
 
 ## Related Claims
-- [Pupils in experimental groups showed larger gains in research-skill development levels than control-group pupils, moving to a new level in 80% (successfulness) and 75% (mastery) versus 30% and 32% in the control group](experimental-groups-research-skills-gains-80-percent.md) — related
+- Pupils in experimental groups showed larger gains in research-skill development levels than control-group pupils, moving to a new level in 80% (successfulness) and 75% (mastery) versus 30% and 32% in the control group — related
 - [Seventh graders taught technical education with a hypertext didactic text scored higher on a final didactic test than pupils taught by traditional methods](hypertext-didactic-text-higher-didactic-test-scores-grade-7.md) — a broader claim this one bears on
 - [Experimental-group pupils outperformed control-group pupils at the memorization level of the Niemierko taxonomy](hypertext-text-memorization-level-advantage.md) — related
 - [Experimental-group pupils outperformed control-group pupils at the non-specific transfer level](hypertext-text-non-specific-transfer-advantage.md) — related

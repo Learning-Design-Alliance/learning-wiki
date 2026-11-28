@@ -17,7 +17,7 @@ sources:
 # Grounded theory of inductive qualitative research education: experiential learning early in the learning experience enhances students' learning experiences and outcomes
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The central theory this meta-data-analysis of 25 published articles developed through constructivist grounded theory proposes that students' learning experiences will be enhanced through the implementation of an inductive approach to qualitative research education that incorporates experiential learning early in the learning experience. The theoretical code chosen was experiential learning/active learning. The authors recommend reversing the typical course structure of philosophy, epistemology, followed by skills, or at least reconsidering it.
@@ -39,10 +39,6 @@ The central theory this meta-data-analysis of 25 published articles developed th
 
 ### Claims
 - Three Dimensions Qualitative Research Learning Experience [+M]
-- [Learning By Doing Central Experiential Qualitative Research](../claims/learning-by-doing-central-experiential-qualitative-research.md) [+M]
-- [Skills First Respect Student Motivation Qualitative Research](../claims/skills-first-respect-student-motivation-qualitative-research.md) [+M]
-- [Postponing Research Increases Student Anxiety Qualitative Research](../claims/postponing-research-increases-student-anxiety-qualitative-research.md) [+M]
-- [Blend Of Learning Activities Works Best Qualitative Research](../claims/blend-of-learning-activities-works-best-qualitative-research.md) [~M]
 
 ## Related Designs
 - 

@@ -46,6 +46,6 @@ The author's qualitative problem-identification section attributes this success 
 
 ## Related Claims
 - [Alternative certification enrollment growth in Texas did not increase teacher supply because completion rates were low](alternative-certification-low-completion-supply.md) — related
-- [Test-group students showed high motivation and interest toward the interdisciplinary project in qualitative interviews](idt-test-group-motivation-interest-interviews.md) — related
+- Test-group students showed high motivation and interest toward the interdisciplinary project in qualitative interviews — related
 - [PLS laboratories in southern Tuscany annually involve several hundreds of students and many tens of teachers across 18 schools in the plan](pls-tuscany-participation-scale.md) — related
 - [Most surveyed districts used federal recovery funds to recruit and retain teachers, including creating new positions that increased staffing needs](recovery-funds-new-positions-shortages.md) — related

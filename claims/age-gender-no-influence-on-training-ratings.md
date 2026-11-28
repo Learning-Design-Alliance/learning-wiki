@@ -45,6 +45,6 @@ Null result from t tests and correlations in the 304-student survey (5% signific
 
 
 ## Related Claims
-- [Neither gender nor age influences ownership perceptions or intention to engage in open educational collaboration](no-gender-age-effect-ownership-collaboration-intention.md) — related
+- Neither gender nor age influences ownership perceptions or intention to engage in open educational collaboration — related
 - [Gender and age did not affect pre-service teachers' ICT competence for educational practice](gender-age-no-effect-ict-competence.md) — related
 - [Neither age nor gender significantly moderated DRC treatment effects, though subgroup samples were small](drc-age-gender-no-moderation.md) — related

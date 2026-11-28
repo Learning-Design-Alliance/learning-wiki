@@ -17,7 +17,7 @@ sources:
 # Align testing policy and provide continuous support and coherent messages for curricular change adoption
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that policymakers align all parts of the policy system with the curricular change and provide continuous support. As the article states, "from the testing policy to the college admission or teacher supervision, all should be rearranged according to curricular change at the macro-level". Support includes sufficient resources, physical conditions, appropriate professional development, and communication at horizontal and vertical levels.
@@ -42,9 +42,6 @@ The article recommends that policymakers align all parts of the policy system wi
 
 ## Claims
 
-- [Misalignment between curricular change and high-stakes testing policy is a macro-level obstacle to adoption](../claims/macro-testing-policy-misalignment-hinders-adoption.md) [+W]
-- [Lack of guidance and inadequate professional development at the macro-level hinders curricular change implementation](../claims/macro-lack-guidance-inadequate-pd-hinders-implementation.md) [+W]
-- [Lack of support and infrastructure at the school level hinders curricular change implementation](../claims/meso-lack-support-infrastructure-hinders-implementation.md) [+W]
 
 ## Related Strategies
 - 

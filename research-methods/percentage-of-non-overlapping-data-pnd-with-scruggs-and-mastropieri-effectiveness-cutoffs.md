@@ -12,7 +12,7 @@ generated:
 # Percentage of non-overlapping data (PND) with Scruggs and Mastropieri effectiveness cutoffs
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 PND is a non-parametric measure for evaluating single-subject research, calculated by dividing the number of treatment-phase data points exceeding the highest baseline data point by the total treatment data points and multiplying by 100. The article applies Scruggs and Mastropieri (1998) cutoffs: "very effective treatments (over 90 PND), effective treatments (between 70 and 90 PND), questionable effectiveness (between 50 and 70 PND), and ineffective treatments (below 50 PND)." Inter-observer agreement for PND calculations in this meta-analysis was 90.2%.
@@ -22,7 +22,6 @@ PND is a non-parametric measure for evaluating single-subject research, calculat
 - **Percentage of non-overlapping data (PND) with Scruggs and Mastropieri effectiveness cutoffs**: PND is a non-parametric measure for evaluating single-subject research, calculated by dividing the number of treatment-phase data points exceeding the highest baseline data point by the total treatment data points and multiplying by 100. The article applies Scruggs and Mastropieri (1998) cutoffs: "very effective treatments (over 90 PND), effective treatments (between 70 and 90 PND), questionable effectiveness (between 50 and 70 PND), and ineffective treatments (below 50 PND)." Inter-observer agreement for PND calculations in this meta-analysis was 90.2%. (Kane et al. (2008))
 
 ### Claims
-- [Naturalistic language interventions produce higher mean PND than contrived interventions during intervention conditions for children with autism](../claims/naturalistic-intervention-higher-pnd-than-contrived-autism.md) [+M]
 
 ## Related Research Methods
 -

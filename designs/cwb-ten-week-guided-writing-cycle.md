@@ -17,7 +17,7 @@ sources:
 # Ten-week progressive online writing-practice cycle with guided question sets, teacher feedback, and revision
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The CWB curriculum organized writing practice into five two-week exercises across ten weeks: one week for students to complete a complete piece of writing and one week for teachers to rate it. Each exercise's first page presents basic guidance and advanced guidance question sets for pre-writing planning; a second page supports translating with tips and reference links; and completion and revision pages support reviewing, with timely teacher scores and suggestions. This progressive cycle gave students a sense of achievement and confidence while making revision expedient.
@@ -37,8 +37,6 @@ The CWB curriculum organized writing practice into five two-week exercises acros
 - Chinese essay writing performance across argumentation, organization, and language use
 
 ### Claims
-- [Cwb System Improves Argumentation Posttest](../claims/cwb-system-improves-argumentation-posttest.md) [+M]
-- [Cwb System Improves Organization Posttest](../claims/cwb-system-improves-organization-posttest.md) [+M]
 
 ## Related Designs
 - 

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: karimi-2019
-    resource: "https://eric.ed.gov/?id=EJ1201326"
-    title: "Karimi, P., Lotfi, A. R., & Biria, R. (2019). Enhancing Pilot’s Aviation English Learning, Attitude and Motivation through the Application of Content and Language Integrated Learning. International Journal of Instruction, 12(1), 751-766. https://eric.ed.gov/?id=EJ1201326"
+    resource: "https://doi.org/10.29333/iji.2019.12148a"
+    title: "Karimi, P., Lotfi, A. R., & Biria, R. (2019). Enhancing Pilot’s Aviation English Learning, Attitude and Motivation through the Application of Content and Language Integrated Learning. International Journal of Instruction, 12(1), 751-766. https://eric.ed.gov/?id=EJ1201326 [doi:10.29333/iji.2019.12148a](https://doi.org/10.29333/iji.2019.12148a)"
     author: "Karimi, P., Lotfi, A. R., & Biria, R."
     q: 3
     i: 0
@@ -46,9 +46,9 @@ Independent-samples t-test comparing pretest means of CLIL (M = 64.85, SD = 9.31
 
 ## Related Claims
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
-- [Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability](fci-pretest-equivalence-iraqi-efl.md) — related
+- Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability — related
 - [CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores](clil-experimental-group-levels-with-control-posttest.md) — reports the opposite
-- [The experimental and control groups did not differ significantly in programming knowledge at pretest](pretest-equivalence-programming-groups.md) — related
+- The experimental and control groups did not differ significantly in programming knowledge at pretest — related
 - [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md) — reports the opposite
 - [CLIL instruction significantly improved aviation English posttest performance compared to traditional instruction](clil-improved-aviation-english-posttest-performance.md) — related
 - [CLIL instruction produced significantly more positive attitudes toward language learning than traditional instruction](clil-produced-more-positive-attitudes-toward-language-learning.md) — related

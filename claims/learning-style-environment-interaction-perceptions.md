@@ -64,6 +64,6 @@ The affective perception ANOVA across the four group-by-style cells was not sign
 
 
 ## Related Claims
-- [The review reports that students' views of the blended learning process differ according to their learning styles](blended-learning-views-differ-by-learning-style-review.md) — related
+- The review reports that students' views of the blended learning process differ according to their learning styles — related
 - [Students using CFDE report higher cognitive learning perception than students using TDE](cfde-higher-cognitive-learning-perception.md) — related
 - [CFDE and TDE do not differ in affective learning perception](cfde-tde-no-affective-perception-difference.md) — related

@@ -17,7 +17,7 @@ sources:
 # Probe problem solving with a graduated suggestion sequence moving from pure reason to concrete imagery to objective experiment
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A diagnostic teaching and probing technique in which a student attempts a deliberately difficult problem unaided, and the experimenter then offers hints in three ordered tiers: "the first appealing to pure reason, the second to concrete imagery, and the third to immediate sensory experience or objective experiment." Which tier finally works serves as an index of the student's mental processes, and a required objective demonstration counts as a complete failure to solve.
@@ -38,7 +38,6 @@ A diagnostic teaching and probing technique in which a student attempts a delibe
 
 ## Claims
 
-- [Good students reached a final correct solution in every case while poor students succeeded in only three of eighteen cases, and poor students were helped mainly by objective suggestions](../claims/suggestion-hierarchy-final-solution-group-difference.md) [+W]
 
 ## Related Strategies
 

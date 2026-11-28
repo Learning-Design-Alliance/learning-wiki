@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2022
 sources:
   - id: preiss-david-d-2022
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500634/"
-    title: "Preiss David D. (2022). Metacognition, Mind Wandering, and Cognitive Flexibility: Understanding Creativity. Journal of Intelligence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500634/"
+    resource: "https://doi.org/10.3390/jintelligence10030069"
+    title: "Preiss David D. (2022). Metacognition, Mind Wandering, and Cognitive Flexibility: Understanding Creativity. Journal of Intelligence. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9500634/ [doi:10.3390/jintelligence10030069](https://doi.org/10.3390/jintelligence10030069)"
     author: Preiss David D.
     q: 1
     i: "?"
@@ -48,4 +48,4 @@ Theoretical argument in the review about the developmental role of schooling: ch
 - [Metacognition may limit creativity during the generative stage but facilitate it during the exploratory stage](metacognition-dual-impact-generative-exploratory-stages.md) — related
 - [The creativity-related component of flexibility is spontaneous flexibility, the ability to generate diverse responses driven by internal stimuli](spontaneous-flexibility-creativity-children.md) — related
 - [Preschoolers constrain exploration after direct instruction and after overhearing instruction to another child, but not after overhearing instruction to an adult or a non-pedagogical intentional action](pedagogical-inference-extends-to-overheard-child-instruction.md) — related
-- [The study's theoretical framework anchored gardening-based entrepreneurship instruction in Vygotsky's theory of social influence on cognitive development](vygotsky-framework-gardening-entrepreneurship.md) — related
+- The study's theoretical framework anchored gardening-based entrepreneurship instruction in Vygotsky's theory of social influence on cognitive development — related

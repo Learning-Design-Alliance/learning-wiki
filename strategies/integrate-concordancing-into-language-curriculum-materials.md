@@ -17,7 +17,7 @@ sources:
 # Design curriculum materials that integrate concordancing programs and corpus-based activities into language programs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article suggests that material developers and curriculum designers should "design materials integrating corncordancing programs and corpus-based activities in language programs in order to promote language learning, especially vocabulary learning." This is an implementation recommendation directed at those who produce textbooks and course materials, extending the classroom-level finding to the curriculum-design level. It is grounded in the study's finding that corpus-based activities significantly improved verb-noun collocation recognition.
@@ -39,8 +39,6 @@ The article suggests that material developers and curriculum designers should "d
 ## Claims
 
 - [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](../claims/corpus-based-activities-improve-verb-noun-collocation-learning.md) [+W]
-- [Corpus-based collocation findings align with prior concordancing and data-driven learning studies](../claims/corpus-collocation-findings-consistent-with-prior-ddl-research.md) [+W]
-- [The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction](../claims/experimental-group-significant-pre-post-gain-corpus-instruction.md) [+W]
 
 ## Related Strategies
 

@@ -46,11 +46,11 @@ Pre-test comparison in the RCT: intervention group mean 37.03±3.63, control 37.
 
 ## Related Claims
 - [Prehospital emergency personnel who received crisis management training with earthquake simulation scored significantly higher on crisis management after the intervention than controls (Cohen's d = 1.2)](earthquake-simulation-crisis-training-raises-crisis-management-scores.md) — related
-- [The experimental and control groups differed significantly on the pre-test before the intervention](kahoot-study-unequal-pretest-scores.md) — reports the opposite
+- The experimental and control groups differed significantly on the pre-test before the intervention — reports the opposite
 - [Baseline anxiety and self-efficacy did not differ between the intervention and control groups before the intervention](sps-cbl-baseline-equivalence-observed.md) — related
 - [Pretest achievement scores did not differ between the jigsaw and control groups before instruction](no-pretest-difference-jigsaw-control-groups.md) — related
-- [Before the cooperative strategy was applied, the experimental and control groups showed no significant difference in laboratory report scores](baseline-equivalence-cooperative-chemistry-lab-groups.md) — related
-- [Game-based and traditional-instruction students show no significant difference in learning achievement at pre-test](game-vs-traditional-no-pretest-difference-system-analysis.md) — related
+- Before the cooperative strategy was applied, the experimental and control groups showed no significant difference in laboratory report scores — related
+- Game-based and traditional-instruction students show no significant difference in learning achievement at pre-test — related
 - [The mock-test and conventional-instruction groups did not differ significantly on the pretest before the intervention](mock-test-groups-homogeneous-pretest.md) — related
 - [The DwGJ and control groups did not differ in admission theoretical or skill examination scores at baseline](dwgj-trial-baseline-equivalence-admission-scores.md) — related
 - [The over-time-by-group interaction on crisis management score was statistically significant (P = 0.002)](earthquake-simulation-training-time-group-interaction.md) — related

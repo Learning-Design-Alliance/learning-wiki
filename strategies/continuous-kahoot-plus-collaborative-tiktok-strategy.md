@@ -17,7 +17,7 @@ sources:
 # Use Kahoot continuously after each thematic block and collaborative TikTok video projects alongside traditional teaching in medical courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 3 studies (3 causal), `q2` · 1 of 3 report an effect size · 8 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 3 studies (3 causal), `q2` · 1 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 The article describes a concrete implementation: Kahoot quizzes of 10–15 questions at the end of each thematic block with immediate answer display and teacher-led discussion of distractors, plus group TikTok videos (3–4 students, ≤10 min) summarizing assigned topics with rubric-based evaluation of "creativity, content, ability to diffuse, reliability of scientific content, and compliance with time". Participation counted 10% of the final mark each. The authors recommend continuous rather than occasional use.
@@ -49,7 +49,6 @@ The article describes a concrete implementation: Kahoot quizzes of 10–15 quest
 - [In the experimental cohort, students who participated in the TikTok collaborative video activity scored 1.57 points higher on the final exam than the few who did not](../claims/tiktok-participation-higher-exam-score.md) [+W]
 - [A course section that reviewed with Kahoot no-stakes quizzes differed significantly in high-stakes multiple-choice exam scores from a section that reviewed with a study guide and lecture, a difference the authors report as improvement without printing group means](../claims/kahoot-testing-effect-higher-exam-scores.md) [+W]
 - [Mid-stake end-of-block assessment scores were significantly higher in the Kahoot!-gamified cardiovascular module than in the non-gamified respiratory module (median paired difference 4.89%, r = 0.31)](../claims/kahoot-gamified-module-higher-assessment-scores.md) [+W]
-- [Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation](../claims/kahoot-fun-engaging-positive-experience.md) [+W]
 - [Students reported favorable perceptions of Kahoot! gamification across reaction, acceptance, perceived learning, behavior change, and collaboration](../claims/student-favorable-perceptions-kahoot.md) [+W]
 
 ## Related Strategies

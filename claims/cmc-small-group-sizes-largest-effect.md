@@ -66,6 +66,6 @@ Results section naming group size among the moderator variables examined: "task 
 ## Related Claims
 - [A majority of CMC studies (79%) produced effect sizes favoring CMC, while 21% favored face-to-face or non-computer-mediated communication](cmc-79-percent-positive-21-negative.md) — related
 - [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — possibly the same claim (merge candidate)
-- [Small group and one-to-one interventions produced larger literacy gains for FSM pupils than whole class or whole school approaches](small-group-one-to-one-literacy-fsm-largest.md) — related
+- Small group and one-to-one interventions produced larger literacy gains for FSM pupils than whole class or whole school approaches — related
 - [Among language-only interventions, instructional practices and one-on-one or small-group delivery produced significantly larger language gains than curricula and large-group or whole-class delivery](small-group-language-instruction-larger-effects.md) — related
 - [CMC integration yields an overall small-to-medium positive effect (d = .554) on L2 learning outcomes compared with face-to-face communication](cmc-small-to-medium-positive-effect-l2.md) — a broader claim this one bears on

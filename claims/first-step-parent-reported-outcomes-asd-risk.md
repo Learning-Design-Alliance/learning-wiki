@@ -9,11 +9,10 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
 sources:
   - id: frey-2015
-    resource: "https://eric.ed.gov/?id=EJ1082560"
-    title: "Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S. (2015). First Step to Success: Applications to Preschoolers at Risk of Developing Autism Spectrum Disorders. Education and Training in Autism and Developmental Disabilities, 50(4), 397–407. https://eric.ed.gov/?id=EJ1082560"
+    resource: "https://doi.org/10.1177/215416471505000404"
+    title: "Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S. (2015). First Step to Success: Applications to Preschoolers at Risk of Developing Autism Spectrum Disorders. Education and Training in Autism and Developmental Disabilities, 50(4), 397–407. https://eric.ed.gov/?id=EJ1082560 [doi:10.1177/215416471505000404](https://doi.org/10.1177/215416471505000404)"
     author: "Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S."
     q: 3
     i: 2
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Parent-reported SSiS Autism subscale reductions (Hedges' g = -.77) and Empathy improvements (g = .57) were significant; Communication and Cooperation effects (both g = .52) were non-significant but in the medium range. [→ Frey 2015](#frey-2015)

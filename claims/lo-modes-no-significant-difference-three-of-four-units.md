@@ -45,4 +45,4 @@ Quasi-experimental pre/post study with 102 seventh graders and 25 ninth graders 
 
 
 ## Related Claims
-- [For the Electricity in daily life learning object, individually studied students benefitted significantly more than collaboratively studied students](electricity-lo-individual-outperformed-collaborative.md) — related
+- For the Electricity in daily life learning object, individually studied students benefitted significantly more than collaboratively studied students — related

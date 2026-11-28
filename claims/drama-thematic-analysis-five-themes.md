@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2020
 sources:
   - id: batdi-2020
-    resource: "https://eric.ed.gov/?id=EJ1258528"
-    title: "Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528"
+    resource: "https://doi.org/10.46328/ijres.v6i3.962"
+    title: "Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528 [doi:10.46328/ijres.v6i3.962](https://doi.org/10.46328/ijres.v6i3.962)"
     author: "Batdi, V. & Elaldi, S."
     q: 2
     i: "?"
@@ -47,4 +47,4 @@ Qualitative thematic analysis via document review of five of the 24 studies (4 M
 ## Related Claims
 - [Thematic analysis of 14 studies of student views found creative drama produced influential outcomes across cognitive, creative/critical-thinking, learning-environment, and social-affective domains, along with negative aspects](creative-drama-thematic-outcomes-domains.md) — related
 - [Thematic synthesis of qualitative studies identifies four descriptive themes: learning-teaching process, learning outcomes, motivation, and implementation suggestions/requirements](tpr-thematic-synthesis-four-themes.md) — related
-- [The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement](creative-drama-effect-consistent-with-prior-meta-analyses.md) — related
+- The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement — related

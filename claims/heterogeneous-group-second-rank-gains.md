@@ -46,5 +46,5 @@ The conclusion section of the quasi-experiment states the rank order of achievem
 
 ## Related Claims
 - [Ability-grouping composition in reciprocal teaching of collaborative learning significantly affects individual achievement, with the high homogeneous group showing the largest mean gain (19.5) and the low homogeneous group the smallest (11.75)](ability-grouping-affects-individual-achievement-rt.md) — related
-- [Ability-grouping composition in reciprocal teaching of collaborative learning significantly affects social skills, with the high homogeneous group showing the largest mean gain (10.92) and the low homogeneous group the smallest (6.71)](ability-grouping-affects-social-skills-rt.md) — related
+- Ability-grouping composition in reciprocal teaching of collaborative learning significantly affects social skills, with the high homogeneous group showing the largest mean gain (10.92) and the low homogeneous group the smallest (6.71) — related
 - [Homogeneous-high groups showed the highest productivity; heterogeneous groups outperformed homogeneous-average and homogeneous-low groups, and low-activity students were more productive in homogeneous groups](group-composition-productivity-effects.md) — related

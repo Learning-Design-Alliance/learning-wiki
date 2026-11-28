@@ -9,11 +9,10 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
 sources:
   - id: demichele-2015
-    resource: "http://www.ijea.org/v16n10/"
-    title: "DeMichele, M. (2015). Improv and ink: Increasing individual writing fluency with collaborative improv. International Journal of Education & the Arts, 16(10). http://www.ijea.org/v16n10/"
+    resource: "https://doi.org/10.59236/ijea16n10"
+    title: "DeMichele, M. (2015). Improv and ink: Increasing individual writing fluency with collaborative improv. International Journal of Education & the Arts, 16(10). http://www.ijea.org/v16n10/ [doi:10.59236/ijea16n10](https://doi.org/10.59236/ijea16n10)"
     author: DeMichele, M.
     q: 2
     i: "?"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the urban comparison study, students with special needs or 504 classifications in the experimental group showed a 177% increase in word usage and a 261% increase in sentence usage over the comparison group. [→ DeMichele 2015](#demichele-2015)
@@ -52,5 +51,5 @@ Subgroup analysis within the Study 1 quasi-experimental comparison at the inner-
 ## Related Claims
 - [A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing](improv-games-increase-writing-fluency.md) — a broader claim this one bears on
 - [After improv exposure, growth in sentence usage exceeded growth in word usage, suggesting 'Yes, and...' was internalized as a writing prompt](sentence-over-word-growth-yes-and.md) — related
-- [Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization](drama-instruction-significant-all-five-writing-aspects.md) — related
+- Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization — related
 - [Peer response groups increase the number of idea units in English learners' writing but show no significant effect on composition quality or sentences written (Prater & Bermudez, 1993)](peer-response-groups-writing-idea-units.md) — related

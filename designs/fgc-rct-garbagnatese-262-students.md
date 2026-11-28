@@ -17,7 +17,7 @@ sources:
 # Garbagnatese FGC randomized controlled trial
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An individual-level RCT, blocking on schools, in a social district of 7 cities in the province of Milan. Of 262 referred at-risk students, 131 were assigned to treatment (84 treated) and 131 to control. Randomization created equivalence on a large subset of observed variables; attrition rates were "negligible and balanced". Outcomes came from pre- and post-intervention questionnaires, school administrative data, and national standardized tests, with ITT and IV-based ATT estimates.
@@ -38,8 +38,6 @@ An individual-level RCT, blocking on schools, in a social district of 7 cities i
 - educational performance
 
 ### Claims
-- [Fgc Improves Student Wellbeing Outcomes Rct](../claims/fgc-improves-student-wellbeing-outcomes-rct.md) [+M]
-- [Fgc No Impact Hard Outcomes](../claims/fgc-no-impact-hard-outcomes.md) [+M]
 
 ## Related Designs
 - 

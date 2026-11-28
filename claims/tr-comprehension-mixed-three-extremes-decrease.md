@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 2018
 sources:
   - id: shimono-2018
-    resource: "http://nflrc.hawaii.edu/rfl"
-    title: "Shimono, T. R. (2018). L2 reading fluency progression using timed reading and repeated oral reading. Reading in a Foreign Language, 30(1). http://nflrc.hawaii.edu/rfl"
+    resource: "https://doi.org/10.64152/10125/66743"
+    title: "Shimono, T. R. (2018). L2 reading fluency progression using timed reading and repeated oral reading. Reading in a Foreign Language, 30(1). http://nflrc.hawaii.edu/rfl [doi:10.64152/10125/66743](https://doi.org/10.64152/10125/66743)"
     author: Shimono, T. R.
     q: 2
     i: "?"

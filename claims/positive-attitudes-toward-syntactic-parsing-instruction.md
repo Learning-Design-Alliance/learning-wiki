@@ -72,9 +72,9 @@ Thematic analysis of interview responses on perceived benefits. Three of 10 part
 - [A 12-week syntactic parsing instruction produced a significantly greater reading-rate gain in the experimental group than in the control group (Cohen's d = 0.52)](syntactic-parsing-instruction-improves-efl-reading-rate.md) — related
 - [Syntactic parsing ability is strongly correlated with EFL reading rate among Chinese college students in both pretest and posttest](syntactic-parsing-ability-correlates-with-efl-reading-rate.md) — related
 - [Experimental-group students' syntactic parsing ability improved significantly from pretest to posttest after the 12-week instruction](syntactic-parsing-ability-improved-pretest-posttest.md) — related
-- [Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning](positive-attitudes-animated-sitcom-grammar.md) — related
+- Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning — related
 - [Experimental participants report positive attitudes toward timed reading, citing better concentration, confidence, and motivation to read more](timed-reading-positive-attitudes.md) — related
 - [Participants in the experimental group held positive attitudes toward contemplative and transformative L2 instruction](positive-attitudes-contemplative-instruction.md) — related
-- [ESL learners trained in metacognitive strategies hold more positive views of the strategies' effectiveness than untrained peers](trained-esl-learners-positive-views-metacognitive-strategies.md) — related
+- ESL learners trained in metacognitive strategies hold more positive views of the strategies' effectiveness than untrained peers — related
 - [Students held uniformly positive attitudes toward learning programming early, and these views persisted or improved after instruction](positive-attitudes-programming-persist.md) — related
 - [Eleven of twelve interviewed students expressed unequivocal confidence they could succeed at their degree and finding a job, and both programs produced positive affective outcomes](positive-self-efficacy-both-quantum-programs.md) — related

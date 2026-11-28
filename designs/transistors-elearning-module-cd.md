@@ -17,7 +17,7 @@ sources:
 # CD-based e-learning module on Transistors with six interactive lessons
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An e-learning module on the Electronics topic Transistors, packaged as a compact disc with interactive learning material. It "consisted of six lessons on the topic 'Transistors'" covering Operation of a Transistor, Transistor Configurations, Transistor Characteristics, Transistor DC Load Lines, Analysis of Bias Circuits and Transistor Ratings, and was designed using DHTML, Circuit Maker 2000, JavaScript, CorelDraw and Dreamweaver. It was used to teach groups E and C2, allowing learners some degree of control over their learning activities.
@@ -39,7 +39,6 @@ An e-learning module on the Electronics topic Transistors, packaged as a compact
 
 ### Claims
 
-- [Students taught with the e-learning module showed a significantly larger gain in attitudes from pre-test to post-test than students taught by the conventional method](../claims/elearning-module-gain-attitudes-transistors.md) [+W]
 
 ## Related Designs
 

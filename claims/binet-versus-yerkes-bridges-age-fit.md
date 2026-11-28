@@ -48,4 +48,4 @@ Meeting-report summary of Hayes's study comparing the Binet-Simon method with th
 ## Related Claims
 - [The Binet-Simon metric scale works well with normal and slightly atypical children but is less satisfactory with imbeciles and idiots and almost worthless for dements](binet-scale-fails-severe-defect-and-dementia.md) — related
 - [The Binet-Simon and Yerkes Point Scale ratings of children run parallel and are practically identical up to age ten](binet-point-scale-parallel-to-age-ten.md) — related
-- [Status differences between the two scales are small for most cases, with eight of 100 identical](scale-status-differences-distribution.md) — related
+- Status differences between the two scales are small for most cases, with eight of 100 identical — related

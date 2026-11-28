@@ -45,6 +45,6 @@ Follow-up univariate test from the repeated measures MANCOVA in the quasi-experi
 
 
 ## Related Claims
-- [IYT produced significantly greater improvement in classroom Positive Climate than control over time in grades K-2](iyt-improved-classroom-positive-climate.md) — related
-- [Measured climate science knowledge significantly decreased pre- to post-intervention in all three groups, including controls](climate-knowledge-decreased-all-groups.md) — related
-- [The Respecting Diversity program significantly increased students' self-respect, awareness of others, and respect for others, while control students decreased in these factors.](rd-program-increased-self-respect-awareness-of-others-and-respect-for-others.md) — related
+- IYT produced significantly greater improvement in classroom Positive Climate than control over time in grades K-2 — related
+- Measured climate science knowledge significantly decreased pre- to post-intervention in all three groups, including controls — related
+- The Respecting Diversity program significantly increased students' self-respect, awareness of others, and respect for others, while control students decreased in these factors. — related

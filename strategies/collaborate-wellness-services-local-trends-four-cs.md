@@ -17,7 +17,7 @@ sources:
 # Collaborate with campus wellness services to incorporate local sexual assault trends into the four C's of prevention lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that health educators designing sexual assault prevention curricula use narrative approaches and specifically collaborate with campus wellness services to determine current local sexual assault trends, then incorporate those into the four C's when creating lessons. They state this 'may prove to be effective in increasing college students' concern about sexual assault.'
@@ -39,8 +39,6 @@ The authors recommend that health educators designing sexual assault prevention 
 
 ## Claims
 
-- [After the story-structured lesson, students' prevention ideas shifted from law enforcement and punishment toward consent and limiting alcohol](../claims/story-lesson-shifted-prevention-attitudes-toward-consent-alcohol.md) [+W]
-- [Students were observed to be engaged throughout the story-based lesson, beginning discussion before being prompted](../claims/anecdotal-engagement-story-based-lesson.md) [+W]
 
 ## Related Strategies
 

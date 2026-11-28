@@ -64,12 +64,12 @@ One-way ANOVA on score changes across the three instruction groups: "F(2, 57) = 
 
 
 ## Related Claims
-- [On procedural knowledge of logic, the multiple-context courseware with teacher support outperformed teacher-only instruction, while the context-courseware groups performed similarly](procedural-knowledge-multiple-context-teacher-support.md) — related
+- On procedural knowledge of logic, the multiple-context courseware with teacher support outperformed teacher-only instruction, while the context-courseware groups performed similarly — related
 - [Human-aided instruction alone produced greater pronunciation improvement than instructional software alone](human-instruction-beats-software-alone.md) — related
-- [Third-grade EFL students taught pronunciation with ASR software significantly outperformed peers taught with regular instruction](asr-outperforms-regular-pronunciation-instruction.md) — related
+- Third-grade EFL students taught pronunciation with ASR software significantly outperformed peers taught with regular instruction — related
 - [Combined instruction produced significantly greater attitudinal improvement than either software alone or teacher alone](combined-instruction-best-for-attitudes.md) — related
-- [Ninth-graders learning logic with contextualized courseware plus teacher support achieved higher conceptual knowledge than courseware-only or teacher-only groups](teacher-supported-contextualized-courseware-conceptual-logic.md) — related
-- [Combined conceptual and procedural knowledge of logic was highest in the teacher-supported courseware groups, with single- and multiple-context courseware alone resembling teacher-only instruction](combined-knowledge-contextualization-teacher-support.md) — related
+- Ninth-graders learning logic with contextualized courseware plus teacher support achieved higher conceptual knowledge than courseware-only or teacher-only groups — related
+- Combined conceptual and procedural knowledge of logic was highest in the teacher-supported courseware groups, with single- and multiple-context courseware alone resembling teacher-only instruction — related
 - [Guided ASR practice improves overall pronunciation accuracy of Korean EFL learners more than ordinary classroom pronunciation practice alone](asr-guided-practice-improves-overall-pronunciation-accuracy.md) — related
 - [Instructional software alone significantly improved learners' attitudes towards pronunciation](software-improves-pronunciation-attitudes.md) — related
 - [Instruction mode differentially affected suprasegmental but not segmental gains across the three groups](instruction-mode-affects-suprasegmental-gains.md) — related

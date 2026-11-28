@@ -47,5 +47,5 @@ Two equivalent group experimental design with 48 B.Ed students (24 per group) at
 
 ## Related Claims
 - [Video podcast advantage appears on knowledge and understanding objectives but not application objectives](video-podcast-knowledge-understanding-not-application.md) — a narrower finding that bears on this claim
-- [Groups were equivalent at pre-test but differed significantly at post-test](video-podcast-pretest-equivalent-posttest-difference.md) — a narrower finding that bears on this claim
+- Groups were equivalent at pre-test but differed significantly at post-test — a narrower finding that bears on this claim
 - [Content Acquisition Podcasts produced significantly higher posttest scores than textbook-based instruction for preservice teachers](caps-experiment-higher-posttest-preservice-teachers.md) — related

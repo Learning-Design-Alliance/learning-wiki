@@ -13,7 +13,7 @@ generated:
 # Cambridge Oracy Assessment Toolkit
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A research-informed set of teacher-administered tasks and procedures developed by Cambridge researchers for assessing the spoken-language skills of students aged 11–12.
@@ -25,7 +25,6 @@ A research-informed set of teacher-administered tasks and procedures developed b
 ### Claims
 - [The Cambridge Oracy Assessment Toolkit was developed and validated with children and teachers in English secondary schools](../claims/oracy-toolkit-developed-validated-english-secondary-schools.md) [+M]
 - [No comparable teacher-friendly instrument for assessing oracy existed before the Cambridge Oracy Assessment Toolkit](../claims/no-comparable-teacher-friendly-oracy-instrument.md) [+W]
-- [The prototype Oracy Assessment Toolkit gave a tentative indication that the intervention positively impacted students' oracy skills](../claims/oracy-assessment-toolkit-tentative-positive-impact.md) [+W]
 
 ## Related Products and Programmes
 

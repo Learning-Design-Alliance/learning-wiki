@@ -17,7 +17,7 @@ sources:
 # Promote discussion of divergent trainee-supervisor entrustment ratings to improve the feedback conversation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 associational), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Because the entrustment scale functions as a shared standard and self-assessment is a social learning strategy, the authors argue the discussion of the reasoning behind each party's rating is likely to be even more important than the ratings themselves. Divergent ratings signal either that one party was unaware of a vital aspect of performance or that the scale was interpreted differently, making them "a valuable opportunity for reflection and discussion". The article recommends that training bodies promote such discussion to enhance trainee learning.
@@ -46,7 +46,6 @@ Because the entrustment scale functions as a shared standard and self-assessment
 - [Divergent entrustment ratings arise when trainees weight a critical aspect supervisors do not, or when trainees are unaware of salient performance aspects or judge only the observed outcome](../claims/reasons-for-divergent-entrustment-ratings.md) [+W]
 - [Trainee-supervisor rating agreement improves as supervisor ratings rise, with lower-rated trainees more likely to over-rate themselves](../claims/rating-agreement-improves-with-higher-supervisor-rating.md) [+W]
 - [No significant correlation between demographic variables and the trainee-supervisor rating difference](../claims/no-demographic-correlation-with-rating-difference.md) [+W]
-- [Trainees' self-assessed levels of supervision were slightly lower than supervisors' ratings, with no statistically significant difference](../claims/trainees-rate-own-supervision-level-slightly-lower.md) [+W]
 
 ## Related Strategies
 - 

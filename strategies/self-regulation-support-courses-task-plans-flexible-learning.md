@@ -17,7 +17,7 @@ sources:
 # Support self-regulated learning in flexible formats with dedicated courses, coaching, and guided task plans
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Because students in the FLEX format reported problems engaging in self-regulated learning, the school introduced structural supports. The article states that "the SML introduced special courses, support and coaching to enhance students' capability for se lf- regulated learning in the FLEX format" and that students received "a task plan which can be used to guide them through each self-study phase". This responds to the finding that planning, organising and reflecting on individual learning is a major challenge in flexible study.
@@ -40,8 +40,6 @@ Because students in the FLEX format reported problems engaging in self-regulated
 
 ## Claims
 
-- [The most frequent student criticisms of FLEX concerned self-regulated learning, missing interaction, and difficulty estimating learning time](../claims/flex-negative-perceptions-self-regulation-interaction.md) [+M]
-- [Students in the FLEX blended learning format rated the learning environment positively across all surveyed dimensions](../claims/flex-students-positive-perceptions-all-dimensions.md) [~M]
 
 ## Related Strategies
 - 

@@ -46,4 +46,4 @@ Definitional description from the learning-styles subsection: the proposal "adop
 
 ## Related Claims
 - [The proposed system determines the learner's learning style through a test and continuously updates the learner model during question answering](continuous-learner-model-updating-jackson-its.md) — related
-- [In an adaptive e-learning system, students whose actual learning mode matches their profile achieve higher test scores than mismatched students](matched-learning-mode-higher-scores-aes.md) — related
+- In an adaptive e-learning system, students whose actual learning mode matches their profile achieve higher test scores than mismatched students — related

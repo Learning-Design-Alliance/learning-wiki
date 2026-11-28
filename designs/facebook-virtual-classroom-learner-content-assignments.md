@@ -17,7 +17,7 @@ sources:
 # Facebook virtual classroom with four learner-created content assignments
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The treatment was a closed Facebook group acting as a virtual classroom in which groups of four students created and shared content about assigned vocabulary. The wall feature let members "share their presentations, videos, photos and other documents" and comment on each other's posts. Four assignments structured the twelve-week treatment: Facebook presentations, blog e-portfolios, vocabulary exercises with quizzes, and creating or editing Wikipedia, Wikitravel and Wikihow entries.
@@ -40,7 +40,6 @@ The treatment was a closed Facebook group acting as a virtual classroom in which
 - English vocabulary knowledge at recognition level
 
 ### Claims
-- [Web2 Learner Content Vocabulary Posttest Gain](../claims/web2-learner-content-vocabulary-posttest-gain.md) [+M]
 
 ## Related Designs
 - 

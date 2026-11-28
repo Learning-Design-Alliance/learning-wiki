@@ -51,5 +51,5 @@ In the film experiment, half the groups were told they would have a test after t
 - [A warning message about potential AI mistakes increases seventh-graders' hint requests in a math intelligent tutoring system](ai-fallibility-warning-increases-help-seeking.md) — related
 - [No significant difference in learning between overt (observable) and covert (mental) practice during film participation](overt-covert-practice-no-difference.md) — related
 - [Modified film commentaries were consistently superior to the original commentary although differences were not statistically significant at a high level of confidence](modified-commentaries-consistently-superior-not-significant.md) — related
-- [A second showing of an educational film produced substantial learning increments, but a third showing failed to add materially or significantly](second-film-showing-substantial-third-adds-little.md) — related
+- A second showing of an educational film produced substantial learning increments, but a third showing failed to add materially or significantly — related
 - [Every group of college freshmen learned significantly from each educational film as measured by pre-test to post-test gains](every-group-learned-significantly-from-each-film.md) — related

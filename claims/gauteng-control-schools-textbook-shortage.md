@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: brahm-fleisch-2011
-    resource: "https://eric.ed.gov/?id=EJ1136612"
-    title: "Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire. (2011). Evaluation of Back to Basics mathematics workbooks: a randomised control trial of the Primary Mathematics Research Project. South African Journal of Education, Vol 31:488-504. https://eric.ed.gov/?id=EJ1136612"
+    resource: "https://doi.org/10.15700/saje.v31n4a466"
+    title: "Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire. (2011). Evaluation of Back to Basics mathematics workbooks: a randomised control trial of the Primary Mathematics Research Project. South African Journal of Education, Vol 31:488-504. https://eric.ed.gov/?id=EJ1136612 [doi:10.15700/saje.v31n4a466](https://doi.org/10.15700/saje.v31n4a466)"
     author: Brahm Fleisch, Nick Taylor, Roelien Herholdt and Ingrid Sapire
     q: 2
     i: "?"

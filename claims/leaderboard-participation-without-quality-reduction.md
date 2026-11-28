@@ -46,4 +46,4 @@ Authors' summary observation from the UPSC Pre leaderboard experiment stating in
 
 ## Related Claims
 - [Average user engagement time in a learning app rose by around 68% from leaderboard off to leaderboard on in a one-group pre-post study of 10 students with no comparison group](leaderboard-increased-engagement-time-upsc-pre.md) — related
-- [Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged](kahoot-engagement-decline-leaderboard-trailing.md) — related
+- Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged — related

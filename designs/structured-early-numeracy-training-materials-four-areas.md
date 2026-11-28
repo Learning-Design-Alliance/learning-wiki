@@ -17,7 +17,7 @@ sources:
 # Structured early numeracy training materials targeting four areas of early numerical competence
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The training materials were structured learning materials such as short stories, games, and practical activities about numbers, developed for early math training for children from three to six years of age (Lucangeli et al., 2003) and for consolidation interventions (Judica et al., 2010). Activities focused on "the lexical area", "the semantic area", "the counting area", and operations in the pre-syntactic area (comparing and ordering quantities of up to five elements). Each math activity comprised a manipulation or movement game followed by a paper-and-pencil consolidation task, and the same materials were used for both the cooperative and individual training groups.
@@ -37,7 +37,6 @@ The training materials were structured learning materials such as short stories,
 - early numerical competence: counting, number words and symbols, comparing and ordering quantities
 
 ### Claims
-- [Low Ability Kindergarteners Training Outperforms Control](../claims/low-ability-kindergarteners-training-outperforms-control.md) [+M]
 
 ## Related Designs
 - 

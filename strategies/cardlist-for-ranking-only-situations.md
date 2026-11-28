@@ -17,7 +17,7 @@ sources:
 # Deploy the card list form in rating situations where order-of-merit ranking is the only applicable method
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article identifies application settings for the form: "There are still a great many situations in which the order of merit method is the only one applicable," notably "experiments in mutual rating for personal traits by employees, supervisors, foremen, inspectors, teachers, etc." In the absence of objective measures of many vocational and moral traits, the form supports the best possible ranking practice in those settings.
@@ -38,9 +38,6 @@ The article identifies application settings for the form: "There are still a gre
 
 ## Claims
 
-- [The card list elicits ranking from judges unwilling to write names in order of merit](../claims/cardlist-elicits-ranking-from-reluctant-judges.md) [+W]
-- [Card-slip ranking produces more careful order-of-merit ratings than writing rank numbers beside names on a list](../claims/cardlist-more-careful-rating-than-list-ranking.md) [+W]
-- [Card-slip ranking yields a wider spread of ranks than list-based ranking typically produces](../claims/cardlist-wider-spread-of-ranks.md) [+W]
 
 ## Related Strategies
 

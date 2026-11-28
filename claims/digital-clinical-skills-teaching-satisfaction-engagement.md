@@ -55,8 +55,8 @@ Narrative synthesis of satisfaction findings across the 27 included studies. The
 - [VR instruction raises nursing students' academic satisfaction more than control teaching modalities (SMD = 1.14)](vr-raises-nursing-student-satisfaction.md) — related
 - [Patients generally preferred digital asthma monitoring tools, finding them motivating and usable at their own pace](digital-asthma-tools-patient-preference.md) — related
 - [Students report greater satisfaction with VR-based anatomy learning than with conventional or 2D methods](vr-anatomy-satisfaction-advantage.md) — a narrower finding that bears on this claim
-- [Students reported significantly higher satisfaction with clinical educator teaching than with peer teaching despite equivalent outcome scores](higher-satisfaction-with-educator-than-peer-teaching.md) — related
-- [Satisfaction and engagement with the simulations predicted post-test knowledge and attitude outcomes](vct-satisfaction-engagement-predictors.md) — related
+- Students reported significantly higher satisfaction with clinical educator teaching than with peer teaching despite equivalent outcome scores — related
+- Satisfaction and engagement with the simulations predicted post-test knowledge and attitude outcomes — related
 - [VR simulation as a teaching strategy improved nursing students' satisfaction, self-confidence, and performance](vr-simulation-nursing-satisfaction-self-confidence-performance.md) — related
 - [Dissection shows only slightly better or equal learning effects compared with prosection or digital learning tools, though mostly short-term recall is tested](dissection-only-slightly-better-or-equal-learning-effects.md) — related
 - [VR-trained students showed a significantly smaller gain in self-efficacy for understanding the material than control students, despite better objective performance](vr-smaller-self-efficacy-understanding-gain.md) — related

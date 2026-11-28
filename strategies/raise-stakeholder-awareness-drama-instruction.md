@@ -17,7 +17,7 @@ sources:
 # Raise stakeholder awareness of drama-based instruction's utility and investigate teacher and student attitudes toward it
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend championing drama-based instruction among school administrators and stakeholders, since research suggests administrations view drama as "an essentially “frivolous”" activity despite its documented benefits. They call for more short- and long-term research into drama's potentials and challenges, multi-sourced classroom-based investigations, and study of teacher and student attitudes, which may challenge wider implementation in Jordan and beyond.
@@ -38,10 +38,6 @@ The authors recommend championing drama-based instruction among school administr
 
 ## Claims
 
-- [Drama-based instruction improved Jordanian EFL eighth-grade students' overall writing performance more than traditional textbook-based instruction](../claims/drama-based-instruction-improves-efl-writing-overall.md) [+W]
-- [Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization](../claims/drama-instruction-significant-all-five-writing-aspects.md) [+W]
-- [The unity component showed a statistically significant but smaller difference than the other aspects](../claims/unity-aspect-smaller-drama-effect.md) [+W]
-- [Wording and cohesion showed the largest improvement of the five writing aspects under drama-based instruction](../claims/wording-cohesion-largest-drama-gain.md) [+W]
 
 ## Related Strategies
 

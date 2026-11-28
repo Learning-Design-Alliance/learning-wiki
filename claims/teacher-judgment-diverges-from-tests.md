@@ -46,9 +46,9 @@ Comparison of individual test records with teacher deficiency markings. The arti
 
 
 ## Related Claims
-- [Standardized test results showed the greatest deficiency in grammar tests among summer-school pupils](grammar-tests-greatest-deficiency-1918.md) — related
-- [Spelling test scores correlate highly with teachers' year-long marks (average coefficient .69 across grades 3–8)](spelling-test-teacher-mark-correlations.md) — related
-- [Comparison with standard scores suggested three groupings of pupils with distinct instructional needs](three-groupings-from-standard-scores.md) — related
+- Standardized test results showed the greatest deficiency in grammar tests among summer-school pupils — related
+- Spelling test scores correlate highly with teachers' year-long marks (average coefficient .69 across grades 3–8) — related
+- Comparison with standard scores suggested three groupings of pupils with distinct instructional needs — related
 - [Whipple's Group Test for Grammar Grades is only tentatively standardized and its administration difficulties make its use somewhat unsatisfactory](whipple-grammar-grade-test-administration-difficulties.md) — related
 - [None of the English tests correlates markedly with teachers' English grades, the highest raw correlation being 0.49](english-tests-low-correlation-with-teacher-grades.md) — related
 - [The customary large-sample lumping method of standardizing tests produced complaints that whole classes were placed too high or too low and that rankings across tests diverged](lumped-norming-complaints-class-placement.md) — related

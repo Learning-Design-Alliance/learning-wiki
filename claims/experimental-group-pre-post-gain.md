@@ -46,12 +46,12 @@ Within-group Wilcoxon signed-rank analysis for the experimental group (n = 9). T
 
 ## Related Claims
 - [Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test](both-groups-significant-pre-post-gains.md) — related
-- [Both experimental and control groups improved their proportional reasoning scores from pretest to posttest](both-groups-pretest-posttest-prt-gains.md) — related
+- Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — related
 - [The Edtech Cybersecurity and Privacy AAA PD significantly increased K-12 school personnel knowledge from pre-test to post-test](edtech-cybersecurity-pd-significant-knowledge-increase.md) — related
 - [Both experimental groups significantly improved in active learning strategies, value of mathematics learning, and learning environment stimulation, while the control group did not](experimental-groups-gains-active-learning-value-environment.md) — related
 - [Item-level analysis attributes the experimental group's gains specifically to the target polyrhythmic structures (3:2, 4:3, 8:3, 5:4, 3:5)](item-level-gains-target-polyrhythms.md) — a narrower finding that bears on this claim
 - [Teaching the strategy of organizing rhythmic structures through synthesis produces significantly higher polyrhythmic tapping post-test scores than traditional training](synthesis-strategy-improves-polyrhythmic-tapping.md) — related
 - [Within the flipped-classroom experimental group, engagement rose significantly from pre-test to post-test on four sub-dimensions and disengagement fell significantly](experimental-group-prepost-engagement-gain.md) — possibly the same claim (merge candidate)
 - [Within the experimental group, metacognitive awareness increased significantly from pre-test to post-test on the planning, awareness and questioning sub-dimensions](experimental-group-within-group-gains.md) — a narrower finding that bears on this claim
-- [The experimental group's ESP scores improved significantly from pre-test to post-test under clicker use, while the control group's did not](clicker-group-significant-pre-post-gain.md) — related
+- The experimental group's ESP scores improved significantly from pre-test to post-test under clicker use, while the control group's did not — related
 - [Students' short-term recall knowledge scores rose from pre-test to post-test in both virtual flipped and virtual traditional formats, based on within-group pre-test/post-test comparisons](both-vfl-and-vtl-improve-short-term-recall.md) — related

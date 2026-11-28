@@ -49,7 +49,7 @@ The LTTP II staggered entry cohort design randomized school selection at the clu
 
 ## Related Claims
 - [Uganda's SHRP produced oral reading fluency effect sizes ranging from 0.17 to 1.12 SD across eight local languages](uganda-shrp-fluency-effect-sizes-by-language.md) — related
-- [Below Basic adults read far fewer words per minute than higher-level readers, with 49% reading at 60 wcpm or slower](below-basic-adults-slow-oral-reading.md) — related
+- Below Basic adults read far fewer words per minute than higher-level readers, with 49% reading at 60 wcpm or slower — related
 - [Despite greater expense and improved access to reading materials, pupil e-readers produced smaller oral reading fluency gains than either tablet intervention](e-reader-gains-smaller-than-tablets.md) — related
 - [Children with only fluency difficulties read more correct words per minute than children with both decoding and fluency problems](fluency-only-difficulties-faster-than-combined.md) — related
 - [Repeated listening improves oral reading fluency in second-grade students, with Listening Only outgaining Reading While Listening and Reading Only](repeated-listening-improves-oral-reading-fluency.md) — related

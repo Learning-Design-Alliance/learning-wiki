@@ -45,7 +45,7 @@ Homogeneity analysis of the 38 effect sizes in the meta-analysis. The Q test was
 
 
 ## Related Claims
-- [Effect sizes across creative drama studies in Social Studies are highly heterogeneous (Q = 90.019, p < .05; I² = 78.893%)](creative-drama-social-studies-heterogeneous-effect-sizes.md) — possibly the same claim (merge candidate)
+- Effect sizes across creative drama studies in Social Studies are highly heterogeneous (Q = 90.019, p < .05; I² = 78.893%) — possibly the same claim (merge candidate)
 - [The effect of drama on social studies achievement does not differ significantly by duration of application (1–4 vs 5–10 weeks)](drama-effect-no-duration-difference.md) — related
 - [The effect of drama on social studies achievement does not differ significantly by grade level (grades 4–7)](drama-effect-no-grade-level-difference.md) — related
 - [The effect of drama on social studies achievement does not differ significantly by sample size, though effect sizes decrease slightly as sample size increases](drama-effect-no-sample-size-difference.md) — related

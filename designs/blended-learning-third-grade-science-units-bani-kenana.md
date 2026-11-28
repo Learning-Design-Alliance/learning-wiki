@@ -17,7 +17,7 @@ sources:
 # Blended-learning science units for third grade (changes of material; parts and functions of plants)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An instructional package combining classroom teaching with computerized lessons for two third-grade science units, taught over 25 classes in five weeks at five classes per week. Teachers used data shows connected with laptops, and "The lesson also includes worksheets used by the students to provide answers related with the use of the blended learning." The control group studied the same Ministry of Education units through traditional classroom teaching.
@@ -39,7 +39,6 @@ An instructional package combining classroom teaching with computerized lessons 
 - science achievement in the units and changes of the material and the parts and functions of the plants
 
 ### Claims
-- [Blended Learning Beats Traditional Third Grade Science Achievement](../claims/blended-learning-beats-traditional-third-grade-science-achievement.md) [+M]
 
 ## Related Designs
 - 

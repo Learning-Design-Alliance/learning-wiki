@@ -17,7 +17,7 @@ sources:
 # Provide female students with opportunities to learn mathematics in group learning environments
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on their finding that female students outperformed male students after the group learning intervention, the authors recommend that "it is important that female students be provided with opportunities to learn mathematics in the classroom in the group learning environment." They further recommend education authorities encourage secondary teachers to use group learning and that teacher education institutions include it in training curriculum content.
@@ -41,11 +41,6 @@ Based on their finding that female students outperformed male students after the
 
 ## Claims
 
-- [Female students in the group learning group significantly outperformed female students in the conventional group on the mathematics post-test](../claims/female-experimental-outperformed-female-control-math.md) [+W]
-- [Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students](../claims/females-outperform-males-group-learning-math.md) [+W]
-- [Group learning produced significantly higher mathematics achievement than conventional teaching among rural grade-nine students after a 15-week intervention](../claims/group-learning-beats-conventional-math-rural-secondary.md) [+W]
-- [Male students in the group learning group significantly outperformed male students in the conventional group on the mathematics post-test](../claims/male-experimental-outperformed-male-control-math.md) [+W]
-- [MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement](../claims/manova-group-learning-testtime-interaction-math.md) [+W]
 
 ## Related Strategies
 - 

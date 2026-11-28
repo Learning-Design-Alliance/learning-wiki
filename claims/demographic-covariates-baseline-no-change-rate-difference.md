@@ -46,5 +46,5 @@ Latent change model covariate analyses found "modest differences in the intercep
 
 ## Related Claims
 - [Mastery orientation, value, belonging, self-efficacy, and SRL show small demographic differences by gender, ethnicity, and grade](demographic-correlates-identity-motivation.md) — related
-- [Demographic characteristics (gender, age, SES, school type, race/ethnicity) were only small correlates of high school students' school feelings, explaining less than 9% of variance in positive and less than 6% in negative feelings](demographics-small-correlates-school-feelings.md) — a broader claim this one bears on
+- Demographic characteristics (gender, age, SES, school type, race/ethnicity) were only small correlates of high school students' school feelings, explaining less than 9% of variance in positive and less than 6% in negative feelings — a broader claim this one bears on
 - [Both interventions produced higher meaning, mastery, and autonomy than control, but lower immersion than control for RJP](user-experience-group-differences.md) — related

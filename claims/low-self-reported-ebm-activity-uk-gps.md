@@ -12,8 +12,8 @@ newest_evidence: 2017
 recheck_by: 2022
 sources:
   - id: galbraith-kevin-2017
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415750/"
-    title: "Galbraith Kevin, Ward Alison, Heneghan Carl. (2017). A real-world approach to Evidence-Based Medicine in general practice: a competency framework derived from a systematic review and Delphi process. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415750/"
+    resource: "https://doi.org/10.1186/s12909-017-0916-1"
+    title: "Galbraith Kevin, Ward Alison, Heneghan Carl. (2017). A real-world approach to Evidence-Based Medicine in general practice: a competency framework derived from a systematic review and Delphi process. BMC Medical Education. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415750/ [doi:10.1186/s12909-017-0916-1](https://doi.org/10.1186/s12909-017-0916-1)"
     author: Galbraith Kevin, Ward Alison, Heneghan Carl
     q: 2
     i: "?"

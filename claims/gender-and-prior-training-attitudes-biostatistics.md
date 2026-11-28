@@ -67,5 +67,5 @@ In the same survey, prior biostatistics and epidemiology training was associated
 - [Prior EBM training and male gender are associated with higher biostatistics knowledge scores among resident physicians](ebm-training-and-male-gender-predict-knowledge.md) — related
 - [Male students showed significantly higher overall satisfaction and attitude toward TBL than female students](male-students-higher-tbl-satisfaction-attitude.md) — related
 - [Non-specialist residents scored higher on biostatistics knowledge than residents in other specialties](non-specialist-residents-higher-knowledge.md) — related
-- [Male students held stronger attitudes toward mathematics than female students](gender-main-effect-mathematics-attitudes.md) — related
+- Male students held stronger attitudes toward mathematics than female students — related
 - [Residents with previous biostatistics courses scored lower on the knowledge test, which the authors link to evidence that independent biostatistics courses are unlikely to rectify clinicians' research skills](standalone-biostatistics-courses-lower-scores.md) — related

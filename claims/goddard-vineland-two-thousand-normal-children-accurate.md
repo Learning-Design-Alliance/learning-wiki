@@ -12,8 +12,8 @@ newest_evidence: 1914
 recheck_by: 1917
 sources:
   - id: kohs-1914
-    resource: "https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography"
-    title: "Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography"
+    resource: "https://doi.org/10.1037/h0071799"
+    title: "Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)"
     author: Kohs, S. C.
     q: 2
     i: "?"

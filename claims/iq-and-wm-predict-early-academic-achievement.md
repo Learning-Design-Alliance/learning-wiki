@@ -54,7 +54,7 @@ Hierarchical regression analyses of the LOGIC longitudinal sample (assessments a
 - [Full-scale IQ predicts reading comprehension more strongly than word reading, and working memory and processing speed remain significant predictors after IQ is controlled](iq-predicts-comprehension-more-than-word-reading.md) — related
 - [Kindergarten visual processing uniquely predicts grade-one early mathematics after controlling for prior mathematics and general cognitive abilities](visual-processing-predicts-grade-one-mathematics.md) — related
 - [Executive skills, but not nonverbal IQ, at age 3–4 predict preschool counting and number knowledge](executive-skills-not-nonverbal-iq-predict-number-skills.md) — related
-- [Kindergarten logical thinking correlates with arithmetic but does not explain unique variance once other predictors are included](logical-thinking-no-unique-variance-arithmetic.md) — related
+- Kindergarten logical thinking correlates with arithmetic but does not explain unique variance once other predictors are included — related
 - [Phonological awareness and verbal working memory are the most consistently unique domain general predictors of grade 1 math outcomes](phonological-awareness-verbal-wm-predict-math.md) — a narrower finding that bears on this claim
 - [Working memory, processing speed, and verbal comprehension weaknesses are shared across reading and math deficits](shared-wm-speed-verbal-comprehension-rd-md.md) — a narrower finding that bears on this claim
 - [Complexity of children's naturalistic memory reports predicts reading ability over and above IQ](memory-report-complexity-predicts-reading-ability.md) — related
@@ -75,7 +75,7 @@ Hierarchical regression analyses of the LOGIC longitudinal sample (assessments a
 - [Grade level, nonverbal intelligence, and working memory predicted mathematics achievement, explaining 88% of intercept variance but only 16-22% of slope variance](covariates-predict-math-growth.md) — related
 - [Addition fluency strongly predicts third-grade multiplication fluency, and a significant working memory association emerges after controlling for addition fluency](addition-fluency-predicts-multiplication-unique-precursors.md) — related
 - [The central executive component of working memory is the most important domain-general predictor of later-grade mathematics achievement](central-executive-top-domain-general-predictor.md) — related
-- [Among children below 80 IQ in the Providence grammar schools, only one of 220 made a mark better than C](providence-below-80-iq-marks-mostly-conditioned-or-failing.md) — a narrower finding that bears on this claim
+- Among children below 80 IQ in the Providence grammar schools, only one of 220 made a mark better than C — a narrower finding that bears on this claim
 - [IQ scores tend to run low in communities where adults are engaged mostly in unskilled or semi-skilled labor, and apparent age- or grade-level anomalies usually have an explainable cause](iq-skew-linked-to-community-labor-context.md) — related
 - [Kindergarten counting, arithmetic, and letter-knowledge measures correlate with Grade 6 arithmetic fluency (r up to .45)](kindergarten-measures-correlate-grade6-math.md) — related
 - [Better childhood visual acuity is associated with higher GCSE scores even after adjusting for sex, age, reading skill, verbal and performance IQ, and SES](visual-acuity-gcse-association.md) — related

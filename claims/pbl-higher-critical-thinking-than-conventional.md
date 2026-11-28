@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: widyatiningtyas-et-al-2015
-    resource: "https://www.google.com/search?q=%22IndoMS-JME%2C+Volume+6%2C+No.+2%2C+July+2015%2C+pp.+30-38%22"
-    title: "Reviandari Widyatiningtyas, Yaya S. Kusumah, Utari Sumarmo, Jozua Sabandar. (2015). The Impact of Problem-Based Learning Approach to Senior High School Students' Mathematics Critical Thinking Ability. IndoMS-JME, Volume 6, No. 2, July 2015, pp. 30-38. https://www.google.com/search?q=%22IndoMS-JME%2C+Volume+6%2C+No.+2%2C+July+2015%2C+pp.+30-38%22"
+    resource: "https://doi.org/10.22342/jme.6.2.2165.107-116"
+    title: "Reviandari Widyatiningtyas, Yaya S. Kusumah, Utari Sumarmo, Jozua Sabandar. (2015). The Impact of Problem-Based Learning Approach to Senior High School Students' Mathematics Critical Thinking Ability. IndoMS-JME, Volume 6, No. 2, July 2015, pp. 30-38. https://www.google.com/search?q=%22IndoMS-JME%2C+Volume+6%2C+No.+2%2C+July+2015%2C+pp.+30-38%22 [doi:10.22342/jme.6.2.2165.107-116](https://doi.org/10.22342/jme.6.2.2165.107-116)"
     author: Reviandari Widyatiningtyas, Yaya S. Kusumah, Utari Sumarmo, Jozua Sabandar
     q: 2
     i: "?"
@@ -45,7 +45,7 @@ Only-posttest static-group comparison of 140 grade-ten students (70 PBL, 70 CL) 
 
 
 ## Related Claims
-- [Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test](problem-solving-approach-beats-expository-secondary-math.md) — related
+- Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
 - [The Aptitude Treatment Interaction model has a significant effect on students' mathematical creative thinking abilities compared to the Problem Based Learning model](ati-outperforms-pbl-math-creative-thinking.md) — related
 - [Experimental group scored higher than control group on post-test critical thinking at .05 significance](experimental-higher-critical-thinking-posttest.md) — related
 - [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — related

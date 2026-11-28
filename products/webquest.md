@@ -13,7 +13,7 @@ generated:
 # WebQuest
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (4 causal), `q2`–`q3` · 1 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A technology-supported inquiry-oriented teaching framework introduced by Bernie Dodge that structures learning activities through introduction, task, process, resources, evaluation, and conclusion.
@@ -28,9 +28,7 @@ A technology-supported inquiry-oriented teaching framework introduced by Bernie 
 ### Claims
 - [WebQuest-based mathematics instruction improves retention of data, counting and probability learning three months after instruction](../claims/webquests-improve-math-retention-delayed-posttest.md) [+M]
 - [Teachers perceive WebQuests as supporting permanent learning, appeal, active participation, rehearsal, and daily-life association in mathematics](../claims/teacher-themes-webquest-benefits-math.md) [+M]
-- [Eighth-grade students taught geography with Web Quest Strategy scored significantly higher on a geographic concepts acquisition test than students taught by the traditional method](../claims/web-quest-improves-geographic-concept-acquisition.md) [+M]
 - [Authentic learning activities produce higher 5th-grade social studies achievement than the available program](../claims/authentic-learning-higher-achievement-than-available-program.md) [+M]
-- [PE teacher candidates taught via a WebQuest significantly outperformed lectured-and-modeled peers on posttest teaching performance in planning, implementation and evaluation skills](../claims/webquest-outperforms-lecture-pe-teaching-performance.md) [+M]
 
 ## Related Products and Programmes
 -

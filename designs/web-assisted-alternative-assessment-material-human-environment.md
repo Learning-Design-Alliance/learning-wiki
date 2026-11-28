@@ -17,7 +17,7 @@ sources:
 # Web-assisted alternative measurement and assessment material for the Human and Environment Interactions unit
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A website (built with Adobe Flash and Adobe Dreamweaver CS6) containing web-assisted concept maps, structured grids, word association, meaning-analysis tables and objective-based assessment activities. Activities give immediate feedback: a correctly dragged concept is "placed with a warning of “correct”", while incorrect attempts return to their starting place with an "incorrect, try again" warning. Results are reported to students and emailed to the teacher.
@@ -38,7 +38,6 @@ A website (built with Adobe Flash and Adobe Dreamweaver CS6) containing web-assi
 - Human and Environment Interactions unit objectives on ecosystems and bio-diversity
 
 ### Claims
-- [Web Assisted Activities Flipped Classroom Achievement Gain](../claims/web-assisted-activities-flipped-classroom-achievement-gain.md) [+M]
 
 ## Related Designs
 - 

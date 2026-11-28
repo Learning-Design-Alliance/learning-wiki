@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2025
 sources:
   - id: walter-l-leite-2025
-    resource: "https://arxiv.org/abs/2511.04997"
-    title: "Walter L. Leite, Huibin Zhang, Shibani Rana, Yide Hao, Amber D. Hatch, Lingchen Kong, Huan Kuang. (2025). Do intelligent tutoring systems benefit K-12 students? A meta-analysis and evaluation of heterogeneity of treatment effects in the U.S. https://arxiv.org/abs/2511.04997"
+    resource: "https://doi.org/10.1080/19345747.2026.2736856"
+    title: "Walter L. Leite, Huibin Zhang, Shibani Rana, Yide Hao, Amber D. Hatch, Lingchen Kong, Huan Kuang. (2025). Do intelligent tutoring systems benefit K-12 students? A meta-analysis and evaluation of heterogeneity of treatment effects in the U.S. https://arxiv.org/abs/2511.04997 [doi:10.1080/19345747.2026.2736856](https://doi.org/10.1080/19345747.2026.2736856)"
     author: Walter L. Leite, Huibin Zhang, Shibani Rana, Yide Hao, Amber D. Hatch, Lingchen Kong, Huan Kuang
     q: 3
     i: "?"

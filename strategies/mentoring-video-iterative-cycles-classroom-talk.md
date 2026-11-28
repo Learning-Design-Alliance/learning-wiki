@@ -17,7 +17,7 @@ sources:
 # Combine mentoring, video/audio self-evaluation, and iterative target-setting cycles to change classroom talk
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The intervention's professional development model combined three core strategies: "mentoring; video and audio recording for self-evaluation and development; and an iterative process of target-setting, implementation, recording, and review". Mentors organised planning and review sessions for each of the eleven cycles, playing and discussing video and audio footage as an essential part of the process, with mentoring intended as a peer relationship encouraging open, non-judgemental discussion. The report notes future research could differentiate the effects of these different elements.
@@ -39,8 +39,6 @@ The intervention's professional development model combined three core strategies
 
 ## Claims
 
-- [Most teachers felt longer than two terms was needed to embed Dialogic Teaching, so observed effect sizes may underestimate potential impact](../claims/dialogic-teaching-embedding-needs-longer-than-two-terms.md) [+W]
-- [Participating schools highly valued Dialogic Teaching, with teachers reporting positive effects on pupil engagement and confidence](../claims/dialogic-teaching-valued-engagement-confidence.md) [+W]
 
 ## Related Strategies
 

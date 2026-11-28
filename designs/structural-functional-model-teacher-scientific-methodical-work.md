@@ -17,7 +17,7 @@ sources:
 # Structural-functional model of managing teacher scientific-methodical work with five components
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article presents a structural-functional model of management of teacher scientific-methodical work grounded in project-target, systemic, activity-based and axiological approaches. As printed, "They are target -based, methodological, content, organizational and procedural, evaluation -resultative (Figure 1)". The target component aims at systematic improvement of teachers' scientific-methodical competence; the content component covers planning, motivation building, organization and control; the evaluation-resultative component has motivation-axiological, cognitive-activity and professionally-reflexive blocks.
@@ -40,7 +40,6 @@ The article presents a structural-functional model of management of teacher scie
 
 ### Claims
 
-- [Implementing the structural-functional model with a teacher training program produced relevant experimental-group outcomes while control-group outcomes remained unchanged](../claims/project-target-model-implementation-experimental-gains.md) [+W]
 
 ## Related Designs
 

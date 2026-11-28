@@ -49,6 +49,6 @@ Quasi-experimental pre-post study of 89 first-year psychology students; Student'
 - [The ARDESOS-DIAPROVE intervention significantly improved critical thinking skills, with higher PENCRISAL medians after intervention in the total score and all five factors](ardesos-diaprove-improves-pencrisal-scores.md)
 - [The relation between metacognition and critical thinking is bidirectional: metacognition improves thinking skills and vice versa](metacognition-ct-bidirectional-relation.md)
 - [Engagement in deep learning activities, as measured by NSSE's DEEP Learning scale, shows no statistically significant relationship with objectively measured critical thinking at the end of the first year](deep-learning-scale-no-caap-critical-thinking-relationship.md) — related
-- [Both instruction groups improved significantly in deductive, inductive and practical reasoning and in decision-making after the ARDESOS-based intervention](ardesos-factor-level-prepost-gains.md) — related
+- Both instruction groups improved significantly in deductive, inductive and practical reasoning and in decision-making after the ARDESOS-based intervention — related
 - [A four-week CoRT BREADTH training program was followed by statistically significant pre-to-post gains in university students' communication skills](cort-breadth-improves-communication-skills-pre-post.md) — related
 - [A structured 15-hour critical thinking foundation course improved first-year postgraduate trainees' median CT knowledge score from 17 to 23 out of 27](ct-foundation-course-median-knowledge-score-gain.md) — related

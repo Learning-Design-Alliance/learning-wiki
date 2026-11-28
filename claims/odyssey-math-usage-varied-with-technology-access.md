@@ -50,7 +50,5 @@ Implementation detail from the DiLeo (2007) cluster randomized trial. In two sch
 - [Students used their assigned ed-tech tools far below recommended levels, and usage declined over the summer](low-declining-summer-edtech-usage.md) — related
 - [Math gains from the CAL program occur in classrooms with at least an average of 35 minutes of practice per week](cal-gains-require-35-minutes-weekly-practice.md) — a broader claim this one bears on
 - [Treatment students substantively engaged with RM-CC5 across the school year and all treatment schools met the program's implementation intensity benchmarks, though engagement varied widely between schools and students](rm-cc5-student-engagement-implementation-fidelity.md) — related
-- [Students who met the recommended usage benchmark for i-Ready showed a statistically significant and educationally large advantage in mathematics proficiency](iready-fidelity-sample-significant-proficiency-advantage.md)
-- [Only about nine percent of students using the mathematics products met the providers' recommended usage benchmarks in year one](only-nine-percent-met-usage-benchmark-year-one.md)
 - [Most intervention teachers implemented CMP2 at levels consistent with publisher recommendations on class time and units completed](cmp2-implementation-fidelity.md) — related
 - [Treatment parents averaged eight weeks of intervention engagement, ranging from four to fifteen weeks](intervention-fidelity-eight-weeks-average.md) — related

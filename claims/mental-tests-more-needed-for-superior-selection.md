@@ -45,8 +45,8 @@ Expert judgment stated in the review without supporting data: "It strengthens th
 
 
 ## Related Claims
-- [In Root's study, superior children (IQ 135+ younger, 120+ older) excelled normal children on all administered tests](superior-children-excelled-normal-on-all-tests.md) — related
+- In Root's study, superior children (IQ 135+ younger, 120+ older) excelled normal children on all administered tests — related
 - [Root argues that no current tests measure the real basis of superior intelligence, which he holds consists of ability to suspend judgment, freedom from suggestibility, and a critical attitude](tests-do-not-measure-real-basis-of-superior-intelligence.md) — related
-- [Pupils designated accelerated by their teachers, or selected by age-grade criteria, score above grade standards on the alertness tests](accelerated-pupils-above-standard.md) — related
-- [Root's case histories characterize the superior child as having a good home and superior parents](superior-child-good-home-superior-parents.md) — related
+- Pupils designated accelerated by their teachers, or selected by age-grade criteria, score above grade standards on the alertness tests — related
+- Root's case histories characterize the superior child as having a good home and superior parents — related
 - [Application of the Stanford Revision to 1000 non-selected children found the intelligence quotient a valid expression of intelligence, practically no sex differences, and social status not a disturbing influence on mental-age estimates.](stanford-revision-1000-non-selected-children-iq-valid-no-sex-differences.md) — related

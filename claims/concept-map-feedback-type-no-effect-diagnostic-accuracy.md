@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: foster-2016
-    resource: "https://scholar.lib.vt.edu/ejournals/JTE/v28n1/"
-    title: "Foster, W. T., Shahhosseini, A. M., & Maughan, G. (2016). Advancing Diagnostic Skills for Technology and Engineering Undergraduates: A Summary of the Validation Data. Journal of Technology Education, 28(1). https://scholar.lib.vt.edu/ejournals/JTE/v28n1/"
+    resource: "https://doi.org/10.21061/jte.v28i1.a.1"
+    title: "Foster, W. T., Shahhosseini, A. M., & Maughan, G. (2016). Advancing Diagnostic Skills for Technology and Engineering Undergraduates: A Summary of the Validation Data. Journal of Technology Education, 28(1). https://scholar.lib.vt.edu/ejournals/JTE/v28n1/ [doi:10.21061/jte.v28i1.a.1](https://doi.org/10.21061/jte.v28i1.a.1)"
     author: "Foster, W. T., Shahhosseini, A. M., & Maughan, G."
     q: 2
     i: "?"
@@ -46,7 +46,7 @@ Quasi-experimental study of 130 junior and senior undergraduates randomized to f
 
 ## Related Claims
 - [Informing learners about the to-be-monitored cue before the problem-solving phase improves self-assessment accuracy compared with informing them only afterwards](inform-learners-before-problem-solving-improves-accuracy.md) — related
-- [The three groups were equivalent on EPT pre-test scores before the intervention](equivalent-pretest-scores-three-electricity-groups.md) — related
-- [Learners' metacognitive reading strategy type (global, problem-solving, or support) showed no statistically significant effect on reading test scores](reading-strategy-type-no-effect-test-scores.md) — related
+- The three groups were equivalent on EPT pre-test scores before the intervention — related
+- Learners' metacognitive reading strategy type (global, problem-solving, or support) showed no statistically significant effect on reading test scores — related
 - [Informing learners about the to-be-monitored cue before problem-solving did not affect mental effort or problem-solving performance (Experiment 1)](cue-timing-no-effect-effort-performance.md) — related
 - [Second-submission accuracy on the electrical grid problem was significantly lower than first-submission accuracy, the reverse of expectations](grid-problem-second-submission-lower-accuracy.md) — related

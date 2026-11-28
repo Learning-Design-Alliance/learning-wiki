@@ -19,7 +19,7 @@ sources:
 # Open Court Reading
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (2 causal), `q2`–`q3` · 2 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Open Court Reading© is a K–6 comprehensive reading curriculum published by McGraw-Hill Education that provides systematic literacy instruction, decodable texts, anthologies, workbooks, and teacher materials.
@@ -34,8 +34,6 @@ Open Court Reading© is a K–6 comprehensive reading curriculum published by Mc
 - [Open Court Reading© has potentially positive effects on comprehension for beginning readers in grades 1–3, with a small extent of evidence](../claims/open-court-reading-potentially-positive-comprehension.md) [+W]
 - [Open Court Reading© has potentially positive effects on general reading achievement for beginning readers, with a small extent of evidence](../claims/open-court-reading-potentially-positive-general-reading-achievement.md) [+W]
 - [The evidence base for Open Court Reading© is thin: of 185 identified studies, only two met WWC group design standards, and none met standards for alphabetics or reading fluency](../claims/open-court-reading-small-evidence-base-two-domains-uncovered.md) [~W]
-- [School-level assignment to the Open Court Reading (Imagine It!) curriculum does not produce a statistically significant impact on elementary students' reading achievement relative to business-as-usual control curricula in either study year](../claims/ocr-scale-up-no-significant-overall-reading-impact.md) [+M]
-- [OCR was implemented with adequate to high fidelity in treatment schools, with no evidence of contamination in control schools](../claims/ocr-adequate-high-fidelity-no-control-contamination.md) [+M]
 
 ## Related Products and Programmes
 -

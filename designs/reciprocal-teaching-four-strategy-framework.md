@@ -17,7 +17,7 @@ sources:
 # Reciprocal teaching as a four-strategy dialogue-based instructional framework
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article presents reciprocal teaching as an instructional activity grounded in Vygotsky's account of social interaction in classroom dialogue, developed by Palincsar and Brown. It is "a strategy that is based on the dialogue exchanged between the teacher and the students, among students and their peers", in which text is divided into sections and taught through four stages: "summarizing, posing questions, clarifying and predicting", conducted in small cooperative groups led by the teacher, who intervenes only when necessary. The study operationalised this framework in a teacher's guide for the experimental group.
@@ -39,8 +39,6 @@ The article presents reciprocal teaching as an instructional activity grounded i
 - question formation and prediction skills
 
 ### Claims
-- [Reciprocal Teaching Learning Outcomes Islamic Culture](../claims/reciprocal-teaching-learning-outcomes-islamic-culture.md) [+M]
-- [Reciprocal Teaching Attitudes Islamic Culture](../claims/reciprocal-teaching-attitudes-islamic-culture.md) [+M]
 
 ## Related Designs
 - 

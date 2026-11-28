@@ -45,6 +45,6 @@ Scheffe post hoc test comparing the accommodator cells (A1B1, n = 19 GI; A2B1, n
 
 
 ## Related Claims
-- [Students taught Basics of Political Science with the GI cooperative learning model achieved higher learning results than students taught with STAD](gi-higher-learning-results-than-stad-political-science.md) — a broader claim this one bears on
+- Students taught Basics of Political Science with the GI cooperative learning model achieved higher learning results than students taught with STAD — a broader claim this one bears on
 - [Assimilator-style students learned Basics of Political Science better with STAD than with GI](assimilators-higher-with-stad-than-gi.md) — related
 - [There is an interaction effect between cooperative learning model and Kolb learning style on learning results in Basics of Political Science](interaction-cooperative-model-learning-style-outcomes.md) — related

@@ -17,7 +17,7 @@ sources:
 # Prepare GSP activities beyond geometry and train teachers in dynamic geometry pedagogy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's recommendations for mathematics teachers, teacher-training institutions, and researchers: prepare GSP activities and sketches for other areas of mathematics, teach dynamic geometry software use in pre-service and in-service courses, increase computer lessons in teacher education, set up well-equipped computer laboratories, and allow group and teacher-guided class discussions so students engage in social interaction.
@@ -41,9 +41,6 @@ The article's recommendations for mathematics teachers, teacher-training institu
 
 ## Claims
 
-- [Seventh graders learning geometry with GSP dynamic geometry software scored significantly higher on a geometry achievement posttest than peers taught by traditional methods](../claims/gsp-dynamic-geometry-higher-posttest-achievement.md) [+W]
-- [GSP-taught students retained significantly more geometry learning one month after instruction than traditionally taught students](../claims/gsp-dynamic-geometry-higher-retention-one-month.md) [+W]
-- [Form Six students taught graph functions with Geometer's Sketchpad scored significantly higher on the post-test achievement measure than students taught by chalk and talk](../claims/gsp-post-test-achievement-significant.md) [+W]
 
 ## Related Strategies
 

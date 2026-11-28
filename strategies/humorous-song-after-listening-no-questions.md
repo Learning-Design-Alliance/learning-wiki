@@ -17,7 +17,7 @@ sources:
 # Play humorous songs immediately after regular course-material listening, without follow-up questioning, to keep learners relaxed
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The treatment procedure had learners listen to a humorous song for several minutes immediately after working on the course material's listening part. "The instructors were required not to ask any questions after the songs ended to be sure that the students were relaxed while listening to the songs." This no-questioning rule is the implementable core of the strategy: the song functions as a relaxed, enjoyable listening experience rather than a tested task.
@@ -40,8 +40,6 @@ The treatment procedure had learners listen to a humorous song for several minut
 
 ## Claims
 
-- [Humorous-song treatment shows no significant difference between EFL learners' immediate and delayed listening recall](../claims/humorous-song-immediate-delayed-recall-null.md) [~W]
-- [EFL learners who listened to humorous songs gained significantly on a listening comprehension test while a control group did not, though the groups were not compared directly](../claims/humorous-song-improves-efl-listening-comprehension.md) [+W]
 
 ## Related Strategies
 

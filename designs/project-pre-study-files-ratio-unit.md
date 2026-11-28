@@ -17,7 +17,7 @@ sources:
 # Project pre-study files guiding weekly group inquiry in the ratio, proportion and percentage unit
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The researchers prepared five project pre-study files, one for each sub-issue of the unit, containing research questions and thought-provoking router questions. Each file opened with the research issue of the week and closed with an individual 'What I have learned?' section, with group tasks, debate questions and everyday-life connections between. Groups of 4 or 5 students worked through one file per week over 7 weeks, presented projects in the final week, and the teacher guided groups and canalized them to proper resources.
@@ -41,8 +41,6 @@ The researchers prepared five project pre-study files, one for each sub-issue of
 - collaboration and learning-to-learn skills
 
 ### Claims
-- [Pbl Higher Posttest Achievement Ratio Proportion](../claims/pbl-higher-posttest-achievement-ratio-proportion.md) [+M]
-- [Pbl Improved Mathematics Attitudes](../claims/pbl-improved-mathematics-attitudes.md) [+M]
 
 ## Related Designs
 - 

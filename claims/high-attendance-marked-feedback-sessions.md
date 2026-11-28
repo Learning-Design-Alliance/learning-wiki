@@ -47,4 +47,4 @@ Observational attendance data from 264 Pathology students. Average attendance at
 ## Related Claims
 - [Participation in the Puzzle activity is higher when integrated into the regular academic schedule than when offered in ad hoc sessions](puzzle-participation-higher-in-regular-schedule.md) — related
 - [Attendance at offered SI sessions is low and highly variable: on average 2.3 of 7 sessions, with 29% never attending](si-attendance-low-variable.md) — related
-- [The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance)](gamification-higher-attendance-programming-course.md) — related
+- The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance) — related

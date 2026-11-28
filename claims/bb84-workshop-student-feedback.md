@@ -47,4 +47,4 @@ End-of-workshop surveys aggregated from 59 pre-university students over four run
 
 ## Related Claims
 - [Mean ratings for game length, difficulty, and gameplay cluster near the ideal midpoint, which the authors interpret as a balanced design](nicu-serious-game-balanced-design-ratings.md) — related
-- [Experimental-group students reported positive perceptions of AR, with highest scores for enjoyment (M = 4.44) and ease of use (M = 4.29)](positive-student-perceptions-ar-tam-questionnaire.md) — related
+- Experimental-group students reported positive perceptions of AR, with highest scores for enjoyment (M = 4.44) and ease of use (M = 4.29) — related

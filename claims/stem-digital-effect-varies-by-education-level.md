@@ -48,7 +48,7 @@ Moderator analysis of the 38 effect sizes by education level, reported in Table 
 - [The effect of computer-based teaching on academic success differs significantly by grade level, with the largest effect in secondary schools (ES = 1.31) and the smallest in primary schools (ES = .66)](cbt-effect-differs-by-grade-level-secondary-largest.md) — related
 - [The achievement effect of cooperative learning differs significantly across student grade levels, largest at university level (d+ = 1.33)](cooperative-learning-achievement-grade-moderator.md) — related
 - [The effect of learning stations differs significantly by education level, largest at primary level](learning-stations-effect-education-level-moderator.md) — related
-- [Academic achievement effects of STEM practices differ significantly by publication type and education level but not by lesson type](stem-achievement-moderators-publication-type-education-level.md) — related
+- Academic achievement effects of STEM practices differ significantly by publication type and education level but not by lesson type — related
 - [School level significantly moderates effects: AI-enabled personalized STEM education is more effective in junior and senior high school than in kindergarten](school-level-moderates-ai-stem-effects.md) — related
 - [AR effect sizes do not differ significantly across grade levels, although the descriptive undergraduate effect (0.839) exceeds high school (0.623) and primary (0.303)](ar-effect-grade-level-no-significant-difference.md) — related
 - [EdTech effects vary by school stage and subject, with science showing the largest subject-level effect (d = 0.893)](edtech-effects-vary-stage-subject.md) — related

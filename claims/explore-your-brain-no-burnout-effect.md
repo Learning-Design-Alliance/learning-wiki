@@ -45,8 +45,8 @@ Null result from the same linear mixed model analysis of the cluster RCT (Time �
 
 
 ## Related Claims
-- [No significant difference between STAC intervention and control groups in depression from baseline to 30-day follow-up](stac-depression-no-difference.md) — related
+- No significant difference between STAC intervention and control groups in depression from baseline to 30-day follow-up — related
 - [The level of reflection support (practice-only, grade comparison, or reflection prompts) did not differentially affect the improvement of secondary students' calibration accuracy over time](reflection-support-no-differential-calibration-gain.md) — related
-- [CALM participants improved in mindful observation compared to controls](calm-improves-mindful-observation.md) — related
+- CALM participants improved in mindful observation compared to controls — related
 - [The growth mindset intervention increased students' growth mindset endorsement directly after the intervention (d = .38) and at 1-year follow-up (d = .25) versus an active control.](explore-your-brain-mindset-gains-post-and-followup.md) — related
-- [Junior high students in both the STAC intervention and wait-list control groups increased knowledge and confidence to intervene in bullying, with no significant group difference, suggesting carry-over effects](stac-knowledge-confidence-increase-both-groups-carryover.md) — related
+- Junior high students in both the STAC intervention and wait-list control groups increased knowledge and confidence to intervene in bullying, with no significant group difference, suggesting carry-over effects — related

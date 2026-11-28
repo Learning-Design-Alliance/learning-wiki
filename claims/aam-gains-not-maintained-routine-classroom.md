@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: kayaoglu-2013
-    resource: "https://eric.ed.gov/?id=EJ1060386"
-    title: "Kayaoglu, M. N. & Caylak, N. (2013). What is needed for correct pronunciation: a model or a concern? Eurasian Journal of Educational Research, 53, 269-290. https://eric.ed.gov/?id=EJ1060386"
+    resource: "https://doi.org/10.14689/ejer.2013.53.15"
+    title: "Kayaoglu, M. N. & Caylak, N. (2013). What is needed for correct pronunciation: a model or a concern? Eurasian Journal of Educational Research, 53, 269-290. https://eric.ed.gov/?id=EJ1060386 [doi:10.14689/ejer.2013.53.15](https://doi.org/10.14689/ejer.2013.53.15)"
     author: "Kayaoglu, M. N. & Caylak, N."
     q: 2
     i: "?"

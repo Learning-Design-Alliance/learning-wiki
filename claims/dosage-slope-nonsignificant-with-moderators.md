@@ -80,11 +80,11 @@ Model 3 of the same meta-regression added instructional focus, outcome proximity
 - [Publication year and instructional duration do not significantly predict variation in small-group learning effect sizes in metaregression](metaregression-year-duration-nonsignificant-predictors.md) — reports the opposite
 - [Interventions providing more than 15 total hours significantly moderate mathematics outcomes for students with MD in grades 4–12](more-than-15-hours-moderates-math-outcomes.md) — related
 - [Intervention dosage (duration, frequency, intensity) shows no consistent association with app effect sizes](app-dosage-no-consistent-association.md) — related
-- [No moderator variable (intervention type, group size, grade level, implementer, hours of intervention) significantly explained variance in intervention effects, though moderator analyses were underpowered.](tier2-k3-no-significant-moderators-underpowered.md) — reports the opposite
+- No moderator variable (intervention type, group size, grade level, implementer, hours of intervention) significantly explained variance in intervention effects, though moderator analyses were underpowered. — reports the opposite
 - [Number of treatment sessions received was not associated with end-of-treatment performance](dosage-not-associated-with-outcomes.md) — related
 - [Dosage and preintervention language skills showed little moderation of vocabulary treatment effects](moderation-dosage-celf-small.md) — related
 - [Locomotor skill gains plateau after about 4 weeks of the high-dosage intervention, while object control gains continue between weeks 4 and 8](motor-intervention-dosage-plateau-pattern.md) — related
 - [Duration of the TPR intervention in weeks significantly predicts effect size, explaining 35% of the variance](tpr-intervention-duration-predicts-effect.md) — related
-- [Each year of City Connects dosage predicts small significant increases in grade 5 math, reading, writing, and effort scores](city-connects-dosage-predicts-grade-5-skill-gains.md) — related
-- [Additional time with comparison materials particularly improved students' conceptual and flexibility knowledge, not procedural knowledge](dosage-improves-conceptual-flexibility-knowledge.md) — a narrower finding that bears on this claim
+- Each year of City Connects dosage predicts small significant increases in grade 5 math, reading, writing, and effort scores — related
+- Additional time with comparison materials particularly improved students' conceptual and flexibility knowledge, not procedural knowledge — a narrower finding that bears on this claim
 - [FCI pre-test score is a significant predictor of rubric score, and treatment membership is no longer significant once FCI pre-score is controlled](fci-pre-predicts-rubric-score.md) — a narrower finding that bears on this claim

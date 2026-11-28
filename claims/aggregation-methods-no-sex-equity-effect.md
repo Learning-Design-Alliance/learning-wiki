@@ -46,7 +46,7 @@ Differential analysis of grade increases by sex (male vs female) across the four
 
 ## Related Claims
 - [Alternative midterm exam aggregation methods show no statistically significant differential benefit for B/H/M/N versus A/w students, leaving race-based grade gaps unchanged](aggregation-methods-no-race-equity-effect.md) — related
-- [Achievement differences favor females over males under both teaching conditions, with a small effect](tps-gender-difference-favor-females.md) — reports the opposite
+- Achievement differences favor females over males under both teaching conditions, with a small effect — reports the opposite
 - [Female bachelor's thesis students in pedagogy at one Norwegian university show systematically higher cumulative grade distributions than male students over a decade (N = 924)](female-higher-cumulative-grades-pedagogy-bachelor-thesis.md) — related
 - [Basic conclusions about male-female achievement gaps and changes in gaps as students progress through school may change when models account for test effort](male-female-gap-conclusions-sensitive-to-test-effort.md) — related
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related

@@ -17,7 +17,7 @@ sources:
 # Observational learning and self-regulated learning as the theoretical basis for role-based online peer assessment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article adopts observational learning and self-regulated learning as the theoretical basis for its online peer assessment activities, in which students act as reviewer, author, or both. As reviewers, students "provide suggestions based on evaluation criteria, inspect and learn from others via observational learning, and then make adjustments to their own work"; as authors, they receive peer feedback and revise. Peer feedback is treated as formative scaffolding, and the process is framed as developing self-observation and self-judgment sub-processes that help learners align behavior with performance goals.
@@ -39,8 +39,6 @@ The article adopts observational learning and self-regulated learning as the the
 - critical evaluation of peers' work
 
 ### Claims
-- [Reviewer Role Gains Exceed Author Role Late Rounds](../claims/reviewer-role-gains-exceed-author-role-late-rounds.md) [+M]
-- [Family Experience Moderates Mode Effectiveness](../claims/family-experience-moderates-mode-effectiveness.md) [+M]
 
 ## Related Designs
 - 

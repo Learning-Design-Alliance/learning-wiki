@@ -64,10 +64,10 @@ Post-Pre results from Table 2: the classroom-visualization group's small effect 
 
 
 ## Related Claims
-- [Undergraduates taught seasons with immersive planetarium visualizations show larger quiz gains (ES=0.696 Cont-Pre; ES=0.741 Post-Pre) than peers taught with the same visualizations on a flat classroom screen or with no visualizations](planetarium-seasons-larger-gains.md) — related
+- Undergraduates taught seasons with immersive planetarium visualizations show larger quiz gains (ES=0.696 Cont-Pre; ES=0.741 Post-Pre) than peers taught with the same visualizations on a flat classroom screen or with no visualizations — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — a broader claim this one bears on
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
-- [The planetarium group's Post-Pre gain advantage is robust against the classroom group but not against the small-n control group, whose wide confidence interval encompasses the planetarium CI](postpre-robustness-limits.md) — related
-- [Undergraduates taught Solar System moon content in an immersive fulldome planetarium retained a moderate gain (ES = 0.371) at delayed post-test, while non-immersive and no-visualization groups retained almost none](fulldome-immersion-greater-retention-moons.md) — related
+- The planetarium group's Post-Pre gain advantage is robust against the classroom group but not against the small-n control group, whose wide confidence interval encompasses the planetarium CI — related
+- Undergraduates taught Solar System moon content in an immersive fulldome planetarium retained a moderate gain (ES = 0.371) at delayed post-test, while non-immersive and no-visualization groups retained almost none — related
 - [All treatment groups showed positive gains immediately after instruction, followed by losses between the contemporaneous and post-instruction assessments](immediate-gains-then-decay-all-groups.md) — related
 - [A null-hypothesis test demonstrated, in a qualitative manner, benefits to undergraduate comprehension and retention when 3D printed models were used in an introductory nano-science and nano-technology classroom](3d-printed-models-qualitative-benefit-nano-classroom.md) — related

@@ -17,7 +17,7 @@ sources:
 # Offer pre-grading with corrective comments and resubmission before the due date, supported by an automated grader
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends letting students submit skill-teaching projects early, receiving prompt automated grading with comments that point to what needs correction (not the solution), and resubmitting for final grading before the due date. This implements the response-feedback-response cycle of behavioral learning theory, with rapid feedback assumed since "all projects were graded within 48 hours of submission". The authors note it is particularly valuable for online web-based courses that lack direct observation of learning during physical lab meetings.
@@ -43,10 +43,6 @@ The article recommends letting students submit skill-teaching projects early, re
 
 ## Claims
 
-- [In one course section with no comparison group, the instructor's grading time fell from before to after AGLS implementation, and the instructor required twelve assignments instead of five.](../claims/agls-reduced-grading-time-more-assignments.md) [+W]
-- [Across all assignments combined, the pre-grading group's hands-on-versus-multiple-choice score difference (5.72) exceeded the control group's (4.22), but not significantly](../claims/pre-grading-combined-means-nonsignificant.md) [~W]
-- [Pre-grading/resubmission was associated with a statistically significant learning difference only for the Excel Solver assignment, not for Access or Excel IF assignments](../claims/pre-grading-significant-only-excel-solver.md) [~W]
-- [Uptake of the pre-grading option was high but declined over the semester, from 85% on the first assignment to 70% on the last](../claims/pre-grading-uptake-high-declining.md) [~W]
 
 ## Related Strategies
 

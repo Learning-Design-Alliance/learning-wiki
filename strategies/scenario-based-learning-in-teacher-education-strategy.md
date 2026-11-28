@@ -17,7 +17,7 @@ sources:
 # Use scenario-based learning in teacher-education professional knowledge courses, with curricular activities fostering positive attitudes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend that "Scenario-based learning method is applicable in the professional knowledge courses at the institutions bringing up teachers", and that curricula be arranged to include activities helping preservice teachers develop positive attitudes toward teaching. They further propose future scenarios delivered via video, other methods beside scenario-based learning, longitudinal assessment of attitudes from the first grade, and research on why preservice teachers choose teaching and on socio-psychological variables other than attitudes.
@@ -38,9 +38,6 @@ The authors recommend that "Scenario-based learning method is applicable in the 
 
 ## Claims
 
-- [Preservice teachers' self-reported attitudes toward the teaching profession rose significantly from before to after participation in a scenario-based blended learning environment combined with teaching practice, in one uncontrolled pre-post study](../claims/scenario-blended-learning-positive-teaching-attitudes.md) [+W]
-- [Over the course, students proposed more comprehensive and practical solutions to increasingly complex scenarios, as rated by four examiners](../claims/scenario-solutions-improved-over-time.md) [+W]
-- [The share of preservice teachers resolved to perform the teaching profession rose from 81.1% before practice to 86.5% after it](../claims/teaching-intent-rose-81-to-865-percent.md) [+W]
 
 ## Related Strategies
 

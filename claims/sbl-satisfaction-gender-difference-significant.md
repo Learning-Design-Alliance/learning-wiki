@@ -45,6 +45,6 @@ Independent-samples t-test comparing third-year male and female students' satisf
 
 
 ## Related Claims
-- [Simulations benefited students regardless of gender or ethnicity, though females were more satisfied and minorities more engaged](vct-benefits-across-gender-ethnicity.md) — related
+- Simulations benefited students regardless of gender or ethnicity, though females were more satisfied and minorities more engaged — related
 - [Female participants report slightly higher overall retrospective CRM learning gains than male participants](gender-difference-retrospective-crm-gain.md) — related
 - [No significant difference in SBL satisfaction or challenge scores by year of education (p=0.62; p=0.99)](sbl-satisfaction-no-year-of-study-difference.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2013
 sources:
   - id: hall-and-mahoney-2013
-    resource: "https://eric.ed.gov/?id=EJ1073194"
-    title: "Carol Hall, Jamie Mahoney. (2013). Response To Intervention: Research And Practice. Contemporary Issues In Education Research, 6(3). https://eric.ed.gov/?id=EJ1073194"
+    resource: "https://doi.org/10.19030/cier.v6i3.7939"
+    title: "Carol Hall, Jamie Mahoney. (2013). Response To Intervention: Research And Practice. Contemporary Issues In Education Research, 6(3). https://eric.ed.gov/?id=EJ1073194 [doi:10.19030/cier.v6i3.7939](https://doi.org/10.19030/cier.v6i3.7939)"
     author: Carol Hall, Jamie Mahoney
     q: 2
     i: "?"

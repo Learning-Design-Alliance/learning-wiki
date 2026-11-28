@@ -45,6 +45,6 @@ Correlational analysis of BioWorld computer-trace data from the 20 groups: final
 
 
 ## Related Claims
-- [Grade-9 students using BioWorld significantly increased their confidence in their diagnosis from initial to final hypothesis](bioworld-confidence-increase-initial-to-final.md) — related
+- Grade-9 students using BioWorld significantly increased their confidence in their diagnosis from initial to final hypothesis — related
 - [Evidence elicitation relates positively to diagnostic accuracy and diagnostic efficiency](evidence-elicitation-relates-accuracy-efficiency.md) — related
-- [In BioWorld, expert-like initial problem representation and library use correlate with expert-like evidence collection and diagnostic-test ordering](bioworld-feature-use-expert-correlations.md) — related
+- In BioWorld, expert-like initial problem representation and library use correlate with expert-like evidence collection and diagnostic-test ordering — related

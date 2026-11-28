@@ -47,4 +47,4 @@ Classification experiments on the algebra Coursera course (Table 5) comparing LS
 
 ## Related Claims
 - [LSTM with HMM session-state features transfers to a different course, significantly outperforming SVM for a majority of configurations](lstm-hmm-features-generalize-across-courses.md) — related
-- [An LSTM-based strategy temporal analytics framework outperforms random forest, SVM, and majority-class baselines for stealth assessment predictive accuracy](lstm-strategy-temporal-analytics-outperforms-baselines.md) — related
+- An LSTM-based strategy temporal analytics framework outperforms random forest, SVM, and majority-class baselines for stealth assessment predictive accuracy — related

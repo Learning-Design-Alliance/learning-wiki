@@ -45,6 +45,6 @@ Semi-experimental pre-test post-test control-group study with 29 students per gr
 
 
 ## Related Claims
-- [Group learning produced significantly higher mathematics achievement than conventional teaching among rural grade-nine students after a 15-week intervention](group-learning-beats-conventional-math-rural-secondary.md) — related
+- Group learning produced significantly higher mathematics achievement than conventional teaching among rural grade-nine students after a 15-week intervention — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
-- [Experimental-group posttest means exceed control-group means on both implicit and explicit knowledge measures](adjusted-means-metalinguistic-feedback-esl.md) — related
+- Experimental-group posttest means exceed control-group means on both implicit and explicit knowledge measures — related

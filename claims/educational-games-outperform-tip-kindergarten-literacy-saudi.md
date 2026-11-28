@@ -45,6 +45,6 @@ Quasi-experimental study of 41 children (TIP group n=21, games group n=20) in a 
 
 
 ## Related Claims
-- [Both instructional programmes improved children's literacy performance from pre-test to post-test](both-programmes-improved-literacy-pre-post.md) — related
-- [The TIP and educational games groups were equivalent in prior literacy knowledge at pre-test](tip-games-groups-equivalent-pretest-literacy.md) — related
+- Both instructional programmes improved children's literacy performance from pre-test to post-test — related
+- The TIP and educational games groups were equivalent in prior literacy knowledge at pre-test — related
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — related

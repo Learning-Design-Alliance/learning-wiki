@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: delisio-2018
-    resource: "https://eric.ed.gov/?id=EJ1185372"
-    title: "Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372"
+    resource: "https://doi.org/10.58729/2167-3454.1069"
+    title: "Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372 [doi:10.58729/2167-3454.1069](https://doi.org/10.58729/2167-3454.1069)"
     author: "Delisio, L. A., Bukaty, C. A., & Taylor, M."
     q: 2
     i: "?"
@@ -46,4 +46,4 @@ Descriptive statistics for the three students with ASD due to small sample size.
 
 ## Related Claims
 - [The K-N-W-S graphic organizer intervention package did not produce statistically significant pretest-to-posttest gains in word problem solving for students with disabilities in the treatment group](knws-no-significant-gain-swd-treatment.md) — related
-- [TTPS intervention students improved their problem-solving performance from pretest to posttest while comparison students did not](ttps-improves-problem-solving-within-group.md) — related
+- TTPS intervention students improved their problem-solving performance from pretest to posttest while comparison students did not — related

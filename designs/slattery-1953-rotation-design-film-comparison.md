@@ -17,7 +17,7 @@ sources:
 # Rotation-design comparison of sound motion pictures and silent filmstrips in fifth-grade social studies
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 An experiment in which "The experimental population of 422 fifth-grade pupils from nine elementary schools of Rochester, New York, was set up in six divisions according to a rotation design." Divisions were equated on IQ, mental age, and initial test scores, and the rotation involved four sound motion pictures and four silent filmstrips, with participation consisting of reading verbal material aloud and answering script questions.
@@ -39,7 +39,6 @@ An experiment in which "The experimental population of 422 fifth-grade pupils fr
 ### Claims
 
 - [Silent filmstrips produced significantly higher mean gains than sound motion pictures, so sound and motion were not essential for maximum learning.](../claims/filmstrips-significantly-higher-gains-than-sound-motion-pictures.md) [+W]
-- [Pupils of all intelligence levels learned from filmstrips and sound motion pictures, with higher-intelligence pupils achieving correspondingly higher scores.](../claims/all-intelligence-levels-learn-from-films-and-filmstrips.md) [+W]
 - [Both sound motion pictures and silent filmstrips contributed to increased learning of fifth-grade social studies.](../claims/sound-pictures-and-filmstrips-increase-social-studies-learning.md) [+W]
 
 ## Related Designs

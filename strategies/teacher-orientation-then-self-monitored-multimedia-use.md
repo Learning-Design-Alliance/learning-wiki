@@ -17,7 +17,7 @@ sources:
 # Implement the multimedia package through teacher orientation followed by learner self-monitoring and self-evaluation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (3 causal), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article prescribes a sequence of classroom activities for using the package: the teacher first taught the operating system of the Interactive-Multimedia Package, students were stimulated to operate it, and problems were explained at the spot. Learners then received "A package was given to the students to learn the content in their own", with "Self-monitoring of the students was the liberated strategy used in it" and self-evaluation done by the learners themselves.
@@ -38,9 +38,6 @@ The article prescribes a sequence of classroom activities for using the package:
 
 ## Claims
 
-- [Post-test percentage scores rose on all eight tested communicative sub-skills under the multimedia package](../claims/per-skill-percentage-gains-multimedia-package.md) [+W]
-- [Percentage scores on all eight tested communicative skills were higher after the Interactive Multimedia Package than after conventional method](../claims/skill-wise-percentage-gains-multimedia-package.md) [+W]
-- [Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement](../claims/e-classroom-outperforms-conventional-teaching.md) [+W]
 
 ## Related Strategies
 

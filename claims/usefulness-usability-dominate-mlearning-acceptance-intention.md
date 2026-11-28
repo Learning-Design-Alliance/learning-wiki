@@ -48,4 +48,4 @@ Structural equation modeling of survey responses from 892 final-year students at
 - [Highly developed IT skills showed no evidence of influencing students' intention to accept m-learning](advanced-it-skills-no-effect-mlearning-acceptance.md) — related
 - [Fundamental IT proficiency is directly related to intention to accept m-learning, not mediated by perceived usability or usefulness](fundamental-it-skill-directly-predicts-mlearning-acceptance.md) — reports the opposite
 - [Sophisticated mobile proficiency mediates the effect of perceived usability and usefulness on intention to accept m-learning](mobile-proficiency-mediates-usability-usefulness-on-acceptance.md) — related
-- [Experimental-group students reported positive perceptions of AR, with highest scores for enjoyment (M = 4.44) and ease of use (M = 4.29)](positive-student-perceptions-ar-tam-questionnaire.md) — related
+- Experimental-group students reported positive perceptions of AR, with highest scores for enjoyment (M = 4.44) and ease of use (M = 4.29) — related

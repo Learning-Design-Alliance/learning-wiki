@@ -17,7 +17,7 @@ sources:
 # Use etymological elaboration in class instead of rote memorization of idioms
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on their findings, the authors recommend that "teachers of English use this technique in their classes and encourage students to use this helpful technique rather than asking them to memorize the idioms in a rote fashion". The strategy consists of presenting the origins of idioms and having learners work with them (e.g., matching idioms to origins) before or alongside meaning-focused practice.
@@ -38,8 +38,6 @@ Based on their findings, the authors recommend that "teachers of English use thi
 
 ## Claims
 
-- [Etymological elaboration improves EFL learners' comprehension of idioms](../claims/etymological-elaboration-improves-idiom-comprehension.md) [+W]
-- [Etymological elaboration improves EFL learners' one-week retention of idioms](../claims/etymological-elaboration-improves-idiom-retention.md) [+W]
 
 ## Related Strategies
 - 

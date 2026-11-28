@@ -17,7 +17,7 @@ sources:
 # Teach each topic with Glynn's step-by-step Teaching-With-Analogy (TWA) model using multiple concrete analogies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The experimental treatment applied Glynn's Teaching-With-Analogy model step by step to each topic, using six analogies drawn from the literature and developed from an analysis of science textbooks. Some analogies were demonstrated directly with tools such as train, aquarium, u-pipe and water circuits; others were drawn on the blackboard. Students were assisted to connect basic electricity concepts with the analogies through guiding questions, and afterwards the teacher re-explained similarities and differences between analog and target so students could re-organise incorrect connections.
@@ -40,8 +40,6 @@ The experimental treatment applied Glynn's Teaching-With-Analogy model step by s
 ## Claims
 
 - [Analogical instruction produced significantly higher electric concept achievement than traditional instruction in 11th-grade physics](../claims/analogical-instruction-higher-electric-concept-achievement.md) [+W]
-- [Analogical instruction had almost no effect on students' attitudes towards physics](../claims/analogical-instruction-no-attitude-effect.md) [~W]
-- [Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely](../claims/analogical-instruction-reduces-misconceptions-more.md) [+W]
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](../claims/analogy-strategy-improves-organic-chemistry-achievement.md) [+W]
 
 ## Related Strategies

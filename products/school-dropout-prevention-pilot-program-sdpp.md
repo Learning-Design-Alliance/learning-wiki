@@ -13,7 +13,7 @@ generated:
 # School Dropout Prevention Pilot Program (SDPP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A five-year USAID-funded, multi-country dropout-prevention programme piloted in Cambodia, India, Tajikistan, and Timor-Leste that uses attendance, performance, and teacher-observation data to identify at-risk students and provide case-managed support.
@@ -24,7 +24,6 @@ A five-year USAID-funded, multi-country dropout-prevention programme piloted in 
 
 ### Claims
 
-- [First follow-up findings were not yet available; results expected in early 2014](../claims/sdpp-first-followup-findings-pending.md) [~W]
 
 ## Related Products and Programmes
 

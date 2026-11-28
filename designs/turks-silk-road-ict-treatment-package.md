@@ -17,7 +17,7 @@ sources:
 # ICT treatment package for the Turks on the Silk Road unit: multimedia CD, documentaries, internet research and PowerPoint
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The experimental treatment was a five-week ICT-supported enactment of the 'Turks on the Silk Road' unit, the third unit of the Turkish 6th-grade social studies curriculum. The article states the teacher 'utilized a CD containing factual information about Turkish states' and that 'The CD contains drill and practice applications, digital historical maps and some simple (flash) simulations.' Documentaries covered nomadic life style, cultural artifacts and geographical terrain, and internet resources were used for pupil research.
@@ -37,8 +37,6 @@ The experimental treatment was a five-week ICT-supported enactment of the 'Turks
 - Historical, geographical and cultural knowledge of Turkish tribes' migration from Central Asia to Minor Asia, including values and skills in the unit
 
 ### Claims
-- [Ict Treatment Higher Achievement Post Test Social Studies](../claims/ict-treatment-higher-achievement-post-test-social-studies.md) [+M]
-- [Ict Treatment Attitude Effects Split](../claims/ict-treatment-attitude-effects-split.md) [~M]
 
 ## Related Designs
 - 

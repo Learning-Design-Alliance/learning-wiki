@@ -48,5 +48,5 @@ Quasi-experimental posttest comparison of 71 seventh-graders in three intact sch
 - [Jigsaw II and animations improved epistemological beliefs more than reading-writing-presentation](jigsaw-ii-animations-improve-epistemological-beliefs.md) — related
 - [Jigsaw II produced significantly higher retention of knowledge than both reading-writing-presentation and animations](jigsaw-ii-highest-knowledge-retention.md) — related
 - [Computer animations produced more positive attitude gains toward science than Jigsaw II and reading-writing-presentation](animations-most-positive-attitude-gains.md) — related
-- [The 5E instructional model enriched with animations produced higher seventh-grade achievement on the light unit than the 5E model enriched with cooperative learning and the 5E model alone](5e-animation-enrichment-beats-cooperative-and-control-on-achievement.md) — reports the opposite
+- The 5E instructional model enriched with animations produced higher seventh-grade achievement on the light unit than the 5E model enriched with cooperative learning and the 5E model alone — reports the opposite
 - [All three methods created positive attitudes toward science among students](all-three-methods-positive-attitudes.md) — related

@@ -12,7 +12,7 @@ generated:
 # Fairclough's framework of intertextuality types and reporting modes
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article adopts Fairclough's (1992) critical-discourse-analysis model, which distinguishes "manifest intertextuality" from "interdiscursivity or constitutive intertextuality", plus sequential, embedded, and mixed types, and four reporting modes (direct, indirect, free indirect, narrative report of speech act). The study operationalizes the model to classify vocabulary, structures, genres, reporting modes, and intertextuality types in ten reading passages and to structure the experimental instruction.
@@ -22,8 +22,6 @@ The article adopts Fairclough's (1992) critical-discourse-analysis model, which 
 - **Fairclough's framework of intertextuality types and reporting modes as an analytical model for reading passages**: The article adopts Fairclough's (1992) critical-discourse-analysis model, which distinguishes "manifest intertextuality" from "interdiscursivity or constitutive intertextuality", plus sequential, embedded, and mixed types, and four reporting modes (direct, indirect, free indirect, narrative report of speech act). The study operationalizes the model to classify vocabulary, structures, genres, reporting modes, and intertextuality types in ten reading passages and to structure the experimental instruction. (Khaghaninejad (2014))
 
 ### Claims
-- [Selected reading passages rely most heavily on free indirect reporting blended with narrative report of speech act](../claims/passages-rely-on-free-indirect-and-narrative-reporting.md) [+W]
-- [Embedded and mixed are the most frequent intertextuality types in the analyzed reading passages](../claims/embedded-mixed-intertextuality-most-frequent.md) [+W]
 
 ## Related Research Methods
 -

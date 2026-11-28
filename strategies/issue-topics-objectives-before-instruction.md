@@ -17,7 +17,7 @@ sources:
 # Issue students the topics and instructional objectives a day or two before instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that Literature-in-English teachers give students the topics to be learnt together with their instructional objectives before the lesson, so students can study ahead and work toward the stated objectives. In the study, "the treatment group was issued instructional objectives on each topic that was taught a day prior to the lesson". The author concludes this strategy enhanced achievement and that teachers can adopt it.
@@ -38,9 +38,6 @@ The article recommends that Literature-in-English teachers give students the top
 
 ## Claims
 
-- [In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students](../claims/gender-difference-prior-objectives-not-significant.md) [~W]
-- [Treatment-group students scored a mean of 70.12 versus 48.03 for conventionally taught students on the Literature-in-English Achievement Test](../claims/lat-descriptive-means-treatment-control.md) [+W]
-- [Prior knowledge of topics and instructional objectives before instruction raises Literature-in-English achievement more than conventional teaching](../claims/prior-objectives-raise-literature-achievement.md) [+W]
 
 ## Related Strategies
 

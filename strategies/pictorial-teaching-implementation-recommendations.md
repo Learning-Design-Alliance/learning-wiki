@@ -17,7 +17,7 @@ sources:
 # Implementation recommendations for adopting pictorial teaching at scale
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the findings, the authors propose steps for implementing pictorial teaching beyond a single classroom: teachers should receive "intensive training on how to implement pictorial teaching" before it becomes part of the curriculum; initiatives should be "complemented with support networks and ready-made materials"; and engagement with management is needed because adoption decisions are often made by administrators. They also suggest introducing phrasal verbs at elementary levels so students get used to them in context.
@@ -40,7 +40,6 @@ Based on the findings, the authors propose steps for implementing pictorial teac
 
 ## Claims
 
-- [Teaching phrasal verbs through pictures significantly improves pre-intermediate EFL learners' active application of phrasal verbs in speaking](../claims/pictures-improve-active-phrasal-verb-use-speaking.md) [+M]
 
 ## Related Strategies
 

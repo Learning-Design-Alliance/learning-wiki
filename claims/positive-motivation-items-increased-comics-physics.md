@@ -47,4 +47,4 @@ Pre/post five-point Likert survey of motivation and attitudes toward physics, ad
 ## Related Claims
 - [Perceived difficulty of learning physics decreased sharply after the comic-based workshops (\"I find it difficult to learn Physics\" 2.77 to 0.92)](perceived-difficulty-decreased-comics-physics.md) — related
 - [Agreement increased on two negative relevance items (\"I find nothing interesting in Physics classes\"; \"For me, studying Physics is a waste of time\"), contrary to the overall pattern](negative-relevance-items-increased-comics-physics.md) — related
-- [Students rated comic strips made with Pixton as original, motivating, and useful, and most wanted their continued use](students-rate-pixton-comics-original-motivating-useful.md) — related
+- Students rated comic strips made with Pixton as original, motivating, and useful, and most wanted their continued use — related

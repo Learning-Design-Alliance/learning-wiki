@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2026
 sources:
   - id: ismail-ahmad-2026
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/"
-    title: "Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/"
+    resource: "https://doi.org/10.1155/jonm/3985380"
+    title: "Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed. (2026). The Impact of High‐Fidelity Simulation and Curriculum Integration on Nursing Students’ Competence and Satisfaction: A Quasiexperimental Study. Journal of Nursing Management. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13140285/ [doi:10.1155/jonm/3985380](https://doi.org/10.1155/jonm/3985380)"
     author: Ismail Ahmad, Al-Modallal Hanan, Aldardeir Njoud, Gomma Nada, Eltohamy Nadia Abd ElHamed
     q: 2
     i: "?"

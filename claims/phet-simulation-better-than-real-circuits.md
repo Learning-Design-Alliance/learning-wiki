@@ -46,7 +46,7 @@ The article reports, citing Finkelstein et al. (2005), a large-scale college int
 
 ## Related Claims
 - [Simulations can supplement experiential learning where hands-on activities are absent](simulations-supplement-hands-on-physics.md) — a broader claim this one bears on
-- [Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone](combined-simulation-laboratory-beats-either-alone-electricity.md) — related
+- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
 - [A curriculum combining interactive lectures and homework using the PhET Photoelectric Effect simulation produced much greater learning than traditional or tutorial-supplemented instruction](phet-photoelectric-curriculum-exam-gains.md) — related
 - [Students spontaneously set their own challenges and take ownership when exploring PhET simulations](students-self-challenges-phet-sims-ownership.md) — related
 - [Misinterpretations of multimeter displays after building real circuits confused students and negatively affected performance, leading the author to reject the assumption that experimental skills need no explicit training](multimeter-misreading-hurts-real-experiment-performance.md) — related

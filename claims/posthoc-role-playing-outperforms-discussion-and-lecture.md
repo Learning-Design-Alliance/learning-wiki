@@ -45,7 +45,7 @@ Table 4 reports Tukey's post hoc tests for post-intervention clinical self-effic
 
 
 ## Related Claims
-- [Role-play was the most effective idiom-teaching mode, with effectiveness descending through movie, sentence-use, and definition modes](role-play-most-effective-idiom-teaching-mode.md) — related
+- Role-play was the most effective idiom-teaching mode, with effectiveness descending through movie, sentence-use, and definition modes — related
 - [Post hoc comparisons showed the experimental group outperformed the traditional group, and the control group outperformed the traditional group](tukey-experimental-beats-traditional-control-beats-traditional.md) — related
 - [Role-playing improves nursing students' clinical self-efficacy, producing a 55.7% improvement (p < 0.001, d = 1.55)](role-playing-improves-nursing-clinical-self-efficacy.md) — related
 - [Small group discussion improves nursing students' clinical self-efficacy, producing a 50.9% improvement (p = 0.02)](small-group-discussion-improves-nursing-self-efficacy.md) — related

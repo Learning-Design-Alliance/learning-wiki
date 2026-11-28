@@ -17,7 +17,7 @@ sources:
 # Teach video-based listening lessons through a three-phase preview–view–review task cycle
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article operationalizes Willis's task cycle as a three-step lesson routine for video listening. Step 1 preview uses "warm-up questions, brainstormed relevant vocabulary, and conducted other preview activities"; Step 2 plays the clip for general comprehension, replays for details, and uses the pause button as needed; Step 3 checks comprehension with yes/no, wh-, and inferential questions. It was applied across all ten experimental sessions.
@@ -38,7 +38,6 @@ The article operationalizes Willis's task cycle as a three-step lesson routine f
 
 ## Claims
 
-- [Audio-only listening instruction produced no statistically significant pre-to-post change in listening comprehension in the control group](../claims/audio-only-instruction-no-significant-gain.md) [+W]
 - [Iranian pre-intermediate EFL learners' listening comprehension scores rose significantly from pre-test to post-test after video-based tasks, in a within-group test with no between-group comparison reported](../claims/video-based-tasks-improve-listening-comprehension.md) [+W]
 
 ## Related Strategies

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2010
 sources:
   - id: spatariu-2010
-    resource: "https://eric.ed.gov/?id=EJ1102777"
-    title: "Spatariu, A., & Winsor, D. L. (2010). A Qualitative Perspective: Pre-Service Teachers Discuss Educational Technology Online. i-manager's Journal of School Educational Technology, 6(1). https://eric.ed.gov/?id=EJ1102777"
+    resource: "https://doi.org/10.26634/jsch.6.1.1259"
+    title: "Spatariu, A., & Winsor, D. L. (2010). A Qualitative Perspective: Pre-Service Teachers Discuss Educational Technology Online. i-manager's Journal of School Educational Technology, 6(1). https://eric.ed.gov/?id=EJ1102777 [doi:10.26634/jsch.6.1.1259](https://doi.org/10.26634/jsch.6.1.1259)"
     author: "Spatariu, A., & Winsor, D. L."
     q: 2
     i: "?"

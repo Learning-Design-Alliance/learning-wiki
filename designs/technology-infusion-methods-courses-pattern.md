@@ -17,7 +17,7 @@ sources:
 # Technology infusion into methods courses as an alternative to a stand-alone technology course
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 When a stand-alone educational technology course was eliminated, the program replaced it by purposely infusing "technology-integration assignments, objectives, and lessons into methods courses," aligned to the ISTE-T standards. By fall 2015, 16 methods courses across five programs had been infused. The approach places responsibility for teaching technology integration on content-methods instructors rather than educational-technology experts, supported by specialist PD.
@@ -38,8 +38,6 @@ When a stand-alone educational technology course was eliminated, the program rep
 - integrating technology into future classroom instruction
 
 ### Claims
-- [Tc Rate Tech Integration Preparation Below Efficacy Tap](../claims/tc-rate-tech-integration-preparation-below-efficacy-tap.md) [+M]
-- [Student Teaching Tech Use Four Categories](../claims/student-teaching-tech-use-four-categories.md) [+M]
 
 ## Related Designs
 - 

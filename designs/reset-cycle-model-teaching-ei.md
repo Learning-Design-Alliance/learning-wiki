@@ -17,7 +17,7 @@ sources:
 # RESET Cycle Model for teaching emotional intelligence online
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The RESET Cycle Model (Recognizing or regulating Emotions through Social and Emotional Team-based learning supported with mindfulness) is the article's proposed framework for teaching EI online. It begins with face-to-face introduction to team-based learning, mindfulness, and a Myers-Briggs workshop to build a foundation of knowledge. The cycle then alternates between online collaborative content workshops and online collaborative EI workshops, with new mindfulness instruction introduced face-to-face between each workshop. The article offers it as a potential foundation for a program to teach EI skills in higher education and organizational settings.
@@ -40,7 +40,6 @@ The RESET Cycle Model (Recognizing or regulating Emotions through Social and Emo
 - emotional intelligence skills including self-awareness, empathy, and emotional regulation
 
 ### Claims
-- [Online Ei Plus Mindfulness Significant Peer Growth](../claims/online-ei-plus-mindfulness-significant-peer-growth.md) [+M]
 
 ## Related Designs
 - 

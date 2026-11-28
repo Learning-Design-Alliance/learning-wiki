@@ -17,7 +17,7 @@ sources:
 # Use weekly email reminders and self-reported minutes-per-week categories to track engagement with pre- and post-course materials
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 3 studies (3 causal), `q2`–`q3` · 1 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 In the pilot, after "weekly email reminders to use the preparation materials", students reported how much they had used the app or notes, measured in categories of 0, approximately 10, 20, 30, 60, or ≥90 minutes per week. This longitudinal tracking enabled the correlation between app usage time and MC improvement. The authors themselves note the limitation that the reports were retrospective and suggest automatic recording of app usage as the better method.
@@ -41,7 +41,6 @@ In the pilot, after "weekly email reminders to use the preparation materials", s
 - [MC test improvement in the blended-learning group correlated significantly with time spent using the app](../claims/app-usage-time-correlates-mc-improvement.md) [+W]
 - [Time spent using the app versus course notes did not differ significantly between groups](../claims/app-versus-notes-usage-time-null.md) [~W]
 - [Most of the full third-year cohort reported reviewing the pre-module educational materials in advance each week (97%, 89.2%, and 91.7% in weeks one to three)](../claims/cohort-material-engagement-rates.md) [+W]
-- [Teachers used the comparison materials less than once a week on average, well below the requested twice-weekly dosage](../claims/low-implementation-fidelity-comparison-materials.md) [~W]
 
 ## Related Strategies
 

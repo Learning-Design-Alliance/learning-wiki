@@ -17,7 +17,7 @@ sources:
 # Project-Based Learning as a constructivist, student-centred vocabulary teaching method
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article describes PBL as "a teaching/learning approach which organizes students' learning activities around projects", introduced into second and foreign language education to reflect student-centred teaching principles and commonly associated with constructivist theory. It shifts the focus from teacher telling to learning by doing, uses real-life activities, and provides comprehensible input and output opportunities. In the study it was operationalised as group projects (4-5 learners) applying each week's six new lexical items and reporting them orally and in writing.
@@ -40,7 +40,6 @@ The article describes PBL as "a teaching/learning approach which organizes stude
 
 ### Claims
 - [Pbl Improves Efl Vocabulary Recall](../claims/pbl-improves-efl-vocabulary-recall.md) [+M]
-- [Pbl Improves Efl Vocabulary Retention](../claims/pbl-improves-efl-vocabulary-retention.md) [+M]
 
 ## Related Designs
 - 

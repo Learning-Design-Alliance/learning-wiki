@@ -17,7 +17,7 @@ sources:
 # Six-step procedure for applying inverse probability of treatment weighting to reduce selection bias in survey data
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 design), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article lays out an implementable workflow for IPTW with large-scale survey data: "(a) select covariates for the PS model, (b) estimate PSs, (c) check the overlap assumption and examine the overlap of PSs across groups, (d) calculate inverse probability of treatment weights, (e) check for extreme weights, and (f) assess balance of covariates across the two treatment groups." Steps were implemented in R, with balance evaluated using standardized mean differences against What Works Clearinghouse standards.
@@ -43,7 +43,6 @@ The article lays out an implementable workflow for IPTW with large-scale survey 
 
 ## Claims
 
-- [Inverse-probability weights for attrition, non-consent, and non-response improved validity only to the extent the missing-data assumptions held](../claims/attrition-nonresponse-weights-validity.md) [~W]
 - [Unmatched comparisons suggested increasingly aggressive NCLB treatment groups had higher mean PI gains, but these advantages mostly disappeared after matching, indicating selection bias](../claims/unmatched-gains-disappear-after-matching.md) [+W]
 
 ## Related Strategies

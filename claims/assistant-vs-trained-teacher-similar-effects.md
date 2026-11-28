@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2022
 sources:
   - id: vembye-2022
-    resource: "https://osf.io/ur2bs"
-    title: "Vembye, M. H., Weiss, F., & Bhat, B. H. (2022). The Effects of Co-Teaching and Related Collaborative Models of Instruction on Student Achievement: A Systematic Review and Meta-Analysis. https://osf.io/ur2bs"
+    resource: "https://doi.org/10.31222/osf.io/mq5v7"
+    title: "Vembye, M. H., Weiss, F., & Bhat, B. H. (2022). The Effects of Co-Teaching and Related Collaborative Models of Instruction on Student Achievement: A Systematic Review and Meta-Analysis. https://osf.io/ur2bs [doi:10.31222/osf.io/mq5v7](https://doi.org/10.31222/osf.io/mq5v7)"
     author: "Vembye, M. H., Weiss, F., & Bhat, B. H."
     q: 3
     i: "?"

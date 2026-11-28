@@ -19,7 +19,7 @@ sources:
 # Self-Regulated Strategy Development (SRSD)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 9 claims (8 for, 1 against) · 7 studies (3 causal, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 7 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (7 for, 1 against) · 6 studies (2 causal, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 2 of 6 report an effect size · 7 claims rest on one study
 
 ## Description
 Self-Regulated Strategy Development is a structured instructional framework developed by Karen Harris and Steven Graham for teaching academic strategies and self-regulation skills, especially in writing and other achievement domains.
@@ -36,7 +36,6 @@ Self-Regulated Strategy Development is a structured instructional framework deve
 - [French fourth- and fifth-graders who received SRSD instruction produced higher-quality stories than matched peers who received regular writing instruction](../claims/srsd-improves-french-pupils-story-quality.md) [+M]
 - [SRSD instruction improved students' accuracy in self-evaluating their texts' quality, although overestimation persisted](../claims/srsd-improves-monitoring-accuracy-overestimation-persists.md) [+M]
 - Students who lack strategic persistence benefit from the self-regulation component, which builds task engagement and ownership [autonomy-supports-intrinsic-motivation](../claims/autonomy-supports-intrinsic-motivation.md) [+M]
-- [SRSD combined with memorable experiences produced a large, statistically significant improvement in extended writing for pupils predicted Level 3 or insecure Level 4 at the primary-secondary transition](../claims/srsd-memorable-experiences-improve-transition-writing.md) [+M]
 - [SRSD for POW + TREE instruction increases the total number of persuasive elements written by Grade 5–6 rural students compared with business-as-usual control](../claims/srsd-pow-tree-increases-persuasive-elements-rural.md) [+M]
 - [The largest SRSD effects in rural Grade 5–6 classrooms are for writing reasons and explanations, with smaller effects for topic and ending sentences](../claims/srsd-largest-effects-reasons-explanations.md) [+M]
 

@@ -48,13 +48,13 @@ Independent-sample t-test comparing post-test scores of the 10 male and 15 femal
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Female students used the application more and learned more vocabulary, while male students scored higher on performance rating and posttest](gender-differences-english-app-usage.md) — related
-- [Male students taught with the Target-Task Model significantly outperformed female students on the PTCE](target-task-gender-difference-males-outperform.md) — related
-- [No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method](no-gender-difference-organic-chemistry-achievement.md) — reports the opposite
+- Female students used the application more and learned more vocabulary, while male students scored higher on performance rating and posttest — related
+- Male students taught with the Target-Task Model significantly outperformed female students on the PTCE — related
+- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — reports the opposite
 - [Task-based teaching of technical vocabulary produces significantly better post-test performance than traditional translation-based teaching in Iranian ESP courses](tblt-beats-traditional-esp-vocabulary.md) — related
 - [No significant difference in vocabulary achievement between male and female young learners learning vocabulary through games](no-gender-difference-game-based-vocabulary-learning.md) — reports the opposite
-- [Male and female clicker users did not differ significantly in ESP post-test scores, but only males improved significantly from pre-test to post-test](gender-differences-clicker-esp-gains.md) — related
-- [The female class section scored significantly higher than the male section on all four writing aspects of the post-test after WhatsApp-based instruction, though not on the total score; sex and class section coincide, so the difference cannot be attributed to gender](females-outperform-males-whatsapp-writing-posttest.md) — related
+- Male and female clicker users did not differ significantly in ESP post-test scores, but only males improved significantly from pre-test to post-test — related
+- The female class section scored significantly higher than the male section on all four writing aspects of the post-test after WhatsApp-based instruction, though not on the total score; sex and class section coincide, so the difference cannot be attributed to gender — related
 - [Gender differences in learning success differ by method: favoring females in Laban Section III and males throughout the traditional group](gender-differences-by-method.md) — related
 - [Female players significantly outperform male players on tutorial scores even though males play more games per day](females-outperform-males-tutorial-scores.md) — reports the opposite
 - [Secondary students' expectations of educational games differ by gender](gender-differences-game-expectations-secondary.md) — related

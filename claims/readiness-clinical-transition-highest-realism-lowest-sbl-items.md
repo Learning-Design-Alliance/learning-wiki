@@ -47,7 +47,7 @@ Descriptive statistics from the combined dataset of 44 students across both inst
 ## Related Claims
 - [Dental students hold overall positive perceptions of simulation-based learning in oral radiology, with a combined mean of 4.27 on a 5-point Likert scale](dental-students-positive-perceptions-sbl-oral-radiology.md) — a broader claim this one bears on
 - [No statistically significant gender differences were found in students' perceptions of SBL in oral radiology](no-gender-differences-sbl-perceptions-oral-radiology.md) — related
-- [Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest](positive-perception-preclinical-maternity-simulation.md) — related
+- Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
 - [First-year nursing students reported moderate-to-high readiness for clinical practice, highest for recognition of the practice area](readiness-moderate-high-recognition-area-highest.md) — related
 - [Nurse interns feel most ready in clinical problem solving and least ready in trials and tribulations](readiness-domain-profile-clinical-problem-solving-highest.md) — related
 - [Team-based learning and simulation receive the highest mean preference ratings among preclinical instructional methods](tbl-simulation-highest-rated-preclinical-methods.md) — related

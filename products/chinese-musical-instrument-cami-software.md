@@ -13,7 +13,7 @@ generated:
 # Chinese Musical Instrument CAMI software
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Flash-based computer-assisted learning package developed by Lou et al. for teaching vocational senior high school students to recognize and understand Chinese musical instruments, their classification, structure, performance, tuning, and related stories and comparisons.
@@ -22,8 +22,6 @@ A Flash-based computer-assisted learning package developed by Lou et al. for tea
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course](../claims/cami-superior-traditional-narrative-chinese-instruments.md) [+M]
-- [Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction](../claims/cami-learning-satisfaction-chinese-instruments.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -13,7 +13,7 @@ generated:
 # KERMIT
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 KERMIT is a knowledge-based intelligent tutoring and problem-solving environment developed by Pramuditha Suraweera for university students practising conceptual database design with the Entity-Relationship data model.
@@ -24,10 +24,7 @@ KERMIT is a knowledge-based intelligent tutoring and problem-solving environment
 
 ### Claims
 
-- [Constraint-Based Modelling can support students learning open-ended design tasks, not only procedural domains](../claims/cbm-supports-design-tasks.md) [+W]
 - [KERMIT observes students' actions and adapts to their knowledge and learning abilities](../claims/kermit-adapts-to-student-actions.md) [+W]
-- [Students enjoyed KERMIT's adaptability and found it a valuable asset to their learning](../claims/kermit-students-enjoyed-adaptability.md) [+W]
-- [KERMIT was effective in two evaluation studies with university database-course students](../claims/kermit-evaluation-studies-effective.md) [+W]
 
 ## Related Products and Programmes
 

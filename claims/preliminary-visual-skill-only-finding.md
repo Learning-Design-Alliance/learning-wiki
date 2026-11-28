@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2019
 sources:
   - id: nurwijayanti-2019
-    resource: "https://jme.ejournal.uns.ac.id/index.php/jme"
-    title: "Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme"
+    resource: "https://doi.org/10.22342/jme.10.1.5380.103-116"
+    title: "Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme [doi:10.22342/jme.10.1.5380.103-116](https://doi.org/10.22342/jme.10.1.5380.103-116)"
     author: "Nurwijayanti, A., Budiyono, & Fitriana, L."
     q: 2
     i: "?"

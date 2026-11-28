@@ -62,12 +62,12 @@ Confirmatory RQ2 subgroup analyses of the MCIS RCT: students divided into four G
 - [No significant gender differences in CTAT performance within either educational pathway](no-gender-differences-ctat-performance.md) — related
 - Experimental groups differed significantly on prior VR experience and gender composition, which were used as covariates — related
 - [The blended learning treatment effect on reading scores did not differ as a function of grade](core5-treatment-effect-uniform-across-grades.md) — related
-- [Treatment and gender do not interact significantly in their effect on mathematics achievement](no-treatment-gender-interaction-mathematics-achievement.md) — related
+- Treatment and gender do not interact significantly in their effect on mathematics achievement — related
 - [Small group size functions as a manipulable proxy for treatment intensity in early mathematics interventions, though its intensity advantage did not improve outcomes in this trial](group-size-as-treatment-intensity-proxy.md) — related
-- [Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction](pictorial-story-effect-no-gender-or-interaction-difference.md) — related
-- [Female students score significantly higher than male counterparts in the experiment group, but show no differential experiment-class gains in regression](female-students-significantly-higher-experiment-group.md) — related
+- Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction — related
+- Female students score significantly higher than male counterparts in the experiment group, but show no differential experiment-class gains in regression — related
 - [Age and gender showed no significant effects on performance in the sample, though the authors call for exploration of their combined effect with a larger sample](age-gender-no-significant-effects-infant-sample.md) — related
-- [No significant interaction between gender and ability level on achievement under reflective inquiry](no-gender-ability-interaction-reflective-inquiry.md) — related
+- No significant interaction between gender and ability level on achievement under reflective inquiry — related
 - [Blended learning treatment showed no significant reading achievement advantage over face-to-face instruction for sixth-grade ELA students](blended-learning-no-reading-achievement-advantage-middle-school.md) — related
 - [No significant difference in recall between video podcast and live lecture holds across topics, genders and prior academic performance subgroups](recall-equivalence-robust-across-subgroups.md) — related
 - [The peer assessment effect was homogeneous: no subgroup differences by gender, race, prior coursework, class year or aptitude](peer-assessment-effect-homogeneous-across-subgroups.md) — related

@@ -46,6 +46,6 @@ Descriptive classification of the 36 primary-study effect sizes in Table 2. The 
 
 ## Related Claims
 - [Creativity-based learning applications show a large, positive pooled effect on students' academic achievement (ES = 0.850)](cbl-large-positive-effect-academic-achievement.md) — related
-- [Creative drama method has a very large positive effect on Social Studies course achievement in favor of experimental groups (random-effects d = 1.171)](creative-drama-large-positive-effect-social-studies-achievement.md) — related
-- [Augmented reality applications in education have a medium positive average effect (ES=0.677) on student outcomes according to a random effects meta-analysis](ar-applications-education-medium-positive-effect.md) — related
-- [STEM educational practices have a moderate positive effect on students' academic achievement compared with traditional teaching (REM ES = 0.442)](stem-practices-moderate-academic-achievement-effect.md) — related
+- Creative drama method has a very large positive effect on Social Studies course achievement in favor of experimental groups (random-effects d = 1.171) — related
+- Augmented reality applications in education have a medium positive average effect (ES=0.677) on student outcomes according to a random effects meta-analysis — related
+- STEM educational practices have a moderate positive effect on students' academic achievement compared with traditional teaching (REM ES = 0.442) — related

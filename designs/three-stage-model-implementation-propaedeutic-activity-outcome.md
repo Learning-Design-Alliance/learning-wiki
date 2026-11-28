@@ -17,7 +17,7 @@ sources:
 # Three-stage implementation of the model: propaedeutic, activity-based, and outcome-correction
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The method of implementing the structural-functional model for teachers' professional development proceeds through three stages. At the propaedeutic stage the authors "defined the targets, objectives, methods of data collection, the evaluation criteria of teachers scientific and methodical work" and provided primary evaluation. At the activity-based stage the model content was introduced and teachers took part in the training program with monitoring. The outcome-correction stage analyzed monitoring data and corrected indicators, program content, organizational forms and monitoring tools.
@@ -39,7 +39,6 @@ The method of implementing the structural-functional model for teachers' profess
 
 ### Claims
 
-- [Implementing the structural-functional model with a teacher training program produced relevant experimental-group outcomes while control-group outcomes remained unchanged](../claims/project-target-model-implementation-experimental-gains.md) [+W]
 
 ## Related Designs
 

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: sun-and-wu-2015
-    resource: "http://www.oeconsortium.org/about-oec/"
-    title: "Sun and Wu. (2015). Analysis of Learning Achievement and Teacher–Student Interactions in Flipped and Conventional Classrooms. http://www.oeconsortium.org/about-oec/"
+    resource: "https://doi.org/10.19173/irrodl.v17i1.2116"
+    title: "Sun and Wu. (2015). Analysis of Learning Achievement and Teacher–Student Interactions in Flipped and Conventional Classrooms. http://www.oeconsortium.org/about-oec/ [doi:10.19173/irrodl.v17i1.2116](https://doi.org/10.19173/irrodl.v17i1.2116)"
     author: Sun and Wu
     q: 1
     i: "?"
