@@ -106,7 +106,7 @@ UNIVERSES = {
         "source": "openalex",
         "query": ("primary_location.source.id in eval/screening/openalex-venues.json, "
                   "primary_topic.subfield.id:3304|3204, type:article, has_doi, is_oa, language:en, "
-                  "publication_year > 2004, cited_by_count > 9; title+abstract match OPENALEX_DESIGN"),
+                  "publication_year 2005 on (one query a year), cited_by_count > 9; title+abstract match OPENALEX_DESIGN"),
         "note": "OpenAlex articles in the 100 journals the wiki cites most, on education or educational "
                 "psychology, English, open access, cited 10+ times, naming a synthesis or a trial",
     },
@@ -268,39 +268,50 @@ def build_pmc(spec):
 
 
 def build_openalex(spec):
-    """Page through the OpenAlex filter with a cursor; keep works whose title or abstract names a design."""
+    """Page through the OpenAlex filter one publication year at a time; keep works whose title or abstract
+    names a design. Cursor paging past the first page needs an API key since late 2026, and page numbers
+    stop at 10,000 results a query, so each year is its own query (the largest year is well under that)."""
     import openalex
     venues = "|".join(v["id"] for v in json.loads(OPENALEX_VENUES.read_text(encoding="utf-8")))
-    flt = (f"primary_location.source.id:{venues},primary_topic.subfield.id:3304|3204,type:article,has_doi:true,"
-           "is_oa:true,language:en,publication_year:>2004,cited_by_count:>9")
-    members, cursor, seen = [], "*", 0
-    while cursor:
-        data = openalex.get("/works", {"filter": flt, "per-page": 200, "cursor": cursor,
-                                       "select": "id,doi,title,publication_year,authorships,abstract_inverted_index,"
-                                                 "best_oa_location,type"})
-        if not data or data.get("error"):
-            sys.exit("OpenAlex could not be read; nothing written")
-        for w in data.get("results", []):
-            seen += 1
-            inv = w.get("abstract_inverted_index") or {}
-            words = sorted(((pos, word) for word, ps in inv.items() for pos in ps))
-            abstract = " ".join(word for _, word in words)
-            title = " ".join((w.get("title") or "").split())
-            if not title or not OPENALEX_DESIGN.search(f"{title} {abstract}"):
-                continue
-            doi = openalex.clean_doi(w.get("doi"))
-            oa = openalex.open_copy(w) or {}
-            wid = w["id"].rsplit("/", 1)[-1]
-            members.append({
-                "id": f"oa-{wid.lower()}", "title": title, "year": w.get("publication_year"), "doi": doi or None,
-                "ptype": w.get("type") or "", "abstract": abstract,
-                "authors": ", ".join((a.get("author") or {}).get("display_name", "") for a in (w.get("authorships") or [])[:6]) or "et al.",
-                "url": f"https://doi.org/{doi}" if doi else w["id"], "fetch_url": oa.get("url") or f"https://doi.org/{doi}",
-                # an open PDF is fetched as such; anything else through the DOI, with the open-copy fallback
-                "fetch_source": "oa" if oa.get("pdf") else "web",
-            })
-        cursor = (data.get("meta") or {}).get("next_cursor")
-        time.sleep(0.2)
+    base = (f"primary_location.source.id:{venues},primary_topic.subfield.id:3304|3204,type:article,has_doi:true,"
+            "is_oa:true,language:en,cited_by_count:>9")
+    members, seen = [], 0
+    for year in range(2005, date.today().year + 1):
+        flt = f"{base},publication_year:{year}"
+        page, count = 1, None
+        while True:
+            data = openalex.get("/works", {"filter": flt, "per-page": 200, "page": page,
+                                           "select": "id,doi,title,publication_year,authorships,abstract_inverted_index,"
+                                                     "best_oa_location,type"})
+            if not data or data.get("error"):
+                sys.exit(f"OpenAlex could not be read ({year}, page {page}); nothing written")
+            count = (data.get("meta") or {}).get("count", 0)
+            if count > 10000:
+                sys.exit(f"{year} has {count} works, past OpenAlex's 10,000 a query; split the year")
+            results = data.get("results", [])
+            for w in results:
+                seen += 1
+                inv = w.get("abstract_inverted_index") or {}
+                words = sorted(((pos, word) for word, ps in inv.items() for pos in ps))
+                abstract = " ".join(word for _, word in words)
+                title = " ".join((w.get("title") or "").split())
+                if not title or not OPENALEX_DESIGN.search(f"{title} {abstract}"):
+                    continue
+                doi = openalex.clean_doi(w.get("doi"))
+                oa = openalex.open_copy(w) or {}
+                wid = w["id"].rsplit("/", 1)[-1]
+                members.append({
+                    "id": f"oa-{wid.lower()}", "title": title, "year": w.get("publication_year"), "doi": doi or None,
+                    "ptype": w.get("type") or "", "abstract": abstract,
+                    "authors": ", ".join((a.get("author") or {}).get("display_name", "") for a in (w.get("authorships") or [])[:6]) or "et al.",
+                    "url": f"https://doi.org/{doi}" if doi else w["id"], "fetch_url": oa.get("url") or f"https://doi.org/{doi}",
+                    # an open PDF is fetched as such; anything else through the DOI, with the open-copy fallback
+                    "fetch_source": "oa" if oa.get("pdf") else "web",
+                })
+            if len(results) < 200 or page * 200 >= count:
+                break
+            page += 1
+            time.sleep(0.2)
     print(f"{seen} OpenAlex works read; {len(members)} name a synthesis or a trial", flush=True)
     return members
 
