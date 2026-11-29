@@ -29,4 +29,4 @@ Task analysis (TA) is described by the article as "a systematic qualitative and 
 
 ## Key Sources
 - Dgedge Martinho, Mendoza Angel, Necochea Edgar, Bossemeyer Debora, Rajabo Maharifa, Fullerton Judith. (2014). Assessment of the nursing skill mix in Mozambique using a task analysis methodology. Human Resources for Health. https://doi.org/10.1186/1478-4491-12-5
-- Bedny, G. Z., & Harris, S. R. (2005). The Systemic-Structural Theory of Activity: Applications to the Study of Human Work. Mind, Culture and Activity, 12(2), 128-147. https://portal.issn.org/resource/ISSN/1074-9039
+- Bedny, G. Z., & Harris, S. R. (2005). The Systemic-Structural Theory of Activity: Applications to the Study of Human Work. Mind, Culture and Activity, 12(2), 128-147. https://portal.issn.org/resource/ISSN/1074-9039. [doi:10.1207/s15327884mca1202_4](https://doi.org/10.1207/s15327884mca1202_4)

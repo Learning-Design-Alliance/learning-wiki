@@ -64,4 +64,4 @@ The article recommends that "PoBL strat egy as a pedagogical approach should be 
 -
 
 ## Key Sources
-- Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects of Project-based Learning Strategy on Self-directed Learning Skills of Educational Technology Students. Contemporary Educational Technology, 4(1), 15-29. https://eric.ed.gov/?id=EJ1105523
+- Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects of Project-based Learning Strategy on Self-directed Learning Skills of Educational Technology Students. Contemporary Educational Technology, 4(1), 15-29. https://eric.ed.gov/?id=EJ1105523. [doi:10.30935/cedtech/6089](https://doi.org/10.30935/cedtech/6089)

@@ -53,3 +53,5 @@ Benchmark evaluation of both fitted memory models on data from February 2019 to 
 - [The power function systematically predicts implausibly fast asymptotic response times](power-function-implausible-asymptotes.md) — related
 - [Forgetting across recall, recognition, and animal memory tasks is best described by a simple power function of time relative to five alternatives](forgetting-follows-power-function.md) — reports the opposite
 - [In short-term free recall of words, the power function fit the forgetting curve best (98.0% variance accounted for)](word-recall-power-function-fit.md) — reports the opposite
+- [Bayesian model selection favoring the power function of forgetting under both explicit and implicit instructions](bayesian-model-selection-favors-power-forgetting-function.md) — related
+- [Empirical forgetting functions are accurately described by power and logarithmic forms but poorly by the exponential, implying an ever-decreasing proportional rate of decay](forgetting-functions-power-law-not-exponential.md) — reports the opposite

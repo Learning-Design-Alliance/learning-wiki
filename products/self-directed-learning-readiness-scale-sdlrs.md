@@ -45,7 +45,7 @@ A 41-item self-report assessment developed by Fisher et al. to measure higher-ed
 - [Generative AI Assessment Literacy Scale (GAA-LS)](generative-ai-assessment-literacy-scale-gaa-ls.md)
 
 ## Key Sources
-- Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects of Project-based Learning Strategy on Self-directed Learning Skills of Educational Technology Students. Contemporary Educational Technology, 4(1), 15-29. https://cedtech.net
+- Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects of Project-based Learning Strategy on Self-directed Learning Skills of Educational Technology Students. Contemporary Educational Technology, 4(1), 15-29. https://cedtech.net. [doi:10.30935/cedtech/6089](https://doi.org/10.30935/cedtech/6089)
 - Chikeme Paulina Chigwara, Ihudiebube-Splendor Chikaodili Ndidiamaka, Ogbonnaya Ngozi Phoebe, Mbadugha Chisom Joy, Elodi Laurentia Onyinye. (2024). Flipped classroom model versus conventional teaching method: effects on nursing students’ self-directed learning readiness in a research methodology course. Pan African Medical Journal. https://doi.org/10.11604/pamj.2024.47.70.38359
 - Kim S, Yang Eunbae B. (2020). Does group cohesion foster self-directed learning for medical students? A longitudinal study. BMC Medical Education. https://doi.org/10.1186/s12909-020-1962-7
 - Monroe Katherine S. (2016). The relationship between assessment methods and self-directed learning readiness in medical education. International Journal of Medical Education, 7:75-80. https://doi.org/10.5116/ijme.56bd.b282

@@ -113,7 +113,7 @@ Program of controlled experiments in the author's lab comparing concise versus e
 | [Lenzner et al. 2013](https://doi.org/10.1007/s11251-012-9256-z) | q3 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | [González et al. 2019](https://doi.org/10.14742/ajet.4577) | q3 · causal · r2 | i1 · small effect, η²=.04 (Study 1) | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | Garner et al. 1992 | q2 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
-| Sanchez and Wiley 2006 | q3 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
+| [Sanchez and Wiley 2006](https://doi.org/10.3758/bf03193412) | q3 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | Merging Cognitive Science and Curriculum to Strengthen Middle School Math 2014 | q1 · design · r1 | i? | [A WestEd research bulletin reports a curriculum revision that replaced a decorative photog](decorative-images-distract-from-math-problems.md) (supports) |
 | Nist 1985 | q3 · causal · r? | i3 · large effect, η² = .21; i2 · medium effect, η² = .12 | [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) (supports) |
 <!-- synthesis:end -->

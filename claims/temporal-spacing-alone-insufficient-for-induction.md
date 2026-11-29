@@ -49,3 +49,4 @@ In the same 88-subject Experiment 1, the Temporal Spaced condition matched the I
 - [When exemplars are already interleaved, larger temporal spacing between same-category exemplars yields better inductive learning than smaller spacing](larger-spacing-better-interleaved-induction.md) — related
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — related
 - [When trivia questions space out exemplars, spacing and interleaving are subadditive: interleaving beats blocking only with contiguous presentation, and spacing helps blocked but not interleaved study](spacing-interleaving-subadditive-interaction.md) — related
+- [The interleaving effect persists when spacing is controlled, indicating it is not merely a spacing effect](interleaving-effect-persists-when-spacing-controlled.md) — related

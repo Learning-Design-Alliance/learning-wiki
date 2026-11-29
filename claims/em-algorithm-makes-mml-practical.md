@@ -49,3 +49,4 @@ The article's abstract states the central computational contribution: MML estima
 - [The EM-based MML procedure covers item-response models with more than one latent dimension](em-mml-covers-multidimensional-models.md) — a narrower finding that bears on this claim
 - [Empirically characterizing the ability distribution avoids arbitrary assumptions about its form](empirical-ability-distribution-avoids-assumptions.md) — related
 - [Full information MML estimation of a multidimensional IRT model with a second-order dimension also requires only two-dimensional integrals](mml-second-order-dimension-two-dimensional-integrals.md) — a narrower finding that bears on this claim
+- [The EM algorithm for the DINA model provides accurate parameter estimates in simulation, with estimated standard errors faithfully reflecting the variability of the estimates across samples.](em-algorithm-dina-accurate-parameter-estimates.md) — a narrower finding that bears on this claim

@@ -54,4 +54,4 @@ The article recommends reinforcing an incremental theory by using process feedba
 -
 
 ## Key Sources
-- Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1146563
+- Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1146563. [doi:10.53841/bpsptr.2015.21.2.69](https://doi.org/10.53841/bpsptr.2015.21.2.69)

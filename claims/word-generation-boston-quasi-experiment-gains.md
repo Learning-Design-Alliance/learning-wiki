@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-11-29
 sources:
   - id: snow-2014
     resource: "https://doi.org/10.1515/jjl-2014-0102"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in six volunteer schools implementing Word Generation showed significant improvement on knowledge of the academic words taught compared with pre/post-only comparison schools. [→ Snow 2014](#snow-2014)

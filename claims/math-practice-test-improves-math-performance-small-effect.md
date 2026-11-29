@@ -67,3 +67,4 @@ Same randomized field experiment, non-parametric group comparisons from model 2 
 - [Mathematics test practice does not improve domain-general problem-solving ability](math-practice-no-effect-domain-general-problem-solving.md) — related
 - [Brief practice on non-symbolic approximate numerical addition or comparison tasks speeds subsequent exact symbolic arithmetic in first graders compared with non-numerical magnitude tasks](brief-ans-practice-speeds-symbolic-arithmetic-children.md) — related
 - [Studying worked examples between two rounds of a computer puzzle game produced significantly greater knowledge map improvement than no worked examples for adult players](worked-examples-improve-knowledge-map-content-understanding-in-a-puzzle-game.md) — related
+- [The authors interpret the content-coverage effects as modest, around .03 standard deviations per four additional days per month on a content area](content-coverage-effect-size-03-sd-interpretation.md) — related

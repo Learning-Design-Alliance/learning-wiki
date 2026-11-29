@@ -54,3 +54,4 @@ Thorndike's analytical argument in the symposium essay states that across data d
 - [A common attentional component is needed for feature binding, running digit span, and visual short-term memory tasks, while phonological storage is separate](common-attentional-component-binding-running-span-visual-stm.md) — related
 - A 12-year-old's intelligence test score prophesies book-learning outcomes more accurately than practical or social-intellectual performance — a narrower finding that bears on this claim
 - [Cross-condition spelling accuracies correlate highly but non-perfectly, indicating shared and method-specific components of performance](spelling-condition-correlations-non-perfect.md) — a narrower finding that bears on this claim
+- [Thorndike and Woodworth found training in one mental achievement transfers little or not at all to other intellectual performances](thorndike-woodworth-little-transfer-between-mental-feats.md) — related

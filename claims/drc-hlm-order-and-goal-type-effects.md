@@ -19,8 +19,8 @@ sources:
     kind: quant-synthesis
     rigour: 2
   - id: pyle-2017-2
-    resource: "https://eric.ed.gov/?id=ED583708"
-    title: "Pyle, K. K., & Fabiano, G. A. (2017). Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies. Manuscript submitted to Exceptional Children October 2016; accepted March 2017. https://eric.ed.gov/?id=ED583708"
+    resource: "https://doi.org/10.1177/0014402917706370"
+    title: "Pyle, K. K., & Fabiano, G. A. (2017). Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies. Manuscript submitted to Exceptional Children October 2016; accepted March 2017. https://eric.ed.gov/?id=ED583708. [doi:10.1177/0014402917706370](https://doi.org/10.1177/0014402917706370)"
     author: "Pyle, K. K., & Fabiano, G. A."
     q: 3
     i: "?"
@@ -52,7 +52,7 @@ Initial HLM model testing the Level 1 Order predictor (0 = first AB pair, 1 = se
 
 ### Pyle 2017 (2)
 
-Pyle, K. K., & Fabiano, G. A. (2017). Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies. Manuscript submitted to Exceptional Children October 2016; accepted March 2017. https://eric.ed.gov/?id=ED583708
+Pyle, K. K., & Fabiano, G. A. (2017). Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies. Manuscript submitted to Exceptional Children October 2016; accepted March 2017. https://eric.ed.gov/?id=ED583708. [doi:10.1177/0014402917706370](https://doi.org/10.1177/0014402917706370)
 
 `q3 · i?` · `quant-synthesis · r2`
 

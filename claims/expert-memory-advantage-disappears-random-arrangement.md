@@ -50,3 +50,6 @@ The review reports, citing Chase and Simon (1973), that chess experts' superior 
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](chunking-reduces-working-memory-load.md) — a broader claim this one bears on
 - [Skilled activity stores relevant information in LTM incidentally: chess players recall positions after move selection as well as when warned of a memory test](incidental-ltm-storage-during-skilled-activity.md) — related
 - [Expert performance rests on a large base of domain-specific patterns accessed by recognition, not on general reasoning alone](expertise-depends-on-domain-specific-pattern-base.md) — a broader claim this one bears on
+- [Chunk size is larger for more skilled players and the number of chunks is within the memory span, but the number of chunks is not invariant over skill levels](chunk-size-larger-for-skilled-players-chunk-count-not-invariant.md) — related
+- [Over 75% of the master's chunks belong to three familiar, stereotyped configuration types: pawn chains, castled-King positions, and clusters of pieces of the same color](masters-chunks-familiar-stereotyped-configurations.md) — related
+- [First-trial recall on nine new positions taken from master games replicated de Groot's skill ordering](puzzle-positions-replicate-de-groot-recall.md) — related

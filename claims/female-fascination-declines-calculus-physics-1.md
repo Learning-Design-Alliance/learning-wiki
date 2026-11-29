@@ -57,3 +57,4 @@ Change-score analysis from the beginning of Physics 1 to the beginning of Physic
 - [Both women's and men's physics self-efficacy and interest scores declined from the beginning to the end of the first algebra-based physics course](self-efficacy-interest-decline-over-physics-1.md) — related
 - [Positive feelings towards science declined over the first semester, creating a gender gap that did not exist at entry](affect-towards-science-declines-gender-gap-emerges.md) — a broader claim this one bears on
 - [Self-efficacy declines for both genders over the first CEGEP semester, with males consistently more confident than females](self-efficacy-declines-first-semester-gender-gap.md) — related
+- [Sense of belonging to math declined linearly over the calculus semester, with men higher than women at mid-semester](belonging-declines-over-semester.md) — related

@@ -8,7 +8,7 @@ cd "$W" || exit 1
 J=${SWEEP_DIR:-$W/eval/runs/sweep}
 mkdir -p "$J"
 log() { echo "$(date +%H:%M:%S) $*" >> "$J/drive.log"; }
-order=(pmc:sweep-pmc-teaching-trials arxiv:sweep-arxiv-education-research eric:sweep-eric-intervention-studies split:sweep-split)
+order=(oa:sweep-openalex-education-syntheses-trials pmc:sweep-pmc-teaching-trials arxiv:sweep-arxiv-education-research eric:sweep-eric-intervention-studies split:sweep-split)
 while true; do
   while [ -e "$J/ATTENTION" ]; do sleep 30; done
   [ -e "$J/PAUSE" ] && { log "PAUSED"; exit 0; }

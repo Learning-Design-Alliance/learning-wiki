@@ -52,4 +52,4 @@ The article designs a scaffolding sequence inserted between the planning and tra
 -
 
 ## Key Sources
-- Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://www.e-iji.net
+- Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://www.e-iji.net. [doi:10.12973/iji.2015.812a](https://doi.org/10.12973/iji.2015.812a)

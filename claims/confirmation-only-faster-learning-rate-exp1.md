@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: "?"
   - id: ramsburg-2015-2
-    resource: "https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22"
-    title: "Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22"
+    resource: "https://doi.org/10.1037/edu0000050"
+    title: "Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22. [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)"
     author: "Ramsburg, J. T., & Ohlsson, S."
     q: 2
     i: 3
@@ -53,7 +53,7 @@ Repeated-measures ANOVA with Greenhouse-Geisser correction on percentage correct
 
 ### Ramsburg 2015 (2)
 
-Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22
+Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22. [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)
 
 `q2 · i3` · `causal · r2`
 

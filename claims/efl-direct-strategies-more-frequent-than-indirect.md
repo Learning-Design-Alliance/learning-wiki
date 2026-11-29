@@ -19,8 +19,8 @@ sources:
     kind: associational
     rigour: 2
   - id: teng-2015-2
-    resource: "https://eric.ed.gov/?id=EJ1077911"
-    title: "Teng, F. (2015). Assessing the Relationship between Vocabulary Learning Strategy Use and Vocabulary Knowledge. PASAA, 49, 39-64. https://eric.ed.gov/?id=EJ1077911"
+    resource: "https://doi.org/10.58837/chula.pasaa.49.1.2"
+    title: "Teng, F. (2015). Assessing the Relationship between Vocabulary Learning Strategy Use and Vocabulary Knowledge. PASAA, 49, 39-64. https://eric.ed.gov/?id=EJ1077911. [doi:10.58837/chula.pasaa.49.1.2](https://doi.org/10.58837/chula.pasaa.49.1.2)"
     author: Teng, F.
     q: 3
     i: "?"
@@ -52,7 +52,7 @@ Descriptive statistics of the 5-point Likert strategy questionnaire for the 145 
 
 ### Teng 2015 (2)
 
-Teng, F. (2015). Assessing the Relationship between Vocabulary Learning Strategy Use and Vocabulary Knowledge. PASAA, 49, 39-64. https://eric.ed.gov/?id=EJ1077911
+Teng, F. (2015). Assessing the Relationship between Vocabulary Learning Strategy Use and Vocabulary Knowledge. PASAA, 49, 39-64. https://eric.ed.gov/?id=EJ1077911. [doi:10.58837/chula.pasaa.49.1.2](https://doi.org/10.58837/chula.pasaa.49.1.2)
 
 `q3 · i?` · `associational · r1`
 

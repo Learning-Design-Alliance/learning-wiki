@@ -68,3 +68,4 @@ Omnibus interaction test from the ANOVAs in Experiments 1 and 2, in which cued r
 - Repeating a single demonstration produces more learning than an equivalent number of different demonstrations — related
 - [Delay between learning and testing reduces accuracy only after one day, and equally across learning strategies](one-day-delay-reduces-accuracy-equally.md) — related
 - [The test-type by learning-condition interaction on delayed performance was significant in Experiment 1 but not in Experiment 2](test-condition-interaction-mixed-across-experiments.md) — related
+- [Overall forgetting rates are similar for item and associative recognition over retention intervals up to 7 days](item-associative-similar-long-term-forgetting.md) — related

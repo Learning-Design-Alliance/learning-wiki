@@ -46,4 +46,4 @@ The article combines microlearning and mobile learning into a framework for lang
 -
 
 ## Key Sources
-- Unterrainer, Eva Maria. (2012). Mobile Learning in Foreign Language Learning: Podcasts and Lexicon Acquisition in the Elementary Instruction of Italian. In L. Bradley & S. Thouësny (Eds.), CALL: Using, Learning, Knowing, EUROCALL Conference, Gothenburg, Sweden, 22-25 August 2012, Proceedings. https://research-publishing.net
+- Unterrainer, Eva Maria. (2012). Mobile Learning in Foreign Language Learning: Podcasts and Lexicon Acquisition in the Elementary Instruction of Italian. In L. Bradley & S. Thouësny (Eds.), CALL: Using, Learning, Knowing, EUROCALL Conference, Gothenburg, Sweden, 22-25 August 2012, Proceedings. https://research-publishing.net. [doi:10.14705/rpnet.2012.000070](https://doi.org/10.14705/rpnet.2012.000070)

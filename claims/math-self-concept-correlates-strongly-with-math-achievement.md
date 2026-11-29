@@ -66,3 +66,4 @@ The authors read the pattern through the internal/external frame of reference mo
 - [Academic achievement correlates positively with all five antecedent conditions in the sample](positive-correlations-five-antecedents-achievement.md) — related
 - [Math and verbal achievements correlate strongly (r = .67) while math and verbal self-concepts are near zero (r = .10)](ie-model-achievement-self-concept-correlation-contrast.md) — related
 - [Academic self-attributions and self-concepts are content-specific: attributions in verbal areas do not generalize to math outcomes](content-specificity-attributions-self-concepts.md) — related
+- [Meta-analytic path analysis supports the I/E model: achievement positively predicts same-domain self-concept and negatively predicts cross-domain self-concept](ie-model-meta-analytic-cross-paths-negative.md) — a broader claim this one bears on

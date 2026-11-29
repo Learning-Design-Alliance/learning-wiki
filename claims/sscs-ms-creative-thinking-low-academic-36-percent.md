@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-11-29
 sources:
   - id: yusnaeni-2017
     resource: "https://doi.org/10.12973/iji.2017.10216a"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Low academic students undergoing SSCS+MS improved creative thinking 36.18% more than high academic students. [→ Yusnaeni 2017](#yusnaeni-2017)

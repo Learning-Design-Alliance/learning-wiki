@@ -48,4 +48,4 @@ The reviewed studies show a practical, low-cost approach to gamification in SLA:
 -
 
 ## Key Sources
-- Boudadi, N. A., & Gutiérrez-Colón, M. (2020). Effect of Gamification on students' motivation and learning achievement in Second Language Acquisition within higher education: a literature review 2011-2019. The EUROCALL Review, 28(1). http://eurocall.webs.upv.es/wp-content/uploads/2020/05/Azzouz_Literature_review_tables.pdf
+- Boudadi, N. A., & Gutiérrez-Colón, M. (2020). Effect of Gamification on students' motivation and learning achievement in Second Language Acquisition within higher education: a literature review 2011-2019. The EUROCALL Review, 28(1). http://eurocall.webs.upv.es/wp-content/uploads/2020/05/Azzouz_Literature_review_tables.pdf. [doi:10.4995/eurocall.2020.12974](https://doi.org/10.4995/eurocall.2020.12974)

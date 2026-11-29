@@ -58,3 +58,4 @@ The review reports, citing Trafton and Reiser, an experiment using a LISP progra
 - [Interleaved practice yields lasting learning effects at delayed posttests in spelling and second-language grammar](interleaving-lasting-learning-delayed-posttests.md) — related
 - [Alternating examples and problems yielded more learning than examples alone and more conceptual knowledge than problem-solving alone](examples-plus-problems-beat-examples-alone.md) — related
 - Prior laboratory research shows interleaving worked examples with problems improves learning for novices — a broader claim this one bears on
+- [Comparing solution strategies did not improve accuracy of computational estimates relative to sequential study](comparison-no-procedural-knowledge-gain-estimation.md) — related

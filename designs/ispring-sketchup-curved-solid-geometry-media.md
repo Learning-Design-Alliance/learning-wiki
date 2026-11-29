@@ -49,4 +49,4 @@ A computer-based geometry learning medium for grade 9 covering surface area and 
 -
 
 ## Key Sources
-- Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme
+- Nurwijayanti, A., Budiyono, & Fitriana, L. (2019). Combining Google SketchUp and Ispring Suite 8: A breakthrough to develop geometry learning media. Journal on Mathematics Education, 10(1), 103-116. https://jme.ejournal.uns.ac.id/index.php/jme. [doi:10.22342/jme.10.1.5380.103-116](https://doi.org/10.22342/jme.10.1.5380.103-116)

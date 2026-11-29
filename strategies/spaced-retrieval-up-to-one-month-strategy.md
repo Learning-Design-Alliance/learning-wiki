@@ -63,4 +63,4 @@ The article recommends that educators 'make certain that students independently 
 -
 
 ## Key Sources
-- Bahrick, H. P., & Phelps, E. (1987). Retention of Spanish Vocabulary Over 8 Years. Journal of Experimental Psychology: Learning, Memory, and Cognition, 13(2), 344-349. https://psycnet.apa.org/journal/xlm/13/2/344
+- Bahrick, H. P., & Phelps, E. (1987). Retention of Spanish Vocabulary Over 8 Years. Journal of Experimental Psychology: Learning, Memory, and Cognition, 13(2), 344-349. https://psycnet.apa.org/journal/xlm/13/2/344. [doi:10.1037/0278-7393.13.2.344](https://doi.org/10.1037/0278-7393.13.2.344)

@@ -60,3 +60,4 @@ Post-test judgment among the 114 Experiment 2 participants: 65% (37/57) favored 
 - [Before intervention, students predominantly block their self-organized study order, exceeding chance](students-predominantly-block-self-organized-study.md) — related
 - [Teachers implemented interleaved practice without training and, surveyed before learning the results, mostly judged it useful and viable though slightly harder and more time-consuming](teacher-survey-interleaving-feasibility.md) — related
 - [Learners systematically misjudge which practice conditions benefit them, judging blocking more effective than interleaving and being overconfident after blocked practice](metacognitive-illusion-blocked-practice-overconfidence.md) — related
+- [Learners often fail to recognize that interleaving helped them even after benefiting from it](learners-fail-to-recognize-interleaving-benefit.md) — related

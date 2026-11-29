@@ -53,3 +53,4 @@ Quasi-experimental 2×3 design (sex × threat condition) with 86 German college-
 ## Related Claims
 - [Higher practical computer knowledge predicts more external attribution of failure](practical-computer-knowledge-external-attribution.md) — related
 - [The sex × threat condition interaction on external attribution of failure is statistically significant](sex-threat-interaction-external-attribution.md) — related
+- [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](entity-stereotyping-erode-women-belonging.md) — related

@@ -96,6 +96,20 @@ UNIVERSES = {
     # Kaggle metadata snapshot (--snapshot, or ARXIV_SNAPSHOT). Its query is the filter below, applied to
     # every record: physics.ed-ph in any category, or a primary category among ARXIV_CS_CATEGORIES with
     # an education term and a learning-outcome term in the title or abstract.
+    # OpenAlex (2026-11-28, after the pilot in eval/openalex-pilot/): papers PubMed, ERIC and arXiv index
+    # poorly. A raw topic sweep is mostly regional, non-English or descriptive (199 of a 200 sample were new
+    # to the wiki, and few were usable), so the universe is narrowed to the 100 journals the wiki already
+    # cites most (eval/screening/openalex-venues.json, frozen when built), education and educational
+    # psychology topics, English, open access, cited 10+ times, and a title or abstract naming a synthesis
+    # or a trial (OPENALEX_DESIGN).
+    "openalex-education-syntheses-trials": {
+        "source": "openalex",
+        "query": ("primary_location.source.id in eval/screening/openalex-venues.json, "
+                  "primary_topic.subfield.id:3304|3204, type:article, has_doi, is_oa, language:en, "
+                  "publication_year 2005 on (one query a year), cited_by_count > 9; title+abstract match OPENALEX_DESIGN"),
+        "note": "OpenAlex articles in the 100 journals the wiki cites most, on education or educational "
+                "psychology, English, open access, cited 10+ times, naming a synthesis or a trial",
+    },
     "arxiv-education-research": {
         "source": "arxiv",
         "query": "categories contains physics.ed-ph; or primary in cs.CY, cs.HC, cs.AI, cs.CL, cs.LG, stat.AP "
@@ -111,6 +125,10 @@ ARXIV_EDU = re.compile(r"\b(students?|learners?|pupils?|classroom|teachers?|tuto
 ARXIV_OUTCOME = re.compile(r"(learning (outcomes?|gains?)|achievement|post-?test|pre-?test|randomi[sz]ed|"
                            r"controlled (trial|experiment)|quasi-experiment|effect size|meta-analy|"
                            r"improv\w* (learning|performance|understanding)|experimental (group|condition))", re.I)
+
+OPENALEX_DESIGN = re.compile(r"(meta-?analy|systematic review|randomi[sz]ed|controlled trial|quasi-?experiment|"
+                             r"experimental (group|condition|study|design)|field experiment|cluster[- ]randomi)", re.I)
+OPENALEX_VENUES = Path(__file__).resolve().parent.parent / "eval" / "screening" / "openalex-venues.json"
 
 PROMPT = """You are screening a source for a learning-design wiki, from its title and abstract only.
 The default is to INCLUDE. Anyone designing learning, in any setting, uses this wiki.
@@ -249,6 +267,55 @@ def build_pmc(spec):
     return list(members.values())
 
 
+def build_openalex(spec):
+    """Page through the OpenAlex filter one publication year at a time; keep works whose title or abstract
+    names a design. Cursor paging past the first page needs an API key since late 2026, and page numbers
+    stop at 10,000 results a query, so each year is its own query (the largest year is well under that)."""
+    import openalex
+    venues = "|".join(v["id"] for v in json.loads(OPENALEX_VENUES.read_text(encoding="utf-8")))
+    base = (f"primary_location.source.id:{venues},primary_topic.subfield.id:3304|3204,type:article,has_doi:true,"
+            "is_oa:true,language:en,cited_by_count:>9")
+    members, seen = [], 0
+    for year in range(2005, date.today().year + 1):
+        flt = f"{base},publication_year:{year}"
+        page, count = 1, None
+        while True:
+            data = openalex.get("/works", {"filter": flt, "per-page": 200, "page": page,
+                                           "select": "id,doi,title,publication_year,authorships,abstract_inverted_index,"
+                                                     "best_oa_location,type"})
+            if not data or data.get("error"):
+                sys.exit(f"OpenAlex could not be read ({year}, page {page}); nothing written")
+            count = (data.get("meta") or {}).get("count", 0)
+            if count > 10000:
+                sys.exit(f"{year} has {count} works, past OpenAlex's 10,000 a query; split the year")
+            results = data.get("results", [])
+            for w in results:
+                seen += 1
+                inv = w.get("abstract_inverted_index") or {}
+                words = sorted(((pos, word) for word, ps in inv.items() for pos in ps))
+                abstract = " ".join(word for _, word in words)
+                title = " ".join((w.get("title") or "").split())
+                if not title or not OPENALEX_DESIGN.search(f"{title} {abstract}"):
+                    continue
+                doi = openalex.clean_doi(w.get("doi"))
+                oa = openalex.open_copy(w) or {}
+                wid = w["id"].rsplit("/", 1)[-1]
+                members.append({
+                    "id": f"oa-{wid.lower()}", "title": title, "year": w.get("publication_year"), "doi": doi or None,
+                    "ptype": w.get("type") or "", "abstract": abstract,
+                    "authors": ", ".join((a.get("author") or {}).get("display_name", "") for a in (w.get("authorships") or [])[:6]) or "et al.",
+                    "url": f"https://doi.org/{doi}" if doi else w["id"], "fetch_url": oa.get("url") or f"https://doi.org/{doi}",
+                    # an open PDF is fetched as such; anything else through the DOI, with the open-copy fallback
+                    "fetch_source": "oa" if oa.get("pdf") else "web",
+                })
+            if len(results) < 200 or page * 200 >= count:
+                break
+            page += 1
+            time.sleep(0.2)
+    print(f"{seen} OpenAlex works read; {len(members)} name a synthesis or a trial", flush=True)
+    return members
+
+
 def build_arxiv(snapshot):
     path = snapshot or os.environ.get("ARXIV_SNAPSHOT")
     if not path or not Path(path).exists():
@@ -279,7 +346,7 @@ def build_arxiv(snapshot):
 
 def build(name, snapshot=None):
     spec = UNIVERSES[name]
-    members = {"eric": build_eric, "pmc": build_pmc}[spec["source"]](spec) if spec["source"] != "arxiv" \
+    members = {"eric": build_eric, "pmc": build_pmc, "openalex": build_openalex}[spec["source"]](spec) if spec["source"] != "arxiv" \
         else build_arxiv(snapshot)
     SCREEN_DIR.mkdir(parents=True, exist_ok=True)
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
@@ -311,6 +378,15 @@ def settled_ids():
         ids.add(e.get("id"))
         if e.get("doi"):
             dois.add(str(e["doi"]).lower())
+    # A study a claim's evidence already cites is in the wiki, whatever the manifest says: many were
+    # ingested before the manifest recorded DOIs, or reached the wiki through another source. 627 of the
+    # 3,214 members of the OpenAlex universe were (2026-11-28), and screening them again would ingest them
+    # twice.
+    doi_re = re.compile(r"10\.\d{4,9}/[^\s)\]>\"<]+")
+    for p in (WIKI_ROOT / "claims").glob("*.md"):
+        ev = p.read_text(encoding="utf-8", errors="replace").split("\n## Evidence", 1)
+        if len(ev) == 2:
+            dois.update(m.rstrip(".,;:").lower() for m in doi_re.findall(ev[1]))
     return ids, dois
 
 
@@ -449,9 +525,10 @@ def record(name, apply):
                                           reason=f"abstract screen of universe {name} ({rec['at']}), both "
                                                  f"models excluded on {rec['basis']}: {reasons}"[:900])
         elif v == "include":
-            queue.append({k: m.get(k) for k in ("id", "title", "authors", "year", "url", "fetch_url", "pmcid")
+            queue.append({k: m.get(k) for k in ("id", "title", "authors", "year", "url", "fetch_url", "pmcid", "doi")
                           if m.get(k) is not None}
-                         | {"source": {"eric": "eric", "pmc": "pubmed", "arxiv": "arxiv"}[UNIVERSES[name]["source"]],
+                         | {"source": m.get("fetch_source") or {"eric": "eric", "pmc": "pubmed", "arxiv": "arxiv"}[
+                             UNIVERSES[name]["source"]],
                             "topic_hint": f"screen:{name}"})
     for k, n in sorted(counts.items()):
         print(f"  {k:32} {n}")

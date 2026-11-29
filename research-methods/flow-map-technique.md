@@ -34,6 +34,6 @@ The flow map technique elicits and quantifies a learner's cognitive structure by
 -
 
 ## Key Sources
-- Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?q=Analyzing+the+Effect+of+Concept+Cartoon+Usage+through+Flow+Maps
+- Ceylan, Ö., & Yiğit, E. A. (2018). Analyzing the Effect of Concept Cartoon Usage on Students’ Cognitive Structures Developments and Science Achievements through Flow Maps. Science Education International, 29(4). https://eric.ed.gov/?q=Analyzing+the+Effect+of+Concept+Cartoon+Usage+through+Flow+Maps. [doi:10.33828/sei.v29.i4.6](https://doi.org/10.33828/sei.v29.i4.6)
 - Anna Chrysostomou, Alan S. Cornell, and Wade Naylor. (2024). Dominant misconceptions and alluvial flows between Engineering and Physical Science students. https://orcid.org/0000-0003-2133-7924
 - Kevin Baron. (2024). Comparing Visual Metaphors with Textual Code For Learning Basic Computer Science Concepts in Virtual Reality. UW iSchool, March 2024. https://ischool.uw.edu

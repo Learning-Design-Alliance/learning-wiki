@@ -12,16 +12,16 @@ newest_evidence: 2015
 recheck_by: 2020
 sources:
   - id: skipper-2015
-    resource: "https://eric.ed.gov/?id=EJ1146563"
-    title: "Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1146563"
+    resource: "https://doi.org/10.53841/bpsptr.2015.21.2.69"
+    title: "Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1146563. [doi:10.53841/bpsptr.2015.21.2.69](https://doi.org/10.53841/bpsptr.2015.21.2.69)"
     author: Skipper, Y.
     q: 2
     i: "?"
     kind: causal
     rigour: 2
   - id: skipper-2015-2
-    resource: "https://eric.ed.gov/?id=EJ1146563"
-    title: "Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1146563"
+    resource: "https://doi.org/10.53841/bpsptr.2015.21.2.69"
+    title: "Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1146563. [doi:10.53841/bpsptr.2015.21.2.69](https://doi.org/10.53841/bpsptr.2015.21.2.69)"
     author: Skipper, Y.
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Skipper 2015
 
-Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1146563
+Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1146563. [doi:10.53841/bpsptr.2015.21.2.69](https://doi.org/10.53841/bpsptr.2015.21.2.69)
 
 `q2 · i?` · `causal · r2`
 
@@ -53,7 +53,7 @@ Descriptive analysis of grade aspiration and expectation questions completed by 
 
 ### Skipper 2015 (2)
 
-Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1146563
+Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1146563. [doi:10.53841/bpsptr.2015.21.2.69](https://doi.org/10.53841/bpsptr.2015.21.2.69)
 
 `q2 · i?` · `causal · r2`
 

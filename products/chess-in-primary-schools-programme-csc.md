@@ -32,4 +32,4 @@ A 30-hour primary-school chess curriculum delivered during the school day by tra
 
 ## Key Sources
 - John Jerrim, Lindsey Macmillan, John Micklewright, Mary Sawtell and Meg Wiggins. (2016). Chess in Schools: Evaluation report and executive summary. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/library/chess-in-schools-protocol/
-- Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117
+- Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117. [doi:10.3368/jhr.53.4.0516.7952r](https://doi.org/10.3368/jhr.53.4.0516.7952r)

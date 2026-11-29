@@ -68,3 +68,4 @@ Narrative review of gender gap findings in summer learning, reported in the intr
 - [Black-White achievement gaps widen during school periods and shrink during summers among kindergarten through eighth-grade students](black-white-gaps-widen-school-shrink-summer.md) — reports the opposite
 - [The seasonal analysis of racial/ethnic disparities spans kindergarten through eighth grade](seasonal-disparities-analysis-span-kindergarten-eighth-grade.md) — related
 - [Asian students generally pull ahead of White students at a faster rate during summers than during school periods](asian-white-summer-growth-advantage.md) — related
+- [SES gaps in reading and math are present at the start of kindergarten and shrink during the school years rather than growing](ses-gaps-shrink-during-school-years.md) — related

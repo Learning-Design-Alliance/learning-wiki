@@ -66,3 +66,4 @@ Comparison of belonging by sub-discipline (biology vs physical sciences) among w
 - [A low-comfort subgroup is disproportionately composed of women and students of color](low-comfort-subgroup-underrepresented-students.md) — related
 - [Physics and computer science have the lowest representation of women among the majors studied, with about 20% women in physics](physics-lowest-women-representation.md) — related
 - [Women of color in astronomy and planetary science experienced the highest rates of negative workplace experiences, per Clancy et al. (2017)](women-of-color-highest-negative-workplace-experiences.md) — related
+- [Leading Black students to believe they have few friends in a field lowers their sense of fit there, while White students are unaffected](few-friends-manipulation-lowers-black-students-fit.md) — related

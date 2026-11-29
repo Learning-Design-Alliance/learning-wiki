@@ -51,6 +51,7 @@ The article recommends implementing DKVMN on online learning platforms so tutors
 
 - [Knowledge-Tracing-Driven Exercise Recommendation](knowledge-tracing-driven-exercise-recommendation.md)
 - [Use traced error causes as personalized intervention recommendations in online learning systems](error-cause-tracing-for-personalized-recommendations.md)
+- [Use validated computational models of spacing to predict forgetting and tailor the content and timing of training for individual learners](model-based-tailored-training-scheduling.md)
 
 ## Examples
 -

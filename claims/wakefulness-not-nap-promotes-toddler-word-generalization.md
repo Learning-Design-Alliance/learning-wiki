@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 2
   - id: werchan-2014-2
-    resource: "https://www.jstor.org/stable/24031599"
-    title: "Werchan, D. M., & Gómez, R. L. (2014). Wakefulness (Not Sleep) Promotes Generalization of Word Learning in 2.5-Year-Old Children. Child Development, 85(2), 429-436. https://www.jstor.org/stable/24031599"
+    resource: "https://doi.org/10.1111/cdev.12149"
+    title: "Werchan, D. M., & Gómez, R. L. (2014). Wakefulness (Not Sleep) Promotes Generalization of Word Learning in 2.5-Year-Old Children. Child Development, 85(2), 429-436. https://www.jstor.org/stable/24031599. [doi:10.1111/cdev.12149](https://doi.org/10.1111/cdev.12149)"
     author: "Werchan, D. M., & Gómez, R. L."
     q: 3
     i: 3
@@ -52,7 +52,7 @@ Post hoc t tests with Bonferroni correction following a one-way ANOVA comparing 
 
 ### Werchan 2014 (2)
 
-Werchan, D. M., & Gómez, R. L. (2014). Wakefulness (Not Sleep) Promotes Generalization of Word Learning in 2.5-Year-Old Children. Child Development, 85(2), 429-436. https://www.jstor.org/stable/24031599
+Werchan, D. M., & Gómez, R. L. (2014). Wakefulness (Not Sleep) Promotes Generalization of Word Learning in 2.5-Year-Old Children. Child Development, 85(2), 429-436. https://www.jstor.org/stable/24031599. [doi:10.1111/cdev.12149](https://doi.org/10.1111/cdev.12149)
 
 `q3 · i3` · `causal · r1`
 

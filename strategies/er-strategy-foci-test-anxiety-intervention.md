@@ -49,4 +49,4 @@ Based on the reciprocal and unidirectional relations found, the authors recommen
 -
 
 ## Key Sources
-- Putwain, D. W., Nicholson, L. J., & Pekrun, R. (2025). Test anxiety, emotion regulation, and achievement: Lagged and contemporaneous reciprocal relations. Journal of Educational Psychology. https://repository.essex.ac.uk/40904/
+- Putwain, D. W., Nicholson, L. J., & Pekrun, R. (2025). Test anxiety, emotion regulation, and achievement: Lagged and contemporaneous reciprocal relations. Journal of Educational Psychology. https://repository.essex.ac.uk/40904/. [doi:10.1037/edu0000975](https://doi.org/10.1037/edu0000975)

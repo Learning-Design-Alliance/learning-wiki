@@ -48,7 +48,8 @@ The article recommends deploying its encoding-plus-classification approach as an
 - [Experts show fewer and longer fixations than residents during ECG interpretation, indicating more targeted visual search](../claims/experts-fewer-longer-fixations-ecg.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use the four-pattern classification of fraction arithmetic performance, obtainable from accuracy data alone, as a diagnostic tool in educational settings](accuracy-only-fraction-arithmetic-diagnostic.md)
 
 ## Examples
 -

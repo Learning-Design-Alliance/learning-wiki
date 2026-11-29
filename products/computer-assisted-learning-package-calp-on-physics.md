@@ -31,4 +31,4 @@ A standalone computer-assisted physics learning package developed by Gambari et 
 -
 
 ## Key Sources
-- Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Cooperative Learning Strategy on Physics Achievement and Retention. Contemporary Educational Technology, 7(4), 352-367. https://eric.ed.gov/?id=EJ1116981
+- Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Cooperative Learning Strategy on Physics Achievement and Retention. Contemporary Educational Technology, 7(4), 352-367. https://eric.ed.gov/?id=EJ1116981. [doi:10.30935/cedtech/6181](https://doi.org/10.30935/cedtech/6181)

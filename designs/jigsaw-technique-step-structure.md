@@ -49,4 +49,4 @@ The article describes the jigsaw technique as a cooperative learning procedure i
 -
 
 ## Key Sources
-- Turkmen, H. & Buyukaltay, D. (2015). Which one is better? Jigsaw II versus Jigsaw IV on the subject of the building blocks of matter and atom. Journal of Education in Science, Environment and Health (JESEH), 1(2), 88-94. https://www.jeseh.net
+- Turkmen, H. & Buyukaltay, D. (2015). Which one is better? Jigsaw II versus Jigsaw IV on the subject of the building blocks of matter and atom. Journal of Education in Science, Environment and Health (JESEH), 1(2), 88-94. https://www.jeseh.net. [doi:10.21891/jeseh.43349](https://doi.org/10.21891/jeseh.43349)

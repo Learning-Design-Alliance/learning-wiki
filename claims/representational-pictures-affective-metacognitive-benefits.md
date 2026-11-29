@@ -72,3 +72,4 @@ Seven articles reported significant metacognitive effects of representational pi
 - [Rapid-guessing behavior can distort test scores and adversely affect measurement](rapid-guessing-distorts-test-scores-and-measurement.md) — related
 - [Technology-enhanced assessment items were studied as a potential means of increasing student test engagement and reducing disengagement](technology-enhanced-items-studied-for-test-engagement.md) — related
 - [Representational pictures tend to increase test performance compared to text-only items](representational-pictures-increase-performance.md) — related
+- [Items containing representational pictures show less rapid guessing than text-only items, treated as a control factor](picture-items-less-rapid-guessing.md) — a narrower finding that bears on this claim

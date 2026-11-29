@@ -30,4 +30,4 @@ Wailand's social growth scale is a standardized age-spanning assessment instrume
 -
 
 ## Key Sources
-- Shakibaei, Z., Rahimaghaee, F., & Arish, M. (2013). Effect of Educational Games on Social Skills in Iranian Mentally Retarded Children. li-manager's Journal of Educational Psychology, 6(4).
+- Shakibaei, Z., Rahimaghaee, F., & Arish, M. (2013). Effect of Educational Games on Social Skills in Iranian Mentally Retarded Children. li-manager's Journal of Educational Psychology, 6(4). [doi:10.26634/jpsy.6.4.2183](https://doi.org/10.26634/jpsy.6.4.2183)

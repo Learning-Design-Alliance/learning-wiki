@@ -9,11 +9,11 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-10-20
+source_checked: 2026-11-29
 sources:
   - id: imundo-2024
-    resource: "https://link.springer.com/journal/11409/articles"
-    title: "Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles"
+    resource: "https://doi.org/10.31234/osf.io/xaysc"
+    title: "Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles. [doi:10.31234/osf.io/xaysc](https://doi.org/10.31234/osf.io/xaysc)"
     author: "Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C."
     q: 3
     i: "?"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` When Individual-condition participants were instructed to retrieve out loud, Individual and Paired conditions reported similarly accurate gJOLs and iJOLs in Experiment 3. [→ Imundo 2024](#imundo-2024)
@@ -34,7 +34,7 @@ sources:
 
 ### Imundo 2024
 
-Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles
+Imundo, M. N., Zung, I., Whatley, M. C., & Pan, S. C. (2024). When Two Learners Are Better Than One: Using Flashcards with a Partner Improves Metacognitive Accuracy. Metacognition and Learning. https://link.springer.com/journal/11409/articles. [doi:10.31234/osf.io/xaysc](https://doi.org/10.31234/osf.io/xaysc)
 
 `q3 · i?` · `causal · r3`
 

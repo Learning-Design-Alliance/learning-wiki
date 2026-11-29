@@ -68,3 +68,4 @@ Separate hierarchical regression on the subsample of 284 individuals with availa
 - [Geometry content declines less over the retention interval than algebra content, though the magnitude and cause of the difference remain conjectural](geometry-content-declines-less-than-algebra.md) — related
 - [Women's algebra test performance declines more over the retention interval than men's, an effect not explained by course-taking, grades, or measured rehearsal](gender-difference-algebra-decline-rate.md) — related
 - [Retention declines with retention-interval length but school-learning forgetting curves decline more slowly and level off rather than falling steeply](school-forgetting-curve-levels-off.md) — related
+- [Long-term retention of school-learned Spanish over 50 years is predictable from the level of original training, grades received, and training in other Romance languages](spanish-retention-predictable-from-original-training.md) — related

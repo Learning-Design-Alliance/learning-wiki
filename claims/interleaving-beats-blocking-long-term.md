@@ -91,3 +91,4 @@ The chapter reports, citing Kornell and Bjork (2008), that participants learned 
 - [During training, real stimulation at either PMd yields superior performance on almost all blocks, and RP-sham reduces total time faster than IP-sham](condition-block-interaction-training-blocks.md) — related
 - [Anodal tDCS at left PMd, but not right PMd, during repetitive practice produces sleep-related offline gain similar to interleaved practice](left-pmd-tdcs-sleep-related-offline-gain.md) — related
 - [Spaced VR simulator training yields better performance and faster skill acquisition than massed training for surgical psychomotor skills](spaced-vr-training-superior-to-massed-surgical-psychomotor.md) — related
+- [Interleaving lowers practice-session performance while boosting final test performance](interleaving-lowers-practice-boosts-test.md) — a narrower finding that bears on this claim

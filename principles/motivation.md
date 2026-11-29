@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 148 claims (91 for, 55 mixed, 2 against) · 133 studies (38 causal, 30 review, 26 associational, 13 theoretical, 10 qualitative, 9 quant-synthesis, 7 design), `q1`–`q4` · 18 of 133 report an effect size · 134 claims rest on one study
+> **Evidence** · 150 claims (93 for, 55 mixed, 2 against) · 134 studies (38 causal, 30 review, 27 associational, 13 theoretical, 10 qualitative, 9 quant-synthesis, 7 design), `q1`–`q4` · 18 of 134 report an effect size · 136 claims rest on one study
 
 ## Conditional relationship
 
@@ -229,6 +229,8 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Exploratory analyses: daily teacher and classmate support raise self-reported motivation, average parent and teacher support raise it, but average classmate support lowers it](../claims/support-source-specific-effects-exploratory.md) [~W] — attached 2026-11-25 from Kramer et al. (2024), which proposed "Cultivate daily feelings of competence, a socially supportive school environment and reduced stress to support adolescents' academic motivation"; tests this page's relationship.
 - [School belonging mediated the relations of parental involvement and individual factors with academic achievement](../claims/school-belonging-mediation-achievement.md) [+W] — attached 2026-11-26 from Seol et al. (2013), which proposed "Schools and teachers should treat school belonging as a support system for achievement".
 - [School belonging is positively correlated with elementary students' academic achievement](../claims/school-belonging-positive-correlation-achievement.md) [+W] — attached 2026-11-26 from Seol et al. (2013), which proposed "Schools and teachers should treat school belonging as a support system for achievement".
+- [Perceived malleable-ability environments buffered women's sense of belonging against perceived stereotyping](../claims/malleable-environment-buffers-women-belonging.md) [+W] — attached 2026-11-29 from Good et al. (2012), which proposed "Convey that math ability is malleable to protect stereotyped students' sense of belonging"; tests this page's relationship.
+- [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](../claims/entity-stereotyping-erode-women-belonging.md) [+W] — attached 2026-11-29 from Good et al. (2012), which proposed "Convey that math ability is malleable to protect stereotyped students' sense of belonging"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

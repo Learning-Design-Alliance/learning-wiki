@@ -61,7 +61,7 @@ Fraction Face-Off! is a structured small-group tutoring programme for at-risk fo
 - What Works Clearinghouse, Institute of Education Sciences, U.S. Department of Education. (2020, March). Fraction Face-Off!. Retrieved from https://whatworks.ed.gov
 - Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R. S., Gersten, R., & Changas, P. (2016). Supported Self-Explaining during Fraction Intervention. Journal of Educational Psychology. https://doi.org/10.1037/edu0000073
 - Malone, A. S., Fuchs, L. S., Sterba, S. K., Fuchs, D., & Foreman-Murray, L. (2019). Does an integrated focus on fractions and decimals improve at-risk students' rational number magnitude performance? *Contemporary Educational Psychology, 59*, 101782. https://doi.org/10.1016/j.cedpsych.2019.101782
-- Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov
+- Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
 - Lynn S. Fuchs, Robin F. Schumacher, Jessica Long, Jessica Namkung, Amelia S. Malone, Amber Wang, Carol L. Hamlett, Nancy C. Jordan, Robert S. Siegler, and Paul Changas. (2016). Effects of Intervention to Improve At-Risk Fourth Graders' Understanding, Calculations, and Word Problems with Fractions. Elementary School Journal.
 
 # Fraction Face-Off! small-group tutoring program for at-risk fourth graders

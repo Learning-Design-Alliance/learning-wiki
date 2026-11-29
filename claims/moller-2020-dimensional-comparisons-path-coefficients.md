@@ -3,7 +3,7 @@ type: claim
 title: "Dimensional comparisons: achievement–self-concept paths are positive in similar subjects but negative in dissimilar subjects"
 description: "Dimensional comparisons: achievement–self-concept paths are positive in similar subjects but negative in dissimilar subjects"
 id: moller-2020-dimensional-comparisons-path-coefficients
-aliases: [meta-analytic-support-classic-ie-model-patterns]
+aliases: [meta-analytic-support-classic-ie-model-patterns, dct-matching-positive-nonmatching-negative-paths]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -27,12 +27,20 @@ sources:
     i: "?"
     kind: associational
     rigour: 2
+  - id: marsh-2014
+    resource: "https://doi.org/10.1016/j.cedpsych.2014.08.003"
+    title: "Marsh, Herbert W.; Kuyper, Hans; Seaton, Marjorie; Parker, Philip D.; Morin, Alexandre J. S.; Moeller, Jens; & Abduljabbar, Adel S. (2014). Dimensional comparison theory: an extension of the internal/external frame of reference effect on academic self-concept formation. Contemporary Educational Psychology, 39(4), 326-341. https://doi.org/10.1016/j.cedpsych.2014.08.003"
+    author: "Marsh, Herbert W.; Kuyper, Hans; Seaton, Marjorie; Parker, Philip D.; Morin, Alexandre J. S.; Moeller, Jens; & Abduljabbar, Adel S."
+    q: 2
+    i: "?"
+    kind: associational
+    rigour: 2
 ---
 
 # Dimensional comparisons: achievement–self-concept paths are positive in similar subjects but negative in dissimilar subjects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 associational `r2` · `q2`
+> **Evidence** · 3 studies · 3 associational `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -40,6 +48,8 @@ sources:
 `q2 i?` A meta-analysis found substantial positive path coefficients between achievement and self-concept in similar subjects but substantial negative path coefficients in dissimilar subjects. [→ Hübner 2023](#hubner-2023)
 
 `q2 i?` The review reports, citing Möller et al. (2020), strong positive within-domain effects and small to moderate negative between-domain effects in the classic I/E model. [→ Fabian Wolff 2026](#fabian-wolff-2026)
+
+`q2 i?` Paths from achievement to academic self-concept in matching domains were substantially positive, while paths to non-matching domains (e.g., math achievement to verbal self-concept) were significantly negative. [→ Marsh 2014](#marsh-2014)
 
 ## Evidence
 
@@ -62,6 +72,16 @@ Fabian Wolff, Jennifer Schumacher, Jens Möller. (2026). Revisiting the Role of 
 The article reports, citing Möller et al. (2020), a meta-analysis of the classic I/E model including "N = 212,121 participants from k = 118 datasets" that found "strong positive within-domain effects and small to moderate negative between-domain effects."
 
 > "Möller et al. ( 2020) reported strong positive within-domain effects and small to moderate negative between-domain effects"
+
+### Marsh 2014
+
+Marsh, Herbert W.; Kuyper, Hans; Seaton, Marjorie; Parker, Philip D.; Morin, Alexandre J. S.; Moeller, Jens; & Abduljabbar, Adel S. (2014). Dimensional comparison theory: an extension of the internal/external frame of reference effect on academic self-concept formation. Contemporary Educational Psychology, 39(4), 326-341. https://doi.org/10.1016/j.cedpsych.2014.08.003
+
+`q2 · i?` · `associational · r2`
+
+SEM analysis of 15,356 Dutch 9th grade students from 651 classes in 95 schools testing DCT predictions. The study reports that matching-domain paths were "substantially positive" while non-matching paths were significantly negative; no effect sizes are printed in the available text.
+
+> "paths from achievement to ASC in matching domains were substantially positive, but paths to non-matching domains (e.g., math achievement to verbal self-concept) were significantly negative"
 
 ## Discussion
 
@@ -102,3 +122,14 @@ The article reports, citing Möller et al. (2020), a meta-analysis of the classi
 - [Dimensional comparison processes in elementary school are weak and only partially significant, with a mixed pattern across grades and domains](dimensional-comparisons-weak-partially-significant-elementary.md) — reports the opposite
 - [Study 1 self-concept factors showed substantial convergent validity with matching achievement, smaller non-matching correlations, and a near-zero math–German self-concept correlation](asc-convergent-discriminant-validity-study1.md) — related
 - [In Study 1, boys had lower achievement than girls in all subjects but maths and higher self-concepts in math and biology, while girls had higher self-concepts in German and English](gender-differences-achievement-selfconcept-study1.md) — related
+- [Both positive matching-domain paths and negative non-matching-domain paths are larger for class marks based on classroom performance than for standardized test scores](class-marks-larger-paths-than-standardized-tests.md) — a narrower finding that bears on this claim
+- [The more dissimilar the school subjects, the more negative the cross-domain paths (far comparisons), with near comparisons much less negative and sometimes positive](dct-subject-dissimilarity-gradient-cross-paths.md) — a narrower finding that bears on this claim
+- [Dimensional comparison processes in subjective rankings and actual class marks are consistent with those found in academic self-concepts](dimensional-comparison-in-rankings-and-class-marks.md) — related
+- [Biology achievement's cross-domain effects in Study 1 were non-significant for German and English self-concept but significantly negative for second foreign language self-concept, questioning biology's classification as math/science-like](biology-achievement-near-domain-effects-mixed.md) — related
+- [Academic self-concept factors are remarkably domain-specific, with a mean intercorrelation close to zero, while test scores are substantially more correlated across domains.](asc-domain-specificity-near-zero-intercorrelations.md) — a narrower finding that bears on this claim
+- [Assimilation effects may arise for dimensional comparisons between domains students believe to be positively correlated, such as math and physics](assimilation-math-science-cluster-dimension-comparison.md) — a narrower finding that bears on this claim
+- [Fourth-graders show assimilating dimensional comparisons between science and reading but contrasting comparisons between mathematics and science](assimilation-science-reading-contrast-math-science-primary.md) — a narrower finding that bears on this claim
+- [DCT and BFLPE path patterns generalize across 15 OECD countries, with high profile similarity and invariant cross-paths](dct-bflpe-cross-cultural-generalizability-primary.md) — related
+- [Cross paths relating far domains (math vs. verbal subjects) are significantly more negative than cross paths relating near domains (Dutch vs. English), supporting the DCT near/far distinction.](dct-far-cross-paths-more-negative-than-near.md) — related
+- [Achievement in a school subject has substantially positive paths to self-concept in the matching domain and significantly negative paths to self-concept in non-matching domains, supporting the internal/external frame of reference model.](ie-model-matching-positive-cross-negative-paths.md) — a narrower finding that bears on this claim
+- [Meta-analytic path analysis supports the I/E model: achievement positively predicts same-domain self-concept and negatively predicts cross-domain self-concept](ie-model-meta-analytic-cross-paths-negative.md) — a narrower finding that bears on this claim

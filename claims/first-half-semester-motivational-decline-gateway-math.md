@@ -61,3 +61,4 @@ Latent change score analysis of N = 1,004 first-semester students across three m
 - [Students experienced a sense of intrinsic motivation to study physics in response to the desire to find explanations for physical phenomena](contemplative-practices-intrinsic-motivation-physics.md) — related
 - [Students who believe in a miracle finish underestimate that Physics skill acquisition requires steady effort across the whole term](miracle-finish-fantasy-physics.md) — related
 - [Grade eight students report lower positive motivation and higher effort cost and math anxiety than grade five students](motivation-declines-grade-five-to-grade-eight.md) — related
+- [Adolescents experiencing a 'can't but should' mismatch in classroom decision making showed the largest declines in intrinsic interest in math](cant-but-should-mismatch-intrinsic-interest-decline.md) — related

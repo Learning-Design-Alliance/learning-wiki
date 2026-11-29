@@ -49,3 +49,4 @@ Correlational analysis among observed maternal behavior ratings across the three
 - [Higher levels of maternal help, press for intellectual development, and monitoring are associated with poorer children's arithmetic skills](maternal-practices-linked-poorer-arithmetic-skills.md) — related
 - [Non-Hispanic White children showed better cognitive flexibility and received more emotionally supportive caregiving than children from minority backgrounds](minority-status-disparities-in-flexibility-and-emotional-support.md) — related
 - [Mothers' cognitive support during problem-solving did not predict children's later cognitive flexibility](maternal-cognitive-support-did-not-predict-flexibility.md) — related
+- [Perceived supportive and intrusive involvement are distinct dimensions, and frequency of help correlates more strongly with intrusiveness than with supportiveness](supportive-intrusive-distinct-intrusion-correlates-frequency.md) — related

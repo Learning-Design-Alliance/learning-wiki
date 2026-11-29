@@ -47,7 +47,8 @@ The article proposes using behavioral data (accuracy and response time) collecte
 - [Struggling readers were slow and inaccurate, with the lowest accuracy across all theoretical levels](../claims/struggling-readers-slow-inaccurate.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use the four-pattern classification of fraction arithmetic performance, obtainable from accuracy data alone, as a diagnostic tool in educational settings](accuracy-only-fraction-arithmetic-diagnostic.md)
 
 ## Examples
 -

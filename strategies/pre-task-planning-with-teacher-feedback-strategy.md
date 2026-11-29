@@ -56,4 +56,4 @@ The article recommends that L2 writing teachers adopt the techniques it tested: 
 -
 
 ## Key Sources
-- Soltanpour, F., Valizadeh, M., & Ghafarianzirak, F. (2018). Feedback-Mediated Individual and Collaborative Planning: Effects on Structural Organization and Clarity of Argumentative Essays. i-manager's Journal of English Language Teaching, 8(2), April-June 2018. https://eric.ed.gov/?id=EJ1185414
+- Soltanpour, F., Valizadeh, M., & Ghafarianzirak, F. (2018). Feedback-Mediated Individual and Collaborative Planning: Effects on Structural Organization and Clarity of Argumentative Essays. i-manager's Journal of English Language Teaching, 8(2), April-June 2018. https://eric.ed.gov/?id=EJ1185414. [doi:10.26634/jelt.8.2.14586](https://doi.org/10.26634/jelt.8.2.14586)

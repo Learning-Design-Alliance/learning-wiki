@@ -49,3 +49,4 @@ The chapter reports, citing Simon and Bjork (2001), that participants who had le
 - [Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving](metacognitive-illusion-blocking-interleaving.md) — related
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [In Experiment 1, students' prospective judgments of learning were higher for blocked studying even though actual test performance was higher for interleaved studying](jol-outcome-dissociation-interleaved-exp1.md) — related
+- [Learners often fail to recognize that interleaving helped them even after benefiting from it](learners-fail-to-recognize-interleaving-benefit.md) — a narrower finding that bears on this claim

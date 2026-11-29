@@ -54,3 +54,4 @@ Person x occasion generalizability study of 29 seventh-grade students completing
 - [Measurement methods do not converge: the average convergent validity coefficient between randomly sampled method pairs was .42, with only notebooks a reasonable surrogate for observation](methods-do-not-converge.md) — related
 - [In a person x rater x task x occasion G study, the person x task x occasion interaction was the largest error source (59%) and one-task G coefficients were very low (.04)](occasion-study-pxto-interaction.md) — related
 - [The person x occasion variance component is estimated at zero even though students changed their approach to tasks across occasions](person-occasion-component-zero.md) — reports the opposite
+- [The variance component labeled pupil-by-task interaction in many assessments partly reflects unstable pupil performance across occasions, not reproducible interaction](pt-component-confounds-interaction-with-occasion-instability.md) — related

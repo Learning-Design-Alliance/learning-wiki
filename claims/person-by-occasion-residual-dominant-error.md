@@ -56,3 +56,4 @@ Variance-component decomposition from the person x occasion G studies showed the
 - [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](task-sampling-major-source-of-error.md) — reports the opposite
 - [The person x occasion variance component is estimated at zero even though students changed their approach to tasks across occasions](person-occasion-component-zero.md) — reports the opposite
 - [Stratifying tasks into science-content strata only slightly reduces relative task-sampling variability and increases the number of tasks needed for .80 reliability (27 to 38)](stratification-does-not-solve-task-sampling.md) — related
+- [The variance component labeled pupil-by-task interaction in many assessments partly reflects unstable pupil performance across occasions, not reproducible interaction](pt-component-confounds-interaction-with-occasion-instability.md) — related

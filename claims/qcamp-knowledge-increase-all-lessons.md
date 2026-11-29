@@ -48,3 +48,4 @@ Per-lesson results of the pre/post knowledge assessment shown in Figure 2, where
 - [QCaMP 2024 participants' average knowledge assessment score rose from 19% correct before camp to 84% correct after camp](qcamp-knowledge-gains-19-to-84-percent.md) — related
 - [Redesigning the second research lesson cycle so students compared results across groups raised correct answers on the volume item from 11% to 80%](cycle2-redesign-volume-item-gain-69.md) — related
 - [In chemistry cycle 1, students actively engaged in experimentation still did worse on the volume-rate item, with correct answers falling 6% from pre-test to post-test](active-engagement-insufficient-cycle1-volume-item.md) — related
+- [Test-your-mettle feedback and revision raised middle school students' correct smart-tool choices from under 40% to over 80% after one cycle](test-your-mettle-feedback-improves-smart-tool-selection.md) — related

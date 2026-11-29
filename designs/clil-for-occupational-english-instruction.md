@@ -52,4 +52,4 @@ The article recommends Content and Language Integrated Learning for teaching Eng
 -
 
 ## Key Sources
-- Karimi, P., Lotfi, A. R., & Biria, R. (2019). Enhancing Pilot’s Aviation English Learning, Attitude and Motivation through the Application of Content and Language Integrated Learning. International Journal of Instruction, 12(1), 751-766. https://www.e-iji.net
+- Karimi, P., Lotfi, A. R., & Biria, R. (2019). Enhancing Pilot’s Aviation English Learning, Attitude and Motivation through the Application of Content and Language Integrated Learning. International Journal of Instruction, 12(1), 751-766. https://www.e-iji.net. [doi:10.29333/iji.2019.12148a](https://doi.org/10.29333/iji.2019.12148a)

@@ -31,7 +31,7 @@ sources:
 # Explicit Instruction: Math Strategies
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (18 for, 5 mixed, 2 against) · 34 studies (19 causal, 5 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 7 of 34 report an effect size · 18 claims rest on one study
+> **Evidence** · 27 claims (20 for, 5 mixed, 2 against) · 36 studies (21 causal, 5 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 8 of 36 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 
@@ -134,6 +134,8 @@ Learners, tasks and outcomes differ across these claims (seventh-grade algebra, 
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S] — cited by the earlier page as a reason that strategy routines can organise problem solving and that too many strategies at once can overload; the claim is about working-memory limits in general (4 distinct studies in its table) and bears on this page only by inference, for example on limiting the number of methods per session.
 - [MLD children switch between direct subtraction and subtraction by addition only when the numerical distance between subtrahend and difference is large](../claims/mld-strategy-switching-limited-to-large-distance-problems.md) [+W] — attached 2026-10-22 from Peters et al. (2014), which proposed "Supplement routine direct-subtraction instruction for children with MLD with explicit teaching of subtraction by addition".
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical creativity](../claims/problem-solving-strategy-more-effective-creativity.md) [+W] — attached 2026-11-02 from Hardi Tambunan (2019), which proposed "Prefer problem solving strategy over the scientific approach when the goal is students' higher order thinking skills in mathematics".
+- [Comparing alternative solution strategies yields greater procedural flexibility than sequential study of the same strategies for fifth- and sixth-graders learning computational estimation](../claims/comparison-greater-flexibility-estimation.md) [+M] — attached 2026-11-29 from It pays to compare: An experimental study on computational estimation, which proposed "Support comparison of solution strategies with aligned written records, explicit similarity/difference prompts, efficiency prompts, common labels, and supplementary direct instruction"; tests this page's relationship.
+- [The comparison manipulation changed intervention activity: compare students' explanations referenced multiple strategies and made more explicit comparisons, and comparison frequency predicted flexibility gains](../claims/comparison-manipulation-check-explanations.md) [+M] — attached 2026-11-29 from It pays to compare: An experimental study on computational estimation, which proposed "Support comparison of solution strategies with aligned written records, explicit similarity/difference prompts, efficiency prompts, common labels, and supplementary direct instruction".
 
 ## Objective and learner-valued goal
 

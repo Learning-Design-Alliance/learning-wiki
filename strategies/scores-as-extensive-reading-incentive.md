@@ -52,4 +52,4 @@ From her observation of the trial, the author concluded that allocating some sco
 -
 
 ## Key Sources
-- Charumanee, N. (2014). IDEA SHARING: THE USE OF READ-SHARE-ACT TO PROMOTE EXTENSIVE READING. PASAA, 47. https://eric.ed.gov/?id=EJ1077997
+- Charumanee, N. (2014). IDEA SHARING: THE USE OF READ-SHARE-ACT TO PROMOTE EXTENSIVE READING. PASAA, 47. https://eric.ed.gov/?id=EJ1077997. [doi:10.58837/chula.pasaa.47.1.7](https://doi.org/10.58837/chula.pasaa.47.1.7)

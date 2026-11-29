@@ -53,3 +53,4 @@ Quantitative Qualtrics survey of graduate students in a physics and astronomy de
 - [First-year students' sense of belonging to their university predicts intentions to persist, controlling for background variables and other persistence predictors](sense-of-belonging-predicts-persistence-intentions.md) — related
 - [Agentic goal incongruity negatively predicts Indigenous students' persistence intentions indirectly through reduced sense of belonging](agentic-incongruity-belonging-mediation.md) — related
 - [The association between relative sense of belonging and achievement varies across schools](relative-belonging-effect-varies-across-schools.md) — related
+- [Sense of belonging to math predicts intent to pursue math beyond other predictors](sense-of-belonging-predicts-math-intent.md) — a narrower finding that bears on this claim

@@ -48,4 +48,4 @@ A Tier 2 preventative early numeracy intervention focused on number and operatio
 -
 
 ## Key Sources
-- Bryant, D. P., Bryant, B. R., Roberts, G., Vaughn, S., Pfannenstiel, K. H., Porterfield, J., & Gersten, R. (2011). Early numeracy intervention program for first-grade students with mathematics difficulties. Exceptional Children, 78(1), 7-23. https://eric.ed.gov/?id=EJ952117
+- Bryant, D. P., Bryant, B. R., Roberts, G., Vaughn, S., Pfannenstiel, K. H., Porterfield, J., & Gersten, R. (2011). Early numeracy intervention program for first-grade students with mathematics difficulties. Exceptional Children, 78(1), 7-23. https://eric.ed.gov/?id=EJ952117. [doi:10.1177/001440291107800101](https://doi.org/10.1177/001440291107800101)

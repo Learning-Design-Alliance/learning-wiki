@@ -127,3 +127,4 @@ This has a direct design consequence: chunking imposed from outside only helps w
 - [Conceptual chunking recodes concepts into fewer dimensions, saving capacity at the cost of making some relations temporarily inaccessible](conceptual-chunking-reduces-dimensions-inaccessible-relations.md) — a narrower finding that bears on this claim
 - [Humans process approximately four dimensions in parallel, a soft limit corresponding to one quaternary relation](four-dimensions-parallel-soft-limit.md) — related
 - [Segmentation breaks tasks into serial steps that each stay within processing capacity](segmentation-serial-steps-within-capacity.md) — related
+- [Chunk size is larger for more skilled players and the number of chunks is within the memory span, but the number of chunks is not invariant over skill levels](chunk-size-larger-for-skilled-players-chunk-count-not-invariant.md) — a narrower finding that bears on this claim

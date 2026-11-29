@@ -29,4 +29,4 @@ The article applies a Multi-State Survival Model to online learning data, defini
 - [Survival analysis for modeling educational attrition and academic difficulty as time-to-event outcomes](survival-analysis-for-modeling-educational-attrition-and-academic-difficulty-as-time-to-ev.md)
 
 ## Key Sources
-- Johansson, A. M., Savi, A. O., van der Maas, H. L. J., & Hofman, A. D. (2024). Three Strikes and Who is Out? Individual Differences in Error-Induced Quitting. https://github.com/ann1ejohansson/three-strikes
+- Johansson, A. M., Savi, A. O., van der Maas, H. L. J., & Hofman, A. D. (2024). Three Strikes and Who is Out? Individual Differences in Error-Induced Quitting. https://github.com/ann1ejohansson/three-strikes. [doi:10.31234/osf.io/6tduv](https://doi.org/10.31234/osf.io/6tduv)

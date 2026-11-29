@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: hardianti-2017
-    resource: "http://www.e-iji.net/dosyalar/iji_2017_2_8.pdf"
-    title: "Hardianti, T. & Kuswanto, H. (2017). Difference among Levels of Inquiry: Process Skills Improvement at Senior High School in Indonesia. International Journal of Instruction, 10(2), 119-130. http://www.e-iji.net/dosyalar/iji_2017_2_8.pdf"
+    resource: "https://doi.org/10.12973/iji.2017.1028a"
+    title: "Hardianti, T. & Kuswanto, H. (2017). Difference among Levels of Inquiry: Process Skills Improvement at Senior High School in Indonesia. International Journal of Instruction, 10(2), 119-130. http://www.e-iji.net/dosyalar/iji_2017_2_8.pdf. [doi:10.12973/iji.2017.1028a](https://doi.org/10.12973/iji.2017.1028a)"
     author: "Hardianti, T. & Kuswanto, H."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Hardianti 2017
 
-Hardianti, T. & Kuswanto, H. (2017). Difference among Levels of Inquiry: Process Skills Improvement at Senior High School in Indonesia. International Journal of Instruction, 10(2), 119-130. http://www.e-iji.net/dosyalar/iji_2017_2_8.pdf
+Hardianti, T. & Kuswanto, H. (2017). Difference among Levels of Inquiry: Process Skills Improvement at Senior High School in Indonesia. International Journal of Instruction, 10(2), 119-130. http://www.e-iji.net/dosyalar/iji_2017_2_8.pdf. [doi:10.12973/iji.2017.1028a](https://doi.org/10.12973/iji.2017.1028a)
 
 `q2 · i?` · `causal · r1`
 

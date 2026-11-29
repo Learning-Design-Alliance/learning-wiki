@@ -70,3 +70,4 @@ Replication path analysis in the QLSCD population-representative sample (n = 158
 - [The reverse mediation model, with fluid abilities as mediator, fits the data poorly and is theoretically unlikely](reverse-mediation-model-rejected.md) — related
 - [Bootstrapped indirect effects show fluid abilities reach achievement across primary school mainly through crystallized abilities and prior achievement](bootstrapped-mediated-fluid-effects-achievement.md) — related
 - [School achievement is highly stable across primary school, with prior achievement the main predictor by grades 4 and 6](school-achievement-high-autoregressive-stability.md) — related
+- [Neuropsychological double dissociations and fractionation evidence contradict interpreting g as a within-individual general cognitive ability](neuropsychological-dissociation-against-general-ability.md) — related

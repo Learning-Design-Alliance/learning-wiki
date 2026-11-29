@@ -19,8 +19,8 @@ sources:
     kind: associational
     rigour: 2
   - id: hao-2025-2
-    resource: "https://osf.io/preprints/eduRxiv"
-    title: "Hao, Z.; Cao, J.; Li, R.; Yu, J.; Liu, Z.; Zhang, Y. (2025). Mapping Student-AI Interaction Dynamics in Multi-Agent Learning Environments: Supporting Personalised Learning and Reducing Performance Gaps. https://osf.io/preprints/eduRxiv"
+    resource: "https://doi.org/10.1016/j.compedu.2025.105472"
+    title: "Hao, Z.; Cao, J.; Li, R.; Yu, J.; Liu, Z.; Zhang, Y. (2025). Mapping Student-AI Interaction Dynamics in Multi-Agent Learning Environments: Supporting Personalised Learning and Reducing Performance Gaps. https://osf.io/preprints/eduRxiv. [doi:10.1016/j.compedu.2025.105472](https://doi.org/10.1016/j.compedu.2025.105472)"
     author: Hao, Z.; Cao, J.; Li, R.; Yu, J.; Liu, Z.; Zhang, Y.
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Behavioral proportion comparison between the top-30% (n = 33) and bottom-30% (n 
 
 ### Hao 2025 (2)
 
-Hao, Z.; Cao, J.; Li, R.; Yu, J.; Liu, Z.; Zhang, Y. (2025). Mapping Student-AI Interaction Dynamics in Multi-Agent Learning Environments: Supporting Personalised Learning and Reducing Performance Gaps. https://osf.io/preprints/eduRxiv
+Hao, Z.; Cao, J.; Li, R.; Yu, J.; Liu, Z.; Zhang, Y. (2025). Mapping Student-AI Interaction Dynamics in Multi-Agent Learning Environments: Supporting Personalised Learning and Reducing Performance Gaps. https://osf.io/preprints/eduRxiv. [doi:10.1016/j.compedu.2025.105472](https://doi.org/10.1016/j.compedu.2025.105472)
 
 `q2 · i?` · `associational · r2`
 

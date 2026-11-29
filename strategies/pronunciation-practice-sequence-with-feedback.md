@@ -45,4 +45,4 @@ The article recommends that pronunciation instruction "should be followed by con
 -
 
 ## Key Sources
-- Kayaoglu, M. N. & Caylak, N. (2013). What is needed for correct pronunciation: a model or a concern? Eurasian Journal of Educational Research, 53, 269-290. https://eric.ed.gov/?id=EJ1060386
+- Kayaoglu, M. N. & Caylak, N. (2013). What is needed for correct pronunciation: a model or a concern? Eurasian Journal of Educational Research, 53, 269-290. https://eric.ed.gov/?id=EJ1060386. [doi:10.14689/ejer.2013.53.15](https://doi.org/10.14689/ejer.2013.53.15)

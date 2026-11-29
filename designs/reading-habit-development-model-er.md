@@ -50,4 +50,4 @@ The article proposes a step model (Figure 1) describing how a reading habit deve
 -
 
 ## Key Sources
-- Rodrigo, V., Greenberg, D., & Segal, D. (2014). Changes in reading habits by low literate adults through extensive reading. Reading in a Foreign Language, 26(1), 73-91. http://nflrc.hawaii.edu/rfl
+- Rodrigo, V., Greenberg, D., & Segal, D. (2014). Changes in reading habits by low literate adults through extensive reading. Reading in a Foreign Language, 26(1), 73-91. http://nflrc.hawaii.edu/rfl. [doi:10.64152/10125/66688](https://doi.org/10.64152/10125/66688)

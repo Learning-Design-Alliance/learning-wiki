@@ -30,4 +30,4 @@ A video-based social-skills instructional programme for K–3 students developed
 -
 
 ## Key Sources
-- Marquez, B., Marquez, J., Vincent, C. G., Pennefather, J., Sprague, J. R., Smolkowski, K., & Yeaton, P. (2014). The Iterative Development and Initial Evaluation of We Have Skills!, an Innovative Approach to Teaching Social Skills to Elementary Students. Education and Treatment of Children, 37(1), 137-161.
+- Marquez, B., Marquez, J., Vincent, C. G., Pennefather, J., Sprague, J. R., Smolkowski, K., & Yeaton, P. (2014). The Iterative Development and Initial Evaluation of We Have Skills!, an Innovative Approach to Teaching Social Skills to Elementary Students. Education and Treatment of Children, 37(1), 137-161. [doi:10.1353/etc.2014.0000](https://doi.org/10.1353/etc.2014.0000)

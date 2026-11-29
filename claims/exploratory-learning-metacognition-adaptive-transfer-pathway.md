@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2008
 sources:
   - id: bell-2008
-    resource: "http://digitalcommons.ilr.cornell.edu/articles/410/"
-    title: "Bell, B. S., & Kozlowski, S. W. J. (2008). Active learning: Effects of core training design elements on self-regulatory processes, learning, and adaptability. Journal of Applied Psychology, 93(2), 296-316. http://digitalcommons.ilr.cornell.edu/articles/410/"
+    resource: "https://doi.org/10.1037/0021-9010.93.2.296"
+    title: "Bell, B. S., & Kozlowski, S. W. J. (2008). Active learning: Effects of core training design elements on self-regulatory processes, learning, and adaptability. Journal of Applied Psychology, 93(2), 296-316. http://digitalcommons.ilr.cornell.edu/articles/410/. [doi:10.1037/0021-9010.93.2.296](https://doi.org/10.1037/0021-9010.93.2.296)"
     author: "Bell, B. S., & Kozlowski, S. W. J."
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Bell 2008
 
-Bell, B. S., & Kozlowski, S. W. J. (2008). Active learning: Effects of core training design elements on self-regulatory processes, learning, and adaptability. Journal of Applied Psychology, 93(2), 296-316. http://digitalcommons.ilr.cornell.edu/articles/410/
+Bell, B. S., & Kozlowski, S. W. J. (2008). Active learning: Effects of core training design elements on self-regulatory processes, learning, and adaptability. Journal of Applied Psychology, 93(2), 296-316. http://digitalcommons.ilr.cornell.edu/articles/410/. [doi:10.1037/0021-9010.93.2.296](https://doi.org/10.1037/0021-9010.93.2.296)
 
 `q1 · i?` · `causal · r2`
 

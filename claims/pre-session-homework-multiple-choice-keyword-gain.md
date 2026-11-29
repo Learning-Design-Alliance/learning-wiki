@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 2
   - id: goetz-2015-2
-    resource: "https://pdxscholar.library.pdx.edu/comminfolit/"
-    title: "Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/"
+    resource: "https://doi.org/10.15760/comminfolit.2015.9.2.184"
+    title: "Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/. [doi:10.15760/comminfolit.2015.9.2.184](https://doi.org/10.15760/comminfolit.2015.9.2.184)"
     author: "Goetz, J. E., & Barber, C. R."
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Independent-groups t test on the six-item posttest multiple-choice measure in th
 
 ### Goetz 2015 (2)
 
-Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/
+Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/. [doi:10.15760/comminfolit.2015.9.2.184](https://doi.org/10.15760/comminfolit.2015.9.2.184)
 
 `q2 · i?` · `causal · r2`
 

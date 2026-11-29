@@ -20,8 +20,8 @@ sources:
     kind: associational
     rigour: 1
   - id: batdi-2020-2
-    resource: "https://eric.ed.gov/?id=EJ1258528"
-    title: "Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528"
+    resource: "https://doi.org/10.46328/ijres.v6i3.962"
+    title: "Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528. [doi:10.46328/ijres.v6i3.962](https://doi.org/10.46328/ijres.v6i3.962)"
     author: "Batdi, V. & Elaldi, S."
     q: 2
     i: "?"
@@ -53,7 +53,7 @@ Descriptive survey of 386 preservice teachers at two state universities using th
 
 ### Batdi 2020 (2)
 
-Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528
+Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://eric.ed.gov/?id=EJ1258528. [doi:10.46328/ijres.v6i3.962](https://doi.org/10.46328/ijres.v6i3.962)
 
 `q2 · i?` · `associational · r1`
 

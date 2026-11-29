@@ -9,19 +9,19 @@ generated:
   at: 2026-10-25
 evidence_strength: mixed
 newest_evidence: 1921
-source_checked: 2026-10-25
+source_checked: 2026-11-29
 sources:
   - id: gates-1921
-    resource: "https://psycnet.apa.org/journal/edu"
-    title: "Gates, A. I. (1921). Educational Psychology at the Chicago Meetings of Scientific Societies. The Journal of Educational Psychology, 12(2). https://psycnet.apa.org/journal/edu"
+    resource: "https://doi.org/10.1037/h0068729"
+    title: "Gates, A. I. (1921). Educational Psychology at the Chicago Meetings of Scientific Societies. The Journal of Educational Psychology, 12(2). https://psycnet.apa.org/journal/edu. [doi:10.1037/h0068729](https://doi.org/10.1037/h0068729)"
     author: Gates, A. I.
     q: 2
     i: "?"
     kind: review
     rigour: 2
   - id: gates-1921-2
-    resource: "https://psycnet.apa.org/journal/edu"
-    title: "Gates, A. I. (1921). Educational Psychology at the Chicago Meetings of Scientific Societies. The Journal of Educational Psychology, 12(2). https://psycnet.apa.org/journal/edu"
+    resource: "https://doi.org/10.1037/h0068729"
+    title: "Gates, A. I. (1921). Educational Psychology at the Chicago Meetings of Scientific Societies. The Journal of Educational Psychology, 12(2). https://psycnet.apa.org/journal/edu. [doi:10.1037/h0068729](https://doi.org/10.1037/h0068729)"
     author: Gates, A. I.
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1`–`r2` · `q2`
-> **Currency** · newest study 1921 · checked against its sources 2026-10-25 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 1921 · checked against its sources 2026-11-29 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Edward S. Robinson's experiments found distributed practice in memorizing digits more fruitful, as a rule, than concentrated learning. [→ Gates 1921](#gates-1921)
@@ -43,7 +43,7 @@ sources:
 
 ### Gates 1921
 
-Gates, A. I. (1921). Educational Psychology at the Chicago Meetings of Scientific Societies. The Journal of Educational Psychology, 12(2). https://psycnet.apa.org/journal/edu
+Gates, A. I. (1921). Educational Psychology at the Chicago Meetings of Scientific Societies. The Journal of Educational Psychology, 12(2). https://psycnet.apa.org/journal/edu. [doi:10.1037/h0068729](https://doi.org/10.1037/h0068729)
 
 `q2 · i?` · `review · r2`
 
@@ -53,7 +53,7 @@ Conference report of laboratory experiments on memorizing digits: distributed pr
 
 ### Gates 1921 (2)
 
-Gates, A. I. (1921). Educational Psychology at the Chicago Meetings of Scientific Societies. The Journal of Educational Psychology, 12(2). https://psycnet.apa.org/journal/edu
+Gates, A. I. (1921). Educational Psychology at the Chicago Meetings of Scientific Societies. The Journal of Educational Psychology, 12(2). https://psycnet.apa.org/journal/edu. [doi:10.1037/h0068729](https://doi.org/10.1037/h0068729)
 
 `q2 · i?` · `review · r1`
 

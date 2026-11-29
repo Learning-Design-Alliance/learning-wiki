@@ -58,3 +58,4 @@ LMM with gender, math anxiety, and intervention group as fixed factors: "a main 
 - [Graduating GPA did not differ significantly between male and female students except within the Makrumah pathway, where male students performed better](no-gender-gpa-difference-except-makrumah.md) — reports the opposite
 - [Pre-test OSCE scores differed by age and gender, but post-test scores did not](pre-test-osce-scores-differed-by-age-gender.md) — related
 - [Gender effects on reflective judgment are inconsistent: males scored higher on the RJI overall, but PRJI gender differences varied by age group](inconsistent-gender-effects-reflective-judgment.md) — related
+- [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related

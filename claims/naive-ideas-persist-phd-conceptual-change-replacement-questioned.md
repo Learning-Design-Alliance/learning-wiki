@@ -86,3 +86,4 @@ Authors' theoretical interpretation in the discussion, drawn from the finding th
 - [Physics PhD as training in methods for studying complex systems, including AI itself](phd-as-complex-systems-training.md) — related
 - [Teaching a Newtonian framework as unproblematic makes subsequent learning of 20th-century relativistic ideas extremely difficult](newtonian-framework-hinders-later-modern-physics-learning.md) — a narrower finding that bears on this claim
 - [Peer interaction can produce regression in understanding, as one student adopted a more naive current-flow model from a classmate](peer-transmission-naive-model.md) — related
+- [Incompatible concepts show an opposing misconception pattern: robust, consistent, persistent, homogeneous and recapitulated](incompatible-concepts-opposing-misconception-pattern.md) — a broader claim this one bears on

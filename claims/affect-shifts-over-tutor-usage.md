@@ -57,3 +57,4 @@ Repeated analysis of BROMP field observations across the two halves of tutor usa
 - [Boredom during problem solving is negatively correlated with performance, but boredom during scaffolded tutoring is positively correlated with performance](boredom-performance-context-dependent-assistments.md) — related
 - [Confusion shows a context-dependent pattern unexpectedly similar to boredom during problem solving and scaffolded tutoring](confusion-context-dependent-pattern-assistments.md) — related
 - [Engaged concentration and frustration are both associated with positive learning outcomes](engaged-concentration-frustration-positive-outcomes.md) — related
+- [Engaged concentration is the most common cognitive-affective state across three computer-based learning environments, while surprise is the rarest](engaged-concentration-dominates-incidence-learning-environments.md) — related

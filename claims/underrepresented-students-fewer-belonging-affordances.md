@@ -55,3 +55,4 @@ The essay reports, citing Kroeper et al. (2025), a multi-campus study of institu
 - [Exceptionalism as a script of acceptance carries psychological costs for marginalized high-achieving students](exceptionalism-script-psychological-costs.md) — a narrower finding that bears on this claim
 - [First-generation faculty role models increase first-generation students' university belonging](first-gen-faculty-role-models-increase-belonging.md) — related
 - [The pet-to-threat dilemma: minoritized women welcomed for wrong reasons face tokenism and mistreatment, then hostility when they outgrow the pet role](pet-to-threat-dilemma.md) — related
+- [The belonging intervention increased students' selection of challenging courses, significantly for Black students and marginally for White students](belonging-intervention-increases-challenge-seeking.md) — related

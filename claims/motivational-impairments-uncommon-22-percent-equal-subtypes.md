@@ -50,3 +50,4 @@ Reinforcement sensitivity was indexed as the difference in task performance betw
 - [Both ADHD subtypes show equally pronounced motivational deficits that impair visuospatial STM and WM performance](adhd-subtypes-equal-motivational-deficits.md) — related
 - [Cognitive deficits in children with ADHD are not permanent neuropsychological impairments and cognitive capacity can be modulated by motivation](adhd-cognitive-capacity-modulated-by-motivation.md) — related
 - [Diagnostic validity analyses yield results similar to the prevalence findings for WM, STM, and motivational impairments](diagnostic-validity-similar-to-prevalence-results.md) — related
+- [RT variability differences between ADHD-C and ADHD-I subtypes are minimal, with a subtype difference only on the ANT tau indicator](minimal-adhd-subtype-rt-variability-differences.md) — related

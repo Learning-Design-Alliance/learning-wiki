@@ -92,3 +92,4 @@ In the SEM of Hypothesis 3, "teaching quality was posi- tively predicted by task
 - [Mastery-approach goals are positively related to time management, while performance-approach relations are inconsistent and performance-avoidance goals show no association](mastery-approach-goals-time-management.md) — related
 - [Work avoidance and relational goals form goal classes distinct from all other achievement goal classes of university instructors.](work-avoidance-and-relational-goals-distinct-classes.md) — related
 - [Goal orientation affects children's help-seeking behaviour in Ecolab II](goal-orientation-affects-help-seeking-ecolab-ii.md) — related
+- [Performance-avoid goals negatively predict academic efficacy and positively predict avoiding help-seeking and test anxiety, but do not significantly predict self-regulated learning](performance-avoid-goals-predict-maladaptive-outcomes.md) — related

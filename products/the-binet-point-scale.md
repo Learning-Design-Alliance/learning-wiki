@@ -35,4 +35,4 @@ A paper scoring reorganization of the Stanford Revision of the Binet Scale devel
 ## Key Sources
 - ARTHUK S. OTIS (Stanford University). (1917). A Criticism of the Yerkes-Bridges Point Scale, with Alternative Suggestions. The Journal of Educational Psychology, Vol. VIII, No. 3. https://eric.ed.gov/?q=Otis+criticism+Yerkes-Bridges+point+scale
 - Huey, E. B. (1911). The Binet Scale for Measuring Intelligence and Retardation. The Journal of Educational Psychology. https://en.wikisource.org/wiki/The_Binet_Scale_for_Measuring_Intelligence_and_Retardation
-- Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography
+- Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)

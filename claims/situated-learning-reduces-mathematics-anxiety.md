@@ -9,11 +9,11 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
+source_checked: 2026-11-29
 sources:
   - id: sharma-2016
-    resource: "https://eric.ed.gov/?id=EJ1110268"
-    title: "Sharma, Y. (2016). Alleviating mathematics anxiety of elementary school students: A situated perspective. International Journal of Research in Education and Science (IJRES), 2(2), 509-517. https://eric.ed.gov/?id=EJ1110268"
+    resource: "https://doi.org/10.21890/ijres.47008"
+    title: "Sharma, Y. (2016). Alleviating mathematics anxiety of elementary school students: A situated perspective. International Journal of Research in Education and Science (IJRES), 2(2), 509-517. https://eric.ed.gov/?id=EJ1110268. [doi:10.21890/ijres.47008](https://doi.org/10.21890/ijres.47008)"
     author: Sharma, Y.
     q: 2
     i: 2
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` After a 25-day treatment, seventh graders taught with the situated learning model had significantly lower mathematics anxiety than controls taught by traditional method, with eta for treatment of .35 (medium to large). [→ Sharma 2016](#sharma-2016)
@@ -34,7 +34,7 @@ sources:
 
 ### Sharma 2016
 
-Sharma, Y. (2016). Alleviating mathematics anxiety of elementary school students: A situated perspective. International Journal of Research in Education and Science (IJRES), 2(2), 509-517. https://eric.ed.gov/?id=EJ1110268
+Sharma, Y. (2016). Alleviating mathematics anxiety of elementary school students: A situated perspective. International Journal of Research in Education and Science (IJRES), 2(2), 509-517. https://eric.ed.gov/?id=EJ1110268. [doi:10.21890/ijres.47008](https://doi.org/10.21890/ijres.47008)
 
 `q2 · i2` · `causal · r2`
 

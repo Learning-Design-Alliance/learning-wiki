@@ -45,7 +45,9 @@ Short gaps are handled by the fast pools, so the trace decays quickly; longer ga
 - [Study-Phase Retrieval (Reminding) Account of the Spacing Effect](study-phase-retrieval-account-of-spacing.md): shares the retrieval-dependent update.
 
 ## Examples
+
 - [Spaced learning](../patterns/spaced-learning.md)
+- [Use validated computational models of spacing to predict forgetting and tailor the content and timing of training for individual learners](../strategies/model-based-tailored-training-scheduling.md)
 
 ## Key Sources
 - Mozer, M. C., Pashler, H., Cepeda, N., Lindsey, R., & Vul, E. (2009). Predicting the optimal spacing of study: A multiscale context model of memory. *Advances in Neural Information Processing Systems 22* (conference paper; no DOI found). https://papers.nips.cc

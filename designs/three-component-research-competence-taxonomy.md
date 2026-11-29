@@ -47,4 +47,4 @@ The article defines research competence as a training outcome and indicator of a
 -
 
 ## Key Sources
-- Kozlo, A. V., & Shemshurina, S. A. (2018). Fostering Creativity in Engineering Universities: Research Activity and Curriculum Policy. International Journal of Instruction, 11(4), 93-106. https://www.e-iji.net
+- Kozlo, A. V., & Shemshurina, S. A. (2018). Fostering Creativity in Engineering Universities: Research Activity and Curriculum Policy. International Journal of Instruction, 11(4), 93-106. https://www.e-iji.net. [doi:10.12973/iji.2018.1147a](https://doi.org/10.12973/iji.2018.1147a)

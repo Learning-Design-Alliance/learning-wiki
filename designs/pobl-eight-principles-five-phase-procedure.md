@@ -50,4 +50,4 @@ The article describes PoBL as implemented through eight principles: "the organiz
 -
 
 ## Key Sources
-- Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects of Project-based Learning Strategy on Self-directed Learning Skills of Educational Technology Students. Contemporary Educational Technology, 4(1), 15-29. https://cedtech.net
+- Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects of Project-based Learning Strategy on Self-directed Learning Skills of Educational Technology Students. Contemporary Educational Technology, 4(1), 15-29. https://cedtech.net. [doi:10.30935/cedtech/6089](https://doi.org/10.30935/cedtech/6089)

@@ -51,3 +51,4 @@ Latent growth curve analysis of three annual waves of parent-reported engagement
 - [Fathers' initial engagement levels are lower than mothers' but their growth rate is higher, narrowing the gap over time](fathers-lower-start-higher-growth-engagement.md) — related
 - [Mothers' initial engagement positively predicts children's behavioral self-control](mothers-initial-engagement-predicts-self-control.md) — related
 - [Parents' work-family conflict is stably negatively associated with their own engagement over time, with no crossover partner effects](wfc-stable-negative-own-engagement-no-crossover.md) — related
+- [Mothers reacted more strongly than fathers to children’s poor reading and math performance, and mothers’ helping behavior was more stable](mothers-react-more-strongly-to-poor-performance-than-fathers.md) — related

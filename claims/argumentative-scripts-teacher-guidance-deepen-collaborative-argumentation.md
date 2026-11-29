@@ -9,19 +9,19 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-11-29
 sources:
   - id: hsu-2015
-    resource: "https://eric.ed.gov/?id=EJ1074885"
-    title: "Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885"
+    resource: "https://doi.org/10.1080/19404476.2015.11641185"
+    title: "Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885. [doi:10.1080/19404476.2015.11641185](https://doi.org/10.1080/19404476.2015.11641185)"
     author: "Hsu, P.-S., Van Dyke, M., & Chen, Y."
     q: 3
     i: 3
     kind: causal
     rigour: 1
   - id: hsu-2015-2
-    resource: "https://eric.ed.gov/?id=EJ1074885"
-    title: "Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885"
+    resource: "https://doi.org/10.1080/19404476.2015.11641185"
+    title: "Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885. [doi:10.1080/19404476.2015.11641185](https://doi.org/10.1080/19404476.2015.11641185)"
     author: "Hsu, P.-S., Van Dyke, M., & Chen, Y."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i3` large
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-11-29 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Intervention classes using a 10-question argumentative script showed a significantly lower mean number of argumentations with five or fewer nodes (a depth measure) than control classes, with a large effect size. [→ Hsu 2015](#hsu-2015)
@@ -43,7 +43,7 @@ sources:
 
 ### Hsu 2015
 
-Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885
+Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885. [doi:10.1080/19404476.2015.11641185](https://doi.org/10.1080/19404476.2015.11641185)
 
 `q3 · i3` · `causal · r1`
 
@@ -53,7 +53,7 @@ Quasi-experiment with six seventh-grade science classes randomly assigned to int
 
 ### Hsu 2015 (2)
 
-Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885
+Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?id=EJ1074885. [doi:10.1080/19404476.2015.11641185](https://doi.org/10.1080/19404476.2015.11641185)
 
 `q3 · i?` · `causal · r2`
 

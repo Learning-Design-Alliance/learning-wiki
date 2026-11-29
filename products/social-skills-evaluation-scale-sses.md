@@ -28,4 +28,4 @@ A 15-item, five-point Likert self-report assessment developed by Kara and Çam (
 -
 
 ## Key Sources
-- Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://www.ijres.net
+- Batdi, V. & Elaldi, S. (2020). Effects of drama method on social communication skills: A comparative analysis. International Journal of Research in Education and Science (IJRES), 6(3), 435-457. https://www.ijres.net. [doi:10.46328/ijres.v6i3.962](https://doi.org/10.46328/ijres.v6i3.962)

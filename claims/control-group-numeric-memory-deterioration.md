@@ -48,3 +48,4 @@ Experiment 1 post-hoc comparisons in the Results section: the Control group's "m
 - [Brief passive reactivations induce significant learning gains in numeric fact recall at retest 8 days after encoding](reactivations-induce-numeric-fact-learning-gains.md) — related
 - [Weekly brief reactivations during a 30-day retention interval reduce forgetting of numeric facts relative to controls](weekly-reactivations-reduce-long-term-forgetting.md) — related
 - [Brief reactivations significantly reduce recall reaction times, while controls show no RT change](reactivations-reduce-recall-reaction-times.md) — related
+- [Accuracy rose significantly and reaction times accelerated significantly from pretest to retest across all three treatment conditions in one uncontrolled pre-post study](all-treatments-significant-gains.md) — related

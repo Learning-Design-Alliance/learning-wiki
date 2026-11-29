@@ -73,3 +73,4 @@ Results section (Melanie case): in a non-supportive environment she "hesitates t
 - [Some female students report gender-dynamics challenges in lab groups: perceived assumptions about competence, being overlooked, and fear of invalidation](female-students-gender-dynamics-challenges-lab-groups.md) — related
 - [In the large research university department (Study 2), undergraduate women report male peers ignoring their contributions and male instructors enforcing negative stereotypes, while female peers serve as key support sources](study2-masculine-negative-peer-instructor-culture.md) — related
 - [Female physics students reported the physics learning environment felt unsafe due to condescending or intimidating behavior and cold calling](unsafe-environment-condescending-cold-calling.md) — related
+- [Perceived malleable-ability environments buffered women's sense of belonging against perceived stereotyping](malleable-environment-buffers-women-belonging.md) — related

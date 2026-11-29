@@ -30,4 +30,4 @@ A publicly available dataset produced by the University of Oxford that records d
 -
 
 ## Key Sources
-- Kennedy, A. I., Mejía-Rodríguez, A. M., Strietholt, R. (2026). Civic Education Outcomes After Emergency Lockdowns: International Evidence from the COVID-19 Pandemic. Preprint submitted to Learning and Instruction. https://github.com/OxCGRT/covid-policy-dataset
+- Kennedy, A. I., Mejía-Rodríguez, A. M., Strietholt, R. (2026). Civic Education Outcomes After Emergency Lockdowns: International Evidence from the COVID-19 Pandemic. Preprint submitted to Learning and Instruction. https://github.com/OxCGRT/covid-policy-dataset. [doi:10.1016/j.learninstruc.2025.102243](https://doi.org/10.1016/j.learninstruc.2025.102243)

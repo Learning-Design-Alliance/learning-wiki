@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 234 claims (149 show a difference, 51 mixed, 34 no difference) · 174 studies (59 causal, 44 associational, 29 review, 15 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 34 of 174 report an effect size · 226 claims rest on one study
+> **Evidence** · 243 claims (155 show a difference, 53 mixed, 35 no difference) · 177 studies (61 causal, 44 associational, 30 review, 15 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 35 of 177 report an effect size · 235 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -281,6 +281,15 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Attention findings are mixed and pollutant-specific: no studies reported effects of NO2 or BC on attentional outcomes, with evidence for PAHs, EC, and UFP and mixed findings for PM2.5](../claims/trap-attention-mixed-pollutant-specific.md) [~M] — measured as an outcome of the instruction studied
 - [Exploratory mediation analysis suggests the association of ADHD polygenic scores with GCSE outcomes is partly mediated through IQ (49%) and, to a lesser extent, through childhood ADHD symptoms (16%)](../claims/adhd-pgs-education-mediation-iq-symptoms.md) [+M] — learners who differ on it differ in outcomes
 - [Evidence for the task distraction hypothesis about normative performance goals is lacking](../claims/task-distraction-hypothesis-lacks-support.md) [-W] — measured as an outcome of the instruction studied
+- [Children with ADHD were less accurate than controls on four of five tasks, and on the N-back the ADHD groups did not benefit from slower event rates](../claims/adhd-accuracy-deficits-nback-er-interaction.md) [~M] — learners who differ on it differ in outcomes
+- [In-the-moment target accuracy is lower preceding off-task than on-task thought reports, and more so in the Standard SART](../claims/tuts-predict-in-the-moment-sart-errors.md) [+M] — learners who differ on it differ in outcomes
+- [RT variability differences between ADHD-C and ADHD-I subtypes are minimal, with a subtype difference only on the ANT tau indicator](../claims/minimal-adhd-subtype-rt-variability-differences.md) [-M] — learners who differ on it differ in outcomes
+- [WMC and TUT rate both predict the τ tail parameter of RT distributions, and TUT rate substantially mediates the WMC–τ relation](../claims/wmc-and-tut-predict-tau-tail-parameter.md) [+M] — learners who differ on it differ in outcomes
+- [Mind wandering decreases when the primary task demands controlled processing](../claims/task-demand-suppresses-mind-wandering.md) [+W] — measured as an outcome of the instruction studied
+- [Mind wandering during encoding shifts memory retrieval toward familiarity rather than recollection](../claims/mind-wandering-familiarity-based-retrieval.md) [+W] — learners who differ on it differ in outcomes
+- [Mind wandering during reading is associated with poorer text comprehension](../claims/mind-wandering-poorer-text-comprehension.md) [+W] — learners who differ on it differ in outcomes
+- [Mind wandering increases with practice and time on task, except in fluency tasks](../claims/practice-increases-mind-wandering-except-fluency.md) [~W] — measured as an outcome of the instruction studied
+- [Mind wandering produces performance decrements on tasks requiring controlled processing](../claims/mind-wandering-performance-decrements-controlled-tasks.md) [+W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

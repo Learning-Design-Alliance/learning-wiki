@@ -54,3 +54,4 @@ The brief's framing question asks "What role does schooling play in the developm
 - [Inequalities at kindergarten entry by race/ethnicity decreased between 2010 and 2017](kindergarten-entry-racial-ethnic-gaps-narrowed-2010-2017.md) — related
 - [A national study examines trends and disparities in children's academic skills at school entry for students who began kindergarten between 2010 and 2017](national-trends-kindergarten-entry-skills-2010-2017.md) — related
 - [Gaps in academic skills between children narrowed at kindergarten entry, per the article's abstract](shrinking-gaps-kindergarten-entry.md) — related
+- [Racial/ethnic score gaps are present at the start of kindergarten and mostly shrink over the next two to three years, with inconsistent seasonality](racial-ethnic-gaps-shrink-mostly-after-kindergarten.md) — related

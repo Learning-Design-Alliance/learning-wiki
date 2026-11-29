@@ -49,4 +49,4 @@ An integrated STEM implementation delivered within the 6th-grade science program
 -
 
 ## Key Sources
-- Sarican, G., Akgunduz, D. (2018). The impact of integrated STEM education on academic achievement, reflective thinking skills towards problem solving and permanence in learning in science education. Cypriot Journal of Educational Sciences, 13(1), 94-113. http://www.cjes.eu
+- Sarican, G., Akgunduz, D. (2018). The impact of integrated STEM education on academic achievement, reflective thinking skills towards problem solving and permanence in learning in science education. Cypriot Journal of Educational Sciences, 13(1), 94-113. http://www.cjes.eu. [doi:10.18844/cjes.v13i1.3372](https://doi.org/10.18844/cjes.v13i1.3372)

@@ -27,7 +27,8 @@ SCREEN_DIR = WIKI_ROOT / "eval" / "screening"
 QUEUE_DIR = WIKI_ROOT / "eval" / "runs" / "queues"
 PMC_S3 = "https://pmc-oa-opendata.s3.amazonaws.com"  # scripts/eval/pmc_aws.py S3_BASE
 
-UNIVERSES = ("pmc-teaching-trials", "arxiv-education-research", "eric-intervention-studies")
+UNIVERSES = ("pmc-teaching-trials", "arxiv-education-research", "eric-intervention-studies",
+             "openalex-education-syntheses-trials")
 
 
 def entry(m, universe):
@@ -47,6 +48,10 @@ def entry(m, universe):
         eid = sid[5:].upper()
         e |= {"source": "eric", "url": f"https://eric.ed.gov/?id={eid}",
               "fetch_url": f"https://files.eric.ed.gov/fulltext/{eid}.pdf"}
+    elif sid.startswith("oa-") and m.get("doi"):
+        # OpenAlex members are fetched through their DOI; fetch_article falls back to a legal open copy
+        # (OpenAlex, then Unpaywall) when the publisher page cannot be read.
+        e |= {"source": "web", "url": f"https://doi.org/{m['doi']}", "fetch_url": f"https://doi.org/{m['doi']}"}
     e |= {"authors": m.get("authors") or "et al.", "topic_hint": f"screen:{universe}"}
     return e
 

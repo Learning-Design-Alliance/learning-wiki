@@ -19,16 +19,16 @@ sources:
     kind: theoretical
     rigour: 3
   - id: suppes-1963-2
-    resource: "https://psycnet.apa.org/journals/rev/70/2/139"
-    title: "Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139"
+    resource: "https://doi.org/10.1037/h0040894"
+    title: "Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139. [doi:10.1037/h0040894](https://doi.org/10.1037/h0040894)"
     author: "Suppes, P., & Ginsberg, R."
     q: 2
     i: "?"
     kind: theoretical
     rigour: 3
   - id: suppes-1963-3
-    resource: "https://psycnet.apa.org/journals/rev/70/2/139"
-    title: "Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139"
+    resource: "https://doi.org/10.1037/h0040894"
+    title: "Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139. [doi:10.1037/h0040894](https://doi.org/10.1037/h0040894)"
     author: "Suppes, P., & Ginsberg, R."
     q: 2
     i: "?"
@@ -61,7 +61,7 @@ Reanalysis of the Binary Number experiment (24 subjects learning binary concepts
 
 ### Suppes 1963 (2)
 
-Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139
+Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139. [doi:10.1037/h0040894](https://doi.org/10.1037/h0040894)
 
 `q2 · i?` · `theoretical · r3`
 
@@ -71,7 +71,7 @@ Reanalysis of Goodnow's two-armed bandit probability-learning data with undergra
 
 ### Suppes 1963 (3)
 
-Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139
+Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139. [doi:10.1037/h0040894](https://doi.org/10.1037/h0040894)
 
 `q2 · i?` · `theoretical · r3`
 
@@ -87,3 +87,4 @@ Reanalysis of Bower's paired-associate experiment (29 undergraduates, ten-item l
 - [The homogeneity-of-conditioning-parameter assumption fits well for adult paired-associate learning but fails for the animal and children's concept formation groups](homogeneity-conditioning-parameter-fails.md) — related
 - Clustering n-gram flip sequences per task yields three distinct problem-solving strategy groups across the binary challenges — related
 - [Vincent curves reveal significant nonstationary, concave-upward learning prior to the last error, qualifying the one-element model's support](vincent-curves-nonstationary-concave.md) — reports the opposite
+- [Over a series of unreinforced tests, mean proportions correct remained constant from pre-test to post-test in one group with no comparison group](no-progressive-weakening-of-associations-over-tests.md) — related

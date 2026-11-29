@@ -53,3 +53,4 @@ Controlled laboratory experiment: 90 participants learned two interfering word-p
 - [Preventing presleep rehearsal with distractor tasks does not alter the sleep benefit, ruling out unintentional rehearsal as a confound](presleep-occupied-control-rules-out-rehearsal.md) — related
 - [Significant forgetting occurs in wake-first groups but not in sleep-first groups, and no circadian effect on encoding or immediate retrieval is found](no-forgetting-sleep-first-no-circadian-effect.md) — related
 - [Wake groups show greater recall-change differences between learning conditions than nap groups, driven by no-feedback items](wake-group-greater-recall-change-differences.md) — related
+- [Later cue-overload studies with an intermediate point of interpolated learning show an inverted-U temporal pattern of retroactive interference, contrary to the standard reading that no gradient was found](inverted-u-cue-overload-interference-gradient.md) — related

@@ -28,5 +28,5 @@ The alternating renewal process is a statistical model for the stream of behavio
 -
 
 ## Key Sources
-- Pustejovsky, J. E. (2018). Procedural sensitivities of effect sizes for single-case designs with directly observed behavioral outcome measures. Psychological Methods. https://osf.io/hkzsm/
+- Pustejovsky, J. E. (2018). Procedural sensitivities of effect sizes for single-case designs with directly observed behavioral outcome measures. Psychological Methods. https://osf.io/hkzsm/. [doi:10.1037/met0000179.supp](https://doi.org/10.1037/met0000179.supp)
 - Pustejovsky, J. E. (2013). Operationally comparable effect sizes for quantifying changes in behavior, with application to meta-analysis of single-case studies. SREE Spring 2013 Conference. https://www.sree.org

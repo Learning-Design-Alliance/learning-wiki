@@ -47,4 +47,4 @@ To raise session attendance, the authors advertised SI "with a series of short, 
 -
 
 ## Key Sources
-- Dekker, I., Luberti, M., & Stam, J. (2022). Effects of supplemental instruction on grades, mental well-being, and belonging: A field experiment. https://orcid.org/0000-0002-6858-4001
+- Dekker, I., Luberti, M., & Stam, J. (2022). Effects of supplemental instruction on grades, mental well-being, and belonging: A field experiment. https://orcid.org/0000-0002-6858-4001. [doi:10.31219/osf.io/nw8j9](https://doi.org/10.31219/osf.io/nw8j9)

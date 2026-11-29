@@ -47,4 +47,4 @@ The study grounds both instruction types in semiotics, the study of signs and si
 -
 
 ## Key Sources
-- Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/
+- Basoz, T. & Can, T., D. (2016). The effectiveness of computers on vocabulary learning among preschool children: A semiotic approach. Cypriot Journal of Educational Science, 11(1), 02-08. http://sproc.org/ojs/index.php/cjes/. [doi:10.18844/cjes.v11i1.266](https://doi.org/10.18844/cjes.v11i1.266)

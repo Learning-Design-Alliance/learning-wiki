@@ -73,3 +73,4 @@ Exploratory gender interaction (n=328), robust to permutation testing and baseli
 - [Gender moderates the belonging–persistence relationship: women report lower intent to persist at low belonging but exceed men when belonging is strong](gender-moderates-sb-ip.md) — related
 - [Across confirmatory analyses, motivation depended on fewer user characteristics under personalization, and subject and usage interval did not moderate its effect](personalization-fewer-moderators-subject-interval-null.md) — related
 - [Background variables (need for cognition, test anxiety, mindset, puzzle experience) showed no consistent moderating patterns across the three experiments](background-moderators-no-consistent-patterns.md) — related
+- [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related

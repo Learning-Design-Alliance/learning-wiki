@@ -72,3 +72,4 @@ Same LMM (Model D) testing the time × trait math anxiety interaction across the
 - [Production paradigms elicit higher state math anxiety than decision paradigms, particularly for individuals with high trait math anxiety](production-paradigms-higher-state-math-anxiety.md) — related
 - [State math anxiety decreases across repeated measurement points during the arithmetic task, consistent with habituation](state-math-anxiety-decreases-during-task.md) — related
 - [An emotion-control strategy is expected to lower state anxiety early in training, with a stronger negative relationship for trainees high in trait anxiety](emotion-control-lowers-state-anxiety-trait-moderation.md) — related
+- [Sense of belonging to math declined linearly over the calculus semester, with men higher than women at mid-semester](belonging-declines-over-semester.md) — related

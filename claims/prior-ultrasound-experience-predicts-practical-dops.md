@@ -48,3 +48,4 @@ Multivariable linear regression on study and control group 2 test results, with 
 - [Having previously performed an echocardiography significantly influences post-test theory scores](prior-echocardiography-influences-posttest.md) — reports the opposite
 - [Dynamic group allocation, prior experience above 30 ultrasound examinations, and internal medicine employment predict theory test performance](predictors-ultrasound-theory-test-performance.md) — reports the opposite
 - [Prior ultrasound experience predicted early theoretical performance but its influence was no longer measurable after the tailored curriculum](prior-experience-influence-fades-after-curriculum.md) — reports the opposite
+- [Total number of practice steps is positively associated with post-test performance after controlling for pre-test](more-practice-steps-better-posttest.md) — related

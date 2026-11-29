@@ -52,3 +52,4 @@ In the 87-participant experiment, Bayesian correlation of initial WM accuracy wi
 - [Final estimated working memory accuracy correlates positively with fluid intelligence](final-wm-accuracy-correlates-fluid-intelligence.md) — related
 - [Verbal WM correlates with intelligence but visuospatial WM does not in kindergarten children](verbal-wm-intelligence-visuospatial-null.md) — related
 - [The focus of attention factor was the only significant predictor of both fluid reasoning and visual processing intelligence when all three working memory factors were entered](focus-of-attention-predicts-gf-gv-children.md) — related
+- [Working memory capacity correlates strongly with fluid intelligence (r between .72 and .85 in meta-analyses) but less with g (r = .48)](wmc-fluid-reasoning-meta-analytic-correlation.md) — related

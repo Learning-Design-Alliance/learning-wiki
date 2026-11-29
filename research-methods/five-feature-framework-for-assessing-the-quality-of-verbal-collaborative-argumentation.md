@@ -28,4 +28,4 @@ Drawing on Chinn and Anderson's (1998) argumentation framework, the researchers 
 -
 
 ## Key Sources
-- Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?q=Examining+the+Effect+of+Teacher+Guidance+on+Collaborative+Argumentation+in+Middle+Level+Classrooms
+- Hsu, P.-S., Van Dyke, M., & Chen, Y. (2015). Examining the effect of teacher guidance on collaborative argumentation in middle level classrooms. RMLE Online, 38(9). https://eric.ed.gov/?q=Examining+the+Effect+of+Teacher+Guidance+on+Collaborative+Argumentation+in+Middle+Level+Classrooms. [doi:10.1080/19404476.2015.11641185](https://doi.org/10.1080/19404476.2015.11641185)

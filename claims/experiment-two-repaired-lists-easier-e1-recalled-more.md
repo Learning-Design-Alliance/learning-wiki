@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 2
   - id: underwood-1962-2
-    resource: "https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior"
-    title: "Underwood, B. J., & Keppel, G. (1962). One-Trial Learning? Journal of Verbal Learning and Verbal Behavior, 1, 1-13. https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior"
+    resource: "https://doi.org/10.1016/s0022-5371(62)80013-9"
+    title: "Underwood, B. J., & Keppel, G. (1962). One-Trial Learning? Journal of Verbal Learning and Verbal Behavior, 1, 1-13. https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior. [doi:10.1016/s0022-5371(62)80013-9](https://doi.org/10.1016/s0022-5371(62)80013-9)"
     author: "Underwood, B. J., & Keppel, G."
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Experiment with two groups of 44 subjects each; E1 restudied missed original pai
 
 ### Underwood 1962 (2)
 
-Underwood, B. J., & Keppel, G. (1962). One-Trial Learning? Journal of Verbal Learning and Verbal Behavior, 1, 1-13. https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior
+Underwood, B. J., & Keppel, G. (1962). One-Trial Learning? Journal of Verbal Learning and Verbal Behavior, 1, 1-13. https://www.sciencedirect.com/journal/journal-of-verbal-learning-and-verbal-behavior. [doi:10.1016/s0022-5371(62)80013-9](https://doi.org/10.1016/s0022-5371(62)80013-9)
 
 `q2 · i?` · `causal · r2`
 

@@ -19,8 +19,8 @@ sources:
     kind: design
     rigour: 2
   - id: bowering-2017-2
-    resource: "http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12"
-    title: "Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12"
+    resource: "https://doi.org/10.5206/cjsotl-rcacea.2017.3.12"
+    title: "Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12. [doi:10.5206/cjsotl-rcacea.2017.3.12](https://doi.org/10.5206/cjsotl-rcacea.2017.3.12)"
     author: "Bowering, E. R., Mills, J., & Merritt, A."
     q: 2
     i: "?"
@@ -53,7 +53,7 @@ Pre-post MSLQ analysis in the Results section; the article reports every subscal
 
 ### Bowering 2017 (2)
 
-Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12
+Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12. [doi:10.5206/cjsotl-rcacea.2017.3.12](https://doi.org/10.5206/cjsotl-rcacea.2017.3.12)
 
 `q2 · i?` · `causal · r1`
 

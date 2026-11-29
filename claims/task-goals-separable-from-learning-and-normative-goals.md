@@ -49,3 +49,4 @@ In the CFA model comparisons, all other (less differentiated) models did not suf
 - Learning avoidance goals are separable from learning approach goals in university instructors. — related
 - [In kindergarteners, trait beliefs and goal orientations form two separate but related factors rather than a coherent growth/fixed mindset](kindergarten-mindsets-two-factor-structure.md) — related
 - [Work avoidance and relational goals form goal classes distinct from all other achievement goal classes of university instructors.](work-avoidance-and-relational-goals-distinct-classes.md) — related
+- [Task goals are orthogonal to both performance goal components, while performance-approach and performance-avoid goals are moderately positively correlated](task-orthogonal-performance-approach-avoid-correlated.md) — related

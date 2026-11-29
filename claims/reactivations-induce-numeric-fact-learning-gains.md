@@ -54,3 +54,4 @@ Experiment 1, a repeated-measures ANOVA with Session and Group factors on online
 - [Brief reactivations significantly reduce recall reaction times, while controls show no RT change](reactivations-reduce-recall-reaction-times.md) — related
 - [Reactivation-induced learners show superior practice efficiency (improvement per practice minute) relative to standard practice learners](reactivation-learning-superior-practice-efficiency.md) — related
 - [Standard active-retrieval practice produces larger absolute learning gains than brief reactivations, though at far greater practice time](standard-practice-larger-gains-than-reactivations.md) — related
+- [Accuracy rose significantly and reaction times accelerated significantly from pretest to retest across all three treatment conditions in one uncontrolled pre-post study](all-treatments-significant-gains.md) — related

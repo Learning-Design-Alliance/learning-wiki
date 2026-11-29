@@ -53,3 +53,4 @@ Multigroup SEM of control-value relations in a 14,534-student sample, comparing 
 - [Main structural paths remain substantively unchanged after controlling for gender, major, and AI tool use frequency](paths-robust-to-demographic-controls.md) — related
 - [The homework management–homework behavior link is stronger for girls than for boys](homework-management-behavior-link-stronger-girls.md) — related
 - [The path from psychological quality to professional recognition is stronger in applied disciplines (Social Sciences, Engineering) than in theoretical disciplines (Humanities, Natural Sciences)](discipline-moderates-quality-to-recognition-path.md) — related
+- [DCT and BFLPE path patterns generalize across 15 OECD countries, with high profile similarity and invariant cross-paths](dct-bflpe-cross-cultural-generalizability-primary.md) — related

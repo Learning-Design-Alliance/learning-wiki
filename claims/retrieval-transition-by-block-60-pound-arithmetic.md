@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 1
   - id: rickard-1997-2
-    resource: "https://psycnet.apa.org/record/xge126030288"
-    title: "Rickard, T. C. (1997). Bending the Power Law: A CMPL Theory of Strategy Shifts and the Automatization of Cognitive Skills. Journal of Experimental Psychology: General, 126(3), 288-311. https://psycnet.apa.org/record/xge126030288"
+    resource: "https://doi.org/10.1037/0096-3445.126.3.288"
+    title: "Rickard, T. C. (1997). Bending the Power Law: A CMPL Theory of Strategy Shifts and the Automatization of Cognitive Skills. Journal of Experimental Psychology: General, 126(3), 288-311. https://psycnet.apa.org/record/xge126030288. [doi:10.1037/0096-3445.126.3.288](https://doi.org/10.1037/0096-3445.126.3.288)"
     author: Rickard, T. C.
     q: 3
     i: "?"
@@ -52,7 +52,7 @@ Strategy-probing results of Experiment 1 with 18 participants practicing pound a
 
 ### Rickard 1997 (2)
 
-Rickard, T. C. (1997). Bending the Power Law: A CMPL Theory of Strategy Shifts and the Automatization of Cognitive Skills. Journal of Experimental Psychology: General, 126(3), 288-311. https://psycnet.apa.org/record/xge126030288
+Rickard, T. C. (1997). Bending the Power Law: A CMPL Theory of Strategy Shifts and the Automatization of Cognitive Skills. Journal of Experimental Psychology: General, 126(3), 288-311. https://psycnet.apa.org/record/xge126030288. [doi:10.1037/0096-3445.126.3.288](https://doi.org/10.1037/0096-3445.126.3.288)
 
 `q3 · i?` · `causal · r2`
 

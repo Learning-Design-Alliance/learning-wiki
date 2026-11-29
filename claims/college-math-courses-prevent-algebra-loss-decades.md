@@ -48,3 +48,4 @@ Cross-sectional regression analysis of Algebra 1 test performance for 1,050 part
 ## Related Claims
 - [Grades and standardized test scores strongly predict retention test performance but have trivial effects on the rate of performance decline over decades](grades-sat-predict-level-not-decline-rate.md) — related
 - [Geometry content declines less over the retention interval than algebra content, though the magnitude and cause of the difference remain conjectural](geometry-content-declines-less-than-algebra.md) — related
+- [Long-term retention of school-learned Spanish over 50 years is predictable from the level of original training, grades received, and training in other Romance languages](spanish-retention-predictable-from-original-training.md) — related

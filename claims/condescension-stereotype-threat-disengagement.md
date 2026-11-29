@@ -74,3 +74,5 @@ Case-study interview evidence: Paulette's account of male professors' condescens
 - [Instructional quality in graduate physics lectures varies widely, particularly in professor responsiveness and informal formative assessment during class](graduate-lecture-instructional-quality-variation.md) — related
 - [The first Physics Ph.D. cohort reported a weak sense of peer community, linked to credit transfer, few shared courses, few social events, and dispersed physical space](weak-peer-community-first-physics-phd-cohort.md) — related
 - At the unit level, out-group requests for change are experienced by the privileged in-group as status threats, producing defensiveness that deepens group separation — related
+- [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](entity-stereotyping-erode-women-belonging.md) — related
+- [Perceived malleable-ability environments buffered women's sense of belonging against perceived stereotyping](malleable-environment-buffers-women-belonging.md) — related

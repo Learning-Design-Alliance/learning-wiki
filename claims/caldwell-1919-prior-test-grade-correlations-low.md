@@ -54,3 +54,4 @@ Literature review section summarizing seven prior studies (Wissler through King 
 - [Intelligence test correlations with college performance are reportedly too low for administrative classification use](low-correlations-limit-college-intelligence-test-classification.md) — a narrower finding that bears on this claim
 - [College seniors improved over their freshman standing on mental tests, with the largest gains in range of information (44.7%) and class standing (19%) and smaller gains in attention, learning speed, and association](college-senior-freshman-test-gains.md) — related
 - Teachers' marks often correlate so weakly with the four abilities that heavy instructional time on them may be hard to justify in some schools — a narrower finding that bears on this claim
+- [Wissler's Columbia study found college class markings did not correlate with laboratory mental tests](wissler-college-grades-uncorrelated-lab-tests.md) — a narrower finding that bears on this claim

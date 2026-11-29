@@ -19,8 +19,8 @@ sources:
     kind: associational
     rigour: 3
   - id: jansen-2020-2
-    resource: "https://nbn-resolving.org/urn:nbn:de:0111-pedocs-220459"
-    title: "Jansen, M., Becker, M., & Neumann, M. (2020). Dimensional Comparison Effects on (Gendered) Educational Choices. The Journal of Educational Psychology, 113(2), 330-350. https://nbn-resolving.org/urn:nbn:de:0111-pedocs-220459"
+    resource: "https://doi.org/10.1037/edu0000524"
+    title: "Jansen, M., Becker, M., & Neumann, M. (2020). Dimensional Comparison Effects on (Gendered) Educational Choices. The Journal of Educational Psychology, 113(2), 330-350. https://nbn-resolving.org/urn:nbn:de:0111-pedocs-220459. [doi:10.1037/edu0000524](https://doi.org/10.1037/edu0000524)"
     author: "Jansen, M., Becker, M., & Neumann, M."
     q: 3
     i: "?"
@@ -52,7 +52,7 @@ SEM path model (probit link) predicting dichotomous advanced mathematics and Ger
 
 ### Jansen 2020 (2)
 
-Jansen, M., Becker, M., & Neumann, M. (2020). Dimensional Comparison Effects on (Gendered) Educational Choices. The Journal of Educational Psychology, 113(2), 330-350. https://nbn-resolving.org/urn:nbn:de:0111-pedocs-220459
+Jansen, M., Becker, M., & Neumann, M. (2020). Dimensional Comparison Effects on (Gendered) Educational Choices. The Journal of Educational Psychology, 113(2), 330-350. https://nbn-resolving.org/urn:nbn:de:0111-pedocs-220459. [doi:10.1037/edu0000524](https://doi.org/10.1037/edu0000524)
 
 `q3 · i?` · `associational · r2`
 

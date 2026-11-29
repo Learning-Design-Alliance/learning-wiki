@@ -84,3 +84,6 @@ Twenty-four fourth-graders (aged 10–11) were randomly assigned to interleaved 
 - [Interleaving benefits on criterial tests cannot be attributed to increased study time](interleaving-benefit-not-study-time.md) — related
 - [The interleaving effect on delayed test scores remained significant in a multilevel model controlling for teacher effects, with no teacher-by-condition interaction](interleaving-significant-hlm-teacher-controlled.md) — related
 - SMART Spaces content showed a significant benefit over a no spaces/materials control, with ES g = 0.19 — related
+- [Interleaved mathematics practice nearly doubled delayed test scores compared with blocked practice in a grade 7 classroom experiment using superficially dissimilar problems](interleaved-practice-doubled-delayed-test-scores-grade7.md) — related
+- [The interleaving benefit appeared for each of the four problem kinds, with larger effect sizes for kinds introduced later in the practice phase](interleaving-benefit-all-four-problem-kinds-later-larger.md) — related
+- [The interleaving effect persists when spacing is controlled, indicating it is not merely a spacing effect](interleaving-effect-persists-when-spacing-controlled.md) — a narrower finding that bears on this claim

@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 2
   - id: ross-1988-2
-    resource: "http://www.jstor.org/stable/30218252"
-    title: "Ross, S. M., Morrison, G. R., & O'Dell, J. K. (1988). Obtaining More out of Less Text in CBI: Effects of Varied Text Density Levels as a Function of Learner Characteristics and Control Strategy. Educational Communication and Technology, 36(3), 131-142. http://www.jstor.org/stable/30218252"
+    resource: "https://doi.org/10.1007/bf02765460"
+    title: "Ross, S. M., Morrison, G. R., & O'Dell, J. K. (1988). Obtaining More out of Less Text in CBI: Effects of Varied Text Density Levels as a Function of Learner Characteristics and Control Strategy. Educational Communication and Technology, 36(3), 131-142. http://www.jstor.org/stable/30218252. [doi:10.1007/bf02765460](https://doi.org/10.1007/bf02765460)"
     author: "Ross, S. M., Morrison, G. R., & O'Dell, J. K."
     q: 3
     i: "?"
@@ -52,7 +52,7 @@ Stepwise multiple regression for the high-density CBI group (final n = 65), over
 
 ### Ross 1988 (2)
 
-Ross, S. M., Morrison, G. R., & O'Dell, J. K. (1988). Obtaining More out of Less Text in CBI: Effects of Varied Text Density Levels as a Function of Learner Characteristics and Control Strategy. Educational Communication and Technology, 36(3), 131-142. http://www.jstor.org/stable/30218252
+Ross, S. M., Morrison, G. R., & O'Dell, J. K. (1988). Obtaining More out of Less Text in CBI: Effects of Varied Text Density Levels as a Function of Learner Characteristics and Control Strategy. Educational Communication and Technology, 36(3), 131-142. http://www.jstor.org/stable/30218252. [doi:10.1007/bf02765460](https://doi.org/10.1007/bf02765460)
 
 `q3 · i?` · `causal · r2`
 

@@ -51,3 +51,4 @@ Systematic review of 10 studies (QuADS-appraised) on basic science retention amo
 - [Age, curriculum type and retention interval predict basic science knowledge retention](age-curriculum-retention-interval-predict-retention.md) — related
 - [Basic science retention varies by discipline, with anatomy retained best and microbiology lowest](retention-varies-by-discipline-anatomy-microbiology.md) — related
 - [Basic science knowledge scores decline with increasing years post-graduation](basic-science-scores-decline-years-post-graduation.md) — related
+- [Subjects rehearsed Spanish so little that the data reveal no significant rehearsal effects on retention](no-significant-rehearsal-effects-spanish-retention.md) — reports the opposite

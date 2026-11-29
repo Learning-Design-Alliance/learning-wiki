@@ -55,3 +55,5 @@ Cross-sectional comparison of 134 elementary and 133 junior high students classi
 - [Elementary classrooms score significantly higher on the PERTS academic mindset scale than middle school classrooms](elementary-classrooms-higher-perts-than-middle.md) — related
 - [Junior high math teachers were more controlling and less supportive than elementary teachers, and classrooms with the strongest such changes showed the largest declines in math motivation](junior-high-teachers-more-controlling-motivation-declines.md) — related
 - [Students' self-esteem and ability beliefs decline most sharply across the elementary-to-junior-high-school transition](motivational-beliefs-decline-junior-high-transition.md) — related
+- [Adolescents experiencing a 'can't but should' mismatch in classroom decision making showed the largest declines in intrinsic interest in math](cant-but-should-mismatch-intrinsic-interest-decline.md) — related
+- [Many early adolescents experience a grade decline at the junior high transition that reflects changed grading practices rather than reduced learning](junior-high-grade-decline-grading-practices.md) — related

@@ -58,4 +58,4 @@ The article recommends that children whose behavioral problems prompt referral f
 -
 
 ## Key Sources
-- Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S. (2015). First Step to Success: Applications to Preschoolers at Risk of Developing Autism Spectrum Disorders. Education and Training in Autism and Developmental Disabilities, 50(4), 397-407. https://eric.ed.gov/?id=ED581234
+- Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S. (2015). First Step to Success: Applications to Preschoolers at Risk of Developing Autism Spectrum Disorders. Education and Training in Autism and Developmental Disabilities, 50(4), 397-407. https://eric.ed.gov/?id=ED581234. [doi:10.1177/215416471505000404](https://doi.org/10.1177/215416471505000404)

@@ -44,7 +44,7 @@ A self-report assessment developed by Jan Vermunt to measure higher-education st
 
 ## Key Sources
 - Jan D. Vermunt & Vincent Donche. (2017). A Learning Patterns Perspective on Student Learning in Higher Education: State of the Art and Moving Forward. Educ Psychol Rev 29:269–299. https://doi.org/10.1007/s10648-017-9414-6
-- Vermunt, J. D. & Vermetten, Y. J. (2004). Patterns in Student Learning: Relationships Between Learning Strategies, Conceptions of Learning, and Learning Orientations. Educational Psychology Review. https://dspacelibrary.uu.nl/handle/1874/11958
+- Vermunt, J. D. & Vermetten, Y. J. (2004). Patterns in Student Learning: Relationships Between Learning Strategies, Conceptions of Learning, and Learning Orientations. Educational Psychology Review. https://dspacelibrary.uu.nl/handle/1874/11958. [doi:10.1007/s10648-004-0005-y](https://doi.org/10.1007/s10648-004-0005-y)
 - Baherimoghadam Tahereh, Naseri Navid, Tabesh Amir, Hamedani Shahram, Mousavi Seyedeh Fatemeh. (2025). The influence of learning styles on the efficacy of flipped classroom in dental education. BMC Medical Education. https://doi.org/10.1186/s12909-025-07916-y
 - Nkenke Emeka, Vairaktaris Elefterios, Bauersachs Anne, Eitner Stephan, Budach Alexander, Knipfer Christian, Stelzle Florian. (2012). Spaced education activates students in a theoretical radiological science course: a pilot study. BMC Medical Education. https://doi.org/10.1186/1472-6920-12-32
 - Raditya Bayu Rahadian and C. Asri Budiningsih. (2017). What Are the Suitable Instructional Strategy and Media for Student Learning Styles in Middle Schools? International Journal on Integrating Technology in Education (IJITE) Vol.6, No.4. https://doi.org/10.5121/ijite.2017.6403

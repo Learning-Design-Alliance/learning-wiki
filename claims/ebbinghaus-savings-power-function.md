@@ -51,3 +51,4 @@ Reanalysis of Ebbinghaus's (1885) savings measure for relearning 13 nonsense syl
 - [Forgetting across recall, recognition, and animal memory tasks is best described by a simple power function of time relative to five alternatives](forgetting-follows-power-function.md) — related
 - [In short-term free recall of words, the power function fit the forgetting curve best (98.0% variance accounted for)](word-recall-power-function-fit.md) — related
 - [Across 210 retention data sets, the best-fitting two-parameter functions are the logarithmic, power, exponential-in-square-root-of-time, and hyperbola-in-square-root-of-time functions](four-best-fitting-retention-functions.md) — related
+- [Empirical forgetting functions are accurately described by power and logarithmic forms but poorly by the exponential, implying an ever-decreasing proportional rate of decay](forgetting-functions-power-law-not-exponential.md) — a broader claim this one bears on

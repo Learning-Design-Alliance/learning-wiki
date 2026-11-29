@@ -1,0 +1,48 @@
+---
+type: claim
+title: "In a four-student pilot, one session with the Help Tutor produced a statistically significant reduction in students' meta-cognitive error rate"
+description: "In a four-student pilot, one session with the Help Tutor produced a statistically significant reduction in students' meta-cognitive error rate"
+id: pilot-significant-reduction-metacognitive-error-rate
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-11-28
+evidence_strength: weak
+newest_evidence: 2006
+sources:
+  - id: aleven-2006
+    resource: "https://content.iospress.com/journals/international-journal-of-artificial-intelligence-in-education"
+    title: "Aleven, V., McLaren, B., Roll, I., & Koedinger, K. (2006). Toward Meta-cognitive Tutoring: A Model of Help-Seeking with a Cognitive Tutor. International Journal of Artificial Intelligence in Education 16, 101-130. https://content.iospress.com/journals/international-journal-of-artificial-intelligence-in-education"
+    author: "Aleven, V., McLaren, B., Roll, I., & Koedinger, K."
+    q: 1
+    i: "?"
+    kind: design
+    rigour: 3
+---
+
+# In a four-student pilot, one session with the Help Tutor produced a statistically significant reduction in students' meta-cognitive error rate
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · design `r3` · `q1`
+> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q1 i?` During one Help Tutor session with four students, the article reports a statistically significant reduction in students' meta-cognitive error rate as determined by the Help Tutor's model. [→ Aleven 2006](#aleven-2006)
+
+## Evidence
+
+### Aleven 2006
+
+Aleven, V., McLaren, B., Roll, I., & Koedinger, K. (2006). Toward Meta-cognitive Tutoring: A Model of Help-Seeking with a Cognitive Tutor. International Journal of Artificial Intelligence in Education 16, 101-130. https://content.iospress.com/journals/international-journal-of-artificial-intelligence-in-education
+
+`q1 · i?` · `design · r3`
+
+Small-scale pilot study of the Help Tutor with four students; the article reports "a statistically significant reduction in students' meta-cognitive error rate" during one session, with no effect size printed. The authors present these as preliminary results inspiring confidence for a larger controlled experiment.
+
+> "Finally, we conducted a pilot study with the Help Tutor involving four students. During one session, we saw a statistically significant reduction in students' meta-cognitive error rate, as determined by the Help Tutor's model."
+
+## Discussion
+
+
+## Related Claims
+- [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](73-percent-help-seeking-errors-log-analysis.md) — related

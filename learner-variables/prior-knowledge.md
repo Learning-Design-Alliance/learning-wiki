@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 314 claims (186 show a difference, 84 mixed, 44 no difference) · 248 studies (81 causal, 50 associational, 38 review, 26 design, 26 theoretical, 15 qualitative, 12 quant-synthesis), `q1`–`q4` · 42 of 248 report an effect size · 296 claims rest on one study
+> **Evidence** · 316 claims (187 show a difference, 84 mixed, 45 no difference) · 249 studies (81 causal, 51 associational, 38 review, 26 design, 26 theoretical, 15 qualitative, 12 quant-synthesis), `q1`–`q4` · 42 of 249 report an effect size · 298 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -384,6 +384,8 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [When surface features are crossed with physics laws, experts still sort by principle and novices by surface structure, with advanced novices showing an intermediate pattern](../claims/surface-deep-crossing-replication-sorting.md) [+M] — learners who differ on it differ in outcomes
 - [The expertise reversal effect is a strong overall interaction effect (d = 0.971)](../claims/expertise-reversal-strong-interaction-effect.md) [+M] — an instructional effect differs with it
 - [The expertise reversal effect is asymmetric: providing novices with assistance has a stronger effect than withholding assistance from experts](../claims/expertise-reversal-asymmetric-provide-assistance.md) [+M] — an instructional effect differs with it
+- [Prior knowledge positively predicted JOLs for domain-relevant items](../claims/prior-knowledge-predicts-jols-domain-relevant.md) [+W] — learners who differ on it differ in outcomes
+- [Prior knowledge was unrelated to time spent on feedback](../claims/prior-knowledge-unrelated-feedback-time.md) [-W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

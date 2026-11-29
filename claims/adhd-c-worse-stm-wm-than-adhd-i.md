@@ -54,3 +54,4 @@ This is the direct subtype comparison from the experiment with 27 children with 
 - [Memory and motivation represent independent neuropsychological domains in children with ADHD](memory-motivation-independent-neuropsychological-domains.md) — related
 - [Visuospatial working memory and short-term memory impairments are most prevalent in children with ADHD-C relative to ADHD-I and typically developing controls](visuospatial-wm-stm-impairments-most-prevalent-adhd-c.md) — related
 - [In the ADHD-I restrictive subtype, visuospatial WM impairments are more prevalent than in controls but STM impairments are not](adhd-i-wm-impaired-stm-not-more-common.md) — related
+- [RT variability differences between ADHD-C and ADHD-I subtypes are minimal, with a subtype difference only on the ANT tau indicator](minimal-adhd-subtype-rt-variability-differences.md) — related

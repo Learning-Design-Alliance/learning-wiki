@@ -53,4 +53,4 @@ The article defines gatekeeper training as "teaching individuals to recognize th
 -
 
 ## Key Sources
-- Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1074245
+- Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1074245. [doi:10.24059/olj.v19i1.485](https://doi.org/10.24059/olj.v19i1.485)

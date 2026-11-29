@@ -63,3 +63,4 @@ Repeated administration of the Marshman et al. six-question Likert self-efficacy
 - [Test anxiety increased over the duration of both physics courses for men and women, with women higher in anxiety throughout; self-efficacy declined over Physics 1, and over Physics 2 for women only](test-anxiety-increases-over-course-duration.md) — related
 - [Students' physics fixed-mindset scores show small but statistically significant declines toward fixed beliefs from the beginning of Physics 1 to the beginning of Physics 2, for both women and men](physics-mindset-declines-over-introductory-sequence.md) — related
 - [Self-efficacy declines for both genders over the first CEGEP semester, with males consistently more confident than females](self-efficacy-declines-first-semester-gender-gap.md) — reports the opposite
+- [Sense of belonging to math declined linearly over the calculus semester, with men higher than women at mid-semester](belonging-declines-over-semester.md) — related

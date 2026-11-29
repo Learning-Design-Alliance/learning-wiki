@@ -49,3 +49,4 @@ Theoretical position on the body-mind parallelism question. The author believes 
 - Cross-sectional measurements of children of the same age may yield spurious growth facts because of great individual differences — related
 - Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier — related
 - Physiologically accelerated children are mentally accelerated: height correlates with mental age +0.53 for 49 girls with age held constant — related
+- [Prior researches give flatly contradictory results on whether intelligence correlates with sensory discrimination and other mental tests](prior-test-intelligence-correlations-contradictory.md) — related

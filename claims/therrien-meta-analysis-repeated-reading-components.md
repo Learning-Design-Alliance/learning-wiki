@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 1
   - id: still-2012-2
-    resource: "https://eric.ed.gov/?id=EJ1135781"
-    title: "Still, K. L., & Flynt, C. A. (2012). Does Repeated Reading Improve Reading Fluency and Comprehension for Struggling Adolescent Readers? JAASEP, Winter 2012. https://eric.ed.gov/?id=EJ1135781"
+    resource: "https://doi.org/10.64546/jaasep.172"
+    title: "Still, K. L., & Flynt, C. A. (2012). Does Repeated Reading Improve Reading Fluency and Comprehension for Struggling Adolescent Readers? JAASEP, Winter 2012. https://eric.ed.gov/?id=EJ1135781. [doi:10.64546/jaasep.172](https://doi.org/10.64546/jaasep.172)"
     author: "Still, K. L., & Flynt, C. A."
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ The article reports, citing Therrien (2004), a meta-analysis of 18 repeated read
 
 ### Still 2012 (2)
 
-Still, K. L., & Flynt, C. A. (2012). Does Repeated Reading Improve Reading Fluency and Comprehension for Struggling Adolescent Readers? JAASEP, Winter 2012. https://eric.ed.gov/?id=EJ1135781
+Still, K. L., & Flynt, C. A. (2012). Does Repeated Reading Improve Reading Fluency and Comprehension for Struggling Adolescent Readers? JAASEP, Winter 2012. https://eric.ed.gov/?id=EJ1135781. [doi:10.64546/jaasep.172](https://doi.org/10.64546/jaasep.172)
 
 `q2 · i?` · `causal · r1`
 

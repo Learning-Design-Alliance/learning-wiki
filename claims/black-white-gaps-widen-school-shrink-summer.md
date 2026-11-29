@@ -61,3 +61,5 @@ Seasonal learning analysis comparing achievement-gap growth when school is in ve
 - [North Carolina achievement has declined since 2013 and the Black-White NAEP gap widened between 2015 and 2017 in both eighth grade mathematics and reading](nc-naep-declines-since-2013-black-white-gap-widened.md) — related
 - [Non-linear within-year growth has implications for extending the school year, summer learning loss, and racial/ethnic achievement gaps](nonlinear-growth-implications-school-year-summer-gaps.md) — related
 - [Prior summer learning findings on SES, black-white, and gender gaps are mixed across studies, with some showing summer gap growth and others showing none or the opposite](mixed-gap-findings-prior-literature.md) — reports the opposite
+- [Racial/ethnic score gaps are present at the start of kindergarten and mostly shrink over the next two to three years, with inconsistent seasonality](racial-ethnic-gaps-shrink-mostly-after-kindergarten.md) — reports the opposite
+- [SES gaps in reading and math are present at the start of kindergarten and shrink during the school years rather than growing](ses-gaps-shrink-during-school-years.md) — related

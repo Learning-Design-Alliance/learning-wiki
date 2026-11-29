@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 2
   - id: mermelstein-2015-2
-    resource: "http://nflrc.hawaii.edu/rfl"
-    title: "Mermelstein, A. D. (2015). Improving EFL learners’ writing through enhanced extensive reading. Reading in a Foreign Language, 27(2), 182–198. http://nflrc.hawaii.edu/rfl"
+    resource: "https://doi.org/10.64152/10125/66890"
+    title: "Mermelstein, A. D. (2015). Improving EFL learners’ writing through enhanced extensive reading. Reading in a Foreign Language, 27(2), 182–198. http://nflrc.hawaii.edu/rfl. [doi:10.64152/10125/66890](https://doi.org/10.64152/10125/66890)"
     author: Mermelstein, A. D.
     q: 2
     i: "?"
@@ -51,7 +51,7 @@ Weekly teacher observations of 107 treatment-group students during the 15–20 m
 
 ### Mermelstein 2015 (2)
 
-Mermelstein, A. D. (2015). Improving EFL learners’ writing through enhanced extensive reading. Reading in a Foreign Language, 27(2), 182–198. http://nflrc.hawaii.edu/rfl
+Mermelstein, A. D. (2015). Improving EFL learners’ writing through enhanced extensive reading. Reading in a Foreign Language, 27(2), 182–198. http://nflrc.hawaii.edu/rfl. [doi:10.64152/10125/66890](https://doi.org/10.64152/10125/66890)
 
 `q2 · i?` · `causal · r2`
 

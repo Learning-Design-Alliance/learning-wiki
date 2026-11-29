@@ -20,8 +20,8 @@ sources:
     kind: review
     rigour: 3
   - id: koedel-2015-2
-    resource: "https://eric.ed.gov/?q=Value-Added+Modeling+A+Review+Koedel"
-    title: "Koedel, C., Mihaly, K., & Rockoff, J. E. (2015). Value-Added Modeling: A Review. Preprint, forthcoming at Economics of Education Review. https://eric.ed.gov/?q=Value-Added+Modeling+A+Review+Koedel"
+    resource: "https://doi.org/10.1016/j.econedurev.2015.01.006"
+    title: "Koedel, C., Mihaly, K., & Rockoff, J. E. (2015). Value-Added Modeling: A Review. Preprint, forthcoming at Economics of Education Review. https://eric.ed.gov/?q=Value-Added+Modeling+A+Review+Koedel. [doi:10.1016/j.econedurev.2015.01.006](https://doi.org/10.1016/j.econedurev.2015.01.006)"
     author: "Koedel, C., Mihaly, K., & Rockoff, J. E."
     q: 3
     i: "?"
@@ -53,7 +53,7 @@ Observational analysis of a 21-year administrative panel merged with IRS tax dat
 
 ### Koedel 2015 (2)
 
-Koedel, C., Mihaly, K., & Rockoff, J. E. (2015). Value-Added Modeling: A Review. Preprint, forthcoming at Economics of Education Review. https://eric.ed.gov/?q=Value-Added+Modeling+A+Review+Koedel
+Koedel, C., Mihaly, K., & Rockoff, J. E. (2015). Value-Added Modeling: A Review. Preprint, forthcoming at Economics of Education Review. https://eric.ed.gov/?q=Value-Added+Modeling+A+Review+Koedel. [doi:10.1016/j.econedurev.2015.01.006](https://doi.org/10.1016/j.econedurev.2015.01.006)
 
 `q3 · i?` · `review · r3`
 

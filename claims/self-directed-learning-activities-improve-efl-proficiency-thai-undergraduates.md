@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 1
   - id: orawiwatnakul-2011-2
-    resource: "https://eric.ed.gov/?id=EJ1072831"
-    title: "Orawiwatnakul, W., & Wichadee, S. (2011). A Comparison Of Students' Outcomes In Two Classes: Business Administration Students VS Communication Arts Students Based On Self-Directed Learning Activities. Contemporary Issues In Education Research, 4(5). https://eric.ed.gov/?id=EJ1072831"
+    resource: "https://doi.org/10.19030/cier.v4i5.4235"
+    title: "Orawiwatnakul, W., & Wichadee, S. (2011). A Comparison Of Students' Outcomes In Two Classes: Business Administration Students VS Communication Arts Students Based On Self-Directed Learning Activities. Contemporary Issues In Education Research, 4(5). https://eric.ed.gov/?id=EJ1072831. [doi:10.19030/cier.v4i5.4235](https://doi.org/10.19030/cier.v4i5.4235)"
     author: "Orawiwatnakul, W., & Wichadee, S."
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Dependent-samples t-test comparing pre- and post-test English proficiency for 40
 
 ### Orawiwatnakul 2011 (2)
 
-Orawiwatnakul, W., & Wichadee, S. (2011). A Comparison Of Students' Outcomes In Two Classes: Business Administration Students VS Communication Arts Students Based On Self-Directed Learning Activities. Contemporary Issues In Education Research, 4(5). https://eric.ed.gov/?id=EJ1072831
+Orawiwatnakul, W., & Wichadee, S. (2011). A Comparison Of Students' Outcomes In Two Classes: Business Administration Students VS Communication Arts Students Based On Self-Directed Learning Activities. Contemporary Issues In Education Research, 4(5). https://eric.ed.gov/?id=EJ1072831. [doi:10.19030/cier.v4i5.4235](https://doi.org/10.19030/cier.v4i5.4235)
 
 `q2 · i?` · `causal · r1`
 

@@ -11,16 +11,16 @@ evidence_strength: strong
 newest_evidence: 2017
 sources:
   - id: jerrim-2017
-    resource: "https://controlled-trials.com/ISRCTN33648117"
-    title: "Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117"
+    resource: "https://doi.org/10.3368/jhr.53.4.0516.7952r"
+    title: "Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117. [doi:10.3368/jhr.53.4.0516.7952r](https://doi.org/10.3368/jhr.53.4.0516.7952r)"
     author: Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M.
     q: 4
     i: "?"
     kind: causal
     rigour: 3
   - id: jerrim-2017-2
-    resource: "https://controlled-trials.com/ISRCTN33648117"
-    title: "Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117"
+    resource: "https://doi.org/10.3368/jhr.53.4.0516.7952r"
+    title: "Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117. [doi:10.3368/jhr.53.4.0516.7952r](https://doi.org/10.3368/jhr.53.4.0516.7952r)"
     author: Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M.
     q: 4
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Jerrim 2017
 
-Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117
+Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117. [doi:10.3368/jhr.53.4.0516.7952r](https://doi.org/10.3368/jhr.53.4.0516.7952r)
 
 `q4 · i?` · `causal · r3`
 
@@ -52,7 +52,7 @@ Pre-specified subgroup analyses in the RCT: boys' point estimate was -0.03, girl
 
 ### Jerrim 2017 (2)
 
-Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117
+Jerrim, J., Macmillan, L., Micklewright, J., Sawtell, M., and Wiggins, M. (2017). Does teaching children how to play cognitively demanding games improve their educational attainment? Evidence from a Randomised Controlled Trial of chess instruction in England. UCL Institute of Education. https://controlled-trials.com/ISRCTN33648117. [doi:10.3368/jhr.53.4.0516.7952r](https://doi.org/10.3368/jhr.53.4.0516.7952r)
 
 `q4 · i?` · `causal · r3`
 

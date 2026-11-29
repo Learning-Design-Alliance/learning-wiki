@@ -61,3 +61,4 @@ The dissertation's pretest-posttest control-group experiment analyzed between-gr
 - [Trainees in the unstructured navigation condition showed better operational performance on the transfer task than trainees in the structured condition, approaching significance.](unstructured-navigation-better-transfer-performance.md) — reports the opposite
 - CAI and control groups showed no significant differences in letter recognition or vocabulary recognition gains — related
 - [Any form of structured skills training leads to better basic practical skills learning than unstructured clerkships or bedside teaching alone](structured-skills-training-beats-unstructured-clerkships.md) — related
+- [Recognition performance is maintained at a higher level than recall performance over the retention interval, and recall reflects memory of training while recognition partly reflects guessing and incidental knowledge](recognition-maintained-higher-than-recall-spanish.md) — related

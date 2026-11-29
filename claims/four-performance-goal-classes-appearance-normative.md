@@ -51,3 +51,4 @@ CFA model comparisons for Hypothesis 1a in the instructor survey found that only
 - [Specific goals show distinct directional effects: mastery approach and relational goals predict positive affect, beneficial help attitudes, and teaching quality, while work avoidance and appearance avoidance goals predict poorer outcomes.](specific-goal-directional-effects-on-outcomes.md) — related
 - [Work avoidance and relational goals form goal classes distinct from all other achievement goal classes of university instructors.](work-avoidance-and-relational-goals-distinct-classes.md) — related
 - Acceptance of individual and collective cheating form two distinct factors in students' responses — related
+- [Task goals are orthogonal to both performance goal components, while performance-approach and performance-avoid goals are moderately positively correlated](task-orthogonal-performance-approach-avoid-correlated.md) — related

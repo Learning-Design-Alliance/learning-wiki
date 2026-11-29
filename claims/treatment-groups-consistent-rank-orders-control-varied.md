@@ -19,8 +19,8 @@ sources:
     kind: qualitative
     rigour: 3
   - id: spatariu-2010-2
-    resource: "https://eric.ed.gov/?id=EJ1102777"
-    title: "Spatariu, A., & Winsor, D. L. (2010). A Qualitative Perspective: Pre-Service Teachers Discuss Educational Technology Online. i-manager's Journal of School Educational Technology, 6(1). https://eric.ed.gov/?id=EJ1102777"
+    resource: "https://doi.org/10.26634/jsch.6.1.1259"
+    title: "Spatariu, A., & Winsor, D. L. (2010). A Qualitative Perspective: Pre-Service Teachers Discuss Educational Technology Online. i-manager's Journal of School Educational Technology, 6(1). https://eric.ed.gov/?id=EJ1102777. [doi:10.26634/jsch.6.1.1259](https://doi.org/10.26634/jsch.6.1.1259)"
     author: "Spatariu, A., & Winsor, D. L."
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Directed content analysis of 272 discussion transcripts coded in Atlas-Ti with i
 
 ### Spatariu 2010 (2)
 
-Spatariu, A., & Winsor, D. L. (2010). A Qualitative Perspective: Pre-Service Teachers Discuss Educational Technology Online. i-manager's Journal of School Educational Technology, 6(1). https://eric.ed.gov/?id=EJ1102777
+Spatariu, A., & Winsor, D. L. (2010). A Qualitative Perspective: Pre-Service Teachers Discuss Educational Technology Online. i-manager's Journal of School Educational Technology, 6(1). https://eric.ed.gov/?id=EJ1102777. [doi:10.26634/jsch.6.1.1259](https://doi.org/10.26634/jsch.6.1.1259)
 
 `q2 · i?` · `qualitative · r3`
 

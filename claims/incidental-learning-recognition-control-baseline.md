@@ -47,3 +47,4 @@ Control group of ten alumni from the same graduating classes, with no formal Spa
 ## Related Claims
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — related
 - [Intersession interval and acquisition presentations also have large effects on recognition of unrecalled words, against a base performance of approximately 62%](spacing-and-difficulty-effects-on-recognition-of-unrecalled-words.md) — related
+- [Recognition performance is maintained at a higher level than recall performance over the retention interval, and recall reflects memory of training while recognition partly reflects guessing and incidental knowledge](recognition-maintained-higher-than-recall-spanish.md) — a broader claim this one bears on

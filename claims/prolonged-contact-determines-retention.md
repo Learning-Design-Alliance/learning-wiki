@@ -53,3 +53,4 @@ The review's synthesis, attributing the finding to Bahrick's naturalistic studie
 - [Number of prior high school mathematics courses reliably predicts data visualization assessment performance](math-coursework-predicts-visualization-literacy.md) — related
 - [Confounding may explain the large retention effects reported for the Course Signals early warning system](course-signals-confounding-number-of-classes.md) — related
 - [Previous domain knowledge accounts for most of the variance in later achievement, considerably reducing the predictive impact of IQ and WM](domain-knowledge-dominates-later-achievement.md) — related
+- [A permastore state: large portions of unrehearsed school-learned Spanish remain accessible for over 50 years and appear unaffected by ordinary interference](permastore-unrehearsed-knowledge-survives-50-years.md) — related

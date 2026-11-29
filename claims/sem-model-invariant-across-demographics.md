@@ -53,3 +53,4 @@ Multi-group SEM invariance testing across gender, age groups, and academic disci
 - [Associations among economic perceptions and academic outcomes do not differ between preadolescents and early adolescents](no-age-moderation-economic-stress.md) — related
 - [Structural relationships between self-regulated learning, participation and performance are invariant across the two assessment policies](srl-performance-relationships-invariant-across-policies.md) — related
 - [Measurement invariance holds by gender and no gender differences appear in any predictive paths; differences occur only in high school GPA and introductory physics intercepts](no-gender-differences-in-predictive-paths-sem.md) — related
+- [DCT and BFLPE path patterns generalize across 15 OECD countries, with high profile similarity and invariant cross-paths](dct-bflpe-cross-cultural-generalizability-primary.md) — related

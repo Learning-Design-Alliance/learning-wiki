@@ -66,3 +66,4 @@ Experiment 2 replaced curiosity with metamemory judgments; main effects of metam
 ## Related Claims
 - [Curiosity ratings are functionally distinct from subjective uncertainty ratings: uncertainty declines near-linearly with confidence while curiosity is inverted-U shaped](curiosity-distinct-from-subjective-uncertainty.md) — related
 - [Subjective reactivation predicted item recognition of new descriptions in experiment 1, but this effect did not appear in experiment 2](reactivation-item-recognition-exp1.md) — related
+- [Prior knowledge positively predicted curiosity judgments for domain-relevant items in Experiment 3](prior-knowledge-predicts-curiosity-judgments.md) — related

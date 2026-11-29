@@ -20,8 +20,8 @@ sources:
     kind: design
     rigour: 2
   - id: qian-2025-2
-    resource: "https://arxiv.org/abs/2508.05929"
-    title: "Qian, K., Liu, S., Li, T., Raković, M., Li, X., Guan, R., Molenaar, I., Nawaz, S., Swiecki, Z., Yan, L., & Gašević, D. (2025). Towards Reliable Generative AI-Driven Scaffolding: Reducing Hallucinations and Enhancing Quality in Self-Regulated Learning Support. https://arxiv.org/abs/2508.05929"
+    resource: "https://doi.org/10.1016/j.compedu.2025.105448"
+    title: "Qian, K., Liu, S., Li, T., Raković, M., Li, X., Guan, R., Molenaar, I., Nawaz, S., Swiecki, Z., Yan, L., & Gašević, D. (2025). Towards Reliable Generative AI-Driven Scaffolding: Reducing Hallucinations and Enhancing Quality in Self-Regulated Learning Support. https://arxiv.org/abs/2508.05929. [doi:10.1016/j.compedu.2025.105448](https://doi.org/10.1016/j.compedu.2025.105448)"
     author: "Qian, K., Liu, S., Li, T., Raković, M., Li, X., Guan, R., Molenaar, I., Nawaz, S., Swiecki, Z., Yan, L., & Gašević, D."
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Evaluation of 594 LLM-generated scaffolds against a human expert benchmark of 72
 
 ### Qian 2025 (2)
 
-Qian, K., Liu, S., Li, T., Raković, M., Li, X., Guan, R., Molenaar, I., Nawaz, S., Swiecki, Z., Yan, L., & Gašević, D. (2025). Towards Reliable Generative AI-Driven Scaffolding: Reducing Hallucinations and Enhancing Quality in Self-Regulated Learning Support. https://arxiv.org/abs/2508.05929
+Qian, K., Liu, S., Li, T., Raković, M., Li, X., Guan, R., Molenaar, I., Nawaz, S., Swiecki, Z., Yan, L., & Gašević, D. (2025). Towards Reliable Generative AI-Driven Scaffolding: Reducing Hallucinations and Enhancing Quality in Self-Regulated Learning Support. https://arxiv.org/abs/2508.05929. [doi:10.1016/j.compedu.2025.105448](https://doi.org/10.1016/j.compedu.2025.105448)
 
 `q2 · i?` · `design · r2`
 

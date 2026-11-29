@@ -51,3 +51,4 @@ Spearman correlation performed separately for the DT, WEL and BL trial groups re
 - [Regression model shows DT and WEL students scored lower than BL students on the final test, with pretest, gender and learning strategy explaining 41% of score variability](regression-dt-wel-lower-than-bl.md) — related
 - [Motivational strategy use differed little between blended and didactic learning, and test anxiety, time management and effort regulation showed no group differences](motivational-strategies-little-difference-bl-dt.md) — related
 - [Most blended learning students preferred BL over didactic teaching and web-based e-learning, and platform opinions did not differ between BL and WEL users](students-prefer-bl-86-percent.md) — related
+- [Subjects rehearsed Spanish so little that the data reveal no significant rehearsal effects on retention](no-significant-rehearsal-effects-spanish-retention.md) — related

@@ -167,3 +167,4 @@ Open questions: most of the evidence base predates modern multimedia learning re
 - Prior reviews and meta-analyses of manipulative use yielded conflicting findings, with mean effect sizes ranging from zero to 1.03 — related
 - [Varied grouping scaffolds produced significantly higher daily-task scores than graphic-organizer-only instruction in sixth-grade geometry](grouping-scaffolds-significant-daily-task-gain.md) — a narrower finding that bears on this claim
 - [Students report that ISBAR provides a cognitive scaffold for organized handover expression](isbar-cognitive-scaffold-organized-expression.md) — related
+- [High-order subject-matter and process concepts taught in the first advance organizer lesson generalized to meaningfully related materials in phase 2](ao-generalization-related-materials-lawton-1977.md) — a narrower finding that bears on this claim

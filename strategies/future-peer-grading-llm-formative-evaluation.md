@@ -54,4 +54,4 @@ The review's future-work section recommends that "Future peer-grading systems sh
 -
 
 ## Key Sources
-- Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677
+- Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677. [doi:10.1109/fie63693.2025.11328205](https://doi.org/10.1109/fie63693.2025.11328205)

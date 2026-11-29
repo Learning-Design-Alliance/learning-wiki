@@ -55,4 +55,4 @@ The article recommends that collaborative learning, especially CSCL, should be a
 -
 
 ## Key Sources
-- Wilujeng, N. C. S., & Lan, Y-J. (2015). Online Comic in Mandarin Chinese's Vocabulary Learning: A Case Study of Budi Utama Multilingual School in Yogyakarta, Indonesia. The IAFOR Journal of Education, 3(2). https://journals.iafor.org/wp-content/uploads/2015/08/iafor-education-vol3-issue2.pdf
+- Wilujeng, N. C. S., & Lan, Y-J. (2015). Online Comic in Mandarin Chinese's Vocabulary Learning: A Case Study of Budi Utama Multilingual School in Yogyakarta, Indonesia. The IAFOR Journal of Education, 3(2). https://journals.iafor.org/wp-content/uploads/2015/08/iafor-education-vol3-issue2.pdf. [doi:10.22492/ije.3.2.02](https://doi.org/10.22492/ije.3.2.02)

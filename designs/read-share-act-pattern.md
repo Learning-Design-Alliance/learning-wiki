@@ -51,4 +51,4 @@ RSA is a classroom technique integrating extensive reading into an existing read
 -
 
 ## Key Sources
-- Charumanee, N. (2014). IDEA SHARING: THE USE OF READ-SHARE-ACT TO PROMOTE EXTENSIVE READING. PASAA, 47. https://eric.ed.gov/?id=EJ1079544
+- Charumanee, N. (2014). IDEA SHARING: THE USE OF READ-SHARE-ACT TO PROMOTE EXTENSIVE READING. PASAA, 47. https://eric.ed.gov/?id=EJ1079544. [doi:10.58837/chula.pasaa.47.1.7](https://doi.org/10.58837/chula.pasaa.47.1.7)

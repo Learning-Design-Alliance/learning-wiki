@@ -52,4 +52,4 @@ The article recommends exposing learners to authentic recorded models: "Educator
 -
 
 ## Key Sources
-- Namaziandost, E., Esfahani, F. R., & Hashemifarnia, A. (2018). The Impact of Using Authentic Videos on Prosodic Ability among Foreign Language Learners. International Journal of Instruction, 11(4), 375-390. https://eric.ed.gov/?id=EJ1191678
+- Namaziandost, E., Esfahani, F. R., & Hashemifarnia, A. (2018). The Impact of Using Authentic Videos on Prosodic Ability among Foreign Language Learners. International Journal of Instruction, 11(4), 375-390. https://eric.ed.gov/?id=EJ1191678. [doi:10.12973/iji.2018.11424a](https://doi.org/10.12973/iji.2018.11424a)

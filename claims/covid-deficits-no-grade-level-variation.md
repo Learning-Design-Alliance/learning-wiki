@@ -55,3 +55,4 @@ Bivariate comparison by level of education (Fig. 6b; medians primary −0.12, se
 - [Pandemic-related learning delays did not statistically differ across primary, secondary and tertiary education levels](covid-learning-delays-similar-across-education-levels.md) — related
 - [No significant mean differences in perspectives between primary and secondary school staff](no-primary-secondary-difference-mhl-perspectives.md) — related
 - Most included systematic reviews span multiple education levels and school subjects, with few focusing specifically on primary, middle, or secondary school. — related
+- [Best estimates of schooling prevalence: A is estimated at about 40% for primary and 70% for secondary schooling, with separate L and S estimates calculated from students completing at least four tests per school level](schooling-prevalence-best-estimates.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2014
+source_checked: 2026-11-29
 sources:
   - id: charumanee-2014
     resource: "https://doi.org/10.58837/chula.pasaa.47.1.7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All 24 students expressed positive attitudes towards specific aspects of RSA in completing extensive reading tasks. [→ Charumanee 2014](#charumanee-2014)

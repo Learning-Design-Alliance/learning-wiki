@@ -74,3 +74,5 @@ Review of secondary analyses of the PISA 2003 international assessment across 41
 - [Prior longitudinal and cross-cultural studies support the BFLPE's temporal development and generalizability](bflpe-longitudinal-cross-cultural-prior-evidence.md) — related
 - [School-average achievement negatively affects academic self-concept (the BFLPE) in all 26 countries studied](bflpe-negative-school-average-achievement-26-countries.md) — possibly the same claim (merge candidate)
 - [Comparison target, sample size, and publication year do not significantly moderate the BFLPE](bflpe-null-moderators-target-samplesize-year.md) — related
+- [Class-average achievement has negative BFLPE effects on matching-domain self-concepts of fourth-graders, strong for mathematics and smaller for reading and science](bflpe-negative-primary-math-stronger-reading-science.md) — a narrower finding that bears on this claim
+- [The BFLPE is stronger in countries whose educational systems are more stratified by achievement, especially for mathematics](bflpe-stronger-ability-stratified-systems-primary.md) — a narrower finding that bears on this claim

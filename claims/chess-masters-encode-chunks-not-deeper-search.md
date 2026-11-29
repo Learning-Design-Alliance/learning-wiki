@@ -73,3 +73,6 @@ The review reports the cited control experiment (Chase & Simon, 1973) as ruling 
 - [Experts' superior memory for domain materials disappears when the materials are randomly rearranged](expert-memory-advantage-disappears-random-arrangement.md) — related
 - [Skilled activity stores relevant information in LTM incidentally: chess players recall positions after move selection as well as when warned of a memory test](incidental-ltm-storage-during-skilled-activity.md) — related
 - [Expert performance rests on a large base of domain-specific patterns accessed by recognition, not on general reasoning alone](expertise-depends-on-domain-specific-pattern-base.md) — possibly the same claim (merge candidate)
+- [Within-glance piece pairs show structured chess relations while between-glance pairs are near chance, similarly across skill levels](chess-relation-structure-within-glance-chunks.md) — related
+- [Over 75% of the master's chunks belong to three familiar, stereotyped configuration types: pawn chains, castled-King positions, and clusters of pieces of the same color](masters-chunks-familiar-stereotyped-configurations.md) — related
+- [Long pauses between successively placed pieces mark perceptual chunk boundaries in both tasks](two-second-pause-marks-chunk-boundary.md) — related

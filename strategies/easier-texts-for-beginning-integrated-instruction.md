@@ -52,4 +52,4 @@ The authors recommend that when teaching integrated reading and writing skills t
 -
 
 ## Key Sources
-- Cho, H., & Brutt-Griffler, J. (2015). Integrated reading and writing: A case of Korean English language learners. Reading in a Foreign Language, 27(2), 242-261. http://nflrc.hawaii.edu/rfl
+- Cho, H., & Brutt-Griffler, J. (2015). Integrated reading and writing: A case of Korean English language learners. Reading in a Foreign Language, 27(2), 242-261. http://nflrc.hawaii.edu/rfl. [doi:10.64152/10125/66886](https://doi.org/10.64152/10125/66886)

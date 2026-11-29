@@ -53,3 +53,4 @@ Narrative review attributing these findings to named earlier researchers (Volkma
 - Empirical transfer research by Thorndike, Stone, Courtis, Winch and others is the most hopeful sign for determining the place of mathematics in the curriculum — related
 - Two instances of cross-education or transference of training are offered as evidence in favor of the doctrine of formal discipline — a narrower finding that bears on this claim
 - Prolonged practice yields no evidence of improvement in discrimination for the intensity of sound — related
+- [Thorndike and Woodworth found training in one mental achievement transfers little or not at all to other intellectual performances](thorndike-woodworth-little-transfer-between-mental-feats.md) — related

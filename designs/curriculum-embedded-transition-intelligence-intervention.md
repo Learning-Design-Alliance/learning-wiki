@@ -48,4 +48,4 @@ The article recommends delivering short interventions promoting an incremental v
 -
 
 ## Key Sources
-- Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1080279
+- Skipper, Y. (2015). An evaluation of an intervention to change first-year psychology students' theory of intelligence. Psychology Teaching Review, 21(2). https://eric.ed.gov/?id=EJ1080279. [doi:10.53841/bpsptr.2015.21.2.69](https://doi.org/10.53841/bpsptr.2015.21.2.69)

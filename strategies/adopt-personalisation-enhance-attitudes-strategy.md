@@ -53,4 +53,4 @@ The article recommends that teachers personalise word-problem instruction by inc
 -
 
 ## Key Sources
-- Awofala, A. O. A. (2014). Examining Personalisation of Instruction, Attitudes toward and Achievement in Mathematics Word Problems among Nigerian Senior Secondary School Students. International Journal of Education in Mathematics, Science and Technology, 2(4), 273-288. https://eric.ed.gov/?id=EJ1059026
+- Awofala, A. O. A. (2014). Examining Personalisation of Instruction, Attitudes toward and Achievement in Mathematics Word Problems among Nigerian Senior Secondary School Students. International Journal of Education in Mathematics, Science and Technology, 2(4), 273-288. https://eric.ed.gov/?id=EJ1059026. [doi:10.18404/ijemst.91464](https://doi.org/10.18404/ijemst.91464)

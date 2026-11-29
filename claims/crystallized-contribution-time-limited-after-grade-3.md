@@ -51,3 +51,4 @@ Authors' summary of the two path models: in QNTS the direct paths from crystalli
 - [Preschool crystallized abilities are the strongest predictors of early-grade school achievement over and above fluid abilities and controls](preschool-crystallized-strongest-predictor-early-achievement.md) — related
 - [Beyond crystallized abilities, preschool fluid abilities retain only small direct contributions to later-grade achievement, while cognitive flexibility contributes none](modest-direct-fluid-contributions-later-grades.md) — related
 - [School achievement is highly stable across primary school, with prior achievement the main predictor by grades 4 and 6](school-achievement-high-autoregressive-stability.md) — related
+- [Neuropsychological double dissociations and fractionation evidence contradict interpreting g as a within-individual general cognitive ability](neuropsychological-dissociation-against-general-ability.md) — related

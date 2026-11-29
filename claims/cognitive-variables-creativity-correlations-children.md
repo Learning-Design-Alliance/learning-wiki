@@ -72,3 +72,4 @@ Correlational analyses in the study of 209 children administered measures of cre
 - [Cingulum white matter integrity subgroups relate to differences in children's cognitive performance](cingulum-fa-cognitive-performance-subgroups.md) — related
 - [Creativity rating does not associate with effect sizes on fluid intelligence or on-task behaviour](pa-creativity-no-association-fluid-intelligence-on-task.md) — related
 - [Field dependent-independent cognitive style fully mediates the association between fluid intelligence and divergent thinking creativity in school-age children](fdi-fully-mediates-gf-dt-children.md) — related
+- [Neuropsychological double dissociations and fractionation evidence contradict interpreting g as a within-individual general cognitive ability](neuropsychological-dissociation-against-general-ability.md) — related

@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 1
   - id: cate-2015-2
-    resource: "https://eric.ed.gov/?id=EJ1061484"
-    title: "Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484"
+    resource: "https://doi.org/10.24059/olj.v19i1.485"
+    title: "Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484. [doi:10.24059/olj.v19i1.485](https://doi.org/10.24059/olj.v19i1.485)"
     author: "Cate, C. A., & Albright, G."
     q: 2
     i: "?"
@@ -53,7 +53,7 @@ Posttraining survey items on a 5-point Likert scale measured means efficacy (use
 
 ### Cate 2015 (2)
 
-Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484
+Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484. [doi:10.24059/olj.v19i1.485](https://doi.org/10.24059/olj.v19i1.485)
 
 `q2 · i?` · `causal · r1`
 

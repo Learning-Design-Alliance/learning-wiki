@@ -20,8 +20,8 @@ sources:
     kind: associational
     rigour: 3
   - id: rothstein-2008-2
-    resource: "http://www.nber.org/papers/w14442"
-    title: "Rothstein, Jesse. (2008). Teacher Quality in Educational Production: Tracking, Decay, and Student Achievement. NBER Working Paper No. 14442. http://www.nber.org/papers/w14442"
+    resource: "https://doi.org/10.3386/w14442"
+    title: "Rothstein, Jesse. (2008). Teacher Quality in Educational Production: Tracking, Decay, and Student Achievement. NBER Working Paper No. 14442. http://www.nber.org/papers/w14442. [doi:10.3386/w14442](https://doi.org/10.3386/w14442)"
     author: Rothstein, Jesse
     q: 2
     i: "?"
@@ -53,7 +53,7 @@ Correlated random effects projection (Table 5): with 3rd and 4th grade gains reg
 
 ### Rothstein 2008 (2)
 
-Rothstein, Jesse. (2008). Teacher Quality in Educational Production: Tracking, Decay, and Student Achievement. NBER Working Paper No. 14442. http://www.nber.org/papers/w14442
+Rothstein, Jesse. (2008). Teacher Quality in Educational Production: Tracking, Decay, and Student Achievement. NBER Working Paper No. 14442. http://www.nber.org/papers/w14442. [doi:10.3386/w14442](https://doi.org/10.3386/w14442)
 
 `q2 · i?` · `associational · r2`
 

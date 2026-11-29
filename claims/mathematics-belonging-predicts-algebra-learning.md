@@ -89,3 +89,4 @@ The same follow-up study found "non-Asian racial and ethnic minority students re
 - [Prior math self-concept moderated positive feedback on self-concept: positive feedback strengthened pre-existing self-concept](prior-self-concept-moderates-positive-feedback-self-concept.md) — related
 - [The hypothesized mediated moderation was not supported because motivation did not increase](mediated-moderation-not-supported.md) — related
 - [Time 1 competence expectancy and sense of belonging to math predicted algebra post-test scores](motivation-predicts-algebra-posttest.md) — possibly the same claim (merge candidate)
+- [Sense of belonging to math predicts intent to pursue math beyond other predictors](sense-of-belonging-predicts-math-intent.md) — related

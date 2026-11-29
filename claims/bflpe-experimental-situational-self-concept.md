@@ -59,3 +59,4 @@ In the randomized IVR experiment, regression of situational self-concept on dumm
 - [The negative contrast effect of high school-average achievement outweighs a weaker positive assimilation (reflected glory) effect](bflpe-contrast-outweighs-assimilation.md) — related
 - [Contrast and assimilation are competing compositional processes that can operate simultaneously](contrast-assimilation-competing-compositional-processes.md) — related
 - [Negative normative feedback directly increased subsequent math performance in sixth-graders](negative-normative-feedback-increased-math-performance.md) — related
+- [Class-average achievement has negative BFLPE effects on matching-domain self-concepts of fourth-graders, strong for mathematics and smaller for reading and science](bflpe-negative-primary-math-stronger-reading-science.md) — related

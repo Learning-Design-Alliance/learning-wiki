@@ -48,3 +48,4 @@ Analysis of 163 students' supervised pen-and-paper CRT scratch work. The article
 ## Related Claims
 - [Training in critical-reflective thinking produced no change on the Cognitive Reflection Test](no-crt-effect-of-training.md) — related
 - [A single debiasing training session significantly increases both intuitive and deliberate accuracy on classic reasoning tasks compared to control](single-session-debiasing-boosts-intuitive-accuracy.md) — related
+- [Confidence and correctness correlate weakly or not at all on deceptive intellective tasks](weak-confidence-accuracy-correlation-intellective.md) — related

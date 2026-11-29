@@ -43,7 +43,7 @@ Enhanced Core Reading Instruction is a structured literacy intervention programm
 ## Key Sources
 - Enhanced Core Reading Instruction. (2017). Evidence review summary. https://www.evidenceforesight.org
 <!-- merged 2026-10-10 from elements/ecri-professional-development-workbooks-leadership-guide ("Enhanced Core Reading Instruction professional development workbooks and Leadership Guide"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
-- Fien, H., Smith, J. L. M., Smolkowski, K., Baker, S. K., Nelson, N. J., & Chaparro, E. (2015). An Examination of the Efficacy of a Multitiered Intervention on Early Reading Outcomes for First Grade Students at-Risk for Reading Difficulties. Journal of Learning Disabilities, 48, 602-621.
+- Fien, H., Smith, J. L. M., Smolkowski, K., Baker, S. K., Nelson, N. J., & Chaparro, E. (2015). An Examination of the Efficacy of a Multitiered Intervention on Early Reading Outcomes for First Grade Students at-Risk for Reading Difficulties. Journal of Learning Disabilities, 48, 602-621. [doi:10.1177/0022219414521664](https://doi.org/10.1177/0022219414521664)
 - Doabler, C. T., Nelson-Walker, N., Kosty, D., Baker, S. K., Smolkowski, K., & Fien, H. (2013). Explicit Instructional Interactions: Observed Stability and Predictive Validity During Early Literacy and Beginning Mathematics Instruction. SREE Fall 2013 Conference. https://eric.ed.gov/?id=ED545912
 
 # Enhanced Core Reading Instruction professional development workbooks and Leadership Guide

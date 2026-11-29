@@ -50,3 +50,5 @@ In the observational study, combined off-task frequency correlated with post-tes
 - [The frequency of gaming the system is the only off-task behavior significantly negatively correlated with post-test score in cognitive tutor classrooms (r = -0.38).](gaming-system-frequency-negative-posttest-correlation.md) — related
 - [Frequency of on-task conversation with the teacher or another student was significantly negatively correlated with post-test score (r = -0.24).](on-task-conversation-negative-posttest-correlation.md) — related
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](sensor-free-disengagement-detectors-accuracy.md) — related
+- [Gaming behavior is associated with fewer non-gaming steps (r(386) = -.133), consistent with a negative aggregate impact on learning](gaming-fewer-non-gaming-steps.md) — related
+- [Off-task behavior is negatively correlated with the number of practice steps (overall r = -0.347), indicating fewer opportunities to practice](off-task-fewer-practice-opportunities.md) — related

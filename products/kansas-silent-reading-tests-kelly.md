@@ -29,4 +29,4 @@ A three-test objective silent-reading assessment series devised by F. J. Kelly a
 -
 
 ## Key Sources
-- Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests
+- Monroe, W. S. (1917). A report on the use of the Kansas Silent Reading Tests with over one hundred thousand children. Journal of Educational Psychology. https://eric.ed.gov/?q=Kansas+Silent+Reading+Tests. [doi:10.1037/h0073610](https://doi.org/10.1037/h0073610)

@@ -30,4 +30,4 @@ A behavioral assessment paradigm developed by Jirout et al. to measure preschool
 -
 
 ## Key Sources
-- Jirout, J. & Klahr, D. (2011). Children's scientific curiosity: In search of an operational definition of an elusive concept. Developmental Review (in press, draft). https://www.sciencedirect.com/journal/developmental-review
+- Jirout, J. & Klahr, D. (2011). Children's scientific curiosity: In search of an operational definition of an elusive concept. Developmental Review (in press, draft). https://www.sciencedirect.com/journal/developmental-review. [doi:10.1016/j.dr.2012.04.002](https://doi.org/10.1016/j.dr.2012.04.002)

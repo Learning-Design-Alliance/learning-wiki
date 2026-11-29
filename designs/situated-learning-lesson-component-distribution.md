@@ -46,4 +46,4 @@ A reusable unit-level design in which a mathematics topic sequence is distribute
 -
 
 ## Key Sources
-- Sharma, Y. (2016). Alleviating mathematics anxiety of elementary school students: A situated perspective. International Journal of Research in Education and Science (IJRES), 2(2), 509-517. https://www.ijres.net
+- Sharma, Y. (2016). Alleviating mathematics anxiety of elementary school students: A situated perspective. International Journal of Research in Education and Science (IJRES), 2(2), 509-517. https://www.ijres.net. [doi:10.21890/ijres.47008](https://doi.org/10.21890/ijres.47008)

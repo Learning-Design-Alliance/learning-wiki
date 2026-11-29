@@ -30,5 +30,5 @@ The article defines theoretically productive dialogue as classroom verbal intera
 - [Responsiveness construct for analyzing dialogic discussion posts](responsiveness-construct-for-analyzing-dialogic-discussion-posts.md)
 
 ## Key Sources
-- Howe, C., Hennessy, S., Mercer, N., Vrikki, M., & Wheatley, L. (2018). Teacher-Student Dialogue during Classroom Teaching: Does it Really Impact upon Student Outcomes? To appear in The Journal of the Learning Sciences. https://gtr.ukri.org/projects?ref=ES/M007103/1
+- Howe, C., Hennessy, S., Mercer, N., Vrikki, M., & Wheatley, L. (2018). Teacher-Student Dialogue during Classroom Teaching: Does it Really Impact upon Student Outcomes? To appear in The Journal of the Learning Sciences. https://gtr.ukri.org/projects?ref=ES/M007103/1. [doi:10.1080/10508406.2019.1573730](https://doi.org/10.1080/10508406.2019.1573730)
 - Long, Y., Luo, H. & Zhang, Y. (2024). Evaluating large language models in analysing classroom dialogue. npj Science of Learning 9:60. https://doi.org/10.1038/s41539-024-00273-3

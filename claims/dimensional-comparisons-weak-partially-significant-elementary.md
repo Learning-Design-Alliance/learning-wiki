@@ -55,3 +55,5 @@ GI/E path analyses in grades 2–4 (N = 858) examining non-corresponding-domain 
 - [Self-concept residual correlations are lower in higher elementary school grades, indicating increasing differentiation of domain-specific self-concepts](self-concept-residual-correlations-lower-higher-grades.md) — related
 - [Academic self-concepts and self-perceptions of effort in math and German are domain-specific, with competence and affect components separable](domain-specificity-self-concepts-effort-fourth-graders.md) — related
 - [Self-reported grades positively predict academic self-concepts of corresponding domains in fourth graders, with no negative cross-domain achievement effects](no-cross-domain-achievement-effects-elementary-self-concepts.md) — related
+- [Dimensional comparison processes in subjective rankings and actual class marks are consistent with those found in academic self-concepts](dimensional-comparison-in-rankings-and-class-marks.md) — related
+- [Dimensional and social comparison effects are consistently smaller in fourth-grade than in secondary-age cohorts](comparison-effects-weaker-primary-than-secondary.md) — related

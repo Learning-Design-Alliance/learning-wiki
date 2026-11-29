@@ -59,4 +59,4 @@ The article recommends choosing supplemental resources that students can relate 
 -
 
 ## Key Sources
-- Ruefman, D. (2015). Bridging the Gaps: Multimodal Theme-Sets in the Global Composition Classroom. The CATESOL Journal, 27(1). https://eric.ed.gov/?id=EJ1111750
+- Ruefman, D. (2015). Bridging the Gaps: Multimodal Theme-Sets in the Global Composition Classroom. The CATESOL Journal, 27(1). https://eric.ed.gov/?id=EJ1111750. [doi:10.5070/b5.36086](https://doi.org/10.5070/b5.36086)

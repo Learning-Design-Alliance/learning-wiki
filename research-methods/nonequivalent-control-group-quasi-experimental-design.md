@@ -29,6 +29,6 @@ The article adapts Campbell and Stanley's nonequivalent control group design to 
 -
 
 ## Key Sources
-- Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/
+- Goetz, J. E., & Barber, C. R. (2015). Evaluating a pre-session homework exercise in a standalone information literacy class. Communications in Information Literacy, 9(2). https://pdxscholar.library.pdx.edu/comminfolit/. [doi:10.15760/comminfolit.2015.9.2.184](https://doi.org/10.15760/comminfolit.2015.9.2.184)
 - Izaak Hendrik Wenno, Pieter Wattimena, Luky Maspaitela. (2016). Comparative Study between Drill Skill and Concept Attainment Model towards Physics Learning Achievement. International Journal of Evaluation and Research in Education (IJERE), Vol.5, No.3. http://iaesjournal.com/online/index.php/IJERE
 - Rebecca, Ufonabasi Etiubon & Nsimeneabasi Michael Udoh. (2017). Effects of Practical Activities and Manual on Science Students’ Academic Performance on Solubility in Uruan Local Education Authority of Akwa Ibom State. Journal of Education and Practice, Vol.8, No.3. https://eric.ed.gov/?id=EJ1132419

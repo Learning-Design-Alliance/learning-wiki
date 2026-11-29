@@ -90,3 +90,4 @@ Analysis of PISA 2015 computer-log proxies for effort (time spent per question a
 - [The female advantage in sustaining performance appears smaller but not absent in higher-stakes testing contexts](sustained-performance-advantage-persists-higher-stakes.md) — related
 - [Gender differences in coping with time pressure are an unlikely explanation for the smaller gender gap on longer tests](time-pressure-unlikely-explanation-test-length.md) — related
 - [The initial male advantage in math and science is offset or reversed after 2 hours of test-taking in more than 20% of affected countries](two-hour-testing-offsets-math-science-gap.md) — related
+- [Examinee effort decreases consistently across all 65 countries during the PISA 2009 reading assessment, with items later in the test effectively harder by about 0.17 SD on average](effort-decreases-across-pisa-countries.md) — related

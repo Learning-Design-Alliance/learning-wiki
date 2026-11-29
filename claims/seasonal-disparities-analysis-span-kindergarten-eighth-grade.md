@@ -58,3 +58,5 @@ The page lists the associated journal article, titled "A seasonal analysis of ra
 - [Non-linear within-year growth has implications for extending the school year, summer learning loss, and racial/ethnic achievement gaps](nonlinear-growth-implications-school-year-summer-gaps.md) — related
 - [Test score gaps are already substantial when children enter school and grow relatively little afterward](gaps-form-mainly-early-childhood-before-school.md) — related
 - [Prior summer learning findings on SES, black-white, and gender gaps are mixed across studies, with some showing summer gap growth and others showing none or the opposite](mixed-gap-findings-prior-literature.md) — related
+- [Racial/ethnic score gaps are present at the start of kindergarten and mostly shrink over the next two to three years, with inconsistent seasonality](racial-ethnic-gaps-shrink-mostly-after-kindergarten.md) — related
+- [SES gaps in reading and math are present at the start of kindergarten and shrink during the school years rather than growing](ses-gaps-shrink-during-school-years.md) — related

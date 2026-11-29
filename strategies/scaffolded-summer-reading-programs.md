@@ -52,4 +52,4 @@ Based on its review of experimentally evaluated voluntary summer reading program
 -
 
 ## Key Sources
-- Gershenson, S. (2013). Do summer time-use gaps vary by socioeconomic status? American University. http://www.bls.gov/tus/
+- Gershenson, S. (2013). Do summer time-use gaps vary by socioeconomic status? American University. http://www.bls.gov/tus/. [doi:10.3102/0002831213502516](https://doi.org/10.3102/0002831213502516)

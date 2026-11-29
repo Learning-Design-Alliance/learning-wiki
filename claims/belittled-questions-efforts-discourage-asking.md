@@ -59,3 +59,4 @@ Qualitative coding of the 38 interviews identified this subtheme in 17 of 38 stu
 - [In a qualitative interview study of students with negative perceptions of introductory physics, classroom/course structure, instructor, and exam experiences were the most negative experience types](intro-physics-classroom-instructor-exam-most-negative.md) — related
 - [Some female students report exclusion, stereotype threat, and reluctance to speak up in male-dominated lab groups](qualitative-gender-barriers-lab-groups.md) — related
 - [Women physics majors experience stereotype threat, hesitating to seek help or speak in class for fear of confirming doubts about women's competence](stereotype-threat-women-physics-help-seeking.md) — related
+- [Perceived malleable-ability environments buffered women's sense of belonging against perceived stereotyping](malleable-environment-buffers-women-belonging.md) — related

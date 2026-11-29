@@ -49,4 +49,4 @@ Drawing on Novak's conceptual mapping (based on Ausubel, Piaget, and Vygotsky) a
 -
 
 ## Key Sources
-- Foster, W. T., Shahhosseini, A. M., & Maughan, G. (2016). Advancing Diagnostic Skills for Technology and Engineering Undergraduates: A Summary of the Validation Data. Journal of Technology Education, 28(1). https://scholar.lib.vt.edu/ejournals/JTE/v28n1/
+- Foster, W. T., Shahhosseini, A. M., & Maughan, G. (2016). Advancing Diagnostic Skills for Technology and Engineering Undergraduates: A Summary of the Validation Data. Journal of Technology Education, 28(1). https://scholar.lib.vt.edu/ejournals/JTE/v28n1/. [doi:10.21061/jte.v28i1.a.1](https://doi.org/10.21061/jte.v28i1.a.1)

@@ -13,7 +13,7 @@ generated:
 # Goal Orientation Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 76 claims (55 for, 21 mixed) · 40 studies (24 associational, 7 causal, 4 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 8 of 40 report an effect size · 76 claims rest on one study
+> **Evidence** · 79 claims (58 for, 21 mixed) · 42 studies (25 associational, 8 causal, 4 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 10 of 42 report an effect size · 79 claims rest on one study
 
 ## Description
 Goal setting is itself a key motivational process (Locke & Latham, 1984, 2006) — the goals learners choose, and how committed they are to attaining them, shape motivation to learn (Wentzel, 2000). But beyond goal *content* (what a learner wants to achieve), goal orientation theory argues that the *reason* a learner pursues a goal has its own independent effect on learning and performance, explaining differences in how individuals approach and respond to achievement situations (Ames & Archer, 1988; Meece, Anderman, & Anderman, 2006).
@@ -138,6 +138,9 @@ Because mastery-approach goals reliably support the more sustained, thoughtful l
 - [Reciprocity and exploitation orientations mediate the effect of achievement goals on openness in information giving](../claims/reciprocity-exploitation-mediate-openness-effect.md) [+W] — attached 2026-11-25 from Poortvliet et al. (2007), which proposed "Reciprocity and exploitation orientations as mediators of achievement goal effects on information exchange"; tests this page's relationship.
 - [Performance goals produce less openness in information giving than mastery or no goals](../claims/performance-goals-reduce-information-giving-openness.md) [+M] — attached 2026-11-25 from Poortvliet et al. (2007), which proposed "Reciprocity and exploitation orientations as mediators of achievement goal effects on information exchange"; tests this page's relationship.
 - [Performance goals lead to less utilization of low-quality information than mastery or no goals, mediated by perceived information quality](../claims/performance-goals-disregard-low-quality-information.md) [+W] — attached 2026-11-25 from Poortvliet et al. (2007), which proposed "Reciprocity and exploitation orientations as mediators of achievement goal effects on information exchange".
+- [Achievement goal pursuit is largely stable across a semester, yet poor early exam performance predicts decreased mastery and performance-approach goal pursuit and increased performance-avoidance goal pursuit](../claims/exam-feedback-regulates-achievement-goals.md) [+W] — attached 2026-11-29 from Senko et al. (2005), which proposed "Goal regulation framework: goal switching versus goal intensification in response to competence feedback".
+- [Task goals are orthogonal to both performance goal components, while performance-approach and performance-avoid goals are moderately positively correlated](../claims/task-orthogonal-performance-approach-avoid-correlated.md) [+W] — attached 2026-11-29 from Michael Middleton et al. (1997), which proposed "Three-component achievement goal framework distinguishing task, performance-approach, and performance-avoid orientations".
+- [Performance-avoid goals negatively predict academic efficacy and positively predict avoiding help-seeking and test anxiety, but do not significantly predict self-regulated learning](../claims/performance-avoid-goals-predict-maladaptive-outcomes.md) [+W] — attached 2026-11-29 from Michael Middleton et al. (1997), which proposed "Three-component achievement goal framework distinguishing task, performance-approach, and performance-avoid orientations"; tests this page's relationship.
 
 ## The evidence by question
 

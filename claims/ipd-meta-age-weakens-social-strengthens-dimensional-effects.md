@@ -53,3 +53,5 @@ Moderator analysis in the IPD meta-analysis with age coded continuously at self-
 - [Social and temporal comparison effects are stronger in studies using grades rather than test scores as achievement indicators](ipd-meta-grades-stronger-social-temporal-effects-than-test-scores.md) — related
 - [Social comparison effects are stronger in academic track schools than in nonacademic track schools](ipd-meta-social-effects-stronger-academic-track.md) — related
 - [Generalized math self-efficacy items function like self-concept items because they omit an explicit performance criterion](generalized-self-efficacy-items-jingle-with-self-concept.md) — related
+- [Dimensional comparison effects include a decrease in the weaker domain, distinguishing them from compensatory self-enhancement](dimensional-comparison-not-compensatory-self-enhancement.md) — related
+- [Older adults consider dimensional comparisons more important and often prefer them to social or temporal comparisons](older-adults-prefer-dimensional-comparisons.md) — related

@@ -75,3 +75,4 @@ Narrative review of J. B. Shea and Morgan (1979), in which participants learned 
 - [Varying conditions of practice can induce more errors during acquisition yet improve long-term retention and transfer of motor and verbal skills](variable-practice-learning-performance-dissociation.md) — related
 - [Interleaved practice produces superior long-term retention and transfer compared with blocked practice, despite blocked practice yielding faster gains during training](interleaving-beats-blocking-long-term.md) — a narrower finding that bears on this claim
 - [Spacing study sessions supports long-term retention whereas massing supports only short-term performance (the spacing effect)](spacing-effect-spacing-versus-massing.md) — related
+- [Spacing practice slowed acquisition: accuracy was higher for items presented at a short ITI than at a long ITI during the acquisition phase of Experiment 1](spacing-slowed-acquisition-short-iti-advantage.md) — related

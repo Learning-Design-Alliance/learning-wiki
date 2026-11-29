@@ -54,3 +54,4 @@ Interaction analysis in the N = 190 multilevel model: the conceptual feedback ×
 - [For introductory biology students with low topic-specific prior knowledge, problem-solving-first (PS-I) outperformed instruction-first (I-PS) on a near-transfer test](ps-i-beats-i-ps-near-transfer-low-prior-knowledge.md) — related
 - [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — related
 - [The association between elaborated-feedback use and post-test scores is not moderated by prior knowledge, platform performance, or response confidence](feedback-effect-no-moderation-prior-knowledge.md) — reports the opposite
+- [Comparison improved retention of conceptual knowledge only for students who began with at least modest procedural knowledge of estimation](comparison-conceptual-retention-prior-knowledge-moderator.md) — related

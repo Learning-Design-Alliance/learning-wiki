@@ -48,4 +48,4 @@ The article recommends examining naturally occurring variation in theoretically 
 -
 
 ## Key Sources
-- Howe, C., Hennessy, S., Mercer, N., Vrikki, M., & Wheatley, L. (2018). Teacher-Student Dialogue during Classroom Teaching: Does it Really Impact upon Student Outcomes? To appear in The Journal of the Learning Sciences. https://gtr.ukri.org/projects?ref=ES/M007103/1
+- Howe, C., Hennessy, S., Mercer, N., Vrikki, M., & Wheatley, L. (2018). Teacher-Student Dialogue during Classroom Teaching: Does it Really Impact upon Student Outcomes? To appear in The Journal of the Learning Sciences. https://gtr.ukri.org/projects?ref=ES/M007103/1. [doi:10.1080/10508406.2019.1573730](https://doi.org/10.1080/10508406.2019.1573730)

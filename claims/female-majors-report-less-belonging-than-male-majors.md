@@ -62,3 +62,6 @@ Interview study of 201 college seniors from 16 UNC system campuses; coded belong
 - [Male students and non-white students reported higher 'good at science' responses before the astronomy club, but no significant difference remained after it](dsbk-good-at-science-gender-race-gaps-closed.md) — related
 - [Finding a research group holds differential importance for women and non-binary physics students, who screen groups for inclusivity and at times deprioritize preferred research topics](group-search-differential-importance-women-nonbinary.md) — related
 - [Physics and computer science have the lowest representation of women among the majors studied, with about 20% women in physics](physics-lowest-women-representation.md) — related
+- [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](entity-stereotyping-erode-women-belonging.md) — related
+- [Leading Black students to believe they have few friends in a field lowers their sense of fit there, while White students are unaffected](few-friends-manipulation-lowers-black-students-fit.md) — related
+- [Minority students report chronically higher belonging uncertainty than White students despite similar levels of belonging](minority-students-higher-belonging-uncertainty.md) — related

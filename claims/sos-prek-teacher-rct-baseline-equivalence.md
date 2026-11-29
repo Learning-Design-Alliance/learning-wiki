@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 2
   - id: sibuma-2018-2
-    resource: "https://eric.ed.gov/?id=ED585271"
-    title: "Sibuma, B., Wunnava, S., John, M.-S., Anggoro, F., & Dubosarsky, M. (2018). The Impact of an Integrated Pre-K STEM Curriculum on Teachers' Engineering Content Knowledge, Self-Efficacy, and Teaching Practices. 2018 IEEE Integrated STEM Conference (ISEC). https://eric.ed.gov/?id=ED585271"
+    resource: "https://doi.org/10.1109/isecon.2018.8340489"
+    title: "Sibuma, B., Wunnava, S., John, M.-S., Anggoro, F., & Dubosarsky, M. (2018). The Impact of an Integrated Pre-K STEM Curriculum on Teachers' Engineering Content Knowledge, Self-Efficacy, and Teaching Practices. 2018 IEEE Integrated STEM Conference (ISEC). https://eric.ed.gov/?id=ED585271. [doi:10.1109/isecon.2018.8340489](https://doi.org/10.1109/isecon.2018.8340489)"
     author: "Sibuma, B., Wunnava, S., John, M.-S., Anggoro, F., & Dubosarsky, M."
     q: 3
     i: "?"
@@ -52,7 +52,7 @@ Pilot RCT during the 2017-2018 academic year in 5 preschools; questionnaires wer
 
 ### Sibuma 2018 (2)
 
-Sibuma, B., Wunnava, S., John, M.-S., Anggoro, F., & Dubosarsky, M. (2018). The Impact of an Integrated Pre-K STEM Curriculum on Teachers' Engineering Content Knowledge, Self-Efficacy, and Teaching Practices. 2018 IEEE Integrated STEM Conference (ISEC). https://eric.ed.gov/?id=ED585271
+Sibuma, B., Wunnava, S., John, M.-S., Anggoro, F., & Dubosarsky, M. (2018). The Impact of an Integrated Pre-K STEM Curriculum on Teachers' Engineering Content Knowledge, Self-Efficacy, and Teaching Practices. 2018 IEEE Integrated STEM Conference (ISEC). https://eric.ed.gov/?id=ED585271. [doi:10.1109/isecon.2018.8340489](https://doi.org/10.1109/isecon.2018.8340489)
 
 `q3 · i?` · `causal · r2`
 

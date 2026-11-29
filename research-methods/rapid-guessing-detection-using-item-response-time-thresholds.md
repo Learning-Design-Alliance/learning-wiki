@@ -32,6 +32,7 @@ This framework identifies disengaged item responses on computer-based tests usin
 <!-- How each source describes or uses the method -->
 - **Rapid-guessing detection framework using item response time thresholds**: This framework identifies disengaged item responses on computer-based tests using response times—the seconds between item presentation and answer. Responses are "often termed “rapid guessing” because responses are, when effectively detected, correct at a rate no better than chance." Thresholds separate engaged from disengaged responses (e.g., 10% of average item response time, maximum 10 seconds), and student engagement is summarized as the proportion of non-rapid responses. The paper applies this framework to flag disengaged test events (rapid guessing on 10% or more of items) and re-estimate achievement for evaluation metrics. (Kuhfeld et al. (2019))
 - **Item response time as a measure of examinee test-taking effort classifying rapid-guessing versus solution behavior**: Computer-based testing enables measuring examinee effort through response times: "At the item level, responses can be classified as exhibiting either rapid-guessing behavior or solution behavior based on the item response time." This study applied that classification approach to a commercially available, low-stakes instrument rather than the locally developed instruments used in most prior response-time research. (Steven Wise et al. (2013))
+- **Normative threshold (NT15) response-time criterion for classifying rapid-guessing trials**: The NT15 criterion is an item-specific, normative response-time threshold used to separate rapid-guessing trials from solution behavior, under which response times shorter than a fixed percentage of the item's mean solution time are classified as rapid guesses. After validating candidate thresholds against absolute thresholds, visual inspection, and guessing probabilities, the study "used the NT15 criterion," which "resulted in an average item-specific threshold of M = 5.6 s (SD = 1.4)" across the 36 science items. (Lindner et al. (2019))
 
 ### Claims
 
@@ -48,8 +49,8 @@ This framework identifies disengaged item responses on computer-based tests usin
 ## Key Sources
 - Kuhfeld, M. & Soland, J. (2019). Using Assessment Metadata to Quantify the Impact of Test Disengagement on Estimates of Educational Effectiveness. (The Collaborative for Student Growth at NWEA Working Paper). https://www.nwea.org/research/publication/using-assessment-metadata-to-quantify-the-impact-of-test-disengagement-on-estimates-of-educational-effectiveness-paper/
 - Steven Wise, J. Carl Setzer, Jill R. van den Heuvel, Guangming Ling. (2013). An investigation of examinee test-taking effort on a large-scale assessment. Applied Measurement in Education, 26(1), 34–49. https://www.nwea.org/research/publication/an-investigation-of-examinee-test-taking-effort-on-a-large-scale-assessment/
-
 <!-- merged 2026-10-10 from theories/rapid-guessing-response-time-threshold-framework ("Rapid-guessing detection framework using item response time thresholds"), misfiled as a theorie and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- Lindner, M. A., Lüdtke, O., & Nagy, G. (2019). The Onset of Rapid-Guessing Behavior Over the Course of Testing Time: A Matter of Motivation and Cognitive Resources. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2019.01533
 
 # Rapid-guessing detection framework using item response time thresholds
 
