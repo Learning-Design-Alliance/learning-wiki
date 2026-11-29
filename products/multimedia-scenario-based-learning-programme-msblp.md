@@ -29,4 +29,4 @@ A multimedia remedial English-learning programme developed by Tupe for Marathi-m
 -
 
 ## Key Sources
-- Tupe, N. (2015). Multimedia Scenario Based Learning Programme for Enhancing the English Language Efficiency among Primary School Students. International Journal of Instruction, 8(2). https://www.e-iji.net
+- Tupe, N. (2015). Multimedia Scenario Based Learning Programme for Enhancing the English Language Efficiency among Primary School Students. International Journal of Instruction, 8(2). https://www.e-iji.net. [doi:10.12973/iji.2015.8210a](https://doi.org/10.12973/iji.2015.8210a)

@@ -53,4 +53,4 @@ The article's forward-looking recommendation is that once continuous assessment 
 -
 
 ## Key Sources
-- Molenaar, P. C. M. (2004). A Manifesto on Psychology as Idiographic Science: Bringing the Person Back Into Scientific Psychology, This Time Forever. Measurement, 2(4), 201-218. https://www.fmg.uva.nl/ml/publicaties_ml.cfm
+- Molenaar, P. C. M. (2004). A Manifesto on Psychology as Idiographic Science: Bringing the Person Back Into Scientific Psychology, This Time Forever. Measurement, 2(4), 201-218. https://www.fmg.uva.nl/ml/publicaties_ml.cfm. [doi:10.1207/s15366359mea0204_1](https://doi.org/10.1207/s15366359mea0204_1)

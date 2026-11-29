@@ -19,8 +19,8 @@ sources:
     kind: associational
     rigour: "?"
   - id: gates-1922-2
-    resource: "https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology"
-    title: "Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology"
+    resource: "https://doi.org/10.1037/h0066085"
+    title: "Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)"
     author: Gates, Arthur I.
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Conference report of consecutive individual measurements from Bird T. Baldwin an
 
 ### Gates 1922 (2)
 
-Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology
+Gates, Arthur I. (1922). Educational psychology at the Princeton meeting of the American Psychological Association. The Journal of Educational Psychology. https://en.wikipedia.org/wiki/Journal_of_Educational_Psychology. [doi:10.1037/h0066085](https://doi.org/10.1037/h0066085)
 
 `q2 · i?` · `associational · r?`
 

@@ -52,4 +52,4 @@ The SSC is a mandatory, noncredit intervention developed at Mount St. Vincent Un
 -
 
 ## Key Sources
-- Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12
+- Bowering, E. R., Mills, J., & Merritt, A. (2017). Learning How to Learn: A Student Success Course for At Risk Students. The Canadian Journal for the Scholarship of Teaching and Learning, 8(3). http://ir.lib.uwo.ca/cjsotl_rcacea/vol8/iss3/12. [doi:10.5206/cjsotl-rcacea.2017.3.12](https://doi.org/10.5206/cjsotl-rcacea.2017.3.12)

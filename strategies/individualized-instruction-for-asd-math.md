@@ -47,4 +47,4 @@ The authors propose that applying a "one-size fits all" approach to students wit
 -
 
 ## Key Sources
-- Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372
+- Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372. [doi:10.58729/2167-3454.1069](https://doi.org/10.58729/2167-3454.1069)

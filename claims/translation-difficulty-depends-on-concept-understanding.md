@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: sinaga-2015
-    resource: "https://eric.ed.gov/?id=EJ1085295"
-    title: "Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295"
+    resource: "https://doi.org/10.12973/iji.2015.812a"
+    title: "Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295. [doi:10.12973/iji.2015.812a](https://doi.org/10.12973/iji.2015.812a)"
     author: "Sinaga, P., Suhandi, A., & Liliasari"
     q: 1
     i: "?"
     kind: causal
     rigour: 1
   - id: sinaga-2015-2
-    resource: "https://eric.ed.gov/?id=EJ1085295"
-    title: "Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295"
+    resource: "https://doi.org/10.12973/iji.2015.812a"
+    title: "Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295. [doi:10.12973/iji.2015.812a](https://doi.org/10.12973/iji.2015.812a)"
     author: "Sinaga, P., Suhandi, A., & Liliasari"
     q: 1
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Sinaga 2015
 
-Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295
+Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295. [doi:10.12973/iji.2015.812a](https://doi.org/10.12973/iji.2015.812a)
 
 `q1 · i?` · `causal · r1`
 
@@ -52,7 +52,7 @@ Questionnaire and interview data gathered after the translation stage. 87% of st
 
 ### Sinaga 2015 (2)
 
-Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295
+Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding Design in Training Writing Skills Physics Teaching Materials. International Journal of Instruction, 8(1). https://eric.ed.gov/?id=EJ1085295. [doi:10.12973/iji.2015.812a](https://doi.org/10.12973/iji.2015.812a)
 
 `q1 · i?` · `causal · r1`
 

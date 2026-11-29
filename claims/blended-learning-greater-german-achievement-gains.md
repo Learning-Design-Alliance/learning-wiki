@@ -9,11 +9,11 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
+source_checked: 2026-11-29
 sources:
   - id: isiguzel-2014
-    resource: "https://eric.ed.gov/?id=EJ1043673"
-    title: "Isiguzel, B. (2014). The blended learning environment on the foreign language learning process: A balance for motivation and achievement. Turkish Online Journal of Distance Education-TOJDE, 15(3), Article 10. https://eric.ed.gov/?id=EJ1043673"
+    resource: "https://doi.org/10.17718/tojde.41051"
+    title: "Isiguzel, B. (2014). The blended learning environment on the foreign language learning process: A balance for motivation and achievement. Turkish Online Journal of Distance Education-TOJDE, 15(3), Article 10. https://eric.ed.gov/?id=EJ1043673. [doi:10.17718/tojde.41051](https://doi.org/10.17718/tojde.41051)"
     author: Isiguzel, B.
     q: 2
     i: "?"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The group-by-measurement interaction for German achievement was significant, with the blended learning group improving more than the traditional group. [→ Isiguzel 2014](#isiguzel-2014)
@@ -34,7 +34,7 @@ sources:
 
 ### Isiguzel 2014
 
-Isiguzel, B. (2014). The blended learning environment on the foreign language learning process: A balance for motivation and achievement. Turkish Online Journal of Distance Education-TOJDE, 15(3), Article 10. https://eric.ed.gov/?id=EJ1043673
+Isiguzel, B. (2014). The blended learning environment on the foreign language learning process: A balance for motivation and achievement. Turkish Online Journal of Distance Education-TOJDE, 15(3), Article 10. https://eric.ed.gov/?id=EJ1043673. [doi:10.17718/tojde.41051](https://doi.org/10.17718/tojde.41051)
 
 `q2 · i?` · `causal · r2`
 

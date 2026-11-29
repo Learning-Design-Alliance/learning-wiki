@@ -56,3 +56,4 @@ Study 1 (N = 1,508 German students, Grades 4–8, grades as achievement indicato
 - [Path analysis supports the I/E model: positive within-domain paths (.61 math, .49 verbal) and negative cross-domain paths (-.21, -.27)](ie-model-path-coefficients-supported.md) — related
 - [Classical I/E model social comparison paths may overestimate social comparison effects because they partly capture temporal comparison processes](classical-ie-model-overestimates-social-effects.md) — a narrower finding that bears on this claim
 - [Dimensional comparison processes in elementary school are weak and only partially significant, with a mixed pattern across grades and domains](dimensional-comparisons-weak-partially-significant-elementary.md) — related
+- [Dimensional comparison processes in subjective rankings and actual class marks are consistent with those found in academic self-concepts](dimensional-comparison-in-rankings-and-class-marks.md) — related

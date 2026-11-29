@@ -55,7 +55,8 @@ sources:
     kind: causal
     rigour: "?"
   - id: sanchez-and-wiley-2006
-    title: "Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. *Memory & Cognition, 34*(2), 344-355."
+    resource: "https://doi.org/10.3758/bf03193412"
+    title: "Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. *Memory & Cognition, 34*(2), 344-355. [doi:10.3758/bf03193412](https://doi.org/10.3758/bf03193412)"
     author: "Sanchez, C. A., & Wiley, J."
     q: 3
     i: "?"
@@ -133,7 +134,7 @@ Across several experiments on science-text passages (e.g., explaining lightning 
 
 ### Sanchez and Wiley 2006
 
-Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. *Memory & Cognition, 34*(2), 344-355.
+Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. *Memory & Cognition, 34*(2), 344-355. [doi:10.3758/bf03193412](https://doi.org/10.3758/bf03193412)
 
 `q3 · peer-reviewed experimental study measuring individual differences · i? · no source text available to check; the entry prints no effect size · n=moderate (college student sample)` · `causal · r?`
 
@@ -151,7 +152,7 @@ This study found that the seductive details effect was not uniform: readers with
 | [González et al. 2019](https://doi.org/10.14742/ajet.4577) | q3 · causal · r2 | i1 · small effect, η²=.04 (Study 1) | this claim |
 | Garner et al. 1992 | q2 · causal · r? | i? | this claim |
 | [Harp and Mayer 1998](https://doi.org/10.1037/0022-0663.90.3.414) | q3 · causal · r? | i? | this claim; [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) (supports) |
-| Sanchez and Wiley 2006 | q3 · causal · r? | i? | this claim |
+| [Sanchez and Wiley 2006](https://doi.org/10.3758/bf03193412) | q3 · causal · r? | i? | this claim |
 | [Mayer et al. 2001](https://doi.org/10.1037/0022-0663.93.1.187) | q3 · causal · r? | i? | [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) (supports) |
 | [Rey 2012](https://doi.org/10.1016/j.edurev.2012.05.003) | q4 · quant-synthesis · r? | i? | [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) (supports) |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · theoretical · r3 | i3 | [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) (supports) |

@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2019
 sources:
   - id: rohaeti-2019
-    resource: "https://eric.ed.gov/?id=EJ1204890"
-    title: "Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive learning media for school level mathematics through open-ended approach aided by Visual Basic application for Excel. Journal on Mathematics Education, 10(1), 59-68. https://eric.ed.gov/?id=EJ1204890"
+    resource: "https://doi.org/10.22342/jme.10.1.5391.59-68"
+    title: "Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive learning media for school level mathematics through open-ended approach aided by Visual Basic application for Excel. Journal on Mathematics Education, 10(1), 59-68. https://eric.ed.gov/?id=EJ1204890. [doi:10.22342/jme.10.1.5391.59-68](https://doi.org/10.22342/jme.10.1.5391.59-68)"
     author: "Rohaeti, E.E., Bernard, M., & Primandhika, R.B."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Rohaeti 2019
 
-Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive learning media for school level mathematics through open-ended approach aided by Visual Basic application for Excel. Journal on Mathematics Education, 10(1), 59-68. https://eric.ed.gov/?id=EJ1204890
+Rohaeti, E.E., Bernard, M., & Primandhika, R.B. (2019). Developing interactive learning media for school level mathematics through open-ended approach aided by Visual Basic application for Excel. Journal on Mathematics Education, 10(1), 59-68. https://eric.ed.gov/?id=EJ1204890. [doi:10.22342/jme.10.1.5391.59-68](https://doi.org/10.22342/jme.10.1.5391.59-68)
 
 `q2 · i?` · `causal · r1`
 

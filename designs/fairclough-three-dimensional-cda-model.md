@@ -47,4 +47,4 @@ The article organizes its intervention around Fairclough's three-dimensional mod
 -
 
 ## Key Sources
-- Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://www.e-iji.net
+- Javadi, J., & Mohammadi, M. (2019). The Effect of Critical Discourse-Based Instruction on Iranian English Major Students’ Reading Comprehension. International Journal of Instruction, 12(1), 33-52. https://www.e-iji.net. [doi:10.29333/iji.2019.1213a](https://doi.org/10.29333/iji.2019.1213a)

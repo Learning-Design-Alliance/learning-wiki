@@ -12,8 +12,8 @@ newest_evidence: 2015
 recheck_by: 2018
 sources:
   - id: ajai-2015
-    resource: "https://eric.ed.gov/?id=EJ1105194"
-    title: "Ajai, J.T. & Imoko, I.I. (2015). Gender differences in mathematics achievement and retention scores: A case of problem-based learning method. International Journal of Research in Education and Science (IJRES), 1(1), 45-50. https://eric.ed.gov/?id=EJ1105194"
+    resource: "https://doi.org/10.21890/ijres.76785"
+    title: "Ajai, J.T. & Imoko, I.I. (2015). Gender differences in mathematics achievement and retention scores: A case of problem-based learning method. International Journal of Research in Education and Science (IJRES), 1(1), 45-50. https://eric.ed.gov/?id=EJ1105194. [doi:10.21890/ijres.76785](https://doi.org/10.21890/ijres.76785)"
     author: "Ajai, J.T. & Imoko, I.I."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Ajai 2015
 
-Ajai, J.T. & Imoko, I.I. (2015). Gender differences in mathematics achievement and retention scores: A case of problem-based learning method. International Journal of Research in Education and Science (IJRES), 1(1), 45-50. https://eric.ed.gov/?id=EJ1105194
+Ajai, J.T. & Imoko, I.I. (2015). Gender differences in mathematics achievement and retention scores: A case of problem-based learning method. International Journal of Research in Education and Science (IJRES), 1(1), 45-50. https://eric.ed.gov/?id=EJ1105194. [doi:10.21890/ijres.76785](https://doi.org/10.21890/ijres.76785)
 
 `q2 · i?` · `associational · r2`
 

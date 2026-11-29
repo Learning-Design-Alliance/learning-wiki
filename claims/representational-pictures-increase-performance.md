@@ -49,3 +49,4 @@ Narrative synthesis of twenty-one articles with text-only controls examining rep
 - [Organizational pictures tend to increase test performance compared to text-only items](organizational-pictures-increase-performance.md) — related
 - [Decorative pictures in test items show no meaningful effect on performance, time on task, or metacognition compared to text-only items](decorative-pictures-no-effect-mmt.md) — related
 - [Representational pictures enhance test-taker enjoyment, response certainty, and reduce rapid-guessing behaviour](representational-pictures-affective-metacognitive-benefits.md) — related
+- [Items containing representational pictures show less rapid guessing than text-only items, treated as a control factor](picture-items-less-rapid-guessing.md) — related

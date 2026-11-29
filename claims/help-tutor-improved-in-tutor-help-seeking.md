@@ -11,8 +11,8 @@ evidence_strength: mixed
 newest_evidence: 2008
 sources:
   - id: koedinger-2008
-    resource: "https://learnlab.org/"
-    title: "Koedinger, K., Aleven, V., Roll, I., & Baker, R. (2008). In vivo experiments on whether supporting metacognition in intelligent tutoring systems yields robust learning. https://learnlab.org/"
+    resource: "https://doi.org/10.4324/9780203876428-29"
+    title: "Koedinger, K., Aleven, V., Roll, I., & Baker, R. (2008). In vivo experiments on whether supporting metacognition in intelligent tutoring systems yields robust learning. https://learnlab.org/. [doi:10.4324/9780203876428-29](https://doi.org/10.4324/9780203876428-29)"
     author: "Koedinger, K., Aleven, V., Roll, I., & Baker, R."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Koedinger 2008
 
-Koedinger, K., Aleven, V., Roll, I., & Baker, R. (2008). In vivo experiments on whether supporting metacognition in intelligent tutoring systems yields robust learning. https://learnlab.org/
+Koedinger, K., Aleven, V., Roll, I., & Baker, R. (2008). In vivo experiments on whether supporting metacognition in intelligent tutoring systems yields robust learning. https://learnlab.org/. [doi:10.4324/9780203876428-29](https://doi.org/10.4324/9780203876428-29)
 
 `q3 · i?` · `causal · r2`
 
@@ -49,3 +49,4 @@ First of two classroom experiments comparing the standard Geometry Cognitive Tut
 - [Students' help-seeking error frequencies correlate strongly across different Cognitive Tutor units and cohorts (r = 0.89)](help-seeking-errors-stable-across-units.md)
 - [Single instances of help-seeking actions (answer requested, explanation requested) carry more predictive information than single correct or open responses (ISA)](isa-help-seeking-more-informative-than-correct-response.md) — related
 - [A warning message about potential AI mistakes increases seventh-graders' hint requests in a math intelligent tutoring system](ai-fallibility-warning-increases-help-seeking.md) — related
+- [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](73-percent-help-seeking-errors-log-analysis.md) — related

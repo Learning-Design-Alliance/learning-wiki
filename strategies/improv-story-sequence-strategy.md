@@ -56,4 +56,4 @@ The article describes a specific instructional sequence: students first play col
 -
 
 ## Key Sources
-- DeMichele, M. (2015). Improv and ink: Increasing individual writing fluency with collaborative improv. International Journal of Education & the Arts, 16(10). http://www.ijea.org/v16n10/
+- DeMichele, M. (2015). Improv and ink: Increasing individual writing fluency with collaborative improv. International Journal of Education & the Arts, 16(10). http://www.ijea.org/v16n10/. [doi:10.59236/ijea16n10](https://doi.org/10.59236/ijea16n10)

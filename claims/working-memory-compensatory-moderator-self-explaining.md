@@ -10,7 +10,7 @@ generated:
   at: 2026-10-23
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
+source_checked: 2026-11-29
 sources:
   - id: fuchs-2016
     resource: "https://doi.org/10.1037/edu0000073"
@@ -21,16 +21,16 @@ sources:
     kind: causal
     rigour: 2
   - id: fuchs-2015
-    resource: "https://eric.ed.gov/?id=ED557580"
-    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580"
+    resource: "https://doi.org/10.1037/edu0000073"
+    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
     author: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P."
     q: 3
     i: "?"
     kind: causal
     rigour: 2
   - id: fuchs-2015-2
-    resource: "https://eric.ed.gov/?id=ED557580"
-    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580"
+    resource: "https://doi.org/10.1037/edu0000073"
+    title: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
     author: "Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P."
     q: 3
     i: "?"
@@ -41,8 +41,8 @@ sources:
 # Working memory compensatorily moderates the explaining intervention's advantage: supported self-explaining benefits students with weaker working memory most
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 3 of 3 entries) · not reviewed by a person
+> **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
+> **Currency** · newest study 2016 · checked against its sources 2026-11-29 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -64,7 +64,7 @@ OLS path-analytic moderation (Preacher & Hayes framework) on comparison accuracy
 
 ### Fuchs 2015
 
-Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580
+Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
 
 `q3 · i?` · `causal · r2`
 
@@ -74,7 +74,7 @@ Path-analytic moderation analyses (Preacher and Hayes framework) probing the wor
 
 ### Fuchs 2015 (2)
 
-Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580
+Fuchs, L. S., Malone, A., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R., Gersten, R., & Changas, P. (2015). Supported Self-Explaining during Fraction Intervention. https://eric.ed.gov/?id=ED557580. [doi:10.1037/edu0000073](https://doi.org/10.1037/edu0000073)
 
 `q3 · i?` · `causal · r2`
 

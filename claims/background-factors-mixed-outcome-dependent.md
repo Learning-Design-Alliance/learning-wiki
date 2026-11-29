@@ -19,8 +19,8 @@ sources:
     kind: review
     rigour: 2
   - id: ball-2025-2
-    resource: "https://osf.io/vxu5q?view_only=ee23e20f57c54891b842c92b7a4858de"
-    title: "Ball, I., Banerjee, M., Holliman, A., & Tyndall, I. (2025). Investigating Success in the Transition to University: A Systematic Review of Personal Risk and Protective Factors Influencing Psychosocial Success. https://osf.io/vxu5q?view_only=ee23e20f57c54891b842c92b7a4858de"
+    resource: "https://doi.org/10.1007/s10648-025-10047-x"
+    title: "Ball, I., Banerjee, M., Holliman, A., & Tyndall, I. (2025). Investigating Success in the Transition to University: A Systematic Review of Personal Risk and Protective Factors Influencing Psychosocial Success. https://osf.io/vxu5q?view_only=ee23e20f57c54891b842c92b7a4858de. [doi:10.1007/s10648-025-10047-x](https://doi.org/10.1007/s10648-025-10047-x)"
     author: "Ball, I., Banerjee, M., Holliman, A., & Tyndall, I."
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Narrative synthesis of background demographic factors (Table A4); the review rep
 
 ### Ball 2025 (2)
 
-Ball, I., Banerjee, M., Holliman, A., & Tyndall, I. (2025). Investigating Success in the Transition to University: A Systematic Review of Personal Risk and Protective Factors Influencing Psychosocial Success. https://osf.io/vxu5q?view_only=ee23e20f57c54891b842c92b7a4858de
+Ball, I., Banerjee, M., Holliman, A., & Tyndall, I. (2025). Investigating Success in the Transition to University: A Systematic Review of Personal Risk and Protective Factors Influencing Psychosocial Success. https://osf.io/vxu5q?view_only=ee23e20f57c54891b842c92b7a4858de. [doi:10.1007/s10648-025-10047-x](https://doi.org/10.1007/s10648-025-10047-x)
 
 `q2 · i?` · `review · r2`
 

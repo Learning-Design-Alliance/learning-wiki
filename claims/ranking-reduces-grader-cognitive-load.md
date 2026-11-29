@@ -19,16 +19,16 @@ sources:
     kind: review
     rigour: 3
   - id: paul-2025-2
-    resource: "https://arxiv.org/abs/2508.11677"
-    title: "Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677"
+    resource: "https://doi.org/10.1109/fie63693.2025.11328205"
+    title: "Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677. [doi:10.1109/fie63693.2025.11328205](https://doi.org/10.1109/fie63693.2025.11328205)"
     author: "Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E."
     q: 2
     i: "?"
     kind: review
     rigour: 2
   - id: paul-2025-3
-    resource: "https://arxiv.org/abs/2508.11677"
-    title: "Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677"
+    resource: "https://doi.org/10.1109/fie63693.2025.11328205"
+    title: "Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677. [doi:10.1109/fie63693.2025.11328205](https://doi.org/10.1109/fie63693.2025.11328205)"
     author: "Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E."
     q: 2
     i: "?"
@@ -61,7 +61,7 @@ The review reports, citing Raman et al. and Moffat et al., that students found r
 
 ### Paul 2025 (2)
 
-Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677
+Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677. [doi:10.1109/fie63693.2025.11328205](https://doi.org/10.1109/fie63693.2025.11328205)
 
 `q2 · i?` · `review · r2`
 
@@ -71,7 +71,7 @@ The review attributes to Raman et al. that pairwise comparison "significantly ea
 
 ### Paul 2025 (3)
 
-Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677
+Paul, U., Mantravadi, A., Shah, J., Shah, S., Mylavarapu, S. V., Rashid, M. P., & Gehringer, E. (2025). Scaling Success: A Systematic Review of Peer Grading Strategies for Accuracy, Efficiency, and Learning in Contemporary Education. arXiv. https://arxiv.org/abs/2508.11677. [doi:10.1109/fie63693.2025.11328205](https://doi.org/10.1109/fie63693.2025.11328205)
 
 `q2 · i?` · `review · r3`
 

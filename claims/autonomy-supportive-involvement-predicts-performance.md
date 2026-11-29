@@ -59,3 +59,4 @@ Cross-lagged SEM on the CEPS sample controlling for individual-, family-, school
 - [School SES is positively related to middle school students’ math achievement in China after controlling for family SES and other covariates](school-ses-positive-math-achievement-china.md) — related
 - [Students in schools with more academically demanding parents report lower levels of IT integration in mathematics lessons](parental-academic-pressure-lower-it-integration.md) — related
 - [Autonomy-supportive involvement enhances children's school performance whereas controlling involvement inhibits it](autonomy-supportive-involvement-enhances-school-performance.md) — a broader claim this one bears on
+- [Parental homework help perceived as supportive positively predicts students' reading achievement and German grades after controlling for prior achievement and family background](supportive-homework-help-positively-predicts-achievement.md) — related

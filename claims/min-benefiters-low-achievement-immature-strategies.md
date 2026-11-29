@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2018
 sources:
   - id: rhodes-2018
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/"
-    title: "Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/"
+    resource: "https://doi.org/10.1037/edu0000294"
+    title: "Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/. [doi:10.1037/edu0000294](https://doi.org/10.1037/edu0000294)"
     author: "Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A."
     q: 3
     i: "?"
     kind: associational
     rigour: 2
   - id: rhodes-2018-2
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/"
-    title: "Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/"
+    resource: "https://doi.org/10.1037/edu0000294"
+    title: "Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/. [doi:10.1037/edu0000294](https://doi.org/10.1037/edu0000294)"
     author: "Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A."
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Rhodes 2018
 
-Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/
+Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/. [doi:10.1037/edu0000294](https://doi.org/10.1037/edu0000294)
 
 `q3 · i?` · `associational · r2`
 
@@ -52,7 +52,7 @@ Post hoc group comparison of the 17 model-predicted min-benefiters against peers
 
 ### Rhodes 2018 (2)
 
-Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/
+Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/. [doi:10.1037/edu0000294](https://doi.org/10.1037/edu0000294)
 
 `q3 · i?` · `associational · r2`
 

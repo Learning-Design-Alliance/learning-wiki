@@ -20,8 +20,8 @@ sources:
     kind: causal
     rigour: 2
   - id: goetz-2023-2
-    resource: "https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86"
-    title: "Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86"
+    resource: "https://doi.org/10.1037/edu0000807"
+    title: "Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86. [doi:10.1037/edu0000807](https://doi.org/10.1037/edu0000807)"
     author: "Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R."
     q: 3
     i: 0
@@ -54,7 +54,7 @@ Study 1 part-specific correlations in 208 8th graders working an easy and a diff
 
 ### Goetz 2023 (2)
 
-Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86
+Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86. [doi:10.1037/edu0000807](https://doi.org/10.1037/edu0000807)
 
 `q3 · i0` · `associational · r?`
 

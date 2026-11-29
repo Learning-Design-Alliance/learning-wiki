@@ -71,3 +71,4 @@ Full University A dataset comparison of MC and FT responses to Q15 shown in Fig.
 - [Students correct on both car-truck questions with N3 alone in Q15LS often failed to select N3 alone in Q16LS, and Q16LS responses correlate with Q15 correctness](q16ls-q15ls-mismatch-longitudinal.md) — related
 - [The car-truck response patterns found at University A, including Q16LS attribution to N1 and SP, were replicated across five other English universities](universities-b-f-replicate-car-truck-patterns.md) — related
 - [Free-text responses to an FCI item reveal incorrect ideas not captured by the item's MCQ distractor options](ftr-responses-reveal-ideas-missing-from-mcq-distractors.md) — a broader claim this one bears on
+- [The most frequent incorrect responses differ between open-ended and multiple-choice formats, with open-ended categories lacking equivalent FCI choices](incorrect-response-distribution-varies-by-format.md) — reports the opposite

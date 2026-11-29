@@ -52,4 +52,4 @@ Personalisation of instruction is an instructional design in which problem conte
 -
 
 ## Key Sources
-- Awofala, A. O. A. (2014). Examining Personalisation of Instruction, Attitudes toward and Achievement in Mathematics Word Problems among Nigerian Senior Secondary School Students. International Journal of Education in Mathematics, Science and Technology, 2(4), 273-288. https://www.ijemst.com
+- Awofala, A. O. A. (2014). Examining Personalisation of Instruction, Attitudes toward and Achievement in Mathematics Word Problems among Nigerian Senior Secondary School Students. International Journal of Education in Mathematics, Science and Technology, 2(4), 273-288. https://www.ijemst.com. [doi:10.18404/ijemst.91464](https://doi.org/10.18404/ijemst.91464)

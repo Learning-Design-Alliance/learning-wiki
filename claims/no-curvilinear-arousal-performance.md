@@ -53,3 +53,4 @@ Model-comparison tests adding a quadratic arousal term to each regression model 
 - [The present results replicate Donati et al.'s (2019) finding that interference and lack of confidence, but not worry, relate to arithmetic test performance, extending it to unique variance and domain-general intelligence](replication-donati-interference-lack-confidence.md) — related
 - [The relationship between OET and final-test recall followed a skewed inverted-U, with performance predicted to decrease as OET approaches 1](inverted-u-oet-recall.md) — related
 - [Common and exceptional problems elicit distinct speed-accuracy profiles: curvilinear for common problems versus linear for exceptional problems, converging in older and higher-achieving students](speed-accuracy-profiles-differ-by-problem-type.md) — related
+- [Highly motivated subjects perform worse than moderately motivated subjects on anagram solving](overmotivation-worse-anagram-performance.md) — reports the opposite

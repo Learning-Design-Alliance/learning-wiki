@@ -13,7 +13,7 @@ generated:
 # Mathematical Flexibility
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 28 claims (17 show a difference, 8 mixed, 3 no difference) · 25 studies (12 causal, 8 associational, 3 qualitative, 1 quant-synthesis, 1 review), `q1`–`q4` · 8 of 25 report an effect size · 26 claims rest on one study
+> **Evidence** · 31 claims (19 show a difference, 9 mixed, 3 no difference) · 27 studies (14 causal, 8 associational, 3 qualitative, 1 quant-synthesis, 1 review), `q1`–`q4` · 9 of 27 report an effect size · 28 claims rest on one study
 
 ## Description
 Mathematical flexibility is the ability to keep several representations of a number in mind (a fraction as a shaded region, a decimal, a point on a line) and several ways of solving a problem, and to move among them adaptively, choosing the strategy that suits the problem rather than always using the same one. The Learner Variability Navigator says it helps learners understand concepts more deeply and find solutions more efficiently. It is measured with tasks that test knowledge of multiple strategies for solving equations and judgement of which is most efficient.
@@ -66,6 +66,9 @@ LVN follows it from preschool to grade 10. Its general counterpart is cognitive 
 - [Embedding-derived strategy uniqueness, diversity, and conformity are positive, statistically significant predictors of short-term algebra outcomes, with conformity the largest](../claims/strategy-measures-predict-short-term-outcomes.md) [+W] — learners who differ on it differ in outcomes
 - [The mean number of strategies used per child first increased and then decreased over the year of learning multiplication](../claims/strategy-repertoire-rise-then-fall-second-grade.md) [~M] — measured as an outcome of the instruction studied
 - [For an expert mental calculator taught a new strategy at Session 501, the multiple-strategy estimate accounted for significant incremental variance in the problem conditions to which the new strategy applied](../claims/expert-calculator-strategy-split-fits.md) [+M] — learners who differ on it differ in outcomes
+- [Compare-condition students more often selected the computationally easiest estimation strategy, driven by greater use of trunc, but did not optimize for proximity](../claims/comparison-optimizes-ease-not-proximity.md) [~M] — measured as an outcome of the instruction studied
+- [Comparing alternative solution strategies yields greater procedural flexibility than sequential study of the same strategies for fifth- and sixth-graders learning computational estimation](../claims/comparison-greater-flexibility-estimation.md) [+M] — measured as an outcome of the instruction studied
+- [The comparison manipulation changed intervention activity: compare students' explanations referenced multiple strategies and made more explicit comparisons, and comparison frequency predicted flexibility gains](../claims/comparison-manipulation-check-explanations.md) [+S] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Flexibility in problem solving** (Star & Rittle-Johnson, 2008): Measures students' knowledge of multiple strategies and strategy efficiency in equation solving.

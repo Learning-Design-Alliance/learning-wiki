@@ -68,3 +68,4 @@ Hierarchical regression adjusting for age, gender, ethnicity, SES, HADS depressi
 - [Stroke volume, systolic blood pressure, and diastolic blood pressure reactivity show no statistically significant association with A-level performance](sv-sbp-dbp-reactivity-null-a-level.md) — related
 - [The PASAT stress task significantly increased cardiovascular activity on all measured variables in the student sample](pasat-increased-cardiovascular-activity.md) — related
 - [Self-reported task difficulty, stress, and engagement during the laboratory stress task show no association with A-level performance](task-ratings-null-a-level.md) — related
+- [Anticipatory cardiovascular arousal varies nonmonotonically with task difficulty, peaking at difficult-but-possible tasks](anticipatory-cardiovascular-arousal-nonmonotonic-difficulty.md) — related

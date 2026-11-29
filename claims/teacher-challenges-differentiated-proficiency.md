@@ -19,8 +19,8 @@ sources:
     kind: qualitative
     rigour: "?"
   - id: cho-2015-2
-    resource: "http://nflrc.hawaii.edu/rfl"
-    title: "Cho, H., & Brutt-Griffler, J. (2015). Integrated reading and writing: A case of Korean English language learners. Reading in a Foreign Language, 27(2), 242-261. http://nflrc.hawaii.edu/rfl"
+    resource: "https://doi.org/10.64152/10125/66886"
+    title: "Cho, H., & Brutt-Griffler, J. (2015). Integrated reading and writing: A case of Korean English language learners. Reading in a Foreign Language, 27(2), 242-261. http://nflrc.hawaii.edu/rfl. [doi:10.64152/10125/66886](https://doi.org/10.64152/10125/66886)"
     author: "Cho, H., & Brutt-Griffler, J."
     q: 1
     i: "?"
@@ -52,7 +52,7 @@ Teacher interviews revealed that "low proficiency students needed help with read
 
 ### Cho 2015 (2)
 
-Cho, H., & Brutt-Griffler, J. (2015). Integrated reading and writing: A case of Korean English language learners. Reading in a Foreign Language, 27(2), 242-261. http://nflrc.hawaii.edu/rfl
+Cho, H., & Brutt-Griffler, J. (2015). Integrated reading and writing: A case of Korean English language learners. Reading in a Foreign Language, 27(2), 242-261. http://nflrc.hawaii.edu/rfl. [doi:10.64152/10125/66886](https://doi.org/10.64152/10125/66886)
 
 `q1 · i?` · `causal · r1`
 

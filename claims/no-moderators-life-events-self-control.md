@@ -62,3 +62,4 @@ Exploratory moderator analyses reported in the Limitations section, with results
 - [Effects of LP-based personalization are robust to individual characteristics such as school satisfaction, technology experience, gender and age](personalization-effects-robust-to-individual-characteristics.md) — related
 - [Little reliable moderation by learner characteristics, with one exploratory gender interaction favoring women and non-binary students under constructive instruction](moderation-gender-interaction-exploratory.md) — related
 - [Randomization checks in the STAR experiment found no significant differences on measured student and teacher characteristics](star-randomization-checks-no-significant-differences.md) — related
+- [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related

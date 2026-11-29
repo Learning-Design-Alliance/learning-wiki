@@ -19,8 +19,8 @@ sources:
     kind: associational
     rigour: 2
   - id: basarkod-2023-2
-    resource: "https://osf.io/kb29h/"
-    title: "Basarkod, G., Marsh, H. W., Guo, J., Parker, P. D., Dicke, T., & Pekrun, R. (2023). The Happy-Fish-Little-Pond Effect on Enjoyment: Generalizability Across Multiple Domains and Countries. https://osf.io/kb29h/"
+    resource: "https://doi.org/10.35542/osf.io/9kj8p"
+    title: "Basarkod, G., Marsh, H. W., Guo, J., Parker, P. D., Dicke, T., & Pekrun, R. (2023). The Happy-Fish-Little-Pond Effect on Enjoyment: Generalizability Across Multiple Domains and Countries. https://osf.io/kb29h/. [doi:10.35542/osf.io/9kj8p](https://doi.org/10.35542/osf.io/9kj8p)"
     author: "Basarkod, G., Marsh, H. W., Guo, J., Parker, P. D., Dicke, T., & Pekrun, R."
     q: 3
     i: 0
@@ -52,7 +52,7 @@ Three-level multilevel models (students in classes in countries) on TIMSS-PIRLS 
 
 ### Basarkod 2023 (2)
 
-Basarkod, G., Marsh, H. W., Guo, J., Parker, P. D., Dicke, T., & Pekrun, R. (2023). The Happy-Fish-Little-Pond Effect on Enjoyment: Generalizability Across Multiple Domains and Countries. https://osf.io/kb29h/
+Basarkod, G., Marsh, H. W., Guo, J., Parker, P. D., Dicke, T., & Pekrun, R. (2023). The Happy-Fish-Little-Pond Effect on Enjoyment: Generalizability Across Multiple Domains and Countries. https://osf.io/kb29h/. [doi:10.35542/osf.io/9kj8p](https://doi.org/10.35542/osf.io/9kj8p)
 
 `q3 · i0` · `associational · r2`
 

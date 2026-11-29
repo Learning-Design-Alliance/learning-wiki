@@ -46,4 +46,4 @@ Explanation functionality was moved into new "warp missions" where a game charac
 -
 
 ## Key Sources
-- Killingsworth, S. S., Clark, D. B., & Adams, D. M. (2015). Self-Explanation and Explanatory Feedback in Games: Individual Differences, Gameplay, and Learning. International Journal of Education in Mathematics, Science and Technology, 3(3), 162-186. https://eric.ed.gov/?id=EJ1075243
+- Killingsworth, S. S., Clark, D. B., & Adams, D. M. (2015). Self-Explanation and Explanatory Feedback in Games: Individual Differences, Gameplay, and Learning. International Journal of Education in Mathematics, Science and Technology, 3(3), 162-186. https://eric.ed.gov/?id=EJ1075243. [doi:10.18404/ijemst.15600](https://doi.org/10.18404/ijemst.15600)

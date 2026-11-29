@@ -47,4 +47,4 @@ The study's tasks were administered with the level of student support decreasing
 -
 
 ## Key Sources
-- Frederick, M. L., Courtney, S., & Caniglia, J. (2014). With a Little Help from My Friends: Scaffolding Techniques in Problem Solving. Investigations in Mathematics Learning, 7(2). https://eric.ed.gov
+- Frederick, M. L., Courtney, S., & Caniglia, J. (2014). With a Little Help from My Friends: Scaffolding Techniques in Problem Solving. Investigations in Mathematics Learning, 7(2). https://eric.ed.gov. [doi:10.1080/24727466.2014.11790340](https://doi.org/10.1080/24727466.2014.11790340)

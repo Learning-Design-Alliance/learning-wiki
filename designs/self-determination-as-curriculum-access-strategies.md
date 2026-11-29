@@ -47,4 +47,4 @@ The article frames self-determination not merely as a personal competency but as
 -
 
 ## Key Sources
-- Palmer, Susan B.; Wehmeyer, Michael L.; Gipson, Krista; Agran, Martin. (2004). Promoting access to the general curriculum by teaching self-determination skills. Exceptional Children, 70(4), 427-439. https://hdl.handle.net/1808/10978
+- Palmer, Susan B.; Wehmeyer, Michael L.; Gipson, Krista; Agran, Martin. (2004). Promoting access to the general curriculum by teaching self-determination skills. Exceptional Children, 70(4), 427-439. https://hdl.handle.net/1808/10978. [doi:10.1177/001440290407000403](https://doi.org/10.1177/001440290407000403)

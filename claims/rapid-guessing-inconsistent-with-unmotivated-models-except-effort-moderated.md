@@ -60,3 +60,4 @@ Response time-based analysis of data from an adaptive achievement test compared 
 - [E-M scoring assumes the remaining responses are unaffected by disengagement, and this assumption can fail under partial engagement](em-scoring-assumes-remaining-responses-unaffected.md) — related
 - [Effort-moderated scoring exhibits improved person fit statistics compared with traditional scoring](effort-moderated-scoring-improved-person-fit.md) — related
 - [Rapid-guessing responses yield accuracy that does not significantly exceed chance, distinguishing them from solution behavior](rapid-guessing-accuracy-chance.md) — related
+- [Most students who engage in rapid guessing do so late in the test, and a majority show no rapid guessing at all](rgb-late-onset-most-students.md) — related

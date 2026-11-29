@@ -72,3 +72,4 @@ Same log-based correlation analysis on Platform B: time on exercises correlated 
 - [Exam scores correlate positively with correct submissions and negatively with incorrect submissions and solution access](trace-frequencies-correlate-with-exam-scores.md) — related
 - [Teams that learn better use AR less as the activity progresses, while robot usage does not significantly affect learning gain](less-ar-use-signals-abstraction-learning.md) — related
 - [Post-test scores correlated with PLC, shorter learning duration, feedback frequency, and behavioral engagement, but not with cognitive or emotional engagement](posttest-correlations-plc-behavioral-indicators.md) — related
+- [Try-Step Abuse (fast solution attempts) was not correlated with learning, and fast attempts were almost as often correct as deliberate ones](try-step-abuse-not-correlated-with-learning.md) — related

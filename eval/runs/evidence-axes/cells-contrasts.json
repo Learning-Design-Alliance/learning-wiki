@@ -135238,5 +135238,37 @@
  "interleaving\tinterleaved practice of three keystroke patterns\tblocked practice of three keystroke patterns": {
   "label": "interleaved vs blocked",
   "treatment_is_a": true
+ },
+ "autonomy-support\tmore perceived supportive parental homework involvement\tless perceived supportive parental homework involvement": {
+  "label": "more supportive parental homework involvement vs less supportive parental homework involvement",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcompare alternative estimation strategies\tstudy strategies sequentially, one at a time": {
+  "label": "comparing alternative strategies side by side vs studying strategies sequentially",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcompare alternative estimation strategies side by side\tstudy estimation strategies sequentially, one at a time": {
+  "label": "comparing alternative strategies side by side vs studying strategies sequentially",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcomparing alternative estimation strategies\treflecting on estimation strategies one at a time": {
+  "label": "comparing alternative strategies side by side vs studying strategies sequentially",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcomparing alternative estimation strategies\tstudying estimation strategies sequentially": {
+  "label": "comparing alternative strategies side by side vs studying strategies sequentially",
+  "treatment_is_a": true
+ },
+ "case-comparison\tmore comparisons during the intervention\tfewer comparisons during the intervention": {
+  "label": "more comparisons vs fewer comparisons",
+  "treatment_is_a": true
+ },
+ "learner-difference\t5th-grade classroom assignment\tother 5th-grade classroom assignments": {
+  "label": "One classroom assignment vs other classroom assignments",
+  "treatment_is_a": true
+ },
+ "media-design\ttext-picture items\ttext-only items": {
+  "label": "text-picture items vs text-only items",
+  "treatment_is_a": true
  }
 }

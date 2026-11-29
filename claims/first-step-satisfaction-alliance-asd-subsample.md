@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: frey-2015
-    resource: "https://eric.ed.gov/?id=EJ1082560"
-    title: "Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S. (2015). First Step to Success: Applications to Preschoolers at Risk of Developing Autism Spectrum Disorders. Education and Training in Autism and Developmental Disabilities, 50(4), 397–407. https://eric.ed.gov/?id=EJ1082560"
+    resource: "https://doi.org/10.1177/215416471505000404"
+    title: "Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S. (2015). First Step to Success: Applications to Preschoolers at Risk of Developing Autism Spectrum Disorders. Education and Training in Autism and Developmental Disabilities, 50(4), 397–407. https://eric.ed.gov/?id=EJ1082560. [doi:10.1177/215416471505000404](https://doi.org/10.1177/215416471505000404)"
     author: "Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Frey 2015
 
-Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S. (2015). First Step to Success: Applications to Preschoolers at Risk of Developing Autism Spectrum Disorders. Education and Training in Autism and Developmental Disabilities, 50(4), 397–407. https://eric.ed.gov/?id=EJ1082560
+Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S. (2015). First Step to Success: Applications to Preschoolers at Risk of Developing Autism Spectrum Disorders. Education and Training in Autism and Developmental Disabilities, 50(4), 397–407. https://eric.ed.gov/?id=EJ1082560. [doi:10.1177/215416471505000404](https://doi.org/10.1177/215416471505000404)
 
 `q2 · i?` · `causal · r2`
 

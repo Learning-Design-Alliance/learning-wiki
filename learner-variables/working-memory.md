@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 173 claims (100 show a difference, 49 mixed, 24 no difference) · 139 studies (52 causal, 35 associational, 25 review, 14 quant-synthesis, 8 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 27 of 139 report an effect size · 165 claims rest on one study
+> **Evidence** · 174 claims (101 show a difference, 49 mixed, 24 no difference) · 140 studies (52 causal, 36 associational, 25 review, 14 quant-synthesis, 8 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 27 of 140 report an effect size · 166 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -219,6 +219,7 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [Relations between reading and working memory increase with grade level](../claims/reading-working-memory-relations-increase-with-grade.md) [+W] — learners who differ on it differ in outcomes
 - [Working memory training produces a robust near-transfer effect on other memory tasks regardless of control-group type](../claims/wm-training-near-transfer-memory-tasks.md) [+M] — measured as an outcome of the instruction studied
 - [Working memory training yields reliable immediate improvements on verbal and visuospatial working memory measures (intermediate transfer)](../claims/wm-training-intermediate-transfer-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Lower working-memory capacity predicts earlier rapid-guessing onset, and remains predictive when all covariates are modeled jointly](../claims/working-memory-predicts-rgb-onset.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

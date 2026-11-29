@@ -48,4 +48,4 @@ The article adopts the definition of arts integration as "an approach to teachin
 -
 
 ## Key Sources
-- Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://cepsj.si
+- Brezovnik, A. (2015). The Benefits of Fine Art Integration into Mathematics in Primary School. c e p s Journal, 5(3). https://cepsj.si. [doi:10.26529/cepsj.125](https://doi.org/10.26529/cepsj.125)

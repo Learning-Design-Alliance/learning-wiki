@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: webb-2016
-    resource: "https://eric.ed.gov/?id=EJ1111606"
-    title: "Webb, M., & Doman, E. (2016). Does the Flipped Classroom Lead to Increased Gains on Learning Outcomes in ESL/EFL Contexts? The CATESOL Journal, 28(1). https://eric.ed.gov/?id=EJ1111606"
+    resource: "https://doi.org/10.5070/b5.36040"
+    title: "Webb, M., & Doman, E. (2016). Does the Flipped Classroom Lead to Increased Gains on Learning Outcomes in ESL/EFL Contexts? The CATESOL Journal, 28(1). https://eric.ed.gov/?id=EJ1111606. [doi:10.5070/b5.36040](https://doi.org/10.5070/b5.36040)"
     author: "Webb, M., & Doman, E."
     q: 2
     i: 2
     kind: causal
     rigour: 1
   - id: webb-2016-2
-    resource: "https://eric.ed.gov/?id=EJ1111606"
-    title: "Webb, M., & Doman, E. (2016). Does the Flipped Classroom Lead to Increased Gains on Learning Outcomes in ESL/EFL Contexts? The CATESOL Journal, 28(1). https://eric.ed.gov/?id=EJ1111606"
+    resource: "https://doi.org/10.5070/b5.36040"
+    title: "Webb, M., & Doman, E. (2016). Does the Flipped Classroom Lead to Increased Gains on Learning Outcomes in ESL/EFL Contexts? The CATESOL Journal, 28(1). https://eric.ed.gov/?id=EJ1111606. [doi:10.5070/b5.36040](https://doi.org/10.5070/b5.36040)"
     author: "Webb, M., & Doman, E."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Webb 2016
 
-Webb, M., & Doman, E. (2016). Does the Flipped Classroom Lead to Increased Gains on Learning Outcomes in ESL/EFL Contexts? The CATESOL Journal, 28(1). https://eric.ed.gov/?id=EJ1111606
+Webb, M., & Doman, E. (2016). Does the Flipped Classroom Lead to Increased Gains on Learning Outcomes in ESL/EFL Contexts? The CATESOL Journal, 28(1). https://eric.ed.gov/?id=EJ1111606. [doi:10.5070/b5.36040](https://doi.org/10.5070/b5.36040)
 
 `q2 · i2` · `causal · r1`
 
@@ -52,7 +52,7 @@ Mixed factorial ANOVA on grammar test scores from 39 experimental and 25 control
 
 ### Webb 2016 (2)
 
-Webb, M., & Doman, E. (2016). Does the Flipped Classroom Lead to Increased Gains on Learning Outcomes in ESL/EFL Contexts? The CATESOL Journal, 28(1). https://eric.ed.gov/?id=EJ1111606
+Webb, M., & Doman, E. (2016). Does the Flipped Classroom Lead to Increased Gains on Learning Outcomes in ESL/EFL Contexts? The CATESOL Journal, 28(1). https://eric.ed.gov/?id=EJ1111606. [doi:10.5070/b5.36040](https://doi.org/10.5070/b5.36040)
 
 `q2 · i?` · `causal · r2`
 

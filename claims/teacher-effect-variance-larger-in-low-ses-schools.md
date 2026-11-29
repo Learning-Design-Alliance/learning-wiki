@@ -20,8 +20,8 @@ sources:
     kind: causal
     rigour: 2
   - id: nye-2004-2
-    resource: "https://eric.ed.gov/?q=How+Large+Are+Teacher+Effects"
-    title: "Nye, B., Konstantopoulos, S., & Hedges, L. V. (2004). How Large Are Teacher Effects? Educational Evaluation and Policy Analysis, 26(3), 237-257. https://eric.ed.gov/?q=How+Large+Are+Teacher+Effects"
+    resource: "https://doi.org/10.3102/01623737026003237"
+    title: "Nye, B., Konstantopoulos, S., & Hedges, L. V. (2004). How Large Are Teacher Effects? Educational Evaluation and Policy Analysis, 26(3), 237-257. https://eric.ed.gov/?q=How+Large+Are+Teacher+Effects. [doi:10.3102/01623737026003237](https://doi.org/10.3102/01623737026003237)"
     author: "Nye, B., Konstantopoulos, S., & Hedges, L. V."
     q: 3
     i: "?"
@@ -53,7 +53,7 @@ Separate HLM variance-decomposition analyses restricted to schools in the top an
 
 ### Nye 2004 (2)
 
-Nye, B., Konstantopoulos, S., & Hedges, L. V. (2004). How Large Are Teacher Effects? Educational Evaluation and Policy Analysis, 26(3), 237-257. https://eric.ed.gov/?q=How+Large+Are+Teacher+Effects
+Nye, B., Konstantopoulos, S., & Hedges, L. V. (2004). How Large Are Teacher Effects? Educational Evaluation and Policy Analysis, 26(3), 237-257. https://eric.ed.gov/?q=How+Large+Are+Teacher+Effects. [doi:10.3102/01623737026003237](https://doi.org/10.3102/01623737026003237)
 
 `q3 · i?` · `causal · r2`
 

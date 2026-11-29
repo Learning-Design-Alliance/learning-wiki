@@ -28,4 +28,4 @@ The article recommends that LLM-assisted data extraction in research synthesis s
 -
 
 ## Key Sources
-- Schroeder, N. L., Jaldi, C. D., Zhang, S., & Yamoah, K. (2025). AI-Assisted Data Extraction for Systematic Reviews in Education. https://osf.io/nraxf/?view_only=879654690be249cc9237525ed7f86ec2
+- Schroeder, N. L., Jaldi, C. D., Zhang, S., & Yamoah, K. (2025). AI-Assisted Data Extraction for Systematic Reviews in Education. https://osf.io/nraxf/?view_only=879654690be249cc9237525ed7f86ec2. [doi:10.1007/s11423-026-10710-2](https://doi.org/10.1007/s11423-026-10710-2)

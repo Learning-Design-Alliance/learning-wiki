@@ -56,4 +56,4 @@ The article describes concrete classroom activities for each BBL stage: teachers
 -
 
 ## Key Sources
-- Suarsana, I.M., Widiasih, N.P.S., & Suparta, I.N. (2018). The effect of brain based learning on second grade junior students’ mathematics conceptual understanding on polyhedron. Journal on Mathematics Education, 9(1), 145-156. https://eric.ed.gov/?id=EJ1173645
+- Suarsana, I.M., Widiasih, N.P.S., & Suparta, I.N. (2018). The effect of brain based learning on second grade junior students’ mathematics conceptual understanding on polyhedron. Journal on Mathematics Education, 9(1), 145-156. https://eric.ed.gov/?id=EJ1173645. [doi:10.22342/jme.9.1.5005.145-156](https://doi.org/10.22342/jme.9.1.5005.145-156)

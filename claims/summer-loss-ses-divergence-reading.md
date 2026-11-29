@@ -19,8 +19,8 @@ sources:
     kind: quant-synthesis
     rigour: 2
   - id: cooper-1996-2
-    resource: "https://www.jstor.org/stable/1170523"
-    title: "Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott. (1996). The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review. Review of Educational Research. https://www.jstor.org/stable/1170523"
+    resource: "https://doi.org/10.2307/1170523"
+    title: "Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott. (1996). The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review. Review of Educational Research. https://www.jstor.org/stable/1170523. [doi:10.2307/1170523](https://doi.org/10.2307/1170523)"
     author: Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Meta-analysis of the 13 post-1975 studies. The review reports that "middle-class
 
 ### Cooper 1996 (2)
 
-Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott. (1996). The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review. Review of Educational Research. https://www.jstor.org/stable/1170523
+Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott. (1996). The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review. Review of Educational Research. https://www.jstor.org/stable/1170523. [doi:10.2307/1170523](https://doi.org/10.2307/1170523)
 
 `q2 · i?` · `quant-synthesis · r2`
 

@@ -50,4 +50,4 @@ The authors propose, based on their findings, a possible new "tiered" model for 
 -
 
 ## Key Sources
-- Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S. (2015). First Step to Success: Applications to Preschoolers at Risk of Developing Autism Spectrum Disorders. Education and Training in Autism and Developmental Disabilities, 50(4), 397–407. https://daddcec.org
+- Frey, A. J., Small, J. W., Feil, E. G., Seeley, J. R., Walker, H. M., & Forness, S. (2015). First Step to Success: Applications to Preschoolers at Risk of Developing Autism Spectrum Disorders. Education and Training in Autism and Developmental Disabilities, 50(4), 397–407. https://daddcec.org. [doi:10.1177/215416471505000404](https://doi.org/10.1177/215416471505000404)

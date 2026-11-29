@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-11-29
 sources:
   - id: cate-2015
     resource: "https://doi.org/10.24059/olj.v19i1.485"
@@ -19,8 +20,8 @@ sources:
     kind: causal
     rigour: 1
   - id: cate-2015-2
-    resource: "https://eric.ed.gov/?id=EJ1061484"
-    title: "Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484"
+    resource: "https://doi.org/10.24059/olj.v19i1.485"
+    title: "Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484. [doi:10.24059/olj.v19i1.485](https://doi.org/10.24059/olj.v19i1.485)"
     author: "Cate, C. A., & Albright, G."
     q: 2
     i: "?"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-11-29 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants showed statistically significant increases in GBS self-efficacy composite scores from pretraining to posttraining to 3-month follow-up, F(2, 725) = 520.37, p < .01. [→ Cate 2015](#cate-2015)
@@ -52,7 +53,7 @@ A repeated-measures ANOVA on the GBS self-efficacy subscale (four items on a 4-p
 
 ### Cate 2015 (2)
 
-Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484
+Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484. [doi:10.24059/olj.v19i1.485](https://doi.org/10.24059/olj.v19i1.485)
 
 `q2 · i?` · `causal · r1`
 

@@ -48,4 +48,4 @@ A design framework derived from Bain's work on a self-organizing K-12 school and
 -
 
 ## Key Sources
-- Lancaster, J., & Bain, A. (2019). Designing University Courses to Improve Pre-Service Teachers' Pedagogical Content Knowledge of Evidence-Based Inclusive Practice. Australian Journal of Teacher Education, 44(2). https://ro.ecu.edu.au/ajte/vol44/iss2/4
+- Lancaster, J., & Bain, A. (2019). Designing University Courses to Improve Pre-Service Teachers' Pedagogical Content Knowledge of Evidence-Based Inclusive Practice. Australian Journal of Teacher Education, 44(2). https://ro.ecu.edu.au/ajte/vol44/iss2/4. [doi:10.14221/ajte.2018v44n2.4](https://doi.org/10.14221/ajte.2018v44n2.4)

@@ -51,4 +51,4 @@ The review identifies social support from colleagues (including other principals
 -
 
 ## Key Sources
-- Rogers, L. K., Nguyen, T. D., Timmer, M., & Samson, J. (2025). Principal Burnout: A Systematic Review. Working paper. https://eric.ed.gov/?id=ED666666
+- Rogers, L. K., Nguyen, T. D., Timmer, M., & Samson, J. (2025). Principal Burnout: A Systematic Review. Working paper. https://eric.ed.gov/?id=ED666666. [doi:10.2139/ssrn.5096001](https://doi.org/10.2139/ssrn.5096001)

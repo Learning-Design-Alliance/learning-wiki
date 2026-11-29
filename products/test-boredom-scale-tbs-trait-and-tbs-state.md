@@ -29,4 +29,4 @@ A multi-item self-report assessment developed by Goetz et al. to measure trait a
 - [Self-Directed Learning Readiness Scale (SDLRS)](self-directed-learning-readiness-scale-sdlrs.md)
 
 ## Key Sources
-- Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86
+- Goetz, T., Bieleke, M., Yanagida, T., Krannich, M., Roos, A.-L., Frenzel, A. C., Lipnevich, A. A., & Pekrun, R. (2023). Test boredom: Exploring a neglected emotion. Journal of Educational Psychology. https://osf.io/ftr4g/?view_only=beac4ca87987492294aeac4a1bb96c86. [doi:10.1037/edu0000807](https://doi.org/10.1037/edu0000807)

@@ -19,8 +19,8 @@ sources:
     kind: associational
     rigour: 2
   - id: neubauer-2022-2
-    resource: "https://osf.io/gfvja/?view_only=b87fe179cf134471948726cb0e482a80"
-    title: "Neubauer, A. B., Schmidt, A., Schmiedek, F., & Dirk, J. (2022). Dynamic Reciprocal Relations of Achievement Goals with Daily Experiences of Academic Success and Failure: An Ambulatory Assessment Study. https://osf.io/gfvja/?view_only=b87fe179cf134471948726cb0e482a80"
+    resource: "https://doi.org/10.1016/j.learninstruc.2022.101617"
+    title: "Neubauer, A. B., Schmidt, A., Schmiedek, F., & Dirk, J. (2022). Dynamic Reciprocal Relations of Achievement Goals with Daily Experiences of Academic Success and Failure: An Ambulatory Assessment Study. https://osf.io/gfvja/?view_only=b87fe179cf134471948726cb0e482a80. [doi:10.1016/j.learninstruc.2022.101617](https://doi.org/10.1016/j.learninstruc.2022.101617)"
     author: "Neubauer, A. B., Schmidt, A., Schmiedek, F., & Dirk, J."
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Across-day effects from the DSEM of 108 Grade 5 students. Failure predicted next
 
 ### Neubauer 2022 (2)
 
-Neubauer, A. B., Schmidt, A., Schmiedek, F., & Dirk, J. (2022). Dynamic Reciprocal Relations of Achievement Goals with Daily Experiences of Academic Success and Failure: An Ambulatory Assessment Study. https://osf.io/gfvja/?view_only=b87fe179cf134471948726cb0e482a80
+Neubauer, A. B., Schmidt, A., Schmiedek, F., & Dirk, J. (2022). Dynamic Reciprocal Relations of Achievement Goals with Daily Experiences of Academic Success and Failure: An Ambulatory Assessment Study. https://osf.io/gfvja/?view_only=b87fe179cf134471948726cb0e482a80. [doi:10.1016/j.learninstruc.2022.101617](https://doi.org/10.1016/j.learninstruc.2022.101617)
 
 `q2 · i?` · `associational · r2`
 

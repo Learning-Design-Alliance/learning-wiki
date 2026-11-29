@@ -55,4 +55,4 @@ This instructional strategy follows from the finding that spelling and graphomot
 -
 
 ## Key Sources
-- Danna, J., Longcamp, M., Nalborczyk, L., Velay, J.-L., Commengé, C., & Jover, M. (2021). Interaction between orthographic and graphomotor constraints in learning to write. https://orcid.org/0000-0002-3596-880X
+- Danna, J., Longcamp, M., Nalborczyk, L., Velay, J.-L., Commengé, C., & Jover, M. (2021). Interaction between orthographic and graphomotor constraints in learning to write. https://orcid.org/0000-0002-3596-880X. [doi:10.31234/osf.io/w2ke7](https://doi.org/10.31234/osf.io/w2ke7)

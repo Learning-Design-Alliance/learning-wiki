@@ -20,8 +20,8 @@ sources:
     kind: associational
     rigour: 1
   - id: suppes-1963-2
-    resource: "https://psycnet.apa.org/journals/rev/70/2/139"
-    title: "Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139"
+    resource: "https://doi.org/10.1037/h0040894"
+    title: "Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139. [doi:10.1037/h0040894](https://doi.org/10.1037/h0040894)"
     author: "Suppes, P., & Ginsberg, R."
     q: 1
     i: "?"
@@ -53,7 +53,7 @@ Vincent-curve reanalysis of responses prior to the last error in five experiment
 
 ### Suppes 1963 (2)
 
-Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139
+Suppes, P., & Ginsberg, R. (1963). A fundamental property of all-or-none models, binomial distribution of responses prior to conditioning, with application to concept formation in children. Psychological Review, 70(2), 139-161. https://psycnet.apa.org/journals/rev/70/2/139. [doi:10.1037/h0040894](https://doi.org/10.1037/h0040894)
 
 `q1 · i?` · `theoretical · r3`
 

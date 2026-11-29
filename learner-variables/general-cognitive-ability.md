@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 246 claims (157 show a difference, 51 mixed, 38 no difference) · 165 studies (68 associational, 58 causal, 18 quant-synthesis, 13 review, 4 design, 4 theoretical), `q1`–`q4` · 41 of 165 report an effect size · 243 claims rest on one study
+> **Evidence** · 247 claims (157 show a difference, 52 mixed, 38 no difference) · 166 studies (69 associational, 58 causal, 18 quant-synthesis, 13 review, 4 design, 4 theoretical), `q1`–`q4` · 41 of 166 report an effect size · 244 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -302,6 +302,7 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [Threshold theory is not supported: correlations below and above IQ 120 do not differ significantly, and the threshold variable does not explain variance in the correlation](../claims/threshold-theory-not-supported-iq-120.md) [-M] — learners who differ on it differ in outcomes
 - [Latent general intelligence at age 11 correlates 0.81 with latent educational achievement at age 16](../claims/g-latent-correlation-0-81-gcse.md) [+M] — learners who differ on it differ in outcomes
 - [Field dependent-independent cognitive style fully mediates the association between fluid intelligence and divergent thinking creativity in school-age children](../claims/fdi-fully-mediates-gf-dt-children.md) [+M] — learners who differ on it differ in outcomes
+- [General cognitive abilities predict rapid-guessing onset, but lose much explanatory power relative to working memory in a joint model](../claims/general-cognitive-abilities-rgb-reduced-joint-model.md) [~W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

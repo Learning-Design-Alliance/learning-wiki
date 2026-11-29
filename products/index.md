@@ -2,7 +2,7 @@
 
 Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's.
 
-**5860 entries** · 0 stable · 5860 in review · 0 drafts
+**5862 entries** · 0 stable · 5862 in review · 0 drafts
 
 ---
 
@@ -2161,6 +2161,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Heggerty's Bridge to Reading](heggertys-bridge-to-reading.md) - A teacher-led foundational skills curriculum from Heggerty that combines explicit phonics and phonemic-awareness lessons for daily kindergarten through grade 2 instruction.
 * [Heidelberg AalPlus tutor qualification programme](heidelberg-aalplus-tutor-qualification-programme.md) - A four-module, approximately 40-hour qualification programme run by Heidelberg Medical Faculty to prepare medical student tutors in didactics, group leadership, subject-specific teaching, and reflective practice.
 * [HeLaMed](helamed.md) - HeLaMed is a Hessian support curriculum run by the medical faculties in Hesse for rural doctor quota medical students, integrating mentoring, rural placements, seminars, and network-building to prepare them for rural general practice.
+* [Help Tutor](help-tutor.md) - The Help Tutor is a modular plug-in agent developed by Aleven et al.
 * [Help-Brain-Heart](help-brain-heart.md) - Help-Brain-Heart is the Swedish Resuscitation Council's interactive web-based cardiovascular-disease and BLS-preparation education for adult lay learners.
 * [HelpCoach](helpcoach.md) - A research-developed in situ chat-interface add-on by Hyoungwook Jin and colleagues that monitors and scaffolds students’ targeted help-seeking during AI-supported problem solving.
 * [Helpful Responses Questionnaire (HRQ)](helpful-responses-questionnaire-hrq.md) - A six-item free-response questionnaire scored by blinded reviewers to assess therapeutic empathy in motivational interviewing training learners.
@@ -2632,6 +2633,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Large public dataset of 4,063 video lectures with population engagement labels and cross-modal/video features](large-public-dataset-of-4063-video-lectures-with-population-engagement-labels-and-cross-mo.md) - A publicly released dataset, codebase, and model built from VideoLectures.Net lectures and view-log events to support prediction and recommendation of engaging educational videos.
 * [Large-scale Cognitive Tutor log dataset from over 7,000 pre-algebra students](large-scale-cognitive-tutor-log-dataset-from-over-7000-pre-algebra-students.md) - A large-scale dataset of more than 35 million observations from over 7,000 pre-algebra students using Cognitive Tutor, created by Ritter et al.
 * [Large-scale dataset of authentic student–AI chat logs from six Technion courses](large-scale-dataset-of-authentic-studentai-chat-logs-from-six-technion-courses.md) - An anonymized, IRB-approved dataset of authentic undergraduate student–AI interaction logs collected across six Technion courses and released by Taelin Karidi et al.
+* [Large-scale Dutch 9th-grade dataset (15,356 students, 651 classes, 95 schools) for testing DCT](large-scale-dutch-9th-grade-dataset-15356-students-651-classes-95-schools-for-testing-dct.md) - A multilevel dataset of Dutch ninth-grade students containing subject achievement, academic self-concept, and social-comparison measures for modeling dimensional comparison theory.
 * [Large-scale field study dataset and code release for AI-generated exam evaluation](large-scale-field-study-dataset-and-code-release-for-ai-generated-exam-evaluation.md) - A publicly released dataset and code package containing field-study student responses, AI-generated and comparison exam materials, and analysis code for evaluating course-tailored exams, produced by Calvin Isley and colleagues.
 * [Large-scale LMS forum writing corpus from a public minority-serving university](large-scale-lms-forum-writing-corpus-from-a-public-minority-serving-university.md) - A deidentified corpus of undergraduate LMS discussion-forum posts linked to anonymized student linguistic and socioeconomic records for studying academic writing quality and equity trends, assembled by Renzhe Yu and colleagues.
 * [Large-scale longitudinal parent-report language dataset collected via a free language therapy app, with code and data released on OSF](large-scale-longitudinal-parent-report-language-dataset-collected-via-a-free-language-ther.md) - A longitudinal parent-reported dataset of language, social functioning, and health measures from autistic children and young people, collected through a free mobile language-therapy app and released with code and data on OSF.

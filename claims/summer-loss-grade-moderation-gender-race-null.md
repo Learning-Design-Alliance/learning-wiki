@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1996
 sources:
   - id: cooper-1996
-    resource: "https://www.jstor.org/stable/1170523"
-    title: "Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott. (1996). The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review. Review of Educational Research. https://www.jstor.org/stable/1170523"
+    resource: "https://doi.org/10.2307/1170523"
+    title: "Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott. (1996). The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review. Review of Educational Research. https://www.jstor.org/stable/1170523. [doi:10.2307/1170523](https://doi.org/10.2307/1170523)"
     author: Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Cooper 1996
 
-Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott. (1996). The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review. Review of Educational Research. https://www.jstor.org/stable/1170523
+Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott. (1996). The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review. Review of Educational Research. https://www.jstor.org/stable/1170523. [doi:10.2307/1170523](https://doi.org/10.2307/1170523)
 
 `q3 · i?` · `quant-synthesis · r2`
 

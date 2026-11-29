@@ -48,4 +48,4 @@ A Tier 2 intervention drawn from the core reading program HMH Journeys: Strategi
 -
 
 ## Key Sources
-- Foorman, B. R., Herrera, S., & Dombek, J. (2018). The relative impact of aligning Tier 2 intervention materials with classroom core reading materials in grades K–2. The Elementary School Journal, 118(3). https://www.journals.uchicago.edu/journals/esj
+- Foorman, B. R., Herrera, S., & Dombek, J. (2018). The relative impact of aligning Tier 2 intervention materials with classroom core reading materials in grades K–2. The Elementary School Journal, 118(3). https://www.journals.uchicago.edu/journals/esj. [doi:10.1086/696021](https://doi.org/10.1086/696021)

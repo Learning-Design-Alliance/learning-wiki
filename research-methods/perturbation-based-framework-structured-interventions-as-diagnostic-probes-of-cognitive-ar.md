@@ -33,4 +33,4 @@ The article advances a framework in which interventions that alter physiological
 
 ## Key Sources
 - David Moreau, Kristina Wiebels. (2026). Interventions as Probes of Cognitive Architecture: Commentary on Zhang et al. (2026). Educational Psychology Review. https://doi.org/10.1007/s10648-026-10150-7
-- Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22
+- Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22. [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)

@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 2
   - id: bagheri-2013-2
-    resource: "https://eric.ed.gov/?id=EJ1105523"
-    title: "Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects of Project-based Learning Strategy on Self-directed Learning Skills of Educational Technology Students. Contemporary Educational Technology, 4(1), 15-29. https://eric.ed.gov/?id=EJ1105523"
+    resource: "https://doi.org/10.30935/cedtech/6089"
+    title: "Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects of Project-based Learning Strategy on Self-directed Learning Skills of Educational Technology Students. Contemporary Educational Technology, 4(1), 15-29. https://eric.ed.gov/?id=EJ1105523. [doi:10.30935/cedtech/6089](https://doi.org/10.30935/cedtech/6089)"
     author: "Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M."
     q: 3
     i: "?"
@@ -51,7 +51,7 @@ Omnibus group × measurement interaction from the repeated-measures ANOVA in the
 
 ### Bagheri 2013 (2)
 
-Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects of Project-based Learning Strategy on Self-directed Learning Skills of Educational Technology Students. Contemporary Educational Technology, 4(1), 15-29. https://eric.ed.gov/?id=EJ1105523
+Bagheri, M., Wan Ali, W. Z., Abdullah, M. C. B., & Daud, S. M. (2013). Effects of Project-based Learning Strategy on Self-directed Learning Skills of Educational Technology Students. Contemporary Educational Technology, 4(1), 15-29. https://eric.ed.gov/?id=EJ1105523. [doi:10.30935/cedtech/6089](https://doi.org/10.30935/cedtech/6089)
 
 `q3 · i?` · `causal · r2`
 

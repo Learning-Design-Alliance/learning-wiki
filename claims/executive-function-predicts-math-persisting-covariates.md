@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: blair-2015
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5264531/"
-    title: "Blair, C., Ursache, A., Greenberg, M., Vernon-Feagans, L., & The Family Life Project Investigators. (2015). Multiple Aspects of Self-Regulation Uniquely Predict Mathematics but Not Letter–Word Knowledge in the Early Elementary Grades. Developmental Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5264531/"
+    resource: "https://doi.org/10.1037/a0038813"
+    title: "Blair, C., Ursache, A., Greenberg, M., Vernon-Feagans, L., & The Family Life Project Investigators. (2015). Multiple Aspects of Self-Regulation Uniquely Predict Mathematics but Not Letter–Word Knowledge in the Early Elementary Grades. Developmental Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5264531/. [doi:10.1037/a0038813](https://doi.org/10.1037/a0038813)"
     author: "Blair, C., Ursache, A., Greenberg, M., Vernon-Feagans, L., & The Family Life Project Investigators"
     q: 3
     i: 1
     kind: associational
     rigour: 3
   - id: blair-2015-2
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5264531/"
-    title: "Blair, C., Ursache, A., Greenberg, M., Vernon-Feagans, L., & The Family Life Project Investigators. (2015). Multiple Aspects of Self-Regulation Uniquely Predict Mathematics but Not Letter–Word Knowledge in the Early Elementary Grades. Developmental Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5264531/"
+    resource: "https://doi.org/10.1037/a0038813"
+    title: "Blair, C., Ursache, A., Greenberg, M., Vernon-Feagans, L., & The Family Life Project Investigators. (2015). Multiple Aspects of Self-Regulation Uniquely Predict Mathematics but Not Letter–Word Knowledge in the Early Elementary Grades. Developmental Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5264531/. [doi:10.1037/a0038813](https://doi.org/10.1037/a0038813)"
     author: "Blair, C., Ursache, A., Greenberg, M., Vernon-Feagans, L., & The Family Life Project Investigators"
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Blair 2015
 
-Blair, C., Ursache, A., Greenberg, M., Vernon-Feagans, L., & The Family Life Project Investigators. (2015). Multiple Aspects of Self-Regulation Uniquely Predict Mathematics but Not Letter–Word Knowledge in the Early Elementary Grades. Developmental Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5264531/
+Blair, C., Ursache, A., Greenberg, M., Vernon-Feagans, L., & The Family Life Project Investigators. (2015). Multiple Aspects of Self-Regulation Uniquely Predict Mathematics but Not Letter–Word Knowledge in the Early Elementary Grades. Developmental Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5264531/. [doi:10.1037/a0038813](https://doi.org/10.1037/a0038813)
 
 `q3 · i1` · `associational · r3`
 
@@ -52,7 +52,7 @@ Multilevel growth model (Model A) in a longitudinal sample of 1,292 children fro
 
 ### Blair 2015 (2)
 
-Blair, C., Ursache, A., Greenberg, M., Vernon-Feagans, L., & The Family Life Project Investigators. (2015). Multiple Aspects of Self-Regulation Uniquely Predict Mathematics but Not Letter–Word Knowledge in the Early Elementary Grades. Developmental Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5264531/
+Blair, C., Ursache, A., Greenberg, M., Vernon-Feagans, L., & The Family Life Project Investigators. (2015). Multiple Aspects of Self-Regulation Uniquely Predict Mathematics but Not Letter–Word Knowledge in the Early Elementary Grades. Developmental Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5264531/. [doi:10.1037/a0038813](https://doi.org/10.1037/a0038813)
 
 `q3 · i?` · `associational · r3`
 

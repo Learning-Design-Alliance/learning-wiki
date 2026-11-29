@@ -41,7 +41,7 @@ INSIGHTS into Children's Temperament is an evidence-based intervention programme
 ## Key Sources
 - INSIGHTS into Children's Temperament. (2010). Program description and evidence summary. https://www.evidencebasedprograms.org/programs/insights-into-childrens-temperament/
 <!-- merged 2026-10-10 from elements/insights-into-childrens-temperament-program ("INSIGHTS into Children's Temperament program"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
-- McCormick, M. P., Cappella, E., O'Connor, E. E., Hill, J., & McClowry, S. G. (2016). Do Effects of Social-Emotional Learning Programs Vary by Level of Parent Participation? Evidence from a Randomized Trial. SREE Spring 2016 Conference Abstract.
+- McCormick, M. P., Cappella, E., O'Connor, E. E., Hill, J., & McClowry, S. G. (2016). Do Effects of Social-Emotional Learning Programs Vary by Level of Parent Participation? Evidence from a Randomized Trial. SREE Spring 2016 Conference Abstract. [doi:10.1080/19345747.2015.1105892](https://doi.org/10.1080/19345747.2015.1105892)
 - O'Connor, E. E., McCormick, M. P., Cappella, E., & McClowry, S. G. (2014). Getting a Good Start in School: Differential Effects of INSIGHTS on the Behaviors and Engagement of Children with Challenging Temperaments. SREE Spring 2014 Conference. https://sree.org/
 - McCormick, M. P., Neuhaus, R., Horn, E. P., O'Connor, E. E., White, H. S., Harding, S., Cappella, E., & McClowry, S. (2019). Long-Term Effects of Social–Emotional Learning on Receipt of Special Education and Grade Retention: Evidence From a Randomized Trial of INSIGHTS. AERA Open. https://doi.org/10.1177/2332858419867290
 

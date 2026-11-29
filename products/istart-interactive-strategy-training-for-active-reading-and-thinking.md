@@ -33,5 +33,5 @@ An intelligent tutoring system developed by McNamara and colleagues that trains 
 - [Writing Pal](writing-pal.md)
 
 ## Key Sources
-- McCarthy, K. S., Jacovina, M. E., Snow, E. L., Guerrero, T. A., & McNamara, D. S. (2017). iSTART therefore I understand: But metacognitive supports did not enhance comprehension gains. Proceedings of the 18th International Conference on Artificial Intelligence in Education, Wuhan, China: Springer.
+- McCarthy, K. S., Jacovina, M. E., Snow, E. L., Guerrero, T. A., & McNamara, D. S. (2017). iSTART therefore I understand: But metacognitive supports did not enhance comprehension gains. Proceedings of the 18th International Conference on Artificial Intelligence in Education, Wuhan, China: Springer. [doi:10.1007/978-3-319-61425-0_17](https://doi.org/10.1007/978-3-319-61425-0_17)
 - Weston-Sementelli, J. L., Allen, L. K., & McNamara, D. S. (2016). Comprehension and Writing Strategy Training Improves Performance on Content-Specific Source-Based Writing Tasks. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-016-0127-7

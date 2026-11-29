@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 3
   - id: foorman-2018-2
-    resource: "https://www.journals.uchicago.edu/journals/esj"
-    title: "Foorman, B. R., Herrera, S., & Dombek, J. (2018). The relative impact of aligning Tier 2 intervention materials with classroom core reading materials in grades K–2. The Elementary School Journal, 118(3). https://www.journals.uchicago.edu/journals/esj"
+    resource: "https://doi.org/10.1086/696021"
+    title: "Foorman, B. R., Herrera, S., & Dombek, J. (2018). The relative impact of aligning Tier 2 intervention materials with classroom core reading materials in grades K–2. The Elementary School Journal, 118(3). https://www.journals.uchicago.edu/journals/esj. [doi:10.1086/696021](https://doi.org/10.1086/696021)"
     author: "Foorman, B. R., Herrera, S., & Dombek, J."
     q: 3
     i: 1
@@ -52,7 +52,7 @@ Three-level HLM subgroup analysis probing the three-way interaction at ±1 SD of
 
 ### Foorman 2018 (2)
 
-Foorman, B. R., Herrera, S., & Dombek, J. (2018). The relative impact of aligning Tier 2 intervention materials with classroom core reading materials in grades K–2. The Elementary School Journal, 118(3). https://www.journals.uchicago.edu/journals/esj
+Foorman, B. R., Herrera, S., & Dombek, J. (2018). The relative impact of aligning Tier 2 intervention materials with classroom core reading materials in grades K–2. The Elementary School Journal, 118(3). https://www.journals.uchicago.edu/journals/esj. [doi:10.1086/696021](https://doi.org/10.1086/696021)
 
 `q3 · i1` · `causal · r3`
 

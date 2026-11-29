@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2015
 sources:
   - id: sakiyo-2015
-    resource: "https://eric.ed.gov/?id=EJ1105286"
-    title: "Sakiyo, J. & Waziri, K. (2015). Concept mapping strategy: An effective tool for improving students' academic achievement in biology. Journal of Education in Science, Environment and Health (JESEH), 1(1), 56-62. www.jeseh.net. https://eric.ed.gov/?id=EJ1105286"
+    resource: "https://doi.org/10.21891/jeseh.06591"
+    title: "Sakiyo, J. & Waziri, K. (2015). Concept mapping strategy: An effective tool for improving students' academic achievement in biology. Journal of Education in Science, Environment and Health (JESEH), 1(1), 56-62. www.jeseh.net. https://eric.ed.gov/?id=EJ1105286. [doi:10.21891/jeseh.06591](https://doi.org/10.21891/jeseh.06591)"
     author: "Sakiyo, J. & Waziri, K."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Sakiyo 2015
 
-Sakiyo, J. & Waziri, K. (2015). Concept mapping strategy: An effective tool for improving students' academic achievement in biology. Journal of Education in Science, Environment and Health (JESEH), 1(1), 56-62. www.jeseh.net. https://eric.ed.gov/?id=EJ1105286
+Sakiyo, J. & Waziri, K. (2015). Concept mapping strategy: An effective tool for improving students' academic achievement in biology. Journal of Education in Science, Environment and Health (JESEH), 1(1), 56-62. www.jeseh.net. https://eric.ed.gov/?id=EJ1105286. [doi:10.21891/jeseh.06591](https://doi.org/10.21891/jeseh.06591)
 
 `q2 · i?` · `causal · r2`
 

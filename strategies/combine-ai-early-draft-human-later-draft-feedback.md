@@ -51,4 +51,4 @@ The authors recommend deploying generative AI feedback in writing instruction in
 -
 
 ## Key Sources
-- Steiss, Jacob; Tate, Tamara; Graham, Steve; Cruz, Jazmin; Hebert, Michael; Wang, Jiali; Moon, Youngsun; Tseng, Waverly; Warschauer, Mark. (2023). Comparing the Quality of Human and ChatGPT Feedback on Students' Writing. https://eric.ed.gov/?q=Comparing+the+Quality+of+Human+and+ChatGPT+Feedback+on+Students+Writing
+- Steiss, Jacob; Tate, Tamara; Graham, Steve; Cruz, Jazmin; Hebert, Michael; Wang, Jiali; Moon, Youngsun; Tseng, Waverly; Warschauer, Mark. (2023). Comparing the Quality of Human and ChatGPT Feedback on Students' Writing. https://eric.ed.gov/?q=Comparing+the+Quality+of+Human+and+ChatGPT+Feedback+on+Students+Writing. [doi:10.35542/osf.io/ty3em](https://doi.org/10.35542/osf.io/ty3em)

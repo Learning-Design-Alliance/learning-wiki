@@ -38,7 +38,7 @@ The model is widely cited but only partially validated: it has received limited 
 #### Constraints
 - The model does not specify the mechanism of transition between phases, so it functions more as a descriptive stage map than a prescriptive design algorithm
 - Stimulating features added to arouse interest can misfire into distraction if they don't genuinely connect to the material — see [Seductive details can distract from learning](../claims/seductive-details-effect.md) [-M]
-- Students already struggling academically are more prone to distraction from poorly-integrated "interesting" additions than students who are already learning successfully (Sanchez & Wiley, 2006)
+- Students already struggling academically are more prone to distraction from poorly-integrated "interesting" additions than students who are already learning successfully ([Sanchez & Wiley, 2006](https://doi.org/10.3758/bf03193412))
 
 ### Target Learners
 - Learners with little or no prior personal interest in a topic, where the instructional task is to spark and then sustain situational interest in hopes it develops further
@@ -101,5 +101,5 @@ The model is widely cited but only partially validated: it has received limited 
 - Hidi, S., & Renninger, K. A. (2006). The four-phase model of interest development. *Educational Psychologist, 41*(2), 111-127. [doi:10.1207/s15326985ep4102_4](https://doi.org/10.1207/s15326985ep4102_4)
 - Reynolds, R. E., & Symons, S. (2001). Text relevance and learning from text. In R. K. Sawyer (Ed.), *Handbook of the learning sciences*. Cambridge University Press.
 - Guthrie, J. T., Wigfield, A., Humenick, N. M., Perencevich, K. C., Taboada, A., & Barbosa, P. (2006). Influences of stimulating tasks on reading motivation and comprehension. *The Journal of Educational Research, 99*(4), 232–246. [doi:10.3200/joer.99.4.232-246](https://doi.org/10.3200/joer.99.4.232-246)
-- Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. *Memory & Cognition, 34*(2), 344-355.
+- Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. *Memory & Cognition, 34*(2), 344-355. [doi:10.3758/bf03193412](https://doi.org/10.3758/bf03193412)
 - Arduini-Van Hoose, N. (2020). Interest as motivation. In *Educational psychology*. Retrieved from https://edpsych.pressbooks.sunycreate.cloud. CC BY-NC-SA 4.0.

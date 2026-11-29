@@ -54,4 +54,4 @@ The article's design implications hold that "agent roles should be adaptive to l
 -
 
 ## Key Sources
-- Hao, Z.; Cao, J.; Li, R.; Yu, J.; Liu, Z.; Zhang, Y. (2025). Mapping Student-AI Interaction Dynamics in Multi-Agent Learning Environments: Supporting Personalised Learning and Reducing Performance Gaps. https://osf.io/preprints/eduRxiv
+- Hao, Z.; Cao, J.; Li, R.; Yu, J.; Liu, Z.; Zhang, Y. (2025). Mapping Student-AI Interaction Dynamics in Multi-Agent Learning Environments: Supporting Personalised Learning and Reducing Performance Gaps. https://osf.io/preprints/eduRxiv. [doi:10.1016/j.compedu.2025.105472](https://doi.org/10.1016/j.compedu.2025.105472)

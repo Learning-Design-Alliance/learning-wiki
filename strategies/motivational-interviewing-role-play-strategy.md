@@ -57,4 +57,4 @@ The VOC training integrated the four core MI skills: "(1) asking open-ended ques
 -
 
 ## Key Sources
-- Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484
+- Cate, C. A., & Albright, G. (2015). Supporting Student Veterans: Utilizing Game-Based Role-Plays with Virtual Humans to Build Military Cultural Competency and Helping Behaviors in Faculty and Staff. Online Learning, 19(1). https://eric.ed.gov/?id=EJ1061484. [doi:10.24059/olj.v19i1.485](https://doi.org/10.24059/olj.v19i1.485)

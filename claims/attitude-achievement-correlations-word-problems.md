@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-11-29
 sources:
   - id: awofala-2014
     resource: "https://doi.org/10.18404/ijemst.91464"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Achievement correlated positively with self-confidence, liking, usefulness, motivation and context (r=.80 to .88, p<.001) and negatively with anxiety (r=-.20); the male-domain correlation is reported inconsistently (r=.08, not significant, in Table 4; r=.57 in the text). These are correlations and cannot show cause. [→ Awofala 2014](#awofala-2014)

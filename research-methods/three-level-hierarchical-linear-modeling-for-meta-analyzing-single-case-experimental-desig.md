@@ -38,4 +38,4 @@ The article uses a three-level hierarchical linear model in which DTT implementa
 
 ## Key Sources
 - Joelle Fingerhut, & Mariola Moeyaert. (2022). Training Individuals to Implement Discrete Trials with Fidelity: A Meta-Analysis. Focus on Autism and Other Developmental Disabilities, 37(4), 239–250. https://doi.org/10.1177/10883576221081076
-- Pyle, K. K., & Fabiano, G. A. (2017). Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies. Manuscript submitted to Exceptional Children October 2016; accepted March 2017.
+- Pyle, K. K., & Fabiano, G. A. (2017). Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies. Manuscript submitted to Exceptional Children October 2016; accepted March 2017. [doi:10.1177/0014402917706370](https://doi.org/10.1177/0014402917706370)

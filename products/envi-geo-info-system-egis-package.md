@@ -30,4 +30,4 @@ A C# computer-mediated instructional package developed by Adeleke to integrate G
 - [Environmental Information Achievement Test (EAT)](environmental-information-achievement-test-eat.md)
 
 ## Key Sources
-- Adeleke, A. G. (2017). Effects of Geographic Information System on the Learning of Environmental Education Concepts in Basic Computer-Mediated Classrooms in Nigeria. IAFOR Journal of Education, 5(3), 125-136. https://iafor.org/archives/2017/ijedu/volume-5-issue-3/
+- Adeleke, A. G. (2017). Effects of Geographic Information System on the Learning of Environmental Education Concepts in Basic Computer-Mediated Classrooms in Nigeria. IAFOR Journal of Education, 5(3), 125-136. https://iafor.org/archives/2017/ijedu/volume-5-issue-3/. [doi:10.22492/ije.5.3.06](https://doi.org/10.22492/ije.5.3.06)

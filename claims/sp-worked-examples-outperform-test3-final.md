@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-11-29
 sources:
   - id: david-miller-and-matthew-schraeder-2015
     resource: "https://doi.org/10.63301/tme.v24i2.2002"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental group's outperformance on test 3 (p = 0.031) and the final exam (p = 0.029) was statistically significant. [→ David Miller and Matthew Schraeder 2015](#david-miller-and-matthew-schraeder-2015)

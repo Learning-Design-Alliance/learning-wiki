@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2006
 sources:
   - id: sanchez-2006
-    resource: "https://link.springer.com/journal/13421"
-    title: "Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. Memory & Cognition, 34(2), 344-355. https://link.springer.com/journal/13421"
+    resource: "https://doi.org/10.3758/bf03193412"
+    title: "Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. Memory & Cognition, 34(2), 344-355. https://link.springer.com/journal/13421. [doi:10.3758/bf03193412](https://doi.org/10.3758/bf03193412)"
     author: "Sanchez, C. A., & Wiley, J."
     q: 3
     i: 2
     kind: causal
     rigour: 2
   - id: sanchez-2006-2
-    resource: "https://link.springer.com/journal/13421"
-    title: "Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. Memory & Cognition, 34(2), 344-355. https://link.springer.com/journal/13421"
+    resource: "https://doi.org/10.3758/bf03193412"
+    title: "Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. Memory & Cognition, 34(2), 344-355. https://link.springer.com/journal/13421. [doi:10.3758/bf03193412](https://doi.org/10.3758/bf03193412)"
     author: "Sanchez, C. A., & Wiley, J."
     q: 3
     i: 3
@@ -42,7 +42,7 @@ sources:
 
 ### Sanchez 2006
 
-Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. Memory & Cognition, 34(2), 344-355. https://link.springer.com/journal/13421
+Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. Memory & Cognition, 34(2), 344-355. https://link.springer.com/journal/13421. [doi:10.3758/bf03193412](https://doi.org/10.3758/bf03193412)
 
 `q3 · i2` · `causal · r2`
 
@@ -52,7 +52,7 @@ Experiment 1: 72 undergraduates (36 high-, 36 low-WMC, prescreened via OSPAN and
 
 ### Sanchez 2006 (2)
 
-Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. Memory & Cognition, 34(2), 344-355. https://link.springer.com/journal/13421
+Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms of working memory capacity. Memory & Cognition, 34(2), 344-355. https://link.springer.com/journal/13421. [doi:10.3758/bf03193412](https://doi.org/10.3758/bf03193412)
 
 `q3 · i3` · `causal · r2`
 

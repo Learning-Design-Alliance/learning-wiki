@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 2
   - id: feil-2020-2
-    resource: "https://journals.sagepub.com/home/ecx"
-    title: "Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx"
+    resource: "https://doi.org/10.1177/0014402920924848"
+    title: "Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx. [doi:10.1177/0014402920924848](https://doi.org/10.1177/0014402920924848)"
     author: "Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R."
     q: 3
     i: "?"
@@ -52,7 +52,7 @@ Table 5 regression results from the cluster-randomized trial report a condition 
 
 ### Feil 2020 (2)
 
-Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx
+Feil, E. G., Walker, H. M., Frey, A. J., Seeley, J. R., Small, J. W., Golly, A., Lee, J., & Forness, S. R. (2020). Efficacy Validation of the Revised First Step Program: A Randomized Controlled Trial. Exceptional Children. https://journals.sagepub.com/home/ecx. [doi:10.1177/0014402920924848](https://doi.org/10.1177/0014402920924848)
 
 `q3 · i?` · `causal · r2`
 

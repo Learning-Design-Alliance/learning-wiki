@@ -48,3 +48,4 @@ The review's synthesis of response-speed studies (response-deadline, response-ti
 ## Related Claims
 - [In Experiment 1, reminders speeded and interference slowed recognition response times, with reminder+interference faster than interference alone](exp1-reminder-speeds-recognition-rt.md) — related
 - [Amnesic patients show greater impairment on associative than item recognition, consistent with a selective recollection deficit](amnesics-associative-worse-than-item-recognition.md) — related
+- [When recollection fails in associative recognition, know responses based on item familiarity provide no basis for discriminating old from new pairs](associative-know-responses-no-discrimination.md) — related

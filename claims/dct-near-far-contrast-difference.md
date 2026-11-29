@@ -48,3 +48,4 @@ Extended DCT SEM with five domains (25 paths classified a priori as matching, ne
 - Classic Ie Replication Matching Far Paths
 - [Subject similarity moderates dimensional comparison effects: far comparisons (e.g., math vs. verbal) yield strong contrast effects, near comparisons yield weaker contrast or assimilation effects](subject-similarity-moderates-dimensional-comparisons.md) — a broader claim this one bears on
 - [Study 1 found no statistically significant assimilation effects (positive near-comparison paths) despite near paths averaging near zero](no-significant-assimilation-effects-study1.md) — related
+- [The more dissimilar the school subjects, the more negative the cross-domain paths (far comparisons), with near comparisons much less negative and sometimes positive](dct-subject-dissimilarity-gradient-cross-paths.md) — possibly the same claim (merge candidate)

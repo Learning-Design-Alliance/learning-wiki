@@ -92,3 +92,4 @@ Table 2 moderator analysis (k = 14 data sets with similar math/science subjects)
 - [Dimensional comparisons: achievement–self-concept paths are positive in similar subjects but negative in dissimilar subjects](moller-2020-dimensional-comparisons-path-coefficients.md) — related
 - [Achievement shows positive within-domain and negative cross-domain effects on academic self-concept and value, replicating dimensional comparison theory](dimensional-comparison-achievement-self-concept-paths.md) — related
 - [Longitudinal dimensional comparison effects on elementary school students' ability self-concepts do not occur from Grades 2 to 4](no-longitudinal-dimensional-effects-elementary.md) — related
+- [The more dissimilar the school subjects, the more negative the cross-domain paths (far comparisons), with near comparisons much less negative and sometimes positive](dct-subject-dissimilarity-gradient-cross-paths.md) — related

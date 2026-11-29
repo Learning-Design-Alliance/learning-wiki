@@ -9,11 +9,11 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-11-29
 sources:
   - id: turkmen-2015
-    resource: "https://eric.ed.gov/?id=EJ1105340"
-    title: "Turkmen, H. & Buyukaltay, D. (2015). Which one is better? Jigsaw II versus Jigsaw IV on the subject of the building blocks of matter and atom. Journal of Education in Science, Environment and Health (JESEH), 1(2), 88-94. https://eric.ed.gov/?id=EJ1105340"
+    resource: "https://doi.org/10.21891/jeseh.43349"
+    title: "Turkmen, H. & Buyukaltay, D. (2015). Which one is better? Jigsaw II versus Jigsaw IV on the subject of the building blocks of matter and atom. Journal of Education in Science, Environment and Health (JESEH), 1(2), 88-94. https://eric.ed.gov/?id=EJ1105340. [doi:10.21891/jeseh.43349](https://doi.org/10.21891/jeseh.43349)"
     author: "Turkmen, H. & Buyukaltay, D."
     q: 2
     i: "?"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The control group taught with Jigsaw II showed a statistically significant increase from pre-test (mean 6.20) to post-test (mean 7.95). [→ Turkmen 2015](#turkmen-2015)
@@ -34,7 +34,7 @@ sources:
 
 ### Turkmen 2015
 
-Turkmen, H. & Buyukaltay, D. (2015). Which one is better? Jigsaw II versus Jigsaw IV on the subject of the building blocks of matter and atom. Journal of Education in Science, Environment and Health (JESEH), 1(2), 88-94. https://eric.ed.gov/?id=EJ1105340
+Turkmen, H. & Buyukaltay, D. (2015). Which one is better? Jigsaw II versus Jigsaw IV on the subject of the building blocks of matter and atom. Journal of Education in Science, Environment and Health (JESEH), 1(2), 88-94. https://eric.ed.gov/?id=EJ1105340. [doi:10.21891/jeseh.43349](https://doi.org/10.21891/jeseh.43349)
 
 `q2 · i?` · `causal · r1`
 

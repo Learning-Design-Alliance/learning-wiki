@@ -51,4 +51,4 @@ The researcher recommends that future studies focused on students with ASD use a
 -
 
 ## Key Sources
-- Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372
+- Delisio, L. A., Bukaty, C. A., & Taylor, M. (2018). Effects of a Graphic Organizer Intervention Package on the Mathematics Word Problem Solving Abilities of Students with Autism Spectrum Disorders. The Journal of Special Education Apprenticeship, 7(2). https://eric.ed.gov/?id=EJ1185372. [doi:10.58729/2167-3454.1069](https://doi.org/10.58729/2167-3454.1069)

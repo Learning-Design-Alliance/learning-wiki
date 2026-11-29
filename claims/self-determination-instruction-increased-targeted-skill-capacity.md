@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2004
-source_checked: 2026-10-20
 sources:
   - id: palmer-2004
     resource: "https://doi.org/10.1177/001440290407000403"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2004 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2004 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in both intervention groups showed significantly more capacity on the targeted skill compared to the alternating control group. [→ Palmer 2004](#palmer-2004)

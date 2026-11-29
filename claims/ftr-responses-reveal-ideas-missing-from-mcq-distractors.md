@@ -51,3 +51,4 @@ Distractor-mapping analysis of pre/post responses at University A: 93 students w
 - [Multiple-choice and free-text versions of FCI car-truck questions Q15 and Q16 produce similar patterns of student responses](fci-mc-free-text-similar-response-patterns-q15-q16.md) — a narrower finding that bears on this claim
 - [Post-instruction, students who improved on a free-text FCI item gave shorter, more concise answers, while students with persistent difficulties gave longer answers](ftr-word-count-tracks-understanding-nmq34.md) — related
 - [MCQ and FTR formats of the same item show similar IRT discrimination but different difficulty, and CTT and IRT disagree on which format is easier](irt-mcq-ftr-format-comparison-nmq25.md) — related
+- [The most frequent incorrect responses differ between open-ended and multiple-choice formats, with open-ended categories lacking equivalent FCI choices](incorrect-response-distribution-varies-by-format.md) — related

@@ -48,4 +48,4 @@ The article describes PBL as "a range of pedagogical approaches that encourage s
 -
 
 ## Key Sources
-- Ajai, J.T. & Imoko, I.I. (2015). Gender differences in mathematics achievement and retention scores: A case of problem-based learning method. International Journal of Research in Education and Science (IJRES), 1(1), 45-50. http://www.ijres.net
+- Ajai, J.T. & Imoko, I.I. (2015). Gender differences in mathematics achievement and retention scores: A case of problem-based learning method. International Journal of Research in Education and Science (IJRES), 1(1), 45-50. http://www.ijres.net. [doi:10.21890/ijres.76785](https://doi.org/10.21890/ijres.76785)

@@ -67,3 +67,4 @@ Supplementary GI/E analyses with n = 349 first graders using teacher-reported gr
 - [Achievement–competence self-concept relations are more pronounced than achievement–affect self-concept relations in elementary school](competence-affect-differential-achievement-relations.md) — related
 - [Only the mathematics grade–mathematics competence self-concept path differed significantly between first and fourth graders in supplementary analyses](grade1-vs-grade4-math-competence-path-difference.md) — related
 - [Achievement in a subject has strong positive paths to self-concept in the same subject (social comparison effects) in the classic I/E model meta-analysis](social-comparison-paths-corresponding-self-concept.md) — a broader claim this one bears on
+- [Dimensional comparison processes in subjective rankings and actual class marks are consistent with those found in academic self-concepts](dimensional-comparison-in-rankings-and-class-marks.md) — related

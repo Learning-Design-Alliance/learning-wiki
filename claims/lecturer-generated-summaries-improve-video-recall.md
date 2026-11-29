@@ -19,8 +19,8 @@ sources:
     kind: causal
     rigour: 1
   - id: fanguy-2017-2
-    resource: "http://www.irrodl.org/index.php/irrodl/article/view/3210"
-    title: "Fanguy, M., Costley, J., & Baldwin, M. (2017). Pinch Hitter: The Effectiveness of Content Summaries Delivered by a Guest Lecturer in Online Course Videos. International Review of Research in Open and Distributed Learning, 18(7). http://www.irrodl.org/index.php/irrodl/article/view/3210"
+    resource: "https://doi.org/10.19173/irrodl.v18i7.3208"
+    title: "Fanguy, M., Costley, J., & Baldwin, M. (2017). Pinch Hitter: The Effectiveness of Content Summaries Delivered by a Guest Lecturer in Online Course Videos. International Review of Research in Open and Distributed Learning, 18(7). http://www.irrodl.org/index.php/irrodl/article/view/3210. [doi:10.19173/irrodl.v18i7.3208](https://doi.org/10.19173/irrodl.v18i7.3208)"
     author: "Fanguy, M., Costley, J., & Baldwin, M."
     q: 3
     i: "?"
@@ -52,7 +52,7 @@ Quasi-experimental comparison of 118 graduate students across seven sections of 
 
 ### Fanguy 2017 (2)
 
-Fanguy, M., Costley, J., & Baldwin, M. (2017). Pinch Hitter: The Effectiveness of Content Summaries Delivered by a Guest Lecturer in Online Course Videos. International Review of Research in Open and Distributed Learning, 18(7). http://www.irrodl.org/index.php/irrodl/article/view/3210
+Fanguy, M., Costley, J., & Baldwin, M. (2017). Pinch Hitter: The Effectiveness of Content Summaries Delivered by a Guest Lecturer in Online Course Videos. International Review of Research in Open and Distributed Learning, 18(7). http://www.irrodl.org/index.php/irrodl/article/view/3210. [doi:10.19173/irrodl.v18i7.3208](https://doi.org/10.19173/irrodl.v18i7.3208)
 
 `q3 · i?` · `causal · r1`
 

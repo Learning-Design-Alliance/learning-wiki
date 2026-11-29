@@ -142,7 +142,7 @@ Value-added measures quantify a teacher's contribution to students' learning gai
 - McCaffrey, D. F. and Lockwood, J. R. (2011). Missing data in value-added modeling of teacher effects. The Annals of Applied Statistics, 5(2A), 773-797. https://doi.org/10.1214/10-AOAS405
 - George Leckie and Lucy Prior. (2021). A Comparison of Value-Added Models for School Accountability. https://www.compare-school-performance.service.gov.uk/
 - Gottfried, M. A. (2009). Excused Versus Unexcused: How Student Absences in Elementary School Affect Academic Achievement. Educational Evaluation and Policy Analysis, 31(4), 392-415. https://doi.org/10.3102/0162373709342467
-- Koedel, C., Mihaly, K., & Rockoff, J. E. (2015). Value-Added Modeling: A Review. Preprint, forthcoming at Economics of Education Review. https://eric.ed.gov/?q=Value-Added+Modeling+A+Review+Koedel
+- Koedel, C., Mihaly, K., & Rockoff, J. E. (2015). Value-Added Modeling: A Review. Preprint, forthcoming at Economics of Education Review. https://eric.ed.gov/?q=Value-Added+Modeling+A+Review+Koedel. [doi:10.1016/j.econedurev.2015.01.006](https://doi.org/10.1016/j.econedurev.2015.01.006)
 
 # Value-added measures of teacher effectiveness
 

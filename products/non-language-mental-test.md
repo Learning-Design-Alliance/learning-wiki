@@ -31,4 +31,4 @@ A group intelligence test developed by Pintner and colleagues for school childre
 
 ## Key Sources
 - Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall
-- Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych
+- Kelley, T. L. (1915). Report of the Twenty-fourth Annual Meeting of the American Psychological Association, Chicago, December 28-30, 1915. The Journal of Educational Psychology. https://www.jstor.org/journal/jeducpsych. [doi:10.1037/h0071776](https://doi.org/10.1037/h0071776)

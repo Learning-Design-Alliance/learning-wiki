@@ -20,8 +20,8 @@ sources:
     kind: associational
     rigour: 2
   - id: ingersoll-2001-2
-    resource: "https://eric.ed.gov/?q=Teacher+Turnover+and+Teacher+Shortages+Ingersoll"
-    title: "Ingersoll, R. M. (2001). Teacher Turnover and Teacher Shortages: An Organizational Analysis. American Educational Research Journal, 38(3), 499-534. https://eric.ed.gov/?q=Teacher+Turnover+and+Teacher+Shortages+Ingersoll"
+    resource: "https://doi.org/10.3102/00028312038003499"
+    title: "Ingersoll, R. M. (2001). Teacher Turnover and Teacher Shortages: An Organizational Analysis. American Educational Research Journal, 38(3), 499-534. https://eric.ed.gov/?q=Teacher+Turnover+and+Teacher+Shortages+Ingersoll. [doi:10.3102/00028312038003499](https://doi.org/10.3102/00028312038003499)"
     author: Ingersoll, R. M.
     q: 3
     i: "?"
@@ -53,7 +53,7 @@ Multilevel logistic regression (PROC GENMOD, N = 5643) of the 1991-1992 TFS link
 
 ### Ingersoll 2001 (2)
 
-Ingersoll, R. M. (2001). Teacher Turnover and Teacher Shortages: An Organizational Analysis. American Educational Research Journal, 38(3), 499-534. https://eric.ed.gov/?q=Teacher+Turnover+and+Teacher+Shortages+Ingersoll
+Ingersoll, R. M. (2001). Teacher Turnover and Teacher Shortages: An Organizational Analysis. American Educational Research Journal, 38(3), 499-534. https://eric.ed.gov/?q=Teacher+Turnover+and+Teacher+Shortages+Ingersoll. [doi:10.3102/00028312038003499](https://doi.org/10.3102/00028312038003499)
 
 `q3 · i?` · `associational · r2`
 

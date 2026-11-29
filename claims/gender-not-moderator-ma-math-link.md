@@ -53,3 +53,4 @@ Moderation analysis of gender (16 studies; 21 male and 21 female independent sam
 - Gender does not moderate the club participation–GPA relationship in math or science — related
 - [Gender moderation of the math anxiety–STEM outcome relations did not reach traditional significance, though effects were near threshold (d ≈ .28)](gender-moderation-anxiety-stem-nonsignificant.md) — possibly the same claim (merge candidate)
 - [The relationship between possible GAD and GPA is moderated by gender: anxious females have lower GPAs while males show no significant difference](gad-gpa-moderated-by-gender.md) — related
+- [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related

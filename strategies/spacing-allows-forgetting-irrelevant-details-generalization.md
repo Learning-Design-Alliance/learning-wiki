@@ -49,4 +49,4 @@ This strategy arranges multiple exemplars of a new word category across minutes,
 -
 
 ## Key Sources
-- Werchan, D. M., & Gómez, R. L. (2014). Wakefulness (Not Sleep) Promotes Generalization of Word Learning in 2.5-Year-Old Children. Child Development, 85(2), 429-436. https://www.jstor.org/stable/24031599
+- Werchan, D. M., & Gómez, R. L. (2014). Wakefulness (Not Sleep) Promotes Generalization of Word Learning in 2.5-Year-Old Children. Child Development, 85(2), 429-436. https://www.jstor.org/stable/24031599. [doi:10.1111/cdev.12149](https://doi.org/10.1111/cdev.12149)

@@ -19,8 +19,8 @@ sources:
     kind: review
     rigour: 2
   - id: macsuga-gage-2015-2
-    resource: "https://eric.ed.gov/?id=EJ1070193"
-    title: "MacSuga-Gage, A. S., & Simonsen, B. (2015). Examining the Effects of Teacher-Directed Opportunities to Respond on Student Outcomes: A Systematic Review of the Literature. Education and Treatment of Children, 38(2), 211-240. https://eric.ed.gov/?id=EJ1070193"
+    resource: "https://doi.org/10.1353/etc.2015.0009"
+    title: "MacSuga-Gage, A. S., & Simonsen, B. (2015). Examining the Effects of Teacher-Directed Opportunities to Respond on Student Outcomes: A Systematic Review of the Literature. Education and Treatment of Children, 38(2), 211-240. https://eric.ed.gov/?id=EJ1070193. [doi:10.1353/etc.2015.0009](https://doi.org/10.1353/etc.2015.0009)"
     author: "MacSuga-Gage, A. S., & Simonsen, B."
     q: 3
     i: "?"
@@ -52,7 +52,7 @@ Review synthesis of four response-card studies (Davis & O'Neill, 2004; Gardner e
 
 ### MacSuga-Gage 2015 (2)
 
-MacSuga-Gage, A. S., & Simonsen, B. (2015). Examining the Effects of Teacher-Directed Opportunities to Respond on Student Outcomes: A Systematic Review of the Literature. Education and Treatment of Children, 38(2), 211-240. https://eric.ed.gov/?id=EJ1070193
+MacSuga-Gage, A. S., & Simonsen, B. (2015). Examining the Effects of Teacher-Directed Opportunities to Respond on Student Outcomes: A Systematic Review of the Literature. Education and Treatment of Children, 38(2), 211-240. https://eric.ed.gov/?id=EJ1070193. [doi:10.1353/etc.2015.0009](https://doi.org/10.1353/etc.2015.0009)
 
 `q3 · i?` · `review · r2`
 

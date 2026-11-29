@@ -41,7 +41,7 @@ The brief organizes its inquiry around seasonal learning patterns: comparing how
 - Megan Kuhfeld, Dennis Condron, Douglas Downey. (2019). When does inequality grow? School, summer, and achievement gaps. NWEA Research. https://www.nwea.org/research/publication/when-does-inequality-grow-school-summer-and-achievement-gaps/
 <!-- merged 2026-10-10 from theories/seasonal-learning-analysis-framework-inequality-growth ("Seasonal learning analysis as a framework for locating when achievement inequalities grow"), misfiled as a theorie and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Megan Kuhfeld, James Soland. (2021). The learning curve: Revisiting within-year linear growth assumptions. Journal of Research on Educational Effectiveness, 14:1, 143-171.
-- Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott. (1996). The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review. Review of Educational Research. https://www.jstor.org/stable/1170523
+- Cooper, Harris, Nye, Barbara, Charlton, Kelly, Lindsay, James, and Greathouse, Scott. (1996). The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review. Review of Educational Research. https://www.jstor.org/stable/1170523. [doi:10.2307/1170523](https://doi.org/10.2307/1170523)
 
 # Seasonal learning analysis as a framework for locating when achievement inequalities grow
 

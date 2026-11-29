@@ -32,5 +32,5 @@ EIRT is described as "a special name given to models of multilevel, categorical 
 -
 
 ## Key Sources
-- Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/
+- Rhodes, K. T., Lukowski, S., Branum-Martin, L., Opfer, J., Geary, D. C., & Petrill, S. A. (2018). Individual Differences in Addition Strategy Choice: A Psychometric Evaluation. Journal of Educational Psychology. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11360214/. [doi:10.1037/edu0000294](https://doi.org/10.1037/edu0000294)
 - Stevenson, C. E. (2017). Role of Working Memory and Strategy-Use in Feedback Effects on children's Progression in Analogy Solving: an Explanatory Item Response Theory Account. Int J Artif Intell Educ 27:393–418. https://doi.org/10.1007/s40593-016-0129-5

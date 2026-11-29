@@ -57,4 +57,4 @@ The TROR treatment had students read each passage silently under time pressure, 
 -
 
 ## Key Sources
-- Shimono, T. R. (2018). L2 reading fluency progression using timed reading and repeated oral reading. Reading in a Foreign Language, 30(1). http://nflrc.hawaii.edu/rfl
+- Shimono, T. R. (2018). L2 reading fluency progression using timed reading and repeated oral reading. Reading in a Foreign Language, 30(1). http://nflrc.hawaii.edu/rfl. [doi:10.64152/10125/66743](https://doi.org/10.64152/10125/66743)

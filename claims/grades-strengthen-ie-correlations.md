@@ -48,3 +48,4 @@ Moderator meta-analysis coding achievement measures as teacher-assigned grades o
 - [Achievement measure type moderates comparison effects: grades yield stronger achievement-to-self-concept paths, standardized tests higher achievement correlations](grades-versus-tests-moderate-comparison-effects.md) — possibly the same claim (merge candidate)
 - [Type of achievement measure moderates the correlation only when laboratory measures are excluded; course-exam correlation drops to r = .04](achievement-measure-moderator-lab-exclusion.md) — related
 - [Dimensional comparisons: achievement–self-concept paths are positive in similar subjects but negative in dissimilar subjects](moller-2020-dimensional-comparisons-path-coefficients.md) — related
+- [Both positive matching-domain paths and negative non-matching-domain paths are larger for class marks based on classroom performance than for standardized test scores](class-marks-larger-paths-than-standardized-tests.md) — related

@@ -103,7 +103,7 @@ ASSISTments is a free web-based platform developed and operated by the ASSISTmen
 - Mingyu Feng, Jeremy Roschelle, Craig Mason, Ruchi Bhanot. (2016). Investigating Gender Differences on Homework in Middle School Mathematics. Proceedings of the 9th International Conference on Educational Data Mining, June 29-July 2, 2016, Raleigh, NC. https://educationaldatamining.org/edm2016/
 - Koedinger, K. R., McLaughlin, E. A., & Heffernan, N. T. (2010). A quasi-experimental evaluation of an on-line formative assessment and tutoring system. Journal of Educational Computing Research, 43(4), 489-510. https://doi.org/10.2190/EC.43.4.d
 - Pardos, Z. A., Baker, R. S., San Pedro, M., Gowda, S. M., & Gowda, S. M. (2014). Affective States and State Tests: Investigating How Affect and Engagement during the School Year Predict End-of-Year Learning Outcomes. Journal of Learning Analytics, 1(1), 107-128. https://doi.org/10.18608/jla.2014.11.6
-- Feng, M., Heffernan, N.T., & Koedinger, K.R. (2009). Addressing the Assessment Challenge with an Online System That Tutors as it Assesses. User Modeling and User-Adapted Interaction: The Journal of Personalization Research (UMUAI journal), 19(3), 243-266. http://www.doe.mass.edu/mcas/2002/results/summary.pdf
+- Feng, M., Heffernan, N.T., & Koedinger, K.R. (2009). Addressing the Assessment Challenge with an Online System That Tutors as it Assesses. User Modeling and User-Adapted Interaction: The Journal of Personalization Research (UMUAI journal), 19(3), 243-266. http://www.doe.mass.edu/mcas/2002/results/summary.pdf. [doi:10.1007/s11257-009-9063-7](https://doi.org/10.1007/s11257-009-9063-7)
 
 # ASSISTments/E-TRIALS: free A/B testing platform integrated with a K-12 math practice platform
 

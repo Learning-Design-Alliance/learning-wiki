@@ -35,4 +35,4 @@ A longitudinal dataset from 81 bilingual Puerto Rican-heritage Head Start childr
 -
 
 ## Key Sources
-- Davison, Megan Dunn; Hammer, Carol; Lawrence, Frank R. (2011). Associations between Preschool Language and First Grade Reading Outcomes in Bilingual Children. Journal of Communication Disorders. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3138808/
+- Davison, Megan Dunn; Hammer, Carol; Lawrence, Frank R. (2011). Associations between Preschool Language and First Grade Reading Outcomes in Bilingual Children. Journal of Communication Disorders. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3138808/. [doi:10.1016/j.jcomdis.2011.02.003](https://doi.org/10.1016/j.jcomdis.2011.02.003)

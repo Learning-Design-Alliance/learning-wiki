@@ -19,8 +19,8 @@ sources:
     kind: quant-synthesis
     rigour: 2
   - id: kim-2005-2
-    resource: "https://eric.ed.gov/?q=Can+Only+Intelligent+People+Be+Creative"
-    title: "Kim, K. H. (2005). Can Only Intelligent People Be Creative? A Meta-Analysis. The Journal of Secondary Gifted Education, XVI(2/3), 57-66. https://eric.ed.gov/?q=Can+Only+Intelligent+People+Be+Creative"
+    resource: "https://doi.org/10.4219/jsge-2005-473"
+    title: "Kim, K. H. (2005). Can Only Intelligent People Be Creative? A Meta-Analysis. The Journal of Secondary Gifted Education, XVI(2/3), 57-66. https://eric.ed.gov/?q=Can+Only+Intelligent+People+Be+Creative. [doi:10.4219/jsge-2005-473](https://doi.org/10.4219/jsge-2005-473)"
     author: Kim, K. H.
     q: 2
     i: "?"
@@ -52,7 +52,7 @@ Meta-analytic moderator analysis across 64 Guilford, 18 TTCT, and 319 Wallach-Ko
 
 ### Kim 2005 (2)
 
-Kim, K. H. (2005). Can Only Intelligent People Be Creative? A Meta-Analysis. The Journal of Secondary Gifted Education, XVI(2/3), 57-66. https://eric.ed.gov/?q=Can+Only+Intelligent+People+Be+Creative
+Kim, K. H. (2005). Can Only Intelligent People Be Creative? A Meta-Analysis. The Journal of Secondary Gifted Education, XVI(2/3), 57-66. https://eric.ed.gov/?q=Can+Only+Intelligent+People+Be+Creative. [doi:10.4219/jsge-2005-473](https://doi.org/10.4219/jsge-2005-473)
 
 `q2 · i?` · `quant-synthesis · r2`
 

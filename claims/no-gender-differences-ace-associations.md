@@ -72,3 +72,4 @@ Interactions between gender and each ACE operationalisation were tested in the m
 - [Intervention effects on academic performance were larger for boys than girls, with the only significant sex-stratified reading effect among DWBH boys](scim-sex-moderates-academic-effects.md) — reports the opposite
 - [Gender differences in grade mean and variability are already present in childhood and do not increase during adolescence](grade-gender-gap-present-in-childhood-not-adolescent-growth.md) — related
 - [Sex-stratified analysis did not point to different effects of ADHD polygenic scores between boys and girls](adhd-pgs-no-sex-difference-effects.md) — related
+- [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related

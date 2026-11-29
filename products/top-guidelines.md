@@ -29,4 +29,4 @@ The Transparency and Openness Promotion (TOP) Guidelines are a policy framework 
 - [Open Practices Disclosure form](open-practices-disclosure-form.md)
 
 ## Key Sources
-- Mellor, D. (2021). Improving norms in research culture to incentivize transparency and rigor. Educational Psychologist, 56(2). https://orcid.org/0000-0002-3125-5888
+- Mellor, D. (2021). Improving norms in research culture to incentivize transparency and rigor. Educational Psychologist, 56(2). https://orcid.org/0000-0002-3125-5888. [doi:10.1080/00461520.2021.1902329](https://doi.org/10.1080/00461520.2021.1902329)

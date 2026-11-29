@@ -70,3 +70,4 @@ Main effects in the same ANOVA: reminder, F(1,39) = 30.09, p < 0.001, η² = 0.2
 - [In Experiment 1, reminders speeded and interference slowed recognition response times, with reminder+interference faster than interference alone](exp1-reminder-speeds-recognition-rt.md) — related
 - [Remember/Know/Guess memory-state judgments show no reliable differences between digital-self and non-self agents](digital-self-no-rk-memory-differences.md) — related
 - [Amnesic patients show greater impairment on associative than item recognition, consistent with a selective recollection deficit](amnesics-associative-worse-than-item-recognition.md) — related
+- [For associative recognition, A' is significantly greater for remember responses than for overall recognition, indicating remember and know decisions are based on different information](associative-remember-a-prime-greater-recollection.md) — related

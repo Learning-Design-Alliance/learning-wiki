@@ -57,4 +57,4 @@ This strategy involves integrating intervention training on metacognitive strate
 -
 
 ## Key Sources
-- Teng, F. (2015). Assessing the Relationship between Vocabulary Learning Strategy Use and Vocabulary Knowledge. PASAA, 49, 39-64. https://eric.ed.gov/?id=EJ1077911
+- Teng, F. (2015). Assessing the Relationship between Vocabulary Learning Strategy Use and Vocabulary Knowledge. PASAA, 49, 39-64. https://eric.ed.gov/?id=EJ1077911. [doi:10.58837/chula.pasaa.49.1.2](https://doi.org/10.58837/chula.pasaa.49.1.2)

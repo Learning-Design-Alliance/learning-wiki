@@ -49,4 +49,4 @@ The author recommends that "the foreign language course books constitute in the 
 -
 
 ## Key Sources
-- Isiguzel, B. (2014). The blended learning environment on the foreign language learning process: A balance for motivation and achievement. Turkish Online Journal of Distance Education-TOJDE, 15(3), Article 10. https://eric.ed.gov/?id=EJ1043673
+- Isiguzel, B. (2014). The blended learning environment on the foreign language learning process: A balance for motivation and achievement. Turkish Online Journal of Distance Education-TOJDE, 15(3), Article 10. https://eric.ed.gov/?id=EJ1043673. [doi:10.17718/tojde.41051](https://doi.org/10.17718/tojde.41051)

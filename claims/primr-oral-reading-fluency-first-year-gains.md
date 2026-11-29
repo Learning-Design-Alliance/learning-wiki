@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-11-29
 sources:
   - id: stephanie-simmons-zuilkowski-benjamin-piper-2014
     resource: "https://doi.org/10.1016/j.ijedudev.2014.02.006"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2014 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-11-29 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` DID estimates showed statistically significant oral reading fluency impacts for grade 1 formal and nonformal schools and grade 2 nonformal schools in both languages, with the effect nonsignificant in grade 2 formal schools. [→ Stephanie Simmons Zuilkowski & Benjamin Piper 2014](#stephanie-simmons-zuilkowski-benjamin-piper-2014)

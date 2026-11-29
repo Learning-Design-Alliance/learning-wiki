@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 295 claims (204 show a difference, 62 mixed, 29 no difference) · 187 studies (70 associational, 56 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 1 quant-synthesis), `q1`–`q4` · 41 of 187 report an effect size · 292 claims rest on one study
+> **Evidence** · 296 claims (205 show a difference, 62 mixed, 29 no difference) · 188 studies (71 associational, 56 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 1 quant-synthesis), `q1`–`q4` · 41 of 188 report an effect size · 293 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -340,6 +340,7 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [Engaged concentration and frustration are both associated with positive learning outcomes](../claims/engaged-concentration-frustration-positive-outcomes.md) [+M] — learners who differ on it differ in outcomes
 - [Boredom and anxiety have negative reciprocal effects with math grades over time](../claims/boredom-anxiety-grades-negative-reciprocal.md) [+M] — learners who differ on it differ in outcomes
 - [Reciprocal emotion–achievement effects show developmental equilibrium, remaining stable across one-year intervals in elementary school](../claims/developmental-equilibrium-emotions-achievement.md) [+M] — learners who differ on it differ in outcomes
+- [A decline in task enjoyment across the test predicts earlier rapid-guessing onset; initial enjoyment is a weaker predictor](../claims/enjoyment-decline-predicts-rgb-onset.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

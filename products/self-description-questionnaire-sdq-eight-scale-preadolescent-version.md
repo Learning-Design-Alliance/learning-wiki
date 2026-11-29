@@ -28,4 +28,4 @@ Marsh's Self Description Questionnaire is an eight-scale self-report assessment 
 -
 
 ## Key Sources
-- Marsh, Herbert W. (1983). Relationships Among Dimensions of Self-attribution, Dimensions of Self-concept and Academic Achievements. https://eric.ed.gov/?id=ED243914
+- Marsh, Herbert W. (1983). Relationships Among Dimensions of Self-attribution, Dimensions of Self-concept and Academic Achievements. https://eric.ed.gov/?id=ED243914. [doi:10.1037/0022-0663.76.6.1291](https://doi.org/10.1037/0022-0663.76.6.1291)

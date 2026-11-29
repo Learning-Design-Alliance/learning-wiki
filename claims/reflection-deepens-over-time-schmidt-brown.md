@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2019
 sources:
   - id: loo-2019
-    resource: "https://eric.ed.gov/?id=EJ1271191"
-    title: "Loo, D. B., & Sulankey, A. K. (2019). A Qualitative Meta-Synthesis of Studies on Learner Reflections: Lessons for English Language Learner Reflection. rEFLections, 26(1), 58-75. https://eric.ed.gov/?id=EJ1271191"
+    resource: "https://doi.org/10.61508/refl.v26i1.199948"
+    title: "Loo, D. B., & Sulankey, A. K. (2019). A Qualitative Meta-Synthesis of Studies on Learner Reflections: Lessons for English Language Learner Reflection. rEFLections, 26(1), 58-75. https://eric.ed.gov/?id=EJ1271191. [doi:10.61508/refl.v26i1.199948](https://doi.org/10.61508/refl.v26i1.199948)"
     author: "Loo, D. B., & Sulankey, A. K."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Loo 2019
 
-Loo, D. B., & Sulankey, A. K. (2019). A Qualitative Meta-Synthesis of Studies on Learner Reflections: Lessons for English Language Learner Reflection. rEFLections, 26(1), 58-75. https://eric.ed.gov/?id=EJ1271191
+Loo, D. B., & Sulankey, A. K. (2019). A Qualitative Meta-Synthesis of Studies on Learner Reflections: Lessons for English Language Learner Reflection. rEFLections, 26(1), 58-75. https://eric.ed.gov/?id=EJ1271191. [doi:10.61508/refl.v26i1.199948](https://doi.org/10.61508/refl.v26i1.199948)
 
 `q2 · i?` · `review · r2`
 

@@ -47,4 +47,4 @@ Adapting the Dayton Regional STEM Center's Quality STEM Framework, the developer
 -
 
 ## Key Sources
-- Sibuma, B., Wunnava, S., John, M.-S., Anggoro, F., & Dubosarsky, M. (2018). The Impact of an Integrated Pre-K STEM Curriculum on Teachers' Engineering Content Knowledge, Self-Efficacy, and Teaching Practices. 2018 IEEE Integrated STEM Conference (ISEC). https://ieeexplore.ieee.org
+- Sibuma, B., Wunnava, S., John, M.-S., Anggoro, F., & Dubosarsky, M. (2018). The Impact of an Integrated Pre-K STEM Curriculum on Teachers' Engineering Content Knowledge, Self-Efficacy, and Teaching Practices. 2018 IEEE Integrated STEM Conference (ISEC). https://ieeexplore.ieee.org. [doi:10.1109/isecon.2018.8340489](https://doi.org/10.1109/isecon.2018.8340489)

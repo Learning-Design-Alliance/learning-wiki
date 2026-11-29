@@ -55,4 +55,4 @@ The article outlines a staged research agenda for measurement and incremental va
 -
 
 ## Key Sources
-- Srinivasan, H. (2026). Possibility Mindset: A Theory of Motivation Under Constraint, with Neurodivergence as a Revealing Interpretive Case. Preprint (v1) posted to PsyArXiv on January 18, 2026. https://osf.io/preprints/psyarxiv
+- Srinivasan, H. (2026). Possibility Mindset: A Theory of Motivation Under Constraint, with Neurodivergence as a Revealing Interpretive Case. Preprint (v1) posted to PsyArXiv on January 18, 2026. https://osf.io/preprints/psyarxiv. [doi:10.31234/osf.io/x7jru_v1](https://doi.org/10.31234/osf.io/x7jru_v1)

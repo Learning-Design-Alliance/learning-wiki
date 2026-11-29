@@ -56,7 +56,7 @@ A falsification test for teacher value-added models, introduced by Jesse Rothste
 - Dan Goldhaber, Duncan Dunbar Chaplin. (2015). Assessing the "Rothstein Falsification Test": Does It Really Show Teacher Value-Added Models Are Biased? Journal of Research on Educational Effectiveness, vol. 8, issue 1. https://www.mathematica.org/publications/assessingthe-rothstein-falsification-test-does-it-really-show-teacher-valueadded-models-are-biased
 <!-- merged 2026-10-10 from elements/rothstein-falsification-test-vam ("Rothstein falsification test for teacher value-added models"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Dan Goldhaber, Duncan Dunbar Chaplin. (2015). Assessing the "Rothstein Falsification Test": Does It Really Show Teacher Value-Added Models Are Biased? Journal of Research on Educational Effectiveness, vol. 8, issue 1. https://www.mathematica.org/publications/assessingthe-rothstein-falsification-test-does-it-really-show-teacher-valueadded-models-are-biased
-- Rothstein, Jesse. (2008). Teacher Quality in Educational Production: Tracking, Decay, and Student Achievement. NBER Working Paper No. 14442. http://www.nber.org/papers/w14442
+- Rothstein, Jesse. (2008). Teacher Quality in Educational Production: Tracking, Decay, and Student Achievement. NBER Working Paper No. 14442. http://www.nber.org/papers/w14442. [doi:10.3386/w14442](https://doi.org/10.3386/w14442)
 
 # Rothstein falsification test for teacher value-added models
 

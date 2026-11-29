@@ -75,3 +75,4 @@ An assertion in the disadvantages discussion of MC versus OE questions, offered 
 - [Incorrect information learned from a multiple-choice test is applied and reasoned with on conceptually related transfer questions](lures-transfer-erroneous-reasoning.md) — related
 - [Taking a multiple-choice test boosts performance on later tests compared with nontested control conditions, including with complex SAT II materials](mc-testing-boosts-later-performance.md) — related
 - [The authors argue extensive use of multiple-choice questions builds student confidence without understanding](mc-questions-foster-confidence-paradox.md) — related
+- [Distracter effectiveness in multiple-choice instruments may change over instruction, threatening the accuracy of pre/post comparisons](distracter-effectiveness-changes-over-instruction.md) — related

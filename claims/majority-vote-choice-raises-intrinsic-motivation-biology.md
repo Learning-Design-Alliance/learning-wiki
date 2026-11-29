@@ -9,11 +9,11 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-06
+source_checked: 2026-11-29
 sources:
   - id: meyer-2013
-    resource: "https://eric.ed.gov/?id=EJ1086332"
-    title: "Meyer, A., Meyer-Ahrens, I., & Wilde, M. (2013). The Beneficial Effects of Non-received Choice: A Study on Intrinsic Motivation in Biology Education. European Journal of Educational Research, 2(4), 185-190. https://eric.ed.gov/?id=EJ1086332"
+    resource: "https://doi.org/10.12973/eu-jer.2.4.185"
+    title: "Meyer, A., Meyer-Ahrens, I., & Wilde, M. (2013). The Beneficial Effects of Non-received Choice: A Study on Intrinsic Motivation in Biology Education. European Journal of Educational Research, 2(4), 185-190. https://eric.ed.gov/?id=EJ1086332. [doi:10.12973/eu-jer.2.4.185](https://doi.org/10.12973/eu-jer.2.4.185)"
     author: "Meyer, A., Meyer-Ahrens, I., & Wilde, M."
     q: 2
     i: "?"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Meyer 2013: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-03)
 
 ## Subclaims
@@ -35,7 +35,7 @@ sources:
 
 ### Meyer 2013
 
-Meyer, A., Meyer-Ahrens, I., & Wilde, M. (2013). The Beneficial Effects of Non-received Choice: A Study on Intrinsic Motivation in Biology Education. European Journal of Educational Research, 2(4), 185-190. https://eric.ed.gov/?id=EJ1086332
+Meyer, A., Meyer-Ahrens, I., & Wilde, M. (2013). The Beneficial Effects of Non-received Choice: A Study on Intrinsic Motivation in Biology Education. European Journal of Educational Research, 2(4), 185-190. https://eric.ed.gov/?id=EJ1086332. [doi:10.12973/eu-jer.2.4.185](https://doi.org/10.12973/eu-jer.2.4.185)
 
 `q2 · i?` · `causal · r1`
 

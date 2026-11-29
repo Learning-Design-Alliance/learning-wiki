@@ -49,3 +49,4 @@ Simulation result from applet 2, which thermalizes a dice system via microcanoni
 - [Introductory students widely apply an incorrect 'conservation of entropy' idea in spontaneous heat transfer, claiming the combined-system entropy does not change](conservation-of-entropy-spontaneous-heat-transfer.md) — related
 - [Students understand Boltzmann's microscopic meaning of entropy but not its relation to the Clausius definition or why entropy never decreases for an isolated system](entropy-boltzmann-clausius-link-obscure.md) — related
 - [Many introductory students are unaware that total entropy must increase in irreversible processes such as free expansion and gas mixing, while upper-level students succeed](unaware-total-entropy-increases-irreversible.md) — related
+- [A dice-throwing hierarchy with no General Factor passes Spearman's R and C' criteria, with mean corrected values of 1.04 and 1.01](dice-hierarchy-passes-spearman-criterion.md) — related

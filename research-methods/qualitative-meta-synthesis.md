@@ -31,4 +31,4 @@ The article's organizing approach is a qualitative meta-synthesis: rather than c
 
 ## Key Sources
 - Strobel, J., & van Barneveld, A. (2009). When is PBL More Effective? A Meta-synthesis of Meta-analyses Comparing PBL to Conventional Classrooms. Interdisciplinary Journal of Problem-Based Learning, 3(1). https://doi.org/10.7771/1541-5015.1046
-- Loo, D. B., & Sulankey, A. K. (2019). A Qualitative Meta-Synthesis of Studies on Learner Reflections: Lessons for English Language Learner Reflection. rEFLections, 26(1), 58-75. https://eric.ed.gov/?id=EJ1234567
+- Loo, D. B., & Sulankey, A. K. (2019). A Qualitative Meta-Synthesis of Studies on Learner Reflections: Lessons for English Language Learner Reflection. rEFLections, 26(1), 58-75. https://eric.ed.gov/?id=EJ1234567. [doi:10.61508/refl.v26i1.199948](https://doi.org/10.61508/refl.v26i1.199948)

@@ -28,4 +28,4 @@ A 44-item self-report mathematics-anxiety assessment developed by Sharma and San
 - [Scale for Early Mathematics Anxiety (SEMA)](scale-for-early-mathematics-anxiety-sema.md)
 
 ## Key Sources
-- Sharma, Y. (2016). Alleviating mathematics anxiety of elementary school students: A situated perspective. International Journal of Research in Education and Science (IJRES), 2(2), 509-517. https://www.ijres.net
+- Sharma, Y. (2016). Alleviating mathematics anxiety of elementary school students: A situated perspective. International Journal of Research in Education and Science (IJRES), 2(2), 509-517. https://www.ijres.net. [doi:10.21890/ijres.47008](https://doi.org/10.21890/ijres.47008)
