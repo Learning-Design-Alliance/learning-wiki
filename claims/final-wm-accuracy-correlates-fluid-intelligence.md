@@ -52,3 +52,6 @@ Correlational analysis in an experiment with 87 participants who completed matri
 - [Rate of change in working memory performance correlates with fluid intelligence independently of final accuracy](wm-rate-of-change-independent-gf-link.md) — related
 - [Fluid abilities (Gf) significantly predicted the rate of learning, whereas crystallized abilities (Gc) significantly predicted final learning performance in a one-week instructional process](gf-rate-gc-final-level-learning.md) — related
 - [Initial working memory accuracy shows no reliable relation with fluid intelligence](initial-wm-accuracy-no-gf-relation.md) — related
+- [The higher-order general factor g correlates perfectly or near-perfectly with the fluid reasoning factor Gf](g-gf-near-perfect-correlation.md) — related
+- [Neuropsychological double dissociations and fractionation evidence contradict interpreting g as a within-individual general cognitive ability](neuropsychological-dissociation-against-general-ability.md) — related
+- [Working memory capacity correlates strongly with fluid intelligence (r between .72 and .85 in meta-analyses) but less with g (r = .48)](wmc-fluid-reasoning-meta-analytic-correlation.md) — related

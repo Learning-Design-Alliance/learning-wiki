@@ -53,3 +53,4 @@ Second research lesson cycle of the chemistry learning study, taught to class 4B
 - [A student pair's iterative redesign raised their pendulum t'-score from 0.18 to 3.71, leading them to conclude the two amplitude measurements differed](pendulum-pair-t-score-progression.md) — related
 - [The redesigned ballistic-trajectory measuring g experiment let the instructor reliably get within 5% of the actual value of g and gave students three methods of measuring g to compare](ballistic-g-experiment-within-5-percent-three-methods.md) — related
 - [Correct answers increased across all lessons, with all but 3 lessons reaching over 80% correct post-camp](qcamp-knowledge-increase-all-lessons.md) — related
+- [Test-your-mettle feedback and revision raised middle school students' correct smart-tool choices from under 40% to over 80% after one cycle](test-your-mettle-feedback-improves-smart-tool-selection.md) — related

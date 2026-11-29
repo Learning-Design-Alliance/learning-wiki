@@ -56,3 +56,4 @@ The authors' interpretive analysis (type e) of the Episode 1 small-group discuss
 - [Articulating what does not make sense is a major part of resolving intuitive inconsistencies in physics](articulating-inconsistency-half-of-sensemaking.md) — related
 - [Scaffolded play in Quantum Odyssey enables learners to intuitively work with established QIS topics without prior mathematics or physics exposure](visual-intuition-without-mathematics-quantum-concepts.md) — related
 - [Tasks cuing students to extract physical implications from mathematical expressions facilitate generation and connection of ideas and seeking coherence between them](physical-interpretation-of-mathematics-facilitates-sensemaking.md) — related
+- [Being right is a better predictor than being confident of convincing peers in group discussion of intellective tasks](right-beats-confident-convincing-peers.md) — related

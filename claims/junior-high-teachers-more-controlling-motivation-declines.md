@@ -49,3 +49,4 @@ Classroom-level analyses from the transition longitudinal study reported via Mid
 - [Elementary classrooms score significantly higher on the PERTS academic mindset scale than middle school classrooms](elementary-classrooms-higher-perts-than-middle.md) — related
 - [Intrinsic academic motivation scores are lower in 7th- and 8th-grade junior high students than in 4th-grade elementary students](motivation-scores-lower-junior-high-than-4th-grade.md) — related
 - [Prevalence of decreased intrinsic academic motivation is approximately twice as high in junior high as in elementary students](motivation-decline-prevalence-doubles-junior-high.md) — related
+- [Many early adolescents experience a grade decline at the junior high transition that reflects changed grading practices rather than reduced learning](junior-high-grade-decline-grading-practices.md) — related

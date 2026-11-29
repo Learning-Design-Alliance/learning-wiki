@@ -69,3 +69,4 @@ Longer-run SD trend comparison reported in the Results section on changes in the
 - [Seasonal patterns of gap growth did not consistently replicate across datasets, subjects, grade levels, or measures of advantage](seasonal-gap-growth-patterns-not-replicable.md) — related
 - [Average summer learning losses differ substantially across three modern data sources, with large losses on NWEA tests but trivial losses on ECLS-K:2011 tests](summer-loss-nonreplication-average-losses.md) — related
 - [There is no agreement across tests on which subject is most prone to summer loss](summer-loss-subject-disagreement.md) — related
+- [Scale scores in the ECLS-K are not interval measures and their use exaggerated estimates of growing inequality relative to ability scores](scale-score-measurement-artifact-exaggerates-inequality-growth.md) — related

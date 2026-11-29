@@ -61,3 +61,4 @@ Overview claim attributed to PER work by McDermott and Hammer via the reference 
 - [The authors recommend teaching astrophysics as a discrete unit in the middle of a physics course, after groundwork in classical physics such as forces](astrophysics-taught-mid-course-springboard.md) — related
 - [Cascade conceptual change: remapping a readout can set off a connected series of resource changes, as in the truck–car collision activity](cascade-change-readout-remap-truck-car.md) — related
 - [Students transformed the linear-motion misconception that constant net force implies constant velocity into constant net torque implying constant angular velocity](constant-torque-constant-angular-velocity-misconception.md) — a narrower finding that bears on this claim
+- [Incompatible concepts show an opposing misconception pattern: robust, consistent, persistent, homogeneous and recapitulated](incompatible-concepts-opposing-misconception-pattern.md) — related

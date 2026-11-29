@@ -66,6 +66,8 @@ Interleaving works because it trains problem *identification* alongside problem 
 - [Scaffolded Difficulty Progression](scaffolded-difficulty-progression.md) — sequencing within a type, complementary to sequencing across types
 - [Include a small block of problems of a new skill at the start of an assignment, then interleave the rest](small-initial-block-then-interleave.md)
 - [Combine conflicting-document discussion, declarative source knowledge, and contrasting-case practice to train source evaluation](combine-conflict-discussion-declarative-knowledge-contrasting-cases.md)
+- [Interleave practice of highly similar task types that require different strategic responses, or sequence blocked instruction from simpler to more complex subskills, guided by cognitive task analysis](interleave-or-resequence-similar-task-types-strategy.md)
+- [Assess discrimination and strategy association separately with a two-test sequence to diagnose which skill interleaving improved](two-test-discrimination-association-assessment.md)
 
 ## Examples
 - **Rohrer's interleaved math workbooks** — Algebra and geometry problem sets rewritten so each page mixes previously taught problem types; delayed test scores roughly doubled relative to blocked versions of the same problems (https://sites.usf.edu/rohrer/).

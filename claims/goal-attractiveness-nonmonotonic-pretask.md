@@ -67,3 +67,5 @@ Solomon & Greenberg experiment (reported in Brehm et al 1983) gave the questionn
 - [Anticipatory cardiovascular arousal varies nonmonotonically with task difficulty, peaking at difficult-but-possible tasks](anticipatory-cardiovascular-arousal-nonmonotonic-difficulty.md) — related
 - [Cardiovascular arousal during performance is greater in hard than in easy or impossible conditions](arousal-during-performance-hard-condition.md) — related
 - [Subjective aversiveness of outcomes rises with difficulty only when potential motivation is high](aversive-appraisal-difficulty-expectancy-interaction.md) — related
+- [Anticipatory cardiovascular arousal varies nonmonotonically with task difficulty, rising for difficult tasks and falling when avoidance is impossible](anticipatory-cardiovascular-arousal-nonmonotonic-with-difficulty.md) — related
+- [Task difficulty raises goal attractiveness only in immediate anticipation of instrumental behavior, not after performance](goal-attractiveness-rises-only-in-anticipation-of-task.md) — possibly the same claim (merge candidate)

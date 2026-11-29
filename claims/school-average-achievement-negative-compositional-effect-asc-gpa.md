@@ -62,3 +62,4 @@ Doubly-latent multilevel SEM analysis of ELS:2002 data (N = 16,197 students, 751
 - [School-level academic achievement does not mediate the association between school-level parental education and school-level academic self-concept](school-achievement-not-mediator-school-asc.md) — related
 - [School-average achievement negatively affects academic self-concept (the BFLPE) in all 26 countries studied](bflpe-negative-school-average-achievement-26-countries.md) — related
 - [Class/school average achievement has a significant negative effect on student academic self-concept (BFLPE), pooled β = −0.28](bflpe-pooled-negative-effect-asc.md) — a broader claim this one bears on
+- [The BFLPE is stronger in countries whose educational systems are more stratified by achievement, especially for mathematics](bflpe-stronger-ability-stratified-systems-primary.md) — related

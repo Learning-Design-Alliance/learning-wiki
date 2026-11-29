@@ -49,3 +49,4 @@ Using the multilevel growth model on the ECLS-K ability scale, the article repor
 - [Academic convergence between preschool and informal-care groups occurs almost entirely in kindergarten and first grade](academic-convergence-concentrated-in-early-elementary.md) — related
 - [Children from low-income families enter kindergarten one full standard deviation (15 standard score points) behind higher-income peers in literacy and mathematics (ECLS-K, attributed to Zill & West, 2001)](ecls-kindergarten-literacy-math-gap-one-sd.md) — related
 - [Number-right scores distorted apparent gap growth in the ECLS-K](number-right-scores-distorted-ecls-k-gap-growth.md) — related
+- [Scale scores in the ECLS-K are not interval measures and their use exaggerated estimates of growing inequality relative to ability scores](scale-score-measurement-artifact-exaggerates-inequality-growth.md) — related

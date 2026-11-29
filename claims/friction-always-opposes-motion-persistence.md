@@ -70,3 +70,4 @@ A similar multiple-choice question was administered to 1200 students in the init
 - [Introductory students overlooked the similarity between isomorphic friction and tension problems: 28% correct on the friction problem versus 72% on the tension problem](isomorphic-friction-tension-overlooked-similarity.md) — related
 - [In a rolling pool-ball problem, 76% of students claimed higher friction lowers final speed, versus 43% on the isomorphic spinning-wheel problem](rolling-context-doubles-friction-opposes-speed-response.md) — related
 - [Giving both problems of a car-on-incline isomorphic problem pair did not improve performance on the friction problem](ipp-friction-car-incline-no-transfer.md) — related
+- [Incompatible concepts show an opposing misconception pattern: robust, consistent, persistent, homogeneous and recapitulated](incompatible-concepts-opposing-misconception-pattern.md) — a broader claim this one bears on

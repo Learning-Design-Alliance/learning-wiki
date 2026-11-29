@@ -56,3 +56,4 @@ Gaming detector (Baker & deCarvalho, 2008) run on Unit 6 log data. Student's t-t
 - [Personalizing algebra story problems to student interests improved accuracy on easy knowledge components within the tutoring unit](personalization-improves-easy-kc-accuracy-algebra-its.md) — related
 - [Adjusting algebra problem contexts to students' out-of-school interests was beneficial](personalizing-algebra-context-to-interests-beneficial.md) — related
 - [Prior research found context personalization to student interests associated with improved engagement, performance, and learning outcomes in algebra](walkington-interest-contextualization-engagement-performance.md) — a broader claim this one bears on
+- [Students' propensity to game the system is negatively associated with algebraic learning outcomes](gaming-propensity-negative-outcome-association.md) — related

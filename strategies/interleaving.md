@@ -65,6 +65,8 @@ Interleaving improves delayed test performance across mathematics, category lear
 - [Comparing cases](../elements/case-studies.md) — interleaving enacts comparison at the schedule level; explicit case comparison does it at the task level
 - [Include a small block of problems of a new skill at the start of an assignment, then interleave the rest](small-initial-block-then-interleave.md)
 - [Require repeated benchmark performance with spaced repetition to ensure reliable skill acquisition](repeated-benchmark-performance-spaced-repetition.md)
+- [Interleave practice of highly similar task types that require different strategic responses, or sequence blocked instruction from simpler to more complex subskills, guided by cognitive task analysis](interleave-or-resequence-similar-task-types-strategy.md)
+- [Assess discrimination and strategy association separately with a two-test sequence to diagnose which skill interleaving improved](two-test-discrimination-association-assessment.md)
 
 ## Examples
 - **Rohrer's math worksheets** — the "mixed" practice sets in Rohrer & Taylor (2007): volume problems for prisms, cylinders, cones, and spheres shuffled in one assignment, producing large gains on a delayed test despite worse practice performance.

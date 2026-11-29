@@ -47,3 +47,5 @@ Wright et al (1988b) manipulated expectancy of avoiding a reading-comprehension 
 ## Related Claims
 - [Goal attractiveness rises with task difficulty only before performance, peaking at difficult tasks](goal-attractiveness-nonmonotonic-pretask.md) — related
 - [Uncertainty in simulation was seen to increase cognitive load but was not always viewed as aversive, offering an opportunity to learn](uncertainty-cognitive-load-and-learning-opportunity.md) — related
+- [Anticipatory cardiovascular arousal varies nonmonotonically with task difficulty, rising for difficult tasks and falling when avoidance is impossible](anticipatory-cardiovascular-arousal-nonmonotonic-with-difficulty.md) — related
+- [Subjective aversiveness of an outcome depends on the interaction of task difficulty and expectancy of motive satisfaction (potential motivation)](difficulty-expectancy-interaction-subjective-aversiveness.md) — possibly the same claim (merge candidate)

@@ -51,3 +51,4 @@ Experiment 1 repeated-measures ANOVA on RTs showed a significant Session x Group
 - [Without reactivations, numeric fact memory deteriorates significantly between test and retest](control-group-numeric-memory-deterioration.md) — related
 - [Brief passive reactivations induce significant learning gains in numeric fact recall at retest 8 days after encoding](reactivations-induce-numeric-fact-learning-gains.md) — related
 - [Weekly brief reactivations during a 30-day retention interval reduce forgetting of numeric facts relative to controls](weekly-reactivations-reduce-long-term-forgetting.md) — related
+- [Accuracy rose significantly and reaction times accelerated significantly from pretest to retest across all three treatment conditions in one uncontrolled pre-post study](all-treatments-significant-gains.md) — related

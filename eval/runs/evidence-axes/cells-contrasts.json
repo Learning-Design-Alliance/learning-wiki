@@ -135270,5 +135270,317 @@
  "media-design\ttext-picture items\ttext-only items": {
   "label": "text-picture items vs text-only items",
   "treatment_is_a": true
+ },
+ "active-learning\tgreater interpersonal conflict during peer transaction\tlesser interpersonal conflict during peer transaction": {
+  "label": "greater interpersonal conflict during peer interaction vs lesser interpersonal conflict during peer interaction",
+  "treatment_is_a": true
+ },
+ "active-learning\tgroup discussion before transfer problems\tindividual problem solving before group discussion": {
+  "label": "group discussion before transfer problems vs individual problem solving before group discussion",
+  "treatment_is_a": true
+ },
+ "active-learning\tgroup transaction\tmultiple-choice test and no intervention": {
+  "label": "peer/group transaction vs multiple-choice testing with no intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer argumentation and hypothesis testing during the six-cards task\tindividual solving before peer interaction": {
+  "label": "peer argumentation and hypothesis testing during the task vs individual solving before peer interaction",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer group transaction\tmultiple-choice test and no intervention": {
+  "label": "peer/group transaction vs multiple-choice testing with no intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer interaction between wrong students with different conceptual bugs\tpeer interaction between wrong students with the same conceptual bug": {
+  "label": "peer interaction between students with different conceptual bugs vs peer interaction between students with the same conceptual bug",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer interaction between wrong students with different conceptual bugs\tright-wrong peer interaction": {
+  "label": "peer interaction between students with different conceptual bugs vs right-wrong peer interaction",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer transaction in groups of four\tmultiple-choice testing and no intervention": {
+  "label": "peer transaction in groups vs multiple-choice testing with no intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tsolving the reasoning task in groups of 3–5\tsolving the reasoning task individually": {
+  "label": "group problem solving vs individual problem solving",
+  "treatment_is_a": true
+ },
+ "active-learning\ttwo wrong students with different conceptual bugs interact\ttwo wrong students with the same conceptual bug": {
+  "label": "interaction between students with different conceptual bugs vs interaction between students with the same conceptual bug",
+  "treatment_is_a": true
+ },
+ "active-learning\tvideotaped peer group transaction\tmultiple-choice testing and no intervention combined": {
+  "label": "videotaped peer/group transaction vs multiple-choice testing with no intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\twrong students with different conceptual bugs interacting\twrong students with the same conceptual bug interacting": {
+  "label": "interaction between students with different conceptual bugs vs interaction between students with the same conceptual bug",
+  "treatment_is_a": true
+ },
+ "active-learning\twrong students with different conceptual bugs interacting\twrong-right pairs": {
+  "label": "interaction between students with different conceptual bugs vs right-wrong peer interaction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tincreased constraint on preferred classroom decision-making participation\tother patterns of actual versus preferred participation": {
+  "label": "more controlling vs more autonomy-supportive",
+  "treatment_is_a": true
+ },
+ "case-comparison\tanalyze contrasting cases a second time\tanalyze contrasting cases once, then hear the clarifying lecture": {
+  "label": "Repeated analysis of contrasting cases vs case analysis followed by clarifying lecture",
+  "treatment_is_a": true
+ },
+ "case-comparison\tanalyzing simplified data sets from classic memory experiments plus lecture\tsummarizing a textbook chapter plus lecture": {
+  "label": "Analyzing experimental data sets vs summarizing a textbook chapter",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tblocked fraction addition before multiplication\tinterleaved or blocked multiplication before addition": {
+  "label": "blocked addition-first vs multiplication-first/interleaved",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tblocked fraction multiplication followed by fraction addition\tblocked fraction addition followed by fraction multiplication": {
+  "label": "blocked addition-first vs blocked multiplication-first",
+  "treatment_is_a": false
+ },
+ "example-problem-sequencing\tblocked multiplication followed by addition practice\tblocked addition followed by multiplication practice": {
+  "label": "blocked addition-first vs blocked multiplication-first",
+  "treatment_is_a": false
+ },
+ "example-problem-sequencing\tprevalence-model sequence: scientific conceptions before cognitive conflict\tclassical-model sequence: cognitive conflict before scientific conceptions": {
+  "label": "scientific-conceptions-first vs cognitive-conflict-first",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tprevalence-model sequence: scientific conceptions before cognitive conflict\trepetition sequence: traditional-teaching video shown twice": {
+  "label": "prevalence-model sequence vs repetition sequence",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tAO lesson (experimental groups; E1 also received SL)\tIL followed by SL (control group)": {
+  "label": "advance-organizer lesson vs introductory/factual-information lesson",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tadvance organizer lesson with high-order classification rules\tintroductory lesson with detailed factual information": {
+  "label": "advance-organizer lesson vs introductory/factual-information lesson",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tadvance organizer lesson with high-order social studies concepts\tintroductory lesson with detailed factual information": {
+  "label": "advance-organizer lesson vs introductory/factual-information lesson",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tadvance organizer lessons with high-order classification rules\tintroductory lessons with detailed factual information": {
+  "label": "advance-organizer lesson vs introductory/factual-information lesson",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tadvance-organizer instruction\tprior additive-classification performance": {
+  "label": "advance-organizer instruction vs prior-performance baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tadvance-organizer lesson with high-order classification rules\tintroductory lesson and subsequent factual-information lesson": {
+  "label": "advance-organizer lesson vs introductory/factual-information lesson",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit memory instructions\timplicit memory instructions": {
+  "label": "explicit memory instructions vs implicit memory instructions",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstruction using only two-column borrowing examples\tinstruction including multi-column borrowing examples": {
+  "label": "multi-column borrowing examples vs two-column borrowing examples",
+  "treatment_is_a": false
+ },
+ "feedback-timing\tDelayed Condition\tImmediate Condition": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": false
+ },
+ "feedback-timing\tdelayed hints and feedback\timmediate hints and feedback": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": false
+ },
+ "feedback-timing\tpost-assignment hints and feedback (Delayed Condition)\ton-demand hints and immediate feedback (Immediate Condition)": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tTask A feedback: better than Task B\tno-feedback control": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tTask A feedback: less well than Task B\tno-feedback control": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tbetter feedback for Task B\tworse feedback for Task B": {
+  "label": "better vs worse feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tnegative math achievement feedback\tpositive math achievement feedback": {
+  "label": "positive vs negative feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tpositive math achievement feedback\tnegative math achievement feedback": {
+  "label": "positive vs negative feedback",
+  "treatment_is_a": true
+ },
+ "gamification\tDragonBox Algebra 12+ gamified CBLP\tImmediate hints and feedback CBLP": {
+  "label": "gamified vs non-gamified CBLP",
+  "treatment_is_a": true
+ },
+ "gamification\tFrom Here to There! gamified CBLP\tImmediate hints and feedback CBLP": {
+  "label": "gamified vs non-gamified CBLP",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified CBLPs\ttraditional CBLP": {
+  "label": "gamified vs non-gamified CBLP",
+  "treatment_is_a": true
+ },
+ "interleaving\tblocked study\tinterleaved study": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": false
+ },
+ "interleaving\tblocked study of low-similarity categories\tinterleaved study of low-similarity categories": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": false
+ },
+ "interleaving\tinterleaved artist examples\tblocked artist examples": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved categories with simultaneous display\tblocked categories with simultaneous display": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved fraction addition and multiplication practice\tblocked addition followed by multiplication practice": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved fraction addition and multiplication practice\tblocked addition-then-multiplication practice": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved fraction addition and multiplication practice\tblocked fraction addition followed by fraction multiplication": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved fraction addition and multiplication practice\tblocked fraction addition followed by multiplication practice": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved fraction addition and multiplication practice\tblocked fraction practice": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved fraction addition and multiplication practice\tblocked practice, combining addition-to-multiplication and multiplication-to-addition orders": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved mathematics practice\tblocked mathematics practice": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved paintings with spacing controlled\tblocked-spaced paintings": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of problem kind A\tblocked practice of problem kind A": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of problem kind B\tblocked practice of problem kind B": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of problem kind C\tblocked practice of problem kind C": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of problem kind D\tblocked practice of problem kind D": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved study of high-similarity categories\tblocked study of high-similarity categories": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tpaintings interleaved by artist\tpaintings blocked by artist": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "learner-difference\tA1-coded tests\tother A-coded tests": {
+  "label": "A1-coded tests vs other A-coded tests",
+  "treatment_is_a": true
+ },
+ "learner-difference\tACE among students with higher behavioural engagement\tACE among students with lower behavioural engagement": {
+  "label": "Higher behavioural engagement vs lower behavioural engagement",
+  "treatment_is_a": true
+ },
+ "learner-difference\tACE among students with higher emotional engagement\tACE among students with lower emotional engagement": {
+  "label": "Higher emotional engagement vs lower emotional engagement",
+  "treatment_is_a": true
+ },
+ "learner-difference\tACE among students with higher intrinsic motivation to experience stimulation\tACE among students with lower intrinsic motivation to experience stimulation": {
+  "label": "Higher intrinsic motivation to experience stimulation vs lower intrinsic motivation to experience stimulation",
+  "treatment_is_a": true
+ },
+ "learner-difference\tACSP adaptive hints with explanations\tACSP adaptive hints without explanations": {
+  "label": "Adaptive hints with explanations vs adaptive hints without explanations",
+  "treatment_is_a": true
+ },
+ "learner-difference\tACSP hints with explanations\tACSP hints without explanations": {
+  "label": "Hints with explanations vs hints without explanations",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD\tno ADHD": {
+  "label": "ADHD vs no ADHD",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD group\tnon-ADHD group": {
+  "label": "ADHD vs no ADHD",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD plus depression, anxiety, and risky alcohol symptoms\tADHD symptoms alone": {
+  "label": "ADHD with depression, anxiety, and risky alcohol-use symptoms vs ADHD symptoms alone",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD symptoms\tADHD + ODD symptoms": {
+  "label": "ADHD symptoms vs ADHD plus ODD symptoms",
+  "treatment_is_a": false
+ },
+ "learner-difference\tADHD symptoms\tcontrols without ADHD or ODD symptoms": {
+  "label": "ADHD symptoms vs no ADHD or ODD symptoms",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD symptoms\tlower ADHD symptoms": {
+  "label": "Higher ADHD symptoms vs lower ADHD symptoms",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD symptoms combined with depression, anxiety, and risky alcohol-use symptoms\tADHD symptoms alone": {
+  "label": "ADHD with depression, anxiety, and risky alcohol-use symptoms vs ADHD symptoms alone",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD symptoms plus depression, anxiety, and risky alcohol-use symptoms\tADHD symptoms alone": {
+  "label": "ADHD with depression, anxiety, and risky alcohol-use symptoms vs ADHD symptoms alone",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD with medication\tADHD without medication": {
+  "label": "ADHD with medication vs ADHD without medication",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD with methylphenidate\tADHD without medication": {
+  "label": "ADHD with methylphenidate vs ADHD without medication",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD-Combined Type\tADHD-Predominantly Inattentive Type": {
+  "label": "ADHD-Combined Type vs ADHD-Predominantly Inattentive Type",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD-Combined Type children\tcontrol children": {
+  "label": "ADHD-Combined Type vs control children",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD-by-school-sociodemographic interaction terms\tschool sociodemographic measures without ADHD interaction terms": {
+  "label": "ADHD-by-school-sociodemographic interaction terms vs school sociodemographic measures without ADHD interaction terms",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD + ODD symptoms\tcontrols without ADHD or ODD symptoms": {
+  "label": "ADHD plus ODD symptoms vs no ADHD or ODD symptoms",
+  "treatment_is_a": true
  }
 }

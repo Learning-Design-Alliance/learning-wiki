@@ -49,3 +49,4 @@ Correlational analysis linking digit-span performance to clause structure and ut
 - [Better-educated adults scored higher on WAIS vocabulary, produced longer utterances, and used more right-branching clauses](education-linked-longer-utterances-right-branching.md) — related
 - [Working-memory capacity correlates positively with accuracy on all four sentence-production conditions](wm-positively-correlated-all-production-conditions.md) — related
 - [Judges found statements from elderly adults more interesting and clearer than those from young adults, suggesting a trade-off between syntactic complexity and clear, interesting prose](elderly-statements-judged-clearer-more-interesting.md) — related
+- [More complex cognitive tests load higher on g than less complex tests](test-complexity-g-loadings.md) — related

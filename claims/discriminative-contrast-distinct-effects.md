@@ -57,3 +57,4 @@ The authors' narrative review of the spacing and interleaving literatures report
 - [Interleaving is more effective for materials with a low degree of discriminability](interleaving-effectiveness-low-discriminability.md) — a narrower finding that bears on this claim
 - [All 48 reviewed spacing studies obtained the spacing effect using rest-from-deliberate-learning periods](spacing-effect-requires-rest-from-deliberate-learning.md) — related
 - [Interleaving—presenting different concepts in alternation rather than repeating the same concept—improves students' discrimination among similar concepts, terms, and principles](interleaving-improves-discrimination-similar-concepts.md) — a narrower finding that bears on this claim
+- [The interleaving effect persists when spacing is controlled, indicating it is not merely a spacing effect](interleaving-effect-persists-when-spacing-controlled.md) — related

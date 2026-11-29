@@ -1,0 +1,51 @@
+---
+type: claim
+title: Simultaneous presentation eliminates the blocking advantage for low-similarity categories while preserving the interleaving advantage for high-similarity categories
+description: Simultaneous presentation eliminates the blocking advantage for low-similarity categories while preserving the interleaving advantage for high-similarity categories
+id: simultaneous-presentation-eliminates-blocking-advantage-low-similarity
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-11-29
+evidence_strength: moderate
+newest_evidence: 2014
+sources:
+  - id: carvalho-2014
+    resource: "https://doi.org/10.3758/s13421-013-0371-0"
+    title: "Carvalho, P. F., & Goldstone, R. L. (2014). Putting category learning in order: Category structure and temporal arrangement affect the benefit of interleaved over blocked study. Memory & Cognition, 42, 481–495. https://doi.org/10.3758/s13421-013-0371-0"
+    author: "Carvalho, P. F., & Goldstone, R. L."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Simultaneous presentation eliminates the blocking advantage for low-similarity categories while preserving the interleaving advantage for high-similarity categories
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` In Experiment 2, with simultaneous presentation of the previous categorized item, interleaved study was better for high-similarity categories but no schedule difference emerged for low-similarity categories. [→ Carvalho 2014](#carvalho-2014)
+
+## Evidence
+
+### Carvalho 2014
+
+Carvalho, P. F., & Goldstone, R. L. (2014). Putting category learning in order: Category structure and temporal arrangement affect the benefit of interleaved over blocked study. Memory & Cognition, 42, 481–495. https://doi.org/10.3758/s13421-013-0371-0
+
+`q3 · i?` · `causal · r2`
+
+Experiment 2 with 118 undergraduates (23 excluded) used simultaneous display of the previously categorized item. The schedule-by-structure interaction was significant, "F(1, 92) = 14.55, MSE = .053, p = .0002", with interleaving better only for high-similarity categories.
+
+> "the schedule of presentation seems to have an effect only for high-similarity categories, F(1, 92) = 14.55, MSE = .053, p = .0002"
+
+## Discussion
+
+
+## Related Claims
+- [Blocking yields better study-phase categorization performance than interleaving regardless of category structure](blocking-better-study-phase-performance.md) — related
+- [Interleaved study yields better generalization for high-similarity categories, whereas blocked study yields better generalization for low-similarity categories in successive presentation](category-structure-moderates-interleaving-benefit.md) — related
+- [Direct comparison shows blocked study beats interleaved study for low-similarity categories under both successive and simultaneous presentation](blocked-beats-interleaved-low-similarity-both-modes.md) — reports the opposite
+- [Simultaneous presentation improves interleaved-study generalization for low-similarity categories relative to successive presentation](simultaneous-improves-interleaved-low-similarity.md) — related

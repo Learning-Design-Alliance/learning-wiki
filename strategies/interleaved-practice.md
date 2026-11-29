@@ -64,6 +64,7 @@ Interleaving trades short-term performance for long-term retention and transfer:
 - Retrieval practice — interleaved sets work best when items are solved from memory rather than by rereading notes
 - Comparing contrasting cases — interleaving enacts the same discrimination mechanism at the level of practice scheduling
 - [Include a small block of problems of a new skill at the start of an assignment, then interleave the rest](small-initial-block-then-interleave.md)
+- [Interleave practice of highly similar task types that require different strategic responses, or sequence blocked instruction from simpler to more complex subskills, guided by cognitive task analysis](interleave-or-resequence-similar-task-types-strategy.md)
 
 ## Examples
 - **Rohrer, Dedrick, and Stershic (2015)** — In real mathematics classrooms, worksheets that interleaved graphing, volume, and slope problems produced dramatically better delayed test scores (about 80% vs. 64%) than blocked worksheets with identical problems.

@@ -74,3 +74,4 @@ Secondary analysis at the 30-day delay showed significant interleaving benefits 
 - [In Experiment 2, the interleaving benefit on actual test outcomes was not statistically significant, unlike in Experiment 1](interleaving-outcome-benefit-nonsignificant-exp2.md) — related
 - [Mostly interleaved mathematics practice outscored mostly blocked practice on an unannounced delayed test in a large cluster randomized classroom trial](interleaved-practice-beats-blocked-delayed-test-rohrer-2019.md) — a broader claim this one bears on
 - [Classroom mathematics practice benefits from spacing and interleaving, and interleaving's benefits can go beyond the spacing it creates](spacing-interleaving-benefits-real-world-mathematics.md) — related
+- [The interleaving benefit appeared for each of the four problem kinds, with larger effect sizes for kinds introduced later in the practice phase](interleaving-benefit-all-four-problem-kinds-later-larger.md) — related

@@ -56,3 +56,4 @@ The research brief describes its own evidence base: an analysis of 2M students a
 - [Seasonal comparisons can test whether schooling exacerbates, reduces, or reproduces overall skill inequality](seasonal-comparisons-test-schooling-inequality-mechanism.md) — related
 - [Non-linear within-year growth has implications for extending the school year, summer learning loss, and racial/ethnic achievement gaps](nonlinear-growth-implications-school-year-summer-gaps.md) — related
 - [Black–White achievement gaps widen during the school year in both rural and nonrural schools](black-white-gaps-widen-during-school-year-rural-and-nonrural.md) — related
+- [Racial/ethnic score gaps are present at the start of kindergarten and mostly shrink over the next two to three years, with inconsistent seasonality](racial-ethnic-gaps-shrink-mostly-after-kindergarten.md) — related

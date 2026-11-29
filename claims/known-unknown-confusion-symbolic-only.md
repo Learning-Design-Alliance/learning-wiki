@@ -61,3 +61,4 @@ Interview analysis: three students solving the symbolic Tortoise and Hare proble
 - [The assessment task using symbolic variables (Ferris wheel) failed to elicit the expected evidence, unlike the six tasks with numerical quantities](symbolic-variables-task-failed-to-elicited-evidence.md) — related
 - [Declaring unknown physical quantities as symbolic variables in Sage promotes development of metacognitive skills](sage-symbolic-variables-metacognition.md) — related
 - [Some students reported frustration and confusion with ChatGPT due to misinterpreted input, unfamiliar equation formats, and skipped solution steps](student-frustrations-with-chatgpt.md) — related
+- [Problem type relates to gaming rates: 'check all that apply' and multiple-choice problems elicited more gaming than numeric-answer problems](problem-type-gaming-rates.md) — related

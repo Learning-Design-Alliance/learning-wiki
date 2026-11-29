@@ -87,3 +87,4 @@ The effect is dependent on receiving immediate, non-punitive, and clear correcti
 - [Feedback played little, if any, role in brain-activity modulation after the first successful retrieval](feedback-little-role-after-first-successful-retrieval.md) — related
 - [Without feedback, participants are most wrong precisely when most confident; feedback restores confidence calibration](feedback-calibrates-confidence-ai-detection.md) — related
 - [N-coding groups were more confident of their wrong answers after instruction than the control group (p=0.016)](increased-wrong-answer-confidence-interactive-engagement.md) — related
+- [Higher-confidence errors are more likely to reappear among retest responses, consistent with confidence reflecting memory strength](high-confidence-errors-stronger-in-memory.md) — related

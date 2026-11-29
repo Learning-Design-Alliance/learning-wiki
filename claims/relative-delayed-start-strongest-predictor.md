@@ -51,3 +51,4 @@ Regression analysis predicting standardized teacher-assigned year-end math score
 - [Classroom-relativized delayed start shows stronger predictive power and model fit than raw minutes, especially for ELA outcomes](relative-delayed-start-stronger-fit.md) — related
 - [Session-level time-based measures of classwork engagement show moderate-to-high month-to-month reliability, comparable to or exceeding gaming tendency](session-level-measures-moderate-high-reliability.md) — related
 - [Early starters (<5 min delay) show greater outcome growth while chronic delayers (>13 min) show negative trends relative to regular starters](early-starter-chronic-delayer-subgroups.md) — related
+- [Lower-performing students gamed more: lower state test scores predicted gaming, and math anxiety showed a nonlinear negative association](predictors-of-gaming-propensity.md) — related

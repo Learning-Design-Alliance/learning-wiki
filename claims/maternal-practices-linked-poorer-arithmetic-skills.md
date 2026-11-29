@@ -52,3 +52,5 @@ Pearson correlation between mothers' and children's variables (Table 3) in the s
 - [Maternal help in Grade 2 negatively predicts children's task persistence in Grade 3, with no prediction from Grade 3 to Grade 4](maternal-help-predicts-lower-task-persistence.md) — related
 - [Maternal monitoring does not predict children's task persistence at any measurement point](monitoring-no-effect-task-persistence.md) — related
 - [Both mothers' and fathers' tested math skills significantly predict children's arithmetic fluency in Grade 1, and fathers' skills remain a significant predictor of Grade 2 arithmetic fluency](parental-math-skills-predict-child-arithmetic-fluency.md) — related
+- [Parental homework help showed a small negative effect on children’s subsequent reading and math development, while monitoring was unrelated to skill development](homework-help-small-negative-effect-reading-math-development.md) — related
+- [Children’s poorer beginning-of-grade math performance predicts more parental monitoring and help with homework](poor-math-performance-predicts-parental-monitoring-help.md) — related

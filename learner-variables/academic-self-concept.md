@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 215 claims (149 show a difference, 49 mixed, 17 no difference) · 116 studies (60 associational, 30 causal, 12 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 30 of 116 report an effect size · 212 claims rest on one study
+> **Evidence** · 219 claims (153 show a difference, 49 mixed, 17 no difference) · 118 studies (61 associational, 30 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 32 of 118 report an effect size · 216 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -253,6 +253,10 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [Class/school average achievement has a significant negative effect on student academic self-concept (BFLPE), pooled β = −0.28](../claims/bflpe-pooled-negative-effect-asc.md) [+M] — measured as an outcome of the instruction studied
 - [Student age significantly moderates the BFLPE, which is strongest in high school (β = −0.32) and weakest in primary school (β = −0.21)](../claims/bflpe-moderated-by-student-age.md) [~M] — measured as an outcome of the instruction studied
 - [Student location significantly moderates the BFLPE, which is strongest in Asia (β = −0.35) and weakest in North America (β = −0.20)](../claims/bflpe-moderated-by-student-location.md) [~M] — measured as an outcome of the instruction studied
+- [Class-average achievement has negative BFLPE effects on matching-domain self-concepts of fourth-graders, strong for mathematics and smaller for reading and science](../claims/bflpe-negative-primary-math-stronger-reading-science.md) [+W] — measured as an outcome of the instruction studied
+- [Experimental achievement feedback in one domain causally lowers self-concept in the other domain](../claims/experimental-cross-domain-feedback-contrast.md) [+M] — measured as an outcome of the instruction studied
+- [Meta-analytic path analysis supports the I/E model: achievement positively predicts same-domain self-concept and negatively predicts cross-domain self-concept](../claims/ie-model-meta-analytic-cross-paths-negative.md) [+M] — measured as an outcome of the instruction studied
+- [The BFLPE is stronger in countries whose educational systems are more stratified by achievement, especially for mathematics](../claims/bflpe-stronger-ability-stratified-systems-primary.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

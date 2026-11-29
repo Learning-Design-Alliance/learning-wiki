@@ -342,7 +342,7 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).
 - **Social Skills Rating System (SSRS)** (Gresham & Elliott, 2008): parent, teacher and student forms rating social behaviours such as cooperation, assertion, self-control and empathy, for elementary and secondary students.
 - **Interpersonal Communication Competence Scale** (Rubin & Martin, 1994): self-report of empathy, expressiveness, supportiveness and related interpersonal skills.
-- **Sense of Social and Academic Fit** (Walton & Cohen, 2007): self-report of how socially and academically a student feels they belong.
+- **Sense of Social and Academic Fit** ([Walton & Cohen, 2007](https://doi.org/10.1037/0022-3514.92.1.82)): self-report of how socially and academically a student feels they belong.
 - **Assessment of Quality of Life** (Richardson et al., 2014): self-report questionnaire used to gauge adults' social awareness and sense of belonging.
 
 ## Related Learner Variables

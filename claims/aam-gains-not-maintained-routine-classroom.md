@@ -51,3 +51,4 @@ Structured classroom observation conducted over four weeks between post-test and
 - [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](explicit-communicative-pronunciation-instruction-works.md) — a broader claim this one bears on
 - [The Audio Articulation Method significantly improved Turkish EFL learners' pronunciation of inter-dental fricatives from pre-test to post-test](aam-improves-interdental-fricative-pronunciation-posttest.md) — related
 - [Pronunciation scores rose from pre-test to delayed post-test four weeks after Audio Articulation Method instruction, in one single-group pre-post study](aam-gains-persist-delayed-posttest.md) — related
+- [Bugs regress after remediation: 60% of students reverted to buggy procedures about four weeks later despite thorough remediation](bug-regression-after-remediation.md) — a narrower finding that bears on this claim

@@ -72,3 +72,4 @@ Narrative review of interval-event studies: Landauer and Ainslie's practice-exam
 - [Grades and standardized test scores strongly predict retention test performance but have trivial effects on the rate of performance decline over decades](grades-sat-predict-level-not-decline-rate.md) — related
 - [Performance of student and adult control groups on individual items are the best predictors of that item's loss over the retention interval](item-loss-predicted-control-group-performance.md) — related
 - [Naturalistic retention shows no statistically significant difference in decline between recall and recognition test formats](recall-recognition-equal-decline-naturalistic.md) — related
+- [Adjusted retention functions for Spanish decline exponentially for the first 3–6 years, then remain stable for decades before a final decline](spanish-retention-curve-exponential-then-stable.md) — a narrower finding that bears on this claim

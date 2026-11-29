@@ -58,3 +58,5 @@ Analysis of fall-to-spring growth for 840,000 K–8 students in 8,800 public sch
 - [The seasonal analysis of racial/ethnic disparities spans kindergarten through eighth grade](seasonal-disparities-analysis-span-kindergarten-eighth-grade.md) — related
 - [A seasonal analysis of roughly 2 million students examines racial/ethnic disparities in learning from kindergarten through eighth grade](seasonal-analysis-2m-students-racial-ethnic-disparities-k-8.md) — related
 - [In 2021 Georgia math achievement rates showed marked disparities, with White students and non-disadvantaged students substantially outscoring Black and economically disadvantaged students](georgia-2021-math-demographic-disparities.md) — related
+- [Racial/ethnic score gaps are present at the start of kindergarten and mostly shrink over the next two to three years, with inconsistent seasonality](racial-ethnic-gaps-shrink-mostly-after-kindergarten.md) — reports the opposite
+- [SES gaps in reading and math are present at the start of kindergarten and shrink during the school years rather than growing](ses-gaps-shrink-during-school-years.md) — related

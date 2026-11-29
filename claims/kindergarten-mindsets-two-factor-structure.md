@@ -74,3 +74,4 @@ Confirmatory factor analysis comparing a two-factor model against a unidimension
 - [Kindergarteners who believe traits are malleable show better classroom behavioral self-regulation than children with a stable trait belief](malleable-trait-beliefs-better-cbsr-kindergarten.md) — related
 - [Task goals can be separated from learning goals and normative performance goals, each with approach and avoidance components.](task-goals-separable-from-learning-and-normative-goals.md) — related
 - Acceptance of individual and collective cheating form two distinct factors in students' responses — related
+- [Task, performance-approach, and performance-avoid goal scales factor as three distinct factors among sixth-grade math students](three-achievement-goal-scales-factor-separately-middle-school.md) — related

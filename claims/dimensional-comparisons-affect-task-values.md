@@ -85,3 +85,4 @@ The review's summary of studies including mediation findings (Gniewosz et al., 2
 - [Achievement in mathematics and German shows positive within-domain effects and smaller negative marginal cross-domain effects on academic self-concept](ie-replication-contrast-math-german.md) — related
 - [Cross-sectional dimensional effects of math grades on German self-concepts exist, but not of German grades on math self-concepts](cross-sectional-dimensional-effects-asymmetric.md) — related
 - [Achievement gains in one subject raise self-concept in the same subject but usually do not affect self-concept in another subject](temporal-comparisons-no-cross-subject-side-effects.md) — related
+- [Dimensional comparison effects include a decrease in the weaker domain, distinguishing them from compensatory self-enhancement](dimensional-comparison-not-compensatory-self-enhancement.md) — related

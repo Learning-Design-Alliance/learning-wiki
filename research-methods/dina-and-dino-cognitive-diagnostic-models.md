@@ -26,6 +26,7 @@ The article identifies the DINA model and the DINO model as "two typical theoret
 ## Accounts
 <!-- How each source describes or uses the method -->
 - **DINA and DINO models as typical theoretical diagnostic classification models**: The article identifies the DINA model and the DINO model as "two typical theoretical diagnostic classification models". Each TDCM makes different assumptions about the relationship between a student's response pattern and attribute profile. In this article they serve as the theoretical models combined with ANNs in the semi-supervised framework. (Kang Xue (2021))
+- **The DINA model is a cognitive diagnosis model that assesses the presence or absence of multiple fine-grained skills using a conjunctive, stochastic decision rule.**: The DINA model represents examinee skills as a vector of binary latent variables and uses a Q-matrix to identify the skills required for each item. A correct response requires the presence of all prescribed skills for the item, with noise introduced by slip and guessing parameters. The model is parsimonious, requiring only two parameters per item regardless of the number of attributes, and has been shown to provide good model fit. (Jimmy de la Torre (2009))
 
 ### Claims
 - [A semi-supervised ANN method combining DINA and DINO achieves appreciated classification performance across test conditions, especially when diagnostic quality is not high or the Q-matrix contains misspecified elements](../claims/semi-supervised-ann-cdm-robust-classification.md) [+W]
@@ -36,8 +37,8 @@ The article identifies the DINA model and the DINO model as "two typical theoret
 
 ## Key Sources
 - Kang Xue, Laine Bradshaw. (2021). A semi-supervised learning-based diagnostic classification method using artificial neural networks. Frontiers in Psychology, 11, 3992. https://www.frontiersin.org/journals/psychology
-
 <!-- merged 2026-10-10 from elements/dina-dino-tdcm-element ("DINA and DINO models as typical theoretical diagnostic classification models"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- Jimmy de la Torre. (2009). DINA Model and Parameter Estimation: A Didactic. Journal of Educational and Behavioral Statistics, 34(1), 115-130. https://doi.org/10.3102/1076998607309474
 
 # DINA and DINO models as typical theoretical diagnostic classification models
 

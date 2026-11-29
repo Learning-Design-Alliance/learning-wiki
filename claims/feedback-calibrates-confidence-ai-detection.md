@@ -52,3 +52,4 @@ Descriptive analysis of correctness by confidence level (Fig 5) in the same expe
 - [Guessing biases calibration measures toward underconfidence, strongest for the lowest performers](guessing-biases-calibration-toward-underconfidence.md) — related
 - [High-confidence errors are more likely than low-confidence errors to be corrected on a later test after feedback.](high-confidence-errors-improve-retention.md) — related
 - [Without feedback, people are more curious about high-confidence errors than about equally high-confidence correct answers, replicated across experiments](no-feedback-high-confidence-errors-more-curiosity.md) — related
+- [Confidence and correctness correlate weakly or not at all on deceptive intellective tasks](weak-confidence-accuracy-correlation-intellective.md) — possibly the same claim (merge candidate)

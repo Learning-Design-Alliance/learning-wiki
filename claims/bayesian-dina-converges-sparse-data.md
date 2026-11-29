@@ -50,3 +50,4 @@ MCMC estimation of the Bayesian DINA model on a filtered EdNet KT1 sample of 5,0
 - The EM solver consistently outperformed stochastic gradient descent for fitting the models, though by a small margin — related
 - [Collaborative representations from meta-behavioral sequences are far less sparse than KC-based representations, which reach up to 99.3% sparsity](meta-behavioral-representations-reduce-sparsity.md) — related
 - [Meta-behavioral pattern extraction outperforms knowledge-concept-based collaborative extraction, which fails to consistently boost performance due to data sparsity](meta-behavioral-extraction-beats-kc-based-variants.md) — related
+- [The EM algorithm for the DINA model provides accurate parameter estimates in simulation, with estimated standard errors faithfully reflecting the variability of the estimates across samples.](em-algorithm-dina-accurate-parameter-estimates.md) — related

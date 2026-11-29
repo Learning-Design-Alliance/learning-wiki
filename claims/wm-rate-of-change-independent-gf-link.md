@@ -71,3 +71,4 @@ Regression analysis of the same 87-participant experiment confirmed the two link
 - [Final estimated working memory accuracy correlates positively with fluid intelligence](final-wm-accuracy-correlates-fluid-intelligence.md) — related
 - [Initial working memory accuracy shows no reliable relation with fluid intelligence](initial-wm-accuracy-no-gf-relation.md) — related
 - [Fluid abilities (Gf) significantly predicted the rate of learning, whereas crystallized abilities (Gc) significantly predicted final learning performance in a one-week instructional process](gf-rate-gc-final-level-learning.md) — related
+- [Working memory capacity correlates strongly with fluid intelligence (r between .72 and .85 in meta-analyses) but less with g (r = .48)](wmc-fluid-reasoning-meta-analytic-correlation.md) — related

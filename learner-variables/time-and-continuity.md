@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 263 claims (167 show a difference, 64 mixed, 32 no difference) · 221 studies (93 causal, 58 associational, 24 review, 16 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 41 of 221 report an effect size · 259 claims rest on one study
+> **Evidence** · 266 claims (168 show a difference, 65 mixed, 33 no difference) · 223 studies (93 causal, 60 associational, 24 review, 16 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 41 of 223 report an effect size · 262 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -353,6 +353,9 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Interruptions disrupt reading comprehension but not recognition of information from the text](../claims/interruptions-disrupt-comprehension-not-recognition.md) [~M] — learners who differ on it differ in outcomes
 - [Interruptions during reading disrupt reading comprehension when questions require connecting and synthesizing information across the passage](../claims/interruptions-disrupt-reading-comprehension.md) [~M] — learners who differ on it differ in outcomes
 - [In the New Theory of Disuse, forgetting (loss of retrieval strength) enhances the gain in storage strength from restudying or retrieving](../claims/forgetting-loss-of-retrieval-strength-enhances-learning.md) [+W] — an instructional effect differs with it
+- [Average summer learning rates are near zero, better described as a summer slowdown than summer learning loss](../claims/summer-learning-rates-near-zero-slowdown.md) [+M] — learners who differ on it differ in outcomes
+- [Learning rates are about twice as variable during summers as during school years, and initial achievement correlates positively with summer learning but negatively with school-year learning](../claims/summer-learning-rates-twice-as-variable.md) [~M] — learners who differ on it differ in outcomes
+- [Off-task behavior is not significantly associated with immediate learning loss at the step level](../claims/off-task-no-immediate-learning-loss.md) [-M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

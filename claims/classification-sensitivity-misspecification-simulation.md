@@ -50,3 +50,4 @@ Simulation study announced in the article's abstract: numerical results are used
 - [Misspecification of theoretical diagnostic classification models and inaccurate Q-matrices impact classification accuracy](tdcm-qmatrix-misspecification-hurts-classification.md) — a broader claim this one bears on
 - [Prior ANN approaches to diagnostic classification produced unstable and unappreciated estimation unless great care was taken](prior-ann-cdm-unstable-estimation.md) — related
 - [An analysis of fraction subtraction data is provided as an empirical example of the higher-order cognitive diagnosis model](fraction-subtraction-data-analysis-example.md) — related
+- [For the fraction subtraction data, the EM and MCMC algorithms for the DINA and HO-DINA models provide remarkably similar estimates, indicating the higher-order constraint is reasonable for these data.](em-mcmc-similar-estimates-fraction-subtraction.md) — related

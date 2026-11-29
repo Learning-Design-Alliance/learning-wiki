@@ -73,3 +73,4 @@ Authors' interpretation in the discussion linking motivational instability to lo
 - [Adolescents' ability self-concept and task values in physics and chemistry changed in tandem over time, regardless of trajectory group](self-concept-task-values-interlinked-science.md) — related
 - [A majority of adolescents (about 63%) followed stable trajectories of physics and chemistry motivation across middle and high school](stable-motivation-majority-adolescents.md) — related
 - [Online engagement at any single time-point is not a consistent indicator of high achievement across a full program, whereas longitudinal patterns of engagement and grades forecast stable academic trajectories](single-timepoint-engagement-not-consistent-achievement-indicator.md) — related
+- [Many early adolescents experience a grade decline at the junior high transition that reflects changed grading practices rather than reduced learning](junior-high-grade-decline-grading-practices.md) — related

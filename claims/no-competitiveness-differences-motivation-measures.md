@@ -77,3 +77,5 @@ A 2x2 mixed ANOVA on educational psychology interest (η2 = 0.084 time effect) s
 - The interest-based studying intervention significantly reduced students' mastery-approach goals from pre-test to post-test — related
 - [Self-rated agreement with CodeTutor's comprehension declined significantly over the semester, with a weakly significant decline in preference for it as a TA replacement, in a single-group pre-post study with no comparison group](codetutor-attitudes-decline-over-time.md) — related
 - [The article argues that timed rank competition should be deferred, not eliminated, in introductory competitive programming courses](defer-competition-introductory-cp.md) — related
+- [Achievement goal pursuit is largely stable across a semester, yet poor early exam performance predicts decreased mastery and performance-approach goal pursuit and increased performance-avoidance goal pursuit](exam-feedback-regulates-achievement-goals.md) — related
+- [Over a semester, endorsement of mastery and performance-approach goals declined while performance-avoidance goal endorsement increased](semester-decline-approach-goals-increase-avoidance.md) — related

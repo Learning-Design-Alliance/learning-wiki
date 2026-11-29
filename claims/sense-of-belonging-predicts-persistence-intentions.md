@@ -57,3 +57,4 @@ Individual growth curve modeling of three survey waves across the first academic
 - [A welcoming campus racial climate fosters African American students' sense of belonging and intent to continue enrollment in mostly White schools](welcoming-climate-belonging-enrollment-intent.md) — related
 - [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
 - [Sense of belonging significantly predicts intent to persist among physics and astronomy graduate students](sb-significantly-predicts-ip-physics-grad.md) — related
+- [Sense of belonging to math predicts intent to pursue math beyond other predictors](sense-of-belonging-predicts-math-intent.md) — a narrower finding that bears on this claim

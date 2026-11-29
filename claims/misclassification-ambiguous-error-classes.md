@@ -66,3 +66,4 @@ From the same qualitative analysis: a sign error in addition/subtraction can be 
 
 ## Related Claims
 - [Retrained BERT relies on high-impact nouns, verbs, and adjectives for correct predictions, but this reliance is muted on the AF dataset](lime-pos-reliance-varies-by-dataset.md) — related
+- [Pupils whose true scores lie just above a classification boundary are misclassified downward almost half the time, and one-step errors remain frequent for midcategory pupils even as the standard error shrinks](misclassification-frequent-near-cut-scores.md) — related

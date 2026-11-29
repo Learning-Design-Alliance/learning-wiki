@@ -56,8 +56,10 @@ The model produces superadditive, nonmonotonic lag functions. To capture the int
 - [Power Law of Forgetting](power-law-of-forgetting.md): the forgetting function the reminding model assumes.
 
 ## Examples
+
 - [Spaced learning](../principles/spaced-learning.md)
 - [Expanding-interval retrieval schedules](../strategies/expanding-interval-retrieval-schedules.md)
+- [Use validated computational models of spacing to predict forgetting and tailor the content and timing of training for individual learners](../strategies/model-based-tailored-training-scheduling.md)
 
 ## Key Sources
 - Benjamin, A. S., & Tullis, J. (2010). What makes distributed practice effective? *Cognitive Psychology, 61*(3), 228-247. [doi:10.1016/j.cogpsych.2010.05.004](https://doi.org/10.1016/j.cogpsych.2010.05.004)

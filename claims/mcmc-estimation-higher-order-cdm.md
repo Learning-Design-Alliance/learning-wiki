@@ -47,3 +47,5 @@ Theoretical-methodological contribution stated in the abstract: Gibbs and Metrop
 ## Related Claims
 - [Simulation results are presented to examine estimation performance and to examine the sensitivity of classification to model misspecification in the higher-order model](classification-sensitivity-misspecification-simulation.md) — related
 - [An analysis of fraction subtraction data is provided as an empirical example of the higher-order cognitive diagnosis model](fraction-subtraction-data-analysis-example.md) — related
+- [The EM algorithm for the DINA model provides accurate parameter estimates in simulation, with estimated standard errors faithfully reflecting the variability of the estimates across samples.](em-algorithm-dina-accurate-parameter-estimates.md) — related
+- [For the fraction subtraction data, the EM and MCMC algorithms for the DINA and HO-DINA models provide remarkably similar estimates, indicating the higher-order constraint is reasonable for these data.](em-mcmc-similar-estimates-fraction-subtraction.md) — related

@@ -52,3 +52,5 @@ In vivo experiment with 269 5th- and 6th-grade students randomly assigned to fou
 - [The effect of practice schedules depends on the type of target knowledge, with increasingly interleaved practice most effective for area models.](schedule-effect-depends-target-knowledge.md) — related
 - [Interleaved practice outperformed blocked practice across eight STEM classrooms](interleaving-beats-blocking-across-stem-classes.md) — reports the opposite
 - [Interleaving benefits transfer to novel items from a learned category, with effect sizes of up to 0.66](interleaving-transfer-benefit-meta-analysis.md) — reports the opposite
+- [The interleaving benefit appeared for each of the four problem kinds, with larger effect sizes for kinds introduced later in the practice phase](interleaving-benefit-all-four-problem-kinds-later-larger.md) — related
+- [Process data show interleaved practice slows progression on the procedure-selection skill of deciding whether to convert fractions, yet yields better pre-post gains](procedure-selection-practice-interleaved-process-data.md) — related

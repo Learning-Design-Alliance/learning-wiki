@@ -87,3 +87,4 @@ Reanalysis of Bower's paired-associate experiment (29 undergraduates, ten-item l
 - [The homogeneity-of-conditioning-parameter assumption fits well for adult paired-associate learning but fails for the animal and children's concept formation groups](homogeneity-conditioning-parameter-fails.md) — related
 - Clustering n-gram flip sequences per task yields three distinct problem-solving strategy groups across the binary challenges — related
 - [Vincent curves reveal significant nonstationary, concave-upward learning prior to the last error, qualifying the one-element model's support](vincent-curves-nonstationary-concave.md) — reports the opposite
+- [Over a series of unreinforced tests, mean proportions correct remained constant from pre-test to post-test in one group with no comparison group](no-progressive-weakening-of-associations-over-tests.md) — related

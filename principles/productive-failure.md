@@ -79,7 +79,7 @@ sources:
 # Productive Failure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 69 claims (32 for, 30 mixed, 7 against) · 40 studies (25 causal, 6 review, 4 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 14 of 40 report an effect size · 66 claims rest on one study
+> **Evidence** · 70 claims (33 for, 30 mixed, 7 against) · 41 studies (25 causal, 7 review, 4 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 14 of 41 report an effect size · 67 claims rest on one study
 
 ## Conditional relationship
 
@@ -211,6 +211,7 @@ Read 2026-10-19 (second pass, claims linked overnight); the others linked then m
 - [Telling first and inventing first produce equal proficiency at applying the formulas on standard word problems](../claims/equal-word-problem-proficiency.md) [~W] — attached 2026-11-23 from Schwartz et al. (2011), which proposed "Delay explicit instruction until after students have explored novel deep structures, using inventing with contrasting cases as preparation for future learning".
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](../claims/solve-before-instruct-better-conceptual-knowledge.md) [+W] — attached 2026-11-26 from DeCaro et al. (2012), which proposed "Place brief exploratory problem solving with feedback before explicit instruction to prepare learners to learn from it"; tests this page's relationship.
 - [Exploration before instruction increased variety of incorrect strategies and improved encoding of problem structure at midtest](../claims/exploration-strategy-variability-encoding.md) [+W] — attached 2026-11-26 from DeCaro et al. (2012), which proposed "Place brief exploratory problem solving with feedback before explicit instruction to prepare learners to learn from it".
+- [Generating their own faulty variance formulas first helped students appreciate strengths and weaknesses of non-standard formulas, unlike directly taught students](../claims/generate-first-variance-appreciation.md) [+W] — attached 2026-11-29 from Bransford et al. (2001), which proposed "Engage learners in contrasting-case analysis and generating their own ideas before formal instruction to prepare them for future learning"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

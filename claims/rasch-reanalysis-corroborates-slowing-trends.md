@@ -51,3 +51,4 @@ Sensitivity re-analysis of the trend data using an equated Rasch score (logit) t
 - Standardized test scores change so slowly that even schools making exceptional gains may appear stagnant — related
 - [A closer look at New York's first Common Core exam results suggests student achievement may have increased](ny-common-core-achievement-may-have-increased.md) — related
 - [CPS elementary ITBS scores improved across the 1990s in both reading and math for all age groups, but trend gains flattened after 1998](cps-itbs-decade-gains-flattened-after-1998.md) — related
+- [Student understanding of middle school chemistry ideas increases overall from sixth grade through college, with significant grade-to-grade differences except between grades 7–8, 11–12, and college chemistry students versus graduate students.](chemistry-understanding-increases-grade-to-grade.md) — related

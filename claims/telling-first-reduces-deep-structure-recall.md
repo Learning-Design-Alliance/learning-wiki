@@ -68,3 +68,4 @@ Experiment 2 ANCOVA with science-achievement covariate replicated the deep-struc
 - [Recalling the deep structure of the first contrasting-cases task predicts later transfer regardless of instructional condition](structural-recall-predicts-transfer.md) — related
 - [The advantage of inventing over telling first does not depend on prior achievement; low-achieving students benefit as much as high-achieving students](icc-benefits-low-and-high-achievers.md) — related
 - [ICC students transferred an understanding of ratio rather than a multiple-case strategy, maintaining their advantage on a single-case transfer problem](transferred-ratio-not-case-strategy.md) — related
+- [Analyzing contrasting cases before a lecture prepared college students to learn memory concepts from it, but cases without the lecture did not](contrasting-cases-prepared-lecture-learning.md) — related

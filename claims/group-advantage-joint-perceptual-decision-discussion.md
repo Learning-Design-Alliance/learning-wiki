@@ -52,3 +52,4 @@ A psychophysical experiment (Bahrami et al., as reviewed here) in which pairs ju
 - [The group advantage reverses when partners' abilities differ greatly, and depends on the mode of communication](group-advantage-depends-on-ability-similarity-and-communication.md) — a narrower finding that bears on this claim
 - [Communication and coordination costs of transactive activities can annul the benefit of sharing cognitive load in a group](transactive-costs-annul-load-sharing-benefit.md) — related
 - [A joint workspace scaffold on a multi-touch table improved discussion intensity, mutual understanding, and decision performance in hidden profile tasks](joint-workspace-multitouch-hidden-profile.md) — related
+- [Selecting the more confident member's decision (MCS) yields a two-heads-better-than-one effect in the absence of dyadic interaction when items are representative of their domain](mcs-slating-yields-2hbt1-without-interaction.md) — related

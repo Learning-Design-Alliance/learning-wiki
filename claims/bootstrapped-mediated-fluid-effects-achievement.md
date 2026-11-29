@@ -51,3 +51,4 @@ Bootstrapping (1000 iterations) of direct and indirect paths in both samples (Ta
 - [The reverse mediation model, with fluid abilities as mediator, fits the data poorly and is theoretically unlikely](reverse-mediation-model-rejected.md) — related
 - [The mediating contribution of preschool crystallized abilities to school achievement is time-limited, fading after grade 3](crystallized-contribution-time-limited-after-grade-3.md) — related
 - [Preschool crystallized abilities are the strongest predictors of early-grade school achievement over and above fluid abilities and controls](preschool-crystallized-strongest-predictor-early-achievement.md) — related
+- [Neuropsychological double dissociations and fractionation evidence contradict interpreting g as a within-individual general cognitive ability](neuropsychological-dissociation-against-general-ability.md) — related

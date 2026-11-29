@@ -69,3 +69,4 @@ The review reports three experiments and two field studies by Müller-Kalthoff e
 - [The negative contrast effect of high school-average achievement outweighs a weaker positive assimilation (reflected glory) effect](bflpe-contrast-outweighs-assimilation.md) — related
 - [Contrast and assimilation are competing compositional processes that can operate simultaneously](contrast-assimilation-competing-compositional-processes.md) — related
 - [Study 1 found no statistically significant assimilation effects (positive near-comparison paths) despite near paths averaging near zero](no-significant-assimilation-effects-study1.md) — related
+- [Most spontaneous dimensional comparisons are upward, but downward and lateral comparisons also occur; mood states affect direction](upward-dimension-comparison-direction-mood.md) — related

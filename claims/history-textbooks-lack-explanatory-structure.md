@@ -72,3 +72,4 @@ Summarizing all three excerpts, the authors write that events are described "in 
 - [Retrieval failure explained only 2 of vector RAG's 11 ungrounded answers; 9 answers retrieved the correct material and were still ungrounded, suggesting chunked context invites fabrication](fabrication-despite-successful-retrieval.md) — related
 - [Page readers tended to include more details in their summaries than Scroll readers (a marginal result, p = .056), while recall of main ideas did not differ significantly](page-presentation-summary-details-recall.md) — related
 - [Textbook writers often fail to provide prompts for explicit reflection on NoS despite the explicit-reflective approach being essential](nos-textbooks-lack-explicit-reflection-prompts.md) — related
+- [On a question-generation transfer measure, college students but not fifth graders framed eagle recovery questions around interdependence](eagle-question-generation-reveals-pfl-differences.md) — related

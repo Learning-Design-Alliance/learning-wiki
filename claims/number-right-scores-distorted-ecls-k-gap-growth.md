@@ -49,3 +49,4 @@ The article explains that the nonlinear S-shaped relationship between ability an
 - [On the ECLS-K ability scale, poor–nonpoor gaps shrank by roughly one-quarter in reading and math from first through eighth grade](ecls-k-ability-scale-poor-nonpoor-gaps-shrank.md) — related
 - [In a prospective longitudinal sample (ECLS-K:2011), numbers reversed performance follows a logarithmic growth pattern, decelerating over ages 6–11](wm-logarithmic-growth-ecls.md) — related
 - [Test score gaps are already substantial when children enter school and grow relatively little afterward](gaps-form-mainly-early-childhood-before-school.md) — related
+- [Scale scores in the ECLS-K are not interval measures and their use exaggerated estimates of growing inequality relative to ability scores](scale-score-measurement-artifact-exaggerates-inequality-growth.md) — related

@@ -47,3 +47,5 @@ Obrist et al (1978) laboratory experiment with a reaction-time vigilance task in
 ## Related Claims
 - [Anticipatory cardiovascular arousal varies nonmonotonically with task difficulty, peaking at difficult-but-possible tasks](anticipatory-cardiovascular-arousal-nonmonotonic-difficulty.md) — related
 - [Goal attractiveness rises with task difficulty only before performance, peaking at difficult tasks](goal-attractiveness-nonmonotonic-pretask.md) — related
+- [Anticipatory cardiovascular arousal varies nonmonotonically with task difficulty, rising for difficult tasks and falling when avoidance is impossible](anticipatory-cardiovascular-arousal-nonmonotonic-with-difficulty.md) — related
+- [Task difficulty raises goal attractiveness only in immediate anticipation of instrumental behavior, not after performance](goal-attractiveness-rises-only-in-anticipation-of-task.md) — related

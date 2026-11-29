@@ -57,3 +57,4 @@ Random-effects meta-analysis of all k = 69 independent samples with N = 125,308 
 - [Dimensional comparisons: achievement–self-concept paths are positive in similar subjects but negative in dissimilar subjects](moller-2020-dimensional-comparisons-path-coefficients.md) — related
 - [Students' math and verbal achievement changes are positively correlated](ipd-meta-achievement-changes-positively-correlated.md) — related
 - [Academic self-attributions and self-concepts are content-specific: attributions in verbal areas do not generalize to math outcomes](content-specificity-attributions-self-concepts.md) — a broader claim this one bears on
+- [Meta-analytic path analysis supports the I/E model: achievement positively predicts same-domain self-concept and negatively predicts cross-domain self-concept](ie-model-meta-analytic-cross-paths-negative.md) — related
