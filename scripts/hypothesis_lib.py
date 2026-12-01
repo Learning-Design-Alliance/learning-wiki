@@ -1,6 +1,6 @@
 """hypothesis_lib.py — principle pages that state a simulator prediction, not research.
 
-The learning-graph simulator (a separate repository) runs ensembles of model worlds
+The learning-graph simulator (LearnerSim, a separate repository) runs ensembles of model worlds
 and finds patterns: "for these learners, under these conditions, with this
 configuration, outcome Y follows". The maintainer decided (2026-11-27) how such a
 discovery enters the wiki:
@@ -26,7 +26,7 @@ Frontmatter (flat scalars, so every frontmatter writer keeps them):
 
 and a second banner line under the type banner:
 
-    > **Hypothesis** · predicted by the learning-graph simulator, not yet tested in learners
+    > **Hypothesis** · predicted by LearnerSim, the learning-graph simulator, not yet tested in learners
 
 A hypothesis is never evidence. It cites no claim as support; it may name the claims
 it would test. When a study settles it, its status changes and a person decides
@@ -39,7 +39,7 @@ import re
 FLAG_VALUE = "simulated"
 STATUSES = ("open", "under-test", "supported", "refuted")
 FIELDS = ("hypothesis", "hypothesis_status", "simulated_by", "proposed_study")
-BANNER_TEXT = "> **Hypothesis** · predicted by the learning-graph simulator, not yet tested in learners"
+BANNER_TEXT = "> **Hypothesis** · predicted by LearnerSim, the learning-graph simulator, not yet tested in learners"
 # The status changes the wording once a study has run, so the line is matched by its label.
 BANNER_RE = re.compile(r"^>\s*\*\*Hypothesis\*\*\s*·", re.M)
 FOLDER = "principles"
@@ -68,7 +68,7 @@ def is_hypothesis(text: str) -> bool:
 def banner_line(status: str) -> str:
     if status in ("open", "under-test"):
         return BANNER_TEXT
-    return (f"> **Hypothesis** · predicted by the learning-graph simulator; "
+    return (f"> **Hypothesis** · predicted by LearnerSim, the learning-graph simulator; "
             f"a study has since {'supported' if status == 'supported' else 'refuted'} it")
 
 

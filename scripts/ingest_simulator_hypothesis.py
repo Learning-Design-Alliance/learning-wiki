@@ -13,13 +13,13 @@ on 2026-11-28 (Learning-engineering-research,
 studies/simulation/whole-model/out/audit/wiki-discovery-record-format-response-2026-11-28.md):
 
     record_version: 1
-    discovery_id: DISC-0001          # assigned once in learning-simulator model/discoveries.yaml; never reused
+    discovery_id: DISC-0001          # assigned once in learnersim model/discoveries.yaml; never reused
     slug: lower-hyphen-slug          # the principle's id
     title: One-sentence principle statement
     statement: >                     # the principle, with its qualifiers
       ...
     simulator:
-      repo: learning-simulator
+      repo: learnersim
       version: 1.1.0                 # a tagged release (git tag v1.1.0): what anyone checks out
       release: learning-model-2026   # the research release that publishes it
       release_version: 1.1.0
@@ -39,7 +39,7 @@ studies/simulation/whole-model/out/audit/wiki-discovery-record-format-response-2
     boundaries: []                   # optional: where it stops or reverses
     situations: []                   # optional: {if, change} rows for the situation table
     would_test: []                   # optional: existing claims the proposed study bears on
-    proposed_study: https://github.com/<org>/learning-simulator/issues/<n>   # or `pending`
+    proposed_study: https://github.com/<org>/learnersim/issues/<n>   # or `pending`
     status: {hypothesis_status: open}
 
 A record whose `discovery_id` already has a page is an UPDATE, and needs only
@@ -230,7 +230,7 @@ def render(d: dict) -> str:
         hypothesis_lib.banner_line("open"), "",
         "## Description", "",
         re.sub(r"\s+", " ", str(d["statement"])).strip(), "",
-        "This is a prediction of the learning-graph simulator "
+        "This is a prediction of LearnerSim, the learning-graph simulator, "
         f"({release_text(d['simulator'])}; discovery `{d['discovery_id']}`), not a finding from learners. "
         "Do not cite it as evidence. The study that would test it is "
         + (f"[proposed in the simulator repository]({d['proposed_study']})."
