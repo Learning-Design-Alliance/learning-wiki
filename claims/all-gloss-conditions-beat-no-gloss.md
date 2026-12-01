@@ -49,3 +49,5 @@ Authors' summary of the three t-test contrasts in the Discussion section: margin
 - [All three L1 gloss conditions significantly improve immediate vocabulary recall over a no-gloss control in EFL reading](l1-glosses-improve-immediate-vocabulary-recall.md) — related
 - [Only L1-gloss-L2-ex and L1-in-text-gloss conditions significantly outperform the no-gloss control on all three vocabulary recall tests](gloss-l2-ex-and-in-text-gloss-beat-control-scheffe.md) — related
 - [Extended audio gloss (audio plus an L2 example sentence) significantly improves Iranian upper-intermediate EFL learners' reading comprehension compared with no gloss](extended-audio-gloss-improves-reading-comprehension.md) — a narrower finding that bears on this claim
+- [Post-test reading comprehension differed significantly across the three multimedia-gloss groups](gloss-type-post-test-anova-significant.md) — related
+- [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related

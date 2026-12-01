@@ -49,3 +49,4 @@ The author reports findings from his research programme investigating resistance
 - [Participants reported that the trust-building collaborative environment enabled open and vulnerable sharing](trust-climate-enabled-open-sharing.md) — related
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — related
 - [Empirical studies of constructivist learning environments do not always show the expected learning outcomes](constructivist-effects-not-always-expected.md) — related
+- [Students consistently reported that tutors should be enthusiastic and have portfolio experience themselves](tutor-enthusiasm-and-portfolio-experience-valued.md) — related

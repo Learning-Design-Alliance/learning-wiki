@@ -49,3 +49,4 @@ Test of homogeneity on survey replies grouped by high-response (Ghana, Kenya, Ni
 - [Disagreement on relevance of GbCF v1 behaviours is associated with area of pharmacy practice and patient-facing involvement](competency-relevance-disagreement-practice-area.md) — related
 - [Pharmacists in 14 African countries rate 90% of GbCF v1 behaviours as relevant to practice](gbcf-v1-behaviours-relevant-african-pharmacists.md) — related
 - [Reported RT competency deficiencies differ significantly by country, experience level, and educational qualification](rt-gap-reporting-varies-country-experience-qualification.md) — related
+- [Aggregated IQ-response effect sizes were homogeneous: type of IQ test, age, and reading outcome did not moderate the relation](iq-response-no-moderators-homogeneity.md) — related

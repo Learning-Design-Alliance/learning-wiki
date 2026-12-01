@@ -66,3 +66,4 @@ Reliability analysis of ratings by two trained inter-raters using an 11-band ana
 - [Peer evaluations show higher internal and inter-rater reliability than SETs but are hard to apply to one-to-one clinical teaching](peer-evaluation-higher-reliability-limited-clinical-fit.md) — related
 - [A renewed course-paper evaluation procedure cut grading time from two weeks to three days for 256 papers with high scorer agreement](renewed-paper-evaluation-efficiency.md) — related
 - [CURrENT scoring rubric achieves high inter-rater reliability](current-rubric-high-inter-rater-reliability.md) — related
+- [Analytical scoring of compositions showed very high inter-rater and intra-rater reliability](writing-scoring-inter-intra-rater-reliability-high.md) — related

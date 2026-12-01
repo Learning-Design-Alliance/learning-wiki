@@ -61,3 +61,4 @@ One-way ANOVA comparing users and non-users on 5-point Likert items (3 neutral) 
 - [Teachers who use AI more frequently hold stronger beliefs in its effectiveness and greater willingness to integrate it, but not fewer perceived drawbacks](higher-ai-use-linked-to-stronger-effectiveness-beliefs.md) — related
 - [EFL teachers agree more on AI's perceived effectiveness and their willingness to integrate it than on perceived drawbacks for pronunciation teaching](teachers-agree-more-on-ai-effectiveness-than-drawbacks-pronunciation.md) — related
 - [Prior AI experience was associated with more favorable learning-related perceptions after P-A.I.R. engagement](pair-prior-ai-experience-moderators.md) — related
+- [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related

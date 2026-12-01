@@ -44,7 +44,8 @@ The article recommends that Teacher Training Institutions conduct workshops focu
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](../claims/morphological-instruction-improves-literacy.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Train secondary English teachers through workshops to apply the Structural Method of Teaching Vocabulary](smtv-teacher-training-workshops-strategy.md)
 
 ## Examples
 -

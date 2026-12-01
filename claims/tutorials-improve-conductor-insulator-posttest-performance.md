@@ -53,3 +53,4 @@ Controlled pre-/post-test study in equivalent introductory physics courses using
 - [Tutorial and comparison groups performed comparably on the pre-test after traditional lecture-based instruction (p = 0.6)](superposition-tutorial-groups-comparable-pretest.md) — related
 - [Targeted dialogue with a fallible AI Peer raised post-test FCI scores by 10.5 percentage points and normalized gain by over 20 points versus a control group](ai-peer-dialogue-improves-fci-gains.md) — related
 - [Pretest-to-posttest performance differences after the inquiry-based tutorial reflect learning beyond traditional lecture alone](pretest-posttest-gains-moi-tutorial.md) — a narrower finding that bears on this claim
+- [ImAP-taught students' post-test mean scores were significantly higher than the control group's post-test mean scores for kinematics graph understanding](imap-post-test-scores-higher-than-control.md) — related

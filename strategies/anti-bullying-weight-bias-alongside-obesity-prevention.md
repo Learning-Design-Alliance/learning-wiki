@@ -48,6 +48,7 @@ The article recommends that schools address the psychosocial pathway linking wei
 
 - [Implement school-wide policy action to address weight-based teasing and bullying](school-wide-policy-weight-based-teasing.md)
 - [Two-step bullying intervention: first reduce victimisation and rebuild motivational factors, then raise achievement and engagement](two-step-bullying-motivation-intervention.md)
+- [Balance the PE curriculum toward health goals related to decreasing childhood obesity](balanced-pe-curriculum-health-goals.md)
 
 ## Examples
 -

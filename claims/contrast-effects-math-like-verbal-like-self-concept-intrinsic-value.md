@@ -76,3 +76,4 @@ For intrinsic value outcomes in the same GI/E model, the article reports "few ne
 - [Within all domains, achievement is positively related to self-concept in the same domain among German academic-track secondary students](within-domain-positive-achievement-self-concent-relations-eight-domains.md) — related
 - [Biology self-concept was negatively related to achievement in both mathematics and German, with the relation slightly higher for mathematics](biology-self-concept-contrast-both-domains.md) — related
 - [Biology achievement's cross-domain effects in Study 1 were non-significant for German and English self-concept but significantly negative for second foreign language self-concept, questioning biology's classification as math/science-like](biology-achievement-near-domain-effects-mixed.md) — related
+- [No dimensional contrast effects appear between math and writing achievement and self-concepts in grades 1 to 3](no-math-writing-contrast-effects.md) — related

@@ -86,3 +86,4 @@ In the 32-intern study, knowledge (8.7 ± 1.4 to 8.4 ± 1.3), self-efficacy (36.
 - [Composite score gains remained stable across the intervention years](stable-composite-gains-within-intervention.md) — related
 - [Oral health behavior and attitude rose from baseline to 6 months and fell by 18 months in both groups; within-group changes were not statistically significant](behavior-attitude-gains-not-sustained.md) — related
 - [Newly acquired ECG interpretation skills decline significantly between post-test and retention-test at every follow-up interval](ecg-skills-decline-after-tutorial.md) — related
+- [A 10-week service learning project with older adult mentors increases medical and nursing students' overall knowledge of aging more than self-directed online learning, with the advantage persisting 1 month later](service-learning-increases-knowledge-of-aging.md) — related

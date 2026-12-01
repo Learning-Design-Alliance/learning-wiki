@@ -46,3 +46,4 @@ Time-by-condition multilevel analysis of fall-to-spring gains on standardized di
 
 ## Related Claims
 - [ECRI fall-to-spring gains were only marginally significant on NWF-WRC and absent on NWF-CLS and ORF](ecri-fall-to-spring-marginal-nwf-wrc-only.md) — related
+- [The short-term intervention did not produce significant gains on norm-referenced word reading measures, though effects were marginal with medium-to-large effect sizes](no-significant-norm-referenced-word-reading-gains.md) — related

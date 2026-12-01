@@ -48,3 +48,4 @@ Authors' interpretation in the discussion, attributed as similar to prior work i
 ## Related Claims
 - [Students may report more peer interactions on a recognition survey than a recall survey of the same relationship](recognition-surveys-elicits-more-peer-reports-than-recall.md) — related
 - [Recognition and recall survey formats produce peer interaction networks with distinct structures, with recognition surveys producing denser networks](survey-format-changes-network-structure.md) — related
+- [The concept recall test may not thoroughly measure students' understanding of the topic](concept-recall-test-measurement-limitation.md) — related

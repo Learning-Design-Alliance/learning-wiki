@@ -70,3 +70,4 @@ Discussion of the five-profile solution: all Modeling Instruction observations f
 - [Using clickers alone does not significantly change the percentage of class time spent on instructor lecturing or student listening.](clickers-alone-no-lecture-time-change.md) — related
 - [A two-profile latent profile solution separates physics active learning observations into interactive lecture-like and other](lpa-two-profiles-lecture-like-versus-other.md) — related
 - [Latent Profile Analysis of classroom observations identifies four instructional profiles — Lecture, Clickers, Worksheets, and Other Groupwork — distributed differently within and across the four methods](four-latent-profiles-classroom-activities.md) — related
+- [No studies on effective instructional practices involved whole-group choral recitation](no-choral-recitation-in-effective-practices.md) — related

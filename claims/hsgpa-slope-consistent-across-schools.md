@@ -55,3 +55,4 @@ Random-slope hierarchical model of students nested in high schools (n=17,753). T
 - [For four-year (rather than six-year) graduation, ACT scores are slightly predictive but their coefficient is one-sixth the HSGPA coefficient](act-weakly-predicts-four-year-graduation.md) — related
 - [Higher HSGPA and higher mathematics and chosen-subject matura scores significantly increase the predicted probability of graduation.](hsgpa-math-chosen-subject-increase-graduation-probability.md) — related
 - High school performance and standardized test scores showed little signal for predicting STEM attrition, in contrast to previous research — related
+- [The effect of student pretest scores on grade 2 outcomes varied randomly by grade 1–2 teacher-pair](slope-varies-by-teacher-pair.md) — related

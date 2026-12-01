@@ -47,3 +47,4 @@ The structural method of teaching vocabulary is an approach based on "the morpho
 
 ## Key Sources
 - Malik Behlol & Hukam Dad. (2010). Effectiveness of Structural Method of Teaching Vocabulary. English Language Teaching, 3(3). https://www.ccsenet.org/elt
+- Dr. Malik Behlol & Dr. Hukam Dad. (2010). Effectiveness of Structural Method of Teaching Vocabulary. English Language Teaching, 3(3). https://www.ccsenet.org/elt

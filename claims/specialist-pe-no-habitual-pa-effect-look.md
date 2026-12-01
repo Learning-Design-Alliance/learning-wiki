@@ -50,3 +50,4 @@ Linear mixed-effects analysis of seven-day pedometer data collected yearly from 
 - [Specialist-taught PE lessons produced more minutes of student MVPA than generalist-taught PE lessons, but the proportion of lesson time in MVPA did not differ](specialist-pe-more-mvpa-minutes-per-lesson-look.md) — related
 - [Within Intervention schools, children accumulated more steps and MVPA and were less sedentary on PE lesson days than on other school days](more-activity-on-pe-lesson-days-look.md) — related
 - [Specialist PE teachers delivered more lessons per week and were more actively engaged in teaching than generalist classroom teachers](specialist-teachers-more-engaged-lessons-look.md) — related
+- [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related

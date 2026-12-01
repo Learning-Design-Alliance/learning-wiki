@@ -51,3 +51,4 @@ In the same Biology-embedded lesson-series study, the authors report that higher
 ## Related Claims
 - [Dialogic learning produces a more positive effect on value-loaded critical-thinking competences than non-dialogic learning in pre-vocational secondary Biology](dialogic-learning-improves-value-loaded-critical-thinking.md) — related
 - [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Learning gains from LBLs did not come at the expense of non-LBL material, and cohort composition was similar across years](lbl-no-cost-to-non-lbl-performance.md) — related

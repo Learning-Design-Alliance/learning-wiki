@@ -50,3 +50,4 @@ Independent-samples t-test comparing the audio gloss group (M = 6.73) with the n
 - Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [Gloss type significantly affects reading comprehension, with the extended audio gloss group significantly outperforming the other groups](gloss-type-anova-extended-audio-outperforms.md) — related
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related
+- [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related

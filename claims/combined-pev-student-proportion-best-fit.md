@@ -49,3 +49,4 @@ Comparison of the five model variants' cross-validated RMSE across six datasets 
 - [Learner models with individual-difference features (PEV, student-level proportional correctness) improve cross-validated fit on six educational datasets](individual-difference-features-improve-fit-six-datasets.md) — a broader claim this one bears on
 - [No single learner model was best across the six datasets, justifying a broad multi-model approach](no-single-learner-model-best-across-datasets.md) — related
 - [Adding PEV or student-level proportional correctness significantly reduces the absolute value of student-level signed error in all six datasets](pev-student-proportion-reduce-signed-error.md) — related
+- [A combination of grade 1 student pretest and pretest classroom mean predicts grade 2 word reading better than student pretest alone](classroom-mean-improves-word-reading-risk-prediction.md) — a narrower finding that bears on this claim

@@ -51,6 +51,7 @@ The article recommends screen-based simulation for contexts where face-to-face e
 - [Adopt interactive educational videos when face-to-face meetings are not possible](interactive-video-contingency-lockdown-strategy.md)
 - [Use simulation-based medical chart documentation as an alternative OSCE component, including during pandemics](chart-documentation-simulation-as-osce-alternative.md)
 - [Deploy low-cost consumer VR simulation to scale surgical training in low-resource settings](low-cost-vr-scaling-surgical-training-low-resource.md)
+- [Offer simulator-based auscultation practice as a reasonable alternative where bedside teaching access is limited](simulator-practice-alternative-bedside-auscultation.md)
 
 ## Examples
 -

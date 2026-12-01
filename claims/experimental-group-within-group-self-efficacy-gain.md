@@ -62,3 +62,4 @@ Single-factor repeated-measures ANOVA for the 32 experimental-group students; me
 - [Puzzle-based teaching increases academic self-efficacy in nursing students](puzzle-teaching-increases-academic-self-efficacy.md) — related
 - [NPs in the SNPCOHS program scored significantly higher than the comparison group on professional attributes, knowledge, skills, and perceived self-efficacy at both week 4 and week 8](snpcohs-higher-than-comparison-week4-week8.md) — related
 - [Within the experimental group, scores rose significantly from baseline to week 4 and week 8, with no significant change between week 4 and week 8; the comparison group showed no significant changes over time](snpcohs-within-group-gains-sustained-to-week8.md) — related
+- [During supplemental instruction, student self-ratings of understanding dropped after a pretest, rose after practice, and dropped slightly after a posttest](si-self-rating-metacognition-shifts.md) — related

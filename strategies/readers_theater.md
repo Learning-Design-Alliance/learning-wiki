@@ -67,6 +67,7 @@ Reader's Theater converts repeated oral reading — one of the best-supported fl
 - [Repeated Reading](repeated-reading.md) — the underlying fluency mechanism Reader's Theater packages with motivation and audience
 - [Teach prosody through dramatized contrasts, slashed passages, and modeled expression](prosody-instruction-activities-strategy.md)
 - [Implement Reader's Theater in EFL classrooms through a nine-step sequence from text selection to adaptation](readers-theater-nine-step-efl-sequence.md)
+- [Situate repeated reading practice with faster reading models, including faster reading peers](repeated-reading-with-faster-peer-models.md)
 
 ## Related Elements
 - [Assigned Readings](../elements/assigned-readings.md) — the script is the reading assignment

@@ -50,3 +50,4 @@ Pretest-posttest control group experiment with 56 tenth-grade students in two ma
 - [The structural group retained significantly more vocabulary than the contextual group on the delayed retention test, except among high achievers](retention-test-structural-advantage-except-high-achievers.md) — related
 - Ninth-grade students taught vocabulary with the structural method significantly outperformed students taught with the definitional method on the posttest — related
 - [Average and low achievers taught with the structural method outperformed their counterparts taught with the contextual method on the posttest](structural-method-better-average-low-achievers-posttest.md) — a narrower finding that bears on this claim
+- [Average achievers taught with the structural method significantly outscored average achievers taught with the definitional method on the posttest](smtv-average-achievers-posttest.md) — related

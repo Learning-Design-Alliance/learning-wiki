@@ -48,3 +48,4 @@ Quasi-experimental comparison of 85 intervention and 85 control girls in two Kar
 - [Exercise self-efficacy levels were significantly higher in the SBEP intervention group than in the control group after 4 months](sbep-higher-exercise-self-efficacy.md) — related
 - [The SBEP intervention group scored significantly higher than controls on total health-related quality of life and most Kid-KINDL sub-dimensions, but not on the friends sub-dimension](sbep-higher-hrql-subdimensions.md) — related
 - [School-based exercise practices reduced obesity and overweight prevalence in 9-11 year old girls over 4 months, while the control group's change was not significant](sbep-reduced-obesity-overweight-prevalence.md) — possibly the same claim (merge candidate)
+- [Specialist PE teaching shows no significant effect on children's physical development (BMI, body weight, height, triceps skinfold)](specialist-pe-no-physical-development-effect.md) — related

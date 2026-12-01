@@ -58,10 +58,12 @@ Goal setting works because specific, difficult goals focus attention and energiz
 5. Have learners reflect on goal attainment and set the next goal, gradually transferring ownership ([Academic Choice](academic-choice-planning-working-reflecting.md)).
 
 ## Related Strategies
+
 - [Achievable Micro-Goals](achievable_micro-goals.md) — the proximal sub-goal mechanism that makes distal goals attainable
 - [Action Planning](action_planning.md) — the concrete record of how goals will be pursued
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — structures learner ownership of goals and plans
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md) — a vehicle for individual goal-setting conversations
+- [Help students set clear, specific, challenging, and proximal goals to grow self-efficacy](clear-specific-proximal-goals-efficacy-strategy.md)
 
 ## Examples
 - **Writing portfolios (elementary):** students set a weekly writing goal ("use two transition words"), track it on a goal card, and review it in teacher conferences — the proximal-goal structure shown to raise self-efficacy in Bandura and Schunk's studies [+S]

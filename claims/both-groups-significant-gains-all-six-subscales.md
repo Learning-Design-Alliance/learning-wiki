@@ -48,3 +48,4 @@ Paired-samples t tests of pre- and posttest writing scores for both groups in th
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related
 - [The treatment group's advantage did not extend to the organization subscale of writing](er-no-advantage-organization-subscale.md) — related
 - [EFL learners in an enhanced extensive reading treatment group significantly outperform a control group on five of six writing subscales](er-treatment-outperforms-control-five-writing-subscales.md) — related
+- [BFP students improved scientific writing from 62% to 83% between pre- and posttests, with significant gains in all six Scientific Writing Rubric categories](bfp-writing-gains-62-to-83.md) — related

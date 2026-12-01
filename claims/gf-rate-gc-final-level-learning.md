@@ -53,3 +53,4 @@ Conditional latent curve model on the BURN11 dataset (101 high-school students, 
 - [Final estimated working memory accuracy correlates positively with fluid intelligence](final-wm-accuracy-correlates-fluid-intelligence.md) — related
 - [Rate of change in working memory performance correlates with fluid intelligence independently of final accuracy](wm-rate-of-change-independent-gf-link.md) — related
 - [The intelligence–DT correlation does not differ across intelligence facets g, gf, and gc](intelligence-facet-does-not-moderate-dt-link.md) — related
+- [Higher-education students with dyslexia show no fluid-intelligence difference and only small crystallized-IQ differences driven by verbal retrieval](dyslexia-he-fluid-iq-no-difference.md) — related

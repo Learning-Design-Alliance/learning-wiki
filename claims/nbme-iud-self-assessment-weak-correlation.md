@@ -50,3 +50,4 @@ Correlational analysis of 2017 simulation outcome measures against the Reproduct
 - [Medical and nursing students showed no significant differences in IUD insertion, cervical examination, or contraception quiz scores in 2017](no-proficiency-difference-medical-nursing-students.md) — related
 - [Post-course ML self-efficacy was moderately correlated with performance on an objective ML knowledge exam](self-efficacy-correlated-with-knowledge-exam.md) — related
 - [Pre-existing knowledge correlates weakly and positively with exam performance (r = 0.38)](weak-positive-correlation-pek-exam.md) — related
+- [Post-test knowledge scores correlated with 5th-year obstetrics theoretical grades, more strongly at the 2nd post-test, while pre-test scores did not](posttest-scores-correlate-theoretical-grades-labour-delivery.md) — related

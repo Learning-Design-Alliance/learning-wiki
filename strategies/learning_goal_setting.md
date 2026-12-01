@@ -58,9 +58,11 @@ Goal setting works because specific, difficult goals regulate effort, persistenc
 5. **Reflect against goals.** Debrief by reviewing each goal, the evidence gathered, and assumption changes; connect to next-cycle goals [Check-ins](../principles/check-ins.md).
 
 ## Related Strategies
+
 - [Achievable micro-goals](achievable_micro-goals.md) — decomposes learning goals into proximal sub-goals that build self-efficacy
 - [Activating prior knowledge](activating-prior-knowledge.md) — the assumption-auditing step is a form of activation that surfaces what observation should test
 - [Check-ins](../principles/check-ins.md) — provides the monitoring checkpoints that make goals regulatory rather than decorative
+- [Help students set clear, specific, challenging, and proximal goals to grow self-efficacy](clear-specific-proximal-goals-efficacy-strategy.md)
 
 ## Examples
 - **Pre-service teacher shadowing** — Before observing a classroom, a candidate writes: "My assumption is that quiet students are disengaged. Goal: document three behaviors of quiet students that indicate engagement or disengagement." The post-observation debrief compares evidence to the assumption.

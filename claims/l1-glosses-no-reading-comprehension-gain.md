@@ -59,3 +59,4 @@ Reading comprehension posttest (5 multiple-choice items) for the combined 135 pa
 - [All three gloss conditions, traditional and multimedia, outperformed no gloss on reading comprehension](all-gloss-conditions-beat-no-gloss.md) — reports the opposite
 - [L1 glossing produces a medium-to-large overall improvement in L2 reading comprehension (g = .68) across experimental and quasi-experimental studies](l1-glossing-overall-effect-size-068.md) — reports the opposite
 - [In Salem's (2006) CALL study, adding more gloss types beyond L1 textual glosses progressively lowered reading comprehension scores](salem-more-gloss-types-lower-scores.md) — related
+- [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related

@@ -53,3 +53,4 @@ Observational regression analysis of 790-student Fall 2015 introductory biology 
 - [Students in terms with online, open-book preclass reading quizzes earned 4.9% more exam points than control-term students with equivalent non-biology GPA](reading-quizzes-raise-community-college-exam-scores.md) — related
 - [Implementing the full high-structure format with reading-based preparation (experiment 2) produced no change in exam performance or DFW rates relative to lecturing](exp2-full-high-structure-no-change.md) — reports the opposite
 - [Course learners' final-exam scores correlated positively with the percentage of course items visited (R² = 0.27 in a linear regression).](openhpi-quantum-mooc-score-correlates-items-visited.md) — related
+- [Learn-before-lecture assignments combined with in-class active learning significantly increase performance on matched exam questions in large introductory biology](lbl-increases-matched-exam-performance.md) — related

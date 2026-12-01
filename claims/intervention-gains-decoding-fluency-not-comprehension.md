@@ -61,3 +61,5 @@ Outcome results from the Vaughn et al. (2019) RCT on which this sample was based
 - [Passport to Literacy produced a small positive but nonsignificant effect on GMRT reading comprehension (g = 0.28) relative to business-as-usual comparison](passport-literacy-gmrt-comprehension-small-nonsignificant-effect.md) — related
 - ATC produced no statistically significant difference from business-as-usual controls on the confirmatory Word Attack measure over two years — related
 - [RAVE instruction did not improve standardized general reading comprehension in Year 1](rave-no-gmrt-effect-year1.md) — related
+- [A higher percentage of intervention children moved from below the sample mean at pretest to above it at posttest, with a median group difference of 54.7%](individual-responsiveness-favors-intervention-group.md) — related
+- [Despite intervention gains, roughly half of students in both conditions remained below a standard score of 85 in reading at posttest](students-remain-below-grade-level-posttest.md) — related

@@ -55,3 +55,4 @@ Baseline comparison of the 84 treatment and 75 control children in inner-city sc
 - The two intervention groups were equivalent at baseline except in practical reasoning, where group 1 scored higher — a narrower finding that bears on this claim
 - [At baseline, the intervention and control groups showed no statistically significant differences in demographics, evaluation location, or referral type, and comparable low pre-intervention Mini-CEX scores](serious-game-burn-trial-baseline-equivalence.md) — related
 - [The two groups were comparable in gender, age, and educational background before instruction](3d-visualization-pbl-groups-comparable-baseline.md) — related
+- [The intervention did not improve letter knowledge relative to the treated control](living-letters-letter-knowledge-null.md) — related

@@ -52,3 +52,4 @@ Pre-test/post-test analysis of 38 MDs attending the one-day workshop, using a 50
 - [The simulation significantly increased medical students' knowledge scores from 85% presurvey to 92% on a delayed postsurvey](brown-bag-simulation-increased-knowledge-scores.md) — related
 - [Knowledge scores on guide content rose from 72.50% to 93.25% after guide use, but the change was not statistically significant](svi-guide-knowledge-score-nonsignificant-increase.md) — related
 - [QS1 knowledge scores rose significantly after the workshop, with overall averages increasing from 62% to 73.5%](vicious-worm-qs1-knowledge-uptake.md) — related
+- [Cognitive knowledge scores rose significantly from pre-test to post-test after a one-day introductory bronchoscopy course, in one uncontrolled pre-test/post-test study, among first-year pulmonary and critical care trainees](one-day-bronchoscopy-course-cognitive-knowledge-gain.md) — related

@@ -69,3 +69,4 @@ The authors rule out prior knowledge as the explanation for the attempts–score
 - [Learning outcome did not differ between the two game streams (starting at level A vs level B), despite different in-game error rates](stream-order-no-posttest-difference-vector-game.md) — related
 - [Teams that learn better use AR less as the activity progresses, while robot usage does not significantly affect learning gain](less-ar-use-signals-abstraction-learning.md) — related
 - [Performance on the final abstract (iconic-stage) graphical addition level predicts vector knowledge on the post-test](final-iconic-level-predicts-vector-knowledge.md) — related
+- [Higher error rates in the program's games predicted smaller code-related skill gains at post-test and at grade 2](program-errors-predict-smaller-gains.md) — related

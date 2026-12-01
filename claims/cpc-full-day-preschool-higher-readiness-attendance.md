@@ -51,3 +51,5 @@ In the Midwest CPC expansion quasi-experimental project, full-day versus part-da
 - [CPC families participated in far more school events than comparison families in year 1 of the Midwest expansion](cpc-parent-involvement-events-12-4-vs-2-7.md) — related
 - [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of math, letter recognition, and social-emotional development, even after controlling for incoming skills](preschool-absence-lower-kindergarten-readiness-scores.md) — related
 - [Evidence for a full-day kindergarten attendance advantage is small and tentative (d = 0.10 unadjusted)](fdk-attendance-small-tentative-association.md) — related
+- [CPC preschool participation is associated with lower rates of depressive symptoms in adulthood (d = .20, p = .057)](cpc-preschool-lower-adult-depressive-symptoms.md) — related
+- [CPC preschool participation is associated with a lower rate of felony arrest by age 24 (d = .23)](cpc-preschool-lower-adult-felony-arrest.md) — related

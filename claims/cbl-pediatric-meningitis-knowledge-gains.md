@@ -53,3 +53,4 @@ Paired pre/post 10-item quiz evaluation with 49 learners completing matched quiz
 - [Post-session quiz scores were significantly higher than pre-session quiz scores in all five analyzed anatomy workshops](anatomy-workshops-raise-post-quiz-scores.md) — related
 - [Trainees reported the case-based modules improved their knowledge and confidence in history-taking, differentials, and medication techniques](trainee-feedback-knowledge-confidence-gains.md) — related
 - [Postsession quiz scores improved significantly after the integrated CBL session (p < .001)](cbl-session-significant-quiz-score-improvement.md) — related
+- [Postgraduate trainees' knowledge scores rose from pre- to post-course across all five modules after a multilingual e-learning EBM course, in one uncontrolled pre-post study](e-ebm-course-knowledge-gain-all-modules.md) — related

@@ -56,3 +56,4 @@ Repeated-measures ANCOVA on retention scores in the modality analysis of the exp
 - [Working memory capacity did not influence the size of the modality or redundancy effects on study time or knowledge gain, despite children with dyslexia having weaker working memory](working-memory-no-relation-modality-redundancy-effects.md) — related
 - [Knowledge gains from the liquid crystals module faded between the immediate post-test and an exam four weeks later](lc-knowledge-gains-fade-by-delayed-test.md) — a narrower finding that bears on this claim
 - [Students demonstrated considerable short-term and long-term transfer of MSS skills after one directed self-guided activity](mss-short-long-term-transfer-one-activity.md) — reports the opposite
+- [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related

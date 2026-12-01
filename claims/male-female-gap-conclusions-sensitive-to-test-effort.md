@@ -67,3 +67,4 @@ Sensitivity analysis of achievement gap estimates with and without adjustment fo
 - [Greater male variability is insufficient to explain male over-representation in STEM, given the small gender gaps in STEM grades](variability-insufficient-to-explain-stem-underrepresentation.md) — related
 - [Alternative midterm exam aggregation methods show no consistent differential benefit for female versus male students, leaving sex grade gaps unchanged](aggregation-methods-no-sex-equity-effect.md) — related
 - [Gender is not significantly related to rapid-guessing behavior or its onset](gender-not-significantly-related-rgb.md) — related
+- [A small male advantage on Level 3/4 complex problem solving appears in high school (d = +0.16) but reverses among college students (d = −0.11), based on few studies](complex-problem-solving-high-school-male-advantage-d016.md) — related

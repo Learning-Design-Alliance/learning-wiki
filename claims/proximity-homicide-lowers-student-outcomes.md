@@ -50,3 +50,4 @@ Value-added analysis comparing students to themselves in prior years, using admi
 - [Schools that mitigated proximity-to-homicide effects had stronger, more positive school climates, including engaging instruction and trusting relationships](positive-school-climate-mitigates-homicide-effects.md) — related
 - [Some high schools mitigated the typical negative effects of proximity to homicide: most student outcomes declined after a nearby homicide, but not all schools saw average declines](some-schools-mitigate-homicide-effects.md) — a narrower finding that bears on this claim
 - [Homicides of school-aged children are far less likely to occur on school grounds than elsewhere](school-homicides-less-likely-on-school-grounds.md)
+- [Occurrence of homicide in close proximity to children's homes had clear negative consequences for their attention and impulsivity](local-homicide-proximity-harms-attention-impulsivity.md) — a narrower finding that bears on this claim

@@ -13,7 +13,7 @@ generated:
 # Learning Disabilities and Developmental Differences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 196 claims (135 show a difference, 37 mixed, 24 no difference) · 108 studies (56 associational, 25 causal, 11 review, 7 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 23 of 108 report an effect size · 194 claims rest on one study
+> **Evidence** · 203 claims (141 show a difference, 38 mixed, 24 no difference) · 110 studies (57 associational, 26 causal, 11 review, 7 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 24 of 110 report an effect size · 201 claims rest on one study
 
 ## Description
 Identified differences in how a learner learns: specific learning disabilities such as dyslexia and dyscalculia, autism, intellectual disability, and the special educational needs (an IEP in the United States, an EHC plan in England) that formally record them. In the research it appears as a population a design targets, as a moderator (an approach that works differently for these learners), and as a predictor of outcomes. It is distinct from [access](access.md), which is about perceiving and operating the material (sensory and motor impairments, devices); a learner can need both. Attention-related differences such as ADHD sit on [attention](attention.md).
@@ -234,6 +234,13 @@ Identified differences in how a learner learns: specific learning disabilities s
 - [Modified formula groups showed no differences in the odds of receiving special educational needs support or of attaining five or more GCSEs at grade C or above](../claims/no-difference-sen-or-five-gcses-modified-formula.md) [-M] — measured as an outcome of the instruction studied
 - [Preterm children are 2.85 times more likely to receive special educational assistance](../claims/preterm-special-educational-needs-rr-2-85.md) [+M] — learners who differ on it differ in outcomes
 - [Reading and mathematics achievement correlate at about .72-.74 across K-3 waves, and dyslexia-dyscalculia comorbidity (~4%) far exceeds the independence expectation](../claims/reading-math-high-correlation-and-comorbidity.md) [+W] — learners who differ on it differ in outcomes
+- [Dutch word reading is more affected than nonword reading in students with dyslexia, possibly due to inconsistent spelling-sound mappings](../claims/dyslexia-he-word-vs-nonword-reading.md) [+M] — learners who differ on it differ in outcomes
+- [Reading deficiencies in higher-education students with dyslexia are most pronounced in speed measures, with smaller but substantial accuracy effects](../claims/dyslexia-he-reading-speed-deficit.md) [+M] — learners who differ on it differ in outcomes
+- [Spelling deficits in higher-education students with dyslexia are large and similar at word level and sentence level](../claims/dyslexia-he-spelling-deficit-word-sentence.md) [+M] — learners who differ on it differ in outcomes
+- [Students with disabilities (predominantly learning disabilities) in the treatment condition consistently outscored students with learning disabilities in the comparison condition](../claims/treatment-advantage-for-students-with-disabilities.md) [+M] — an instructional effect differs with it
+- [Students with dyslexia show a considerable arithmetic cost, larger for divisions and multiplications than for subtractions](../claims/dyslexia-he-arithmetic-cost-operations.md) [+M] — learners who differ on it differ in outcomes
+- [Text comprehension is nearly equivalent between groups when the text is read aloud, suggesting text-to-speech arrangements help students with dyslexia](../claims/dyslexia-text-comprehension-read-aloud-equivalent.md) [~M] — an instructional effect differs with it
+- [The cognitive profile of Dutch-speaking higher-education students with dyslexia corresponds closely to the English-language meta-analytic profile](../claims/dyslexia-profile-generalizes-across-languages.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners with disabilities reach lower achievement, graduation and postsecondary outcomes than their peers, by how much, and does it differ by disability type?* [Students with disabilities attained postsecondary readiness and success outcomes at about one half to one third the rate of students without disabilities, the largest difference between any student group and its counterpart](../claims/disability-largest-postsecondary-outcome-gap.md) [+M]

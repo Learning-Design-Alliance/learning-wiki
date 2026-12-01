@@ -20,7 +20,7 @@ grain_size: unit
 # Cognitive Flexibility Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 8 claims (4 for, 4 mixed) · 17 studies (7 causal, 4 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 theoretical), `q2`–`q4` · 3 of 17 report an effect size · 4 claims rest on one study
+> **Evidence** · 9 claims (5 for, 4 mixed) · 18 studies (8 causal, 4 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 theoretical), `q2`–`q4` · 4 of 18 report an effect size · 5 claims rest on one study
 
 ## Description
 Cognitive Flexibility Theory is a pattern for teaching in ill-structured domains by repeatedly revisiting concepts across multiple cases, perspectives, and contexts. Rather than presenting knowledge as a single linear explanation, the pattern helps learners see how ideas shift depending on context, representation, and problem framing. It is especially useful where oversimplified rules break down and learners need to interpret complexity rather than apply a fixed procedure.
@@ -67,6 +67,7 @@ The pattern often relies on case collections, cross-linking, comparison, and rev
 
 - [Multiple representations and explanations of math concepts aid student understanding, but faculty lack time to source or develop them](../claims/multiple-representations-aid-understanding-faculty-time.md) [+W]
 - [Students reported similar perceived information quantity across conditions, indicating diverse explanations did not produce perceived information overload](../claims/diverse-explanations-no-perceived-information-overload.md) [+W]
+- [Completing the CFT-based Handling Transfusion Hazards module significantly improved medical students' transfusion medicine test scores](../claims/cft-module-pretest-posttest-score-gains.md) [+W] — attached 2026-12-01 from Heath Scott et al. (2008), which proposed "Cognitive Flexibility Theory for advanced knowledge acquisition in ill-structured domains".
 
 #### Supporting
 - [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M]

@@ -109,3 +109,4 @@ Summary of adherence, dosage, and satisfaction data across the three Developing 
 - [Course adherence was low: only 20% of parents who began the course attended all eight sessions, and 42% attended fewer than four](koppouders-low-course-adherence.md) — a narrower finding that bears on this claim
 - [Adherence to pre-selected documentation criteria varies widely across Canadian medical schools, from 22.2% to 70.4% of criteria included](canadian-mspr-criteria-inclusion-heterogeneity.md) — related
 - [The scripted tutoring protocols prove transportable across sites, with high implementation fidelity at the distal site](tutoring-protocols-transportable-across-sites.md) — related
+- [Teachers implemented the treatment curriculum's basic structures with relatively high fidelity but its prescribed learner-centered instructional practices at relatively low levels](implementation-fidelity-structures-high-practices-low.md) — a narrower finding that bears on this claim

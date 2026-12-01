@@ -55,6 +55,7 @@ The article recommends using AR to integrate simulated fluoroscopic imaging so u
 - [Virtual Reality Simulations](virtual-reality-simulations.md)
 - [Increase radiology education emphasis in the medical curriculum](radiology-education-curriculum-emphasis.md)
 - [Provide additional guidance tools such as intraoperative fluoroscopy during a trainee's first 20 CT-navigated THA cases](additional-tools-first-20-navigated-cases.md)
+- [Use interactive computer-based learning with real-time imaging for visually and spatially demanding content such as prenatal ultrasound](cbl-real-time-imaging-visual-spatial-content.md)
 
 ## Examples
 -

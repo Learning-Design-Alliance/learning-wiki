@@ -77,3 +77,4 @@ Postsession survey of the intern cohort (postsession response rate 94%, 33 of 35
 - [In a preliminary classroom deployment, students rated Insight's feedback neutral-to-somewhat-agreeable, with 53.6% wanting to continue using it](insight-classroom-survey-positive-perceptions.md) — related
 - [Intro2QC workshop sessions received positive informal feedback, with a large majority of responders rating the workshop experience 8 or higher out of 10](intro2qc-positive-informal-feedback.md) — related
 - [92% of students agreed or strongly agreed they learned something from the course](physics-in-films-learned-something-92-percent.md) — related
+- [Participants and program directors perceive strong educational value in the one-day bronchoscopy course](bronchoscopy-course-strong-perceived-educational-value.md) — related

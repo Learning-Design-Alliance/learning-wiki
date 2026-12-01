@@ -73,6 +73,7 @@ The TPRI operationalizes [Assessment for Learning](../principles/assessment-for-
 - [Running Records](running-records.md) — another one-on-one reading diagnostic, focused on oral reading behavior rather than discrete skills
 - [Use a multi-stage screening tool (SSBD) to nominate and rank at-risk students for behavioral intervention](ssbd-multistage-screening-target-student-selection.md)
 - [Apply the instrument from the beginning of SCI as continuous diagnostic assessment rather than only for final grading](iafee-ecs-continuous-use-from-sci-start.md)
+- [Use diagnostic and biweekly progress-monitoring data to individualize intensive small-group reading instruction within a clinical teaching model](data-driven-individualized-small-group-reading-strategy.md)
 
 ## Examples
 - Texas public schools have used the TPRI as a K–3 reading instrument under the Texas Reading Initiative, with results driving placement in intensive, research-based reading interventions Foorman et al., 1998.

@@ -52,3 +52,4 @@ Findings from the Conduct Problems Prevention Research Group (1999a) randomized 
 - [Fast Track showed positive, statistically significant effects on some external behavior measures after one year, with no significant differences on eight other measures](fast-track-external-behavior-mixed-measures.md) — related
 - [One study found the intervention effect on conduct problems was stronger for youth at greater risk of developing conduct problems.](stronger-conduct-problem-prevention-for-higher-risk-youth.md) — related
 - [Fast Track showed positive, statistically significant effects on three social outcome measures after one year, with no significant differences on three others](fast-track-social-outcomes-mixed-measures.md) — related
+- [The after-school program produced no differences on conduct problems, academic performance, school attendance, or targeted intermediate behaviors and attitudes](asp-no-effects-conduct-academic-attendance.md) — related

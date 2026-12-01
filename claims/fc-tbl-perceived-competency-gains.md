@@ -62,3 +62,4 @@ Questionnaire survey of all 109 students (100% response rate, Cronbach's alpha 0
 - [Element-level PBL studies show that problem quality, group functioning and prior knowledge predict interest, and familiar, learning-aligned, critical-reasoning problems raise interest and autonomous motivation](element-level-pbl-studies-predictors-of-interest.md) — related
 - [Students rated the FC-TCLEBL class higher than the LBC class on teamwork ability, analytical skills, and problem-solving skills](fc-tclebl-student-questionnaire-skill-ratings.md) — a narrower finding that bears on this claim
 - [Integrating physics into pharmacy education can significantly enhance students' problem-solving and analytical skills](physics-integration-enhances-pharmacy-student-analytical-skills.md) — related
+- [Students perceived that critical thinking questions reduced misconceptions and stimulated thinking and reasoning skills.](ctq-stimulate-thinking-reasoning.md) — related

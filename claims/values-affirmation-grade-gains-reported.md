@@ -57,3 +57,4 @@ Narrative review attributing this to Cohen, Garcia, Apfel, and Master (2006): a 
 - Self-affirmation writing showed no overall average effect on seventh-grade state test scores in a district-wide randomized trial — related
 - [Ethnic, gender and socio-environmental group differences in higher education assessment are pervasive but small in practical terms](he-assessment-group-differences-pervasive-but-small.md) — related
 - [Reformed pedagogies and a values-affirmation exercise reduced or eliminated gender gaps in some studies, with replication failures reported](reformed-pedagogy-gender-gap-reduction-mixed-replication.md) — related
+- [A brief written self-affirmation intervention produced a significant ethnicity by intervention interaction on adjusted written examination scores, driven by lower performance in white intervention students rather than improved ethnic minority performance](self-affirmation-written-interaction-reversed-direction.md) — related

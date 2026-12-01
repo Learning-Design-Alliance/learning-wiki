@@ -48,3 +48,4 @@ In the same RCT's second rotation, Group A took the clinical-science interventio
 - [Residents who took the intervention MCQ tests reported a perceived educational benefit from testing](residents-perceived-benefit-from-mcq-testing.md) — related
 - [Repeated MCQ test-enhanced learning produced no significant difference in delayed basic-science assessment scores among first-year anesthesiology residents](tel-mcq-no-effect-basic-science-neuroanesthesia.md) — related
 - [Test-enhanced learning produced no significant difference on the end-of-year neuroanesthesia exam of first-year residents](tel-no-effect-end-of-year-neuroanesthesia-exam.md) — related
+- [Students absent from the lectures scored significantly lower on the delayed on-line MCQ than students who attended](lecture-attendees-outperform-absentees-delayed-mcq.md) — related

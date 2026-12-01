@@ -54,3 +54,4 @@ Randomized controlled trial, 18 participants randomized to multimedia-based trai
 - [Virtual reality training reduces intraoperative error counts compared with no additional training in laparoscopic cholecystectomy](vrt-reduces-intraoperative-errors-versus-nat.md) — related
 - [VR-trained surgical residents outperform non-VR-trained peers in laparoscopic procedures](vr-trained-residents-fewer-errors-laparoscopy.md) — related
 - [Virtual reality training improves OSATS scores compared with no additional training for junior trainees in laparoscopic cholecystectomy](vrt-improves-osats-versus-nat-laparoscopic-cholecystectomy.md) — related
+- [Students improved knowledge and reasoning over the surgical attachment, with significant pre- to post-test gains in every group regardless of intervention](pre-post-gains-all-groups-clerkship.md) — related

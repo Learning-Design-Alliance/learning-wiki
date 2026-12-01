@@ -62,3 +62,4 @@ UK analysis of gain scores by free-school-meal poverty and prior achievement; hi
 - [Mean effect sizes of technology-enhanced mathematics learning vary by didactical functionality from small to medium, with the largest variation for developing conceptual understanding](effect-sizes-vary-by-didactical-functionality-math.md) — related
 - Additional mathematics instruction received by six intervention children did not produce significantly different posttest scores — related
 - [In linear regression, treatment condition significantly predicted normalized gain scores (β = 0.12, p = 0.001) while demographic variables did not](regression-treatment-condition-predicts-meiosis-gains.md) — related
+- [The negative Cognitive Tutor effect did not vary significantly by school discipline environment, school mathematics proficiency, students' prior achievement, or teachers' accumulating experience with the curriculum](cognitive-tutor-effect-no-significant-moderators.md) — related

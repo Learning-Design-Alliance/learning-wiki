@@ -49,3 +49,4 @@ Independent-samples t-test comparing the extended audio gloss group (M = 7.87) w
 - [Non-CALL marginal L2 gloss significantly improves Iranian upper-intermediate EFL learners' reading comprehension compared with no gloss](marginal-gloss-improves-reading-comprehension.md) — related
 - [Gloss type significantly affects reading comprehension, with the extended audio gloss group significantly outperforming the other groups](gloss-type-anova-extended-audio-outperforms.md) — related
 - [All three gloss conditions, traditional and multimedia, outperformed no gloss on reading comprehension](all-gloss-conditions-beat-no-gloss.md) — a broader claim this one bears on
+- [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related

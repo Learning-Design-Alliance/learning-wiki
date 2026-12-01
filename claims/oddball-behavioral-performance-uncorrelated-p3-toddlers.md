@@ -51,3 +51,4 @@ Correlational result from the toddler EEG sample; behavioral accuracy on target 
 - [P3 amplitudes and sleep duration show no significant associations with sleep deficits or sustained attention in toddlers](null-p3-amplitude-sleep-duration-associations-toddlers.md) — related
 - [A P3-like ERP component can be elicited from toddlers as young as 30 months using an active auditory Oddball task](p3-like-component-elicited-toddlers-active-oddball.md) — related
 - [Irregular sleep is associated with longer target P3 latencies in toddlers](irregular-sleep-longer-toddler-p3-latency.md) — related
+- [P3a amplitudes correlate with reaction times, linking attentional engagement during word analysis to processing efficiency](p3a-amplitude-correlates-reaction-times.md) — related

@@ -49,3 +49,5 @@ HLM tests of direct intervention effects on secondary academic outcomes in the s
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related
 - [REDI's effect on high school emotional symptoms was mediated by increased grade school parent involvement.](redi-emotional-symptoms-parent-involvement-mediation.md) — related
 - [Four serial mediation paths linked REDI to reduced high school behavior problems via preschool emotion knowledge, social competence, grade school social adjustment, and parent involvement.](redi-behavior-problems-serial-mediation.md) — related
+- [REDI intervention effects on teaching quality are similar for lead and assistant teachers.](redi-effects-similar-lead-assistant-teachers.md) — related
+- [The REDI intervention improves classroom management, especially proactive-preventive strategies.](redi-improves-classroom-management.md) — related

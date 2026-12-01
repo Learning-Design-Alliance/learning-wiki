@@ -57,3 +57,4 @@ Baseline comparison in the quasi-experiment with non-equivalent groups (pretest 
 - [The music and non-music groups did not differ significantly on the mathematics achievement pretest](music-math-pretest-equivalence-achievement.md) — related
 - The experiment and control groups were equivalent on the triangles achievement test before instruction — related
 - [Knowledge mastery in the informative component was equivalent between groups at the first stage but significantly higher in the experimental group at the second and third stages](informative-component-stage-differences.md) — related
+- [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — related

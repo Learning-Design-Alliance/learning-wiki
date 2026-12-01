@@ -67,3 +67,4 @@ Follow-up mean comparisons after a significant coding × time interaction, F(1,1
 - [Knowledge persists 4 weeks after a single presentation, but the visual causal model advantage does not and memory drops substantially](retention-decays-visual-advantage-does-not-persist.md) — related
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](rpg-higher-one-week-retention-slang.md) — related
 - [All four instructional approaches, including a two-sentence reminder, produced durable learning-oriented prompting gains that persisted six weeks later](brief-instruction-durable-prompting-gains.md) — related
+- [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related

@@ -49,3 +49,4 @@ Longitudinal cluster randomized trial in which 30 schools were assigned to treat
 - [Treatment teachers reported providing more incidental exposure to target vocabulary than control teachers (ES = .54)](treatment-teachers-more-incidental-exposure.md) — related
 - [Implementation fidelity was high and treatment classrooms differed from controls in text complexity, task openness, and instructional time](more-fidelity-and-program-differentiation.md) — related
 - [Grade 1 and Grade 2 domain-specific vocabulary knowledge explained 69% of the MORE intervention's treatment effect on Grade 2 domain-specific reading comprehension](vocabulary-mediation-69-percent-treatment-effect.md) — related
+- [Gains from the kindergarten computer treatment sustained through grade 2, with moderate effects on reading and spelling (d = .50) and reading comprehension (d = .53)](living-letters-long-term-grade2-effects.md) — related

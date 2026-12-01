@@ -50,3 +50,4 @@ In the same randomised sequential trial (88 paired experimental items across 22 
 - [Long-menu and Type A question formats have equivalent discriminatory power when applied to identical question stems in summative exams](long-menu-type-a-equivalent-discriminatory-power.md) — related
 - [Most examinees report that long-menu questions involve different reasoning and are closer to real life than classic MCQs](examinees-perceive-long-menu-different-reasoning-realistic.md) — related
 - [Long-menu questions were easier than Type A questions and showed no significant difficulty difference versus Pick N questions](long-menu-easier-than-type-a.md) — reports the opposite
+- [LMQs and OEQs of identical content show no significant difference in the mean percentage of correct answers in a computerized key-feature exam](lmq-oeq-no-difference-correct-answers.md) — reports the opposite

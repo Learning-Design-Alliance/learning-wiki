@@ -47,3 +47,4 @@ Theoretical argument in the Confessions section, attributing the confession acco
 ## Related Claims
 - [Perceptions of the group simulation assessment's fairness varied, with concerns about grading subjectivity, uneven group participation and emotional intensity](fairness-perceptions-varied-grading-subjectivity.md) — related
 - [The article interprets the ethics gap as students viewing ethics through coursework practices and instructors treating it as an integrity question shaped by lack of institutional clarity](ethics-gap-coursework-versus-institutional-clarity-interpretation.md) — a broader claim this one bears on
+- [Students worried that portfolio assessment encourages socially acceptable reflective content](portfolio-assessment-fosters-socially-acceptable-content.md) — a narrower finding that bears on this claim

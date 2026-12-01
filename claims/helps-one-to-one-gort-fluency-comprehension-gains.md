@@ -47,3 +47,4 @@ Begeny et al. (2012) evaluated the HELPS program with the Gray Oral Reading Test
 - [Christ and Davie (2009) found positive, statistically significant effects of Read Naturally® Software Edition on three reading fluency measures](christ-davie-2009-significant-fluency-gains.md) — related
 - [Primary-language (Spanish) oral instructions yielded significantly higher English reading comprehension than English-only instructions](primary-language-support-higher-english-comprehension.md) — related
 - [Interventions combining repeated reading, modeled/assisted reading, and explicit feedback outperformed control groups in English reading fluency for emergent bilinguals](repeated-reading-modeling-feedback-outperform-control-eb-fluency.md) — a broader claim this one bears on
+- [Interventions identified as effective yielded moderate to large effects (.40 to .94) for Spanish-speaking ELLs](ell-interventions-moderate-large-effects.md) — related

@@ -50,3 +50,4 @@ Comparison of average midterm induction-question scores (Figure 3) across semest
 - [Fall clusters of coding-question students trend toward higher exam scores than report-writer clusters](clustering-report-writers-lower-exam-scores.md) — related
 - [After the design iteration, no student deleted an evaluation step, in contrast to frequent step deletion in the first deployment](no-evaluation-step-deletion-second-deployment.md) — related
 - [More than 85% of students demonstrated mastery on the midterm question assessing mathematical modeling content knowledge in each semester.](midterm-content-mastery-85-percent.md) — related
+- [The curriculum's exam performance does not significantly depend on the instructor or class size](photoelectric-curriculum-instructor-independent.md) — related

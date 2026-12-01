@@ -66,3 +66,4 @@ Serial mediation path model for on-time graduation reported in Results §3.4; pa
 ## Related Claims
 - [Four serial mediation paths linked REDI to reduced high school behavior problems via preschool emotion knowledge, social competence, grade school social adjustment, and parent involvement.](redi-behavior-problems-serial-mediation.md) — related
 - [REDI had no significant direct effect on high school GPA or on-time graduation, though significant mediated pathways suggest possible indirect influence.](redi-no-direct-gpa-graduation-effect.md) — related
+- [The REDI intervention improves classroom management, especially proactive-preventive strategies.](redi-improves-classroom-management.md) — related

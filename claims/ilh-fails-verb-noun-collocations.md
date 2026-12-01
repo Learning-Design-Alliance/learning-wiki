@@ -51,3 +51,5 @@ Repeated-measures ANOVA with LSD post-hoc comparisons of four tasks (N = 59) in 
 - [Intentional learning outperformed incidental learning on durability of initially learned collocations](intentional-learning-durability-collocations.md) — related
 - [Form-focused dictogloss tasks improve collocation knowledge more than meaning-focused discussion tasks or conventional instruction among intermediate EFL learners](dictogloss-outperforms-discussion-collocation.md) — related
 - [The dictogloss group earned the highest posttest mean (32.20), with discussion (29.15) and control (27.65) groups not significantly different from each other](dictogloss-highest-posttest-mean.md) — related
+- [Tasks carrying the same involvement load index nonetheless differed significantly in immediate vocabulary retention](equal-involvement-load-tasks-differ-immediate-retention.md) — related
+- [Immediate task effects differed by word-knowledge type: spelling and collocation benefited from output tasks, receptive meaning did not](reading-task-effects-immediate-word-knowledge-types.md) — related

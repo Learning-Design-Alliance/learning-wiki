@@ -58,9 +58,11 @@ Self-reinforcement converts reinforcement contingencies from teacher-controlled 
 4. **Administer the reinforcer.** The student delivers the reward upon meeting the criterion, during regular [Practice](../elements/practice.md) sessions; gradually raise criteria and fade the contingency to build durable self-management.
 
 ## Related Strategies
+
 - Self-monitoring — the evaluation component on which self-reinforcement depends; learners must track performance before rewarding it
 - Goal setting — supplies the criterion that triggers self-administered reinforcement
 - Token economies — the teacher-administered counterpart; self-reinforcement transfers control of the same contingency to the learner
+- [Provide honest, performance-contingent feedback and support accurate self-efficacy calibration](honest-feedback-and-efficacy-calibration-strategy.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — the performance context in which criteria are met and rewards earned

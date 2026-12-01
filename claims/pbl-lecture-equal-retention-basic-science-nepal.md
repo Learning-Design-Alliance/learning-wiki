@@ -54,3 +54,4 @@ Cross-sectional study of PAHS medical students; 99 of 107 completed a 50-item vi
 - [The 3DP group retained more knowledge at 4 weeks, scoring significantly higher on the delayed post-course test than the lecture-based control group](3dp-pbl-higher-delayed-4-week-test-scores.md) — reports the opposite
 - [Objective AI knowledge scores rose from pretest to posttest among Japanese medical students after a 1-day PBL program on AI ethics, in a single-group pre-post study](pbl-ai-ethics-mcq-knowledge-gain.md) — related
 - [Students' self-reported mastery of knowledge improved after the flipped classroom across all four measured knowledge factors](flipped-classroom-knowledge-mastery-improvement-radiology.md) — related
+- [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related

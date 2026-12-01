@@ -71,3 +71,4 @@ Same ANOVA design on RTs; printed effect size η2 p = 0.489 for the Block main e
 - [A second training session two days later further increases reasoning accuracy beyond the first session, though less strongly](second-training-session-further-boosts-accuracy.md) — related
 - [Response duration decreased significantly across the five training sessions in both conditions](response-duration-decreased-across-training-sessions.md) — related
 - [Across the preclinical-to-clinical transition students become faster while cleaning quality declines — a speed–accuracy trade-off independent of training schedule](speed-accuracy-tradeoff-clinical-transition.md) — reports the opposite
+- [During training, accuracy was higher for HI than LI children and rose across sessions, with no effects of focus or information](training-accuracy-hi-li-trajectories.md) — related

@@ -1,0 +1,56 @@
+---
+type: claim
+title: The sight word fluency advantage is maintained 4 months after intervention ends, per latent variable growth modeling
+description: The sight word fluency advantage is maintained 4 months after intervention ends, per latent variable growth modeling
+id: sight-word-advantage-maintained-followup
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2011
+sources:
+  - id: wanzek-2011
+    resource: "https://doi.org/10.1177/001440291107800105"
+    title: "Wanzek, J., Vaughn, S., Roberts, G., & Fletcher, J. M. (2011). Efficacy of a Reading Intervention for Middle School Students With Learning Disabilities. Exceptional Children, 78(1), 73–87. https://doi.org/10.1177/001440291107800105"
+    author: "Wanzek, J., Vaughn, S., Roberts, G., & Fletcher, J. M."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# The sight word fluency advantage is maintained 4 months after intervention ends, per latent variable growth modeling
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` At follow-up, the treatment group still significantly outperformed the comparison group on TOWRE Sight Word Efficiency (ΔI = .49). [→ Wanzek 2011](#wanzek-2011)
+
+## Evidence
+
+### Wanzek 2011
+
+Wanzek, J., Vaughn, S., Roberts, G., & Fletcher, J. M. (2011). Efficacy of a Reading Intervention for Middle School Students With Learning Disabilities. Exceptional Children, 78(1), 73–87. https://doi.org/10.1177/001440291107800105
+
+`q3 · i?` · `causal · r2`
+
+Latent variable growth modeling across pretest, posttest, and 4-month follow-up, with multigroup nested comparisons and school-level clustering adjustment, found the sight word intercept difference "larger and statistically significant, Δχ2 = 5.28(1), p < .05"; the phonemic decoding difference was not significant.
+
+> "The difference on TOWRE Sight Word Efficiency (Torgesen et al., 2001; ΔI = .49) was larger and statistically significant, Δχ2 = 5.28(1), p < .05, whereas the smaller effect on TOWRE Phonemic Decoding Efficiency (ΔI = .26) was not statistically significant."
+
+## Discussion
+
+
+## Learner Variables
+- [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
+- [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [A year-long supplemental reading intervention produces a statistically significant, moderate advantage in sight word reading fluency for middle school students with LD](supplemental-reading-intervention-sight-word-fluency-gain.md) — related
+- [No statistically significant treatment differences on the other measured reading outcomes (Word Attack, TOSREC, TOWRE sight words, WJ-III Passage Comprehension, AIMSweb Mazes); the TOWRE Phonemic Decoding advantage did not survive multiple-comparison correction](grade8-reading-no-significant-differences-other-outcomes.md) — related
+- [In a large RCT (n = 871), Fusion Reading produced a small significant effect on word reading efficiency (Glass Δ = 0.11) but no significant differences on reading comprehension measures](fusion-striving-readers-rct-small-effects.md) — related
+- [Four remedial reading interventions combined improved phonemic decoding, word reading accuracy and fluency, and reading comprehension for third-grade struggling readers one year after the interventions ended, though not on all measures](four-reading-interventions-improved-third-grade-reading-one-year-later.md) — related
+- [The intervention yields only a small, non-significant effect on phonemic decoding fluency](small-nonsignificant-phonemic-decoding-fluency-effect.md) — related

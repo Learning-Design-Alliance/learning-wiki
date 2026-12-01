@@ -50,3 +50,4 @@ Sensitivity analyses defined a priori on prior NIHSS knowledge, prior NIHSS cour
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related
 - [The video-group advantage grew to almost 8 points on a retention assessment taken two weeks later](multimedia-prelectures-higher-retention-two-weeks.md) — related
+- [The simulation group's knowledge advantage over self-study was no longer significant at the 12–15 day 2nd post-test](simulator-knowledge-advantage-gone-at-12-15-days.md) — related

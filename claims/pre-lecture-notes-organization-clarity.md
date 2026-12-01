@@ -51,3 +51,4 @@ Thematic analysis of five interviews found pre-lecture notes ensured "the lectur
 - [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Classroom observations in an affluent district found most teachers did not use deeper-learning strategies, with students passively listening to lectures](ousd-passive-lecture-unchallenged-students.md) — related
 - [The author attributes the sharply contrasting outcomes of two parallel tutoring experiences to the contrast between the two course organizations, which he argues unavoidably influence tutor and student performance](course-organization-influences-tutor-student-performance.md) — related
+- [Students become passive note-takers when multimedia courseware dominates college English classes](multimedia-courseware-passive-students.md) — related

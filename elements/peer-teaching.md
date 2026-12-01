@@ -13,7 +13,7 @@ generated:
 # Peer Teaching
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 28 claims (18 for, 10 mixed) · 22 studies (9 causal, 4 associational, 3 qualitative, 3 design, 2 quant-synthesis, 1 review), `q1`–`q4` · 1 of 22 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (19 for, 10 mixed) · 23 studies (10 causal, 4 associational, 3 qualitative, 3 design, 2 quant-synthesis, 1 review), `q1`–`q4` · 1 of 23 report an effect size · 28 claims rest on one study
 
 ## Description
 Peer teaching places learners in the role of instructor: they explain, question, and elaborate material for classmates, then receive questions that probe their understanding. Preparing to teach and teaching itself force learners to reorganize knowledge, fill gaps, and articulate reasoning — a form of generative processing that benefits the teacher as much as the taught.
@@ -81,6 +81,7 @@ Peer teaching works because explaining to another person demands deeper processi
 - [In a CS1 randomised control trial, learners who taught an AVT session before the exam outperformed the class average on several exam questions, with improvements of 25 to 30 percentage points on the midterm](../claims/avt-teaching-improves-exam-performance.md) [+W] — attached 2026-11-20 from Learners Teaching Novices: An Uplifting Alternative Assessment, which proposed "Assessment via Teaching (AVT): a formative assessment in which learners tutor more novice students in 1:1 help sessions"; tests this page's relationship.
 - [AVT learners were more motivated to prepare and found the experience more enjoyable than learners who did a practice exam](../claims/avt-motivating-and-enjoyable.md) [+W] — attached 2026-11-20 from Learners Teaching Novices: An Uplifting Alternative Assessment, which proposed "Assessment via Teaching (AVT): a formative assessment in which learners tutor more novice students in 1:1 help sessions".
 - [Expert instructors judged that AVT learners helped novices make educationally helpful progress in 98% of sessions](../claims/avt-novice-impact-expert-assessment.md) [+W] — attached 2026-11-20 from Learners Teaching Novices: An Uplifting Alternative Assessment, which proposed "Assessment via Teaching (AVT): a formative assessment in which learners tutor more novice students in 1:1 help sessions".
+- [A peer-educational programme produced significantly higher provider knowledge scores in intervention than control family health units at both one and 27 months, with a larger difference at one month](../claims/peer-education-family-planning-knowledge-gains.md) [+W] — attached 2026-12-01 from Mohammad-Alizadeh Charandabi Sakineh et al. (2010), which proposed "Tabriz peer-education programme for family planning providers: needs assessment, eight pages of written material, a two-hour discussion session, and a facility-level peer cascade".
 
 ## Related Elements
 - [Collaboration](collaboration.md) — the broader interaction structure peer teaching sits within

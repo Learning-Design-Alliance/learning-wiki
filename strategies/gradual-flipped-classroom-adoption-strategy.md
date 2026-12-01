@@ -59,6 +59,7 @@ The authors' six-step recommendation set for teachers or administrators wishing 
 - [Use small-scale, low-stakes incremental testing with both confirmatory and exploratory measures, scaling up progressively](incremental-testing-confirmatory-exploratory.md)
 - [Three deployment modes for a single-meeting quantum module: full, compressed, and flipped](three-deployment-modes-quantum-module.md)
 - [Three-step quick-start process for educators adopting the NuPaD methodology](nupad-three-step-educator-quickstart.md)
+- [Implement learn-before-lecture incrementally, starting with difficult topics, using the easiest format, and not reteaching in class](incremental-lbl-implementation-strategy.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Randomized clinical trial of 49 youth with ASD (31 treatment, 18 control) compar
 - [Control group members had ready access to transition-related services, and Way2Work services may have substituted for existing services](way2work-services-substitutes-for-existing-services.md) — related
 - [Way2Work Maryland did not affect employment or expectation outcomes as of 24 months after enrollment](way2work-no-employment-expectation-effects.md) — related
 - [Employment support intensity needs decreased significantly over 21 months for the treatment group while remaining unchanged for controls, but not when unemployed participants were excluded](psasd-support-intensity-decrease.md) — related
+- [Treated participants had more than twice the odds of sustained full-time employment at age 30 (OR = 2.65)](abecedarian-full-time-employment-or-2-65.md) — related

@@ -46,6 +46,7 @@ The article recommends MAS-based revision as "a desirable revision alternative w
 ## Related Strategies
 
 - [Offer mental practice as a portable, accessible, inexpensive and safe adjunct to simulation and cadaveric dissection in surgical training](mental-practice-portable-adjunct-surgical-training.md)
+- [Offer simulator-based auscultation practice as a reasonable alternative where bedside teaching access is limited](simulator-practice-alternative-bedside-auscultation.md)
 
 ## Examples
 -

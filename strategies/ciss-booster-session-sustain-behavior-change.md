@@ -47,6 +47,7 @@ Because the CISS's 6-month effects became nonsignificant, the authors recommend 
 - [Supplement game-based learning with reinforcement strategies such as periodic refresher sessions and adaptive difficulty to sustain patient safety competency](gbl-reinforcement-refresher-strategy.md)
 - [Include regular refresher or booster courses to maintain and advance resuscitation and teamwork competencies](regular-refresher-courses-resuscitation-skills.md)
 - [Combine RCDP with additional reinforcement methods to sustain long-term skill retention](combine-rcdp-with-reinforcement-for-retention.md)
+- [Provide periodic contacts with older adults via service learning activities to sustain attitude change toward older adults](periodic-older-adult-contacts-sustain-attitudes.md)
 
 ## Examples
 -

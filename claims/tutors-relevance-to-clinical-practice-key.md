@@ -48,3 +48,4 @@ Tutor interview theme, not a tested result. Tutors argued that purely theoretica
 - [Focus groups identified student preference for blended-learning EBM delivery because it linked theory to bedside practice](focus-groups-prefer-blended-ebm-theory-practice-link.md) — related
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [In-depth interviews identified clinical relevance, case-based scenarios, models, visualization, and facilitator interaction as key perceived strengths of the simulation-based intervention](interview-themes-simulation-strengths.md) — related
+- [Students consistently reported that tutors should be enthusiastic and have portfolio experience themselves](tutor-enthusiasm-and-portfolio-experience-valued.md) — related

@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 66 claims (42 for, 24 mixed) · 72 studies (23 causal, 14 review, 13 quant-synthesis, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 19 of 72 report an effect size · 53 claims rest on one study
+> **Evidence** · 69 claims (42 for, 27 mixed) · 74 studies (25 causal, 14 review, 13 quant-synthesis, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 19 of 74 report an effect size · 56 claims rest on one study
 
 ## Description
 
@@ -155,6 +155,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Singaporean secondary students using the real-and-virtual measurement lesson scored an average of 88% correct on seven formative measurement questions](../claims/students-88-percent-average-correct-measurement-questions.md) [+W] — attached 2026-11-17 from Wee et al. (2014), which proposed "Design assessment-for-learning input fields with differentiated automated feedback so students practise, test and evaluate their understanding".
 - [Informal one-to-one evaluation during the workshop showed growing student understanding of detector operation, particle families, and force carriers](../claims/informal-growing-understanding-detector-particles.md) [+W] — attached 2026-11-18 from I. Andrews (2018), which proposed "Conclude art-science workshops with a group critique that reinforces concepts and dispels misconceptions".
 - [At one intermediate stage, textbook-correct and analytically valid responses diverged: strict Q3 accuracy was 10% but rose to 62% when structurally defensible step-change responses were credited](../claims/dual-accuracy-divergence-q3.md) [+W] — attached 2026-11-21 from Haolin Feng et al. (2026), which proposed "Evaluate in-class polls as Evidence-Centred Design evidence probes rather than quiz items, using inclusive dual-accuracy scoring that credits analytically defensible responses".
+- [Student use of the promoted online formative assessment tool was poor: fewer than 30% of group C and only 20% of group D accessed the material](../claims/low-usage-online-formative-tool.md) [~W] — attached 2026-12-01 from Palmer Edward J (2008), which proposed "If formative assessment is to work, students need to be encouraged to participate, probably by implementing some form of summative assessment"; tests this page's relationship.
+- [Supplementary formative assessment materials (written or online) produced no significant difference in post-test performance among clerkship groups after controlling for pre-test ability](../claims/formative-supplements-no-posttest-difference-clerkship.md) [~W] — attached 2026-12-01 from Palmer Edward J (2008), which proposed "If formative assessment is to work, students need to be encouraged to participate, probably by implementing some form of summative assessment"; tests this page's relationship.
+- [EVS use increased higher-order lecturer-student interactions for one lecturer and reduced them for the other, and interaction occurred only while EVS questions were posed](../claims/evs-interaction-only-when-questions-posed.md) [~M] — attached 2026-12-01 from Duggan et al. (2007), which proposed "Recommend electronic voting systems as formative assessment only to lecturers confident with the technology, willing to deviate from their prepared lecture, and able to invest substantial preparation time".
 
 ## Source verification and open tests
 

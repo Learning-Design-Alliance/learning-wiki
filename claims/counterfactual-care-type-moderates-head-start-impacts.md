@@ -59,3 +59,4 @@ Principal stratification analysis (Feller et al., 2016; N = 4,385) using a Bayes
 - Head Start had small but statistically significant average impacts on children's receptive vocabulary, early reading, early numeracy, and externalizing skills, with no average impact on oral comprehension or self-regulation — related
 - An additional hour per day in Head Start increases receptive vocabulary (PPVT) scores by .062 SD for the full sample — related
 - [Head Start teachers' education and book-reading practices are associated with children's vocabulary growth over the school year](head-start-teacher-education-book-reading-vocabulary-growth.md) — related
+- [Early Head Start impacts were strongest and most numerous in programs offering a mix of home-visiting and center-based services that fully implemented the performance standards early](ehs-mixed-approach-early-implementation-strongest-impacts.md) — related

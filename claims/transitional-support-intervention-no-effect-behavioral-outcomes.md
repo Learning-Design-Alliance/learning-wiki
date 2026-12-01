@@ -68,3 +68,5 @@ Table 1.3 between-subjects effects for treatment and control show non-significan
 - [Both treatment and control groups showed significant pre-post declines in grades and declines in discipline referrals over the transition year](time-effect-grades-discipline-decline-after-transition.md) — related
 - [A school-based transitional support intervention produced a significant treatment effect on school attitudes among youth returning from alternative school](transitional-support-intervention-improves-school-attitudes.md) — related
 - [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](abc-early-warning-indicators-predict-dropout.md) — related
+- [The after-school program produced no differences on conduct problems, academic performance, school attendance, or targeted intermediate behaviors and attitudes](asp-no-effects-conduct-academic-attendance.md) — related
+- [A significant multivariate group-by-time effect across the three outcome instruments](rmanova-omnibus-group-time-effect.md) — related

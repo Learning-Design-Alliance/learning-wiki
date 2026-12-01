@@ -127,3 +127,4 @@ Paired-samples t-test of mother-reported CBCL aggression in the same pretest-pos
 - Parent and teacher ratings of externalizing problem behaviour decreased from pre to post in both intervention and control groups, with no other significant effects — related
 - [Swimming training reduces parent-rated externalizing behavior problems in children with ADHD](swimming-reduces-externalizing-behavior-adhd.md) — related
 - [Children whose teachers received BEST in CLASS showed increased engagement and decreased disruptive, aggressive, and defiant behavior relative to control children](best-in-class-child-engagement-problem-behavior.md) — related
+- [Early Head Start 3-year-olds were rated by their parents as lower in aggressive behavior than control children](ehs-age3-lower-aggressive-behavior.md) — related

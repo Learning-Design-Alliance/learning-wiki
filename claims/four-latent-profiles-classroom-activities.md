@@ -53,3 +53,4 @@ Latent Profile Analysis combining 90 COPUS observations from this study with 133
 - [Instruction type is significantly related to latent profile from prior LPA (Z = 6.35) and to class size (Z = 2.44)](instruction-type-segregates-with-lpa-profile-and-class-size.md) — related
 - [COPUS classroom observations showed AL and TL sections differed in student group work and in instructor lecturing versus facilitation behaviors](cl-copus-al-tl-classroom-behavior-contrasts.md) — related
 - [Feature selection identifies group clicker questions (CG) as more predictive than instructor clicker questions (CQ), and separate worksheet and other-group-work variables outperform combined group-work variables](feature-selection-cg-over-cq-separate-group-work.md) — related
+- [No studies on effective instructional practices involved whole-group choral recitation](no-choral-recitation-in-effective-practices.md) — related

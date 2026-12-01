@@ -55,3 +55,4 @@ Item-level analysis of the 8-item pre-posttest for 123 students. The article rep
 - [Tracker video analysis lets students infer kinematics quantities from real video, yielding values consistent with gravitational acceleration](tracker-video-analysis-infers-kinematics-values.md) — related
 - [Teachers addressed graph comprehension consistently at high levels across observed lessons, while covariational reasoning enactment varied widely by lesson](gc-consistent-cov-varied-across-lessons.md) — related
 - [Phenomenographic analysis revealed qualitatively different levels of student understanding, from descriptive recall to causal interpretation to abstract inference](phenomenographic-levels-analogical-reasoning.md) — related
+- [Students' post-test mean scores on kinematics graph understanding were statistically significantly higher than their pre-test mean scores after instruction](post-test-gains-kinematics-graphs-after-instruction.md) — related

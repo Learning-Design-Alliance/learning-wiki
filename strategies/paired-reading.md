@@ -77,6 +77,7 @@ Paired Reading works because unison reading supplies a fluent model at the momen
 6. Over successive sessions, expect longer independent stretches — a natural [Fading](../elements/fading.md) of support as fluency grows.
 
 ## Related Strategies
+
 - **Repeated Reading** — shares the fluency-building mechanism; Paired Reading adds a live model and social support to the repetition
 - **Echo Reading** — a lower-support variant for learners not yet ready for unison reading
 - **Choral Reading** — group version of unison reading, useful for building prosody without one-to-one staffing
@@ -84,6 +85,7 @@ Paired Reading works because unison reading supplies a fluent model at the momen
 - Choral reading — a whole-group variant useful for building a shared prosodic model before dyadic work
 - [Think-Aloud](../elements/think-aloud.md) — the comprehension-side complement: modeling thinking rather than pronunciation
 - [Schedule about 90 minutes a week of structured peer-assisted learning in which pairs of students at different ability or proficiency levels work together on academic tasks](structured-peer-assisted-learning-pairs-90-minutes.md)
+- [Situate repeated reading practice with faster reading models, including faster reading peers](repeated-reading-with-faster-peer-models.md)
 
 ## Examples
 - **Topping's Paired Reading programs (UK)** — Keith Topping's parent- and peer-tutoring manuals, implemented at scale in Scottish schools.

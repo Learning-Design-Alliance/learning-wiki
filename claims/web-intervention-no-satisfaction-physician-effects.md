@@ -67,3 +67,4 @@ Physician questionnaire returned by 141 of 194 physicians; the article also repo
 - [A brief web-based empowerment intervention for disability claimants had no significant short- or long-term effects on empowerment, self-efficacy, mastery, or coping](web-empowerment-intervention-no-empowerment-effect.md) — related
 - [The web-based intervention significantly increased claimants' subjective knowledge about social security arrangements and disability assessment procedures](web-intervention-increased-claimant-knowledge.md) — related
 - [The intervention had a significant negative effect on claimants' perceived procedural justice](web-intervention-negative-procedural-justice.md) — related
+- [Physicians performing work disability assessments report few communication problems while claimants report many, suggesting a lack of physician awareness](sip-claimant-awareness-gap-communication.md) — related

@@ -47,3 +47,4 @@ VBM analysis of the 343-child cohort found reading achievement associated with g
 ## Related Claims
 - [Left MFG functional connectivity to the salience network (ACC and insula) mediates the longitudinal reading–cognitive flexibility associations](left-mfg-salience-connectivity-mediation.md) — related
 - [Left MFG gray matter volume growth mediates the longitudinal associations between reading achievement and cognitive flexibility in both directions](left-mfg-volume-mediation.md) — related
+- [The ALE meta-analysis finds no reliable grey matter differences between dyslexic and normal readers in inferior frontal regions](no-reliable-inferior-frontal-grey-matter-differences-dyslexia.md) — related

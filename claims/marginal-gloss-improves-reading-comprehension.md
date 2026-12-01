@@ -48,3 +48,4 @@ Independent-samples t-test comparing the marginal gloss group (M = 6.47) with th
 - [Computer-based audio gloss significantly improves Iranian upper-intermediate EFL learners' reading comprehension compared with no gloss](audio-gloss-improves-reading-comprehension.md) — related
 - [Extended audio gloss (audio plus an L2 example sentence) significantly improves Iranian upper-intermediate EFL learners' reading comprehension compared with no gloss](extended-audio-gloss-improves-reading-comprehension.md) — related
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related
+- [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related

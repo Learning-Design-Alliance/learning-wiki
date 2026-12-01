@@ -66,3 +66,4 @@ Chi-squared test of email clicks by ethnicity found ethnicity "is not independen
 ## Related Claims
 - [At-risk identification is demographically patterned, with Black, Hispanic, and male students more likely to be identified](at-risk-identification-demographic-patterns.md) — related
 - [Cluster membership is significantly associated with grade level but not gender](cluster-membership-grade-association.md) — related
+- [Students who consented to analysis scored lower on the SP case than non-consenting students](consenting-students-scored-lower-sp-case.md) — related

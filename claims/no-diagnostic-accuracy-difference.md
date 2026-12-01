@@ -56,3 +56,4 @@ Exam-phase analysis of the randomized comparison found no between-group differen
 - [No differences in quality and correctness of final energy-chain diagrams between interface conditions](no-difference-final-diagram-quality-interfaces.md) — related
 - [Diagnostic accuracy did not differ between the VR and standardized patient units despite lower subjective ratings for VR](diagnostic-accuracy-similar-vr-and-sp-units.md) — related
 - [Exam-question performance does not differ between groups and does not correlate with OSCE performance](exam-no-group-differences-no-osce-correlation.md) — related
+- [Worksheet scaffolds in PBL produced no significant learning benefit after correcting for initial knowledge differences](worksheet-scaffold-no-significant-learning-effect-pbl.md) — related

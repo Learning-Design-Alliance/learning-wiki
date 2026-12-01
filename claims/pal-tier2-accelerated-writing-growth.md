@@ -70,3 +70,4 @@ Contrast analysis of model-implied means in the fall of third grade after consta
 ## Related Claims
 - [At-risk second graders with globally lower cognitive functioning (Low-g latent class) responded most positively to the PAL intervention, with a large effect by fall of third grade](low-g-latent-class-large-treatment-response.md) — related
 - [Language, attention/executive function, and reading skills did not significantly moderate response to the PAL writing intervention](no-cognitive-reading-moderators-writing-rti.md) — related
+- [The treatment advantage in Grade 8 largely reflects maintained relative standing in treated students versus declining performance in comparison students, not accelerated growth](maintained-standing-versus-comparison-decline.md) — reports the opposite

@@ -44,6 +44,7 @@ The article recommends that Thai English teachers develop and implement multimed
 
 - [Use commercially available CAVI programs to enhance learners' vocabulary](use-commercial-cavi-programs-for-vocabulary.md)
 - [Design GenAI lesson-planning tools around teacher-specific alignment, integrated multimedia student materials, bite-sized activities, and sustained professional development](genai-lesson-design-recommendations.md)
+- [Reorient multimedia-supported English teaching around altered teacher roles, student exploration and integrated courseware](reorient-multimedia-elt-strategy.md)
 
 ## Examples
 -

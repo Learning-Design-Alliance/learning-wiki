@@ -50,3 +50,4 @@ Content analysis of 90 e-portfolios rated against Zimmerman's goal-setting crite
 - [About three-quarters of GP trainee e-portfolios show signs of monitoring, but in a third of these cases monitoring is limited to a single feedback request](monitoring-signs-in-three-quarters-of-eportfolios.md) — related
 - [Trainees with a learning goal orientation selected more challenging tasks, planned more strategically, and reported more positive assessment outcomes when feedback targeted their goals](learning-goal-orientation-strategic-planning-positive-outcomes.md) — related
 - [Reflective portfolios cause student and teacher dissatisfaction because forced, fixed-format reflection offers little perceived gain and little learner direction](reflective-portfolio-dissatisfaction-forced-reflection.md) — related
+- [Students perceived portfolio benefits in concrete outcomes rather than as a learning tool](portfolio-benefits-seen-as-concrete-outcomes.md) — related

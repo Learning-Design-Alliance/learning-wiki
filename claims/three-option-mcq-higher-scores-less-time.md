@@ -51,3 +51,4 @@ Randomized study of 132 second professional M.B.B.S. students assigned to three-
 - [Facility value is significantly higher for three-option MCQs than for four- and five-option MCQs](three-option-mcq-higher-facility-value.md) — related
 - [Physicians spent less time per item on 3-option than 4-option items on both subspecialty exams, but response speed per word showed exam-dependent patterns](three-option-mci-faster-response-time.md) — related
 - [MCQ-only practice takes significantly less completion time than open-response-only or combined practice, with roughly 29–35% practice-time reductions](mcq-only-faster-completion-time.md) — related
+- [Response times for LMQs and OEQs do not differ significantly, but both take longer than MCQs even when MCQs are more difficult](lmq-oeq-response-times-longer-than-mcq.md) — related

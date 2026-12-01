@@ -55,3 +55,4 @@ The review attributes this to two prior meta-analyses that grouped studies by co
 - [The paper advantage replicates in within-participants designs (dc = -0.21)](paper-advantage-within-participants-meta-analysis.md) — related
 - [The paper advantage holds for informational or mixed-genre texts but not for narrative-only texts](text-genre-moderates-paper-advantage.md) — related
 - [The paper-based reading advantage is significantly larger under time-constrained reading than self-paced reading](time-frame-moderates-paper-advantage.md) — related
+- [Assessment administration format and web mentoring did not significantly moderate prediction of grade 2 reading outcomes](format-and-mentoring-no-moderation-of-prediction.md) — related

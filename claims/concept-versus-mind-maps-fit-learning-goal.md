@@ -67,3 +67,4 @@ The review's thematic analysis across the six RCTs reports a differential fit: "
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — related
 - [Information at higher levels of an acquired hierarchical organization is recalled better than information at lower levels](higher-hierarchy-levels-recalled-better.md) — related
 - [Mind maps and concept maps significantly enhance knowledge retention, recall, and assessment performance in four of six RCTs among preclinical medical students](mind-concept-maps-improve-preclinical-performance-four-of-six-rcts.md) — a narrower finding that bears on this claim
+- [Mind mapping is not superior to standard note-taking for short-term recall of domain-based information in first-year medical students](mind-mapping-not-superior-short-term-recall-medical-students.md) — related

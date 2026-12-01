@@ -37,7 +37,7 @@ sources:
 # Case-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 101 claims (58 for, 41 mixed, 2 against) · 76 studies (41 causal, 14 quant-synthesis, 10 review, 5 design, 3 associational, 2 qualitative, 1 theoretical), `q1`–`q4` · 22 of 76 report an effect size · 96 claims rest on one study
+> **Evidence** · 102 claims (59 for, 41 mixed, 2 against) · 77 studies (42 causal, 14 quant-synthesis, 10 review, 5 design, 3 associational, 2 qualitative, 1 theoretical), `q1`–`q4` · 22 of 77 report an effect size · 97 claims rest on one study
 
 ## Description and scope
 
@@ -169,6 +169,7 @@ Claims this page cited before it was rewritten as a conditional model. Both clai
 - [Weekly case-based tele-education was associated with reduced ICU and hospital mortality, shorter length of stay, and cost savings in a limited-resource MICU](../claims/tele-education-reduced-icu-mortality-limited-resource.md) [+W] — attached 2026-11-09 from Kovacevic Pedja et al. (2019), which proposed "Weekly 45-min case-based tele-education rounds in three phases".
 - [For complex problem-solving, eBook learning produced significantly smaller knowledge gains than both eCase learning and case-based classroom teaching, which performed comparably](../claims/ebook-inferior-for-complex-problem-solving.md) [+W] — attached 2026-11-10 from Bjarne Skjødt Worm (2013), which proposed "Match the learning method to content complexity: case-based formats (eCases or classroom) for complex problem-solving, any method for simple recall"; tests this page's relationship.
 - [Participants reported the case study format and small-group interaction were effective and engaging for learning RAI concepts](../claims/case-study-format-engagement-effectiveness.md) [+W] — attached 2026-11-20 from Julia Stoyanovich et al. (2025), which proposed "Stakeholder-first RAI workshop pattern: moderated case-study breakouts with dual-sentiment handouts and co-created stakeholder matrices".
+- [Experimental batches trained with COPT outperformed the control batch on post-block clinically oriented essay exams.](../claims/copt-experimental-outperformed-control.md) [+W] — attached 2026-12-01 from Abraham R et al. (2008), which proposed "Clinically Oriented Physiology Teaching: cases plus critical thinking questions as an adjunct to didactic physiology lectures."; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

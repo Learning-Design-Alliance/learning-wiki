@@ -71,3 +71,4 @@ Posttest comparison of low-achiever subgroups (10 per group); means were "39.8 a
 - Ninth-grade students taught vocabulary with the structural method significantly outperformed students taught with the definitional method on the posttest — related
 - The SMTV group significantly outperformed the DMTV group on the delayed retention test — related
 - [Students taught with the structural method of vocabulary teaching scored significantly higher than students taught with the contextual method on the posttest](structural-method-outperforms-contextual-posttest-vocabulary.md) — a broader claim this one bears on
+- [Average achievers taught with the structural method significantly outscored average achievers taught with the definitional method on the posttest](smtv-average-achievers-posttest.md) — related

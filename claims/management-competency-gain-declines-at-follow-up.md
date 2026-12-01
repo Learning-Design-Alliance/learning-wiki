@@ -57,3 +57,4 @@ Management competency results from the same three-timepoint study of 91 interns;
 - [In one single-group pre-post study, scores for 6 of 12 management sub-competencies rose significantly from baseline to 1-month follow-up after a 150-minute HSE-based manager training workshop, with moderate to small effect sizes](manager-training-increased-six-of-twelve-sub-competencies.md) — related
 - [Online father engagement training improves practitioner competencies, but confidence, competence and perceived effectiveness deteriorate from post-training to 2-month follow-up](ot-competencies-deteriorate-at-follow-up.md) — related
 - [TBL scores continue improving 48 hours later while passive learning scores peak then drop](tbl-continued-improvement-48-hours-passive-learning-declines.md) — related
+- [Confidence scores continued to increase from immediately after the course to long-term follow-up](hds-e-curriculum-confidence-gains-long-term.md) — related

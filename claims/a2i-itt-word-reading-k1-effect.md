@@ -49,3 +49,4 @@ Quasi-experiment during the 2015–2016 academic year in which two large schools
 - [A2i showed no significant intent-to-treat effect on Gates-MacGinitie reading scores in grades 2–3, though an EL classroom interaction was marginally significant](a2i-null-gm-effect-grades-2-3.md) — related
 - [The integrated A2i Letters2Meaning assessment correlated highly with standardized reading measures (r ranging from .65 to .76), supporting its validity](a2i-l2m-assessment-validity-correlations.md) — related
 - [Teachers' time spent using A2i predicted students' word reading gains, with about 0.1 GE per 100 extra minutes of use](a2i-teacher-usage-predicts-gains.md) — related
+- [Few students in either condition ended kindergarten with non-normalized word reading, with no meaningful difference between conditions](kindergarten-tier1-responsiveness-percentages.md) — reports the opposite

@@ -60,3 +60,4 @@ In the DHHS ACF (2010) randomized controlled trial, three social-emotional outco
 - Head Start impacts at the end of preschool were concentrated on language and literacy for 4-year-olds and on cognitive, social-emotional, health, and parenting outcomes for 3-year-olds, but faded by kindergarten and first grade — reports the opposite
 - The HSIS randomly assigned 2,559 3-year-olds and 2,108 4-year-olds from 84 grantee/delegate agencies to Head Start access or a control condition — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related
+- [Early Head Start 3-year-olds were rated by their parents as lower in aggressive behavior than control children](ehs-age3-lower-aggressive-behavior.md) — related

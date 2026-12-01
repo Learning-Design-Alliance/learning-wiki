@@ -76,3 +76,4 @@ Direct classroom observations at four time points (October, December, February, 
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — related
 - [Coached teachers were observed to use significantly more proactive behavior management and greater anticipation of and responsiveness to student problems than comparison teachers](coaching-improves-observed-proactive-management.md) — related
 - [Prior trials of the Incredible Years TCM course alone detected changes in teacher behaviour but little evidence of change in teacher-rated child well-being](tcm-prior-trials-teacher-behaviour-change-limited-child-evidence.md) — a broader claim this one bears on
+- [The REDI intervention improves classroom management, especially proactive-preventive strategies.](redi-improves-classroom-management.md) — related

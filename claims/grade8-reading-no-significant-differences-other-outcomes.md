@@ -1,0 +1,56 @@
+---
+type: claim
+title: No statistically significant treatment differences on the other measured reading outcomes (Word Attack, TOSREC, TOWRE sight words, WJ-III Passage Comprehension, AIMSweb Mazes); the TOWRE Phonemic Decoding advantage did not survive multiple-comparison correction
+description: No statistically significant treatment differences on the other measured reading outcomes (Word Attack, TOSREC, TOWRE sight words, WJ-III Passage Comprehension, AIMSweb Mazes); the TOWRE Phonemic Decoding advantage di...
+id: grade8-reading-no-significant-differences-other-outcomes
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2012
+sources:
+  - id: vaughn-2012
+    resource: "https://doi.org/10.1177/0022219411402692"
+    title: "Vaughn, S., Wexler, J., Leroux, A., Roberts, G., Denton, C., Barth, A., & Fletcher, J. (2012). Effects of Intensive Reading Intervention for Eighth-Grade Students With Persistently Inadequate Response to Intervention. Journal of Learning Disabilities, 45(6), 515-525. https://doi.org/10.1177/0022219411402692"
+    author: "Vaughn, S., Wexler, J., Leroux, A., Roberts, G., Denton, C., Barth, A., & Fletcher, J."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# No statistically significant treatment differences on the other measured reading outcomes (Word Attack, TOSREC, TOWRE sight words, WJ-III Passage Comprehension, AIMSweb Mazes); the TOWRE Phonemic Decoding advantage did not survive multiple-comparison correction
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Differences were not statistically significant on WJ-III Word Attack, TOSREC, TOWRE sight words, WJ-III passage comprehension, and AIMSweb Mazes, and the TOWRE Phonemic Decoding result was not significant after Benjamini-Hochberg correction, though effect sizes except AIMSweb Mazes favored treatment and were described as practically significant. [→ Vaughn 2012](#vaughn-2012)
+
+## Evidence
+
+### Vaughn 2012
+
+Vaughn, S., Wexler, J., Leroux, A., Roberts, G., Denton, C., Barth, A., & Fletcher, J. (2012). Effects of Intensive Reading Intervention for Eighth-Grade Students With Persistently Inadequate Response to Intervention. Journal of Learning Disabilities, 45(6), 515-525. https://doi.org/10.1177/0022219411402692
+
+`q3 · i?` · `causal · r2`
+
+ANCOVA results in the randomized Year 3 trial across five additional standardized outcomes. The article reports no statistically significant differences on these measures and a non-significant corrected TOWRE Phonemic Decoding result, describing the effect sizes as "in favor of the treatment condition and were practically significant." Table 4 prints Hedge's g values of 0.24, 0.43, 0.37, 0.32, and −0.22 respectively.
+
+> "However, differences on TOWRE Phonemic Decoding did not differ significantly when Type I error rate was controlled using the Benjamini-Hochberg correction. There were no statistically significant differences on WJ-III Word Attack, TOSREC, TOWRE sight words, WJ-III passage comprehension, and AIMSweb Mazes, although in all cases except for AIMSweb Mazes the effect sizes were in favor of the treatment condition and were practically significant."
+
+## Discussion
+
+
+## Learner Variables
+- [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Treated inadequate responders also outperform comparison students on standardized word identification (Hedge's g = 0.49)](grade8-intensive-reading-word-identification-gain.md) — related
+- [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — related
+- [For fifth-grade struggling readers, the four interventions combined improved phonemic decoding on one measure but produced a small reduction in oral reading fluency one year after the interventions](fifth-grade-cohort-small-fluency-reduction.md) — related
+- [The sight word fluency advantage is maintained 4 months after intervention ends, per latent variable growth modeling](sight-word-advantage-maintained-followup.md) — related
+- [The intervention yields only a small, non-significant effect on phonemic decoding fluency](small-nonsignificant-phonemic-decoding-fluency-effect.md) — a narrower finding that bears on this claim
+- [A year-long supplemental reading intervention produces a statistically significant, moderate advantage in sight word reading fluency for middle school students with LD](supplemental-reading-intervention-sight-word-fluency-gain.md) — reports the opposite

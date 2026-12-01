@@ -109,3 +109,4 @@ Supplementary Dunnett-style comparisons among conditions within communities. In 
 - [Late-delivered Level A and Level C interventions showed no detectable effect on high-risk children's aggression](late-level-a-c-no-aggression-effect.md) — related
 - [Late-elementary (Grades 5–6) small-group peer-skills training (Level B) was associated with higher posttest aggression than control among high-risk children](late-level-b-increased-aggression.md) — related
 - [For children receiving both early and late intervention, the Level C Community × Treatment interaction replicated: Aurora treated children decreased in aggression while Chicago treated children increased](level-c-early-plus-late-replication.md) — related
+- [For children from the lowest-quality home environments, early educational treatment was associated with about two more years of education than control](treatment-largest-gain-low-home-environment.md) — related

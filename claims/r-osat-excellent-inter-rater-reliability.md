@@ -53,3 +53,4 @@ Reliability analysis of the primary outcome measure: two independent expert robo
 - [OSATS shows very good inter-observer reliability for assessing technical proficiency on an inanimate PJ model](osats-interobserver-reliability-inanimate-pj-model.md) — related
 - [The virtual case-based tool permits reliable assessment of students by only one assessor](single-assessor-feasibility-virtual-case-tool.md) — related
 - [A 10-item virtual case-based decision-making assessment tool shows good inter-rater agreement between two independent assessors (ICC 0.742)](virtual-case-tool-icc-0742.md) — related
+- [Analytical scoring of compositions showed very high inter-rater and intra-rater reliability](writing-scoring-inter-intra-rater-reliability-high.md) — related

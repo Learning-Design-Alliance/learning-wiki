@@ -53,3 +53,4 @@ Narrative review citing prior studies of physician knowledge. The review reports
 - [In-person and emailed provider education interventions did not significantly change preeclampsia screening documentation](provider-education-no-change-preeclampsia-screening.md) — related
 - [Well-run multidisciplinary teams reduce adverse cardiovascular outcomes in high-risk pregnancies](multidisciplinary-teams-reduce-adverse-outcomes.md) — related
 - [Craniofacial risk-factor awareness is uneven: malocclusion is widely recognised (78.4%) but retrognathia (40.8%) and high-arched palate (38.4% unaware) are poorly known](craniofacial-risk-factor-awareness-uneven.md) — related
+- [Physicians performing work disability assessments report few communication problems while claimants report many, suggesting a lack of physician awareness](sip-claimant-awareness-gap-communication.md) — a narrower finding that bears on this claim

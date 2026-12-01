@@ -58,3 +58,4 @@ A review of the authors' research programme on journal writing; this entry rests
 - [Writing-to-learn activities improve content learning in Grades 1–12, with effects in mathematics indistinguishable from those in science and social studies, in one meta-analysis](writing-improves-mathematical-understanding.md) — related
 - [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) — related
 - [Learning journal writing improves learning outcomes, but learners often do not apply sufficient strategies without support; prompts, worked examples and fading are the supports studied](journal-writing-improves-outcomes-with-support.md) — a broader claim this one bears on
+- [Students wanted a clear explanation of the portfolio's purpose plus written guidance and support](students-want-clear-portfolio-information-and-support.md) — related

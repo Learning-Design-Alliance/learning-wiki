@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 126 claims (79 show a difference, 25 mixed, 22 no difference) · 80 studies (35 causal, 18 associational, 13 review, 9 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 18 of 80 report an effect size · 125 claims rest on one study
+> **Evidence** · 133 claims (84 show a difference, 26 mixed, 23 no difference) · 84 studies (39 causal, 18 associational, 13 review, 9 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 20 of 84 report an effect size · 132 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -178,6 +178,13 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Lower accuracy and near-identical reaction-time variances in the high group argue against careful reading as the explanation for their slower responses](../claims/reading-habit-explanation-rejected.md) [+W] — learners who differ on it differ in outcomes
 - [Five years after the intervention, no significant group differences remained on vocabulary, working memory, spelling, reading comprehension or reading speed](../claims/no-sustained-differences-other-measures.md) [-M] — measured as an outcome of the instruction studied
 - [The grade-3 intervention produced significant immediate post-test effects on spelling, reading comprehension, reading speed and word decoding](../claims/immediate-posttest-effects-grade3.md) [+M] — measured as an outcome of the instruction studied
+- [A year-long supplemental reading intervention produces a statistically significant, moderate advantage in sight word reading fluency for middle school students with LD](../claims/supplemental-reading-intervention-sight-word-fluency-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Adequate response on an oral reading fluency benchmark was low, with only 32% of extended-schedule and 20% of concentrated-schedule students meeting the 35 wcpm criterion](../claims/low-orf-adequate-response-first-grade-tier2.md) [+M] — measured as an outcome of the instruction studied
+- [All three schedule groups improved significantly in word identification and oral reading fluency over the course of first grade](../claims/all-groups-improved-word-reading-orf.md) [+M] — measured as an outcome of the instruction studied
+- [Flashcard training focus did not differentially affect reading accuracy, and no speed-accuracy trade-off occurred](../claims/no-speed-accuracy-tradeoff-flashcard-focus.md) [-M] — measured as an outcome of the instruction studied
+- [Parent ratings of home reading behavior moderate response to intervention on decodable word fluency](../claims/parent-home-reading-rating-moderates-word-fluency-response.md) [~M] — an instructional effect differs with it
+- [Reading speed of poor readers improved from pretest to posttest after the flashcard training](../claims/reading-speed-improved-pre-to-posttest-flashcard-training.md) [+M] — measured as an outcome of the instruction studied
+- [The sight word fluency advantage is maintained 4 months after intervention ends, per latent variable growth modeling](../claims/sight-word-advantage-maintained-followup.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

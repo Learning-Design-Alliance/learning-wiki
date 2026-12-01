@@ -51,3 +51,4 @@ Synthesis reporting eight studies explicitly targeting self-efficacy via role mo
 - [Undergraduate medical student education combining didactic sessions, role-play and experiential learning increased confidence in medication history and reconciliation](student-confidence-increased-medication-reconciliation.md) — a narrower finding that bears on this claim
 - [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
+- [Trainees showed greater communication practice improvements than practitioners](hds-trainees-greater-communication-gains.md) — a narrower finding that bears on this claim

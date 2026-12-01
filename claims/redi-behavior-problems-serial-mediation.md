@@ -52,3 +52,4 @@ Serial mediation path model with bootstrapped confidence intervals (1000 data se
 - [REDI's effect on high school emotional symptoms was mediated by increased grade school parent involvement.](redi-emotional-symptoms-parent-involvement-mediation.md) — related
 - [REDI had no significant direct effect on high school GPA or on-time graduation, though significant mediated pathways suggest possible indirect influence.](redi-no-direct-gpa-graduation-effect.md) — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related
+- [The REDI intervention improves positive emotional climate in Head Start classrooms.](redi-improves-positive-emotional-climate.md) — related

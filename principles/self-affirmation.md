@@ -13,7 +13,7 @@ generated:
 # Self Affirmation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (9 for, 11 mixed, 2 against) · 17 studies (8 causal, 3 design, 2 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q1`–`q4` · 5 of 17 report an effect size · 18 claims rest on one study
+> **Evidence** · 23 claims (10 for, 11 mixed, 2 against) · 18 studies (9 causal, 3 design, 2 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q1`–`q4` · 5 of 18 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 
@@ -109,6 +109,7 @@ Claims that bear on the page more distantly, each with what it is and how far it
 - [Instructional practices aligned to the Belonging MDP were associated with significant declines in students' perceptions that science required too much effort or threatened self-esteem](../claims/belonging-mdp-reduces-effort-and-threat-perceptions.md) [+W] — a development-phase survey association: teaching practices, not a writing exercise, went with lower self-esteem threat in science. Bears on step 7 (change the threat itself).
 - [A fine-tuned BERT model achieves almost perfect agreement with human coders when classifying student self-affirmation essays, matching human-human reliability](../claims/fine-tuned-bert-matches-human-coders-self-affirmation-essays.md) [+W] and [The fine-tuned BERT model's classification performance is consistent across stereotype-threatened and non-threatened students and other demographic subgroups](../claims/bert-consistent-performance-across-student-subgroups.md) [+W] and [The fine-tuned BERT model generalizes to an external dataset collected by a different research team, maintaining almost perfect agreement with human coders](../claims/bert-generalizes-external-self-affirmation-dataset.md) [+W] — a research tool for coding at scale whether seventh-graders' essays affirmed a value. It bears on checking implementation in a study, not on whether affirmation helps, and coding the essays sits uneasily with keeping them private (step 4).
 - [Identity-centered making supports simultaneous STEM engagement and identity affirmation for queer youth](../claims/identity-centered-making-supports-stem-engagement-and-identity-affirmation.md) [~W] — "affirmation" in a different sense (a camp that affirmed identity in a making activity; nine youth, no comparison group). Does not test values affirmation.
+- [The self-affirmation intervention significantly improved OSCE performance for both white and ethnic minority students, with no ethnicity by intervention interaction](../claims/self-affirmation-osce-both-groups-improved.md) [+W] — attached 2026-12-01 from Katherine Woolf et al. (2009), which proposed "Formally evaluate seemingly trivial teaching changes, because minimal social interventions can have substantial and unexpected effects on examination performance months later"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -54,3 +54,4 @@ Synthesis of the meta-analytic results on school grades: combining the small STE
 - [Gender differences in assessment points earned remained small but statistically significant after controlling for math course type and level](gender-gap-persists-controlling-course-enrollment.md) — related
 - [Basic conclusions about male-female achievement gaps and changes in gaps as students progress through school may change when models account for test effort](male-female-gap-conclusions-sensitive-to-test-effort.md) — related
 - [The gender gap in STEM GPA is much smaller than in overall GPA and vanishes for most groups except the most privileged students](stem-gpa-gender-gap-vanishes-except-privileged.md) — related
+- [Greater male variability in mathematics performance is slight and not ubiquitous (VR ≈ 1.07–1.09, some VR < 1.0)](male-variability-variance-ratio-slight-not-ubiquitous.md) — related

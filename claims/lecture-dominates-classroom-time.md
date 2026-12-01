@@ -52,3 +52,4 @@ Quantitative survey data on time allocation in faculty's largest enrolment cours
 - [Greater percent teaching time allocation is associated with lower learner-centered teaching practices](teaching-time-allocation-negative-rtop.md) — related
 - [University teachers report difficulty applying active teaching practices in large groups of more than 50 students](teachers-report-active-teaching-difficult-large-groups.md) — related
 - [Less class time spent on lecture is not inherently better: classes spending 50% of time on lecture can achieve effect sizes comparable to classes spending 25%](lecture-time-fifty-percent-comparable.md) — related
+- [Faculty agree the photoelectric effect is important but spend about an hour on it and commonly believe it is simple for students](faculty-underestimate-photoelectric-difficulty.md) — related

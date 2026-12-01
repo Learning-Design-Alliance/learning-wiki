@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 178 claims (123 show a difference, 31 mixed, 24 no difference) · 150 studies (47 causal, 26 associational, 25 review, 20 quant-synthesis, 14 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 20 of 150 report an effect size · 175 claims rest on one study
+> **Evidence** · 181 claims (124 show a difference, 32 mixed, 25 no difference) · 151 studies (47 causal, 26 review, 26 associational, 20 quant-synthesis, 14 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 20 of 151 report an effect size · 178 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -241,6 +241,9 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [The success of FCN health education depends on communication and empathy skills, with caregiver involvement emphasised](../claims/fcn-health-education-communication-empathy.md) [+M] — learners who differ on it differ in outcomes
 - [Reading amplifies math growth most strongly for children with average-to-high reading and below-average math performance; at the lowest reading levels there is negligible or no expected math growth](../claims/reading-amplification-strongest-below-average-math.md) [~M] — learners who differ on it differ in outcomes
 - [Reading performance unidirectionally predicts subsequent change in math growth in academically at-risk elementary children, with a reading-to-math coupling effect of γ = 0.165](../claims/reading-to-math-coupling-at-risk-children.md) [+M] — learners who differ on it differ in outcomes
+- [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](../claims/code-related-skills-remain-important-throughout.md) [+M] — learners who differ on it differ in outcomes
+- [No evidence of an increasing role for oral language across time relative to code-related skills](../claims/no-increasing-oral-language-role-over-time.md) [-M] — learners who differ on it differ in outcomes
+- [Some measures of oral language explain less than 10% of variance in later reading whereas other measures explain about 50%](../claims/oral-language-measures-vary-in-reading-variance-explained.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

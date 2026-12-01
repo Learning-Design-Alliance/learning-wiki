@@ -43,6 +43,7 @@ The authors close with five actionable recommendations: systems should learn and
 
 - [Personalized, subject-specific professional support combining teacher characteristics with school-level collaboration and leadership support](personalized-subject-specific-data-use-support.md)
 - [Teachers develop their own curriculum-aligned multimedia vocabulary programs](teacher-developed-curriculum-aligned-multimedia-strategy.md)
+- [Reorient multimedia-supported English teaching around altered teacher roles, student exploration and integrated courseware](reorient-multimedia-elt-strategy.md)
 
 ## Examples
 -

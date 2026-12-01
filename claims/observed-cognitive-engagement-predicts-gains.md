@@ -69,3 +69,4 @@ Hierarchical linear regressions in the intervention group. Observed cognitive en
 - [Within the GL group, word-reading and spelling gains were larger during the intervention than during the follow-up period](gl-gains-intervention-vs-followup.md) — related
 - [Training location (home, school, or both) did not affect GL learning gains](training-place-no-effect-gains.md) — related
 - [The GraphoGame effect on decoding was greatest when both students and teachers played the game](graphogame-teacher-plus-student-exposure-greatest.md) — related
+- [Teacher ratings of academic competence moderate spelling growth in the intervention group only](teacher-academic-competence-moderates-spelling-response.md) — related

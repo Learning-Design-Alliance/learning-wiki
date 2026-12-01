@@ -13,7 +13,7 @@ generated:
 # PhET Photoelectric Effect interactive simulation
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 design), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 A free, downloadable interactive physics simulation made by the Physics Education Technology (PhET) Project at the University of Colorado Boulder that lets learners manipulate photoelectric-effect variables and observe resulting experimental representations.
@@ -26,6 +26,7 @@ A free, downloadable interactive physics simulation made by the Physics Educatio
 - [A research-based photoelectric-effect curriculum produces significantly better student performance on the voltage prediction question than Photoelectric Tutor, with comparable or better scores on the other parts](../claims/photoelectric-curriculum-beats-pt-on-voltage.md) [+M]
 - [Approximately 85% of students using the curriculum correctly predict the results of changes to photoelectric-effect experimental conditions](../claims/photoelectric-curriculum-85-percent-prediction-mastery.md) [+M]
 - [The simulation-first sequence yielded a statistically significant pre-test to post-test improvement (p=0.001) while the game-first sequence did not (p=0.06)](../claims/simulation-first-sequence-significant-gain-photoelectric.md) [+M]
+- [Students using the PhET-based photoelectric curriculum score significantly better than Photoelectric Tutor students on the voltage part of the prediction exam question](../claims/photoelectric-curriculum-voltage-prediction.md) [+M]
 
 ## Related Products and Programmes
 -

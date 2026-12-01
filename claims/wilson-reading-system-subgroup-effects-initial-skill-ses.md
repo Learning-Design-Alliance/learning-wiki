@@ -61,3 +61,4 @@ Subgroup analyses reported in the alphabetics appendix of the Torgesen et al. (2
 - [Initial receptive vocabulary knowledge predicted response to universal Tier-1 vocabulary instruction for students receiving only classroom instruction](initial-vocabulary-predicts-tier1-response.md) — related
 - [Socioeconomic status measures attenuate the matched-group difference by 27%](ses-attenuates-matched-group-difference-27-percent.md) — related
 - [Pretest vocabulary and alphabet knowledge did not moderate alphabet learning growth, and DLLs showed only limited differential response](no-moderation-by-vocabulary-or-dll-status.md) — related
+- [The short-term intervention did not produce significant gains on norm-referenced word reading measures, though effects were marginal with medium-to-large effect sizes](no-significant-norm-referenced-word-reading-gains.md) — related

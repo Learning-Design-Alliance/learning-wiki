@@ -57,3 +57,4 @@ Multivariate random-effects meta-analysis of the classic I/E model (k = 118 data
 - [Path analysis supports the I/E model: positive within-domain paths (.61 math, .49 verbal) and negative cross-domain paths (-.21, -.27)](ie-model-path-coefficients-supported.md) — related
 - [Academic self-attributions and self-concepts are content-specific: attributions in verbal areas do not generalize to math outcomes](content-specificity-attributions-self-concepts.md) — related
 - [Meta-analytic path analysis supports the I/E model: achievement positively predicts same-domain self-concept and negatively predicts cross-domain self-concept](ie-model-meta-analytic-cross-paths-negative.md) — related
+- [Achievement is positively related to self-concept in the corresponding domain at all grade levels, with the association strengthening from grade 1 to grade 3](corresponding-achievement-self-concept-paths-strengthen-with-grade.md) — related

@@ -54,3 +54,4 @@ Parametric bootstrap test (20,000 draws) of the indirect treatment effect throug
 - [The intervention raised observed teacher confidence and enthusiasm, with partial mediation via this dimension for African American students only, though the group difference was not significant](teacher-confidence-enthusiasm-mediation-mixed.md) — related
 - [Support for mathematical discourse was increased by the intervention but was not significantly associated with post-treatment mathematics achievement for either group](mathematical-discourse-null-achievement-association.md) — related
 - [The intervention and control groups differed significantly in race, with more African American teachers in the intervention group](group-race-imbalance-nutrition-pd-study.md) — related
+- [Changes in observed teacher-student interaction qualities mediated the intervention's effect on post-intervention-year achievement](mtp-s-interaction-mediation.md) — related

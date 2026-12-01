@@ -76,3 +76,4 @@ Meta-analytic synthesis across four outcomes. The article reports the "average e
 - [The culturally grounded Ho'ouna Pono curriculum produced small but significant reductions in cigarette/e-cigarette and hard drug use for some cohorts, but not for alcohol or marijuana use](houna-pono-cohort-specific-reductions.md) — a narrower finding that bears on this claim
 - One Life participation reduces 30-day alcohol use among at-risk rural youth — a narrower finding that bears on this claim
 - One Life increases interest in higher education among at-risk rural youth — a narrower finding that bears on this claim
+- [The after-school program produced no differences on conduct problems, academic performance, school attendance, or targeted intermediate behaviors and attitudes](asp-no-effects-conduct-academic-attendance.md) — related

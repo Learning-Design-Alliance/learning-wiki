@@ -44,6 +44,7 @@ The article recommends that diet- and nutrition-related oral health content can 
 
 - [Integrate nutrition throughout medical training using a vertical spiral curriculum with practical teaching methods such as cooking lessons](vertical-spiral-nutrition-curriculum.md)
 - [Integrate culinary medicine into compulsory German medical curricula with prevention and interprofessional learning contexts](integrate-cm-into-german-medical-curricula.md)
+- [Orient students to an integrated curriculum and visibly label integrated nutrition content so students recognize it as nutrition education](orient-and-label-integrated-nutrition-content.md)
 
 ## Examples
 -

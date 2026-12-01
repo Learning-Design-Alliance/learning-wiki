@@ -117,3 +117,4 @@ A systematic review of 36 vocabulary interventions with comprehension outcomes, 
 - Neither REACH variant provided confident evidence of improving reading comprehension in particular, as opposed to skills such as word recognition. — related
 - [In-context (top-down) vocabulary training had no significant impact on reading comprehension](top-down-training-no-comprehension-impact.md) — related
 - Syntheses of grades 4-12 reading intervention research report small-to-moderate treatment effects and consistent benefits of explicit instruction in knowledge, summarization, and text-based discourse — related
+- [Correlational evidence indicates explicit teacher/student-managed meaning-focused instruction benefits third-grade comprehension most for students with weaker initial comprehension, while student-managed code-focused instruction shows no reliable benefit](cxi-correlational-instruction-moderators-third-grade.md) — related

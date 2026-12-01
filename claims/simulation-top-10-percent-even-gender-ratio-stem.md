@@ -75,3 +75,4 @@ Simulation study inferring relative distributions of girls' and boys' grades fro
 - [The SAT-M 600 threshold implies demographic ratios among successful Physics and Mathematics students will be highly skewed](sat-m-threshold-demographic-implications.md) — reports the opposite
 - [Intervention programs like AAUW, Girl Scouts, Girls Inc., Tech Bridge and Girls Who Code contributed to evening out gender ratios in US high school science and math classes in the 1990s-2010s](after-school-stem-programs-evened-ratios.md) — related
 - [Participants are equally divided between boys and girls, but 65% of ASIMOV Prize winners are female](asimov-prize-female-winners-65-percent.md) — related
+- [Greater male variability in mathematics performance is slight and not ubiquitous (VR ≈ 1.07–1.09, some VR < 1.0)](male-variability-variance-ratio-slight-not-ubiquitous.md) — related

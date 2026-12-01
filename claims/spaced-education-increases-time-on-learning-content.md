@@ -48,3 +48,4 @@ Randomized pilot study of 42 dental students assigned to a traditional or spaced
 - [Students accepted the 14-day e-mail interval and did not perceive the spaced education e-mails as an intrusion](spaced-education-emails-accepted-14-day-interval.md) — related
 - [Simulation-group residents report greater behaviour change and spend more time on self-learning than lecture-group residents](simulation-group-greater-behaviour-change-and-self-learning-time.md) — related
 - [Students in the combined flipped classroom + PBL group spent significantly more preparation time than lecture-based students (172 ± 33 min vs 108 ± 15 min)](flipped-pbl-increases-preparation-time-burden.md) — related
+- [Nurses in the web-based group spent more time completing the course than the face-to-face group](web-based-course-more-time-on-task.md) — related

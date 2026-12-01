@@ -67,3 +67,4 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [The flipped classroom effect on knowledge scores is larger in basic science subjects than in clinical or public health subjects.](flipped-classroom-larger-effect-basic-science-subjects.md) — related
 - [The effect of academic interest on academic performance varies across disciplines, largest in natural sciences and smallest in social sciences](academic-interest-effect-varies-by-discipline.md) — related
 - [Students judge infographics most useful in natural science courses and least useful in social science courses](infographics-usefulness-varies-by-discipline.md) — related
+- [Intervention effectiveness did not differ by subject area, course change, or teacher and classroom sociodemographic characteristics](mtp-s-no-moderation-subject-demographics.md) — related

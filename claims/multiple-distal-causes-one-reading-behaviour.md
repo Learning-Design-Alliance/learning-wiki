@@ -47,3 +47,4 @@ Theoretical argument from the perspective article, which reviews competing dista
 ## Related Claims
 - [Poor readers are highly heterogeneous and do not all display the same type of reading impairment](poor-readers-heterogeneous-reading-behaviours.md) — related
 - [Family-risk of dyslexia does not predict readiness to learn once other distal, proximal and child risk factors are controlled](family-risk-no-unique-variance-readiness.md) — related
+- [Dutch word reading is more affected than nonword reading in students with dyslexia, possibly due to inconsistent spelling-sound mappings](dyslexia-he-word-vs-nonword-reading.md) — related

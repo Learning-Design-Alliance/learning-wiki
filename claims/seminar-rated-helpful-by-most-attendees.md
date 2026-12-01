@@ -52,3 +52,4 @@ Evaluation items in the T2 mail questionnaire (153 respondents of 219 attendees)
 - [GP-trainees showed high acceptance of the converted digital seminar format, with 99% willing to participate in an online seminar again and 58% satisfied or very satisfied with the implementation.](kwbw-webinar-high-acceptance-gp-trainees.md) — related
 - [The STP was highly acceptable and satisfying: the online format was rated 9.12/10 and 69.2% of participants were very satisfied](stp-high-satisfaction-acceptability.md) — related
 - [Most students were satisfied with the air:bit project and found the online materials helpful](airbit-student-satisfaction-online-materials.md) — related
+- [Satisfaction with the online palliative care training was high, with most intervention participants rating it good or very good](online-pc-training-high-satisfaction.md) — related

@@ -80,3 +80,6 @@ The review reports a meta-analysis of twelve studies (six published, six unpubli
 - [Prior studies report positive correlations between working memory capacity and second-language vocabulary and proficiency outcomes](wm-capacity-correlates-l2-learning.md) — related
 - Meaning-oriented approaches providing rich, authentic input with high involvement load tend to be more successful in FL learning — a broader claim this one bears on
 - [Task with highest involvement load produced lower collocation learning gains than lower-load tasks, contradicting the ILH](ilh-fails-verb-noun-collocations.md) — reports the opposite
+- [Tasks carrying the same involvement load index nonetheless differed significantly in immediate vocabulary retention](equal-involvement-load-tasks-differ-immediate-retention.md) — related
+- [English proficiency moderated only the immediate task effects: for high-proficiency students Task B beat Task S immediately, but the two tasks did not differ for low-proficiency students](proficiency-moderates-immediate-task-effects.md) — related
+- [Reading plus composition, the task with the highest involvement load, promoted the best vocabulary acquisition in both immediate and delayed tests](reading-composition-task-highest-vocabulary-retention.md) — related

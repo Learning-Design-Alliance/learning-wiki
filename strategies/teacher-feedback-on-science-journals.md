@@ -45,6 +45,7 @@ The teacher collected journals at the start of each lesson, commented on them, a
 - [Put students in charge of soliciting grammatical feedback through pre-taught correction questions](student-initiated-correction-questions.md)
 - [Formative Assessment to Gauge Student Progress and Guide Instruction](formative_assessment_to_gauge_student_progress_and_guide_instruction.md)
 - [Learning Logs](learning-logs.md)
+- [Teacher gives individual written feedback on weaknesses at the bottom of each self-assessment checklist](teacher-written-comments-on-self-assessment-checklist.md)
 
 ## Examples
 -

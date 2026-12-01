@@ -47,3 +47,4 @@ From the mixed effects model of completion on 36,730 trainee colonoscopies: the 
 
 ## Related Claims
 - [CHWs aged 50 years or older commit more total and safety errors when conducting RDTs than younger CHWs](older-chws-more-rdt-errors.md) — related
+- [Course completion was associated with older age, paying the CE fee, higher baseline knowledge and confidence, female gender, and seeing patients, but not with delivery strategy in bivariate analysis](completer-characteristics-e-curriculum.md) — related

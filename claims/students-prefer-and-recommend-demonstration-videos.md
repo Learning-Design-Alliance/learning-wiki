@@ -50,3 +50,4 @@ Likert-scale feedback item from the same prospective study's posttest feedback. 
 - [College students overwhelmingly prefer short, mobile-friendly gamified security training over long desktop training or videos](students-prefer-mobile-gamified-security-training.md) — related
 - Intervention students reported fiction videos made instruction more interesting and helped them understand difficult concepts, but rated hands-on labs as most helpful — related
 - [Students rated the endocrinology videos as useful for learning and accessed them repeatedly, including via mobile download](student-perceptions-video-usefulness-and-access.md) — related
+- [Students report high confidence, preference for video review, and positive perceptions of the iPod touch videos](student-perceptions-favor-just-in-time-videos.md) — related

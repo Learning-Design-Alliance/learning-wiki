@@ -51,6 +51,7 @@ The strategy assigns each group member a distinct informational role across scri
 - [Structured Peer Discussion Roles](structured-peer-discussion-roles.md)
 - [Structuring Group Work](structuring-group-work.md)
 - [Cooperative Learning](cooperative-learning.md)
+- [Randomly rotate peer educator duties among all members of a small group rather than selecting educators](randomly-rotate-peer-educator-duties.md)
 
 ## Examples
 -

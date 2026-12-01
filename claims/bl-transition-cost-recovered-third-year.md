@@ -67,3 +67,4 @@ The same present-value break-even analysis, plotted across 10 years in Figure 4.
 - [Blended learning remains more cost-effective to operate only up to staffing levels 20% higher than face-to-face delivery](bl-cost-effective-up-to-20-percent-higher-staffing.md) — related
 - [Blended learning delivery of EBM training is 24% more cost-effective to operate than face-to-face delivery, excluding transition costs](bl-ebm-24-percent-more-cost-effective-than-f2f.md) — related
 - [Per-participant implementation costs fall substantially in leaner implementation models without a warm-up year or local coach](assistments-sensitivity-lower-cost-scenarios.md) — related
+- [Break-even analysis from the provider perspective showed Web-based delivery required fewer enrollments to break even than face-to-face delivery](breakeven-web-superior-provider-perspective.md) — related

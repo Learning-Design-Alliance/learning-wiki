@@ -53,3 +53,4 @@ Across the three randomized trials, no study found a statistically significant o
 - [The National Guard Youth ChalleNGe Program has potentially positive effects on completing school for at-risk youth, with 61% of the program group reporting a diploma or GED versus 36% of controls 21 months after random assignment](challengge-potentially-positive-completing-school.md) — related
 - [Job Corps has potentially positive effects on completing school: more youth without credentials earned a diploma or GED](job-corps-potentially-positive-completing-school.md) — related
 - [Adult advocacy interventions show promising but variable effects on staying in and progressing in school](adult-advocacy-mixed-effects-staying-in-school.md) — related
+- [Earned income and job prestige were modestly higher for the treated group but not statistically significant (d = .32 and d = .38)](abecedarian-earned-income-prestige-nonsignificant.md) — related

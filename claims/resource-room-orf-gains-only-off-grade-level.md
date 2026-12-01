@@ -71,3 +71,4 @@ Same pre–post analysis using Woodcock Johnson III standard scores. The results
 - [In a single-group pre-/posttest study of 266 students with IEPs, Fusion Reading produced statistically significant gains on the TOSCRF (d = 0.55) and a mean grade-level gain of 0.92 after about 4 months](fusion-toscrf-single-group-gains.md) — related
 - [Some students showed strong standardized-score response while others remained below 90 on WIAT Reading Comprehension](wiat-standard-score-responder-patterns.md) — related
 - [The study's gains are comparable to efficient intervention studies, at 0.38 standard scores gain per hour of intervention in reading comprehension](reading-comprehension-gain-per-hour-benchmark.md) — related
+- [A year-long supplemental reading intervention produces a statistically significant, moderate advantage in sight word reading fluency for middle school students with LD](supplemental-reading-intervention-sight-word-fluency-gain.md) — related

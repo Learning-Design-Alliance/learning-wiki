@@ -82,3 +82,4 @@ The low-pretest advantage is shown within dual language learners: low-pretest DL
 - Head Start had small but statistically significant average impacts on children's receptive vocabulary, early reading, early numeracy, and externalizing skills, with no average impact on oral comprehension or self-regulation — related
 - [Pretest vocabulary and alphabet knowledge did not moderate alphabet learning growth, and DLLs showed only limited differential response](no-moderation-by-vocabulary-or-dll-status.md) — related
 - [Head Start teachers' education and book-reading practices are associated with children's vocabulary growth over the school year](head-start-teacher-education-book-reading-vocabulary-growth.md) — related
+- [Positive Early Head Start impacts on children and families were observed in 24 of the 27 demographic subgroups studied](ehs-positive-impacts-24-of-27-subgroups.md) — related

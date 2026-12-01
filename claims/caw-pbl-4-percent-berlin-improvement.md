@@ -47,3 +47,4 @@ Pre/post questionnaire study of first-year medical students in the class of 2020
 ## Related Claims
 - [Among students scoring at or below the 50th percentile on the pretest, number of correct answers rose by an average of 12% from pre-test to post-test in one uncontrolled pre-post study, with greatest gains among those most deficient in critical appraisal](caw-lowest-half-12-percent-gain.md) — related
 - [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
+- [Worksheet scaffolds in PBL produced no significant learning benefit after correcting for initial knowledge differences](worksheet-scaffold-no-significant-learning-effect-pbl.md) — related

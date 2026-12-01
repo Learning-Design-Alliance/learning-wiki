@@ -79,3 +79,4 @@ WWC re-analysis of findings from both studies; corrections for clustering and mu
 - [DaisyQuest outperformed alternative reading software on phonological awareness in at-risk first graders](daisyquest-beats-reading-software-phonological-awareness.md) — reports the opposite
 - [The 3-week intervention produced gains in visual perception of letters, writing, and reading fluency, with a two-fold increase in reading speed in first graders](targeted-training-doubles-reading-fluency-first-graders.md) — related
 - [The intervention had no impact on the control condition of mirror trials for non-alphabetic symbols](training-no-effect-non-alphabetic-symbol-mirror-trials.md) — related
+- [The intervention did not improve letter knowledge relative to the treated control](living-letters-letter-knowledge-null.md) — a narrower finding that bears on this claim

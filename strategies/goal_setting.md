@@ -59,9 +59,11 @@ Goal setting is one of the most robust findings in organizational and educationa
 6. Adjust difficulty upward as competence grows, shifting from process goals to outcome goals
 
 ## Related Strategies
+
 - [Achievable Micro-Goals](achievable_micro-goals.md) — the proximal-subgoal mechanism applied at session scale
 - [Action Planning](action_planning.md) — converts goals into concrete scheduled steps
 - [Check-Ins](../elements/check-in.md) — the monitoring loop that keeps goals active
+- [Help students set clear, specific, challenging, and proximal goals to grow self-efficacy](clear-specific-proximal-goals-efficacy-strategy.md)
 
 ## Examples
 - **Writing portfolios (secondary English)**: students set a weekly revision goal (e.g., "strengthen one paragraph's evidence") tracked in a conference log with the teacher, then evaluate against a rubric.

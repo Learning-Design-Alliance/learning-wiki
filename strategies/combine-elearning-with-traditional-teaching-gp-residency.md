@@ -50,6 +50,7 @@ The article recommends integrating E-learning technologies into traditional GP r
 - [Incorporate VR-based simulation training into spine surgery residency curricula as an adjunct to traditional methods](incorporate-vr-training-into-residency-curricula-strategy.md)
 - [Integrate GAI-based teaching into medical curricula with robust curricular integration, technological support, and systematic training for educators and students](gai-curricular-integration-training-strategy.md)
 - [Add an online discussion-seminar adjunct aligned weekly with face-to-face dermatology teaching](weekly-aligned-online-seminar-adjunct-strategy.md)
+- [Incorporate clinically integrated e-learning into postgraduate EBM curricula for on-the-job, just-in-time learning](elearning-just-in-time-postgraduate-ebm-curricula.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Simulation of two correlated datasets of 1,000 observations comparing misclassif
 - [Simulation evidence cited in the article indicates PSW methods have consistently low positive predictive values despite high negative predictive values](psw-methods-low-ppv-simulation-evidence.md) — related
 - [The XBA and C/DM PSW methods show chance-level agreement (kappa = -.10) in identifying LD among fourth graders with reading comprehension deficits](psw-xba-cdm-poor-agreement-ld-identification.md) — related
 - [XBA LD status does not predict posttest reading outcomes beyond pretest performance in decoding, fluency, or comprehension](xba-ld-status-null-treatment-response.md) — related
+- [Simulations show IQ's small effect size yields little practical gain in predicting which struggling readers respond to intervention](iq-practical-predictive-gain-simulation.md) — related

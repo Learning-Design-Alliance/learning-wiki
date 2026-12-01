@@ -71,6 +71,7 @@ Fluency practice works because oral reading with feedback provides high-density 
 - [Combine timed reading with repeated oral reading using chunked text and prosody modeling, holding comprehension at a 70% criterion](timed-reading-plus-oral-rereading-chunking-prosody.md)
 - [Use timed reading activity with level-appropriate passages to build reading speed, while providing separate vocabulary-focused activities for comprehension](timed-reading-speed-strategy.md)
 - [Repeated reading with individualized text sets and progress graphs for fluency training](repeated-reading-progress-graphs-fluency.md)
+- [Situate repeated reading practice with faster reading models, including faster reading peers](repeated-reading-with-faster-peer-models.md)
 
 ## Examples
 - **[Read Naturally](../products/read-naturally.md)** (https://www.readnaturally.com) — combines audio modeling, repeated reading, and progress graphing; widely studied in Tier 2 interventions.

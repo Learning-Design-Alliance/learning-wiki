@@ -60,3 +60,4 @@ A statewide observational study tracking all of Florida's 2000-2001 and 2001-200
 - [College readiness is best understood as a property of interactions between students and the college context, not only individual skills](college-readiness-as-student-college-interaction.md) — related
 - [Advanced Placement and dual enrollment participation have similarly positive impacts on student success](ap-and-dual-enrollment-similarly-positive-impacts.md) — related
 - [Early College high school students are significantly more likely than comparison students to graduate from high school, enroll in college, and complete college](early-college-attainment-gains.md) — related
+- [Treated participants were over four times more likely to have earned a Bachelor's degree or higher by age 30 (OR = 4.60)](abecedarian-college-graduation-or-4-60.md) — related

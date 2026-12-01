@@ -52,3 +52,4 @@ Course pass-rate analysis across the 50-course sample (Figure 2), with responses
 - [Ten large language models achieved mean accuracies of 72–85% on the complete 300-item European Board of Hand Surgery written examination, with seven of ten reaching or exceeding an illustrative 75% pass threshold.](llm-ebhs-exam-accuracy-range-72-85-percent.md) — related
 - [GPT-4o significantly outperforms GPT-4 in management (88.8% vs 77.0%), and both beat GPT-3.5 (57.9%)](gpt-4o-management-accuracy-beats-gpt-4-and-gpt-3-5.md) — related
 - [GPT-4 achieves the highest pooled accuracy among LLMs (81%), significantly outperforming GPT-3.5 (60%)](gpt4-highest-accuracy-81-outperforms-gpt35.md) — a broader claim this one bears on
+- [Within the LM group, the pass rate rose from 77.1% before to 87.1% after manual evaluation of optional free-text responses; the OE group's pass rate was 84.7%](lm-pass-rate-manual-evaluation.md) — related

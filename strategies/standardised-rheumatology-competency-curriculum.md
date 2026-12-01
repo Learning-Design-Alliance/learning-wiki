@@ -45,7 +45,8 @@ The review recommends a standardised undergraduate curriculum of competencies fo
 - [Exposure to and student awareness of clinical rheumatology has markedly decreased over time](../claims/rheumatology-exposure-decreased-over-time.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Offer web-based EBM training harmonised across countries, languages and specialties as a route to standardised postgraduate EBM competence](harmonised-web-based-ebm-training-strategy.md)
 
 ## Examples
 -

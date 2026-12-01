@@ -67,3 +67,4 @@ Path analysis of the same 203-student sample for adaptive help seeking; the full
 - [Perceived benefits and threats partially mediate the effects of achievement goals and perceived cognitive competence on avoidance of help seeking](attitudes-partially-mediate-avoidance-help-seeking.md) — related
 - [Math achievement is negatively related to avoidance of help seeking, suggesting students who need help most are least likely to ask for it](math-achievement-negatively-related-avoidance-help-seeking.md) — related
 - [Perceived benefits partially mediate the effect of task-focused goals on adaptive help seeking](benefits-partially-mediate-task-goals-adaptive-help-seeking.md) — related
+- [Perceived teacher help is positively related to changes in adaptive help-seeking and negatively related to changes in expedient help-seeking with peers across the school year](teacher-help-predicts-adaptive-and-lower-expedient-help-seeking.md) — related

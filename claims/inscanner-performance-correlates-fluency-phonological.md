@@ -68,3 +68,4 @@ Correlation analysis across both groups related CTOPP Elision standard scores to
 - [Typical readers respond faster than dyslexic readers overall, and responses slow as presentation rates increase, without a group-by-rate interaction for reaction time](reaction-time-group-and-rate-effects-no-interaction.md) — related
 - [Instruction-related brain-state changes were not associated with behavioral improvements (null brain-behavior correlation)](no-brain-behavior-cap-behavior-associations.md) — related
 - [Artificial script reading posttest scores relate to Spoonerisms phonological-awareness performance only through group-level differences](spoonerisms-predicts-artificial-script-reading-between-groups.md) — related
+- [Dyslexic adults are less accurate and slower than controls on sentence-completion judgment tasks, with homophone endings hardest](dyslexia-behavioral-accuracy-rt-deficits-sentence-judgment.md) — related

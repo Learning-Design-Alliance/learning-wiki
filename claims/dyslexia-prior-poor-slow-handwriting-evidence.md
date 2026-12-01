@@ -51,3 +51,4 @@ The article's own framing of prior literature: it reports, citing several earlie
 ## Related Claims
 - [Children with dyslexia are more impacted by the graphic complexity of words than both chronological-age and spelling-age matched controls](dyslexia-graphic-complexity-handwriting-impact.md) — related
 - [Children with dyslexia show no global handwriting-quality deficit relative to chronological-age and spelling-age matched typically developing children](dyslexia-no-global-handwriting-quality-deficit.md) — related
+- [Spelling deficits in higher-education students with dyslexia are large and similar at word level and sentence level](dyslexia-he-spelling-deficit-word-sentence.md) — related

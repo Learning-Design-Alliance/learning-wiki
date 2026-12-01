@@ -73,6 +73,7 @@ Help seeking depends on learners first accurately judging their own comprehensio
 - [Design AI tutoring behaviors that withhold solutions, prompt recall, and ask critical questions](withhold-answers-prompt-recall-ask-questions.md)
 - [Guide student teachers' AI prompts with a shared three-element structure (context, challenge, requested support) while leaving wording individual](three-element-ai-prompt-structure.md)
 - [Structure teachable-agent dialogue around a five-stage help-seeking process](five-stage-help-seeking-agent-dialogue.md)
+- [Teachers should explicitly teach students how and when to seek help from peers, and monitor high-achieving peers who may reinforce expedient requests](teach-how-and-when-to-seek-peer-help.md)
 
 ## Examples
 - **Intelligent tutoring systems** (e.g., Carnegie Learning's MATHia, ASSISTments) implement on-demand hint sequences; research on the Geometry Tutor showed that hint quality and learner persistence in using them, not mere availability, determine learning gains.

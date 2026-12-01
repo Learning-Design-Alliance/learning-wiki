@@ -48,3 +48,4 @@ Comparison of the two level sequences assigned to teams sharing a river map. The
 - [A 30-minute concreteness fading game with AR and tangible robots produces significant learning gains in vector addition for high-school students](ar-robot-concreteness-fading-vector-learning-gain.md) — related
 - [Fewer and decreasing in-game attempts predict better vector learning: mean attempts negatively correlate with post-test and MCQ scores](fewer-attempts-predict-vector-learning.md) — related
 - [A practice-framework article, quoting Johnston and Wildy (2016), reports that the literature generally finds attainment grouping (streaming) harms learning outcomes, while noting the research is contested](streaming-impacts-negatively-on-learning-outcomes.md) — related
+- [Higher error rates in the program's games predicted smaller code-related skill gains at post-test and at grade 2](program-errors-predict-smaller-gains.md) — related

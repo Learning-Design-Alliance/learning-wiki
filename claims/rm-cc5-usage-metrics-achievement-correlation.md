@@ -61,3 +61,4 @@ Exploratory two-level MLM extension with multiply imputed data, adding time logg
 - [Khan Academy internal metrics of topics mastered and points attained were positively correlated with student test scores, but minutes spent was not](khan-academy-metrics-correlate-with-scores.md) — related
 - [No significant correlation between total platform usage time and score improvement](cataract-vsim-usage-time-no-correlation.md) — related
 - [Platform usage metrics showed a positive correlation with final grades, with quiz questions answered showing a moderate significant correlation (r = 0.279)](osmosis-usage-correlates-with-grades.md) — related
+- [Materials Fidelity showed a positive but non-significant association with achievement in treatment classrooms, while classroom-level software usage was unrelated and individual skill mastery was strongly related to posttest scores](fidelity-and-software-usage-achievement-relationships.md) — reports the opposite

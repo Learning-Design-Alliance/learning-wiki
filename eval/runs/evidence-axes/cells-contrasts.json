@@ -135582,5 +135582,433 @@
  "learner-difference\tADHD + ODD symptoms\tcontrols without ADHD or ODD symptoms": {
   "label": "ADHD plus ODD symptoms vs no ADHD or ODD symptoms",
   "treatment_is_a": true
+ },
+ "active-learning\tCOPT with clinical cases and critical-thinking questions\tdidactic lectures": {
+  "label": "Case-based critical-thinking instruction vs didactic lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tCOPT with clinical cases and critical-thinking questions\tpre-COPT blocks without COPT": {
+  "label": "Case-based critical-thinking instruction vs pre-COPT block instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tCOPT with clinical cases and critical-thinking questions\tpre-COPT teaching in blocks 1 and 2": {
+  "label": "Case-based critical-thinking instruction vs pre-COPT block instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tCOPT with clinical cases and critical-thinking questions\tregular lectures without COPT": {
+  "label": "Case-based critical-thinking instruction vs regular lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tCOPT with clinical cases and critical-thinking questions\tusual teaching without COPT": {
+  "label": "Case-based critical-thinking instruction vs usual teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tCognitive Tutor curriculum with learner-centered practices\ttraditional geometry curriculum": {
+  "label": "Learner-centered curriculum vs traditional curriculum",
+  "treatment_is_a": true
+ },
+ "active-learning\tCompleting the module in pairs\tCompleting the module individually": {
+  "label": "Pair work vs individual work",
+  "treatment_is_a": true
+ },
+ "active-learning\tLBL assignments plus related in-class active learning\tlecture presentation plus later review": {
+  "label": "Learn-before-lecture assignments plus in-class active learning vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tLBL strategy\tno-LBL instruction": {
+  "label": "Learn-before-lecture strategy vs no learn-before-lecture instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tNeeds-assessment-based peer discussions plus written material\tNo peer-educational intervention": {
+  "label": "Peer discussion plus written material vs no peer-educational intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive strategies with extensive practice, role-play, and structured feedback\tlectures or passive instruction": {
+  "label": "Active practice with role-play and feedback vs passive lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase discussions with information-management exercises\tsame case discussions without information-management exercises": {
+  "label": "Case discussions with information-management exercises vs case discussions without them",
+  "treatment_is_a": true
+ },
+ "active-learning\tcompleted the module in pairs\tcompleted the module individually": {
+  "label": "Pair work vs individual work",
+  "treatment_is_a": true
+ },
+ "active-learning\tcontrol group part 2 knowledge at follow-up II\tcontrol group part 2 knowledge at follow-up I": {
+  "label": "Follow-up II vs follow-up I",
+  "treatment_is_a": true
+ },
+ "active-learning\thigher learner-centered pedagogy\tlower learner-centered pedagogy": {
+  "label": "Higher learner-centered pedagogy vs lower learner-centered pedagogy",
+  "treatment_is_a": true
+ },
+ "active-learning\thigher learner-centered teaching\tlower learner-centered teaching": {
+  "label": "Higher learner-centered teaching vs lower learner-centered teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated non-traditional physiology curriculum\ttraditional lectures and laboratory practices": {
+  "label": "Integrated non-traditional curriculum vs traditional lectures and laboratory practices",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated non-traditional physiology curriculum among poor attendees\ttraditional teaching among poor attendees": {
+  "label": "Integrated non-traditional teaching vs traditional teaching among poor attendees",
+  "treatment_is_a": true
+ },
+ "active-learning\tintervention group knowledge at follow-up II\tintervention group knowledge at follow-up I": {
+  "label": "Follow-up II vs follow-up I",
+  "treatment_is_a": true
+ },
+ "active-learning\tintervention group total knowledge at follow-up II\tintervention group total knowledge at follow-up I": {
+  "label": "Follow-up II vs follow-up I",
+  "treatment_is_a": true
+ },
+ "active-learning\tlearn-before-lecture assignment coupled with an in-class active-learning exercise\tlecture presentation without a learn-before-lecture assignment": {
+  "label": "Learn-before-lecture assignments plus in-class active learning vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tlearn-before-lecture assignments coupled with in-class active-learning exercises\ttraditional lecture presentation": {
+  "label": "Learn-before-lecture assignments plus in-class active learning vs traditional lecture presentation",
+  "treatment_is_a": true
+ },
+ "active-learning\tlearn-before-lecture assignments plus related interactive exercises\ttraditional lecture presentation": {
+  "label": "Learn-before-lecture assignments plus interactive exercises vs traditional lecture presentation",
+  "treatment_is_a": true
+ },
+ "active-learning\tlearn-before-lecture assignments plus related interactive in-class exercises\tlecture-based introduction of the same material": {
+  "label": "Learn-before-lecture assignments plus interactive exercises vs lecture-based introduction",
+  "treatment_is_a": true
+ },
+ "active-learning\tneeds-assessment-based peer discussion plus written material\tcontrol group": {
+  "label": "Peer discussion plus written material vs no peer-educational intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tneeds-assessment-based peer discussions plus written material\tcontrol facilities without the peer-education programme": {
+  "label": "Peer discussion plus written material vs no peer-educational intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tneeds-assessment-based peer discussions with written material\tno peer-educational intervention": {
+  "label": "Peer discussion plus written material vs no peer-educational intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tnon-traditional integrated teaching for poor attendees\ttraditional teaching for poor attendees": {
+  "label": "Integrated non-traditional teaching vs traditional teaching among poor attendees",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussions facilitated by in-charges\tcontrol group": {
+  "label": "Facilitated peer discussion vs no peer discussion",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussions plus written material\tcontrol group": {
+  "label": "Peer discussion plus written material vs no peer-educational intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\ttutor-led small-group portfolio support\tpeer-led tutorials": {
+  "label": "Tutor-led small-group portfolio support vs peer-led tutorials",
+  "treatment_is_a": true
+ },
+ "active-learning\tworking in pairs\tworking individually": {
+  "label": "Pair work vs individual work",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t3-hour face-to-face AIDS lecture\tpre-course knowledge test": {
+  "label": "explicit instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t50-minute daily individualized intensive reading intervention in groups of 2–4\tbusiness-as-usual school instruction with no researcher-provided intervention": {
+  "label": "intensive individualized reading intervention vs business-as-usual instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tBFP course focused on teaching the process of science\tstudents' performance before the course": {
+  "label": "explicit science-process instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tBFP instruction in scientific literature\tpre-instruction baseline": {
+  "label": "explicit scientific-literature instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tBFP scientific-writing instruction and practice\tpre-instruction writing performance": {
+  "label": "explicit scientific-writing instruction and practice vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSMART abstraction-of-meaning training\tcontrol": {
+  "label": "abstraction-of-meaning strategy instruction vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSMART abstraction-of-meaning training\trote memory strategy training": {
+  "label": "abstraction-of-meaning strategy instruction vs rote memory strategy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSMART cognitive strategy training\tpre-training baseline": {
+  "label": "cognitive strategy instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tclear explanation with written guidance and worked examples\tunclear or absent introduction and guidance": {
+  "label": "clear written guidance and worked examples vs unclear or absent guidance",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tclear portfolio purpose, written guidance, examples, and support\tno clear introduction or support": {
+  "label": "explicit portfolio guidance and support vs no clear introduction or support",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcognitive plus metacognitive strategy training\tcognitive vocabulary strategy training only": {
+  "label": "combined cognitive and metacognitive strategy instruction vs cognitive vocabulary strategy instruction alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcognitive strategy instruction\tcontrol": {
+  "label": "cognitive strategy instruction vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcognitive strategy instruction\trote memory strategy instruction": {
+  "label": "cognitive strategy instruction vs rote memory strategy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcognitive vocabulary plus explicit metacognitive strategy training\tcognitive vocabulary strategy training only": {
+  "label": "cognitive vocabulary plus explicit metacognitive strategy instruction vs cognitive vocabulary strategy instruction alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcognitive vocabulary strategy training plus metacognitive strategy training\tcognitive vocabulary strategy training only": {
+  "label": "cognitive vocabulary plus metacognitive strategy instruction vs cognitive vocabulary strategy instruction alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcognitive vocabulary training plus metacognitive strategy training\tcognitive vocabulary strategy training only": {
+  "label": "cognitive vocabulary plus metacognitive strategy instruction vs cognitive vocabulary strategy instruction alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit metacognitive strategy training\tpre-training baseline": {
+  "label": "explicit metacognitive strategy instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfive-week explicit metacognitive strategy training\texperimental group before training": {
+  "label": "explicit metacognitive strategy instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfive-week metacognitive strategy training in planning, monitoring, and evaluating\texperimental group pre-training baseline": {
+  "label": "explicit metacognitive strategy instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfocused, teacher-directed, intentional instruction\tnot stated": {
+  "label": "focused teacher-directed intentional instruction vs no stated instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfreshman premajors program explicitly teaching science process skills\tstudents who did not participate in the program": {
+  "label": "explicit science-process instruction vs no participation in the program",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinformed about the training focus\tnot informed about the training focus": {
+  "label": "being informed about the training focus vs not being informed",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstruction about the benefits of changing answers\tno instruction about answer changing": {
+  "label": "instruction about the benefits of changing answers vs no instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstruction about the benefits of changing answers\tno such information": {
+  "label": "instruction about the benefits of changing answers vs no information",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstruction about the benefits of changing answers\tno such instruction": {
+  "label": "instruction about the benefits of changing answers vs no instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\trote memory strategy instruction\tcontrol": {
+  "label": "rote memory strategy instruction vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tschema-broadening instruction\tbusiness-as-usual word-problem instruction": {
+  "label": "schema-broadening instruction vs conventional word-problem instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tschema-broadening instruction\tconventional word-problem instruction": {
+  "label": "schema-broadening instruction vs conventional word-problem instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tschema-broadening instruction with algebraic equations\tbusiness-as-usual word-problem instruction": {
+  "label": "schema-broadening instruction with algebraic equations vs business-as-usual word-problem instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tschema-broadening instruction with overarching equations\tconventional word-problem instruction": {
+  "label": "schema-broadening instruction with overarching equations vs conventional word-problem instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstudents taught data interpretation, diagrammatic visualization, and analytical reasoning skills\tcourse focused on information transfer": {
+  "label": "explicit instruction in data interpretation, visualization, and analytical reasoning vs information-transfer instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttraditional-lecture students post-test\ttraditional-lecture students pre-test": {
+  "label": "traditional lecture instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tyear-long supplemental reading intervention\telective class without supplemental reading intervention": {
+  "label": "supplemental reading intervention vs no supplemental reading intervention",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback on early reflective exercises\tno feedback on early reflective exercises": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tabove-average mathematical achievement feedback\tbelow-average mathematical achievement feedback": {
+  "label": "positive vs negative performance feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tabove-average numerical-test feedback\tbelow-average numerical-test feedback": {
+  "label": "positive vs negative performance feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tdownward dimensional comparison feedback\tno dimensional comparison feedback": {
+  "label": "downward dimensional comparison vs no dimensional comparison",
+  "treatment_is_a": true
+ },
+ "feedback-type\tdownward dimensional-comparison feedback\tupward dimensional-comparison or no-comparison feedback": {
+  "label": "downward dimensional comparison vs upward or no dimensional comparison",
+  "treatment_is_a": true
+ },
+ "feedback-type\thonest, explicit performance feedback\tnon-contingent or indiscriminate praise": {
+  "label": "performance-contingent vs non-contingent feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thonest, explicit performance-contingent feedback\tnon-contingent or indiscriminate praise": {
+  "label": "performance-contingent vs non-contingent feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tupward dimensional comparison feedback\tdownward dimensional comparison feedback": {
+  "label": "upward vs downward dimensional comparison",
+  "treatment_is_a": true
+ },
+ "feedback-type\tupward dimensional comparison feedback\tno dimensional comparison feedback": {
+  "label": "upward vs no dimensional comparison",
+  "treatment_is_a": true
+ },
+ "feedback-type\tupward social comparison\tdownward social comparison": {
+  "label": "upward vs downward social comparison",
+  "treatment_is_a": true
+ },
+ "feedback-type\tupward social comparison\thorizontal social comparison": {
+  "label": "upward vs horizontal social comparison",
+  "treatment_is_a": true
+ },
+ "feedback-type\tvideotaped interview review plus verbal feedback\tverbal feedback alone": {
+  "label": "videotaped review plus verbal feedback vs verbal feedback alone",
+  "treatment_is_a": true
+ },
+ "feedback-type\tworse feedback for Test B\tbetter feedback for Test B": {
+  "label": "positive vs negative performance feedback",
+  "treatment_is_a": false
+ },
+ "formative-assessment\tBFP participation with pre- and post-assessment and instruction in science process skills\tstudents' pre-assessment performance": {
+  "label": "Formative assessment with science-process instruction vs pre-assessment baseline",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tISI individualized literacy instruction using A2i-recommended amounts\tliteracy instruction as usual": {
+  "label": "Assessment-informed individualized literacy instruction vs usual literacy instruction",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tISI-K with A2i guidance and ongoing support\tbaseline professional development": {
+  "label": "A2i-guided individualized instruction and support vs baseline professional development",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tISI-K with A2i-guided individualized instruction, ongoing professional development, and classroom support\tbaseline professional development and usual instruction": {
+  "label": "A2i-guided individualized instruction and support vs baseline professional development and usual instruction",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tISI-K with A2i-guided professional development and classroom support\tbaseline professional development": {
+  "label": "A2i-guided professional development and classroom support vs baseline professional development",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tImAP formative assessment\ttraditional lecturing": {
+  "label": "Internet-mediated formative assessment vs traditional lecturing",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tImAP formative-assessment instruction\tpre-test baseline": {
+  "label": "Internet-mediated formative-assessment instruction vs pre-test baseline",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tImAP-mediated formative assessment\ttraditional lecturing": {
+  "label": "Internet-mediated formative assessment vs traditional lecturing",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tImAP-taught students post-test\tImAP-taught students pre-test": {
+  "label": "Internet-mediated formative-assessment instruction vs pre-test baseline",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tInternet-mediated assessment portal (ImAP)\ttraditional lecturing": {
+  "label": "Internet-mediated formative assessment vs traditional lecturing",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tassessment-informed individualized kindergarten reading instruction\tcontrast professional development": {
+  "label": "Assessment-informed individualized reading instruction vs contrast professional development",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tdata-informed individualized intensive reading intervention\tbusiness-as-usual elective": {
+  "label": "Data-informed individualized intensive reading intervention vs business-as-usual instruction",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tinternet-mediated assessment portal instruction\ttraditional lecturing": {
+  "label": "Internet-mediated formative assessment vs traditional lecturing",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpost-test after instruction\tpre-test before instruction": {
+  "label": "Post-instruction assessment vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment checklist with teacher feedback\tno feedback during treatment": {
+  "label": "Self-assessment with teacher feedback vs self-assessment without feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment checklist with teacher feedback\tno self-assessment or feedback": {
+  "label": "Self-assessment with teacher feedback vs neither self-assessment nor feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tsupplementary formative materials, including written cases or online cases\tusual clinical material without additional study materials": {
+  "label": "Supplementary formative materials vs usual clinical materials without additional study materials",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tsupplementary written cases or online formative assessment\tstandard clinical material without additional study material": {
+  "label": "Supplementary formative materials vs standard clinical materials without additional study materials",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tsupplementary written or online formative-assessment cases\tusual clinical material only": {
+  "label": "Supplementary formative-assessment cases vs usual clinical materials only",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tsupplementary written or online formative-learning material\tusual clerkship practice without additional study material": {
+  "label": "Supplementary formative-learning materials vs usual clerkship practice without additional study materials",
+  "treatment_is_a": true
+ },
+ "formative-assessment\ttraditional-lecture instruction\tpre-test baseline": {
+  "label": "Traditional lecture instruction vs pre-test baseline",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tweb mentoring\tno mentoring": {
+  "label": "Web mentoring vs no mentoring",
+  "treatment_is_a": true
+ },
+ "media-design\tcomprehensive booklet handout\tconcise laminated handout": {
+  "label": "comprehensive booklet vs concise laminated handout",
+  "treatment_is_a": true
+ },
+ "media-design\tcut-out-and-construct plasmid worksheet\tdrawing-and-interpreting plasmid worksheet": {
+  "label": "cut-out-and-construct vs drawing-and-interpreting worksheet",
+  "treatment_is_a": true
+ },
+ "media-design\tcut-out-and-construct plasmid worksheet\tdrawing/interpreted-plasmid worksheet": {
+  "label": "cut-out-and-construct vs drawing-and-interpreting worksheet",
+  "treatment_is_a": true
+ },
+ "media-design\tpicto-textual glosses\tpictorial glosses": {
+  "label": "picto-textual glosses vs pictorial glosses",
+  "treatment_is_a": true
+ },
+ "media-design\tpicto-textual glosses\ttextual glosses": {
+  "label": "picto-textual glosses vs textual glosses",
+  "treatment_is_a": true
+ },
+ "media-design\tpictorial glosses\ttextual glosses": {
+  "label": "pictorial glosses vs textual glosses",
+  "treatment_is_a": true
+ },
+ "media-design\tworksheet learn-before-lecture format\tnarrated PowerPoint video learn-before-lecture format": {
+  "label": "worksheet vs narrated PowerPoint video",
+  "treatment_is_a": true
  }
 }

@@ -56,3 +56,5 @@ Multivariate path analysis (Mplus, FIML, bootstrapped 95% CIs with 5,000 draws) 
 - [Attention is more strongly associated with reading and cognitive measures than hyperactivity, which correlates mainly with phonemic decoding and memory](attention-more-associated-reading-than-hyperactivity.md) — related
 - [Poor readers are highly heterogeneous and do not all display the same type of reading impairment](poor-readers-heterogeneous-reading-behaviours.md) — related
 - At-risk first graders who received 47 hours of one-on-one tutoring read significantly more proficiently than matched at-risk non-tutored peers — related
+- [Parent ratings of home reading behavior moderate response to intervention on decodable word fluency](parent-home-reading-rating-moderates-word-fluency-response.md) — related
+- [A short-term supplemental reading intervention significantly improves growth in decodable word fluency for at-risk first graders](short-term-intervention-decodable-word-fluency-growth.md) — related

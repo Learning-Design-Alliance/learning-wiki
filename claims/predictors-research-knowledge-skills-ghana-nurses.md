@@ -47,3 +47,4 @@ Cross-sectional survey analysis comparing composite research knowledge/skills sc
 ## Related Claims
 - [Nurse educators and part-time nurses showed more positive attitudes toward EBP than clinicians and full-time nurses](nurse-educators-parttime-better-ebp-attitudes.md) — related
 - [Male students reported higher perceived skill improvements and more favorable domain scores than female students across all journal club domains](journal-club-gender-differences-self-reported.md) — related
+- [No significant differences in media-requirement subscale medians across gender, practice type, internet access or internet usage](no-sociodemographic-differences-media-subscale-medians.md) — related

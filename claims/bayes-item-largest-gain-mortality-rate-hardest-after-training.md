@@ -47,3 +47,4 @@ Item-level pre-post analysis of the trained student sample (n=104); the article 
 ## Related Claims
 - [Bayes rule and screening-related concepts are the least understood basic medical-statistics concepts before training, some answered below chance](bayes-and-screening-concepts-weakest-before-training.md) — related
 - [Correct-response rates rose on most, but not all, concept and application items after a flipped classroom combined with CBL, in an uncontrolled pre-post comparison](flipped-classroom-cbl-improves-concept-and-application-questions.md) — related
+- [Socially oriented metacognitive strategies remained the weakest after training, with four items still below the scale average](social-strategies-lowest-after-training.md) — related

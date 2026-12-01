@@ -50,3 +50,4 @@ Multiple-answer questionnaire item administered to 708 summer 2020 remote physic
 - [Students in a large analytical chemistry course preferred synchronous videoconference lectures over pre-recorded asynchronous lectures](students-prefer-synchronous-lectures-large-course.md) — related
 - [Remote flipped classrooms give pharmacy students time flexibility to engage with recorded lectures and revisit content at their convenience](remote-flipped-flexibility-recorded-lectures.md) — related
 - [Guo et al. found engagement depends on video production style: short videos, talking heads on slides, Khan-style drawing more engaging than slides or coding, classroom recording weak online](guo-video-style-engagement-findings.md) — related
+- [Nearly all nurses in both groups preferred to take future continuing education in the same method they experienced](same-method-preference-future-continuing-education.md) — related

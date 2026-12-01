@@ -49,3 +49,4 @@ Qualitative discourse analysis of Inquiry Stage discussions, summarised in Table
 - [The scaffolded group gave more argumentation concerning flu treatment and prevention suggestions in the Decision-making Stage](structuring-supports-argumentation-decision-making-stage.md) — related
 - [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process in the scaffolded group](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related
 - [Both scaffolded and unscaffolded groups discussed and rated the reliability of the three given websites in the same way](website-reliability-evaluation-similar-across-groups.md) — related
+- [Surveyed resource use and perceived value differed between groups in only a few instances, and small attitude differences in group C were not repeated in group D](survey-resource-use-value-group-differences.md) — related

@@ -68,3 +68,4 @@ The alphabetics findings table reports the WRMT-R word attack subtest with Wilso
 - [The Wilson Reading System shows no discernible effects on reading comprehension](wilson-reading-system-no-discernible-comprehension-effects.md) — related
 - [Word attack gains from the Wilson Reading System were concentrated among students with high initial word attack or vocabulary scores and students not eligible for free/reduced lunch](wilson-reading-system-subgroup-effects-initial-skill-ses.md) — a narrower finding that bears on this claim
 - REDI effects largely fade by end of kindergarten, with significant positive effects only on TOWRE Phonetic Decoding Efficiency — related
+- [The short-term intervention did not produce significant gains on norm-referenced word reading measures, though effects were marginal with medium-to-large effect sizes](no-significant-norm-referenced-word-reading-gains.md) — related

@@ -1,0 +1,70 @@
+---
+type: claim
+title: "Service learning with older adult mentors improves students' understanding of older adults' mental health needs, and this improvement continues 1 month after the activities end"
+description: "Service learning with older adult mentors improves students' understanding of older adults' mental health needs, and this improvement continues 1 month after the activities end"
+id: service-learning-mental-health-knowledge-gains
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2012
+sources:
+  - id: leung-2012
+    resource: "https://doi.org/10.1007/s10459-011-9329-9"
+    title: "Leung, A. Y. M., Chan, S. S. C., Kwan, C. W., Cheung, M. K. T., Leung, S. S. K., Fong, D. Y. T. (2012). Service learning in medical and nursing training: a randomized controlled trial. Adv in Health Sci Educ (2012) 17:529-545. https://doi.org/10.1007/s10459-011-9329-9"
+    author: Leung, A. Y. M., Chan, S. S. C., Kwan, C. W., Cheung, M. K. T., Leung, S. S. K., Fong, D. Y. T.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+  - id: leung-2012-2
+    resource: "https://doi.org/10.1007/s10459-011-9329-9"
+    title: "Leung, A. Y. M., Chan, S. S. C., Kwan, C. W., Cheung, M. K. T., Leung, S. S. K., Fong, D. Y. T. (2012). Service learning in medical and nursing training: a randomized controlled trial. Adv in Health Sci Educ (2012) 17:529-545. https://doi.org/10.1007/s10459-011-9329-9"
+    author: Leung, A. Y. M., Chan, S. S. C., Kwan, C. W., Cheung, M. K. T., Leung, S. S. K., Fong, D. Y. T.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Service learning with older adult mentors improves students' understanding of older adults' mental health needs, and this improvement continues 1 month after the activities end
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The intervention group scored significantly higher on Palmore's mental health subscale than controls after the intervention (P = .04). [→ Leung 2012](#leung-2012)
+`q3 i?` The intervention group showed an increasing trend in mental health knowledge after the intervention while the control group showed a decreasing trend, continuing to 1 month post-intervention. [→ Leung 2012 (2)](#leung-2012-2)
+
+## Evidence
+
+### Leung 2012
+
+Leung, A. Y. M., Chan, S. S. C., Kwan, C. W., Cheung, M. K. T., Leung, S. S. K., Fong, D. Y. T. (2012). Service learning in medical and nursing training: a randomized controlled trial. Adv in Health Sci Educ (2012) 17:529-545. https://doi.org/10.1007/s10459-011-9329-9
+
+`q3 · i?` · `causal · r2`
+
+In the RCT's repeated-measures analysis (Table 3), the mental health subscale differed significantly between groups: "Palmore’s mental health (MH) ( P = .04)"; IG means rose from 15.83 pre-test to 17.17 at second post-test.
+
+> "After the intervention, there were signiﬁcant differences between the IG and CG on Palmore’s mental health (MH) ( P = .04), Palmore’s total score ( P = .02) and Kogan’s negative attitudes toward older adults ( P = .001)."
+
+### Leung 2012 (2)
+
+Leung, A. Y. M., Chan, S. S. C., Kwan, C. W., Cheung, M. K. T., Leung, S. S. K., Fong, D. Y. T. (2012). Service learning in medical and nursing training: a randomized controlled trial. Adv in Health Sci Educ (2012) 17:529-545. https://doi.org/10.1007/s10459-011-9329-9
+
+`q3 · i?` · `causal · r2`
+
+Trajectory result reported with Fig. 3 in the RCT results: the intervention group's mental-health knowledge trend rose while the control group's fell, with the increase continuing for 1 month after completion per the discussion.
+
+> "For understanding of older adults’ mental health, the IG showed an increasing trend after the intervention while the CG showed a decreasing trend"
+
+## Discussion
+
+
+## Related Claims
+- [A 10-week service learning project with older adult mentors increases medical and nursing students' overall knowledge of aging more than self-directed online learning, with the advantage persisting 1 month later](service-learning-increases-knowledge-of-aging.md) — related
+- [Service learning with older adult mentors reduces medical and nursing students' negative attitudes toward older adults in the short term, but the reduction fades within 1 month](service-learning-reduces-negative-attitudes-short-term.md) — related
+- [The service learning intervention shows no significant between-group effects on elderly perceptions, physical health knowledge, or positive attitudes toward older adults as main effects](service-learning-null-effects-subscale.md) — related
+- [The effect of service learning on students' positive attitudes toward older adults varies by programme: a significant group-by-student-type interaction (P = .03), with medical intervention students retaining more positive attitudes at 1 month but nursing intervention students showing a greater decrease](service-learning-positive-attitudes-programme-interaction.md) — related

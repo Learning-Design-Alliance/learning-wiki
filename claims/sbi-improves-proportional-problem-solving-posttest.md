@@ -59,3 +59,4 @@ Cluster randomized trial with 82 teachers/classrooms and 1,999 seventh-grade stu
 - [For students with mathematics difficulties, SBI significantly improves proportional problem solving at immediate and 11-week delayed posttests but not general mathematical problem solving](sbi-md-pps-post-and-delayed.md) — related
 - [Cohort (teacher experience with SBI) was not a significant predictor of proportional problem-solving posttest or delayed posttest scores](sbi-cohort-no-pps-effect.md) — related
 - [Pre-existing differences between cohorts favored Cohort 1 students on PPS and GMADE pretests, which were statistically adjusted as covariates](sbi-pretest-cohort-differences-adjusted.md) — related
+- [Schema-broadening instruction with algebraic equations improved second graders' word-problem skill relative to business-as-usual instruction](sbi-second-grade-word-problem-superior-vsp.md) — related

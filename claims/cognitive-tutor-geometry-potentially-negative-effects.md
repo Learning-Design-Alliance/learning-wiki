@@ -47,3 +47,4 @@ WWC review of one randomized study in eight high schools in Baltimore County, wi
 ## Related Claims
 - [Cognitive Tutor® Algebra I has mixed effects on algebra outcomes for secondary students, with an average improvement index of +4 percentile points across five studies](cognitive-tutor-algebra-i-mixed-effects-algebra.md) — related
 - [Core-Plus Mathematics has potentially positive effects on mathematics achievement for high school students, with an average improvement index of +15 percentile points](core-plus-math-potentially-positive-effects.md) — related
+- [Students assigned to the Cognitive Tutor Geometry curriculum scored about 0.19 standard deviations lower on the geometry posttest than students assigned to the district's standard curriculum](cognitive-tutor-geometry-negative-achievement-effect.md) — possibly the same claim (merge candidate)

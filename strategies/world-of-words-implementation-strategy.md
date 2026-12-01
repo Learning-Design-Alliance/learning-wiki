@@ -63,6 +63,7 @@ The report describes an implementation package for educators adopting World of W
 - [Pair Tier 2 intervention delivery with professional development workshops and in-class coaching visits](pd-workshops-plus-in-class-coaching-tier2.md)
 - [Support interventionists with focused professional development workshops plus ongoing in-classroom coaching](pd-workshops-plus-coaching-for-interventionists.md)
 - [Support clinician behaviour-change skill learning with a comprehensive training package beyond a one-off workshop](comprehensive-multi-component-clinician-training-package.md)
+- [Teacher professional development through research partners, communities of practice, and biweekly classroom-based coaching support](isi-research-partner-coaching-pd-strategy.md)
 
 ## Examples
 -

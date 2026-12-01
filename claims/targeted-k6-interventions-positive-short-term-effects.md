@@ -60,3 +60,4 @@ Random-effects meta-analysis with robust-variance estimation of 205 included stu
 - Summer math programs have a small significant positive overall effect on students' math scores (d=0.08). — related
 - [School feeding programs show mixed, statistically nonsignificant pooled effects on academic performance (1.314, CI crossing null)](school-feeding-programs-nonsignificant-pooled-effect.md) — related
 - The pilot detected a positive but insecure effect of PLC on Maths attainment (ES=0.49) — a narrower finding that bears on this claim
+- [The Family–School Partnership first-grade intervention shows few significant long-term academic effects, with only overall math performance reaching significance.](fsp-intervention-few-significant-academic-effects.md) — related

@@ -67,3 +67,4 @@ Author interpretation listed under Logistical Constraints among recorded-demonst
 - [Live video streaming engaged a wider audience but poor lighting and audio limited its efficacy](video-streaming-engaged-audience-limited-by-audio-lighting.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
 - [Students who experienced both methods rate live video observation as less distracting for children and more convenient than onsite observation](wave2-paired-lvo-advantages.md) — related
+- [Students and instructors hold conflicting views of instructional detail and autonomy between multimedia and live demonstration](conflicting-views-detail-autonomy-multimedia.md) — related

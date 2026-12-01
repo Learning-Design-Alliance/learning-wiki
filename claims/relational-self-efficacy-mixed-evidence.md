@@ -71,3 +71,4 @@ Narrative review of cited studies: some (Hajovsky et al.; Summers et al.) found 
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — a broader claim this one bears on
 - [Teachers' subjective task values for TSRs—intrinsic, attainment, utility, and cost—shape their motivation to build relationships](teacher-values-shape-tsr-motivation.md) — related
 - [Teacher-reported relationship conflict, but not closeness, is modestly related to teacher efficacy beliefs and depression, though findings are mixed](relationship-conflict-linked-teacher-efficacy-depression.md) — related
+- [Domain- and task-specific self-efficacy measures predict outcomes better than global 'omnibus' measures](domain-specific-efficacy-measures-better-predictors.md) — related

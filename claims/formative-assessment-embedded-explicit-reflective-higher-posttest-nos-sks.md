@@ -79,3 +79,4 @@ Independent samples t-test on post-test SKS scores in the same quasi-experimenta
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related
 - Model-estimated mixture weights show no detectable difference between control and experimental groups in Study 2 — related
 - Groups were equivalent at pre-test but differed significantly at post-test — related
+- [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — related

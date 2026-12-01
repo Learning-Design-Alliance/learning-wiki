@@ -54,3 +54,4 @@ Between-group comparison from Table 2 of the randomized experimental study: inte
 - [Clinical simulation improved overall cardiovascular examination performance compared with traditional lecture in the Brazilian quasi-experimental study (Fernandes et al.)](simulation-vs-lecture-cardiovascular-performance-brazil.md) — related
 - [Nurses who completed a tailored 72-hour training program scored significantly higher on overall clinical performance than untrained nurses in cardiac surgery wards](tailored-training-higher-nurse-clinical-performance.md) — related
 - [Clinical skills requiring visual and auditory training can be effectively taught using digital tools](visual-auditory-skills-suit-digital-teaching.md) — a broader claim this one bears on
+- [Overall auscultation skills were poor in both training groups, with the best score reaching only 28 of 40 points](poor-auscultation-skills-both-groups.md) — related

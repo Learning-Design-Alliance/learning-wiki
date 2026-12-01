@@ -247,3 +247,4 @@ There is also a cultural dimension: in high-power-distance educational contexts,
 - [Astronomy coursework can both inspire choice of the major and, when lacking, undermine confidence and persistence](coursework-astronomy-choice-persistence.md) — a narrower finding that bears on this claim
 - [Student agency is a primary feature of successful graduate QISE programs, producing skills formal coursework alone does not reliably develop](student-agency-primary-feature-graduate-qise.md) — a narrower finding that bears on this claim
 - [The findings challenge self-determination theory's assumption that intrinsic motivation leads to higher mathematics achievement in early elementary school](findings-challenge-sdt-motivation-drives-achievement.md) — reports the opposite
+- [Integrating hard scaffolds such as worksheets into PBL may reduce students' feelings of choice and autonomy](worksheets-may-reduce-autonomy-in-pbl.md) — a narrower finding that bears on this claim

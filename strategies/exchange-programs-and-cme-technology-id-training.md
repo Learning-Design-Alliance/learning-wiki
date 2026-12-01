@@ -49,6 +49,7 @@ The authors propose two complementary routes to widen access to ID training: pro
 - [Strengthen and extend international university partnerships to ease students' access to clinical and scientific exchanges abroad](international-exchange-partnerships-medical-education.md)
 - [Support EBM training graduates beyond the course with follow-up support, exchange opportunities and counselling training](post-course-support-ebm-implementation.md)
 - [Partner ARISS-style contact programs with digital citizen-science platforms to overcome infrastructural barriers to STEM outreach in underrepresented regions](citizen-science-platform-partnership-stem-outreach-strategy.md)
+- [Offer web-based EBM training harmonised across countries, languages and specialties as a route to standardised postgraduate EBM competence](harmonised-web-based-ebm-training-strategy.md)
 
 ## Examples
 -

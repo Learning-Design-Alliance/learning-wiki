@@ -68,3 +68,4 @@ Same pretest-posttest study, CVS section, n=17 medical students graded against r
 - [Medical officers' knowledge scores rose significantly from a mean of 2.86 pre-training to 3.89 post-training after a three-day MASLD training programme, in one uncontrolled pre-post study](masld-tot-training-significant-knowledge-gain.md) — related
 - [Classroom expository CVS instruction dramatically increased fourth graders' CVS performance in individual hands-on interviews](classroom-cvs-instruction-interview-gains.md) — related
 - [Instruction increased robust CVS use — designing unconfounded experiments plus providing a CVS rationale — in individual interviews](robust-cvs-use-interview-gains.md) — related
+- [BFP students' Scientific Literature Test scores rose from 32% to 86% in one uncontrolled pre-post study](bfp-slt-gains-32-to-86.md) — related

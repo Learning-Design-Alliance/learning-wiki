@@ -49,3 +49,4 @@ Fidelity analysis of one videotaped lesson per classroom, rated 0-3 by two of fo
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [Teacher experience with SBI did not significantly affect fidelity of implementation, as both experienced and novice implementers achieved similar fidelity scores](sbi-teacher-experience-no-fidelity-effect.md) — related
 - [The same instructional practice can produce different student motivation outcomes depending on the instructor, underscoring fidelity to evidence-based methods](practice-fidelity-varies-motivation-outcomes.md) — related
+- [SBI students reliably outperformed controls on solving simple algebraic equations (find X)](sbi-find-x-equation-solving-g87.md) — related

@@ -49,3 +49,4 @@ Debate-article assertion (type e) citing prior feasibility reports, including lo
 - [A majority of answer options chosen in long-menu questions were not offered as distractors in the corresponding Type A questions](long-menu-chosen-options-outside-type-a-distractors.md) — related
 - [Fear that reducing MCQ options increases correct answers by guessing is unfounded, because examinees engage in educated rather than blind guessing](mcq-option-reduction-guessing-concern-unfounded.md) — related
 - [MCQ format is unsatisfactory for diagnosis because fixed options combine concepts and permit erroneous inferences](mcq-unsatisfactory-for-diagnosis.md) — related
+- [Almost all correct answers typed into an optional free-text cell were already contained in the long-menu list, so list length was not a significant problem](lm-list-completeness-minor-problem.md) — related

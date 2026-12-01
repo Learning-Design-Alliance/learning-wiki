@@ -72,3 +72,4 @@ Confirmatory RQ2 subgroup analyses of the MCIS RCT: students divided into four G
 - [No significant difference in recall between video podcast and live lecture holds across topics, genders and prior academic performance subgroups](recall-equivalence-robust-across-subgroups.md) — related
 - [The peer assessment effect was homogeneous: no subgroup differences by gender, race, prior coursework, class year or aptitude](peer-assessment-effect-homogeneous-across-subgroups.md) — related
 - [Gender does not significantly moderate TRIAD treatment effects on first-grade mathematics achievement](gender-not-moderator-triad-first-grade.md) — related
+- [The negative Cognitive Tutor effect did not vary significantly by school discipline environment, school mathematics proficiency, students' prior achievement, or teachers' accumulating experience with the curriculum](cognitive-tutor-effect-no-significant-moderators.md) — related

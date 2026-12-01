@@ -45,3 +45,4 @@ Randomized controlled trial in 12 Virginia middle and high schools; intervention
 ## Related Claims
 - [MTP-S produced a positive, statistically significant effect on general achievement in the post-intervention year with a new student cohort](mtp-s-significant-positive-effect-post-intervention-year.md) — related
 - [WWC rates MTP-S as having potentially positive effects on general achievement, with a small extent of evidence](mtp-s-potentially-positive-general-achievement.md) — related
+- [The MTP-S intervention showed no significant effect on student achievement during the intervention year itself](mtp-s-no-intervention-year-effect.md) — possibly the same claim (merge candidate)

@@ -86,6 +86,7 @@ Choral reading works by pairing a strong oral model with low-stakes group practi
 - Repeated reading — the broader fluency family; choral reading is its most heavily scaffolded form
 - Echo reading — a choral variant with maximal modeling support
 - Reader's theater — a natural extension that moves from unison rehearsal toward expressive individual performance
+- [Situate repeated reading practice with faster reading models, including faster reading peers](repeated-reading-with-faster-peer-models.md)
 
 ## Examples
 - **Poetry of the Week (Rasinski's "fluency routine")** — a poem is read aloud by the teacher, chorally, in parts, and finally performed across a week; described in Rasinski, *The Fluent Reader* (Scholastic, 2010).

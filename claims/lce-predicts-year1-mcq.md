@@ -47,3 +47,4 @@ Multiple linear regression on the two-school cohort's Year 1 clinical MCQ scores
 ## Related Claims
 - [LCE and Total HPAT-Ireland scores show a very weak negative correlation, suggesting the tests measure different applicant attributes](lce-hpat-weak-negative-correlation.md) — related
 - [Previous academic performance is the strongest predictor of university GPA, and adding cognitive predictors raises explained variance to about 44–50%](previous-ap-strongest-predictor-gpa-up-to-50-percent.md) — related
+- [Students' performance in the previous year's final examination is the strongest predictor of MCQ performance in the trial](prior-exam-performance-predicts-lecture-mcq.md) — related

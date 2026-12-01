@@ -117,3 +117,4 @@ The chapter reports, citing prior systematic reviews, that the assumption that m
 - [The authors hypothesize, without reported evidence, that VR techniques significantly increase students' level of understanding of mathematics](vr-hypothesis-increases-math-understanding.md) — reports the opposite
 - [VR tour-based English lessons enhanced adult online learners' motivation, with spatial presence a key driver of situational interest](vr-tours-boost-adult-online-language-motivation.md) — related
 - [VR/XR enables psychological assessment combining ecological validity with full experimental control](vr-xr-assessment-ecological-validity-with-control.md) — reports the opposite
+- [Undergraduates using a hyper-realistic virtual optics laboratory outperformed both the schematic-simulation group (6.1 points) and the traditional-laboratory group (9.5 points)](hyper-realistic-virtual-lab-outperformed-schematic-and-traditional-lab.md) — related

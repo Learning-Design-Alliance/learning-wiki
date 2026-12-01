@@ -50,3 +50,4 @@ Inductive content analysis of the open-ended survey question on applying learnin
 - [More than 90% of respondents agreed or strongly agreed that JIT simulation participation would impact their future clinical practice](jit-simulation-perceived-impact-future-practice.md) — related
 - [Postfall assessment was the most commonly identified key learning from the fall simulation, followed by postfall huddles and preventive interventions](postfall-assessment-top-key-learning-simulation.md) — related
 - [Most participants reported applying the newly acquired knowledge at least once a month](monthly-application-of-learned-genetics-knowledge.md) — related
+- [Users are much more likely than non-users to say they will use academic detailing in the future](users-more-likely-than-nonusers-future-use.md) — related
