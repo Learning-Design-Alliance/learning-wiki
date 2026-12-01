@@ -49,3 +49,4 @@ Modified validated WELEI questionnaire administered after each lecture; Wilcoxon
 - [Students' short-term recall knowledge scores rose from pre-test to post-test in both virtual flipped and virtual traditional formats, based on within-group pre-test/post-test comparisons](both-vfl-and-vtl-improve-short-term-recall.md) — related
 - [Pre-service teachers in the flipped-learning group reported high satisfaction with the flipped learning activity's usefulness for video-production skills](positive-questionnaire-feedback-flipped-activity.md) — related
 - [Most surveyed medical students preferred pre-class online videos with in-class case discussion over traditional lecture](students-prefer-flipped-video-case-format.md) — related
+- [Students report high confidence, preference for video review, and positive perceptions of the iPod touch videos](student-perceptions-favor-just-in-time-videos.md) — related

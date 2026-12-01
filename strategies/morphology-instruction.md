@@ -63,6 +63,7 @@ Morphology instruction works because it converts thousands of arbitrary word-lea
 - [Teach decoding and morphological analysis with words connected to unit themes](stari-component-skills-linked-to-themes.md)
 - [Embed spelling (encoding) practice of taught words in decoding lessons](embed-spelling-encoding-in-decoding-lessons.md)
 - [Teach vocabulary by explicitly instructing learners in cognate structures between their first language and English](explicit-cognate-awareness-instruction-strategy.md)
+- [Train secondary English teachers through workshops to apply the Structural Method of Teaching Vocabulary](smtv-teacher-training-workshops-strategy.md)
 
 ## Examples
 - **Structured Word Inquiry** (Bowers & Kirby) — classrooms use word matrices and word sums to investigate morphological families; see https://www.wordworkskingston.com

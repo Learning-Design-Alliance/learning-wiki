@@ -74,3 +74,4 @@ Enrollment and usage counts from Table I: of 571 Phys 140 and 531 Phys 240 enrol
 - [Students graduating in 2016 from the IFAL secondary technical course received less than 200 of the scheduled 267 hours of physics over 3 years](ifal-less-than-200-physics-hours.md) — related
 - [In Singapore, MOOCs form 12% of all SkillsFuture Credit-eligible courses and about 6% of Singaporeans have used their credits on MOOCs, mostly aged 25 to 39](skillsfuture-credits-mooc-uptake.md) — related
 - [Student chatbot usage in the Modern Physics course was highly event-driven, spiking on exam days and dense modules](chatbot-usage-event-driven-exam-spikes.md) — related
+- [A large proportion of monitored formative-material use occurred after the surgical attachment, apparently for end-of-year examination preparation](formative-use-peaks-before-summative-exam.md) — related

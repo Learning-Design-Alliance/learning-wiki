@@ -58,3 +58,4 @@ Impact-variation analysis with urbanicity as a site-level predictor (McCoy et al
 - Head Start reduced individual residual outcome variance for treatment group members on receptive vocabulary and early numeracy, indicating compression of the outcome distribution — related
 - Head Start had small but statistically significant average impacts on children's receptive vocabulary, early reading, early numeracy, and externalizing skills, with no average impact on oral comprehension or self-regulation — related
 - An additional hour per day in Head Start increases receptive vocabulary (PPVT) scores by .062 SD for the full sample — related
+- [Social tracking of intact student groups from grade 1 to grade 2 was greater in urban schools and coincided with greater school-level variability in reading](social-tracking-urban-schools-reading-variability.md) — related

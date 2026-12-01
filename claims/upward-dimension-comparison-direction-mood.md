@@ -47,3 +47,4 @@ Diary studies (Möller & Husemann, 2006) classifying comparisons by direction on
 ## Related Claims
 - [Students spontaneously make dimensional comparisons in everyday life, mostly about academic matters](spontaneous-dimension-comparisons-diary.md) — related
 - [The net effect of dimensional comparisons is contested: early evidence suggested a positive net effect, but later experiments found downward and upward effects cancel out](net-effect-of-dimensional-comparisons-mixed.md) — related
+- [Upward dimensional comparisons decrease perceived competence in the focused task, but the positive effect of downward comparisons was not found in this experimental setting.](upward-dimensional-comparison-decreases-task-competence.md) — related

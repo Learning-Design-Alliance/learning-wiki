@@ -53,3 +53,4 @@ Delayed posttest administered four weeks after reading in the same comparison-gr
 - [The intentional group accessed 20.6% more glosses than the incidental group without corresponding test gains](gloss-access-advantage-no-test-advantage.md) — related
 - [Intentional learning outperformed incidental learning on durability of initially learned collocations](intentional-learning-durability-collocations.md) — reports the opposite
 - [Intentional learning produced lasting retention of collocations at delayed posttest with moderate effect size 0.7](intentional-learning-retention-collocations.md) — reports the opposite
+- [One week later, the sentence-making task retained significantly more vocabulary overall, and more spellings and collocations, than the multiple-choice task](sentence-making-task-delayed-retention-advantage.md) — related

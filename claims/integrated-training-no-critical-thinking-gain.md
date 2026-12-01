@@ -58,3 +58,4 @@ Paired t-tests on CCTST scores before and after intervention in both groups show
 - [Gender is not a significant factor in EFL learners' critical thinking skill gains from debate instruction](gender-no-effect-critical-thinking-debate.md) — related
 - [Among peer leaders, questionnaire responses indicated critical thinking improvement for 62%, while 43% of peer leaders had higher CCTST scores at post-test than pre-test](peer-leader-perceived-versus-measured-critical-thinking.md) — possibly the same claim (merge candidate)
 - [No CCTST sub-scale (inductive, deductive, analysis and interpretation, inference, evaluation and explanation) shows a significant pre-to-post change for peer leaders, and no sub-scale differs significantly between groups](pltl-no-subscale-cctst-change.md) — related
+- [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related

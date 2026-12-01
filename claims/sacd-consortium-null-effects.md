@@ -49,3 +49,4 @@ The article cites this large-scale national study as an example of null findings
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — reports the opposite
 - [SEL can be improved by both short-term targeted interventions and longer-term strategies to improve school contextual factors](sel-improvable-short-and-long-term.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — reports the opposite
+- [Control schools implemented an average of 10.2 SACD programs, narrowing the contrast with intervention schools](pa-control-school-sacd-diffusion.md) — related

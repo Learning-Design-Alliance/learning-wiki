@@ -53,3 +53,5 @@ Systematic review of 14 studies of FB SBT for novice trainees (pretest-posttest,
 - [A 40-minute AI-guided simulation-based training intervention did not significantly improve clinical bronchoscopy performance in intermediate and experienced bronchoscopists](ai-simulation-training-no-clinical-bronchoscopy-gain.md) — related
 - [VR bronchoscopy simulator training improves medical staff intubation skills and reduces complications](vr-bronoscopy-intubation-skills.md) — a narrower finding that bears on this claim
 - [A 2017 meta-analysis concluded that virtual bronchoscopy simulator training improves technical skills](bronchoscopy-simulator-training-improves-technical-skills.md) — related
+- [All five scored elements of bronchoscopy technical skill improved significantly after the one-day course](bronchoscopy-five-skill-elements-significant-gains.md) — a narrower finding that bears on this claim
+- [A one-day introductory bronchoscopy course significantly improves technical skill scores in novice bronchoscopists](one-day-bronchoscopy-course-technical-skill-gain.md) — a narrower finding that bears on this claim

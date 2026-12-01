@@ -49,3 +49,4 @@ Qualitative analysis of an FCP perception inventory completed after the module. 
 - Students hold favorable attitudes toward e-learning as a supplement to in-class teaching — related
 - [Students in the generative AI-supported condition reported favorable perceptions of the instruction, with feedback for correcting mistakes rated highest](genai-geometry-favorable-perceptions.md) — related
 - [Students in the generative AI-supported condition reported favorable attitudes toward AI-supported geometry learning, with moderate confidence in technology use](genai-geometry-favorable-attitudes.md) — related
+- [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related

@@ -61,3 +61,4 @@ One-way ANOVA by proficiency level: VocTest 1 p = .011 (Level 2) and p = .003 (L
 - [High-proficiency students made the largest vocabulary gains from gloss use, followed by mid and low proficiency students, in both productive and receptive knowledge](high-proficiency-largest-gloss-gains.md) — related
 - [L1 glossing produces a medium-to-large overall improvement in L2 reading comprehension (g = .68) across experimental and quasi-experimental studies](l1-glossing-overall-effect-size-068.md) — related
 - [High-proficiency EFL children consistently outperformed low-proficiency peers in word learning, especially on the L1 meaning-matching test](proficiency-gap-word-learning-matthew-effect.md) — related
+- [English proficiency moderated only the immediate task effects: for high-proficiency students Task B beat Task S immediately, but the two tasks did not differ for low-proficiency students](proficiency-moderates-immediate-task-effects.md) — related

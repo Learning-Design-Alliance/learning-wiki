@@ -51,3 +51,4 @@ Survey of 121 of 176 project team members (70 AA, 51 PR) using five-point Likert
 - [AHP weighting assigns the highest weight to professional theoretical knowledge (0.2168) and the lowest to professional development ability (0.1649), with consistency ratio 0.0013](ahp-weights-primary-indicators-clinical-nutritionists.md) — related
 - [Skill increase during the QICs was modest, lower in Process Redesign than Advanced Access, with analytical skills increasing most](modest-skill-increase-lower-in-pr.md) — related
 - [Canadian astronomers overwhelmingly rate statistical analysis as critically important to their research](astronomers-rate-statistics-critically-important.md) — related
+- [Life science faculty rate all 22 surveyed science process skills as important for undergraduates, with problem solving, data interpretation, and communication rated highest](faculty-rate-all-22-process-skills-important.md) — related

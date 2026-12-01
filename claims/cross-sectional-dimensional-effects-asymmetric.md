@@ -53,3 +53,4 @@ Original I/E models (not controlling for prior self-concepts) showed asymmetric 
 - [Dimensional comparison effects extend to subjective task values, with contrast effects strongest for intrinsic value and costs and lowest for utility value, often mediated by self-concept](dimensional-comparisons-affect-task-values.md) — related
 - [In German, students' prior intrinsic value and attainment value positively predict their later academic self-concept](value-predicts-later-self-concept-german.md) — related
 - [Positive reciprocal relations exist between math and German grades but not between math and German self-concepts at cross-lags](positive-grade-reciprocal-relations-no-self-concept-reciprocity.md) — related
+- [No dimensional contrast effects appear between math and writing achievement and self-concepts in grades 1 to 3](no-math-writing-contrast-effects.md) — related

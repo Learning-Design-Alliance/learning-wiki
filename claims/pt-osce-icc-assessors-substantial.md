@@ -100,3 +100,4 @@ Random effects meta-analysis of intraclass correlation coefficients between OSCE
 - [The CTCS-SP shows good inter-rater reliability, with an ICC of .84 for the mean competence score](ctcs-sp-good-inter-rater-reliability.md) — related
 - [The Evaluation Agent's post-session feedback was rated appropriate in 87% of 60 sampled sessions with substantial inter-expert agreement (κ = 0.76)](evaluation-agent-feedback-validation.md) — related
 - [VRDC assessments showed strong inter-rater reliability across all five managerial competencies (rwg = 0.82–0.95; ICC(2) = 0.76–0.92)](vrdc-strong-inter-rater-reliability.md) — related
+- [Analytical scoring of compositions showed very high inter-rater and intra-rater reliability](writing-scoring-inter-intra-rater-reliability-high.md) — related

@@ -63,3 +63,4 @@ A survey of Academy graduates described in the practitioner article found 100 pe
 - [Participant feedback on ASP2022 was generally positive, with most participants satisfied and willing to recommend ASP to colleagues](asp2022-feedback-generally-positive.md) — related
 - [Students reported high satisfaction with the practice tool (M = 4.1/5 ease of use), and 76.3% said they would use it again, validated by a 76% voluntary adoption rate](high-satisfaction-voluntary-adoption-practice-tool.md) — related
 - [Most respondents intended to keep using P-A.I.R. and would recommend it to peers, and the two intentions were positively associated](pair-adoption-reuse-recommendation.md) — related
+- [BFP students reported high satisfaction and retention: 94% perceived learning useful skills, 98% would recommend the program, and 98% of 196 students completed both quarters](bfp-satisfaction-retention.md) — related

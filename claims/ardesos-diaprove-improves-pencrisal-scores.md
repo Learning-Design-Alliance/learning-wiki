@@ -56,3 +56,4 @@ Pre-post comparison on the PENCRISAL test (35 open-answer items across five fact
 - [The ARDESOS v.2 program significantly improved pre-to-post performance on the PENCRISAL critical thinking test across the whole scale and all factors except decision making](ardesos-v2-significant-pre-post-gains-except-decision-making.md) — reports the opposite
 - [Decision making was the one critical thinking dimension that did not significantly improve under ARDESOS v.2, unlike problem solving](decision-making-not-significantly-improved-v2.md) — reports the opposite
 - [Critical thinking scores improved significantly over time across both conditions](critical-thinking-improved-over-time-both-conditions.md) — related
+- [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related

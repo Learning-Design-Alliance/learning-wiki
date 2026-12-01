@@ -53,3 +53,4 @@ In the 4-Months Interval RI/E model, positive skill development effects within d
 - [Longitudinal dimensional comparison effects on elementary school students' ability self-concepts do not occur from Grades 2 to 4](no-longitudinal-dimensional-effects-elementary.md) — related
 - [Achievement in mathematics and German shows positive within-domain effects and smaller negative marginal cross-domain effects on academic self-concept](ie-replication-contrast-math-german.md) — a broader claim this one bears on
 - [Math and German self-concepts correlate moderately to strongly in early elementary school, indicating undifferentiated ability self-concepts](undifferentiated-self-concepts-early-elementary.md) — related
+- [Elementary school children from grade 1 onward hold three distinct academic self-concept facets for reading, writing, and math](three-distinct-academic-self-concept-facets-grades-1-3.md) — related

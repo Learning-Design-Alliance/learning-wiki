@@ -53,3 +53,4 @@ Descriptive analysis of exit-survey impact items (n = 173) in which youth rated 
 - [Forming implementation intentions (if-then plans) improves goal attainment](implementation-intentions-improve-goal-attainment.md) — a broader claim this one bears on
 - [Most participating youth reported positive perceptions of Project With implementation, including 85 percent feeling respected all or most of the time](project-with-youth-perceptions-implementation-respect.md) — related
 - [Youth's intentions to have sexual intercourse declined marginally from entry to exit (3.2 to 3.0, p = .08, effect size = -0.16), with no change in condom or birth control intentions](project-with-sexual-intention-changes-entry-exit.md) — related
+- [Users are much more likely than non-users to say they will use academic detailing in the future](users-more-likely-than-nonusers-future-use.md) — related

@@ -48,3 +48,4 @@ Comparing its compiled averages with "the guidelines of .05-.15 that are often u
 - [National Average Unconditional Icc About 22](national-average-unconditional-icc-about-22.md)
 - [Icc Smaller Low Ses Low Achievement Schools](icc-smaller-low-ses-low-achievement-schools.md)
 - [Unconditional intraclass correlations tend to be larger at lower grades in mathematics achievement in the full national sample.](icc-declines-with-grade-level.md) — related
+- [Intraclass correlations averaged 6% to 17%, exceeding the 3–5% typically assumed, and urban classroom-level ICCs were about twice those of rural schools](icc-values-urban-rural-classroom-variance.md) — related

@@ -47,3 +47,4 @@ Level-1 analysis (Model 3) testing random slopes for the three student-level pre
 ## Related Claims
 - [Home educational possessions significantly predict eighth-grade mathematics achievement in Taiwan](home-possessions-predict-math-achievement-taiwan.md) — related
 - [Mother's and father's education levels each significantly predict eighth-grade mathematics achievement in Taiwan](parent-education-predicts-math-achievement-taiwan.md) — related
+- [The effect of student pretest scores on grade 2 outcomes varied randomly by grade 1–2 teacher-pair](slope-varies-by-teacher-pair.md) — related

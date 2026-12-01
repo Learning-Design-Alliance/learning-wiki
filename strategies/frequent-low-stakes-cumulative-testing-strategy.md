@@ -64,6 +64,7 @@ The commentary recommends that instructors "use frequent, low-stakes, cumulative
 - [Rebalance assessment toward mixed formats and reduce workload density to diversify students' reasoning structure](shift-to-half-mc-half-oe-exams.md)
 - [Implement a range of frequent formative assessments that each count for a small portion of the grade](range-of-frequent-formative-assessments-low-anxiety.md)
 - [Shift exams from almost 100% multiple-choice to a 50% MC / 50% open-ended mix to diversify reasoning structure](fifty-fifty-mc-oe-exam-mix-strategy.md)
+- [Give students practice with the long-menu format during the term before a graded examination](lm-format-practice-before-exam.md)
 
 ## Examples
 -

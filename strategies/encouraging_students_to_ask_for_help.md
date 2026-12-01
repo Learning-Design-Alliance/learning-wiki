@@ -75,6 +75,7 @@ Help-seeking is a core self-regulatory behavior: students who seek help adaptive
 - [Design AI tutoring behaviors that withhold solutions, prompt recall, and ask critical questions](withhold-answers-prompt-recall-ask-questions.md)
 - [Provide sample keywords and prompt guidance so students ask short, simple questions to the AI tool](sample-keywords-short-simple-prompts-strategy.md)
 - [Explicitly normalize the discomfort of not understanding, and coach participants to ask questions early and often](nitarp-normalize-feeling-stupid-ask-questions.md)
+- [Teachers should explicitly teach students how and when to seek help from peers, and monitor high-achieving peers who may reinforce expedient requests](teach-how-and-when-to-seek-peer-help.md)
 
 ## Examples
 - **Khan Academy (https://www.khanacademy.org)** — hint sequences in exercises are deliberately ordered from general to specific, an attempt to keep help instrumental; research on such systems shows learners often under-use or abuse hints, motivating explicit help-seeking training.

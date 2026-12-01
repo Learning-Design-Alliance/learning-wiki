@@ -64,6 +64,7 @@ CBM operationalizes [Assessment for Learning](../principles/assessment-for-learn
 - [Mastery-based progression](../patterns/competency-based-learning.md) — CBM data can gate advancement decisions
 - [Use one-minute timed grade-level passages to monitor oral reading fluency progress](one-minute-timed-passage-fluency-monitoring.md)
 - [Combine formative assessment information with MAP Growth scores for instructional decisions](combine-formative-assessment-with-map-growth-scores.md)
+- [Use diagnostic and biweekly progress-monitoring data to individualize intensive small-group reading instruction within a clinical teaching model](data-driven-individualized-small-group-reading-strategy.md)
 
 ## Examples
 - **AIMSweb / FastBridge** (Pearson/Renaissance) — commercial CBM systems with digital probes, automated graphing, and norm comparisons (https://www.fastbridge.org)

@@ -72,3 +72,4 @@ The same moderated mediation models tested engagement, measured as average word 
 - [Biology course grade partially mediates the UV intervention's effects on course continuation and STEM major persistence](grades-mediate-uv-retention-effects.md) — related
 - [The UVI was indirectly associated with persistence via engagement and course grade for all students and for FG-URM students, robust to unmeasured confounding](uvi-indirect-persistence-via-grades-fg-urm.md) — related
 - [The UVI showed no significant main effect on two-year persistence and did not differentially increase persistence for FG or URM students](uvi-no-main-effect-two-year-persistence.md) — related
+- [Intervention and control essays differed in word usage: the intervention group used more 'I' and 'Self' pronouns while the control group used more 'Other' pronouns, indicating the task was completed as instructed](liwc-essay-word-differences-conditions.md) — related

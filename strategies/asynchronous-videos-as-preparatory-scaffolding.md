@@ -76,6 +76,7 @@ The article conceptualizes asynchronous videos not merely as supplementary resou
 - [Provide pre-class materials (videos, slides, modules, worksheets) with assessment, then use class time for interactive individual and group activities with the teacher as facilitator](fcp-preclass-materials-inclass-interactive-activities.md)
 - [Offer the oriented-globe video as an asynchronous tutorial so pre-service teachers can practice until confident enough to run the activity with pupils](asynchronous-video-tutorial-teacher-confidence.md)
 - [Integrate visual slide materials with hands-on activities to support concept retention](visual-slides-paired-with-hands-on-robotics.md)
+- [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](multimedia-preclass-preparation-efficiency-strategy.md)
 
 ## Examples
 -

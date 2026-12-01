@@ -60,3 +60,4 @@ Written exam administered one week after the six-week Endodontics module in the 
 - [Peer-led simulation-based learning produces knowledge-test gains equivalent to peer-led lectures in PGY-I residents](peer-led-simulation-knowledge-gains-equivalent-to-lecture.md) — related
 - [No significant performance difference between EMERGE and PBL groups on key feature cases discussed in both instructional formats](no-difference-shared-content-cases.md) — related
 - [Medical students in a hybrid curriculum perceive no significant difference between PBL and traditional lectures in the amount of basic knowledge recalled](pbl-lectures-no-difference-recalled-basic-knowledge.md) — related
+- [Worksheet and narrated-video LBL formats produce equivalent learning gains, contrary to the prediction that worksheets would be more effective](worksheet-video-lbl-equally-effective.md) — related

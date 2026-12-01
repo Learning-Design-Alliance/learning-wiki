@@ -63,6 +63,7 @@ High expectations raise performance when learners believe the expectations are a
 - Mastery-oriented feedback — the feedback mechanism that keeps high standards motivating rather than punishing
 - Growth mindset framing — the belief system that makes effort toward a high standard seem worthwhile
 - [Communicate course structure and expectations early to support students' self-efficacy at course start](early-structure-communication-supports-self-efficacy.md)
+- [Provide honest, performance-contingent feedback and support accurate self-efficacy calibration](honest-feedback-and-efficacy-calibration-strategy.md)
 
 ## Examples
 - **Chickering & Gamson's Seventh Principle in practice** — Writing-intensive courses that require multiple drafts with instructor response, treating revision as the norm rather than remediation.

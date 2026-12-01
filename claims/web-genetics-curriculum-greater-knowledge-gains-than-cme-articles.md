@@ -50,3 +50,4 @@ Randomized trial of 121 California and Pennsylvania PCPs assigned to a 6 h inter
 - [The web curriculum did not outperform traditional CME on ELSI discussion behaviors or on OSVE clinical-reasoning scores](no-behavior-or-osve-advantage-web-curriculum.md) — related
 - [Both curricula improved physician self-efficacy, with modestly higher improvement in the web-based intervention group](self-efficacy-gains-both-groups-higher-intervention.md) — related
 - Physicians in Internet-based CPR CME report significantly higher satisfaction than physicians in traditional classroom lecture — related
+- [Online palliative care training with tutorship produced significantly better knowledge scores among primary care physicians than traditional education or no educational activity](online-pc-training-knowledge-gain-pcps.md) — related

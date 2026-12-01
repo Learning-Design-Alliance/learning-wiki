@@ -58,3 +58,4 @@ The review reports well-established mean differences on cognitive ability and ed
 - [Controlling for school poverty greatly reduces but does not eliminate racial/ethnic gaps at kindergarten entry](school-poverty-controls-reduce-racial-entry-gaps.md) — related
 - [Racial achievement gaps in Chicago increased in all three eras, with African American students falling behind all other groups, especially in Era 3](cps-racial-gaps-increased-african-american-students.md) — related
 - [The SAT-M 600 threshold implies demographic ratios among successful Physics and Mathematics students will be highly skewed](sat-m-threshold-demographic-implications.md) — related
+- [Ethnic minority medical students scored lower than white students on the adjusted post-intervention written assessment (main effect of ethnicity)](ethnic-gap-written-assessment-main-effect.md) — a narrower finding that bears on this claim

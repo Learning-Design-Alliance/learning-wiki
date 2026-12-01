@@ -51,3 +51,4 @@ Follow-up survey across all respondent groups (certified, non-certified, incompl
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related
 - [Lack of time during the workday was the principal barrier to clinical POCUS use, reported by 68% of participants](iscan-time-principal-barrier-pocus-use.md) — related
 - [Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation](claim-implementation-barriers-time-resources.md) — related
+- [There was no difference between groups in the ability to integrate the learning into clinical practice, with a majority in both groups reporting integration](no-group-difference-practice-integration.md) — related

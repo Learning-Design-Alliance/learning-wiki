@@ -51,3 +51,4 @@ Paired-comparison survey sent to all licensed Ontario veterinarians, OVC student
 - [Age shapes attribute importance: younger respondents rate communication higher, while older respondents rate ethical behaviour and knowledge of the profession higher](age-group-differences-attribute-importance.md) — related
 - [Practice non-owners rate communication and empathy higher than owners, while owners rate personal management skills and sound judgment higher](owner-nonowner-differences-attribute-importance.md) — related
 - [Doctors rate medical competence and ethics most important and never rank communication first](doctors-rate-competence-ethics-highest.md) — related
+- [Faculty most often name problem solving/critical thinking, interpreting data, and communicating results as the most important skill categories, but least-important choices differ by institution type](faculty-top-skill-categories-institution-differences.md) — related

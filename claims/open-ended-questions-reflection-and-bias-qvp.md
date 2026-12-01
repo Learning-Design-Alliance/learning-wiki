@@ -51,3 +51,4 @@ In the think-aloud interviews, students valued free-text opportunities for "deep
 - [Undergraduate nursing students perceived the QVP as clear, well-constructed, and easy to understand](qvp-perceived-clear-well-constructed-nursing-students.md) — related
 - [Written responses tracked Likert scores less closely after the intervention, reflecting greater nuance available in written responses](astrobites-consistency-likert-written-divergence.md) — related
 - [Students underreport their own LLM use on graded assignments, reporting substantially lower personal use than the use they attribute to peers](students-underreport-llm-use-graded-assignments.md) — related
+- [Students worried that portfolio assessment encourages socially acceptable reflective content](portfolio-assessment-fosters-socially-acceptable-content.md) — related

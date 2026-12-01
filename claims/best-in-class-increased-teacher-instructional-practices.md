@@ -54,3 +54,4 @@ Multisite cluster randomized trial of 186 early childhood teachers (92 BEST in C
 - [Teachers in both consultation conditions showed significant improvement over time in labeled praise, appropriate response to rule violations, and global classroom management competence](consultation-improves-teacher-classroom-management-both-conditions.md) — related
 - [Within the intervention group, teacher practices, child engagement, and problem behaviors improved from baseline to post-test and were maintained at four weeks](best-in-class-within-group-maintenance.md) — a broader claim this one bears on
 - [Teachers' increased use of opportunities to respond was not maintained from baseline to maintenance](otr-not-maintained-best-in-class.md) — related
+- [Teachers in both conditions provided similarly effective classroom instruction, with no significant differences in organization, warmth, or on-task behavior](instructional-effectiveness-equivalent-conditions.md) — related

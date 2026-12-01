@@ -52,3 +52,5 @@ Main questionnaire item asking students to compare their likelihood of respondin
 - [Response cards improve academic achievement and student responding compared with traditional hand raising](response-cards-improve-outcomes-vs-hand-raising.md) — related
 - [Hiding residents' answers until all had responded encouraged participation by all residents, in contrast to traditional lectures where only one or two students respond](hidden-answers-encourage-all-participation.md) — related
 - [Classroom response systems, employed wisely, can transform one-way lectures into dynamic discussions even in very large classes](classroom-response-systems-transform-lecture.md) — related
+- [Students responded positively to the electronic voting system, with a majority reporting increased enjoyment and encouraged participation](evs-positive-student-response.md) — related
+- [Lecturers found EVS lectures difficult to prepare but reported that EVS encouraged student participation and helped identify where students were having difficulty](lecturers-report-evs-preparation-burden-and-participation-benefits.md) — related

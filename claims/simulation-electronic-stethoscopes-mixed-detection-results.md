@@ -46,3 +46,4 @@ The review reports on simulation-based learning using electronic/digital stethos
 
 ## Related Claims
 - [Higher cognitive load during simulation is associated with a reduced odds of subsequently identifying a trained clinical sign](cognitive-load-negatively-associated-diagnostic-performance.md) — related
+- [Additional computer-simulated heart sound training produced no significant difference in auscultation test scores compared with additional bedside training in third-year medical students](cas-vs-bedside-no-significant-difference.md) — related

@@ -57,3 +57,4 @@ Meta-analysis of eight independent correlations from eight studies covering 1,03
 - [L1 (Spanish) reading comprehension is positively correlated with English reading comprehension, with the relationship weaker for students with lower English proficiency](l1-spanish-comprehension-correlates-english-comprehension.md) — related
 - [L2 oral language proficiency predicts reading comprehension more strongly than decoding skills](oral-proficiency-predicts-l2-reading-comprehension.md) — related
 - [The effect of CMC on L2 learning was not equal across the four language skills (listening, speaking, reading, writing)](cmc-effect-unequal-across-language-skills.md) — related
+- [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](code-related-skills-remain-important-throughout.md) — possibly the same claim (merge candidate)

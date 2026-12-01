@@ -53,6 +53,7 @@ The article recommends rebalancing exam design: "Shift the way exams are held: f
 - [Accommodate every MBTI preference in a course so students are exposed to non-preferred styles and diversify their learning strategies](accommodate-every-preference-diversify-strategies.md)
 - [Shift exams from almost 100% multiple-choice to a 50% MC / 50% open-ended mix to diversify reasoning structure](fifty-fifty-mc-oe-exam-mix-strategy.md)
 - [Include more open-ended items in classroom measurement and evaluation to reduce students' difficulty with that format](include-more-open-ended-items-in-assessment.md)
+- [Embed clinically oriented questions and recall questions in block exams with clinically oriented items forming the larger share.](block-exam-clinically-oriented-question-mix.md)
 
 ## Examples
 -

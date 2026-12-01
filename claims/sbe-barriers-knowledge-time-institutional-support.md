@@ -76,3 +76,4 @@ Survey of 114 dietitians; Table 3 lists barriers including "Lack of knowledge/tr
 - [Time was the most frequently cited structural barrier to open-ended labs, and teachers' reports showed multiple structural and perception-related barriers stacking and interweaving.](time-most-frequent-barrier-open-ended-labs.md) — a narrower finding that bears on this claim
 - [Excessive paperwork, low prioritization of eye care, and time constraints are the most frequently cited barriers to ICU eye care](icu-eye-care-barriers-paperwork-prioritization.md) — related
 - [Most Canadian dietitians surveyed identified as non-users of the GI concept, citing complexity, lack of education resources, and not knowing how to use it](canadian-rds-gi-users-barriers-survey.md) — related
+- [Faculty most commonly cite time cost and the belief that students need content first as reasons for not teaching process skills](content-coverage-barrier-to-skills-teaching.md) — related

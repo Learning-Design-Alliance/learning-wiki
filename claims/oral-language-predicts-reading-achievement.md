@@ -80,3 +80,4 @@ The article reports, citing Sticht's paper "Listening and Reading," that written
 - [Oral language measures of syntax, listening comprehension, and oral vocabulary do not predict which English learners will struggle with learning to read](oral-language-measures-do-not-predict-reading-struggle.md) — reports the opposite
 - [Vocabulary is uniquely and positively related to word reading and spelling in kindergartners after accounting for phonological awareness, alphabet knowledge fluency, and letter writing automaticity](vocabulary-uniquely-related-word-reading-spelling-kindergarten.md) — related
 - [Students' relative achievement within L2 classrooms significantly predicts their subsequent achievement (achievement composition effect)](ace-in-l2-classrooms.md) — a narrower finding that bears on this claim
+- [No evidence of an increasing role for oral language across time relative to code-related skills](no-increasing-oral-language-role-over-time.md) — related

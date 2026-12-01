@@ -50,3 +50,4 @@ A quasi-experiment with 88 seventh-graders in three intact classes randomly assi
 - [Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses](glossing-medium-large-effects-l2-vocabulary.md) — related
 - [Multiple (text+visual) hypertext glosses have a large, positive effect on L2 vocabulary acquisition compared with single (text-only) glosses](multiple-glosses-large-positive-effect-l2-vocabulary.md) — related
 - [In Yoshii's study, text + picture glosses beat text-only glosses only on a definition-supply test, with no L1 versus L2 gloss difference](yoshii-text-picture-definition-supply-only.md) — related
+- [Picto-textual glosses beat pictorial glosses, which beat textual glosses, with all three pairwise differences significant](picto-textual-pictorial-textual-gloss-ordering.md) — related

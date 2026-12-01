@@ -66,6 +66,7 @@ Editing as a formative activity improves writing quality when it is criterion-re
 - [Rubric-Based Self-Assessment](rubric-based-self-assessment.md) — the self-evaluation component generalized beyond writing
 - [Provide sentence evaluation criteria (clarity, intended audience) and model revision against them](sentence-evaluation-criteria-clarity-audience-revision.md)
 - [Use paired sheet writing, exchange, and mutual assessment with game-theoretic scoring to structure peer learning](pd-pl-paired-sheet-exchange-strategy.md)
+- [Teacher gives individual written feedback on weaknesses at the bottom of each self-assessment checklist](teacher-written-comments-on-self-assessment-checklist.md)
 
 ## Examples
 - **Process writing instruction ([Graham & Sandmel, 2011](https://doi.org/10.1080/00220671.2010.488703)):** Across 29 experimental studies, elementary and secondary students in process writing classrooms — which routinely include peer and self-editing with structured response — outperformed controls on writing quality (effect size ≈ 0.34).

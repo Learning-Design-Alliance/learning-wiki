@@ -51,3 +51,4 @@ Single-instructor interview conducted with the participants' online annotations 
 - [In a five-participant user study, instructors found the emoji heat map saved time and helped identify interesting and difficult reading sections](emoji-heat-map-instructor-user-study.md) — related
 - Students perceived the sharing annotation mechanism as useful for pre-reading and learning, and most found VPEN easy to use though some were frustrated — related
 - [Pre-class preparation (93.5%) and instructor debriefings (93.6%) were rated highly effective](preclass-and-debrief-ratings-pilot.md) — related
+- [Lecturers found EVS lectures difficult to prepare but reported that EVS encouraged student participation and helped identify where students were having difficulty](lecturers-report-evs-preparation-burden-and-participation-benefits.md) — related

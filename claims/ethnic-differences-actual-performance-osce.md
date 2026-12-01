@@ -49,3 +49,4 @@ One-way ANOVA on actual scores by ethnic background in the 524-doctor study, fol
 
 ## Related Claims
 - [A clear attainment gap by ethnic background and qualification region exists in both groups of doctors](ethnic-qualification-region-attainment-gap.md) — a broader claim this one bears on
+- [The self-affirmation intervention significantly improved OSCE performance for both white and ethnic minority students, with no ethnicity by intervention interaction](self-affirmation-osce-both-groups-improved.md) — related

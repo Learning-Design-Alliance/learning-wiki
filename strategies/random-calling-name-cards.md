@@ -65,6 +65,7 @@ Random calling converts a whole-class question from an optional invitation into 
 - Equity of Voice structures — random calling is one tool among several for distributing participation
 - No Hands Up — the whole-class norm within which random calling operates
 - [Assign a random pair member as reporter in think-pair-share to broaden verbal participation](random-reporter-think-pair-share-strategy.md)
+- [Randomly rotate peer educator duties among all members of a small group rather than selecting educators](randomly-rotate-peer-educator-duties.md)
 
 ## Examples
 - **Doug Lemov's "Cold Call" technique** (*Teach Like a Champion*, Jossey-Bass) — name-based random selection with warm-up (question first, then name), widely used in Uncommon Schools charter classrooms.

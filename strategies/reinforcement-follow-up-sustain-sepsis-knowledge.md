@@ -46,6 +46,7 @@ Because knowledge gains from CBT plus HFS faded by 90 days, the authors recommen
 - [Deliver simulation on nurses' home ward during regular shift hours rather than at a remote simulation centre](home-ward-simulation-during-shift-hours.md)
 - [Schedule deliberate practice with repetitive reinforcement sessions to sustain NTS knowledge and behaviors over time](deliberate-practice-reinforcement-nts-retention.md)
 - [Sustain tutoring participation, schedule it close to testing windows, and align content with classroom instruction to preserve gains](sustain-timing-alignment-tutoring-implementation.md)
+- [Provide periodic contacts with older adults via service learning activities to sustain attitude change toward older adults](periodic-older-adult-contacts-sustain-attitudes.md)
 
 ## Examples
 -

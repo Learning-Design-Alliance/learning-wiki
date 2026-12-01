@@ -52,3 +52,4 @@ Same Mantel-Haenszel observational analysis of iCMA items at the Open University
 - [Scaffolding may reduce the gender gap on specific multi-dimensional problems: a low-scaffolding 2D projectile question shows a significant male advantage while a high-scaffolding counterpart shows none](scaffolding-reduces-gap-multidimensional-problems.md) — related
 - [The same student cohorts show no statistically significant gender gap in end-of-course examination performance](no-exam-gender-gap-same-cohorts.md) — related
 - [Q12 (projectile motion) was a dominant misconception for the male cohort but not for the female cohort](fci-q12-dm-male-not-female.md) — related
+- [Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance](problem-type-moderates-gender-difference.md) — reports the opposite

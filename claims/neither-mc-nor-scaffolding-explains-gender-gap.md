@@ -55,3 +55,4 @@ Overall conclusion of the Open University study combining the Mantel-Haenszel iC
 - [Switching from written short-answer to multiple-choice test format did not substantially change score levels](test-format-written-vs-mcq-little-difference.md) — related
 - [Scaffolding may reduce the gender gap on specific multi-dimensional problems: a low-scaffolding 2D projectile question shows a significant male advantage while a high-scaffolding counterpart shows none](scaffolding-reduces-gap-multidimensional-problems.md) — related
 - [Scaffolding does not preferentially benefit female students; apparent preferential gain is an artifact of achievement-level composition](scaffolding-gains-level-dependent-not-gender.md) — related
+- [Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance](problem-type-moderates-gender-difference.md) — reports the opposite

@@ -86,3 +86,4 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [Participants report high satisfaction with the workshop, with all statement means above 4.5 except workload adequacy](quantum-workshop-high-satisfaction-ratings.md) — related
 - [Students rated educational workshops the most desired program development, above higher stipends](konkoly-survey-workshops-most-wanted.md) — related
 - [The learning-style database classroom-management application is rated very feasible on technical and content aspects in beta testing.](learning-style-dbms-app-very-feasible.md) — related
+- [GPs rate relevance to daily practice, reliability and conciseness as the most important requirements for educational media, while interactivity and graphical material are least valued](cme-media-requirements-relevance-reliability-conciseness.md) — related

@@ -47,3 +47,4 @@ This is the trial's stated primary hypothesis in the study protocol, not a teste
 ## Related Claims
 - [Cumulative parenting risk is associated with poorer child functioning in fifth grade](parenting-risk-predicts-poorer-child-functioning.md) — related
 - [Higher maternal depressive symptoms in preschool predict higher cumulative parenting risk in second grade](maternal-depression-predicts-cumulative-parenting-risk.md) — related
+- [CPC preschool participation is associated with lower rates of depressive symptoms in adulthood (d = .20, p = .057)](cpc-preschool-lower-adult-depressive-symptoms.md) — related

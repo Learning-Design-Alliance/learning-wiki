@@ -51,3 +51,4 @@ GI/E path analyses in grades 2–4 (N = 858) comparing corresponding-domain path
 - [Social comparison processes of moderate to high magnitude operate on competence and affect self-concepts in all elementary school grades 1–4](social-comparison-moderate-high-all-elementary-grades.md) — related
 - [Dimensional comparison processes in elementary school are weak and only partially significant, with a mixed pattern across grades and domains](dimensional-comparisons-weak-partially-significant-elementary.md) — related
 - [Only the mathematics grade–mathematics competence self-concept path differed significantly between first and fourth graders in supplementary analyses](grade1-vs-grade4-math-competence-path-difference.md) — related
+- [Both dimensional and social comparison feedback independently affect affective reactions to achievement in Study 3.](social-comparison-feedback-effects-competence-affect.md) — related

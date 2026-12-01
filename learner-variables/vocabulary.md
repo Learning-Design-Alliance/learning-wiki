@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 200 claims (147 show a difference, 26 mixed, 27 no difference) · 136 studies (75 causal, 31 associational, 15 quant-synthesis, 10 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 29 of 136 report an effect size · 197 claims rest on one study
+> **Evidence** · 203 claims (148 show a difference, 27 mixed, 28 no difference) · 139 studies (78 causal, 31 associational, 15 quant-synthesis, 10 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 31 of 139 report an effect size · 200 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -271,6 +271,9 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [Classroom exposure to Thinking Science interventions changed pre-service teachers' classroom behavior, with lesson vocabulary spreading and discussions deepening](../claims/thinking-science-classroom-behavior-changes.md) [+W] — measured as an outcome of the instruction studied
 - [Higher vocabulary predicts larger subsequent gains in reasoning, replicating the relative dominance of vocabulary in driving reasoning development](../claims/vocabulary-drives-reasoning-gains.md) [+M] — learners who differ on it differ in outcomes
 - [State pre-K participation yielded significant standardized receptive vocabulary impacts only in New Jersey and Oklahoma, with two of the three other state coefficients positive](../claims/state-prek-receptive-vocabulary-impacts-nj-ok.md) [~M] — measured as an outcome of the instruction studied
+- [Immediate task effects differed by word-knowledge type: spelling and collocation benefited from output tasks, receptive meaning did not](../claims/reading-task-effects-immediate-word-knowledge-types.md) [~M] — an instructional effect differs with it
+- [Students in vocabulary-intervention classrooms did not show greater vocabulary gains than students in ISI classrooms (d = 0.04, not significant)](../claims/vocabulary-intervention-no-vocabulary-gain-advantage.md) [-M] — measured as an outcome of the instruction studied
+- [The socioemotionally oriented CSRP intervention significantly improved low-income preschoolers' vocabulary, letter-naming, and math skills without any academic instruction](../claims/csrp-improved-preacademic-skills.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 190 claims (122 show a difference, 36 mixed, 32 no difference) · 131 studies (54 causal, 31 associational, 22 review, 20 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 40 of 131 report an effect size · 187 claims rest on one study
+> **Evidence** · 194 claims (123 show a difference, 38 mixed, 33 no difference) · 132 studies (54 causal, 31 associational, 23 review, 20 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 40 of 132 report an effect size · 191 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -270,6 +270,10 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - Ten weeks of MMB instruction for L2 listening comprehension produces a statistically significant difference between pre- and post-test in primary schools, per the study's main hypothesis [+M] — measured as an outcome of the instruction studied
 - The review reports that digital stories significantly improved English listening comprehension of 6-year-old Spanish learners versus no multimedia lessons [+M] — measured as an outcome of the instruction studied
 - [A public prekindergarten program combining targeted curricula and coaching produced moderate-to-large impacts on children's language, literacy, numeracy, and mathematics skills](../claims/prek-moderate-large-impacts-language-literacy-math.md) [+M] — measured as an outcome of the instruction studied
+- [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](../claims/code-related-skills-remain-important-throughout.md) [+M] — learners who differ on it differ in outcomes
+- [No evidence of an increasing role for oral language across time relative to code-related skills](../claims/no-increasing-oral-language-role-over-time.md) [-M] — learners who differ on it differ in outcomes
+- [Some measures of oral language explain less than 10% of variance in later reading whereas other measures explain about 50%](../claims/oral-language-measures-vary-in-reading-variance-explained.md) [~M] — learners who differ on it differ in outcomes
+- [Within-language predictions are stronger than between-language predictions for ELL literacy skills](../claims/within-language-predictions-stronger.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

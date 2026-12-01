@@ -57,3 +57,5 @@ GI/E path analyses in grades 2–4 (N = 858) examining non-corresponding-domain 
 - [Self-reported grades positively predict academic self-concepts of corresponding domains in fourth graders, with no negative cross-domain achievement effects](no-cross-domain-achievement-effects-elementary-self-concepts.md) — related
 - [Dimensional comparison processes in subjective rankings and actual class marks are consistent with those found in academic self-concepts](dimensional-comparison-in-rankings-and-class-marks.md) — related
 - [Dimensional and social comparison effects are consistently smaller in fourth-grade than in secondary-age cohorts](comparison-effects-weaker-primary-than-secondary.md) — related
+- [Achievement is positively related to self-concept in the corresponding domain at all grade levels, with the association strengthening from grade 1 to grade 3](corresponding-achievement-self-concept-paths-strengthen-with-grade.md) — related
+- [Dimensional contrast effects between math and reading self-concepts emerge in grade 3 of elementary school, not earlier](math-reading-contrast-effects-onset-grade-3.md) — a narrower finding that bears on this claim

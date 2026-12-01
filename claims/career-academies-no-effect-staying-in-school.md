@@ -51,3 +51,4 @@ The WWC review reports the staying in school domain finding from the Kemple & Sn
 - Attendance and dropout improved after year one of the intervention and reverted after the project ended — related
 - School dropout differed by school type, with sponsor-led academies dropping out at nearly half the rate of community schools — related
 - [The percentage of alternative school returnees no longer in school at year's end was lower in the intervention year (14%) than the prior year (59%)](retention-rate-improved-after-intervention-year.md) — related
+- [Fewer Regents Academy students dropped out of school during the year than comparison students](regents-academy-lower-dropout-rate.md) — related

@@ -50,3 +50,4 @@ Random-effects meta-analysis with robust-variance estimation of 71 studies (76% 
 - [Effect sizes based on mathematics tests are significantly larger than effect sizes based on reading tests in targeted secondary interventions](math-test-effects-larger-than-reading.md) — related
 - [Evidence on meditation and academic achievement is scant: only three published studies, with the strongest from TM programmes on standardised test scores](meditation-academic-achievement-insufficient-evidence.md) — related
 - [Interventions in higher Grades tend to have somewhat lower effect sizes; other study characteristics show few significant moderator effects](grade-level-moderates-effect-size.md) — related
+- [The Family–School Partnership first-grade intervention shows few significant long-term academic effects, with only overall math performance reaching significance.](fsp-intervention-few-significant-academic-effects.md) — related

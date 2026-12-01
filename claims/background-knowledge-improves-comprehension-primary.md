@@ -55,3 +55,4 @@ Critical review synthesis of 23 empirical studies (quasi-experimental and correl
 - [Students with high reading habit have better reading comprehension than students with low reading habit](high-reading-habit-better-comprehension.md) — related
 - [Prior knowledge of the law-related learning topic was low and did not differ between the four experimental groups](prior-knowledge-low-and-equivalent-across-groups.md) — related
 - [After reading a story about a Viking voyage, students aged 12-16 are expected to be able to explain how the Sun can be used to find the cardinal directions.](vikings-sun-cardinal-directions-objective.md) — related
+- [Text comprehension is nearly equivalent between groups when the text is read aloud, suggesting text-to-speech arrangements help students with dyslexia](dyslexia-text-comprehension-read-aloud-equivalent.md) — related

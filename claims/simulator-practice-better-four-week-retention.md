@@ -49,3 +49,4 @@ Retention OSCE at 4 weeks post-teaching in the same 42-student three-group study
 - [Most final-year medical students fail to retain minimum passing standards on multiple simulation-taught clinical skills 12–24 months after initial training](skills-decay-unannounced-retest-12-24-months.md) — reports the opposite
 - [Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
+- [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related

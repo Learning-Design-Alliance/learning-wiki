@@ -59,3 +59,4 @@ Agree/Disagree/Undecided items completed by all 109 satisfaction-sample particip
 - [Students propose varied timing for VR-based simulation—before, after, or both before and after clinical practice—with no consensus on a single best point](vr-simulation-timing-before-after-clinical-practice.md) — reports the opposite
 - [Surgeons judged registrars and fellows the trainee level that would benefit most from the VR hip arthroscopy simulator](registrars-fellows-benefit-most-vr-simulator.md) — related
 - [NOViSE shows content validity as a NOTES training tool, with most participants endorsing and recommending it](novise-content-validity-training-tool.md) — related
+- [BFP students reported high satisfaction and retention: 94% perceived learning useful skills, 98% would recommend the program, and 98% of 196 students completed both quarters](bfp-satisfaction-retention.md) — related

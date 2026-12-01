@@ -70,3 +70,4 @@ Mann-Whitney comparisons of individual Likert items between groups; five items s
 - [Complete novices rate VR-based mastoidectomy training higher than traditional book-based training, especially for 3D perception](vr-training-higher-satisfaction-mastoidectomy-novices.md) — related
 - [PBL combined with 3D-VRT produced higher overall teaching satisfaction than traditional teaching across all six questionnaire components](pbl-3d-vrt-higher-teaching-satisfaction.md) — related
 - [Students in both SP-TCM groups reported higher satisfaction, confidence, motivation, and perceived skill gains than TT students](sp-tcm-student-feedback-advantage.md) — related
+- [Students reported significantly higher overall satisfaction after the simulator session than after the self-study session](simulator-session-higher-satisfaction-labour-delivery.md) — related

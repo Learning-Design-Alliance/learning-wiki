@@ -45,6 +45,7 @@ The article recommends presenting blend-building graph problems as multiple choi
 
 - [Use the misconceptions found in graph pre-tests to create multiple choice assessment questions for position, velocity and acceleration](misconception-based-multiple-choice-questions.md)
 - [Change complex multiple-choice items to single-choice format in concept inventories](single-choice-format-strategy.md)
+- [Use formative assessment delivered through an internet-mediated assessment portal as a teaching strategy for kinematics graphs](formative-assessment-via-portal-kinematics-graphs-strategy.md)
 
 ## Examples
 -

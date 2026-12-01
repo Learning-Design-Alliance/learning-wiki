@@ -51,3 +51,4 @@ Grade-8 ANCOVAs (Table 3) controlling for grade-3 scores: reading speed d = 0.26
 - [Intervention effects persisted one year later as significant indirect effects on all reading outcomes, with no direct effects at follow-up](intervention-indirect-effects-one-year-followup.md) — related
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
 - [One year after the intervention, Reading Mastery showed a statistically significant effect on word attack for English language learners, with positive but non-significant differences on other reading measures](reading-mastery-followup-word-attack-significant-ell.md) — related
+- [Gains from the kindergarten computer treatment sustained through grade 2, with moderate effects on reading and spelling (d = .50) and reading comprehension (d = .53)](living-letters-long-term-grade2-effects.md) — related

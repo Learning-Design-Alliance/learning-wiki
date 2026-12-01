@@ -49,3 +49,4 @@ Paired-sample t tests with Cohen's d effect sizes on pre/post TOSLS scores in fi
 - [Project-based nonmajors students made significantly higher TOSLS learning gains than traditional nonmajors and biology majors students (ANCOVA F = 11.380, p < 0.001)](project-based-greater-tosls-gains.md) — related
 - [Project-based nonmajors students made greater gains than traditional nonmajors students in specific skill areas (skills 1, 4, and 6), while traditional students improved in skills 2 and 9](skill-area-gain-differences-pal.md) — related
 - [TOSLS shows acceptable psychometric properties: reliability 0.731–0.748, average item difficulty 0.59–0.68, and average item discrimination 0.26–0.27](tosls-psychometric-properties.md) — related
+- [BFP students' Scientific Literature Test scores rose from 32% to 86% in one uncontrolled pre-post study](bfp-slt-gains-32-to-86.md) — related

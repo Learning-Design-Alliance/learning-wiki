@@ -57,3 +57,4 @@ Inter-rater reliability analysis on a subsample of 59 children with ASD (ages 2�
 - [The validated sCPEP-3 supports individualized educational program planning, early identification, and treatment-effect evaluation for mandarin-speaking children with ASD](scpep3-practical-implications-mainland-china.md) — related
 - [The adapted Fresno test demonstrated high inter-rater reliability (r = 0.90) in this study](adapted-fresno-test-inter-rater-reliability.md) — related
 - [Duplicate scoring of constructed-response exam questions reveals substantial inter-rater bias and random error even with high score correlations](cr-inter-rater-unreliability.md) — related
+- [Analytical scoring of compositions showed very high inter-rater and intra-rater reliability](writing-scoring-inter-intra-rater-reliability-high.md) — related

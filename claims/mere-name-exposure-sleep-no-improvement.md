@@ -50,3 +50,4 @@ Control experiment in which a third group heard only the cued name during SWS. C
 - [Sleep cueing with name+positive trait pairs biases trait memory toward more positive and less negative memories of the cued person](sleep-cueing-biases-trait-memory-positive.md) — related
 - [Sleep cueing with name+positive trait pairs improves explicit attitudes: likeability, social willingness, and trust choices favor the cued person](sleep-cueing-improves-explicit-attitudes-trust.md) — related
 - [Sleep cueing with name+positive trait pairs improves implicit attitudes (IAT D-scores) toward the cued person](sleep-cueing-improves-implicit-attitudes-iat.md) — related
+- [Six minutes of familiarization suffice for newborns to form a lasting representation of a presented word](six-minute-familiarization-lasting-word-representation.md) — related

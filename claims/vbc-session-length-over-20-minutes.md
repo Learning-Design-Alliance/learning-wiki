@@ -55,3 +55,4 @@ Narrative synthesis in the Discussion of session lengths across the included stu
 - [Video-based feedback sessions run substantially longer than direct observation feedback sessions (26.2 vs. 13.5 minutes)](video-feedback-sessions-longer-than-direct-observation.md) — related
 - [Participant attrition between workshop sessions remained a persistent challenge across both workshop iterations](rai-workshop-attrition-challenge.md) — related
 - [Reported video durations ranged from 0.08 to 30 minutes with no consistently applied threshold, and indexed descriptions most often foregrounded intended users, educational uses, learning content and interactivity](duration-no-stable-threshold.md) — related
+- [Six minutes of familiarization suffice for newborns to form a lasting representation of a presented word](six-minute-familiarization-lasting-word-representation.md) — related

@@ -81,3 +81,4 @@ Descriptive cohort analysis disaggregated by race/ethnicity and gender from CPS 
 - [Girls report higher academic performance than boys, by about 5 percentage points in mathematics and 13 in language](girls-outperform-boys-math-language-grades.md) — related
 - [Boys experience grade retention more frequently than girls, supporting hypothesis H1a](boys-retained-more-frequently-than-girls.md) — related
 - [Large racial disparities in grade 3 academic outcomes exist within this CPS-involved infant cohort](racial-disparities-cps-cohort-outcomes.md) — related
+- [The classroom-centered first-grade intervention is associated with higher odds of high school graduation and college attendance by age 19.](cc-intervention-graduation-college-odds.md) — related

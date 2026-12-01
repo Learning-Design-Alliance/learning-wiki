@@ -73,3 +73,4 @@ The modality-by-block interaction, Δχ²(1) = 4.463, p = 0.035, indicated perfo
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — a broader claim this one bears on
 - [Lower auditory working memory capacity moderates the training benefit: participants 1 SD below the mean improve significantly more after immersive than auditory training](awm-moderates-immersive-training-benefit.md) — related
+- [Exposure duration decreased across training sessions, and decreased more for children informed about the training focus](exposure-duration-decreased-informed-more.md) — related

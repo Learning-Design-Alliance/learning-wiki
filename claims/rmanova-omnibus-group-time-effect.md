@@ -1,0 +1,52 @@
+---
+type: claim
+title: A significant multivariate group-by-time effect across the three outcome instruments
+description: A significant multivariate group-by-time effect across the three outcome instruments
+id: rmanova-omnibus-group-time-effect
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2008
+sources:
+  - id: johnson-don-2008
+    resource: "https://doi.org/10.3885/meo.2008.T0000118"
+    title: "Johnson Don, Flagg Amanda, Dremsa Theresa L. (2008). Effects of Using Human Patient Simulator (HPS™) versus a CD-ROM on Cognition and Critical Thinking. Medical Education Online, 13. https://doi.org/10.3885/meo.2008.T0000118"
+    author: Johnson Don, Flagg Amanda, Dremsa Theresa L.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# A significant multivariate group-by-time effect across the three outcome instruments
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The Wilks' Lambda multivariate test indicated significant differences in group means by time across the outcome measures (p = 0.00). [→ Johnson Don 2008](#johnson-don-2008)
+
+## Evidence
+
+### Johnson Don 2008
+
+Johnson Don, Flagg Amanda, Dremsa Theresa L. (2008). Effects of Using Human Patient Simulator (HPS™) versus a CD-ROM on Cognition and Critical Thinking. Medical Education Online, 13. https://doi.org/10.3885/meo.2008.T0000118
+
+`q3 · i?` · `causal · r2`
+
+Omnibus repeated-measures MANOVA over Lower-Level Cognition, Higher-Level Cognition, and Critical Thinking scores in the three-group randomized pretest-posttest study, following a pretest MANOVA showing equivalent baseline groups (p = .98, .57, .68).
+
+> "The Wilks’ Lambda multivariate test indicated that there were significant differences in group means by time (p = 0.00)."
+
+## Discussion
+
+
+## Related Claims
+- [HPS and CD-ROM teaching strategies produce no statistically significant difference in lower-level cognition scores](hps-cdrom-no-difference-lower-level-cognition.md) — related
+- [The HPS group significantly outperformed the CD-ROM group on critical thinking scores](hps-outperforms-cdrom-critical-thinking.md) — a narrower finding that bears on this claim
+- [Significant multivariate pre-post changes occurred only in participants without dementia; in the dementia group changes were not significant, though observed power was low and the effect size was high](multivariate-changes-only-in-healthy-group.md) — related
+- [Treatment condition interacted with time: the paired session had a powerful, stable impact on children's rule use](time-condition-interaction-rule-use.md) — related
+- [The transitional support intervention showed no significant treatment effect on attendance, discipline, or credit accrual](transitional-support-intervention-no-effect-behavioral-outcomes.md) — related

@@ -126,3 +126,4 @@ This meta-analysis isolates the "added value" of dialogic (interactive) shared r
 - Home literacy environment and out-of-school reading practice are positively correlated with reading growth in developed-world research — related
 - [Parental academic support and involvement predict child academic achievement](parental-academic-support-predicts-child-achievement.md) — related
 - [Intervention programs designed to promote parents' involvement show weaker and sometimes negative effects in internally valid studies](involvement-interventions-weak-effects.md) — reports the opposite
+- [Parent ratings of home reading behavior moderate response to intervention on decodable word fluency](parent-home-reading-rating-moderates-word-fluency-response.md) — a narrower finding that bears on this claim

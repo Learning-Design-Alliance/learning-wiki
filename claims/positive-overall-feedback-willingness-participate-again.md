@@ -54,3 +54,5 @@ Descriptive feedback from the 76-answer questionnaire: 66 students (86.8%) would
 - [98.7% of participants were willing to apply the virtual-environment technology in other subjects, and 93.5% rated the material as excellent or good](virtual-material-high-ratings-and-transfer-willingness.md) — related
 - [A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms](majority-willing-reuse-game-future-classrooms.md) — related
 - 94% of all participants and 100% of African-affiliated/origin participants said they would be interested in attending a similar conference in future — related
+- [BFP students reported high satisfaction and retention: 94% perceived learning useful skills, 98% would recommend the program, and 98% of 196 students completed both quarters](bfp-satisfaction-retention.md) — related
+- [Users are much more likely than non-users to say they will use academic detailing in the future](users-more-likely-than-nonusers-future-use.md) — related

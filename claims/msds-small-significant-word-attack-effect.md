@@ -52,3 +52,4 @@ Randomized control field trial with 16 ABE programs randomly assigned at the pro
 - [Non-native English learners made significantly greater reading gains than native learners on 7 of 11 measures, while native learners gained more on vocabulary](non-native-learners-larger-reading-gains.md) — related
 - Decoding (Word Attack) showed the strongest gain of the targeted skills, with a moderate effect size of d = .46 overall — related
 - Only one between-group difference emerged: the Control/Comparison, Decoding and Fluency, and DCEF groups showed stronger word attack outcomes than the Extensive Reading group — related
+- [A higher percentage of intervention children moved from below the sample mean at pretest to above it at posttest, with a median group difference of 54.7%](individual-responsiveness-favors-intervention-group.md) — related

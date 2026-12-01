@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/evs-satisfaction-depends-on-lecturer.md
+---
+
+# Revision history: [claims/evs-satisfaction-depends-on-lecturer](../claims/evs-satisfaction-depends-on-lecturer.md)
+
+### 2026-12-01 · ingest · process:wiki-ingest
+Ingested from oa-w1970810339 (Electronic voting to encourage interactive lectures: a randomised trial) via eval_harness.py + ingest_extractions.py

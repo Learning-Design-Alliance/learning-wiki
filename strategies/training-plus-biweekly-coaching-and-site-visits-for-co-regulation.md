@@ -46,6 +46,7 @@ The study's support model paired initial and refresher in-person trainings for f
 - [Weeklong initial teacher training with biweekly follow-up meetings for delivering the fraction intervention](fraction-face-off-teacher-training-model.md)
 - [Implement World of Words with developer training, ongoing coaching, and structured text-set materials](world-of-words-implementation-strategy.md)
 - [Sustained professional development model combining training days, site visits, observations, and ongoing coaching](reading-go-professional-development-model.md)
+- [Teacher professional development through research partners, communities of practice, and biweekly classroom-based coaching support](isi-research-partner-coaching-pd-strategy.md)
 
 ## Examples
 -

@@ -72,3 +72,5 @@ Cross-linguistic spelling study reported by the review: Caravolas and Bruck (199
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - Significant between-study heterogeneity limits interpretation of foreign language attainment differences in poor readers/spellers — related
 - [Patterns of relations among word reading and fluency measures were similar across Greek and English, consistent with a language-independent fluency development trajectory](fluency-development-patterns-similar-across-languages.md) — related
+- [Spelling deficits in higher-education students with dyslexia are large and similar at word level and sentence level](dyslexia-he-spelling-deficit-word-sentence.md) — related
+- [Dutch word reading is more affected than nonword reading in students with dyslexia, possibly due to inconsistent spelling-sound mappings](dyslexia-he-word-vs-nonword-reading.md) — a narrower finding that bears on this claim

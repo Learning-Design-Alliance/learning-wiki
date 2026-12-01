@@ -50,3 +50,4 @@ Quasi-experimental pre/post study of PLTL peer leaders in introductory biology a
 - [No CCTST sub-scale (inductive, deductive, analysis and interpretation, inference, evaluation and explanation) shows a significant pre-to-post change for peer leaders, and no sub-scale differs significantly between groups](pltl-no-subscale-cctst-change.md) — related
 - [PLTL peer leaders show no significant overall critical thinking difference from a matched non-PLTL control group, though controls trended toward negative gains](pltl-vs-control-cctst-no-significant-interaction.md) — related
 - [Recent studies found LSAT-measured effect sizes three times smaller than CCTST-measured effect sizes for critical-thinking training](lsat-effect-sizes-smaller-than-cctst.md) — related
+- [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related

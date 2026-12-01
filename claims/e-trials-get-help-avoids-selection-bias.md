@@ -47,3 +47,4 @@ Theoretical argument in the Identifying Target Populations section: subsetting o
 ## Related Claims
 - [Confounding may explain the large retention effects reported for the Course Signals early warning system](course-signals-confounding-number-of-classes.md) — related
 - [The dashboard's cohort view restricts results to students who consistently tested across selected terms, and those outcomes may be positively biased](cohort-view-consistent-testers-positive-bias.md) — related
+- [The learning benefit of teaching arises without coaching or extra educational resources, avoiding selection and performance bias via random cross-over design](teaching-benefit-without-added-coaching.md) — related

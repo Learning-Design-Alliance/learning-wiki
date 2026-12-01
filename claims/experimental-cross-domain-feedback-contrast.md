@@ -48,4 +48,4 @@ Experimental study (Möller & Köller, 2001a, Study 1): participants completed a
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
--
+- [Achievement feedback in one domain inversely affects self-perceived competence in an unrelated domain: positive math feedback lowered perceived verbal competence.](achievement-feedback-one-domain-lowers-other-domain-competence.md) — possibly the same claim (merge candidate)

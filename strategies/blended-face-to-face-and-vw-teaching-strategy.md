@@ -50,6 +50,7 @@ The article suggests that shaping a sense of in-betweenness becomes an essential
 - [Choose between online and face-to-face delivery based on the specific requirements of the course, and continuously review educational practices](choose-format-by-course-requirements.md)
 - [Apply various modes of learning to enhance the development of nursing students' competence.](apply-various-modes-of-learning-nursing-competence.md)
 - [Adopt a mixed mode combining classroom and e-learning for post-graduate health-professions education](mixed-mode-classroom-elearning-postgraduate-strategy.md)
+- [Introduce new learning technologies to practicing physicians through blended learning combining lectures with matching e-learning sessions](blended-learning-introduction-for-practicing-gps.md)
 
 ## Examples
 -

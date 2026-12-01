@@ -70,3 +70,5 @@ The review reports three experiments and two field studies by Müller-Kalthoff e
 - [Contrast and assimilation are competing compositional processes that can operate simultaneously](contrast-assimilation-competing-compositional-processes.md) — related
 - [Study 1 found no statistically significant assimilation effects (positive near-comparison paths) despite near paths averaging near zero](no-significant-assimilation-effects-study1.md) — related
 - [Most spontaneous dimensional comparisons are upward, but downward and lateral comparisons also occur; mood states affect direction](upward-dimension-comparison-direction-mood.md) — related
+- [Dimensional comparison effects on perceived competence persist when social comparison information is presented simultaneously (Study 3, N = 90).](dimensional-effects-with-social-info-present.md) — related
+- [Upward dimensional comparisons decrease perceived competence in the focused task, but the positive effect of downward comparisons was not found in this experimental setting.](upward-dimensional-comparison-decreases-task-competence.md) — related

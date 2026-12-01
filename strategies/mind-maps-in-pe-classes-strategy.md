@@ -50,7 +50,8 @@ The article recommends applying mind maps as an in-class learning-teaching instr
 - [Volleyball knowledge scores improved significantly in the mind map group while the conventional-method control group showed no significant pretest-posttest difference](../claims/mind-map-volleyball-knowledge-gains.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Allow learners to create multiple mind maps across sessions to gain proficiency before testing outcomes](multiple-mind-map-sessions-proficiency-strategy.md)
 
 ## Examples
 -

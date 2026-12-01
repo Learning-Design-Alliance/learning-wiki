@@ -48,6 +48,7 @@ Because training alone did not translate into deployed actions, the article reco
 - [Sustain simulation skills through ongoing practice opportunities, logbook signoffs, designated skills leads, collaborative partnerships and equipment maintenance](us-pivc-skill-maintenance-strategies.md)
 - [Supplement QStream programs with other implementation techniques such as audit and feedback to sustain behaviour change](supplement-qstream-with-audit-and-feedback.md)
 - [Use web-based learning as an on-demand reinforcing agent to maintain newly acquired ECG skills](wbl-on-demand-reinforcement-strategy.md)
+- [Provide periodic contacts with older adults via service learning activities to sustain attitude change toward older adults](periodic-older-adult-contacts-sustain-attitudes.md)
 
 ## Examples
 -

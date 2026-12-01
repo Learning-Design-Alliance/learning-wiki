@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 101 claims (61 show a difference, 16 mixed, 24 no difference) · 64 studies (28 associational, 23 causal, 5 quant-synthesis, 5 review, 2 design, 1 theoretical), `q1`–`q3` · 18 of 64 report an effect size · 99 claims rest on one study
+> **Evidence** · 106 claims (65 show a difference, 16 mixed, 25 no difference) · 68 studies (29 associational, 25 causal, 5 quant-synthesis, 5 review, 2 design, 2 theoretical), `q1`–`q3` · 19 of 68 report an effect size · 104 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -157,6 +157,11 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Speechreading training shows no consistent benefit for phonological awareness, letter-sound knowledge, or word reading](../claims/speechreading-training-no-reading-phonological-benefit.md) [-W] — measured as an outcome of the instruction studied
 - [Phoneme discrimination training produces robust on-task learning across all 11 trained phoneme pairs, with the largest improvements in adults with the poorest initial thresholds](../claims/phoneme-discrimination-on-task-learning-poorest-gain-most.md) [~M] — an instructional effect differs with it
 - [Phoneme awareness at post-test predicted spelling and reading comprehension one year later, and reading comprehension at post-test predicted later spelling](../claims/crosslagged-phoneme-awareness-predicts-literacy.md) [+M] — learners who differ on it differ in outcomes
+- [At-risk kindergartners using Living Letters outperformed controls on phonological skills, invented spelling and word recognition, with a marginal effect on decoding and no effect on letter knowledge](../claims/living-letters-short-term-code-related-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](../claims/code-related-skills-remain-important-throughout.md) [+M] — learners who differ on it differ in outcomes
+- [Invented-spelling and phoneme-segmentation children outperform storybook-reading children on phoneme awareness](../claims/invented-spelling-and-segmentation-improve-phoneme-awareness-over-storybook-reading.md) [+M] — measured as an outcome of the instruction studied
+- [Invented-spelling and phoneme-segmentation children perform similarly on phoneme awareness, so the reading advantage is not due to phoneme awareness alone](../claims/reading-advantage-not-due-to-phoneme-awareness-per-se.md) [-M] — measured as an outcome of the instruction studied
+- [Phonological processing shows a non-negligible deficit in students with dyslexia, driven largely by processing speed rather than accuracy](../claims/dyslexia-he-phonological-speed-driven.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

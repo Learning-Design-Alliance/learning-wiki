@@ -57,3 +57,4 @@ These are supplemental findings from the DHHS ACF (2010) randomized controlled t
 - [Preschool PATHS increases emotion knowledge and parent- and teacher-rated social competence in Head Start children](paths-preschool-improves-emotion-knowledge-social-competence.md) — related
 - Head Start impacts at the end of preschool were concentrated on language and literacy for 4-year-olds and on cognitive, social-emotional, health, and parenting outcomes for 3-year-olds, but faded by kindergarten and first grade — related
 - [Subgroup analyses by race/ethnicity showed some differences in the pattern of pre-K and Head Start associations, favoring students of color](tulsa-ece-subgroup-race-ethnicity-differences.md) — related
+- [Early Head Start 3-year-olds were rated by their parents as lower in aggressive behavior than control children](ehs-age3-lower-aggressive-behavior.md) — related

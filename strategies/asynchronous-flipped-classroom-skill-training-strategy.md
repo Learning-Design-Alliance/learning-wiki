@@ -56,6 +56,7 @@ The article recommends providing procedural training through self-directed, asyn
 - [Remotely delivered hands-on suturing workshop using multi-angle streaming and peer review via video conferencing](remote-hands-on-suturing-workshop-strategy.md)
 - [Combine preprocedural online didactics, video demonstration, case-based learning, and simulation to address both cognitive and psychomotor procedural learning](comprehensive-multimodal-procedure-education-package.md)
 - [Use video-based 'indirect' rating as a resource-sparing alternative to on-site expert rating of procedural skills](indirect-video-rating-procedural-skills-strategy.md)
+- [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](multimedia-preclass-preparation-efficiency-strategy.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Descriptive analysis of the distractors chosen in the long-menu format during th
 - [Computer-based delivery makes longer MCQ option lists feasible without impairing examinee performance](computer-delivery-feasible-long-option-lists.md) — related
 - [Fear that reducing MCQ options increases correct answers by guessing is unfounded, because examinees engage in educated rather than blind guessing](mcq-option-reduction-guessing-concern-unfounded.md) — related
 - [MCQ format is unsatisfactory for diagnosis because fixed options combine concepts and permit erroneous inferences](mcq-unsatisfactory-for-diagnosis.md) — related
+- [Almost all correct answers typed into an optional free-text cell were already contained in the long-menu list, so list length was not a significant problem](lm-list-completeness-minor-problem.md) — related

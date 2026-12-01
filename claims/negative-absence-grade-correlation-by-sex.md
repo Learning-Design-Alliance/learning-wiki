@@ -49,3 +49,4 @@ Pearson correlation analysis of absence rate against final grade for 115 third-y
 - [Absence rate was significantly correlated with final grades for male students but not for female students](absenteeism-grade-correlation-males-only.md) — possibly the same claim (merge candidate)
 - [The author concludes absenteeism is a negative predictor of academic success for male but not female medical sciences students in Saudi Arabia](absenteeism-negative-predictor-males-not-females.md) — related
 - [Female medical laboratory sciences students earn significantly higher average final grades than male students in the same courses](female-medical-lab-sciences-students-higher-grades.md) — related
+- [Absenteeism correlated negatively with grades for both groups but did not explain the difference between Regents Academy and comparison students](absenteeism-grades-regents-academy.md) — related

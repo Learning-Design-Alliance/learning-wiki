@@ -13,7 +13,7 @@ generated:
 # Language Acquisition Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 17 claims (12 for, 5 mixed) · 10 studies (5 associational, 3 review, 1 causal, 1 theoretical), `q1`–`q3` · 0 of 10 report an effect size · 16 claims rest on one study
+> **Evidence** · 18 claims (13 for, 5 mixed) · 11 studies (5 associational, 3 review, 2 causal, 1 theoretical), `q1`–`q3` · 1 of 11 report an effect size · 17 claims rest on one study
 
 ## Description
 How children acquire language so quickly and reliably, without formal instruction, is a long-running theoretical debate with three main competing accounts.
@@ -58,6 +58,7 @@ The current consensus among researchers is that no single account is sufficient 
 - [Parent spatial language is concurrently associated with child spatial language at 48 months, explaining substantial variance beyond controls](../claims/concurrent-parent-child-spatial-language-association.md) [+W]
 - [The article argues that children's play with vocal sounds develops the range of articulate sounds before proper speech is acquired](../claims/vocal-play-develops-articulation.md) [+W]
 - [The article argues the social instinct — the craving for sympathy and appreciation — underlies speech because its full development is possible only through language](../claims/social-instinct-underlies-speech.md) [~W]
+- [Statistically cued infants learn specific word-referent associations rather than only global category associations (Experiment 2)](../claims/exp2-specific-word-referent-associations.md) [+W] — attached 2026-12-01 from Lany Jill (2010), which proposed "Statistical-to-semantic bootstrapping: early experience with distributional and phonological cues to lexical categories provides a foundation for acquiring word meanings".
 
 ## Related Theories
 

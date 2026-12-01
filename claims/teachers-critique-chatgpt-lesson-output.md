@@ -72,3 +72,4 @@ Reflexive thematic analysis of the same 11 teachers' written responses (Table 2 
 - [Time was the most pervasive resource barrier, identified by two-thirds of studies](time-barrier-two-thirds-pal-studies.md) — related
 - [Lesson plans contained both appropriate and inappropriate ChatGPT use cases, including reliance on non-existent video links and visual tasks unsuited to text-based ChatGPT](appropriate-inappropriate-chatgpt-use-cases.md) — related
 - [STEM faculty show cautious adoption of genAI for teaching, mostly for preparing materials rather than student-facing tasks](faculty-cautious-genai-teaching-adoption.md) — related
+- [Faculty most commonly cite time cost and the belief that students need content first as reasons for not teaching process skills](content-coverage-barrier-to-skills-teaching.md) — related

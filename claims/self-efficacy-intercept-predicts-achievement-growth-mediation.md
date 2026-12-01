@@ -64,3 +64,4 @@ Indirect-effect decomposition in the math model (Question 3), significant at the
 - [Expectancies of success and intrinsic task value positively predict achievement test scores, but language-related variables show no indirect effects on achievement via these beliefs](expectancy-value-beliefs-predict-achievement-no-indirect-language-effects.md) — related
 - [Self-efficacy showed a slightly negative meta-analytic mediation effect, with negative mediation in some countries and positive in others](self-efficacy-negative-mediation-effect.md) — related
 - [Initial language competence negatively predicted language progress on both the OPT and the self-assessment scale](initial-competence-negative-predictor-progress.md) — related
+- [Within-language predictions are stronger than between-language predictions for ELL literacy skills](within-language-predictions-stronger.md) — related

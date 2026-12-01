@@ -51,3 +51,5 @@ SOFIT observations of lesson context and teacher behaviour in the LOOK trial, an
 - [Complier-average causal effect estimates were in line with the intention-to-treat null results](fit-to-study-cace-null.md) — related
 - [Within Intervention schools, children accumulated more steps and MVPA and were less sedentary on PE lesson days than on other school days](more-activity-on-pe-lesson-days-look.md) — related
 - [The specialist PE intervention reduced daily sedentary time in boys but not girls in the final two years](specialist-pe-reduced-sedentary-time-boys-look.md) — related
+- [Specialist PE teachers were more effective in improving anaerobic abilities than generalist teachers, while no difference in aerobic abilities was observed](specialist-pe-anaerobic-not-aerobic-advantage.md) — related
+- [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related

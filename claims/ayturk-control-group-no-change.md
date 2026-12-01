@@ -46,3 +46,4 @@ Wilcoxon Signed Ranks test within the 15-student control group, which continued 
 
 ## Related Claims
 - [A 10-week Enriched Creative Activities Program supported with the Aytürk Technique produced a significant pretest-to-posttest increase in creativity scores of fourth-grade experimental-group students](ayturk-program-pretest-posttest-creativity-gain.md) — related
+- [Children moved to a higher norm class on LDT1 and WDT1 from pretest to posttest](norm-class-improvement-on-ldt1-and-wdt1.md) — related

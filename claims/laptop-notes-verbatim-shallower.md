@@ -99,3 +99,4 @@ A direct replication of Mueller and Oppenheimer (2014) that added an eWriter gro
 - [Taking notes by hand is reported as superior to using laptops for learning](handwritten-notes-superior-laptop-notes.md) — a narrower finding that bears on this claim
 - [Students performed significantly better on comprehension questions after live lecture than after pre-recorded lecture](live-lecture-better-comprehension-questions.md) — related
 - [Laptop note-taking duration shows no reliable correlation with exam scores in a lecture course](laptop-note-taking-null-exam-correlation.md) — related
+- [Students become passive note-takers when multimedia courseware dominates college English classes](multimedia-courseware-passive-students.md) — related

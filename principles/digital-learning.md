@@ -31,7 +31,7 @@ sources:
 # Digital Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 103 claims (46 for, 50 mixed, 7 against) · 112 studies (29 causal, 24 review, 19 theoretical, 16 quant-synthesis, 9 associational, 8 qualitative, 7 design), `q1`–`q4` · 14 of 112 report an effect size · 92 claims rest on one study
+> **Evidence** · 105 claims (46 for, 52 mixed, 7 against) · 114 studies (31 causal, 24 review, 19 theoretical, 16 quant-synthesis, 9 associational, 8 qualitative, 7 design), `q1`–`q4` · 14 of 114 report an effect size · 94 claims rest on one study
 
 ## Conditional relationship
 
@@ -171,6 +171,8 @@ Claims read against this model that bear on it only at the edges, or not at all.
 - [Educators found AR presented more challenges than benefits for anatomy education, citing hardware instability and inadequate anatomical detail compared to cadaveric specimens](../claims/ar-more-challenges-than-benefits-anatomy.md) [+W] — attached 2026-11-04 from Williams A et al. (2026), which proposed "Match AR hardware delivery method to the intended learning benefit: mobile devices for individual learning, HMDs for collaborative and immersive benefits".
 - [The effect sizes of off-task use and slide viewing on exam scores are similarly small, so the cost-benefit ratio depends on how each student uses the laptop](../claims/laptop-cost-benefit-ratio-depends-on-student.md) [+W] — attached 2026-11-08 from Day Alison J. et al. (2021), which proposed "Weigh the costs and benefits of laptop use per student rather than banning or endorsing laptops wholesale"; tests this page's relationship.
 - [Downloading and editing online video to a local file is presented as the optimum route, solving reliability, cropping, display and portability problems, but it violates most sites' terms of use and likely copyright unless the owner grants permission](../claims/download-edit-video-optimum-but-legally-limited.md) [+W] — attached 2026-11-10 from Micolich (2008), which proposed "Use online video footage in higher-year physics lectures to provide a visual, dynamic substitute for live demonstrations that become impractical as the physics and equipment grow more complex".
+- [No significant difference in case presentation scores when video use is summed across the entire rotation](../claims/no-rotation-long-benefit-of-mobile-videos.md) [~W] — attached 2026-12-01 from Tews Matthew et al. (2011), which proposed "Use just-in-time mobile videos as a supplemental strategy when direct bedside teaching is unavailable".
+- [Self-reported change in clinical practice did not differ significantly between Web-based and face-to-face groups (linear regression P = .89)](../claims/web-face-to-face-practice-change-equivalent.md) [~W] — attached 2026-12-01 from Maloney S et al. (2011), which proposed "Let practical considerations drive choice between Web-based and face-to-face CPD delivery when outcomes are equivalent"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

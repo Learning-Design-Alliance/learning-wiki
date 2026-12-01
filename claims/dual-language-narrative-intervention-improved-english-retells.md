@@ -53,3 +53,4 @@ Single-case multiple-baseline design across three Head Start groups of eight pre
 - [Response to intervention varied individually and could not be predicted from children's Spanish language skills on the CELF-P-2](response-variability-not-predicted-by-spanish-scores.md) — related
 - [Children maintained already high Spanish retelling skills during intervention, with no change in Spanish retells](spanish-retells-maintained-no-change.md) — related
 - [Dual language narrative intervention produced a large English vocabulary gain (d = .98) but only a small Spanish vocabulary gain (d = .34)](english-vocabulary-large-effect-spanish-small.md) — related
+- [Interventions identified as effective yielded moderate to large effects (.40 to .94) for Spanish-speaking ELLs](ell-interventions-moderate-large-effects.md) — related

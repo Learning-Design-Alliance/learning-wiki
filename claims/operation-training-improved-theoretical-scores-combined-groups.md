@@ -60,3 +60,4 @@ Paired-sample T-tests comparing the two theoretical assessments within each grou
 - [Within-group theoretical scores rose from pre-test to post-test after operation training in the combined V-J and J-V groups, but did not change in single-method groups](operation-training-improves-theory-only-in-combined-groups.md) — possibly the same claim (merge candidate)
 - [Combined virtual-then-jaw (V-J) training yields higher second theoretical examination scores than single-method training in preclinical implant education](vj-combined-training-higher-second-theory-scores.md) — related
 - [Students' second teaching performance did not significantly improve over their first performance](second-teaching-performance-not-significantly-different.md) — related
+- [Both groups improved knowledge scores from pre-test to 1st post-test, with positive progression across tests in both arms](both-groups-improved-pre-to-first-posttest.md) — related

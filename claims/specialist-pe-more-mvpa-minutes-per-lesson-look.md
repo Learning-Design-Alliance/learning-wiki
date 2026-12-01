@@ -50,3 +50,5 @@ SOFIT observation study of 96 Intervention and 97 Control PE lessons over four y
 - [The specialist PE intervention did not increase the odds of children meeting step-per-day or daily MVPA recommendations](specialist-pe-no-odds-meeting-recommendations-look.md) — related
 - [The Fit to Study intervention was marked by poor fidelity: fewer than half of intervention schools delivered the intervention in at least 50% of PE lessons, and achieved VPA levels were below target](fit-to-study-poor-fidelity.md) — related
 - [Four years of specialist-taught PE did not increase habitual daily physical activity averaged over seven days](specialist-pe-no-habitual-pa-effect-look.md) — related
+- [Specialist PE teachers were more effective in improving anaerobic abilities than generalist teachers, while no difference in aerobic abilities was observed](specialist-pe-anaerobic-not-aerobic-advantage.md) — related
+- [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related

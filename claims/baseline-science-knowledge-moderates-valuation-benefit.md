@@ -50,3 +50,4 @@ Quantile-regression moderation analysis (sample likely too small to be well-powe
 ## Related Claims
 - [Encouraging 5-7-year-olds to ask questions during science lessons increases how much they value new science information relative to a careful-listening control](question-asking-raises-willingness-to-pay-science.md) — related
 - [Baseline vocabulary moderates the effect of question-asking practice on science learning, weakening the vocabulary-learning link and equalizing outcomes](vocabulary-moderates-science-learning-equalizing.md) — related
+- [Willingness-to-pay values showed moderate correlation with course satisfaction, supporting their construct validity as a benefit measure](wtp-construct-validity-satisfaction-correlation.md) — related

@@ -52,3 +52,4 @@ Two-facet fully crossed random-effects (P×I×O) generalizability analysis of 94
 - [Reliability is context-dependent rather than a static attribute of a measurement tool](reliability-context-dependent-not-static.md) — a broader claim this one bears on
 - [In the G-study, residual error (51%), stations (11.4%), and their interactions dominate OSCE variance, while sites and test versions contribute almost none](osce-variance-components-residual-stations.md) — related
 - [The major source of measurement error in performance assessment stability is the person by occasion (residual) interaction](person-by-occasion-residual-dominant-error.md) — related
+- [Score reliability measurement in HFPS assessment improved over time, with generalizability theory in 16% of studies and all 2007-2008 reliability studies including it, but D-study analyses were used by only two studies](g-theory-reliability-hfps-d-study-underuse.md) — related

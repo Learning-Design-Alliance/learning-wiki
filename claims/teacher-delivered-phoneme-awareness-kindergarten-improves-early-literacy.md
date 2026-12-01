@@ -75,3 +75,5 @@ Controlled intervention study in inner-city kindergarten classrooms with 84 trea
 - [Posttest scores of the phonological awareness treatment group were significantly higher than the control group's, with a large effect size](pa-posttest-outperforms-exposure-large-effect.md) — related
 - [Adult Saudi learners held positive attitudes toward phonological awareness instruction, preferring it to their prior schooling](positive-attitudes-toward-pa-instruction.md) — related
 - [Speechreading training shows no consistent benefit for phonological awareness, letter-sound knowledge, or word reading](speechreading-training-no-reading-phonological-benefit.md) — related
+- [The intervention did not improve letter knowledge relative to the treated control](living-letters-letter-knowledge-null.md) — reports the opposite
+- [At-risk kindergartners using Living Letters outperformed controls on phonological skills, invented spelling and word recognition, with a marginal effect on decoding and no effect on letter knowledge](living-letters-short-term-code-related-gains.md) — related

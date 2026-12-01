@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 150 claims (93 for, 55 mixed, 2 against) · 134 studies (38 causal, 30 review, 27 associational, 13 theoretical, 10 qualitative, 9 quant-synthesis, 7 design), `q1`–`q4` · 18 of 134 report an effect size · 136 claims rest on one study
+> **Evidence** · 151 claims (94 for, 55 mixed, 2 against) · 135 studies (38 causal, 31 review, 27 associational, 13 theoretical, 10 qualitative, 9 quant-synthesis, 7 design), `q1`–`q4` · 18 of 135 report an effect size · 137 claims rest on one study
 
 ## Conditional relationship
 
@@ -231,6 +231,7 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [School belonging is positively correlated with elementary students' academic achievement](../claims/school-belonging-positive-correlation-achievement.md) [+W] — attached 2026-11-26 from Seol et al. (2013), which proposed "Schools and teachers should treat school belonging as a support system for achievement".
 - [Perceived malleable-ability environments buffered women's sense of belonging against perceived stereotyping](../claims/malleable-environment-buffers-women-belonging.md) [+W] — attached 2026-11-29 from Good et al. (2012), which proposed "Convey that math ability is malleable to protect stereotyped students' sense of belonging"; tests this page's relationship.
 - [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](../claims/entity-stereotyping-erode-women-belonging.md) [+W] — attached 2026-11-29 from Good et al. (2012), which proposed "Convey that math ability is malleable to protect stereotyped students' sense of belonging"; tests this page's relationship.
+- [Enactive mastery experiences are the most influential of the four sources of self-efficacy information](../claims/mastery-experiences-most-influential-efficacy-source.md) [+W] — attached 2026-12-01 from Anthony R. Artino Jr (2012), which proposed "Build self-efficacy primarily through authentic mastery experiences rather than verbal persuasion".
 
 ## Objective and learner-valued goal
 

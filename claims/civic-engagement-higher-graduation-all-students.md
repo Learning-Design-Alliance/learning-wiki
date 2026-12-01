@@ -57,3 +57,4 @@ High school findings from the observational CPS analysis: school civic engagemen
 - [Kindergarten entry-age effects do not differ by gender or race](entry-age-effects-no-gender-race-differences.md) — related
 - [As of 2018, 42 states required a civics or government course, 8 required a full year, and 19 required a civics exam to graduate](state-civics-graduation-requirements-2018.md)
 - [Graduation rates by age 19 in Chicago varied substantially by race/ethnicity and gender, with African-American boys lowest (39 percent) and Asian girls highest (85 percent)](cps-graduation-race-gender-gaps.md) — related
+- [The classroom-centered first-grade intervention is associated with higher odds of high school graduation and college attendance by age 19.](cc-intervention-graduation-college-odds.md) — related

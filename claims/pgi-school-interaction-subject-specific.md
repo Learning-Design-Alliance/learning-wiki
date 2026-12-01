@@ -49,3 +49,4 @@ Subject-specific re-estimation of Model 3a on the same 23,471-student sample sho
 - [Between-school variation in EA-PGI effects is substantial: the average EA-PGI effect is 0.22 with slope SD 0.034, and variance explained by EA-PGI ranges from ~2% in the weakest-effect schools to ~8% in the strongest](school-variation-in-pgi-effect-magnitude.md) — related
 - [Neighbourhood, district, and municipality variation contributes little to achievement (under 2% of variance collectively) and does not interact with student EA-PGI](residential-areas-small-effects-no-pgi-interaction.md) — related
 - [Five measured school sociodemographic characteristics do not explain the EA-PGI-by-school interaction](school-sociodemographics-do-not-explain-pgi-interaction.md) — related
+- [Intervention effectiveness did not differ by subject area, course change, or teacher and classroom sociodemographic characteristics](mtp-s-no-moderation-subject-demographics.md) — related

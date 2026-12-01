@@ -65,3 +65,4 @@ Cross-sectional study of 1677 students: bivariate tables show significant associ
 - [Water pipe use during exams shows a negative association with grades in regression, while cigarette smoking shows no significant association](waterpipe-negative-cigarettes-null-grades.md) — reports the opposite
 - [Exceeding single-occasion alcohol consumption risk and current smoking are each associated with lower GPA among university students](alcohol-smoking-lower-gpa-university-students.md) — related
 - [Average physical activity shows no significant association with learning goal achievement during an examination period](average-physical-activity-not-related-to-learning-goal-achievement.md) — related
+- [The bivariate IQ-response correlation (R2 of .07) is an overestimate because final achievement level and growth are confounded](bivariate-iq-response-confounded-overestimate.md) — related

@@ -56,3 +56,4 @@ Hierarchical logistic regression of 8,965 STEM graduates (2013/14–2021/22) wit
 - [Odds of a first-class STEM degree rose from 2015/16 and peaked in 2020/21 during COVID-19, while mean Tariff scores declined, suggesting possible grade inflation](first-class-odds-rose-peak-2020-21-grade-inflation.md) — related
 - [International medical graduates are far less likely than UK graduates to pass UK postgraduate medical written and clinical examinations at first attempt after adjustment](img-less-likely-pass-postgraduate-exams-first-attempt.md) — related
 - [UCAS Tariff score is a strong predictor of first-class STEM degree outcomes, with each SD raising odds by 1.48](tariff-score-predicts-first-class-degrees.md) — related
+- [Ethnic minority medical students scored lower than white students on the adjusted post-intervention written assessment (main effect of ethnicity)](ethnic-gap-written-assessment-main-effect.md) — a narrower finding that bears on this claim

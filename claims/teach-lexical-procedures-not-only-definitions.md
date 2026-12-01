@@ -54,3 +54,4 @@ Theoretical argument in the paper's introduction: Robinson contends that traditi
 - Teachers framed communication and digital literacy as foundational skills requiring clear, contextually relevant definitions — related
 - [Learner age/level moderates the benefit of negotiation of meaning: high school learners relied on it more than college learners](age-moderates-negotiation-benefit.md) — related
 - [In high school groups, frequency of negotiation of meaning correlates positively with vocabulary score (r = 0.761) and with comprehensible input (r = 0.310)](negotiation-frequency-correlates-vocabulary-high-school.md) — a narrower finding that bears on this claim
+- [A focus on building vocabulary alone is unlikely to be sufficient for improving literacy outcomes](vocabulary-alone-insufficient-literacy.md) — related

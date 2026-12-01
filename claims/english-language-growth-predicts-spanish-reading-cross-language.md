@@ -53,3 +53,4 @@ Cross-language growth curve models in the same longitudinal sample tested whethe
 - [Timing of English exposure moderates how vocabulary growth predicts reading: English vocabulary growth predicted HEC children's English passage comprehension while Spanish vocabulary growth predicted SEC children's English reading](timing-english-exposure-moderates-vocabulary-reading-effects.md) — related
 - [Simultaneous and sequential DLL learners show opposite vocabulary patterns in English versus the home language](simultaneous-sequential-vocabulary-differences.md) — related
 - [Primary-language (Spanish) oral instructions yielded significantly higher English reading comprehension than English-only instructions](primary-language-support-higher-english-comprehension.md) — related
+- [All three schedule groups improved significantly in word identification and oral reading fluency over the course of first grade](all-groups-improved-word-reading-orf.md) — related

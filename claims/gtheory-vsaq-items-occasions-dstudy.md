@@ -51,3 +51,4 @@ Generalizability theory decision study of the P×I×O design from the two ten-it
 - [Over 80% of students agreed ISF-VSAQs improve knowledge review, problem analysis, feedback quality, and electronic usability; perception questionnaire reliability was α = 0.90](isf-vsaq-positive-student-perceptions.md) — related
 - [Both patient and self-assessment OCCAT questionnaires produce reliable scores with G-coefficients exceeding 0.9](claim-occant-reliable-scores-g-coefficients-exceed-0-9.md) — related
 - [Reliability is context-dependent rather than a static attribute of a measurement tool](reliability-context-dependent-not-static.md) — a broader claim this one bears on
+- [Score reliability measurement in HFPS assessment improved over time, with generalizability theory in 16% of studies and all 2007-2008 reliability studies including it, but D-study analyses were used by only two studies](g-theory-reliability-hfps-d-study-underuse.md) — related

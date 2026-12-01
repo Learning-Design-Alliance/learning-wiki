@@ -65,3 +65,4 @@ Two-tailed Mann-Whitney U tests compared graduate entry (n=46) and undergraduate
 
 ## Related Claims
 - [Learning outcomes and usability did not differ between supervised in-person and remote take-home study modalities](scratch-quantum-modalities-no-difference.md) — related
+- [Student attitudes toward instructional multimedia and live demonstration do not significantly differ for psychomotor skill learning](no-attitude-difference-multimedia-vs-live-demo-pt-skills.md) — related

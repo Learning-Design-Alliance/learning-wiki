@@ -66,3 +66,4 @@ Step 2 of the first-year hierarchical regression: previous AP was the only signi
 - [The final model explains 5% of student-level, 44.8% of school-level, and 13.6% of total variance in math achievement](final-model-variance-explained-taiwan-math.md) — related
 - [Bronchopulmonary dysplasia explains 44% of between-study variance in academic performance](bpd-explains-44-percent-academic-variance.md) — related
 - [Leaving Certificate Examination scores significantly predict Year 1 clinical MCQ performance, but with small explained variance](lce-predicts-year1-mcq.md) — related
+- [Students' performance in the previous year's final examination is the strongest predictor of MCQ performance in the trial](prior-exam-performance-predicts-lecture-mcq.md) — a narrower finding that bears on this claim

@@ -85,6 +85,7 @@ Partner reading converts independent reading into structured [practice](../eleme
 - Readers Theatre — adds expressive, performance-oriented purpose to oral partner practice
 - Reciprocal teaching — a comprehension-focused counterpart that can follow partner reading sessions
 - [Schedule about 90 minutes a week of structured peer-assisted learning in which pairs of students at different ability or proficiency levels work together on academic tasks](structured-peer-assisted-learning-pairs-90-minutes.md)
+- [Situate repeated reading practice with faster reading models, including faster reading peers](repeated-reading-with-faster-peer-models.md)
 
 ## Examples
 - **[PALS Reading](https://iris.peabody.vanderbilt.edu/module/pals/)** (Vanderbilt IRIS Center) — the class-wide peer-tutoring program whose partner-reading routine is the best-researched implementation, with published K–2, 2–6, and high-school versions.

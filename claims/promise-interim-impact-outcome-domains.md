@@ -56,3 +56,4 @@ The abstract enumerates the outcome domains covered by the interim impact report
 - [Control group members had ready access to transition-related services, and Way2Work services may have substituted for existing services](way2work-services-substitutes-for-existing-services.md) — related
 - [The New Heights program was found to be effective at improving educational outcomes for expectant and parenting students](new-heights-effective-improving-educational-outcomes.md) — related
 - [PROMISE treatment group youth had higher employment rates than control group youth](promise-higher-employment-rates-than-control.md) — a narrower finding that bears on this claim
+- [Control-group members were over six times more likely to make extensive use of public assistance (OR = .16 for treatment)](abecedarian-extensive-welfare-use-reduced.md) — related

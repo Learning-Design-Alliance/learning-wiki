@@ -1,0 +1,54 @@
+---
+type: claim
+title: The CSRP classroom intervention produced significantly more emotionally and behaviorally supportive classroom environments in treatment-assigned Head Start sites than in control-assigned sites
+description: The CSRP classroom intervention produced significantly more emotionally and behaviorally supportive classroom environments in treatment-assigned Head Start sites than in control-assigned sites
+id: csrp-improved-classroom-emotional-behavioral-support
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2012
+sources:
+  - id: raver-c-cybele-2012
+    resource: "https://doi.org/10.1037/a0030085"
+    title: "Raver C. Cybele. (2012). Low-Income Children's Self-Regulation in the Classroom: Scientific Inquiry for Social Change. American Psychologist. https://doi.org/10.1037/a0030085"
+    author: Raver C. Cybele
+    q: 3
+    i: "?"
+    kind: review
+    rigour: 2
+---
+
+# The CSRP classroom intervention produced significantly more emotionally and behaviorally supportive classroom environments in treatment-assigned Head Start sites than in control-assigned sites
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · review `r2` · `q3`
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Teachers in treatment-assigned Head Start sites provided significantly more emotionally and behaviorally supportive classroom environments than teachers in control group-assigned sites. [→ Raver C. Cybele 2012](#raver-c-cybele-2012)
+
+## Evidence
+
+### Raver C. Cybele 2012
+
+Raver C. Cybele. (2012). Low-Income Children's Self-Regulation in the Classroom: Scientific Inquiry for Social Change. American Psychologist. https://doi.org/10.1037/a0030085
+
+`q3 · i?` · `review · r2`
+
+Cluster-randomized trial of the Chicago School Readiness Project with Head Start sites in seven disadvantaged Chicago neighborhoods; independent observers rated classroom quality with a standardized measure. The article reports treatment teachers provided "significantly more emotionally and behaviorally supportive classroom environments" than control teachers.
+
+> "teachers in treatment-assigned Head Start sites were successfully able to provide children with significantly more emotionally and behaviorally supportive classroom environments than were teachers in control group-assigned Head Start sites"
+
+## Discussion
+
+
+## Related Claims
+- [The CSRP intervention improved low-income preschoolers' attention/impulse control and executive function from fall to spring of the Head Start year, but not effortful control](csrp-improved-attention-impulse-control-and-ef-not-ec.md) — related
+- [CSRP significantly reduced low-income preschoolers' internalizing and externalizing behavior problems by spring of the Head Start year](csrp-reduced-child-behavior-problems.md) — related
+- [The socioemotionally oriented CSRP intervention significantly improved low-income preschoolers' vocabulary, letter-naming, and math skills without any academic instruction](csrp-improved-preacademic-skills.md) — related
+- [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular classrooms, with CSRP's academic gains mediated largely via EF improvement](paths-csrp-addon-ef-improvement.md) — related
+- [CSRP improved low-income children's executive function and pre-academic skills from fall to spring of the Head Start year, with effect sizes ranging from .34 to .63](csrp-improved-executive-function-and-preacademic-skills.md) — related
+- [Cluster-randomized trials of self-regulation-targeting interventions provide a conservative experimental test of the causal role of socioemotional competence in academic achievement](cluster-randomized-trials-test-self-regulation-causality.md) — a broader claim this one bears on
+- [CSRP intervention services significantly reduced preschool teachers' feelings of stress on the job](csrp-reduced-teacher-job-stress.md) — related

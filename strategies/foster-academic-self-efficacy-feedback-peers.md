@@ -45,6 +45,7 @@ Given the strong association of self-efficacy with achievement, the authors reco
 - [Design educational strategies that foster self-regulation and self-efficacy to support academic success](foster-self-regulation-and-self-efficacy-strategies.md)
 - [Strengthen teacher support, academic self-efficacy and positive academic emotions to raise university students' achievement](support-efficacy-emotions-enhancement-strategies.md)
 - [Build relational school resources (teacher–student relationships, peer support, encouragement, extracurriculars) to scaffold self-regulation for low-efficacy marginalized students](relational-resources-low-efficacy-students.md)
+- [Provide honest, performance-contingent feedback and support accurate self-efficacy calibration](honest-feedback-and-efficacy-calibration-strategy.md)
 
 ## Examples
 -

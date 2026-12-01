@@ -60,3 +60,4 @@ Thematic analysis of 300-word written reflections from 151 participants, coded i
 - [Participants' self-reported learning experience favours the Virtual Patient format in engagement, stimulation, general opinion and expectations, though group discrepancies were generally small](vp-higher-learning-experience-appraisals.md) — related
 - [Intern feedback indicated a strong in-person component is needed to build community in a virtual internship](in-person-component-needed-for-community.md) — related
 - [Participant feedback indicated the online Vigyan Vidushi summer school was highly successful, with career-discussion interactions especially appreciated](vigyan-vidushi-participant-feedback-career-mentoring.md) — related
+- [Active strategies with role-play practice and structured feedback, and small-group interactive discussion over lectures, are effective for teaching physicians communication skills](active-strategies-role-play-teach-communication-skills.md) — related

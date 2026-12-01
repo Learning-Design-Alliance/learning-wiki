@@ -1,0 +1,51 @@
+---
+type: claim
+title: Large U.S. probability-sample datasets show small or negligible gender differences (average d = +0.07)
+description: Large U.S.
+id: national-datasets-gender-difference-d007
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: strong
+newest_evidence: 2010
+sources:
+  - id: lindberg-2010
+    resource: "https://doi.org/10.1037/a0021276"
+    title: "Lindberg, S. M., Hyde, J. S., Petersen, J. L., & Linn, M. C. (2010). New Trends in Gender and Mathematics Performance: A Meta-Analysis. Psychological Bulletin, 136(6), 1123-1135. https://doi.org/10.1037/a0021276"
+    author: "Lindberg, S. M., Hyde, J. S., Petersen, J. L., & Linn, M. C."
+    q: 3
+    i: "?"
+    kind: quant-synthesis
+    rigour: 2
+---
+
+# Large U.S. probability-sample datasets show small or negligible gender differences (average d = +0.07)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Across the NLSY97, NELS88, LSAY, and NAEP datasets, the average weighted effect size was d = +0.07, with dataset differences a significant source of heterogeneity. [→ Lindberg 2010](#lindberg-2010)
+
+## Evidence
+
+### Lindberg 2010
+
+Lindberg, S. M., Hyde, J. S., Petersen, J. L., & Linn, M. C. (2010). New Trends in Gender and Mathematics Performance: A Meta-Analysis. Psychological Bulletin, 136(6), 1123-1135. https://doi.org/10.1037/a0021276
+
+`q3 · i?` · `quant-synthesis · r2`
+
+Study 2 analyzed four nationally representative U.S. datasets (NLSY97, NELS88, LSAY, NAEP) with a mixed-effects model; per-dataset means were d = +0.08 (NLSY), +0.10 (NELS), −0.07 (LSAY), +0.09 and +0.06 (NAEP long-term trend and main). Differences among datasets were significant, Qb(4, 55) = 43.12, p < .001.
+
+> "Across all datasets in Study 2, the average weighted effect size was d = +0.07. The average weighted variance ratio across all datasets was 1.09. The effect sizes were heterogeneous, Qt(55) = 393.04, p < 0.001"
+
+## Discussion
+
+
+## Related Claims
+- [Greater male variability in mathematics performance is slight and not ubiquitous (VR ≈ 1.07–1.09, some VR < 1.0)](male-variability-variance-ratio-slight-not-ubiquitous.md) — related
+- [Meta-analysis of 242 studies finds a negligible overall gender difference in mathematics performance (d = +0.05)](meta-analysis-negligible-gender-difference-math-d005.md) — related
+- [Gender differences in mathematics and science achievement are negligible among top-performing math students, while female students show better reading achievement](achievement-gaps-top5-math-negligible-reading-female.md) — related
+- [Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance](problem-type-moderates-gender-difference.md) — related

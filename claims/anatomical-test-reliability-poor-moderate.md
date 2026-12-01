@@ -51,3 +51,4 @@ Reliability analysis of the five 40-item multiple-choice tests used in the study
 - [A low alpha does not necessarily indicate high content validity, because reliability and validity can both be high](low-alpha-not-evidence-of-content-validity.md) — related
 - [Students who engaged in no repetition activity scored significantly lower on long-term anatomical retention than all other groups](no-repetition-lower-long-term-anatomical-retention.md) — related
 - [The type of repetition activity (test-only, lecture, e-learning module, or small-group dissession) did not affect long-term retention of anatomical knowledge](repetition-format-no-effect-retention.md) — related
+- [The multiple-choice reading pre-test was standardized with high reliability and a single-factor structure](standardized-reading-pretest-psychometrics.md) — related

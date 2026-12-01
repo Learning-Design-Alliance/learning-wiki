@@ -49,3 +49,4 @@ Quasi-experimental pretest–posttest study without control group; from 320 enro
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [On the item asking students to identify the differential equation modeling the pendulum, correct-model selection rose from 70% (zone MM) to 94% (zone HH)](question-1-identification-mm-to-hh-94-percent.md) — related
 - [Hake's Gain was higher in the experimental group than the control group overall and in every thematic unit, with Electric Field and Magnetic Field gains near 0.3](hakes-gain-higher-eg-all-units.md) — related
+- [Hake's average gain index classified both the ImAP treatment and traditional lecturing as medium effective for kinematics graph understanding](hake-gain-index-medium-both-treatments-kinematics.md) — related

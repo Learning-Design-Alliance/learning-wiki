@@ -60,3 +60,4 @@ In the randomized IVR experiment, regression of situational self-concept on dumm
 - [Contrast and assimilation are competing compositional processes that can operate simultaneously](contrast-assimilation-competing-compositional-processes.md) — related
 - [Negative normative feedback directly increased subsequent math performance in sixth-graders](negative-normative-feedback-increased-math-performance.md) — related
 - [Class-average achievement has negative BFLPE effects on matching-domain self-concepts of fourth-graders, strong for mathematics and smaller for reading and science](bflpe-negative-primary-math-stronger-reading-science.md) — related
+- [Achievement feedback in one domain inversely affects self-perceived competence in an unrelated domain: positive math feedback lowered perceived verbal competence.](achievement-feedback-one-domain-lowers-other-domain-competence.md) — a narrower finding that bears on this claim

@@ -48,3 +48,5 @@ Progress-monitoring data from parent involvement logs in the Midwest CPC expansi
 - [Full-day preschool participation in the Midwest CPC expansion is associated with higher school readiness, higher attendance, and lower chronic absence than part-day participation](cpc-full-day-preschool-higher-readiness-attendance.md) — related
 - [Midwest CPC participation is associated with higher school readiness and higher parent involvement than usual preschool in propensity-score matched comparison schools](midwest-cpc-school-readiness-effect-size.md) — related
 - [Inclusive, family-focused co-curricular events deepened relationships between educators and parents](family-focused-co-curricular-events-relationships.md) — related
+- [CPC preschool participation is associated with lower rates of depressive symptoms in adulthood (d = .20, p = .057)](cpc-preschool-lower-adult-depressive-symptoms.md) — related
+- [CPC preschool participation is associated with a lower rate of felony arrest by age 24 (d = .23)](cpc-preschool-lower-adult-felony-arrest.md) — related

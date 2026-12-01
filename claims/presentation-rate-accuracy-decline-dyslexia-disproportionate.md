@@ -48,3 +48,4 @@ A 3x2 repeated measures ANOVA on in-scanner accuracy for 12 typical readers and 
 - [Typical readers respond faster than dyslexic readers overall, and responses slow as presentation rates increase, without a group-by-rate interaction for reaction time](reaction-time-group-and-rate-effects-no-interaction.md) — related
 - [Typical readers show significantly greater rate-related activation gains than dyslexic readers in left prefrontal and left superior temporal regions](typical-readers-greater-rate-activation-gains-left-frontotemporal.md) — related
 - [The putative visual word form area increases activation with presentation rate similarly in both groups, with no group difference or group-by-rate interaction](vwfa-rate-increase-no-group-difference.md) — related
+- [Dyslexic adults are less accurate and slower than controls on sentence-completion judgment tasks, with homophone endings hardest](dyslexia-behavioral-accuracy-rt-deficits-sentence-judgment.md) — related

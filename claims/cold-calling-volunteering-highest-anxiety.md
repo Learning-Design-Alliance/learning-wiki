@@ -49,3 +49,4 @@ Survey (n = 327) ratings of anxiety for five classroom practices on a 1–5 scal
 - [Students rate instructional practices with a social component as more anxiety provoking than non-social practices](social-ebips-more-anxiety-provoking-than-nonsocial.md) — a broader claim this one bears on
 - [Anxiety about specific active learning practices varies by class/instructor, with clicker anxiety differing among all three courses](practice-anxiety-varies-by-instructor.md) — related
 - [Socially anxious students rate several instructional practices, particularly those with a social component, as more anxiety provoking, controlling for GPA](social-anxiety-predicts-practice-anxiety-ratings.md) — related
+- [Students rated team dynamics as the strongest and worksheets as the weakest perceived influence on their PBL learning](team-dynamics-highest-worksheet-lowest-learning-impact.md) — related

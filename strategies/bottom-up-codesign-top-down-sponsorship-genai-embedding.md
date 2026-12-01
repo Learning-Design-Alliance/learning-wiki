@@ -52,6 +52,7 @@ The article's lessons-learned set for embedding GenAI at institutional scale: br
 - [Use the EPIS model's four stages (Exploration, Preparation, Implementation, Sustainment) to bring an educational technology intervention to scale in elementary schools](epis-staged-scaling-a2i.md)
 - [Phased implementation roadmap for departments adopting GenAI personalization](phased-genai-adoption-roadmap.md)
 - [Institutions should actively disseminate exemplar prompts and provide secure platforms, faculty development, and quality-assurance mechanisms](institutional-responsibilities-genai-item-writing.md)
+- [Use the employing institute's educational infrastructure for top-down and bottom-up adoption and implementation of a physician training course](educational-department-implementation-plan.md)
 
 ## Examples
 -

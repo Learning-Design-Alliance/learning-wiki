@@ -51,3 +51,4 @@ Random-effects regression with control variables (Table 2 Panel B) on the standa
 - [Far transfer to inflected training words shows only a marginal, non-significant and non-robust effect](prosodiya-far-transfer-not-significant.md) — related
 - [Children show high unassisted home engagement with the training, comparable to supervised settings](prosodiya-high-home-engagement.md) — related
 - [Syllable stress awareness and spelling skills correlate with each other and with in-game training performance](stress-awareness-spelling-validity-correlations.md) — related
+- [The short-term intervention significantly improves spelling growth, representing far transfer to untaught words](short-term-intervention-spelling-far-transfer-growth.md) — related

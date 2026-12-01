@@ -51,3 +51,4 @@ Before-after comparison within the KWBW vocational training programme: 219 atten
 - [About 70% of attendees evaluated the two-day seminar as helpful or very helpful for their practical work and 22.9% attributed new competencies to it](seminar-rated-helpful-by-most-attendees.md) — related
 - [Participants reported intending to provide better, more communicative end-of-life care and to avoid poor communication after training](teolc-practice-intention-themes.md) — related
 - [Shortening workshops from a week to two days increased attendance and retention, and 80-90% of attendees report they were glad they attended](two-day-workshops-retention-satisfaction.md) — related
+- [Satisfaction with the online palliative care training was high, with most intervention participants rating it good or very good](online-pc-training-high-satisfaction.md) — related

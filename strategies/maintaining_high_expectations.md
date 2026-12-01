@@ -79,11 +79,13 @@ High expectations function as a motivational signal: students infer their own ca
 - [Large majorities believe most students are capable of high achievement, but only 19 to 29 percent say most students currently reach high levels, producing gaps of 46 to 61 points](../claims/capability-belief-achievement-gap-survey.md) [+W]
 
 ## Related Strategies
+
 - Growth mindset framing — high expectations only motivate when learners believe ability is developable
 - Mastery learning — the structural version of individually calibrated expectations
 - Proportional feedback — the communication mechanism that makes expectations credible
 - [Growth-oriented feedback](action-oriented-feedback.md) — the feedback mechanism that makes high expectations actionable rather than punitive
 - [Activating prior knowledge](activating-prior-knowledge.md) — establishes the baseline from which individual expectations are calibrated
+- [Provide honest, performance-contingent feedback and support accurate self-efficacy calibration](honest-feedback-and-efficacy-calibration-strategy.md)
 
 ## Examples
 - **[Zearn](https://www.zearn.org)** — digital math curriculum that keeps grade-level content constant for all students while providing built-in remediation of prerequisite skills, embodying "high expectations with guided entry."

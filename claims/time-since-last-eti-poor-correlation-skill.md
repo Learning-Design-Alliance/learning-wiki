@@ -50,3 +50,4 @@ Correlational analysis of recency intervals from the two-year EHR look-back in t
 - [Supervising at least five intubations annually, averaged over two years, predicts a proficient score on simulation-based ETI assessment](five-eti-supervised-per-year-predicts-proficiency.md) — related
 - [Years of experience show a weak negative correlation with intubation skill assessment scores among attending physicians](years-experience-weak-negative-correlation-eti-skill.md) — related
 - [Post-training malaria species-identification accuracy was negatively correlated with time since the microscopist last examined a blood smear (r = −0.55), suggesting diagnostic competency decay over time](time-since-last-smear-negative-correlation-species-accuracy.md) — related
+- [A weak, non-significant negative correlation was found between the time interval from teaching to test and auscultation score](time-interval-non-significant-negative-correlation.md) — related

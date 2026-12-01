@@ -112,3 +112,4 @@ The review reports, citing Hammerly (1987), Swain (1985), and Spada and Lightbow
 - [The authors interpret that adult linguistic gains through EMI require some focus on form and language guidance, making ICLHE more effective than content-only EMI](focus-on-form-needed-adult-emi-gains.md) — a narrower finding that bears on this claim
 - [Full-immersion EMI students show no statistically significant gains in any measured language domain over one year, despite descriptive improvement trends](full-immersion-emi-no-significant-gains.md) — related
 - Listening input is prioritized over speaking output: comprehension is deemed more vital than production in L2 acquisition — reports the opposite
+- [A focus on building vocabulary alone is unlikely to be sufficient for improving literacy outcomes](vocabulary-alone-insufficient-literacy.md) — a narrower finding that bears on this claim

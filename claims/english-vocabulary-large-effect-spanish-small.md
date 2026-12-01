@@ -56,3 +56,4 @@ Same pretest–posttest vocabulary assessment administered in Spanish. Mean rose
 - [Bilingual children's English and Spanish receptive vocabulary and oral comprehension both increased across two years of Head Start, with group advantages in the language of prior exposure](receptive-language-growth-head-start-both-languages.md) — related
 - Children receiving the home plus preschool LINK intervention outperformed preschool-only children on Spanish vocabulary gains (d = 0.91 RNA; d = 0.79 RVK) — related
 - Among preschoolers in the treatment group, Spanish receptive and expressive vocabulary and English receptive vocabulary rose significantly from pre-test to post-test, with moderate effect sizes, in one uncontrolled pre-post study — related
+- [Interventions identified as effective yielded moderate to large effects (.40 to .94) for Spanish-speaking ELLs](ell-interventions-moderate-large-effects.md) — related

@@ -52,6 +52,7 @@ The project used a trainer-of-trainees (TOT) cascade: master trainers at Haydom 
 - [Optimizing MECC TtT delivery: skills-based experiential training, clear cascade expectations, trainer flexibility, and quality-based evaluation](mecc-ttt-optimization-recommendations.md)
 - [Place mannequins and self-study resources in each community midwife's practice setting with virtually proctored practice sessions by peer mentors to reduce dropout at scale-up.](mannequins-self-study-peer-mentored-practice-strategy.md)
 - [Cascade (peer) training model for affordable scale-up of RDT skills](cascade-peer-training-model-rdt-scale-up.md)
+- [Use existing facility-level meetings to train in-charges, who then cascade written materials and peer discussions to peers at their workplace, as a complement to formal large-group in-service education](peer-discussion-cascade-in-service-education.md)
 
 ## Examples
 -

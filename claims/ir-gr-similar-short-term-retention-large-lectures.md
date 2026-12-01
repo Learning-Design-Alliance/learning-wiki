@@ -47,3 +47,4 @@ Quasi-experimental cross-over lecture study; mean ARS MCQ scores compared with S
 ## Related Claims
 - [Individual and group reflection produce similar MCQ scores at the 60-day voluntary follow-up](ir-gr-similar-long-term-retention-60-days.md) — related
 - [The number of cast ARS votes did not correlate with MCQ difficulty level](no-correlation-vote-count-mcq-difficulty.md) — related
+- [Using an electronic voting system in large group lectures produces no difference in topic-related MCQ scores compared with traditional lectures](no-mcq-difference-evs-vs-traditional-lectures.md) — related

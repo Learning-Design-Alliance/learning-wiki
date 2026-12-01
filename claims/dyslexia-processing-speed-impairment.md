@@ -53,3 +53,4 @@ Case-control ANOVA on the computerized coding task (Wechsler, 2003), scored as t
 - [Processing speed is the most impaired Wechsler cognitive domain among youth referred for neuropsychiatric evaluation](ps-lowest-wechsler-index-referred-youth.md) — related
 - [Children with DD show slower reaction times than TD children during arithmetic problem solving, with no operation-specific RT effect](dd-slower-reaction-times-arithmetic.md) — related
 - [Youths' response times increase linearly as a function of adults' response times in corresponding conditions, supporting a general processing-speed factor](youth-rt-linear-function-of-adult-rt.md) — related
+- [Reading deficiencies in higher-education students with dyslexia are most pronounced in speed measures, with smaller but substantial accuracy effects](dyslexia-he-reading-speed-deficit.md) — related

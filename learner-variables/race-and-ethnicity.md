@@ -13,7 +13,7 @@ generated:
 # Race and Ethnicity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 297 claims (224 show a difference, 51 mixed, 22 no difference) · 225 studies (122 associational, 40 causal, 31 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 14 of 225 report an effect size · 295 claims rest on one study
+> **Evidence** · 298 claims (225 show a difference, 51 mixed, 22 no difference) · 226 studies (122 associational, 41 causal, 31 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 14 of 226 report an effect size · 296 claims rest on one study
 
 ## How to read this page
 
@@ -348,6 +348,7 @@ Race and ethnicity are social categories, recorded in most education research fr
 - [Subgroup analyses by race/ethnicity showed some differences in the pattern of pre-K and Head Start associations, favoring students of color](../claims/tulsa-ece-subgroup-race-ethnicity-differences.md) [+M] — an instructional effect differs by group
 - [Minority students report chronically higher belonging uncertainty than White students despite similar levels of belonging](../claims/minority-students-higher-belonging-uncertainty.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Racial/ethnic score gaps are present at the start of kindergarten and mostly shrink over the next two to three years, with inconsistent seasonality](../claims/racial-ethnic-gaps-shrink-mostly-after-kindergarten.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [White and ethnic minority students' essays differed very little in word usage, except that ethnic minority students used significantly more 'hearing' words](../claims/liwc-essay-word-differences-ethnicity.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *For whom: does it narrow gaps for underrepresented and low-income students?* [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+S]

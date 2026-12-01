@@ -40,6 +40,7 @@ MTP-S coaching follows a recurring cycle: teachers submit videotaped sessions ab
 ## Related Strategies
 
 - [Use videotaped case-studies with role models in e-learning on sensitive consultation topics](videotaped-case-studies-role-models-strategy.md)
+- [Video-based consultant coaching cycle with prompted teacher reflection and phone conferences](video-consultant-coaching-cycle-strategy.md)
 
 ## Examples
 -

@@ -77,3 +77,4 @@ Impact analysis across the 11 reading measures in the same program-level randomi
 - [Native-speaker judges' fluency ratings showed no significant between-group difference (p = .051, d = 1.0)](native-speaker-fluency-ratings-not-significant.md) — related
 - [The grade-3 intervention produced significant immediate post-test effects on spelling, reading comprehension, reading speed and word decoding](immediate-posttest-effects-grade3.md) — related
 - [Five years after the intervention, no significant group differences remained on vocabulary, working memory, spelling, reading comprehension or reading speed](no-sustained-differences-other-measures.md) — related
+- [A year-long supplemental reading intervention produces a statistically significant, moderate advantage in sight word reading fluency for middle school students with LD](supplemental-reading-intervention-sight-word-fluency-gain.md) — related

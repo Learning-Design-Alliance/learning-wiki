@@ -49,3 +49,4 @@ Descriptive results from the 61-webinar residency program. The digital platform 
 - [Residents want active participation only within a safe environment, while faculty report difficulty eliciting resident interaction](safe-environment-resident-participation.md) — related
 - [Students report a far higher likelihood of answering questions in class when handsets are used than when responding by raising hands or verbally](evs-raises-participation-likelihood-vs-hands-verbal.md) — related
 - [Hiding task solutions by default is argued to promote active learning in interactive notebooks](hidden-solutions-promote-active-learning.md) — related
+- [Lecturers found EVS lectures difficult to prepare but reported that EVS encouraged student participation and helped identify where students were having difficulty](lecturers-report-evs-preparation-burden-and-participation-benefits.md) — related

@@ -50,4 +50,4 @@ Independent-samples t-test comparing change in TUG-K scores between treatment an
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
--
+- [No gender differences were found in students' understanding of kinematics graphs after instruction under either treatment](no-gender-differences-kinematics-graphs-after-instruction.md) — related

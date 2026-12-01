@@ -74,3 +74,4 @@ Appendix C.2 table for Gunn (1996) prints WRMT-R Word Attack means of 2.82 (2.99
 ## Related Claims
 - [In Torgesen et al. (2010), LiPS produced statistically significant positive effects on word accuracy/fluency, phonemic decoding, phonological awareness, and spelling versus a basal reading program](torgesen-2010-positive-alphabetics-effects.md) — related
 - [LiPS has mixed effects on alphabetics for beginning readers: positive and statistically significant in one trial, negative and substantively important (but not significant) in another](lips-mixed-alphabetics-effects.md) — a broader claim this one bears on
+- [The intervention yields only a small, non-significant effect on phonemic decoding fluency](small-nonsignificant-phonemic-decoding-fluency-effect.md) — related

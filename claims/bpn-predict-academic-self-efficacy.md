@@ -53,3 +53,4 @@ In the same SEM analysis of 355 college students, the path from basic psychologi
 - [Mindfulness mediates the effect of basic psychological needs on successful academic identity](mindfulness-mediation-bpn-identity.md) — related
 - [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — related
 - [Critical thinking positively predicts academic competence among Chinese college students](critical-thinking-predicts-academic-competence-chinese-college.md) — related
+- [Academic self-efficacy was the strongest single psychosocial predictor of college students' academic achievement among nine constructs](self-efficacy-strongest-predictor-college-achievement.md) — related

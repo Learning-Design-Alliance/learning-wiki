@@ -50,3 +50,4 @@ Within-group pre-post comparison in the Experimental group using the Wilcoxon ra
 - [Mirror training using Mirrosistant improves dental students' SIMODONT mirror-operation scores compared with control training](mirrosistant-training-improves-simodont-mirror-scores.md) — related
 - [Dental students report positive perceptions of Mirrosistant training, especially improved direction and distance perception](student-positive-perceptions-mirrosistant.md) — related
 - [After operation training, second theoretical scores improved significantly over the first in the combined groups (V-J and J-V, P < 0.0001)](operation-training-improved-theoretical-scores-combined-groups.md) — related
+- [Both groups improved knowledge scores from pre-test to 1st post-test, with positive progression across tests in both arms](both-groups-improved-pre-to-first-posttest.md) — related

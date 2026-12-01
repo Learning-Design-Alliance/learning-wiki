@@ -88,3 +88,4 @@ Student-level academic measures in the Chicago trial at grade 8. The article rep
 - [In the Hawaii randomized trial, Positive Action showed no statistically significant effects on state standardized test scores in reading and math](positive-action-no-significant-effect-state-test-scores.md) — reports the opposite
 - Positive Action improved school quality and climate in both the Hawai'i and Chicago cluster-randomized trials — related
 - [Lower standardized test scores are not a fixed attribute of African American students](test-scores-not-fixed-attribute.md) — related
+- [Positive Action schools scored significantly higher on reading TerraNova and math and reading HCPS II at one-year post trial](pa-hawaii-school-achievement-one-year-post-trial.md) — a narrower finding that bears on this claim

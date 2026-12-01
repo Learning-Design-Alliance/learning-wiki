@@ -51,3 +51,4 @@ Cluster randomized trial with 7 intervention and 7 control schools; 327 teachers
 - [Mental Health First Aid training improved school staff mental health knowledge, attitudes and confidence in helping colleagues](mhfa-improves-staff-mental-health-literacy.md) — related
 - [Providers reported increased skill, knowledge, and confidence after training interventions](provider-confidence-knowledge-skill-increased-after-training.md) — related
 - [Students of MHFA-trained teachers report receiving more mental health information from school staff, but student mental health and help received are unchanged](mhfa-training-indirect-student-information-effect.md) — related
+- [A prior intervention (Healthy Start Program) was associated with increased educator confidence, skills and knowledge at six months, but gains were not retained at 12 months.](healthy-start-gains-not-retained-12-months.md) — related

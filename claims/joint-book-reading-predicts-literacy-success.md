@@ -153,3 +153,4 @@ This research synthesis meta-analysed 99 studies (N = 7,669) of leisure-time rea
 - Home literacy environment and out-of-school reading practice are positively correlated with reading growth in developed-world research — a broader claim this one bears on
 - Home literacy environment is modestly and mostly positively associated with baseline reading scores across 12 low-resource sites, though not at every site — related
 - [Parental academic support and involvement predict child academic achievement](parental-academic-support-predicts-child-achievement.md) — related
+- [Parent ratings of home reading behavior moderate response to intervention on decodable word fluency](parent-home-reading-rating-moderates-word-fluency-response.md) — a narrower finding that bears on this claim

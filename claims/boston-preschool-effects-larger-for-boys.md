@@ -70,3 +70,4 @@ Gray-Lobe, G., Pathak, P. A., & Walters, C. R. (2021). The Long-Term Effects of 
 - [LCFF-induced spending increases reduced suspensions and expulsions, with larger effects for boys and the most pronounced effects for Black students](lcff-spending-reduces-suspension-expulsion-disparities.md) — related
 - [Boston public preschool attendance increases the likelihood of ever attending a four-year college by 5.9 percentage points and ever enrolling at any college by 5.4 percentage points.](boston-preschool-increases-ever-college-enrollment.md) — related
 - [Boston public preschool attendance has no statistically detectable impact on MCAS achievement test scores in grades 3 through 10.](boston-preschool-no-mcas-impact.md) — related
+- [Effects of the early classroom-centered intervention vary by gender, with larger effects on most outcomes for boys and the only significant effect among girls on high school graduation.](cc-intervention-effects-vary-by-gender.md) — related

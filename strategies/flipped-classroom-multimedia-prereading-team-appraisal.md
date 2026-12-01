@@ -59,6 +59,7 @@ This strategy assigns learners to pre-read multimedia training materials before 
 - [Assigned Readings](assigned_readings.md)
 - [Standard Inverted Classroom](standard_inverted_classroom.md)
 - [Demonstration-Based Flipped Classroom](demonstration-based_flipped_classroom.md)
+- [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](multimedia-preclass-preparation-efficiency-strategy.md)
 
 ## Examples
 -

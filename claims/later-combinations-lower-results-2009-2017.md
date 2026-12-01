@@ -72,3 +72,4 @@ Observational report across the author's pre-university classes from 2009-2018, 
 
 - [In the 2007-2008 pilot class, adopting three of the six strategies was followed by four of twenty leaving-examination papers being centred on quantum mechanics](four-of-twenty-exam-papers-quantum-mechanics-2007-2008.md) — related
 - [In the 2008-2009 class, seven of twenty-four exam essays were on QM-related topics and were judged works of cultural depth and interdisciplinary value](class-2008-2009-seven-of-twenty-four-qm-essays.md) — related
+- [Learning gains from LBLs did not come at the expense of non-LBL material, and cohort composition was similar across years](lbl-no-cost-to-non-lbl-performance.md) — related

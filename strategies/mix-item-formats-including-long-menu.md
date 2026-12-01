@@ -52,6 +52,7 @@ The authors recommend introducing Long-menu questions within a mixed-format exam
 - [Use problem-solving free-text tasks to test competency-based learning objectives, with e-based long-menu examinations to make evaluation feasible](e-based-long-menu-exams-conditional-knowledge.md)
 - [Use frequent, low-stakes, cumulative tests in varied formats, including pretests, and encourage student self-testing](frequent-low-stakes-cumulative-testing-strategy.md)
 - [Rebalance assessment toward mixed formats and reduce workload density to diversify students' reasoning structure](shift-to-half-mc-half-oe-exams.md)
+- [Give students practice with the long-menu format during the term before a graded examination](lm-format-practice-before-exam.md)
 
 ## Examples
 -

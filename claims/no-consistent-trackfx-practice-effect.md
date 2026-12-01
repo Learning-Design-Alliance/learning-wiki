@@ -73,3 +73,4 @@ First-versus-last-session regression analysis (Fig. 7); despite the nonsignifica
 - Students initially struggled with game questions but acquired the concepts through repeated play — reports the opposite
 - [No significant performance improvement was detected at the midterm assessment after two training sessions, suggesting a threshold of repeated exposure precedes measurable gains](no-midterm-gain-exposure-threshold.md) — related
 - [Switch and mixing costs reach asymptote after approximately four to six training sessions](switch-cost-asymptote-four-to-six-sessions.md) — related
+- [Exposure duration decreased across training sessions, and decreased more for children informed about the training focus](exposure-duration-decreased-informed-more.md) — related

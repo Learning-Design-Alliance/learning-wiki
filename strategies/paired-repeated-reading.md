@@ -68,6 +68,7 @@ Repeated reading works because rereading familiar text reduces word-recognition 
 - [Give initial teacher support to pupils at very low reading levels before expecting independent reading](ar-initial-support-low-readers.md)
 - [Facilitator-led pedagogical intervention pairing slow learners with proficient peers and giving feedback](facilitator-pedagogical-intervention-oct.md)
 - [Repeated reading with individualized text sets and progress graphs for fluency training](repeated-reading-progress-graphs-fluency.md)
+- [Situate repeated reading practice with faster reading models, including faster reading peers](repeated-reading-with-faster-peer-models.md)
 
 ## Examples
 - **[Read Naturally](../products/read-naturally.md)** (https://www.readnaturally.com) — commercial program combining audio modeling, timed repeated reading, and graphed progress monitoring; built directly on the repeated reading evidence base.

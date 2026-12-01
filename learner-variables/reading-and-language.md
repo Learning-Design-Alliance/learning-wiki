@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 328 claims (209 show a difference, 57 mixed, 62 no difference) · 229 studies (86 causal, 59 associational, 35 quant-synthesis, 30 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 50 of 229 report an effect size · 319 claims rest on one study
+> **Evidence** · 329 claims (209 show a difference, 58 mixed, 62 no difference) · 230 studies (86 causal, 59 associational, 35 quant-synthesis, 31 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 50 of 230 report an effect size · 320 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -406,6 +406,7 @@ What a learner can read without effort, and whether the language of instruction 
 - [The reading-to-math coupling finding holds when controlling for nonverbal cognitive abilities](../claims/reading-math-coupling-robust-nonverbal-iq.md) [+M] — learners who differ on it differ in outcomes
 - [Phoneme awareness at post-test predicted spelling and reading comprehension one year later, and reading comprehension at post-test predicted later spelling](../claims/crosslagged-phoneme-awareness-predicts-literacy.md) [+W] — learners who differ on it differ in outcomes
 - [Persistence and reading ability correlate near zero or slightly negatively within schools but positively between schools in most countries](../claims/persistence-ability-correlation-within-between-schools.md) [~W] — learners who differ on it differ in outcomes
+- [Some measures of oral language explain less than 10% of variance in later reading whereas other measures explain about 50%](../claims/oral-language-measures-vary-in-reading-variance-explained.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

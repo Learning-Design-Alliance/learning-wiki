@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 316 claims (187 show a difference, 84 mixed, 45 no difference) · 249 studies (81 causal, 51 associational, 38 review, 26 design, 26 theoretical, 15 qualitative, 12 quant-synthesis), `q1`–`q4` · 42 of 249 report an effect size · 298 claims rest on one study
+> **Evidence** · 318 claims (189 show a difference, 84 mixed, 45 no difference) · 250 studies (81 causal, 52 associational, 38 review, 26 design, 26 theoretical, 15 qualitative, 12 quant-synthesis), `q1`–`q4` · 42 of 250 report an effect size · 300 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -386,6 +386,8 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [The expertise reversal effect is asymmetric: providing novices with assistance has a stronger effect than withholding assistance from experts](../claims/expertise-reversal-asymmetric-provide-assistance.md) [+M] — an instructional effect differs with it
 - [Prior knowledge positively predicted JOLs for domain-relevant items](../claims/prior-knowledge-predicts-jols-domain-relevant.md) [+W] — learners who differ on it differ in outcomes
 - [Prior knowledge was unrelated to time spent on feedback](../claims/prior-knowledge-unrelated-feedback-time.md) [-W] — learners who differ on it differ in outcomes
+- [A combination of grade 1 student pretest and pretest classroom mean predicts grade 2 word reading better than student pretest alone](../claims/classroom-mean-improves-word-reading-risk-prediction.md) [+M] — learners who differ on it differ in outcomes
+- [For grade 2 fluency, student score deviated from the pretest classroom mean interacted with the pretest classroom mean, with low-fluency students benefiting from high-fluency classrooms](../claims/fluency-prediction-classroom-mean-interaction.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

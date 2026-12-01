@@ -58,9 +58,11 @@ BSP works through two mechanisms: it increases the future frequency of the prais
 5. Maintain the positive-to-corrective ratio; if corrective statements rise, re-teach the expectation rather than increasing reprimands.
 
 ## Related Strategies
+
 - **Token economies** — BSP often serves as the verbal accompaniment to token delivery; the praise carries the informational content while the token carries the exchangeable value
 - **Positive Behavioral Interventions and Supports (PBIS)** — a school-wide framework in which BSP is the primary universal-tier practice
 - **Praise-to-reprimand ratio monitoring** — coaching teachers to sustain ~4:1 ratios through observation and feedback
+- [Provide honest, performance-contingent feedback and support accurate self-efficacy calibration](honest-feedback-and-efficacy-calibration-strategy.md)
 
 ## Examples
 - **PBIS (Center on PBIS, University of Oregon)** — universal expectation-teaching with high rates of specific praise across school settings ([pbis.org](https://www.pbis.org))

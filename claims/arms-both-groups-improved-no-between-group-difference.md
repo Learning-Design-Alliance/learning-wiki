@@ -49,3 +49,4 @@ Secondary-outcome analysis of the randomized trial using the 21-item Adult Readi
 - [AI-supported PBL produced significantly greater gains in AI self-efficacy than traditional PBL, with a very large between-group effect (Cohen's d = 1.78)](ai-pbl-greater-ai-self-efficacy-gains.md) — related
 - [Educational use of ChatGPT within AI-PBL was not associated with any significant increase in internet addiction](ai-pbl-no-internet-addiction-increase.md) — related
 - [Non-facilitative tuition shows a non-significant trend toward larger knowledge gain in PBL, while both groups improve significantly from pre- to post-test](nonfacilitative-tuition-knowledge-gain-trend-pbl.md) — related
+- [Both groups improved knowledge scores from pre-test to 1st post-test, with positive progression across tests in both arms](both-groups-improved-pre-to-first-posttest.md) — related

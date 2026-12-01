@@ -80,3 +80,4 @@ Theoretical analysis in the paper's framing of the problem: pretests collected a
 - The SSS evaluation used a cluster-randomized design with 4,321 fifth grade students in 235 classrooms across 60 schools, with data collected at baseline, 6 weeks, and 30 weeks — related
 - The Building Blocks condition showed sizeable early treatment effects on pretest measures collected after the school year began — a narrower finding that bears on this claim
 - For BBSSR, early treatment effects were much smaller, so controlling for late pretests changes estimates little and yields a larger precision boost — related
+- [The learning benefit of teaching arises without coaching or extra educational resources, avoiding selection and performance bias via random cross-over design](teaching-benefit-without-added-coaching.md) — related

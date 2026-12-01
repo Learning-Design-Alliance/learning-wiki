@@ -72,3 +72,8 @@ Cost-benefit analyses cited in the Pay for Success planning phase report benefit
 - [Midwest CPC participation is associated with higher school readiness and higher parent involvement than usual preschool in propensity-score matched comparison schools](midwest-cpc-school-readiness-effect-size.md) — related
 - [Boston public preschool attendance reduces high school suspensions and juvenile incarceration and improves a summary disciplinary index by 0.17σ.](boston-preschool-improves-disciplinary-outcomes.md) — related
 - [VPK participation was associated with lower kindergarten retention that did not persist, higher later school rule violations, and higher special education designation rates than controls](vpk-retention-discipline-special-education-outcomes.md) — related
+- [Adult occupational prestige is predicted by high school completion, juvenile arrest, and reading achievement spanning three hypotheses](adult-prestige-predictors-completion-arrest-reading.md) — related
+- [CPC preschool participation is associated with higher adult occupational prestige by age 24 (d = .22)](cpc-preschool-higher-adult-occupational-prestige.md) — a narrower finding that bears on this claim
+- [CPC preschool participation is associated with significantly higher rates of high school completion by age 21](cpc-preschool-higher-high-school-completion.md) — possibly the same claim (merge candidate)
+- [CPC preschool participation is associated with lower rates of depressive symptoms in adulthood (d = .20, p = .057)](cpc-preschool-lower-adult-depressive-symptoms.md) — related
+- [CPC preschool participation is associated with a lower rate of felony arrest by age 24 (d = .23)](cpc-preschool-lower-adult-felony-arrest.md) — a narrower finding that bears on this claim

@@ -48,6 +48,7 @@ Trained health workers transfer RDT skills to colleagues at their own facilities
 - [Optimizing MECC TtT delivery: skills-based experiential training, clear cascade expectations, trainer flexibility, and quality-based evaluation](mecc-ttt-optimization-recommendations.md)
 - [Adopt onsite LDHF/m-mentoring for health worker capacity building where feasible, keeping staff at service delivery points](onsite-ldhf-mentoring-capacity-building-strategy.md)
 - [Train primary school teachers to extend and multiply early-astronomy programmes](unawe-teacher-training-multiplication-strategy.md)
+- [Use existing facility-level meetings to train in-charges, who then cascade written materials and peer discussions to peers at their workplace, as a complement to formal large-group in-service education](peer-discussion-cascade-in-service-education.md)
 
 ## Examples
 -

@@ -49,6 +49,7 @@ The programme was built through five sequential phases: co-production of trainin
 - [Implement progressive and layered simulation training across career stages for paediatric surgery nurses](progressive-layered-simulation-training-career-stages.md)
 - [Combine hands-on experiential engagement with peer-led teaching to build disposal knowledge and advocacy in cascade](experiential-plus-peer-led-cascade-model.md)
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)
+- [Use existing facility-level meetings to train in-charges, who then cascade written materials and peer discussions to peers at their workplace, as a complement to formal large-group in-service education](peer-discussion-cascade-in-service-education.md)
 
 ## Examples
 -

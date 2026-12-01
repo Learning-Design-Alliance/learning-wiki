@@ -51,3 +51,4 @@ Before-and-after comparison of a sound simulation lesson for 50 junior doctors i
 - [Improvement after the sound simulation lesson was statistically significant for double gallop, mitral stenosis and pericardial friction rub but not for all pathologies](per-pathology-auscultation-gains-mixed.md) — a narrower finding that bears on this claim
 - Simulation training improves cardiac auscultation skills but shows no effect on respiratory auscultation skills — a broader claim this one bears on
 - [Median cardiac auscultation quiz scores improved from 40 pretraining to 70 posttraining in a voluntary online course](auscultation-pre-post-score-improvement.md) — related
+- [Overall auscultation skills were poor in both training groups, with the best score reaching only 28 of 40 points](poor-auscultation-skills-both-groups.md) — related

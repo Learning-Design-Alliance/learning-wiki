@@ -51,3 +51,4 @@ Latent profile analysis (model 1, equal variance, zero covariance) run on COPUS 
 - [Student COPUS profiles looked nearly the same for Tutorials, ISLE recitations, and Context-Rich Problems discussion sections, suggesting the need for a more detailed observation instrument](calep-copus-profiles-indistinguishable-need-detail.md) — related
 - [Latent Profile Analysis of classroom observations identifies four instructional profiles — Lecture, Clickers, Worksheets, and Other Groupwork — distributed differently within and across the four methods](four-latent-profiles-classroom-activities.md) — related
 - [Instruction type is not significantly related to the named active learning method (ISLE, Peer Instruction, Tutorials, or SCALE-UP)](instruction-type-not-related-to-named-method.md) — related
+- [No studies on effective instructional practices involved whole-group choral recitation](no-choral-recitation-in-effective-practices.md) — related

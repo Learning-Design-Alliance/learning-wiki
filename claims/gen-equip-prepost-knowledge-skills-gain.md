@@ -75,3 +75,4 @@ Phase 1 module-level paired t tests: all modules significant except the child wi
 - [Simulation-based training improves immediate knowledge-test scores of primary care professionals in critical patient care](simulation-training-improves-pc-knowledge-critical-care.md) — related
 - [Certainty levels for correct answers increased consistently and statistically significantly from pre- to post-tests in all five study modules](crmcq-certainty-increase-significant-all-modules.md) — related
 - [Knowledge gains (posttest minus pretest) increased from 17.0% to 20.2% after learner feedback was incorporated into curricular revision](feedback-revision-increases-knowledge-gains.md) — related
+- [Completing the CFT-based Handling Transfusion Hazards module significantly improved medical students' transfusion medicine test scores](cft-module-pretest-posttest-score-gains.md) — related

@@ -89,3 +89,4 @@ Teamwork theme from the same analysis; participants described communication as s
 - [Thematic analysis of debrief responses revealed six themes: communication, quality of care, team function and dynamics, resource allocation, preparation and response, and support](six-themes-clinical-debriefing-thematic-analysis.md) — related
 - [Teamwork and collaboration emerge as a powerful, previously unanticipated outcome of the NITARP research experience](nitarp-teamwork-powerful-motivator.md) — related
 - [Students' open-ended feedback centered on teamwork, freedom and autonomy, the link between theory and reality, time constraints, low-cost tools, and the pleasure of being in the forest](student-feedback-themes-forest-physics.md) — related
+- [Claimants identified four communication priorities for physicians: clear complete information, empathy, taking the claimant seriously, and sufficient time and preparation](claimant-four-communication-priorities.md) — related

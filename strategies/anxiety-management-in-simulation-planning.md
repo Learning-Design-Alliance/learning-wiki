@@ -52,6 +52,7 @@ The article recommends that anxiety in simulation contexts be treated as a desig
 - [Gender-sensitive pre-briefing and debriefing practices to support psychological safety in simulation-based assessment](gender-sensitive-prebriefing-debriefing-strategy.md)
 - [Briefing practices facilitators use to establish a safe simulation learning environment](simulation-briefing-safety-practices.md)
 - [Use a pre-brief that explicitly establishes psychological safety and equal voice before interprofessional peer feedback](pre-brief-psychological-safety-equal-voice.md)
+- [Introduce video-based practices early, with supportive conditions, to overcome student distress about being recorded](early-video-practices-reduce-distress.md)
 
 ## Examples
 -

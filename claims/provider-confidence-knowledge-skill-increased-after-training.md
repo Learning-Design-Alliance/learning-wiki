@@ -65,3 +65,4 @@ Post-intervention qualitative survey of providers at both hospitals; 25 of 28 sp
 - [Intervention completers' mental health knowledge scores rose from baseline to post-course on the embedded course quiz in one uncontrolled pre-post study](mhfa-elearning-improves-course-quiz-knowledge.md) — related
 - [Mental Health First Aid training increases high school teachers' mental health knowledge, with gains sustained at 6 months](mhfa-training-increases-teacher-mental-health-knowledge.md) — related
 - [Pre- and post-exercise surveys of two six-student teams gauged shifts in students' awareness of open-source science and open hardware](student-teams-osh-awareness-surveys.md) — related
+- [A prior intervention (Healthy Start Program) was associated with increased educator confidence, skills and knowledge at six months, but gains were not retained at 12 months.](healthy-start-gains-not-retained-12-months.md) — related

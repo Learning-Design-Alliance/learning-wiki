@@ -51,3 +51,4 @@ The article's framing statement: it discusses "the trade-offs associated with st
 - [In some cases, Teach For America and Teaching Fellows secondary math teachers are more effective than traditionally certified math teachers](tfa-teaching-fellows-math-teachers-sometimes-more-effective.md) — related
 - [An elementary-school RCT found no statistically significant difference between TFA and non-TFA teachers in mathematics or reading achievement](clark-2015-elementary-tfa-indeterminate.md) — related
 - [Secondary math teachers from Teach For America and the Teaching Fellows programs are as effective as teachers receiving traditional certification](tfa-teaching-fellows-math-teachers-as-effective-as-traditional-certification.md) — related
+- [The learning benefit of teaching arises without coaching or extra educational resources, avoiding selection and performance bias via random cross-over design](teaching-benefit-without-added-coaching.md) — related

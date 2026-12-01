@@ -60,9 +60,11 @@ Spelling instruction grounded in phoneme segmentation produces more durable word
 6. Distribute review of previously taught patterns across subsequent sessions [Distributed practice improves retention.](../claims/spaced-practice-improves-retention.md) [+S].
 
 ## Related Strategies
+
 - [Dictation and Encoding Practice](dictation-and-encoding-practice.md) — the most common delivery routine for phonics-based spelling
 - [Word Study / Developmental Spelling](word-study-developmental-spelling.md) — extends phonics-based spelling with pattern and meaning layers
 - [Decodable Text Reading](decodable-text-reading-practice.md) — the reading-side counterpart that recycles the same taught patterns
+- [Use guided invented spelling with developmentally appropriate feedback to support entry into reading](guided-invented-spelling-entry-to-reading-strategy.md)
 
 ## Examples
 - Guiding a child to spell *hat* by reminding them of the letters that make the sounds /h/, /a/, /t/, then having them write one letter per sound box.

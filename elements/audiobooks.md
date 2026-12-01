@@ -93,6 +93,7 @@ Listening comprehension and reading comprehension draw on shared language proces
 - [Advance Organizers](advance-organizers.md) — previewing structure before listening supports comprehension of long audio
 
 ## Examples
+
 - **[Learning Ally](https://learningally.org)** — Human-narrated audiobook library designed for students with reading barriers, with text highlighting synced to narration.
 - **[Bookshare](https://www.bookshare.org)** — Accessible ebooks with audio playback for learners with print disabilities.
 - **Audible / Libby (OverDrive)** — Consumer audiobook platforms widely used for independent reading and background knowledge building.
@@ -101,6 +102,7 @@ Listening comprehension and reading comprehension draw on shared language proces
 - [Read-Alouds](../strategies/read-alouds.md) — an instructor-mediated version that adds pausing, questioning, and discussion
 - Audiobook plus print follow-along during [Assigned Readings](../elements/assigned-readings.md) for learners who need access to complex course texts
 - Speed-adjustable audiobook listening with pause-and-summarize prompts before seminar or writing tasks
+- [Inform students with dyslexia about hidden processing-speed and verbal-retrieval costs and consider text-to-speech arrangements](../strategies/inform-dyslexia-students-hidden-costs-text-to-speech.md)
 
 ## Key Sources
 - Rogowsky, B. A., Calhoun, B. M., & Tallal, P. (2016). Does modality matter? The effects of reading, listening, and dual modality on comprehension. *Sage Open, 6*(3). [doi:10.1177/2158244016669550](https://doi.org/10.1177/2158244016669550)

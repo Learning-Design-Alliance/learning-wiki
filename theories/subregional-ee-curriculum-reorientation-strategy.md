@@ -47,6 +47,7 @@ The IEEP strategy holds that because countries of a region share characteristics
 ## Examples
 
 - [ASEAN subregional EE curriculum prototypes for primary and secondary schools and pre-/in-service teacher training](../products/asean-subregional-ee-curriculum-prototypes-for-primary-and-secondary-schools-and-pre-in-se.md)
+- [Offer web-based EBM training harmonised across countries, languages and specialties as a route to standardised postgraduate EBM competence](../strategies/harmonised-web-based-ebm-training-strategy.md)
 
 ## Key Sources
 - United Nations Educational, Scientific, and Cultural Organization, Paris (France). Environmental Education Section. (1993). Connect: UNESCO-UNEP Environmental Education Newsletter, 1993. https://eric.ed.gov/?id=ED368567

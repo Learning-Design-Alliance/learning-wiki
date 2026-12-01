@@ -52,3 +52,4 @@ Multilevel analysis of the GMADE Process and Applications posttest in the random
 - [SBI gains in proportional problem-solving are maintained 9 weeks after the intervention for students with MD-PS](sbi-pps-gains-maintained-9-weeks.md) — related
 - [SBI produces significantly more growth in proportional problem solving over time than business-as-usual instruction](sbi-greater-growth-proportional-problem-solving.md) — related
 - [SBI does not significantly improve general mathematical problem solving (GMADE) for students with mathematics difficulties, despite a non-negligible effect size](sbi-md-no-gmade-effect.md) — reports the opposite
+- [Schema-broadening instruction with algebraic equations improved second graders' word-problem skill relative to business-as-usual instruction](sbi-second-grade-word-problem-superior-vsp.md) — related

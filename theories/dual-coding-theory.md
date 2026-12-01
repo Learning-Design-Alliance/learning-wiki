@@ -13,7 +13,7 @@ generated:
 # Dual Coding Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 29 claims (26 for, 3 mixed) · 23 studies (15 causal, 5 review, 1 associational, 1 qualitative, 1 design), `q1`–`q3` · 2 of 23 report an effect size · 29 claims rest on one study
+> **Evidence** · 30 claims (27 for, 3 mixed) · 24 studies (16 causal, 5 review, 1 associational, 1 qualitative, 1 design), `q1`–`q3` · 2 of 24 report an effect size · 30 claims rest on one study
 
 ## Description
 Dual Coding Theory proposes that verbal and nonverbal information can be processed in partly distinct but connected representational systems. Learning can improve when instruction coordinates language with meaningful imagery or other visual representation.
@@ -55,6 +55,7 @@ Dual Coding Theory proposes that verbal and nonverbal information can be process
 - [Embedding relevant medication images in a dosage calculation exam significantly improves nursing students' exam performance](../claims/medication-images-improve-dosage-exam-performance.md) [+W] — attached 2026-11-04 from Weil-Lotan D et al. (2026), which proposed "Dual coding theory explains why image benefits hold across question difficulty levels".
 - [The effect of images on exam performance is moderated by academic semester, with a markedly larger benefit for early-semester students](../claims/semester-moderates-image-effect-on-performance.md) [+W]
 - [Visual causal model (dual-mode) presentations yield larger immediate knowledge gains than auditory-only presentations of GAD explanations](../claims/visual-causal-models-improve-immediate-gad-learning.md) [+W] — attached 2026-11-10 from Kim et al. (2013), which proposed "Multimodal theory and visual causal models as a framework for clinical explanation"; tests this page's relationship.
+- [Picto-textual glosses beat pictorial glosses, which beat textual glosses, with all three pairwise differences significant](../claims/picto-textual-pictorial-textual-gloss-ordering.md) [+W] — attached 2026-12-01 from Babaie Shalmani et al. (2010), which proposed "Paivio's Dual Coding Theory as the article's explanatory account for picto-textual gloss effects"; tests this page's relationship.
 
 ## Related Theories
 

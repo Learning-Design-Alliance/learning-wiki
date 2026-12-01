@@ -53,6 +53,7 @@ The article recommends that nursing educators use interactive educational videos
 - [Use start-of-class quizzes on pre-class video content as a regular part of flipped in-class sessions](start-of-class-quiz-strategy-flipped-classroom.md)
 - [Use pre-class expert demonstration videos with in-class self-directed triad practice to increase efficiency of clinical skill teaching](pre-class-video-triad-practice-strategy.md)
 - [Offer instructional videos as advance preparation for skills-lab learning stations, with students watching at home and practising hands-on at the station](at-home-video-preparation-strategy.md)
+- [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](multimedia-preclass-preparation-efficiency-strategy.md)
 
 ## Examples
 -

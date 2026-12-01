@@ -46,3 +46,4 @@ Ding Chun, Li Shengguo, Chen Baihua. (2019). Effectiveness of flipped classroom 
 
 ## Related Claims
 - [Final theoretical examination scores did not differ significantly between the FC-TCLEBL and LBC groups](fc-tclebl-no-theoretical-exam-difference.md) — related
+- [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — related

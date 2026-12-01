@@ -124,6 +124,7 @@ Pre-class video works only when paired with accountability and application: stud
 - [Use pre-session readiness materials and MCQ self-assessment to shift content acquisition out of class time](../strategies/cbcl-pre-session-readiness-strategy.md)
 - [Assign interactive video pre-class viewing to reduce in-person laboratory hours](../strategies/video-preclass-viewing-reduce-lab-hours-strategy.md)
 - [Assign empirically tested animation-based learning modules as out-of-class preparation to free class time for active learning](../strategies/assign-animation-modules-as-preclass-preparation.md)
+- [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](../strategies/multimedia-preclass-preparation-efficiency-strategy.md)
 
 ## Key Sources
 - Guo, P. J., Kim, J., & Rubin, R. (2014). How video production affects student engagement: An empirical study of MOOC videos. *Proceedings of the First ACM Conference on Learning @ Scale*, 41–50. [doi:10.1145/2556325.2566239](https://doi.org/10.1145/2556325.2566239)

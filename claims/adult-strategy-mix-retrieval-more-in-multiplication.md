@@ -53,3 +53,4 @@ Strategy-distribution ANOVAs on trial-by-trial verbal reports in the 25 dyslexia
 - [Adults with dyslexia are slower than controls on single-digit arithmetic, with a larger multiplication-minus-subtraction reaction-time difference, even after controlling digit identification speed](dyslexia-slower-single-digit-arithmetic-rt.md) — related
 - [Phonological awareness is uniquely associated with multiplication fact retrieval frequency, in both dyslexia and control groups](phonological-awareness-multiplication-fact-retrieval.md) — related
 - [Multiplication employs fact retrieval processes to a larger extent than addition and subtraction, though the regressive difference is slight](multiplication-retrieval-extent-exceeds-addition-subtraction.md) — possibly the same claim (merge candidate)
+- [Students with dyslexia show a considerable arithmetic cost, larger for divisions and multiplications than for subtractions](dyslexia-he-arithmetic-cost-operations.md) — related

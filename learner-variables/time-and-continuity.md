@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 266 claims (168 show a difference, 65 mixed, 33 no difference) · 223 studies (93 causal, 60 associational, 24 review, 16 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 41 of 223 report an effect size · 262 claims rest on one study
+> **Evidence** · 270 claims (170 show a difference, 66 mixed, 34 no difference) · 227 studies (97 causal, 60 associational, 24 review, 16 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 41 of 227 report an effect size · 266 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -356,6 +356,10 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Average summer learning rates are near zero, better described as a summer slowdown than summer learning loss](../claims/summer-learning-rates-near-zero-slowdown.md) [+M] — learners who differ on it differ in outcomes
 - [Learning rates are about twice as variable during summers as during school years, and initial achievement correlates positively with summer learning but negatively with school-year learning](../claims/summer-learning-rates-twice-as-variable.md) [~M] — learners who differ on it differ in outcomes
 - [Off-task behavior is not significantly associated with immediate learning loss at the step level](../claims/off-task-no-immediate-learning-loss.md) [-M] — learners who differ on it differ in outcomes
+- [Absenteeism correlated negatively with grades for both groups but did not explain the difference between Regents Academy and comparison students](../claims/absenteeism-grades-regents-academy.md) [~M] — learners who differ on it differ in outcomes
+- [Exam scores significantly increased from never-attending students on the 1st exam to attending students on the last exams in both teaching conditions](../claims/cl-scores-increase-with-attendance-both-groups.md) [+M] — learners who differ on it differ in outcomes
+- [Instructional multimedia and live demonstration show no significant differences in study time alone or total study time](../claims/no-study-time-difference-alone-total.md) [-M] — measured as an outcome of the instruction studied
+- [Positive Action schools showed significantly lower absenteeism than control schools at posttest and one-year post trial](../claims/pa-school-absenteeism-reduction.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

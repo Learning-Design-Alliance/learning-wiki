@@ -48,3 +48,4 @@ Cost accounting from Table 1 of the article, which itemises set-up costs (e.g. p
 ## Related Claims
 - [The ANZMSC start-up cost of $US 5,160.42 is substantially lower than the $US 437,896 capital cost reported for establishing a comparable phacoemulsification wet and dry laboratory with EyeSi.](anzmsc-cost-lower-than-comparable-labs.md) — related
 - [Offering SI costs about €385.88 per invited student (€154 when set-up costs are spread over subsequent quarters)](si-cost-per-student.md) — related
+- [Cost-benefit analysis from the participant perspective favored face-to-face delivery, with a net benefit of AUD $60.88 in the primary scenario](cba-participant-favors-f2f.md) — related

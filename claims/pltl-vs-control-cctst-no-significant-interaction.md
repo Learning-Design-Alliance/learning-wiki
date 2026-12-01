@@ -68,3 +68,4 @@ Descriptive comparison from the same quasi-experimental study: controls' mean po
 - [No CCTST sub-scale (inductive, deductive, analysis and interpretation, inference, evaluation and explanation) shows a significant pre-to-post change for peer leaders, and no sub-scale differs significantly between groups](pltl-no-subscale-cctst-change.md) — related
 - [Peer leaders' overall CCTST critical thinking scores showed no significant change from pre-test to post-test in the PLTL training and leadership-experience group](pltl-peer-leaders-no-overall-cctst-gain.md) — related
 - [Peer leaders attribute critical thinking change to interacting with others, utilizing different approaches to learning, and problem solving](peer-leaders-attributed-ct-factors-three-themes.md) — related
+- [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related

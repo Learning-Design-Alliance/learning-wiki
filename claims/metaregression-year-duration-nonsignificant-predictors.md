@@ -50,3 +50,4 @@ Random-effects metaregression of the two coded continuous moderators (Table 4). 
 - [Dosage significantly predicts intervention effects in a linear model (β = 0.03 per hour), but the dosage main effect is no longer significant after controlling for moderators](dosage-slope-nonsignificant-with-moderators.md) — reports the opposite
 - [Intervention duration in weeks and study-quality characteristics did not significantly moderate extensive reading effects](er-duration-study-characteristics-null-moderators.md) — related
 - [Multi-session game interventions show significantly larger learning benefits than single-session interventions, while total play duration shows no association with effect size](multiple-sessions-moderator-games.md) — related
+- [Publication year did not predict effect size from 1990 to 2007, indicating no discernible trend toward smaller gender differences](no-publication-year-trend-gender-difference.md) — related

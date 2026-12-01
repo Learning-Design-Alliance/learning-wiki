@@ -62,6 +62,7 @@ Micro-goals work because they convert a distant, abstract outcome into proximal 
 - [Achievable Micro-Goals](achievable_micro-goals.md) — the closely paired strategy variant focused on confidence-building through small wins
 - [Spaced practice scheduling](../claims/spaced-practice-improves-retention.md) [+M] — micro-goals distributed across days implement spacing
 - [Divide a demanding programming project into incrementally more complex chunks with small self-set goals](chunked-incremental-goals-student-programming-project.md)
+- [Help students set clear, specific, challenging, and proximal goals to grow self-efficacy](clear-specific-proximal-goals-efficacy-strategy.md)
 
 ## Examples
 - **[Duolingo](https://www.duolingo.com)** — daily XP goals and streaks decompose language acquisition into daily micro-goals with visible progress tracking.

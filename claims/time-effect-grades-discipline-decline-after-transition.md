@@ -69,3 +69,4 @@ Univariate simple-effects test for discipline referrals in the same repeated mea
 - [The comparison group showed a statistically significant decrease in reading rate from pretest to posttest](comparison-group-significant-rate-decrease.md) — related
 - [A school-based transitional support intervention produced a significant treatment effect on school attitudes among youth returning from alternative school](transitional-support-intervention-improves-school-attitudes.md) — related
 - Interest and self-concept measures decrease between pre- and post-tests regardless of intervention, making a control group essential for interpretation — a narrower finding that bears on this claim
+- [The after-school program produced no differences on conduct problems, academic performance, school attendance, or targeted intermediate behaviors and attitudes](asp-no-effects-conduct-academic-attendance.md) — related

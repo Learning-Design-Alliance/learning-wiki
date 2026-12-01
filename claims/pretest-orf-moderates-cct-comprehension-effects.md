@@ -54,3 +54,4 @@ Secondary analysis of a randomized controlled trial with 226 Grade 6–8 struggl
 - [The CCT intervention showed no statistically significant effect on posttest oral reading fluency, including within the low-fluency region of significance](cct-no-posttest-orf-effect.md) — related
 - [CCT lessons provided suggestive evidence of greater science vocabulary and content learning than LT lessons](cct-suggestive-science-vocabulary-gain.md) — related
 - [Greater clinical experience predicts higher competence and lower insecurity but does not moderate training gains](clinical-experience-predicts-competence-insecurity-not-gains.md) — related
+- [For grade 2 fluency, student score deviated from the pretest classroom mean interacted with the pretest classroom mean, with low-fluency students benefiting from high-fluency classrooms](fluency-prediction-classroom-mean-interaction.md) — related

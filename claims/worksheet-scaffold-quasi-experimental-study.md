@@ -53,3 +53,5 @@ The introduction attributes to the study by Choo and colleagues a quasi-experime
 - [Structured inquiry-based worksheets in plant morphology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](structured-inquiry-worksheets-critical-creative-thinking.md) — related
 - Use of the educational software during the experimental stage produced better worksheet grades for the experimental group, with the gap widening from Worksheet 1 to Worksheet 2 — related
 - [Worksheets have a positive effect on students' problem-solving skills, with a pooled effect size of 1.281 (very high level)](worksheets-positive-effect-problem-solving-meta-analysis.md) — related
+- [Second-year students' prior PBL experience may reduce reliance on worksheet scaffolds](prior-pbl-experience-reduces-worksheet-reliance.md) — related
+- [Worksheet scaffolds in PBL produced no significant learning benefit after correcting for initial knowledge differences](worksheet-scaffold-no-significant-learning-effect-pbl.md) — a narrower finding that bears on this claim

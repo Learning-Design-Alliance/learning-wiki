@@ -55,3 +55,4 @@ Strategy-frequency ANOVA (2 operations × 2 groups) in a matched-groups study of
 - [Adults with dyslexia are slower than controls on single-digit arithmetic, with a larger multiplication-minus-subtraction reaction-time difference, even after controlling digit identification speed](dyslexia-slower-single-digit-arithmetic-rt.md) — related
 - [Working memory demand increases with the complexity of arithmetic and math problems, including operand size and number of solution steps](working-memory-demand-increases-with-math-problem-complexity.md) — related
 - [Phonological awareness is uniquely associated with multiplication fact retrieval frequency, in both dyslexia and control groups](phonological-awareness-multiplication-fact-retrieval.md) — related
+- [Students with dyslexia show a considerable arithmetic cost, larger for divisions and multiplications than for subtractions](dyslexia-he-arithmetic-cost-operations.md) — related

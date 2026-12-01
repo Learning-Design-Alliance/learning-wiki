@@ -53,3 +53,4 @@ The article's interpretation of prior physics-education research in §3.1: Hake'
 - [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — a broader claim this one bears on
 - [FCI normalized gains at KU are strongly modulated by English language proficiency, converging on Hake's averages only at high IELTS scores](fci-gain-modulated-by-language-proficiency.md) — related
+- [Hake's average gain index classified both the ImAP treatment and traditional lecturing as medium effective for kinematics graph understanding](hake-gain-index-medium-both-treatments-kinematics.md) — related

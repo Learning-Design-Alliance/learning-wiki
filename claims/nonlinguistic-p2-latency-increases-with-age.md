@@ -48,3 +48,4 @@ In the same cross-sectional dichotic-listening ERP study, the Age-group ANOVA on
 ## Related Claims
 - [Linguistic-probe late-N1 latency decreases with age, unlike the stable early-N1 latency for nonlinguistic probes](linguistic-late-n1-latency-decreases-with-age.md) — related
 - [P1 latency for nonlinguistic auditory probes decreases with age from childhood through adulthood](nonlinguistic-p1-latency-decreases-with-age.md) — related
+- [P2 and P600 peak latencies are significantly delayed in dyslexic readers during sentence reading](dyslexia-delayed-p2-p600-latencies.md) — related

@@ -79,3 +79,4 @@ Mann–Whitney U and Kruskal–Wallis tests comparing CINS and CBI-30 scores acr
 - [Effects of LP-based personalization are robust to individual characteristics such as school satisfaction, technology experience, gender and age](personalization-effects-robust-to-individual-characteristics.md) — related
 - [The lifestyle–competency association is stronger among residents working over 8 hours per day and rotating more night shifts](lifestyle-competency-stronger-long-hours-night-shifts.md) — related
 - [No other background variables show statistically significant associations with KM competence dimensions](other-background-variables-null-associations.md) — related
+- [No significant differences in media-requirement subscale medians across gender, practice type, internet access or internet usage](no-sociodemographic-differences-media-subscale-medians.md) — related

@@ -52,6 +52,7 @@ The article's Way forward section recommends a cascading capacity-building model
 - [Strengthen digital health systems to capture waist circumference and MASLD-specific fields for automated high-risk case detection](digital-health-masld-data-capture-strategy.md)
 - [Combine hands-on experiential engagement with peer-led teaching to build disposal knowledge and advocacy in cascade](experiential-plus-peer-led-cascade-model.md)
 - [Cascade (peer) training model for affordable scale-up of RDT skills](cascade-peer-training-model-rdt-scale-up.md)
+- [Use existing facility-level meetings to train in-charges, who then cascade written materials and peer discussions to peers at their workplace, as a complement to formal large-group in-service education](peer-discussion-cascade-in-service-education.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Between-group comparisons (Fisher's ANOVA) in the RCT results: delta global GOAL
 - [Global GOALS, global OSATS, and task-specific OSATS scores rose from pre-test to post-test in three PT/CL training groups of MIS novices](three-pt-cl-mixes-improve-lche-performance-scores.md) — related
 - [The balanced 50/50 PT/CL group reported increased training interest and lower subjective task challenge than the predominantly PT or CL groups](balanced-group-higher-interest-lower-challenge.md) — related
 - [Groups 2 and 3 significantly reduced post-test LCHE performance time while the balanced group was fastest overall](pt-cl-mixes-operation-time-pattern.md) — reports the opposite
+- [Students improved knowledge and reasoning over the surgical attachment, with significant pre- to post-test gains in every group regardless of intervention](pre-post-gains-all-groups-clerkship.md) — related

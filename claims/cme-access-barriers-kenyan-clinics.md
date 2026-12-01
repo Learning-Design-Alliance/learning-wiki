@@ -49,3 +49,4 @@ Theme 5 finding from interviews with 20 Kenyan clinicians. One clinician reporte
 - [Quiz performance has a stronger, though not statistically significant, association with endline scores when daily readings or online CME courses are also accessed](quiz-performance-interacts-with-readings-courses.md) — related
 - [Accessing online CME courses and independent study behaviors show positive but statistically non-significant associations with endline test scores](cme-courses-independent-behaviors-not-significant.md) — related
 - [Poor internet connectivity and device incompatibility limited access to online courses for students in developing countries during COVID-19](poor-connectivity-blocked-online-access-developing-countries.md) — related
+- [Student use of the promoted online formative assessment tool was poor: fewer than 30% of group C and only 20% of group D accessed the material](low-usage-online-formative-tool.md) — related

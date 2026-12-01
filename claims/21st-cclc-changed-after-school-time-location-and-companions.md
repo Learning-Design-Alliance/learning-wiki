@@ -55,3 +55,4 @@ The national evaluation report of the 21st Century Community Learning Centers pr
 - [21st Century after-school programs had only limited influence on academic performance, including test scores, grades, and homework completion](21st-cclc-limited-academic-influence.md) — related
 - [No difference between treatment and control groups on homework assistance or completion in the 21st Century Community Learning Centers evaluation](cclc-no-difference-homework-assistance-completion.md) — related
 - [The New Heights program was found to be effective at improving educational outcomes for expectant and parenting students](new-heights-effective-improving-educational-outcomes.md) — related
+- [Participation in the after-school program reduced time spent with friends with no adults present during the after-school hours](asp-reduced-unsupervised-time-with-friends.md) — a narrower finding that bears on this claim

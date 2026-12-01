@@ -54,3 +54,4 @@ The GMADE Process and Applications subtest (30 multiple-choice items) measured o
 - [The intervention produced no significant group differences on distal problem-solving measures, as the authors predicted because problem solving was not directly taught](no-problem-solving-transfer-gains.md) — related
 - [SBI significantly improves seventh-grade students' general mathematical problem solving (GMADE) relative to business-as-usual instruction, contrary to prior SBI studies](sbi-improves-gmade-general-problem-solving.md) — reports the opposite
 - [SBI does not significantly improve general mathematical problem solving (GMADE) for students with mathematics difficulties, despite a non-negligible effect size](sbi-md-no-gmade-effect.md) — related
+- [SBI effects did not accrue on the ITBS Problem Solving and Data Interpretation measure](sbi-no-itbs-effect.md) — related

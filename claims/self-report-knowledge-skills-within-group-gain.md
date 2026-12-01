@@ -60,3 +60,4 @@ RCT of 227 primary health care professionals comparing a VP game intervention to
 - [Game ratings do not differ significantly between health care professionals and students and the general public, though playtime is shorter among health care respondents](no-rating-differences-hcp-versus-general-public.md) — related
 - [Within-group improvements in mental health knowledge, attitudes, and clinical competence occurred in both RESHAPE and control groups](reshape-knowledge-competence-within-group-gains.md) — related
 - [Both VP and SGT interventions produce significant growth in self-assessed competence with no between-group difference after the intervention](vp-sgt-equal-self-assessed-competence-growth.md) — related
+- [A prior intervention (Healthy Start Program) was associated with increased educator confidence, skills and knowledge at six months, but gains were not retained at 12 months.](healthy-start-gains-not-retained-12-months.md) — related

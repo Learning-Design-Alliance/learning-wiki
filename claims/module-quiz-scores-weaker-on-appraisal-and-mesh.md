@@ -53,3 +53,4 @@ Descriptive quiz results from the pilot's 39 participants; the article reports m
 - [A document review found the online EBM module covered most EBM competencies, though critical appraisal focused only on randomised controlled trials and guidelines](online-ebm-module-covers-most-ebm-competencies.md) — related
 - [Tutors found explaining difficult EBM concepts and practical skills via the online platform challenging and saw a need for more advanced technology](tutors-found-explaining-concepts-online-challenging.md) — related
 - [Searching and appraisal skills show only modest gains compared with calculation skills after the course](modest-search-appraisal-gains.md) — related
+- [Postgraduate trainees' knowledge scores rose from pre- to post-course across all five modules after a multilingual e-learning EBM course, in one uncontrolled pre-post study](e-ebm-course-knowledge-gain-all-modules.md) — related

@@ -69,3 +69,4 @@ Quasi-experimental non-equivalent control group study: 36 students per group, ex
 - [Physics teachers at the surveyed schools rely on static, non-interactive media and have not widely adopted interactive multimedia](static-media-dominance-teacher-barriers.md) — related
 - The review reports that digital stories significantly improved English listening comprehension of 6-year-old Spanish learners versus no multimedia lessons — related
 - A cited quasi-experimental study found no visible listening-comprehension difference for multimedia use, though experimental students were more motivated — reports the opposite
+- [Multimedia-assisted teaching produces no statistically significant difference in college English test scores compared with traditional classroom teaching](multimedia-no-score-advantage-college-english.md) — related

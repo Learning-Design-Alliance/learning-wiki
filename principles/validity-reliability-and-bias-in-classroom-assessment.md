@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 520 claims (280 for, 212 mixed, 28 against) · 392 studies (123 associational, 101 design, 69 causal, 49 review, 31 theoretical, 13 quant-synthesis, 6 qualitative), `q1`–`q3` · 39 of 392 report an effect size · 510 claims rest on one study
+> **Evidence** · 521 claims (280 for, 212 mixed, 29 against) · 393 studies (123 associational, 101 design, 69 causal, 49 review, 31 theoretical, 14 quant-synthesis, 6 qualitative), `q1`–`q3` · 39 of 393 report an effect size · 511 claims rest on one study
 
 ## Conditional relationship
 
@@ -364,6 +364,7 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [In a retest G study of hands-on science tasks, the person x task x occasion variance component (1.16) exceeds the person x task component (.063), showing task- and occasion-sampling variability are confounded](../claims/task-occasion-confound-larger-than-task-sampling.md) [+W] — attached 2026-11-26 from Richard J. Shavelson et al. (1999), which proposed "Address task-sampling error in performance assessment by substantially increasing the number of tasks rather than stratifying them"; tests this page's relationship.
 - [Stratifying tasks into science-content strata only slightly reduces relative task-sampling variability and increases the number of tasks needed for .80 reliability (27 to 38)](../claims/stratification-does-not-solve-task-sampling.md) [+W] — attached 2026-11-26 from Richard J. Shavelson et al. (1999), which proposed "Address task-sampling error in performance assessment by substantially increasing the number of tasks rather than stratifying them"; tests this page's relationship.
 - [Examinee effort decreases consistently across all 65 countries during the PISA 2009 reading assessment, with items later in the test effectively harder by about 0.17 SD on average](../claims/effort-decreases-across-pisa-countries.md) [+W] — attached 2026-11-29 from Debeer et al. (2014), which proposed "Model and control examinee effort in low-stakes assessments because declining effort threatens score validity"; tests this page's relationship.
+- [Simulations show IQ's small effect size yields little practical gain in predicting which struggling readers respond to intervention](../claims/iq-practical-predictive-gain-simulation.md) [-W] — attached 2026-12-01 from Stuebing et al. (2009), which proposed "Do not use routine IQ testing to classify learning disabilities or predict intervention response"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

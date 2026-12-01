@@ -53,3 +53,4 @@ The introduction attributes to the fourth study by Chng, Yew, and Schmidt a micr
 - [Students' recalled concepts increased sharply after self-directed learning and only marginally after the reporting phase](concept-recall-increases-across-pbl-phases.md) — related
 - [A special-issue study applied repeated measurement over three semesters to examine how stable tutor congruence variables are across time and context](tutor-variable-stability-three-semester-study.md) — related
 - [A special-issue study used a quasi-experimental approach to compare the effects of worksheet scaffolds on student learning and academic achievement in PBL](worksheet-scaffold-quasi-experimental-study.md) — related
+- [Scaffolds such as worksheets may not play a significant role in enhancing learning within the social constructivist PBL framework](worksheets-may-not-enhance-learning-social-constructivist-pbl.md) — related

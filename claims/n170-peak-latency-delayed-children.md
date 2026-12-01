@@ -47,3 +47,4 @@ Peak latency analysis of the ERP letter reversal task (12 adults, 12 children), 
 - [Linguistic-probe late-N1 latency decreases with age, unlike the stable early-N1 latency for nonlinguistic probes](linguistic-late-n1-latency-decreases-with-age.md) — related
 - [Adults, but not children, show a differential N170 response to typical versus reversed letters](n170-reversal-effect-adults-not-children.md) — related
 - [Adults, but not children, show a P1 ERP amplitude difference between reversed and typical letters during early visual processing](p1-erp-reversal-effect-adults-not-children.md) — related
+- [P2 and P600 peak latencies are significantly delayed in dyslexic readers during sentence reading](dyslexia-delayed-p2-p600-latencies.md) — related

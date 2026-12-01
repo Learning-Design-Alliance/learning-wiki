@@ -87,3 +87,4 @@ Same SIMS and interview data: the article reports apprenticeship students "gaine
 - [No significant change in mathematics attitudes for either group except a significant decline in enjoyment for the control group](mobile-math-no-attitude-change-control-enjoyment-decline.md) — related
 - Qualitative data indicated the Razalas' Method of grouping developed self-confidence, encouraged effective communication and facilitated exchange of ideas toward a common goal — related
 - [Preservice teachers in inquiry-based courses became significantly less anxious about science, the largest change observed](hos-inquiry-decreases-science-anxiety.md) — related
+- [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related

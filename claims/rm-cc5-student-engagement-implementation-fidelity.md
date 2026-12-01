@@ -59,3 +59,4 @@ Exploratory RQ4 descriptive analysis of RM-CC5 system use metrics for 881 of 940
 - [Odyssey® Math usage varied across classrooms in the DiLeo (2007) trial, partly because of differential access to technology](odyssey-math-usage-varied-with-technology-access.md) — related
 - [Students in treatment schools used the Core5 digital component for an average of 78.4 minutes per week, with usage varying by grade](core5-digital-component-usage-patterns.md) — related
 - [Most intervention teachers implemented CMP2 at levels consistent with publisher recommendations on class time and units completed](cmp2-implementation-fidelity.md) — related
+- [Materials Fidelity showed a positive but non-significant association with achievement in treatment classrooms, while classroom-level software usage was unrelated and individual skill mastery was strongly related to posttest scores](fidelity-and-software-usage-achievement-relationships.md) — related

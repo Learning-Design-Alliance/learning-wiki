@@ -64,6 +64,7 @@ The strategy works through [Social Learning Theory](../theories/social-learning-
 - [Cooperative Learning](cooperative-learning.md) — the group context in which role-model pairings most often live
 - [Mentoring](mentoring.md) — a longer-term, cross-age variant with an adult or older-student model
 - [Structure collaborative tasks intentionally to build social connections, not just content mastery, if cohesiveness is a goal](intentionally-structured-collaboration-for-cohesiveness.md)
+- [Use peer modeling with competent, similar, credible, and enthusiastic models to build self-efficacy](peer-modeling-efficacy-strategy.md)
 
 ## Examples
 - **Cooperative learning with role assignment (Johnson & Johnson's approach)** — heterogeneous teams are deliberately composed so that students with weaker collaboration skills work alongside skilled peers on shared tasks with group rewards contingent on every member's learning; see the [Cooperative Learning](../patterns/collaborative-learning.md) pattern.

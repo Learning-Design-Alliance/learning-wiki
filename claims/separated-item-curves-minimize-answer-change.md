@@ -47,3 +47,4 @@ Analytical/numerical comparison of three-item tests A, B and C (Fig. 5): overlap
 ## Related Claims
 - [In a test-retest situation with no learning, nearly 18% of FCI answers change at a true score of 50% because item characteristic curves overlap](fci-answer-change-test-retest.md) — related
 - [All 30 FCI items fit the three-parameter item response model acceptably, with chi-square goodness-of-fit statistics below 1](fci-irt-goodness-of-fit-chi-square.md) — related
+- [Students instructed about the benefits of answer changing change significantly more answers than uninstructed students](instruction-increases-answer-changing.md) — related

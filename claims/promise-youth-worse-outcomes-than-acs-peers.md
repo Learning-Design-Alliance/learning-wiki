@@ -54,3 +54,4 @@ The report benchmarks PROMISE youth outcomes against ACS youth and reports that 
 - Common gaps in the SSI Youth Solutions proposal papers concern effects on employment outcomes, costs, and implementation challenges — related
 - [The PROMISE interim report estimated impacts across seven outcome domains for youth and families](promise-interim-impact-outcome-domains.md) — related
 - [Many SSI youth received transition services without PROMISE, but there was substantial room for PROMISE to improve service use](promise-ssi-youth-transition-services-baseline-room-for-improvement.md) — related
+- [Students with disabilities (predominantly learning disabilities) in the treatment condition consistently outscored students with learning disabilities in the comparison condition](treatment-advantage-for-students-with-disabilities.md) — related
