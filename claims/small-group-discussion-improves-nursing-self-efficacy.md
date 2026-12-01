@@ -48,3 +48,4 @@ Within the quasi-experimental three-group study, the group discussion arm (n = 2
 - [Role-playing improves nursing students' clinical self-efficacy, producing a 55.7% improvement (p < 0.001, d = 1.55)](role-playing-improves-nursing-clinical-self-efficacy.md) — related
 - [Traditional lecture-based teaching produced only a negligible, non-significant 0.8% increase in nursing students' self-efficacy](traditional-lecture-negligible-self-efficacy-change.md) — related
 - [Post hoc pairwise comparisons show role-playing outperformed both group discussion and traditional teaching, and group discussion outperformed traditional teaching on post-intervention self-efficacy](posthoc-role-playing-outperforms-discussion-and-lecture.md) — related
+- [The pattern of positive-or-null associations held across research designs, with 50% of associations positive in the 29 experimental or quasi-experimental studies](association-pattern-consistent-across-research-designs.md) — related

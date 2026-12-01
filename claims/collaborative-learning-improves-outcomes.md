@@ -166,3 +166,5 @@ This meta-analysis covered 39 classroom (not laboratory) studies from 1980 onwar
 - [The authors attribute the competition group's advantage to stimulated motivation, peer guidance, and task-reporting debriefing rather than to additional equipment or instructor time](competition-mechanism-peer-evaluation-mechanism-account.md) — related
 - [Active engagement is linked to better outcomes in undergraduate STEM classrooms and to improved K-12 teacher practice in professional development](active-engagement-linked-to-learning-outcomes.md) — related
 - [Cooperative learning improves outcomes over competition and individualistic effort only when five basic elements are implemented](cooperative-learning-five-elements-qist.md) — related
+- [Inquiry-oriented elementary science programs emphasizing professional development without science kits improve achievement (weighted ES=+0.36 in 10 studies)](inquiry-pd-without-kits-positive-effect.md) — related
+- [Meta-analytic evidence cited by the article shows cooperative goal structures outperform competitive ones in most offline task scenarios](sit-meta-analysis-cooperation-outperforms-competition-offline.md) — related

@@ -53,3 +53,4 @@ Observation-based fidelity assessment of 15 sessions; the article reports activi
 - Implementation fidelity and global instructional quality were high across the intervention's instructional components — reports the opposite
 - [Stakeholders perceived the museum-delivered Healthy Living program as feasible, with all 56 planned sessions implemented](hl-program-feasible-museum.md) — related
 - [Students engage in activity for only about 40% of PE lesson time, and few after-school program observations meet physical activity targets](low-activity-levels-pe-and-asp-sessions.md) — related
+- [Implementation fidelity of the programme was high, with a global fidelity index of 98% across one third of sessions observed](program-fidelity-index-98-percent.md) — related

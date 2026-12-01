@@ -90,3 +90,4 @@ Meta-regression within the 17 active-control RCTs. The review reports that "age 
 - [Attitude effects of innovative teaching decrease with student grade level](attitude-effects-decrease-with-grade-level.md) — related
 - [Large-scale RCTs show school mindfulness training does not benefit overall well-being or social-emotional functioning and can harm those most at risk](mindfulness-rcts-no-benefit-possible-harm.md) — related
 - [In the MIND model group, younger learners (18–24) achieved significantly higher learning outcomes than older age groups](mind-younger-learners-higher-outcomes-age.md) — reports the opposite
+- [Mindfulness-based SEL effects on preschool mental health are larger for boys, older children, and children with low baseline mental health](mindfulness-sel-heterogeneous-mental-health-effects.md) — related

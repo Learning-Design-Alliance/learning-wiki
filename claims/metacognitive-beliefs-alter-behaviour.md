@@ -50,3 +50,4 @@ The review reports two experimental literatures: Vohs & Schooler's manipulation 
 - [Academic procrastination and learned helplessness positively predict cheating tendency, while academic self-efficacy negatively predicts it among university students](psychological-antecedents-predict-cheating-tendency.md) — related
 - [Attributing outcomes to Allah's will among some PSMTs functioned as probabilistic reasoning, not mere personalist belief](allahs-will-as-probabilistic-reasoning.md) — related
 - Conspicuous talent does not reliably succeed on its own; success requires physical energy and willpower that gifted individuals often lack — related
+- [Inducing negative beliefs about errors reduces action-related responses, persistence, and metacognitive control (Study 1)](negative-error-beliefs-reduce-adaptive-responses.md) — related

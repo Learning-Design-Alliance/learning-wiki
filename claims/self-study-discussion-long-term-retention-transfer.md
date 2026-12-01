@@ -94,3 +94,4 @@ Within-condition change from immediate to delayed retention. A parallel pattern 
 - [The posttest advantage of differentiated algebra teaching persists four weeks later](tiered-differentiated-teaching-algebra-persistency-advantage.md) — related
 - [Retention and transfer knowledge decreased significantly between the immediate posttest and the test one week later across conditions and groups](retention-transfer-decrease-over-one-week.md) — related
 - [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related
+- [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectable decay](adaptive-training-knowledge-advantage-persists-six-weeks.md) — related

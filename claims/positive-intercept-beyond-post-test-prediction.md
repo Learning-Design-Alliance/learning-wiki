@@ -49,3 +49,4 @@ Meta-regression intercept term across 86 RCTs. The article reports "a small posi
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - [Publication-bias assessments substantially reduce the intercept prediction, often indicating no positive transfer when the identified moderators are absent](publication-bias-reduces-intercept-no-transfer-without-moderators.md) — related
+- [Positive long-term impacts arise for a preschool intervention that improves adolescent behavioral outcomes but not test scores, suggesting test score fadeout may mask persistent effects on skill formation.](preschool-fadeout-masks-persistent-skill-effects.md) — a narrower finding that bears on this claim

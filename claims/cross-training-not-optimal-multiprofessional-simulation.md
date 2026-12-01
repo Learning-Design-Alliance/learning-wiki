@@ -47,3 +47,4 @@ Authors' interpretation from the focus groups with multiprofessional obstetric e
 ## Related Claims
 - [Both ISS and OSS participants reported improved interprofessional communication, collaboration and teamwork skills and new understanding of other team members' roles](iss-oss-improve-teamwork-and-role-understanding.md) — related
 - [Participants regard post-simulation debriefing, role allocation, and interprofessional knowledge-sharing as critical to learning CRM skills](fgd-debriefing-role-allocation-knowledge-sharing-crm.md) — related
+- [Experiential and instrumental gamification outcomes are not necessarily consistent, and hybrid coopetition optimizes both](hybrid-coopetition-optimizes-dual-outcomes.md) — related

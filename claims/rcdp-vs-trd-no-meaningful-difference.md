@@ -52,3 +52,4 @@ Quasi-randomized comparative study of 164 interprofessional learners in 28 in-si
 - [NTS training for emergency department professionals is associated with consistent pre- to post-training improvements in knowledge, teamwork attitudes, and self-confidence (low to moderate certainty).](nts-training-improves-ed-learning-outcomes.md) — a broader claim this one bears on
 - [Post-workshop improvements in CRM team performance do not differ significantly across the three interprofessional teams](no-significant-team-variation-post-crm-workshop.md) — related
 - [Neither imposed structure nor lack of structure made interprofessional collaboration a salient debriefing topic despite it being an explicit learning objective](debriefing-patterns-block-interprofessional-reflection.md) — related
+- [Neither error-belief inductions nor post-error prompts affected knowledge post-test performance](no-knowledge-gains-from-error-manipulations.md) — related

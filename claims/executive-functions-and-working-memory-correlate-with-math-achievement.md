@@ -73,3 +73,6 @@ The authors relate this to the load of mathematical problem solving, which requi
 - [Academic achievement was positively correlated with all three executive function domains in both boys and girls](executive-function-categories-higher-academic-grades.md) — related
 - [Montessori and traditional schoolchildren show no global executive-function differences except working memory, which favors Montessori](montessori-ef-only-working-memory-difference.md) — related
 - [Age effects on executive function–achievement relations are unclear or absent](executive-function-age-effect-unclear.md) — a narrower finding that bears on this claim
+- [Executive functions show a moderate positive correlation with academic performance in primary education (r = 0.365)](ef-academic-performance-correlation-primary.md) — related
+- [Developmental trends for inhibitory-control and shifting relations with academics vary by academic skill, while EF–math relations show few developmental changes](ef-component-developmental-trends-vary-by-academic-skill.md) — related
+- [Working memory is consistently moderately associated with reading, math, and oral language across elementary-school development](wm-consistently-moderately-associated-with-reading-math-language.md) — related

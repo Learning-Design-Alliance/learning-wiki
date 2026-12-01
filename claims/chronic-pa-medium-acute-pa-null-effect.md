@@ -58,3 +58,4 @@ Meta-analytic synthesis within the umbrella review (Section 3.3.2), citing de Gr
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related
 - [Physical activity directly and positively predicts adolescents' academic achievement (β = 0.241, 68.86% of total effect)](pa-direct-positive-predicts-aa-chinese-adolescents.md) — related
 - [Physical activity, self-concept, physical-mental health, and academic achievement are all significantly positively intercorrelated (N = 458)](pa-sc-pmh-aa-positive-correlations.md) — related
+- [Chronic physical activity interventions have a significant small-to-medium pooled positive effect on cognitive function in children and adolescents (ES=0.46), with high heterogeneity](chronic-pa-interventions-positive-cognition-youth-pooled-es.md) — related

@@ -80,6 +80,7 @@ Bias in educational AI is well documented: automated systems can encode racial d
 - [Validate EDM models across demographic subpopulations of students](validate-edm-models-across-demographic-subpopulations.md)
 - [Run regular bias checks comparing model and human scoring across demographic groups when deploying automated assessment](regular-demographic-bias-checks-automated-assessment.md)
 - [Monitor equity: provision access for all students, audit outputs for bias, and study heterogeneous impacts](monitor-equity-genai.md)
+- [Responsible-AI design choices: subgroup calibration checks, teacher override dashboard, and no live generative AI in student-facing feedback](responsible-ai-design-choices-aimas8.md)
 
 ## Examples
 - **Gender Shades (Buolamwini & Gebru, 2018)** — the canonical demonstration that commercial facial analysis systems showed far higher error rates for darker-skinned women than lighter-skinned men; it established subgroup testing as standard practice and is directly relevant to face-based proctoring and identity tools in edtech.

@@ -53,3 +53,5 @@ Three-step hierarchical regression on self-reported GPA from 227 adolescents; th
 - [Strategic EI and its branches correlate positively with adolescents' GPA, with EU at r = 0.20 and EM at r = 0.17](strategic-ei-gpa-correlations-adolescents.md) — related
 - [Strategic EI both partially mediates the effects of VI and openness on GPA and independently predicts GPA](strategic-ei-mediation-and-direct-effects-gpa.md) — related
 - [Emotion regulation variables predict academic outcomes (GPA and academic honors) beyond Big Five personality traits and gender in high school students](era-predicts-academic-outcomes-beyond-big-five.md) — related
+- [EI explains additional variance in academic performance after controlling for intelligence and Big Five personality](ei-incremental-validity-over-intelligence-personality.md) — a broader claim this one bears on
+- [Understanding and management branches of ability EI add the most incremental variance](understanding-management-branches-strongest-incremental.md) — a narrower finding that bears on this claim

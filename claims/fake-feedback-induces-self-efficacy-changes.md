@@ -52,3 +52,4 @@ Manipulation check within the same 118-participant experiment: independent-sampl
 - [Mixed-design ANOVAs reveal significant group-by-time interactions on visual discrimination sensitivity in both tasks](se-group-time-interaction-vds.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Low-achieving children receiving improvement-based relative performance feedback report higher perceived stress and higher liking of competition, with suggestive evidence for higher self-efficacy](rpf-low-achievers-stress-competition-self-efficacy.md) — related
+- [Inducing negative beliefs about errors reduces action-related responses, persistence, and metacognitive control (Study 1)](negative-error-beliefs-reduce-adaptive-responses.md) — related

@@ -120,3 +120,4 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [A 10-week service learning project with older adult mentors increases medical and nursing students' overall knowledge of aging more than self-directed online learning, with the advantage persisting 1 month later](service-learning-increases-knowledge-of-aging.md) — related
 - [A 3-week IMID core course significantly increased mid-level practitioners' clinical competence, and improvement persisted through 24 weeks of boost courses and distance learning](imid-core-course-increased-clinical-competence.md) — related
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related
+- [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectable decay](adaptive-training-knowledge-advantage-persists-six-weeks.md) — related

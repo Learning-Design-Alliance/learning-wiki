@@ -52,3 +52,4 @@ Model 5 results for 8th grade in the longitudinal FDA analysis: after adding the
 - [In latent-variable SEM models, intelligence — not working memory — is the significant direct predictor of academic outcomes in both childhood and early adulthood](sem-iq-only-significant-predictor.md) — reports the opposite
 - [Domain-general abilities are more important than domain-specific knowledge for mathematics learning in early grades, but the two are equally important in later grades](domain-general-dominates-early-equal-later.md) — related
 - [The overall magnitude of domain-general effects on subsequent mathematics achievement remains constant across grades 2 to 8](domain-general-effects-stable-across-grades.md) — related
+- [Executive functions and intelligence quotient show similar predictive capacity for primary-school performance](ef-and-iq-similar-predictive-capacity.md) — related

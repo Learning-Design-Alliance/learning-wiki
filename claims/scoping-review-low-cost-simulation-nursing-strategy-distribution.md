@@ -49,3 +49,4 @@ The review's synthesis of the 39 included studies reports the frequency of each 
 - Low-cost simulation studies in nursing span multiple continents, with 89.7% conducted on a single continent and North America the most common location — related
 - [Low-cost simulation studies in nursing most frequently target specific clinical competencies (79.5%), with obstetric and neonatal emergency management the single largest group](scoping-review-low-cost-simulation-competency-coverage.md) — related
 - [LMIC SBE most commonly uses low-technology modalities, chiefly mannequins, scenario-based simulation, and synthetic part-task trainers](lmic-sbe-low-technology-modalities-prevalent.md) — related
+- [Live presentation is the most common delivery method for CBL, followed by computer or web-based and mixed modalities](cbl-delivery-methods-frequencies.md) — related

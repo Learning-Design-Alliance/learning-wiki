@@ -59,3 +59,4 @@ Narrative review synthesis of computer-based training studies; the review report
 - [Isolated EF interventions show robust near-term EF gains but poor transfer, including to early mathematics](isolated-ef-interventions-poor-transfer.md) — a narrower finding that bears on this claim
 - [Digitalised task training shows highly inconsistent evidence, appearing particularly suited to improving working memory](digitalised-task-training-inconsistent-wm.md) — related
 - [Working memory training produces a robust near-transfer effect on other memory tasks regardless of control-group type](wm-training-near-transfer-memory-tasks.md) — related
+- [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — a broader claim this one bears on

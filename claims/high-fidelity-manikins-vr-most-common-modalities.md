@@ -60,3 +60,4 @@ The review's synthesis of Table 3 modality data across the 30 included studies. 
 - [VR in radiography focuses on image acquisition with little support for building patient relationships, which hybrid simulation may address](vr-limits-non-technical-skills-hybrid-simulation.md) — related
 - [Interactive Patient Scenarios are the most frequent educational form of virtual patients (37%), followed by High Fidelity Software Simulations (19%) and Virtual Standardized Patients (16%)](interactive-patient-scenarios-predominant-37-percent.md) — related
 - [Rarely labeled virtual patient classes: Human Standardized Patients (4%), Case Presentations (3%), and High Fidelity Manikins (1%)](rare-vp-classes-human-standardized-patients-case-presentations-manikins.md) — related
+- [Live presentation is the most common delivery method for CBL, followed by computer or web-based and mixed modalities](cbl-delivery-methods-frequencies.md) — related

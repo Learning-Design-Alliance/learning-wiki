@@ -57,3 +57,4 @@ Secondary regression analysis of dosage, with mean total instruction of 17.3 hou
 - An on-treatment analysis found no significant effect of intervention dosage on reading outcomes — related
 - [No relationship was found between treatment dosage variables and students' response to the NS1 intervention](nsl1-no-dose-response-relationship.md) — related
 - [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — related
+- [No moderator variable (intervention type, group size, grade level, implementer, or hours of intervention) significantly explained variance in Tier 2 intervention effects, though statistical power was limited](tier2-moderator-analyses-null-findings.md) — related

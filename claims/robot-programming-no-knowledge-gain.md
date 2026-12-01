@@ -50,3 +50,4 @@ Control-group study over a three-and-a-half-month semester with an experimental 
 - [Students using real programmable robots enjoyed learning more and found the material less difficult than control students](robot-learning-enjoyment-difficulty.md) — related
 - [Programming self-concept developed significantly in the robot group while remaining stable in the control group](robot-programming-self-concept-gain.md) — related
 - Working with LEGO Mindstorms robots was highly engaging and motivating for students, but produced stress, insecurity about theoretical knowledge, and logistical frustration — related
+- [Neither error-belief inductions nor post-error prompts affected knowledge post-test performance](no-knowledge-gains-from-error-manipulations.md) — a narrower finding that bears on this claim

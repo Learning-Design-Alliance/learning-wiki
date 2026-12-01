@@ -51,3 +51,5 @@ In the same case-control study, the between-group difference in the non-symbolic
 - [The authors hypothesize DD children's first deficit is dysfunction in building the exact representation of symbolic numbers, with reduced ANS acuity as a consequence rather than a cause](dd-first-deficit-exact-representation-ans-secondary.md) — related
 - [No univariate activation-level differences between adults with dyscalculia and controls during symbolic or non-symbolic number processing](dyscalculia-no-univariate-activation-differences.md) — related
 - [Infants possess two core numerical systems—approximate magnitude representation and precise tracking of small sets—that underpin later mathematical competencies](core-numerical-systems-underpin-math.md) — related
+- [Non-symbolic comparison deficits in dyscalculia are inconclusive, with significant differences only in studies of older children](dd-nonsymbolic-deficit-older-children-only.md) — related
+- [Children with developmental dyscalculia show very consistent deficits in symbolic number comparison, most robustly in global response times](dd-symbolic-comparison-deficit-consistent.md) — related

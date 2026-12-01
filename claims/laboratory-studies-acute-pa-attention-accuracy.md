@@ -58,3 +58,4 @@ Review's synthesis of the six laboratory studies (treadmill or ergometer bouts a
 - [School-setting studies show no overall significant difference between active and classroom lessons, but subgroup effects emerge](school-setting-acute-pa-attention-subgroups.md) — related
 - [Null Flanker effects under ecologically realistic exercise constrain claims of broad, generalized enhancement of executive control](null-flanker-effects-constrain-generalized-enhancement.md) — reports the opposite
 - [Age, setting, design, number of conditions, activity type, duration, intensity and test timing showed no significant moderation of acute physical activity effects on academic outcomes](no-significant-moderators-other-than-behavior-change-techniques.md) — related
+- [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — possibly the same claim (merge candidate)

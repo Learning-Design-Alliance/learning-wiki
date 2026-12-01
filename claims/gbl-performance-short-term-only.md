@@ -52,3 +52,4 @@ Performance was assessed by blinded structured observation with the WHOBARS chec
 - [The experiential learning program improves patient health engagement at the immediate posttest, but the difference is no longer significant 3 months later](elt-ehealth-program-patient-engagement-mixed.md) — related
 - [Serious-game simulation and traditional teaching produce no significant immediate difference in script concordance test scores for detecting patient deterioration in nursing students](sg-vs-tt-no-immediate-sct-difference.md) — related
 - [Patient safety knowledge improved equally after the serious game and the e-module compared with a no-extra-education control group](game-and-e-module-equal-knowledge-gains-patient-safety.md) — related
+- [Effects of serious gaming on skills compared with traditional learning are inconsistent across studies](serious-gaming-skills-inconsistent-traditional.md) — related

@@ -62,6 +62,7 @@ Self-knowledge measures work because they feed the monitoring loop of self-regul
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — inventories surface prior knowledge that can then be activated in instruction
 - [Integrate evaluation into the learning process with learners participating in creating and understanding standards](integrate-evaluation-into-learning-process-participation.md)
 - [Interview the student one-on-one about strengths, interests, and growth areas before writing the IEP](student-interview-strengths-interests-growth-areas.md)
+- [Teach students to use the information at hand to select next best steps rather than focusing only on self-assessment accuracy](teach-task-selection-strategy.md)
 
 ## Examples
 - **Reading interest inventories** (e.g., the Burke Reading Interview) administered at the start of the year to match students with self-selected texts.

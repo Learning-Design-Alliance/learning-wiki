@@ -57,3 +57,4 @@ Experiment 2 transfer testing on untrained cognitive control tasks (delayed-reco
 - [Simultaneous performance of tracking and discrimination tasks produces large multitasking costs at baseline](multitasking-cost-large-baseline-2017.md) — related
 - [Multitasking training benefits do not transfer to untrained action control tasks (PRP, Stroop, AB, single response selection, Go-Nogo, Flanker)](no-transfer-action-control-tasks.md) — reports the opposite
 - [Working memory training in older adults improved trained tasks and transferred to non-trained working memory measures](working-memory-training-transfers-untrained-tasks.md) — related
+- [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — reports the opposite

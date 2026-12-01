@@ -79,3 +79,4 @@ Same randomized trial, comprehension domain: GORT-3 Comprehension (effect size 0
 - [A struggling fifth-grade reader with ADHD gained one full grade level in reading over six weeks of iPad-mediated tutoring](ipad-tutoring-one-grade-level-growth-six-weeks-adhd-case.md) — related
 - [Reading Partners tutoring significantly improves reading comprehension for grade 2-4 struggling readers, with a total effect size of +0.10](reading-partners-tutoring-comprehension-effect.md) — related
 - [Word-reading interventions yield significant positive effects on adolescent literacy outcomes overall (g = 0.30)](word-reading-interventions-significant-adolescent-literacy-g030.md) — related
+- [Tutoring interventions yield a statistically significant pooled effect of 0.37 SD on preK-12 learning outcomes across 96 RCT studies](tutoring-pooled-effect-0-37-sd.md) — a broader claim this one bears on

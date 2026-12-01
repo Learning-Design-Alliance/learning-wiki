@@ -50,3 +50,4 @@ Preregistered random-effects meta-analysis with robust variance estimation of 64
 - [Test anxiety correlates negatively with math achievement at a pooled r = −.23, weaker than math anxiety's correlation](test-anxiety-negative-correlation-math-achievement.md) — related
 - [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](math-anxiety-degrades-performance.md) — a broader claim this one bears on
 - [Math anxiety correlates negatively with math achievement, grades, enjoyment, motivation, and amount of math taken](math-anxiety-negative-correlations-achievement.md) — a broader claim this one bears on
+- [Math anxiety correlates negatively with math performance across studies published 2000-2018](meta-analytic-negative-math-anxiety-performance-link.md) — related

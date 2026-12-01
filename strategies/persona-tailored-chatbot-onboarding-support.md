@@ -56,6 +56,7 @@ The article recommends that institutions use persona profiles as the basis for d
 - [Differentiate AI-integration support by learner profile rather than applying a uniform approach](profile-differentiated-ai-integration-strategies.md)
 - [Tailor university ChatGPT adoption policies to local context, including student age and academic performance](tailor-chatgpt-policies-age-gpa-context.md)
 - [Design differentiated professional development resources targeting prioritized personas rather than one-size-fits-all materials](persona-targeted-pd-design-strategy.md)
+- [Tailor feedback resources: full feedback devices for healthcare professionals, simpler tools and instructional design for lay persons](tailor-cpr-feedback-to-trainee-population.md)
 
 ## Examples
 -

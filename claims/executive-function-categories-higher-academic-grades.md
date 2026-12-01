@@ -56,3 +56,4 @@ Partial correlation analysis by gender, controlling for age and mother education
 - [Inhibition/interference, working memory and processing speed correlate with adolescent academic achievement, while cognitive flexibility and social skills do not](ef-domains-associated-adolescent-academic-achievement.md) — reports the opposite
 - [Executive functions and working memory correlate moderately to strongly with mathematics achievement (r = .28 to .40), from preschool through elementary school](executive-functions-and-working-memory-correlate-with-math-achievement.md) — related
 - [Inhibition and cognitive flexibility partially mediated the association between CRF and academic achievement in language and mathematics](inhibition-cognitive-flexibility-partially-mediate-crf-achievement.md) — related
+- [Executive functions show a moderate positive correlation with academic performance in primary education (r = 0.365)](ef-academic-performance-correlation-primary.md) — related

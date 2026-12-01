@@ -70,3 +70,5 @@ Gray-Lobe, G., Pathak, P. A., & Walters, C. R. (2021). The Long-Term Effects of 
 - [Boston public preschool attendance increases on-time college enrollment by 8.3 percentage points, an 18% increase relative to the 46% baseline rate.](boston-preschool-increases-on-time-college-enrollment.md) — related
 - [Boston public preschool attendance has no statistically detectable impact on MCAS achievement test scores in grades 3 through 10.](boston-preschool-no-mcas-impact.md) — related
 - [Boston public preschool attendance reduces high school suspensions and juvenile incarceration and improves a summary disciplinary index by 0.17σ.](boston-preschool-improves-disciplinary-outcomes.md) — related
+- [Boston public preschool enrollment increases high school graduation by 6.0 percentage points and SAT test taking by 8.5 percentage points.](boston-preschool-boosts-graduation-and-sat-taking.md) — related
+- [Boston public preschool enrollment has no detectable effect on state achievement test scores (MCAS) in grades 3–10.](boston-preschool-no-mcas-effect.md) — related

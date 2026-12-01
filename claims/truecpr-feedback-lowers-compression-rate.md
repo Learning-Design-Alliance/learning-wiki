@@ -57,3 +57,4 @@ Same randomized cross-over simulation study (65 trainee doctors, 2-min compressi
 - [No statistically significant difference between simulation and standard training groups in compression rate or chest recoil](no-difference-compression-rate-recoil.md) — related
 - [In an intention-to-treat analysis, lowering the bed and pre-positioning a step stool did not significantly increase mean chest compression depth compared to control](bed-lowering-step-stool-intervention-null-compression-depth.md) — related
 - [Paramedic trainees with adequate chest compression rate have higher baseline SDNN than those with inadequate rate; compression depth shows no significant difference](baseline-sdnn-adequate-compression-rate.md) — related
+- [CPR feedback devices during training lower mean compression rate immediately after training (SMD −0.29)](feedback-devices-lower-mean-compression-rate-acquisition.md) — a broader claim this one bears on

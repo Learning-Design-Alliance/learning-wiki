@@ -55,3 +55,4 @@ A multi-dimensional evaluation system assessed three-dimensional teaching object
 - [The modified BOPPPS model showed no significant post-course difference in basic theoretical knowledge (P = 0.263) but a statistically significant greater score improvement (P = 0.049)](modified-boppps-theoretical-knowledge-null-postcourse-gain.md) — related
 - [Nurses report very high satisfaction with the BOPPPS-plus-simulation training course, with objectives and assessment criteria rated lowest](high-satisfaction-boppps-simulation-training.md) — related
 - [Blended GC-plus-traditional teaching produced non-inferior learning satisfaction and academic achievement compared with traditional teaching, with no significant between-group differences in progress](blended-gc-non-inferior-outcomes.md) — related
+- [Student satisfaction with teaching effectiveness is 89% in BOPPPS groups](boppps-89-percent-teaching-satisfaction.md) — related

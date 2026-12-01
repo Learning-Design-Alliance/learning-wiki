@@ -54,3 +54,4 @@ Subgroup analysis of five RCTs (n=224) of gamified simulation-based learning in 
 - [E‐learning produces a pooled normalized knowledge gain of 26.8% in undergraduate ENT education, classified as low gain](elearning-ent-pooled-normalized-gain-26-8.md) — related
 - [Most included studies reported a positive effect of game-thinking on academic achievement](majority-studies-report-positive-effect.md) — related
 - GSIL produced significant positive effects on knowledge acquisition across all achievement bands, largest for low achievers — a narrower finding that bears on this claim
+- [Greater question spacing in a gamified spaced-education game (four questions every 4 days) yields higher posttest scores than two questions every 2 days](spaced-education-question-spacing-improves-knowledge.md) — related

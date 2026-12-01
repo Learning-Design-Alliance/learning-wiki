@@ -56,3 +56,4 @@ Three-month follow-up analysis of limited available T3 data (n = 27, 7% of basel
 - [Most individual ABCDE skills are maintained at follow-up, while seven skills decline significantly from post-course but stay above pre-course levels](most-abcde-skills-maintained-seven-decline.md) — related
 - [At 12-month follow-up, professional rescuers' knowledge scores rose from 69% at initial pretest to 77% at follow-up pretest (p = 0.023), while volunteers' scores remained unchanged at 69% (p = 0.106), in one uncontrolled pre-post study.](one-year-retention-professionals-partial-volunteers-none.md) — related
 - [Knowledge gains from the IVR mLearning course persisted 10 months after training without further reinforcement](knowledge-gains-persisted-10-months-ivr-mlearning.md) — related
+- [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectable decay](adaptive-training-knowledge-advantage-persists-six-weeks.md) — related

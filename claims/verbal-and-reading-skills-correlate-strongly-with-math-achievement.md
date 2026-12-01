@@ -55,3 +55,4 @@ The authors offer several explanations, untested here: common causes such as int
 - [Children with developmental language disorder and strong verbal reasoning could partly compensate delays in mathematics at the individual level, though group-level analyses revealed no protective effects (reported by the editors, citing Kleemans et al.)](verbal-reasoning-compensates-math-dld-individual-level.md) — related
 - High verbal comprehension, general reasoning, and spatial orientation characterize superior film learners — related
 - [Math and verbal achievements correlate strongly (r = .67) while math and verbal self-concepts are near zero (r = .10)](ie-model-achievement-self-concept-correlation-contrast.md) — related
+- [Spatial, mathematical, fluid-reasoning, and verbal skills intercorrelate moderately, with pooled coefficients from r = .277 to r = .418](pooled-correlations-four-cognitive-variables.md) — related

@@ -133,3 +133,4 @@ Open questions for future evidence entries include the durability of effects aft
 - [Explicit teaching of literary heuristics improves novices' literary analytic skills](explicit-literary-heuristics-improve-novice-analysis.md) — related
 - [Students' cognitive capability is a weak and inconsistent predictor of writing gains from SRSD instruction](cognitive-ability-weak-inconsistent-predictor-srsd-gains.md) — related
 - [Tier 1 SRSD instruction delivered by general education teachers improves genre elements and quality of story and opinion essay writing for students with and without behavioral challenges](srsd-tier1-improves-writing-elements-quality.md) — a narrower finding that bears on this claim
+- [Student perceptions of self-assessment are more positive when it is formative, with higher-education students finding it useful for revision, responsibility, and self-regulation](student-perceptions-formative-self-assessment.md) — related

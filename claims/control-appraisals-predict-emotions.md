@@ -51,3 +51,4 @@ Full MSEM models with classroom conditions and appraisals as latent predictors a
 - [Within persons, state mastery goals positively predict enjoyment and negatively predict boredom and anger in the classroom](state-mastery-goals-predict-enjoyment-boredom-anger-within-persons.md) — related
 - [Prior teaching experience relates to lower anxiety and higher control appraisals, while coaching by a trained cooperating teacher relates to higher anxiety](prior-experience-lower-anxiety-coaching-higher-anxiety.md) — related
 - [Student teachers experience enjoyment as the predominant emotion during practicum lessons, with intense anxiety in about 14% of lessons](student-teachers-enjoyment-predominant-anxiety-14-percent.md) — related
+- [Perceived control and value are antecedents of enjoyment and anxiety in technology-based learning, with enjoyment positively and anxiety negatively related to both appraisals](tble-enjoyment-anxiety-control-value-appraisals.md) — related

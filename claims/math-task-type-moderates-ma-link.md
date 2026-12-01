@@ -51,3 +51,6 @@ Moderation analysis (Table 2: χ2 = 36.42, p < .001) of math type across 78 appl
 ## Related Claims
 - [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](math-anxiety-degrades-performance.md) — a broader claim this one bears on
 - [Age group significantly but weakly moderates the math anxiety–performance link (children r = −.31 vs adults r = −.25)](age-group-moderates-ma-link.md) — related
+- [The negative math anxiety-performance link is strongest in senior high school samples and weakest in elementary samples](grade-level-moderates-math-anxiety-performance.md) — related
+- [No effect of the choice of math anxiety scale on the math anxiety-performance link](ma-scale-choice-no-moderation-effect.md) — related
+- [The math anxiety-performance link is stronger when performance tests assess problem solving than calculation, and with custom than standardized tests](math-performance-measurement-moderates-anxiety-link.md) — related

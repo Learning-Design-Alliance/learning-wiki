@@ -50,3 +50,4 @@ The review's narrative synthesis across the 81 included studies identifies three
 ## Related Claims
 - [The effectiveness of gamification in medical education is context-dependent, with design choices such as competition versus collaboration and personalization moderating outcomes](gamification-effectiveness-context-dependent.md) — possibly the same claim (merge candidate)
 - [Educational level, methodological quality, and competitiveness of design do not significantly moderate gamification's effect on mathematics motivation](gamification-mathematics-moderators-nonsignificant.md) — reports the opposite
+- [Effects of gamification depend greatly on the context in which it is implemented and on the qualities of the users](gamification-effects-context-and-user-dependent.md) — a broader claim this one bears on

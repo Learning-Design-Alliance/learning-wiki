@@ -95,3 +95,7 @@ Random effects meta-analysis of 33 RCTs including 3,666 children and adolescents
 - [Two small pilot RCTs measuring resilience with validated scales reported significant improvement](pilot-rcts-significant-resilience-gains.md) — related
 - [Culture-based activities reduce student anxiety and stress](culture-activities-reduce-anxiety.md) — a narrower finding that bears on this claim
 - [Per-protocol completion of the Youth COMPASS program produces a small but statistically significant decrease in overall stress relative to control](youth-compass-per-protocol-stress-decrease.md) — a narrower finding that bears on this claim
+- [Cognitively engaging PA in the form of yoga combined with meditation showed a moderate effect (g=0.54) versus no treatment in two studies](cognitively-engaging-yoga-pa-large-effects.md) — related
+- [Mindfulness meditation training shows no significant pooled effect on cognitive flexibility (g = 0.09)](mindfulness-cognitive-flexibility-null-effect.md) — a narrower finding that bears on this claim
+- [Mindfulness meditation training shows a small-to-medium pooled effect on executive control in adult RCTs (g = 0.34)](mindfulness-executive-control-pooled-effect.md) — related
+- [Across the 16 reviewed RCTs, 15 of 32 assessed executive control outcomes showed significant effects favoring mindfulness training](mindfulness-rcts-outcome-count-15-of-32.md) — related

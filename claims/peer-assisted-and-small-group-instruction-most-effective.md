@@ -70,3 +70,4 @@ Subgroup analysis of short-term effects across instructional methods in the revi
 - [PALS showed no statistically significant effects on near-transfer and far-transfer reading fluency for first graders](pals-fluency-no-significant-effects-first-grade.md) — related
 - [In adjusted meta-regressions, peer-assisted and small-group instruction outperform computer-assisted instruction, coaching, incentives, and progress monitoring](peer-small-group-outperform-other-methods.md) — related
 - [Teachers and students report generally favorable impressions of PALS, with least favorability toward team-based structure components](pals-favorable-teacher-student-impressions.md) — related
+- [Fluency interventions show mixed results, with adult-paired reading conditions yielding moderate to large effects and peer-paired conditions very low effects](fluency-interventions-mixed-results-adult-pairing.md) — related

@@ -63,6 +63,7 @@ The review recommends that deployment of agentic AI in education be governed by 
 - [Safeguard LLM feedback for students by stripping identity information, limiting interaction rounds, and forcing validated JSON output](llm-feedback-safety-safeguards-strategy.md)
 - [Balanced approach between innovation and responsibility for equitable LLM deployment in education](balanced-innovation-responsibility-llm-deployment.md)
 - [Safeguards for equitable and unbiased educational GAI deployment: access subsidies, bias testing, and diverse training datasets](gai-education-equity-bias-safeguards.md)
+- [Teach AI ethics through real-life case studies covering bias, privacy, consent, transparency, and automation bias](ai-ethics-case-based-curriculum-topics.md)
 
 ## Examples
 -

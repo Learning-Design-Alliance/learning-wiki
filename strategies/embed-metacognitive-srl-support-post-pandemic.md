@@ -46,6 +46,7 @@ The article's implications section recommends a fundamental shift in educational
 - [Embed metacognition-based applications across faculties of education during pre-service teacher training](embed-metacognition-applications-faculties-education.md)
 - [Mandate math word problems in the curriculum together with self-regulating and metacognitive strategy instruction](mandatory-word-problems-with-metacognitive-strategies.md)
 - [Embed SRL-promoting activities in post-secondary teacher education lessons](embed-srl-activities-teacher-education.md)
+- [Design balanced IVR learning environments that incorporate SRL elements, explicit metacognitive instruction, and adaptive scaffolds](balanced-ivr-srl-design-strategy.md)
 
 ## Examples
 -

@@ -86,6 +86,7 @@ Turn-and-talk works because verbalizing forces retrieval and elaboration: learne
 - Cold Calling — pairs with Turn and Talk to hold pairs accountable after the discussion
 - [Think-Pair-Share three-phase cooperative discussion strategy](think-pair-share-three-phase-strategy.md)
 - [Enlarge lab groups and add structured communication tasks to foster peer communication](enlarged-group-work-communication-tasks.md)
+- [Implement Think-Pair-Share with small pairs, sufficient time per stage, and communicative speaking prompts relevant to students' contexts](tps-implementation-small-pairs-time-prompts.md)
 
 ## Related Elements
 - [Collaboration](../elements/collaboration.md) — turn-and-talk is the smallest unit of collaborative learning

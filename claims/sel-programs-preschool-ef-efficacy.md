@@ -53,3 +53,4 @@ Synthesis of eight teacher-led SEL studies (average sample 296.13, the largest o
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — a broader claim this one bears on
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — a broader claim this one bears on
 - [Curricular interventions including Tools of the Mind and Promoting Alternative Thinking Strategies can improve preschoolers' EF skills](curricular-interventions-improve-preschool-ef.md) — a narrower finding that bears on this claim
+- [The mindfulness-based SEL program showed no significant effect on preschoolers' positive self-management, positive relationships with teachers and peers, emotional processing, or executive functioning in the whole sample](mindfulness-sel-null-self-management-relationships-tasks.md) — related

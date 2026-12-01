@@ -56,3 +56,4 @@ Review reports Buisine and Martin's (2007) comparison of two modes of speech-ges
 - [Observing gestures embedded in instruction aids learning, especially when gestures convey a different strategy than speech](observing-gestures-in-instruction-aids-learning.md) — reports the opposite
 - [Typical gestures are rated as more semantically related to accompanying speech than atypical gestures](typical-gestures-rated-more-semantically-related.md) — related
 - [Culturally familiar emblematic gestures improve L2 speech perception and social evaluations, whereas unfamiliar emblems reduce them](culturally-familiar-emblems-aid-l2-perception.md) — related
+- [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — related

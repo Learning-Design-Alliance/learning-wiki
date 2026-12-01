@@ -49,3 +49,4 @@ Dependent-sample t-tests on ten five-point Likert items from 193 students and th
 - [Empathy and communication interventions show short-term gains but evidence on persistence over time is inconsistent](soft-skills-intervention-gains-not-sustained.md) — related
 - [Supervisors tend to underrate high-performing students and overrate lower-performing students at end-of-term assessment](supervisors-underrate-high-performers-overrate-low-performers.md) — related
 - [Undergraduate research interns rate some of their research skills more positively than their faculty mentors do](interns-overrate-some-research-skills-versus-mentors.md) — a narrower finding that bears on this claim
+- [Summative self-assessment tends to be inconsistent with external judgments, while consistency improves with experience, guidelines, feedback, and standards](self-assessment-consistency-summative-and-supports.md) — related

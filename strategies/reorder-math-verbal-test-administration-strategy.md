@@ -43,6 +43,7 @@ The article presents the order in which math and verbal tests are administered a
 ## Related Strategies
 
 - [Frame reading assessment as a game to reduce stereotype threat for boys](frame-reading-test-as-game-reduce-threat.md)
+- [Relieve math anxiety by eliminating stereotype threat for girls and increasing material difficulty step by step in senior high school](math-anxiety-mitigation-strategies-secondary.md)
 
 ## Examples
 -

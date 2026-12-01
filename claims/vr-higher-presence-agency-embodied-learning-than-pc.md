@@ -55,3 +55,4 @@ In the 2x2 between-subjects experiment, 177 high school students learned a pipet
 - [Undergraduates' content-learning scores rose from pre-test to post-test after UW Virtual Brain lessons on both VR and PC devices, in single-group pre-post studies](uw-virtual-brain-learning-gains-both-devices.md) — related
 - [Embodied VR laboratory modules improved pre- to post-test scores on all three test questions in an engineering student trial](embodied-vle-pre-post-score-gains.md) — related
 - [Avatar choice and immersion level shape embodiment, agency, and physiological arousal in Envisioning Corals](avatar-embodiment-envisioning-corals.md) — related
+- [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — related

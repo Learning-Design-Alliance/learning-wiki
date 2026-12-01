@@ -128,6 +128,7 @@ This pattern is scoped to a short routine embedded in a larger lesson. It is not
 - Ethics or humanities prompts that move from individual stance to pair reasoning before broader discussion.
 - Quick checks in technical or professional training before the instructor debriefs the concept.
 - [Three-part class meeting: compact exposition, think-pair-share analysis, paired whole-problem solving](../designs/three-part-cp-class-meeting.md)
+- [Implement Think-Pair-Share with small pairs, sufficient time per stage, and communicative speaking prompts relevant to students' contexts](../strategies/tps-implementation-small-pairs-time-prompts.md)
 
 ## Key Sources
 - Lyman, F. (1981). The responsive classroom discussion: The inclusion of all students. In A. Anderson (Ed.), *Mainstreaming digest* (pp. 109-113). University of Maryland.

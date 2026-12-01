@@ -75,3 +75,4 @@ QNTS null result for the DCCS measure of cognitive flexibility, tested at 63 mon
 - [The set of executive-function and intelligence predictors of academic achievement differs across Grades 2, 4, and 6, with EF contributions appearing cumulative as students get older](ef-predictors-of-achievement-differ-across-grades.md) — related
 - [Cognitive flexibility uniquely predicts mathematics achievement in Grades 4 and 6, with a larger effect in Grade 6 than in Grade 4](cognitive-flexibility-unique-predictor-math-grades-4-6.md) — reports the opposite
 - [Neuropsychological double dissociations and fractionation evidence contradict interpreting g as a within-individual general cognitive ability](neuropsychological-dissociation-against-general-ability.md) — related
+- [Fluid reasoning and verbal skills partially mediate the spatial–mathematical relation, but a direct relation remains](fluid-verbal-partially-mediate-spatial-math.md) — related

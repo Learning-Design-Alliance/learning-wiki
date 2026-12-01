@@ -49,3 +49,4 @@ The review reports this finding, citing Schiefele, Krapp, and Winteler (1992); t
 - [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](math-anxiety-degrades-performance.md) — related
 - [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — related
 - [Individual interest is a stable positive predictor of academic achievement, while seductive details harm recall and transfer](individual-interest-predicts-achievement.md) — possibly the same claim (merge candidate)
+- [Enjoyment of learning shows a moderate positive meta-analytic correlation with academic performance (ρ = .27)](enjoyment-positive-correlation-academic-performance-meta-analysis.md) — related

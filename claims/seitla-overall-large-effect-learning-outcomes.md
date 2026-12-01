@@ -54,3 +54,4 @@ Random-effects meta-analysis of 33 experimental and quasi-experimental studies o
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — related
 - The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156). — related
 - [Hartzler's meta-analysis of 30 studies provides evidence that integrated instruction enhances student achievement](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — related
+- [Technological approaches integrating video and computer resources with teaching and cooperative learning show positive outcomes (ES=+0.42 in 6 studies)](technology-approaches-positive-outcomes.md) — related

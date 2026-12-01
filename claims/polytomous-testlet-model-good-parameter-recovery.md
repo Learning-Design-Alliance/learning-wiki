@@ -52,3 +52,4 @@ Simulation study mimicking the real test structure (3 passages, 14 items each, l
 - The GPE model's parameters are recoverable via Bayesian estimation in simulation — possibly the same claim (merge candidate)
 - [Simulated-data study shows difficulty and skill are estimated from few data, while discrimination and variance require far more (at least 30 solvers; 50 problems and 150 students)](simulation-data-requirements-parameter-estimation.md) — related
 - [Linear regression trained on simulated student data recovers the injected weight parameters linking five activity inputs to exam performance](regression-recovers-injected-weights-simulated-student-data.md) — a narrower finding that bears on this claim
+- [Using the structural model g(θ) fully identifies item difficulty parameters, but nontrivial thermodynamic limits require scaling the interaction strength as a decreasing function of n](g-theta-identification-and-scaling.md) — related

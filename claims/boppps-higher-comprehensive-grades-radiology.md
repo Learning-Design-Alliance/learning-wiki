@@ -49,3 +49,4 @@ Retrospective comparative cohort study of 418 undergraduates (205 BOPPPS, 213 LB
 - [PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)](pbl-comprehensive-question-scores-smd-053.md) — related
 - [The ARCS + BOPPPS blended learning model significantly improves practical skills, innovative ability, and overall comprehensive competency but not theoretical knowledge](arcs-boppps-blended-model-improves-competencies-not-theoretical-knowledge.md) — related
 - [Blended learning students achieved higher final statistics scores than on-site students, with a medium effect size (d = 0.43)](blended-higher-final-statistics-score.md) — related
+- [BOPPPS teaching significantly improves comprehensive ability scores compared with LBL (SMD 1.22)](boppps-improves-comprehensive-ability-scores-vs-lbl.md) — related

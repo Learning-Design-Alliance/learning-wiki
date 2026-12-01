@@ -56,3 +56,4 @@ Latent variable growth modeling across pretest, posttest, and 4-month follow-up,
 - [The intervention yields only a small, non-significant effect on phonemic decoding fluency](small-nonsignificant-phonemic-decoding-fluency-effect.md) — related
 - [An 8-month Grade 2-3 explicit reading intervention yields statistically significant word-recognition advantages over comparison peers more than a decade later](long-term-word-recognition-advantage-decade-after-remediation.md) — related
 - [The intervention produced no significant effects on word reading, fluency, or broader reading comprehension measures](tier2-intervention-no-effects-word-reading-fluency-comprehension.md) — reports the opposite
+- [Comprehension and phonemic awareness interventions maintain effects best at follow-up and transfer to nontargeted skills, whereas fluency interventions show poor transfer to reading comprehension](comprehension-interventions-maintain-and-transfer-best.md) — related

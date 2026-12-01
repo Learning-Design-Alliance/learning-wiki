@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 250 claims (160 show a difference, 54 mixed, 36 no difference) · 183 studies (65 causal, 44 associational, 32 review, 15 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 37 of 183 report an effect size · 242 claims rest on one study
+> **Evidence** · 251 claims (161 show a difference, 54 mixed, 36 no difference) · 184 studies (65 causal, 44 associational, 33 review, 15 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 37 of 184 report an effect size · 243 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -297,6 +297,7 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Media multitasking shows small-to-moderate negative effects on attention, with stronger impairments when tasks are unrelated, complex, or span different sensory channels](../claims/media-multitasking-small-moderate-attention-impairments.md) [~M] — measured as an outcome of the instruction studied
 - [Dividing attention during encoding impairs subsequent long-term memory compared with full attention](../claims/divided-attention-impairs-subsequent-memory.md) [+W] — learners who differ on it differ in outcomes
 - [Gamification groups showed no significant differences from control on engagement, visual attention, affective states, proportion of neutral emotion, or intrinsic motivation](../claims/gamification-null-effects-engagement-attention-emotion-motivation.md) [-W] — measured as an outcome of the instruction studied
+- [Acute physical exercise improves cognitive control of attention in preadolescent children](../claims/acute-exercise-improves-attention-children.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

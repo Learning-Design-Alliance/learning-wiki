@@ -108,6 +108,7 @@ Stereotype threat is the situation in which a negative cultural stereotype about
 ## Examples
 
 - [Frame reading assessment as a game to reduce stereotype threat for boys](../strategies/frame-reading-test-as-game-reduce-threat.md)
+- [Relieve math anxiety by eliminating stereotype threat for girls and increasing material difficulty step by step in senior high school](../strategies/math-anxiety-mitigation-strategies-secondary.md)
 
 ## Key Sources
 - Digital Promise. *Learner Variability Navigator*: Stereotype Threat (Adult Learner, Building Literacy 4-6, Building Literacy 7-12, Building Literacy PK-3, Building Math 3-6, Building Math 7-10, Building Math PK-2, Portrait of a Learner 4-8, Portrait of a Learner 9-12, Portrait of a Learner PK-3). [lvp.digitalpromiseglobal.org](https://lvp.digitalpromiseglobal.org/content-area/adult-learner/factors/stereotype-threat-adult-learner/summary). Licensed CC BY-NC 4.0.

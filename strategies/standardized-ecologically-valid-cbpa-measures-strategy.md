@@ -48,6 +48,8 @@ The review's future-directions section recommends that "future research should u
 - [Future physical activity intervention studies should report activity intensity and include physical fitness measures as objective indicators](report-pa-intensity-and-fitness-measures-in-interventions.md)
 - [Partner with existing teacher-led active classrooms and evaluate them empirically to build high-school evidence](partner-existing-active-classrooms-empirical-evaluation.md)
 - [Future PA–stress–AP studies should use validated measurement tools and sample during truly stressful periods](strategy-validated-measures-stress-period-sampling.md)
+- [Design PA-cognition trials with longer treatment periods, reliable measurement, and detailed reporting of intervention content and fidelity](pa-cognition-trial-design-recommendations.md)
+- [Design future PA-performance research with adequate control groups and sample size, valid and reliable measurement instruments, compliance measurement, and appropriate data analysis](pa-research-recommendations-design.md)
 
 ## Examples
 -

@@ -75,3 +75,5 @@ The review reports this mobile-learning study (Davies et al., MoMed mixed-method
 - [Feedback-based pedagogy significantly improves knowledge mastery in nanomedicine education compared to traditional didactic instruction](feedback-pedagogy-improves-nanomedicine-knowledge-mastery.md) — related
 - [A randomised trial of an online self-management support package (Sassen et al.) found no significant effect on behaviour or intention, with poor uptake](sassen-rct-no-significant-effect-online-sms.md) — related
 - [Game-based learning produced descriptively higher knowledge gain than video-based learning, with no statistically significant difference (t=2.02, p=0.07)](gbl-knowledge-gain-higher-not-significant.md) — related
+- [Online eLearning produces significantly higher knowledge gains than traditional learning in a minority of trials, with most trials showing no significant difference](online-elearning-knowledge-gains-mixed.md) — related
+- [Online eLearning yields significantly greater skill acquisition than traditional learning in 6 of 15 studies, with mixed direction across trials](online-elearning-skill-acquisition-mixed.md) — related

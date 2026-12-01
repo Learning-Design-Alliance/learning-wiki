@@ -52,3 +52,5 @@ Fixed-effects meta-analysis of four randomized controlled trials measuring learn
 - [VR instruction improves nursing students' theoretical knowledge more than traditional teaching methods (SMD = 0.97)](vr-improves-nursing-theoretical-knowledge.md) — related
 - [Students report greater satisfaction with VR-based anatomy learning than with conventional or 2D methods](vr-anatomy-satisfaction-advantage.md) — possibly the same claim (merge candidate)
 - [Integrated model raises satisfaction, clinical thinking, practical skill self-ratings and engagement, with no difference in resource utilization](microskills-cptm-questionnaire-engagement.md) — related
+- [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — related
+- [VR education shows no overall difference in participants' satisfaction compared with controls, with high heterogeneity and one study favouring VR](vr-satisfaction-no-difference-heterogeneous.md) — reports the opposite

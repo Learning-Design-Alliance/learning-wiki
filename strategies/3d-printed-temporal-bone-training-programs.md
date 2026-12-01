@@ -55,6 +55,7 @@ The authors recommend integrating 3D-printed temporal bone models into surgical 
 - [Add real‐time AR anatomical overlay to single‐session drilling practice on 3D‐printed temporal bone models for novices](real-time-ar-overlay-during-3d-printed-drilling-practice.md)
 - [Use patient-specific 3D-printed phantoms to educate junior surgeons and preoperative patients and for preoperative rehearsal planning](patient-specific-phantom-education-strategy.md)
 - [Use patient-specific CT-derived cardiac models for preoperative simulation, training, and patient education](patient-specific-ct-models-preoperative-simulation-education.md)
+- [For novice mastoidectomy curricula, prioritize instructional designs other than anatomical variation, such as timely progression to 3D-printed models combined with VR training](novice-curriculum-prioritize-non-av-designs-3d-printed-models.md)
 
 ## Examples
 -

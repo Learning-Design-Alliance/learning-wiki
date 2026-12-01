@@ -53,3 +53,4 @@ Results of measurements in the control group (CG) and experimental group (EG) re
 - [The Smartboard-taught experimental group showed a significant within-group increase in motivation from pre- to post-treatment](smartboard-group-within-group-motivation-gain.md) — related
 - [Engagement and interest scores rose markedly in the scenario-based group after training](engagement-rose-scenario-group.md) — related
 - [Students' self-assessed vaccination knowledge shifted significantly after the seminar, from 46% to 5% rating it poor/insufficient and 54% to 95% rating it sufficient or higher](self-assessed-vaccination-knowledge-rose-after-seminar.md) — related
+- [After the programme, the share of students at the Initial achievement level fell from 95.3% to 1.6% and 65.6% reached the Achieved level](achievement-level-shift-initial-to-achieved.md) — related

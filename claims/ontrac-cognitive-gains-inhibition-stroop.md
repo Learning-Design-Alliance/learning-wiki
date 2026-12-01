@@ -56,3 +56,4 @@ Baseline and post-intervention computerized cognitive testing in 11 ONTRAC compl
 - [No far-transfer effects of task-switching training on interference control, response inhibition, working memory, or intelligence](no-far-transfer-executive-functions.md) — related
 - [ONTRAC was feasible to deploy in Indian homes, with 52% completion, and control games were rated more enjoyable and easier to initiate](ontrac-home-deployment-feasibility.md) — related
 - [ONTRAC completers' ADHD symptom ratings normalized to the healthy-children range at follow-up](ontrac-symptom-normalization-healthy-children.md) — related
+- [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — reports the opposite

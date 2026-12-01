@@ -45,7 +45,8 @@ Because the BOPPPS-based blended teaching model and traditional lecture-based te
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](../claims/blended-boppps-higher-total-scores.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Four implementation recommendations for applying BOPPPS in Chinese medical education](boppps-implementation-recommendations-chinese-medical-education.md)
 
 ## Examples
 -

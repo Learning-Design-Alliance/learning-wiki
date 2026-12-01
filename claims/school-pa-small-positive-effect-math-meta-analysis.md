@@ -55,3 +55,4 @@ Meta-analysis of 11 randomised controlled trials using Cohen's d with a random e
 - [Performance in mathematics tests significantly improved after school-based physical activity interventions compared with control groups](pa-interventions-improve-math-performance.md) — related
 - [Physical activity interventions show beneficial effects on academic outcomes in pediatric populations](physical-activity-interventions-benefit-academic-outcomes.md) — a broader claim this one bears on
 - [High-duration structured PA is associated with higher mathematical self-concept than low-duration structured PA, with no difference between low-duration participants and non-participants](high-duration-structured-pa-higher-math-self-concept.md) — related
+- [Physical activity interventions show beneficial effects on mathematics performance in six of seven (86%) outcomes across all five high-quality studies assessing mathematics](pa-strong-evidence-maths-performance.md) — related

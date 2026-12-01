@@ -49,3 +49,4 @@ Subgroup analysis splitting the 26 studies into 13 studies of 1–10 weeks and 1
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — related
 - [ITS effect sizes decrease as intervention duration increases](its-effects-decrease-longer-duration.md) — related
 - [Monitoring tool effects were larger in shorter interventions, contrary to the duration hypothesis](monitoring-effects-larger-shorter-interventions.md) — related
+- [Shorter interventions (15 hours or less) show significantly larger mean effects than interventions of 26 hours or more](shorter-interventions-larger-effects.md) — related

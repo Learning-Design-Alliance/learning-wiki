@@ -49,3 +49,4 @@ Principal component analysis with oblique rotation of seven Time 1 task Z-scores
 - [Inhibitory and attentional control deficit at age 5 is the strongest neuropsychological predictor of ADHD symptoms concurrently and one year later](inhibitory-attentional-control-strongest-adhd-predictor.md) — related
 - [Delay aversion is only marginally associated with hyperactivity/impulsivity and does not predict inattention in preschoolers](delay-aversion-marginal-hi-only.md) — related
 - [Time perception and working memory deficits predict word reading and numeration across time, more strongly than other neuropsychological constructs](time-perception-working-memory-predict-academics.md) — related
+- [The dissociation between working memory gains and absent ADHD symptom reduction suggests strengthening working memory is neither necessary nor sufficient for symptom reduction](wm-symptom-dissociation-mechanism-accounts.md) — related

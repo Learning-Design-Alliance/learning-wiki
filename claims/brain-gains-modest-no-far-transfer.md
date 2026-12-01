@@ -68,3 +68,4 @@ The review's synthesis of brain-game studies, including Gates et al.'s review of
 - [Transfer of trained skills historically failed, occurring only under specific conditions and seldom spontaneously](transfer-seldom-occurs-spontaneously.md) — a broader claim this one bears on
 - [Automatization is item-based: learning is specific to trained stimuli and transfers poorly to different stimuli](automatization-item-based-poor-transfer.md) — related
 - [Older learners transferred the learned free throw to a modified task condition, contradicting claims that acquisition and transfer processes age differently](older-adults-transfer-learned-motor-skill.md) — reports the opposite
+- [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — related

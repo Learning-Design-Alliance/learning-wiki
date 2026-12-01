@@ -57,3 +57,4 @@ Narrative synthesis in the Discussion of session lengths across the included stu
 - [Reported video durations ranged from 0.08 to 30 minutes with no consistently applied threshold, and indexed descriptions most often foregrounded intended users, educational uses, learning content and interactivity](duration-no-stable-threshold.md) — related
 - [Six minutes of familiarization suffice for newborns to form a lasting representation of a presented word](six-minute-familiarization-lasting-word-representation.md) — related
 - [Moderator effects are mixed, with intervention quality appearing more crucial than length](intervention-quality-more-crucial-than-length.md) — reports the opposite
+- [I-VR interventions were typically short and isolated: 72% single exposure, durations of 6–30 minutes averaging 13 minutes](ivr-short-single-exposure-interventions.md) — related

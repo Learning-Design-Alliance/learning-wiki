@@ -52,3 +52,4 @@ Within-group comparisons on the simulated gastropexy task (a continuous suturing
 - [VR-trained group scored higher than the box-trained group only on VR intracorporeal suturing post-training](vr-group-higher-only-vr-intracorporeal-suturing.md) — related
 - [Box trainer training produced pronounced improvements across all performance domains, particularly in precision and error reduction](box-trainer-error-reduction-gains.md) — related
 - [Basic surgical task performance was higher at exit than entry after free, unstructured virtual reality training on simulators, in one uncontrolled pre-post study, with proficiency-based progression not evaluated](free-vrst-training-improves-tasks-without-structured-protocol.md) — reports the opposite
+- [Neither error-belief inductions nor post-error prompts affected knowledge post-test performance](no-knowledge-gains-from-error-manipulations.md) — a narrower finding that bears on this claim

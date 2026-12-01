@@ -47,3 +47,4 @@ Exploratory meta-regression moderator analyses on the k=11 studies (sex as propo
 ## Related Claims
 - [The PSU–achievement relationship is not significantly moderated by sex, region, age, year of publication, study quality, achievement indicator, PSU assessment format, or publication status](psu-achievement-link-robust-to-methodological-demographic-moderators.md) — related
 - [Nationality and publication status moderate mastery-based goal–performance correlations; age and sex do not](nationality-publication-moderate-mastery-goals.md) — related
+- [Neither gender nor grade level significantly moderates the association between spatial and mathematical skills](no-gender-grade-moderation-spatial-math.md) — related

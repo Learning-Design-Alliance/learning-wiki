@@ -51,3 +51,4 @@ Between-groups experiment: 60 intermediate learners selected from 140 via QPT, r
 - [Lexical bundles instruction significantly improved Iranian EFL learners' paragraph writing production fluency from pretest to posttest](lexical-bundles-instruction-improved-writing-fluency-pre-post.md) — related
 - [Drama-based instruction with modern English drama texts increased EFL students' speaking fluency scores compared with a control group](drama-texts-increase-speaking-fluency.md) — related
 - [AI-mediated active learning advantages in EFL writing emerge after roughly 6-8 weeks of partnership development](cognitive-partnership-6-8-week-maturation.md) — related
+- [Experimental-group gain in speaking performance was markedly higher than the control-group gain, with fluency showing the most substantial improvement](tps-gain-score-fluency-most-improved.md) — related

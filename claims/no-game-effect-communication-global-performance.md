@@ -48,3 +48,4 @@ Pretraining scenario assessment in the quasi-experimental study, using a validat
 - [The pretraining skills advantage from serious-game preparation disappears after the 2-week classroom training](game-preparation-advantage-disappears-after-training.md) — related
 - [Adding a serious game to manual-based preparation improves residents' clinical emergency care competencies before classroom training (Glass's d = 0.62)](serious-game-preparation-higher-clinical-competency.md) — reports the opposite
 - [Game-based preparation reduces variability in residents' clinical competency levels before classroom training](game-preparation-reduced-competency-variability.md) — related
+- [No differences between adaptive and nonadaptive conditions in transfer test performance or game engagement](no-transfer-engagement-differences-adaptive-scaffolding.md) — related

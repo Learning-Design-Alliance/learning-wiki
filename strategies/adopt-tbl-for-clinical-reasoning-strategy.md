@@ -17,7 +17,7 @@ sources:
 # Adopt TBL over lecture-based learning to develop clinical reasoning and engagement in health-professions education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend changing pedagogical strategies in nursing and midwifery education toward interactive, student-centered methods, with TBL as the example, because it "overcomes any barrier between the course substance and the application from the classroom to the clinical setting." They also suggest applying TBL for at least one semester to realize its maximal outcome, and note online TBL variants can address pedagogical needs in virtual learning.

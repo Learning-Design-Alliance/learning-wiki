@@ -55,3 +55,5 @@ Three-level multilevel meta-analysis of 20 studies (105 effect sizes; N = 4,227)
 - [Emotional intelligence is positively correlated with student achievement (pooled r = 0.50)](emotional-intelligence-correlated-student-achievement.md) — a broader claim this one bears on
 - [Digital technology use, emotional intelligence, and learning engagement are each significantly positively correlated with English academic performance](correlations-digital-technology-ei-engagement-english-performance.md) — a narrower finding that bears on this claim
 - [Achievement and aptitude test scores show significant but weaker positive correlations with dental students' GPA](test-scores-weaker-positive-correlation-dental-gpa.md) — related
+- [Emotional intelligence is significantly, low-to-moderately associated with academic performance in secondary education (Z = 0.26)](ei-academic-performance-meta-association-z026.md) — related
+- [Emotional intelligence is positively associated with academic performance (ρ = .20)](ei-associates-with-academic-performance-rho-20.md) — a broader claim this one bears on

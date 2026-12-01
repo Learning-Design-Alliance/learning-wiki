@@ -54,3 +54,5 @@ The study's conclusions, synthesized from the two-phase realist synthesis with 9
 - [Barriers and facilitators to SDL in CPD occur at five levels: individual, program, technological, environmental, and workplace/organizational](sdl-cpd-five-barrier-facilitator-levels.md) — related
 - [Teamwork, collaborative work, interactivity, and networking are the most frequently reported physician facilitators of SDL, while medicine's on-the-job learning culture is the most cited social-influences barrier](social-influences-teamwork-facilitates-sdl.md) — related
 - [Most SDL-in-CPD behavior-change factors fall in four TDF domains: environmental context and resources, social influences, beliefs about consequences, and behavioral regulation](sdl-cpd-four-key-tdf-domains.md) — related
+- [E-learning facilitates learning among healthcare professionals through flexibility, interaction and contextualisation](e-learning-facilitates-learning-flexibility-interaction.md) — related
+- [E-learning supports transformation of knowledge-integration into practice including CPD](e-learning-knowledge-integration-into-practice.md) — related

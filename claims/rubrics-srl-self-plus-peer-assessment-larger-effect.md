@@ -54,3 +54,4 @@ Moderator analysis of 17 SRL effect sizes from five studies (Table 2): the both-
 - [Peer and self-assessment both show significant effects on academic performance with no significant difference between their impacts](peer-self-assessment-improve-performance-equally.md) — related
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — related
 - [Rubrics and training were the most frequently implemented presentation modes of online peer feedback](rubrics-and-training-most-frequent-presentation-modes.md) — related
+- [Self-assessment using scripts or rubrics is associated with being more self-regulated, with very small to moderate statistically significant effects](rubric-script-self-assessment-srl.md) — related

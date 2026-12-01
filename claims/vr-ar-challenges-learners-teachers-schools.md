@@ -99,3 +99,4 @@ The review's challenges synthesis (RQ2, Table 2) codes challenges to learners (d
 - [Participating teams face challenges including low astronomy interest, internet and electricity costs, lack of computers, and missing Windows operating systems](pacselab-participation-challenges.md) — related
 - [Barriers to adopting personalization technologies include inadequate teacher training, high implementation costs, and insufficient infrastructure, especially in under-resourced systems](pl-implementation-barriers-training-costs-infrastructure.md) — related
 - [Teacher readiness and AI training limitations are the most prevalent implementation challenge for AI-constructivist pedagogy in TVET](teacher-readiness-most-prevalent-implementation-challenge.md) — related
+- [E-learning is resource-intensive in time, cost and labour](e-learning-resource-intensive-barrier.md) — related

@@ -56,3 +56,6 @@ Mixed effects models on the same cluster-randomized trial (Table 4): interventio
 - [Mindfulness training improves EFs most in 7–9 year-olds with initially poorer EFs, and yoga improves EFs where physical training alone does not](mindfulness-yoga-ef-gains-poorest-gain-most.md) — related
 - [Aerobic fitness and diet affect hippocampal volume and predict episodic memory differences, with effects possibly magnified in childhood](aerobic-fitness-diet-hippocampus-episodic-memory.md) — related
 - [MindUP children respond faster but no less accurately than BAU children on demanding executive function tasks after the 4-month intervention](mindup-faster-ef-reaction-times.md) — related
+- [Aerobically focused physical education improved CANTAB and ANT measures but not CAS scores](aerobically-focused-pe-cantab-ant-improved-cas-not.md) — related
+- [Children performing regular integrated aerobic activity performed significantly better on intelligence testing and state social studies tests, with non-significant gains in English/language arts, math, and science](integrated-apa-better-intelligence-social-studies-not-ela-math-science.md) — related
+- [Integrating task-relevant physical activity into academic lessons improves achievement and health outcomes](integrated-pa-lessons-improve-achievement.md) — reports the opposite

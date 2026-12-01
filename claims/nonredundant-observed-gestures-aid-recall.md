@@ -52,3 +52,4 @@ The review reports, citing Austin et al. (2018), an experiment with 125 adults (
 - [Observing gestures embedded in instruction aids learning, especially when gestures convey a different strategy than speech](observing-gestures-in-instruction-aids-learning.md) — possibly the same claim (merge candidate)
 - [Emotionally expressive gestures are associated with better retention than neutral gestures, and gesture and facial expression effects are complementary](expressive-gestures-better-retention-than-neutral.md) — related
 - [Gesture–speech incongruency disrupts multimodal processing, increasing response times and error rates](gesture-speech-incongruency-disrupts-processing.md) — related
+- [Experimental participants performed the stopcock hand-turning gesture significantly more often during recall, while three other gestures were matched](stopcock-gesture-recall-significant.md) — related

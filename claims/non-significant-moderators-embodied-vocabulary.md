@@ -72,3 +72,4 @@ Between-subject meta-regressions found no significant moderation by target langu
 - [Children's age did not moderate gesture enrichment benefits on vocabulary test performance in Experiment 1](age-does-not-moderate-gesture-enrichment.md) — related
 - [Background variables (need for cognition, test anxiety, mindset, puzzle experience) showed no consistent moderating patterns across the three experiments](background-moderators-no-consistent-patterns.md) — related
 - [Key moderators of embodied learning effects include age, domain, embodiment type, engagement degree, and functional alignment](moderators-embodied-learning-effects.md) — reports the opposite
+- [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — related

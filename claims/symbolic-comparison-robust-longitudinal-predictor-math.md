@@ -55,3 +55,4 @@ Longitudinal study assessing a large sample in kindergarten, grade 1 and grade 2
 - [Kindergarten symbolic number variables uniquely predict grade 1 math outcomes over and above counting and domain general predictors](symbolic-number-predictors-unique-over-counting.md) — related
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](ans-acuity-not-unique-predictor-of-number-sets.md) — related
 - [Symbolic magnitude comparison is a stronger longitudinal predictor of mathematical achievement than nonsymbolic comparison](symbolic-stronger-predictor-than-nonsymbolic.md) — related
+- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](symbolic-comparison-robustly-correlated-math-achievement.md) — possibly the same claim (merge candidate)

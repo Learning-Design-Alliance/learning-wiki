@@ -134,3 +134,5 @@ Publication-bias assessment of the 21-study meta-analysis using a thesis-vs-arti
 - [The positive CT instruction effect is robust to publication bias: 1,833 null-effect studies would be needed to reduce the average effect to a trivial 0.10.](ct-effect-publication-bias-robust.md) — related
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — related
 - [Publication bias in the peer learning effect-size distribution is low](low-publication-bias-peer-learning-meta-analysis-turkiye.md) — related
+- [Study quality and publication status do not drive the pooled tutoring estimate; unpublished studies show slightly larger effects](no-publication-bias-in-tutoring-meta-analysis.md) — related
+- [Publication bias inflates the blended learning effect estimate: trim-and-fill adjusted SMD is 0.41](publication-bias-trim-fill-adjustment.md) — related

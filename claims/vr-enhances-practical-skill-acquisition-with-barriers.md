@@ -138,3 +138,4 @@ The review's synthesis of reported limitations across VR studies, naming cybersi
 - [VR removes social barriers in clinical skills training such as auscultation, supporting knowledge retention and skill acquisition](vr-removes-social-barriers-clinical-skills-training.md) — a narrower finding that bears on this claim
 - [Blending e-learning before and simulation-based hands-on training afterwards enhances engagement, performance, and skill acquisition](blended-elearning-simulation-enhances-engagement-performance.md) — related
 - [The article identifies lack of understanding, terminology confusion, cybersickness risk, and no standard distribution route as factors limiting VR implementation in UK healthcare](barriers-limited-vr-implementation-uk-healthcare.md) — related
+- [Three of four procedural-skill studies showed I-VR superior to less immersive methods for task performance](ivr-procedural-skill-advantage.md) — a narrower finding that bears on this claim

@@ -62,3 +62,4 @@ Exploratory Bayesian regularized meta-analysis (BRMA with horseshoe priors, thre
 - [Several hypothesized moderators show no significant effects: gender, sample origin, ethnicity, publication status, measurement time, achievement indicator, specificity, domain, and domain matching](null-moderators-self-handicapping-correlation.md) — related
 - [MTP-S program effectiveness shows no significant moderation by teacher characteristics (age, education, gender, minority status) or classroom characteristics (size, grade level, composition)](mtp-s-no-teacher-classroom-moderation.md) — related
 - [Research quality, publication year, sample size, and experiment duration do not predict peer learning effect sizes](continuous-variables-do-not-predict-peer-learning-effect.md) — related
+- [No moderator effects of child care setting characteristics or most program characteristics on intervention effectiveness](null-moderators-child-care-program-characteristics.md) — related

@@ -61,3 +61,4 @@ Multiple mediation SEM for the grammar, spelling, and vocabulary outcome in the 
 - [Executive function partially mediates the relationship between fundamental motor skills and academic achievement in both Chinese and mathematics](ef-partially-mediates-fms-academic-achievement.md) — related
 - [Inhibition and cognitive flexibility partially mediated the association between CRF and academic achievement in language and mathematics](inhibition-cognitive-flexibility-partially-mediate-crf-achievement.md) — a broader claim this one bears on
 - [Working memory did not mediate the association between CRF and academic achievement](working-memory-does-not-mediate-crf-achievement.md) — related
+- [Executive functions act as moderators or mediators between variables such as physical fitness, motor skills, and academic performance](ef-moderate-physical-fitness-performance.md) — a broader claim this one bears on

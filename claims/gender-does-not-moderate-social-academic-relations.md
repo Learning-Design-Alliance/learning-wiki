@@ -62,3 +62,4 @@ Nine HLM interaction analyses regressing each academic outcome onto one social p
 - [In boys, academic achievement at age 6 anomalously predicted higher social withdrawal at age 8](boys-achievement-age6-predicts-higher-withdrawal.md) — related
 - [Boys in both very preterm and control groups display more classroom-functioning problems than girls, with no gender differences in academic functioning in the preterm group](boys-classroom-functioning-problems-preterm.md) — related
 - [Gender does not significantly moderate the relationship between self-management and academic achievement](gender-no-moderation-self-management-achievement.md) — related
+- [Gender, but not age, moderates the executive function–academic performance relationship (R² = 0.49)](gender-moderates-ef-performance-age-does-not.md) — related

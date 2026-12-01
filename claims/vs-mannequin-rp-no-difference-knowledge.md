@@ -58,3 +58,5 @@ Random-effects meta-analysis of 8 RCTs assessing knowledge, conducted per Cochra
 - [The mannequin simulator received significantly higher total feedback scores than the VR simulator, and higher scores in all six domains except knowledge](mannequin-higher-feedback-scores-than-vr.md) — a broader claim this one bears on
 - [Both virtual patient simulation and mannequin-based simulation significantly improve nursing students' clinical performance in assessing and managing deterioration, with no significant between-group difference over time](vp-mannequin-simulation-both-improve-deterioration.md) — related
 - [Prior studies found Web-based simulations at least as good as, if not better than, mannequin-based simulations for teaching nursing skills and knowledge](web-simulation-at-least-as-good-as-mannequin-review.md) — related
+- [VR education is more effective than control conditions in improving knowledge among nursing students and staff (pooled SMD=0.58)](vr-improves-knowledge-nursing-education.md) — related
+- [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — related

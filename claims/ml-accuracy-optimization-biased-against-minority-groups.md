@@ -52,3 +52,4 @@ The chapter argues, citing Hardt (2014), that when the amount of data differs ac
 - [Algorithmic bias and data privacy are central ethical risks of AI in adult education](algorithmic-bias-privacy-risks-adult-education.md) — a broader claim this one bears on
 - [Balancing the dataset significantly improved model predictive performance but increased bias under demographic parity](data-balancing-improves-accuracy-increases-bias.md) — related
 - [Machine learning models trained on homogenous Western datasets risk algorithmic bias and epistemological dissonance when deployed in nursing education in Asia and Africa](algorithmic-bias-western-trained-health-ai.md) — related
+- [Machine learning models for screening medical school and residency applications achieved AUCs of 0.925–0.95 and may mitigate bias when augmenting human review](ml-screening-applications-auc-0925-095.md) — related

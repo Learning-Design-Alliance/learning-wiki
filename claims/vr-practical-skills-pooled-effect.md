@@ -53,3 +53,5 @@ Fixed-effects meta-analysis of four randomized controlled trials assessing VR fo
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — related
 - [Digital platform-based reciprocal peer practice improves operational skills more than traditional small-group practice in nursing students](rpp-digital-platform-operational-skills-gains.md) — a narrower finding that bears on this claim
 - [The VRS intervention showed a significantly higher regression coefficient for learning confidence than traditional teaching in a generalized estimating equations model](vrs-greater-learning-confidence-growth.md) — related
+- [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — reports the opposite
+- [VR shows no significant difference from other methods on performance time, with high unexplained heterogeneity (pooled SMD=–0.55, P=.47)](vr-performance-time-no-difference-high-heterogeneity.md) — related

@@ -57,3 +57,4 @@ FGD thematic analysis found students valued PBL's group dynamics and pacing, wit
 - [Medical students perceived clinician facilitation and the standardised TBL structure as providing more reliable guidance than their variable PBL tutor experiences](tbl-clinician-facilitation-guided-learning-perception.md) — reports the opposite
 - [Students report high engagement with TBL and most prefer it to conventional tutorials](tbl-high-engagement-preferred-over-tutorials.md) — related
 - [Students preferring small group tutorials cite retention of knowledge through active participation; seminar-preferring students more often dislike compulsory course components](preference-reasons-retention-versus-compulsion-aversion.md) — related
+- [Students and faculty at two medical schools preferred CBL over PBL after a curricular shift, citing fewer unfocused tangents and less busywork](cbl-preferred-over-pbl-two-schools.md) — reports the opposite

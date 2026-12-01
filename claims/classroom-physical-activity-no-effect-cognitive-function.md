@@ -56,3 +56,6 @@ Random-effects meta-analysis combining five acute and chronic studies (fewer tha
 - [In-classroom physical activity breaks show no significant effect on primary school children's reading performance](icpab-no-effect-reading.md) — related
 - [No published studies examine classroom-based physical activity in high school classrooms on adolescent cognitive and academic outcomes](no-high-school-classroom-physical-activity-studies.md) — related
 - [Pooled association between physical activity and academic performance in university students is small and non-significant (r = 0.07)](pa-ap-pooled-null-university-students.md) — related
+- [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](active-lessons-no-effect-cognition.md) — related
+- [Chronic physical activity interventions have a significant small-to-medium pooled positive effect on cognitive function in children and adolescents (ES=0.46), with high heterogeneity](chronic-pa-interventions-positive-cognition-youth-pooled-es.md) — a broader claim this one bears on
+- [Classroom-based physical activity breaks show favorable associations with cognitive functioning, academic behaviors, and/or academic achievement in eight of nine studies, with 40% of associations positive and none negative](classroom-activity-breaks-favorable-associations.md) — related

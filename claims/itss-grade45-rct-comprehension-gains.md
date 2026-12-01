@@ -70,3 +70,4 @@ In the same grades 4-5 cluster RCT, the researcher-designed main idea summary me
 - [ITSs as core or supplementary components of instruction show positive learning gains in individual studies, including ALEKS, Writing Pal, and eDia platform deployments](its-individual-study-positive-gains.md) — related
 - [Most ITS-versus-teacher studies in K-12 report a positive effect of ITSs on student performance, with medium-to-large effect sizes](its-vs-teacher-k12-positive-effects.md) — a broader claim this one bears on
 - [A short-term informational-text comprehension intervention produced moderate significant effects on proximal comprehension measures for fifth graders](plug-in-proximal-moderate-effects-fifth-grade.md) — related
+- [Reading interventions improve comprehension with a mean effect of 0.45 on all comprehension measures and 0.24 on standardized comprehension measures](comprehension-outcomes-mean-effects.md) — a broader claim this one bears on

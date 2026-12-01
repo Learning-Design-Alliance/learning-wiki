@@ -66,3 +66,6 @@ Correlations only, and the authors expect the relationship to run both ways: ach
 - [Teacher caring behavior correlates positively with enjoyment and English performance, and negatively with anxiety and boredom](tcb-emotion-performance-correlations.md) — related
 - [Personality, motivation and emotion shape learning outcomes as strongly as cognitive ability, yet are ignored in AI-in-education design](engagement-dimensions-shape-learning-as-strongly-as-cognition.md) — a broader claim this one bears on
 - [Math anxiety is negatively related to math achievement in both grade five and grade eight students](math-anxiety-negatively-related-math-achievement-grades-5-8.md) — related
+- [Boredom shows a moderate negative meta-analytic correlation with academic performance (ρ = -.25)](boredom-negative-correlation-academic-performance-meta-analysis.md) — related
+- [Enjoyment of learning shows a moderate positive meta-analytic correlation with academic performance (ρ = .27)](enjoyment-positive-correlation-academic-performance-meta-analysis.md) — a broader claim this one bears on
+- [Math anxiety correlates negatively with math performance across studies published 2000-2018](meta-analytic-negative-math-anxiety-performance-link.md) — related

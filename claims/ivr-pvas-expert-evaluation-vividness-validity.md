@@ -48,3 +48,4 @@ Phase 4 evaluation of the beta version by four in-service teachers and one stude
 ## Related Claims
 - [Expert teachers' classroom perception appears knowledge-driven while novices' appears image-driven, guided by salient visual features](knowledge-driven-vs-image-driven-classroom-perception.md) — related
 - [Student teachers made the likely interpretation in only about half of post-perception interpretations in the IVR-based PVAS case study](ivr-pvas-interpretation-type-distribution.md) — related
+- [Biology faculty produced experimental designs in UED that the study's scoring algorithms rated as perfect, validating the scoring interpretation](faculty-designs-validate-ued-scoring.md) — related

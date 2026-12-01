@@ -68,3 +68,4 @@ The authors note that these correlations run against the expectation that numeri
 - [A combination of specific mathematical cognition measures predicts subsequent mathematics achievement better than prior mathematics achievement scores alone](cognition-measures-beat-prior-achievement.md) — related
 - [Whole-number and fraction number line estimation are weakly correlated, suggesting they represent different estimation skills](whole-number-fraction-number-line-distinct-skills.md) — related
 - [Symbolic training improved symbolic number-line estimation and generalized to spoken number-word comparison](symbolic-training-symbolic-tasks-and-verbal-transfer.md) — related
+- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](symbolic-comparison-robustly-correlated-math-achievement.md) — a narrower finding that bears on this claim

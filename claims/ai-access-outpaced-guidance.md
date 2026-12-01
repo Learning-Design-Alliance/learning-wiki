@@ -95,3 +95,4 @@ Survey finding (120 respondents): over 70% reported campus provision of paid gen
 - [College STEM students report high adoption of generative AI tools, predominantly free versions of frontier LLMs](high-student-genai-adoption-free-llms.md) — related
 - [Students viewed AI as an ethical academic aid and favored flexible rather than restrictive course policies, with none supporting an outright ban](student-ai-policy-preferences-flexibility.md) — related
 - [A large majority of surveyed instructors (86.7%) modified elements of their courses in response to student access to generative AI tools](most-instructors-modified-courses-post-llm.md) — related
+- [Medical students showed low objectively assessed AI knowledge but self-reported knowledge varied widely across countries, and formal AI course availability was inconsistent](low-objective-ai-knowledge-medical-students.md) — related

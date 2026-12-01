@@ -70,3 +70,4 @@ The review describes the Reciprocal Teaching intervention (modeling, guiding, gr
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — related
 - [Very general skills may be biologically primary and therefore unteachable; claimed general-skills training should be tested with far transfer](general-skills-possibly-primary-unteachable.md) — reports the opposite
+- [Single-subject comprehension studies report comprehension scores that rose from baseline to post-intervention after strategy instruction, but no unprompted transfer to general education settings, in one-group studies with no comparison group](single-subject-comprehension-limited-transfer.md) — related

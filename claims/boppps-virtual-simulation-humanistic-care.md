@@ -73,3 +73,4 @@ Table 4 data for the courage dimension of the CAI: t = 0.140, P = 0.899, d = 0.0
 - [The 7E instructional model improved empathy ability in nursing probation students across viewpoint acquisition, emotional care and transposition thinking](7e-model-empathy-nursing-students.md) — related
 - [Residents' humanistic care competence scores are low while emotional intelligence is at a medium level](low-humanistic-care-medium-ei-residents.md) — related
 - [Patience is the highest-scoring and courage the lowest-scoring dimension of residents' humanistic care competence](patience-highest-courage-lowest-dimension.md) — related
+- [BOPPPS teaching model improves self-learning ability scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-self-learning-ability-scores.md) — related

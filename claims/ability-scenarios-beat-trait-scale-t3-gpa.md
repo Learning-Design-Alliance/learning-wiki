@@ -69,3 +69,5 @@ Degree-by-degree dominance analyses show the trait measure is usually the weakes
 - [Trait emotional intelligence showed no significant association with university GPA, despite correlating with engagement, SRL strategies and self-efficacy](trait-ei-no-direct-association-university-gpa.md) — reports the opposite
 - [Ability and trait scales of emotional intelligence capture different constructs and are only weakly related (ρ = 0.16)](ability-trait-ei-scales-weakly-related.md) — related
 - [Predictor patterns for future academic performance differ substantially across degree programs, with total explained variance ranging from 20.3% (graphic design) to 68.6% (optometry)](degree-level-predictor-patterns-differ.md) — related
+- [The EI–AP association varies by academic performance measure, with GPA the most used (Z = 0.28, K = 30) and WAEC the largest (Z = 0.74, K = 1)](ap-measure-variation-ei-association.md) — related
+- [EI explains additional variance in academic performance after controlling for intelligence and Big Five personality](ei-incremental-validity-over-intelligence-personality.md) — related

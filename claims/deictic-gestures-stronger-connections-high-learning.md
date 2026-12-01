@@ -50,3 +50,4 @@ The Results section (RQ2) reports that "deictic gestures had stronger connection
 - [Concreteness fading provides embodied perceptual and physical experiences that can ground abstract thinking](fading-provides-embodied-grounding.md) — a broader claim this one bears on
 - [Sensorimotor action supports learning when it makes concept-relevant relations easier to process](action-helps-when-concept-relevant-relations-easier.md) — related
 - [Mann–Whitney U-test results show statistically significant differences in mean T/ONA scores between high- and low-learning groups.](mann-whitney-significant-differences-tona-scores.md)
+- [Recall networks differed by condition: ENA showed stronger connections in the high-embodied group centering on the hand-turning gesture](ena-recall-networks-differ-embodiment.md) — related

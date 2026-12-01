@@ -58,3 +58,5 @@ Partial correlation analysis in the 98-child sample; the sole number sense measu
 - [The association between one-digit comparison and mathematics achievement decreases across grades, while the two-digit association remains stable](one-digit-math-association-decreases-with-grade.md) — related
 - [Symbolic magnitude comparison is a robust and consistent longitudinal predictor of children's future mathematical achievement across kindergarten, grade 1 and grade 2](symbolic-comparison-robust-longitudinal-predictor-math.md) — related
 - [EIRT addition-strategy parameters show convergent validity with broad mathematics achievement (R² = .42) but not reading efficiency (R² = .08)](eirt-parameters-math-not-reading-validity.md) — related
+- [The association between non-symbolic (dot) comparison performance and mathematics achievement is inconclusive across studies](nonsymbolic-dot-comparison-math-association-mixed.md) — related
+- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](symbolic-comparison-robustly-correlated-math-achievement.md) — related

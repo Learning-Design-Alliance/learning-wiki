@@ -56,6 +56,7 @@ The review offers healthcare educators an implementation strategy: 'Fostering st
 - [Phased implementation, rigorous case development, faculty development, and balanced assessment when adopting BOPPPS-CBL](boppps-cbl-implementation-strategies.md)
 - [Prepare CBL facilitators with clear learning outcomes, structured case handbooks, role-play training, and continuity of facilitator across a case](cbl-facilitator-preparation-strategy.md)
 - [Four facilitation strategies for safe intergroup discussions](facilitation-strategies-intergroup-discussions.md)
+- [Introduce CBL after foundational lecture-based instruction, with adequate preparation of both students and faculty](cbl-introduction-after-foundational-instruction.md)
 
 ## Examples
 -

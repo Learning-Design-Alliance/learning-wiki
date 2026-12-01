@@ -52,3 +52,4 @@ Self-report cognitive load questionnaire (9-point Likert scales, six items) admi
 - [Learners working with tree diagrams performed fewer manipulations in the simulations than learners in other conditions](diagram-condition-fewer-simulation-manipulations.md) — related
 - [In inquiry learning of combinatorics, learners given a Text + Arithmetic representation outperformed learners given tree diagrams on total post-test scores](text-arithmetic-outperformed-diagram-total-posttest.md) — related
 - [Reducing extraneous load can also remove affordances for germane processes](extraneous-load-reduction-may-remove-germane-affordances.md) — related
+- [Adaptive training reduces extraneous load but increases intrinsic load, so cognitive-load effects diverge by subscale](adaptive-training-load-subscales-diverge.md) — related

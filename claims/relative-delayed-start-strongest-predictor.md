@@ -53,3 +53,4 @@ Regression analysis predicting standardized teacher-assigned year-end math score
 - [Early starters (<5 min delay) show greater outcome growth while chronic delayers (>13 min) show negative trends relative to regular starters](early-starter-chronic-delayer-subgroups.md) — related
 - [Lower-performing students gamed more: lower state test scores predicted gaming, and math anxiety showed a nonlinear negative association](predictors-of-gaming-propensity.md) — related
 - [BIC stepwise search simplified canonical AFM and BestLR starting models, and empty starts matched expert-chosen starts](stepwise-simplifies-canonical-lkt-models.md) — related
+- [Tutoring effects tend to be strongest in earlier grades, with reading tutoring stronger early and math tutoring stronger in later grades](grade-level-moderates-tutoring-effects.md) — related

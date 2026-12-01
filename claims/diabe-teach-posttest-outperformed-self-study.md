@@ -50,3 +50,4 @@ Randomized controlled trial of 56 preclinical medical students randomized via Ra
 - [Game-group students unanimously reported increased confidence, preference for the game, and improved peer communication](diabe-teach-favorable-student-perceptions.md) — related
 - [The game group gave more 'I don't know' responses and fewer wrong answers than the control group, suggesting greater recognition of knowledge gaps](diabe-teach-idontknow-versus-guessing.md) — related
 - [Gamification improves engagement and learning in diabetes education, with strongest results in board and escape games and smaller gains for digital games](gamification-board-escape-games-strongest.md) — a broader claim this one bears on
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — a broader claim this one bears on

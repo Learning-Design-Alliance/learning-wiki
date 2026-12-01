@@ -118,3 +118,4 @@ A meta-analysis of research on undergraduate science, mathematics, engineering, 
 - [AR-based simulation engaged learners more deeply in investigatory science activities than traditional simulations](ar-simulation-deeper-investigatory-engagement.md) — related
 - [Cooperative learning improves outcomes over competition and individualistic effort only when five basic elements are implemented](cooperative-learning-five-elements-qist.md) — related
 - [On an identical repeated E&M final-exam problem, students taught with Peer Instruction significantly outperformed traditionally taught students (7.4 vs 5.5 out of 10, effect size 0.57)](pi-outperforms-traditional-repeated-em-problem.md) — a narrower finding that bears on this claim
+- [Meta-analytic evidence cited by the article shows cooperative goal structures outperform competitive ones in most offline task scenarios](sit-meta-analysis-cooperation-outperforms-competition-offline.md) — related

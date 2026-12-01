@@ -47,3 +47,4 @@ The review reports, citing Kim et al. (2014), a multiple regression study of Ame
 ## Related Claims
 - [Emotions measured early in the semester longitudinally predict cumulative grades and exam scores, with negative deactivating emotions (hopelessness, boredom) showing stronger coefficients than activating negative emotions](emotions-longitudinally-predict-achievement.md) — related
 - [When enjoyment, boredom, and anxiety are modeled simultaneously, anxiety exerts the strongest predictive power for mathematics achievement](anxiety-strongest-predictor-when-emotions-modeled-together.md) — related
+- [Relations of activity emotions with performance are stronger in secondary school and weakest in tertiary settings](education-level-moderates-emotion-performance-relations.md) — related

@@ -177,3 +177,4 @@ Open questions include the optimal pacing of the letter–sound sequence, how mu
 - [Explicit GPC instruction boosts reading acquisition, but spelling-sound regularities can also be learned implicitly from text exposure](explicit-plus-implicit-gpc-learning.md) — related
 - Syntheses of grades 4-12 reading intervention research report small-to-moderate treatment effects and consistent benefits of explicit instruction in knowledge, summarization, and text-based discourse — related
 - [The word superiority effect reflects learned extraction of spelling-pattern regularities, since it holds for pronounceable nonsense words and is absent in beginning readers](word-superiority-effect-reflects-learned-spelling-regularities.md) — related
+- [Word recognition interventions yield small to moderate effects on norm-referenced reading outcomes for fourth and fifth graders](word-recognition-small-moderate-effects-norm-referenced.md) — a narrower finding that bears on this claim

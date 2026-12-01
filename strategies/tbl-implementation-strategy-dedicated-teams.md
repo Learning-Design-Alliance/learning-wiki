@@ -57,6 +57,7 @@ The authors recommend establishing a dedicated TBL teaching team including exper
 - [Adopt TBL preferentially for theoretical knowledge outcomes in medical education, applied flexibly by context](adopt-tbl-for-theoretical-outcomes-medical-education.md)
 - [Use activity based learning in language lessons and train teachers to implement it](abl-speaking-teacher-training-strategy.md)
 - [Introduce and teach peer assessment before implementing team-based learning](teach-peer-assessment-before-tbl.md)
+- [Provide instructors a suitable curriculum and sufficient preparation time, and give students information and time for pre-class self-directed learning before adopting TBL](tbl-adoption-support-strategy.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ From the Findings/Results section of the HSIS latent-subgroup re-analysis. The a
 - Head Start impacts on children's PPVT receptive vocabulary scores are larger in communities with lower availability of non-Head Start child care options — related
 - [Head Start's vocabulary impacts are concentrated among children who would otherwise receive home-based care, with no average advantage over other center-based alternatives](counterfactual-care-type-moderates-head-start-impacts.md) — a broader claim this one bears on
 - [Early Head Start impacts were strongest and most numerous in programs offering a mix of home-visiting and center-based services that fully implemented the performance standards early](ehs-mixed-approach-early-implementation-strongest-impacts.md) — related
+- [No moderator effects of child care setting characteristics or most program characteristics on intervention effectiveness](null-moderators-child-care-program-characteristics.md) — related

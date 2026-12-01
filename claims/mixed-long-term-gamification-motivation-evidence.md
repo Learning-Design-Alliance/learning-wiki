@@ -49,3 +49,6 @@ This is a narrative-review claim: the article attributes, citing Hanus et al. (2
 - [Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements](cooperative-team-competition-group-work-enjoyment.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [Students reported high satisfaction and increased motivation to learn from the gamified histology course](kahoot-satisfaction-motivation-histology.md) — reports the opposite
+- [Gamification of education/learning was the most common study context, with mostly positive learning outcomes but noted negative outcomes such as increased competition](gamification-education-most-common-context-mixed-outcomes.md) — a broader claim this one bears on
+- [Gamification effects may be short-term novelty effects, and removing gamification can detrimentally affect users still engaged by it](gamification-novelty-effect-and-removal-detriment.md) — related
+- [Cooperation and interpersonal competition, separately implemented, lead to differential instrumental gamification outcomes in the fitness context](sim-separate-differential-instrumental-outcomes.md) — related

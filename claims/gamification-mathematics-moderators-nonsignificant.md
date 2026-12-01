@@ -49,3 +49,4 @@ Single-moderator CHE-RVE models (k = 11 clusters) tested educational level, MMAT
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - Research on gamification in higher education is predominantly quantitative, English-language and review-scarce — related
 - [The effectiveness of personalized gamification varies with gamification element type, degree of personalization, and learner characteristics](personalized-gamification-effectiveness-varies-factors.md) — reports the opposite
+- [Cooperation and interpersonal competition, separately implemented, lead to differential instrumental gamification outcomes in the fitness context](sim-separate-differential-instrumental-outcomes.md) — related

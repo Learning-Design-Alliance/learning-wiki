@@ -50,3 +50,4 @@ Paired-samples analysis of the experimental group (N = 30): mean rose from 9.980
 - The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers — related
 - [Experimental group showed significant pre-to-post gains on vocabulary test score](experimental-group-pre-post-vocabulary-gains.md) — related
 - Within the experimental group, oral communicative-competency scores rose significantly from pre-test to post-test after hybrid learning — related
+- [Experimental-group gain in speaking performance was markedly higher than the control-group gain, with fluency showing the most substantial improvement](tps-gain-score-fluency-most-improved.md) — a broader claim this one bears on

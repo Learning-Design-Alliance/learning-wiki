@@ -74,3 +74,4 @@ Paired bootstrap t-tests in the same follow-up subsample showed significant PD i
 - [AVG training effects are specific to phonemic awareness, with no significant gains in phonological working memory or rapid automatized naming](avg-training-null-pwr-ran.md) — related
 - Word recognition gains from phonological awareness training were maintained at one-month follow-up with no significant decline from post-test — related
 - [Phoneme discrimination training produces robust on-task learning across all 11 trained phoneme pairs, with the largest improvements in adults with the poorest initial thresholds](phoneme-discrimination-on-task-learning-poorest-gain-most.md) — related
+- [Comprehension and phonemic awareness interventions maintain effects best at follow-up and transfer to nontargeted skills, whereas fluency interventions show poor transfer to reading comprehension](comprehension-interventions-maintain-and-transfer-best.md) — related

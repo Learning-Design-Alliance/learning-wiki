@@ -48,3 +48,4 @@ Descriptive statistical analysis of the 263 educational articles (excluding 20% 
 ## Related Claims
 - [High-fidelity manikins and virtual reality were the most common paediatric SBE modalities across the reviewed studies](high-fidelity-manikins-vr-most-common-modalities.md) — related
 - [Rarely labeled virtual patient classes: Human Standardized Patients (4%), Case Presentations (3%), and High Fidelity Manikins (1%)](rare-vp-classes-human-standardized-patients-case-presentations-manikins.md) — related
+- [Live presentation is the most common delivery method for CBL, followed by computer or web-based and mixed modalities](cbl-delivery-methods-frequencies.md) — related

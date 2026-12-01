@@ -53,3 +53,4 @@ Review synthesis across the 20 unique systems charted by publication year and un
 - [Clearest LLM-teaching signals appear in settings with clearly defined tasks, immediate feedback, and repeated practice, such as simulated patients and structured feedback](llm-teaching-benefits-task-defined-feedback-settings.md) — related
 - The 11 included records spanned publication years 1991 to 2022, with most (n = 6) published in 2016 or later. — related
 - [Across the 25-year span of reviewed studies, educational approaches shifted from content-based to competency-based learning](shift-content-based-to-competency-based-learning.md) — related
+- [NLP was used to automate creation of large clinical reasoning case libraries (413 and 2525 cases) from hospital records and published case competitions](nlp-automated-case-libraries-clinical-reasoning.md) — related

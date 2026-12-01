@@ -79,3 +79,4 @@ Dependent t test within the jigsaw group (n=23) one month after instruction; the
 - [One month after the course, knowledge retention did not differ significantly between the AI-assisted and traditional-teaching groups](deepseek-assistant-no-retention-advantage-one-month.md) — related
 - [The flipped classroom advantage in EBN knowledge disappears by one month after the course](flipped-classroom-knowledge-advantage-fades-one-month.md) — related
 - [Positive effects of refutation text persist over time, with no significant difference by outcome test timing](refutation-text-effects-persist-over-time.md) — related
+- [Reading intervention effects decline from a moderate dw = 0.37 at posttest to a small dw = 0.22 at follow-up (M = 11.17 months)](reading-intervention-effects-decline-posttest-to-followup.md) — related

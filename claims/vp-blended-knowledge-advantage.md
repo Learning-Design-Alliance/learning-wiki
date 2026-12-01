@@ -3,14 +3,13 @@ type: claim
 title: Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)
 description: Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)
 id: vp-blended-knowledge-advantage
-aliases: [vp-blended-knowledge-moderate-effect, vp-blended-knowledge-smd-073]
+aliases: [vp-blended-knowledge-moderate-effect, vp-blended-knowledge-smd-073, virtual-patient-blended-learning-knowledge-effect]
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-10-17
 evidence_strength: weak
-newest_evidence: 2019
-source_checked: 2026-11-05
+newest_evidence: 2020
 sources:
   - id: kononowicz-aa-2019
     resource: "https://doi.org/10.2196/14676"
@@ -28,13 +27,21 @@ sources:
     i: 2
     kind: quant-synthesis
     rigour: 3
+  - id: vallée-a-2020
+    resource: "https://doi.org/10.2196/16504"
+    title: "Vallée A, Blacher J, Cariou A, Sorbets E. (2020). Blended Learning Compared to Traditional Learning in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/16504"
+    author: Vallée A, Blacher J, Cariou A, Sorbets E.
+    q: 3
+    i: 2
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 quant-synthesis `r2`–`r3` · `q3` · `i2` medium
+> **Currency** · newest study 2020 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -43,6 +50,8 @@ sources:
 `q3 i2` Adding virtual patients as a supplement to traditional education yields better knowledge outcomes than traditional education alone (SMD=0.73, 95% CI 0.24 to 1.22). [→ Kononowicz AA 2019](#kononowicz-aa-2019)
 
 `q3 i2` Adding virtual patients as a supplement to traditional education produces moderate knowledge gains versus traditional education alone (SMD=0.73, 95% CI 0.24 to 1.22). [→ Kononowicz AA 2019](#kononowicz-aa-2019)
+
+`q3 i2` Virtual patient support as a supplement to traditional learning yielded a significant pooled knowledge benefit (SMD 0.62), with 4 of 5 studies favoring the blended groups. [→ Vallée A 2020](#vallee-a-2020)
 
 ## Evidence
 
@@ -80,6 +89,16 @@ Random-effects meta-analysis of 5 studies comparing virtual patient blended lear
 > "The pooled effect for knowledge outcomes (SMD=0.73, 95% CI 0.24 to 1.22, I2=81%, n=439; Figure 3) suggests moderate effects preferring the mix of virtual patients with traditional education over traditional education alone."
 -->
 
+### Vallée A 2020
+
+Vallée A, Blacher J, Cariou A, Sorbets E. (2020). Blended Learning Compared to Traditional Learning in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/16504
+
+`q3 · i2` · `quant-synthesis · r2`
+
+Random-effects pooled analysis of virtual patient blended learning versus traditional learning across 5 studies (n=621), reporting Hedges g = 0.62 (95% CI 0.18 to 1.06) and I2=78.4%; one study showed no statistically significant difference (SMD 0.13).
+
+> "The pooled effect for knowledge outcomes suggested significant effects for virtual patient blended learning (standard mean difference 0.62, 95% CI 0.18 to 1.06, I2=78.4%, n=621) (Figure 8)."
+
 ## Discussion
 
 
@@ -103,3 +122,7 @@ Random-effects meta-analysis of 5 studies comparing virtual patient blended lear
 - [Adding a virtual patient simulation to standard nursing training produces significantly greater improvement in confidence in asking about IPV than standard training alone](vp-simulation-greater-confidence-asking-about-ipv.md) — a narrower finding that bears on this claim
 - [A meta-analysis found blended learning in the health professions seems more effective or at least as effective as traditional instruction for knowledge acquisition](blended-learning-meta-analysis-knowledge-acquisition.md) — a broader claim this one bears on
 - [Students recommended virtual patient simulation only in addition to bedside training, never as stand-alone use](vr-recommended-only-additional-to-bedside.md) — related
+- [Blended learning produces significantly better knowledge outcomes than traditional learning in health professions education (pooled SMD 1.07)](blended-learning-knowledge-outcomes-meta-analysis.md) — a broader claim this one bears on
+- [Computer-assisted instruction blended learning improves knowledge outcomes over traditional learning (pooled SMD 1.13), with high heterogeneity](cai-blended-learning-knowledge-effect.md) — related
+- [Digital blended learning shows no significant pooled knowledge effect overall, but a positive effect in the medicine subgroup](digital-blended-learning-mixed-effect.md) — related
+- [Offline blended learning shows no significant pooled knowledge benefit over traditional learning](offline-blended-learning-null-effect.md) — related

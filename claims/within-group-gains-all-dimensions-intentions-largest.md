@@ -48,3 +48,4 @@ Wilcoxon signed-rank within-group analysis of the intervention arm (n=57 at foll
 ## Related Claims
 - [A 12-week TPB-based active learning program produced significant group × time improvements in health knowledge, health behaviours, health skills, health intentions and total health literacy among community-dwelling older adults](active-learning-program-improves-elderly-health-literacy-rct.md) — related
 - [Health-literacy scores rose from pre-test to post-test in the intervention group, with gains varying by marriage, education, chronic disease, insurance and sex among community-residing elderly adults in Nanjing](moderators-of-intervention-gains-marriage-education-insurance-sex.md) — related
+- [The largest posttest gain occurred in the regularity-and-equivalence dimension and the smallest relative advance in shape-and-movement](dimension-gains-regularity-largest.md) — related

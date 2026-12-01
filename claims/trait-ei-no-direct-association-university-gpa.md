@@ -84,3 +84,6 @@ Null direct association between global trait EI (TEIQue) and GPA in this sample,
 - [Gender, country, intellect, and conscientiousness predict GPA, with intrinsic motivation ceasing to predict once personality traits are added](hierarchical-regression-gpa-predictors-pe-students.md) — related
 - [Student GPA did not predict the value students placed on the group activity](gpa-did-not-predict-activity-value.md) — related
 - [Self-perceived multiple intelligences correlate positively with polytechnic students' CGPA, with correlations the authors describe as significant, positive, moderate or weak](all-mi-types-correlate-with-achievement.md) — related
+- [The EI–AP association varies by academic performance measure, with GPA the most used (Z = 0.28, K = 30) and WAEC the largest (Z = 0.74, K = 1)](ap-measure-variation-ei-association.md) — reports the opposite
+- [Emotional intelligence is positively associated with academic performance (ρ = .20)](ei-associates-with-academic-performance-rho-20.md) — reports the opposite
+- [EI explains additional variance in academic performance after controlling for intelligence and Big Five personality](ei-incremental-validity-over-intelligence-personality.md) — related

@@ -113,3 +113,4 @@ Within the same advantages synthesis, the review cites one reviewed study report
 - [VR-trained students showed a significantly smaller gain in self-efficacy for understanding the material than control students, despite better objective performance](vr-smaller-self-efficacy-understanding-gain.md) — a narrower finding that bears on this claim
 - [No significant difference was found between VR and tablet interfaces in improving food-education knowledge for individuals with NDD](vr-tablet-no-significant-difference-ndd-learning.md) — related
 - [Hypermedia-assisted learning was reported to raise academic achievement over conventional learning, citing Zywno and Waalen](hypermedia-assisted-achievement-gain-zywno-waalen.md) — related
+- [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — a narrower finding that bears on this claim

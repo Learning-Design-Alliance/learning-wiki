@@ -41,7 +41,8 @@ The article recommends librarian-to-librarian instruction as the delivery model 
 - [Participants in the Essential Searching Skills course showed increased pre-test to post-test confidence and knowledge on skills covered in the course](../claims/srss-course-pre-post-knowledge-gains.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Librarian-developed multi-database search with dual screening and consensus resolution for identifying medical education RCTs](librarian-dual-screening-rct-search-strategy.md)
 
 ## Examples
 -

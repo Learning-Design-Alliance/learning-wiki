@@ -54,3 +54,5 @@ Pre-registered three-level random-effects meta-analysis of zero-order correlatio
 - [Executive functions show consistent positive meta-analytic associations with academic outcomes](efs-positively-associated-academic-outcomes.md) — a broader claim this one bears on
 - [Young children’s EF skills show a robust positive relationship with academic outcomes in preschool through third grade](ef-correlates-academic-outcomes-preschool-third-grade.md) — a broader claim this one bears on
 - [Relations between reading and working memory increase with grade level](reading-working-memory-relations-increase-with-grade.md) — related
+- [Accounting for general EF weakens EF–academic relations relative to bivariate relations, but all relations remain significant throughout elementary school](general-ef-control-weakens-but-does-not-eliminate-ef-academic-relations.md) — related
+- [Working memory is consistently moderately associated with reading, math, and oral language across elementary-school development](wm-consistently-moderately-associated-with-reading-math-language.md) — related

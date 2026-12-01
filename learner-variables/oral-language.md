@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 195 claims (124 show a difference, 38 mixed, 33 no difference) · 133 studies (55 causal, 31 associational, 23 review, 20 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 40 of 133 report an effect size · 192 claims rest on one study
+> **Evidence** · 196 claims (125 show a difference, 38 mixed, 33 no difference) · 134 studies (55 causal, 31 associational, 23 review, 21 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 40 of 134 report an effect size · 193 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -275,6 +275,7 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Some measures of oral language explain less than 10% of variance in later reading whereas other measures explain about 50%](../claims/oral-language-measures-vary-in-reading-variance-explained.md) [~M] — learners who differ on it differ in outcomes
 - [Within-language predictions are stronger than between-language predictions for ELL literacy skills](../claims/within-language-predictions-stronger.md) [~M] — learners who differ on it differ in outcomes
 - [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](../claims/podcast-listening-comprehension-gain-saudi-efl.md) [+M] — measured as an outcome of the instruction studied
+- [Working memory is consistently moderately associated with reading, math, and oral language across elementary-school development](../claims/wm-consistently-moderately-associated-with-reading-math-language.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

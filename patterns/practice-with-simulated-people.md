@@ -14,7 +14,7 @@ grain_size: unit
 # Practice with Simulated People
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 303 claims (168 for, 115 mixed, 20 against) · 172 studies (61 causal, 36 review, 26 design, 21 qualitative, 16 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 32 of 172 report an effect size · 296 claims rest on one study
+> **Evidence** · 303 claims (168 for, 115 mixed, 20 against) · 173 studies (61 causal, 36 review, 26 design, 21 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 33 of 173 report an effect size · 295 claims rest on one study
 
 ## Description and scope
 

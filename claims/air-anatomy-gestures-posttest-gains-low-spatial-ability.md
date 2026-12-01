@@ -59,3 +59,4 @@ The review's introduction summarizes, citing Yohannan et al., a randomized contr
 - Spatial ability significantly predicts learning gains in XR anatomy training contexts, suggesting elementary XR designs need layered scaffolds for varying spatial reasoning — related
 - [Spatial training studies report statistically significant improvements in spatial anatomy performance despite null effects on knowledge test scores](spatial-training-improves-spatial-anatomy-performance.md) — related
 - [The authors conclude spatial ability may not be the only factor predicting dental students' academic performance, and low-spatial-ability students may need supplementary techniques](spatial-ability-not-only-performance-predictor.md) — a broader claim this one bears on
+- [Experimental participants performed the stopcock hand-turning gesture significantly more often during recall, while three other gestures were matched](stopcock-gesture-recall-significant.md) — related

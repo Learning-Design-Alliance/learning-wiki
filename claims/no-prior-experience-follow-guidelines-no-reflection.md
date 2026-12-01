@@ -51,3 +51,4 @@ Case analysis of Britney's semester design project, based on interviews and desi
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — related
 - [ID students' reflective design judgment fluctuates across the design process and often increases as the design progresses, moving from unreflective to reflective judgments](reflective-judgment-fluctuates-increases-over-design.md) — related
 - [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — related
+- [Summative self-assessment tends to be inconsistent with external judgments, while consistency improves with experience, guidelines, feedback, and standards](self-assessment-consistency-summative-and-supports.md) — related

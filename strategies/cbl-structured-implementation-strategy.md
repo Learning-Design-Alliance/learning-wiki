@@ -58,6 +58,7 @@ The authors recommend that medical schools implement faculty development program
 - [Use integrated CBL sessions in prematriculation programs to introduce study strategies alongside integrated content](prematriculation-integrated-cbl-study-strategies-strategy.md)
 - [Enhance systematic guiding and training of students throughout the PBL course, with attention to critical thinking dispositions](systematic-guiding-training-pbl-course.md)
 - [Develop integrated domestic violence educational programs combining communication skills and ethico-legal content](integrated-dv-education-program-strategy.md)
+- [Introduce CBL after foundational lecture-based instruction, with adequate preparation of both students and faculty](cbl-introduction-after-foundational-instruction.md)
 
 ## Examples
 -

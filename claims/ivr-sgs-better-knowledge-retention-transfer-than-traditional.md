@@ -75,3 +75,4 @@ The review summarizes two eligible studies: Li et al. (2017) on earthquake self-
 - [A serious virtual world class does not produce statistically significant differences in learning effectiveness compared with a traditional class of identical learning objectives and contents](svw-no-learning-effectiveness-difference-e-junior.md) — reports the opposite
 - [Knowledge transfer outcomes show the largest effect sizes of immersive procedural training (g = 1.80), while knowledge gain and retention effects are not significant](ivr-knowledge-transfer-largest-effect.md) — related
 - [In Physics Playground's classroom deployment, IVR and control retained more factual knowledge at two weeks than DVR](ivr-retention-advantage-physics-playground.md) — related
+- [Effects of serious gaming on skills compared with traditional learning are inconsistent across studies](serious-gaming-skills-inconsistent-traditional.md) — related

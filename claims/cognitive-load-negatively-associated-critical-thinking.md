@@ -57,3 +57,4 @@ Pearson correlations in the same 480-student survey. Critical thinking correlate
 - [Concept-based curriculum correlates with critical thinking, which predicts first-time NCLEX-RN pass probability (Harrison, 2018)](concept-based-curriculum-critical-thinking-predicts-nclex-pass.md) — related
 - [Critical thinking and engagement were positively correlated in online discussion activity](critical-thinking-engagement-positive-correlation.md) — related
 - [Critical thinking was positively correlated with peer interaction in online discussions](critical-thinking-peer-interaction-correlation.md) — related
+- [Extraneous cognitive load in IVR negatively predicted learning outcomes: environmental load reduced SRL gains in both groups, and instructional load reduced knowledge in the NSRL group](extraneous-load-negatively-predicts-ivr-outcomes.md) — a narrower finding that bears on this claim

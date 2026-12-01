@@ -50,3 +50,4 @@ Gender-stratified mixed-model regression results across all outcomes in the RCT.
 - [Effects of Boston public preschool on college enrollment, SAT-taking, high school graduation, and discipline are generally larger for boys than for girls; differences by race and income are generally statistically insignificant.](boston-preschool-effects-larger-for-boys.md) — related
 - [The classroom-centered first-grade intervention is associated with higher odds of high school graduation and college attendance by age 19.](cc-intervention-graduation-college-odds.md) — related
 - [The classroom-centered first-grade intervention is associated with reduced odds of special education service use between Grades 1 and 12.](cc-intervention-reduced-special-education-use.md) — related
+- [Effects of Boston public preschool on college enrollment, SAT-taking, and disciplinary outcomes are larger for boys than for girls.](boston-preschool-gender-heterogeneity-lottery.md) — related

@@ -53,3 +53,4 @@ Meta-analytic moderator analysis of delivery-agent characteristics across the 24
 - [Mindfulness interventions delivered during late adolescence (15–18) show the largest effects on youth mental health and well-being outcomes](mindfulness-late-adolescence-largest-effects.md) — related
 - [Students who learned mindfulness-based conflict resolution strategies used them outside school with siblings and friends](mindfulness-conflict-resolution-transfer-out-of-school.md) — related
 - [Effects of educational technology literacy interventions differ according to characteristics of the interventions and participants](edtech-effects-differ-by-intervention-participant-characteristics.md) — related
+- [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related

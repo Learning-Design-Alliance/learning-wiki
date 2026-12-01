@@ -48,6 +48,7 @@ The article's implementable recipe: give novices the standard briefing (anatomic
 ## Related Strategies
 
 - [Incorporate 3D-printed temporal bone models into surgical training programs to accelerate the learning curve](3d-printed-temporal-bone-training-programs.md)
+- [For novice mastoidectomy curricula, prioritize instructional designs other than anatomical variation, such as timely progression to 3D-printed models combined with VR training](novice-curriculum-prioritize-non-av-designs-3d-printed-models.md)
 
 ## Examples
 -

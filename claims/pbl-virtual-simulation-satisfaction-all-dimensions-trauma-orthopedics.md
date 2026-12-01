@@ -85,3 +85,4 @@ Dimension-level teaching satisfaction results in the same assessor-blinded RCT o
 - [Interns in the 3D printing + PBL group rated teaching outcomes significantly higher than the traditional group across nine survey dimensions](3d-printing-pbl-higher-survey-scores-nine-dimensions.md) — related
 - [PBL with 3D visualization raised spinal surgery trainees' learning interest, classroom atmosphere, interaction and teaching satisfaction compared with traditional teaching](pbl-3dv-higher-interest-interaction-satisfaction.md) — related
 - [Students in the integrative curriculum rated the Emergency Care course and teacher performance more highly than students in traditional teaching across all five evaluation dimensions](integrative-curriculum-higher-course-teacher-evaluations.md) — related
+- [BOPPPS teaching model improves self-learning ability scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-self-learning-ability-scores.md) — related

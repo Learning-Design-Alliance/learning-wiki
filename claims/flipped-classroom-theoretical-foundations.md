@@ -49,3 +49,4 @@ This is a literature-review claim from the article's theoretical foundations sec
 - [Blended learning or flipped classroom models may combine e-learning and traditional modalities](blended-flipped-classroom-anaesthesia.md) — related
 - [Histology and pathology teaching methods in digital and blended environments have become more accessible, interactive, and student-centered than traditional instruction, with e-learning modules the most frequently used method](digital-histology-teaching-methods-more-student-centered.md) — related
 - [The review finds flipped learning, PBL, gamification, and collaborative learning adapted to digital environments produced positive effects on motivation, participation, and transversal competences](flipped-pbl-gamification-collaborative-digital-effects.md) — related
+- [Integration of e-learning into curricula via blended learning and flipped classroom models](e-learning-integration-blended-flipped-curricula.md) — related

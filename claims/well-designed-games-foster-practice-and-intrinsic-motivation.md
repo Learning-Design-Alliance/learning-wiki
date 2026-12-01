@@ -97,3 +97,4 @@ Authors' interpretation in the section on games as a culture medium: game enviro
 - [Combining collaborative, game-based and mobile activities is argued to create synergies that make learning more effective than each activity type alone](jscm-synergy-argument.md) — related
 - [Game-based learning can increase student engagement and motivation, and cited studies link it to improved learning outcomes](game-based-learning-engagement-motivation-outcomes.md) — related
 - [Astronomy coursework can both inspire choice of the major and, when lacking, undermine confidence and persistence](coursework-astronomy-choice-persistence.md) — related
+- [Experiential and instrumental gamification outcomes are not necessarily consistent, and hybrid coopetition optimizes both](hybrid-coopetition-optimizes-dual-outcomes.md) — related

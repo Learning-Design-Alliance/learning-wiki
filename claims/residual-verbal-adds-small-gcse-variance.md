@@ -47,3 +47,4 @@ General linear modelling (ANCOVA, Table 3) of GCSE scores with sex as fixed effe
 ## Related Claims
 - [Educational achievement is highly heritable across school years and subjects, with twin heritability around 60% and SNP heritability around 30%](educational-achievement-heritability-60-percent-twin-30-snp.md) — related
 - [IQ and working memory are reliable predictors of academic achievement at the beginning of school when domain knowledge is not controlled](iq-and-wm-predict-early-academic-achievement.md) — related
+- [Ability EI is a stronger predictor of humanities performance than science performance](ability-ei-stronger-for-humanities-than-science.md) — related

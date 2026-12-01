@@ -60,3 +60,4 @@ Principal stratification analysis (Feller et al., 2016; N = 4,385) using a Bayes
 - An additional hour per day in Head Start increases receptive vocabulary (PPVT) scores by .062 SD for the full sample — related
 - [Head Start teachers' education and book-reading practices are associated with children's vocabulary growth over the school year](head-start-teacher-education-book-reading-vocabulary-growth.md) — related
 - [Early Head Start impacts were strongest and most numerous in programs offering a mix of home-visiting and center-based services that fully implemented the performance standards early](ehs-mixed-approach-early-implementation-strongest-impacts.md) — related
+- [No moderator effects of child care setting characteristics or most program characteristics on intervention effectiveness](null-moderators-child-care-program-characteristics.md) — reports the opposite

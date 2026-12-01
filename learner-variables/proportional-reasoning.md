@@ -13,7 +13,7 @@ generated:
 # Proportional Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 68 claims (44 show a difference, 19 mixed, 5 no difference) · 35 studies (15 causal, 9 associational, 4 design, 3 qualitative, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 11 of 35 report an effect size · 68 claims rest on one study
+> **Evidence** · 73 claims (47 show a difference, 20 mixed, 6 no difference) · 36 studies (16 causal, 9 associational, 4 design, 3 qualitative, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 12 of 36 report an effect size · 73 claims rest on one study
 
 ## Description
 Proportional reasoning is understanding ratio and how ratios relate to one another. The Learner Variability Navigator describes a ratio as a relationship between parts and wholes that can be written as a fraction, a percentage or a rate. It is assessed with tasks that ask learners to rank fractions shown in different forms (shaded shapes, numerals, decimals) by size, and with missing-value problems in which one quantity in a pair of equivalent ratios must be found.
@@ -109,6 +109,11 @@ LVN treats it as an essential part of arithmetic proficiency in primary school a
 - [Isomorphic Electric Charge and Gravitation task versions elicited little difference in covariational reasoning, though graduate students were more comfortable with Gravitation](../claims/isomorphic-charge-gravitation-little-difference.md) [-M] — measured as an outcome of the instruction studied
 - [Instructional condition is strongly associated with which developmental pathway children follow, with high instructional support favoring decreasing fragmentation](../claims/instruction-associated-with-transition-paths.md) [+M] — measured as an outcome of the instruction studied
 - [Latent profile membership was related to grade level and to fraction and decimal number line estimation skills](../claims/profile-membership-related-to-estimation-skills.md) [+M] — learners who differ on it differ in outcomes
+- [Prior knowledge has a significant indirect effect on fraction outcomes via verbal reasoning, smaller than the context effect](../claims/prior-knowledge-indirect-effect-fraction-posttest.md) [+M] — learners who differ on it differ in outcomes
+- [Prompting mandatory use of digital fraction-bar tools improves fifth graders' fraction understanding indirectly via higher-level visual and verbal strategies](../claims/mandatory-digital-tool-prompts-fraction-conceptual-change.md) [+M] — measured as an outcome of the instruction studied
+- [Providing empirical feedback in the digital fraction environment shows no effect on strategies or fraction understanding](../claims/no-empirical-feedback-effect-fraction-inquiry.md) [-M] — measured as an outcome of the instruction studied
+- [The basketball context yields higher-level verbal reasoning than the color mixing context, mediating better fraction outcomes](../claims/basketball-context-better-verbal-reasoning-fractions.md) [+M] — measured as an outcome of the instruction studied
+- [Verbal reasoning quality predicts fraction conceptual knowledge, whereas visual representation quality alone does not](../claims/verbal-reasoning-predicts-fraction-knowledge.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Ranking Proportions Task** (e.g., Mazzocco & Devlin, 2008): Magnitude comparison for fractions and rational numbers where students rank order different representations of fractions including shaded circles, numerical fractions, and decimals.

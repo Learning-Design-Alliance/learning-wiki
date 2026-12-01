@@ -79,3 +79,4 @@ Randomized trial in which 50 schools were assigned to four interventions and stu
 - [A 12-week multicomponent grade-3 reading intervention shows a sustained significant effect on word decoding 5 years later](sustained-word-decoding-effect-5-years.md) — related
 - [The sight word fluency advantage is maintained 4 months after intervention ends, per latent variable growth modeling](sight-word-advantage-maintained-followup.md) — related
 - [An 8-month Grade 2-3 explicit reading intervention yields statistically significant word-recognition advantages over comparison peers more than a decade later](long-term-word-recognition-advantage-decade-after-remediation.md) — related
+- [Comprehension and phonemic awareness interventions maintain effects best at follow-up and transfer to nontargeted skills, whereas fluency interventions show poor transfer to reading comprehension](comprehension-interventions-maintain-and-transfer-best.md) — related

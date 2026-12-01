@@ -54,3 +54,5 @@ Pearson correlation analysis (Table 2) linking inhibitory control, cognitive fle
 - [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](ef-predicts-preschool-math-growth.md) — related
 - [Academic achievement was positively correlated with all three executive function domains in both boys and girls](executive-function-categories-higher-academic-grades.md) — possibly the same claim (merge candidate)
 - [Academic achievement correlates weakly with Flanker task performance, with somewhat stronger correlations among girls than boys](weak-correlations-achievement-flanker.md) — a narrower finding that bears on this claim
+- [Executive functions show a moderate positive correlation with academic performance in primary education (r = 0.365)](ef-academic-performance-correlation-primary.md) — related
+- [Executive functions predict mathematics performance slightly better than language performance in primary education](ef-better-predictor-math-than-language.md) — related

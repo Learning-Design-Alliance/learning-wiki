@@ -75,3 +75,4 @@ Narrative attribution in the discussion: the article reports, citing reference 2
 - [Adolescents with moderate and active physical activity scores show significantly higher academic achievement and executive functioning scores than mildly active peers](pa-groups-higher-academic-achievement-adolescents.md) — related
 - [Acute resistance exercise improves middle school students' standardized math test performance compared to non-exercise](resistance-exercise-improves-math-scores-vs-non-exercise.md) — a narrower finding that bears on this claim
 - [Training duration may moderate durability of role-playing empathy gains: a 40-minute workshop's gains were not persistent, unlike 12- and 20-hour programs](training-duration-moderates-empathy-gain-durability.md) — related
+- [Meta-analyses report small-to-moderate positive effects of physical activity and acute exercise on children's cognitive performance](pa-cognition-children-meta-analytic-positive-effects.md) — related

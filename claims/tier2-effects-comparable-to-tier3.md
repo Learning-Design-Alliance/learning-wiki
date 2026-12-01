@@ -51,3 +51,4 @@ The authors' narrative comparison of the current meta-analytic means with the ea
 - [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — related
 - [Tier 2 type interventions show a moderate positive effect on not-standardized foundational reading skill measures (mean ES = 0.62)](tier2-nonstandardized-foundational-skills-effect.md) — related
 - [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — related
+- [Tier 2 type reading interventions produce a moderate positive effect (mean ES = 0.62) on not-standardized foundational reading skill measures in grades K-3](tier2-notstandardized-foundational-skills-es062.md) — related

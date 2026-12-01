@@ -51,3 +51,4 @@ The study's reported experimental finding contrasts observation of typical versu
 - [Observing typical gestures significantly benefits narrative comprehension compared with atypical or no gestures, which do not differ significantly](typical-gestures-benefit-narrative-comprehension.md) — possibly the same claim (merge candidate)
 - [Typical gestures are rated as more semantically related to accompanying speech than atypical gestures](typical-gestures-rated-more-semantically-related.md) — related
 - [Gesture effects on narrative comprehension are not moderated by total task difficulty or age when measured through free recall and specific questions](gesture-comprehension-not-moderated-by-difficulty-or-age.md) — related
+- [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — related

@@ -50,3 +50,4 @@ In the meta-analysis's mean-effects results, the bivariate model yielded the hig
 ## Related Claims
 - [Waterpipe smoking, physical activity, and BMI relate to academic achievement in bivariate analysis but do not remain significant in the multivariable model](bivariate-only-health-factors-saas.md) — related
 - [Previous domain knowledge accounts for most of the variance in later achievement, considerably reducing the predictive impact of IQ and WM](domain-knowledge-dominates-later-achievement.md) — related
+- [Accounting for general EF weakens EF–academic relations relative to bivariate relations, but all relations remain significant throughout elementary school](general-ef-control-weakens-but-does-not-eliminate-ef-academic-relations.md) — related

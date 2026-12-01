@@ -94,3 +94,4 @@ SEM model comparison for NO in the same sample; the direct math-anxiety path was
 - [Working memory significantly mediates the SES-educational achievement association, accounting for 39% of the total effect](working-memory-mediation-ses-achievement.md) — related
 - [Working memory factor relationships are similar across mathematical subdomains at age 9–10, with one exception: the verbal working memory link to operations is higher](wm-betas-similar-across-math-domains.md) — related
 - [Students' anxiety associations centre on testing and assessment rather than on physics or maths, suggesting distinct types of anxiety](test-anxiety-assessment-not-stem-subjects.md) — related
+- [A serial (visual-then-verbal) mediation model fits the strategy-outcome data better than a parallel model](serial-mediation-model-better-fit-strategies.md) — related

@@ -49,6 +49,7 @@ Based on its findings, the review recommends that the effects of IVR on learning
 
 - [Incorporate VR-based simulation training into spine surgery residency curricula as an adjunct to traditional methods](incorporate-vr-training-into-residency-curricula-strategy.md)
 - [Incorporate multimedia elements and learner autonomy into e‐learning design for ENT education](elearning-ent-multimedia-autonomy-design-strategy.md)
+- [Design balanced IVR learning environments that incorporate SRL elements, explicit metacognitive instruction, and adaptive scaffolds](balanced-ivr-srl-design-strategy.md)
 
 ## Examples
 -

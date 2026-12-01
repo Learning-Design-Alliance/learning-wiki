@@ -49,3 +49,4 @@ Outcome-measure assessment at T-1 against ADA benchmarks in the same retrospecti
 - [The program met ADA process-measure benchmarks at high rates for screening and ACEi/ARB prescription](srfc-phe-process-measures-high.md) — related
 - [Treatment-target testing gaps: in Germany HbA1c was tested in only 68% of patients, and target blood pressure and LDL-C were reached by few patients](germany-treatment-target-testing-shortfalls.md) — related
 - [More patient-student touchpoints showed a non-significant trend toward greater A1c improvement](touchpoints-a1c-nonsignificant-trend.md) — related
+- [A web-based CBL intervention with virtual patient cases improved diabetes care processes, with a decline in hemoglobin A1C in the software-only group](cbl-diabetes-care-patient-outcomes.md) — related

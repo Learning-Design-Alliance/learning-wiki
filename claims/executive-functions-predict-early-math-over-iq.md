@@ -63,3 +63,5 @@ A correlational study reviewed by the article showed that "measures of working m
 - Cognitive outcomes are more consistently assessed than academic outcomes, and the cognitive-to-academic link is rarely tested within the same design — related
 - [Neither inhibitory/attentional control nor delay aversion predicts early academic skills in preschoolers](inhibition-delay-aversion-no-academic-prediction.md) — related
 - [Neither the SEMLA nor the DIL intervention produced measurable effects on preschool children's language, communication, executive functions, socioemotional comprehension, or early math skills](semla-dil-preschool-intervention-null-effects.md) — related
+- [Executive functions and intelligence quotient show similar predictive capacity for primary-school performance](ef-and-iq-similar-predictive-capacity.md) — related
+- [Working memory is consistently moderately associated with reading, math, and oral language across elementary-school development](wm-consistently-moderately-associated-with-reading-math-language.md) — related

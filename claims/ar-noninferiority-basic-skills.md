@@ -81,3 +81,4 @@ Evaluator-blinded parallel RCT (n=20 medical students) comparing Vuzix M300XL sm
 - [Both groups perform comparably on basic tasks such as completing medical history forms and pre-LA aspiration](comparable-basic-task-performance-between-groups.md) — a narrower finding that bears on this claim
 - [Remote AR simulation is noninferior to traditional in-person simulation for team leader checklist performance in a VF cardiac arrest scenario](remote-ar-noninferior-checklist-team-leader-performance.md) — a narrower finding that bears on this claim
 - [Meta-analysis by Yeung et al. found AR improved performance time, confidence, and satisfaction but had no significant effect on knowledge or skill versus controls](ar-meta-analysis-improves-time-confidence-satisfaction-not-knowledge-skill.md) — related
+- [Three of four procedural-skill studies showed I-VR superior to less immersive methods for task performance](ivr-procedural-skill-advantage.md) — related

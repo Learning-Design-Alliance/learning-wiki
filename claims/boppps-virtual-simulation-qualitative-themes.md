@@ -71,3 +71,4 @@ Semi-structured interviews with 14 intervention-group interns, analyzed via dire
 - [Thematic analysis identified five themes for how the book club contributed to professional and personal development](book-club-five-qualitative-themes.md) — related
 - [Final-semester medical students reported that a primary care virtual patient supported self-directed learning and stimulated reflection](vp-primary-care-supports-self-directed-learning-student-reports.md) — related
 - [Counselors rate AI feedback highly for awareness, direction, and confidence in interviews](counselor-interview-ratings-ai-feedback.md) — related
+- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related

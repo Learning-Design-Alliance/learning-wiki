@@ -54,3 +54,5 @@ The abstract reports the headline comparison across two studies: observing "typi
 - [Gesture production does not moderate the differential effects of observing typical versus atypical gestures on narrative comprehension](gesture-production-does-not-moderate-observation-effects.md) — related
 - [Producing gestures shows no significant benefit for adult narrative comprehension](gesture-production-no-benefit-narrative-comprehension.md) — related
 - [Observing typical gestures, but not atypical gestures, significantly benefits adult narrative comprehension](observing-typical-gestures-benefits-narrative-comprehension.md) — possibly the same claim (merge candidate)
+- [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — related
+- [The benefit of gesture on comprehension is moderated by the type of gesture used, the information gesture provides, the function of the gesture, the learner's age, and the way comprehension is measured.](gesture-comprehension-benefit-moderated-by-five-factors.md) — related

@@ -83,3 +83,4 @@ Meta-analysis of 29 randomized controlled trials including 3502 dental students,
 - [Neurology residents taught with an ADDIE-based flipped classroom scored significantly higher on theoretical knowledge and clinical skills assessments than residents taught with traditional PBL/CBL/LBL methods](addie-flipped-classroom-higher-theory-skill-scores-neurology-residents.md) — related
 - [Flipped classroom in dental materials science yields student satisfaction but no significant knowledge advantage over traditional lectures](flipped-classroom-dental-materials-satisfaction-no-knowledge-difference.md) — reports the opposite
 - [PBL effect sizes on examination scores increase with the methodological quality score of the included studies](pbl-effect-larger-higher-quality-studies.md) — related
+- [CBL showed higher scores than lecture-based learning only on higher-order SOLO taxonomy questions in a dental course](cbl-solo-taxonomy-deeper-learning.md) — related

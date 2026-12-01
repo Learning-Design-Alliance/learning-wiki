@@ -53,6 +53,7 @@ The editorial recommends that future research on emotions and digital learning u
 - [Foster positive emotions, support self-regulatory skills, and provide emotional supports for students shifting to digital learning](foster-positive-emotions-self-regulation-emotional-supports.md)
 - [Measure and respond to student emotions continuously in digital platforms and promote mindfulness and emotional awareness](continuous-emotion-measurement-mindfulness-digital-platforms.md)
 - [Design future cluster-randomized education trials with at least 24 schools (12 intervention, 12 control) and 24 children per school, plus placebo interventions and developmental-antecedent covariates](future-cluster-rct-design-recommendations-music-reading.md)
+- [Design future PA-performance research with adequate control groups and sample size, valid and reliable measurement instruments, compliance measurement, and appropriate data analysis](pa-research-recommendations-design.md)
 
 ## Examples
 -

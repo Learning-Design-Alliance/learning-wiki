@@ -47,3 +47,4 @@ Kappa-statistic analysis of agreement among six endoscopists judging the same 77
 ## Related Claims
 - [For beginner endoscopist 1, diagnostic yield for some H. pylori statuses rose significantly from pre-test to post-test over two years of daily training, in one single-group pre-post study](two-year-training-improves-beginner-yield.md) — related
 - [Endoscopic diagnostic yield for H. pylori infection status is highest for uninfected cases (88.9%), lower for infected (62.1%), and lowest for eradicated (55.8%) cases](endoscopic-yield-highest-uninfected-lowest-eradicated.md) — related
+- [The NOS validity item conflates validation with intra- and interobserver reliability measurement](nos-validity-item-conflates-reliability.md) — related

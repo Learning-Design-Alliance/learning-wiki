@@ -53,3 +53,5 @@ Bivariate correlations in the 227-student sample; GPA was positively related to 
 - [The EU→EM→achievement cascade proposed by the cascading model of EI is not supported for academic achievement](no-eu-em-cascade-academic-achievement.md) — related
 - [Strategic EI both partially mediates the effects of VI and openness on GPA and independently predicts GPA](strategic-ei-mediation-and-direct-effects-gpa.md) — related
 - [Strategic EI incrementally predicts adolescents' GPA over verbal intelligence and personality, adding a significant 2% of variance](strategic-ei-incremental-gpa-prediction-adolescents.md) — related
+- [Emotional intelligence is positively associated with academic performance (ρ = .20)](ei-associates-with-academic-performance-rho-20.md) — related
+- [Understanding and management branches of ability EI add the most incremental variance](understanding-management-branches-strongest-incremental.md) — related

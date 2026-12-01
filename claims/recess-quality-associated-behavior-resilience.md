@@ -53,3 +53,4 @@ Cross-sectional study (Massey, 2021) of 352 3rd and 5th graders with a mean of 2
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Stronger executive function is concurrently associated with greater cognitive reappraisal and less expressive suppression in adolescents](ef-associated-with-reappraisal-and-lower-suppression-adolescents.md) — related
 - [Schools with Playworks programs show more physical activity, less bullying, and more attentive students than schools without](playworks-impact-findings.md) — related
+- [Recess is associated with improvements in attention, concentration, and on-task classroom behavior, with 59% of measured outcomes positive and no negative relationships](recess-improves-attention-on-task-behavior.md) — a broader claim this one bears on

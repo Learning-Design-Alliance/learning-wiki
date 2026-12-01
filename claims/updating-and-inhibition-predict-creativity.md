@@ -58,3 +58,4 @@ Latent variable SEM: four divergent thinking tasks rated for creativity regresse
 - [Executive functions and intelligence play an important role in creative thinking, but the relationship in children had been under-studied](efs-intelligence-role-creative-thinking-children-gap.md) — reports the opposite
 - [Intelligence and creativity share more variance than the traditional assumption of distinct abilities holds](intelligence-creativity-more-in-common.md) — related
 - [A latent creativity factor (writing, drawing, openness) predicts paired-associate vocabulary learning, controlling for general intelligence](latent-creativity-factor-predicts-vocabulary-learning.md) — a narrower finding that bears on this claim
+- [Latent factors for updating, shifting, and inhibition show medium to large inter-correlations, and nested-factor studies find a robust general executive function dimension](ef-latent-factors-correlated-general-dimension.md) — related

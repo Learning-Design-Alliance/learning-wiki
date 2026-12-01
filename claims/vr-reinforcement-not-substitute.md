@@ -110,3 +110,4 @@ Discussion-level interpretation (attributed by the review to Hamilton et al., 20
 - [The authors hypothesize, without reported evidence, that VR techniques significantly increase students' level of understanding of mathematics](vr-hypothesis-increases-math-understanding.md) — related
 - [Immersive VR assembly training produced significantly higher delayed post-test scores than desktop virtual and physical assembly training among novices](vr-assembly-training-higher-posttest.md) — related
 - [The simple use of IT-DL is not an additional value per se; it should have an enhancement effect or overcome limits of face-to-face activities](itdl-no-value-per-se-needs-enhancement.md) — a narrower finding that bears on this claim
+- [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — related

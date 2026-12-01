@@ -55,3 +55,4 @@ Secondary analysis of the HSIS randomized trial using a principal stratification
 - [Estimated intent-to-treat effects of Head Start for children with special needs are sensitive to how the subgroup is defined, with consistently larger cognitive effects under the IEP definition](hs-itt-effects-sensitive-subgroup-definition.md) — related
 - Head Start impacts on externalizing behavior differed statistically significantly by students' academic quartile, special needs status, and gender — related
 - [Early Head Start impacts were strongest and most numerous in programs offering a mix of home-visiting and center-based services that fully implemented the performance standards early](ehs-mixed-approach-early-implementation-strongest-impacts.md) — related
+- [No moderator effects of child care setting characteristics or most program characteristics on intervention effectiveness](null-moderators-child-care-program-characteristics.md) — reports the opposite

@@ -75,3 +75,4 @@ Fidelity quality ratings on the five-point IFC scale were collected by observers
 - [Basic and Plus teachers showed fairly high and statistically similar adherence to the MTP-M/S curricula](mtp-ms-teacher-adherence-fidelity.md) — related
 - [Teachers implemented on average 98% of juggling-math lessons and 99% of control math lessons over the 5-week program](juggling-math-high-implementation-rates.md) — related
 - [Learning implementation proportions were no less than 83% for each phase in both groups](pp-implementation-fidelity-83-percent.md) — related
+- [Implementation fidelity of the programme was high, with a global fidelity index of 98% across one third of sessions observed](program-fidelity-index-98-percent.md) — related

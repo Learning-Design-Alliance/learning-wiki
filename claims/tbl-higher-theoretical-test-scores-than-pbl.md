@@ -63,3 +63,4 @@ Meta-analysis of ten randomized controlled trials (944 participants reported for
 - [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — related
 - [TBL significantly increases medical students' theoretical examination scores compared with LBL in Chinese medical education (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — related
 - [PBL-treated undergraduates produced higher-quality problem solutions than non-PBL controls](pbl-improves-solution-quality-malaysian-undergraduates.md) — related
+- [In the Iranian trial combining LBL with WebQuest, final examination scores were higher in the WebQuest group than in the TBL group](webquest-outperformed-tbl-final-scores.md) — related

@@ -62,3 +62,4 @@ The review's narrative synthesis of 34 studies involving over 5,700 healthcare p
 - [Organizational culture, communication and motivational efforts are identified as organizational behaviour factors in department chair performance improvement](dc-organizational-culture-communication-motivation.md) — a narrower finding that bears on this claim
 - [Graduate students report their departments support research more than teaching across exosystem cultural measures](exosystem-culture-favors-research.md) — related
 - [Addressing organizational factors is at least equally important as individual-level interventions for sustaining humanistic practice and countering physician burnout.](organizational-change-as-important-as-individual-humanism-interventions.md) — related
+- [E-learning facilitates learning among healthcare professionals through flexibility, interaction and contextualisation](e-learning-facilitates-learning-flexibility-interaction.md) — related

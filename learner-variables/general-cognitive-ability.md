@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 252 claims (160 show a difference, 54 mixed, 38 no difference) · 169 studies (69 associational, 58 causal, 19 quant-synthesis, 15 review, 4 design, 4 theoretical), `q1`–`q4` · 41 of 169 report an effect size · 249 claims rest on one study
+> **Evidence** · 253 claims (160 show a difference, 54 mixed, 39 no difference) · 170 studies (69 associational, 58 causal, 20 quant-synthesis, 15 review, 4 design, 4 theoretical), `q1`–`q4` · 41 of 170 report an effect size · 250 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -308,6 +308,7 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [The bivariate IQ-response correlation (R2 of .07) is an overestimate because final achievement level and growth are confounded](../claims/bivariate-iq-response-confounded-overestimate.md) [~M] — learners who differ on it differ in outcomes
 - [High effort benefits math performance regardless of ability level, with an ability-by-effort interaction](../claims/ability-effort-interaction-math-performance.md) [~M] — an instructional effect differs with it
 - [The review reports that differentiated instruction improves academic performance and engagement, particularly among high-achieving and gifted students](../claims/differentiated-instruction-improves-outcomes-review.md) [+M] — an instructional effect differs with it
+- [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](../claims/active-lessons-no-effect-cognition.md) [-W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

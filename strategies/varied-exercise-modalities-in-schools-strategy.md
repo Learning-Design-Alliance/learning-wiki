@@ -49,6 +49,7 @@ The article recommends that schools increase the prescription of varied exercise
 
 - [Prioritize daily structured physical activity opportunities beyond regular physical education classes, incorporating aerobic, coordinative, and cognitively engaging tasks](daily-structured-physical-activity-beyond-pe.md)
 - [Add physical activity to the school day via PA breaks, extra PA sessions, more intense PE lessons, or PA integrated into academic lessons](add-pa-to-school-day-math.md)
+- [Incorporate vigorous intensity activity when possible and schedule muscle- and bone-strengthening activities on at least 3 days of the week](vigorous-and-muscle-bone-strengthening-youth-strategy.md)
 
 ## Examples
 -

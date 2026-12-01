@@ -49,3 +49,4 @@ Interrater reliability for the holistic pass/fail decision in the same RCT. Cohe
 - [Cohen's kappa exhibits a paradox in which high observed agreement yields low kappa, making it unsuitable for pass/fail decision consistency](cohens-kappa-paradox-decision-consistency.md) — related
 - [Overall inter-examiner agreement on grades and pass-fail classifications is slight, with Fleiss kappa of 0.07 and 0.14](fleiss-kappa-slight-agreement-examiners.md) — related
 - [Inter-rater agreement between the two senior surgeon assessors on stage-one pass-or-fail decisions reached 100%](stals-tablt-inter-rater-agreement-100-percent.md) — reports the opposite
+- [Pass/fail agreement between scorer types was poor, with opposing classifications at every station, and physician examiners failed more examinees in every station](pass-fail-misclassification-trained-assessors.md) — related

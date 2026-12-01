@@ -49,3 +49,4 @@ Chi-square test of tutor qualifications by beginning-of-year reading skill level
 - [Among students who started the year most at risk for reading difficulties, none of the three implementation features (timing, frequency, tutor qualifications) was associated with end-of-year literacy progress](ontrack-no-implementation-feature-progress-association.md) — related
 - [Timing of tutoring was significantly associated with tutor qualifications and with student grade level and baseline risk](ontrack-timing-associations-qualifications-grade-risk.md) — related
 - Education Corps high-dosage literacy tutoring raises end-of-year DIBELS Composite scores more than business-as-usual supports for below-benchmark K-3 students — related
+- [Teacher and paraprofessional tutoring programs yield stronger effects than nonprofessional and parent tutoring](tutor-type-moderates-effects.md) — related
