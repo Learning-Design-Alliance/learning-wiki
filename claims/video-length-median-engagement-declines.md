@@ -48,3 +48,4 @@ The essay reports Guo et al.'s (2014) analysis of 6.9 million video-watching ses
 - [Median student engagement with MOOC videos falls sharply as video length increases beyond 6 minutes](video-length-mooc-engagement-declines.md) — possibly the same claim (merge candidate)
 - [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](mooc-engagement-declines-with-video-length.md) — related
 - [Educational videos of 5 to 20 minutes are appropriate, with 6 to 9 minutes suggested as ideal for maximizing learning gains while minimizing inattention](video-length-5-20-minutes.md) — related
+- [Learner engagement with educational videos falls steeply with duration: about 100% for videos shorter than 6 minutes, about 50% at 9–12 minutes, about 20% at 12–40 minutes](video-engagement-declines-with-duration.md) — possibly the same claim (merge candidate)

@@ -64,6 +64,7 @@ Peer editing works because evaluating someone else's text forces learners to app
 - [Collaborative Writing](collaborative-writing.md) — co-authoring as an alternative route to shared criteria and text quality gains
 - [Formative Feedback Loops](formative-feedback-loops.md) — peer editing is one cycle within a broader feedback system
 - [Clearly explain the purpose, benefits, challenges, and evaluation criteria of group work, and use detailed rubrics, training, and practice to support equitable peer evaluation.](transparent-communication-peer-evaluation-rubrics.md)
+- [Collaborative assessment procedure combining separate peer and teacher/researcher rounds with multimodal criteria](collaborative-peer-teacher-multimodal-assessment-procedure.md)
 
 ## Examples
 - **[Calibrated Peer Review](calibrated_peer_review.md) (CPR)** (https://cpr.molsci.ucla.edu) — web system where students calibrate against instructor-anchored texts before reviewing peers, widely used in STEM writing assignments.

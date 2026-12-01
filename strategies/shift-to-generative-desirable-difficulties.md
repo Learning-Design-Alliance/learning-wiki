@@ -47,6 +47,7 @@ The editorial recommends redirecting disfluency research toward difficulties tha
 ## Related Strategies
 
 - [Do not recommend applying perceptual disfluency to study materials absent convincing evidence of a (moderated) effect](do-not-recommend-disfluency-materials.md)
+- [Apply desirable difficulties such as disfluency or conflict only when the learner's cognitive load is low](desirable-difficulty-only-under-low-load.md)
 
 ## Examples
 -

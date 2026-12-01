@@ -59,3 +59,4 @@ Conditional linear mixed model on absolute monitoring accuracy showed measuremen
 - [Trained ninth-graders became more critical toward less reliable links than controls, with the effect persisting three weeks for the least reliable (bad) links](sourcing-intervention-lower-ratings-less-reliable-links.md) — related
 - Measured climate science knowledge significantly decreased pre- to post-intervention in all three groups, including controls — related
 - Interest and self-concept measures decrease between pre- and post-tests regardless of intervention, making a control group essential for interpretation — a narrower finding that bears on this claim
+- [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](genai-feedback-monitoring-bias-underestimation.md) — reports the opposite

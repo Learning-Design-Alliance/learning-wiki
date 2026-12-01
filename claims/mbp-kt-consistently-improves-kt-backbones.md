@@ -56,3 +56,4 @@ Performance comparison on three datasets (ASSISTments2009, EdNet-KT1, XES3G5M) w
 - [Collaborative representations from meta-behavioral sequences are far less sparse than KC-based representations, which reach up to 99.3% sparsity](meta-behavioral-representations-reduce-sparsity.md) — related
 - [Symbolic knowledge injection improves temporal reliability of predictions, yielding lower early- and mid-sequence errors and the lowest prediction inconsistency rates across sequence lengths](responsible-dkt-temporal-reliability.md) — related
 - [SAINT achieved state-of-the-art knowledge tracing performance with a dramatic AUROC improvement when trained on EdNet-KT1](saint-sota-on-ednet-kt1.md) — related
+- [Augmenting DLKT models with XES3G5M auxiliary information improves AUC, with early fusion performing best](auxiliary-info-early-fusion-improves-kt.md) — related

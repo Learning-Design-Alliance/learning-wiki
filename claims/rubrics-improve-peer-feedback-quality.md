@@ -105,3 +105,4 @@ In a MOOC writing course, the study compared students given "guided rubric" trai
 - [Feedback quality rubric criteria showed significant pre-test-to-post-test gains across models after a single judge-guided regeneration step, with self-regulated next steps showing the largest gain, in one single-group pre-post study.](judge-guided-regeneration-improves-feedback-quality.md) — related
 - [Tier 2 assessment tasks are non-standardizable by design, so closing the assessment gap requires trained professional judgment applied repeatedly rather than rubrics alone](tier2-assessment-nonstandardizable.md) — related
 - [Peer rating accuracy in interpreting varies by directionality, rating domain, rater experience, and interpretation quality](peer-rating-accuracy-varies-direction-domain-experience.md) — related
+- [Learning platform and setting conditions influence online peer feedback processes and outcomes](platform-and-setting-influence-peer-feedback.md) — related

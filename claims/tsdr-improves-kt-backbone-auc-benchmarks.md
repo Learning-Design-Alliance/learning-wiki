@@ -57,3 +57,5 @@ Empirical benchmark study (RQ1, Table 1) applying TSDR to DKT, AKT, simpleKT, Fo
 - [The accuracy benefit of autoencoder preprocessing is consistent across Xception and InceptionV3, with a coefficient of variation of 2.7%, suggesting architecture-independent gains](autoencoder-benefit-architecture-independent-consistency.md) — a narrower finding that bears on this claim
 - [SAINT achieved state-of-the-art knowledge tracing performance with a dramatic AUROC improvement when trained on EdNet-KT1](saint-sota-on-ednet-kt1.md) — related
 - [HawkesKT outperforms state-of-the-art knowledge tracing baselines on three benchmark datasets in AUC](hawkeskt-outperforms-kt-baselines.md) — related
+- [RA4KT outperforms mainstream reverse attribution baselines on core metrics across two KT datasets](ra4kt-outperforms-reverse-attribution-baselines.md) — related
+- [Temporal features like timestamps improve knowledge tracing: DKT-F outperforms DKT on XES3G5M](timestamps-improve-kt-dktf-vs-dkt.md) — related

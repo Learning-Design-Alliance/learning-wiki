@@ -48,3 +48,4 @@ Conceptual framework (Figure I.2) from the introduction: "estimated teacher perf
 ## Related Claims
 - [Value-added estimates are likely to be noisy with the amount of data typically used in practice](value-added-estimates-noisy-typical-data.md) — related
 - [Student growth modeling and teacher value-added modeling are complex due to non-random assignment, measurement error, multidimensionality, and covariates](growth-value-added-modeling-complexity-sources.md) — related
+- [Other measures of teacher quality produce similar or lower persistence estimates](other-teacher-quality-measures-similar-or-lower-persistence.md) — related

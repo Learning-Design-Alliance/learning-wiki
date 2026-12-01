@@ -95,3 +95,4 @@ Second-hand report of Yimwilai (2020) on reading comprehension, focusing on how 
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related
 - [Debate contributed 96.1% to speaking skill achievement, with fluency the largest contributing aspect (67.4%)](debate-contribution-speaking-aspects.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
+- [Flipped instruction is most effective for writing outcomes and least conclusively effective for vocabulary/grammar outcomes](flipped-instruction-writing-speaking-strongest.md) — related

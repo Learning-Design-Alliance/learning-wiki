@@ -43,6 +43,7 @@ The brief enumerates five teacher actions for the agency feature of quality inst
 - [Self-assessment as a formative assessment practice that supports students to act as self-regulated agents](self-assessment-supports-self-regulated-agents.md)
 - [Supports teachers need to enact formative assessment for English learners](teacher-supports-formative-assessment-el.md)
 - [Reinforce growth mindsets through explicit messages plus implicit classroom practices](growth-mindset-explicit-and-implicit-practices.md)
+- [Implement constructivism through a learner-centred set of strategies: hands-on learning, collaboration, scaffolding, authentic assessment, and teacher-as-facilitator](constructivist-classroom-implementation-strategies.md)
 
 ## Examples
 -

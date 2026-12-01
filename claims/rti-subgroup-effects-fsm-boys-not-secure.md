@@ -53,3 +53,5 @@ Sub-group analyses of the NGRT post-test in the same trial (FSM-eligible n=96, +
 - Any English benefit of the summer school extended to FSM-eligible pupils and boys, with no apparent benefit in maths for these groups — related
 - Pupils in both interventions achieved higher growth mindset scores than controls, but with low security — related
 - Small effects were found for Factor 2 (d=.33) and Factor 4 (d=.26) in the intervention group. — related
+- [No evidence of a positive impact on Key Stage 2 scores for FSM pupils, and a similar null result for boys and girls](chess-primary-schools-null-fsm-gender.md) — related
+- [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](only-6-of-84-eef-outcomes-significant-fsm.md) — a broader claim this one bears on

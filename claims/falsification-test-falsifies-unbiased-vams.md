@@ -54,3 +54,5 @@ Simulation and theoretical results reported by the authors demonstrating the tes
 - [The Rothstein test can reject VAMs even when students are randomly assigned conditional on the covariates in the model](rothstein-test-rejects-vams-random-assignment.md) — related
 - [The Rothstein falsification test can reject value-added models even when estimated teacher effects are unbiased](rothstein-test-rejects-vams-without-bias.md) — possibly the same claim (merge candidate)
 - [Studies using the strongest research designs find that standard teacher value-added estimates are not meaningfully biased by student-teacher sorting](vam-strong-designs-little-bias.md) — related
+- [Falsification tests based on future teachers' inability to influence past achievement can be used to evaluate value-added model specifications](falsification-tests-future-teachers-vam.md) — related
+- [VAM specifications indicate large spurious \"effects\" of 5th grade teachers on 4th grade test score gains](spurious-fifth-grade-teacher-effects-on-fourth-grade-gains.md) — related

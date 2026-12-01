@@ -59,3 +59,4 @@ Sensitivity analysis comparing achievement gap estimates unconditional and condi
 - [Motivation filtering reversed the estimated Black-White fall-to-fall growth gap direction in later grades](filtering-reverses-black-white-growth-gap.md) — reports the opposite
 - [Disengaged responding biases observed scores from achievement tests and surveys in practically and statistically significant ways](disengaged-responding-biases-observed-scores.md) — reports the opposite
 - [A feedback loop between rapid guessing and the mastery-criteria algorithm drove rapid guessing to nearly half of all attempts on some knowledge components, blocking mastery](rapid-guessing-mastery-feedback-loop.md) — related
+- [Accounting for rapid guessing left estimated ability differences between girls and boys essentially unchanged](rapid-guessing-filtering-minimal-impact-gender-ability-gaps.md) — a narrower finding that bears on this claim

@@ -51,3 +51,4 @@ Cross-level interaction in Model 2 of the multilevel regression for posttest sco
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related
 - [Cooperative learning benefits higher-achieving students more on competency tests](cooperative-learning-benefits-higher-achievers.md) — reports the opposite
 - Pretest computation score was a large predictor of posttest computation competence, indicating high continuity in performance — related
+- [Exploratory analyses suggest moderation by prior understanding: the prior understanding × treatment condition interaction only tended toward significance, and for students with low pretest scores the control group proved less inclusive](prior-understanding-moderates-condition-effects-exploratory.md) — related

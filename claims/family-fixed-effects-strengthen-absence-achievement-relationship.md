@@ -49,3 +49,5 @@ Family fixed effects models on the sibling sample for SAT9 reading (n = 6,048), 
 - [Increasing missed school days is consistently related to declining math achievement even in the most restrictive family fixed effects specification](absences-decline-math-achievement-family-fixed-effects.md) — related
 - [Days absent show a slightly greater negative relationship with standardized math achievement than with reading achievement](absences-negative-math-achievement-slightly-greater-than-reading.md) — related
 - [Being in a household with siblings is not systematically related to absences or achievement in the district data, supporting the sibling-sample design](sibling-status-uncorrelated-with-absences-and-achievement.md) — related
+- [The negative absence-achievement relationship is robust to first differencing that removes unobserved time-invariant student heterogeneity in both datasets](absence-effects-robust-to-student-heterogeneity.md) — related
+- [Value-added estimates that do not control for time-varying student-year shocks overstate the effect of absences by roughly 50–60%](naive-absence-estimates-biased-upward-student-year-shocks.md) — reports the opposite

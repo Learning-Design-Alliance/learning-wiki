@@ -53,3 +53,4 @@ A multiple linear regression analysis was performed to isolate the impact of spe
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — a broader claim this one bears on
 - [Gamification-based learning increased Hijaiyah letter mastery scores by 107% in a 4-week study with 50 elementary school students](gamification-hijaiyah-107-percent-score-gain.md) — related
 - [Pearson correlation between total gamification points earned and post-test score was r = 0.812](points-posttest-correlation-r-0812.md) — related
+- [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related

@@ -52,3 +52,4 @@ Pre-test equivalence check comparing intact groups formed by the school; the art
 - Control and experimental groups were equivalent at pre-test but differed significantly at post-test in mathematics achievement — reports the opposite
 - [The two classes were equivalent in writing competence and thematic structure before instruction](pretest-equivalence-theme-theory-study.md) — related
 - [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — reports the opposite
+- [The two intact classes differed significantly in pretest mathematical problem-solving performance, favoring the experimental group](baseline-difference-intact-classes-lcm-gcf.md) — possibly the same claim (merge candidate)

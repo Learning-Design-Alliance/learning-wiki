@@ -49,3 +49,4 @@ Prediction tables derived from the absence coefficients in the reading value-add
 - [Chronic absenteeism is studied as a factor in student achievement over two years, with the 10 percent absence threshold questioned as a trigger point for action](chronic-absenteeism-achievement-two-year-impact.md) — related
 - [Excused-unexcused absence distinctions show few outcome differences and delay intervention](excused-unexcused-absence-few-differences.md) — reports the opposite
 - [The gap between unexcused and excused absence rates widens as total days absent increase](unexcused-share-rises-with-days-absent.md) — related
+- [In North Carolina, unexcused absences are two to three times more harmful to achievement than excused absences](unexcused-absences-two-to-three-times-more-harmful.md) — a broader claim this one bears on

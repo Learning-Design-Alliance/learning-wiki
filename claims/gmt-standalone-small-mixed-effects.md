@@ -53,3 +53,4 @@ Narrative review attributing this to Macnamara and Burgoyne (2023a): their meta-
 - [Mindset interventions have only a weak effect on later academic achievement](mindset-interventions-weak-effect.md) — a broader claim this one bears on
 - [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — a broader claim this one bears on
 - [Publication bias is small in the cognitive-training literature, but two laboratories report anomalous effect sizes](publication-bias-and-lab-anomalies.md) — related
+- [Across all growth mindset intervention studies, the meta-analytic effect on academic achievement is small (d = 0.05) and non-significant after correcting for potential publication bias](growth-mindset-interventions-small-effect-d005.md) — possibly the same claim (merge candidate)

@@ -55,3 +55,4 @@ Generalized linear-mixed model on data collapsed across Experiments 1 and 2 (par
 - [For correct predictions, stronger prediction errors during encoding lead to enhanced recognition memory](pe-enhances-memory-correct-predictions.md) — related
 - [For incorrect predictions, stronger prediction errors during encoding lead to impaired recognition memory](pe-impairs-memory-incorrect-predictions.md) — a narrower finding that bears on this claim
 - [Choice-outcome-incorporated (signed) prediction error shows a positive relationship with recognition memory](signed-pe-positive-memory-relation.md) — related
+- [Dividing attention during encoding impairs subsequent long-term memory compared with full attention](divided-attention-impairs-subsequent-memory.md) — related

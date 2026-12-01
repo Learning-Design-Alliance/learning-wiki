@@ -49,3 +49,4 @@ Observational analysis of DCPS teacher evaluation data comparing a typical value
 - [Using the Colorado Growth Model in place of a value-added model increases evaluation scores for teachers of low-achieving students](cgm-substitution-raises-scores-low-achieving-student-teachers.md) — related
 - [Using the Colorado Growth Model in place of a value-added model depresses evaluation scores for teachers with more English language learner students](cgm-substitution-depresses-scores-ell-student-teachers.md) — related
 - [Federal policy requirements drove growth modeling and teacher value-added evaluation under NCLB and RTTP](federal-policy-growth-modeling-requirements-nclb-rttp.md) — related
+- [Persistence of teacher value-added gains is symmetric for positive and negative teacher shocks: the article cannot reject equal persistence for unusually good and unusually bad teachers](symmetric-persistence-positive-negative-teacher-shocks.md) — related

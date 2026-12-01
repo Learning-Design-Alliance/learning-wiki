@@ -51,3 +51,4 @@ After feedback, the effectiveness difference between strategies was no longer st
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [Perceived effort is higher and perceived learning lower for interleaving than blocking, and experience-mediated increases in perceived learning raise interleaving choices](interleaving-effort-learning-ratings-onan.md) — related
 - [The intervention corrects erroneous strategy beliefs: perceived effectiveness of blocked practice falls and interleaved practice rises in the intervention condition](intervention-corrects-interleaving-beliefs.md) — related
+- [Many students are unaware of interleaved practice's learning benefits and perceive it as more effortful than blocking](students-unaware-interleaving-benefits-effortful.md) — related

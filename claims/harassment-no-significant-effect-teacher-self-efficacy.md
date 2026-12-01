@@ -53,3 +53,4 @@ Null structural path in the main WLSMV model (β=-0.055, n.s. per the hypothesis
 - [Servant leadership exhibits complementary partial mediation via self-efficacy, whereas transformational leadership shows a small indirect-only effect](servant-leadership-partial-mediation-transformational-indirect-only.md) — related
 - [Measurement invariance across gender is supported, but full structural equivalence is rejected, with differences localized to transformational-leadership paths](measurement-invariance-gender-structural-equivalence-rejected.md) — related
 - [No significant change was found in the importance of creating a safe learning environment, likely due to a ceiling effect](lq-no-change-importance-safe-environment-ceiling.md) — related
+- [The programme effect was smaller in the single state-subsidised school than in the public schools, plausibly due to a ceiling effect](smaller-programme-effect-state-subsidised-school.md) — related

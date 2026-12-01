@@ -67,3 +67,4 @@ The review attributes to Heyns (1978), based on word recognition scores of Atlan
 - [Summer loss is not moderated by student gender or race, but its negative effect increases with students' grade level](summer-loss-grade-moderation-gender-race-null.md) — related
 - [Achievement test scores decline over summer vacation by about one month on a grade-level equivalent scale, or one tenth of a standard deviation relative to spring test scores](summer-loss-one-month-grade-level-equivalent.md) — a broader claim this one bears on
 - [Summer loss is not uniform across subjects: math computation and spelling show consistent losses while math reasoning and reading comprehension do not](summer-loss-subject-differences-vote-count.md) — related
+- [Mother's educational background modestly predicted post-vacation arithmetic achievement, while gender and a stimulating vacation predicted reading achievement](mothers-education-predicts-arithmetic-summer-loss.md) — related

@@ -93,3 +93,4 @@ Theoretical argument in the digest, not a tested result. It states that in expec
 - [A timezone analogy for U(1) gauge theory has been used with success in the classroom, showing gauge theory can be introduced without much mathematics but requires more effort on the concept of symmetry](gauge-theory-teachable-without-much-mathematics.md) — related
 - [Students high in academic self-efficacy engage more, exert more and better-quality effort, and persist longer at challenging tasks](high-efficacy-effort-persistence-engagement.md) — a narrower finding that bears on this claim
 - [Exerted physical effort adds value to outcomes](exerted-effort-adds-value-to-outcomes.md) — related
+- [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related

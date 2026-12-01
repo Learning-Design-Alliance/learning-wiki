@@ -67,3 +67,4 @@ The same meta-analysis, as reported by the review, found that "argumentation doe
 - [Prompts and scaffolds for paraphrasing, criticizing, questioning, and synthesizing arguments produce significantly more domain-specific and domain-general knowledge](argumentation-prompts-scaffolds-knowledge-gains.md) — related
 - [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
 - [In Experiment 1, the CSCL script condition significantly affected domain-specific MAS, with only the maximal script significantly outperforming the minimal script](maximal-cscl-script-outperformed-minimal-domain-specific-mas.md) — related
+- [Worked examples and argumentative feedback scripts improve argumentative essay quality and domain knowledge](worked-examples-scripting-improve-argumentative-essays.md) — related

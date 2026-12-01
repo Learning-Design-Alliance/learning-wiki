@@ -73,3 +73,5 @@ Same comparative experiment, geography dataset result. The authors attribute the
 - [Cross-skill effects exist in knowledge tracing: mastery of a target skill depends on previous interactions with other, related skills, not only the same skill](cross-skill-effects-in-knowledge-tracing.md) — related
 - [Ablations show both adaptive decay rates (temporal cross-effects) and matrix factorization reparameterization contribute to HawkesKT's performance](hawkeskt-ablation-cross-and-cf.md) — related
 - [TSDR improves the AUC of six state-of-the-art KT backbones across nine real-world benchmark datasets](tsdr-improves-kt-backbone-auc-benchmarks.md) — related
+- [The slepemapy.cz answer logs capture varied prior knowledge, forgetting and short-term memory effects, and response time–correctness relations, per the authors' description](slepemapy-data-captures-prior-knowledge-forgetting-response-times.md) — related
+- [Temporal features like timestamps improve knowledge tracing: DKT-F outperforms DKT on XES3G5M](timestamps-improve-kt-dktf-vs-dkt.md) — related

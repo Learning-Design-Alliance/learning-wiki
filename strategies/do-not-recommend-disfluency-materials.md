@@ -48,6 +48,7 @@ The article draws a practical consequence from the pattern of replication failur
 
 - [Shift disfluency research and interventions from perceptual difficulties to generative difficulties that require learners to generate information](shift-to-generative-desirable-difficulties.md)
 - [Test whether disfluency aids learning when key words are hard to read in isolation but readable given surrounding semantic context](disfluency-key-words-semantic-context-speculation.md)
+- [Apply desirable difficulties such as disfluency or conflict only when the learner's cognitive load is low](desirable-difficulty-only-under-low-load.md)
 
 ## Examples
 -

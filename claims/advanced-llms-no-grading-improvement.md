@@ -52,3 +52,4 @@ Follow-up ICC analyses rerunning Prompt 3 with ChatGPT 4.0 (agreement ICC = 0.74
 - [A teacher without IELTS-specific training showed poorer grading consistency than the best LLM prompt condition](teacher-grading-poorer-consistency-than-llm.md) — related
 - [Automated grading achieves excellent agreement with human grading (ICC = 0.893)](automated-grading-excellent-agreement-icc-0893.md) — related
 - [Transcript scores showed good agreement with video-based scores (ICC 0.830).](transcript-video-good-agreement-icc-0830.md) — related
+- [Even the best LLM reaches only moderate agreement with human teacher grades (claude-haiku-3.5 ICC 0.470), and teachers assign systematically higher mean scores (0.726) than all models](moderate-human-ai-grading-agreement.md) — reports the opposite

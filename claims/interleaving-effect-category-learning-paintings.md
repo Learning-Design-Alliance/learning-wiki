@@ -79,3 +79,4 @@ Test II followed study phase II, in which participants studied six new artists w
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](interleaved-representations-better-learning.md) — a narrower finding that bears on this claim
 - [Learning when to apply a skill benefits more from interleaved problem orders, while learning how to apply a skill benefits more from blocked problem orders](when-learning-interleaved-how-learning-blocked.md) — related
 - [Blocking yields better study-phase categorization performance than interleaving regardless of category structure](blocking-better-study-phase-performance.md) — related
+- [Interleaved practice yields better auscultation performance than blocked practice in nursing students' diagnostic training](interleaved-practice-better-auscultation-than-blocked.md) — related

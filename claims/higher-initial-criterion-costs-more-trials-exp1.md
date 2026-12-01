@@ -47,3 +47,4 @@ Experiment 1 efficiency analysis of total RMF trials per item combined across Se
 ## Related Claims
 - [Higher initial learning criteria improved cued recall prior to relearning, with diminishing returns as criterion level increased](initial-criterion-improves-recall-before-relearning.md) — related
 - [Effects of initial learning criterion persisted across relearning sessions on Experiment 2 interim tests but weakened with successive relearning](initial-criterion-persists-interim-tests-exp2.md) — related
+- [Reaching criterion 7 cost more trials than criterion 2 for comparable final recall when relearning followed](higher-initial-criterion-inefficient-with-relearning.md) — a narrower finding that bears on this claim

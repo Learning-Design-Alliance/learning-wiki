@@ -68,6 +68,7 @@ The authors recommend integrating TBL with other teaching methods such as Proble
 - [Adopt a hybrid TBL-PBL approach that extends TBL duration and adds clinical reasoning prompts](hybrid-tbl-pbl-implementation-strategy.md)
 - [Use PBL-structured case studies to teach emerging, rapidly changing fields like nanotechnology](pbl-case-studies-emerging-fields-strategy.md)
 - [Mix and match assessment activities and forms for better coverage of students' understanding of computation](multiple-assessment-methods-computation.md)
+- [Combine learning approaches, orientations, and instruction duration to maximize STEM education effectiveness](combine-approaches-duration-stem-effectiveness.md)
 
 ## Examples
 -

@@ -51,3 +51,5 @@ Subgroup analysis of the clustered RCT restricted to FSM-eligible pupils (1,610 
 - Among FSM pupils, Rapid Phonics showed small non-significant effects on single word reading (0.2) and non-word reading (0.3) but not reading comprehension — related
 - Subgroup analyses by gender, ethnicity, free school meal status and baseline ability all showed point estimates near zero with wide confidence intervals. — related
 - EEF interventions showed a small overall narrowing of the literacy attainment gap in favour of FSM pupils, dependent on Key Stage — related
+- [No evidence of a positive impact on Key Stage 2 scores for FSM pupils, and a similar null result for boys and girls](chess-primary-schools-null-fsm-gender.md) — related
+- [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](only-6-of-84-eef-outcomes-significant-fsm.md) — a broader claim this one bears on

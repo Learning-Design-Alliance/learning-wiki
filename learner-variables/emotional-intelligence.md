@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 142 claims (99 show a difference, 26 mixed, 17 no difference) · 85 studies (29 associational, 26 causal, 16 review, 10 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 25 of 85 report an effect size · 141 claims rest on one study
+> **Evidence** · 145 claims (101 show a difference, 27 mixed, 17 no difference) · 86 studies (29 associational, 26 causal, 16 review, 11 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 25 of 86 report an effect size · 144 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -186,6 +186,9 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Teachers' social-emotional intelligence correlates significantly with effective teaching, most strongly with the interpersonal component](../claims/teacher-ei-correlates-effective-teaching.md) [+M] — learners who differ on it differ in outcomes
 - [Ten-session social-emotional skills training significantly increased elementary teachers' total social-emotional intelligence and its components compared to control](../claims/sel-training-increases-teacher-social-emotional-intelligence.md) [+M] — measured as an outcome of the instruction studied
 - [The authors posit a potential relationship between social and emotional competence and academic success](../claims/sel-competence-academic-success-potential-relationship.md) [~W] — learners who differ on it differ in outcomes
+- [At 1- to 2-year follow-up, persistence rates are lower and, if anything, cognitive skills show greater conditional persistence than social-emotional skills](../claims/cognitive-greater-persistence-1-2-years.md) [~M] — measured as an outcome of the instruction studied
+- [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](../claims/fadeout-both-skill-types-larger-effects-fade-more.md) [+M] — measured as an outcome of the instruction studied
+- [Social-emotional skill impacts are smaller, on average, than cognitive skill impacts](../claims/se-impacts-smaller-than-cognitive.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

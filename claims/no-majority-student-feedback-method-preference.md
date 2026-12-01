@@ -47,3 +47,4 @@ Qualitative analysis of students' stated preferences for giving placement feedba
 ## Related Claims
 - [Students at all performance levels sought peer feedback on their own, facilitated by prior knowledge of learning objectives, though lower performers preferred tutor feedback](feedback-seeking-objectives-and-tutor-preference.md) — related
 - [Preferred scoring and feedback methods differ significantly across assignment types, with AI-based scoring rarely preferred and mixed options most chosen for low-stakes assignments](scoring-preferences-vary-by-assignment-type.md) — related
+- [Anonymous online peer feedback can enhance writing performance and feedback quality, though evidence is mixed](anonymity-enhances-peer-feedback-quality.md) — related

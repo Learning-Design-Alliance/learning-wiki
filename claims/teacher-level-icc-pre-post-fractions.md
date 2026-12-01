@@ -57,3 +57,4 @@ Intraclass correlation analysis of the multilevel data structure: "0.117 and 0.4
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
 - [Between-class variance accounts for roughly a quarter of variance in students' system-thinking performance measures](between-class-variance-system-thinking.md) — related
 - [Course-level features explain 29% of variance in student physics performance, student-level features 71%](course-features-explain-29-percent-variance.md) — related
+- [Group membership and pre-test score were the only substantial predictors of post-test achievement in simultaneous regression models](group-and-pretest-only-substantial-predictors.md) — related

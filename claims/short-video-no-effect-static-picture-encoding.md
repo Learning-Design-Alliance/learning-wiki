@@ -50,3 +50,4 @@ Study 2, an independent sample of 60 young adults, used a picture-based encoding
 - [Random short video watching attenuates eye-movement synchronization (ISC) at event boundaries during subsequent movie encoding](random-short-video-reduces-boundary-isc.md) — related
 - [Retrieval-phase neural measures correlate with memory accuracy and habitual short-video use scales within each group](neural-measures-correlate-accuracy-and-short-video-use.md) — related
 - [Learning content via fragmented short videos yields lower immediate memory accuracy than learning the same content via a continuous long video](short-video-fragmented-learning-lower-memory-accuracy.md) — related
+- [Dividing attention during encoding impairs subsequent long-term memory compared with full attention](divided-attention-impairs-subsequent-memory.md) — related

@@ -57,3 +57,4 @@ Pre-registered supervised online replication experiment (final N = 96; fluent n 
 - [The learning benefits of perceptual disfluency reported by Diemand-Yauman et al. (2011) do not replicate in any general way](disfluency-benefits-do-not-replicate.md) — related
 - [All 13 special-issue studies failed to show overall better performance due to disfluency](thirteen-studies-null-disfluency-performance.md) — related
 - [Disfluency benefits retention and comprehension only for learners with high working memory capacity](disfluency-benefits-high-working-memory-only.md) — reports the opposite
+- [Perceptual disfluency effects on memory are inconsistent and moderated by cognitive load: beneficial under low load, reversed under high load](disfluency-memory-load-moderated.md) — related

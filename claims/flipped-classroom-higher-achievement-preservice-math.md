@@ -66,3 +66,4 @@ Quasi-experimental study with 25 students per group, groups formed by prior achi
 - [The EmMa continuous professional development course significantly improved early childhood teachers' mathematical pedagogical content knowledge](emma-improves-mpck-early-childhood-teachers.md) — related
 - [Flipped classroom students scored significantly higher on the post-test than traditional lecture-based students in a pharmacology module](flipped-classroom-higher-posttest-scores-gondar.md) — related
 - [A technology-enhanced flipped classroom better facilitated spreadsheet learning than simulation-based training in an introductory college information systems course](flipped-classroom-beat-simulation-spreadsheet-learning.md) — related
+- [A model-and-methodology intervention significantly improves pre-service primary teachers' skills in using conceptual tables and graphic organizers compared with traditional instruction](model-forms-organizer-skills-quasi-experiment.md) — related

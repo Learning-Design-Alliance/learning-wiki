@@ -63,3 +63,5 @@ Compares rates of rapid guessing, a behavioural proxy for test effort (answering
 - [Student self-reports of effort, social well-being, and math instruction do not explain the gender grade difference](survey-self-reports-do-not-explain-gender-grade-gap.md) — related
 - [Subgroup score differences largely reflect differing opportunities to learn, not inherent group traits](subgroup-differences-reflect-opportunities-to-learn.md) — related
 - [Noncognitive skills, test-taking strategies, and test effort do not explain the female advantage in sustaining performance](determinants-of-sustained-performance-unexplained.md) — related
+- [Gender and parental SES did not significantly predict rapid guessing, except girls' higher engagement in Grade 2 mathematics](gender-ses-not-predictors-rapid-guessing-children.md) — reports the opposite
+- [Accounting for rapid guessing left estimated ability differences between girls and boys essentially unchanged](rapid-guessing-filtering-minimal-impact-gender-ability-gaps.md) — related

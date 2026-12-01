@@ -55,3 +55,4 @@ A 2x8 mixed ANOVA on bias scores from prediction judgments across eight Kahoots 
 - [Monitoring accuracy score does not moderate the effort–monitoring correlation](monitoring-accuracy-no-moderation.md) — related
 - [Serial dilution accuracy showed a small significant increase over time, but post-hoc tests detected no significant improvement in either group](serial-dilution-accuracy-small-time-effect.md) — related
 - [Greater engagement in repeated quiz-taking predicts more conservative downward shifts in students' metacognitive judgments during learning](repeated-quizzing-shifts-judgments-conservatively.md) — related
+- [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](genai-feedback-monitoring-bias-underestimation.md) — related

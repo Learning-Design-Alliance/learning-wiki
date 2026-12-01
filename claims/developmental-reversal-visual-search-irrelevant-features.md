@@ -68,3 +68,4 @@ The omnibus mixed ANOVA on recognition A-primes (Figure 4) revealed the interact
 - [In a change detection task, adults outperform 4-to-5-year-olds on cued shapes while children outperform adults on uncued shapes](developmental-reversal-change-detection-cued-uncued.md) — related
 - [Distraction during maintenance impairs working memory, with distractor processing inversely related to recognition accuracy](distraction-during-maintenance-impairs-wm.md) — related
 - [Students focused mainly on the relevant visualization features of the Composer flowscene](composer-students-focus-relevant-features.md) — related
+- [Task switching impairs memory for task-relevant targets but improves memory for task-irrelevant information, reducing memory selectivity](task-switching-target-cost-distractor-benefit.md) — related

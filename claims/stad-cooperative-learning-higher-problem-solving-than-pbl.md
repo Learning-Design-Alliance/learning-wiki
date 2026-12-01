@@ -51,3 +51,4 @@ In the same quasi-experimental pretest-posttest study (n = 25 per group), One-Wa
 - Both teaching methods improved students' post-test scores over their pre-test scores in mathematics learning achievement and problem solving ability. — related
 - [Students taught through the STAD model of cooperative learning achieved significantly higher mathematics learning achievement than students taught through problem-based learning.](stad-cooperative-learning-higher-math-achievement-than-pbl.md) — related
 - The STAD group showed a larger descriptive gain in problem solving ability than the PBL group. — related
+- [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related

@@ -57,3 +57,4 @@ Three Texas studies in 2005-06 and 2006-07 (two randomized, one quasi-experiment
 - [Experimental and control groups were similar on pretests but differed vastly on posttests, with experimental posttest means near triple control means](pp-pretest-posttest-means-contrast.md) — related
 - [In a randomized Texas study, an adapted ten-week Word Generation version produced significantly greater word learning than control, and control-condition teachers' later students also learned more](word-generation-texas-randomized-word-learning.md) — related
 - Pupils taught with the learning technologies reached a higher complex assessment of educational skills than control pupils (63.4% vs 50.4% of maximum) — related
+- [Cluster-level sensitivity analyses support the programme effect, with the experimental classroom gaining more than its paired control classroom in all four schools](cluster-level-analysis-confirms-programme-effect.md) — related

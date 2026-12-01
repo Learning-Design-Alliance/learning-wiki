@@ -77,3 +77,4 @@ Descriptive comparison from Table 1 by question type on the final exam (e.g., tr
 - [Scratchwork amounts do not differ significantly between the peer reflection and traditional groups](no-group-difference-in-scratchwork-amount.md) — related
 - [Across both groups, students who drew more diagrams or did more scratch work performed better on the final exam and improved more from midterm to final](diagram-scratch-work-correlates-with-exam-performance.md) — related
 - [Physics students give more favorable responses than astronomy students only on the Factor 2 questions about drawing diagrams and scratchwork, likely because astronomy problems are harder to depict](factor2-drawings-scratchwork-physics-favorable.md) — related
+- [Students in tutorial sections performed much better on quantitative exam problems than students in traditional problem-solving recitations](tutorials-improve-quantitative-problem-performance.md) — related

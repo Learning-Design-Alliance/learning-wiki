@@ -150,3 +150,4 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 - [The educational value of EPAAs depended primarily on the quality of the feedback discussion](epaa-educational-value-depends-on-feedback-quality.md) — related
 - [Formative assessment and continuous feedback are prioritized over traditional offline final examinations in the evaluation phase](formative-assessment-over-final-exams-bmooc.md) — related
 - [Students rated the fairness of their own marking and the benefit of peer assessment highly while reporting difficulty and moderate pressure in assessing peers' works](peer-assessment-perception-ratings-statistical-methods-course.md) — related
+- [Anonymous online peer feedback can enhance writing performance and feedback quality, though evidence is mixed](anonymity-enhances-peer-feedback-quality.md) — a narrower finding that bears on this claim

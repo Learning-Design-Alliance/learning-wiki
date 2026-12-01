@@ -55,3 +55,4 @@ Benchmark evaluation of both fitted memory models on data from February 2019 to 
 - [In short-term free recall of words, the power function fit the forgetting curve best (98.0% variance accounted for)](word-recall-power-function-fit.md) — reports the opposite
 - [Bayesian model selection favoring the power function of forgetting under both explicit and implicit instructions](bayesian-model-selection-favors-power-forgetting-function.md) — related
 - [Empirical forgetting functions are accurately described by power and logarithmic forms but poorly by the exponential, implying an ever-decreasing proportional rate of decay](forgetting-functions-power-law-not-exponential.md) — reports the opposite
+- [The slepemapy.cz answer logs capture varied prior knowledge, forgetting and short-term memory effects, and response time–correctness relations, per the authors' description](slepemapy-data-captures-prior-knowledge-forgetting-response-times.md) — related

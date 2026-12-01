@@ -70,3 +70,4 @@ Latent profile analysis was applied to action-control belief scales (agency beli
 - [Four latent profiles of students emerged from non-cognitive measures: high grit, moderate, high intrinsic motivation, and low grit](four-latent-profiles-noncognitive-high-school.md) — related
 - [Latent profile analysis identifies four distinct student profiles differing in their balance of teaching, social and cognitive presences](lpa-four-student-profiles-blended.md) — related
 - [In an online introductory statistics course, the model automatically identified four distinct learner profiles without a prespecified cluster count](four-learner-profiles-coursekata-statistics.md) — related
+- [Three distinct clusters of students emerge from prior knowledge, self-concept, and interest profiles](three-clusters-knowledge-self-concept-interest.md) — related

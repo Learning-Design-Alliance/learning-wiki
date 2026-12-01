@@ -48,3 +48,4 @@ A two-armed cluster RCT with 12 intervention and 12 control schools measured lit
 - [The trial found a statistically significant negative literacy impact for FSM-eligible pupils, treated with caution](pbl-negative-fsm-literacy-impact.md) — related
 - EEF-funded interventions improved FSM pupils' literacy outcomes with a pooled effect size of 0.06, equivalent to about one month's progress — a broader claim this one bears on
 - The Literacy and Morphemes programme had no significant impact on Year 2 pupils' literacy ability overall — related
+- [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](only-6-of-84-eef-outcomes-significant-fsm.md) — a broader claim this one bears on

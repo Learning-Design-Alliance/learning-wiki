@@ -49,3 +49,4 @@ Table 4 of the forming experiment reports final assessments in percentages for e
 - Academic self-concept components increased under CPS-ALM, with the self-view-toward-future component rising most (59.38%) — related
 - [Initial formation levels are predominantly low and medium in both experimental and control groups, with the high level absent in the experimental group](predominantly-low-medium-initial-formation-levels.md) — related
 - [Creative action increased in both experimental groups, with learners working creatively only fragmentally rising sharply](creative-action-increased-experimental-groups.md) — related
+- [Skill gains occurred in every experimental group but varied by institution, from 12.5 to 19.0 percentage points, attributed to implementation fidelity](institution-level-gain-variation-fidelity.md) — related

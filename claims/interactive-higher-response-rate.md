@@ -51,3 +51,4 @@ Analysis of responses to Elinor's questions among 156 interactive (n = 79) and p
 - [Pseudo-interactive responses showed significantly more repetition: a lower type-token ratio than interactive responses (t = 3.371, p = .001)](pseudo-interactive-repetition-type-token.md) — related
 - [Pseudo-interactive videos also outperformed non-interactive videos by 0.16 standard deviations on science learning](pseudo-interactive-beats-non-interactive.md) — related
 - [Response cards markedly increase student responding and quiz scores compared with hand raising](response-cards-increase-responding-and-quiz-scores.md) — related
+- [The interaction of consolidation engagement with treatment condition significantly improved prediction of posttest conceptual understanding, and students used markedly different proportions of prompts across conditions (55%, 68%, 77%)](engagement-treatment-interaction-predicts-posttest.md) — related

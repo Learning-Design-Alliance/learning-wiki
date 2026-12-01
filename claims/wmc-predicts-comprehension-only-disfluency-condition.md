@@ -74,3 +74,4 @@ Same regression model for comprehension: the learning material × WMC interactio
 - [Disfluency and WMC × disfluency did not affect extraneous cognitive load, contrary to hypotheses](no-ecl-effect-disfluency.md) — related
 - [Higher working memory capacity was associated with better final test performance on advanced materials](working-memory-predicts-advanced-material-test-performance.md) — related
 - [Disfluency benefits retention and comprehension only for learners with high working memory capacity](disfluency-benefits-high-working-memory-only.md) — a broader claim this one bears on
+- [Perceptual disfluency effects on memory are inconsistent and moderated by cognitive load: beneficial under low load, reversed under high load](disfluency-memory-load-moderated.md) — related

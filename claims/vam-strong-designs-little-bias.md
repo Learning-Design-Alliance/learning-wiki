@@ -54,3 +54,4 @@ Narrative review synthesis of the bias literature, including random-assignment e
 - [Detecting that students are tracked to teachers does not necessarily imply bias in teacher effectiveness estimates](tracking-detection-does-not-imply-vam-bias.md) — related
 - [Including track indicators in value-added models may reduce tracking-related bias for high school reading teachers](track-indicators-reduce-bias-high-school-reading.md) — related
 - [Tracking based on lagged student achievement is usually accounted for in value-added models, which is why the falsification test can mislead](lagged-achievement-tracking-accounted-for-in-vams.md) — related
+- [Persistence estimates are robust to specification changes, and positive selection on observables implies the estimates are an upper bound on true persistence](persistence-estimates-robust-upper-bound.md) — related

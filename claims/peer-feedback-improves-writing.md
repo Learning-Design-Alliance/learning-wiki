@@ -124,3 +124,4 @@ This meta-analysis synthesized 24 quantitative studies of higher-education stude
 - The literature review found strong meta-analytic support for three programme components (audience/purpose emphasis, formative assessment, shared writing) but no evidence for imitation of oral scripts, gestures or visual displays — related
 - [Peer assessment functions as a learning activity: evaluating peers helps students review their own knowledge and clinical skills](peer-assessment-as-learning-activity.md) — related
 - [Students regarded feedback as an important component of peer assessment, valuing corrective and suggestive comments beyond bare marking](peer-feedback-importance-corrective-suggestive.md) — related
+- [Peer feedback training improves writing outcomes but not always assessment knowledge](peer-feedback-training-improves-writing.md) — a narrower finding that bears on this claim

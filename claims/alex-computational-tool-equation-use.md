@@ -58,3 +58,4 @@ Qualitative case study of Alex's think-aloud and written solution to the Two Bal
 - [Conceptual math reasoning enables shortcut solutions that reduce written procedures and open more expansive group discussion](conceptual-math-shortcuts-reduce-procedures.md) — related
 - [Less successful GR problem-solving strategies lacked integration between mathematical reasoning and physical visualization, with minimal or absent conceptualization and computation](unsuccessful-strategies-lack-math-physics-integration.md) — related
 - [Interviewed faculty flexibly moved between conceptual and quantitative reasoning, checking intuition with approximations, estimations and calculations](faculty-flexible-conceptual-quantitative-reasoning.md) — related
+- [Students hold isolated schemas for qualitative and quantitative physics knowledge that can contradict each other](isolated-qualitative-quantitative-schemas.md) — a broader claim this one bears on

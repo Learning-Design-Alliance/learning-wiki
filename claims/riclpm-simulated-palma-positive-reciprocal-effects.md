@@ -69,3 +69,4 @@ SEM analysis of simulated data with the same correlations and sample size (N = 3
 - [Prior academic self-concept significantly predicts later achievement after controlling for initial achievement (β = 0.08)](asc-predicts-later-achievement-meta-analysis.md) — related
 - [Math achievement influences children's performance-avoidance goal orientation rather than vice versa in the primary grades](achievement-drives-performance-avoidance-primary-math.md) — related
 - [Longitudinal studies of the anxiety–achievement direction yield mixed evidence: one bidirectional, one achievement-to-anxiety only](reading-anxiety-longitudinal-direction-mixed.md) — related
+- [A majority of longitudinal samples report reciprocal motivation–achievement relations, with a stronger pathway from achievement to motivation](systematic-review-reciprocity-majority.md) — related

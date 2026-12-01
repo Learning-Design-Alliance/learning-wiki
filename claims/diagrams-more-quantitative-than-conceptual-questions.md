@@ -47,3 +47,4 @@ Final-exam notebook counting for both sections (traditional N=107, PR N=93): Tab
 ## Related Claims
 - [Students in both groups drew more diagrams and did more scratch work on quantitative problems than on conceptual problems](more-diagrams-on-quantitative-than-conceptual-questions.md) — possibly the same claim (merge candidate)
 - [Peer reflection recitations lead students to draw diagrams on more exam problems than traditional recitations even with no partial credit](peer-reflection-group-more-diagrams-final-exam.md) — related
+- [Students in tutorial sections performed much better on quantitative exam problems than students in traditional problem-solving recitations](tutorials-improve-quantitative-problem-performance.md) — related

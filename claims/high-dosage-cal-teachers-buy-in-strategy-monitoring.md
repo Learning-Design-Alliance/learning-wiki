@@ -50,3 +50,4 @@ The article's further analysis characterizes teachers who achieved high-dosage p
 - [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
 - [Schools with formal fidelity-monitoring processes achieved stronger MTSS implementation, and full implementers share leadership, professional development, and integration characteristics](kansas-mtss-fidelity-monitoring-stronger-implementation.md) — related
 - [OBCs drove increased edtech implementation rates, boosted by provider implementation support, despite challenges including buy-in, staff workload, unclear terms, leadership turnover, and time constraints.](obc-increased-implementation-rates.md) — related
+- [Skill gains occurred in every experimental group but varied by institution, from 12.5 to 19.0 percentage points, attributed to implementation fidelity](institution-level-gain-variation-fidelity.md) — related

@@ -53,3 +53,4 @@ Observational study in which one pupil's geometry final examination was reproduc
 - [Marks assigned to the answer of a single examination question vary about as widely as marks assigned to the entire paper](single-question-marks-vary-as-widely-as-whole-paper.md) — related
 - [School grades show very wide variation among teachers, shrinking little within a single institution (Starch)](starch-wide-variation-school-grades.md) — related
 - [Grading variation persists within a single school: five geometry teachers in one school graded the same paper 70, 65, 60, 70, and 59, and four teachers in an Ohio school graded it 76, 75, 67, and 61](within-school-grading-variation-geometry.md) — related
+- [Extreme grades were awarded more reliably than middle grades across all four skills](grade-range-reliability-extreme-grades.md) — related

@@ -58,3 +58,4 @@ Field quasi-experiment in four Croatian schools; experimental group (N=97) recei
 - Students taught regular polyhedra with multimedia lessons scored significantly higher than traditionally taught peers at both faculties — related
 - [Textbook use is negatively correlated with school performance while diversification of teaching aids characterizes higher-performing schools](textbook-only-teaching-indicator-less-effective-learning.md) — related
 - [Baseline social studies learning in the two Muna elementary schools was non-contextual, with low student interest and very low social attitudes](muna-baseline-noncontextual-low-attitudes.md) — related
+- [For Grade 7 students facing low intrinsic load, AI-generated multimedia integration acted as a motivational anchor and significantly improved immediate retrieval scores](grade7-multimedia-motivational-anchor-improves-retrieval.md) — related

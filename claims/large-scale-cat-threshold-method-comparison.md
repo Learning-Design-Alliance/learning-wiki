@@ -54,3 +54,4 @@ Large-scale observational comparison described in the abstract: reading test sco
 - [CATs can have important advantages over conventional tests in identifying instances when examinees exhibit low effort](cats-advantage-identifying-low-effort.md) — related
 - [Conditioning results from multiple disengagement detection methods on response times shows how the conditional approach aids threshold setting and misclassification avoidance](conditioning-detection-methods-on-response-times.md) — related
 - [Low examinee effort is a major threat to valid uses of many test scores](low-examinee-effort-threat-to-score-validity.md) — related
+- [Threshold validation favored NT20 in reading, VICS in Grade 2 mathematics, and NT10 in Grade 4 mathematics, while VIB misclassified engagement](threshold-methods-validation-elementary-rapid-guessing.md) — related

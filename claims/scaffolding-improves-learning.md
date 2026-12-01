@@ -167,3 +167,4 @@ A systematic review of scaffolding research in primary/secondary teacher–stude
 - [Work on assessing computational thinking is in its infancy and built-for-purpose assessment tools may be required](ct-assessment-in-infancy-review-2017.md) — related
 - [Additional scaffolding (SL2) significantly reduces representational consistency compared to SL1, erasing the benefit of the medium level](sl2-additional-scaffolding-detrimental.md) — a narrower finding that bears on this claim
 - [Scaffolded hints were followed by greater confusion decrease in high-cognitive-load and low-confusion conceptual contexts](scaffolded-hints-confusion-decrease-contexts.md) — a narrower finding that bears on this claim
+- [Reviewed evidence supports positive effects of computer-assisted instruction, project-based instruction, and educational games on STEM education](cai-pbl-games-positive-effects-stem.md) — related

@@ -51,3 +51,4 @@ Analysis of per-question marks from 62 returns: 49 teachers graded on a 0-12 sca
 - [Teachers assign extremely widely varying grades to the same geometry examination paper, with marks distributed normally around a median of 70 and a probable error of 7.5](wide-variation-grades-same-geometry-paper.md) — related
 - [Marks on a geometry paper vary even more widely than marks on English papers, with a probable error of 7.5 versus 4.0 and 4.8 for the English papers](geometry-marks-vary-more-than-english.md) — related
 - [School grades show very wide variation among teachers, shrinking little within a single institution (Starch)](starch-wide-variation-school-grades.md) — a broader claim this one bears on
+- [Quality of marking is higher for physics components than for the more subjective English language or history components](physics-marking-more-consistent-than-subjective-subjects.md) — related

@@ -66,3 +66,4 @@ The authors cite a multivariate G study that disattenuated the method correlatio
 
 ## Related Claims
 - [Measurement methods do not converge: the average convergent validity coefficient between randomly sampled method pairs was .42, with only notebooks a reasonable surrogate for observation](methods-do-not-converge.md) — reports the opposite
+- [Measurement methods do not converge: performance scores depend on the method sampled, with only notebooks a reasonable surrogate for observation](methods-do-not-converge-science.md) — reports the opposite

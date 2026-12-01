@@ -50,3 +50,4 @@ Mixed-effects moderator analysis (Knapp-Hartung) for cognition with k = 40 studi
 - [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — related
 - [Effects of game-based learning in STEM education vary substantially across studies, with prediction intervals spanning trivial-to-negative through very strong effects](games-stem-substantial-heterogeneity-prediction-intervals.md) — related
 - 60% of evaluated educational serious games were assessed in universities versus 40% in primary or secondary schools — related
+- [Game-based learning in STEM education has a moderately positive effect on cognition, motivation, and behaviour, with stronger outcomes for primary school students](game-based-learning-moderate-effect-stem.md) — possibly the same claim (merge candidate)

@@ -52,3 +52,4 @@ Dynamic structural equation model of four weeks of ambulatory assessment data fr
 - [Performance-approach and performance-avoidance goals were not meaningfully related to same-day academic success](performance-goals-not-related-same-day-success.md) — related
 - [Average daily academic success and failure predict Grade 5 grades beyond prior achievement, whereas achievement goals do not](daily-success-failure-predict-year-end-grades.md) — related
 - [Mathematics learning strategy positively predicts mathematics achievement (β = .186)](learning-strategy-positive-predictor-math-achievement.md) — related
+- [On days when students report higher mastery goals, they also report higher daily self-regulation, at both within- and between-person levels in primary and secondary school](daily-mastery-goals-predict-daily-self-regulation.md) — related

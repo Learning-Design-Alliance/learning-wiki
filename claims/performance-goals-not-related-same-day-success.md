@@ -51,3 +51,4 @@ Same DSEM analysis of Grade 5 ambulatory data. Neither performance goal predicte
 - [Daily academic failure predicts higher performance goals but not mastery goals the next morning](daily-failure-raises-next-day-performance-goals.md) — related
 - [Daily mastery goals predict same-day academic success in Grade 5 students](daily-mastery-goals-predict-same-day-academic-success.md) — related
 - [Morning performance-avoidance goals predict same-day academic failure, though not robustly across sensitivity analyses](performance-avoidance-goals-predict-daily-failure.md) — related
+- [Daily self-regulation and mastery goals uniquely contribute to daily perceived academic success, but daily WM does not](daily-self-regulation-mastery-goals-predict-daily-academic-success.md) — related

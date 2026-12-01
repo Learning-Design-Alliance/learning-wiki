@@ -53,3 +53,4 @@ Qualitative a priori coding of open-ended worksheet answers in Lessons 1, 3, and
 - [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — a broader claim this one bears on
 - [Homework explanations demonstrating understanding predict better isomorphic exam performance across all quartiles](homework-explanation-quality-predicts-exam-performance.md) — related
 - [Deep understanding is characterized by coherent, interconnected mental schemas that make knowledge transferable](understanding-as-connected-coherent-schemas.md) — a broader claim this one bears on
+- [Students in constructivist classrooms tend to show deeper understanding through connecting new information to prior knowledge](constructivist-classrooms-deeper-understanding-prior-knowledge.md) — related

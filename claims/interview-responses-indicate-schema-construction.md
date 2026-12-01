@@ -53,3 +53,4 @@ Qualitative analysis of semi-structured interviews and in-between activity quest
 - [The worked example effect holds for the schema-acquisition goal, but other instructional goals may be better served by other means](worked-example-effect-goal-dependent.md) — related
 - [Worked examples reduce unnecessary search for novices.](worked-examples-reduce-novice-search.md) — related
 - [Analysis of published PER work indicates students lack a structured methodology for solving physics problems](students-lack-structured-physics-problem-solving-methodology.md) — related
+- [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](worked-examples-foster-pattern-matching-schemas.md) — reports the opposite

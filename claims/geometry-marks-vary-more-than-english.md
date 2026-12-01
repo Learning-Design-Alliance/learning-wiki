@@ -50,3 +50,4 @@ Comparison of the present geometry-grading distribution (Fig. 3, probable error 
 - [School grades show very wide variation among teachers, shrinking little within a single institution (Starch)](starch-wide-variation-school-grades.md) — a broader claim this one bears on
 - [Reanalysis of Jacoby's astronomy grading data shows wide mark variations that impeach reliability, contrary to Jacoby's own conclusion.](jacoby-astronomy-marks-also-unreliable.md) — a narrower finding that bears on this claim
 - [Marks assigned to the answer of a single examination question vary about as widely as marks assigned to the entire paper](single-question-marks-vary-as-widely-as-whole-paper.md) — related
+- [Quality of marking is higher for physics components than for the more subjective English language or history components](physics-marking-more-consistent-than-subjective-subjects.md) — related

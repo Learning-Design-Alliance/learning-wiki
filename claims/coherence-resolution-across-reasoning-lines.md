@@ -51,3 +51,4 @@ Focal case from the interviews: Blake, an undergraduate, combined C=Q/V and V=Ed
 - [Novice students often treat physics equations as mathematical grammar rather than integrating them with physical meaning, leading to predictable errors](novices-reason-from-mathematical-grammar.md) — related
 - [Recalling a fundamental equation (V=Ed) enables chaining intermediate qualitative dependencies to determine how capacitance depends on plate separation](recalled-equations-support-dependency-chaining.md) — related
 - [Working a derivation at the board, combined with class discussion, supported student K's construction of an understanding of capacitors adding in series that her prior E&M courses had not imparted](board-derivation-task-k-series-capacitance-shift.md) — related
+- [Sequencing effect: learning outcomes for incoherent content were higher when students first engaged with coherent content](coherent-first-sequencing-benefits-incoherent-learning.md) — related

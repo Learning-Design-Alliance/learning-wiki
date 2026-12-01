@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 69 claims (42 for, 27 mixed) · 74 studies (25 causal, 14 review, 13 quant-synthesis, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 19 of 74 report an effect size · 56 claims rest on one study
+> **Evidence** · 71 claims (43 for, 28 mixed) · 75 studies (26 causal, 14 review, 13 quant-synthesis, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 19 of 75 report an effect size · 58 claims rest on one study
 
 ## Description
 
@@ -158,6 +158,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Student use of the promoted online formative assessment tool was poor: fewer than 30% of group C and only 20% of group D accessed the material](../claims/low-usage-online-formative-tool.md) [~W] — attached 2026-12-01 from Palmer Edward J (2008), which proposed "If formative assessment is to work, students need to be encouraged to participate, probably by implementing some form of summative assessment"; tests this page's relationship.
 - [Supplementary formative assessment materials (written or online) produced no significant difference in post-test performance among clerkship groups after controlling for pre-test ability](../claims/formative-supplements-no-posttest-difference-clerkship.md) [~W] — attached 2026-12-01 from Palmer Edward J (2008), which proposed "If formative assessment is to work, students need to be encouraged to participate, probably by implementing some form of summative assessment"; tests this page's relationship.
 - [EVS use increased higher-order lecturer-student interactions for one lecturer and reduced them for the other, and interaction occurred only while EVS questions were posed](../claims/evs-interaction-only-when-questions-posed.md) [~M] — attached 2026-12-01 from Duggan et al. (2007), which proposed "Recommend electronic voting systems as formative assessment only to lecturers confident with the technology, willing to deviate from their prepared lecture, and able to invest substantial preparation time".
+- [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](../claims/dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) [+W] — attached 2026-12-01 from Ajideh et al. (2012), which proposed "Use dynamic assessment to align testing with teaching, foster learner autonomy, and reduce test stress"; tests this page's relationship.
+- [The effect of dynamic assessment on EFL reading comprehension persisted over a five-week interval, with no significant decrease at delayed post-test](../claims/dynamic-assessment-delayed-effect-persists-five-weeks.md) [~W] — attached 2026-12-01 from Ajideh et al. (2012), which proposed "Use dynamic assessment to align testing with teaching, foster learner autonomy, and reduce test stress"; tests this page's relationship.
 
 ## Source verification and open tests
 

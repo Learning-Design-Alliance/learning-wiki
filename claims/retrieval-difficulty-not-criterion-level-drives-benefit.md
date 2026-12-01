@@ -52,3 +52,4 @@ Experiment 2 hierarchical regression analyses (Table 5) across the four groups: 
 - [In Experiment 1, the relationship between criterion level and final test performance was curvilinear (power function better than linear), showing diminishing returns](criterion-level-diminishing-returns-curvilinear.md) — related
 - [Mental effort did not explain the testing effect: retrieval practice effort did not predict delayed test scores](mental-effort-does-not-explain-testing-effect.md) — related
 - [In vocabulary-app review logs, a successful recall lengthened memory half-life more when the review came at a lower recall probability, less as the memory strengthened, and less for harder words](recall-at-lower-probability-lengthens-half-life-more.md) — related
+- [First key-press latencies were longer for items correctly recalled on the first trial of a relearning session than on a later trial](first-trial-retrieval-latencies-longer-relearning.md) — related

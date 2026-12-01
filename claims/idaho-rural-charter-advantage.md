@@ -69,3 +69,4 @@ The same locale analysis finds no significant differences for urban, suburban, o
 - [Charter school impacts differ sharply by locale: urban charters show stronger reading growth while suburban and town charters show weaker growth in both subjects](pa-charter-impact-by-locale.md) — reports the opposite
 - [Brick-and-mortar Idaho charter students show stronger growth than average TPS students in both subjects](idaho-brick-and-mortar-charter-gains.md) — related
 - [Idaho charter school students show stronger reading growth than matched TPS peers, with no significant difference in math growth](idaho-charter-reading-advantage-math-null.md) — a broader claim this one bears on
+- [Absences reduce achievement similarly in urban, rural, and suburban schools, and disproportionately harm low-income students in rural as well as urban districts](absences-harm-all-school-locales.md) — related

@@ -56,3 +56,4 @@ Fully adjusted multiple regression (Table 5) in the 372-child cohort; parental e
 - [Mother's and father's education levels each significantly predict eighth-grade mathematics achievement in Taiwan](parent-education-predicts-math-achievement-taiwan.md) — reports the opposite
 - [Parental educational level was strongly associated with children's school test scores in the adjusted models](parental-education-associated-with-test-scores.md) — related
 - [Mother's master-level education, self-reported exercise, television and computer use, hand strength, and Stroop performance predicted academic performance in adjusted models](lifestyle-parental-education-predict-academic-performance.md) — related
+- [Mother's educational background modestly predicted post-vacation arithmetic achievement, while gender and a stimulating vacation predicted reading achievement](mothers-education-predicts-arithmetic-summer-loss.md) — reports the opposite

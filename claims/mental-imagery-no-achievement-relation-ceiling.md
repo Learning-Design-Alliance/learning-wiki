@@ -48,3 +48,4 @@ ANCOVA results in both tracks showed no significant main effect of mental imager
 - [In the lower track, reading enjoyment relates to school achievement for girls but not for boys among non-leisure readers](lower-track-enjoyment-grades-girls-only.md) — related
 - [Only a minority of Dutch seventh graders read for leisure, with lower prevalence in the pre-vocational track (19.5%) than the pre-academic track (32.5%)](leisure-reading-minority-dutch-seventh-graders.md) — related
 - [Leisure readers are far more likely than non-leisure readers to enjoy reading and to engage in mental imagery, in both educational tracks](leisure-readers-enjoy-imagery-both-tracks.md) — related
+- [The programme effect was smaller in the single state-subsidised school than in the public schools, plausibly due to a ceiling effect](smaller-programme-effect-state-subsidised-school.md) — related

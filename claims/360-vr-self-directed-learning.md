@@ -51,3 +51,4 @@ In the randomized three-condition study, the 360° VR group lacked instructor in
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — a broader claim this one bears on
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
 - [The virtual learning resource was feasible and perceived as more engaging than traditional teaching in a 12-student pilot](vr-resource-feasibility-pilot-engagement.md) — related
+- [Situated 360° scenes increased enjoyment and drew attention to environmental features but did not improve learning and impaired it when content was coherent](situated-scenes-enjoyment-not-learning.md) — related

@@ -48,3 +48,4 @@ Linear probability model in the randomized trial with a grading-method indicator
 - [Instructor-confirmed grading errors occurred at roughly 0.02–0.04% of rubric line items across the term](lata-instructor-confirmed-error-rate.md) — related
 - [AI-assisted grading does not significantly differ from human grading in short-answer score discrimination in the pooled sample](ai-grading-pooled-discrimination-null.md) — related
 - [Human grading modestly increases the probability that students rate feedback as helpful](human-grading-raises-perceived-feedback-helpfulness.md) — related
+- [Individual graders were rarely self-consistent when regrading a duplicated assignment](individual-graders-self-inconsistent-duplicate.md) — related

@@ -66,7 +66,7 @@ sources:
 # Modality Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (13 for, 24 mixed, 6 against) · 36 studies (16 causal, 8 review, 7 theoretical, 4 quant-synthesis, 1 associational), `q1`–`q3` · 9 of 36 report an effect size · 38 claims rest on one study
+> **Evidence** · 43 claims (13 for, 24 mixed, 6 against) · 37 studies (16 causal, 9 review, 7 theoretical, 4 quant-synthesis, 1 associational), `q1`–`q3` · 9 of 37 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 

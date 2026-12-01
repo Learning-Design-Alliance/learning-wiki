@@ -62,3 +62,4 @@ SEM results section states "the father's educational level and work type appeare
 - [Mother's and father's education levels each significantly predict eighth-grade mathematics achievement in Taiwan](parent-education-predicts-math-achievement-taiwan.md) — related
 - [English language learner status, IEP enrollment, parental education, sex, and BMI z-score are associated with math and English achievement in this sample](ell-iep-education-achievement-associations.md) — related
 - [The divorce–GPA heterogeneity by parental education is driven by maternal education, with no significant paternal-education interactions](maternal-education-drives-divorce-gpa-heterogeneity.md) — related
+- [Prior achievement was the only measured predictor of achievement nine weeks after the re-start of school](prior-achievement-only-t3-predictor.md) — related

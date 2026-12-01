@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 183 claims (109 show a difference, 35 mixed, 39 no difference) · 114 studies (44 associational, 35 causal, 17 review, 12 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 30 of 114 report an effect size · 181 claims rest on one study
+> **Evidence** · 184 claims (109 show a difference, 36 mixed, 39 no difference) · 116 studies (44 associational, 35 causal, 19 review, 12 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 30 of 116 report an effect size · 181 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -221,6 +221,7 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Effect sizes favored the Kindness Curriculum group on delay of gratification and post-switch cognitive flexibility despite non-significant omnibus tests](../claims/kc-effect-sizes-delay-gratification-cognitive-flexibility.md) [~M] — measured as an outcome of the instruction studied
 - [In the internally trained group, errors were higher in the second-run external-focus condition than in the first-run internal-focus condition in a single-group pre-post comparison](../claims/internal-group-more-errors-after-switch.md) [+M] — measured as an outcome of the instruction studied
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](../claims/kc-no-selective-inhibitory-control-improvement.md) [-M] — measured as an outcome of the instruction studied
+- [Task switching impairs memory for task-relevant targets but improves memory for task-irrelevant information, reducing memory selectivity](../claims/task-switching-target-cost-distractor-benefit.md) [~S] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

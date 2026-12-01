@@ -52,3 +52,4 @@ Same fixed-effects models as the chronic-absence analysis, with HA defined as 5-
 - [Each single prior-year absence is associated with a .010 to .016 SD decrease in fall mathematics starting achievement the following year](single-absence-cumulative-fall-math-decline.md) — related
 - [Prior-year absence effects on starting achievement are much smaller in reading than mathematics and non-significant in most grade levels](reading-effects-smaller-nonsignificant-most-grades.md) — related
 - [Consistently moderate authorised absences, never exceeding the 10% chronic-absence threshold, still significantly depress GCSE achievement](moderate-authorised-absences-below-chronic-threshold-harm-achievement.md) — related
+- [The relationship between student absences and achievement is approximately linear, with no discontinuity at the 18-absence chronic-absence threshold](absence-achievement-relationship-approximately-linear.md) — related

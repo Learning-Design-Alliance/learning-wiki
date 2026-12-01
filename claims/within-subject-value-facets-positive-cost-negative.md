@@ -49,3 +49,4 @@ Preliminary correlational results (Table 1) for the ten motivational variables m
 - [Dimensional comparison effects extend to subjective task values, with contrast effects strongest for intrinsic value and costs and lowest for utility value, often mediated by self-concept](dimensional-comparisons-affect-task-values.md) — related
 - [Math self-concept is more highly correlated with intrinsic value and low cost than with attainment and utility value](self-concept-value-component-correlations.md) — related
 - [Subject satisfaction correlates positively with school satisfaction in all subjects, highest for mathematics, and with grades for all subjects except PE](subject-satisfaction-correlations-school-satisfaction-grades.md) — related
+- [Self-concept and intrinsic value form separate but highly correlated factors within domains, with self-concepts more strongly achievement-related](self-concept-intrinsic-value-separate-factors.md) — related

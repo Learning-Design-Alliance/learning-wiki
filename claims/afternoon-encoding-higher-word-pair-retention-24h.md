@@ -78,3 +78,5 @@ Same randomized two-group experiment, second retention interval. The Day 1 to Da
 - [Learning performance did not differ between evening and morning learning sessions, and there were no order effects of the counterbalanced conditions](no-order-effect-equal-learning-evening-morning.md) — related
 - [A night of sleep improves auditory declarative memory in early adolescents, with a 20.6% advantage in paired-associate recall over an equal interval without sleep](sleep-improves-declarative-memory-adolescents.md) — related
 - [Time of day of encoding (9am vs 9pm) has no effect on training performance or initial memory for either word pair type](time-of-day-no-effect-initial-memory.md) — related
+- [With 24-hour or 7-day delays, no long-lasting benefits of sleep directly after encoding were observed on either restudied or retrieval-practiced items](no-long-lasting-sleep-benefit-prolonged-delays.md) — related
+- [Sleep deprivation after learning detrimentally affects memory even after a night of recovery sleep](sleep-deprivation-detrimental-after-recovery-sleep.md) — related

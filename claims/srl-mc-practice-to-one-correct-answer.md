@@ -47,3 +47,4 @@ Experiments with undergraduate participants practicing German-English word pairs
 ## Related Claims
 - [In-person but not online self-regulated multiple-choice students completed fewer restudy trials before their first practice test than cued-recall students.](restudy-before-first-test-format-interaction.md) — related
 - [Self-regulated multiple-choice students scored lower on final tests than experimenter-controlled groups but spent less time practicing, making their one-correct criterion comparatively time-efficient.](srl-mc-lower-final-test-less-time.md) — related
+- [SRL is widely recognized as an efficient way of enhancing foreign language learning outcomes in higher education](srl-recognized-efficient-fll-enhancement.md) — related

@@ -50,3 +50,4 @@ Descriptive statistics for the full Grade 2-4 population (Table 1, N = 97,007) r
 - [Students with all absences excused perform higher on SAT 9 reading than students with all absences unexcused, holding days absent constant](excused-absence-share-positive-reading-scores.md) — related
 - [Excused-unexcused absence distinctions show few outcome differences and delay intervention](excused-unexcused-absence-few-differences.md) — related
 - [The school refusal-truancy dichotomy shows extensive overlap and heterogeneity](school-refusal-truancy-dichotomy-overlap.md) — related
+- [In North Carolina, unexcused absences are two to three times more harmful to achievement than excused absences](unexcused-absences-two-to-three-times-more-harmful.md) — related

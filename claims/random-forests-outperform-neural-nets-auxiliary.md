@@ -68,3 +68,4 @@ Algorithm comparison during auxiliary model development on Texas AEIS schools (S
 - [Random forest imputation of missing predictor values did not meaningfully improve auxiliary model performance over simple mean imputation](mean-imputation-sufficient-auxiliary-model.md) — related
 - [In auxiliary Texas school data, a random forest with all predictors predicts math TAKS passing rates better than OLS with the pretest alone](rf-all-predictors-beats-pretest-auxiliary.md) — related
 - [Fitting an imputation model with all covariates using only the small trial sample reduces precision relative to pretest-only adjustment](rct-only-all-covariates-hurt-precision.md) — related
+- [In model selection on the Chess in Schools data, MLM achieved the lowest average prediction error for post-test scores (MSE 0.42) versus GLM (0.49) and RF (0.5), yet random forests were chosen for ITE prediction](mlm-best-mse-rf-chosen-for-ites.md) — related

@@ -136,3 +136,4 @@ SEM analysis of 15,356 Dutch 9th grade students from 651 classes in 95 schools t
 - [Achievement is positively related to self-concept in the corresponding domain at all grade levels, with the association strengthening from grade 1 to grade 3](corresponding-achievement-self-concept-paths-strengthen-with-grade.md) — related
 - [Dimensional contrast effects between math and reading self-concepts emerge in grade 3 of elementary school, not earlier](math-reading-contrast-effects-onset-grade-3.md) — a narrower finding that bears on this claim
 - [No dimensional contrast effects appear between math and writing achievement and self-concepts in grades 1 to 3](no-math-writing-contrast-effects.md) — related
+- [The classic I/E model applies to third-grade elementary school students, with positive within-domain and negative cross-domain achievement–self-concept relations](ie-model-holds-third-grade.md) — a narrower finding that bears on this claim

@@ -100,3 +100,5 @@ Narrative review attributing this to Fiorella and Kuhlmann (2020): college stude
 - [Test items based on diagrams did not produce significantly higher scores than purely verbal items](diagram-items-not-significantly-higher-than-verbal-items.md) — related
 - [Drawing 2D circuit diagrams before crafting served as a crucial visualization step that surfaced misconceptions and enabled early facilitator feedback](circuit-diagram-visualization-step.md) — related
 - [Students given a partial diagram (empty tube) scored significantly worse on the standing-wave quiz than students prompted to draw a diagram or given no support](partial-diagram-intervention-worse-quiz-performance.md) — reports the opposite
+- [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related
+- [In Study 1, self-explanation alone did not improve critical reading comprehension relative to reading-only control](self-explanation-alone-no-comprehension-gain.md) — related

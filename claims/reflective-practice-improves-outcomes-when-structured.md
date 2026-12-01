@@ -172,3 +172,4 @@ Meta-analysis of school-based writing-to-learn task assignments including inform
 - [Students who wrote about the GRF in their unguided final reflections described favorable experiences with reflection](final-reflections-positive-on-grf.md) — related
 - [A scenario-based pedagogical prompting intervention significantly improves CS novices' pedagogical prompt writing across all six prompt components from pre-test to post-test](pedagogical-prompting-intervention-improves-prompt-writing.md) — related
 - [Students wanted a clear explanation of the portfolio's purpose plus written guidance and support](students-want-clear-portfolio-information-and-support.md) — related
+- [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related

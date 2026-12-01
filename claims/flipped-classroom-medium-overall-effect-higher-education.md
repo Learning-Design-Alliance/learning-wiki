@@ -57,3 +57,4 @@ Random effects meta-analysis of 43 empirical studies of flipped classrooms in hi
 - [Constructivist learning models show high-level effects on thinking skills (ES=.88) and academic success (ES=.81) but a medium-level effect on attitudes (ES=.51)](clm-effect-varies-by-outcome-type.md) — related
 - [Within the cognitive domain, flipped classrooms show the largest effects on understanding and achievement and a negative effect on evaluation](flipped-classroom-cognitive-suboutcome-effect-sizes.md) — related
 - [The flipped classroom strategy showed a very large effect size on achievement (d = 3) and a large effect size on self-regulated learning skills (d = 0.8)](fcrs-effect-sizes-achievement-srls.md) — reports the opposite
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — related

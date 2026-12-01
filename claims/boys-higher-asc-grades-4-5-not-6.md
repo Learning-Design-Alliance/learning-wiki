@@ -53,3 +53,4 @@ Descriptive t-tests in the longitudinal sample (N = 679) showed "boys reported m
 - [Teacher-rated grades show girls rated slightly higher than boys, but gender is unrelated to test performance](gender-grades-not-test-performance.md) — related
 - [Girls exhibited a stronger decrease in mathematics ASC than boys over the school year, while school type did not predict ASC development](girls-stronger-asc-decrease-school-type-null.md) — related
 - Girls significantly outperformed boys on the sixth-grade Westest reading/language arts scaled scores, with a moderate effect size of .47 — related
+- [Boys and girls differ in mean levels of self-concepts, intrinsic values, and grades, consistent with gender stereotypes](gender-mean-differences-self-concept-third-grade.md) — related

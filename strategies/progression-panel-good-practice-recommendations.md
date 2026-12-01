@@ -47,7 +47,8 @@ The article's concluding set of implementable recommendations: 'decisions should
 - [Synthesising single pieces of assessment information constructs a more robust picture of readiness to progress, but equally plausible aggregation algorithms can lead to different outcomes](../claims/synthesising-assessment-information-robust-picture.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Aggregate scores to the level of decision-making when using MAP Growth reports](aggregate-scores-match-decision-level.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Repeated measures GLM on the importance of creating a safe learning environment.
 - [Workplace harassment did not significantly degrade teacher self-efficacy, plausibly due to a ceiling effect](harassment-no-significant-effect-teacher-self-efficacy.md) — related
 - [Teachers rated the importance of promoting students’ SEL significantly higher after the Lions Quest workshop, while the comparison group did not change](lq-workshop-increased-perceived-importance-of-sel.md) — related
 - [No significant changes in self-efficacy for CPR or uterine balloon tamponade, likely reflecting high baseline confidence and a ceiling effect](no-significant-change-cpr-balloon-tamponade-ceiling-effect.md) — related
+- [The programme effect was smaller in the single state-subsidised school than in the public schools, plausibly due to a ceiling effect](smaller-programme-effect-state-subsidised-school.md) — related

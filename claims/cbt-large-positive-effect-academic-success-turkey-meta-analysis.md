@@ -61,3 +61,4 @@ Meta-analysis of 78 studies (experimental group 2,648 students, control group 2,
 - Prior studies reviewed in the article consistently report achievement advantages for computer-assisted mathematics teaching over traditional methods — related
 - Brain-based learning has a large positive effect on academic achievement in science education in Turkey (ES = 1.382) — related
 - IBL is a new and weak research area in Turkey, with interest increasing only since 2006 — related
+- [Reviewed evidence supports positive effects of computer-assisted instruction, project-based instruction, and educational games on STEM education](cai-pbl-games-positive-effects-stem.md) — a broader claim this one bears on

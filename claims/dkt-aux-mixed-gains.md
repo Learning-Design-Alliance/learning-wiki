@@ -49,3 +49,4 @@ Table 3 downstream evaluation of DKT trained with pretrained auxiliary KCs versu
 - [Augmenting BKT with learned auxiliary KCs improves its AUC across all four datasets and outperforms standard DKT on ASSISTments2009 and riiid2020](bkt-aux-improves-bkt.md) — related
 - [The quantization layer is important to SBRKT: removing it (dense variant) underperforms significantly, and auxiliary KCs from quantized variants transfer better](quantization-layer-ablation.md) — related
 - [SBRKT achieves the highest AUC on several knowledge tracing benchmarks and ranks second on the others, despite sparse discrete representations](sbrkt-auc-vs-baselines.md) — related
+- [Augmenting DLKT models with XES3G5M auxiliary information improves AUC, with early fusion performing best](auxiliary-info-early-fusion-improves-kt.md) — related

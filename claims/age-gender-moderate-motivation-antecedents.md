@@ -71,3 +71,4 @@ Meta-regression of meta-analytic correlations on the proportion of males in each
 - [Education context moderates need–motivation links: amotivation is more strongly negatively related to autonomy and relatedness in classroom than physical education samples](classroom-pe-context-moderates-need-amotivation.md) — related
 - [Competence need satisfaction is the strongest psychological-need predictor of students' self-determined motivation types](competence-strongest-need-predictor-student-motivation.md) — related
 - [Autonomy-supportive supervision benefits are strengthened, not diminished, by clear direction](autonomy-support-and-structure-complementary.md) — related
+- [Participant age negatively moderates the achievement-to-motivation effect (smaller effects in older samples) but does not moderate the motivation-to-achievement effect](age-moderates-achievement-motivation.md) — related

@@ -159,3 +159,6 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [A prior intervention (Healthy Start Program) was associated with increased educator confidence, skills and knowledge at six months, but gains were not retained at 12 months.](healthy-start-gains-not-retained-12-months.md) — related
 - [No instructional-group differences persisted at six-month follow-up, and HLM found no significant Level-3 predictors](no-followup-group-differences-hlm-null.md) — related
 - [Social-emotional skills training significantly improved teachers' effective teaching compared to control, with gains maintained at follow-up](sel-training-improves-effective-teaching.md) — a narrower finding that bears on this claim
+- [At 1- to 2-year follow-up, persistence rates are lower and, if anything, cognitive skills show greater conditional persistence than social-emotional skills](cognitive-greater-persistence-1-2-years.md) — related
+- [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — reports the opposite
+- [A small positive follow-up effect is observed, on average, beyond what is predicted by the post-test impact](positive-intercept-beyond-post-test-prediction.md) — related

@@ -50,3 +50,4 @@ Qualitative thematic analysis (Braun and Clarke's six phases) of semi-structured
 - [Shortage of suitable resources and lack of intercultural training are the top questionnaire-reported reasons teachers do not devote more time to IFLT](resources-and-training-top-reasons-limited-iflt.md) — related
 - [Teachers judge English materials on the target culture and intercultural communication most helpful and general culture materials least helpful for IFLT](target-culture-materials-rated-most-helpful.md) — related
 - [Chinese primary school EFL teachers report being not well prepared for intercultural foreign language teaching](primary-efl-teachers-not-well-prepared-iflt.md) — related
+- [Uzbek teacher preparation for conceptual tables and graphic organizers is insufficient: no instructional hours in the methods course and only about 20% of textbook tasks use organizers](curricular-gaps-organizer-preparation.md) — related

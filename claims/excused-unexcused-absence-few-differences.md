@@ -50,3 +50,4 @@ The review's narrative synthesis of studies comparing excused and unexcused abse
 - [Students with behavioral problems show the largest likelihood of being absent and doing so for unexcused reasons](behavior-problems-unexcused-absence-correlation.md) — related
 - [Students with all absences excused perform higher on SAT 9 reading than students with all absences unexcused, holding days absent constant](excused-absence-share-positive-reading-scores.md) — reports the opposite
 - [The gap between unexcused and excused absence rates widens as total days absent increase](unexcused-share-rises-with-days-absent.md) — related
+- [In North Carolina, unexcused absences are two to three times more harmful to achievement than excused absences](unexcused-absences-two-to-three-times-more-harmful.md) — reports the opposite

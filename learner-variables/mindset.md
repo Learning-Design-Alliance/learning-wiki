@@ -13,7 +13,7 @@ generated:
 # Mindset
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 115 claims (66 show a difference, 39 mixed, 10 no difference) · 55 studies (29 associational, 11 causal, 8 review, 4 theoretical, 3 quant-synthesis), `q1`–`q4` · 17 of 55 report an effect size · 113 claims rest on one study
+> **Evidence** · 116 claims (66 show a difference, 40 mixed, 10 no difference) · 56 studies (29 associational, 11 causal, 8 review, 4 quant-synthesis, 4 theoretical), `q1`–`q4` · 17 of 56 report an effect size · 114 claims rest on one study
 
 ## Description
 Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset holds that ability is set, a growth mindset that it can be developed. It is measured with short self-report scales. Research tests it as a predictor of achievement, as a moderator, and above all as an outcome of brief growth-mindset interventions. Large preregistered trials and meta-analyses find that the average effect of those interventions on achievement is small and concentrated in lower-achieving students in supportive settings, and that the correlation between mindset and achievement is weak.
@@ -149,6 +149,7 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [Incremental theories significantly predict goal monitoring: negatively with negative emotions (r = -.233) and positively with expectations (r = .157)](../claims/incremental-theories-predict-goal-monitoring.md) [+M] — learners who differ on it differ in outcomes
 - [Incremental theories significantly predict goal operating: negatively with helpless-oriented strategies (r = -.238) and positively with mastery-oriented strategies (r = .227)](../claims/incremental-theories-predict-goal-operating.md) [+M] — learners who differ on it differ in outcomes
 - [Perseverance benefits of a mindset intervention were significant only early in a challenging task and largest for students with pre-existing fixed mindsets](../claims/intervention-perseverance-benefits-limited-to-early-questions.md) [~M] — an instructional effect differs with it
+- [Growth mindset weakly predicts learning goals and resilience, and mindset accounted for only about 1% of variance in goal proclivities, contradicting the theory's mechanism chain](../claims/mindset-mechanism-chain-unsupported.md) [~W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [+S]

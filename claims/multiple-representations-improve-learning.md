@@ -147,3 +147,5 @@ This review addresses the "representation dilemma": students often must learn un
 - [A mid-performing student independently combined two separate textbook visual representations of sound and reproduced them without prompt](student-combined-textbook-sound-representations.md) — a narrower finding that bears on this claim
 - [Students perceived the game and simulation as serving distinct but complementary roles in their learning](game-simulation-complementary-roles.md) — a narrower finding that bears on this claim
 - [Simultaneous multiple representations in educational technologies are associated with improved conceptual understanding](multiple-representations-improve-conceptual-understanding.md) — a broader claim this one bears on
+- [Higher explanatory quality remained rare across conditions, and representational integration was not consistently accompanied by higher explanatory quality](ar-integration-not-higher-quality.md) — related
+- [Presenting material in multiple sensory modalities remains useful even though learning styles lack support](multimodal-presentation-still-useful.md) — related

@@ -52,3 +52,4 @@ The same follow-up analysis of the PE × outcome interaction reports for incorre
 - [The overall main effect of prediction error on recognition memory, independent of prediction outcome, is not significant](overall-pe-main-effect-null.md) — related
 - [For correct predictions, stronger prediction errors during encoding lead to enhanced recognition memory](pe-enhances-memory-correct-predictions.md) — related
 - [Model-derived prediction error at encoding interacts with prediction outcome in determining subsequent recognition memory](pe-outcome-interaction-episodic-memory.md) — a broader claim this one bears on
+- [Dividing attention during encoding impairs subsequent long-term memory compared with full attention](divided-attention-impairs-subsequent-memory.md) — related

@@ -78,3 +78,4 @@ The review reports, citing Stieger et al. (2020a, b), a two-week digital coachin
 - Longitudinal program evaluation strategies were described in only three studies — related
 - [Digital interventions show sustained improvements in performance and retention, with confidence and diagnostic ability remaining elevated four months post-intervention in some studies](digital-learning-knowledge-retention-four-months.md) — a narrower finding that bears on this claim
 - [The training effect on academic procrastination persisted at a four-week follow-up](cbt-procrastination-effect-persisted-follow-up.md) — related
+- [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — reports the opposite

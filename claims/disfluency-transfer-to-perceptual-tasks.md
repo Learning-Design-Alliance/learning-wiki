@@ -50,3 +50,4 @@ The authors' concluding speculation, framed from the perspective of transfer. Th
 - [Whether a difficulty benefits memory depends on whether it exercises processes not already supported by the material (material-appropriate processing)](material-appropriate-processing-difficulty-fit.md) — a broader claim this one bears on
 - [Disfluency increased study times without improving performance, suggesting time was spent deciphering text rather than processing contents more deeply](disfluency-study-time-decoding-not-deeper.md) — related
 - [Eye tracking shows fluency does not affect recall but learners spend more time on later sentences of degraded text](eye-tracking-degraded-text-later-sentences.md) — related
+- [Perceptual disfluency effects on memory are inconsistent and moderated by cognitive load: beneficial under low load, reversed under high load](disfluency-memory-load-moderated.md) — related

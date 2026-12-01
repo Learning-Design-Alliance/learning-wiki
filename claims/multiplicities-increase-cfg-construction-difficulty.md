@@ -48,3 +48,4 @@ Fixed-effects panel regression on CFG tasks from Task groups 4–6. Multipliciti
 - [For pushdown automaton tasks, multiplicities improve performance but increase perceived difficulty, confirming perceived-difficulty but not objective-difficulty hypotheses](pda-multiplicities-perceived-not-objective-difficulty.md) — reports the opposite
 - [Pushdown automaton construction tasks show reversed or negligible effects for the tested difficulty factors compared to context-free grammar tasks](pda-tasks-diverge-from-cfg-difficulty-factors.md) — related
 - [Verbose set notation does not significantly impact aggregate performance or perceived difficulty for context-free grammar construction tasks](verbose-set-notation-no-cfg-effect.md) — related
+- [Codal redundancy significantly increased perceived task difficulty for both construction and recall tasks](codal-redundancy-increases-perceived-task-difficulty.md) — related

@@ -54,3 +54,4 @@ Review category 2: nine observational studies (samples where reported 14 to 289 
 - [Participants reported increased confidence, readiness and teamwork after completing the SimLab programme](simlab-confidence-teamwork-gains.md) — a narrower finding that bears on this claim
 - [In-situ simulation identified latent safety threats in all categories, leading to changes in unit protocols](in-situ-simulation-identifies-latent-safety-threats.md) — related
 - [Participants observed NetworkZ positively changed operating theatre workplace culture, including relationships, communication and speaking up](networkz-improved-ot-workplace-culture.md) — related
+- [The review attributes to Adler the finding that simulation before a new hospital's opening identified approximately 641 unique latent safety issues](simulation-identifies-latent-safety-threats-641.md) — a narrower finding that bears on this claim

@@ -89,3 +89,5 @@ Agreement between human raters computed from public deposits with no model invol
 - [GPT-4's grading accuracy correlates with its problem-solving ability, and a mark scheme removes this dependence](gpt4-solving-grading-correlation.md) — related
 - [IRT-predicted partial credit provides a ground-truth-free, per-student-per-item uncertainty measure for AI grading judgements](ground-truth-free-irt-grading-uncertainty.md) — related
 - [Psychometric measures can be used, without reference to ground truth, to iteratively improve an AI grading rubric by identifying outlier rubric items](psychometric-rubric-refinement-ai-grading.md) — related
+- [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — a narrower finding that bears on this claim
+- [The multi-level model of mark-remark differences shows less variation than the seed-response approach and the authors judge it should be refined further](multi-level-model-less-variation-needs-refinement.md) — related

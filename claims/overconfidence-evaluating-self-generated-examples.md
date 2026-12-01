@@ -86,3 +86,4 @@ In the present experiment's descriptive results, even learners provided with exp
 - [Students tend to overestimate their own performance when self-assessing with rubrics](students-overestimate-self-assessment-with-rubrics.md) — related
 - [Students tend to overestimate their clinical judgment ability relative to evaluator-assessed scores](students-overestimate-clinical-judgment.md) — related
 - [Students in all conditions significantly overestimated their current understanding after the learning activity](all-conditions-overestimated-comprehension.md) — related
+- [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](genai-feedback-monitoring-bias-underestimation.md) — related

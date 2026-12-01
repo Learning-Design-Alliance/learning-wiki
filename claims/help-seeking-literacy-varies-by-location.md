@@ -51,3 +51,4 @@ Final behavioral-strategy HLM on literacy (Table 4), where help-seeking slopes w
 - [PD knowledge gains varied by district type but not school level: suburban participants improved significantly while urban and rural participants and all three school levels did not](cybersecurity-pd-gains-district-type-school-level.md) — related
 - [Metacognitive strategy use positively predicts 6th-graders' literacy and math achievement both within and between schools](metacognition-predicts-elementary-literacy-math.md) — related
 - [Rehearsal and time regulation show negative within-school associations with elementary achievement, and help-seeking is negatively linked to math](rehearsal-time-help-seeking-negative-elementary.md) — related
+- [Absences reduce achievement similarly in urban, rural, and suburban schools, and disproportionately harm low-income students in rural as well as urban districts](absences-harm-all-school-locales.md) — related

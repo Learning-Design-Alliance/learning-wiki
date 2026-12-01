@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 270 claims (170 show a difference, 66 mixed, 34 no difference) · 227 studies (97 causal, 60 associational, 24 review, 16 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 41 of 227 report an effect size · 266 claims rest on one study
+> **Evidence** · 271 claims (171 show a difference, 66 mixed, 34 no difference) · 228 studies (98 causal, 60 associational, 24 review, 16 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 41 of 228 report an effect size · 267 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -360,6 +360,7 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Exam scores significantly increased from never-attending students on the 1st exam to attending students on the last exams in both teaching conditions](../claims/cl-scores-increase-with-attendance-both-groups.md) [+M] — learners who differ on it differ in outcomes
 - [Instructional multimedia and live demonstration show no significant differences in study time alone or total study time](../claims/no-study-time-difference-alone-total.md) [-M] — measured as an outcome of the instruction studied
 - [Positive Action schools showed significantly lower absenteeism than control schools at posttest and one-year post trial](../claims/pa-school-absenteeism-reduction.md) [+M] — measured as an outcome of the instruction studied
+- [The marginal effect of absences on achievement is approximately linear, with no discontinuity at the chronic absenteeism threshold](../claims/absence-effect-approximately-linear-no-chronic-threshold-discontinuity.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

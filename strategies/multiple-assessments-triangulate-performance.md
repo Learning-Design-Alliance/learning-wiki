@@ -17,7 +17,7 @@ sources:
 # Use multiple assessments, possibly mixing methods, to triangulate on a student's performance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 3 studies (3 associational), `q2` · 0 of 3 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 4 studies (4 associational), `q2` · 0 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 Because student performance on performance assessments is volatile across tasks and occasions, single snapshots are unreliable indicators. The authors propose that "multiple assessments are needed to gauge performance, perhaps using a mix of methods to triangulate on a student's performance". The strategy pairs the revised exchangeability finding (direct observation, notebook, and computer simulation converge) with the volatility finding, suggesting mixed-method repeated measurement for individual student inference.

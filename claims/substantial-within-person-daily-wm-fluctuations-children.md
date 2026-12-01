@@ -51,3 +51,4 @@ Ambulatory assessment study in which Grade 3 and Grade 4 students (8 to 11 years
 - [Children with lower average working memory performance show stronger within-person coupling between nightly sleep quality and morning performance](lower-performers-stronger-sleep-quality-coupling.md) — related
 - [Previous night's sleep quality and time in bed predict children's morning working memory performance fluctuations](sleep-quality-time-in-bed-predict-morning-working-memory.md) — related
 - [Day-to-day, occasion-to-occasion, and moment-to-moment variability each account for roughly the same extent of observed daily WM variability, with large individual differences](wm-fluctuation-timescales-roughly-equal-contribution.md) — related
+- [In secondary school, students with higher average mastery goals show better daily WM performance](average-mastery-goals-predict-daily-wm-secondary-school.md) — related

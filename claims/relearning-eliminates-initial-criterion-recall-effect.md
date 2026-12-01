@@ -49,3 +49,4 @@ Experiment 1 one-way ANOVA of cued recall in Session 3 across the four initial-c
 - [Initial learning criterion showed a small persistent effect on relearning rate after relearning: lower-criterion items required more relearning trials](initial-criterion-persistent-relearning-rate-exp1.md) — related
 - [Effects of initial learning criterion persisted across relearning sessions on Experiment 2 interim tests but weakened with successive relearning](initial-criterion-persists-interim-tests-exp2.md) — related
 - [Three versus one relearning sessions substantially improved final cued recall about five weeks after the last relearning session](three-relearning-sessions-boost-final-recall-exp2.md) — related
+- [The benefit of a higher initial learning criterion is substantially attenuated across successive relearning sessions (a relearning-override effect)](relearning-override-attenuates-initial-criterion-benefits.md) — a broader claim this one bears on

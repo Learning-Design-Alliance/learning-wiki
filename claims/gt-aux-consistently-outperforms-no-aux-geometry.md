@@ -56,3 +56,4 @@ Benchmark evaluation on GeoVAD-Bench comparing final-answer accuracy under three
 - [Correct final answers are associated with stronger performance on all four process-level metrics, with reasoning-process correctness showing the clearest separation](process-metrics-separate-correct-incorrect-solutions.md) — related
 - [Viewpoint-aware spatial reasoning is a persistent bottleneck with poor calibration of spatial uncertainty](viewpoint-aware-spatial-reasoning-bottleneck.md) — related
 - [The GPT-4 contextualization system fails on geometry problems involving graphs, tables, or diagrammatic components](gpt4-contextualization-geometry-visual-limitation.md) — related
+- [Auxiliary information improves multi-step ahead prediction, especially in the non-accumulative setting](auxiliary-info-multi-step-prediction-gains.md) — related

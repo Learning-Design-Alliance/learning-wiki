@@ -52,3 +52,4 @@ Semi-structured think-aloud interviews with five faculty members (plus four addi
 - [Pat's explanation of the velocity equation evidenced the Base + Change symbolic form, connecting the whole equation to an intuitive conceptual schema](pat-base-change-symbolic-form.md) — related
 - [During the evaluation move the student could not make sense of her final numerical answer despite earlier sense-making](evaluation-move-sense-making-breakdown.md) — related
 - [Students show atrophied number sense and inability to approximate, even when they know symbolic approximation methods](atrophied-number-sense-estimation.md) — related
+- [Students hold isolated schemas for qualitative and quantitative physics knowledge that can contradict each other](isolated-qualitative-quantitative-schemas.md) — related

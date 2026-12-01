@@ -64,3 +64,4 @@ Narrative review of Lehmann et al. (2015), an aptitude-treatment-interaction stu
 - [Eye tracking shows fluency does not affect recall but learners spend more time on later sentences of degraded text](eye-tracking-degraded-text-later-sentences.md) — related
 - [Disfluency benefits retention and comprehension only for learners with high working memory capacity](disfluency-benefits-high-working-memory-only.md) — a narrower finding that bears on this claim
 - [Working memory capacity does not moderate the effect of integrated presentation on knowledge application](working-memory-no-moderation-integration.md) — related
+- [Perceptual disfluency effects on memory are inconsistent and moderated by cognitive load: beneficial under low load, reversed under high load](disfluency-memory-load-moderated.md) — related

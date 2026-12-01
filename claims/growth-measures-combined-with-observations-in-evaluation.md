@@ -56,3 +56,4 @@ The fact sheet states growth measures "can be combined with other educator perfo
 - [The reliability of a teacher evaluation system determines the proportion of teachers who can be identified as exceptional](evaluation-reliability-determines-exceptional-teacher-proportion.md) — related
 - The paper compares the reliability of teacher evaluation systems that include value-added with those that do not — related
 - [Alternative student growth measures, especially student learning objectives, were used for many purposes beyond teacher evaluation](slos-used-for-purposes-beyond-evaluation.md) — related
+- [Other measures of teacher quality produce similar or lower persistence estimates](other-teacher-quality-measures-similar-or-lower-persistence.md) — related

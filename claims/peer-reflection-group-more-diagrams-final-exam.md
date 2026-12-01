@@ -83,3 +83,4 @@ Non-equivalent comparison of two course sections (traditional N=107, PR N=93) on
 - [Course outcomes between the daytime and evening sections showed a significant midterm difference only in the peer-reflection year, with no significant final-exam difference in either year](pr-versus-traditional-section-exam-outcomes-mixed.md) — related
 - [Replacing weekly recitation quizzes with peer reflection activities did not adversely affect the PR group's exam performance](peer-reflection-without-quizzes-not-harmful.md) — related
 - [Students were more likely to draw diagrams for quantitative questions than for conceptual questions regardless of instruction group](diagrams-more-quantitative-than-conceptual-questions.md) — related
+- [Students in tutorial sections performed much better on quantitative exam problems than students in traditional problem-solving recitations](tutorials-improve-quantitative-problem-performance.md) — related

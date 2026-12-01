@@ -64,3 +64,4 @@ Multivariate random-effects meta-analysis of the classic I/E model (k = 118 data
 - [Dimensional comparison processes in subjective rankings and actual class marks are consistent with those found in academic self-concepts](dimensional-comparison-in-rankings-and-class-marks.md) — related
 - [Dimensional and social comparison effects are consistently smaller in fourth-grade than in secondary-age cohorts](comparison-effects-weaker-primary-than-secondary.md) — related
 - [Meta-analytic path analysis supports the I/E model: achievement positively predicts same-domain self-concept and negatively predicts cross-domain self-concept](ie-model-meta-analytic-cross-paths-negative.md) — related
+- [The classic I/E model applies to third-grade elementary school students, with positive within-domain and negative cross-domain achievement–self-concept relations](ie-model-holds-third-grade.md) — a narrower finding that bears on this claim

@@ -97,3 +97,4 @@ The same multiple regression on motivational factors found no significant predic
 - [Item MSLQ_22 and MBI_08 scores are negatively correlated with performance in the high-grade group](high-grade-item-negative-correlation.md) — related
 - [Motivational strategy use differed little between blended and didactic learning, and test anxiety, time management and effort regulation showed no group differences](motivational-strategies-little-difference-bl-dt.md) — related
 - [Self-efficacy correlated positively and test anxiety negatively with FCI post-test and exam scores](self-efficacy-test-anxiety-correlate-with-scores.md) — related
+- [SRL interventions can be successful in improving language proficiency, language learning strategies, motivation, and self-efficacy in tertiary foreign language learning](srl-interventions-improve-fll-outcomes-tertiary.md) — related

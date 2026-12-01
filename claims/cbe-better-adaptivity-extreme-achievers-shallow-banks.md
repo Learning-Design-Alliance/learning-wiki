@@ -60,3 +60,4 @@ Simulation results comparing adaptivity (delta values) and SEM of instructional 
 - [Across administrations, the CBE may re-administer an item to the same student before the longitudinal exposure window elapses when the item bank cannot fulfill test requirements, which COLO does not allow](cbe-allows-repeated-items-across-administrations.md) — related
 - [Differences in test-taking engagement across content categories were primarily due to differences in the reading load of items](engagement-differences-across-content-categories-due-to-reading-load.md) — related
 - [CAT adjusts test questions as the testing goes along](cat-adjusts-questions-during-testing.md) — related
+- [MAP Growth's adaptive engine produces better measurement precision across the scale than a same-length fixed-form test](cat-better-precision-than-fixed-form.md) — related

@@ -79,3 +79,4 @@ Moderator analysis (Table 5) of intervention duration across subgroups: 0–8 we
 - [The longer the proctoring duration, the less adequate surgeons rated it for their learning needs (p = 0.009)](longer-proctoring-rated-less-adequate-learning-needs.md) — related
 - [The Summer 2015 in-person workshop showed anomalously low gain and effect size, attributed to its shorter one-week duration or improving program implementation](summer-2015-workshop-anomalous-low-gain.md) — related
 - [A personality- and emotion-adaptive GenAI content system produced higher task completion and study duration in a 200-student quasi-experiment](page-system-personality-emotion-adaptive-quasi-experiment.md) — related
+- [Shorter flipped interventions (1–10 weeks) yield larger effects than longer interventions (over 10 weeks)](shorter-flipped-intervention-larger-effect.md) — related

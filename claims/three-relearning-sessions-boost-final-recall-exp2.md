@@ -68,3 +68,5 @@ Experiment 2 comparison of final recall for practiced items against baseline con
 - [Initial learning criterion showed a small persistent effect on relearning rate after relearning: lower-criterion items required more relearning trials](initial-criterion-persistent-relearning-rate-exp1.md) — related
 - [Effects of initial learning criterion persisted across relearning sessions on Experiment 2 interim tests but weakened with successive relearning](initial-criterion-persists-interim-tests-exp2.md) — related
 - [One relearning session to one correct recall nearly eliminated the effect of initial learning criterion on cued recall, indicating subadditive effects](relearning-eliminates-initial-criterion-recall-effect.md) — related
+- [Reaching criterion 7 cost more trials than criterion 2 for comparable final recall when relearning followed](higher-initial-criterion-inefficient-with-relearning.md) — a narrower finding that bears on this claim
+- [The number of relearning sessions had a marked effect on retention (ηp2 = .57 in Experiment 1; ηp2 = .71 in Experiment 2)](relearning-sessions-marked-retention-gains.md) — possibly the same claim (merge candidate)

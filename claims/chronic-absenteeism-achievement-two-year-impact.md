@@ -51,3 +51,4 @@ The brief's own description states the study explores "the impact of chronic abs
 - [Excused-unexcused absence distinctions show few outcome differences and delay intervention](excused-unexcused-absence-few-differences.md) — related
 - [Students chronically absent (10%+) in the prior year start the following school year 0.22 to 0.47 SDs lower in mathematics than peers with no prior-year absences](prior-year-chronic-absence-lower-fall-math-achievement.md) — related
 - [Students with all absences excused perform higher on SAT 9 reading than students with all absences unexcused, holding days absent constant](excused-absence-share-positive-reading-scores.md) — related
+- [The marginal effect of absences on achievement is approximately linear, with no discontinuity at the chronic absenteeism threshold](absence-effect-approximately-linear-no-chronic-threshold-discontinuity.md) — related

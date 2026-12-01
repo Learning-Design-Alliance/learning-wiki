@@ -101,3 +101,4 @@ Homogeneity check on TOEFL pretest scores of the 15-member control and 15-member
 - [The three correction groups did not differ in general proficiency before treatment](correction-groups-homogeneous-proficiency-pet.md) — related
 - Experimental and control groups showed no significant difference in English achievement before the intervention. — related
 - [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
+- [The two intact classes differed significantly in pretest mathematical problem-solving performance, favoring the experimental group](baseline-difference-intact-classes-lcm-gcf.md) — related

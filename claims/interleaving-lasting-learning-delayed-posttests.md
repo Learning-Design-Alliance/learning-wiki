@@ -74,3 +74,4 @@ The commentary summarizes four experiments on second-language grammar acquisitio
 - [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — a broader claim this one bears on
 - [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
 - [Training effects on flexibility and word problem solving are delayed, appearing at four-week follow-up but not directly after the training](delayed-training-effects-word-problems.md) — a narrower finding that bears on this claim
+- [Interleaved practice yields better auscultation performance than blocked practice in nursing students' diagnostic training](interleaved-practice-better-auscultation-than-blocked.md) — related

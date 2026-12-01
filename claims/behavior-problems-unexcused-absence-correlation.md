@@ -68,3 +68,4 @@ The same Table 3 correlation analysis shows free lunch status and behavior probl
 - [Students of color show fewer absences and less exclusionary discipline when taught by race-matched teachers](race-matched-teacher-discipline-absence-benefits.md) — related
 - [The gap between unexcused and excused absence rates widens as total days absent increase](unexcused-share-rises-with-days-absent.md) — related
 - [Excused-unexcused absence distinctions show few outcome differences and delay intervention](excused-unexcused-absence-few-differences.md) — related
+- [In North Carolina, unexcused absences are two to three times more harmful to achievement than excused absences](unexcused-absences-two-to-three-times-more-harmful.md) — related

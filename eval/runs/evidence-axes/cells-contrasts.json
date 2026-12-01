@@ -136562,5 +136562,237 @@
  "media-design\tcompeting modalities\tcomplementary modalities": {
   "label": "competing modalities vs complementary modalities",
   "treatment_is_a": true
+ },
+ "active-learning\tTutorial conceptual instruction over the mechanics course\tstudents' pre-tutorial performance": {
+  "label": "Conceptual tutorial instruction vs pre-tutorial baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tTutorial conceptual worksheets in discussion sections\ttraditional problem-solving recitations": {
+  "label": "Tutorial worksheet-based instruction vs traditional problem-solving recitations",
+  "treatment_is_a": true
+ },
+ "active-learning\tTutorial section using conceptual worksheets in groups\ttraditional problem-solving recitation": {
+  "label": "Tutorial worksheet-based instruction vs traditional problem-solving recitations",
+  "treatment_is_a": true
+ },
+ "active-learning\tTutorial worksheet groups\ttraditional problem-solving recitations": {
+  "label": "Tutorial worksheet-based instruction vs traditional problem-solving recitations",
+  "treatment_is_a": true
+ },
+ "active-learning\tTutorials discussion sections\ttraditional problem-solving recitations": {
+  "label": "Tutorial discussion sections vs traditional problem-solving recitations",
+  "treatment_is_a": true
+ },
+ "active-learning\tTutorials in discussion sections\ttraditional problem-solving recitations": {
+  "label": "Tutorial discussion sections vs traditional problem-solving recitations",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist approaches\ttraditional teacher-centred instruction": {
+  "label": "Constructivist instruction vs traditional teacher-centred instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist classroom learning\tnot stated": {
+  "label": "Constructivist classroom learning vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist practices\ttraditional or passive learning approaches": {
+  "label": "Constructivist practices vs traditional or passive learning approaches",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist, student-centred approaches\ttraditional teaching methods": {
+  "label": "Constructivist, student-centred instruction vs traditional teaching methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped language classroom\tnon-flipped instruction": {
+  "label": "Flipped instruction vs non-flipped instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive and student-centered online methods\tsimple provision of online material for asynchronous fruition": {
+  "label": "Interactive, student-centred online methods vs passive online material provision",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-centred projects with learner choice\ttraditional learning methods": {
+  "label": "autonomy-supportive vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tbalanced constructivist and traditional instruction\tpure constructivist approach": {
+  "label": "explicit/traditional instruction vs constructivist instruction",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tdaily automated adaptive feedback\tdaily learning diary without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tdaily automated written feedback\tlearning diary without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tdaily automated written feedback with learning diaries\tlearning diaries without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tself-explanation with personalized GenAI feedback\treading-only control": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tself-explanation with personalized GenAI feedback\tself-explanation only": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tself-explanation with personalized GenAI feedback\tself-explanation only and reading-only control": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tconfirmative feedback\tno feedback": {
+  "label": "confirmative feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tconfirmative feedback on adherence\tno feedback": {
+  "label": "confirmative feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tconfirmative feedback on satisfaction\tno feedback": {
+  "label": "confirmative feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\ttransformative feedback on planning\tno feedback": {
+  "label": "transformative feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\ttransformative feedback on satisfaction\tno feedback": {
+  "label": "transformative feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\ttransformative motivational feedback\tno feedback": {
+  "label": "transformative feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tSelf-assessment and peer-assessment interventions\tComparison conditions in experimental or quasi-experimental studies": {
+  "label": "self- and peer-assessment vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tcombined self-assessment and peer-assessment interventions\tcontrol": {
+  "label": "combined self- and peer-assessment vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tqualitative self-assessment\tno qualitative assessment": {
+  "label": "qualitative self-assessment vs no qualitative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment intervention\tcontrol": {
+  "label": "self-assessment vs control",
+  "treatment_is_a": true
+ },
+ "gamification\tbadges\tchallenges": {
+  "label": "badges vs challenges",
+  "treatment_is_a": true
+ },
+ "gamification\tbadges\tpoints + badges + challenges": {
+  "label": "points, badges, and challenges combined vs badges alone",
+  "treatment_is_a": false
+ },
+ "gamification\tbadges alone\tother gamification conditions": {
+  "label": "badges alone vs other gamification conditions",
+  "treatment_is_a": true
+ },
+ "gamification\tbadges alone\tother gamification groups": {
+  "label": "badges alone vs other gamification conditions",
+  "treatment_is_a": true
+ },
+ "gamification\teducational games\tunspecified comparison": {
+  "label": "game-based learning vs non-game-based comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tfour gamified groups\tcontrol without gamification": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based learning\tunspecified comparison condition": {
+  "label": "game-based learning vs non-game-based comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tpoints, badges, and challenges combined\tno game elements": {
+  "label": "points, badges, and challenges combined vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tpoints, badges, and challenges combined\tno gamification": {
+  "label": "points, badges, and challenges combined vs no gamification",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tstudents design experiments guided by the experimental-design question scheme\tstep-by-step instructions": {
+  "label": "guided discovery vs step-by-step instruction",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved auscultation practice\tblocked auscultation practice": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "media-design\tAI-generated multimedia integrated with direct instruction\ttraditional direct instruction": {
+  "label": "AI-generated multimedia-enhanced instruction vs traditional direct instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tAI-generated video hook, direct instruction, summary video, and immediate retrieval quiz\ttraditional direct instruction": {
+  "label": "AI-generated multimedia-enhanced instruction vs traditional direct instruction",
+  "treatment_is_a": true
+ },
+ "media-design\timages and written text\timages and narration": {
+  "label": "Images and written text vs images and narration",
+  "treatment_is_a": true
+ },
+ "media-design\timages and written text (modal redundancy)\tno modal redundancy": {
+  "label": "Modal redundancy vs no modal redundancy",
+  "treatment_is_a": true
+ },
+ "media-design\timages and written text (modal redundancy)\tno modal redundancy, with images and narration": {
+  "label": "Modal redundancy vs no modal redundancy",
+  "treatment_is_a": true
+ },
+ "media-design\timages, narration, and written text\tnarration and written text": {
+  "label": "Modal redundancy vs no modal redundancy",
+  "treatment_is_a": true
+ },
+ "media-design\tincoherent content after coherent content\tincoherent content without first engaging with coherent content": {
+  "label": "Coherent content before incoherent content vs incoherent content alone",
+  "treatment_is_a": true
+ },
+ "media-design\tincoherent text content\tcoherent text content": {
+  "label": "Coherent text content vs incoherent text content",
+  "treatment_is_a": false
+ },
+ "media-design\tmodal and codal redundancy presentation conditions\tother redundancy presentation conditions": {
+  "label": "Modal and codal redundancy vs other redundancy conditions",
+  "treatment_is_a": true
+ },
+ "media-design\tnarration and written text\timages and narration": {
+  "label": "Codal redundancy vs no codal redundancy",
+  "treatment_is_a": false
+ },
+ "media-design\tnarration and written text (codal redundancy)\tno codal redundancy, with images and narration": {
+  "label": "Codal redundancy vs no codal redundancy",
+  "treatment_is_a": true
+ },
+ "media-design\tnarration with identical written text (codal redundancy)\tno codal redundancy, averaged across modal-redundancy conditions": {
+  "label": "Codal redundancy vs no codal redundancy",
+  "treatment_is_a": true
+ },
+ "media-design\trecordings 9–12 minutes long\tvideos 12–40 minutes long": {
+  "label": "9–12 minute recordings vs 12–40 minute videos",
+  "treatment_is_a": true
+ },
+ "media-design\tsituated 360° scene\tnon-situated image": {
+  "label": "Situated 360° scene vs non-situated image",
+  "treatment_is_a": true
+ },
+ "media-design\tsituated 360° scene with coherent content\tnon-situated image with coherent content": {
+  "label": "Situated 360° scene vs non-situated image",
+  "treatment_is_a": true
+ },
+ "media-design\tvideos shorter than 6 minutes\trecordings 9–12 minutes": {
+  "label": "Videos shorter than 6 minutes vs 9–12 minute recordings",
+  "treatment_is_a": true
+ },
+ "media-design\tvideos shorter than 6 minutes\tvideos 12–40 minutes long": {
+  "label": "Videos shorter than 6 minutes vs 12–40 minute videos",
+  "treatment_is_a": true
  }
 }

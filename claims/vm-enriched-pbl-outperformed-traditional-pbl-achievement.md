@@ -71,3 +71,4 @@ The same quasi-experimental study's pre-test analysis found no significant diffe
 - Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
 - [CLIL students scored higher than non-CLIL students on a mathematics test of quadratic equations](clil-students-score-higher-math-test.md) — related
 - [Consistent and knowledgeable use of manipulatives improves students' mathematical achievement and attitudes toward mathematics](manipulatives-improve-math-achievement-and-attitudes.md) — a broader claim this one bears on
+- [The experimental group achieved a significantly higher normalized gain than the PBL comparison group, with a large standardized difference](n-gain-significantly-higher-edu-board-game-stad.md) — related

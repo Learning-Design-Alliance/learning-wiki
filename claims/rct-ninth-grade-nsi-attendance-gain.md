@@ -56,3 +56,4 @@ Randomized controlled design for Cohort 3 NSI comparing schools randomly assigne
 - [Bronxdale students outperformed comparison-group, borough, and city high schools on graduation rates and on-track credit indicators in 2017–18](bronxdale-outperformed-comparisons-graduation-on-track.md) — related
 - [9th-grade on-track NSI improved course pass rates by 3 to 4 percentage points but did not reduce suspension rates](9th-grade-on-track-nsi-pass-rates-suspension.md) — related
 - [The article claims schools can improve attendance, test scores, and graduation rates by identifying high-impact metrics and fostering a collaborative culture of improvement](schools-improve-via-high-impact-metrics-and-collaboration.md) — related
+- [Ten absences in 9th grade reduce the probability of on-time high school graduation and of ever enrolling in college by about 2%](ninth-grade-absences-reduce-graduation-and-college-enrollment.md) — related

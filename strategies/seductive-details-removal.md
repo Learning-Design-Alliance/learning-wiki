@@ -56,9 +56,11 @@ The strategy enacts the coherence principle of [Cognitive Load Management](../pr
 5. Pilot with learners and check that engagement and comprehension both hold; revise if motivation drops without a comprehension gain
 
 ## Related Strategies
+
 - [Signaling](../strategies/signaling.md) — an alternative that highlights essentials rather than deleting the rest
 - [Segmenting](../strategies/segmenting.md) — companion coherence-principle strategy controlling pacing rather than content
 - [Multimedia Design](../strategies/multimedia-design.md) — the broader design system within which removal operates
+- [Engineer generative-AI video prompts with positive constraints and negative prompts to exclude seductive details](ai-prompt-constraints-exclude-seductive-details.md)
 
 ## Examples
 - **Mayer's multimedia lessons** — In the classic experiments, adding interesting but irrelevant facts and illustrations about lightning formation to a narrated animation reduced transfer performance; removal restored it ([Mayer, 2021](https://doi.org/10.1017/9781316941355))

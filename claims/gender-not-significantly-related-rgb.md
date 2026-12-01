@@ -51,3 +51,4 @@ Conditional latent class analysis with gender as covariate; the no-association W
 - [General cognitive abilities predict rapid-guessing onset, but lose much explanatory power relative to working memory in a joint model](general-cognitive-abilities-rgb-reduced-joint-model.md) — related
 - [Attendance of a non-academic-track school is the strongest predictor of early rapid-guessing onset in low-stakes testing](non-academic-track-earliest-rgb-onset.md) — related
 - [Most students who engage in rapid guessing do so late in the test, and a majority show no rapid guessing at all](rgb-late-onset-most-students.md) — related
+- [Accounting for rapid guessing left estimated ability differences between girls and boys essentially unchanged](rapid-guessing-filtering-minimal-impact-gender-ability-gaps.md) — related

@@ -47,3 +47,4 @@ Histogram analysis (Fig. 4) of one lecture class broken down by how many of the 
 ## Related Claims
 - [ChatGPT's FCI errors include impetus-type preconceptions shared with beginning physics students](chatgpt-impetus-preconception-errors.md) — related
 - [On Newton's Third Law items, exam success rose with the number of FCI questions answered correctly, but only about half the students answered the similar FCI and exam items consistently](newton-third-law-fci-exam-matrix.md) — related
+- [Students answer essentially identical physics questions inconsistently depending on question context](context-triggers-inconsistent-physics-answers.md) — a broader claim this one bears on

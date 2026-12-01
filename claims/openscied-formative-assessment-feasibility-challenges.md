@@ -78,3 +78,4 @@ Focus group vignette in which teachers described difficulty fitting OpenSciEd wo
 - [Assessment and feedback strategies enable constructive ongoing feedback to improve learning and academic growth](assessment-feedback-strategies-improve-learning.md) — related
 - [SDL is implemented through two main categories: theoretical (knowledge-focused) and practical (hands-on procedural) approaches](sdl-two-categories-theoretical-practical.md) — related
 - Teacher educators implemented the e-assessments formatively and reported new procedures, materials and tools as outcomes of the interventions — related
+- [The review reports challenges of constructivism: time consumption, assessment difficulty, and content-coverage concerns requiring balance with direct instruction](constructivism-implementation-challenges.md) — related

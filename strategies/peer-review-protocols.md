@@ -70,6 +70,7 @@ Peer review works through two channels: learners receive feedback from multiple 
 - [Peer feedback against success criteria: students locate where peers are in their learning and give actionable clues, hints, suggestions, or wonderings](peer-feedback-against-success-criteria.md)
 - [Use this methodological baseline to target improvements in interpreting risk of bias, reporting study funding, and citing protocols in systematic reviews](baseline-strategy-address-review-limitations.md)
 - [Use two-stage (group) exams and Calibrated Peer Review to make talking, writing, and collaboration manageable in large courses](two-stage-exams-and-calibrated-peer-review.md)
+- [Collaborative assessment procedure combining separate peer and teacher/researcher rounds with multimodal criteria](collaborative-peer-teacher-multimodal-assessment-procedure.md)
 
 ## Examples
 - **[Calibrated Peer Review](calibrated_peer_review.md) (UCLA)** — discipline-agnostic web system where students calibrate on exemplars before reviewing peers; widely used in chemistry and writing courses.

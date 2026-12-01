@@ -50,3 +50,4 @@ Omnibus one-way MANOVA on post-test variables in the field study (N = 273) yield
 - [The multivariate omnibus test shows significant cognitive profile differences across the four reader groups](omnibus-cognitive-profile-differences-four-groups.md) — related
 - [Visualization format has a large multivariate and univariate effect on identifying motions and spatial arrangements](manova-omnibus-visualization-format-effect.md) — related
 - [Personalised print-based instruction produces statistically significant multivariate differences in attitudes toward mathematics word problems compared with non-personalised instruction](personalisation-instruction-improves-attitudes-word-problems.md) — related
+- [The learning environment has an overall multivariate effect on the combined cognitive, emotional, and motivational outcome set in a gamified digital course RCT](learning-environment-manova-omnibus-gamification-rct.md) — related

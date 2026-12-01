@@ -55,3 +55,5 @@ Multi-group invariance testing (Models 4–6; N = 436 with 180 boys, 256 girls) 
 - [Within all domains, achievement is positively related to self-concept in the same domain among German academic-track secondary students](within-domain-positive-achievement-self-concent-relations-eight-domains.md) — a narrower finding that bears on this claim
 - [No gender differences in visual art participation or academic performance among Chinese primary students](no-gender-differences-vap-academic.md) — related
 - [Gender-specific patterns: the high-duration achievement advantage appears only in girls, while the high-duration self-concept advantage appears only in boys](gender-specific-duration-effects-achievement-self-concept.md) — related
+- [Boys and girls differ in mean levels of self-concepts, intrinsic values, and grades, consistent with gender stereotypes](gender-mean-differences-self-concept-third-grade.md) — related
+- [A GI/E-model-like pattern holds for intrinsic value in third graders: positive within-domain and negative cross-domain achievement–intrinsic value relations](gie-pattern-intrinsic-value-third-grade.md) — related

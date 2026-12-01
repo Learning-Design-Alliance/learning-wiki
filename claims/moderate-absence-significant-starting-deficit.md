@@ -53,3 +53,5 @@ Fixed-effects models on the same pooled district cohorts show moderate absentees
 - [Prior-year absence effects on starting achievement are much smaller in reading than mathematics and non-significant in most grade levels](reading-effects-smaller-nonsignificant-most-grades.md) — related
 - [Consistently moderate authorised absences, never exceeding the 10% chronic-absence threshold, still significantly depress GCSE achievement](moderate-authorised-absences-below-chronic-threshold-harm-achievement.md) — related
 - [Days absent show a slightly greater negative relationship with standardized math achievement than with reading achievement](absences-negative-math-achievement-slightly-greater-than-reading.md) — related
+- [The relationship between student absences and achievement is approximately linear, with no discontinuity at the 18-absence chronic-absence threshold](absence-achievement-relationship-approximately-linear.md) — related
+- [ELA absences harm achievement only in high school, and absence effects show no significant differences by gender, race, or school poverty](ela-absences-harmful-only-in-high-school-no-demographic-heterogeneity.md) — related

@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 192 claims (127 show a difference, 38 mixed, 27 no difference) · 141 studies (66 causal, 24 associational, 16 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 32 of 141 report an effect size · 191 claims rest on one study
+> **Evidence** · 193 claims (128 show a difference, 38 mixed, 27 no difference) · 142 studies (67 causal, 24 associational, 16 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 32 of 142 report an effect size · 192 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -247,6 +247,7 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [Without feedback, participants are most wrong precisely when most confident; feedback restores confidence calibration](../claims/feedback-calibrates-confidence-ai-detection.md) [+M] — measured as an outcome of the instruction studied
 - [After metacognitive strategy training, students' reported use of metacognitive strategies improved on all 28 questionnaire items except MO3, with planning strategies showing the largest gain](../claims/questionnaire-metacognitive-strategy-gains.md) [+W] — measured as an outcome of the instruction studied
 - [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](../claims/metacognitive-prompts-increase-metacognitive-learning-events.md) [+M] — measured as an outcome of the instruction studied
+- [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](../claims/scaffolded-prompts-error-based-self-explanation-study2.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

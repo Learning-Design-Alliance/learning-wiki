@@ -42,6 +42,7 @@ The article organizes class members into tutor-tutee pairs who "work in collabor
 - [Cross Age Tutoring](cross-age-tutoring.md)
 - [Cross-Grade-Level Tutoring](cross-grade-level_tutoring.md)
 - [Good Tutee-Tutor Contact](good_tutee-tutor_contact.md)
+- [Select peer tutors from classmates who have answered ten questions correctly before opening helper choice](select-peer-tutors-ten-correct-answers.md)
 
 ## Examples
 -

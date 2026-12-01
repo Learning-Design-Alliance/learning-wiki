@@ -50,3 +50,4 @@ Authors' interpretation of observed episodes in which students praised each othe
 - [Praise for intelligence (person praise) induces a fixed mindset and helpless reactions compared with process praise](person-praise-induces-fixed-mindset.md) — related
 - [Specific observable mindset-signaling behaviors have been identified that convey peers' implicit beliefs about ability](mindset-signaling-behaviors-identified.md) — related
 - [Process-focused praise and practices foster mastery orientation, persistence, and better performance under failure compared with person-focused ones](process-focus-better-than-person-focus.md) — related
+- [When growth mindset teaching is isolated as the only difference between treatment and active control, achievement does not significantly differ, suggesting effort encouragement and other co-occurring factors may drive apparent effects](isolated-mindset-ingredient-null.md) — related

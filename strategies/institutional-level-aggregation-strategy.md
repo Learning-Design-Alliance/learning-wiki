@@ -43,7 +43,8 @@ When educators and students are recruited from multiple universities across diff
 - [Students' age is inversely and significantly correlated with their perception of clinical education quality (r = −0.259, p = 0.001).](../claims/student-age-inverse-clinical-quality-correlation.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Aggregate scores to the level of decision-making when using MAP Growth reports](aggregate-scores-match-decision-level.md)
 
 ## Examples
 -

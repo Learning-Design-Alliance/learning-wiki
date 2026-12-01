@@ -48,3 +48,4 @@ Repeated-measures survey analysis of the four target questions in schoolchildren
 - [Knowledge gains from the lecture were retained six weeks later, with correct responding still better at Time 3 than at Time 1 for all questions except secondary students' Question 4](lecture-knowledge-retained-six-weeks.md) — related
 - [Pass-rates on the neural transmission speed question declined significantly between one and six weeks after the lecture, though they remained above baseline](question2-decline-time2-to-time3.md) — related
 - [A tailored public science lecture produced significant increases in schoolchildren's correct answers on all four target neuroscience questions one week after the lecture](lecture-significant-knowledge-gains-one-week.md) — related
+- [Some neuroscience knowledge does not protect against neuromyth endorsement](neuroscience-knowledge-not-protective.md) — related

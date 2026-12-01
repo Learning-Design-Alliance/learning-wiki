@@ -41,7 +41,8 @@ The article recommends a stepwise procedure for building a learner model from sc
 - [Lkt Logistic Knowledge Tracing Framework](../theories/lkt-logistic-knowledge-tracing-framework.md)
 
 ## Related Strategies
-- 
+
+- [Build knowledge-tracing models by searching a theoretically justified feature set with stepwise or LASSO methods in LKT](theoretically-justified-feature-search-lkt.md)
 
 ## Examples
 -

@@ -39,6 +39,7 @@ The Learning Continuum is a MAP Growth tool that organizes the skills and concep
 ## Related Strategies
 
 - [Combine formative assessment information with MAP Growth scores for instructional decisions](combine-formative-assessment-with-map-growth-scores.md)
+- [Use the Learning Continuum to organize instruction by RIT-aligned skill difficulty](learning-continuum-instructional-planning.md)
 
 ## Examples
 -
