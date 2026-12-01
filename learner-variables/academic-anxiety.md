@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 335 claims (221 show a difference, 62 mixed, 52 no difference) · 214 studies (83 associational, 67 causal, 28 review, 11 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 54 of 214 report an effect size · 326 claims rest on one study
+> **Evidence** · 336 claims (222 show a difference, 62 mixed, 52 no difference) · 215 studies (84 associational, 67 causal, 28 review, 11 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 54 of 215 report an effect size · 327 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -390,6 +390,7 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [Effort cost mediates the relationship between math anxiety and math achievement in both grades, with anxiety increasing perceived effort cost](../claims/effort-cost-mediation-math-anxiety-achievement.md) [+W] — learners who differ on it differ in outcomes
 - [Interest value mediates the relationship between math anxiety and math achievement in both grades](../claims/interest-value-mediation-math-anxiety-achievement.md) [+W] — learners who differ on it differ in outcomes
 - [Math anxiety is negatively related to math achievement in both grade five and grade eight students](../claims/math-anxiety-negatively-related-math-achievement-grades-5-8.md) [+W] — learners who differ on it differ in outcomes
+- [Perceived fixed-mindset teacher climates are associated with greater stereotype threat and mathematics anxiety](../claims/fixed-teacher-climate-stereotype-threat-math-anxiety.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

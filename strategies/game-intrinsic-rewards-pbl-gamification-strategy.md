@@ -42,7 +42,8 @@ The authors' practical implications: gamified implementations from an MDA (Mecha
 - [Gamified group achieved significantly better final-exam performance than the control group](../claims/gamification-better-final-exam-performance-university-pe.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
 
 ## Examples
 -

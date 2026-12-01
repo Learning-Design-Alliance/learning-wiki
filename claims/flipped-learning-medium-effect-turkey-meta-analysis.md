@@ -52,3 +52,4 @@ Meta-analysis of 25 Turkish studies (28 datasets) using CMA software and a rando
 - [Formative assessment interventions have a significant positive effect on student learning in Turkish experimental studies (random-effects g = .72)](formative-assessment-positive-effect-turkey-meta-analysis.md) — related
 - [Student-centered methods have an overall positive and high-level effect on academic success in Turkish language instruction](student-centered-methods-positive-effect-turkish-instruction.md) — related
 - The flipped classroom model has a positive effect on academic achievement, with a random-effects mean Hedges' g of 0.462 — related
+- [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related

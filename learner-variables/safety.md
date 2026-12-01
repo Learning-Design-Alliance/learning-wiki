@@ -13,7 +13,7 @@ generated:
 # Safety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 184 claims (130 show a difference, 40 mixed, 14 no difference) · 111 studies (32 associational, 23 review, 21 qualitative, 14 causal, 9 design, 8 quant-synthesis, 4 theoretical), `q1`–`q4` · 10 of 111 report an effect size · 184 claims rest on one study
+> **Evidence** · 185 claims (131 show a difference, 40 mixed, 14 no difference) · 112 studies (32 associational, 24 review, 21 qualitative, 14 causal, 9 design, 8 quant-synthesis, 4 theoretical), `q1`–`q4` · 10 of 112 report an effect size · 185 claims rest on one study
 
 ## Description
 Safety here means both being and feeling physically and psychologically secure in the places a learner spends time: home, school or work, the neighbourhood and the wider community. It covers violence and crime, bullying and cyberbullying, and, from adolescence on, a learner's own risk-taking behaviour such as substance use. It matters for learning because a learner who feels safe can focus on the task, while one who feels unsafe tends to miss school and take part less in class, losing learning opportunities. For adults, the LVN adds that learners who had bad experiences of school need to feel safe enough to learn again. It is measured with self-report bullying and victimisation scales, neighbourhood questionnaires and screening tools for risky behaviour. It overlaps with [adverse experiences](adverse-experiences.md), since feeling unsafe can be traumatic, and with [belonging](belonging.md).
@@ -223,6 +223,7 @@ Safety here means both being and feeling physically and psychologically secure i
 - [In a forest plot of intervention effectiveness, all listed interventions show negative effect sizes, with Real-Time Monitoring in High Schools and Digital Literacy in Colleges showing larger and more consistent negative effects](../claims/forest-plot-all-interventions-negative-effect-sizes.md) [+M] — measured as an outcome of the instruction studied
 - [Intervention programs show a moderate but significant effect on reducing cyberbullying incidents, with school-based programs reducing rates by about 20% to 30% and digital literacy and monitoring tools reducing cyberbullying by up to 40%](../claims/cyberbullying-interventions-reduce-incidents-meta-analysis.md) [+M] — measured as an outcome of the instruction studied
 - [Students in small subsets reported higher psychological safety and social cohesion than the control group at the start of year-two modules](../claims/small-subsets-higher-safety-cohesion.md) [+W] — measured as an outcome of the instruction studied
+- [Improvements in academic outcomes can be a causal factor for decreased violence and greater school safety, rather than safety driving learning](../claims/academic-improvements-causal-for-school-safety.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Electronic Bullying Questionnaire** (Kowalski & Limber, 2007): self-report of how often a person has been cyberbullied or has cyberbullied others.

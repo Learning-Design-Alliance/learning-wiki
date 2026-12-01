@@ -52,3 +52,4 @@ Hierarchical regression models in this prospective longitudinal study of 63 boys
 - [Early precursors predict adolescent N2 directly, not indirectly through childhood inattention symptoms](direct-not-indirect-paths-early-precursors-n2.md) — related
 - [Adolescents in the lowest quartile of concurrent inattention symptoms show larger negative N2 amplitudes than the other three quartiles, with no linear concurrent correlation](lowest-inattention-quartile-larger-n2-concurrent.md) — related
 - [Inhibitory and attentional control deficit at age 5 is the strongest neuropsychological predictor of ADHD symptoms concurrently and one year later](inhibitory-attentional-control-strongest-adhd-predictor.md) — related
+- [In early childhood, mobile device use for more than 2 hours per day is strongly associated with inattention and hyperactivity symptoms](early-childhood-mobile-use-2h-inattention-hyperactivity.md) — related

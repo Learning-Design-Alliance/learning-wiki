@@ -49,3 +49,4 @@ In this study, 63 Gesturers among 90 fourth-grade children solved and explained 
 - [Children who produce many gesture-speech mismatches (discordant) benefit more from instruction in mathematical equivalence than children who produce few (concordant)](discordant-children-more-receptive-to-instruction.md) — related
 - [Gesture-speech mismatch distinguishes children on the threshold of learning a concept from those who are not](gesture-speech-mismatch-index-of-readiness.md) — related
 - [Under dual-task load, discordant children recall words less well than concordant children while both fail the math task, suggesting extra cognitive effort from concurrent hypotheses](discordant-dual-task-word-recall-cost.md) — related
+- [Gesture–speech mismatches on mathematical tasks signal readiness to learn and targeting them yields stronger gains](gesture-speech-mismatch-readiness-math-review.md) — related

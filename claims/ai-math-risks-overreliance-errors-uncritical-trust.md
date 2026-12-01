@@ -246,3 +246,4 @@ Review synthesis on uncritical trust in AI outputs. The authors conclude that "u
 - [In an advanced astrophysics laboratory, students framed a constrained GenAI tutor through five principal functions: interface interpreter, warrant organiser, report scaffold, unstable authority and resource whose traces may appear in downstream reports](genai-five-functions-advanced-lab.md) — related
 - [In a simulated interaction, the NuPaD skill file's structural constraints override a GenAI's default tendency toward immediate, superficial answers](nupad-skill-file-overrides-answer-tendency.md) — related
 - [Humans have a tendency to accept AI explanations with a less critical view](humans-accept-explanations-less-critically.md) — a narrower finding that bears on this claim
+- [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — a narrower finding that bears on this claim

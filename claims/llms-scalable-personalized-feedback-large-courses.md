@@ -79,3 +79,4 @@ Faculty-perspective synthesis in the RQ3 section: automation of routine feedback
 - [Integrating LLMs into data science course feedback systems improved student engagement and learning outcomes](llm-feedback-systems-data-science-engagement-outcomes.md) — a narrower finding that bears on this claim
 - [Personalized feedback is the most frequently reported pedagogical benefit of AI agents, reported in 44.83% of reviewed studies](personalized-feedback-top-benefit.md) — related
 - [Automated analysis found AI-mediated feedback offered significantly greater actionability and stronger support for independent learning than human-only feedback](ai-mediated-feedback-actionability-independent-learning.md) — a narrower finding that bears on this claim
+- [Educators in the reviewed studies identify enhanced personalized instruction as the most emphasized benefit of AI-automated feedback in higher education](personalization-most-emphasized-ai-feedback-benefit.md) — related

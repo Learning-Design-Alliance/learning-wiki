@@ -52,3 +52,4 @@ Qualitative synthesis of the eight TPACK-focused reviews within the umbrella rev
 - [The diversity of operationalizations of technology integration in K-12 survey instruments is very high, and several instruments lack explicit conceptual or theoretical underpinnings.](high-diversity-ti-operationalizations.md) — related
 - [Virtual exchange participation develops student teachers' digital-pedagogical competence (TPACK)](virtual-exchange-develops-tpack-student-teachers.md) — related
 - [Existing digital competence frameworks for psychotherapists are not specifically conceptualized for BCP](existing-frameworks-not-bcp-specific.md) — related
+- [Theoretical orientations shape AITC constructs: TPACK-based approaches foreground technology–pedagogy–content interplay, while TPACK combined with DigCompEdu adds a broader professional-competence perspective.](tpack-digcompedu-orientations-aitc.md) — related

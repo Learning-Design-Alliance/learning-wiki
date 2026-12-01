@@ -50,3 +50,4 @@ Results section (type b), Count Vectors with unigrams+bigrams (Table 4): the quo
 - [Combining unigram and bigram features gives better classification accuracy than either n-gram length alone for all classifiers.](unigram-bigram-combination-beats-single-grams.md) — a broader claim this one bears on
 - [Classifier performance depends on the match between data representation and algorithm: SVM does better with TF-IDF, Multinomial Naïve Bayes with Count Vectors.](representation-algorithm-match-readability-classification.md) — a broader claim this one bears on
 - [An SVM classifier using TF-IDF word unigram-and-bigram features identifies Arabic text complexity across four levels with 87.14% accuracy.](svm-tfidf-ngram-arabic-readability-87-14.md) — related
+- [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related

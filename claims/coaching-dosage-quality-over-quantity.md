@@ -76,3 +76,4 @@ The review reports that for "more comprehensive coaching," a common theme is gre
 - The programme appeared more effective when coaches were highly trained, enthusiastic and committed and when secondary schools worked closely with feeder primaries — related
 - Students identified coaching benefits in three broad themes (improved cognitions, behaviors, subjective well-being) and limitations including 30-minute session length and desire for more accountability — related
 - [Delivery of the coaching programme varied considerably across the four schools in format, frequency, duration, and coach training and supervision](perry-beeches-coaching-delivery-variation-across-schools.md) — related
+- [Moderator effects are mixed, with intervention quality appearing more crucial than length](intervention-quality-more-crucial-than-length.md) — related

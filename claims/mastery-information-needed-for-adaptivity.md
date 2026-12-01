@@ -51,3 +51,4 @@ Ablation on Basic Education personas (Table 6) in which the Mastery field is rem
 - [Adaptivity to individual learners is the primary bottleneck for LLMs in KC path planning](adaptivity-bottleneck-llm-path-planning.md) — a broader claim this one bears on
 - [Static Knowledge Grounding and Dynamic Personal Memory are complementary: removing both yields the largest quality degradation](skg-dpm-complementary-ablation-deeptutor.md) — related
 - [One-shot path generation raises Validity but lowers Adaptivity and Efficiency relative to step-by-step interaction](one-shot-generation-lowers-adaptivity.md) — related
+- [Adaptive learning paths significantly outperformed other strategies in accommodating diverse learner needs and preferences](adaptive-paths-outperform-diverse-needs-liu.md) — related

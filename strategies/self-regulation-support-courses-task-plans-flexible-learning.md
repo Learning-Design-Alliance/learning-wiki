@@ -42,7 +42,8 @@ Because students in the FLEX format reported problems engaging in self-regulated
 
 
 ## Related Strategies
-- 
+
+- [Plan flexibility deliberately using student profilers and blend diagrams, structuring one aspect to make another flexible](deliberate-flexibility-planning-provisos-strategy.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Observation of the two groups' performance on both achievement tests, shown grap
 - [A companion quasi-experimental study attributed greater performance and lower perceived mental effort to the 4C/ID digital environment, especially on transfer](melo-miranda-2015-efficiency-findings-attributed.md) — possibly the same claim (merge candidate)
 - [Lecture-based and 4C/ID-based training produced comparable knowledge retention among emergency care professionals](no-knowledge-difference-lecture-vs-4cid-consent-training.md) — related
 - [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](whole-task-performance-improves-transfer.md) — a broader claim this one bears on
+- [4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills](4cid-integrated-holistic-complex-skill-teaching.md) — a broader claim this one bears on

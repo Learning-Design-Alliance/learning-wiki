@@ -47,3 +47,4 @@ Same SEM survey study (n = 659); technology use paths to all three engagement di
 ## Related Claims
 - [Lecturer charismatic leadership is positively related to student online cognitive, emotional, and behavioral engagement](lecturer-charismatic-leadership-positive-online-engagement.md) — related
 - [Student self-efficacy moderates the relationship between lecturer technology use and behavioral engagement, with stronger effects for lower self-efficacy students](self-efficacy-moderates-technology-behavioral-engagement.md) — a narrower finding that bears on this claim
+- [Technology functions moderate online learning effectiveness: cognitive support yields larger effects than communication or cognitive-activity support](technology-function-moderator-cognitive-support.md) — related

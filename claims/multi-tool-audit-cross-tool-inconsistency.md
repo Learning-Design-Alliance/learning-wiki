@@ -74,3 +74,4 @@ The author's documented exploratory audit of one manuscript (4,613–4,727 words
 - [Immediate per-trial feedback improves accuracy in distinguishing human-written from AI-generated texts](feedback-improves-ai-text-detection-accuracy.md) — related
 - [GPTZero misclassified 8 of 50 human-written essays as AI, a 16% false positive rate](gptzero-false-positives-human-essays-16-percent.md) — related
 - [AI-text detectors are unreliable: none of 14 tested tools reached 80% accuracy, and OpenAI shut down its own classifier over a 26% true positive rate](ai-detectors-unreliable-bias-nonnative-writers.md) — related
+- [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — related

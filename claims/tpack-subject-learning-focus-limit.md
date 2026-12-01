@@ -52,3 +52,5 @@ Literature-based evaluation of the TPACK model in the article's framework-review
 - [Virtual exchange participation develops student teachers' digital-pedagogical competence (TPACK)](virtual-exchange-develops-tpack-student-teachers.md) — related
 - [Existing digital competence frameworks for psychotherapists are not specifically conceptualized for BCP](existing-frameworks-not-bcp-specific.md) — related
 - [Most immersive learning frameworks are theoretical models of causal relationships between factors influencing learning outcomes, while practical frameworks are limited and context-specific](il-frameworks-mostly-theoretical-causal-models.md) — related
+- [Fundamental teacher competencies persist but require reconceptualisation for contemporary education](permanence-fundamental-teacher-competencies-reconceptualisation.md) — related
+- [Theoretical orientations shape AITC constructs: TPACK-based approaches foreground technology–pedagogy–content interplay, while TPACK combined with DigCompEdu adds a broader professional-competence perspective.](tpack-digcompedu-orientations-aitc.md) — related

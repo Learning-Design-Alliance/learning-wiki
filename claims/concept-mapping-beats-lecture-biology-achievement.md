@@ -52,3 +52,4 @@ Quasi-experimental pre-test post-test non-equivalent control group study of 122 
 - [Peer tutoring produced significantly higher overall biology posttest achievement than lecture demonstration at secondary level](peer-tutoring-biology-posttest-achievement.md) — related
 - Mutual learning approach outperforms conventional instruction in academic achievement among B.Ed Optional II English students — related
 - Demonstration method was more effective than lecture method in learning economics concepts among secondary school students in Borno State — related
+- [Concept mapping outperformed lecture instruction for first-year nursing students' critical review skills in one study, but showed no significant advantage over lecture for junior nursing students in another](concept-mapping-versus-lecture-critical-review-mixed.md) — related

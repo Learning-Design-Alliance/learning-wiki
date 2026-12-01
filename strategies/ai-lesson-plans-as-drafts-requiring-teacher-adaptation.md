@@ -49,6 +49,7 @@ The article recommends that educators treat AI-generated lesson plans as startin
 - [Educators gamify learning materials or create learning games using generative AI with iterative, phased prompting](gamifying-learning-materials-with-generative-ai.md)
 - [Treat GenAI output as a starting point requiring critical evaluation, personalization, and verification of original sources](genai-as-starting-point-not-endpoint.md)
 - [Use LLMs to improve and proofread your own writing while keeping your voice, define prompts carefully, and treat all LLM output as a draft to edit critically](llm-assisted-proposal-writing-strategy.md)
+- [Use AI to support iterative project development and reflection within authentic vocational tasks, not direct answer generation](use-ai-for-iteration-reflection-not-answers.md)
 
 ## Examples
 -

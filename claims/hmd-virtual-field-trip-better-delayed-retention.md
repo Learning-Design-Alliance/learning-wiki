@@ -65,3 +65,4 @@ Independent-samples t-test (Hypothesis 5) on the delayed posttest after the full
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](vr-video-lower-knowledge-test-than-2d-lecture.md) — reports the opposite
 - [Immersive VR assembly training produced significantly higher delayed post-test scores than desktop virtual and physical assembly training among novices](vr-assembly-training-higher-posttest.md) — possibly the same claim (merge candidate)
 - [Immersive VR conditions outperform 2D video on knowledge retention, and Game-VR yields the highest overall preparedness](game-vr-highest-preparedness.md) — related
+- [Children under 30 months learn significantly less from 2D screens than from real 3D models and struggle to transfer digital information to the real world](toddlers-under-30-months-2d-screens-learning-deficit.md) — related

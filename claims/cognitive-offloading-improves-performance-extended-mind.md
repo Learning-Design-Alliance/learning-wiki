@@ -71,3 +71,5 @@ The article reports meta-level findings on metacognitive control of offloading: 
 - [Productive cognitive offloading to AI can shift into cognitive surrender, abdicating learner intellectual agency](cognitive-offloading-shifts-to-cognitive-surrender.md) — related
 - [The review reports some evidence that over-dependence on AI contributes to cognitive offloading and decreased independent reasoning, while guided AI use can be helpful](ai-overdependence-cognitive-offloading-guided-use-helpful.md) — related
 - [Gesturing facilitates thinking by offloading cognition and providing kinesthetic information that can change predictions](gesturing-facilitates-idea-construction.md) — a narrower finding that bears on this claim
+- [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — a narrower finding that bears on this claim
+- [Gesture supports STEM learning by externalizing thought and restructuring reasoning, with strongest evidence in mathematics](gesture-representation-mechanism-math-strongest.md) — a narrower finding that bears on this claim

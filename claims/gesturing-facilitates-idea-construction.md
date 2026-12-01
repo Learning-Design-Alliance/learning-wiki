@@ -72,3 +72,5 @@ An anecdote the author uses to illustrate a kinesthetic mechanism: sensorimotor 
 - [Delegating intellectual work to generative AI risks eroding epistemic agency through reduced critical effort and cognitive offloading](genai-delegation-erodes-epistemic-agency.md) — related
 - [Review reports a developmental shift in cognitive offloading: children under-use external aids while adolescents over-rely on them](developmental-shift-cognitive-offloading.md) — related
 - [Both performance-oriented goals and effort minimization motivate offloading, and effort's effect disappears when performance monitoring is considered simultaneously](effort-performance-drivers-offloading.md) — related
+- [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — a narrower finding that bears on this claim
+- [Gesture supports STEM learning by externalizing thought and restructuring reasoning, with strongest evidence in mathematics](gesture-representation-mechanism-math-strongest.md) — a broader claim this one bears on

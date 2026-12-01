@@ -69,3 +69,4 @@ Authors' interpretation of the virheenkorjaus answer-space findings in Section V
 - [81.54% of incorrectly analysed programs were incorrect programs analysed as correct](php-its-error-direction-misleading-majority.md) — a broader claim this one bears on
 - [In FR and MC/FR formats, a large share of introductory physics students choose the correct answer but cannot correctly explain their reasoning or show calculations (CI answers)](correct-choice-incorrect-explanation-common-in-fr-formats.md) — a broader claim this one bears on
 - [In the 2024–2025 cohort, 397 of 492 learners (80.7%) completed all 21 obligatory circuit exercises, with course exit split almost evenly between mid-exercise and clean-stop non-completers.](quantum-course-80-7-percent-completion-split-non-completers.md) — related
+- [Small-group evaluation exposed simultaneous-use problems that individual use had hidden](sahat-small-group-hidden-problems.md) — related

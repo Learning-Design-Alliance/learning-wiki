@@ -54,3 +54,5 @@ The article states this as the motivating gap for developing ChatGPT-FLGA, witho
 - [AI chatbots enable flexible personalized learning by adapting teaching strategies to individual student needs](chatbot-flexible-personalized-learning.md) — a broader claim this one bears on
 - [Computer-based learning systems need to adapt to learners' needs to provide effective personalised instruction](adaptation-needed-for-personalised-instruction.md) — related
 - [A rapid review reports that ChatGPT in higher education can provide individualized instruction, prompt feedback, facilitated access to learning, and promoted student interaction](chatgpt-benefits-individualized-feedback-access-interaction.md) — related
+- [Integrating chatbots into flipped learning yields five reported benefits, led by immediate feedback and increased student-chatbot interaction](chatbot-flipped-learning-benefits-five.md) — related
+- [Three challenges recur in chatbot-supported flipped learning: limited technical functionality, lacking authenticity, and insufficient student motivation](chatbot-flipped-learning-challenges-three.md) — related

@@ -74,3 +74,4 @@ This is a solid, single-context qualitative case study (q2) with real methodolog
 - Test-group students showed high motivation and interest toward the interdisciplinary project in qualitative interviews — related
 - [Staff and students both value authentic instructional approaches in interdisciplinary creative-design education](authentic-approaches-valued-interdisciplinary-design-education.md) — related
 - [Working with ready-made computer models aids clarity and motivation but is largely reproductive](ready-made-models-reproductive-limitation.md) — related
+- [Three interrelated factors contribute to interdisciplinary competence at the middle school level: disciplinary grounding, attitudes towards interdisciplinary approaches, and opportunities for interdisciplinary learning](three-factors-interdisciplinary-competence.md) — related

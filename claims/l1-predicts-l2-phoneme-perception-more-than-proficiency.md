@@ -89,3 +89,4 @@ some configurations.
 - [Young DLLs have two separate phonological and grammatical language systems early in life](dlls-two-separate-language-systems-early.md)
 - [Common serious mispronunciations of Indonesian learners were reported alongside absent L1 phonemes and different sound categorisation in the L1](l1-absence-and-categorization-cause-mispronunciations.md) — related
 - [Linguistically relevant teaching, including L1 as a springboard for L2 acquisition, is necessary for ELL success](linguistically-relevant-teaching-l1-springboard.md) — related
+- [EFL learners' difficulty acquiring voiced/voiceless contrasts arises from three interacting challenge categories: L1 phonological interference, articulatory and perceptual difficulty, and limited phonological awareness among learners and teachers.](three-challenges-voiced-voiceless-acquisition.md) — related

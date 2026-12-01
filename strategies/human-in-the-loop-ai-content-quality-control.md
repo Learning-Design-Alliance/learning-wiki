@@ -48,6 +48,7 @@ The article recommends that concerns about AI-generated content quality in educa
 - [Center co-design with teachers and students throughout AI tool R&D, using human-in-the-loop workflows as a primary risk mitigation](co-design-human-in-the-loop-ai-edtech-strategy.md)
 - [Add human-in-the-loop capabilities so practitioners can edit or choose among LLM-generated tutoring script components](human-in-the-loop-cts-authoring-strategy.md)
 - [Instructors should review and edit all AI-generated feedback before sending it to students](human-in-the-loop-review-of-ai-feedback.md)
+- [Integrate human expertise at each AIG stage in a human-in-the-loop approach](human-in-the-loop-aig-expertise.md)
 
 ## Examples
 -

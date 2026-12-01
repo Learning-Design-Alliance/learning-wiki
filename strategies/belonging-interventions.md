@@ -82,6 +82,7 @@ Belonging interventions work by reframing adversity: students who attribute earl
 - [Value Affirmation](value-affirmation.md) — a complementary brief intervention targeting self-integrity rather than belonging; often combined
 - [Check-Ins](../principles/check-ins.md) — ongoing relational practices that maintain the belonging message after the initial intervention
 - [Provide scaffolding at the conceptual-to-mathematical transition and use growth-mindset activities to sustain persistence after setbacks](scaffolding-conceptual-mathematical-transition-growth-mindset.md)
+- [Deliver self-affirmation as multi-session, subtly presented classroom writing exercises with trained teachers](multi-session-subtle-affirmation-delivery.md)
 
 ## Examples
 - **University of Texas at Austin** — Walton & Cohen's social-belonging module delivered to incoming students; the original randomized study showed narrowed racial achievement gaps that persisted through three years of college.

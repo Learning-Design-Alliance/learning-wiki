@@ -57,6 +57,7 @@ The review recommends making growth mindset behaviors socially rewarded rather t
 - [Improve equity and inclusion in introductory physics, including interventions to boost self-efficacy, growth mindset and sense of belonging](equity-inclusion-interventions-introductory-physics.md)
 - [Use brief social-psychological classroom interventions (e.g., belonging and mindset interventions) to raise women's belonging, self-efficacy, confidence and interest in physics](brief-belonging-mindset-interventions-physics.md)
 - [Focus mindset interventions on supporting specific growth-oriented habits and behaviors rather than on influencing overarching beliefs](behavior-focused-mindset-interventions-strategy.md)
+- [Communicate growth mindset norms and use open-ended, challenging mathematics tasks](growth-mindset-classroom-norms-open-ended-tasks.md)
 
 ## Examples
 -

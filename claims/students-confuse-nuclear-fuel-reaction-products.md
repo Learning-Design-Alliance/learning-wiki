@@ -51,3 +51,5 @@ Survey question B4 on radioactive elements released after a nuclear power plant 
 - [A majority of students (58%) wrongly believe plutonium and uranium are the radioactive elements mainly released in a nuclear accident, confusing nuclear fuel with reaction products](fuel-vs-reaction-products-confusion.md) — possibly the same claim (merge candidate)
 - [Greek non-physics-major undergraduate students hold inadequate and confused knowledge of general-interest nuclear issues, with incorrect answers exceeding correct ones in more than half of the questions](tei-students-faulty-nuclear-views.md) — a broader claim this one bears on
 - [Pre-service teachers describe radioactive materials in terms of elements, usually with atomic number greater than 84](radioactive-materials-described-as-heavy-elements.md) — related
+- [Students and teachers commonly believe all radiation is harmful, associating it with nuclear energy and danger](all-radiation-believed-harmful.md) — related
+- [Students believe all medical imaging techniques emit harmful radiation, including ultrasounds](ultrasounds-believed-harmful-radiation.md) — related

@@ -1,0 +1,54 @@
+---
+type: claim
+title: "EFL learners' difficulty acquiring voiced/voiceless contrasts arises from three interacting challenge categories: L1 phonological interference, articulatory and perceptual difficulty, and limited phonological awareness among learners and teachers."
+description: "EFL learners' difficulty acquiring voiced/voiceless contrasts arises from three interacting challenge categories: L1 phonological interference, articulatory and perceptual difficulty, and limited phonological awarenes..."
+id: three-challenges-voiced-voiceless-acquisition
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: weak
+newest_evidence: 2021
+recheck_by: 2026
+sources:
+  - id: aswar-abdul-rahman-r-2021
+    resource: "https://scholar.google.com/scholar?q=Teaching+Voiced+and+Voiceless+Sounds+in+EFL+Classrooms"
+    title: "Aswar & Abdul Rahman R. (2021). Teaching Voiced and Voiceless Sounds in EFL Classrooms: A Conceptual Review of Challenges and Pedagogical Strategies. https://scholar.google.com/scholar?q=Teaching+Voiced+and+Voiceless+Sounds+in+EFL+Classrooms"
+    author: "Aswar & Abdul Rahman R."
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 2
+---
+
+# EFL learners' difficulty acquiring voiced/voiceless contrasts arises from three interacting challenge categories: L1 phonological interference, articulatory and perceptual difficulty, and limited phonological awareness among learners and teachers.
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · review `r2` · `q2`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · recheck by 2026: baselines and conditions change
+
+## Subclaims
+`q2 i?` The review identifies L1 phonological interference, articulatory/perceptual difficulty, and limited phonological awareness as the three principal challenge categories. [→ Aswar & Abdul Rahman R 2021](#aswar-abdul-rahman-r-2021)
+
+## Evidence
+
+### Aswar & Abdul Rahman R 2021
+
+Aswar & Abdul Rahman R. (2021). Teaching Voiced and Voiceless Sounds in EFL Classrooms: A Conceptual Review of Challenges and Pedagogical Strategies. https://scholar.google.com/scholar?q=Teaching+Voiced+and+Voiceless+Sounds+in+EFL+Classrooms
+
+`q2 · i?` · `review · r2`
+
+Thematic synthesis of approximately forty primary sources in a conceptual review. The review states the three challenges interact, quoting that acquisition "is shaped by the interaction of three principal challenge categories." No effect sizes are reported.
+
+> "The acquisition of voiced and voiceless contrasts by EFL learners is shaped by the interaction of three principal challenge categories: L1 phonological interference, articulatory and perceptual difficulty, and limited phonological awareness among both learners and teachers."
+
+## Discussion
+
+
+## Learner Variables
+- [Phonological Awareness](../learner-variables/phonological-awareness.md) — predictor: learners who differ on it differ in outcomes
+
+## Related Claims
+- [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — related
+- [A learner's first language predicts L2 phoneme perception more strongly than their proficiency level does.](l1-predicts-l2-phoneme-perception-more-than-proficiency.md) — related
+- [Common serious mispronunciations of Indonesian learners were reported alongside absent L1 phonemes and different sound categorisation in the L1](l1-absence-and-categorization-cause-mispronunciations.md) — a narrower finding that bears on this claim

@@ -49,3 +49,4 @@ Thematic analysis of 12 teacher interviews found half valued the visual-plus-kin
 - [Teachers value physically active VFTs as flexible, cross-curricular teaching tools usable across subjects and lesson phases](vfts-flexible-cross-curricular-tool.md) — related
 - [Small pilot studies provide preliminary evidence that exercise interventions improve behavioral symptoms and neuropsychological functioning in children with ADHD](exercise-pilots-improve-adhd-symptoms-cognition.md) — a broader claim this one bears on
 - [Physical activity, including brief aerobic exercise sessions, improves children's selective attention](physical-activity-improves-children-selective-attention.md) — a broader claim this one bears on
+- [An inclusive atmosphere is reported to encourage inclusivity and improve the academic success of both students and teachers](inclusive-atmosphere-academic-success.md) — related

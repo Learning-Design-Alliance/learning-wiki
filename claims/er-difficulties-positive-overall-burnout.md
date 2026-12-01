@@ -56,3 +56,4 @@ Random-effects meta-analysis of 20 studies of children, adolescents, and youth; 
 - [Effect sizes across included studies show high heterogeneity (all I² above 75%)](high-heterogeneity-er-burnout-effects.md) — related
 - [Student burnout is positively associated with dropout intentions, with a pooled meta-analytic correlation of r+ = .46](burnout-dropout-intentions-pooled-r46.md) — related
 - [Digital hoarding is positively associated with academic burnout in university students](digital-hoarding-positively-related-academic-burnout.md) — a narrower finding that bears on this claim
+- [Digitally mediated learning is associated with academic burnout reported by over 75% of surveyed university students and emotional exhaustion reported by nearly 70% of surveyed teachers](digital-learning-burnout-students-faculty-survey-percentages.md) — related

@@ -85,3 +85,4 @@ Meta-analysis of 29 studies on spaced retrieval practice, split into two subsets
 - [Spaced (distributed) practice sessions produced better retention of technical skills than massed practice for novice learners](spaced-practice-better-retention-than-massed.md) — related
 - [Spacing material at regular separated intervals beats cramming, and multitasking harms learning, according to cognitive psychology research cited by the article](spacing-beats-cramming-multitasking-harms-learning.md) — related
 - [Spacing study sessions supports long-term retention whereas massing supports only short-term performance (the spacing effect)](spacing-effect-spacing-versus-massing.md) — related
+- [Question type and feedback availability may moderate the spacing effect in classroom settings, forming a three-way boundary condition](question-type-feedback-moderate-classroom-spacing-effect.md) — a narrower finding that bears on this claim

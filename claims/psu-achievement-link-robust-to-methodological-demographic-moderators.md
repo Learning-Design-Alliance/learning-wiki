@@ -66,3 +66,4 @@ Univariate meta-regressions (Table 2) tested sex, region, PSU assessment, achiev
 - [Nationality and publication status moderate mastery-based goal–performance correlations; age and sex do not](nationality-publication-moderate-mastery-goals.md) — related
 - [Participant sex proportion and elapsed time since publication do not moderate the self-efficacy–performance relationship](sex-and-cohort-null-moderators.md) — related
 - [Several hypothesized moderators show no significant effects: gender, sample origin, ethnicity, publication status, measurement time, achievement indicator, specificity, domain, and domain matching](null-moderators-self-handicapping-correlation.md) — related
+- [Learning disability status, gender, reading domain, and age do not significantly moderate the reading anxiety–achievement correlation](reading-anxiety-moderators-null.md) — related

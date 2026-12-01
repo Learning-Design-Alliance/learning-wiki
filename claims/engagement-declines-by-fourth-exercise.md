@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-01
 sources:
   - id: bradley-2015
     resource: "https://eric.ed.gov/?id=ED562183"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Both student and teacher engagement with the exercise declined notably by the fourth affirmation exercise, which the authors believe may have dampened the intervention's impact. [→ Bradley 2015](#bradley-2015)

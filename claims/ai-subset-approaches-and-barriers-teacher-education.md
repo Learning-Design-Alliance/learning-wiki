@@ -73,3 +73,4 @@ Descriptive frequency analysis of primary barriers in the AI subset (N = 40). Th
 - [Infrastructure, connectivity or limited access is the most frequent barrier (45.2%) to digitally supported teacher education](infrastructure-access-main-barrier-digitally-supported-teacher-education.md) — reports the opposite
 - Data collection implementation and sample size are the most frequent limitations in digital competence research — related
 - [The review finds technology's impact depends mainly on pedagogical design, teaching accompaniment, and university policies](impact-depends-on-pedagogical-design-review.md) — a broader claim this one bears on
+- [Teachers evaluate digital professional development positively overall, though often with criticism or suggestions for improvement](otpd-positive-teacher-evaluations.md) — related

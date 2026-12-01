@@ -61,3 +61,4 @@ Combined growth model of the 612-student sample (quadratic factors for math, lin
 - [Changes in motivation outcomes were non-linear over six weeks, with TeachQuest sustaining interest and RJP maintaining self-efficacy](nonlinear-motivation-change-six-weeks.md) — related
 - [Intrinsic motivation shows a significant linear decrease from third through eighth grade when measured independently of extrinsic motivation](intrinsic-motivation-linear-decline-grades-3-8.md) — related
 - [Adolescents experiencing a 'can't but should' mismatch in classroom decision making showed the largest declines in intrinsic interest in math](cant-but-should-mismatch-intrinsic-interest-decline.md) — related
+- [Math homework effort declines with age across grade levels](math-effort-declines-with-age.md) — related

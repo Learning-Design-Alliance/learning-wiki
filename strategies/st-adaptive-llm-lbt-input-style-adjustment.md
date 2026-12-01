@@ -48,6 +48,7 @@ As a forward-looking design recommendation, the authors propose that 'Future wor
 - [Future improvements: real-world user studies, advanced student modeling, and spaced repetition](future-work-user-studies-student-modeling-spaced-repetition.md)
 - [Design adaptive LLM tutors that detect help-seeking situation and state and select response strategies accordingly](adaptive-context-sensitive-response-selection-strategy.md)
 - [Use learner preferences as inputs for engagement optimization in adaptive systems, rather than as static styles for improving grades](preferences-as-engagement-optimization-inputs.md)
+- [Future LCS should be dynamic, real-time adaptive systems with expanded taxonomies and ethical safeguards](dynamic-adaptive-generative-ai-lcs-directions.md)
 
 ## Examples
 -

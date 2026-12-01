@@ -70,3 +70,4 @@ The report states negative feelings are "notably intense among older students", 
 - [NAPLAN narrowed the curriculum, reducing time and emphasis on subjects beyond literacy and numeracy](naplan-curriculum-narrowing.md) — related
 - [Self-reported anxiety and positive affect did not significantly predict NAPLAN scores, though anxiety may have a small non-significant positive effect when depression is held fixed](anxiety-positive-affect-null-naplan.md) — related
 - [NAPLAN implementation is associated with an uptrend in reading and numeracy scores among Australian primary school students](naplan-primary-reading-numeracy-uptrend.md) — related
+- [Examination periods are associated with elevated physiological stress and self-reported anxiety](exam-periods-elevated-physiological-stress-anxiety.md) — a broader claim this one bears on

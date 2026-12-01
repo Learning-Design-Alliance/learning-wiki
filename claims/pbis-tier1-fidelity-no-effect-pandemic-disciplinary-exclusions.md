@@ -72,3 +72,4 @@ Treatment-effect GLMMs with a four-condition indicator (PSM comparison, Tier 1 o
 - [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](psm-baseline-equivalence-mtss-study.md) — related
 - [SW-PBIS implementation showed no statistically significant longitudinal effects on elementary and middle school academic achievement in Minnesota](swpbis-no-significant-academic-achievement-effects-minnesota.md) — related
 - [SW-PBIS showed no significant effect on school-level suspension rates in Minnesota](swpbis-no-significant-suspension-rate-effects.md) — related
+- [PBIS implementation fidelity was estimated to decline across tiers, from 65% of Tier 1 schools to 18% of Tier 3 schools meeting standards](pbis-tier-implementation-fidelity-declines.md) — related

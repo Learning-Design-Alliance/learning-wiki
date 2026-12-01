@@ -53,3 +53,4 @@ Path model analyses (Fig. 1, bootstrapped indirect effects with 5000 samples) te
 - [Predominantly negative feedback leads students to expect a next round of problems will require more effort than predominantly positive feedback (Experiments 1 and 2)](negative-feedback-raises-anticipated-effort.md) — related
 - [Negative performance feedback raises expected future mental effort and affects perceived effort and willingness to invest effort via challenge and threat (van Gog et al., 2024)](feedback-valence-affects-effort-via-challenge-threat.md) — possibly the same claim (merge candidate)
 - [Achievement goals mediate the influence of anticipated feedback on achievement emotions, with mediation documented for seven of eight focal emotions](goals-mediate-feedback-emotion-link.md) — related
+- [Positive math attitudes enhance performance through increased effort investment](attitudes-enhance-performance-through-effort.md) — related

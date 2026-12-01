@@ -54,3 +54,4 @@ The review reports, citing Freeman et al. (2016), an observational comparison of
 - [Students in MTSS-coached schools were significantly less likely to have at least one behavior incident](mtss-coaching-lower-likelihood-behavior-incident.md) — related
 - [PBIS effects on collegial leadership and institutional integrity were significant only when implementation fidelity was included in the model](pbis-collegial-leadership-fidelity-model.md) — related
 - Implementation fidelity was assessed in fewer than 8% of active learning intervention studies — related
+- [PBIS implementation fidelity was estimated to decline across tiers, from 65% of Tier 1 schools to 18% of Tier 3 schools meeting standards](pbis-tier-implementation-fidelity-declines.md) — related

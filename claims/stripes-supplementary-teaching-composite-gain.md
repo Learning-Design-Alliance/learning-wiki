@@ -50,3 +50,4 @@ Cluster randomised trial of 107 intervention versus 106 control villages; endlin
 - [The cost of the intervention was Rs.382.97 per 0.1 SD increase in composite test score without kits, and Rs.480.59 with kits](stripes-cost-per-0-1-sd.md) — related
 - [The intervention's effect on composite scores appeared larger for girls than boys before baseline adjustment, but this gender interaction was not significant after adjustment](stripes-gender-interaction-composite.md) — related
 - [Distributing hardware without capable software produced no measurable effect on mathematics or language scores in a large randomized evaluation, as the article reports citing Cristia et al.](olpc-randomized-hardware-null-no-score-effect.md) — related
+- [pClone and rClone activity kits significantly and with large effect improved students' knowledge of transcription- and translation-related material in pre-/post-test assessments](pclone-rclone-learning-gains.md) — related

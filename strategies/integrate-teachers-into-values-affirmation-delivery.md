@@ -40,7 +40,8 @@ The authors recommend that future implementations integrate teachers more fully 
 
 
 ## Related Strategies
-- 
+
+- [Deliver self-affirmation as multi-session, subtly presented classroom writing exercises with trained teachers](multi-session-subtle-affirmation-delivery.md)
 
 ## Examples
 -

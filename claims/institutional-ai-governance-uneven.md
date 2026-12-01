@@ -53,3 +53,4 @@ Second-hand institutional evidence cited by the article: three sector reports in
 - [Nordic countries and New Zealand cover UNESCO's GenAI framework elements more fully than some higher-ranked AI Preparedness Index countries, so AIPI ranking does not guarantee strong GenAI policies](aipi-ranking-does-not-guarantee-strong-genai-policies.md) — related
 - [Few countries have defined teacher AI competencies or national AI training programmes for teachers](few-countries-define-teacher-ai-competencies.md) — related
 - [AI adoption levels and policy implementation vary unevenly across academic units, shaped by discipline and external industry alignment](uneven-unit-ai-adoption-shaped-by-industry-alignment.md) — related
+- [Successful AI feedback adoption is conditional on teacher preparedness, institutional support and governance, pedagogical fit, and infrastructure](conditional-ai-feedback-implementation-conditions.md) — related

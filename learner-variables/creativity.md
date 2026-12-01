@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 192 claims (146 show a difference, 32 mixed, 14 no difference) · 101 studies (40 causal, 26 associational, 13 review, 8 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 22 of 101 report an effect size · 190 claims rest on one study
+> **Evidence** · 193 claims (147 show a difference, 32 mixed, 14 no difference) · 102 studies (40 causal, 26 associational, 14 review, 8 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 22 of 102 report an effect size · 191 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -231,6 +231,7 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Field dependent-independent cognitive style fully mediates the association between fluid intelligence and divergent thinking creativity in school-age children](../claims/fdi-fully-mediates-gf-dt-children.md) [+W] — measured as an outcome of the instruction studied
 - [Gender moderates the FDI–divergent thinking link, with a stronger effect among boys than girls](../claims/gender-moderates-fdi-dt-stronger-boys.md) [~W] — measured as an outcome of the instruction studied
 - [Gf, FDI, and DT-creativity are positively intercorrelated in school-age children, and all correlate with age](../claims/gf-fdi-dt-correlations-children.md) [+W] — measured as an outcome of the instruction studied
+- [EFL teachers value PBL for fostering critical thinking and creativity but face assessment design and implementation challenges](../claims/efl-teachers-pbl-assessment-challenges.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

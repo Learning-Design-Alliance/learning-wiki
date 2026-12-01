@@ -49,3 +49,4 @@ Moderator analyses using the random-effects model across the 28 studies. The art
 - [The flipped classroom effect on knowledge scores does not differ significantly between RCT and observational study designs.](flipped-classroom-effect-similar-rct-observational.md) — related
 - [The active-learning advantage is robust to publication bias and to variation in methodological rigor of the included studies](active-learning-effect-robust-bias-and-rigor.md) — related
 - [Heterogeneity across flipped-classroom studies was consistently high (I² > 90%) and was largely not explained by prespecified subgroup analyses, indicating context-dependent effects](flipped-classroom-high-heterogeneity-context-dependent.md) — related
+- [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related

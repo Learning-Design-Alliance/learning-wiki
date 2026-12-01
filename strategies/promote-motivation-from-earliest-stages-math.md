@@ -47,6 +47,7 @@ Based on the finding that motivation exerts an indirect effect on later mathemat
 - [Provide early intensified support for struggling arithmetic learners and design mathematics environments that promote positive emotions](early-arithmetic-support-positive-emotion-environment.md)
 - [Monitor children's math learning experiences and self-efficacy beliefs alongside math skill development from the early school years](monitor-math-se-and-experiences-with-skills.md)
 - [Prioritize early assessment and fostering of numeracy in the first school years, and treat autonomy-promoting motivation interventions with caution in early mathematics](early-numeracy-assessment-fostering-priority.md)
+- [Promote physical activity by emphasizing the inherent value of effort and highlighting previously exerted effort](promote-activity-via-effort-value.md)
 
 ## Examples
 -

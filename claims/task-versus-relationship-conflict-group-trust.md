@@ -47,3 +47,4 @@ Narrative synthesis of studies of strategic decision-making teams, MBA graduate 
 ## Related Claims
 - [Constructive conflict positively predicts the development of a shared mental model of the task in teams](constructive-conflict-builds-shared-mental-models.md) — related
 - [Relationship conflict predicts lower achievement while task and process conflict predict higher achievement in team-based science courses](conflict-type-differential-achievement.md) — a narrower finding that bears on this claim
+- [Dysfunctional epistemic strategies (mistrust and credulity) are strongly positively associated with psychopathology, adverse childhood experiences, insecure attachment, and poor mentalization](etmcq-dysfunctional-stance-psychopathology-associations.md) — related

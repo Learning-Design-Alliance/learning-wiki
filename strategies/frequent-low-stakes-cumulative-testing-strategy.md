@@ -65,6 +65,7 @@ The commentary recommends that instructors "use frequent, low-stakes, cumulative
 - [Implement a range of frequent formative assessments that each count for a small portion of the grade](range-of-frequent-formative-assessments-low-anxiety.md)
 - [Shift exams from almost 100% multiple-choice to a 50% MC / 50% open-ended mix to diversify reasoning structure](fifty-fifty-mc-oe-exam-mix-strategy.md)
 - [Give students practice with the long-menu format during the term before a graded examination](lm-format-practice-before-exam.md)
+- [Adopt programmatic assessment to diversify assessment and reduce reliance on high-stakes final examinations](programmatic-assessment-reduces-high-stakes-reliance.md)
 
 ## Examples
 -

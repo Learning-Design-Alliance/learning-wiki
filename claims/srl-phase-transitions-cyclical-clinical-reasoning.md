@@ -54,3 +54,4 @@ Sequential pattern mining with the TraMineR package on think-aloud-derived SRL p
 - [Motivation and engagement relate cyclically: prior motivation predicts subsequent engagement and prior engagement predicts subsequent motivation](cyclical-motivation-engagement-relation.md) — related
 - [Team design activity is problem-centered and cyclic, with the linear Problem-Solution-Method pattern the least frequent type](cyclic-problem-centered-design-patterns.md) — related
 - [Students' reasoning reflected elements of both nonanalytic and analytic thinking: semantic qualifiers, partially activated illness scripts, and hypothetical-deductive reasoning](dual-process-elements-in-student-reasoning.md) — related
+- [Growth mindset is positively associated with SRL strategies across all three phases of Zimmerman's cycle, with pooled correlations of r = 0.55 (forethought), r = 0.49 (performance), and r = 0.52 (self-reflection)](growth-mindset-positive-across-srl-phases.md) — related

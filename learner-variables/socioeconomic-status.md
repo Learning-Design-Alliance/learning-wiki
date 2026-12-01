@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 277 claims (173 show a difference, 55 mixed, 49 no difference) · 204 studies (121 associational, 46 causal, 15 review, 12 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 26 of 204 report an effect size · 276 claims rest on one study
+> **Evidence** · 279 claims (174 show a difference, 56 mixed, 49 no difference) · 206 studies (121 associational, 46 causal, 16 review, 13 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 26 of 206 report an effect size · 278 claims rest on one study
 
 ## How to read this page
 
@@ -406,6 +406,8 @@ A learner's economic and social position: family income or poverty (often measur
 - [Belonging-outcome relationships are similar across grade levels and SES groups](../claims/belonging-outcomes-similar-across-grade-level-and-ses.md) [-W] — an instructional effect differs by group
 - [Cross-lagged relations between reading and engagement are stronger for low-SES students than for mid- or high-SES students](../claims/stronger-reading-engagement-relations-low-ses.md) [+M] — an instructional effect differs by group
 - [Low-SES children score lower than mid- or high-SES children on both behavioral engagement and reading achievement at every measured grade](../claims/ses-gaps-engagement-and-reading.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](../claims/socioeconomic-disadvantage-may-moderate-mindset-srl.md) [~M] — an instructional effect differs by group
+- [The review reports that unequal technology access limits benefits of personalized learning for low-income students](../claims/equity-access-limit-personalized-learning-review.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

@@ -107,3 +107,6 @@ Reanalysis of the PALMA longitudinal study (five annual waves of mathematics dat
 - [CLPM estimates on ECLS-K:2011 replicate prior findings of asymmetric cross-lagged prediction and very high autoregressive paths (.74-.81)](clpm-replicates-asymmetric-prediction-high-autoregressive.md) — related
 - [Academic self-efficacy and academic performance reciprocally influence each other over time in two-wave panel data](self-efficacy-performance-reciprocal-effects.md) — related
 - [Positive reciprocal relations exist between math and German grades but not between math and German self-concepts at cross-lags](positive-grade-reciprocal-relations-no-self-concept-reciprocity.md) — related
+- [Effort in math predicts later math grades and test scores even after controlling for initial performance](effort-predicts-math-gains-over-time.md) — related
+- [Longitudinal studies of the anxiety–achievement direction yield mixed evidence: one bidirectional, one achievement-to-anxiety only](reading-anxiety-longitudinal-direction-mixed.md) — related
+- [Effort and math achievement show a reciprocal longitudinal relationship](reciprocal-effort-achievement-relationship.md) — related

@@ -90,3 +90,4 @@ The review reports that Shin et al. (2020) compared logistic regression, support
 - [Extracting a decision tree from a random forest outperformed traditional DT, RFC, and RFR classifiers on this prediction task](dt-from-rfc-outperforms-standard-classifiers.md) — reports the opposite
 - [Bagging ensembles sometimes achieved lower F1 than a single base bi-LSTM model despite higher accuracy on unbalanced learner-state datasets](bagging-lowers-minority-f1-learner-state.md) — related
 - [Supervised classifiers can predict whether an LLM's Talk Moves annotation is correct using only the LLM's accompanying reasoning text, with a Random Forest reaching F1 = 0.83](llm-reasoning-predicts-annotation-correctness.md) — a narrower finding that bears on this claim
+- [The random forest classifier exhibited poor performance for abstract classification (recall 0.60, precision 0.13, F score 0.21)](random-forest-poor-abstract-classification.md) — reports the opposite

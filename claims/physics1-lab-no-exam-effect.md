@@ -52,3 +52,4 @@ Comparison of final exam scores in the introductory mechanics course (physics 1)
 - [Taking an optional introductory physics lab that aims to reinforce lecture content provides no measurable added value to final-exam performance on lab-related questions](instructional-labs-no-added-value-final-exams.md) — related
 - [Students who enroll in optional labs differ systematically from non-enrolled students, requiring normalization before any lab-effect comparison](lab-enrollment-selection-effects.md) — related
 - [The null lab effect persists when final-exam analysis is restricted to conceptual questions only](labs-no-conceptual-benefit-final-exams.md) — related
+- [The review reports, citing Holmes and Wieman, that traditional cookbook labs often show no measurable impact on student learning outcomes.](smartipl-review-cookbook-labs-null-learning.md) — a broader claim this one bears on

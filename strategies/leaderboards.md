@@ -69,6 +69,7 @@ Leaderboards operate on competitive and achievement-based motivation, which reli
 - [Use postdriving feedback mechanisms (drive scoring, leaderboards, achievement badges) instead of feedback during driving to avoid distraction](postdriving-feedback-scoring-leaderboards-badges.md)
 - [Anonymous monitoring page displaying library-level drill progress to encourage competition](anonymous-library-monitoring-page-competition.md)
 - [Add leaderboard-based virtual achievements to learning apps to increase user engagement time](add-leaderboards-to-learning-apps-strategy.md)
+- [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
 
 ## Related Elements
 - [Assess Performance](../elements/assess-performance.md) — the scoring mechanism that feeds the leaderboard

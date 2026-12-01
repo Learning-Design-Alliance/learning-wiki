@@ -126,3 +126,4 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [All modalities met usability expectations, but Game-VR incurred the highest cognitive workload while remaining within tolerable limits](vr-workload-usability-tradeoff.md) — related
 - [Immediate factual knowledge gains are media-equivalent across immersive VR, desktop VR, and control conditions](immediate-factual-learning-media-equivalent.md) — a narrower finding that bears on this claim
 - [Review reports lack of conclusive evidence of significant educational benefit for 3D VR quantum-circuit simulations](vr-quantum-simulations-lack-conclusive-evidence.md) — a narrower finding that bears on this claim
+- [Children under 30 months learn significantly less from 2D screens than from real 3D models and struggle to transfer digital information to the real world](toddlers-under-30-months-2d-screens-learning-deficit.md) — related

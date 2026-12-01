@@ -57,6 +57,7 @@ Participants described moving away from unsupervised written essays toward more 
 - [Conduct Level 1 (no-AI) assessments under supervision or as low-stakes formative tasks to protect equity](supervise-no-ai-level-1-assessments.md)
 - [Retire unsupervised closed-response online assessment and shift credit toward process evidence, supervised settings, and AI-transparent work](retire-unsupervised-online-assessment-shift-process-evidence.md)
 - [Pair project-based take-home exams with written reports and oral presentations to assess understanding and expose plagiarism](oral-presentation-pairing-for-project-exams.md)
+- [Redesign assessment toward process- and performance-based, synchronous, and interpersonal formats rather than output-based detection](process-performance-assessment-redesign-strategy.md)
 
 ## Examples
 -

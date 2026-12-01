@@ -69,6 +69,7 @@ This is the strongest quantitative evidence in this ingest batch — a real pre/
 - [Organization-simulation knowledge practices support interdisciplinary learning](organization-simulation-knowledge-practices-support-interdisciplinary-learning.md) — related
 - [Scripted personally meaningful inquiry is associated with gains in inquiry-decision accuracy, with mixed evidence on attitude and behavior change](scripted-personal-inquiry-associated-with-inquiry-knowledge-gains.md) — related
 - [Interdisciplinary studio collaboration deepened students' disciplinary skills while exposing them to cross-disciplinary skills](interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills.md) — related
+- [Three interrelated factors contribute to interdisciplinary competence at the middle school level: disciplinary grounding, attitudes towards interdisciplinary approaches, and opportunities for interdisciplinary learning](three-factors-interdisciplinary-competence.md) — related
 
 ## Related Theories
 - [Ecological Paradigm of Interdisciplinary Learning](../theories/ecological-paradigm-of-interdisciplinary-learning.md) — this study is one of the empirical papers the paradigm's design principles draw on

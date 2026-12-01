@@ -67,3 +67,4 @@ This is a genuine, well-instrumented quasi-experiment with interrater reliabilit
 - [The authors conclude ABSI is one of the practices aiming to increase students' success and motivate participation in in-class dialogues](absi-conclusion-success-practice.md) — related
 - [Group work and discussion in the flipped classroom provided immediate feedback and supported shy students' participation, per the authors' observations](group-work-immediate-feedback-shy-students.md) — related
 - [Treatment teachers provide significantly more minutes of focal, scaffolded, small-group math support than control teachers](treatment-teachers-more-math-support-minutes.md) — related
+- [Encouraging teachers to discuss feedback with their class increases the effect of student feedback interventions](discuss-feedback-with-class-increases-effect.md) — related

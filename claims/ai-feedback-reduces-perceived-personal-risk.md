@@ -65,3 +65,4 @@ The review reports, citing multiple studies, a paradox in the AI-feedback litera
 - [Trainees perceived feedback as critically important for self-reflection, with meaningful feedback requiring a private space, an engaged supervisor and an unhurried manner](mini-cex-feedback-quality-conditions.md) — related
 - [Learning in the peer assessment program was facilitated by psychological safety and the quality of feedback](psychological-safety-and-feedback-quality-facilitate-pa-learning.md) — related
 - [Performing the physical therapist role was perceived as challenging to threatening, yet its impact on awareness of professional development was not questioned](pt-role-performance-challenging-to-threatening.md) — related
+- [AI-supported tutoring and simulation environments develop nursing students' clinical self-efficacy by providing psychologically safe, risk-free practice settings](ai-learning-environments-build-self-efficacy.md) — related

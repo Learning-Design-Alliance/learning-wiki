@@ -50,3 +50,4 @@ Student-report survey (Table 6, 307 students): question and answer 75% used/59% 
 - [Preferred strategies and media differ across Felder-Silverman learning-style combinations, with A-S-Vi-Se students favouring games and simulations plus visual media](style-combination-strategy-media-mapping.md) — related
 - [Clinical teachers on surgical wards use a repertoire of seven pedagogical strategies: questions and answers, lecturing, piloting, prompting, supplementing, demonstrating, and intervening](seven-pedagogical-strategies-clinical-teaching.md) — related
 - The authoritarian method of teaching still dominates in schools — related
+- [Interactive media alone did not increase questioning and opinion expression; verbal interaction still depended on teacher prompting](sahat-verbal-interaction-teacher-prompting.md) — related

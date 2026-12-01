@@ -73,3 +73,6 @@ The review reports, citing Yu (2023), a mixed-methods study of university studen
 - [Students reported high satisfaction and increased motivation to learn from the gamified histology course](kahoot-satisfaction-motivation-histology.md) — related
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — related
 - [Personalized gamification can enhance student cognition in programming courses by improving motivation, engagement, and learning outcomes](personalized-gamification-enhances-cognition-programming-courses.md) — related
+- [Gamified instruction improved standardized test scores among high school students](gamified-instruction-improved-standardized-test-scores.md) — related
+- [Gamified MAVL tools raise motivation and out-of-class study compared with paper flashcards (review citing Boroughani et al., 2023)](gamified-mavl-motivation-out-of-class-study.md) — related
+- [MAVL with digital flashcards yields higher vocabulary gains than traditional methods in EFL contexts](mavl-higher-vocabulary-gains-than-traditional.md) — related

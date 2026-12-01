@@ -67,3 +67,5 @@ The review synthesizes how Abdul Rahim et al. (2022) and Cantwell et al. (2022) 
 - [Interview data from research-participating physics students contained three distinct motivations for doing research, aligned with SDT's autonomy, competence, and relatedness dimensions](three-research-motivations-sdt-alignment.md) — related
 - [Gamified and puzzle-based approaches to teaching quantum mechanics show motivation and learning benefits in prior studies](gamified-quantum-teaching-benefits.md) — related
 - [Self-determination theory needs of competence, relatedness, and autonomy drive participants' motivation to engage in DBER](sdt-needs-drive-dber-motivation.md) — related
+- [A systematic review of 15 HCI papers applying SDT to behaviour change technologies identified 50 SDT-grounded design suggestions](sdt-bct-review-50-design-suggestions.md) — related
+- [HCI researchers sometimes employ SDT-related design features by association, without measures verifying that the features support the intended construct](sdt-features-by-association-without-measures.md) — related

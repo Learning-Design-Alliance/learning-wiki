@@ -50,3 +50,4 @@ The review reports, citing Faust, Ashcraft, & Fleck (1996), that "high-math-anxi
 - [Higher prior proficiency is associated with faster step-level response-time propensities](higher-proficiency-faster-step-responses.md) — related
 - [Cognitive efficiency motives lead perceivers to sacrifice accuracy in person perception](cognitive-efficiency-sacrifices-accuracy.md) — related
 - [Rapid shifts from face-to-face to digital delivery during the pandemic forced teachers to sacrifice appropriate designs to meet deadlines](pandemic-pivot-sacrificed-appropriate-designs.md) — related
+- [Math anxiety is associated with effort avoidance and less effortful learning strategies](math-anxiety-effort-avoidance.md) — related

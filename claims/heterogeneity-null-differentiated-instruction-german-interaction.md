@@ -71,3 +71,4 @@ The Educational Impact and Implications Statement elaborates the interaction: in
 - [Academic orientation mediated the effect of class mean interest on subsequent individual interest in German](academic-orientation-mediates-interest-composition-german.md) — related
 - [Students with higher initial achievement in German benefited more from higher class mean achievement levels](german-class-mean-achievement-benefits-high-initial-achievers.md) — related
 - [Between- or within-class homogeneous ability grouping has a small negative effect on low-ability primary students but no effect on other students](homogeneous-ability-grouping-negative-low-ability.md) — related
+- [The review reports that differentiated instruction improves academic performance and engagement, particularly among high-achieving and gifted students](differentiated-instruction-improves-outcomes-review.md) — related

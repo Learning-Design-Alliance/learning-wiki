@@ -50,3 +50,4 @@ The review's cross-application synthesis (Fig. 3). It reports that "Evaluation s
 - [Chatbots were the most frequently used AI application type for supporting SRL, followed by evaluation systems](chatbots-most-common-ai-srl-application.md) — related
 - [Identified SRL interventions all focused on goal setting and monitoring and none on supporting self-evaluation](srl-interventions-neglect-self-evaluation.md) — related
 - [Before PEER, all three participants shared a common need for research project design support, especially research question refinement](pre-peer-common-need-research-design-support.md) — related
+- [Growth mindset is positively associated with SRL strategies across all three phases of Zimmerman's cycle, with pooled correlations of r = 0.55 (forethought), r = 0.49 (performance), and r = 0.52 (self-reflection)](growth-mindset-positive-across-srl-phases.md) — related

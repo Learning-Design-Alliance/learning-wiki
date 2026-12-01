@@ -42,6 +42,7 @@ The review's future research section identifies priorities for strengthening thi
 - [Conduct methodologically comparable experimental studies of acute PA and attention in school settings](comparable-school-setting-pa-attention-studies.md)
 - [Future CB-PA research and practice should use standardized, ecologically valid outcome measures, objective activity parameters, and longitudinal designs](standardized-ecologically-valid-cbpa-measures-strategy.md)
 - [Support teachers and schools to increase physical activity through training, practical guidance, and intersectoral policy approaches](school-pa-implementation-support-strategy.md)
+- [Future research priorities: adolescents, experimental paradigms, and intervention studies of epistemic stances](epistemic-trust-future-research-priorities.md)
 
 ## Examples
 -

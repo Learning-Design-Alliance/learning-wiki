@@ -55,3 +55,4 @@ Instruction-tuning experiments across Llama-3.1-8B-Instruct, Phi-4-4B-Mini, and 
 - [Self-explanation promotes transfer of general patterns but can reduce recall of details and cause overgeneralization](self-explanation-improves-transfer-reduces-detail-recall.md) — related
 - [Tutor models trained on ten misconceptions simultaneously learn each misconception while overall correct accuracy remains stable or improves (93% to 98%)](tutor-model-multi-misconception-no-accuracy-tradeoff.md) — related
 - [Neither overgeneralization nor increased cognitive load explanations account for the observed U-shaped declines in Newtonian reasoning](overgeneralization-load-explanations-rejected.md) — related
+- [GenAI tools reliably fail to identify and correct math misconceptions, though a fine-tuned advanced model succeeded](genai-fails-math-misconception-identification.md) — related

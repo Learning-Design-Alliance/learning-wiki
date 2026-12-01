@@ -47,6 +47,7 @@ The article states that "Training on flexible and resilient teaching in online, 
 ## Related Strategies
 
 - [Deliver TPD for OBL as a guided do-it-yourself course development service with training, templates, and milestone reviews](guided-diy-course-development-service.md)
+- [Prepare higher education institutions for future disruptions by developing flexible assessment methods, training educators, and investing in online assessment technology](flexible-assessment-preparedness-strategy.md)
 
 ## Examples
 -

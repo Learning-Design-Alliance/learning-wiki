@@ -57,3 +57,4 @@ Results of the classification model comparison (Table 2) on the 922-student reco
 - [ClickTree with the CatBoost classifier achieved higher validation AUC than Random Forest, Decision Tree and Logistic Regression on the same features.](catboost-outperformed-rf-dt-lr-validation-auc.md) — related
 - [Modified SANN outperforms baseline models in predicting program correctness](sann-outperforms-baselines-correctness-prediction.md) — related
 - [The measurement submodel predicted gaming with an adequate AUC of 0.87 on held-out testing data](gaming-measurement-model-auc-087.md) — related
+- [The random forest classifier exhibited poor performance for abstract classification (recall 0.60, precision 0.13, F score 0.21)](random-forest-poor-abstract-classification.md) — reports the opposite

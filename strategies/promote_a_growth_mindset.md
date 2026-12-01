@@ -103,6 +103,7 @@ Growth mindset interventions have produced measurable gains in achievement for s
 - [Instructors and TAs should avoid propagating gender stereotypes and message that physics success comes from effort and deliberate practice](instructors-avoid-propagating-gender-stereotypes-strategy.md)
 - [Boost learner confidence with growth mindset framing, early wins, and partially completed code](confidence-growth-mindset-madlibs-code.md)
 - [Attribution retraining in teacher feedback and classroom practices to promote internal, controllable attributions](attribution-retraining-teacher-feedback-strategy.md)
+- [Communicate growth mindset norms and use open-ended, challenging mathematics tasks](growth-mindset-classroom-norms-open-ended-tasks.md)
 
 ## Examples
 - **[Youcubed](https://www.youcubed.org)** (Jo Boaler, Stanford) — mathematical mindset lessons and teacher resources built around the claim that everyone can learn math to high levels; includes error-normalization routines and "low floor, high ceiling" tasks.

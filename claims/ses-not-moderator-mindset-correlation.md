@@ -59,3 +59,6 @@ SES moderator analysis in Meta-Analysis 1 using 95 effect sizes with reported st
 - [SES moderates relationships between other variables and student learning](ses-as-moderator-of-other-relationships.md) — related
 - [The teacher-student SEC relationship is moderated by student SES, teacher years of experience, SEC measurement method, and grade level](sec-relationship-moderators-ses-experience-measurement-grade.md) — related
 - [Belonging-outcome relationships are similar across grade levels and SES groups](belonging-outcomes-similar-across-grade-level-and-ses.md) — related
+- [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — related
+- [Socioeconomic status moderates the growth mindset–achievement relationship, with benefits concentrated among lower-SES or higher-SES students depending on study](ses-moderates-growth-mindset-effects.md) — related
+- [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](socioeconomic-disadvantage-may-moderate-mindset-srl.md) — reports the opposite

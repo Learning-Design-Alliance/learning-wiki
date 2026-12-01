@@ -63,3 +63,4 @@ Qualitative synthesis of nine UK-based process evaluations of stakeholder (teach
 - [Policy-level priorities for PAL include self-governance support, Ofsted compatibility, and investment in initial teacher training](pal-policy-priorities-ofsted-itt.md) — related
 - [Senior and middle management support enabled DHB staff to implement NetworkZ and facilitated rapid operating theatre cultural change](management-support-facilitates-rapid-ot-culture-change.md) — a narrower finding that bears on this claim
 - [Perceived barriers to change shift over time: lack of resources dominates at 4 months but at 12–18 months resistance from peers and lack of senior support dominate](safe-ob-barriers-catalysts-shift-over-time.md) — related
+- [Senior leaders' understanding of and commitment to mentoring enhances potential MTED effects, while lack of commitment impedes them](senior-leader-support-enhances-mted-effects.md) — related

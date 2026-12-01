@@ -46,3 +46,4 @@ Formative online survey with 49 information workers; 46 of 49 respondents report
 - [Low-proficiency EFL undergraduates report feeling more competent in English tasks through ChatGPT-assisted writing feedback, conversational practice, and translation support](chatgpt-competence-experience-efl-undergraduates.md) — related
 - [Most surveyed faculty report some AI use, primarily chatbots, with research use exceeding teaching use](descriptive-ai-use-patterns-cottrell-faculty.md) — related
 - [Using LingoQ for three weeks significantly increased EFL workers' self-efficacy in English skills (9.5% average gain, p < 0.001)](lingoq-self-efficacy-gain-deployment.md) — related
+- [An AI chatbot-based language learning companion (Ellie) was associated with significant improvements in English proficiency among Korean high school students](ellie-chatbot-english-proficiency-gains.md) — related

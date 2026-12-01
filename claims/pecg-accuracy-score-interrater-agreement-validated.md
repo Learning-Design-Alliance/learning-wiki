@@ -54,3 +54,4 @@ Validation analysis of the Accuracy score using extended Bland–Altman plots, P
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — a broader claim this one bears on
 - [Pediatric cardiology trainees' ECG interpretations in pECGreview were generally correct in only 66.1% of responses, with a mean Accuracy score of 76.6 ± 13.7%](pecgreview-cohort-mean-accuracy-76-6-percent.md) — related
 - [The five markers were inconsistent in their grading, with ICC values near zero and a significant ANOVA](marker-grading-inconsistency-icc-near-zero.md) — related
+- [Peer rating accuracy in interpreting varies by directionality, rating domain, rater experience, and interpretation quality](peer-rating-accuracy-varies-direction-domain-experience.md) — related

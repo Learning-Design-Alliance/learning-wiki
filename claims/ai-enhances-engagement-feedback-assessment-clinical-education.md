@@ -48,3 +48,4 @@ Narrative synthesis of 68 included studies across AI in clinical teaching, asses
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — a broader claim this one bears on
 - [Adult learners expect AI to foster involvement by sparking questions, tapping interests, and providing continuous feedback and effort acknowledgment](ai-fosters-adult-learner-involvement.md) — related
 - [Digital learning platforms and virtual learning environments enhance knowledge retention and flexibility in orthodontic education](digital-platforms-enhance-orthodontic-knowledge-retention.md) — related
+- [Integration of flexibility in courses is reported to have positive outcomes in engagement, motivation, and performance](flexibility-positive-engagement-motivation-outcomes.md) — related

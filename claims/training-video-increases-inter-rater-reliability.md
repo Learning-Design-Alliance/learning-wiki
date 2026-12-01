@@ -68,3 +68,4 @@ The authors interpret the trained-group reliability gain as notable for experien
 - [A brief training video increases grant reviewers' correct selection of NIH rating scale values compared to no training](training-video-increases-rating-scale-accuracy.md) — related
 - [Facilitator experience moderates scoring: novices rated mixed and negative videos higher than intermediate and experienced raters, qualified by a two-way interaction (F(4200) = 2.43, p = 0.049)](fbat-experience-interaction-scoring.md) — related
 - [The Facilitation Behavioural Assessment Tool achieves suitable inter-rater reliability after short online rater training, with ICC2 of 0.73 and ICC2k of 0.89](fbat-inter-rater-reliability-icc.md) — related
+- [Peer rating accuracy in interpreting varies by directionality, rating domain, rater experience, and interpretation quality](peer-rating-accuracy-varies-direction-domain-experience.md) — related

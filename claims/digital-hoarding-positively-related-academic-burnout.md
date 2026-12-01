@@ -49,3 +49,4 @@ Structural model results from the PLS-SEM analysis of 327 valid student question
 - [Digital hoarding is not related to academic engagement (null result)](digital-hoarding-not-related-engagement.md) — related
 - [AI dependency is positively associated with learning burnout among university students](ai-dependency-positively-associated-learning-burnout.md) — related
 - [Emotion regulation difficulties are positively associated with overall academic burnout in youth (pooled r = 0.25)](er-difficulties-positive-overall-burnout.md) — a broader claim this one bears on
+- [Digitally mediated learning is associated with academic burnout reported by over 75% of surveyed university students and emotional exhaustion reported by nearly 70% of surveyed teachers](digital-learning-burnout-students-faculty-survey-percentages.md) — related

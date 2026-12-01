@@ -48,3 +48,4 @@ Pre/post survey of PSC II undergraduate mentors on 5-point Likert-scale items me
 - [Undergraduate mentors reported greatly improved leadership (d = 1.0) and communication (d = 1.3) skills through PSC II](psc-mentor-leadership-communication-improvement.md) — related
 - [Undergraduate mentors in the PSC showed statistically significant increases in research knowledge, confidence, and collaboration-related skills](psc-undergrad-mentor-gains.md) — a broader claim this one bears on
 - [Participation in PSC II significantly increased high school teachers' confidence in conducting scientific research (d = 0.63)](psc-teacher-confidence-in-research-increase.md) — related
+- [MTED most frequently produces positive effects on mentors' understanding, confidence, skills and on mentoring relationships and practices](mted-effects-on-mentors-and-relationships.md) — a broader claim this one bears on

@@ -59,3 +59,4 @@ The review of reviews synthesised meta-analytic results from 18 low or criticall
 - [Prior reviews report inconsistent effects of physical activity on academic achievement, with small positive relationships in some meta-analyses and null findings in other studies](inconsistent-pa-achievement-literature.md) — related
 - [Medium physical activity is associated with higher achievement, but the association is not significant once socio-cognitive factors are added](medium-physical-activity-achievement-mixed.md) — a narrower finding that bears on this claim
 - [Physical activity interventions show beneficial effects on academic outcomes in pediatric populations](physical-activity-interventions-benefit-academic-outcomes.md) — a narrower finding that bears on this claim
+- [Embodied approaches yield moderate positive effects on STEM learning performance with substantial heterogeneity](embodied-moderate-positive-effects-heterogeneous.md) — related

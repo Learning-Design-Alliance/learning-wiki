@@ -53,3 +53,4 @@ Table 7 Mann–Whitney U results for the five student-selected competencies: e.g
 - [In the higher-education-to-labour-market transition, most emphasis is placed on theoretical knowledge, communication, problem-solving, and learning skills](transition-emphasises-knowledge-communication-problem-solving-learning-skills.md) — related
 - [Redesigning an online course around the nine authentic learning criteria increases students' perceived authenticity of the learning environment](als-redesign-increases-perceived-authenticity-online.md) — related
 - [The ALS redesign did not harm perceived acquisition of the course's two specific competencies, which also improved significantly](als-redesign-specific-competencies-also-improved.md) — related
+- [High-stakes examinations have limited capacity to foster authentic skills such as listening and communication](exams-limited-authentic-skills-listening-communication.md) — related

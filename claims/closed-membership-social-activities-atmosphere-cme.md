@@ -67,3 +67,4 @@ Interviewees considered the inclusive social programme central to building a lon
 - [Active participation in a community has a more significant impact on learning than mere membership](active-participation-beats-mere-membership-for-learning.md) — related
 - [Honours community members report isolation and negative bias from regular students and lecturers](honours-community-isolation-from-regular-students.md) — related
 - [In learner-centred CME workshops, a friendly collaborative context emerges as the core category linked to knowledge sharing and improved learning outcomes](friendly-collaborative-context-core-category-cme.md) — a broader claim this one bears on
+- [An inclusive atmosphere is reported to encourage inclusivity and improve the academic success of both students and teachers](inclusive-atmosphere-academic-success.md) — related

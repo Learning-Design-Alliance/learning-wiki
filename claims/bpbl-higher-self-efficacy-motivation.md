@@ -49,3 +49,4 @@ Comparison of conditions on a 13-item questionnaire on tutorial group functionin
 - [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
 - [Students' self-directed learning is positively associated with their acceptance of blended learning in bPBL](self-directed-learning-predicts-blended-acceptance.md) — related
 - [Adding e-learning to PBL does not change students' perceptions of active participation or tutors' authority](bpbl-no-change-participation-tutor-authority.md) — related
+- [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — related

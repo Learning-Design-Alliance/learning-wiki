@@ -49,3 +49,4 @@ Self-reported outcomes from the interview subset (10 + 12 interviews); students 
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
 - [Undergraduate students learning electromagnetism created their own Maple routines for vector-calculus operators and explored the meaning of the operators by applying them to fields](undergraduates-create-maple-routines-vector-operators.md) — related
 - [Perceived conceptual understanding and general ability in astronomy improved, with only moderate and anecdotal evidence respectively](astrobites-reading-conceptual-ability-gains.md) — related
+- [Perceptual–spatial embodied mechanisms show strongest support in physics and spatial reasoning domains](perceptual-spatial-mechanisms-physics-strongest.md) — related

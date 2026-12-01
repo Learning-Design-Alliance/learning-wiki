@@ -59,3 +59,4 @@ The paper's summary reports a dissociation between teacher effects on non-tested
 - [Growth mindset interventions improve math outcomes, particularly for disadvantaged and high-risk students, but effects depend on a supportive teacher-mindset context](growth-mindset-interventions-conditional-teacher-context.md) — related
 - [Growth math mindset positively predicts academic grit in primary students](growth-math-mindset-predicts-academic-grit.md) — related
 - [The same student can hold different mindsets in different classrooms, and grades rise or fall across classrooms as mindsets change, with differences traceable to teachers' practices](mindsets-vary-across-classrooms-with-teacher-practices.md) — related
+- [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — related

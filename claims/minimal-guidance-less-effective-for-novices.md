@@ -342,3 +342,4 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Unguided, open-ended GAI exploration of broad topics was viewed unfavorably by students relative to narrower, guided uses](unguided-gai-exploration-viewed-unfavorably.md) — a narrower finding that bears on this claim
 - [With minimal instruction, icebreaker participants discover signal-matching criteria such as amplitude, period and initial phase on their own](icebreaker-discovery-of-signal-features.md) — reports the opposite
 - [Demonstrations work best early in teaching and instructions best later, matching developmental psychology findings](demonstrations-first-instructions-later.md) — related
+- [Criticism that minimally guided instruction yields poorer outcomes than direct instruction applies only if those strategies are taken as the sole constructivist arrangements](minimally-guided-criticism-limited-scope.md) — a broader claim this one bears on

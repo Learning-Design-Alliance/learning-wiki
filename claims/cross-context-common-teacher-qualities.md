@@ -52,3 +52,4 @@ Discussion-section synthesis (§4.1) listing Category T themes consistent across
 - [Student ratings of teaching are confounded by teacher enthusiasm and reputation, student interest, course attendance, and subject and format type](confounding-factors-student-ratings.md) — related
 - [Clear representation in simulations correlated with suitable equipment and disposables (p = 0.045), good-condition mannequins (p = 0.034) and communicative trainers (p = 0.002)](clear-simulations-correlated-materials-trainers.md) — related
 - [Feedback from teachers, parents and students across MEU trials converged on five common parameters, including high engagement and program effectiveness](meu-stakeholder-feedback-five-parameters.md) — related
+- [Encouraging teachers to discuss feedback with their class increases the effect of student feedback interventions](discuss-feedback-with-class-increases-effect.md) — related

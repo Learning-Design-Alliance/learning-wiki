@@ -49,3 +49,4 @@ In the second module (~30 days after the first), all participants completed an i
 - [Behavioral accuracy improved strongly over blocks but did not significantly differ among the 2D, 3D, and 2D/3D learning groups despite neural differences](behavioral-accuracy-no-group-differences-stereopsis.md) — related
 - [During initial learning, the interleaved 2D/3D group showed reduced reward positivity from block 2 onward, diverging from both the 2D and 3D groups](interleaved-2d3d-reward-positivity-module1.md) — related
 - [Reward positivity showed no forgetting-curve lapse after ~30 days despite a lapse in behavioral accuracy, indicating retained ability to internally evaluate responses](reward-positivity-no-forgetting-curve-30-days.md) — related
+- [Children under 30 months learn significantly less from 2D screens than from real 3D models and struggle to transfer digital information to the real world](toddlers-under-30-months-2d-screens-learning-deficit.md) — related

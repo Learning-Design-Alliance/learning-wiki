@@ -70,3 +70,4 @@ Field observations at the surveyed schools identified the stated barriers: "time
 - [Animations can be superior to static graphics for learning tasks involving human motor movement](human-movement-effect-animations-motor-tasks.md) — related
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — related
 - [Animation-enriched virtual patients produce more overall 'competent' PBLS ratings than video instruction, which outperforms static-media VP](animation-enriched-vp-more-competent-ratings-pbls.md) — related
+- [The preliminary study found technology infrastructure present but no integrated interactive multimedia in CRE instruction](sahat-preliminary-infrastructure-use-divergence.md) — related

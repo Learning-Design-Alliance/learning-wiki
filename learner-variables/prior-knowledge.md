@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 319 claims (189 show a difference, 85 mixed, 45 no difference) · 251 studies (82 causal, 52 associational, 38 review, 26 design, 26 theoretical, 15 qualitative, 12 quant-synthesis), `q1`–`q4` · 42 of 251 report an effect size · 301 claims rest on one study
+> **Evidence** · 320 claims (189 show a difference, 86 mixed, 45 no difference) · 252 studies (82 causal, 52 associational, 39 review, 26 design, 26 theoretical, 15 qualitative, 12 quant-synthesis), `q1`–`q4` · 42 of 252 report an effect size · 302 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -389,6 +389,7 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [A combination of grade 1 student pretest and pretest classroom mean predicts grade 2 word reading better than student pretest alone](../claims/classroom-mean-improves-word-reading-risk-prediction.md) [+M] — learners who differ on it differ in outcomes
 - [For grade 2 fluency, student score deviated from the pretest classroom mean interacted with the pretest classroom mean, with low-fluency students benefiting from high-fluency classrooms](../claims/fluency-prediction-classroom-mean-interaction.md) [+M] — an instructional effect differs with it
 - [The same simulation game that improved residents' skills showed no benefit for novice students, illustrating the expertise reversal effect](../claims/expertise-reversal-simulation-game-novices-residents.md) [~M] — an instructional effect differs with it
+- [Constructivist teaching provides optimal educational benefits primarily in primary education, with benefits varying by age, prior knowledge and socioeconomic background](../claims/constructivist-benefits-primary-education-ses.md) [~W] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

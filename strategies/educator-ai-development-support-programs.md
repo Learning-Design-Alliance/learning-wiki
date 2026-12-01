@@ -64,6 +64,7 @@ The brief recommends educator support programs addressing immediate and long-ter
 - [Support faculty adoption of active learning with peer communities, framing, incentives, and iterative refinement](faculty-support-for-ebae-implementation.md)
 - [Incorporate unguided peer collaboration into professional development programs for early educators, supported by communities of practice](unguided-peer-collaboration-in-educator-pd-strategy.md)
 - [Online and hybrid communities of physics educators supporting EBAE adoption](online-community-physics-educators-ebae-support.md)
+- [Build a comprehensive Q&A database, involve frontline teachers in design, and add incentives, self-determination supports, and emojis to chatbot tasks](chatbot-flipped-learning-development-agenda.md)
 
 ## Examples
 -

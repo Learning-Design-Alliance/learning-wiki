@@ -64,3 +64,4 @@ Reflexive thematic analysis (Braun and Clarke, 2006) of four open-ended survey q
 - [Knowledge workers using GenAI shift effort from information gathering to verification, and GenAI creates new cognitive tasks such as assessing AI-generated content](genai-shifts-effort-to-verification.md) — related
 - [Lecturers observed divergent StudyBuddy use by ability: stronger students used it strategically with verification, while weaker students engaged intensively with less critical verification.](divergent-studybuddy-use-by-ability.md) — related
 - [Qualitative themes credited P-A.I.R. with conceptual clarification, structured problem decomposition, metacognitive prompt-crafting, and autonomous practice generation](pair-qualitative-benefit-themes.md) — related
+- [Within-study contrasts suggest task structure shapes scrutiny, but substitution in convergent tasks remains a hypothesis](task-structure-within-study-contrasts-hypothesis.md) — related

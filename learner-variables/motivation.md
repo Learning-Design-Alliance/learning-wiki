@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 479 claims (309 show a difference, 121 mixed, 49 no difference) · 342 studies (139 associational, 98 causal, 43 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 93 of 342 report an effect size · 467 claims rest on one study
+> **Evidence** · 480 claims (310 show a difference, 121 mixed, 49 no difference) · 343 studies (139 associational, 98 causal, 44 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 93 of 343 report an effect size · 468 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -555,6 +555,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Higher academic performance was unrelated to weekly effort and autonomous motivation but positively related to competence beliefs and controlled motivation](../claims/performance-unrelated-effort-autonomous.md) [~M] — learners who differ on it differ in outcomes
 - [Highly motivated subjects perform worse than moderately motivated subjects on anagram solving](../claims/overmotivation-worse-anagram-performance.md) [+M] — learners who differ on it differ in outcomes
 - [The decrease in examinee effort and the individual differences in persistence are larger in countries with lower PISA national reading scores](../claims/persistence-related-to-national-reading-score.md) [~M] — learners who differ on it differ in outcomes
+- [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](../claims/high-stakes-exams-reduce-intrinsic-motivation.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

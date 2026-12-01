@@ -49,3 +49,4 @@ Cross-sectional survey of physicians in a university didactics training program;
 - [Teacher burnout dimensions show the strongest correlations with CMSE among teacher-level psychometric constructs](cmse-teacher-burnout-strongest-teacher-level-correlate.md) — related
 - [ER difficulties are positively associated with each burnout dimension: cynicism, emotional exhaustion, and lack of efficacy](er-difficulties-burnout-dimensions.md) — related
 - [Physicians' teaching-related self-efficacy correlates positively with their job satisfaction (r=0.138)](teaching-self-efficacy-job-satisfaction-physicians.md) — related
+- [Digitally mediated learning is associated with academic burnout reported by over 75% of surveyed university students and emotional exhaustion reported by nearly 70% of surveyed teachers](digital-learning-burnout-students-faculty-survey-percentages.md) — related

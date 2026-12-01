@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 269 claims (192 show a difference, 45 mixed, 32 no difference) · 195 studies (68 causal, 49 associational, 39 review, 14 quant-synthesis, 12 theoretical, 10 qualitative, 3 design), `q1`–`q4` · 37 of 195 report an effect size · 260 claims rest on one study
+> **Evidence** · 270 claims (193 show a difference, 45 mixed, 32 no difference) · 196 studies (68 causal, 49 associational, 39 review, 14 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 37 of 196 report an effect size · 261 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -328,6 +328,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [After metacognitive strategy training, students' reported use of metacognitive strategies improved on all 28 questionnaire items except MO3, with planning strategies showing the largest gain](../claims/questionnaire-metacognitive-strategy-gains.md) [+M] — measured as an outcome of the instruction studied
 - [In Study 2, the SES gap on a final exam was reduced among students who strongly endorsed self-set mastery goals](../claims/ses-gap-reduced-self-set-mastery-goals-study2.md) [~W] — an instructional effect differs with it
 - [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](../claims/metacognitive-prompts-increase-metacognitive-learning-events.md) [+M] — measured as an outcome of the instruction studied
+- [Reviews report self-assessment promotes desirable psychological outcomes such as self-regulation and self-efficacy](../claims/self-assessment-promotes-self-regulation-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

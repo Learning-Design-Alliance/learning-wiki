@@ -153,3 +153,4 @@ A meta-analysis of 57 independent effect sizes from 33 experimental reports, mos
 - [Novices benefit from additional on-screen text explaining animations while experts are impaired by it on the retention test (expertise reversal for the redundancy principle)](expertise-reversal-redundancy-retention.md) — related
 - [A diagram-only format is processed faster than integrated or conventional formats when text is redundant, and integrated formats are processed faster than conventional split-source formats](diagram-only-fastest-redundant-text-exp4.md) — related
 - [Physical integration of text and diagrams yields no benefit when the sources of information are independently intelligible (redundant)](integration-no-benefit-redundant-sources-exp2.md) — related
+- [Multimedia task design features and computer-based testing selectively disadvantage learners with lower working memory capacity](cbt-disadvantages-lower-wmc.md) — related

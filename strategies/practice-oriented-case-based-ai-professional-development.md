@@ -58,6 +58,7 @@ Drawing on recent AI-focused literature, the review recommends orienting AI prof
 - [Integrate AI into structured peer teaching in four modes with training and quality safeguards](four-mode-ai-integration-peer-teaching-strategy.md)
 - [Structured faculty development to prepare educators for digital health competency teaching](faculty-development-digital-health-competencies.md)
 - [Combine teacher professional development, engagement- and well-being-focused pedagogy, and culturally responsive AI tools to sustain EFL motivation](combined-teacher-pedagogy-ai-motivation-strategy.md)
+- [Invest in teacher professional development and data-driven decision-making to implement personalized learning](teacher-pd-data-decisions-personalization-strategy.md)
 
 ## Examples
 -

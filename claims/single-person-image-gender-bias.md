@@ -48,3 +48,4 @@ Analysis of 500 images (250 per model) generated from 25 prompts extracted from 
 
 ## Related Claims
 - [Single-person images are significantly biased toward light-skinned individuals, while multi-person images show more balanced gender and skin-tone diversity](image-skin-tone-and-group-diversity-bias.md) — related
+- [GenAI image generators reproduce systemic gender bias, overrepresenting men as chemists relative to 2021 NSF workforce data](genai-image-generators-gender-bias-chemists.md) — a narrower finding that bears on this claim

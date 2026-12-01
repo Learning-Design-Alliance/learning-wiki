@@ -60,3 +60,4 @@ Sensitivity analysis excluding 24 laboratory-based effect sizes from Meta-Analys
 - [E-CLASS scores correlate weakly with final course grade overall, with a significant but still weak correlation in beyond-first-year labs](eclass-convergent-validity-grades.md) — related
 - [Project-lab format selection showed no significant correlation with student course grade](claim-no-correlation-project-selection-course-grade.md) — related
 - [I/E correlations are more positive when grades rather than standardized tests are the achievement indicator](grades-strengthen-ie-correlations.md) — related
+- [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — related

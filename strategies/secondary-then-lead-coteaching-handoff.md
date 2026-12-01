@@ -55,6 +55,7 @@ The article recommends a faculty-development pathway modeled on co-teaching: an 
 - [Weekly TA/LA training meetings using situated apprenticeship: modelling authentic student difficulties and practicing Socratic-style questioning](situated-apprenticeship-weekly-ta-la-training.md)
 - [Run weekly Zoom training and feedback sessions with instructor stipends to support adoption of a shared lab curriculum](weekly-zoom-instructor-training-feedback-sessions.md)
 - [Sequence professional development for lecturing faculty: show active classrooms and establish that pedagogy choice exists before offering training](address-powerlessness-before-pd-sequence.md)
+- [Implementation recommendations for 4C/ID: authentic-problem research first, pre-built materials, explicit framing of task-based learning, and multi-role preparation for teachers and students](4cid-implementation-recommendations-review.md)
 
 ## Examples
 -

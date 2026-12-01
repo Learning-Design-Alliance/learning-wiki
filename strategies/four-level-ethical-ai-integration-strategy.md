@@ -88,6 +88,7 @@ The study's concluding recommendation is that ethical AI use in higher education
 - [Enable phase: update ethics, privacy and academic integrity guidelines, upskill staff and students, and make evaluation GenAI-friendly](genai-enable-phase-guidelines-and-upskilling.md)
 - [Integrate AI literacy into curricula with clear expectations to guide ethical engagement across the usage continuum](ai-literacy-integration-clear-expectations-strategy.md)
 - [Provide university-level GenAI guidance for students, such as a GenAI policy and workshops, since students explicitly request structured guidance on AI use](university-level-student-genai-guidance-workshops.md)
+- [Use the synthesized AIL/AITC domain mapping to structure faculty development pathways, curriculum review, and institutional AI governance in higher education](use-domain-mapping-faculty-development.md)
 
 ## Examples
 -

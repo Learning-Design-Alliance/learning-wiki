@@ -54,3 +54,4 @@ Repeated-measures ANOVA of S2 data (repetitions × spacing × S2 trial × retent
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on
 - [Performance during initial learning was significantly worse with wider spacing, and no serial-position or baseline practice-condition differences were found](wider-spacing-lowers-in-session-performance-no-serial-position.md) — related
 - [Participants forgot more over a 7-day retention interval than a 1-day interval, and performed worse during practice with wider spacing](retention-interval-and-practice-spacing-costs.md) — related
+- [Spaced repetition via mobile platforms improves both immediate recall and delayed retention (review citing Lei and Reynolds, 2022)](spaced-repetition-mobile-immediate-delayed-retention.md) — related

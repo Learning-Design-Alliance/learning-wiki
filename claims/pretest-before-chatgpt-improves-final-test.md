@@ -53,3 +53,4 @@ True-experimental randomized posttest study with 61 undergraduates (31 no-pretes
 - [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](gpt4-access-harms-learning-after-withdrawal.md) — related
 - [Students received significantly higher homework scores during GenAI-evaluation periods, but this advantage did not transfer to downstream exams](genai-homework-advantage-no-transfer.md) — related
 - [A structured prompting interface produced no significant differences in learning or performance compared with free ChatGPT use in graduate robotics labs](structured-prompting-interface-no-learning-performance-difference.md) — related
+- [Within-study contrasts suggest task structure shapes scrutiny, but substitution in convergent tasks remains a hypothesis](task-structure-within-study-contrasts-hypothesis.md) — related

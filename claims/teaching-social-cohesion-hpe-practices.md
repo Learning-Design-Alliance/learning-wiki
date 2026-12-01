@@ -51,3 +51,4 @@ Summary of the study's second theme from observations and interviews across the 
 - [Classic African board games foster social interaction, cultural transmission, and inclusive play for players with visual impairments](african-board-games-social-cultural-transmission.md) — related
 - [Dialogic leadership values diversity as an asset and fosters inclusion of marginalized groups](dialogic-leadership-diversity-inclusion.md) — related
 - [Mixed PBL tutorial groups enhance students' interaction across diverse boundaries](heterogeneous-pbl-groups-enhance-cross-boundary-interaction.md) — related
+- [An inclusive atmosphere is reported to encourage inclusivity and improve the academic success of both students and teachers](inclusive-atmosphere-academic-success.md) — related

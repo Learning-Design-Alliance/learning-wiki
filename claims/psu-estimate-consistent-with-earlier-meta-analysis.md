@@ -48,3 +48,4 @@ The review's Discussion compares its pooled estimate with the prior meta-analysi
 - [The pooled PSU–achievement estimate is robust to outlier removal and shows no evidence of publication bias](psu-estimate-robust-no-publication-bias.md) — related
 - [Problematic smartphone use shows a small negative pooled correlation with academic achievement (r = −0.110)](psu-negative-small-correlation-academic-achievement.md) — related
 - [All available evidence on the PSU–achievement relationship is cross-sectional, preventing causal conclusions](psu-achievement-evidence-cross-sectional-only.md) — related
+- [The passive brain drain effect of mere smartphone presence is highly susceptible to publication bias and often statistically indistinguishable from zero](smartphone-presence-brain-drain-publication-bias-null.md) — related

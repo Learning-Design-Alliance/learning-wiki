@@ -278,3 +278,5 @@ Intrinsic interest is less reliably shapeable in the short term than utility val
 - [Adolescents with greater average perceived autonomy show higher motivation to invest effort in learning and higher self-reported academic motivation](average-autonomy-predicts-motivation-between-person.md) — a narrower finding that bears on this claim
 - [Students high in academic self-efficacy engage more, exert more and better-quality effort, and persist longer at challenging tasks](high-efficacy-effort-persistence-engagement.md) — related
 - [Observer ratings of teachers' motivational-engagement support correlated with students' perceived support (r = .51) and with the richness of students' portfolios (r = .65).](fidelity-observer-ratings-correlate-student-perceptions-portfolios.md) — related
+- [Positive math attitudes enhance performance through increased effort investment](attitudes-enhance-performance-through-effort.md) — a narrower finding that bears on this claim
+- [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related

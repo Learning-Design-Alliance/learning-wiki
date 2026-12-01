@@ -77,3 +77,4 @@ The review reports, citing included studies, that W-Pal lesson activity "decreas
 - [Students with disabilities report that STEM course practices create barriers to effectively engaging with class content](stem-course-barriers-engaging-content-disabilities.md) — related
 - [The review attributes challenges of the traditional education system to weak learning-outcome orientation, uneven learner preparation, lack of skill-based education and teacher quality problems](traditional-education-challenges-review.md) — related
 - [The process-focused simulation instruction and assessments frustrated students and decreased their motivation to learn](simulation-process-focus-frustrated-students.md) — related
+- [Three challenges recur in chatbot-supported flipped learning: limited technical functionality, lacking authenticity, and insufficient student motivation](chatbot-flipped-learning-challenges-three.md) — related

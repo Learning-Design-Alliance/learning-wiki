@@ -66,3 +66,4 @@ Results section: "84.6% (104/123)" never used melatonin; 6.5% (8/123) started an
 
 ## Related Claims
 - [90.2% of medical students reported at least one circadian rhythm disorder symptom during remote teaching](circadian-symptoms-90-percent-remote-teaching.md) — a broader claim this one bears on
+- [University students attribute headaches after phone use to radiation without conclusive evidence](symptoms-attributed-to-phone-radiation.md) — related

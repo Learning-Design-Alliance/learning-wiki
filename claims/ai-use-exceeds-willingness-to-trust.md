@@ -51,3 +51,4 @@ The article cites a global survey of over 48,000 people across 47 countries show
 - Most design students at Politecnico di Milano use GenAI tools daily or weekly for academic purposes — related
 - [Children were split about confiding in the chatbot, with about half willing to share secrets or ask advice and half not](children-split-on-confiding-in-chatbot.md) — related
 - [One-third of the Ukrainian general public does not know what AI is, and 64.1% do not use AI chatbots](ukrainian-public-ai-awareness-baseline.md) — a narrower finding that bears on this claim
+- [Surveys reviewed report generative AI use by 65% to 90% of students, depending on country, sample, and definition of use.](genai-student-use-surveys-65-90-percent.md) — related

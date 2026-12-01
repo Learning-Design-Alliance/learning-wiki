@@ -60,3 +60,4 @@ Face-to-face semi-structured interviews with 15 randomly selected trainee nurses
 - [Residents' motivation to train with the PLET was poor in both groups, driven by workload and time constraints](poor-motivation-workload-time-constraints-plet.md) — related
 - [Barriers to feedback in clinical settings include lack of direct observation, reluctance to give critical feedback, and lack of external feedback](barriers-clinical-feedback-process.md) — related
 - [Older students had more prior patient-interview experience, rated gained competences lower, and rated instructor feedback as more constructive](age-differences-prior-experience-and-ratings.md) — related
+- [Reported issues with formative assessment in interpreter training include mental expenditure on trainees and doubts about the credibility and objectivity of self- and peer assessment](formative-assessment-issues-mental-expenditure-subjectivity.md) — related

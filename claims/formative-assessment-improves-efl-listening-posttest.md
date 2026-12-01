@@ -48,3 +48,4 @@ Quasi-experimental pre/post study of 60 Iranian EFL learners (30 per group) at a
 - [In a Thai university EFL course, students revising with Kahoot achieved higher adjusted post-test grammar and vocabulary scores than students revising with paper quizzes](kahoot-higher-posttest-performance-than-paper-quizzes.md) — related
 - [Task-based language assessment quizzes produced significantly higher posttest vocabulary scores than traditional assessment quizzes in a quasi-experimental Iranian EFL study](tbla-washback-higher-vocabulary-posttest.md) — related
 - Weekly grammar cloze testing produced no significant difference in grammar knowledge compared with weekly grammar multiple-choice testing among Iranian pre-university EFL students — related
+- [Kahoot!-based formative assessment in a Romanian pre-university college fostered motivation and class participation during the pandemic](kahoot-formative-assessment-motivation-romania.md) — related

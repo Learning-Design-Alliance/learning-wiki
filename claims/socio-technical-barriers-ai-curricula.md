@@ -1,0 +1,55 @@
+---
+type: claim
+title: "AI curricular integration is constrained by four barrier domains: infrastructure deficiencies, financial costs, data privacy concerns, and faculty digital readiness gaps, varying by institutional resource level"
+description: "AI curricular integration is constrained by four barrier domains: infrastructure deficiencies, financial costs, data privacy concerns, and faculty digital readiness gaps, varying by institutional resource level"
+id: socio-technical-barriers-ai-curricula
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: lakshmi-2026
+    resource: "https://doi.org/10.58418/ijni.v5i1.186"
+    title: "Lakshmi, D. S. K. (2026). Integrating Artificial Intelligence Technologies into Health Workforce Education: A Scoping Review of Digital Health Tools in Nursing Curricula. International Journal of Nursing Information, 5(1), 18–33. https://doi.org/10.58418/ijni.v5i1.186"
+    author: Lakshmi, D. S. K.
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 2
+---
+
+# AI curricular integration is constrained by four barrier domains: infrastructure deficiencies, financial costs, data privacy concerns, and faculty digital readiness gaps, varying by institutional resource level
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · review `r2` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The synthesis identifies four primary barrier domains — technological infrastructure deficiencies, exorbitant financial investment costs, ethical data privacy vulnerabilities, and a pronounced faculty digital readiness gap — whose intensity is mediated by institutional socioeconomic status. [→ Lakshmi 2026](#lakshmi-2026)
+
+## Evidence
+
+### Lakshmi 2026
+
+Lakshmi, D. S. K. (2026). Integrating Artificial Intelligence Technologies into Health Workforce Education: A Scoping Review of Digital Health Tools in Nursing Curricula. International Journal of Nursing Information, 5(1), 18–33. https://doi.org/10.58418/ijni.v5i1.186
+
+`q2 · i?` · `review · r2`
+
+Thematic synthesis of the 48 included studies in the review's barriers section, with Table 3 comparing bottlenecks between high-resource and low-resource institutions. High-resource institutions face interoperability and governance issues, while resource-constrained institutions face "total absence of high-speed broadband internet, unstable power grids, and lack of advanced hardware".
+
+> "the empirical data reveals deep systemic challenges that can be classified into four primary domains, namely technological infrastructure deficiencies, exorbitant financial investment costs, ethical data privacy vulnerabilities, and a pronounced digital readiness gap among nursing faculty."
+
+## Discussion
+
+
+## Related Claims
+- [Ethical, financial, and infrastructural barriers significantly constrain the long-term sustainability of AI-driven educational transformation in higher education](ethical-financial-infrastructural-barriers-constrain-ai-sustainability.md) — a broader claim this one bears on
+- [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
+- [GenAI implementation in Global South higher education faces significant barriers including infrastructure, human capital, ethical, policy and contextual challenges](genai-global-south-implementation-barriers.md) — related
+- [AIED technologies span school administration to personalised learning, with ethical risks including surveillance, privacy loss, and dehumanising prescriptive teaching](aied-technologies-applications-ethical-challenges-synthesis.md) — related
+- [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
+- [Educator- and institutional-level challenges include curricular misalignment, need for teacher mediation, unequal access, privacy concerns, academic integrity risks, and algorithmic bias](chatgpt-steam-ibl-educator-institutional-challenges.md) — related
+- [The review identifies data privacy, algorithmic fairness, academic integrity, and unequal access as interconnected ethical concerns in AI-supported mathematics education](ai-math-ethical-concerns-interconnected.md) — related
+- [Nursing students and faculty report concerns that AI use may weaken critical thinking, enable plagiarism and misinformation, and create unequal access](ai-concerns-critical-thinking-plagiarism-nursing.md) — related

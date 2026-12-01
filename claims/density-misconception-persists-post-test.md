@@ -73,3 +73,4 @@ Factor correlation matrix (Table 2) of the exploratory factor analysis: the tran
 - [On electromagnetic field representations after instruction, very few students correctly determine divergence and curl, and students switch strategies inconsistently between questions](students-fail-em-field-graphical-interpretation.md) — related
 - [Drawing vector representations and interpreting vector representations are distinct, weakly correlated skills at the end of secondary education](drawing-and-interpreting-vectors-distinct-skills.md) — related
 - [Both exercises significantly improved transverse-density interpretation, but only the unirepresentational exercise significantly improved arrow-length interpretation](td-improved-both-al-only-unirepresentational.md) — related
+- [Perceptual–spatial embodied mechanisms show strongest support in physics and spatial reasoning domains](perceptual-spatial-mechanisms-physics-strongest.md) — reports the opposite

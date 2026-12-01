@@ -140,3 +140,4 @@ Nakata, T. (2015). Effects of expanding and equal spacing on second language voc
 - [Prior research indicates expanding-interval spaced schedules yield better retention than contracting or fixed intervals, and any spaced repetition outperforms massed learning](expanding-schedules-better-retention-than-fixed.md) — reports the opposite
 - [The relative benefit of wider spacing increases as the number of practice repetitions increases (in a Japanese–English paired-associate experiment)](spacing-benefit-increases-with-more-practice-repetitions.md) — related
 - [The simulation group's knowledge advantage over self-study was no longer significant at the 12–15 day 2nd post-test](simulator-knowledge-advantage-gone-at-12-15-days.md) — related
+- [Spaced repetition via mobile platforms improves both immediate recall and delayed retention (review citing Lei and Reynolds, 2022)](spaced-repetition-mobile-immediate-delayed-retention.md) — related

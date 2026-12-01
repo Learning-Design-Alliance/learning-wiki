@@ -48,3 +48,4 @@ Thematic analysis across the interview set found these projects shared a structu
 - [Problem-based learning is identified as central to the scholarly basis of teaching complex systems](pbl-central-complex-systems-teaching.md) — related
 - [PBL in small groups supports creativity through openness to new ideas, handling problems from different angles, and imagining various solutions](pbl-small-group-creativity.md) — related
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) — related
+- [Project-based learning is widely used in SynBio course designs and is associated with improved achievement, motivation, conceptual understanding, and collaboration skills](pbl-synbio-course-effectiveness.md) — related

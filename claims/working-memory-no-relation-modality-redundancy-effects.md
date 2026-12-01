@@ -52,3 +52,4 @@ In the experiment's ANCovas, verbal and visual working memory were covariates; n
 - [Retention and transfer knowledge decreased significantly between the immediate posttest and the test one week later across conditions and groups](retention-transfer-decrease-over-one-week.md) — related
 - [Working memory includes partially independent subcomponents for auditory/verbal and visual/2- or 3-dimensional information](working-memory-partially-independent-modality-subcomponents.md) — a broader claim this one bears on
 - [Age predicts decoding efficiency in children with dyslexia while working memory and perceptual organization covariate effects are non-significant](age-covariate-effects-decoding-dyslexia.md) — related
+- [Multimedia task design features and computer-based testing selectively disadvantage learners with lower working memory capacity](cbt-disadvantages-lower-wmc.md) — reports the opposite

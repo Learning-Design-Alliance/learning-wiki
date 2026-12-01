@@ -55,3 +55,4 @@ The preface summarizes Grandy's chapter 'Constructivism and Objectivity: Disenta
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related
 - [A review's historical account reports that Taiwan's constructivist mathematics reform, introduced in 1993, was stopped in 2003 amid debate over its students underperforming traditionally taught peers in high school](taiwan-constructivist-math-reform-stopped-2003.md) — related
 - DL2F aligns with social and cognitive constructivist theories of learning — related
+- [Criticism that minimally guided instruction yields poorer outcomes than direct instruction applies only if those strategies are taken as the sole constructivist arrangements](minimally-guided-criticism-limited-scope.md) — related

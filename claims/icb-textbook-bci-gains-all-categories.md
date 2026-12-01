@@ -52,3 +52,4 @@ Quasi-experimental comparison of ICB students (n = 76) and controls (n = 98) in 
 - [ICB students scored in the top quintile of 15 years of historical MCAT content posttest performance, indicating no sacrifice in content knowledge](icb-mcat-top-quintile-content-knowledge.md) — related
 - [Within the ICB course, students in the bottom quartile of online textbook use scored significantly lower on course exams than top-quartile users](icb-textbook-use-dosage-exam-correlation.md) — related
 - [Normalized learning gains on the Light and Spectroscopy Concept Inventory were statistically indistinguishable whether the textbook was required or optional](lsci-gains-textbook-required-optional-no-difference.md) — reports the opposite
+- [ILS&T instruction with inquiry- or design-based pedagogy yields higher student learning achievement than non-integrated instruction (mean ES d = 0.43)](ilst-instruction-mean-effect-0-43.md) — a broader claim this one bears on

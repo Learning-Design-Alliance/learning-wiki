@@ -53,3 +53,4 @@ Narrative review discussion, attributing to a focus group study of family physic
 - [Perceived competence correlated with interest and pressure differently under positive versus negative feedback](competence-correlations-differ-by-feedback-valence.md) — related
 - [Narrative MSF comments are predominantly positive and rarely constructive, and respondents use very polite language that can mask criticism](narrative-msf-comment-quality.md) — related
 - [Performance on standardized academic metrics did not predict future need for remediation, while atypical workplace assessment characteristics such as ambiguous or negative comments did](academic-metrics-not-predict-remediation-need.md) — related
+- [PhD candidates reported strongly negative emotional reactions such as distress when receiving critical feedback](emotional-responses-critical-feedback-phd-candidates.md) — a narrower finding that bears on this claim

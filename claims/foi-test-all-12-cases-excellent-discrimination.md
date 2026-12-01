@@ -50,3 +50,4 @@ Item analysis revealed a large difference in the difficulty of the 12 cases, wit
 - [Item analysis showed high self-reported engagement and subscale differences in discriminatory power, with social engagement items weakest and cognitive engagement items strongest](qcge-sas-item-analysis-discrimination-subscale-differences.md) — related
 - [A simulation-based FOI test on a portable VR simulator demonstrates strong validity evidence across all five sources in Messick's framework](vr-simulator-foi-test-strong-validity-evidence.md) — a broader claim this one bears on
 - [The CSV-IE demonstrated high discriminatory power (DI ≥ 0.20) across all assessed GM-ITE domains](csv-ie-high-discrimination-all-domains.md) — related
+- [LLMs generate items flexibly across item types, 12 languages, and multiple subject domains, but most reviewed studies neglect measurement properties of generated items](llm-aig-flexible-but-measurement-properties-neglected.md) — related

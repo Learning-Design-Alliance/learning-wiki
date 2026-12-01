@@ -82,3 +82,4 @@ The review reports that participants in Scala et al.'s experiment felt the AI "r
 - [Ethical and legal considerations were emphasized by 71% of included studies on AI competencies for health professionals](ethical-legal-considerations-71-percent-studies.md) — related
 - [Significant barriers to AI implementation include algorithmic bias, lack of transparency, data privacy concerns, unregulated use, and system limitations](ai-implementation-barriers-medical-education.md) — possibly the same claim (merge candidate)
 - [Generative AI in board exam prep emerged as a challenge in interviews but was not captured in the survey](generative-ai-emerging-challenge-board-prep.md) — related
+- [Educator concerns about AI feedback center on data privacy, algorithmic bias, relational erosion, and insufficient professional development, with relational erosion also documented in longitudinal designs](ai-feedback-concerns-cluster-perception-and-longitudinal.md) — related

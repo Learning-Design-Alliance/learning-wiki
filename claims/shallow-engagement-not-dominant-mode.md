@@ -59,3 +59,4 @@ Authors' interpretation of the session-level clustering results, in which shallo
 - [Guest-mode usage dominates lightweight help-seeking, raising an equity concern that students without metacognitive support stay at shallow answer lookup](guest-mode-equity-metacognitive-labor.md) — related
 - [In a four-month field study, students used the digital tutor extensively, initiating over 37,000 sessions and solving more than 80,000 formative questions](digital-tutor-field-study-high-usage.md) — related
 - [Copy & paste was the most used interaction strategy with ChatGPT, and 62% of final answers were extracted directly from ChatGPT](copy-paste-dominant-chatgpt-strategy.md) — reports the opposite
+- [Exam-dominated systems produce negative backwash, encouraging strategic and surface-level learning](exam-dominated-systems-negative-backwash-surface-learning.md) — reports the opposite

@@ -245,3 +245,6 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 - [Tagging activity occurred precisely in the courses where a tablet-computer prize was offered, suggesting the incentive had its intended effect](prize-incentive-elicited-tagging.md) — related
 - [MSLQ motivation data show modest intrinsic value, higher extrinsic motivation, low interest in physics for its own sake, and high emphasis on grade importance](mslq-motivation-profile-nmsu-physics-students.md) — related
 - [Small point incentives yield over 90% LBL completion, and most students report LBLs helped them learn](lbl-participation-and-perception.md) — related
+- [Gamification shows a double-edged dynamic: controlling rewards can undermine intrinsic interest, and leaderboards cause anxiety more pronounced in undergraduates than graduate students](gamification-leaderboard-anxiety-intrinsic-motivation-tradeoff.md) — a narrower finding that bears on this claim
+- [Overreliance on extrinsic rewards may diminish intrinsic interest, known as the overjustification effect](overreliance-extrinsic-rewards-undermines-intrinsic-motivation.md) — a broader claim this one bears on
+- [Physical effort can be inherently rewarding: people sometimes exert more effort than required and training reduces effort-cost sensitivity](physical-effort-can-be-inherently-rewarding.md) — related

@@ -71,3 +71,4 @@ Systematic literature review (PRISMA framework) synthesizing recent studies of A
 - [Graduate students initially feared GenAI use constituted cheating but came to view it as a collaborative tool compatible with academic integrity when used responsibly](genai-collaboration-shifts-student-integrity-perceptions.md) — related
 - [Gamification effectiveness varies by task type, population and cultural context, limiting generalization](gamification-effectiveness-context-dependent-limitation.md) — related
 - [Students shift from viewing AI as a shortcut toward viewing it as a learning tool whose value depends on how it is used](ai-shortcut-to-learning-tool-shift.md) — related
+- [The nature and quality of assessment instruments used influences the type of learning that takes place, per the University of Eswatini study](eswatini-assessment-instruments-shape-learning-type.md) — related

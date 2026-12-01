@@ -43,6 +43,7 @@ The article recommends perceptual retraining through comparative analysis of tex
 ## Related Strategies
 
 - [Teach the linguistic fingerprints of AI-generated text to build algorithmic skepticism](ai-linguistic-fingerprints-instruction-strategy.md)
+- [Auditory discrimination training before production: build perceptual sensitivity to voicing contrasts through systematic listening practice](auditory-discrimination-training-voicing.md)
 
 ## Examples
 -

@@ -58,3 +58,4 @@ Random-effects meta-analysis of 169 independent samples from 121 studies on the 
 - [Test anxiety correlates negatively with math achievement at a pooled r = −.23, weaker than math anxiety's correlation](test-anxiety-negative-correlation-math-achievement.md) — related
 - [Math avoidance motivation is independent of actual math performance, with subjective estimation of task difficulty the primary influencing factor](avoidance-independent-of-actual-math-performance.md) — reports the opposite
 - [After controlling for test anxiety, the negative MA-performance correlation remains significant only for girls](ma-performance-remains-after-ta-control-girls-only.md) — a narrower finding that bears on this claim
+- [Reading anxiety is moderately negatively correlated with reading achievement (r = −.30)](reading-anxiety-negative-correlation-achievement.md) — a narrower finding that bears on this claim

@@ -49,3 +49,4 @@ Meta-analysis of 11 quasi-experimental studies (2016–2020) involving 1422 seco
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related
 - The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156). — a broader claim this one bears on
 - [PBL is not statistically superior to conventional teaching for problem-solving in first-year students (p = 0.47), with the pooled effect tending toward conventional teaching](pbl-not-superior-problem-solving.md) — related
+- [A meta-analysis cited by the review reports PBL has a medium to large positive effect on students' academic achievement compared with traditional teaching](pbl-academic-achievement-medium-large-effect.md) — related

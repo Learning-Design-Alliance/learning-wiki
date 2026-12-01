@@ -51,3 +51,4 @@ The mental-effort hierarchical linear model showed "Students invested more effor
 - [Invested mental effort and perceived task difficulty are strongly correlated yet relate differently to relative task difficulty, indicating the two ratings measure different aspects of overall cognitive load](mental-effort-and-task-difficulty-ratings-differ.md) — related
 - [Testing mode and question difficulty interact on test scores, with paper advantaged as difficulty increases](mode-difficulty-interaction-test-score.md) — related
 - [Students use scratch paper more in paper-based tests, and scratch paper use during computer-based tests decreases as question difficulty increases](scratch-paper-use-testing-mode.md) — related
+- [Computer-based testing changes test-taking behaviour, reducing scratch paper use, particularly for questions high in intrinsic load](cbt-reduces-scratch-paper-use.md) — reports the opposite

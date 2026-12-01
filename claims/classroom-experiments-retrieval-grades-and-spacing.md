@@ -68,3 +68,4 @@ The commentary attributes this follow-up classroom experiment finding to McDanie
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related
 - [Benefits of retrieval practice have persisted for 6 months in medical students and 9 months in middle-school students](retrieval-practice-benefits-persist-six-to-nine-months.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
+- [Spaced retrieval practice shows promise as a low-cost method for improving performance in at least some STEM courses, but optimal application conditions remain undetermined](spaced-retrieval-promise-low-cost-some-stem-courses.md) — a broader claim this one bears on

@@ -48,6 +48,7 @@ The authors recommend that future programming-support systems adapt explanations
 - [Develop adaptive LLM learning-by-teaching systems that dynamically adjust to a learner's input style and cognitive capacity](st-adaptive-llm-lbt-input-style-adjustment.md)
 - [Design adaptive LLM tutors that detect help-seeking situation and state and select response strategies accordingly](adaptive-context-sensitive-response-selection-strategy.md)
 - [Use learner preferences as inputs for engagement optimization in adaptive systems, rather than as static styles for improving grades](preferences-as-engagement-optimization-inputs.md)
+- [Future LCS should be dynamic, real-time adaptive systems with expanded taxonomies and ethical safeguards](dynamic-adaptive-generative-ai-lcs-directions.md)
 
 ## Examples
 -

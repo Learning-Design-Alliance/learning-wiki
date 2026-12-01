@@ -48,3 +48,4 @@ Delphi consensus results on the 20 activities' impact on SRL phases (Table 2), r
 - [Competence is the only SDT need that ChatGPT learning activities satisfy across all three SRL phases; relatedness and autonomy are not adequately satisfied at every phase.](competence-only-need-satisfied-all-srl-phases.md) — related
 - [A three-round Delphi process with 36 Hong Kong school teachers reached consensus on 20 ChatGPT-based learning activities that satisfy SDT needs and foster SRL phases.](delphi-consensus-20-chatgpt-learning-activities.md) — related
 - [Most of the 20 ChatGPT learning activities (11 of 20) better satisfy competence, fewer satisfy autonomy, and the fewest satisfy relatedness.](chatgpt-activities-competence-needs-dominance.md) — related
+- [SRL outcomes co-occur with pathway: Path B studies report enhanced codes on every dimension](srl-outcomes-by-pathway.md) — related

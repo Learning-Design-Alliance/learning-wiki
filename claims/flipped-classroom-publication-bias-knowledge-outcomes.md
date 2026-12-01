@@ -51,3 +51,4 @@ Funnel plot analysis of the 127-study knowledge meta-analysis showed high asymme
 - Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713 — related
 - [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — reports the opposite
 - Baseline knowledge differences between flipped classroom and control groups are small and may inflate final knowledge effect estimates. — related
+- [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related

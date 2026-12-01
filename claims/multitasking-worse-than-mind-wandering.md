@@ -52,3 +52,4 @@ A Williams test in Study 2 comparing dependent correlations showed "the correlat
 - [Media multitasking rates increase over time during live university lectures](media-multitasking-increases-over-lecture-time.md) — related
 - [Media multitasking, but not mind wandering, is negatively associated with quiz performance](media-multitasking-negative-quiz-performance.md) — related
 - [Media multitasking during probed slides predicts lower quiz accuracy in multilevel analysis](slide-based-multitasking-lower-accuracy.md) — related
+- [Media multitasking shows small-to-moderate negative effects on attention, with stronger impairments when tasks are unrelated, complex, or span different sensory channels](media-multitasking-small-moderate-attention-impairments.md) — related

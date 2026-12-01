@@ -57,6 +57,7 @@ Based on the finding that collective teacher-perceived AI capability is the tran
 - [Bridge the AI intention-practice gap through digital infrastructure, professional development, and supportive institutional policies](infrastructure-pd-policy-bridge-ai-intention-practice-gap.md)
 - [Sustain technology integration through ongoing professional development, technical support, and sharing of best practices](sustained-institutional-support-digital-pedagogy.md)
 - [Adopt AI-PBL frameworks with institutional and policy-level support and teacher training investment](adopt-ai-pbl-with-teacher-training-investment.md)
+- [Invest in teacher professional development and data-driven decision-making to implement personalized learning](teacher-pd-data-decisions-personalization-strategy.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Descriptive analysis of the pre-session survey completed by 37 of 54 attendees a
 - [Adult learners raised data-practice concerns that did not map onto the Community of Inquiry framework, including not knowing what data is collected and where it goes](adult-learners-data-practice-concerns-g1.md) — related
 - [Scholars raise three main concerns about AI chatbots in education: reliability and accuracy, fair assessment, and ethical issues](chatbot-concerns-reliability-assessment-ethics.md) — related
 - [Teaching staff distrusted third parties in LA on privacy and ethics, centring on data sharing and ownership](third-party-privacy-ethics-distrust.md) — related
+- [Adults with a conspiracy mentality show a generalized tendency to distrust others independent of displayed trustworthiness cues](conspiracy-mentality-generalized-mistrust.md) — related

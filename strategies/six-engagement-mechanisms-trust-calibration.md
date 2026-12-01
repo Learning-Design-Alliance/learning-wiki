@@ -45,6 +45,7 @@ The article transfers misinformation-intervention logic to conversational AI: "E
 - [Deliver learning through asynchronous out-of-band channels that preserve developer flow](out-of-band-async-learning-channels-preserve-flow.md)
 - [Architect teacher-in-the-loop agentic AI with escalation protocols, guardrail adjustability, and state-interruptibility](teacher-in-the-loop-agentic-architecture.md)
 - [Maintain a per-developer evolving concept map to triage teachable moments and calibrate interventions](evolving-concept-map-triage-teachable-moments.md)
+- [Build a comprehensive Q&A database, involve frontline teachers in design, and add incentives, self-determination supports, and emojis to chatbot tasks](chatbot-flipped-learning-development-agenda.md)
 
 ## Examples
 -

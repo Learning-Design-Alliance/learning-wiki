@@ -63,3 +63,4 @@ Theoretical argument of the paper itself: across scientist, citizen, and student
 - [Cognitive partnerships with AI enable students to engage in theoretical and empirical reflection that the authors characterize as genuinely novel epistemic practices](ai-partnership-novel-theoretical-empirical-reflection.md) — related
 - [U-shaped dynamics: partnership-vigilance and offloading-transformation relationships are convex, with benefits accelerating only beyond a threshold of engagement](u-shaped-thresholds-vigilance-offloading.md) — related
 - [Attachment to LLMs exhibits cruel optimism: desired efficiency collides with the vigilance and expertise students do not yet possess](cruel-optimism-of-llms-in-education.md) — a narrower finding that bears on this claim
+- [No coded moderator shows an interpretable corpus-level association with cognitive substitution](no-corpus-level-moderator-association-substitution.md) — related

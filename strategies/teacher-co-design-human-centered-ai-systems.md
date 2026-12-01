@@ -48,6 +48,7 @@ The reflections panel recommends human-centered AI in learning: 'Empower and inv
 - [Involve domain experts throughout the AI safety evaluation pipeline, especially for defining unsafe content](domain-experts-throughout-child-safety-evaluation.md)
 - [Safeguard student privacy in learning analytics by involving students in tool creation, building contextualized explainable configurable analytics, and empowering student agency](three-trends-safeguarding-student-privacy-analytics.md)
 - [Human–AI collaboration design positioning students as leaders who assess AI-generated options](human-ai-collaboration-learner-as-leader.md)
+- [Integrate human expertise at each AIG stage in a human-in-the-loop approach](human-in-the-loop-aig-expertise.md)
 
 ## Examples
 -

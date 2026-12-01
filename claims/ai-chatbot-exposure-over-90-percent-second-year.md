@@ -53,3 +53,4 @@ Descriptive survey analysis of the AI chatbot exposure item in the 2023-24 six-s
 - [The most common reported AI chatbot use for school tasks is explaining concepts (81.63%), followed by idea generation (68.65%) and text summarization (59.21%)](ai-chatbot-school-task-use-concept-explanation-most-common.md) — related
 - [Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use](students-willing-to-use-genai-correlates.md) — related
 - [Students strongly oppose allowing AI chatbots to complete entire assignments, with 82.73% saying it should never be allowed, while supporting AI for concept explanation and brainstorming](students-oppose-ai-complete-entire-assignments.md) — related
+- [Surveys reviewed report generative AI use by 65% to 90% of students, depending on country, sample, and definition of use.](genai-student-use-surveys-65-90-percent.md) — related

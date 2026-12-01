@@ -52,3 +52,4 @@ Cross-lagged panel model analyses of five annual measurement waves covering Grad
 - [In German, students' prior intrinsic value and attainment value positively predict their later academic self-concept](value-predicts-later-self-concept-german.md) — related
 - [Cross-lagged relations among self-concept and value constructs remain stable when controlling for domain-specific achievement measured by school grades](relations-stable-controlling-school-grades.md) — related
 - [The strength of relations among self-concept and value constructs remains stable in size across Grades 5 to 9](stable-relation-size-across-secondary-years.md) — related
+- [Effort in math predicts later math grades and test scores even after controlling for initial performance](effort-predicts-math-gains-over-time.md) — related

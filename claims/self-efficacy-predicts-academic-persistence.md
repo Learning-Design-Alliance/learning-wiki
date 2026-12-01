@@ -240,3 +240,4 @@ The key constraint is specificity: telling learners they are "smart" or "good at
 - [In the MSALT study, adolescents who moved from high-efficacy to low-efficacy math teachers ended seventh grade with lower math expectations and self-perceptions, with low achievers most affected](teacher-efficacy-shift-student-math-beliefs.md) — related
 - [Domain- and task-specific self-efficacy measures predict outcomes better than global 'omnibus' measures](domain-specific-efficacy-measures-better-predictors.md) — a broader claim this one bears on
 - [Students high in academic self-efficacy engage more, exert more and better-quality effort, and persist longer at challenging tasks](high-efficacy-effort-persistence-engagement.md) — possibly the same claim (merge candidate)
+- [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related

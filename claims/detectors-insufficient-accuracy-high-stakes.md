@@ -84,3 +84,4 @@ The review reports the Weber-Wulff et al. independent evaluation across "multipl
 - [GPTZero fails entirely on ambiguous responses, scoring an F1 of 0.00 on the uncertain class in the in-domain test set](gptzero-fails-uncertain-class.md) — a narrower finding that bears on this claim
 - [GPTZero misclassified 8 of 50 human-written essays as AI, a 16% false positive rate](gptzero-false-positives-human-essays-16-percent.md) — a narrower finding that bears on this claim
 - [AI-text detectors are unreliable: none of 14 tested tools reached 80% accuracy, and OpenAI shut down its own classifier over a 26% true positive rate](ai-detectors-unreliable-bias-nonnative-writers.md) — possibly the same claim (merge candidate)
+- [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — a narrower finding that bears on this claim

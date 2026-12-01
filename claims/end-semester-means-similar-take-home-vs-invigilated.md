@@ -48,3 +48,4 @@ T-test comparison of end-of-semester means between the 2019 invigilated and 2020
 - [The 2020 online open book mid-semester mean score (62.8%) was statistically significantly lower than the 2019 invigilated mid-semester mean (71.8%), a pattern the author reads as evidence against cheating](online-open-book-midsemester-lower-mean-no-cheating.md) — related
 - [In both 2019 and 2020, end-of-semester assessment scores were significantly higher than mid-semester scores (p < 0.0001)](end-semester-scores-higher-than-midsemester-both-years.md) — related
 - [No evidence of cheating was found in either online open book assessment by Turnitin collusion review, marking for irrelevant answers, or score-pattern analysis](no-cheating-evidence-online-open-book-radiologic-pathology.md) — related
+- [Undetected cheating occurs in invigilated examinations at higher rates than in other assessment types](undetected-cheating-higher-in-invigilated-exams.md) — reports the opposite

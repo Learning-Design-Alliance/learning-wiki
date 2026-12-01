@@ -72,3 +72,4 @@ Conceptual, framework-development article on differentiated instruction in secon
 - [Teachers use Microsoft Forms for real-time formative assessment to make in-the-moment instructional adjustments](forms-realtime-formative-assessment-uses.md) — related
 - [Assessment pressure acts as a second-order barrier discouraging teachers from changing methodology](assessment-second-order-barrier-methodology.md) — related
 - Teacher educators implemented the e-assessments formatively and reported new procedures, materials and tools as outcomes of the interventions — related
+- [Early self-assessment research sought mark equivalence but foundered because student marks were insufficiently accurate and summative use incentivised inaccurate reporting](summative-self-assessment-mark-equivalence-founded.md) — related

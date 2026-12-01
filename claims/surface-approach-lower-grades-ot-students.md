@@ -51,3 +51,4 @@ Same hierarchical regression (n = 174). The surface approach scale carried a neg
 - [Higher strategic approach scores are associated with better exam grades among first-year occupational therapy students](strategic-approach-better-exam-grades-ot-students.md) — related
 - [Demographics and study approaches together explain 27.5% of exam grade variance, with learning environment adding little](grade-variance-27-percent-model-ot.md) — related
 - [Female students scored higher on the strategic approach scale than male students](female-students-higher-strategic-approach.md) — related
+- [Exam-dominated systems produce negative backwash, encouraging strategic and surface-level learning](exam-dominated-systems-negative-backwash-surface-learning.md) — related

@@ -59,3 +59,4 @@ Subgroup analysis of four RCTs (n=135) of standalone serious games within the kn
 - GSIL produced significant positive effects on knowledge acquisition across all achievement bands, largest for low achievers — related
 - [A mobile application combining educational content with scenario-based games was designed and used as the gamified flipped learning environment](health-assessment-gamified-mobile-app.md) — related
 - [No significant difference in theoretical knowledge between mobile app and control groups](no-theoretical-knowledge-difference-mobile-app.md) — related
+- [AI-enhanced gamification yields more consistent and sustainable educational outcomes than standalone gamification, though efficacy depends on instructional design quality](ai-gamification-outperforms-standalone.md) — related

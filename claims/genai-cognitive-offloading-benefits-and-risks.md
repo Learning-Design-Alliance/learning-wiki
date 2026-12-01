@@ -61,3 +61,4 @@ The article attributes this cognitive offloading argument to Atchley et al. (202
 - [Attaining higher-order Bloom's skills such as create and plan requires retained lower-order knowledge, so lower skills cannot simply be delegated to lookup tools like ChatGPT](higher-order-bloom-skills-require-lower-order-knowledge.md) — related
 - [High dependence on AI correlates with lower critical-thinking performance, mediated by cognitive offloading, and AI tools that minimize cognitive struggle risk weakening critical thinking](ai-cognitive-offloading-lower-critical-thinking.md) — related
 - [Naive use of LLM assistants in educational game design risks opaque automation that diminishes instructor agency and increases educators' verification workload](opaque-llm-automation-diminishes-instructor-agency.md) — related
+- [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — related

@@ -44,6 +44,7 @@ Because test-based verification collapsed in team settings and never fully recov
 - [Embed verification routines and cognitive forcing functions into AI-supported learning tasks](verification-routines-cognitive-forcing-ai-tasks.md)
 - [Blend foundational CS concepts with prompt-specific strategies as a complementary entry pathway into computing](prompting-as-complementary-cs-entry-pathway.md)
 - [Frame LLM use in biomedical education around low‐stakes formative tasks with expert‐guided verification and rationale requests](llm-low-stakes-formative-use-expert-verification-strategy.md)
+- [Assess learning with AI-independent tasks and make output treatment visible](ai-independent-assessment-and-visible-verification.md)
 
 ## Examples
 -

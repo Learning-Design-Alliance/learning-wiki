@@ -55,3 +55,4 @@ GEE comparison of the two prompt scenarios (English vs language-matched system a
 - [LLM accuracy on medical multiple-choice questions is significantly lower for Italian than German questions, with no significant German-French difference](question-language-effect-german-best-italian-lower.md) — related
 - [The EN→EN hint generation strategy yields the highest average student gains across setups](en-to-en-hint-strategy-highest-gains.md) — a narrower finding that bears on this claim
 - English prompts outperform Italian prompts when generating Italian crossword clues from Italian text — a narrower finding that bears on this claim
+- [LLMs generate items flexibly across item types, 12 languages, and multiple subject domains, but most reviewed studies neglect measurement properties of generated items](llm-aig-flexible-but-measurement-properties-neglected.md) — related

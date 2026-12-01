@@ -136322,5 +136322,245 @@
  "media-design\tinteractive tangible three-dimensional model\tstatic two-dimensional image": {
   "label": "Interactive 3D model vs static 2D image",
   "treatment_is_a": true
+ },
+ "active-learning\tPBL in an English composition course\tmore traditional, lecture-based methods": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning\ttraditional lectures": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tconcept mapping of patient information\tlecture technique": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tconcept maps with small-group discussion and visual arrangement of concepts\tlecture-style instruction": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tconcept maps with small-group discussion and visual organization of concepts\tlecture-style instruction": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist, collaborative and inquiry-oriented teaching arrangements\ttraditional, instruction-centred teaching": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning without awareness of contextual issues\tcooperative learning with awareness of contextual issues": {
+  "label": "context-aware cooperative learning vs context-unaware cooperative learning",
+  "treatment_is_a": false
+ },
+ "active-learning\tmore interactive course\tless interactive course": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer learning\ttraditional teaching": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer learning in Language\ttraditional teaching": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer learning in Mathematics\ttraditional teaching": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer learning in Physical Education\ttraditional teaching": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-based learning\tconventional teaching methods": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-based learning\tteacher-led instruction": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-based learning\ttraditional teaching methods": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\treciprocal peer learning\tcross-tutor peer learning": {
+  "label": "reciprocal peer learning vs cross-tutor peer learning",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tdesign suggestions supporting autonomy\tnot reported": {
+  "label": "autonomy-supportive design suggestions vs not reported",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tdesign suggestions supporting competence\tnot reported": {
+  "label": "competence-supportive design suggestions vs not reported",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tdesign suggestions supporting relatedness\tnot reported": {
+  "label": "relatedness-supportive design suggestions vs not reported",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tlearner-controlled pace and repeated access to topics\tnot stated": {
+  "label": "learner-controlled pace with repeated topic access vs not stated",
+  "treatment_is_a": true
+ },
+ "autonomy-support\toverly liberal personalization with low demands\tpersonalization that challenges students' aspirations and abilities": {
+  "label": "low-demand personalization vs challenging personalization",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tseven progressively more complex and different task classes\tone class of five same-difficulty tasks": {
+  "label": "progressively more complex and varied vs same-difficulty tasks",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tconstructivist learning\texplicit or direct instruction": {
+  "label": "explicit/direct instruction vs constructivist teaching",
+  "treatment_is_a": false
+ },
+ "explicit-instruction\tdirectly guided instruction\tconstructivist teaching": {
+  "label": "explicit/direct instruction vs constructivist teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit phonological instruction\tcommunicative exposure alone": {
+  "label": "explicit instruction vs communicative exposure alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinoculation video describing rhetorical markers of disinformation\tcontrol video on bitcoin": {
+  "label": "inoculation instruction vs unrelated control video",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttrauma training\tpre-training baseline": {
+  "label": "trauma training vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "fading\tlater writing tasks with less support\tearlier writing tasks with more support": {
+  "label": "fading support vs sustained support",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tconstructive and suitable developmental feedback, with role-playing opportunities\tnot stated": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tstudent feedback intervention\tcontrol/comparison condition": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tstudent feedback intervention\tno-feedback/control or baseline comparison": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tsupervisor engagement with feedback\tsupervisor disengagement from feedback": {
+  "label": "feedback engagement vs feedback disengagement",
+  "treatment_is_a": true
+ },
+ "feedback-timing\tautomated immediate formative feedback\tnot stated": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tFeedback intended to promote increasing candidate independence\tContinued dependence or appeasing supervisors by incorporating their views": {
+  "label": "Independence-promoting vs dependence-maintaining feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tcontradictory feedback or supervisor disagreement\tconsistent feedback without supervisor disagreement": {
+  "label": "Contradictory vs consistent feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tcritical feedback\tcomplimentary comments": {
+  "label": "Critical vs complimentary feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\twritten textual comments\tverbal feedback": {
+  "label": "Written vs verbal feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment designs across differing study contexts\tformative assessment designs in other study contexts": {
+  "label": "formative-assessment designs in one study context vs formative-assessment designs in other study contexts",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment enactments\tlearning without formative assessment": {
+  "label": "formative assessment vs no formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment enactments\tnot reported": {
+  "label": "formative assessment vs unreported comparison",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment enactments\ttraining without formative assessment": {
+  "label": "formative assessment vs no formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment implemented multiple times\tone-off formative assessment": {
+  "label": "multiple formative-assessment occasions vs one-off formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment tasks\tnot reported": {
+  "label": "formative assessment vs unreported comparison",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tlater repeated self-assessments during formative assessment\tearlier repeated self-assessments during formative assessment": {
+  "label": "later vs earlier repeated self-assessments",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpeer assessment\tteacher rating": {
+  "label": "peer assessment vs teacher rating",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment\tpeer assessment": {
+  "label": "self-assessment vs peer assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment interventions\tunspecified comparison condition": {
+  "label": "formative assessment vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tteacher rating\tstudent portfolios": {
+  "label": "teacher rating vs student portfolios",
+  "treatment_is_a": true
+ },
+ "gamification\tAI-driven personalization in gamification\tstandalone gamification": {
+  "label": "AI-personalized gamification vs standalone gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tAI-driven personalized gamification\tstandalone gamification": {
+  "label": "AI-personalized gamification vs standalone gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tAI-enhanced gamification\tgamification alone": {
+  "label": "AI-enhanced gamification vs gamification alone",
+  "treatment_is_a": true
+ },
+ "gamification\tAI-enhanced gamification with adaptive and personalized systems\tnot stated": {
+  "label": "AI-enhanced adaptive/personalized gamification vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tMAVL tools with gamified elements\tpaper-based flashcards": {
+  "label": "Gamified MAVL tools vs paper-based flashcards",
+  "treatment_is_a": true
+ },
+ "gamification\tadaptive gamified assessment with difficulty aligned to learner proficiency\tcomparison condition not stated": {
+  "label": "Adaptive gamified assessment vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification focused narrowly on points and leaderboards\tcarefully designed gamification with feedback and narrative elements": {
+  "label": "Points-and-leaderboards-only gamification vs richer feedback-and-narrative gamification",
+  "treatment_is_a": false
+ },
+ "gamification\tgamified instruction\ttraditional instruction": {
+  "label": "Gamified instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified instruction aligned with instructional goals\tnon-gamified instruction": {
+  "label": "Goal-aligned gamified instruction vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning\tnon-gamified instruction": {
+  "label": "Gamified learning vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning environments\ttraditional lectures or teaching": {
+  "label": "Gamified learning environment vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tcompeting modalities\tcomplementary modalities": {
+  "label": "competing modalities vs complementary modalities",
+  "treatment_is_a": true
  }
 }

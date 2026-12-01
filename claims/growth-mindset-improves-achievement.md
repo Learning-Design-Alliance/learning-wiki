@@ -168,3 +168,7 @@ Two meta-analyses: the first (k=273 studies, N=365,915) examined the correlation
 - [The growth mindset intervention had a small but statistically significant positive effect on GPA.](small-significant-gpa-effect-of-mindset-intervention.md) — a narrower finding that bears on this claim
 - Brief behavioral science interventions offer an opportunity to develop generalizable theories of treatment effect heterogeneity that whole-school reform does not — a broader claim this one bears on
 - [Changes in growth mindset predicted changes in math grades only within the intervention group (r = .171), providing indirect evidence for the mindset mechanism.](explore-your-brain-mindset-math-change-correlation.md) — related
+- [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
+- [Perseverance benefits of a mindset intervention were significant only early in a challenging task and largest for students with pre-existing fixed mindsets](intervention-perseverance-benefits-limited-to-early-questions.md) — related
+- [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — a broader claim this one bears on
+- [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — related

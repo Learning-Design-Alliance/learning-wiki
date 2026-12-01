@@ -140,3 +140,4 @@ Two meta-analyses of elementary and secondary school students related achievemen
 - [Identified SRL interventions all focused on goal setting and monitoring and none on supporting self-evaluation](srl-interventions-neglect-self-evaluation.md) — related
 - [Prior quasi-experimental evidence: metacognitive strategy instruction raised Dutch Grade 6 students' reading comprehension (review-reported)](houtveen-grift-metacognitive-instruction-dutch-students.md) — a narrower finding that bears on this claim
 - [Teachers and students reported that self-monitoring strategies supported academic self-monitoring but produced little behavioral change and were not used for self-regulation](qualitative-views-self-monitoring-strategies.md) — reports the opposite
+- [Metacognition is the sole regulatory-learning theme, framed as self-assessment and self-regulation practices that equitize learning opportunities](metacognition-regulatory-theme-ei-classrooms.md) — related

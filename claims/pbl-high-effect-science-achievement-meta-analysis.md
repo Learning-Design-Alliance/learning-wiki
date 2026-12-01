@@ -52,3 +52,4 @@ Experiment-effectiveness meta-analysis of 55 datasets from experimental control-
 - [PBL effect sizes on science achievement do not differ significantly across educational levels](pbl-effect-similar-across-educational-levels.md) — related
 - The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156). — a broader claim this one bears on
 - [PBL effect sizes on science achievement do not differ significantly across physics, chemistry, and biology](pbl-effect-similar-across-science-subjects.md) — related
+- [A meta-analysis cited by the review reports PBL has a medium to large positive effect on students' academic achievement compared with traditional teaching](pbl-academic-achievement-medium-large-effect.md) — related

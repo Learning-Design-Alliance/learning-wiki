@@ -6,11 +6,11 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **19,865 distinct studies** behind 87,002 claims. What they add up to (the sections below have the detail):
+The wiki holds **19,934 distinct studies** behind 87,286 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 31% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 59% are quasi-experiments, observational studies or narrative reviews, and 10% are case studies, opinion or theory.
-- **Few print an effect size.** 4,709 of 19,865 studies (24%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
-- **Strong work is not only trials.** 2,194 studies are rated `r3`, done well for their kind; 1,498 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
+- **Few print an effect size.** 4,723 of 19,934 studies (24%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Strong work is not only trials.** 2,204 studies are rated `r3`, done well for their kind; 1,507 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 99% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
 - **Not all research reaches design.** 78% of studies, and 51% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
 - **Principles and patterns.** Of 224 pages written in the conditional format, 106 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 3% strong, 29% moderate and 68% weak, and 54% supporting, 41% conditional and 5% against.
@@ -21,23 +21,23 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 87,002 |
-| Evidence entries | 103,074 |
-| Distinct studies | 19,865 |
-| Claims resting on one study | 86,190 (99%) |
+| Claims | 87,286 |
+| Evidence entries | 103,429 |
+| Distinct studies | 19,934 |
+| Claims resting on one study | 86,460 (99%) |
 | Claims with no coded evidence | 3 |
-| Studies reporting an effect size | 4,709 of 19,865 (24%) |
+| Studies reporting an effect size | 4,723 of 19,934 (24%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 180 | 3,354 | 2,409 | 459 | 6,402 |
-| quant-synthesis | 219 | 411 | 94 | 139 | 863 |
-| review | 363 | 1,084 | 178 | 160 | 1,785 |
+| causal | 180 | 3,356 | 2,410 | 459 | 6,405 |
+| quant-synthesis | 220 | 420 | 94 | 140 | 874 |
+| review | 368 | 1,124 | 183 | 160 | 1,835 |
 | associational | 297 | 2,731 | 1,492 | 316 | 4,836 |
-| qualitative | 580 | 713 | 121 | 123 | 1,537 |
-| design | 252 | 2,344 | 582 | 82 | 3,260 |
+| qualitative | 583 | 713 | 121 | 123 | 1,540 |
+| design | 253 | 2,345 | 582 | 82 | 3,262 |
 | theoretical | 303 | 687 | 107 | 84 | 1,181 |
 | not yet coded | | | | | 1 |
 
@@ -45,9 +45,9 @@ These figures describe two things at once: what education research has produced,
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,057 (10%) | 11,738 (59%) | 5,861 (30%) | 209 (1%) |
+| 2,061 (10%) | 11,793 (59%) | 5,869 (29%) | 211 (1%) |
 
-**Studies per claim:** 0: 3, 1: 86,190, 2: 706, 3: 80, 4 or more: 23.
+**Studies per claim:** 0: 3, 1: 86,460, 2: 719, 3: 81, 4 or more: 23.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 
@@ -116,7 +116,7 @@ Of the 40 claims cited from 50 or more pages, **6 rest on one study or none**: [
 
 Claims cited as support on some pages and as counter-evidence on others (`[+]` and `[-]` markers on the same claim). The disagreement is in how pages use the claim, which is often the point: a boundary condition cited against a strategy it limits. It is still where a reader should look twice.
 
-935 claims are cited both ways.
+938 claims are cited both ways.
 
 | Claim | For | Mixed | Against | Studies |
 |---|---|---|---|---|
@@ -125,7 +125,7 @@ Claims cited as support on some pages and as counter-evidence on others (`[+]` a
 | [Self-determination theory holds that autonomy support raises intrinsic motivation, and a …](claims/autonomy-supports-intrinsic-motivation.md) | 317 | 43 | 19 | 3 |
 | [Minimal guidance is less effective for novices than explicit instruction](claims/minimal-guidance-less-effective-for-novices.md) | 28 | 25 | 18 | 3 |
 | [Chunking reduces working memory load by grouping information into fewer, more meaningful …](claims/chunking-reduces-working-memory-load.md) | 488 | 66 | 17 | 3 |
-| [Learning Styles Matching Does Not Improve Learning](claims/learning-styles-matching-does-not-improve-learning.md) | 4 | 1 | 14 | 3 |
+| [Learning Styles Matching Does Not Improve Learning](claims/learning-styles-matching-does-not-improve-learning.md) | 4 | 1 | 15 | 3 |
 | [Coherence Principle Irrelevant Material Hurts Learning](claims/coherence-principle-irrelevant-material-hurts-learning.md) | 23 | 6 | 11 | 4 |
 | [Instructional guidance that helps novices can become redundant or counterproductive as …](claims/expertise-reversal-effect.md) | 10 | 212 | 10 | 5 |
 | [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist …](claims/self-efficacy-predicts-academic-persistence.md) | 298 | 24 | 10 | 2 |
@@ -150,14 +150,14 @@ Each page that cites claims carries its own profile under its title. Summarised 
 | [principles](principles/index.md) | 170 | 170 | 36 | 0 |
 | [elements](elements/index.md) | 1,057 | 797 | 2 | 0 |
 | [patterns](patterns/index.md) | 54 | 54 | 39.5 | 0 |
-| [strategies](strategies/index.md) | 17,824 | 12,690 | 1 | 0 |
+| [strategies](strategies/index.md) | 17,870 | 12,731 | 1 | 0 |
 | [processes](processes/index.md) | 18 | 17 | 14 | 0 |
 | [methods](methods/index.md) | 37 | 22 | 1.5 | 0 |
 | [theories](theories/index.md) | 1,368 | 932 | 1 | 0 |
 | [learner-variables](learner-variables/index.md) | 75 | 75 | 109 | 0 |
-| [designs](designs/index.md) | 5,974 | 3,606 | 1 | 1 |
-| [products](products/index.md) | 5,914 | 3,842 | 1 | 1 |
-| [research-methods](research-methods/index.md) | 1,557 | 1,156 | 1 | 0 |
+| [designs](designs/index.md) | 5,979 | 3,608 | 1 | 1 |
+| [products](products/index.md) | 5,928 | 3,848 | 1 | 1 |
+| [research-methods](research-methods/index.md) | 1,566 | 1,158 | 1 | 0 |
 
 ## Toward pooled estimates
 

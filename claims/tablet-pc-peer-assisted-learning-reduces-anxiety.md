@@ -90,3 +90,4 @@ The review reports Chen's (2013) examination of Tablet PC use for informal Engli
 - [Students valued tablets for freehand drawing during group modeling activities in both classroom types](tablets-valued-group-modeling.md) — related
 - [Applying information technologies to teaching Physics is claimed to optimize teaching, support independent learning, motivation and mobility](ict-physics-teaching-benefits.md) — related
 - [Tablet-PC-supported video analysis reduces intervention-induced extraneous cognitive load compared with traditional experimental tools in regular physics lessons](video-analysis-reduces-extraneous-cognitive-load.md) — related
+- [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related

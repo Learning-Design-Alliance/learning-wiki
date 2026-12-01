@@ -71,3 +71,4 @@ The article argues from its literature synthesis, citing established digital-ine
 - [Health equity competencies emphasize inclusivity, cultural safety, and elimination of digital divides](health-equity-digital-health-competencies.md) — related
 - [Robustness checks on longer and more important writing assignments showed larger SES gaps, reinforcing the digital-inequality finding](robustness-longer-submissions-larger-inequality.md) — a narrower finding that bears on this claim
 - [Researchers are divided between those who can and cannot access frontier AI models, raising equity concerns](frontier-ai-access-divide.md) — a narrower finding that bears on this claim
+- [An AI equity gap extends beyond device access, with over half of institutions not granting students institutional GenAI access](ai-equity-gap-institutional-access.md) — a narrower finding that bears on this claim

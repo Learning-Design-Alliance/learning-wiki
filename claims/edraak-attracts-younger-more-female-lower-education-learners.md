@@ -49,3 +49,4 @@ Comparative analysis combining data from the main edX platform and regional prov
 - [The UDMOOC reaches a learner demographic unlike typical MOOC cohorts, with a 42% completion rate](udmooc-reaches-underserved-demographics-42-percent-completion.md) — related
 - [LLM learners are younger, more likely male, and score higher on technology affinity than non-learners](llm-learners-younger-male-higher-tech-affinity.md) — related
 - [Edraak learners value local courses because the courses cater to their interests and learning needs](edraak-learners-value-local-courses-interests-needs.md) — related
+- [MOOCs suffer notoriously low completion rates, while regional MOOC providers attract more diverse underrepresented groups through native-language, culturally familiar instruction](mooc-low-completion-regional-providers-diversity.md) — related

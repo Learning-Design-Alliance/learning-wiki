@@ -13,7 +13,7 @@ generated:
 # Learning Disabilities and Developmental Differences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 204 claims (141 show a difference, 38 mixed, 25 no difference) · 111 studies (57 associational, 27 causal, 11 review, 7 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 24 of 111 report an effect size · 202 claims rest on one study
+> **Evidence** · 205 claims (141 show a difference, 38 mixed, 26 no difference) · 112 studies (57 associational, 27 causal, 11 review, 8 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 24 of 112 report an effect size · 203 claims rest on one study
 
 ## Description
 Identified differences in how a learner learns: specific learning disabilities such as dyslexia and dyscalculia, autism, intellectual disability, and the special educational needs (an IEP in the United States, an EHC plan in England) that formally record them. In the research it appears as a population a design targets, as a moderator (an approach that works differently for these learners), and as a predictor of outcomes. It is distinct from [access](access.md), which is about perceiving and operating the material (sensory and motor impairments, devices); a learner can need both. Attention-related differences such as ADHD sit on [attention](attention.md).
@@ -242,6 +242,7 @@ Identified differences in how a learner learns: specific learning disabilities s
 - [Text comprehension is nearly equivalent between groups when the text is read aloud, suggesting text-to-speech arrangements help students with dyslexia](../claims/dyslexia-text-comprehension-read-aloud-equivalent.md) [~M] — an instructional effect differs with it
 - [The cognitive profile of Dutch-speaking higher-education students with dyslexia corresponds closely to the English-language meta-analytic profile](../claims/dyslexia-profile-generalizes-across-languages.md) [+M] — learners who differ on it differ in outcomes
 - [The treatment effect did not differ by gender, limited English proficiency, or special education status](../claims/no-treatment-effect-moderation-gender-lep-special-education.md) [-W] — an instructional effect differs with it
+- [Learning disability status, gender, reading domain, and age do not significantly moderate the reading anxiety–achievement correlation](../claims/reading-anxiety-moderators-null.md) [-W] — an instructional effect differs with it
 
 ## The evidence by question
 - *Do learners with disabilities reach lower achievement, graduation and postsecondary outcomes than their peers, by how much, and does it differ by disability type?* [Students with disabilities attained postsecondary readiness and success outcomes at about one half to one third the rate of students without disabilities, the largest difference between any student group and its counterpart](../claims/disability-largest-postsecondary-outcome-gap.md) [+M]

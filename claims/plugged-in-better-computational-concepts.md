@@ -49,3 +49,4 @@ Quasi-experiment with 217 grade-5 students in classes randomly assigned to condi
 - [Class-level performance variation is much larger in the unplugged condition than in the plugged-in condition](class-effect-larger-unplugged.md) — related
 - [Plugged-in Scratch learning yields higher algorithmic problem-solving scores than unplugged learning, especially on complex exercises](plugged-in-better-algorithmic-problem-solving.md) — related
 - [Computational concepts (sequences, loops, conditionals, parallel execution, events, robot programming) improved significantly versus control](mbot-computational-concepts-improve.md) — related
+- [Review-reported evidence suggests unplugged CT activities can be as effective as computer programming for K-6 learners, and unplugged programming improved creativity and collaboration but not problem solving](unplugged-ct-activities-effectiveness-k6.md) — reports the opposite

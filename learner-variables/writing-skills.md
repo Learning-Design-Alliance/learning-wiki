@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 233 claims (164 show a difference, 41 mixed, 28 no difference) · 134 studies (71 causal, 29 associational, 13 review, 11 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 40 of 134 report an effect size · 228 claims rest on one study
+> **Evidence** · 235 claims (166 show a difference, 41 mixed, 28 no difference) · 136 studies (71 causal, 29 associational, 14 review, 12 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 41 of 136 report an effect size · 230 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -303,6 +303,8 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [Specific VISAR interaction behaviors show differentiated associations with argumentative writing quality in classroom regression analyses](../claims/visar-interaction-behaviors-differentiated-argument-quality.md) [~W] — measured as an outcome of the instruction studied
 - [Intervention students used more correctly spelled forms of instructed words in extended writing, with no difference in general vocabulary or writing fluency](../claims/morphological-instruction-extended-writing-transfer-limited.md) [~M] — measured as an outcome of the instruction studied
 - [Tier 1 SRSD instruction delivered by general education teachers improves genre elements and quality of story and opinion essay writing for students with and without behavioral challenges](../claims/srsd-tier1-improves-writing-elements-quality.md) [+M] — measured as an outcome of the instruction studied
+- [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](../claims/pbl-improves-efl-language-skills.md) [+W] — measured as an outcome of the instruction studied
+- [Writing interventions show a large effect on writing quality in Turkish postgraduate-thesis studies (g = 1.43 after outlier removal)](../claims/writing-interventions-large-effect-writing-quality-turkish-theses.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Individual Achievement Test (Third Edition)** (Breaux & Frey, 2010): This multi-battery test can be used in a variety of settings to measure ability and screen for potential learning disabilities. There are extensive written expression sub-tests to analyze Composition abilities.

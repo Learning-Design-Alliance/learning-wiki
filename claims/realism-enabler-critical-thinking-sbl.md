@@ -59,3 +59,4 @@ Thematic synthesis (RQ 3) of included studies' reports of enablers and barriers,
 - [Learners' buy-in to a realistic, immersive educational experience ('being' rather than 'pretending') enables agentic engagement](being-not-pretending-enables-agentic-learning.md) — related
 - [Dramatization-based simulation has technical limitations: not all procedures can be executed on simulated patients, and physiological outcomes cannot be controlled](technical-limitations-dramatization-simulation.md) — reports the opposite
 - [Realistic virtual environments advance motivational and attitudinal objectives but have not yet proven to enhance conceptual understanding of SRT](realistic-virtual-environments-motivational.md) — reports the opposite
+- [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related

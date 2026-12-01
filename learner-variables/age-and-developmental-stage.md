@@ -13,7 +13,7 @@ generated:
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 274 claims (178 show a difference, 62 mixed, 34 no difference) · 224 studies (95 associational, 45 causal, 29 review, 28 quant-synthesis, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 31 of 224 report an effect size · 272 claims rest on one study
+> **Evidence** · 275 claims (179 show a difference, 62 mixed, 34 no difference) · 225 studies (95 associational, 45 causal, 30 review, 28 quant-synthesis, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 31 of 225 report an effect size · 273 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.
@@ -319,6 +319,7 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 - [Older adults consider dimensional comparisons more important and often prefer them to social or temporal comparisons](../claims/older-adults-prefer-dimensional-comparisons.md) [+M] — learners who differ on it differ in outcomes
 - [The grade prevalence of the Longer-is-larger (L) misconception behaviour drops steadily across Grades 4 to 10, indicating it is principally a misconception of younger students](../claims/l-prevalence-drops-across-grades.md) [+M] — learners who differ on it differ in outcomes
 - [The grade prevalence of the Shorter-is-larger (S) misconception behaviour stays reasonably constant, with 10 to 20% of students in the middle grade levels exhibiting it](../claims/s-prevalence-constant-middle-grades.md) [-M] — learners who differ on it differ in outcomes
+- [Adolescents are less sensitive to physical effort costs than adults](../claims/adolescents-less-sensitive-to-effort-costs.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does being older at school entry, or older than one's classmates, give a lasting achievement advantage?* [Being a year older at kindergarten entry leads to higher initial achievement](../claims/older-entry-higher-initial-achievement.md) [+M]

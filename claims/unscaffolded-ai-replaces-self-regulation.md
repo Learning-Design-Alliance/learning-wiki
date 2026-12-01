@@ -53,3 +53,4 @@ The paper attributes this warning to Darvishi et al. (2024) and illustrates it w
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
 - [Students' overreliance on generative AI can limit development of critical thinking skills when AI replaces rather than scaffolds learner reasoning](generative-ai-overreliance-limits-critical-thinking-development.md) — a narrower finding that bears on this claim
+- [Metacognition is the sole regulatory-learning theme, framed as self-assessment and self-regulation practices that equitize learning opportunities](metacognition-regulatory-theme-ei-classrooms.md) — related

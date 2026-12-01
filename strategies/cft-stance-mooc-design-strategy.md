@@ -47,7 +47,8 @@ The article proposes that a CFT-based epistemic stance should inform the future 
 - [Much of what is important for a better future of online learning can also be done well now](../claims/design-for-now-better-future-online-learning.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Future research priorities: adolescents, experimental paradigms, and intervention studies of epistemic stances](epistemic-trust-future-research-priorities.md)
 
 ## Examples
 -

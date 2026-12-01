@@ -64,3 +64,5 @@ Narrative review attributing this finding to Harackiewicz et al. (2016) and subs
 - [Student task value judgments' antecedents and consequences show initial interest and mastery goals predict subsequent interest, and individual differences matter for teaching strategy](hulleman-task-values-individual-differences.md) — related
 - [Positive psychology interventions improve SL/FL learning performance, engagement and well-being](pp-interventions-improve-language-performance.md) — a narrower finding that bears on this claim
 - Fiction excerpts increased engagement and interest particularly among students who typically underachieved in science — related
+- [Positive math attitudes enhance performance through increased effort investment](attitudes-enhance-performance-through-effort.md) — related
+- [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related

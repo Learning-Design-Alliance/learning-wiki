@@ -62,3 +62,4 @@ The report states that MSIs, HBCUs, and TCUs are historically lower-resourced th
 - [Digital learning environments during the pandemic raise implications for addressing social inequities and education policy reform](digital-environments-social-inequities-policy-reform.md) — related
 - [The review finds digital environments produce disparate, even counterproductive effects during abrupt transitions and in low-resource communities](abrupt-transition-disparate-counterproductive-effects.md) — related
 - [Fewer than 5% of Ghana's roughly 42 private universities embraced remote learning during the pandemic](private-universities-less-than-5-percent-remote-learning.md) — related
+- [A large gap in capacity to move teaching online separated African and European higher education institutions during COVID-19](african-european-hei-online-transition-gap.md) — related

@@ -63,6 +63,7 @@ Screen readers remove the decoding bottleneck for learners who can comprehend sp
 - [Use process driven math to break math problems into navigable pieces for students accessing math auditorily](process-driven-math-auditory-bvi.md)
 - [Start accessible-material preparation months ahead: compile a complete materials list, allow early preregistration, and split conversion between commercial services and in-house work](lead-time-accessible-materials-conversion.md)
 - [Provide a sonified HUDF alternative for visually impaired students alongside the visualization](hudf-sonification-visually-impaired-accommodation.md)
+- [Accommodate computer-based tests for school-aged learners by allowing additional reading time and on-screen working space](cbt-accommodations-reading-time-working-space.md)
 
 ## Examples
 - **JAWS (Freedom Scientific)** — the dominant commercial screen reader in education; widely used with refreshable braille displays in K–12 and university disability services.

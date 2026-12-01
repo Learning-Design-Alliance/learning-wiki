@@ -55,3 +55,4 @@ Theoretical argument comparing reconciliation frameworks in the physics educatio
 - [Usova held that interdisciplinary teaching influences scientific concept formation](interdisciplinary-teaching-influences-concept-formation.md) — related
 - [Students' astronomical misconceptions persist and they revert to them unless the alternative ideas are directly confronted while teaching](astronomy-misconceptions-persist-unless-confronted.md) — related
 - [Pupils' religiously grounded objections to the Big Bang cannot be simply resolved by citing scientific evidence](religious-objections-not-resolved-by-evidence.md) — a narrower finding that bears on this claim
+- [Fewer students held the alternative idea that plants get their food from the soil at post-test than at pre-test after the Go-LAB inquiry intervention, in one uncontrolled pre-post study](golab-intervention-overturned-soil-food-idea.md) — related

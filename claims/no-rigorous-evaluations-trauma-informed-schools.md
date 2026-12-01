@@ -59,3 +59,4 @@ Systematic review searching nine electronic databases, registers, gray literatur
 - All included simulation-based research studies were judged to have high or critical risk of bias, and only 16 of 2481 screened studies met Level 4 inclusion criteria — related
 - Only 112 of 306 studies were potentially suitable for meta-analysis, with most excluded for design and reporting inadequacies — related
 - The systematic review screened 2457 articles and included 7 studies meeting all inclusion criteria — reports the opposite
+- [Empirical evidence for whole-school trauma-informed approaches is very limited, with only four qualitative or mixed-methods studies identified](whole-school-trauma-informed-evidence-limited-four-studies.md) — related

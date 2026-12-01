@@ -70,3 +70,4 @@ Authors' interpretation in the Discussion, not a separately tested contrast: the
 - [Schools implementing MTSS with higher fidelity show less absenteeism](mtss-fidelity-lower-absenteeism.md) — related
 - [School-based interventions produce a small but statistically significant reduction in school exclusion](school-based-interventions-small-significant-reduction-exclusion.md) — a broader claim this one bears on
 - [Out-of-school suspensions decreased 41% at a middle school implementing PBIS under the TEAM Student framework](pbis-suspensions-decreased-41-percent.md) — a narrower finding that bears on this claim
+- [PBIS implementation fidelity was estimated to decline across tiers, from 65% of Tier 1 schools to 18% of Tier 3 schools meeting standards](pbis-tier-implementation-fidelity-declines.md) — related

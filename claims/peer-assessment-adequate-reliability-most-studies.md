@@ -76,3 +76,4 @@ The review's summary of its 31 reliability/validity studies: a majority support 
 - [GAME's marks agree with a human marker's marks on student programming exercises and assignments](game-marks-agree-with-human-marker.md) — related
 - [Calibration-based weighting improves peer–instructor grade agreement and mitigates collusion and inflation](calibration-weighting-improves-peer-grade-agreement.md) — related
 - [Students largely rejected peer marks contributing to grades but accepted a small near-peer contribution](students-reject-peer-grades-accept-small-np-contribution.md) — related
+- [Early self-assessment research sought mark equivalence but foundered because student marks were insufficiently accurate and summative use incentivised inaccurate reporting](summative-self-assessment-mark-equivalence-founded.md) — related

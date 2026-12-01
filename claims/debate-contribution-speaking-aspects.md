@@ -50,3 +50,4 @@ Stepwise regression analysis on the study's SOLOM-based speaking data (Table 5, 
 - [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](immediate-repetition-benefits-oral-performance.md) — related
 - [In the experimental group, fluency was the largest stepwise-regression contributor to speaking achievement (81% partial contribution)](fluency-highest-speaking-aspect-contribution.md) — related
 - The Small Group Activity group outperformed the Individual Activity group on all five measured speaking aspects (vocabulary, fluency, grammar, pronunciation, comprehension) — related
+- [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related

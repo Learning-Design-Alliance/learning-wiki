@@ -48,3 +48,4 @@ In the article's schooling example (Sibley et al., 2023a), a mixed-methods study
 - [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
 - [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — a broader claim this one bears on
 - [An adapted SimCalc linear-function unit in England produced significant posttest gains versus Texas-control predictions (ES = 0.57), with no significant gain differences by poverty or prior achievement](simcalc-uk-extension-gains.md) — related
+- [Technology functions moderate online learning effectiveness: cognitive support yields larger effects than communication or cognitive-activity support](technology-function-moderator-cognitive-support.md) — related

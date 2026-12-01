@@ -61,3 +61,4 @@ One-way ANCOVAs (baseline mindset covariate) comparing intervention (n = 72) and
 - The TextNow programme produced no statistically significant difference in enjoyment of reading or motivation to read compared with the comparison group — related
 - [The difference between groups in finding the training method enjoyable and effective was not statistically significant](pechakucha-enjoyable-effective-null.md) — a narrower finding that bears on this claim
 - [Adult learners show no statistically significant difference in recall performance across the four learning conditions](ai-synthetic-video-no-recall-difference.md) — related
+- [Perseverance benefits of a mindset intervention were significant only early in a challenging task and largest for students with pre-existing fixed mindsets](intervention-perseverance-benefits-limited-to-early-questions.md) — related

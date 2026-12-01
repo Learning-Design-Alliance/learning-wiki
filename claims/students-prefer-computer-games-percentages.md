@@ -49,3 +49,4 @@ Semi-structured interviews (about 3-6 minutes each) conducted with the experimen
 - [Teachers observing game-based lessons reported that authentic childhood games motivated and entertained students and eased English learning, but required strong classroom management](teacher-views-authentic-childhood-games.md) — related
 - [Most interviewed students did not use NNG 4's tutorial and hint options, and preferred harder game difficulty](nng4-tutorial-hint-largely-unused-preferred-difficulty.md) — related
 - [Digital game-based learning supports long-term retention of second-language vocabulary](dgbl-long-term-vocabulary-retention.md) — a broader claim this one bears on
+- [Russian second-language students on the Digital SUSU platform rated vocabulary tasks most beneficial and writing tasks least preferred](susu-student-feedback-task-type-preferences.md) — related

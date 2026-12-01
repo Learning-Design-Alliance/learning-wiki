@@ -88,3 +88,4 @@ Theoretical argument on the safety/legitimacy distinction. The article holds tha
 - [The authors argue that safety interventions targeting more than one dimension of the 3D safety model (culture, system, technology) are more likely to make a substantial impression than one-dimensional interventions](multi-dimensional-safety-interventions-hypothesis.md) — related
 - [The legitimacy of academic rules rests in the legitimacy of the issuing authority, not in individual students' judgments of rational justification](rule-legitimacy-rests-with-issuing-authority.md) — related
 - [Behavioural architecture risks a Solaria effect: improving individual outcomes while dismantling collective learning capacity that current metrics cannot detect](solaria-risk-collective-capacity-loss.md) — related
+- [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — related

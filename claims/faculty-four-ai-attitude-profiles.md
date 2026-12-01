@@ -56,3 +56,4 @@ The review reports, citing Mah and Groß (2024), that faculty views range "from 
 - [The article advocates a shift to an interdisciplinary socio-technical approach to AI literacy as a pathway to broaden participation in AI](socio-technical-shift-broadens-participation-in-ai.md) — related
 - [STEM faculty show cautious adoption of genAI for teaching, mostly for preparing materials rather than student-facing tasks](faculty-cautious-genai-teaching-adoption.md) — related
 - [Engagement profiles showed no significant pre-to-post changes in motivation or academic self-efficacy, and attitudes toward AI increased only among active completers](affective-outcomes-engagement-profiles-maic.md) — related
+- [Faculty AI adoption falls into four distinct profiles, with AI literacy gaps the primary barrier and most faculty seeking professional development](faculty-ai-adoption-four-profiles.md) — possibly the same claim (merge candidate)

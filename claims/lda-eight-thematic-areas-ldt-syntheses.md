@@ -59,3 +59,4 @@ An LDA analysis of titles and abstracts from the 242 catalogued syntheses "revea
 - Systematic reviews of AIED were absent from 2015 to 2018 in this corpus and increased steadily from 2019 onward — related
 - Previous reviews of teachers' role in digitalizing education cluster into six main research themes, with digital literacy the most prominent (addressed in 14 of 23 reviews) — related
 - Most lecture capture research focuses on the US, UK and Australia, with Biological Sciences the most studied STEM subject area — related
+- [The review identifies emerging teacher competency domains: digital, AI, global, sustainability and metacognitive](emergence-new-teacher-competency-domains-digital-ai-global-sustainability-metacognitive.md) — related

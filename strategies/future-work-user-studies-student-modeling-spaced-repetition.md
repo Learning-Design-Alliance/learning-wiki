@@ -60,6 +60,7 @@ The authors recommend a forward-looking agenda for the platform: conduct real-wo
 - [Future system development: enrich learner profiles with language background, attentional variability, and neurodiversity, and run in-classroom evaluations](future-enrich-profiles-in-classroom-evaluation.md)
 - [Develop adaptive LLM learning-by-teaching systems that dynamically adjust to a learner's input style and cognitive capacity](st-adaptive-llm-lbt-input-style-adjustment.md)
 - [Integrate gamified AI assistance into the development environment to reduce the learning curve](gamified-ai-assistance-in-dev-environment.md)
+- [Future educational LLM deployments: interactive multimodal environments, collaborative teacher-AI tools, and longitudinal feedback mechanisms](llm-education-future-enhancements-strategy.md)
 
 ## Examples
 -

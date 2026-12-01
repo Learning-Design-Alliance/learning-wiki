@@ -156,3 +156,4 @@ An open question is how much of the benefit comes from the discussion itself ver
 - [Students can learn as much by observing peers learn a task as by performing it themselves (vicarious learning)](vicarious-learning-observing-peers-claim.md) — related
 - [Correctness of an answer predicts switching beyond what confidence alone would produce, indicating process gain](correctness-predicts-switching-beyond-confidence.md) — a narrower finding that bears on this claim
 - [Students pair with neighbors who share their level of understanding more than expected by chance](students-self-pair-by-similar-understanding.md) — related
+- [Project-based learning is widely used in SynBio course designs and is associated with improved achievement, motivation, conceptual understanding, and collaboration skills](pbl-synbio-course-effectiveness.md) — related

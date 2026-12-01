@@ -62,3 +62,4 @@ Trial-level logistic mixed-effects model with participant and task random interc
 - [A class-specific confidence prompt reduces LLM confidence in incorrect bias judgments but also lowers confidence in correct ones, without changing accuracy](class-specific-confidence-prompt-reduces-incorrect-confidence.md) — related
 - [Disaggregating decisions in the interface alone did not reduce wholesale acceptance; requiring an articulation of reasoning was the effective ingredient](disaggregation-alone-does-not-improve-critical-uptake.md) — related
 - [Requiring written justification reduces acceptance of flawed AI writing suggestions (65% to 41%) without reducing acceptance of sound suggestions (81% vs. 86%)](written-justification-reduces-flawed-suggestion-acceptance.md) — related
+- [Non-clinical adults, like children, are generally open to communicated knowledge and use cues to decide whom to trust](adults-open-communicated-knowledge-cues.md) — related

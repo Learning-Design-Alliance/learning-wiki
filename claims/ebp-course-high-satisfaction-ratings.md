@@ -88,3 +88,4 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [The learning-style database classroom-management application is rated very feasible on technical and content aspects in beta testing.](learning-style-dbms-app-very-feasible.md) — related
 - [GPs rate relevance to daily practice, reliability and conciseness as the most important requirements for educational media, while interactivity and graphical material are least valued](cme-media-requirements-relevance-reliability-conciseness.md) — related
 - [Students perceived the interactive E-learning module positively, with average Likert ratings between 4 and 5 for resource material and 4.09–4.61 for the E-learning activity](positive-student-perceptions-elearning-pharmacology.md) — related
+- [Student feedback improves most teaching quality aspects similarly, with no stable effect for overall ratings of teaching](student-feedback-aspects-differential-effect.md) — related

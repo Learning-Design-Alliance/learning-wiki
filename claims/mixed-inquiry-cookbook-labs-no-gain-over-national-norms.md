@@ -69,3 +69,4 @@ The authors state the impact of the six inquiry-based Real-Time Physics labs cou
 - [Average E-CLASS self-efficacy score decreased from 0.86 to 0.77 over the course](self-efficacy-e-class-decrease-086-077.md) — related
 - [First-year physics students arrive with substantial prior experience of making decisions about experimental work, exceeding what cookbook labs assume](first-years-prior-experience-exceeds-cookbook-assumptions.md) — related
 - [RealTime Physics inquiry-based labs without reflection questions did not significantly change post E-CLASS scores relative to traditional labs](rtp-inquiry-lab-no-e-class-difference.md) — related
+- [The review reports, citing Holmes and Wieman, that traditional cookbook labs often show no measurable impact on student learning outcomes.](smartipl-review-cookbook-labs-null-learning.md) — related

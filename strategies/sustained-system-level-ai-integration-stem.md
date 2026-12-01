@@ -47,6 +47,7 @@ The article recommends that institutions prioritize long-term integration of AI 
 - [Align peer mindset interventions with teacher practices and broader classroom context rather than isolating them](align-peer-interventions-with-classroom-context.md)
 - [Sustain educational interventions throughout development and evaluate long-term rather than short-term efficacy](sustained-interventions-throughout-development.md)
 - [Support EBP education with mentorship, protected time, and continuity of initiatives rather than isolated courses](ebp-institutional-support-strategy.md)
+- [Invest in teacher professional development and data-driven decision-making to implement personalized learning](teacher-pd-data-decisions-personalization-strategy.md)
 
 ## Examples
 -

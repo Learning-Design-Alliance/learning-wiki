@@ -83,3 +83,4 @@ Review reports correlational evidence on perceived assessment appropriateness an
 - [Raters perceive that OSCE shortcomings drive students to learn to pass the exam rather than to practise medicine, encouraging superficial learning](osce-flaws-drive-superficial-student-learning.md) — a narrower finding that bears on this claim
 - [Students predominantly use process of elimination and rote memorisation when approaching SBA exams](student-elimination-rote-memorisation-sba-strategies.md) — related
 - [Fostering and Collaborative classroom perceptions correlate positively, and Transmitting negatively, with perceived teacher effectiveness and with performance and persistence](fostering-climate-correlates-effectiveness-persistence.md) — related
+- [Exam-dominated systems produce negative backwash, encouraging strategic and surface-level learning](exam-dominated-systems-negative-backwash-surface-learning.md) — related

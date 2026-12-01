@@ -73,3 +73,5 @@ Authors' qualitative class observations during the treatment (students' activiti
 - [The authors report that students appeared motivated and engaged during the skateboarding tutorial, based on informal classroom observation](skateboarding-tutorial-informal-engagement-observation.md) — related
 - [Workshop observations documented strong collaboration, enthusiasm, and increasing comfort with technical vocabulary](roboblimp-qualitative-engagement-teamwork.md) — related
 - [Students participated enthusiastically in physical science discussions when topics were familiar from TV shows or movies](familiar-media-topics-drive-enthusiastic-discussion.md) — related
+- [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related
+- [Interactive media alone did not increase questioning and opinion expression; verbal interaction still depended on teacher prompting](sahat-verbal-interaction-teacher-prompting.md) — related

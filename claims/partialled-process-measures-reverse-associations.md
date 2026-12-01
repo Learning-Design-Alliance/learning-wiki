@@ -45,7 +45,7 @@ Partial correlation analysis of the QUADRATIC sample (§3.2). The article report
 
 
 ## Related Claims
-- [Aptitude-process interactions: help seeking predicts better outcomes for low-knowledge learners, errors for high-knowledge learners predict worse](aptitude-process-interactions-help-seeking.md) — related
+- [Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse outcomes and help seeking better ones](aptitude-process-interactions-help-seeking.md) — related
 - [Simple on-line process measures (time per operation, errors, help seeking) model prior knowledge and predict probe-test outcomes](process-measures-model-ability-and-outcomes.md) — related
 - [ANS acuity is not related to algebra achievement once covariates are controlled, whereas retrieval errors remain predictive](ans-not-related-to-algebra-achievement-after-covariates.md) — related
 - [Learners with more prior algebra knowledge work faster through the contingent tutor, make fewer errors and request help less often](prior-knowledge-predicts-tutor-process-measures.md) — related
