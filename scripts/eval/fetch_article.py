@@ -409,8 +409,10 @@ def fetch_open_copy(doi: str) -> str:
     errors = []
     pmcid = (work.get("ids") or {}).get("pmcid")
     if pmcid:
+        # OpenAlex writes the id as a URL ending in the bare number or in "PMC<number>"
+        pmcid = "PMC" + pmcid.rstrip("/").split("/")[-1].upper().removeprefix("PMC")
         try:
-            return _fetch_pmc_via_aws({"id": pmcid.rstrip("/").split("/")[-1], "pmcid": pmcid.rstrip("/").split("/")[-1]})
+            return _fetch_pmc_via_aws({"id": pmcid, "pmcid": pmcid})
         except Exception as e:  # noqa: BLE001
             errors.append(f"PMC: {e}"[:80])
     for url in _open_copy_urls(work):
