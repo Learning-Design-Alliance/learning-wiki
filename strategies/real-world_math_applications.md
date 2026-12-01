@@ -101,6 +101,7 @@ Authentic contexts can support transfer by helping learners map abstract structu
 - [Design physics problems set in local ocean-literacy contexts so students connect physics to maritime life](ocean-literacy-contextual-physics-problems-strategy.md)
 - [Anchor an experimental problem in a widely used technical patent so students connect school physics to real devices](patent-anchored-olympiad-problem-strategy.md)
 - [Motivate each mathematical tool by its physics application before formal development](physics-application-first-motivation-strategy.md)
+- [Match or pre-teach the instructional context to students' actual daily experience](match-instructional-context-to-students-daily-experience.md)
 
 ## Examples
 - **[The Math Forum / NCTM Illuminations](https://www.nctm.org/classroom-resources/illuminations/)** — published lessons anchoring standards-aligned mathematics in authentic scenarios (design, finance, data).

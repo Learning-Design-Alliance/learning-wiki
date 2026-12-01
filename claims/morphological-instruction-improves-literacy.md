@@ -118,3 +118,5 @@ Meta-analysis of 22 peer-reviewed studies of morphological intervention with par
 - [Academic vocabulary instruction improves morphological awareness skills](alias-academic-vocabulary-improves-morphological-awareness.md) — a narrower finding that bears on this claim
 - [Applied to realistic sequences, SEQUITUR makes plausible inferences of lexical structure whose hierarchies aid comprehension](sequitur-plausible-lexical-structure-inference.md) — related
 - [A focus on building vocabulary alone is unlikely to be sufficient for improving literacy outcomes](vocabulary-alone-insufficient-literacy.md) — related
+- [Intervention students used more correctly spelled forms of instructed words in extended writing, with no difference in general vocabulary or writing fluency](morphological-instruction-extended-writing-transfer-limited.md) — a narrower finding that bears on this claim
+- [Morphological instruction increased 5th graders' generation of morphologically complex words in a sentence-combining task with misspellings allowed](morphological-instruction-sentence-combining-gains.md) — a narrower finding that bears on this claim

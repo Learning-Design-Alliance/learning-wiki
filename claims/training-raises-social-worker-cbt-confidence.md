@@ -50,3 +50,4 @@ Regression analysis of questionnaire-measured self-perceived competence in the R
 - [Trained social workers' mean competence rose above the CTS base competency threshold of 39 while controls remained below it](trained-social-workers-cross-cts-competency-threshold.md) — related
 - [Physiotherapists' self-reported confidence in supporting patient behaviour change rose from pre-training to post-training and remained higher at 6-month follow-up in one uncontrolled pre-post study](mecc-hcs-increased-physiotherapist-confidence.md) — related
 - [Both CTS competency subscales show significant between-group differences at follow-up after training](cts-subscales-both-improve-after-training.md) — related
+- [Trained teachers reported feeling more competent and self-confident, but their overall satisfaction with the teaching session did not differ from untrained teachers](trained-teacher-self-perception-competence-confidence.md) — related

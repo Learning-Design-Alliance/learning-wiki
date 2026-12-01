@@ -48,3 +48,4 @@ Qualitative thematic analysis of two questions from the mother evaluation feedba
 - [The majority of mothers (95%) reported that parenting became easier after the support group sessions, citing improved communication, patience, support and discipline](mothers-report-easier-parenting-after-support-groups.md) — related
 - [Only mother-child communication is positively associated with performance in all three subjects; father-child communication and non-academic activity involvement show no association](mother-child-communication-main-effect.md) — related
 - [Mothers' initial engagement positively predicts children's behavioral self-control](mothers-initial-engagement-predicts-self-control.md) — related
+- [Parents of programme participants reported that children’s appropriate behaviours increased and undesired behaviours decreased after the Values Education Programme](parents-report-behaviour-changes-after-values-education.md) — related

@@ -58,3 +58,4 @@ Single RCT in 34 elementary schools in Albuquerque. Effect sizes were 0.37 (SSRS
 - [PFS improves parent-reported social skills with smaller effects than teacher-reported outcomes](pfs-improves-parent-reported-social-skills.md) — related
 - [Preschool First Step intervention improves teacher-reported social skills (ESP-ABI) in preschoolers with challenging behaviors](pfs-improves-teacher-reported-social-skills-abi.md) — related
 - [Tertiary First Step improves teacher- and parent-rated adaptive and social skills relative to a comparison group](tertiary-first-step-improves-prosocial-outcomes.md) — related
+- [The authors posit a potential relationship between social and emotional competence and academic success](sel-competence-academic-success-potential-relationship.md) — related

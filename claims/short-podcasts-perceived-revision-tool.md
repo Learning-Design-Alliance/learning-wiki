@@ -49,3 +49,4 @@ Qualitative coding of open-ended questionnaire responses (item A1, N = 91) using
 - [Students split evenly on optimal podcast length: 49% found 3 minutes optimal while an equal proportion preferred 5 minutes](podcast-length-split-three-versus-five-minutes.md) — related
 - [Students predominantly accessed the podcasts on smartphones and laptops, contrasting with earlier computer-dominated access patterns](podcasts-accessed-mainly-smartphones.md) — related
 - [Canadian anesthesiology residents preferred 15- to 30-minute didactic podcasts and 5- to 15-minute formats for other modalities, with little interest beyond 45 minutes](resident-length-preference-15-30-minutes.md) — related
+- [Students held moderately to strongly positive attitudes toward podcast-based learning, favoring short episodes of 2-5 minutes](podcast-attitudes-short-episodes-favored.md) — related

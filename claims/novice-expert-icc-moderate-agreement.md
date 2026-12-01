@@ -52,3 +52,4 @@ ICC computed on TEAM sum scores from the simulation study with 84 paired novice�
 - [Rater reliability was good for the adapted checklist, and objective and subjective scores correlated strongly](adapted-checklist-irr-and-score-coherence.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
 - [Novice and expert raters show no significant difference on 7 of 11 TEAM items and on the TEAM sum score, but novices rate higher on 4 items and on the global rating scale](novice-expert-team-ratings-mostly-comparable.md) — related
+- [A UC assessment form shows high inter-rater reliability (ICC 0.86) and discriminates novices from advanced beginners (p=0.001)](uc-assessment-form-reliable-and-discriminative.md) — related

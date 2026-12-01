@@ -58,3 +58,4 @@ Two authors independently scored all blinded submissions across T0–T2 after ca
 - [The checklist assessment showed strong interrater reliability, contributing validation evidence](checklist-interrater-reliability-kappa-0875.md) — related
 - [Most students reached good proficiency levels in technical skills, conceptual knowledge and the ISLE process on final tests](final-test-proficiency-isle-iolab-modules.md) — related
 - [Surgical triage agreement improved over the four-week rotation, from strong to almost perfect](triage-agreement-learning-curve.md) — related
+- [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related

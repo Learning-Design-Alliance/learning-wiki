@@ -50,6 +50,7 @@ The article recommends using social media messaging and group tools — WhatsApp
 - [Use WhatsApp mobile learning activities only within a blended course strategy that integrates face-to-face and mobile learning](whatsapp-only-in-blended-course-strategy.md)
 - [Use layered communication channels (Discord plus weekly emails plus a shared Google calendar) for distributed programme announcements](layered-discord-email-calendar-communication-strategy.md)
 - [Student-produced social-media science-communication posts as a mandatory concluding activity](student-social-media-scicomm-posts-strategy.md)
+- [Personal guidance of course participants by email or MMS, including discussion of real practice cases with photographs](email-mms-personal-guidance-cme.md)
 
 ## Examples
 -

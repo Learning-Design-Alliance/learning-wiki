@@ -74,3 +74,4 @@ Subgroup analysis including only intervention participants who logged on at leas
 - [The web-based intervention significantly increased claimants' subjective knowledge about social security arrangements and disability assessment procedures](web-intervention-increased-claimant-knowledge.md) — related
 - Only 64% of intervention-group respondents used the Web-based Healthy Weight Assistant at least once, and only 3% used it as often as intended — related
 - Intention-to-treat analyses showed no meaningful significant effects of the HWA intervention on dietary or physical activity behavior — related
+- [Most intervention physicians engaged with the Web-based intervention at least once, but fewer than half completed the course](low-completion-high-partial-engagement.md) — related

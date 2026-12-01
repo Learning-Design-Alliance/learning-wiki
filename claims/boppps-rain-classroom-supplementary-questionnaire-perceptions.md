@@ -73,3 +73,4 @@ Investigator-developed supplementary questionnaire of eight items on five-point 
 - [Students evaluated the CPS experience positively, most appreciating group discussion and knowledge sharing](students-evaluate-cps-positively.md) — related
 - [Most TAs reported strong enthusiasm for collaborative learning, with 71% planning to regularly incorporate it in future teaching and 23% occasionally](tas-intend-collaborative-learning-future-teaching.md) — related
 - [Students valued combining digital and conventional resources, with 19 of 21 strongly agreeing the combination enriched their learning experience](digital-conventional-resource-combination-valued.md) — related
+- [Participants strongly agreed that the cases enhanced thinking and learning and highly expected the course to change their professional behavior](tbl-cpd-high-acceptance-cases-enhanced-learning.md) — related

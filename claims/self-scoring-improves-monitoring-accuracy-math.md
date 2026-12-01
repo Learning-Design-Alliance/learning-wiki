@@ -56,3 +56,4 @@ Multilevel regression at the before/after level for the whole sample and both sk
 - [Self-scoring improves primary school students' regulation judgment accuracy in mathematics](self-scoring-improves-regulation-judgment-accuracy.md) — related
 - [Students feel quite confident about their monitoring and regulation judgments even before self-scoring](students-confident-judgments-before-self-scoring.md) — related
 - [Students' self-assessment accuracy improved after the escape room, with about one-third accurately evaluating their knowledge beforehand rising to nearly half afterwards](escape-room-improved-self-assessment.md) — related
+- [Students using competition widgets predict their own post-test scores significantly more accurately, indicating better self-awareness](competition-widgets-better-self-prediction.md) — related

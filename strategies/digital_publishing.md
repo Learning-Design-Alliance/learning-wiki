@@ -62,6 +62,7 @@ Publishing for real readers changes both motivation and revision behavior: when 
 - [Acting-Role-Play](acting-role-play.md) — a related way of making audience and purpose authentic through embodied performance
 - [Solicit and formally review unsolicited scholarly responses when publishing a controversial position](solicit-reviewed-responses-to-controversial-positions.md)
 - [Involve students in the full publishing process, including journal selection, copyright and plagiarism discussion, contribution definition, and responding to referee feedback](full-publishing-process-student-involvement-strategy.md)
+- [Publish student masterpieces and progress on the blog as recognition and encouragement](publish-student-writing-blog-recognition.md)
 
 ## Examples
 - **[Storybird](https://storybird.com)** — students create and publish illustrated digital books for a community of readers.

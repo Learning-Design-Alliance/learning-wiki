@@ -68,3 +68,4 @@ Baseline resource availability reported by participants: "Monofilaments and diab
 - [A 3-h mixed interactive and didactic diabetic foot workshop significantly increased rural and remote health professionals' knowledge scores](diabetic-foot-workshop-knowledge-score-increase.md) — related
 - [Intermediate diabetic foot risk stratification remained poor from pre-test to post-test in one single-group pre-test/post-test study, with no improvement for non-palpable pulses](intermediate-foot-risk-stratification-poor-after-training.md) — related
 - [Only 19.9% of surveyed Primary Care nurses considered themselves sufficiently and up-to-date trained in diabetic foot management](under-one-fifth-nurses-feel-trained-diabetic-foot.md) — related
+- [Primary health care of patients with diabetes in the sample did not meet guidelines in a number of instances before the course](diabetes-primary-care-guideline-adherence-poor-baseline.md) — related

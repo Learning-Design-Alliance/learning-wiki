@@ -50,3 +50,4 @@ Mann-Whitney U analysis of the trail (follow-up) test administered three months 
 - [Within the experimental group, patience scores rose significantly from pre-test to post-test while control-group scores did not change](experimental-group-prepost-patience-increase.md) — related
 - Knowledge gains from the SSTP were maintained at follow-up, with a small decrease attributed to absence of coaching and feedback — related
 - [Long program timescale lets students get stuck and teaches patience and perseverance, and supports mentor development](srmp-long-timescale-benefit.md) — related
+- [Gains from the Values Education Programme in social skills, psycho-social development and social problem solving were maintained three months after the programme ended](values-education-gains-retained-three-months.md) — related

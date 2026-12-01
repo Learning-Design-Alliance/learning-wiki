@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 142 claims (101 show a difference, 25 mixed, 16 no difference) · 63 studies (30 associational, 24 causal, 3 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 28 of 63 report an effect size · 140 claims rest on one study
+> **Evidence** · 143 claims (102 show a difference, 25 mixed, 16 no difference) · 64 studies (30 associational, 25 causal, 3 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 28 of 64 report an effect size · 141 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -192,6 +192,7 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Numeracy achievement increased additively with the number of self-reported guidelines met, while literacy showed no significant differences by number of guidelines](../claims/additive-numeracy-number-guidelines-met.md) [+M] — measured as an outcome of the instruction studied
 - [Feedback on numbers where logarithmic and linear representations are most discrepant (around 150) produces the greatest representational change in children's number-line estimation](../claims/log-discrepancy-feedback-greatest-change.md) [+M] — measured as an outcome of the instruction studied
 - [Latent profile membership was related to grade level and to fraction and decimal number line estimation skills](../claims/profile-membership-related-to-estimation-skills.md) [+M] — learners who differ on it differ in outcomes
+- [A targeted small-group number sense intervention improved number competencies and general math achievement in high-risk kindergartners relative to controls, with effects sustained at delayed post test](../claims/number-sense-intervention-improves-kindergarten-math.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

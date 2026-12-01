@@ -47,3 +47,5 @@ HLM analysis of the earlier cluster-randomized trial (Connor et al., 2007a) repo
 ## Related Claims
 - [Third graders whose teachers received the ISI differentiated-instruction intervention made greater gains in reading comprehension than students whose teachers received the non-individualized vocabulary intervention](isi-differentiation-improves-third-grade-comprehension.md) — related
 - [Students whose teachers implemented the ISI intervention demonstrated significantly greater word reading gains by spring than students in control classrooms (d = .50).](isi-word-reading-gains-rct.md) — related
+- [In each single grade, ISI students outperformed the treated control on word reading (d = 0.32, 0.44, 0.25), but the third-grade passage-comprehension effect (d = 0.06) was not significantly different from zero](isi-single-grade-effects-mixed-comprehension.md) — related
+- [Descriptively, students receiving three years of ISI rarely fell below grade-level reading expectations, whereas 22% of all-control students scored below a standard score of 90](isi-three-years-few-low-scores.md) — a narrower finding that bears on this claim

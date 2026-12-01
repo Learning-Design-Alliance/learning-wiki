@@ -67,3 +67,4 @@ Evaluation of machine learning models trained on a random 80% of labeled sentenc
 - [SRL behaviors can be reliably hand-coded from out-of-the-box automated think-aloud transcriptions](whisper-transcripts-srl-coding-feasibility.md) — related
 - [Cross-validation yielded higher machine-human agreement than self- and split-validation approaches in ML-based science assessment](cross-validation-yields-higher-mha.md) — related
 - [LLM-based grading of open-ended geometry explanations shows substantial agreement with teacher judgments (overall agreement 0.866, Cohen's κ = 0.737)](llm-grading-substantial-teacher-agreement-open-ended-geometry.md) — related
+- [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related

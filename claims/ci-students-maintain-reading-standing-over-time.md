@@ -54,3 +54,4 @@ Longitudinal comparison of PIAT-R standard scores at the CI-E (ages 8-9) and CI-
 - [Baseline-to-final performance change was centered near zero with a mean of −1.83](baseline-final-change-near-zero.md) — related
 - [DHH students in grades 2–8 continue to build reading and mathematics skills and do not necessarily plateau in the elementary grades](dhh-students-continue-building-skills-no-elementary-plateau.md) — related
 - [The treatment advantage in Grade 8 largely reflects maintained relative standing in treated students versus declining performance in comparison students, not accelerated growth](maintained-standing-versus-comparison-decline.md) — related
+- [Initial Tier 2 responders maintained their relative standing in years 2 and 3 without further intervention](initial-tier2-responders-maintained-gains-without-further-intervention.md) — related

@@ -50,3 +50,4 @@ Chi-square analysis of Reading Pattern Survey data after a 100-hour intervention
 - [The language variable only partially affected reading habits: native speakers read and finished more books in some comparisons, with no differences on other variables](language-variable-partial-effect.md) — related
 - [Both groups began the study with a positive attitude toward reading and maintained it, with no group difference](positive-reading-attitude-baseline.md) — related
 - [Media print exposure did not differ between the ER and no-ER groups at any point, though both groups changed over time](media-reading-no-group-difference.md) — related
+- [Word attack outcomes favored the C/C, DCEF, and DF groups over the Extensive Reading group](word-attack-cc-df-dcef-beat-extensive-reading.md) — related

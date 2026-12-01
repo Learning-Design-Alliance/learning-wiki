@@ -52,3 +52,4 @@ Ordered logistic regression (Table A, Online Appendix; Fig. 2 marginal effects a
 - [Higher OSCE scores are strongly associated with better final M1 grades, and students scoring below 80% seldom reach a good or very good M1](osce-score-predicts-m1-grade.md) — related
 - [Study outcome after three terms differs markedly by admission path, favouring entrance-test and excellence-quota students over waiting-list and foreign-quota students](admission-path-study-outcome-differences.md) — related
 - [The oral exam narrowed the grade gap between GPA and selection quotas, consistent with oral testing drawing on communicative skills and knowledge application](oral-exam-narrows-gpa-selection-gap.md) — related
+- [Near-peer course participants received substantially higher OSCE grades, with 18 of 25 earning 'very good' versus none in the control group](near-peer-higher-osce-grades.md) — related

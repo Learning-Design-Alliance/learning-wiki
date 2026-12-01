@@ -60,6 +60,7 @@ After the simulation, the entire teaching session is reviewed on video with resi
 - [Video-based structured debriefing with a plus-delta approach immediately after each simulation scenario](video-plus-delta-debriefing-strategy.md)
 - [Include video debriefing and reflective writing in the description and analysis stages of simulation debriefing](video-debriefing-reflective-writing-in-protocol.md)
 - [Use simulated ward rounds with standardized patients to teach ward round competences to students](ward-round-simulation-strategy.md)
+- [Deliver video-based feedback as a composite teaching tool: record the oral presentation, then hold an immediate group debriefing led by a senior physician](vbf-composite-teaching-tool-strategy.md)
 
 ## Examples
 -

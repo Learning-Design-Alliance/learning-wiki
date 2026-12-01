@@ -55,3 +55,4 @@ Process-data comparison between Game Show and Baseline conditions in the classro
 - [A competition environment increases learners' motivation toward the instructional game](competition-increases-motivation-imms.md) — related
 - [Post-test scores correlate with motivation, response time, reading time and in-game accuracy](correlations-post-test-game-measures.md) — related
 - [Competition between colleagues motivates CPR practice more than competition between EMS sites](colleague-competition-motivates-more-than-site-competition.md) — related
+- [Competition-widget modules increase engagement: more time in the training module and more tests taken, with less self-reported outside study time](competition-widgets-increase-module-engagement.md) — related

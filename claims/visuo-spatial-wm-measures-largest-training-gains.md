@@ -51,3 +51,5 @@ Within-treatment-group Cohen's d comparisons across T1, T2 and T3 (no control-gr
 - [The integrated program was associated with improved Digit Span Backward (working memory) performance but not Digit Span Forward performance](breakfast-morning-sport-improves-digit-span-backward-not-forward.md) — reports the opposite
 - [Smart speaker–based metamemory training significantly improved digit span forward in older adults (Cohen d=0.50)](smart-speaker-mmt-improved-digit-span-forward.md) — reports the opposite
 - [Complex span tests are less domain-specific than simple span tests, with most covariance among complex span tests across domains](complex-span-domain-generality.md) — related
+- [Music training effects do not generalize to all competences: vocabulary and mathematical skills did not improve more in the music group](music-training-effects-not-generalize.md) — related
+- [Music training improves working memory (inverse digit span) while painting improves visuo-spatial reasoning, with no group differences in verbal comprehension or self-esteem](music-training-working-memory-specific-effects.md) — related

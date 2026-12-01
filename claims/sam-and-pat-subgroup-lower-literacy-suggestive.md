@@ -52,3 +52,4 @@ Subgroup impact analyses within the randomized evaluation found no statistically
 - [Sam and Pat showed no statistically significant impacts for subgroups defined by native-language background or study cohort](sam-pat-no-subgroup-impacts-language-cohort.md) — possibly the same claim (merge candidate)
 - [Treatment effects on word recognition differed by native status: the curriculum was more effective for native than non-native adults, though subgroup impacts were not individually significant](treatment-native-status-interaction-word-recognition.md) — related
 - [Sam and Pat produced no statistically significant impacts on reading or English language outcomes for the overall sample of low-literate adult ESL learners](sam-and-pat-no-overall-impacts-adult-esl.md) — related
+- [ESL adult readers outperformed native English speakers on word attack at posttest](esl-adults-higher-word-attack-than-native-speakers.md) — related

@@ -94,6 +94,7 @@ The review's design recommendation is that educators should not seek to replace 
 - [Blend simulation with traditional training rather than separating them into discrete components](blend-simulation-with-traditional-procedural-training.md)
 - [Introduce global health through e-learning in conjunction with face-to-face small group teaching](e-learning-combined-with-face-to-face-global-health-teaching.md)
 - [Add an online discussion-seminar adjunct aligned weekly with face-to-face dermatology teaching](weekly-aligned-online-seminar-adjunct-strategy.md)
+- [Add an online computer-based ACLS simulator as a supplement to high-fidelity mannequin-based ACLS training](online-simulator-supplement-to-hfmb-acls-training.md)
 
 ## Examples
 -

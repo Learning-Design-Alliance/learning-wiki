@@ -63,3 +63,4 @@ Independent t-test comparison of post-intervention ACE total scores between inte
 - [Blended-learning students scored significantly higher than didactic students on the second criterion-based EBM assessment task](blended-higher-second-assessment-task.md) — a narrower finding that bears on this claim
 - [Course participants achieved EBM competence-test scores statistically comparable to trained undergraduate health sciences students](ebm-scores-comparable-to-students.md) — related
 - [A 4-hour interactive EBM workshop did not significantly improve internal medicine residents' EBM knowledge and skills test scores compared with control at 6 or 18 months](ebm-workshop-no-test-score-effect.md) — related
+- [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](blended-learning-raises-course-point-total-d-0-57.md) — related

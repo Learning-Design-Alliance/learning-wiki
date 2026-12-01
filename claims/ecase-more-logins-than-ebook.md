@@ -50,3 +50,4 @@ Login counts measured within Moodle for the two e-learning groups (n = 21 each):
 - [The eBook group showed higher learning efficiency (improvement per minute) on complex content despite its lower knowledge gains](ebook-higher-learning-efficiency-complex.md) — related
 - [P-MASE students showed higher learning engagement (platform logins, valid discussion posts) and higher simulated ED waiting-time reduction than controls](pmase-higher-engagement-and-ed-optimization-performance.md) — related
 - [Simple recall of factual knowledge improves equally regardless of whether students learn via eBook, eCases, or case-based classroom teaching](simple-recall-independent-of-learning-method.md) — related
+- [Case-based e-learning (eCases) yielded significantly larger test improvements than electronic textbook material at each matched level](ecases-improvement-beats-etextbook.md) — related

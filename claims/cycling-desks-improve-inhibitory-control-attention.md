@@ -80,3 +80,4 @@ Table 4 entry for Ruiter et al. (2019), a non-randomized trial in which grade-8 
 - [Stroop reaction time decreased in both groups across all three phases, with no difference between standing desk and control classes](stroop-reaction-time-time-effect-no-group-difference.md) — related
 - [Combined breakfast and exercise improves mathematics test score over a morning in adolescents compared with fasting and sedentary behavior](breakfast-exercise-improve-math-score-adolescents.md) — related
 - [Standing desk use shows no meaningful group or group × time effects on inhibitory control (Eriksen flanker task)](standing-desks-no-flanker-effect.md) — related
+- [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related

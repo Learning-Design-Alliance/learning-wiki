@@ -61,3 +61,6 @@ Authors' interpretation of the repeated measures ANOVA of pre/post standard scor
 - [Students identified as poor readers in grade 2 still performed significantly worse than typical readers in grade 8 on word decoding, reading comprehension, spelling and vocabulary](poor-readers-grade2-still-worse-grade8.md) — related
 - [Despite intervention gains, roughly half of students in both conditions remained below a standard score of 85 in reading at posttest](students-remain-below-grade-level-posttest.md) — related
 - [A year-long supplemental reading intervention produces a statistically significant, moderate advantage in sight word reading fluency for middle school students with LD](supplemental-reading-intervention-sight-word-fluency-gain.md) — related
+- [Struggling adult readers make significant reading gains across all instructional groups, but with small effect sizes](adult-literacy-significant-gains-small-effect-sizes.md) — related
+- [A smaller proportion of Tier 3 students than hoped met benchmarks for adequate response, and proportions did not differ from typical school instruction](tier3-adequate-response-proportions-not-different.md) — related
+- [Despite faster growth, treated struggling readers remained well below typical readers in reading ability at the end of eighth grade](treated-readers-remained-behind-typical-peers-eighth-grade.md) — related

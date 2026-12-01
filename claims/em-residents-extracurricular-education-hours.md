@@ -50,3 +50,4 @@ Cross-sectional SurveyMonkey survey of 226 emergency medicine residents at 12 U.
 - [Chinese medical students show low interest and high anxiety toward statistics, with most spending under 3 hours per week studying it](medical-students-low-interest-statistics-anxiety.md) — related
 - [The most-used specific resources are EM:RAP (81.4%), UpToDate (73%), and EMCrit (52.6%)](emrap-uptodate-emcrit-most-used.md) — related
 - [Assignments were rated manageable, with most students spending under two days per assignment](q-beast-assignments-manageable-workload.md) — related
+- [The majority of students independently use supplementary textbooks and online resources, spending a median extra 1–2 hours per day](students-supplement-dermatology-teaching-with-external-resources.md) — related

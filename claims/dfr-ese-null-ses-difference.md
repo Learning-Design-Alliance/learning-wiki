@@ -69,3 +69,4 @@ In the DFR latent growth curve models, "TCM-code focused DFR significantly incre
 - [Intervention teachers provided A2i-recommended amounts of instruction more precisely than comparison teachers](isi-teachers-more-precise-than-comparison.md) — related
 - [Precision of instruction predicted outcomes regardless of condition, and teacher qualifications and school characteristics did not predict precision or outcomes](precision-effect-invariant-teacher-factors-null.md) — related
 - [The more precisely first graders received A2i-recommended amounts of TCM-CF and CM-MF instruction, the stronger their letter-word reading and passage comprehension growth](instruction-precision-predicts-literacy-growth.md) — related
+- [Post-intervention reading differences did not increase over time, contradicting the Matthew-effect prediction of growing divergence](no-matthew-effect-divergence-after-remediation.md) — related

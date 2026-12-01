@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 194 claims (84 for, 99 mixed, 11 against) · 133 studies (49 causal, 25 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 34 of 133 report an effect size · 183 claims rest on one study
+> **Evidence** · 196 claims (86 for, 99 mixed, 11 against) · 134 studies (50 causal, 25 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 34 of 134 report an effect size · 185 claims rest on one study
 
 ## Conditional relationship
 
@@ -157,6 +157,8 @@ Claims read against the model above that do not bear on its relationship, steps 
 - [Home-based self-regulated training and centralized instructor-regulated training produce no significant inter-group differences in laparoscopic performance at pretest, posttest, or 6-month retention test](../claims/hsrt-cirt-no-intergroup-performance-differences.md) [~W] — attached 2026-11-08 from Sloth Sigurd Beier et al. (2021), which proposed "Offer home-based self-regulated laparoscopic training as a feasible and effective alternative to centralized instructor-regulated training only inside a supportive instructional design"; tests this page's relationship.
 - [Adding metacognitive strategy training to working memory training produces greater working memory gains at 3 months than working memory training alone](../claims/metacognitive-addition-greater-wm-gains-3-months.md) [+W] — attached 2026-11-08 from Jones JS et al. (2020), which proposed "Combine working memory training with metacognitive strategy instruction (planning, monitoring, evaluating) to broaden and consolidate transfer"; tests this page's relationship.
 - [Experimental-group students who received metacognitive strategy training outperformed control-group students on the post-training vocabulary test](../claims/metacognitive-training-vocabulary-posttest-gain.md) [+W] — attached 2026-12-01 from Zhao (2009), which proposed "Explicitly describe and discuss metacognitive strategies in class, and explain why they work, because this can directly pay off in learning outcomes"; tests this page's relationship.
+- [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](../claims/metacognitive-prompts-increase-metacognitive-learning-events.md) [+W] — attached 2026-12-01 from Sonnenberg et al. (2015), which proposed "Embed metacognitive prompts in computer-based learning tasks to induce regulatory activities"; tests this page's relationship.
+- [Regulatory activities correspond positively with learning outcomes](../claims/regulatory-activities-correspond-positively-learning-outcomes.md) [+W] — attached 2026-12-01 from Sonnenberg et al. (2015), which proposed "Embed metacognitive prompts in computer-based learning tasks to induce regulatory activities"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -1,0 +1,55 @@
+---
+type: claim
+title: Metacognitive prompts increase metacognitive learning events during a computer-based learning task
+description: Metacognitive prompts increase metacognitive learning events during a computer-based learning task
+id: metacognitive-prompts-increase-metacognitive-learning-events
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2015
+source_checked: 2026-12-01
+sources:
+  - id: sonnenberg-2015
+    resource: "https://doi.org/10.18608/jla.2015.21.5"
+    title: "Sonnenberg, C., & Bannert, M. (2015). Discovering the Effects of Metacognitive Prompts on the Sequential Structure of SRL-Processes Using Process Mining Techniques. Journal of Learning Analytics, 2(1), 72-100. https://doi.org/10.18608/jla.2015.21.5"
+    author: "Sonnenberg, C., & Bannert, M."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: "?"
+---
+
+# Metacognitive prompts increase metacognitive learning events during a computer-based learning task
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r?` · `q3`
+> **Currency** · newest study 2015 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+
+## Subclaims
+`q3 i?` Learners supported by metacognitive prompts exhibited significantly more metacognitive learning events than learners who received no support. [→ Sonnenberg 2015](#sonnenberg-2015)
+
+## Evidence
+
+### Sonnenberg 2015
+
+Sonnenberg, C., & Bannert, M. (2015). Discovering the Effects of Metacognitive Prompts on the Sequential Structure of SRL-Processes Using Process Mining Techniques. Journal of Learning Analytics, 2(1), 72-100. https://doi.org/10.18608/jla.2015.21.5
+
+`q3 · i?` · `causal · r?`
+
+Experimental study comparing a prompted experimental group with an unsupported control group during a computer-based learning task, with processes captured by concurrent think-aloud protocols. The article reports the EG exhibited "significantly more metacognitive learning events than did the CG"; no effect size is printed.
+
+> "Data regarding learning processes were obtained by concurrent think-aloud protocols. The EG exhibited significantly more metacognitive learning events than did the CG."
+
+## Discussion
+
+
+## Learner Variables
+- [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied
+- [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
+- [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related
+- [Metacognitive prompting increases domain-general metacognitive SRL activities (goal specification and strategic planning) in young learners in a CBLE](prompting-increases-domain-general-metacognitive-srl.md) — related

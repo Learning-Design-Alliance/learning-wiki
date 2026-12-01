@@ -48,3 +48,4 @@ Follow-up achievement testing performed six months after the end of the quasi-ex
 - No significant instructional-group effects were detected at the six-month follow-up assessment — related
 - [Students in the mobile learning group developed higher-quality animations than control students](mobile-learning-animation-development-advantage.md) — related
 - [Gains in math perseverance, theory of intelligence and math performance persist six months after the SRL intervention](srl-intervention-six-month-followup-persistence.md) — related
+- [No instructional-group differences persisted at six-month follow-up, and HLM found no significant Level-3 predictors](no-followup-group-differences-hlm-null.md) — reports the opposite

@@ -50,3 +50,4 @@ Spearman correlations of teacher ratings (overall school performance and learnin
 - [Static individual assessment misses developing functions; ZPD-based assessment reveals potential competencies](static-assessment-misses-emerging-functions.md) — related
 - Potential giftedness, measured by teacher and parent nomination scores, enhances the effect of dynamic assessment on math achievement — related
 - Exposure to dynamic assessment and potential giftedness scores each correlate significantly with posttest math scores — related
+- [Kozulin and Grab's dynamic assessment study found a negative high pretest-posttest correlation, reported as evidence that a static pretest cannot predict learners' potential](da-pretest-poor-predictor-of-potential-kozulin-grab.md) — related

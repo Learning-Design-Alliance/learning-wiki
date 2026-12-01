@@ -54,6 +54,7 @@ The article recommends leveraging LLMs in medical education so that "Medical stu
 - [Open a MOOC with low-stakes diverse diagnostic worksheets whose results are fed back as strong and weak points](initial-diagnostic-worksheet-feedback-strategy.md)
 - [Use practice VP cases with feedback for independent self-learning, leveraging that assessment drives learning](vp-practice-cases-self-learning-strategy.md)
 - [Use an AI opponent to provide repeatable, engaging practice of curriculum concepts](ai-opponent-repeatable-practice-strategy.md)
+- [Design virtual patients with interactivity, repetitive practice in multiple varied scenarios, and both verification and elaborated feedback](virtual-patient-design-features-strategy.md)
 
 ## Examples
 -

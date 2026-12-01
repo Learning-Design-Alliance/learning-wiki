@@ -69,3 +69,4 @@ Mann-Whitney U-test comparison in Table 2 of the randomized trial: eCase versus 
 - [Simple recall of factual knowledge improves equally regardless of whether students learn via eBook, eCases, or case-based classroom teaching](simple-recall-independent-of-learning-method.md) — related
 - [eCase students logged into the learning platform significantly more often than eBook students (2.8 vs 1.6 logins)](ecase-more-logins-than-ebook.md) — related
 - [Open-ended feedback attributed perceived gains to eBook self-study and in-class case discussion, though some students found self-study difficult](fc-ebm-open-ended-feedback-ebook-case-discussion.md) — related
+- [Case-based e-learning (eCases) yielded significantly larger test improvements than electronic textbook material at each matched level](ecases-improvement-beats-etextbook.md) — related

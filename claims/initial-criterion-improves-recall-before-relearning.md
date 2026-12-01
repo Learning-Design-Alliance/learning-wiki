@@ -51,3 +51,4 @@ Experiment 1 between-groups comparison of first-test cued recall in Session 2 ac
 - [Initial learning criterion showed a small persistent effect on relearning rate after relearning: lower-criterion items required more relearning trials](initial-criterion-persistent-relearning-rate-exp1.md) — related
 - [Three versus one relearning sessions substantially improved final cued recall about five weeks after the last relearning session](three-relearning-sessions-boost-final-recall-exp2.md) — related
 - First-pass recall accuracy rises while trials-to-criterion and exposure duration fall across the three weekly relearning sessions — related
+- [Quiz-module learning gains show diminishing returns after about 17 tests, with no obvious difference between competition and non-competition groups before that point](quiz-diminishing-returns-after-17-tests.md) — related

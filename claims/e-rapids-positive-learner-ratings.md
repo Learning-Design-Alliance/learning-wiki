@@ -49,3 +49,4 @@ Survey of the experimental group using a 19-item questionnaire adapted from the 
 - [Final-year nursing students rated the Nik's story virtual simulation highly on usability, engagement, and impact on learning, and most would recommend its continued use](niks-story-high-usability-engagement-impact.md) — related
 - [Students trained with the virtual simulation platform report higher learning satisfaction than traditionally taught students](virtual-simulation-higher-learning-satisfaction.md) — related
 - [Students valued VSP convenience but rated realism and feedback value below human standardized patients](vsp-student-feedback-convenience-high-realism-low.md) — related
+- [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — possibly the same claim (merge candidate)

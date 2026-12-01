@@ -43,6 +43,7 @@ The authors recommend that method sections of research articles be written in fu
 - [Follow transparent, replicable meta-analysis practices tailored to PBL: multiple databases, gray literature, full heterogeneity reporting, funnel plots with Egger's test, and RVE for dependent outcomes](pbl-meta-analysis-best-practices.md)
 - [Improve SBE reporting detail and involve LMIC perspectives in developing future reporting standards](improve-sbe-reporting-lmic-inclusive-standards.md)
 - [Authors should provide clear, labeled details about their empirical work to support replication and meta-analysis](clear-labeled-reporting-for-replication.md)
+- [Report detailed intervention dosage, implementation, and student-identification information to enable stronger moderator analyses of Tier 2 interventions](report-dosage-implementation-detail-tier2-research.md)
 
 ## Examples
 -

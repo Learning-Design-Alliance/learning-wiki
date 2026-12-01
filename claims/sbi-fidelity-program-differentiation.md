@@ -58,3 +58,4 @@ Videotaped-lesson fidelity coding (7-item procedural measure, inter-rater reliab
 - [Teacher experience with SBI did not significantly affect fidelity of implementation, as both experienced and novice implementers achieved similar fidelity scores](sbi-teacher-experience-no-fidelity-effect.md) — related
 - [The same instructional practice can produce different student motivation outcomes depending on the instructor, underscoring fidelity to evidence-based methods](practice-fidelity-varies-motivation-outcomes.md) — related
 - [SBI students reliably outperformed controls on solving simple algebraic equations (find X)](sbi-find-x-equation-solving-g87.md) — related
+- [General education teachers can implement Tier 1 SRSD with fidelity, and teachers and students view it as socially valid](teacher-implemented-srsd-fidelity-social-validity.md) — related

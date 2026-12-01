@@ -41,6 +41,7 @@ The article recommends that for students who experience simulation training as s
 ## Related Strategies
 
 - [Schedule SBML sessions with ample, non-limiting practice time and offer additional sessions for learners who need them](schedule-sbml-sessions-ample-time-strategy.md)
+- [Consider the timing, duration and distribution over time ('dosage') of teacher training carefully, allowing practice opportunities before assessing teaching performance](dosage-timing-of-teacher-training.md)
 
 ## Examples
 -

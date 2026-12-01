@@ -58,3 +58,4 @@ Moderator analyses across the 71-effect-size data set found no statistically sig
 - [Skill acquisition in the experimental group did not differ significantly by sex, academic year, or university major](no-demographic-differences-skill-acquisition.md) — related
 - [No reliable evidence that the intervention effect differs by academic major](genai-cbl-subgroup-major.md) — a narrower finding that bears on this claim
 - [Several hypothesized moderators show no significant effects: gender, sample origin, ethnicity, publication status, measurement time, achievement indicator, specificity, domain, and domain matching](null-moderators-self-handicapping-correlation.md) — related
+- [MTP-S program effectiveness shows no significant moderation by teacher characteristics (age, education, gender, minority status) or classroom characteristics (size, grade level, composition)](mtp-s-no-teacher-classroom-moderation.md) — related

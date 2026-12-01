@@ -55,3 +55,4 @@ Random-effects meta-analysis of trials comparing virtual patients with tradition
 - [Blended teaching shows no significant difference in multiple-choice question scores compared to traditional teaching](blended-teaching-no-significant-difference-mcq-scores.md) — related
 - [Virtual simulations and mannequins or real persons show no significant difference in improving knowledge in medical and nursing education](vs-mannequin-rp-no-difference-knowledge.md) — related
 - [A meta-analysis found blended learning in the health professions seems more effective or at least as effective as traditional instruction for knowledge acquisition](blended-learning-meta-analysis-knowledge-acquisition.md) — related
+- [Prior studies found Web-based simulations at least as good as, if not better than, mannequin-based simulations for teaching nursing skills and knowledge](web-simulation-at-least-as-good-as-mannequin-review.md) — related

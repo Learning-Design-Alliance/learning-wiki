@@ -47,3 +47,4 @@ Thematic analysis of questionnaires and interviews with the experimental cohort,
 ## Related Claims
 - [Undergraduates using the PROMPTa ICT-based alternative assessment platform outperformed a traditionally assessed control group on writing post-test scores](prompta-raises-undergraduate-writing-posttest.md) — related
 - [Rubric-based scoring in the PROMPTa study showed strong intra-rater and moderate-to-strong inter-rater reliability](prompta-rater-reliability-estimates.md) — related
+- [Anonymous peer assessment via CRT reduces pupils' fear of disapproval when evaluating peers](crt-anonymity-reduces-fear-of-disapproval.md) — related

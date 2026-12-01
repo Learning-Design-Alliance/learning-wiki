@@ -50,3 +50,4 @@ RCT in Albuquerque Public Schools comparing 101 intervention with 97 control stu
 - [First Step to Success shows potentially positive effects on teacher-rated academic competence (SSRS Academic Competence, effect size 0.32)](first-step-success-positive-academic-competence.md) — related
 - [First Step to Success shows potentially positive effects on social outcomes (average improvement index +23)](first-step-success-positive-social-outcomes.md) — related
 - [First Step to Success has positive effects on external behavior for children at risk for emotional disturbance (average improvement index +28)](first-step-success-positive-external-behavior.md) — related
+- [The authors posit a potential relationship between social and emotional competence and academic success](sel-competence-academic-success-potential-relationship.md) — a broader claim this one bears on

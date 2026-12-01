@@ -52,3 +52,4 @@ Unannounced voluntary follow-up test taken by 106 of the 109 students eight days
 - [Most final-year medical students fail to retain minimum passing standards on multiple simulation-taught clinical skills 12–24 months after initial training](skills-decay-unannounced-retest-12-24-months.md) — a broader claim this one bears on
 - [Lung isolation insertion time increased from post-test to 2-month follow-up in one group with no comparison group](lung-isolation-insertion-time-decay-two-months.md) — related
 - [Concepts learned with the framework were retained after one week, with pass rates equal or better except a 4.2% drop on compilation](scratch-quantum-one-week-retention.md) — related
+- [Half of the attachment's diagnostic-accuracy effect disappears within 12 months, with accuracy dropping to 24%](diagnostic-gain-halved-after-twelve-months.md) — related

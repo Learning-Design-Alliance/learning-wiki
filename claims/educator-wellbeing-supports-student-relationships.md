@@ -62,3 +62,4 @@ The brief asserts, citing prior work (endnote 2), that educator wellbeing contri
 - [Artistic and social-emotional competencies are mutually reinforcing](artistic-sel-competencies-mutually-reinforcing.md) — related
 - [DLG participation is associated with increased self-esteem across primary, special, and adult education](dlg-increase-self-esteem.md) — related
 - [Conflictual teacher-student relationships are more strongly linked to teacher stress and burnout than relationship closeness](conflict-tsr-stronger-link-stress-burnout.md) — related
+- [Exposure to a social and emotional learning curriculum during the first semester at college may contribute to the development of social and emotional competence in students](sel-seminar-competence-growth-freshmen.md) — related

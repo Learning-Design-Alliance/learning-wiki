@@ -39,6 +39,7 @@ The study assessed OHNS clinical examination skills through five 10-minute OSCE 
 ## Related Strategies
 
 - [Comprehensive pre-exam SP and examiner training program with scripted cases, rubric walkthrough, video review, and simulated examinees](sp-examiner-pre-exam-training-program-strategy.md)
+- [Use standardized video-recorded performance assessment with dual independent scoring and third-instructor arbitration](dual-independent-video-recorded-performance-scoring.md)
 
 ## Examples
 -

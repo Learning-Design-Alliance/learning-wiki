@@ -55,3 +55,5 @@ Wilcoxon Signed Rank test on the experimental group's (n = 17) pre- and post-adm
 - [Content Acquisition Podcasts produced significantly higher posttest scores than textbook-based instruction for preservice teachers](caps-experiment-higher-posttest-preservice-teachers.md) — related
 - [Mobile podcast-based listening practice reduces EFL learners' listening anxiety more than desktop computer-based practice](mobile-podcasts-reduce-listening-anxiety.md) — related
 - [A substantial minority of students report podcasts are less engaging and reduce motivation to complete teaching](podcasts-less-engaging-than-lectures.md) — reports the opposite
+- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — related
+- [Saudi EFL students reported positive motivation toward podcast-based listening learning (overall M = 3.77)](podcast-motivation-positive-efl-students.md) — related

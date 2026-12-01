@@ -48,6 +48,7 @@ The authors recommend making Web-based interventions as easy as possible to star
 - [Provide frequent deadline reminders, easy instructor access, and technical support to ease undergraduate transition to hybrid/online learning](support-strategies-hybrid-online-transition.md)
 - [Motivate students and lower access barriers when integrating voluntary virtual patients into a course](motivate-students-voluntary-vp-integration.md)
 - [Cultivate curiosity and lower psychological barriers by opening each project with real-world motivation cases and simple accessible AI examples](curiosity-cases-and-simple-examples-lower-barriers.md)
+- [Personal guidance of course participants by email or MMS, including discussion of real practice cases with photographs](email-mms-personal-guidance-cme.md)
 
 ## Examples
 -

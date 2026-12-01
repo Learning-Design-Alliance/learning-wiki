@@ -48,3 +48,4 @@ McNemar's test on the 96-provider panel; the article reports the share knowing w
 ## Related Claims
 - [In one uncontrolled pre-post study, self-reported attitudes towards recommending PPIUD rose least for unmarried women and women with prior ectopic pregnancy, with attitudes towards women with prior ectopic pregnancy remaining below half at 24 months](provider-bias-unmarried-ectopic-ppiud-attitudes.md) — related
 - [Providers' self-rated views on the importance of protecting women from pregnancy during the first postpartum year did not change significantly from baseline to follow-up in one uncontrolled pre-post study](birth-spacing-importance-views-unchanged.md) — related
+- [Half of the attachment's diagnostic-accuracy effect disappears within 12 months, with accuracy dropping to 24%](diagnostic-gain-halved-after-twelve-months.md) — related

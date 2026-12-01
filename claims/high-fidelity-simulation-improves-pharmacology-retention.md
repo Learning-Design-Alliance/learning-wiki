@@ -55,3 +55,4 @@ Randomized controlled trial of 90 fifth-year Italian medical students (30 per gr
 - [Both high- and medium-fidelity simulation groups showed a significant pretest-to-posttest increase in theoretical knowledge about pressure injuries](simulation-pre-post-knowledge-gain-both-fidelity-groups.md) — related
 - [High-fidelity simulation improves skill acquisition and retention compared with traditional training methods](high-fidelity-sim-improves-skill-acquisition.md) — related
 - [HFS added to frontal lessons improves knowledge of ALS algorithms and of team working/early warning scores/communication, but not technical skills](hfs-improves-algorithms-and-teamwork-not-technical-skills.md) — related
+- [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, did not improve novice medical students' emergency care skills over an e-module alone](open-cases-no-skill-gain-novices-emergency-care.md) — related

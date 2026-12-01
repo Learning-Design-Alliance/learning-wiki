@@ -80,3 +80,4 @@ Same RCT comparison on high school completion: the treatment group showed higher
 - Longitudinal program evaluation strategies were described in only three studies — related
 - [PS-ASD participants acquired community-based competitive employment at far higher rates than high-school-services-as-usual controls (90.3% vs 5.9% at 3 months; 87.1% vs 11.1% at 12 months)](psasd-competitive-employment-rct.md) — related
 - [Control-group members were over six times more likely to make extensive use of public assistance (OR = .16 for treatment)](abecedarian-extensive-welfare-use-reduced.md) — related
+- [Educational outcomes (high school completion, special education, postsecondary attendance) descriptively favored the treatment group but differences were not statistically significant](educational-outcomes-favor-treatment-nonsignificant.md) — related

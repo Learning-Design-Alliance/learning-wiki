@@ -49,3 +49,4 @@ Subgroup analysis of final exam scores (Table V(a)) in algebra-based EBAE and LB
 - [EBAE instruction benefits students at all pretest performance levels, with higher gains in every pretest third](ebae-benefits-all-pretest-levels.md) — related
 - [The gender gap on FCI/CSEM conceptual surveys persisted in EBAE courses and was not reduced relative to LB courses](gender-gap-persists-ebae-physics.md) — related
 - [The FCI gender gap in algebra-based courses is more pronounced at higher ability levels based on pretest scores](fci-gender-gap-larger-high-ability.md) — related
+- [Female students benefited more from the communication course than male students, whose overall improvement was not significant](female-students-gain-more-communication-skills-than-male.md) — related

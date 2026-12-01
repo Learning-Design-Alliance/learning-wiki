@@ -51,3 +51,4 @@ Two-way ANCOVA interaction terms were non-significant across modules ("P > 0.05 
 - [Video-based materials produce longer total fixation duration and more visits than other modalities](video-materials-longer-fixation-more-visits.md) — related
 - [Subjective cognitive load is negatively correlated with achievement scores in nursing digital learning](negative-correlation-cognitive-load-achievement.md) — related
 - [Faster initial-pass studying rate predicted better retention, delayed retention, and transfer and lower cognitive load, but the effect was mostly due to modality](faster-studying-rate-predicts-outcomes-and-load.md) — related
+- [Prior knowledge does not moderate the effect of integrated presentation on knowledge application](prior-knowledge-no-moderation-integration.md) — related

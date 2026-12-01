@@ -71,3 +71,4 @@ Review synthesis of the four experimental engagement studies. Three (Yang & Chan
 - Blogging was perceived as useful for venting emotions and providing social support between peers in most studies — related
 - Experimental studies found no significant increase in students' knowledge from blogging in three separate studies — related
 - [Blog activities did not improve students’ interest in environmental problems](blog-activities-not-improve-environmental-interest.md) — related
+- [Iranian graduate students find blogging more motivating than pen-and-paper but not easier to use](blogging-motivating-not-easier.md) — related

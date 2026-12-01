@@ -56,3 +56,4 @@ A pre-test–post-test non-equivalent comparison-group quasi-experiment with 72 
 - [Asian students in a Confucian-heritage learning culture can adapt to cooperative learning within six weeks of instruction.](asian-students-adapt-cooperative-learning-six-weeks.md) — related
 - [Jigsaw cooperative learning produces more positive student attitudes toward learning than traditional lecture-based instruction in Vietnamese higher education.](jigsaw-learning-positive-attitudes-vietnamese-higher-ed.md) — related
 - [Jigsaw-plus-SRL instruction raises nursing students' learning cooperation and information literacy relative to lecture teaching](jigsaw-srl-raises-cooperation-information-literacy.md) — a narrower finding that bears on this claim
+- [Jigsaw cooperative learning produces higher post-test achievement than lecture-based teaching among Vietnamese university students](jigsaw-higher-achievement-vietnam-mae.md) — related

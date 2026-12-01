@@ -68,3 +68,4 @@ Sensitivity analyses covering complete-case analysis, excluding tablet costs, va
 - [KOKU improves lower-limb function, concerns about falling and health-related quality of life, but not mood, physical activity, fatigue or fall rate](koku-secondary-outcomes-mixed.md) — related
 - [Older adults rated the KOKU digital programme with excellent usability and high acceptability](koku-high-usability-acceptability.md) — related
 - [Qualitative findings: ease of use supports engagement and confidence, but challenge must be tailored to ability and content must be culturally relatable](koku-qualitative-acceptability-themes.md) — related
+- [Cost per QALY for universal FLNP was £34 913 over 5 years and £18 954 over 10 years, with cost-effectiveness probabilities below conventional thresholds](flnp-cost-per-qaly-uncertain-value.md) — related

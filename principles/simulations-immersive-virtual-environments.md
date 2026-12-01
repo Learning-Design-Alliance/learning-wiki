@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 578 claims (371 for, 182 mixed, 25 against) · 373 studies (167 causal, 81 review, 45 design, 39 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 64 of 373 report an effect size · 572 claims rest on one study
+> **Evidence** · 580 claims (372 for, 183 mixed, 25 against) · 375 studies (169 causal, 81 review, 45 design, 39 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 64 of 375 report an effect size · 574 claims rest on one study
 
 ## Conditional relationship
 
@@ -576,6 +576,8 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Repeated in situ simulations of COVID-19 ICU admission surfaced infection control workflow problems, with no additional changes needed after the eighth simulation](../claims/in-situ-simulation-iterative-deficit-detection-icu.md) [+W] — attached 2026-11-22 from Choi Gordon Y.S. et al. (2020), which proposed "Use in situ simulation in the real clinical workplace to evaluate and improve system performance before an anticipated high-risk event".
 - [Observed safety threats during simulated COVID-19 intubation clustered in six domains: PPE donning/doffing, intubation preparation, circuit setup, environmental protection, communication, and drug/equipment access](../claims/simulation-safety-threat-domains-covid-intubation.md) [+W] — attached 2026-11-22 from Choi Gordon Y.S. et al. (2020), which proposed "Use in situ simulation in the real clinical workplace to evaluate and improve system performance before an anticipated high-risk event".
 - [Third-year physics majors and their teachers gave largely positive survey feedback on the EJS U-tube simulation](../claims/ejs-u-tube-simulation-positive-survey-feedback.md) [+W] — attached 2026-11-23 from Fredy A. Orjuela et al. (2024), which proposed "Use interactive virtual-lab simulations as a supplement to physics laboratories when cost, facilities, or distance create practical barriers".
+- [UC performance scores showed no significant difference between the simulation posttest and clinical transfer test on real patients, measured within one group](../claims/uc-simulation-skills-transfer-to-real-patients.md) [~W] — attached 2026-12-01 from Todsen T et al. (2013), which proposed "Incorporate initial UC simulation training into all medical school curricula to reduce avoidable complications, but do not allow unsupervised performance afterward"; tests this page's relationship.
+- [Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores](../claims/web-simulation-outperforms-control-ancova.md) [+W] — attached 2026-12-01 from Liaw SY et al. (2015), which proposed "Use Web-based simulation as a scalable complement to mannequin-based simulation for training large groups of nurses".
 
 ## Objective and learner-valued goal
 

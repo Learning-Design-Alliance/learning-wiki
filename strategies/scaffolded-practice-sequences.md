@@ -84,6 +84,7 @@ Sequenced practice with fading outperforms both unsupported practice and practic
 - [Sequence novice educators' challenges in increasing complexity: individual patient education first, then group education, then individual counseling and follow-ups](graduated-complexity-educator-development-sequence.md)
 - [Sequence lightly scaffolded hints before heavily scaffolded hints so scaffolding fades](light-then-heavy-scaffolded-hints.md)
 - [Scaffold reflection prompts in assessment tasks early, then remove the scaffolding to promote autonomy](scaffold-reflection-prompts-assessment-tasks.md)
+- [Use worked cases, part task practice, hints and gradually increasing task complexity to prepare novices for open cases](scaffold-open-cases-worked-examples-hints.md)
 
 ## Examples
 - **[4C/ID](../patterns/4cid-four-component-instructional-design.md)** — organizes whole learning tasks into task classes of increasing complexity with systematically fading support; the canonical design model for scaffolded sequences.

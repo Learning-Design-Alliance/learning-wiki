@@ -55,3 +55,4 @@ Multilevel moderation analysis of the efficacy and replication studies using the
 - [Initial receptive vocabulary knowledge predicted response to universal Tier-1 vocabulary instruction for students receiving only classroom instruction](initial-vocabulary-predicts-tier1-response.md) — related
 - [Tier-2 intervention closed the target word learning gap between at-risk treatment students and not-at-risk reference students, but not the listening comprehension gap](tier2-closes-target-word-gap-not-comprehension-gap.md) — related
 - Students with underdeveloped initial vocabulary knowledge show greater response to the intervention — reports the opposite
+- [Extra services moderate the intervention effect on comprehension strategy use, with a negligible effect for children receiving fewer extra services](extra-services-moderate-comprehension-intervention-effect.md) — related

@@ -51,3 +51,4 @@ In the randomized experiment, the null contrast between implicit learners and ot
 - [High-explicitness rule-oriented instruction outperforms implicit instruction or no instruction](rule-oriented-explicit-outperforms-implicit.md) — reports the opposite
 - [Review synthesis: explicit teaching matters, but its advantage over other approaches varies by context and structure](explicit-instruction-context-dependent-synthesis.md) — related
 - [No differential effect of explicit instruction depending on the variable complexity](no-differential-explicit-instruction-effect-complexity.md) — related
+- [The hypothesis that combined explicit and implicit instruction (DCEF) would be most effective was not supported](dcef-combined-instruction-hypothesis-not-supported.md) — related

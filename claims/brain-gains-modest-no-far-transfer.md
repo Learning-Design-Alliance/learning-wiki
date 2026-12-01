@@ -67,3 +67,4 @@ The review's synthesis of brain-game studies, including Gates et al.'s review of
 - [Action-video-game training improves only the cognitive abilities targeted by the specific game played, supporting common-elements theory](video-game-training-domain-specific-gains.md) — related
 - [Transfer of trained skills historically failed, occurring only under specific conditions and seldom spontaneously](transfer-seldom-occurs-spontaneously.md) — a broader claim this one bears on
 - [Automatization is item-based: learning is specific to trained stimuli and transfers poorly to different stimuli](automatization-item-based-poor-transfer.md) — related
+- [Older learners transferred the learned free throw to a modified task condition, contradicting claims that acquisition and transfer processes age differently](older-adults-transfer-learned-motor-skill.md) — reports the opposite

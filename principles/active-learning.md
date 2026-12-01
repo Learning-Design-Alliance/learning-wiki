@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 106 claims (64 for, 38 mixed, 4 against) · 85 studies (44 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 17 of 85 report an effect size · 98 claims rest on one study
+> **Evidence** · 108 claims (66 for, 38 mixed, 4 against) · 86 studies (45 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 17 of 86 report an effect size · 100 claims rest on one study
 
 ## Conditional relationship
 
@@ -187,6 +187,8 @@ Claims read against the model on 2026-10-19 that do not change it. Each says why
 - [Participants on the AI-tutored problem-solving platform (Platform B) achieved raw learning gains 70.43% higher than participants on the traditional video-and-quiz platform (Platform A) in a 3-hour linear regression course](../claims/platform-b-higher-raw-learning-gains.md) [~W] — attached 2026-11-19 from Comparative Study of Learning Outcomes for Online Learning Platforms, which proposed "Design online courses so that the majority of study time is spent on active problem-solving rather than passive video watching and reading".
 - [Students in a lecture-free IPP/PBL quantum mechanics course averaged 34.2% on the QMS, above a traditional lecture-based section's 24.3%](../claims/pbl-quantum-mechanics-qms-scores.md) [+W] — attached 2026-11-21 from Gintaras Dūda (2025), which proposed "A repertoire of active-engagement pedagogies for IPP-based STEM instruction"; tests this page's relationship.
 - [Both interactive post-lecture conditions outperformed lecture-only instruction on adjusted post-test scores, while MR and ET did not differ significantly](../claims/interactive-conditions-outperform-lecture-only.md) [+W] — attached 2026-11-21 from Sharmin Akter et al. (2026), which proposed "Design post-lecture interactive supports as targeted conceptual extensions to lecture, not replacements or general engagement tools"; tests this page's relationship.
+- [Interactive engagement students achieved higher mean quantum physics scores than traditional-lecture students among senior secondary students](../claims/interactive-engagement-higher-quantum-achievement.md) [+W] — attached 2026-12-01 from Benson Adesina Adegoke (2012), which proposed "Physics teachers should adopt an interactive engagement approach in physics classes"; tests this page's relationship.
+- [Interactive engagement narrowed the gender gap in quantum physics learning outcomes among senior secondary students](../claims/interactive-engagement-narrows-gender-gap.md) [+W] — attached 2026-12-01 from Benson Adesina Adegoke (2012), which proposed "Physics teachers should adopt an interactive engagement approach in physics classes".
 
 ## Objective and learner-valued goal
 

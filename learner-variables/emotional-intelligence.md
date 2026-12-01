@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 135 claims (95 show a difference, 23 mixed, 17 no difference) · 82 studies (29 associational, 23 causal, 16 review, 10 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 23 of 82 report an effect size · 134 claims rest on one study
+> **Evidence** · 142 claims (99 show a difference, 26 mixed, 17 no difference) · 85 studies (29 associational, 26 causal, 16 review, 10 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 25 of 85 report an effect size · 141 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -179,6 +179,13 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](../claims/paths-primary-effect-teacher-rated-secchi.md) [+M] — measured as an outcome of the instruction studied
 - [AAM-TSA improves recognition across all eight emotion categories, including teacher-specific emotions, over the strongest baseline](../claims/aam-tsa-fine-grained-eight-emotion-gains.md) [+M] — measured as an outcome of the instruction studied
 - [The prekindergarten program produced small impacts on children's executive functioning and a measure of emotion recognition](../claims/prek-small-impacts-executive-function-emotion-recognition.md) [+M] — measured as an outcome of the instruction studied
+- [Exposure to a social and emotional learning curriculum during the first semester at college may contribute to the development of social and emotional competence in students](../claims/sel-seminar-competence-growth-freshmen.md) [~M] — measured as an outcome of the instruction studied
+- [Gains in teachers' social-emotional intelligence from training were maintained at follow-up](../claims/sel-training-gains-maintained-follow-up.md) [+M] — measured as an outcome of the instruction studied
+- [Kindness Curriculum children earned higher end-of-year grades in Approaches to Learning, Health and Physical Development, and Social and Emotional Development, but not in Cognition or Language](../claims/kc-higher-grades-three-domains.md) [+M] — measured as an outcome of the instruction studied
+- [Social-emotional intelligence predicts only part of effective teaching, with the interpersonal component the sole stepwise predictor](../claims/ei-predicts-effective-teaching-partially.md) [~M] — learners who differ on it differ in outcomes
+- [Teachers' social-emotional intelligence correlates significantly with effective teaching, most strongly with the interpersonal component](../claims/teacher-ei-correlates-effective-teaching.md) [+M] — learners who differ on it differ in outcomes
+- [Ten-session social-emotional skills training significantly increased elementary teachers' total social-emotional intelligence and its components compared to control](../claims/sel-training-increases-teacher-social-emotional-intelligence.md) [+M] — measured as an outcome of the instruction studied
+- [The authors posit a potential relationship between social and emotional competence and academic success](../claims/sel-competence-academic-success-potential-relationship.md) [~W] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

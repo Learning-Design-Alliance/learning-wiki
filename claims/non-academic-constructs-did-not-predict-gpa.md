@@ -54,3 +54,4 @@ Null result from the stepwise linear regression in the prospective cohort study 
 - [The final regression model predicting exam points included non-biology GPA, ethnicity/nationality, and treatment, explaining roughly 44% of adjusted variance](regression-model-exam-points-gpa-ethnicity-treatment.md) — related
 - [Perceived deepening of knowledge and confidence in answers did not significantly predict exam scores](participation-perceptions-not-predicting-exam-scores.md) — related
 - [Prior academic achievement correlates with exam performance and with attitudes toward learning, but not with self-efficacy or perceived difficulty](gpa-correlates-with-exam-and-attitudes-not-efficacy.md) — related
+- [Social-emotional intelligence predicts only part of effective teaching, with the interpersonal component the sole stepwise predictor](ei-predicts-effective-teaching-partially.md) — related

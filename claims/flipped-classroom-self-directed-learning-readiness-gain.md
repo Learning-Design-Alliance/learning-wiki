@@ -51,3 +51,4 @@ GEE analysis of SDLRS pre/post scores in the same 485-student quasi-experiment; 
 - [Prior to the intervention, nursing undergraduates possessed fairly high overall self-directed learning readiness, with self-management the lowest-rated subscale in the FCM group](pretest-sdlr-fairly-high-self-management-low.md) — related
 - [A flipped classroom approach produces greater improvement than traditional teaching in the self-modification metacognition subscale of nursing students](flipped-classroom-self-modification-metacognition-gain.md) — related
 - [The self-awareness metacognition subscale improved more in the traditionally taught control group than in the flipped classroom group](self-awareness-gain-greater-in-control-group.md) — related
+- [Students found the flipped classroom approach more motivating because it allowed greater differentiation of instruction](flipped-classroom-motivating-differentiation.md) — related

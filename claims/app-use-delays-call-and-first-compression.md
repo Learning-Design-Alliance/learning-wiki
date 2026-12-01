@@ -72,3 +72,4 @@ Same controlled simulation trial, regression-adjusted primary outcome. Total han
 - [Simulation-trained students activated emergency medical services faster than standard-trained students in a simulated cardiac arrest](sim-training-faster-ems-activation.md) — related
 - [Intervention teams initiated cardiac compressions 41 seconds faster than Control teams at the end of the first simulation week](cleims-resuscitation-compressions-year3.md) — related
 - [Never requesting the driver's help is associated with a significantly increased hands-off ratio during simulated resuscitation](not-requesting-help-increases-hands-off-ratio.md) — related
+- [Medical students with access to an online computer-based ACLS simulator defibrillated ventricular fibrillation significantly faster in a Mega Code assessment than students without access](online-acls-simulator-faster-defibrillation.md) — related

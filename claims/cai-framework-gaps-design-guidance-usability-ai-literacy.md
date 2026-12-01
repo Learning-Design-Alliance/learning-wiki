@@ -51,3 +51,4 @@ The review's synthesis of future-direction needs across the 34 included reviews 
 - [Rigorous investigation of GenAI's actual educational and cognitive effects remains limited despite increasing integration into learning environments](genai-pedagogical-effects-investigation-limited.md) — related
 - [The review identifies gaps in existing evaluative approaches for physical learning environments](gaps-in-learning-environment-evaluation-approaches.md) — related
 - [CAI utilization in education is concentrated in pedagogical applications, with administrative, research, and healthcare-education applications least represented](cai-utilization-concentrated-pedagogical-applications.md) — related
+- [CAI is a promising intervention for young inattentive students with several inherent advantages, but implementation challenges may limit classroom use](cai-promising-for-young-inattentive-students.md) — related

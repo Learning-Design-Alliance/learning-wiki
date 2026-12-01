@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 77 claims (50 for, 22 mixed, 5 against) · 77 studies (32 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 25 of 77 report an effect size · 63 claims rest on one study
+> **Evidence** · 78 claims (51 for, 22 mixed, 5 against) · 78 studies (33 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 25 of 78 report an effect size · 64 claims rest on one study
 
 ## Description and scope
 
@@ -145,6 +145,7 @@ Claims this page cited before the 2026-10-05 rewrite, or that bear on it, which 
 - [Social Awareness, Relationship Skills and Responsible Decision-Making show no practically meaningful association with Year 7 reading or numeracy](../claims/interpersonal-sel-competencies-no-meaningful-association.md) [~W] — attached 2026-11-06 from Carpendale et al. (2025), which proposed "Universally teach Self-Awareness and Self-Management during primary school to safeguard academic achievement across the transition to secondary school".
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](../claims/paths-primary-effect-teacher-rated-secchi.md) [+M] — attached 2026-11-09 from Humphrey et al. (2016), which proposed "Universal SEL interventions should form part of a tiered prevention approach rather than stand alone"; tests this page's relationship.
 - [Usual school provision outperformed PATHS on the primary outcomes of teacher-rated peer problems and emotional symptoms](../claims/paths-primary-effects-favoring-usual-provision.md) [-M] — attached 2026-11-09 from Humphrey et al. (2016), which proposed "Universal SEL interventions should form part of a tiered prevention approach rather than stand alone"; tests this page's relationship.
+- [Students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar](../claims/sel-seminar-higher-gpa-four-semesters.md) [+M] — attached 2026-12-01 from Ning Wang et al. (2012), which proposed "Embed social and emotional learning content in first-semester freshman seminars".
 
 ## Illustrative design instance and observation record
 

@@ -70,3 +70,4 @@ Majors/nonmajors comparison within the pooled EDAT data (Table 6 footnote). The 
 - [A majority of community college students in first-time CREATE courses preferred CREATE to other teaching methods they had experienced](cc-create-student-preference-over-lecture.md) — related
 - [Workshop-trained community college faculty taught effectively with CREATE in their first attempt, per outside-evaluator observations](cc-faculty-teach-effectively-create-first-attempt.md) — related
 - [Students majoring in a course's field outperform nonmajors (β 0.027–0.114; 0.088–0.397 grade points higher)](major-status-boost-life-science-grades.md) — related
+- [Freshmen in the CREATE Cornerstone course had significantly higher experimental design ability scores on the EDAT post-test than pre-test in one uncontrolled pre-post study, with a large reported effect size (0.91)](create-cornerstone-edat-gains.md) — related

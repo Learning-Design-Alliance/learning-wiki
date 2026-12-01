@@ -49,3 +49,4 @@ Analysis of class-average normalized gain (average actual gain over maximum poss
 - [Knowledge gains from the workshop were largest in sampling and critical care domains for both professional groups](bronchoscopy-workshop-domain-specific-gains.md) — related
 - [A one-day physical activity prescription workshop significantly improves physicians' test scores from 67% to 82%](one-day-pa-workshop-improves-md-knowledge-scores.md) — a narrower finding that bears on this claim
 - [Playing GEA significantly improved food-education knowledge in individuals with NDD, with an average post-questionnaire improvement of 46%](gea-46-percent-food-education-gain-ndd.md) — related
+- [An interactive E-learning module in pharmacology significantly improved post-test scores, with a cumulative class-average normalized gain of 0.4542 among the 16 students who completed all three units](elearning-module-pharmacology-cognitive-gain.md) — related

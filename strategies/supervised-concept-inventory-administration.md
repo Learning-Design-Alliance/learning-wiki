@@ -41,7 +41,8 @@ Because chatbots achieve near-perfect scores on most CRCI items, the authors rec
 - [Frontier LLMs outperform the student average on most CRCI items, with mean accuracies of 97.0% (Gemini 3 Flash), 88.6% (Gemini 3 Pro) and 73.3% (GPT-5.2) versus 61.5% for students](../claims/llms-outperform-students-on-crcl.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use a validated concept inventory to diagnose non-expert-like thinking and evaluate targeted teaching strategies](concept-inventory-diagnose-and-evaluate-strategy.md)
 
 ## Examples
 -

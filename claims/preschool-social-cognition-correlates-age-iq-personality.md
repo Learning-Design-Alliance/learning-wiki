@@ -71,3 +71,5 @@ Pre-test intercorrelations (Table 2) show EB negatively related to four personal
 - [Group condition predicts post-test SIP after controlling for pre-test, but not post-test ToM](group-condition-predicts-post-test-sip.md) — related
 - [Latent musicality correlates moderately with speech-related communication (r = 0.50) and modestly with cognition (r = 0.33), but not with pragmatic or social-communication factors](latent-musicality-correlates-speech-not-pragmatic.md) — reports the opposite
 - [Trained preschoolers were perceived as improving on the EASE non-ToM social adjustment scale](training-improves-ease-non-tom-social-adjustment.md) — related
+- [At pretest, social adjustment correlated negatively with externalizing behavior and with emotional reactivity in pre-schoolers](pretest-negative-correlations-adjustment-externalizing.md) — related
+- [At pretest, social cognition measures correlated positively with individual characteristics and with social adjustment in pre-schoolers](pretest-positive-correlations-social-cognition-adjustment.md) — related

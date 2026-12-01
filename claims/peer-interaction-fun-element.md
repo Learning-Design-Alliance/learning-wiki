@@ -70,3 +70,4 @@ Focus group thematic analysis (N = 12 students): a shy student described friends
 - [Proactive coping moderates (buffers) the negative relationship between perceived stress and psychological well-being](proactive-coping-buffers-stress-wellbeing.md) — related
 - [Students expressed positive anonymous opinions about the tournament as a less stressful, cooperative form of assessment](students-positive-opinions-tournament-assessment.md) — a narrower finding that bears on this claim
 - [High-GPA elementary students cooperate more strategically, sending more cooperation to friends than low-GPA students](high-gpa-strategic-cooperation.md) — related
+- [Qualitative interview data support the quantitative findings, with peer-relationship proactivity graded by attendance regularity](football-united-qualitative-peer-gradient.md) — related

@@ -77,3 +77,5 @@ Between-group ANOVA comparison at baseline and immediately after training found 
 - [Facilitators observed improved communication, teamwork, role delegation, and defibrillator use among residents after RCDP-based ACLS simulation](rcdp-acls-facilitator-observations.md) — related
 - [SBMT is the preferred method for teaching several emergency technical skills, including chest compressions and cardioversion/defibrillation](sbmt-preferred-method-emergency-technical-skills.md) — related
 - [No significant difference between mannequin and computer training groups at the training assessment immediately after simulation](no-group-difference-training-assessment-mv.md) — related
+- [Access to the online ACLS simulator did not significantly reduce time to initiate chest compressions in the Mega Code](online-acls-simulator-no-compression-time-effect.md) — related
+- [Simulator access produced no difference in students' self-assessed ACLS knowledge after the Mega Code](simulator-access-no-knowledge-self-assessment-difference.md) — related

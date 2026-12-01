@@ -52,3 +52,4 @@ Direct-observation fidelity-of-core-components coding (partial interval, minimum
 - [FSIQ significantly moderated SCI-A response only on communication, where lower-FSIQ students did better in SCI-A than in BAU and higher-FSIQ students did worse](fsiq-moderates-sci-a-response.md) — related
 - [VIQ moderated SCI-A response: lower-VIQ students benefited on communication, while higher-VIQ students showed worse outcomes on social cognition, communication, and motivation](viq-moderates-sci-a-response.md) — related
 - [Typical early childhood providers implemented PTR-YC with very high fidelity, while BAU classrooms completed almost none of the process steps](ptr-yc-high-fidelity-by-typical-providers.md) — related
+- [General education teachers can implement Tier 1 SRSD with fidelity, and teachers and students view it as socially valid](teacher-implemented-srsd-fidelity-social-validity.md) — related

@@ -52,3 +52,4 @@ The editorial reports, citing the collection's randomized controlled trial by Le
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
 - [Personalized video feedback does not produce a significant difference in BCLS knowledge scores compared with in-person feedback alone](pvf-no-significant-bcls-knowledge-difference.md) — related
 - [No significant difference in BCLS skills scores exists between groups immediately after training, before personalized video feedback is provided](no-immediate-skills-difference-before-pvf.md) — related
+- [Knowledge retention after virtual versus traditional learning remained similar between the immediate and two-month post-tests](virtual-learning-knowledge-retention-two-months.md) — related

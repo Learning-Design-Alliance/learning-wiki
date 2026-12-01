@@ -53,3 +53,4 @@ Randomized control field trial with 16 ABE programs randomly assigned at the pro
 - Decoding (Word Attack) showed the strongest gain of the targeted skills, with a moderate effect size of d = .46 overall — related
 - Only one between-group difference emerged: the Control/Comparison, Decoding and Fluency, and DCEF groups showed stronger word attack outcomes than the Extensive Reading group — related
 - [A higher percentage of intervention children moved from below the sample mean at pretest to above it at posttest, with a median group difference of 54.7%](individual-responsiveness-favors-intervention-group.md) — related
+- [Struggling adult readers make significant reading gains across all instructional groups, but with small effect sizes](adult-literacy-significant-gains-small-effect-sizes.md) — related

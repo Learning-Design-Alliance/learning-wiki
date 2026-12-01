@@ -51,3 +51,4 @@ Implementation in the 2019 Autumn term: all 247 students participated in one of 
 - [A blended learning course combining H5P online modules with face-to-face standardized patient training was feasible and acceptable for medical students](blended-learning-communication-course-feasibility-pilot.md) — related
 - [A six-week SRL video annotation intervention was followed by a statistically significant increase in high school students' ITS-AR monologue scores](srl-video-annotation-improved-acting-rubric-scores.md) — related
 - [Video-based peer feedback and expert coaching were valued features of the digital training prototypes, with privacy safeguards and expert involvement recommended](video-peer-feedback-and-expert-coaching-valued.md) — related
+- [The near-peer teaching course was feasible in a resource-constrained setting without disturbing ward routine, and was well accepted by students, tutors and clinicians](near-peer-course-feasible-accepted.md) — related

@@ -47,3 +47,4 @@ Row for the CAP study in Table 4 of the review: a 4-arm cluster RCT with 1712 pa
 ## Related Claims
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related
+- [The language intervention group did not differ from controls on any math-related measures, indicating small-group instruction alone did not drive gains](language-intervention-no-math-gains.md) — related

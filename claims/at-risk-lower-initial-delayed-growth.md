@@ -53,3 +53,4 @@ Multigroup LGCM comparison of at-risk (n = 120) and typically developing (n = 29
 - [Numerical relational and counting skills both develop nonlinearly between mid-Kindergarten year 1 and the end of Grade 1, with NRS decelerating and CS accelerating](nrs-cs-nonlinear-growth-trajectories.md) — related
 - [Initial levels and growth in numerical relational skills contribute to counting skill development, suggesting NRS may precede CS](nrs-contributes-to-cs-development.md) — related
 - [The interdependence between numerical relational and counting skills is weaker in at-risk learners](weaker-nrs-cs-interdependence-at-risk.md) — related
+- [A targeted small-group number sense intervention improved number competencies and general math achievement in high-risk kindergartners relative to controls, with effects sustained at delayed post test](number-sense-intervention-improves-kindergarten-math.md) — related

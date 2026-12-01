@@ -54,3 +54,4 @@ GEE analysis of the same two-group RCT (n = 108) measuring confidence with a sin
 - [Speechreading training produces short-term vocabulary gains at immediate post-test that are not sustained at later follow-ups](speechreading-training-short-term-vocabulary-gains.md) — a narrower finding that bears on this claim
 - [E-learning produced a small immediate effect on situation-monitoring attitudes that was not sustained at one-year follow-up](elpas-situation-monitoring-effect-not-sustained.md) — related
 - [Interactive video control improves learning outcomes and satisfaction compared with noninteractive video](interactive-video-control-improves-learning.md) — related
+- [Video-based feedback of oral presentations produces a significantly greater reduction in state anxiety than usual practice without formal feedback in 4th-year medical students during a 3-month ICU/ED internship](vbf-greater-stai-reduction-than-usual-practice.md) — related

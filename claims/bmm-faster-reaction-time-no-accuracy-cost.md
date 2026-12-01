@@ -72,3 +72,4 @@ Null ANT accuracy result from the same ANCOVA models; the printed effect size is
 - [Acute moderate aerobic exercise speeds children's reaction times without improving accuracy, with greater speed gains on choice than simple reaction time tasks](acute-exercise-speeds-reaction-time-not-accuracy.md) — related
 - [BMM reduces stimulus-evoked response magnitude, with posterior-channel amplitude effects at P4 and Oz](bmm-reduces-p3n1-amplitude-posterior.md) — related
 - [BMM expands the P3N1 latency interval, with frontal-channel group effects at F3, Fp2, and Fz](bmm-expands-p3n1-latency-frontal.md) — related
+- [Tools of the Mind speeds children's reaction time on an executive function interference composite, with no overall accuracy effect but larger reaction-time and accuracy effects in high-poverty schools](tools-mind-faster-ef-reaction-time.md) — related

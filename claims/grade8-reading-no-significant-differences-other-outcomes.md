@@ -54,3 +54,5 @@ ANCOVA results in the randomized Year 3 trial across five additional standardize
 - [The sight word fluency advantage is maintained 4 months after intervention ends, per latent variable growth modeling](sight-word-advantage-maintained-followup.md) — related
 - [The intervention yields only a small, non-significant effect on phonemic decoding fluency](small-nonsignificant-phonemic-decoding-fluency-effect.md) — a narrower finding that bears on this claim
 - [A year-long supplemental reading intervention produces a statistically significant, moderate advantage in sight word reading fluency for middle school students with LD](supplemental-reading-intervention-sight-word-fluency-gain.md) — reports the opposite
+- [A decade after remediation, differences on other reading and spelling measures did not reach statistical significance, with small to negligible effect sizes](nonsignificant-long-term-reading-spelling-measures.md) — related
+- [The intervention produced no significant effects on word reading, fluency, or broader reading comprehension measures](tier2-intervention-no-effects-word-reading-fluency-comprehension.md) — possibly the same claim (merge candidate)

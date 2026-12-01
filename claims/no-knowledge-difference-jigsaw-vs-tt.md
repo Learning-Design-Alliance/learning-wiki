@@ -50,3 +50,5 @@ In the randomised controlled trial (n = 47), the longitudinal regression model a
 - [Knowledge gains from both Jigsaw and traditional teaching persist to three months, with a small decline from post-intervention](knowledge-retention-three-months-both-methods.md) — related
 - [Individual-level knowledge change follows a consistent pattern across students in both groups: large gain then smaller decline](individual-level-change-consistent-across-students.md) — related
 - [Both flipped learning and traditional teaching significantly improved facial nerve anatomy knowledge within groups, with no statistically significant difference between the groups](flipped-learning-facial-nerve-no-between-group-difference.md) — related
+- [Anatomy and Physiology question scores changed significantly over the research period, but no group-by-point-of-assessment interaction favored either method](anatomy-physiology-scores-no-method-interaction.md) — related
+- [Computer game-based learning is comparable to traditional learning for short-term knowledge gains in head and neck Anatomy and Physiology](cgblm-comparable-short-term-gains-anatomy-physiology.md) — related

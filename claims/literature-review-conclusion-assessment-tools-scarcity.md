@@ -51,3 +51,4 @@ Literature review of published POS assessment tools (years 1990–2025), startin
 - [The CAR differentiated conclusion-making performance between first-semester and third-semester biology students](car-differentiates-learner-performance-by-experience.md)
 - [Expert reviewers agreed the CAR's five key components sufficiently describe an excellent scientific conclusion](car-expert-content-validity-review.md)
 - [The CAR showed moderate inter-rater reliability (ICC = 0.692 for total score)](car-moderate-interrater-reliability.md)
+- [Coding of undergraduate biology responses to three published assessments plus the literature review yielded a rubric with five major categories of experimental design difficulty](red-five-difficulty-categories.md) — related

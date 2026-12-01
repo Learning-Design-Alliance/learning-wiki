@@ -67,3 +67,4 @@ Descriptive comparison of pre-test to retention-test mean gain scores in the qua
 - [Both Jigsaw II and ICI groups improved from pre-test to post-test, indicating both benefited from computer-assisted instruction.](both-groups-improved-cai.md) — related
 - [Computer-assisted Jigsaw II cooperative learning produced significantly higher physics post-test achievement than individualized computer instruction.](caj2-achievement-gains-over-ici.md) — related
 - Retention of physics content: the Results section reports a significant STAD-versus-ICI difference at p = 0.053, while the Discussion reports no significant difference in retention — related
+- [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — related

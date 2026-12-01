@@ -52,3 +52,5 @@ Authors' interpretation (type e) of the non-significant interaction and the Tabl
 - [No significant gender difference in performance among undergraduates taught with blended learning](no-gender-difference-blended-learning-performance.md) — possibly the same claim (merge candidate)
 - No significant gender difference in performance among undergraduates exposed to e-learning — related
 - [High school Algebra I students using InkSurvey with regular feedback gained more on standards-based assessments than non-exposed peers, with female students showing much greater gains](inksurvey-algebra-i-gains-females.md) — related
+- [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — a narrower finding that bears on this claim
+- [Interactive engagement narrowed the gender gap in quantum physics learning outcomes among senior secondary students](interactive-engagement-narrows-gender-gap.md) — related

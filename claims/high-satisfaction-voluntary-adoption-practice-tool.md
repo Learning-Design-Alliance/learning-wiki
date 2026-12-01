@@ -58,3 +58,4 @@ when the tool became optional for midterm 2."
 - [Students reported transferring confidence-rating and explanation strategies from the practice tool to actual midterms and future courses](metacognitive-strategies-transferred-to-real-exams.md) — related
 - [Students reported strongly positive perceptions of the supplemental materials: over 88% reported positive exam impact and about 98% would recommend them](student-survey-positive-perceptions-supplemental.md) — related
 - [A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms](majority-willing-reuse-game-future-classrooms.md) — related
+- [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related

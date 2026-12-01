@@ -157,3 +157,5 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [International TPSR-based interventions have shown promising improvements in social outcomes](tpsr-international-positive-findings.md) — a narrower finding that bears on this claim
 - [The after-school program produced no differences on conduct problems, academic performance, school attendance, or targeted intermediate behaviors and attitudes](asp-no-effects-conduct-academic-attendance.md) — related
 - [A prior intervention (Healthy Start Program) was associated with increased educator confidence, skills and knowledge at six months, but gains were not retained at 12 months.](healthy-start-gains-not-retained-12-months.md) — related
+- [No instructional-group differences persisted at six-month follow-up, and HLM found no significant Level-3 predictors](no-followup-group-differences-hlm-null.md) — related
+- [Social-emotional skills training significantly improved teachers' effective teaching compared to control, with gains maintained at follow-up](sel-training-improves-effective-teaching.md) — a narrower finding that bears on this claim

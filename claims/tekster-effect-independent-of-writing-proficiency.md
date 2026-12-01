@@ -55,3 +55,4 @@ Aptitude–treatment interaction analysis regressing posttest on pretest scores 
 - [Writing quality gains from Tekster are maintained eight weeks after the intervention ends](tekster-writing-gains-maintained-8-weeks.md) — related
 - [Writing quality improvement varied with initial proficiency (r = -0.42)](improvement-varies-with-initial-proficiency.md) — reports the opposite
 - [No aptitude-treatment interaction: prior proficiency did not interact with hint type](no-ati-hint-type-proficiency.md) — related
+- [Prior knowledge does not moderate the effect of integrated presentation on knowledge application](prior-knowledge-no-moderation-integration.md) — related

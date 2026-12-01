@@ -13,7 +13,7 @@ generated:
 # Morphological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 21 claims (13 show a difference, 5 mixed, 3 no difference) · 13 studies (7 causal, 4 quant-synthesis, 1 associational, 1 qualitative), `q2`–`q4` · 6 of 13 report an effect size · 20 claims rest on one study
+> **Evidence** · 24 claims (16 show a difference, 5 mixed, 3 no difference) · 14 studies (8 causal, 4 quant-synthesis, 1 associational, 1 qualitative), `q2`–`q4` · 6 of 14 report an effect size · 23 claims rest on one study
 
 ## Description
 Morphological awareness is recognising and using morphemes, the smallest meaningful parts of words, such as the root and prefix in *replay*. This page also covers morphological knowledge, the LVN's name for the same capacity in older children. Learners who understand morphemes can treat them as building blocks, recognising, understanding and producing longer, more complex words when reading and writing. It also includes knowing how stress and pronunciation change between related words (*sign* and *signature*) and how some morphemes carry grammatical meaning (adding *-ed* for the past tense). It is measured with tasks in which learners choose or complete the right word form, such as picking the suffix that fits a sentence.
@@ -70,6 +70,9 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Instructional approach significantly affects morphological achievement, with MSIA achieving the highest mean score](../claims/msia-highest-morphological-achievement.md) [+W] — instruction changes it
 - [Academic vocabulary instruction improves morphological awareness skills](../claims/alias-academic-vocabulary-improves-morphological-awareness.md) [+M] — instruction changes it
 - [Experiment 1 shows morphological study conditions raise recombined errors, indicating participants used morphology to generate responses](../claims/recombined-errors-higher-morphological-conditions-exp1.md) [+M] — measured as an outcome of the instruction studied
+- [Intervention students used more correctly spelled forms of instructed words in extended writing, with no difference in general vocabulary or writing fluency](../claims/morphological-instruction-extended-writing-transfer-limited.md) [+W] — measured as an outcome of the instruction studied
+- [Morphological instruction increased 5th graders' generation of morphologically complex words in a sentence-combining task with misspellings allowed](../claims/morphological-instruction-sentence-combining-gains.md) [+W] — measured as an outcome of the instruction studied
+- [Morphological instruction increased correctly spelled morphologically complex words in sentence combining](../claims/morphological-instruction-correct-spelling-gains.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Suffix Choice Test** (Nagy et al., 2003): recognising, understanding and using morphemes by choosing the right suffixed form.

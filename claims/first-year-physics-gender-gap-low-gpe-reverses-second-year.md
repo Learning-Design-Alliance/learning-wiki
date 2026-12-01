@@ -59,3 +59,4 @@ Linear models visualized in Figure 4 predicting course grade from GPE as a funct
 - [Female students outperformed males at Activity 1 but underperformed in semester 2 activities](gender-grade-pattern-flips-across-semesters.md) — related
 - [Female students achieved slightly but not significantly higher average grades than male students in all three physics courses](female-students-slightly-higher-physics-grades.md) — related
 - [Male participants scored significantly higher than female participants in Mathematics and Physics grades in the QPic cohort](gender-grade-gap-math-physics-qpic-cohort.md) — related
+- [Within the interactive engagement group, female students scored slightly higher than male students in quantum physics](interactive-engagement-females-slightly-higher.md) — related

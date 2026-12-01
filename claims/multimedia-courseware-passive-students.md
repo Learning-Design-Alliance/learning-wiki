@@ -50,3 +50,4 @@ Author's qualitative reflection on disadvantages of the multimedia approach; it 
 - [Multimedia-assisted teaching produces no statistically significant difference in college English test scores compared with traditional classroom teaching](multimedia-no-score-advantage-college-english.md) — related
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](guided-note-taking-supported-remote-engagement.md) — related
 - [Students reported that well-organized pre-lecture notes improved course clarity, though some students used them to be more passive in class](pre-lecture-notes-organization-clarity.md) — related
+- [As socio-scientific issues were integrated, students' classroom interactions shifted from passivity to active communication with the teacher](ssi-classroom-interaction-activation.md) — reports the opposite

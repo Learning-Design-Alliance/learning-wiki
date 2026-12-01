@@ -51,3 +51,4 @@ A pre-test/post-test experiment with 40 intermediate learners randomly divided i
 - [Timed reading activity does not significantly improve the reading comprehension of intermediate EFL learners](timed-reading-not-effective-comprehension.md) — related
 - [Timed reading initially raises learner anxiety, which fades with familiarity, and learners judge fast reading unhelpful for comprehension of difficult passages](timed-reading-anxiety-and-comprehension-perceptions.md) — related
 - [Design studies found that timing adults' oral reading led them to sacrifice accuracy for speed, motivating untimed repeated reading practice in the curriculum](timed-reading-adults-sacrifice-accuracy.md) — related
+- [12-point text is read faster than 10-point text among Iranian intermediate EFL learners](12pt-read-faster-than-10pt-efl.md) — related

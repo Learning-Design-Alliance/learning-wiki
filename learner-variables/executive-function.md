@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 180 claims (108 show a difference, 34 mixed, 38 no difference) · 112 studies (44 associational, 33 causal, 17 review, 12 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 28 of 112 report an effect size · 178 claims rest on one study
+> **Evidence** · 183 claims (109 show a difference, 35 mixed, 39 no difference) · 114 studies (44 associational, 35 causal, 17 review, 12 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 30 of 114 report an effect size · 181 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -218,6 +218,9 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [The prekindergarten program produced small impacts on children's executive functioning and a measure of emotion recognition](../claims/prek-small-impacts-executive-function-emotion-recognition.md) [+M] — measured as an outcome of the instruction studied
 - [Gains in attention/impulse control and executive function partially mediated the CSRP's effects on preacademic skills; effortful control did not mediate any outcome](../claims/self-regulation-partially-mediate-csrp-preacademic-gains.md) [+M] — measured as an outcome of the instruction studied
 - [The CSRP intervention improved low-income preschoolers' attention/impulse control and executive function from fall to spring of the Head Start year, but not effortful control](../claims/csrp-improved-attention-impulse-control-and-ef-not-ec.md) [+M] — measured as an outcome of the instruction studied
+- [Effect sizes favored the Kindness Curriculum group on delay of gratification and post-switch cognitive flexibility despite non-significant omnibus tests](../claims/kc-effect-sizes-delay-gratification-cognitive-flexibility.md) [~M] — measured as an outcome of the instruction studied
+- [In the internally trained group, errors were higher in the second-run external-focus condition than in the first-run internal-focus condition in a single-group pre-post comparison](../claims/internal-group-more-errors-after-switch.md) [+M] — measured as an outcome of the instruction studied
+- [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](../claims/kc-no-selective-inhibitory-control-improvement.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

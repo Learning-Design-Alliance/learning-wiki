@@ -53,3 +53,4 @@ Pre/post comparison in the RCT's primary outcome (Table 2): simulator group's sc
 - [Training on a simple low-fidelity 'choose-the-hole' bench model transferred to real clinical fibreoptic intubation performance in an RCT](choose-the-hole-bench-model-predictive-validity-rct.md) — related
 - [AccuTouch VR simulator training improved live fibreoptic intubation performance in inexperienced paediatric residents, reducing time to intubation from 5.15 to 0.88 minutes](accutouch-training-improves-live-intubation-time.md) — related
 - [Self-reported comfort in evaluating a pregnant patient with shortness of breath increased significantly in both workshop groups](comfort-evaluating-increased-both-groups.md) — related
+- [UC performance scores showed no significant difference between the simulation posttest and clinical transfer test on real patients, measured within one group](uc-simulation-skills-transfer-to-real-patients.md) — related

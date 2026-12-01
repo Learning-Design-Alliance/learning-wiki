@@ -73,3 +73,4 @@ Alternative repeated-measures linear mixed effects analysis with time, group and
 - [Action video game training produces significantly larger phonemic awareness gains than waiting list, non-action serious games, and speech therapy in pre-readers at risk for dyslexia](avg-training-phonemic-awareness-gains-at-risk-prereaders.md) — related
 - [Neither speech therapy nor serious non-action video games produced significant phonemic awareness gains in at-risk pre-readers](active-controls-no-phonemic-awareness-gain.md) — related
 - [Phonemic awareness improvements from AVG training are maintained at a 6-month follow-up](avg-phonemic-awareness-gain-6month-maintenance.md) — related
+- [Music training improves phonological awareness (pseudoword repetition and phonemic blending) more than painting training](music-training-phonological-awareness-dyslexia.md) — related

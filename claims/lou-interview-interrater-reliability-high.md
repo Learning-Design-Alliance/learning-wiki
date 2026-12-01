@@ -61,3 +61,4 @@ Second-year (Fall 1975-Spring 1976) rating procedure in which the interviewer's 
 - A minute-by-minute whole-classroom observation protocol achieved 80% or higher inter-rater agreement for student behavior — related
 - [The checklist assessment showed strong interrater reliability, contributing validation evidence](checklist-interrater-reliability-kappa-0875.md) — related
 - [Two consultant interviewers using the pre-defined scoring scheme achieved significant inter-rater correlation and consistency](interview-scheme-interrater-reliability.md) — related
+- [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related

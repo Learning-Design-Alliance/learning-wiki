@@ -57,3 +57,4 @@ Mixed-effects moderator analyses across the 49 effect sizes. For gender the auth
 - [Academic self-handicapping is moderately negatively correlated with academic achievement in field settings (mean r = -.23)](self-handicapping-achievement-mean-correlation.md) — related
 - [Gender differences in self-handicapping are inconsistent and may depend on whether measures assess behavioral versus claimed self-handicapping](gender-differences-inconsistent-measure-dependent.md) — related
 - [Sample characteristics moderate the gender difference: selectivity (d = +0.40 highly selective), age (peak d = +0.23 in high school), and ethnicity (d = +0.13 Whites, d = −0.05 minorities)](sample-moderators-selectivity-age-ethnicity.md) — related
+- [MTP-S program effectiveness shows no significant moderation by teacher characteristics (age, education, gender, minority status) or classroom characteristics (size, grade level, composition)](mtp-s-no-teacher-classroom-moderation.md) — related

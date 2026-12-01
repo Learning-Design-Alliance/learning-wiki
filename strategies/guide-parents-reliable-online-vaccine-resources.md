@@ -50,6 +50,7 @@ Given the pervasive influence of digital misinformation, the article recommends 
 
 - [Direct older new SNS users to senior-focused online communities offering social support and courses](senior-online-communities-sns-support.md)
 - [Leverage the NICU stay as a teachable moment for structured vaccine counseling by nurses and midwives](nicu-teachable-moment-vaccine-counseling.md)
+- [Teachers should guide material selection to prevent students being overwhelmed by online information](teacher-guidance-material-selection-blog.md)
 
 ## Examples
 -

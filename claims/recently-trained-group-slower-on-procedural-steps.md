@@ -48,3 +48,4 @@ Median completion times per procedural step (Table 3) with Kruskal-Wallis tests 
 - [Perceived stress during simulation was higher in the recently trained group, and stress did not correlate with performance or experience.](higher-perceived-stress-in-recently-trained-group.md) — related
 - [The recently trained group completed 89% of expected procedural steps, while groups trained 4 or more years ago and untrained controls performed less than half.](recently-trained-completed-89-percent-of-steps.md) — related
 - [Video-debriefing improved bag-mask ventilation skill at immediate post-test, the only individual skill component significant at that time point](video-debriefing-improved-bmv-post-test.md) — related
+- [Fourteen days after teacher training, students of trained teachers scored significantly worse in the SCE domains 'alarm call' and 'bag-mask ventilation' than students of untrained teachers](trained-teachers-students-worse-alarm-call-ventilation.md) — related

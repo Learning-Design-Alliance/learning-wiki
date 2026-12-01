@@ -50,3 +50,4 @@ Supplemental non-randomized comparison analysis of 7 ABE programs whose instruct
 - Only one between-group difference emerged: the Control/Comparison, Decoding and Fluency, and DCEF groups showed stronger word attack outcomes than the Extensive Reading group — related
 - [Treatment effects on word recognition differed by native status: the curriculum was more effective for native than non-native adults, though subgroup impacts were not individually significant](treatment-native-status-interaction-word-recognition.md) — related
 - [Non-native English learners made significantly greater reading gains than native learners on 7 of 11 measures, while native learners gained more on vocabulary](non-native-learners-larger-reading-gains.md) — related
+- [Word attack outcomes favored the C/C, DCEF, and DF groups over the Extensive Reading group](word-attack-cc-df-dcef-beat-extensive-reading.md) — related

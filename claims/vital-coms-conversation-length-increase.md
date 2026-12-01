@@ -70,3 +70,4 @@ Same paired-samples analysis (n=31) on the male virtual patient scenario: statis
 - [Most health care professionals rated VITAL-COMS feasible, acceptable, and emotionally engaging](vital-coms-feasibility-acceptability-ratings.md) — related
 - [Weight-related communication skills scores rose from pre-test to post-test among health care professionals in one uncontrolled pre-post study of VITAL-COMS training](vital-coms-improved-self-assessed-communication-skills.md) — related
 - [Participants reported higher intention to use skills learned when the trainer was personable rather than professional](personable-trainer-higher-intention-use-skills.md) — related
+- [Interview length increased significantly after the course but was no longer correlated with communication scores](interview-length-increased-uncorrelated-with-communication-scores.md) — related

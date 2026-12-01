@@ -69,3 +69,4 @@ Same repeated measures ANOVA on justification levels: wrong/no justification int
 - [Preschoolers' social cognition correlates with age, IQ, personality factors and social adjustment](preschool-social-cognition-correlates-age-iq-personality.md) — related
 - [The training group outperforms controls on social problem resolution, with a significant group effect and a marginal interaction](social-problem-resolution-group-effect-marginal-interaction.md) — related
 - [The classroom training improves Theory of Mind performance](classroom-training-improves-theory-of-mind.md) — related
+- [Short-term ToM and SIP trainings produced differential improvements in pre-schoolers' social cognition, with gains in social problem-solving for both experimental groups](differential-effects-short-term-tom-sip-training-preschoolers.md) — related

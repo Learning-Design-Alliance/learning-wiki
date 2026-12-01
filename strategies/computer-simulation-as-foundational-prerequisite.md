@@ -47,6 +47,7 @@ The article recommends sequencing computer simulation before mannequin-based sce
 
 - [Simulations + Structured Activity](simulations-structured-activity.md)
 - [Deploy LLM-powered ACLS simulations as a structured, scalable adjunct to traditional resuscitation leadership training](llm-simulation-adjunct-resuscitation-leadership-training.md)
+- [Add an online computer-based ACLS simulator as a supplement to high-fidelity mannequin-based ACLS training](online-simulator-supplement-to-hfmb-acls-training.md)
 
 ## Examples
 -

@@ -75,3 +75,4 @@ Three-level random-effects meta-analysis (REML, metafor in R) of 53 studies yiel
 - [Female players significantly outperform male players on tutorial scores even though males play more games per day](females-outperform-males-tutorial-scores.md) — reports the opposite
 - [A gender gap in individual exam performance narrows but persists from Exam I to Exam III](pronoun-gap-individual-exams-narrows-persists.md) — a narrower finding that bears on this claim
 - [Female students receive significantly less individual attention than male students, with the largest gap in mixed-gender pairs](gender-gap-tutor-attention-mixed-gender-pairs.md) — a narrower finding that bears on this claim
+- [Interactive engagement narrowed the gender gap in quantum physics learning outcomes among senior secondary students](interactive-engagement-narrows-gender-gap.md) — related

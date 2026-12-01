@@ -87,3 +87,4 @@ Descriptive analysis of 5-point Likert responses from the mandatory postcourse s
 - [Students report highly positive perceptions of AI-generated instructional videos on clarity, coherence, alignment and usability](aiiv-positive-student-survey-perceptions.md) — related
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related
 - [GPs rate relevance to daily practice, reliability and conciseness as the most important requirements for educational media, while interactivity and graphical material are least valued](cme-media-requirements-relevance-reliability-conciseness.md) — related
+- [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — related

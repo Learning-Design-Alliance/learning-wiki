@@ -52,3 +52,4 @@ Review's account of Lo et al.'s (2018) FC approach based on the First Principles
 - [Blended learning or flipped classroom models may combine e-learning and traditional modalities](blended-flipped-classroom-anaesthesia.md) — a broader claim this one bears on
 - [After the flipped classroom transition, students submitted significantly more course evaluation comments, and nearly all agreed the course was enjoyable and the format effective](more-scef-comments-and-high-agreement-after-fc.md) — related
 - [Flipped-format students did not perceive learning more but ranked the course better overall, and many first-offering flipped students wanted more in-class time](flipped-student-satisfaction-perceptions-mixed.md) — reports the opposite
+- [Students found the flipped classroom approach more motivating because it allowed greater differentiation of instruction](flipped-classroom-motivating-differentiation.md) — related

@@ -49,3 +49,4 @@ Pearson correlation between average peer (54.00 ± 2.22) and teacher (53.70 ± 2
 - [Student, MD, and health-professor raters do not differ significantly in mean scores of PtBL video presentations](no-mean-score-difference-rater-types-ptbl.md) — related
 - [Assessment reliability was high: intra-rater ICCs of 0.98 and 0.79 and inter-rater ICCs of 0.92 and 0.73](osats-assessor-reliability-iccs.md) — related
 - [Student groups perceive peer assessment in PtBL as beneficial for feedback and engagement but raise bias concerns](student-perceptions-peer-assessment-benefits-bias.md) — related
+- [Anonymous CRT peer assessment shows lower criterion-related validity but acceptable face validity compared with card raising](crt-validity-mixed-criterion-face.md) — related

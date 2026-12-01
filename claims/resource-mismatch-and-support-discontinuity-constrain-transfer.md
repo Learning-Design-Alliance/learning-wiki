@@ -198,3 +198,4 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - Most clinicians caring for febrile children lack paediatric-specific training, and resource gaps including diagnostics, equipment, staffing, and medications impede assessment and treatment — related
 - [Implementing peer review with audit and feedback without embedded researchers proved not feasible in Dutch primary care](peer-review-audit-feedback-implementation-infeasible.md) — related
 - [Supervision by more experienced physicians facilitates transfer of learned communication skills to practice, but could not be included in the developed course](clinical-supervision-skills-transfer-not-included.md) — related
+- [The near-peer teaching course was feasible in a resource-constrained setting without disturbing ward routine, and was well accepted by students, tutors and clinicians](near-peer-course-feasible-accepted.md) — related

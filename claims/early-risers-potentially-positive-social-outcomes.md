@@ -75,3 +75,4 @@ In the urban randomized effectiveness study, the WWC confirmed no statistically 
 - [After two years of implementation, Early Risers showed a statistically significant positive effect on the Academic Competence Composite in the 2001 supplemental findings](early-risers-two-year-academic-competence-significant.md) — related
 - [Early Risers shows no discernible effects on emotional/internal behavior for children at risk of emotional disturbance classification](early-risers-no-effect-internal-behavior.md) — related
 - [Social and personal skills interventions were highly effective, with only 2 of 6 studies (33%) reporting a small and statistically insignificant change.](social-personal-skills-interventions-highly-effective-4-of-6.md) — related
+- [The authors posit a potential relationship between social and emotional competence and academic success](sel-competence-academic-success-potential-relationship.md) — related

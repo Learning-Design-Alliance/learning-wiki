@@ -52,3 +52,4 @@ Bayes factor model comparison over beginning-of-preschool quantitative predictor
 - [Preschool one- and two-knowers perform at least 0.5 SDs lower on the kindergarten number sets test than early cardinal-principle knowers](one-two-knowers-lower-number-sets-than-cp-knowers.md) — related
 - [Point-to-x is the most consistent end-of-preschool predictor of kindergarten number sets performance across item types](point-to-x-strongest-end-of-preschool-predictor.md) — related
 - [Preschoolers' cardinal knowledge predicts fluent processing of symbolic and nonsymbolic magnitudes on the kindergarten number sets test two years later](preschool-cardinal-knowledge-predicts-kindergarten-number-sets-fluency.md) — related
+- [The intervention showed no significant effects on counting or nonverbal calculation subtests](number-sense-intervention-null-counting-nonverbal.md) — related

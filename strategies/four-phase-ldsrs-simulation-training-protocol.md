@@ -75,6 +75,8 @@ The article describes a standardized simulation-based training protocol structur
 - [Structure astronomy training around progressive hands-on telescope operation with decreasing supervision](progressive-telescope-operation-training.md)
 - [Write laboratory tutorials as detailed step-by-step instructions students follow independently without continual instructor guidance](step-by-step-self-guided-lab-tutorials.md)
 - [Standardize a multi-parameter clinical examination protocol through hands-on training, instructional videos, and a bedside pocket card](standardized-exam-protocol-training-strategy.md)
+- [Standardized small-group skills-lab course structure: theory, demonstration, and hands-on practice with teacher feedback](small-group-demo-practice-feedback-skills-course.md)
+- [Sequence small-group tutorials from supervised peer examination to independent peer examination to supervised patient examination](three-step-peer-to-patient-tutorial-sequence.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ Exploratory interaction analysis in the grades model (28,156 observations; 15,26
 - [Automated encouragement messages sent shortly before exams do not raise university students’ end-of-semester exam grades, and the effect does not differ between first and second exams](encouragement-message-no-exam-grade-effect.md) — related
 - [In the baseline-survey subsample, encouragement raised self-efficacy more for anxious students and for students with low baseline self-confidence](encouragement-self-efficacy-anxious-low-confidence.md) — related
 - [Encouragement messages produce a small increase in students’ exam motivation (Cohen’s d = 0.066)](encouragement-small-motivation-increase.md) — related
+- [Post-intervention reading differences did not increase over time, contradicting the Matthew-effect prediction of growing divergence](no-matthew-effect-divergence-after-remediation.md) — related

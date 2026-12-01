@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 136 claims (89 show a difference, 29 mixed, 18 no difference) · 84 studies (36 causal, 28 associational, 11 review, 4 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 20 of 84 report an effect size · 135 claims rest on one study
+> **Evidence** · 137 claims (90 show a difference, 29 mixed, 18 no difference) · 85 studies (37 causal, 28 associational, 11 review, 4 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 21 of 85 report an effect size · 136 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -181,6 +181,7 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [In a placebo-controlled multiple-EF game training for children with ADHD, visuospatial STM and WM (CBTT forward and backward) improved more in the full-active condition than in the placebo condition](../claims/bgb-full-active-visuospatial-stm-wm-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Mental rotation ability does not significantly moderate the accuracy or cognitive-load benefits of DCN visualization](../claims/mra-no-moderator-effect-dcn.md) [-M] — an instructional effect differs with it
 - [VR-based medical education with interactive 3D visualization enhances spatial comprehension of anatomy](../claims/vr-3d-visualization-enhances-anatomical-spatial-comprehension.md) [+W] — measured as an outcome of the instruction studied
+- [Music training improves working memory (inverse digit span) while painting improves visuo-spatial reasoning, with no group differences in verbal comprehension or self-esteem](../claims/music-training-working-memory-specific-effects.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

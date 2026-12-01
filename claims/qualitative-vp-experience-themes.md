@@ -75,3 +75,4 @@ Qualitative inductive content analysis of participants' open-ended responses in 
 - [Qualitative interviews identified a judgment-free practice environment and specific actionable feedback as key mechanisms of SOPHIE's training value](sophie-qualitative-judgment-free-actionable-feedback.md) — related
 - [Students valued the balance, clarity, specificity, and immediacy of AI feedback, but reported mixed emotions, context-recognition failures, and technical problems](student-perceptions-of-ai-feedback-mixed.md) — related
 - [Qualitative feedback indicates students prioritized competence itself over any specific teaching style in AI roles](students-prioritize-competence-over-style.md) — related
+- [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related

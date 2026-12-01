@@ -45,7 +45,7 @@ The abstract states this as framing: ELs "lag behind their peers in academic ach
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do learners classified as English learners reach lower achievement and attainment than their peers, and does the gap hold for those who reach proficiency?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **11 distinct studies** (9 associational, 2 review), `q2`–`q3`, 0 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do learners classified as English learners reach lower achievement and attainment than their peers, and does the gap hold for those who reach proficiency?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **10 distinct studies** (8 associational, 2 review), `q2`–`q3`, 0 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -54,7 +54,6 @@ The abstract states this as framing: ELs "lag behind their peers in academic ach
 | [Johnson 2022](https://doi.org/10.1177/08959048211049419) | q2 · associational · r2 | i? | [All three EL subgroups scored lower than never-ELs in math and reading throughout kinderga](el-groups-lower-achievement-than-never-els-k4.md) (supports); [Ever-ELs closed in on the national average by end of 4th grade, with Asian and White ever-](ever-els-closing-national-average-gap.md) (qualifies) |
 | Perry 2019 | q2 · associational · r3 | i? | [Statewide mathematics achievement gaps between English learners and English speakers incre](el-english-speaker-gap-increasing-statewide.md) (supports) |
 | [Griffith 2025](https://doi.org/10.54300/471.440) | q2 · review · r2 | i? | [On 2022 NAEP 8th- and 12th-grade reading and math exams, students who were both English le](naep-dual-el-low-income-lowest-2022.md) (supports) |
-| Ninth Grade Course Performance Found to Be the Strongest Predictor of High School Graduation for Chicago English Language Learners 2012 | q2 · associational · r? | i? | Long-term Hispanic ELLs had the worst course performance and graduation rates, with only 5 (supports) |
 | [Price 2024](https://doi.org/10.54300/496.998) | q2 · associational · r2 | i? | [Graduation disparities: 69% of 12th-grade LTEL7 students attained a high school diploma co](ltel7-graduation-disparities.md) (supports) |
 | de la Torre 2024 | q2 · associational · r3 | i? | [Long-term English Learners without IEPs had the lowest Freshman OnTrack rate and substanti](long-term-els-no-iep-lowest-ontrack-graduation.md) (supports) |
 | Usher 2023 | q2 · associational · r2 | i? | [Former English Learners graduated from CPS high school at a higher rate than never-English](cps-graduation-english-learner-status.md) (qualifies); [Former English Learners graduated from CPS high school at a higher rate (89.0%) than stude](cps-former-els-graduate-higher-than-never-els.md) (qualifies) |

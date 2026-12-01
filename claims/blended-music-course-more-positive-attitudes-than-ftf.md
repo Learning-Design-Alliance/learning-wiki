@@ -51,3 +51,4 @@ Post-test comparison on a 40-item four-point Likert attitude scale (reliability 
 - Iranian EFL learners held predominantly positive attitudes toward blended vocabulary learning, citing flexible timing, personalized learning, and the systematic app design — related
 - Prior studies of music technology in face-to-face settings and one e-learning composition study inform but do not settle the effectiveness of blended music instruction — related
 - [Students showed a very positive attitude toward the exergame, driven by novelty, fun, music and their affinity with technology](student-positive-attitude-exergame-affinity.md) — related
+- [Post-test blended-learning students scored significantly higher than face-to-face students on intrinsic motivation, attitudes towards English, and satisfaction with the learning climate](blended-learning-higher-motivation-attitudes-satisfaction.md) — related

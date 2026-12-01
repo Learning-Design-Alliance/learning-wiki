@@ -131,3 +131,5 @@ Open questions for future evidence entries include the durability of effects aft
 - [Flipped learning reduces but does not eradicate writer's block in ESP business students relative to traditional teaching](flipped-learning-reduces-writers-block-not-eradicated.md) — related
 - SRSD interventions produce large effect sizes on writing outcomes for students with EBD and meet standards for an evidence-based practice — a narrower finding that bears on this claim
 - [Explicit teaching of literary heuristics improves novices' literary analytic skills](explicit-literary-heuristics-improve-novice-analysis.md) — related
+- [Students' cognitive capability is a weak and inconsistent predictor of writing gains from SRSD instruction](cognitive-ability-weak-inconsistent-predictor-srsd-gains.md) — related
+- [Tier 1 SRSD instruction delivered by general education teachers improves genre elements and quality of story and opinion essay writing for students with and without behavioral challenges](srsd-tier1-improves-writing-elements-quality.md) — a narrower finding that bears on this claim

@@ -68,3 +68,4 @@ Interaction contrast comparing non-depressed abused and non-abused youth. Mean g
 - [Depression has a significant main effect on grades among urban African American and Latino adolescents and young adults](depression-main-effect-grades-aya-color.md) — related
 - [Depressed youth show similar low grades regardless of abuse history, while non-depressed abused youth show the highest grades](grade-means-four-group-pattern.md) — possibly the same claim (merge candidate)
 - [The authors propose resilience or support systems as a possible explanation for high achievement among non-depressed abused youth](resilience-explanation-non-depressed-abused-youth.md) — related
+- [Training-group effect on standardized student grades: the Results text reports a significant effect (r = .34), but the printed grade table shows a non-significant effect (p = .347)](grades-training-group-inconsistent.md) — related

@@ -53,3 +53,4 @@ Complier-average causal effect analysis of the cluster RCT, estimated with a two
 - [Specialist PE teachers delivered more lessons per week and were more actively engaged in teaching than generalist classroom teachers](specialist-teachers-more-engaged-lessons-look.md) — related
 - [The Fit to Study trial hypothesises that a one-year programme of vigorous physical activity delivered during PE lessons improves maths attainment in Year 8 pupils relative to control](fit-to-study-vpa-maths-attainment-hypothesis.md) — related
 - Intention-to-treat analyses showed no meaningful significant effects of the HWA intervention on dietary or physical activity behavior — related
+- [Music education showed no significant effect on non-word reading accuracy under either ITT or CACE analysis, with negative point estimates](non-word-accuracy-null-effect-music-education.md) — related

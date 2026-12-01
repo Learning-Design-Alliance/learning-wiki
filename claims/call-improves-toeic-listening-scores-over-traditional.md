@@ -73,3 +73,4 @@ Same quasi-experimental ANOVA analysis. The interaction between test type and gr
 - Computer-based science and technology instruction produces significantly higher corrected post-test problem solving skill scores than traditional teaching — related
 - [Interactive learning technologies produced greater gains in foreign language communicative competence than traditional instruction in a 54-student quasi-experiment](interactive-technologies-greater-flcc-gains-kfu.md) — related
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — related
+- [Prior studies report computer groups outperforming textbook or lecture groups on test scores, contrasting with this study's null between-group findings](prior-studies-computer-learning-outperformed-traditional.md) — a broader claim this one bears on

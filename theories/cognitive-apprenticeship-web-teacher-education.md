@@ -54,6 +54,7 @@ The article applies the cognitive apprenticeship model, in which the teacher fir
 - [Model the Assignment or Skill](../strategies/model_assignment_or_skill.md)
 - [Cognitive Apprenticeship](../elements/cognitive-apprenticeship.md)
 - [Provide modeling media in multiple file formats and physical copy options to support student access](../strategies/multi-format-media-access-provision.md)
+- [Personal guidance of course participants by email or MMS, including discussion of real practice cases with photographs](../strategies/email-mms-personal-guidance-cme.md)
 
 ## Key Sources
 - Michele D. Dickey. (2007). Barriers and enablers in integrating cognitive apprenticeship methods in a Web-based educational technology course for K–12 (primary and secondary) teacher education. ALT-J, Research in Learning Technology. https://doi.org/10.1080/09687760701482218

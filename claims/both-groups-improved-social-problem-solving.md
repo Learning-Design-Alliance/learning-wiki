@@ -78,3 +78,5 @@ Dependent t-test within the 38 control children showed a significant pre-to-post
 - [Experimental group students significantly outperformed control group students on the post-test of problem solving skills](layered-curriculum-posttest-group-difference.md) — related
 - [Within the experimental group, social skill scores increased significantly from pretest to posttest and follow-up](fss-psv-experimental-group-social-skill-increase.md) — related
 - The control group showed no significant change in problem-solving perceptions or achievement over the seven-week period — related
+- [Control-group children receiving only traditional pre-school education showed no significant pre-test to post-test change in social skills, psycho-social development or social problem solving](control-group-no-significant-social-development-change.md) — reports the opposite
+- [A systematic Values Education Programme raises pre-school children’s social skills, psycho-social development and social problem solving skills significantly more than regular pre-school education](values-education-programme-improves-preschool-social-development.md) — related

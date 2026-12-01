@@ -55,3 +55,4 @@ Paired t-tests and Wilcoxon signed-rank sensitivity analyses on needle-pass coun
 - [The duration of successful lumbar punctures does not differ significantly between the bioimpedance and conventional needles](no-significant-duration-difference-bioimpedance-needle.md) — related
 - [Simulator-generated feedback measures did not differ statistically significantly between residents who passed versus failed HipSim or between later career groups](hipsim-feedback-no-career-group-difference.md) — related
 - [Procedure time was shorter for landmark than ultrasound-guided procedures, likely because residents had already gained experience during the UG period](lm-procedure-time-shorter-due-to-prior-ug-experience.md) — related
+- [For EM residents on a simulated UGNB task, the hand-on-needle technique showed no statistically significant advantage over the hand-on-syringe technique on any measured performance parameter](hn-not-superior-to-hs-simulated-ugnb.md) — related

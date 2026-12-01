@@ -62,3 +62,4 @@ The study hypothesized an aptitude-treatment interaction with higher-proficiency
 - [Preparation-by-re-quizzing interactions do not significantly improve the posttest model](no-posttest-preparation-interaction.md) — related
 - [Higher performing students wrote more usable hints](course-performance-hint-utility.md) — related
 - [The negative Cognitive Tutor effect did not vary significantly by school discipline environment, school mathematics proficiency, students' prior achievement, or teachers' accumulating experience with the curriculum](cognitive-tutor-effect-no-significant-moderators.md) — related
+- [Prior knowledge does not moderate the effect of integrated presentation on knowledge application](prior-knowledge-no-moderation-integration.md) — related

@@ -57,3 +57,5 @@ Subgroup analyses extended the main OLS model with treatment-by-characteristic i
 - Achievement variation by gender and ethnicity appears slighter in the self-affirmation condition — related
 - [No statistically significant interaction effects by gender or socioeconomic status in improvement of geospatial skills or atmospheric science knowledge](no-gender-ses-interaction-gst-learning-gains.md) — related
 - [There was no evidence of an interaction between candidate sex and ethnicity in any of the three subgroups](no-sex-ethnicity-interaction-paces.md) — related
+- [MTP-S program effectiveness shows no significant moderation by teacher characteristics (age, education, gender, minority status) or classroom characteristics (size, grade level, composition)](mtp-s-no-teacher-classroom-moderation.md) — related
+- [The treatment effect did not differ by gender, limited English proficiency, or special education status](no-treatment-effect-moderation-gender-lep-special-education.md) — related

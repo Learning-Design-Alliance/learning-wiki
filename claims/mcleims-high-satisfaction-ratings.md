@@ -80,3 +80,4 @@ Descriptive analysis of a locally developed 23-item five-point Likert questionna
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related
 - [Students who participated in Oxford-style debates rated the didactic tool highly useful and passed the course in the first evaluation round](oxford-debate-usefulness-rating.md) — related
 - [Participants and program directors perceive strong educational value in the one-day bronchoscopy course](bronchoscopy-course-strong-perceived-educational-value.md) — related
+- [Both CSBT and TSBT groups report high satisfaction with simulation-based training usefulness, realism, and teaching quality](high-satisfaction-both-csbt-and-tsbt-groups.md) — related

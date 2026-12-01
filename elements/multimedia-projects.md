@@ -13,7 +13,7 @@ generated:
 # Multimedia Projects
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 4 studies (2 design, 1 causal, 1 associational), `q2` · 0 of 4 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 5 studies (2 causal, 2 design, 1 associational), `q2`–`q3` · 0 of 5 report an effect size · 7 claims rest on one study
 
 ## Description
 Multimedia projects are the element in which learners create artifacts that combine text, visuals, audio, video, or interaction.
@@ -31,6 +31,7 @@ Multimedia projects are the element in which learners create artifacts that comb
 - [Reflective narratives reveal five themes: student learning, perceived utility of videos, information and digital skills, teamwork and problem-solving, and challenges](../claims/five-themes-video-creation-reflections.md) [+W] — attached 2026-11-05 from Ramón-Arbués E et al. (2025), which proposed "Health education video-creation activity (groups of 4–6, ≤150-second videos for a target audience, published to social media)".
 - [Student-produced physics videos reveal learning difficulties that formal assessments such as tests and questionnaires do not expose](../claims/videos-reveal-difficulties-hidden-from-tests.md) [+W] — attached 2026-11-17 from Eduardo Gama (2013), which proposed "Student video production activity as an assessment component in high school physics".
 - [Technical quality of student physics videos correlates with the exactness of the physics discussed](../claims/technical-quality-correlates-with-physics-correctness.md) [+W] — attached 2026-11-17 from Eduardo Gama (2013), which proposed "Student video production activity as an assessment component in high school physics".
+- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](../claims/podcast-listening-comprehension-gain-saudi-efl.md) [+W] — attached 2026-12-01 from Nada Al Qasim et al. (2013), which proposed "Room 409: a student-produced audio podcast channel distributed via iTunes and an RSS-fed blog"; tests this page's relationship.
 
 ## Related Elements
 - [Multimedia Learning](multimedia-learning.md)

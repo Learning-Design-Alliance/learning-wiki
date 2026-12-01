@@ -45,6 +45,7 @@ Post-class formative and summative work—case studies with patient care plan do
 ## Related Strategies
 
 - [Use ungraded pre-class quizzes to unlock module content and focus learning, paired with graded post-quizzes with feedback](pre-quiz-unlocks-module-post-quiz-feedback.md)
+- [Use formative facilitating feedback strategies to nurture in-depth online discussion](formative-facilitating-feedback-strategies-online-discussion.md)
 
 ## Examples
 -

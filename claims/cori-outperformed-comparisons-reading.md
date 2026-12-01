@@ -66,3 +66,4 @@ Quasi-experimental matched group design (Study 1) comparing CORI with SI only. C
 ## Related Claims
 - [Across 11 CORI studies, mean effect sizes ranged from 0.49 for self-efficacy to 1.20 for intrinsic motivation, generally exceeding average motivation-intervention effects](cori-meta-analysis-mean-effect-sizes.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
+- [A prior meta-analysis reported by the authors found CORI effect sizes of 0.91 for standardized reading comprehension, 0.73 for informational text comprehension, 1.20 for intrinsic motivation, and 0.49 for self-efficacy and amount of reading.](cori-meta-analysis-effect-sizes-11-studies.md) — related

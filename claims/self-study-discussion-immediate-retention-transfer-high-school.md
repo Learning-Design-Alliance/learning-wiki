@@ -73,3 +73,4 @@ Same randomized two-condition experiment; immediate near-transfer contrast repor
 - Students taught with the SLC method show higher learning-independence questionnaire scores than students taught with lecture method — related
 - [Knowledge retention measured 4 weeks after instruction is higher for topics learned through self-directed learning than for topics learned through didactic lecture](sdl-four-week-retention-exceeds-didactic-lecture.md) — related
 - [Lectures followed by direct activities worked well, enabling students to try skills immediately after the lecture](lectures-followed-by-activities-worked.md) — related
+- [High school students taught with the GSLC epigenetics module scored significantly higher on an immediate posttest than students taught alternative epigenetics materials (Cohen's d = 0.40)](gslc-epigenetics-module-posttest-advantage.md) — related

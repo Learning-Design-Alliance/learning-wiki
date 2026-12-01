@@ -36,7 +36,7 @@ sources:
 # Treat talking and writing as means to learning through dialogue-based, student-centered instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 58 claims (45 for, 13 mixed) · 44 studies (16 causal, 9 review, 6 qualitative, 4 associational, 4 theoretical, 3 quant-synthesis, 2 design), `q1`–`q4` · 7 of 44 report an effect size · 54 claims rest on one study
+> **Evidence** · 59 claims (46 for, 13 mixed) · 45 studies (17 causal, 9 review, 6 qualitative, 4 associational, 4 theoretical, 3 quant-synthesis, 2 design), `q1`–`q4` · 7 of 45 report an effect size · 55 claims rest on one study
 
 ## Conditional relationship
 
@@ -161,6 +161,7 @@ Read against the model on 2026-10-19 and moved into it: the AI writing-dialogue 
 - [In first-grade ELL classrooms, discussions grounded in shared, tangible phenomena foster spontaneous and substantial student contributions to scientific reasoning](../claims/shared-tangible-phenomena-foster-ell-discourse-contributions.md) [+W] — attached 2026-11-17 from Suarez et al. (2012), which proposed "Design learning environments that integrate language acquisition with physical science through evidence-based reasoning rather than separating them".
 - [Participating in phenomenon-based discussion appears to bolster ELL students' confidence to contribute despite limited English vocabulary](../claims/phenomenon-discussion-bolsters-ell-confidence.md) [+W] — attached 2026-11-17 from Suarez et al. (2012), which proposed "Design learning environments that integrate language acquisition with physical science through evidence-based reasoning rather than separating them".
 - [An inquiry-based dialogue lecture helps undergraduate students understand the rationale behind the use of differential equations in physics.](../claims/inquiry-dialogue-lecture-differential-equations-rationale.md) [+W] — attached 2026-11-17 from Siddiqui (2006), which proposed "Present mathematics meaningfully and interactively so that students take pleasure in learning physics."; tests this page's relationship.
+- [As socio-scientific issues were integrated, students' classroom interactions shifted from passivity to active communication with the teacher](../claims/ssi-classroom-interaction-activation.md) [+W] — attached 2026-12-01 from Sally B. Gutierez (2015), which proposed "Extend teacher wait time and use planned questions so students give longer, more elaborate responses during socio-scientific discussions".
 
 ## Objective and learner-valued goal
 

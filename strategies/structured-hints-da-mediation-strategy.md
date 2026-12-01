@@ -46,6 +46,7 @@ The article demonstrates a step-by-step hint procedure during DA mediation, illu
 ## Related Strategies
 
 - [Hint Design](hint-design.md)
+- [Deliver interventionist dynamic assessment mediation as written hint forms graduated from the most implicit to the most explicit hint](interventionist-da-graduated-written-hint-forms.md)
 
 ## Examples
 -

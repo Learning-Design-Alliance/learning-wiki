@@ -55,3 +55,4 @@ Paired pre/post questionnaires from 74 GP trainers; knowledge items analysed wit
 - [After the personalized quiz strategy, the experimental group's correctly answered questions shifted toward higher difficulty levels, most notably levels two and six](personalized-quizzes-shift-correct-answers-to-higher-difficulty.md) — related
 - [Post-test percentage correct ranged from 63% to 89% on every item, up from widely varying pre-test scores of 8% to 60%](interferometry-test-item-difficulty-63-89-post.md) — related
 - [After the ILS implementation, all five questionnaire items moved to higher Bao concentration-score zones, with students shifting from random answering to the correct model](bao-vectors-postest-higher-comprehension-zones.md) — related
+- [Question-level shifts: eight of 14 BEDCI questions improved significantly at posttest, while Random Sampling question 8 shifted significantly away from expert-like responses](bedci-question-level-shifts.md) — related

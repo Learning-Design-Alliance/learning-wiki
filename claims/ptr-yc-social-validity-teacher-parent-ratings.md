@@ -72,3 +72,4 @@ Posttreatment family questionnaire on a 5-point Likert scale completed by 54% of
 - Teachers and families rate the family-involved SDLMI as highly acceptable and socially valid — related
 - Teacher-to-parent communication did not affect teachers' assessments of student effort or in-class behavior — related
 - Teachers and parents rated the LINK training and materials very positively, and parents reported increased reading time and child engagement — related
+- [General education teachers can implement Tier 1 SRSD with fidelity, and teachers and students view it as socially valid](teacher-implemented-srsd-fidelity-social-validity.md) — related

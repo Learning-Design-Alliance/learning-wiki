@@ -51,6 +51,7 @@ The authors' forward-looking design recommendation is that "Future versions of t
 - [Roll out scenario-based teaching modules built on the Climate App](climate-app-example-teaching-modules.md)
 - [Future enhancements: proactive daily engagement features, gamified retention, and CEFR-aligned proficiency levels](langlingual-future-engagement-and-cefr-strategy.md)
 - [Use the diverse e-learning activity repertoire (microlearning, gamification, adaptive quizzes, virtual patients) matched to learning needs](elearning-activity-repertoire-medical-education.md)
+- [Design virtual patients with interactivity, repetitive practice in multiple varied scenarios, and both verification and elaborated feedback](virtual-patient-design-features-strategy.md)
 
 ## Examples
 -

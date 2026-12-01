@@ -69,6 +69,7 @@ Jigsaw converts passive content coverage into active peer teaching, with each le
 - [Distribute group tasks as numbered activities assigned randomly so each child participates fairly](numbered-random-task-distribution-group-work.md)
 - [Use inter-group Jigsaw participation so each group member teaches his topic to other groups and returns to teach his initial group.](jigsaw-inter-group-participation-strategy.md)
 - [Use trained facilitator support and contingency planning to mitigate jigsaw's coverage and participation risks](facilitator-support-contingency-jigsaw.md)
+- [Implement jigsaw learning through the article's eight-step sequence of home groups, expert jigsaw groups, peer teaching, and whole-class presentation](eight-step-jigsaw-implementation-sequence.md)
 
 ## Examples
 - **The Jigsaw Classroom** (Aronson's original program, [jigsaw.org](https://www.jigsaw.org)) — 5th-grade history in Austin, TX: each student in a group of six owned one segment of a biography; the structure sharply reduced prejudice and absenteeism in the original studies.

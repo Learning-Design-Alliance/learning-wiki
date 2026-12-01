@@ -30,7 +30,7 @@ sources:
 # Learning by Producing (multimedia production as learning)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (19 for, 11 mixed, 1 against) · 38 studies (12 causal, 9 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 2 associational), `q1`–`q4` · 10 of 38 report an effect size · 23 claims rest on one study
+> **Evidence** · 32 claims (20 for, 11 mixed, 1 against) · 39 studies (13 causal, 9 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 2 associational), `q1`–`q4` · 10 of 39 report an effect size · 24 claims rest on one study
 
 ## Description and scope
 
@@ -139,6 +139,7 @@ Do not rank these against one another: their comparators (traditional instructio
 - [Students’ emotional experience of SGLM was mixed: most found it enjoyable while about half reported initial stress and tension](../claims/sglm-mixed-enjoyment-and-stress.md) [~W] — attached 2026-11-04 from Serhatlıoğlu Seda (2026), which proposed "Support student-generated learning material tasks with clear guidance, realistic time allocation, and formative feedback".
 - [Students reported difficulties with time management, material access, and indecision over subject and material selection during SGLM](../claims/sglm-difficulties-time-material-indecision.md) [+W] — attached 2026-11-04 from Serhatlıoğlu Seda (2026), which proposed "Support student-generated learning material tasks with clear guidance, realistic time allocation, and formative feedback".
 - [First-year medical students perceived poster preparation as helping them select important material for presentation (92% agreement)](../claims/poster-preparation-helped-select-important-material.md) [+W] — attached 2026-11-08 from Ross Andrew et al. (2019), which proposed "Use poster presentations as an integrated teaching, assessment and feedback strategy in large classes".
+- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](../claims/podcast-listening-comprehension-gain-saudi-efl.md) [+W] — attached 2026-12-01 from Nada Al Qasim et al. (2013), which proposed "Focus on the pedagogical design of podcasts rather than merely repurposing lecture content"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

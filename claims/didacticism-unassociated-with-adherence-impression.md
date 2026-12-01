@@ -46,3 +46,4 @@ Simple regression analysis across the 15 evaluated sessions testing didacticism 
 
 ## Related Claims
 - [Smaller groups associated with less didactic sessions (β = 0.60)](group-size-predicts-didacticism.md) — related
+- [Programme fidelity varied widely across sites (60–87%) and a high-fidelity per-protocol analysis still showed no significant differences](flnp-fidelity-varied-high-fidelity-analysis-null.md) — related

@@ -88,3 +88,4 @@ Mann Whitney test comparing the 1993 and 2004 survey samples: the reading-time i
 - [Higher CME course attendance, more weekly medical reading and higher job satisfaction were associated with doctors' self-reported ability to obtain sufficient information](cme-reading-job-satisfaction-associated-coping.md) — related
 - [Norwegian doctors spent significantly fewer days on meetings and congresses in 2004 than in 1993](fewer-congress-days-2004-vs-1993.md) — related
 - [Two out of three Norwegian doctors reported they could obtain sufficient information to keep professionally updated, unchanged from 1993 to 2004](two-thirds-information-copers-stable-decade.md) — related
+- [The majority of students independently use supplementary textbooks and online resources, spending a median extra 1–2 hours per day](students-supplement-dermatology-teaching-with-external-resources.md) — related

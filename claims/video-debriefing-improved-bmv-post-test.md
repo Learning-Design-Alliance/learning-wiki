@@ -51,3 +51,4 @@ Bag-mask ventilation scores from the trial's Table 2, adjusted for years in serv
 - [One-day HBB 2.0 training made all 60 participating nurses competent in bag-and-mask ventilation, with significant knowledge gains](hbb2-training-competency-nepal-nurses.md) — related
 - [The recently trained group was slower on key procedural steps than all other groups, taking longer for bag-mask ventilation and pulse checking.](recently-trained-group-slower-on-procedural-steps.md) — related
 - [The proportion of health workers competent (≥80%) in bag-and-mask skills rises from none before training to 93% immediately after and 99% at 6 months](bag-mask-competence-proportion-zero-to-ninety-nine.md) — related
+- [Fourteen days after teacher training, students of trained teachers scored significantly worse in the SCE domains 'alarm call' and 'bag-mask ventilation' than students of untrained teachers](trained-teachers-students-worse-alarm-call-ventilation.md) — related

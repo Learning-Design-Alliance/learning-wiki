@@ -80,3 +80,5 @@ Within-group before-to-after score gains in the same assessor-blinded RCT of 50 
 - [New nurses trained with role reversal and SPS report higher training satisfaction than routinely trained nurses](role-reversal-sps-higher-training-satisfaction.md) — related
 - PBL combined with situational simulation teaching yields higher nursing practice satisfaction scores than conventional teaching — related
 - [A blended learning block course significantly improves orthopedics and traumatology knowledge for both e-learning users and non-users](blended-pbl-course-improves-knowledge-both-groups.md) — related
+- [Constructivist simulation-based training produces higher immediate ACLS performance scores than traditional lecture-based simulation training](csbt-higher-immediate-acls-performance-than-tsbt.md) — related
+- [Simulator access produced no difference in students' self-assessed ACLS knowledge after the Mega Code](simulator-access-no-knowledge-self-assessment-difference.md) — related

@@ -59,9 +59,11 @@ Comprehension and learning depend far more on prior knowledge than on general ab
 6. Confront predictable misconceptions directly rather than hoping new instruction will overwrite them
 
 ## Related Strategies
+
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the focused activation move this strategy depends on when knowledge exists
 - [Accessing Students' Background Knowledge](accessing_students_background_knowledge.md) — diagnostic techniques for discovering what learners bring
 - [Pre-teaching Vocabulary](pre-teaching-vocabulary.md) — building the lexical component of background knowledge before reading
+- [Match or pre-teach the instructional context to students' actual daily experience](match-instructional-context-to-students-daily-experience.md)
 
 ## Related Elements
 - [Advance Organizers](../elements/advance-organizers.md) — provide a knowledge scaffold when learners lack relevant experience

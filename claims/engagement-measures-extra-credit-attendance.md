@@ -70,3 +70,4 @@ Pearson correlation between participation points (which closely reflected attend
 - Web-facilitated section students earned significantly higher final course grade and final letter grade means than online section students — related
 - [Prior GPA was strongly correlated with overall course success in both sections (overall r = 0.63)](prior-gpa-correlates-course-success.md) — related
 - [Engagement with the Public Exam process was high across exams (100%, 81%, 95%) while the number of edited questions increased monotonically from 2 to 4 to 5](engagement-rate-and-edited-questions-over-time.md) — related
+- [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](blended-learning-raises-course-point-total-d-0-57.md) — related

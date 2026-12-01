@@ -68,3 +68,4 @@ Follow-up mixed ANOVA terms were also significant: group differences in score ch
 - [Retention after one month differs by tool: text-only retains only spatial knowledge, 3DM retains none of the three types, MR retains nominal and spatial but not mixed](one-month-retention-patterns-by-tool.md) — related
 - [MR learners score significantly lower on nominal anatomy questions at immediate post-test than text-only and 3DM learners](mr-lower-nominal-acquisition-immediate-posttest.md) — related
 - [Across all questions, final performance showed a main effect of learning condition and a large main effect of question type, with only a trend toward an interaction](omnibus-anova-condition-question-type-latimier.md) — related
+- [Anatomy and Physiology question scores changed significantly over the research period, but no group-by-point-of-assessment interaction favored either method](anatomy-physiology-scores-no-method-interaction.md) — reports the opposite

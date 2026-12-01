@@ -41,6 +41,8 @@ Drawing on complex learning theory and whole-task approaches, the article recomm
 - [Simple-to-Difficult Examples](simple-to-difficult_examples.md)
 - [Ensure teacher receptiveness and organise clinical practice so students encounter varied situations before graduating](teacher-receptiveness-and-varied-clinical-exposure-strategy.md)
 - [Sequence case questions from simple to complex, emphasizing molecular-mechanism questions](simple-to-mechanistic-question-sequencing.md)
+- [Use worked cases, part task practice, hints and gradually increasing task complexity to prepare novices for open cases](scaffold-open-cases-worked-examples-hints.md)
+- [Teachers should guide material selection to prevent students being overwhelmed by online information](teacher-guidance-material-selection-blog.md)
 
 ## Examples
 -

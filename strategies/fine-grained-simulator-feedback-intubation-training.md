@@ -52,6 +52,7 @@ The authors recommend designing and implementing a tool that emphasizes practice
 
 - [Use self-directed simulator practice as an adjunct to early colonoscopy training, with future curricula adding targeted instructor feedback](self-directed-simulator-adjunct-colonoscopy-training.md)
 - [Provide orthopaedic interns with personal low-cost module sets for year-long at-home practice as a complement to clinical training](at-home-module-access-strategy-interns.md)
+- [Implement E-learning in pharmacology as a blended complement to didactic teaching, attending to self-directed learning dimensions, IT access and user support](blended-elearning-complement-didactic-pharmacology.md)
 
 ## Examples
 -

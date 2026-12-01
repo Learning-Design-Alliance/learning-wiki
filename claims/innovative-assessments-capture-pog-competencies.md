@@ -74,3 +74,4 @@ The authors' assertion in the assessment section of the brief, offered without c
 - [Educators' efforts to support SEL are hampered by a lack of available, unbiased measures of related competencies](sel-measurement-lack-unbiased-measures.md) — related
 - [The AAMC promotes holistic review without presenting quantitative evidence of prediction or reliability, contrary to fair-testing validity standards](aamc-holistic-review-lacks-quantitative-validity-evidence.md) — related
 - [Staff and engineering students favour varied assessment methods for creativity while medical students favour collaborative assessment design](disciplinary-differences-creativity-assessment-preferences.md) — related
+- [Currently available preschool quality measures may inadequately capture the instructional practices that foster school readiness skills](quality-measures-miss-instructional-practices.md) — related

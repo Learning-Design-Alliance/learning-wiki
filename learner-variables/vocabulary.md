@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 203 claims (148 show a difference, 27 mixed, 28 no difference) · 139 studies (78 causal, 31 associational, 15 quant-synthesis, 10 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 31 of 139 report an effect size · 200 claims rest on one study
+> **Evidence** · 204 claims (148 show a difference, 28 mixed, 28 no difference) · 141 studies (80 causal, 31 associational, 15 quant-synthesis, 10 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 31 of 141 report an effect size · 200 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -274,6 +274,7 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [Immediate task effects differed by word-knowledge type: spelling and collocation benefited from output tasks, receptive meaning did not](../claims/reading-task-effects-immediate-word-knowledge-types.md) [~M] — an instructional effect differs with it
 - [Students in vocabulary-intervention classrooms did not show greater vocabulary gains than students in ISI classrooms (d = 0.04, not significant)](../claims/vocabulary-intervention-no-vocabulary-gain-advantage.md) [-M] — measured as an outcome of the instruction studied
 - [The socioemotionally oriented CSRP intervention significantly improved low-income preschoolers' vocabulary, letter-naming, and math skills without any academic instruction](../claims/csrp-improved-preacademic-skills.md) [+M] — measured as an outcome of the instruction studied
+- [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary and fluid-reasoning gains specific to high-poverty schools](../claims/tools-mind-kindergarten-academic-gains.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

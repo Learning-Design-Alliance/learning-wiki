@@ -81,3 +81,4 @@ Same RI-CLPM models: several paths did not reach significance. The article notes
 - [EFL PsyCap is negatively associated with academic boredom and positively with behavioural engagement, and boredom negatively predicts engagement and achievement](psycap-boredom-engagement-paths.md) — related
 - [Positive academic emotions predict performance positively while negative emotions predict it negatively, with hope (β = 0.669) and hopelessness (β = −0.657) leading](academic-emotions-predict-performance-jiroft.md) — related
 - [Boredom and anxiety have negative reciprocal effects with math grades over time](boredom-anxiety-grades-negative-reciprocal.md) — related
+- [Anticipated feedback condition affects test-related achievement emotions: self-referential feedback raises hope and pride and lowers anger, anxiety, hopelessness, and shame, while normative feedback raises negative emotions](anticipated-feedback-shapes-achievement-emotions.md) — related

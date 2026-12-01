@@ -46,3 +46,4 @@ Open-ended bonus-question survey administered to 207 algebra-based students befo
 
 ## Related Claims
 - [Most introductory students report first- and second-law-like ideas before college instruction, but few connect heat to energy conservation](stpfasl-prior-knowledge-first-second-law.md) — possibly the same claim (merge candidate)
+- [Few students included thermodynamics-related facets (differential stability, influence of temperature, error correction) in their explanations](few-students-thermodynamic-facets.md) — related

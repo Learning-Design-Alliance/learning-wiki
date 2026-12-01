@@ -59,3 +59,4 @@ Results of three critical-thinking and problem-solving Likert prompts from the c
 - [Two-thirds of surveyed students appreciated that the data analysis exercises gave them insight into actual research](data-analysis-exercises-insight-actual-research.md) — related
 - [The authors report that reviewing popular science books gave students a new perception of scientific literature and developed critical judgment](asimov-prize-student-perception-scientific-literature.md) — related
 - [Students gave positive feedback on the MKID laboratory course, which became the primary student-led initiative in the new laboratory course](positive-student-feedback-mkid-course-student-led.md) — a narrower finding that bears on this claim
+- [Students reported that tangram activities provided opportunities to think creatively](tangram-activities-students-think-creatively-perceptions.md) — a narrower finding that bears on this claim

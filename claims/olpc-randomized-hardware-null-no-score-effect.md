@@ -55,3 +55,4 @@ The article reports, citing Cristia et al. (2017), a randomized evaluation of th
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related
 - [Mere deployment of OLPC laptops has limited relevance to children in use and outcome](mere-laptop-deployment-limited-relevance.md) — a broader claim this one bears on
 - [Accessing the course via PC/laptop versus tablet/smartphone predicted the problem solving score, but not the total medical statistics score](access-device-predicts-problem-solving-not-total-score.md) — related
+- [An 18-month programme of supplementary remedial teaching and learning materials significantly raised composite language and mathematics test scores (0.75 SD) in rural Indian primary schools](stripes-supplementary-teaching-composite-gain.md) — related

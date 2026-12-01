@@ -52,3 +52,4 @@ Structural equation modeling of latent pretest-to-posttest gain factors from a r
 - [ROOTS students made greater gains than their not-at-risk peers, reducing the achievement gap](roots-students-exceed-not-at-risk-peers-gains.md) — related
 - [ROOTS participants demonstrated positive intervention effects on proximal and distal mathematics measures across two cohorts](roots-positive-effects-two-cohorts.md) — related
 - [Formal, but not informal, early number skill gains in kindergarten were uniquely associated with end-of-kindergarten mathematics achievement (TEMA-3)](formal-number-skill-gains-predict-kindergarten-achievement.md) — related
+- [A targeted small-group number sense intervention improved number competencies and general math achievement in high-risk kindergartners relative to controls, with effects sustained at delayed post test](number-sense-intervention-improves-kindergarten-math.md) — related

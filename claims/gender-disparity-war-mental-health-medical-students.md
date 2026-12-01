@@ -52,3 +52,4 @@ Chi-square comparison of DASS-21 severity levels between 180 male and 596 female
 - [Overall SCL-90 positive rate was 41.2%, with female students showing higher positive rates for depression and males higher for paranoid ideation and psychoticism](scl90-positive-rate-gender-differences.md) — related
 - [Women showed more severe depression levels and better visual memory retention than men in the sample](gender-differences-severe-depression-visual-memory.md) — related
 - [Female medical students report higher Year-1 stress perception than male students](female-students-higher-year1-stress.md) — related
+- [Oral case presentations are a major source of anxiety for medical students, with baseline state anxiety comparable to that of burn-injury and pre-surgical patients](oral-presentation-major-anxiety-source.md) — related

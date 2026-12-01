@@ -58,3 +58,4 @@ Follow-up t-test comparison of N = 43 children in the top quartile for anger or 
 - [Greater anger, hopelessness, and negative emotions overall during reading are associated with poorer text comprehension, while positive emotions show no relation](negative-achievement-emotions-poorer-text-comprehension.md) — related
 - [The researcher observed social-skill gains (communication, responsibility, motivation) in the jigsaw group](observed-social-skill-gains-jigsaw-preschool.md) — related
 - [Mothers' negative affect during tasks reduces children's persistence, whereas positive affect supports constructive engagement with challenge](parental-negative-affect-reduces-persistence.md) — related
+- [At pretest, social adjustment correlated negatively with externalizing behavior and with emotional reactivity in pre-schoolers](pretest-negative-correlations-adjustment-externalizing.md) — related

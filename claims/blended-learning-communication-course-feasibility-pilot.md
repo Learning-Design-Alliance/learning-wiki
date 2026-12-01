@@ -56,3 +56,4 @@ Pilot study with six sixth- and eighth-semester medical students in an NKLM-base
 - [All participants completed both simulator modules successfully without malfunctions](simulator-feasibility-no-malfunctions.md) — related
 - [Repeated testing added to a blended learning course significantly improves risk estimation and communication achievement in medical students (d = .94)](repeated-testing-improves-re-c-achievement-blended.md) — related
 - [The online testing method was acceptable and feasible, with 86.7% of invited clinicians completing a test](online-competence-test-completion-feasibility.md) — related
+- [The near-peer teaching course was feasible in a resource-constrained setting without disturbing ward routine, and was well accepted by students, tutors and clinicians](near-peer-course-feasible-accepted.md) — related

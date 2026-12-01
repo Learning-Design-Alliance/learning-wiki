@@ -47,3 +47,4 @@ Cross-sectional descriptive study of 400 SUMS students using a validated 27-item
 ## Related Claims
 - [Overall e-learning quality was rated moderate, with the total mean score significantly higher than the average level](elearning-total-quality-moderate.md) — a broader claim this one bears on
 - [Evaluation scores differed significantly by demographics: female, younger, and undergraduate students rated e-learning quality higher](elearning-quality-demographic-differences.md) — related
+- [Students rated overall teaching quality significantly lower for trained teachers than for untrained teachers](teaching-quality-rated-lower-trained-teachers.md) — related

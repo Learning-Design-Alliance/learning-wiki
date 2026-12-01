@@ -43,7 +43,8 @@ The authors recommend that future trials in similar low-resource settings extend
 - [No intervention group showed significant effects on mathematics performance](../claims/kazifya-no-mathematics-intervention-effect.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Design future cluster-randomized education trials with at least 24 schools (12 intervention, 12 control) and 24 children per school, plus placebo interventions and developmental-antecedent covariates](future-cluster-rct-design-recommendations-music-reading.md)
 
 ## Examples
 -

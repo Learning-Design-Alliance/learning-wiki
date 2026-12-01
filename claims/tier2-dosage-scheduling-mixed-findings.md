@@ -82,3 +82,4 @@ The review reports this randomized first-grade scheduling study comparing three 
 - The on-treatment analysis revealed a significant positive relationship between total coaching contact time (dosage) and pupils' reading and writing outcomes — related
 - Pre-K teachers preferred Waterford Early Learning over Imagine Learning and recommended abandoning daily CAI use in favor of 2-3 sessions per week — related
 - [Subgroup analysis finds no significant differences in outcomes by training duration or prior EBD education](ebd-subgroup-no-differences-duration-prior-education.md) — related
+- [Tier 2 intervention effects on foundational skills are similar to those of more extensive Tier 3 interventions in K-3](tier2-effects-comparable-to-tier3.md) — related

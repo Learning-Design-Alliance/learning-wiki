@@ -50,3 +50,4 @@ Pre/post knowledge testing of the 115 participants with two different 15-questio
 - [Knowledge test performance rose significantly from pre- to post-VR training (46.7% to 86.7%) in one uncontrolled pre-post study](vr-chest-tube-knowledge-gains-significant.md) — related
 - [Delegates scored an average of 89% on the end-of-course ECMO knowledge assessment](ecmo-course-knowledge-assessment-89-percent.md) — related
 - [Medical students scored significantly higher on the post-course multiple-choice test than on the pre-test (P<0.001)](abcs3-posttest-higher-than-pretest.md) — related
+- [Among participating physicians, mean scores on identical multiple-choice tests rose from 43.9% before to 62.6% after a team-based, case-based CPD course on diabetes care; this was a short-term pre-test-to-post-test measurement within the participating group](tbl-cpd-knowledge-gain-43-9-to-62-6-percent.md) — related

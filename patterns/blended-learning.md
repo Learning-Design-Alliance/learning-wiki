@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 123 claims (79 for, 41 mixed, 3 against) · 87 studies (44 causal, 14 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 20 of 87 report an effect size · 121 claims rest on one study
+> **Evidence** · 125 claims (81 for, 41 mixed, 3 against) · 88 studies (45 causal, 14 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 21 of 88 report an effect size · 123 claims rest on one study
 
 ## Description and scope
 
@@ -150,6 +150,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Blended learning students scored higher on the statistics knowledge test than on-site students (d = 0.28)](../claims/blended-higher-knowledge-test-score.md) [+M] — attached 2026-11-09 from Milic Natasa M. et al. (2016), which proposed "Blended statistics course pattern combining reduced classroom hours with online materials, forums, and identical assessment".
 - [Blended learning remains more cost-effective to operate only up to staffing levels 20% higher than face-to-face delivery](../claims/bl-cost-effective-up-to-20-percent-higher-staffing.md) [~W] — attached 2026-11-09 from Maloney S et al. (2015), which proposed "Design blended learning models around staff time, the most significant cost driver of cost-effectiveness".
 - [Focus groups identified interaction, small class size, active in-class activities, and pre-class online engagement as factors in positive learning experiences, with students unsure the model would work in larger classes](../claims/flipped-focus-group-positive-experience-factors.md) [~W] — attached 2026-11-10 from Galway Lindsay P et al. (2014), which proposed "Structure online and face-to-face portions of blended learning so they coherently support one another, and treat flipping as a pedagogical shift rather than moving lectures outside class".
+- [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](../claims/blended-learning-raises-course-point-total-d-0-57.md) [+M] — attached 2026-12-01 from Kiviniemi Marc T (2014), which proposed "Blend a course by moving didactic lecture online and reinvesting the freed class time in in-depth active learning, keeping content and goals constant"; tests this page's relationship.
+- [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](../claims/blended-semester-higher-exam-performance.md) [+M] — attached 2026-12-01 from Kiviniemi Marc T (2014), which proposed "Blend a course by moving didactic lecture online and reinvesting the freed class time in in-depth active learning, keeping content and goals constant"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

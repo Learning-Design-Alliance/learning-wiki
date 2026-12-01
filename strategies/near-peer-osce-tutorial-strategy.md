@@ -54,7 +54,8 @@ The article supports integrating near-peer teaching as a practical adjunct to fa
 - [The near-peer bootcamp was feasible to coordinate as an alternative to faculty-led teaching](../claims/near-peer-bootcamp-feasibility.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Sequence small-group tutorials from supervised peer examination to independent peer examination to supervised patient examination](three-step-peer-to-patient-tutorial-sequence.md)
 
 ## Examples
 -

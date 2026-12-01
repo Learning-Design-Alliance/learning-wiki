@@ -53,6 +53,7 @@ Integrated conceptual and quantitative problems are homework problems in which s
 
 - [Include a fully solved test case before the graded case in computational homework to support debugging and build confidence](test-case-before-grading-case-homework.md)
 - [Develop multiple-representation learning and homework materials in which students answer one question using several methods](multiple-representation-qc-materials-strategy.md)
+- [Use homework assignments, tutorials, or cue cards to foster mental integration while courses remain formally separated](cue-cards-mental-integration-strategy.md)
 
 ## Examples
 -

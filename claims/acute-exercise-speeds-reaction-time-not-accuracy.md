@@ -56,3 +56,5 @@ Experimental study by Ellemberg and St. Louis Deschenes of typically developing 
 - [Null Flanker effects under ecologically realistic exercise constrain claims of broad, generalized enhancement of executive control](null-flanker-effects-constrain-generalized-enhancement.md) — related
 - [Brief mindfulness meditation speeds overall ANT reaction times without compromising accuracy](bmm-faster-reaction-time-no-accuracy-cost.md) — related
 - [Eighteen days of brief mindfulness meditation selectively improves executive control network efficiency in healthy adults](bmm-selectively-improves-executive-control-ant.md) — related
+- [MindUP children respond faster but no less accurately than BAU children on demanding executive function tasks after the 4-month intervention](mindup-faster-ef-reaction-times.md) — related
+- [Tools of the Mind speeds children's reaction time on an executive function interference composite, with no overall accuracy effect but larger reaction-time and accuracy effects in high-poverty schools](tools-mind-faster-ef-reaction-time.md) — related

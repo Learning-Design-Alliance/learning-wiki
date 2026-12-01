@@ -51,3 +51,4 @@ Parallel-group cluster-RCT (intention-to-treat) with 190 students completing at 
 - [Candidates receiving additional musculoskeletal training (lectures, workshops, video, spaced education, or SCIM) scored higher or similar on OSCEs compared with controls](additional-msk-training-osce-higher-or-similar.md) — a broader claim this one bears on
 - [No group difference appeared on any of the three subtest video cases used for follow-up assessment](no-subtest-video-group-differences-mse.md) — related
 - [NSTIS use did not significantly improve case workshop scores compared with printed materials](nstis-no-workshop-score-improvement.md) — related
+- [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, did not improve novice medical students' emergency care skills over an e-module alone](open-cases-no-skill-gain-novices-emergency-care.md) — related

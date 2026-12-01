@@ -73,3 +73,4 @@ Coders rated BAU comparison audio recordings with the same protocol; elements of
 - [SCI-A classrooms delivered significantly more core social content and evidence-based instructional practices than BAU settings, which spent most time in nonsocial instruction](sci-a-fidelity-exceeds-bau-instruction.md) — related
 - [Quality of classroom discussion mediated an important portion of Word Generation's impact on academic word learning](discussion-quality-mediates-word-generation-impact.md) — related
 - [Teachers implemented the treatment curriculum's basic structures with relatively high fidelity but its prescribed learner-centered instructional practices at relatively low levels](implementation-fidelity-structures-high-practices-low.md) — related
+- [General education teachers can implement Tier 1 SRSD with fidelity, and teachers and students view it as socially valid](teacher-implemented-srsd-fidelity-social-validity.md) — related

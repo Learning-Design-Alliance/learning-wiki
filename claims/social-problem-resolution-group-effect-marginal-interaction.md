@@ -48,3 +48,4 @@ Repeated-measures ANOVA on 121 experimental and 119 control children on the Soci
 - [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
 - [MIXER had no significant far-transfer effect on children's social interaction skills (MESSY)](mixer-no-messy-far-transfer.md) — related
 - [Middle-term ToM and SIP training improves preschoolers' social problem solving more than free play](middle-term-sip-training-improves-preschool-social-problem-solving.md) — related
+- [Short-term ToM and SIP trainings produced differential improvements in pre-schoolers' social cognition, with gains in social problem-solving for both experimental groups](differential-effects-short-term-tom-sip-training-preschoolers.md) — related

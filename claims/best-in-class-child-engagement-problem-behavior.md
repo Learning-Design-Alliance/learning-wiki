@@ -51,3 +51,4 @@ Between-condition analysis of 130 preschool-aged children (66 treatment, 64 comp
 - A decrease in aggressive interpersonal strategies predicts a reduction in child-reported aggressive behavior in the spring, controlling for fall aggression — related
 - An increase in emotional support predicts a reduction in teacher-reported aggressive behavior in the spring, controlling for fall aggression — related
 - [In a one-group pre-test/post-test study, CBCL scores for children’s withdrawn, social, attention, rule-breaking and aggressive behaviour problems decreased significantly from baseline to six months after a 24-week support group intervention](support-group-intervention-decreases-cbcl-behaviour-problems.md) — related
+- [Parents of programme participants reported that children’s appropriate behaviours increased and undesired behaviours decreased after the Values Education Programme](parents-report-behaviour-changes-after-values-education.md) — related

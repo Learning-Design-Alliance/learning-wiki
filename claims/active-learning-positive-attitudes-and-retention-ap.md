@@ -53,3 +53,4 @@ Anonymous Likert-scale attitude survey administered to the treatment group and a
 - [Students preferred the book-free, activity-based teaching and recommended the method for other courses](students-prefer-book-free-scenario-teaching.md) — related
 - [Learning gains in flipped classrooms are most likely attributable to active learning rather than the order of instructor facilitation](active-learning-not-flipping-drives-gains.md) — related
 - [Students in the first transformed year reported favorable attitudes, indicating they saw the value of the learning activities](favorable-student-attitudes-transformed-optics.md) — related
+- [Students' attitudes, willingness to refer the course, and likelihood of taking a similar course were considerably lower in the simulation condition than in flipped or regular classrooms](simulation-condition-lower-attitudes-referral.md) — related

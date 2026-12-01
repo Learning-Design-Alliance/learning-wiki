@@ -77,3 +77,4 @@ Baseline imbalance study note: the treatment group scored higher on ScienceQuest
 - [Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons](cooperative-learning-science-studies-mixed.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [No statistically significant difference in children's post-assessment ocean science scores between intervention and comparison groups](app-no-child-science-knowledge-difference.md) — related
+- [The intervention increases science content knowledge, showing students learned content during a reading-focused intervention](tier2-intervention-increases-science-knowledge.md) — related

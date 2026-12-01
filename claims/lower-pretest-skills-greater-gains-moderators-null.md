@@ -71,3 +71,5 @@ The same correlational analysis tested teacher and child characteristics as mode
 - Baseline externalizing symptoms moderated the social-cognitive outcome, with children lower in externalizing showing larger improvement in emotion recognition — related
 - [Initial EF and VS skill levels do not significantly moderate intervention effects on classroom behavior](no-moderation-by-initial-ef-vs-skills.md) — related
 - [Neither sex nor age was significantly associated with executive function scores in the 6–9-year-old sample](sex-age-not-associated-executive-functions.md) — related
+- [Baseline social competence and executive functioning moderated treatment effects, with lower-baseline KC children showing larger social competence gains](kc-baseline-functioning-moderates-gains.md) — related
+- [At pretest, social cognition measures correlated positively with individual characteristics and with social adjustment in pre-schoolers](pretest-positive-correlations-social-cognition-adjustment.md) — related

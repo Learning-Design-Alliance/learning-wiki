@@ -53,3 +53,4 @@ The commentary's reading of the null Flanker findings in Zhang et al. (2026): br
 - [School-based PA, MMNS, and combined PA+MMNS interventions showed no significant effects on Flanker task accuracy or reaction time compared to placebo in Tanzanian schoolchildren](kazifya-no-cognitive-intervention-effects-flanker.md) — related
 - [A 12-week school-based PA and MMNS intervention showed no significant group × time effects on Flanker-task reaction time or accuracy in South African primary schoolchildren](pa-mmns-intervention-no-cognitive-gains-south-africa.md) — a narrower finding that bears on this claim
 - [Standing desk use shows no meaningful group or group × time effects on inhibitory control (Eriksen flanker task)](standing-desks-no-flanker-effect.md) — related
+- [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related

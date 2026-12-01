@@ -60,3 +60,4 @@ Correlational analysis within the same experiment relating observed interaction 
 - [All three structured interdependence conditions produce higher agreement that team members' sense of obligation to contribute aided learning, compared with no structured interdependence](structured-interdependence-contribution-obligation-attitude.md) — related
 - [Learner–learner interaction was perceived as significantly more work than learner–content interaction in an online asynchronous undergraduate course](learner-learner-interaction-perceived-more-work-than-learner-content.md) — related
 - Group discussion and interaction quality in cooperative learning groups was deeply affected by the group leader's attitude — related
+- [Posting quantity does not reflect the cognitive quality of online discussion](posting-quantity-does-not-reflect-cognitive-quality.md) — reports the opposite

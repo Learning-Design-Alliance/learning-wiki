@@ -49,3 +49,4 @@ Time measurements in the randomized trial (n = 21 per group): the complex-conten
 - [For complex problem-solving, eBook learning produced significantly smaller knowledge gains than both eCase learning and case-based classroom teaching, which performed comparably](ebook-inferior-for-complex-problem-solving.md) — related
 - [eCase students logged into the learning platform significantly more often than eBook students (2.8 vs 1.6 logins)](ecase-more-logins-than-ebook.md) — related
 - [Simple recall of factual knowledge improves equally regardless of whether students learn via eBook, eCases, or case-based classroom teaching](simple-recall-independent-of-learning-method.md) — related
+- [Case-based e-learning (eCases) yielded significantly larger test improvements than electronic textbook material at each matched level](ecases-improvement-beats-etextbook.md) — related

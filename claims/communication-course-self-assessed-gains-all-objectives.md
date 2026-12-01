@@ -55,3 +55,4 @@ Pre-post comparison within the 2009/10 course evaluation: 267 students completed
 - [Third-year medical students' OSCE scores improved significantly in all assessed domains after a six-month self-directed e-learning course](e-learning-course-improved-osce-scores-all-domains.md) — related
 - [At course start, students report the highest learning needs for the 'to show how' items on history taking and disclosing diagnoses (both M=4.4)](highest-learning-needs-show-how-items.md) — related
 - [T1 dropout was largely non-selective: gender, age and patient experience were not significantly associated with dropout, though T1 participants had slightly higher T0 self-assessments on three items](t1-dropout-largely-non-selective.md) — related
+- [A 12-week communication course measurably improved third-year medical students' history-taking and communication skills on all 28 CCOG items](communication-course-improves-medical-student-ccog-scores.md) — related

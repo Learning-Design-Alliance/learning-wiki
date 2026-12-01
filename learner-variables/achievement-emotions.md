@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 296 claims (205 show a difference, 62 mixed, 29 no difference) · 188 studies (71 associational, 56 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 1 quant-synthesis), `q1`–`q4` · 41 of 188 report an effect size · 293 claims rest on one study
+> **Evidence** · 299 claims (207 show a difference, 63 mixed, 29 no difference) · 190 studies (71 associational, 58 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 1 quant-synthesis), `q1`–`q4` · 41 of 190 report an effect size · 296 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -341,6 +341,9 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [Boredom and anxiety have negative reciprocal effects with math grades over time](../claims/boredom-anxiety-grades-negative-reciprocal.md) [+M] — learners who differ on it differ in outcomes
 - [Reciprocal emotion–achievement effects show developmental equilibrium, remaining stable across one-year intervals in elementary school](../claims/developmental-equilibrium-emotions-achievement.md) [+M] — learners who differ on it differ in outcomes
 - [A decline in task enjoyment across the test predicts earlier rapid-guessing onset; initial enjoyment is a weaker predictor](../claims/enjoyment-decline-predicts-rgb-onset.md) [+M] — learners who differ on it differ in outcomes
+- [Achievement goals mediate the influence of anticipated feedback on achievement emotions, with mediation documented for seven of eight focal emotions](../claims/goals-mediate-feedback-emotion-link.md) [~M] — measured as an outcome of the instruction studied
+- [Anticipated feedback condition affects test-related achievement emotions: self-referential feedback raises hope and pride and lowers anger, anxiety, hopelessness, and shame, while normative feedback raises negative emotions](../claims/anticipated-feedback-shapes-achievement-emotions.md) [+M] — measured as an outcome of the instruction studied
+- [The process-focused simulation instruction and assessments frustrated students and decreased their motivation to learn](../claims/simulation-process-focus-frustrated-students.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 
