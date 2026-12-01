@@ -52,3 +52,4 @@ Covariate-adjusted linear mixed models in the COMPASS longitudinal sample (N = 9
 - [Organized sport participation shows slight positive but trivial associations with academic achievement, with varsity sport the most reliable](sport-participation-trivial-positive-grades.md) — related
 - [Grade 4 school-day MVPA does not predict Grade 5 Fall course grades in residualized longitudinal analyses](mvpa-longitudinal-null-grade5.md) — related
 - [Students attaining 30+ minutes of daily school-day MVPA had lower reading, spelling, and writing grades than students under 15 minutes, only in Grade 4 Fall cross-sectional analyses](mvpa-30-plus-versus-under-15-grade4-fall.md) — related
+- [Across 50 studies, slightly more than half of associations between school-based physical activity and academic performance were positive, 48% were not significant, and 1.5% were negative](school-physical-activity-academic-associations-majority-positive.md) — reports the opposite

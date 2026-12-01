@@ -82,3 +82,4 @@ Qualitative case studies of 28 STEM courses at nine institutions; interviews and
 - [Students reported that well-organized pre-lecture notes improved course clarity, though some students used them to be more passive in class](pre-lecture-notes-organization-clarity.md) — related
 - [Students become passive note-takers when multimedia courseware dominates college English classes](multimedia-courseware-passive-students.md) — related
 - [Learners show higher motivation and engagement when the course is more interactive](interactive-courses-motivation-engagement.md) — a broader claim this one bears on
+- [Comparisons of different online eLearning modes against each other show inconsistent effects of interactivity on knowledge and satisfaction](elearning-mode-comparisons-inconsistent.md) — related

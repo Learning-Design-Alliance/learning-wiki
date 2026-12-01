@@ -76,3 +76,4 @@ Bootstrapped mediation analysis (PROCESS, 5000 iterations) in the preregistered 
 - [Student-perceived teacher enthusiasm mediates the relationship between teacher enjoyment and student enjoyment](teacher-enthusiasm-mediation-enjoyment.md) — related
 - [Task performance mediated the reward contrast's effect on task interest but failed to mediate its effect on continuing motivation for the task](task-performance-mediation-task-interest-not-continuing.md) — related
 - [Humorous elements increase perceived instructor likability but show inconsistent effects on situational interest and learning atmosphere](humour-instructor-likability-effect.md) — related
+- [Perceived authenticity of the observed models significantly affects triggered but not maintained situational interest](perceived-authenticity-affects-triggered-not-maintained-interest.md) — related

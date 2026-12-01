@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 271 claims (194 show a difference, 45 mixed, 32 no difference) · 197 studies (69 causal, 49 associational, 39 review, 14 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 37 of 197 report an effect size · 262 claims rest on one study
+> **Evidence** · 278 claims (198 show a difference, 47 mixed, 33 no difference) · 201 studies (70 causal, 49 associational, 40 review, 16 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 38 of 201 report an effect size · 269 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -330,6 +330,13 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](../claims/metacognitive-prompts-increase-metacognitive-learning-events.md) [+M] — measured as an outcome of the instruction studied
 - [Reviews report self-assessment promotes desirable psychological outcomes such as self-regulation and self-efficacy](../claims/self-assessment-promotes-self-regulation-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction with the study day, and adherence to time schedule over 36 days](../claims/daily-feedback-improves-daily-srl-processes.md) [+M] — measured as an outcome of the instruction studied
+- [Cognitively engaging physical activity shows tentative benefits for executive function, but acute-study evidence is equivocal](../claims/cognitively-engaging-exercise-ef-mixed-evidence.md) [~M] — measured as an outcome of the instruction studied
+- [Executive functions act as moderators or mediators between variables such as physical fitness, motor skills, and academic performance](../claims/ef-moderate-physical-fitness-performance.md) [+M] — learners who differ on it differ in outcomes
+- [Executive functions and intelligence quotient show similar predictive capacity for primary-school performance](../claims/ef-and-iq-similar-predictive-capacity.md) [+M] — learners who differ on it differ in outcomes
+- [Executive functions predict mathematics performance slightly better than language performance in primary education](../claims/ef-better-predictor-math-than-language.md) [+M] — learners who differ on it differ in outcomes
+- [Executive functions show a moderate positive correlation with academic performance in primary education (r = 0.365)](../claims/ef-academic-performance-correlation-primary.md) [+M] — learners who differ on it differ in outcomes
+- [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](../claims/active-lessons-no-effect-cognition.md) [-M] — measured as an outcome of the instruction studied
+- [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](../claims/tailored-scaffolding-self-regulation-effects.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

@@ -50,3 +50,4 @@ Narrative review section on the teacher's role in online teaching, reporting res
 - [Information quality, system quality, instructor attitude, assessment diversity, and learner interaction predict satisfaction](five-determinants-of-elearning-satisfaction.md) — related
 - [Teachers' attitudes toward GenAI tools significantly predict their behavioural intention to integrate them](attitude-predicts-intention-genai.md) — related
 - [Educators delivered online teaching via multi-device video conferencing tools, educational portals and social media apps, modifying learning objectives for online sessions](online-tools-and-modified-objectives-optometry.md) — related
+- [Technological approaches integrating video and computer resources with teaching and cooperative learning show positive outcomes (ES=+0.42 in 6 studies)](technology-approaches-positive-outcomes.md) — related

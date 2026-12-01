@@ -57,3 +57,5 @@ The authors suggest spatial representation is one of several routes to solving m
 - [Longitudinal evidence shows spatial ability predicts STEM educational and occupational outcomes beyond mathematical and verbal ability](spatial-ability-longitudinal-stem-prediction.md) — related
 - [Verbal achievement, reading and language abilities correlate strongly with mathematics achievement (r = .42 to .67)](verbal-and-reading-skills-correlate-strongly-with-math-achievement.md) — related
 - [Mathematics self-concept correlates strongly with mathematics achievement (r = .43), while verbal self-concept barely does (r = .12)](math-self-concept-correlates-strongly-with-math-achievement.md) — related
+- [Spatial, mathematical, fluid-reasoning, and verbal skills intercorrelate moderately, with pooled coefficients from r = .277 to r = .418](pooled-correlations-four-cognitive-variables.md) — related
+- [Prior meta-analysis (Xie et al., 2019) found a medium spatial–mathematics association (r = .27), moderated by mathematical domain](xie-2019-spatial-math-r27-meta-analysis.md) — related

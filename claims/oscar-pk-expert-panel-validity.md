@@ -48,3 +48,4 @@ Development study of the rubric draft: after author revision cycles, feedback wa
 ## Related Claims
 - [The ICO-OCEX achieved strong content validity through a modified Delphi technique with expert consensus on all 33 items](ico-ocex-content-validity-delphi-consensus.md) — related
 - [Penetrating keratoplasty remains the most commonly performed keratoplasty procedure worldwide, motivating standardized training tools](pk-most-common-keratoplasty-worldwide.md) — related
+- [ICEMAN was developed through a literature survey, an expert consensus study, and feedback from applied user groups](iceman-development-consensus-and-user-feedback.md) — related

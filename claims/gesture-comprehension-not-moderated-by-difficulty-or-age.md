@@ -57,3 +57,4 @@ The abstract reports null moderation results across the two studies: the gesture
 - [Gesture production does not moderate the differential effects of observing typical versus atypical gestures on narrative comprehension](gesture-production-does-not-moderate-observation-effects.md) — a narrower finding that bears on this claim
 - [Producing gestures shows no significant benefit for adult narrative comprehension](gesture-production-no-benefit-narrative-comprehension.md) — related
 - [Observing typical gestures, but not atypical gestures, significantly benefits adult narrative comprehension](observing-typical-gestures-benefits-narrative-comprehension.md) — related
+- [The benefit of gesture on comprehension is moderated by the type of gesture used, the information gesture provides, the function of the gesture, the learner's age, and the way comprehension is measured.](gesture-comprehension-benefit-moderated-by-five-factors.md) — related

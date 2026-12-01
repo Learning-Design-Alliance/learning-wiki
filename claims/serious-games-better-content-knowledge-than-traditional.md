@@ -81,3 +81,5 @@ The review reports, citing Wouters et al. (2013) and Clark et al. (2016), that s
 - Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept — related
 - [The serious-game group performed digital exploration of the pleural cavity significantly better, a key patient-safety step](serious-game-digital-exploration.md) — a narrower finding that bears on this claim
 - [Game-based e-learning produced significantly higher cognitive learning outcome than script-based instruction for medical students learning phase contrast microscopic urinalysis](gbel-urinalysis-higher-cognitive-outcome-than-script.md) — a narrower finding that bears on this claim
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — a narrower finding that bears on this claim
+- [Effects of serious gaming on skills compared with traditional learning are inconsistent across studies](serious-gaming-skills-inconsistent-traditional.md) — related

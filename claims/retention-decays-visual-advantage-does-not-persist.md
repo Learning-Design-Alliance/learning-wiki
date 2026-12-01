@@ -69,3 +69,4 @@ Authors' reported comparison of post-session to follow-up memory across modes, w
 - [The advantage of dual coding elucidation for correct lexical usage persists over a four-week delay](dual-coding-lexical-effects-persist-four-weeks.md) — related
 - [Visual causal model (dual-mode) presentations yield larger immediate knowledge gains than auditory-only presentations of GAD explanations](visual-causal-models-improve-immediate-gad-learning.md) — related
 - [Visual causal models are perceived as helpful and complete, and belief in the information does not differ by presentation mode](visual-causal-models-perceived-helpful.md) — related
+- [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectable decay](adaptive-training-knowledge-advantage-persists-six-weeks.md) — related

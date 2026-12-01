@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 143 claims (102 show a difference, 25 mixed, 16 no difference) · 64 studies (30 associational, 25 causal, 3 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 28 of 64 report an effect size · 141 claims rest on one study
+> **Evidence** · 146 claims (104 show a difference, 26 mixed, 16 no difference) · 65 studies (30 associational, 25 causal, 4 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 28 of 65 report an effect size · 144 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -193,6 +193,9 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Feedback on numbers where logarithmic and linear representations are most discrepant (around 150) produces the greatest representational change in children's number-line estimation](../claims/log-discrepancy-feedback-greatest-change.md) [+M] — measured as an outcome of the instruction studied
 - [Latent profile membership was related to grade level and to fraction and decimal number line estimation skills](../claims/profile-membership-related-to-estimation-skills.md) [+M] — learners who differ on it differ in outcomes
 - [A targeted small-group number sense intervention improved number competencies and general math achievement in high-risk kindergartners relative to controls, with effects sustained at delayed post test](../claims/number-sense-intervention-improves-kindergarten-math.md) [+M] — measured as an outcome of the instruction studied
+- [Children with developmental dyscalculia show very consistent deficits in symbolic number comparison, most robustly in global response times](../claims/dd-symbolic-comparison-deficit-consistent.md) [+W] — learners who differ on it differ in outcomes
+- [Non-symbolic comparison deficits in dyscalculia are inconclusive, with significant differences only in studies of older children](../claims/dd-nonsymbolic-deficit-older-children-only.md) [~W] — learners who differ on it differ in outcomes
+- [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](../claims/symbolic-comparison-robustly-correlated-math-achievement.md) [+W] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

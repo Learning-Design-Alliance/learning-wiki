@@ -71,3 +71,4 @@ The review reports Flook et al.'s (2010) RCT of Mindfulness Awareness Practices 
 - [Mindfulness training improves EFs most in 7–9 year-olds with initially poorer EFs, and yoga improves EFs where physical training alone does not](mindfulness-yoga-ef-gains-poorest-gain-most.md) — related
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — a broader claim this one bears on
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — related
+- [Mindfulness meditation training shows a small-to-medium pooled effect on executive control in adult RCTs (g = 0.34)](mindfulness-executive-control-pooled-effect.md) — related

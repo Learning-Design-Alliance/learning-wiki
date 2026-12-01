@@ -60,3 +60,4 @@ Indirect-effect estimates (Table 4) from the path analysis of 261 nursing studen
 - [Motivation towards learning indirectly improves personal well-being via optimal best practice, social relationship, and self-efficacy](motivation-indirect-effects-well-being.md) — related
 - [Stress mediates the negative paths from psychological distress and workload to academic performance, with motivation buffering the workload path](stress-mediation-motivation-moderation-blended.md) — related
 - [SWB is associated with better academic performance only indirectly, through health behaviors and depression, consistent with full mediation](swb-indirect-gpa-full-mediation.md) — related
+- [A serial (visual-then-verbal) mediation model fits the strategy-outcome data better than a parallel model](serial-mediation-model-better-fit-strategies.md) — related

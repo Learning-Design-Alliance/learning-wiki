@@ -81,3 +81,4 @@ Ngo et al. (2024) point the other way from this claim: across ASR studies, pract
 - [The process evaluation suggested both interventions may be best delivered in groups of similar rather than mixed ability](abra-similar-ability-grouping-suggestion.md) — related
 - Mediation type (self-access CAPT, collaborative CAPT, or MP3) produced no statistically significant difference in posttest reading performance across pronunciation, intonation, timing, or overall ratings — related
 - [Collaborating in pairs produced only slightly better cognitive change than individual retesting, a non-significant difference](pair-gains-not-significant-vs-controls.md) — related
+- [Fluency interventions show mixed results, with adult-paired reading conditions yielding moderate to large effects and peer-paired conditions very low effects](fluency-interventions-mixed-results-adult-pairing.md) — related

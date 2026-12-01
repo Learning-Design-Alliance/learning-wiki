@@ -55,3 +55,4 @@ The same 2×2 factorial ANOVA on overall absolute accuracy showed a significant 
 - [Negative example standards do not reliably improve judgment accuracy and significantly decrease relative accuracy in evaluating self-generated examples](negative-example-standards-inconsistent-effects.md) — related
 - [The benefits of rubrics on self-assessment accuracy do not depend on the inferential level of the assessment criteria](rubric-benefits-independent-of-inferential-level.md) — related
 - [Benefits of expert example standards depend on example quality: largest for incorrect examples, absent for correct ones](expert-standards-benefit-scope-by-example-quality.md) — related
+- [Graduated self-evaluative standards surpassed absolute or no standards in motor-skill learning and motivational beliefs](graduated-self-evaluative-standards-motor-skill.md) — related

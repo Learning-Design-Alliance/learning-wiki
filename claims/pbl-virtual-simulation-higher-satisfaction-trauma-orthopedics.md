@@ -97,3 +97,5 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Students are more satisfied with PBL than traditional lectures and expect better future learning outcomes from it (both P<.001)](pbl-higher-satisfaction-future-outcome.md) — related
 - [Medical students reported positive satisfaction with the competitive learning experience and most would recommend it](positive-satisfaction-competitive-learning-medical-students.md) — related
 - [Students rated overall teaching quality significantly lower for trained teachers than for untrained teachers](teaching-quality-rated-lower-trained-teachers.md) — reports the opposite
+- [BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)](boppps-higher-teaching-satisfaction-vs-lbl.md) — related
+- [BOPPPS teaching model improves theoretical scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-theoretical-scores-fundamentals-nursing.md) — related

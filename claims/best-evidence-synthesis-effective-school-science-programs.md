@@ -87,3 +87,5 @@ The review adds that "materials-focused innovations in education, such as textbo
 - [Intensive three-year professional development changed Leader Teachers' practice dramatically, but peer diffusion of reform was uneven](leader-teacher-diffusion-uneven.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [Inquiry-based instruction designed around individual student interests is the most effective approach to science learning](inquiry-based-instruction-most-effective.md) — a narrower finding that bears on this claim
+- [Inquiry-oriented elementary science programs emphasizing professional development without science kits improve achievement (weighted ES=+0.36 in 10 studies)](inquiry-pd-without-kits-positive-effect.md) — a narrower finding that bears on this claim
+- [Inquiry-oriented elementary science programs providing science kits show effectively zero effects on achievement (weighted ES=+0.02 in 7 studies)](science-kit-programs-zero-effect.md) — a narrower finding that bears on this claim

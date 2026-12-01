@@ -120,3 +120,4 @@ Reliability analysis of essay scoring by three high school physics teachers of 1
 - [The Evaluation Agent's post-session feedback was rated appropriate in 87% of 60 sampled sessions with substantial inter-expert agreement (κ = 0.76)](evaluation-agent-feedback-validation.md) — related
 - [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related
 - [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — related
+- [Biology faculty produced experimental designs in UED that the study's scoring algorithms rated as perfect, validating the scoring interpretation](faculty-designs-validate-ued-scoring.md) — related

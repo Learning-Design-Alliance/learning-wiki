@@ -59,3 +59,4 @@ Comparison of expert evaluation scores between overestimation and underestimatio
 - [Among nursing students, 30 of 39 scored themselves lower than faculty on clinical competence in an OSCE evaluation](students-underestimate-competence-versus-faculty-osce.md) — related
 - [Supervisors tend to underrate high-performing students and overrate lower-performing students at end-of-term assessment](supervisors-underrate-high-performers-overrate-low-performers.md) — related
 - [Managers' self‐assessments may overestimate competence relative to staff experiences](self-assessment-may-overestimate-competence.md) — related
+- [Summative self-assessment tends to be inconsistent with external judgments, while consistency improves with experience, guidelines, feedback, and standards](self-assessment-consistency-summative-and-supports.md) — related

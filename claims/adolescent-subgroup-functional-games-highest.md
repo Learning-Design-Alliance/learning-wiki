@@ -54,3 +54,4 @@ Exploratory age-stratified subgroup network (nine adolescent studies, broad outc
 - [Cooperative learning's top rank in the broad network rests entirely on a single visual-motor integration study and disappears when that study is removed](cooperative-rank-single-study-artifact.md) — related
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related
 - [Traditional instruction is approximately null versus Control in the primary network, and the analysis does not support claims that every active or structured node outperforms Control](traditional-null-versus-control-no-universal-superiority.md) — related
+- [Effects of serious gaming on skills compared with traditional learning are inconsistent across studies](serious-gaming-skills-inconsistent-traditional.md) — related

@@ -47,6 +47,7 @@ The report recommends that sustainable SEL requires supportive infrastructures a
 - [System-level strategies to build enabling conditions for Powerful Learning](system-level-strategies-powerful-learning-conditions.md)
 - [Eight research-design recommendations for the next generation of SEL research](eight-recommendations-future-sel-research.md)
 - [Train teaching staff in SEL tools and abilities as a preventive route to student mental health](sel-teacher-training-prevention-strategy.md)
+- [Share digital curriculum content with parents and train all school professionals on related socio-emotional competencies to support generalization](share-sel-digital-content-parents-school-professionals.md)
 
 ## Examples
 -

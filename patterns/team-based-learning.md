@@ -15,7 +15,7 @@ grain_size: unit, course
 # Team Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 123 claims (81 for, 38 mixed, 4 against) · 65 studies (21 causal, 17 quant-synthesis, 8 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 20 of 65 report an effect size · 114 claims rest on one study
+> **Evidence** · 123 claims (81 for, 38 mixed, 4 against) · 66 studies (22 causal, 17 quant-synthesis, 8 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 21 of 66 report an effect size · 113 claims rest on one study
 
 ## Description and scope
 

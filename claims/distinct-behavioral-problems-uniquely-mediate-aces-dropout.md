@@ -55,3 +55,4 @@ The review reports, citing two longitudinal studies, that externalizing problems
 - [Each additional ACE type is associated with 25% lower odds of high school graduation in a nationally representative longitudinal sample](each-additional-ace-25-percent-lower-graduation-odds.md) — related
 - [Internalizing and externalizing problem behaviors fully mediate the relationship between negative life events and dropout tendency](problem-behaviors-fully-mediate-life-events-dropout.md) — related
 - [Low academic achievement with external attribution tendency positively moderates the effect of negative life events on externalizing problem behaviors](low-achievement-external-attribution-moderates-externalizing.md) — related
+- [Extracurricular physical activity participation is positively associated with academic performance (52% of associations) and linked to decreased high school dropout rates](extracurricular-physical-activity-positive-academic-associations.md) — related

@@ -50,3 +50,4 @@ Emergent coding of pedagogical approach across 167 syllabi found lecture dominan
 - [Active learning and studio physics show mixed effects on gender gaps, depending on course design and implementation details](active-learning-gender-gap-effects-mixed.md) — related
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
 - [A physics course focused on epistemological learning can attain strong conceptual gains comparable to active-engagement reforms](epistemological-focus-preserves-conceptual-gains.md) — related
+- [Integration of e-learning into curricula via blended learning and flipped classroom models](e-learning-integration-blended-flipped-curricula.md) — related

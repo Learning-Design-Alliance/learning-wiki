@@ -49,3 +49,4 @@ Cluster-randomized controlled trial in 12 Danish schools with 505 children (mean
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — related
 - [An 8-week basketball mathematics intervention improves fraction performance more than control conditions in 11–13-year-olds](basketball-mathematics-improves-fraction-performance.md) — related
 - [A nine-month school-based physical activity intervention improved numeracy performance in 14-year-old adolescents compared with controls, with very small to small effect sizes](scim-pa-intervention-improved-numeracy-adolescents.md) — related
+- [Integrating task-relevant physical activity into academic lessons improves achievement and health outcomes](integrated-pa-lessons-improve-achievement.md) — a broader claim this one bears on

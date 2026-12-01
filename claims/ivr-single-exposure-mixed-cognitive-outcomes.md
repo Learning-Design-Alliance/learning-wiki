@@ -75,3 +75,5 @@ The article attributes to Christopoulos et al. (2022) a retention advantage for 
 - [Students reported the VR headset added little over the 360-video viewed on a phone, citing setup effort and cost as barriers.](headset-added-little-over-360-video.md) — related
 - [iVR training has been reported as 34 times more cost-effective than a traditional course format](ivr-34x-more-cost-effective-than-traditional-course.md) — related
 - [Passive immersive VR viewing produces no advantage over video instructions in judgments of learning or memory (Experiment 2)](immersive-vr-no-advantage-exp2.md) — related
+- [Two science studies found I-VR produced significantly poorer test scores than non-immersive alternatives, attributed to increased cognitive load](ivr-detrimental-cognitive-load-studies.md) — possibly the same claim (merge candidate)
+- [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — related

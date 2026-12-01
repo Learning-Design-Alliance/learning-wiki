@@ -80,3 +80,4 @@ The review attributes to Wai et al. (2009) the finding, based on Project TALENT 
 - [Mental folding uniquely predicts overall science achievement in 7- to 11-year-olds, controlling for age and verbal ability](mental-folding-predicts-primary-science-achievement.md) — a narrower finding that bears on this claim
 - [Spatial scaling uniquely predicts overall science achievement beyond age and verbal ability in primary-school children](spatial-scaling-predicts-primary-science-achievement.md) — a narrower finding that bears on this claim
 - [Spatial skills combined account for 8% of variance in primary science scores after controlling for verbal ability and age](spatial-skills-eight-percent-variance-science.md) — a narrower finding that bears on this claim
+- [Spatial, mathematical, fluid-reasoning, and verbal skills intercorrelate moderately, with pooled coefficients from r = .277 to r = .418](pooled-correlations-four-cognitive-variables.md) — related

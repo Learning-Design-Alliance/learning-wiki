@@ -60,6 +60,7 @@ The article adapts six ethical considerations from the American Psychological As
 - [Establish ethical safeguards and debrief participants when piloting LLM tools with learners](ethical-safeguards-debrief-llm-pilots.md)
 - [Design AI tutoring copilots with human oversight, hallucination mitigation, and privacy safeguards](cotutor-human-oversight-hallucination-mitigation-strategy.md)
 - [Clinicians develop AI literacy and invite client disclosure of AI use as clinical material to explore in session](ai-literacy-invite-disclosure-strategy.md)
+- [Teach AI ethics through real-life case studies covering bias, privacy, consent, transparency, and automation bias](ai-ethics-case-based-curriculum-topics.md)
 
 ## Examples
 -

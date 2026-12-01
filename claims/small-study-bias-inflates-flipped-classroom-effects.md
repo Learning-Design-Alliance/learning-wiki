@@ -80,3 +80,4 @@ Publication bias assessment using funnel plots, Kendall's Tau, Egger's regressio
 - [Publication bias inflates flipped classroom effect estimates for knowledge outcomes but not for baseline knowledge.](flipped-classroom-publication-bias-knowledge-outcomes.md) — related
 - [Publication bias is present in the flipped classroom meta-analysis evidence base](publication-bias-flipped-classroom-meta-analysis.md) — related
 - [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related
+- [Pooled tutoring effect sizes remain broadly consistent for sample sizes up to around 400 and plateau thereafter](effect-sizes-plateau-above-400-sample.md) — related

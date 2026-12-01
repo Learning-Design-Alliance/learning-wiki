@@ -13,7 +13,7 @@ generated:
 # Physical Well-Being
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 261 claims (162 show a difference, 57 mixed, 42 no difference) · 138 studies (57 associational, 38 causal, 19 review, 14 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 35 of 138 report an effect size · 257 claims rest on one study
+> **Evidence** · 265 claims (164 show a difference, 58 mixed, 43 no difference) · 140 studies (57 associational, 38 causal, 19 review, 16 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 36 of 140 report an effect size · 261 claims rest on one study
 
 ## Description
 Physical well-being covers a learner's overall physical health: nutrition, regular physical activity and fitness, and good sleep. The LVN's case for it is that the benefits reach beyond the body: learners in good health benefit in cognitive skills, focus and mood, which can support academic performance, and in the early years it frames the same idea as physical fitness, with regular exercise strengthening cognitive skills. Exercise is described as particularly helpful for learners with ADHD. Physical activity tends to fall during adolescence, and for adults, education can itself improve health as health literacy grows and learners become better able to advocate for their needs. Body mass index is the one measure the LVN lists. It overlaps with [sleep](sleep.md), which is one of its components, and with [attention](attention.md) and [executive function](executive-function.md), which are among the outcomes exercise is linked to.
@@ -307,6 +307,10 @@ Physical well-being covers a learner's overall physical health: nutrition, regul
 - [The fitness-academic performance relationship was strongest for aerobic fitness and weakest for muscular strength and flexibility](../claims/aerobic-fitness-strongest-relationship.md) [+M] — learners who differ on it differ in outcomes
 - [School-based exercise practices reduced obesity and overweight prevalence in 9-11 year old girls over 4 months, while the control group's change was not significant](../claims/sbep-reduced-obesity-overweight-prevalence.md) [+W] — measured as an outcome of the instruction studied
 - [Specialist PE teachers were more effective in improving anaerobic abilities than generalist teachers, while no difference in aerobic abilities was observed](../claims/specialist-pe-anaerobic-not-aerobic-advantage.md) [~W] — measured as an outcome of the instruction studied
+- [Executive functions act as moderators or mediators between variables such as physical fitness, motor skills, and academic performance](../claims/ef-moderate-physical-fitness-performance.md) [~M] — learners who differ on it differ in outcomes
+- [Physically active lessons produce a small, significant increase in overall physical activity after influential studies are removed](../claims/active-lessons-small-increase-overall-pa.md) [+M] — measured as an outcome of the instruction studied
+- [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](../claims/active-lessons-large-increase-lesson-time-pa.md) [+M] — measured as an outcome of the instruction studied
+- [Physically active lessons show no effect on health outcomes (BMI and cardiovascular fitness)](../claims/active-lessons-no-effect-health-outcomes.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Body Mass Index (BMI)**: a measure of body fat calculated from height and weight.

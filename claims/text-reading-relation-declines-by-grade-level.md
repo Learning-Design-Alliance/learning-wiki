@@ -49,3 +49,4 @@ Random-effects meta-regression using grade level as a proxy for developmental ph
 
 ## Related Claims
 - [Grade level and orthographic depth interact: orthographic differences emerge after primary grades](grade-by-orthographic-depth-interaction.md) — related
+- [Reading interventions improve comprehension with a mean effect of 0.45 on all comprehension measures and 0.24 on standardized comprehension measures](comprehension-outcomes-mean-effects.md) — related

@@ -50,3 +50,4 @@ Cluster-randomized (by classroom) RCT of 68 preschoolers comparing the Kindness 
 - [Control-group children became more selfish over time on a sharing task while the Kindness Curriculum group did not](kc-sharing-task-control-more-selfish.md) — related
 - [Kindness Curriculum children earned higher end-of-year grades in Approaches to Learning, Health and Physical Development, and Social and Emotional Development, but not in Cognition or Language](kc-higher-grades-three-domains.md) — related
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
+- [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related

@@ -69,3 +69,4 @@ Measure-type subgroups for content knowledge. Researcher-developed measures show
 - [A large randomized trial found no statistically significant effects of Project CRISS® on standardized grade 5 comprehension measures (James-Burdumy et al., 2009)](project-criss-null-effects-grade5-randomized-trial.md) — related
 - [Integrated instruction did not significantly improve standardized vocabulary outcomes](integrated-instruction-standardized-vocabulary-null.md) — related
 - [Integrated literacy and content-area instruction significantly improves vocabulary in the elementary years (g = 0.91)](integrated-instruction-vocabulary-g-091.md) — related
+- [A randomized 8-week science-literacy integration unit improved science understanding, vocabulary, and writing but not reading comprehension](science-literacy-integration-cervetti-outcomes.md) — a narrower finding that bears on this claim

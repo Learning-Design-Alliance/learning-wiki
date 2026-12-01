@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 165 claims (109 show a difference, 30 mixed, 26 no difference) · 109 studies (39 causal, 30 associational, 24 quant-synthesis, 10 review, 4 design, 2 theoretical), `q1`–`q4` · 39 of 109 report an effect size · 160 claims rest on one study
+> **Evidence** · 166 claims (110 show a difference, 30 mixed, 26 no difference) · 110 studies (39 causal, 30 associational, 25 quant-synthesis, 10 review, 4 design, 2 theoretical), `q1`–`q4` · 40 of 110 report an effect size · 160 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -219,6 +219,7 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](../claims/tier2-standardized-foundational-skills-effect.md) [+M] — measured as an outcome of the instruction studied
 - [Tier 3 students receiving the individualized research intervention showed significantly greater gains than typical-school-instruction controls in word reading, word reading efficiency (sight word), and sentence/paragraph comprehension](../claims/tier3-individualized-intervention-improves-word-reading-comprehension.md) [+M] — measured as an outcome of the instruction studied
 - [Under CACE estimation, complier children showed significant gains in word reading accuracy (13.98 words per minute) and phonological awareness (19.72 points)](../claims/cace-word-accuracy-phonological-awareness-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Tier 2 type reading interventions produce a moderate positive effect (mean ES = 0.62) on not-standardized foundational reading skill measures in grades K-3](../claims/tier2-notstandardized-foundational-skills-es062.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

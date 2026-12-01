@@ -162,3 +162,4 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [At 1- to 2-year follow-up, persistence rates are lower and, if anything, cognitive skills show greater conditional persistence than social-emotional skills](cognitive-greater-persistence-1-2-years.md) — related
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — reports the opposite
 - [A small positive follow-up effect is observed, on average, beyond what is predicted by the post-test impact](positive-intercept-beyond-post-test-prediction.md) — related
+- [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related

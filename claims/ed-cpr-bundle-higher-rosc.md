@@ -58,3 +58,4 @@ The review reports this from a pre- and post-evaluation by Rolston et al. of an 
 - [Clinical outcomes did not differ across nontechnical skills rating groups in this cohort](no-outcome-difference-across-nts-groups.md) — related
 - [Higher TEAM global ratings are associated with shorter cumulative no-flow time during mechanical CPR deployment in real-world resuscitations](team-global-rating-shorter-mcpr-no-flow-time.md) — related
 - [Higher TEAM global ratings are associated with shorter mechanical CPR deployment duration](team-rating-shorter-mcpr-deployment-duration.md) — a narrower finding that bears on this claim
+- [No included RCT evaluated patient survival, real-resuscitation performance, or cost-effectiveness of feedback-device training](no-evidence-patient-outcomes-cost-effectiveness-feedback-training.md) — related

@@ -50,6 +50,8 @@ The review's forward-looking design recommendation is that "Future studies shoul
 - [Future active-classroom research should use adequately powered, well-randomized trials measuring a wide range of student outcomes](active-classroom-research-design-recommendations.md)
 - [Future sedentary-behavior interventions should target both school and extra-school settings and vary break type, duration and intensity](target-school-and-extra-school-settings-strategy.md)
 - [Future PA–stress–AP studies should use validated measurement tools and sample during truly stressful periods](strategy-validated-measures-stress-period-sampling.md)
+- [Design PA-cognition trials with longer treatment periods, reliable measurement, and detailed reporting of intervention content and fidelity](pa-cognition-trial-design-recommendations.md)
+- [Design future PA-performance research with adequate control groups and sample size, valid and reliable measurement instruments, compliance measurement, and appropriate data analysis](pa-research-recommendations-design.md)
 
 ## Examples
 -

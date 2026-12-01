@@ -51,3 +51,4 @@ Whole-brain linear regression of the voxelwise neural ratio effect on the natura
 - [In children, the BOLD numerical ratio effect correlates with individual differences in the behavioral ratio effect in right OTC, left superior parietal cortex, and bilateral IFG; no such correlation reaches significance in adults](brain-behavior-ratio-correlations-children.md) — related
 - [Behavioral ratio sensitivity for reaction time increases with age, with adults showing greater RT ratio sensitivity than children](rt-ratio-sensitivity-increases-with-age.md) — related
 - [Left IPS connectivity with right IPS, superior parietal lobule, and fusiform gyrus increases over childhood](ips-posterior-connectivity-increases-longitudinally.md) — related
+- [The degree of parietal brain activation during numerical magnitude processing relates to individual differences in children's mathematics achievement](parietal-activation-relates-math-achievement.md) — related

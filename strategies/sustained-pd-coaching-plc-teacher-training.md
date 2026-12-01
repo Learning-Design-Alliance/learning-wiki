@@ -92,6 +92,7 @@ The intervention's delivery strategy is multi-year, job-embedded teacher trainin
 - [Train classroom teachers via an initial in-service workshop with ongoing individual feedback and annual boosters](teacher-in-service-training-active-lessons-strategy.md)
 - [Three-phase CPS teacher-updating course: instruction, teacher-as-learner practice, and coached student testing](cps-teacher-updating-course-structure.md)
 - [Deliver Indigenous astronomy integration through educator training, shared assets, and co-presented live programming](indigenous-astronomy-training-assets-liveshows-strategy.md)
+- [Co-create physically active lessons with teachers and provide in-depth teacher training to support sustainable delivery](co-create-active-lessons-with-teachers-strategy.md)
 
 ## Examples
 -

@@ -192,3 +192,4 @@ The standard remedy in the cooperative learning literature is **individual accou
 - Virtual team size predicts decision-making effectiveness, with social loafing observed even in four-member teams — related
 - [For students needing help, individual test scores were better when all other group members actively participated](all-others-active-participation-helps-help-needing-students.md) — a narrower finding that bears on this claim
 - [Whether every group member actively participated was the single best predictor of group mean individual test scores, accounting for 53% of variance](everyone-active-predicts-group-mean-individual-scores.md) — related
+- [Inquiry-oriented elementary science programs emphasizing professional development without science kits improve achievement (weighted ES=+0.36 in 10 studies)](inquiry-pd-without-kits-positive-effect.md) — related

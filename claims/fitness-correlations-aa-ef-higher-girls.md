@@ -55,3 +55,4 @@ Pearson correlation analysis in a cross-sectional study of 562 Spanish schoolchi
 - [Boys and girls showed no significant differences in GPA or any motor competence or fitness measure](no-gender-differences-gpa-motor-fitness.md) — reports the opposite
 - [Mediation by executive functions differed by gender: cognitive flexibility was not significant in girls and inhibition was not significant in boys](gender-differences-ef-mediation-crf-achievement.md) — related
 - [Higher physical fitness is associated with increased odds of commencing post-compulsory education (total-effect OR 1.87 per 10 VO2max units)](physical-fitness-total-effect-post-compulsory-commencement.md) — related
+- [Gender, but not age, moderates the executive function–academic performance relationship (R² = 0.49)](gender-moderates-ef-performance-age-does-not.md) — related

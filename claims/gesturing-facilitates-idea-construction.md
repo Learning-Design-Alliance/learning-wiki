@@ -74,3 +74,4 @@ An anecdote the author uses to illustrate a kinesthetic mechanism: sensorimotor 
 - [Both performance-oriented goals and effort minimization motivate offloading, and effort's effect disappears when performance monitoring is considered simultaneously](effort-performance-drivers-offloading.md) — related
 - [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — a narrower finding that bears on this claim
 - [Gesture supports STEM learning by externalizing thought and restructuring reasoning, with strongest evidence in mathematics](gesture-representation-mechanism-math-strongest.md) — a broader claim this one bears on
+- [Gesturing during explanation reduces cognitive load, freeing resources for a concurrent memory task](gesturing-reduces-cognitive-load-dual-task.md) — a narrower finding that bears on this claim

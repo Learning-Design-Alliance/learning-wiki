@@ -77,3 +77,4 @@ The review reports Goldin-Meadow et al.'s study in which children and adults exp
 - [AR technologies may facilitate physics learning by providing complementary visualizations, optimizing cognitive load, allowing haptic learning, reducing task completion time and promoting collaborative inquiry](ar-facilitates-physics-learning-five-mechanisms.md) — related
 - [Students build new meaning onto durable representations using evanescent representations during problem solving](students-build-meaning-on-durable-representations-with-evanescent.md) — related
 - [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — related
+- [Gesturing during explanation reduces cognitive load, freeing resources for a concurrent memory task](gesturing-reduces-cognitive-load-dual-task.md) — related

@@ -57,3 +57,4 @@ Propensity-score-matched path models in the ECLS-K 1998 cohort compared preschoo
 - Children who participated in HIPPY as preschoolers appear to have benefited long-term from the experience — a narrower finding that bears on this claim
 - [Prior reviews find large public preschool programs generally have weaker long-term impacts on academic achievement than smaller, higher-quality, more targeted programs](large-public-programs-weaker-impacts.md) — related
 - [Prior observational studies find full-day kindergarten literacy advantages that fail to persist beyond the kindergarten year](observational-full-day-advantages-fade-first-grade.md) — related
+- [Positive long-term impacts arise for a preschool intervention that improves adolescent behavioral outcomes but not test scores, suggesting test score fadeout may mask persistent effects on skill formation.](preschool-fadeout-masks-persistent-skill-effects.md) — related

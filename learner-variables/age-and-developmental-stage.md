@@ -13,7 +13,7 @@ generated:
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 276 claims (179 show a difference, 62 mixed, 35 no difference) · 227 studies (97 associational, 45 causal, 30 review, 28 quant-synthesis, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 31 of 227 report an effect size · 273 claims rest on one study
+> **Evidence** · 277 claims (179 show a difference, 63 mixed, 35 no difference) · 228 studies (97 associational, 45 causal, 31 review, 28 quant-synthesis, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 31 of 228 report an effect size · 274 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.
@@ -321,6 +321,7 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 - [The grade prevalence of the Shorter-is-larger (S) misconception behaviour stays reasonably constant, with 10 to 20% of students in the middle grade levels exhibiting it](../claims/s-prevalence-constant-middle-grades.md) [-M] — learners who differ on it differ in outcomes
 - [Adolescents are less sensitive to physical effort costs than adults](../claims/adolescents-less-sensitive-to-effort-costs.md) [+M] — learners who differ on it differ in outcomes
 - [Higher degree level and prior grading experience did not increase grading consistency](../claims/degree-level-not-increase-grading-consistency.md) [-M] — learners who differ on it differ in outcomes
+- [Non-symbolic comparison deficits in dyscalculia are inconclusive, with significant differences only in studies of older children](../claims/dd-nonsymbolic-deficit-older-children-only.md) [~M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does being older at school entry, or older than one's classmates, give a lasting achievement advantage?* [Being a year older at kindergarten entry leads to higher initial achievement](../claims/older-entry-higher-initial-achievement.md) [+M]

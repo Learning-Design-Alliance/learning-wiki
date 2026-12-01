@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 138 claims (90 show a difference, 30 mixed, 18 no difference) · 87 studies (37 causal, 28 associational, 13 review, 4 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 21 of 87 report an effect size · 136 claims rest on one study
+> **Evidence** · 144 claims (95 show a difference, 31 mixed, 18 no difference) · 89 studies (37 causal, 28 associational, 13 review, 6 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 22 of 89 report an effect size · 142 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -183,6 +183,12 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [VR-based medical education with interactive 3D visualization enhances spatial comprehension of anatomy](../claims/vr-3d-visualization-enhances-anatomical-spatial-comprehension.md) [+W] — measured as an outcome of the instruction studied
 - [Music training improves working memory (inverse digit span) while painting improves visuo-spatial reasoning, with no group differences in verbal comprehension or self-esteem](../claims/music-training-working-memory-specific-effects.md) [+W] — measured as an outcome of the instruction studied
 - [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](../claims/cognitive-offloading-gesture-vs-manipulatives.md) [~M] — measured as an outcome of the instruction studied
+- [Fluid reasoning and verbal skills partially mediate the spatial–mathematical relation, but a direct relation remains](../claims/fluid-verbal-partially-mediate-spatial-math.md) [+M] — learners who differ on it differ in outcomes
+- [Neither gender nor grade level significantly moderates the association between spatial and mathematical skills](../claims/no-gender-grade-moderation-spatial-math.md) [+M] — learners who differ on it differ in outcomes
+- [Prior meta-analysis (Xie et al., 2019) found a medium spatial–mathematics association (r = .27), moderated by mathematical domain](../claims/xie-2019-spatial-math-r27-meta-analysis.md) [~W] — learners who differ on it differ in outcomes
+- [Spatial skills and mathematical skills show a positive moderate pooled correlation across studies (pooled r = .358)](../claims/spatial-math-pooled-correlation-r358.md) [+M] — learners who differ on it differ in outcomes
+- [Spatial, mathematical, fluid-reasoning, and verbal skills intercorrelate moderately, with pooled coefficients from r = .277 to r = .418](../claims/pooled-correlations-four-cognitive-variables.md) [+M] — learners who differ on it differ in outcomes
+- [The narrative review reports inhibition enhanced by motor skills coupled with enriched cognitive task demands, and spatial abilities and working memory enhanced more by cognitively engaging than simply aerobic activities](../claims/review-moderators-inhibition-spatial-working-memory.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

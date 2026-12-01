@@ -56,3 +56,4 @@ This is a controlled experimental comparison reported in the study of 27 childre
 - [Visuospatial working memory and short-term memory impairments are most prevalent in children with ADHD-C relative to ADHD-I and typically developing controls](visuospatial-wm-stm-impairments-most-prevalent-adhd-c.md) — related
 - [In the ADHD-I restrictive subtype, visuospatial WM impairments are more prevalent than in controls but STM impairments are not](adhd-i-wm-impaired-stm-not-more-common.md) — related
 - [The majority of children with ADHD-C is impaired on visuospatial working memory](majority-adhd-c-impaired-visuospatial-wm.md) — related
+- [The dissociation between working memory gains and absent ADHD symptom reduction suggests strengthening working memory is neither necessary nor sufficient for symptom reduction](wm-symptom-dissociation-mechanism-accounts.md) — related

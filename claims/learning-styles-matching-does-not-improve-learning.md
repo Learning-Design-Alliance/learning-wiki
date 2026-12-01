@@ -105,14 +105,14 @@ The review's synthesis of experimental tests of the meshing hypothesis, includin
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does assigning tasks or formats to match a learner's measured style improve learning more than giving every learner the same well-chosen task?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (5 causal, 2 review, 1 kind not coded), `q2`–`q3`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does assigning tasks or formats to match a learner's measured style improve learning more than giving every learner the same well-chosen task?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (5 causal, 3 review), `q2`–`q3`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Pashler et al. 2008](https://doi.org/10.1111/j.1539-6053.2009.01038.x) | q3 · review · r3 | i? | this claim |
 | [Rogowsky et al. 2020](https://doi.org/10.3389/fpsyg.2020.00164) | q3 · causal · r2 | i? | this claim |
 | Peariso 2008 | q2 · review · r1 | i? | this claim |
-| [Brown SBRE 2023](https://doi.org/10.3389/feduc.2023.1147498) | q2 | i? | this claim |
+| [Brown SBRE 2023](https://doi.org/10.3389/feduc.2023.1147498) | q2 · review · r2 | i? | this claim |
 | Alty 2002 | q3 · causal · r? | i? | [In one author's classroom media experiments, intuitive learners tended to score above sens](intuitive-learners-outperform-sensing-learners.md) (qualifies) |
 | [Chwen Jen Chen 2005](https://doi.org/10.1080/15391523.2005.10782453) | q3 · causal · r2 | i?; i1 · η² = .032, not significant; i3; i2 | [No significant interaction between learning mode and learning style on gain scores, while ](no-mode-by-style-interaction-vr-gains.md) (supports); [In the VR (guided exploration) mode, assimilator and accommodator learners did not differ ](guided-vr-no-learning-style-difference.md) (supports); [Assimilator learners gained significantly more in the VR (guided exploration) mode than in](assimilators-gain-most-vr-guided-exploration.md) (supports); [Accommodator learners gained significantly more in the VR (guided exploration) mode than i](accommodators-gain-most-vr-guided-exploration.md) (supports) |
 | [Lee 2017](https://doi.org/10.15858/engtea.72.2.201706.29) | q3 · causal · r2 | i0 | [Learning style (visual-verbal) shows no significant correlation with the effectiveness of ](learning-style-no-correlation-pictorial-elucidation-effect.md) (supports) |

@@ -89,3 +89,5 @@ Retention analysis of four RCTs measuring knowledge three months after training.
 - [Student satisfaction was higher for high-fidelity simulation training than for interactive video-case training](hfs-higher-student-satisfaction.md) — reports the opposite
 - [High-fidelity simulation training produced higher team skills scores than interactive video-case training on the Mayo High Performance Teamwork Scale](hfs-higher-team-skills-score.md) — related
 - [HF and LF simulation training produce equivalent gains in theoretical ALS knowledge in fourth-year medical students](hf-lf-simulation-equivalent-knowledge-gains.md) — related
+- [VR education shows no significant difference from other education methods in learners' confidence (pooled SMD=0.00)](vr-confidence-no-difference.md) — related
+- [VR education shows no overall difference in participants' satisfaction compared with controls, with high heterogeneity and one study favouring VR](vr-satisfaction-no-difference-heterogeneous.md) — related

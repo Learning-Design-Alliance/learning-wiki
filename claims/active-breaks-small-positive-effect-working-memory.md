@@ -53,3 +53,4 @@ Meta-analysis of 35 intervention studies (7701 students aged 6–16) using Robus
 - [Effects of active breaks on mathematical achievement are small and lose significance under Robust Variance Estimation](active-breaks-math-achievement-mixed-significance.md) — related
 - [Classroom active breaks show no reliable effect on mathematical fluency](active-breaks-null-effect-mathematical-fluency.md) — related
 - The pooled association is robust to dependence, baseline-adjustment, risk-of-bias, and effect-size-derivation sensitivity analyses — related
+- [Mindfulness meditation training shows a small-to-medium pooled effect on working memory (g = 0.42)](mindfulness-working-memory-effect.md) — related

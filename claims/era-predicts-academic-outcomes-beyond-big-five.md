@@ -81,3 +81,5 @@ The same regression analyses showed both measures were independent predictors: "
 - [Ability-based emotion regulation scenarios explain more variance in future academic performance than the trait self-questionnaire (1.54% vs 0.38%)](ability-scenarios-beat-trait-scale-t3-gpa.md) — a narrower finding that bears on this claim
 - [Strategic EI incrementally predicts adolescents' GPA over verbal intelligence and personality, adding a significant 2% of variance](strategic-ei-incremental-gpa-prediction-adolescents.md) — related
 - [Self-regulation is the most potent personal predictor of academic achievement in Colombian adolescents](self-regulation-strongest-personal-predictor-adolescent-achievement.md) — related
+- [EI explains additional variance in academic performance after controlling for intelligence and Big Five personality](ei-incremental-validity-over-intelligence-personality.md) — related
+- [Self-rated EI predicts grades more strongly than standardized test scores](self-rated-ei-stronger-for-grades-than-test-scores.md) — related

@@ -60,3 +60,5 @@ Three-level meta-analysis combining EF sub-domains (127 effect sizes, 45 studies
 - [Active classrooms show no clear effect on executive function or fluid intelligence](active-classrooms-no-executive-function-effect.md) — related
 - [Physical activity moderates but does not eliminate the elevated academic risk of the high-risk profile](physical-activity-moderates-academic-risk-partially.md) — reports the opposite
 - [Adolescents with moderate and active physical activity scores show significantly higher academic achievement and executive functioning scores than mildly active peers](pa-groups-higher-academic-achievement-adolescents.md) — reports the opposite
+- [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](active-lessons-no-effect-cognition.md) — related
+- [Pooled PA effects on youth cognition are significant against no-treatment (0.86) and academic (0.57) comparators but non-significant against traditional PE (0.09) and aerobic (0.80) comparators](pa-cognition-effects-depend-on-comparator-type.md) — reports the opposite

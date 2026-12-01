@@ -51,3 +51,4 @@ Path models tested affect (PANAS), motivation (four IMI subscales), and cognitiv
 - [Motivation, affect, and learner beliefs shape whether AI evidence is accepted, resisted, or used in singing training](motivation-affect-beliefs-shape-ai-feedback-use.md) — related
 - [Self-regulated learning moderates the indirect effect of AI use on critical thinking through cognitive load](srl-moderates-indirect-ai-effect.md) — related
 - [Lower cognitive load mediates the effect of tool type on conceptual understanding, supporting annotation-based conceptual learning only under low load](cognitive-load-mediates-conceptual-understanding.md) — related
+- [In the SRL condition, germane cognitive load fully mediated the relationship between control and active learning and low-level knowledge](germane-load-mediation-control-active-learning-knowledge.md) — related

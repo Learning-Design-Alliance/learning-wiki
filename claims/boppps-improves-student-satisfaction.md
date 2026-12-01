@@ -71,3 +71,4 @@ Random-effects pooling of three studies (929 participants) reporting satisfactio
 - [BOPPPS teaching improves analytical ability compared with traditional teaching](boppps-improves-analytical-ability.md) — related
 - [BOPPPS teaching improves classroom interaction on continuous measures, with a non-significant trend on dichotomous measures](boppps-improves-classroom-interaction.md) — related
 - [BOPPPS teaching improves clinical thinking ability compared with traditional teaching](boppps-improves-clinical-thinking-ability.md) — related
+- [Student satisfaction with teaching effectiveness is 89% in BOPPPS groups](boppps-89-percent-teaching-satisfaction.md) — related

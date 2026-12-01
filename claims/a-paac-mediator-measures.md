@@ -54,3 +54,5 @@ Protocol statement of the trial's secondary aim and mediation analysis plan (Bar
 - [Body mass index was negatively associated with GPA scores in children](bmi-negatively-associated-gpa.md) — related
 - [Objectively measured physical activity shows no significant association with academic achievement in children with overweight/obesity](physical-activity-no-association-academic-achievement.md) — related
 - [In the prior PAAC trial, a secondary analysis showed significant improvements in reading, math and spelling for students in physically active lessons but not control students](paac-secondary-analysis-academic-gains.md) — related
+- [Physically active lessons show no effect on health outcomes (BMI and cardiovascular fitness)](active-lessons-no-effect-health-outcomes.md) — related
+- [Aerobic physical activity has a generally positive effect on children's cognition, academic achievement, and psychosocial function](apa-positive-association-children-cognition-psychosocial.md) — related

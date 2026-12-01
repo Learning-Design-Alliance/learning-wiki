@@ -75,3 +75,4 @@ Independent sample t-test comparing speaking posttests of the debate group (mean
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](debate-improves-efl-critical-thinking-skills.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' reading comprehension compared to lecturing](debate-improves-efl-reading-comprehension.md) — related
+- [Think-Pair-Share instruction produces significantly higher eleventh-grade EFL speaking performance than conventional teacher-centered instruction in this study context](tps-improves-efl-speaking-performance-sman5-palu.md) — related

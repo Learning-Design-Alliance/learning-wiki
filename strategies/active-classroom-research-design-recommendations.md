@@ -49,6 +49,7 @@ Based on its assessment of the evidence base, the review concludes that future r
 - [Future research should include long-term RCTs with adequate sample sizes, standardized outcome measures, and cost-effectiveness analyses](strategy-long-term-rcts-standardized-outcomes-arvr.md)
 - [Future classroom-based physical activity studies should match outcome measures to intervention period and use objective physical activity measures](future-cbpa-study-design-recommendations.md)
 - [Design future cluster-randomized education trials with at least 24 schools (12 intervention, 12 control) and 24 children per school, plus placebo interventions and developmental-antecedent covariates](future-cluster-rct-design-recommendations-music-reading.md)
+- [Design future PA-performance research with adequate control groups and sample size, valid and reliable measurement instruments, compliance measurement, and appropriate data analysis](pa-research-recommendations-design.md)
 
 ## Examples
 -

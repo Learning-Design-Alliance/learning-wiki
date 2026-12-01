@@ -50,3 +50,4 @@ Moderator analysis of intervention duration across the 32 included studies (dura
 - [Monitoring tools show low effects on learning motivation (d = 0.17)](monitoring-tools-motivation-d017.md) — related
 - [Students with lower prior metacognitive awareness were less likely to sustain use of the tool](lower-metacognition-less-sustained-tool-use.md) — related
 - [Shorter flipped interventions (1–10 weeks) yield larger effects than longer interventions (over 10 weeks)](shorter-flipped-intervention-larger-effect.md) — related
+- [Shorter interventions (15 hours or less) show significantly larger mean effects than interventions of 26 hours or more](shorter-interventions-larger-effects.md) — related

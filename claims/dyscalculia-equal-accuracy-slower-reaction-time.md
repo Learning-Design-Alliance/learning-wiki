@@ -80,3 +80,4 @@ Format main effect on accuracy in the same ANOVA: symbolic numbers were responde
 - [Children with dyscalculia show consistent impairments in symbolic number processing, suggesting symbolic measures as diagnostic markers](dyscalculia-symbolic-processing-diagnostic-markers.md) — related
 - [In a math proofreading task, Montessori-schooled children respond faster than traditionally-schooled children despite similar accuracy](montessori-faster-response-math-fmri.md) — related
 - [Lower accuracy and near-identical reaction-time variances in the high group argue against careful reading as the explanation for their slower responses](reading-habit-explanation-rejected.md) — related
+- [Children with developmental dyscalculia show very consistent deficits in symbolic number comparison, most robustly in global response times](dd-symbolic-comparison-deficit-consistent.md) — related

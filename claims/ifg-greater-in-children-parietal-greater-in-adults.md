@@ -56,3 +56,4 @@ Two-sample t test between children's and adults' conjunction maps within a union
 - [Inferior parietal cortex (BA 39 and 40) shows greater overall activation in adults than children and a more pronounced effect of relational integration in adults](parietal-ipl-greater-activation-adults.md) — related
 - [Children carrying the DRD4 seven-repeat allele show lower left frontal neural activation than children without it despite no behavioral differences](drd4-seven-repeat-lower-frontal-activation.md) — related
 - [Older age is associated with greater left lateral prefrontal activation for the symbolic contrast across the entire N-back task, but not for the 2>0-back contrast](age-lateral-prefrontal-activation-symbolic-nback.md) — related
+- [The degree of parietal brain activation during numerical magnitude processing relates to individual differences in children's mathematics achievement](parietal-activation-relates-math-achievement.md) — related

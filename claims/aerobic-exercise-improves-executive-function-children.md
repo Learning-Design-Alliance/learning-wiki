@@ -89,3 +89,7 @@ Cross-over trial in which 552 children aged 8–12 were randomized by school int
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
 - [Benefits of practical life exercises for attention emerge for girls but not boys](practical-life-attention-gender-effect.md) — related
 - [A child-centered combination therapy of executive-function and sensory-integration activities reduces attention deficit in primary-school children with ADHD (η² = .82)](combination-ef-si-therapy-reduces-attention-deficit.md) — related
+- [Acute aerobic exercise shows inconsistent short-term cognitive effects in crossover trials of children and adolescents](acute-apa-crossover-inconsistent-cognitive-effects.md) — related
+- [Aerobic running improved creative capacity in schoolchildren but made no contribution to behavior or perceptual functioning](aerobic-running-creative-capacity-not-behavior.md) — related
+- [Cognitively engaging physical activity shows tentative benefits for executive function, but acute-study evidence is equivocal](cognitively-engaging-exercise-ef-mixed-evidence.md) — a narrower finding that bears on this claim
+- [The narrative review reports inhibition enhanced by motor skills coupled with enriched cognitive task demands, and spatial abilities and working memory enhanced more by cognitively engaging than simply aerobic activities](review-moderators-inhibition-spatial-working-memory.md) — related

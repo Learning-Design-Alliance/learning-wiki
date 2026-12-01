@@ -58,3 +58,4 @@ Non-randomized controlled trial comparing 19 control-grade students (2015–2016
 - [The Smart Class teaching module and the Traditional Class teaching module produced no statistically significant difference in medical English exam scores among first-year physiotherapy students](smart-class-traditional-class-similar-medical-english-exam-scores.md) — related
 - [No significant difference in summative assessment scores between groups in either year](cleims-summative-assessment-null.md) — related
 - [Students in the experimental classes scored significantly higher on the final history content exam than the control class](embedding-evaluation-skills-higher-history-exam.md) — related
+- [BOPPPS teaching model improves theoretical scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-theoretical-scores-fundamentals-nursing.md) — related

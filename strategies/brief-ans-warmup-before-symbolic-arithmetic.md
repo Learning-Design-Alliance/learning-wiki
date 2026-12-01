@@ -48,7 +48,8 @@ The article's results motivate a classroom strategy: a short bout of game-like n
 - [The training-condition effect on symbolic arithmetic speed persists after controlling for training task reaction time and accuracy](../claims/training-effect-persists-after-task-performance-covariates.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use number board games and computer games to foster children's symbolic representations of numerical magnitude](number-games-foster-symbolic-magnitude.md)
 
 ## Examples
 -

@@ -59,3 +59,4 @@ The review quotes Paas et al. (2004) on nonlinear hypertext environments, where 
 - [Cognitive load theory explains how clinical reasoning learning manages working memory capacity](cognitive-load-theory-clinical-reasoning-working-memory.md) — related
 - [Self-constructed representations can be easier for students to use effectively than externally provided representations](self-constructed-beats-provided-representations.md) — related
 - [Text-only conversational AI can create a fluency effect: reduced extraneous load without added germane load inflates perceived understanding without improving learning outcomes](fluency-effect-illusion-of-learning-text-only-ai.md) — related
+- [Adaptive training reduces extraneous load but increases intrinsic load, so cognitive-load effects diverge by subscale](adaptive-training-load-subscales-diverge.md) — related

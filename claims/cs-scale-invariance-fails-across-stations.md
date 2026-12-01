@@ -48,3 +48,4 @@ Multi-group confirmatory factor analysis with maximum likelihood estimation test
 ## Related Claims
 - [A four-item communication global rating scale shows a reliable one-factor structure within individual OSCE stations](cs-scale-reliable-within-osce-stations.md) — related
 - [Teamwork satisfaction and perceptions of collaborative learning measures failed measurement invariance across group formation treatments, preventing comparison of student attitudes](attitude-measures-noninvariant-group-formation.md) — related
+- [All three study stations were psychometrically sound, with item-total score correlations of .347 and .421 reported for stations 1 and 2](osce-stations-psychometrically-sound.md) — related

@@ -51,3 +51,4 @@ Paired-sample t-test on knowledge tests (three multiple choice, ten extended mat
 ## Related Claims
 - [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — related
 - [Generative AI-assisted feedback is associated with a statistically significant pretest–posttest improvement in violin students' intonation performance over a four-week period](genai-feedback-improves-violin-intonation-posttest.md) — related
+- [A twelve-week neurodidactic strategies programme is associated with statistically significant pretest-posttest gains in mathematical competencies in upper secondary students](neurodidactic-program-significant-math-gains.md) — related

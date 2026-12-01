@@ -52,6 +52,7 @@ The review's implication-for-practice section recommends that decision-makers in
 - [Ensure equitable access to patient safety education across employment groups](equitable-training-access-employment-groups.md)
 - [Integrate digital health topics and practical experience with digital technologies into medical curricula](integrate-digital-health-curricula-practical-experience.md)
 - [Design online health-professions curricula with efficient learning strategies that foster self-directed learning while valuing active learning](design-online-curricula-active-learning-strategy.md)
+- [Policy makers can cautiously encourage adoption of online eLearning in health professions education](cautious-policy-adoption-online-elearning.md)
 
 ## Examples
 -

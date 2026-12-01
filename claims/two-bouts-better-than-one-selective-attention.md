@@ -54,3 +54,4 @@ Randomized controlled trial within the review (Altenburg et al., 2016; n = 56, a
 - [Acute physical activity increases on-task classroom behavior, with off-task behavior patterns differing by time of day](acute-physical-activity-increases-on-task-behavior.md) — related
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](cmb-run-improves-visual-attention.md) — related
 - [A 20- to 30-minute break improves average test performance by 1.7% of an SD](break-improves-test-scores-1-7-sd.md) — related
+- [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — a broader claim this one bears on

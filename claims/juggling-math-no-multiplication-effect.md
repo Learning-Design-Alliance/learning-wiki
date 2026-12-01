@@ -72,3 +72,4 @@ Table 4 of the trial reports post-intervention multiplication performance of 25.
 - [Sustained aerobic exercise improves children's EFs, with dose-response benefits for the most EF-demanding task and math in the high-dose group only](aerobic-exercise-dose-response-ef.md) — related
 - [Combined breakfast and exercise improves mathematics test score over a morning in adolescents compared with fasting and sedentary behavior](breakfast-exercise-improve-math-score-adolescents.md) — related
 - [Integrating task-relevant physical activity into math lessons for one school year improves math achievement in 7-year-old children more than regular math teaching](active-math-improves-math-achievement-rct.md) — related
+- [Integrating task-relevant physical activity into academic lessons improves achievement and health outcomes](integrated-pa-lessons-improve-achievement.md) — related

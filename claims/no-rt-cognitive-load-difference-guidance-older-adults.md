@@ -51,3 +51,4 @@ Same within-subjects older-adult experiment, with the auditory reaction-time tas
 - [Average pointing error increases linearly with age across younger and older adults in a real-world low-vision navigation task](spatial-learning-worsens-with-age-low-vision-navigation.md) — related
 - [Dual-task (secondary-task) measures offer concurrent cognitive load assessment but are rarely used](dual-task-concurrent-load-measurement.md) — a broader claim this one bears on
 - The four experimental conditions did not differ in self-reported prior physics performance at baseline — related
+- [Cognitive load, measured by secondary-task relative reaction time, is similar between varied-anatomy and single-case training groups and decreases with practice in both](av-no-cognitive-load-effect-decreases-with-practice.md) — related

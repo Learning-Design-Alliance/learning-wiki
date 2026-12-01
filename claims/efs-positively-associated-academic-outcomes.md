@@ -53,3 +53,4 @@ The review narrates meta-analytic findings on EF–achievement associations, cit
 - [All types of working memory functions show substantial relationships with IQ, with average correlations greater than .50](working-memory-functions-correlate-with-iq.md) — related
 - [A recent meta-analysis of 8,760 children from 25 studies found small to medium effect sizes for the association between SES and EF](meta-analysis-ses-ef-effect-sizes.md) — related
 - [Age effects on executive function–achievement relations are unclear or absent](executive-function-age-effect-unclear.md) — a narrower finding that bears on this claim
+- [Accounting for general EF weakens EF–academic relations relative to bivariate relations, but all relations remain significant throughout elementary school](general-ef-control-weakens-but-does-not-eliminate-ef-academic-relations.md) — related

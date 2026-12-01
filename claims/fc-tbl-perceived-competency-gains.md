@@ -63,3 +63,4 @@ Questionnaire survey of all 109 students (100% response rate, Cronbach's alpha 0
 - [Students rated the FC-TCLEBL class higher than the LBC class on teamwork ability, analytical skills, and problem-solving skills](fc-tclebl-student-questionnaire-skill-ratings.md) — a narrower finding that bears on this claim
 - [Integrating physics into pharmacy education can significantly enhance students' problem-solving and analytical skills](physics-integration-enhances-pharmacy-student-analytical-skills.md) — related
 - [Students perceived that critical thinking questions reduced misconceptions and stimulated thinking and reasoning skills.](ctq-stimulate-thinking-reasoning.md) — related
+- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related

@@ -63,3 +63,4 @@ The review reports, citing its reference 11, that instructional rubrics with fac
 - [Inter-rater agreement among PBL tutors is low for most groups, with only three groups reaching moderate agreement](low-icc-agreement-pbl-tutor-ratings.md) — reports the opposite
 - [GREET checklist shows good criterion validity (ICC 0.73) and almost perfect inter-rater reliability (ICC 0.96) in psychometric testing with 31 health professional students](greet-psychometric-icc-validity-reliability.md) — related
 - [A UC assessment form shows high inter-rater reliability (ICC 0.86) and discriminates novices from advanced beginners (p=0.001)](uc-assessment-form-reliable-and-discriminative.md) — related
+- [Biology faculty produced experimental designs in UED that the study's scoring algorithms rated as perfect, validating the scoring interpretation](faculty-designs-validate-ued-scoring.md) — related

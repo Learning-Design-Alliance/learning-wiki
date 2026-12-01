@@ -51,6 +51,7 @@ Based on the discussion of factors affecting CBL efficacy, the article recommend
 - [Gradual introduction of board-game-based learning to support inexperienced teachers](gradual-board-game-introduction-teachers.md)
 - [Frustration and Stress Prevention/Reduction Techniques](frustration-and-stress-prevention-reduction-techniques.md)
 - [Specialized facilitator training for implementing RCDP-based simulation](rcdp-facilitator-training-strategy.md)
+- [Introduce CBL after foundational lecture-based instruction, with adequate preparation of both students and faculty](cbl-introduction-after-foundational-instruction.md)
 
 ## Examples
 -

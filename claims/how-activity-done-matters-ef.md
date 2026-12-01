@@ -50,3 +50,4 @@ Narrative review reporting Trulson's (1986) study of adolescent juvenile delinqu
 - [Whether EF gains are seen depends on the amount of time children spend doggedly practicing and pushing themselves to improve](repeated-practice-key-ef-gains.md) — related
 - [Strong guidance and repetition may be needed to discover what cannot be told (Trninic's martial arts case)](repetition-guided-discovery-martial-arts-case.md) — related
 - [Weak metacognitive-regulation capacities are associated with disengagement, aggression, and delinquency, while reflective scaffolding interventions improve psychosocial functioning](mr-weakness-delinquency-scaffolding-improves.md) — related
+- [Aerobic physical activity reduces depression and increases self-esteem in children, with no change in anxiety](apa-reduced-depression-increased-self-esteem-no-anxiety-change.md) — related

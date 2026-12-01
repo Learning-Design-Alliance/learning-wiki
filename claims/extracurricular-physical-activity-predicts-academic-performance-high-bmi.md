@@ -61,3 +61,4 @@ Longitudinal path analysis (PROCESS Model 6, 5,000 bootstrap samples) of 221 ado
 - [Self-motivation predicts both academic performance and regular participation in physical activity](self-motivation-predicts-performance-activity.md) — related
 - [Time spent on homework is negatively associated with academic performance, while attending extracurricular activities is positively associated](homework-time-negative-extracurricular-positive-aps.md) — related
 - [Higher physical activity and lower TV/video consumption at baseline predict better Physical Education grades one year later](physical-activity-and-tv-viewing-predict-pe-grades.md) — related
+- [Extracurricular physical activity participation is positively associated with academic performance (52% of associations) and linked to decreased high school dropout rates](extracurricular-physical-activity-positive-academic-associations.md) — a broader claim this one bears on

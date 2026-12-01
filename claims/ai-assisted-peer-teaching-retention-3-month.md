@@ -58,3 +58,4 @@ Follow-up assessment completed by 174 of 190 participants (91.6%); the quote rep
 - [One month after the course, knowledge retention did not differ significantly between the AI-assisted and traditional-teaching groups](deepseek-assistant-no-retention-advantage-one-month.md) — related
 - [Advantages of scaffolded case-based learning persist and widen at Week 8, including significant knowledge retention differences](scaffolded-cbd-week8-retention.md) — related
 - [Retention-test scores do not differ significantly between short, medium, and long follow-up groups](retention-scores-similar-across-follow-up-intervals.md) — related
+- [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectable decay](adaptive-training-knowledge-advantage-persists-six-weeks.md) — related

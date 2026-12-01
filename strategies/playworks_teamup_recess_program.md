@@ -64,6 +64,7 @@ TeamUp applies the logic of [Direct Instruction](../patterns/direct-instruction.
 - [Positive Behavioral Interventions and Supports](../theories/behaviorism.md) — TeamUp's predictable routines and explicit expectations operate on the same reinforcement logic in a non-classroom setting
 - [Guide students in organized activities during recess and improve the recess play yard to raise physical activity, especially for girls](organized-recess-activities-yard-improvements-strategy.md)
 - [Promote active play with family and peers to facilitate creativity skills and physical activity](promote-active-play-family-peers.md)
+- [Adopt low-cost, structured, music-enhanced recess programs to improve student motivation in under-resourced rural schools](fsmpa-rural-recess-strategy.md)
 
 ## Examples
 - **Playworks TeamUp** ([playworks.org](https://www.playworks.org)) — the program itself: training, game guides, and equipment kits enabling schools to run structured recess without a full-time coach.

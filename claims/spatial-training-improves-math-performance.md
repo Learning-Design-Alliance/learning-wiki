@@ -108,3 +108,4 @@ The authors' meta-analysis of 29 studies (N = 3765) using rigorous pre-post desi
 - A single session of mental rotation training improves math calculation performance in 6- to 8-year-olds — a narrower finding that bears on this claim
 - Mental rotation training did not generalize to a broader spatial relations test — related
 - Spatial training's math effect is concentrated in missing term problems — a narrower finding that bears on this claim
+- [Treatment-inherent outcome measures produce far larger effect sizes than measures of content taught in both groups](treatment-inherent-measures-inflate-effects.md) — related

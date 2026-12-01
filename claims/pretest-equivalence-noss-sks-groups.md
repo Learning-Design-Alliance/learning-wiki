@@ -94,3 +94,4 @@ Independent samples t-test on pre-test scores in the quasi-experimental study (n
 - [The intervention and control groups did not differ significantly in GPA, supporting the intervention rather than baseline ability as the source of the competence difference](no-gpa-difference-between-groups.md) — related
 - [The intervention and control groups did not differ significantly in knowledge before the intervention](no-baseline-knowledge-difference-groups.md) — possibly the same claim (merge candidate)
 - [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — related
+- [Fifth-graders learning science in IVR with embedded SRL support outperformed the non-SRL group on posttest water-concept knowledge](srl-ivr-posttest-outperformed-nsrl.md) — related

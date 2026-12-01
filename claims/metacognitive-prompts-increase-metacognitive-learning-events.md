@@ -53,3 +53,4 @@ Experimental study comparing a prompted experimental group with an unsupported c
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
 - [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related
 - [Metacognitive prompting increases domain-general metacognitive SRL activities (goal specification and strategic planning) in young learners in a CBLE](prompting-increases-domain-general-metacognitive-srl.md) — related
+- [Prompts for adaptive action-related error responses increase metacognitive strategy use (Study 2)](action-related-prompts-increase-metacognitive-strategy-use.md) — related

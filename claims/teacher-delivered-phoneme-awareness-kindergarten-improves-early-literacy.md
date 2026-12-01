@@ -78,3 +78,4 @@ Controlled intervention study in inner-city kindergarten classrooms with 84 trea
 - [The intervention did not improve letter knowledge relative to the treated control](living-letters-letter-knowledge-null.md) — reports the opposite
 - [At-risk kindergartners using Living Letters outperformed controls on phonological skills, invented spelling and word recognition, with a marginal effect on decoding and no effect on letter knowledge](living-letters-short-term-code-related-gains.md) — related
 - [Teacher-delivered whole-class ABRA instruction yields significantly greater letter-sound knowledge at post-test than regular teaching in a cluster RCT](abra-cluster-rct-letter-sound-gain.md) — related
+- [Word recognition interventions yield small to moderate effects on norm-referenced reading outcomes for fourth and fifth graders](word-recognition-small-moderate-effects-norm-referenced.md) — related

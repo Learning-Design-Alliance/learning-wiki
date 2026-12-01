@@ -73,6 +73,7 @@ The authors recommend that future VR simulations "incorporate prebriefing, intui
 - [Incorporate VR-physical disparity workarounds into future VR tools for surgical rehearsal and education](vr-physical-disparity-workarounds-strategy.md)
 - [Integrate VR learning applications into broader teaching strategies with teacher introduction and gamification rather than using them standalone](integrate-vr-into-broader-teaching-strategies.md)
 - [Design VR sales simulations with supportive context, greater realism, minimized technical disruptions, and balanced cognitive load](cave-sales-simulation-lessons-learned.md)
+- [Design balanced IVR learning environments that incorporate SRL elements, explicit metacognitive instruction, and adaptive scaffolds](balanced-ivr-srl-design-strategy.md)
 
 ## Examples
 -

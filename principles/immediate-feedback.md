@@ -26,7 +26,7 @@ sources:
 # Immediate Feedback
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (20 for, 19 mixed, 2 against) · 44 studies (17 causal, 12 review, 6 quant-synthesis, 5 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 3 of 44 report an effect size · 35 claims rest on one study
+> **Evidence** · 44 claims (21 for, 21 mixed, 2 against) · 46 studies (18 causal, 12 review, 7 quant-synthesis, 5 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 4 of 46 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 
@@ -119,6 +119,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Feedback timing and frequency do not significantly affect CPR skill retention: overall follow-up scores did not differ among concurrent-100%, concurrent-50%, terminal-100%, and terminal-50% groups](../claims/feedback-timing-frequency-no-effect-cpr-retention.md) [~W] — attached 2026-11-09 from Akizuki Kazunori et al. (2019), which proposed "Use feedback devices as the standard for CPR skill training, since device-based feedback drove large gains regardless of timing or frequency"; tests this page's relationship.
 - [Real-time objective feedback during manikin training significantly improves adult CPR performance in pre-hospital EMS providers](../claims/real-time-feedback-improves-adult-cpr-performance.md) [+W] — attached 2026-11-09 from Smart JR et al. (2015), which proposed "Provide real-time objective feedback during manikin CPR training to improve skill performance".
 - [Real-time objective feedback significantly improves infant CPR performance, with a larger improvement than for adult CPR](../claims/real-time-feedback-improves-infant-cpr-performance.md) [+W] — attached 2026-11-09 from Smart JR et al. (2015), which proposed "Provide real-time objective feedback during manikin CPR training to improve skill performance".
+- [Immediate feedback has a direct positive effect on student learning of experimental design in the UED tutorial](../claims/feedback-improves-experimental-design-learning.md) [+W] — attached 2026-12-01 from Meir Eli et al. (2024), which proposed "Designers of tools for teaching higher-order skills should include immediate feedback and may vary constraint within a range to optimize other features"; tests this page's relationship.
+- [CPR feedback devices during training improve mean compression depth immediately after training (SMD 0.76)](../claims/feedback-devices-improve-mean-compression-depth-acquisition.md) [~M] — attached 2026-12-01 from Lin Yiqun et al. (2025), which proposed "Use CPR feedback devices during resuscitation training for both healthcare professionals and lay persons".
+- [CPR feedback devices during training improve compression depth compliance immediately after training (SMD 0.98)](../claims/feedback-devices-improve-depth-compliance-acquisition.md) [~M] — attached 2026-12-01 from Lin Yiqun et al. (2025), which proposed "Use CPR feedback devices during resuscitation training for both healthcare professionals and lay persons".
 
 ## Objective and learner-valued goal
 

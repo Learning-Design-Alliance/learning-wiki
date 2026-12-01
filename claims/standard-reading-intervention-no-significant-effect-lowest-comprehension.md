@@ -53,3 +53,4 @@ Randomized control trial reanalysis of 194 fourth graders (n = 97 per condition)
 - [Fourth graders receiving multi-component social studies vocabulary instruction made significantly greater vocabulary gains on a curriculum-based measure than comparison peers](multicomponent-vocab-cbm-gains.md) — related
 - [Despite intervention gains, roughly half of students in both conditions remained below a standard score of 85 in reading at posttest](students-remain-below-grade-level-posttest.md) — related
 - [A Tier 2 multi-component intervention improves fourth-grade at-risk readers' knowledge and use of expository comprehension strategies on a researcher-developed measure](tier2-intervention-improves-askit-comprehension.md) — reports the opposite
+- [Multi-component reading interventions are associated with moderate to large effects but rest on only two studies](multi-component-interventions-promise-two-studies.md) — reports the opposite

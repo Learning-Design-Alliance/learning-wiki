@@ -70,3 +70,4 @@ One-way ANOVA on 85 think-aloud protocols from Phases 1 and 2 referencing PLs; "
 - [Rubric-based feedback specifically increases PL4-to-task gaze transitions, which predict subsequent task performance](rubric-based-feedback-increases-pl4-gaze-transitions.md) — related
 - [Rubric performance level order shapes visual reading patterns—students attend most to the level presented first—but does not affect verbal references or performance](rubric-level-order-shapes-visual-reading-patterns.md) — related
 - [University students visually prioritize the highest performance level (PL4) when first reading a rubric](students-attend-most-to-highest-rubric-performance-level.md) — related
+- [Verbal reasoning quality predicts fraction conceptual knowledge, whereas visual representation quality alone does not](verbal-reasoning-predicts-fraction-knowledge.md) — related

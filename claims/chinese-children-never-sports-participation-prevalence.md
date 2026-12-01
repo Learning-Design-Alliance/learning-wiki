@@ -52,3 +52,4 @@ Descriptive statistics from Table 2 of the cross-sectional survey; Table 1 repor
 - [Associations between sports participation and grades are stronger for boys than girls, and girls showed no significant dose relationship in Chinese and math](sports-participation-grades-sex-differences.md) — related
 - [Students' favourable attitudes towards sports were positively associated with higher academic achievement](student-sports-attitudes-academic-achievement.md) — related
 - [Extracurricular activities provide only modest support for civic commitment, and sports participation is unrelated to it](extracurriculars-modest-sports-unrelated-civic-commitment.md) — related
+- [Extracurricular physical activity participation is positively associated with academic performance (52% of associations) and linked to decreased high school dropout rates](extracurricular-physical-activity-positive-academic-associations.md) — related

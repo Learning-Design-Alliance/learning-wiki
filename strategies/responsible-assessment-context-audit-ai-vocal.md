@@ -57,6 +57,7 @@ The article identifies conditions for responsible assessment: algorithmic bias m
 - [Mitigation strategies pairing each AI-DSS challenge with a targeted countermeasure](ai-dss-challenge-mitigation-strategies.md)
 - [Monitor equity: provision access for all students, audit outputs for bias, and study heterogeneous impacts](monitor-equity-genai.md)
 - [Deploy AI as an auxiliary tool supplemented by structured measures including transparent auditing of algorithmic bias and data-processing privacy protocols](ai-auxiliary-tool-structured-safeguards-strategy.md)
+- [Responsible-AI design choices: subgroup calibration checks, teacher override dashboard, and no live generative AI in student-facing feedback](responsible-ai-design-choices-aimas8.md)
 
 ## Examples
 -

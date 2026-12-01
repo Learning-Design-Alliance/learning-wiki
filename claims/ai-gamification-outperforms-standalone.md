@@ -50,3 +50,4 @@ Narrative synthesis of the 61-study corpus. The review reports that AI-enhanced 
 - [Frequent generative AI use for essay writing can foster metacognitive laziness, reducing intrinsic motivation and learning autonomy](genai-metacognitive-laziness-and-autonomy.md) — related
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
+- [Effects of gamification depend greatly on the context in which it is implemented and on the qualities of the users](gamification-effects-context-and-user-dependent.md) — related

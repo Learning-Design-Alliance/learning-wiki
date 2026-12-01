@@ -48,3 +48,4 @@ Hierarchical multiple regression (n = 65) predicting MSLQ post-test: Model 1 (pr
 - [Students' SRL scores significantly predict post-curriculum test performance above and beyond prior knowledge](srl-scores-predict-post-test-above-prior-knowledge.md) — related
 - [Academic engagement and regulation of behavior and context show incremental validity over cognitive predictors of university GPA](engagement-and-behavior-context-regulation-incremental-validity.md) — related
 - [Emotion regulation variables predict academic outcomes (GPA and academic honors) beyond Big Five personality traits and gender in high school students](era-predicts-academic-outcomes-beyond-big-five.md) — related
+- [Presence explains additional variance in posttest bridge interest beyond pretest interest and group, while representation fidelity does not](presence-predicts-posttest-bridge-interest.md) — related

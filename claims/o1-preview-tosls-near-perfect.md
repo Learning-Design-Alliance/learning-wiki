@@ -54,3 +54,4 @@ Five-trial TOSLS administration reported in Section 3.7 and Table 11, benchmarke
 - [o1-preview matched overall computational thinking but scored far below humans on problem-solving while exceeding all human groups on the ATTA](o1-preview-ct-problem-solving-deficit-atta-perfect.md) — related
 - [Rubric-based GPT-4 prompting produced the strongest reflective assessment (80%), surpassing the top student submission (70%), though lacking personalization](chatgpt-reflective-assessment-strong-but-impersonal.md) — related
 - [All four LLMs passed both JNME exams under official scoring, with near-perfect scores in essential sections](llms-pass-jnme-official-scoring.md) — related
+- [Biology faculty produced experimental designs in UED that the study's scoring algorithms rated as perfect, validating the scoring interpretation](faculty-designs-validate-ued-scoring.md) — related

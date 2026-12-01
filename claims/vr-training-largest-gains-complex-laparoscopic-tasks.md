@@ -57,3 +57,4 @@ Results section, Clip Applying analysis of the prospective randomized study (80 
 - [VR-training group outperforms controls on dVSS simulator objective scores for most tasks](dvss-objective-scores-training-group-outperforms.md) — related
 - [Learning curves improve under both basic and procedural VR training, with the greatest improvements seen in the procedural tasks](learning-curve-gains-both-modalities-procedural-greatest.md) — related
 - [The largest learning-curve gains in basic laparoscopic skills occur within the first three training sessions](largest-pi-gains-first-three-sessions.md) — related
+- [Serious gaming is at least as effective as other digital education modalities for knowledge and skills, and may improve satisfaction](serious-gaming-equivalent-other-digital-education.md) — related

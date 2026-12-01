@@ -61,3 +61,4 @@ Across the four-course comparison with pre–post measures, the article reports 
 - [Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking](diaries-no-effect-cognitive-strategies.md) — related
 - Diary keeping significantly increases academic achievement of pre-service science teachers — reports the opposite
 - [Daily automated feedback had no effect on trait-level self-reported SRL strategies measured pre to post](feedback-no-effect-trait-srl.md) — related
+- [Neither error-belief inductions nor post-error prompts affected knowledge post-test performance](no-knowledge-gains-from-error-manipulations.md) — related

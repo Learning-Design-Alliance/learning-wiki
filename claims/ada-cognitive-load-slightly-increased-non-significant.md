@@ -61,3 +61,4 @@ Mann-Whitney U comparison of post-intervention cognitive load in the cluster-ran
 - [Dashboard use increases test anxiety and mental load but not mental effort](srl-lad-increases-anxiety-mental-load.md) — related
 - [Both AI chatbot and tiered support significantly reduce intrinsic and extraneous cognitive load compared with static textbook-style support in ninth-grade physics problem solving](chatbot-tiered-support-reduce-cognitive-load-vs-textbook-physics.md) — reports the opposite
 - [Badges alone significantly raised cognitive load compared to the challenges group and the all-elements group, contrary to the hypothesis that gamification reduces load](badges-alone-increase-cognitive-load.md) — related
+- [Adaptive training reduces extraneous load but increases intrinsic load, so cognitive-load effects diverge by subscale](adaptive-training-load-subscales-diverge.md) — related

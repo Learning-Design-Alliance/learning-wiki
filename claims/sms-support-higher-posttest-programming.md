@@ -93,3 +93,4 @@ Independent groups t-test comparing posttest scores of the experimental group (m
 - Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - The SMS-supported experimental group's posttest achievement scores were significantly higher than its own pretest scores — related
 - [The SMS experimental group outperformed the control group on the post-test](sms-group-outperformed-control-post-test.md) — related
+- [The pattern of positive-or-null associations held across research designs, with 50% of associations positive in the 29 experimental or quasi-experimental studies](association-pattern-consistent-across-research-designs.md) — related

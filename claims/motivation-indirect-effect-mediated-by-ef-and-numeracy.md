@@ -62,3 +62,4 @@ Mediation analysis following Baron and Kenny on the same longitudinal SEM sample
 - [Mindfulness affects academic achievement indirectly through the mediating role of adaptability (Sobel T = 7.551)](adaptability-mediates-mindfulness-achievement.md) — related
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and grammar, spelling, and vocabulary grades](ef-mediate-crf-gsv-grades.md) — related
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and mathematics grades](ef-mediate-crf-math-grades.md) — related
+- [Executive functions act as moderators or mediators between variables such as physical fitness, motor skills, and academic performance](ef-moderate-physical-fitness-performance.md) — related

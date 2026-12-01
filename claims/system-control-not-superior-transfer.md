@@ -61,3 +61,5 @@ The review attributes this conclusion to Salden, Paas, van der Pal and van Merri
 - [A key gap in personalized gamification research is static assignment of students to predetermined groups without fluidity](static-personalization-grouping-gap.md) — related
 - [Interactive simulations do not necessarily eliminate passiveness and can support poor learning outcomes](simulations-not-eliminate-passiveness.md) — related
 - [Static random exemplar selection outperforms similarity-based selection, and adding more exemplars does not enhance performance](static-random-exemplars-beat-similarity-selection.md) — a narrower finding that bears on this claim
+- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-scaffolding-no-gameplay-differences-yoked-rct.md) — a narrower finding that bears on this claim
+- [No differences between adaptive and nonadaptive conditions in transfer test performance or game engagement](no-transfer-engagement-differences-adaptive-scaffolding.md) — a narrower finding that bears on this claim

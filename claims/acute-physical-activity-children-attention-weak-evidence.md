@@ -60,3 +60,5 @@ Systematic review per PRISMA of English studies from PubMed, Sportdiscus and Psy
 - [A single bout of acute physical activity increases overall academic outcomes in school-aged youth (Hedge's g = 0.35)](acute-physical-activity-improves-overall-academic-outcomes.md) — reports the opposite
 - [Age, setting, design, number of conditions, activity type, duration, intensity and test timing showed no significant moderation of acute physical activity effects on academic outcomes](no-significant-moderators-other-than-behavior-change-techniques.md) — related
 - [Eight of thirteen reviews concluded physical activity benefits cognitive performance, five reported mixed or inconclusive evidence, and none suggested worse cognition](pa-cognition-eight-beneficial-five-mixed.md) — related
+- [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — reports the opposite
+- [Evidence for beneficial effects of PA interventions on cognitive and overall academic performance in children is currently inconclusive](pa-cognitive-academic-evidence-inconclusive.md) — a broader claim this one bears on

@@ -52,3 +52,4 @@ Chi-square tests across 56 sites also found significant timing-by-grade (χ2(2) 
 - [Rural schools were far more likely than nonrural schools to offer Project On-Track tutoring during school only](ontrack-rural-schools-during-school-tutoring.md) — related
 - Positive literacy program effects can be achieved using paraprofessionals and volunteers as tutors rather than certified teachers — related
 - SPARK was implemented at high tutoring dosage across all six sites, though session levels differed significantly between schools — related
+- [Teacher and paraprofessional tutoring programs yield stronger effects than nonprofessional and parent tutoring](tutor-type-moderates-effects.md) — related

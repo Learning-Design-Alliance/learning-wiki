@@ -53,6 +53,7 @@ The article recommends embedding dynamic user models that monitor students' inte
 - [Nudge learners toward active practice and mitigate gaming behavior in LLM-based conversational tutoring](nudge-active-practice-mitigate-gaming.md)
 - [Update student profiles dynamically as learners interact with an LLM-powered environment](dynamic-student-profile-updates-llm-tutoring.md)
 - [Four-step process: identify behaviors, explore context, integrate support, surface just-in-time recommendations](gem-four-step-support-process.md)
+- [Co-design adaptive game-based learning with educators and developers from the outset; use static supportive scaffolds when adaptivity is not feasible](codesign-adaptive-gbl-from-outset-strategy.md)
 
 ## Examples
 -

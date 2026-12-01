@@ -69,3 +69,4 @@ The project report's rationale section asserts this as established by research o
 - The article reports that involvement in cooperative learning is a strong predictor of undergraduate academic performance — a narrower finding that bears on this claim
 - [Group discussion (case-oriented small group discussion and Jigsaw) improves perceptions and retention versus lectures in dental materials science](group-discussion-jigsaw-dental-materials.md) — a narrower finding that bears on this claim
 - [Cooperative learning improves outcomes over competition and individualistic effort only when five basic elements are implemented](cooperative-learning-five-elements-qist.md) — related
+- [Cooperation and interpersonal competition, separately implemented, lead to differential instrumental gamification outcomes in the fitness context](sim-separate-differential-instrumental-outcomes.md) — related

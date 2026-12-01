@@ -80,3 +80,4 @@ The review reports two non-supportive mindfulness studies: "participants reporte
 - [Teachers comply with MBSR home practice and report high satisfaction, but see the course as suited to interested volunteers rather than a requirement](mbsr-teacher-compliance-satisfaction.md) — related
 - [MBSR training significantly reduces teacher strain, with large between-group effect sizes sustained at follow-up](mbsr-reduces-teacher-strain.md) — a narrower finding that bears on this claim
 - [Teachers' emotional support significantly reduces students' stress but shows no significant relationship with well-being, achievement, or interest](teacher-emotional-support-stress-only.md) — related
+- [The mindfulness-based SEL program had no detectable effect on teachers' mindfulness, mental well-being, or professional life satisfaction, with low statistical power](mindfulness-sel-no-teacher-wellbeing-effect.md) — reports the opposite

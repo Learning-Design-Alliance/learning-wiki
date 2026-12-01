@@ -53,3 +53,4 @@ Item exposure rates within an administration were computed for each item in the 
 - [Test lengths are comparable across engines, but CBE test durations are higher than COLO's in both terms and content areas, more prominently in Reading](cbe-longer-test-duration-comparable-length.md) — related
 - [CBE shows better engine adaptivity than COLO, especially for extremely low or high achievement students](cbe-better-adaptivity-extreme-achievers.md) — related
 - [Differences in test-taking engagement across content categories were primarily due to differences in the reading load of items](engagement-differences-across-content-categories-due-to-reading-load.md) — related
+- [Exposure control spread item use across the bank (7% unused vs. 77% under the fixed sequence) but the predefined exposure threshold was exceeded for 35% of items](aimas8-exposure-control-threshold-exceeded.md) — related

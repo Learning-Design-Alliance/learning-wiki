@@ -48,6 +48,7 @@ Drawing on Ochoa and Wise's practitioner response, the article identifies three 
 - [Apply an affective data governance framework: minimization, purpose limitation, consent, human oversight, and separation from evaluation](affective-data-governance-safeguards.md)
 - [Establish AI-specific evaluation and accountability systems using independent audits, role-based dashboards, and privacy and equity safeguards](independent-audits-role-based-dashboards-ai-accountability.md)
 - [Human–AI collaboration design positioning students as leaders who assess AI-generated options](human-ai-collaboration-learner-as-leader.md)
+- [Responsible-AI design choices: subgroup calibration checks, teacher override dashboard, and no live generative AI in student-facing feedback](responsible-ai-design-choices-aimas8.md)
 
 ## Examples
 -

@@ -76,3 +76,4 @@ Ziereis and Jansen (2015) study as tabulated: 39 children with ADHD randomly ass
 - [In a randomized three-arm trial, medication but not physical exercise or neurofeedback was related to improved response inhibition and reduced theta power in children with ADHD](medication-not-exercise-improved-response-inhibition-janssen.md) — related
 - [Attention and self-regulation skills are trainable in children, with reported behavioral and neural changes across curricula and intervention programs](attention-training-interventions-evidence-note.md) — related
 - [Twelve weeks of game-based swimming training improves Hayling test execution times in children with ADHD](swimming-improves-hayling-execution-times-adhd.md) — a narrower finding that bears on this claim
+- [Aerobically focused physical education improved CANTAB and ANT measures but not CAS scores](aerobically-focused-pe-cantab-ant-improved-cas-not.md) — related

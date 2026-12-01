@@ -72,3 +72,4 @@ The review summarises a Piagetian liquid quantity conservation task study by Pin
 - [Chan et al. found physical-controller VR examination has higher ease of use and lower cognitive load than hand-tracking gestures](physical-controller-vr-higher-ease-of-use-lower-cognitive-load.md) — related
 - [Gesture-speech mismatches index transitional knowledge and can predict subsequent learning](gesture-speech-mismatch-predicts-learning.md) — related
 - [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — related
+- [Gesturing during explanation reduces cognitive load, freeing resources for a concurrent memory task](gesturing-reduces-cognitive-load-dual-task.md) — possibly the same claim (merge candidate)

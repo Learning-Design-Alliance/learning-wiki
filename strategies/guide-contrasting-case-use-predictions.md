@@ -42,6 +42,7 @@ A forward-looking design recommendation drawn from the study's null result: beca
 ## Related Strategies
 
 - [Provide feedback in the problem-solving phase to foster negative knowledge and multiple solution attempts](feedback-in-problem-solving-phase-negative-knowledge.md)
+- [Design empirical feedback in digital inquiry environments to explicitly prompt interpretation and strategic revision](feedback-designs-prompting-interpretation-revision.md)
 
 ## Examples
 -

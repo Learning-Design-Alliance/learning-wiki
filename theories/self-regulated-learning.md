@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 321 claims (155 for, 151 mixed, 15 against) · 237 studies (72 associational, 70 causal, 28 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 56 of 237 report an effect size · 304 claims rest on one study
+> **Evidence** · 322 claims (156 for, 151 mixed, 15 against) · 239 studies (72 associational, 70 causal, 30 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 57 of 239 report an effect size · 304 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -369,6 +369,7 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Perceived benefits partially mediate the effect of task-focused goals on adaptive help seeking](../claims/benefits-partially-mediate-task-goals-adaptive-help-seeking.md) [+W] — attached 2026-11-29 from Ryan et al. (1997), which proposed "Motivational-affective model of adolescent help seeking linking competence perceptions, achievement goals, attitudes, and help-seeking behavior".
 - [Process mining shows differences in the process models of prompted and unprompted learners, demonstrating the added value of activity order](../claims/process-models-differ-eg-cg-regulatory-patterns.md) [+W] — attached 2026-12-01 from Sonnenberg et al. (2015), which proposed "Self-regulated learning as a specific sequence of regulatory activities".
 - [Growth mindset is positively associated with SRL strategies across all three phases of Zimmerman's cycle, with pooled correlations of r = 0.55 (forethought), r = 0.49 (performance), and r = 0.52 (self-reflection)](../claims/growth-mindset-positive-across-srl-phases.md) [+W] — attached 2026-12-01 from Xu KM et al. (2025), which proposed "Zimmerman's three-phase cyclical model of self-regulated learning".
+- [Self-assessment using scripts or rubrics is associated with being more self-regulated, with very small to moderate statistically significant effects](../claims/rubric-script-self-assessment-srl.md) [+M] — attached 2026-12-01 from Andrade HL (2019), which proposed "A taxonomy of self-assessment organized by object (competence, processes, products), purpose (formative or summative), and method (with or without standards)".
 
 ## The evidence by question
 

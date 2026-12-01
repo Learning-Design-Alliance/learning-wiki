@@ -53,7 +53,8 @@ The authors recommend that, because non-symbolic arithmetic performance predicts
 - [In Experiment 1, the numerical comparison group was more accurate on symbolic arithmetic than the line-length addition group, the only pairwise accuracy difference](../claims/numerical-comparison-beats-line-addition-symbolic-accuracy.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use number board games and computer games to foster children's symbolic representations of numerical magnitude](number-games-foster-symbolic-magnitude.md)
 
 ## Examples
 -

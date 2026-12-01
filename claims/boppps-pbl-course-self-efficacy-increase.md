@@ -62,3 +62,4 @@ Paired-samples t-test on the same 60-nurse single-group pilot, using a locally m
 - [PBL produced no significant group effect or change over time in general self-efficacy (GSES)](pbl-no-self-efficacy-effect.md) — related
 - [Knowledge item scores rose slightly and statistically significantly from pre-test to post-test after VPS in one single-group pre-post study, with the median unchanged](vps-small-knowledge-score-increase.md) — related
 - [Students' preference for collaborative learning increased significantly after the tool-assisted course, while preference for general learning did not change significantly](collaborative-learning-preference-increased-kbdex-course.md) — related
+- [BOPPPS teaching model improves self-learning ability scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-self-learning-ability-scores.md) — related

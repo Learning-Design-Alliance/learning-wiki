@@ -75,3 +75,4 @@ The brief's summary of its review of preventive self-regulation interventions re
 - [Mindfulness shows no significant direct relationship with school results or well-being in adolescents](mindfulness-no-direct-effect-school-results-well-being.md) — related
 - [Per-protocol completion of the Youth COMPASS program produces a small but statistically significant decrease in overall stress relative to control](youth-compass-per-protocol-stress-decrease.md) — related
 - [Releasing unnecessary muscle tension while performing everyday actions can foster a more relaxed, open mind that supports learning](releasing-muscle-tension-relaxed-mind-learning.md) — related
+- [The mindfulness-based SEL program had no detectable effect on teachers' mindfulness, mental well-being, or professional life satisfaction, with low statistical power](mindfulness-sel-no-teacher-wellbeing-effect.md) — related

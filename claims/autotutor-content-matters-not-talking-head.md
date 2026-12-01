@@ -55,3 +55,4 @@ The article reports findings from a series of experiments identifying features o
 - [Text-based conversational interfaces were preferred over speech or embodied formats in healthcare AI trust studies, attributed to perceptions of reliability](text-based-interfaces-preferred-for-trust.md) — related
 - [Voice and text tutoring produced statistically equivalent weekly mastery within students, while voice transformed the interaction at a 2.8× cost premium](voice-text-mastery-equivalent-interaction-transformed.md) — related
 - [Affective support in AutoTutor benefits low-knowledge learners but not high-knowledge learners, and gaze-based disengagement reactivity yields significant gains only on deep learning](affect-and-gaze-adaptation-effects.md) — related
+- [Both conditions significantly preferred the 3D-printed haptic burette interface over the keyboard](device-preference-3d-printed-burette.md) — related

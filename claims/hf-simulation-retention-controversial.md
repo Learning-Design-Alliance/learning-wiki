@@ -65,3 +65,4 @@ The review's narrative synthesis of the two trials reporting long-term outcomes.
 - [Medical students and residents show no significant difference in long-term knowledge retention (Test 2, after at least two months) between Virtual Patient training and a video-recorded lecture](vp-vs-lecture-similar-long-term-retention.md) — related
 - [Retention-test scores do not differ significantly between short, medium, and long follow-up groups](retention-scores-similar-across-follow-up-intervals.md) — related
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related
+- [Effects of serious gaming on skills compared with traditional learning are inconsistent across studies](serious-gaming-skills-inconsistent-traditional.md) — related

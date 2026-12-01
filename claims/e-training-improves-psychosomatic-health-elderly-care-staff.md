@@ -51,3 +51,4 @@ Within-group comparison over time (Wilcoxon signed-rank) in a non-randomized int
 - [Staff experienced the e-assessments and e-training program primarily as enabling — flexible, accessible, feedback-rich and confidence-building — but also reported nervousness and low self-confidence as barriers](qualitative-enablers-and-obstacles-of-e-assessment.md) — related
 - [E-learning interventions for dementia caregivers show mixed outcomes, including high drop-out rates and a reduced sense of competence in one trial](e-learning-caregiver-mixed-outcomes-dropout.md) — related
 - [Intervention group staff rated quality of care as better over time after completing the e-training program](e-training-improves-rated-quality-of-care.md) — related
+- [Caregiver training programs that include an individual training component yield higher effect sizes than programs without one](individual-training-component-moderator.md) — related

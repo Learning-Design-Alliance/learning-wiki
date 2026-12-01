@@ -60,3 +60,4 @@ Chain mediation model in the same SEM analysis (n = 721), with the full chain me
 - [Teacher support is directly and positively associated with academic achievement among university students](teacher-support-direct-effect-achievement.md) — related
 - [Learning motivation and learning engagement chain-mediate the peer relationship–achievement link, with the motivation pathway strongest](chain-mediation-motivation-engagement-strongest-pathway.md) — related
 - [Social media addiction and academic engagement serially mediate the social anxiety–academic performance link](serial-mediation-sma-engagement.md) — related
+- [A serial (visual-then-verbal) mediation model fits the strategy-outcome data better than a parallel model](serial-mediation-model-better-fit-strategies.md) — related

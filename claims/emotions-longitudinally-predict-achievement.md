@@ -61,3 +61,5 @@ Longitudinal studies using AEQ trait or state scales with university students, w
 - [Test anxiety is negatively correlated with academic performance measures such as USMLE scores and academic grades](test-anxiety-negative-correlation-performance-medical-students.md) — related
 - [Test anxiety was universally negatively associated with exam scores across community college, inclusive, and selective institutions](test-anxiety-negatively-associated-exam-scores-all-contexts.md) — related
 - [Students' negative emotional responses to elearning are interpretable as negative achievement emotions associated with maladaptive, rote learning strategies](negative-achievement-emotions-elearning-rote-strategies.md) — related
+- [Emotion-performance correlations are stronger when emotions are measured with the AEQ-M](aeq-m-measure-moderates-emotion-performance-correlations.md) — related
+- [Relations of activity emotions with performance are stronger in secondary school and weakest in tertiary settings](education-level-moderates-emotion-performance-relations.md) — related

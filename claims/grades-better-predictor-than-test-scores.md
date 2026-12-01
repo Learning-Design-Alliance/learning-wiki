@@ -91,3 +91,4 @@ Review synthesis of predictive studies (Box 1.1), citing University of Californi
 - [Faculty rarely used the low rubric level for research, noncognitive, and fit constructs while using all three levels for academic preparation and test scores](rubric-low-level-rarely-used-qualitative-constructs.md) — related
 - [A unified model combining affect, disengaged behaviour, and in-system performance achieves high overall correlation to standardized exam scores](unified-affect-behavior-performance-model-predicts-exam-scores.md) — related
 - [Students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar](sel-seminar-higher-gpa-four-semesters.md) — related
+- [Self-rated EI predicts grades more strongly than standardized test scores](self-rated-ei-stronger-for-grades-than-test-scores.md) — related

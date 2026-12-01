@@ -50,3 +50,5 @@ Meta-analysis in Review Manager 5.3 of eleven randomized controlled trials compa
 - [VR instruction raises nursing students' academic satisfaction more than control teaching modalities (SMD = 1.14)](vr-raises-nursing-student-satisfaction.md) — related
 - Theoretical and practical scores correlated significantly in the traditional group but not in the virtual group — related
 - [The VR group scored significantly higher on seven of eleven individual knowledge questions, with the largest gain on the mediolateral episiotomy angle question](vr-group-higher-on-seven-of-eleven-knowledge-questions.md) — a narrower finding that bears on this claim
+- [VR education is more effective than control conditions in improving knowledge among nursing students and staff (pooled SMD=0.58)](vr-improves-knowledge-nursing-education.md) — possibly the same claim (merge candidate)
+- [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — related

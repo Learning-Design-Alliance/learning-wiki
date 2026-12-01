@@ -54,3 +54,4 @@ A multiple linear regression analysis was performed to isolate the impact of spe
 - [Gamification-based learning increased Hijaiyah letter mastery scores by 107% in a 4-week study with 50 elementary school students](gamification-hijaiyah-107-percent-score-gain.md) — related
 - [Pearson correlation between total gamification points earned and post-test score was r = 0.812](points-posttest-correlation-r-0812.md) — related
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related
+- [Points, leaderboards, and badges were the most commonly implemented motivational affordances among ten affordance categories identified in the reviewed studies](points-leaderboards-badges-most-common-affordances.md) — related

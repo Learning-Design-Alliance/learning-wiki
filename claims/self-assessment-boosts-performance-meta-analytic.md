@@ -65,3 +65,4 @@ The meta-review reports Yan et al.'s (2022) meta-analysis of self-assessment int
 
 ## Related Claims
 - [Subjective effort ratings are affected by invalid cues and only weakly valid as cues to judged learning outcomes](effort-ratings-invalid-cues-weak-validity.md) — related
+- [Formative self-assessment is positively associated with student achievement, including self-grading effects on test performance and writing quality](formative-self-assessment-achievement-association.md) — possibly the same claim (merge candidate)

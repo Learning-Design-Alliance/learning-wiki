@@ -52,3 +52,4 @@ Subscale-level moderator analysis in the multilevel meta-analysis. Perceiving em
 - [Emotional intelligence is significantly but weakly positively correlated with academic success in undergraduate MD programs (r = .13)](ei-weakly-predicts-md-academic-success.md) — a broader claim this one bears on
 - [EI task nature, country, academic performance criterion, and age do not significantly moderate the EI–academic success relationship](non-significant-moderators-ei-md-success.md) — related
 - [The authors argue academic grades are an unsuitable performance measure of EI in medical school because EI relates more to interpersonal and professional performance](grades-unsuitable-ei-measure-medical-school.md) — related
+- [Emotional intelligence is positively associated with academic performance (ρ = .20)](ei-associates-with-academic-performance-rho-20.md) — a broader claim this one bears on

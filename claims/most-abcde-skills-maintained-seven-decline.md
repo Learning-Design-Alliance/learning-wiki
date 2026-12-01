@@ -57,3 +57,4 @@ Wilcoxon signed-rank analyses of 40 separate skills and competences across the t
 - [In one single-group pre-post study, physicians' total primary assessment performance was significantly better immediately after the course and at 3–4 months follow-up than before the course](simulation-course-improves-abcde-primary-assessment.md) — related
 - [Three of forty skills showed no significant improvement from pre-course to post-course](three-skills-no-significant-improvement.md) — related
 - [Among participants who showed improvement, performance remained better 4 weeks post-training than before training in a within-group pre-test-to-post-test comparison](training-benefits-retained-four-weeks.md) — related
+- [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectable decay](adaptive-training-knowledge-advantage-persists-six-weeks.md) — related

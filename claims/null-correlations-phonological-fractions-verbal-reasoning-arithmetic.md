@@ -53,3 +53,4 @@ Pearson correlations among predictor and criterion measures (N = 167) computed b
 - [Verbal reasoning is directly related to fifth-grade fraction skills over and above arithmetic skills](verbal-reasoning-directly-related-fraction-skills.md) — related
 - [Academic vocabulary, verbal reasoning, nonverbal reasoning, and working memory directly predict sixth-grade geometric and fraction skills](advanced-linguistic-direct-effects-geometry-fractions.md) — related
 - [Phonological skills and naming speed indirectly predict sixth-grade geometric and fraction skills via arithmetic skills in both DLD and TD children](phonological-naming-speed-indirect-via-arithmetic.md) — related
+- [Prompting mandatory use of digital fraction-bar tools improves fifth graders' fraction understanding indirectly via higher-level visual and verbal strategies](mandatory-digital-tool-prompts-fraction-conceptual-change.md) — related

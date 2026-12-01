@@ -70,3 +70,4 @@ The commentary reports an interaction between instructional approach and prior k
 - [In replication analyses, the variety conditions were particularly beneficial for students with low prior GPAs, while the same-type-only conditions had negligible effect sizes](uv-variety-benefits-low-prior-gpa.md) — related
 - [The effect of practice schedules on learning outcomes depends on students' prior knowledge.](schedule-effect-depends-prior-knowledge.md) — reports the opposite
 - [Year 4 students with low pre-knowledge improved substantially while high pre-knowledge students showed negligible improvement](year-4-forces-module-preknowledge-gradient.md) — reports the opposite
+- [Aptitude-by-treatment interaction favored the haptic MR condition for titration-specific knowledge among students with average or higher prior knowledge](ati-haptic-titration-prior-knowledge.md) — a narrower finding that bears on this claim

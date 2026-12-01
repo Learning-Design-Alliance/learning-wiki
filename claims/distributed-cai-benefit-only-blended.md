@@ -72,3 +72,4 @@ Sub-subanalysis splitting distributed-instruction studies by blended versus non-
 - [CAI is not better than face-to-face teaching for acquiring ECG competence overall, with high heterogeneity among studies](cai-no-overall-advantage-ecg-competence.md) — related
 - [Subanalyses by training level tend to favour CAI for both medical students and residents, though confidence intervals are imprecise](cai-students-residents-subanalysis.md) — related
 - [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)](vp-blended-knowledge-advantage.md) — related
+- [Computer-assisted instruction blended learning improves knowledge outcomes over traditional learning (pooled SMD 1.13), with high heterogeneity](cai-blended-learning-knowledge-effect.md) — related

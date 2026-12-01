@@ -81,3 +81,5 @@ Randomised controlled study with 66 medical students (33 per group) comparing a 
 - [Slideshow learning was slightly more effective than VR learning in enhancing physics knowledge in this study](slideshow-outperformed-vr-physics-knowledge.md) — related
 - [Embodied VR laboratory modules improved pre- to post-test scores on all three test questions in an engineering student trial](embodied-vle-pre-post-score-gains.md) — related
 - [Prior studies report computer groups outperforming textbook or lecture groups on test scores, contrasting with this study's null between-group findings](prior-studies-computer-learning-outperformed-traditional.md) — reports the opposite
+- [Comparisons of different online eLearning modes against each other show inconsistent effects of interactivity on knowledge and satisfaction](elearning-mode-comparisons-inconsistent.md) — related
+- [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — a broader claim this one bears on

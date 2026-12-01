@@ -53,3 +53,4 @@ Questionnaire survey of the DVRS group with an 84.72% (61/72) response rate, on 
 - [Machine learning applied to virtual reality simulation data can automatically differentiate surgical expertise and provide feedback on operative performance](ml-differentiates-surgical-expertise-vr.md) — related
 - [More than 90% of participating second-year medical students endorsed each objective on the post-simulation Likert survey](pidd-simulation-likert-90-percent-endorsement.md) — related
 - [Polytechnic lecturers found the CIDOS e-learning system not user friendly, too complex and difficult to use](cidos-elearning-not-user-friendly-lecturers.md) — related
+- [Usability testing with seventeen potential users improved ICEMAN's user-friendliness](iceman-seventeen-users-usability-testing.md) — related

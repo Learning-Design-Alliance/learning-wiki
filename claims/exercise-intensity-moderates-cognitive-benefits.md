@@ -89,3 +89,5 @@ Narrative review describing a treadmill-walking study in individuals with Down s
 - [Resistance exercise outperforms aerobic exercise on Stroop Test cognition but not on math performance](resistance-beats-aerobic-on-stroop-not-math.md) — related
 - [Both cognitively engaging PA break programs (combo and cognition) improve children's mathematics performance more than an aerobic PA break program](cognitively-engaging-pa-breaks-improve-math.md) — related
 - [PA–cognition and PA–academic performance pathways differed by ethnicity: significant for New Zealand European students, non-significant for non-New Zealand European students](pa-pathways-ethnicity-subgroup.md) — related
+- [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — related
+- [Cognitively engaging physical activity shows tentative benefits for executive function, but acute-study evidence is equivocal](cognitively-engaging-exercise-ef-mixed-evidence.md) — related

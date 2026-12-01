@@ -84,3 +84,4 @@ Study of 67 neuropsychology students comparing a mobile AR application for brain
 - [A strong majority of adolescent participants (8 of 11) preferred the gamified VR modality, and none preferred passive VR](game-vr-preferred-modality.md) — related
 - [Interactive photorealistic 3D visualization produces a significantly greater pre-to-post learning effect than flyover video across THA tasks](iv-greater-learning-effect-than-flyover-video.md) — related
 - [VR-based medical education with interactive 3D visualization enhances spatial comprehension of anatomy](vr-3d-visualization-enhances-anatomical-spatial-comprehension.md) — related
+- [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — related

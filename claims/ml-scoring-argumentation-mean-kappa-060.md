@@ -57,3 +57,4 @@ ML models trained on 361 randomly selected responses per item using an ensemble 
 - [Cross-validation yielded higher machine-human agreement than self- and split-validation approaches in ML-based science assessment](cross-validation-yields-higher-mha.md) — related
 - [Zero-shot MeNSP scored science written responses without training data at Cohen's Kappa 0.30–0.57, improvable to 0.38 at the lower end with few-shot samples](mensp-zero-shot-scoring-kappa-range.md) — related
 - [Multi-label annotation of toxic text yields higher alignment with external ML classifiers than forced single-label consensus, though not always higher inter-annotator agreement](multi-label-annotation-higher-classifier-alignment.md) — related
+- [ML analysis of clinical reasoning in written notes achieved acceptable psychometric properties, with one study reaching a kappa of 0.8 meeting the standard for high-stakes assessment](ml-scoring-clinical-reasoning-notes-kappa-08.md) — related

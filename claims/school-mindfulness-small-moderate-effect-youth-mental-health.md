@@ -60,3 +60,4 @@ Systematic meta-analysis of studies from PsycINFO, ERIC, Social Work Abstracts, 
 - CALM participants improved in mindful observation compared to controls — a narrower finding that bears on this claim
 - [Mindfulness shows no significant direct relationship with school results or well-being in adolescents](mindfulness-no-direct-effect-school-results-well-being.md) — related
 - [No gender variations in the relationship between mindfulness and well-being](no-gender-moderation-mindfulness-well-being.md) — related
+- [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — a narrower finding that bears on this claim

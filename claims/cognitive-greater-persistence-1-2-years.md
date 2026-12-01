@@ -53,3 +53,4 @@ Meta-regression across the 1- to 2-year follow-up period found lower persistence
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — related
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — related
+- [Positive long-term impacts arise for a preschool intervention that improves adolescent behavioral outcomes but not test scores, suggesting test score fadeout may mask persistent effects on skill formation.](preschool-fadeout-masks-persistent-skill-effects.md) — related

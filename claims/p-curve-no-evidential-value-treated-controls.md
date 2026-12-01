@@ -48,3 +48,4 @@ P-curve analysis of published studies reporting significant (p < .05, two-tailed
 - [After correcting for publication bias, no evidential value remains for an effect of red color on intellectual performance](red-color-publication-bias-no-evidential-value.md) — related
 - [In Western Europe and Australia, the G × SES effect on intelligence is zero or slightly negative](non-us-gene-ses-effect-null-europe-australia.md) — related
 - [Published studies of simulation games report substantially larger effects than unpublished studies, indicating publication bias](publication-bias-in-simulation-games-research.md) — related
+- [Study quality and publication status do not drive the pooled tutoring estimate; unpublished studies show slightly larger effects](no-publication-bias-in-tutoring-meta-analysis.md) — related

@@ -72,3 +72,4 @@ The review attributes this to prior meta-analytic work (Mammadov, 2022; Poropat,
 - [Personality, motivation and emotion shape learning outcomes as strongly as cognitive ability, yet are ignored in AI-in-education design](engagement-dimensions-shape-learning-as-strongly-as-cognition.md) — a broader claim this one bears on
 - [The ability confound hypothesis for normative goal-achievement links is unsupported](ability-confound-hypothesis-unsupported.md) — related
 - [When secondary GPA is controlled, Conscientiousness adds as much to predicting tertiary GPA as intelligence does](conscientiousness-incremental-tertiary-gpa.md) — related
+- [EI explains additional variance in academic performance after controlling for intelligence and Big Five personality](ei-incremental-validity-over-intelligence-personality.md) — related

@@ -61,3 +61,6 @@ Meta-analysis pooling 20 randomized trials (cluster-adjusted n = 842) using rand
 - [Elementary classrooms that are physically active support greater academic achievement compared to traditional sedentary elementary classrooms](active-elementary-classrooms-greater-academic-achievement.md) — possibly the same claim (merge candidate)
 - [The overall prospective relationship between physical activity and academic achievement is effectively null in this population sample](pa-academic-relationship-effectively-null.md) — reports the opposite
 - [Pooled association between physical activity and academic performance in university students is small and non-significant (r = 0.07)](pa-ap-pooled-null-university-students.md) — related
+- [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](active-lessons-large-increase-lesson-time-pa.md) — related
+- [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — related
+- [Cognitive training shows no significant effects on standardized measures of reading or arithmetic in children with ADHD](cognitive-training-no-academic-gains.md) — related

@@ -46,3 +46,4 @@ Narrative synthesis of six studies (five RCTs, one cohort) assessing clinical ex
 
 ## Related Claims
 - [E‐learning achieves knowledge outcomes comparable to traditional teaching in head‐to‐head comparisons](elearning-ent-comparable-to-traditional-teaching.md) — related
+- [Effects of serious gaming on skills compared with traditional learning are inconsistent across studies](serious-gaming-skills-inconsistent-traditional.md) — related

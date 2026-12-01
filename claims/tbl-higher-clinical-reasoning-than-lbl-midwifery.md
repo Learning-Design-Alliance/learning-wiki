@@ -3,12 +3,13 @@ type: claim
 title: Midwifery students taught postpartum hemorrhage via team-based learning show significantly higher clinical reasoning scores than lecture-based learning students at post-test and 2 weeks post-test
 description: Midwifery students taught postpartum hemorrhage via team-based learning show significantly higher clinical reasoning scores than lecture-based learning students at post-test and 2 weeks post-test
 id: tbl-higher-clinical-reasoning-than-lbl-midwifery
+aliases: [tbl-large-clinical-reasoning-gains-ulfa]
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-11-08
 evidence_strength: moderate
-newest_evidence: 2021
+newest_evidence: 2023
 sources:
   - id: ulfa-yunefit-2021
     resource: "https://doi.org/10.1186/s12909-021-02881-8"
@@ -26,17 +27,28 @@ sources:
     i: "?"
     kind: causal
     rigour: 1
+  - id: zhang-q-2023
+    resource: "https://doi.org/10.3389/fpubh.2022.1044014"
+    title: "Zhang Q, Tang X, Zhao Y and Wang Z. (2023). Team-based learning vs. lecture-based learning in nursing: A systematic review of randomized controlled trials. Front. Public Health 10:1044014. https://doi.org/10.3389/fpubh.2022.1044014"
+    author: Zhang Q, Tang X, Zhao Y and Wang Z.
+    q: 3
+    i: 3
+    kind: causal
+    rigour: 1
 ---
 
 # Midwifery students taught postpartum hemorrhage via team-based learning show significantly higher clinical reasoning scores than lecture-based learning students at post-test and 2 weeks post-test
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 causal `r1` · `q3` · `i3` large
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q3 i3` TBL students' mean clinical reasoning on PPH scores were significantly higher than LBL students' at post-test (Cohen's d = 1.41) and 2 weeks post-test (Cohen's d = 1.50). [→ Ulfa Yunefit 2021](#ulfa-yunefit-2021)
 `q3 i?` There was no significant difference in mean clinical reasoning scores at pre-test between the groups. [→ Ulfa Yunefit 2021 (2)](#ulfa-yunefit-2021-2)
+
+`q3 i3` In the Ulfa et al. cluster RCT, clinical reasoning scores were significantly higher in the TBL group at post-test (d = 1.41) and 2 weeks post-test (d = 1.50). [→ Zhang Q 2023](#zhang-q-2023)
 
 ## Evidence
 
@@ -60,10 +72,23 @@ Baseline comparison in the same cluster RCT found no significant pre-test differ
 
 > "There was no significant difference in the mean clinical scores at pre-test between the intervention group and the control group (t = 1.86; p = .65, Cohen's d = 0.35)"
 
+### Zhang Q 2023
+
+Zhang Q, Tang X, Zhao Y and Wang Z. (2023). Team-based learning vs. lecture-based learning in nursing: A systematic review of randomized controlled trials. Front. Public Health 10:1044014. https://doi.org/10.3389/fpubh.2022.1044014
+
+`q3 · i3` · `causal · r1`
+
+Cluster RCT in Indonesian midwifery students (TBL = 62; LBL = 53) reported in the review's results table: "significantly higher in the TBL students than in the LBL students at post-test ( p < 0.001; Cohen's d = 1.41)".
+
+> "The mean clinical reasoning on postpartum hemorrhage scores were significantly higher in the TBL students than in the LBL students at post-test ( p < 0.001; Cohen's d = 1.41) and 2 weeks post-test ( p < 0.001; Cohen's d = 1.50)."
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Knowledge of postpartum hemorrhage correlates positively with clinical reasoning on postpartum hemorrhage](knowledge-correlates-with-clinical-reasoning-pph.md) — related
 - [TBL students report significantly higher classroom engagement than LBL students across all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — related
 - [TBL students maintain clinical reasoning scores above the accomplishment rate at 2 weeks while LBL students fall below it](tbl-maintains-clinical-reasoning-above-accomplishment-rate.md) — related
+- [TBL's positive effect on students' perception of the methodology disappeared one month later in the Sakamoto trial](tbl-perception-benefit-fades-one-month.md) — related

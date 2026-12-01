@@ -56,3 +56,4 @@ Regression result from the Discussion for the 130-child cross-sectional sample; 
 - [Sex, BMI and urbanization correlate with fitness patterns and with exam scores, justifying their use as ANCOVA covariates](demographics-correlate-fitness-patterns-and-exam-scores.md) — related
 - [The A + PAAC trial will test cognitive function, cardiovascular fitness, daily physical activity, BMI and attention-to-task as potential mediators of any achievement effect](a-paac-mediator-measures.md) — related
 - [BMI is negatively associated with adolescent students' academic performance (β = -0.117, p < 0.01)](bmi-negative-association-academic-performance.md) — related
+- [Physically active lessons show no effect on health outcomes (BMI and cardiovascular fitness)](active-lessons-no-effect-health-outcomes.md) — related

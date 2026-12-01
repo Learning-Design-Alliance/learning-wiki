@@ -53,3 +53,4 @@ Wilcoxon signed-rank pre-/post-test comparisons in the Results section of the ex
 - ESL students taught concept mapping show significantly greater gains in self-efficacy for learning from text than students taught an alternative learning strategy — related
 - [High and Medium SRL students show significantly better learning gains than Low SRL students](high-medium-srl-better-learning-gains.md) — related
 - [Students using the ACF-PA approach developed significantly greater self-regulated learning conceptions than students using the C-PA approach](acf-pa-improves-self-regulated-learning-conceptions.md) — related
+- [Fifth-graders learning science in IVR with embedded SRL support outperformed the non-SRL group on posttest water-concept knowledge](srl-ivr-posttest-outperformed-nsrl.md) — related

@@ -50,3 +50,4 @@ Igroup Presence Questionnaire after the 3D simulation (Table 1: e.g. involvement
 - [RiNeo MR is a proof-of-concept whose effectiveness for learning outcomes has not yet been validated against manikin-based training](rineo-proof-of-concept-effectiveness-untested.md) — related
 - [Participants experience the VR emergency scenarios with a high degree of presence (mean IPQ general presence 6.0 of 7) without differences between experience groups](vr-scenarios-high-presence-ipq.md) — related
 - [In a CAVE-based VR sales simulation, condition had no significant effect on presence (IPQ) or social presence (SPQ)](cave-sales-vr-no-presence-condition-effect.md) — related
+- [Authenticity-related variables (involvement, realness, spatial presence, representation fidelity) do not differ between educational VR environments with a main object created by photogrammetry versus 3D modeling](photogrammetry-no-authenticity-advantage-hmd.md) — related

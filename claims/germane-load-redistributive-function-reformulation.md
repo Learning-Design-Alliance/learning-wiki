@@ -70,3 +70,4 @@ Theoretical reformulation in this narrative review, motivated because "Numerous 
 - [Text-only conversational AI can create a fluency effect: reduced extraneous load without added germane load inflates perceived understanding without improving learning outcomes](fluency-effect-illusion-of-learning-text-only-ai.md) — related
 - [Germane load showed a degree of negative correlation with total score and CA2, suggesting assessment policies may not reward deep reflection](germane-load-negative-correlation-ca2.md) — related
 - [The desirable-difficulties versus cognitive-load opposition in instructional recommendations may be resolved by differences in kinds of knowledge, learning events, and assessments](desirable-difficulties-cognitive-load-opposition.md) — related
+- [Adaptive training reduces extraneous load but increases intrinsic load, so cognitive-load effects diverge by subscale](adaptive-training-load-subscales-diverge.md) — related

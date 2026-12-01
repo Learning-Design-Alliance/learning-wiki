@@ -49,6 +49,7 @@ The article recommends timing more vigorous physical activity after, not before,
 - [Add physical activity to the school day via PA breaks, extra PA sessions, more intense PE lessons, or PA integrated into academic lessons](add-pa-to-school-day-math.md)
 - [Before or After-School Physical Activity Programs](before_or_after-school_physical_activity_programs.md)
 - [Physical Activity Breaks](physical-activity-breaks.md)
+- [Incorporate vigorous intensity activity when possible and schedule muscle- and bone-strengthening activities on at least 3 days of the week](vigorous-and-muscle-bone-strengthening-youth-strategy.md)
 
 ## Examples
 -

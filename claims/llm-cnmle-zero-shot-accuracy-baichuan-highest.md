@@ -54,3 +54,4 @@ Benchmark test of 7 LLMs on all 600 multiple-choice questions from the 2023 CNML
 - [All tested LLMs exceeded the NMLE passing threshold yet stayed below 80% accuracy across all units and years](llms-pass-nmle-but-ceiling-below-80-percent.md) — related
 - [GPT-4 and GPT-4o accuracy exceeds the NMLE passing threshold and the typical national pass rate](gpt4-gpt4o-exceed-nmle-passing-threshold.md) — related
 - [Performance gaps between English- and Chinese-trained LLMs are attributed to training-data composition rather than language communication barriers](training-data-composition-not-language-barriers.md) — related
+- [Large language models scored at or above passing thresholds on some medical exams but performed modestly or poorly on others, with highly variable performance in non-English languages](llm-medical-exam-performance-mixed.md) — a broader claim this one bears on

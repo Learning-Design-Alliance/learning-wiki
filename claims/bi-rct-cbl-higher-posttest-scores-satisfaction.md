@@ -103,3 +103,4 @@ Randomised controlled trial (Bi et al., 2019) in which 80 first-year postgraduat
 - [Theoretical knowledge test scores did not differ significantly among the three training groups](theoretical-knowledge-no-group-differences.md) — reports the opposite
 - [Interactive learning students significantly outperformed traditional learning students on the cumulative final examination](interactive-finalexam-outperforms-traditional.md) — related
 - [A clinically integrated e-learning EBM course produces knowledge gains not statistically different from an equivalent lecture-based course among postgraduate trainees](elearning-ebm-knowledge-gain-not-significant-vs-lectures.md) — related
+- [CBL showed higher scores than lecture-based learning only on higher-order SOLO taxonomy questions in a dental course](cbl-solo-taxonomy-deeper-learning.md) — related

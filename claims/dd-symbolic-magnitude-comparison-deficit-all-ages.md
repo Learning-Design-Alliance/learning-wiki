@@ -52,3 +52,5 @@ The authors' narrative synthesis of studies comparing DD and control children on
 - [Measures of the magnitude representation (ratio and distance effects) do not discriminate children with DD from matched controls](dd-magnitude-representation-theory-not-supported.md) — reports the opposite
 - [Adults with dyscalculia perform the number comparison task as accurately as controls but respond significantly more slowly](dyscalculia-equal-accuracy-slower-reaction-time.md) — related
 - [Children with dyscalculia show consistent impairments in symbolic number processing, suggesting symbolic measures as diagnostic markers](dyscalculia-symbolic-processing-diagnostic-markers.md) — possibly the same claim (merge candidate)
+- [Non-symbolic comparison deficits in dyscalculia are inconclusive, with significant differences only in studies of older children](dd-nonsymbolic-deficit-older-children-only.md) — related
+- [Children with developmental dyscalculia show very consistent deficits in symbolic number comparison, most robustly in global response times](dd-symbolic-comparison-deficit-consistent.md) — possibly the same claim (merge candidate)

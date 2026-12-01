@@ -50,3 +50,4 @@ Narrative synthesis reports that "revision and ongoing refinement of EPAs" was "
 - [Consensus methods and focus groups are the most common EPA development methodologies, with medical education experts and clinicians the most involved stakeholders](epa-development-consensus-focus-groups-stakeholders.md) — related
 - [Review-revise iterations improve synthesized problem quality, with gains largely stabilizing by the third iteration](review-revise-iterations-quality-stabilizes.md) — a broader claim this one bears on
 - [AI-supported design iteration consists of generation, selection, evaluation, and revision rather than one-off generation](ai-iteration-generation-selection-evaluation-revision.md) — a broader claim this one bears on
+- [ICEMAN was developed through a literature survey, an expert consensus study, and feedback from applied user groups](iceman-development-consensus-and-user-feedback.md) — related

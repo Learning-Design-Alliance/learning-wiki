@@ -47,6 +47,7 @@ The article's design recommendation is to add vigorous physical activity inside 
 - [Embed brief HIIT-style vigorous activity bursts into regular PE lessons as a scalable school physical activity approach](hiit-style-vpa-bursts-in-pe-strategy.md)
 - [Add physical activity to the school day via PA breaks, extra PA sessions, more intense PE lessons, or PA integrated into academic lessons](add-pa-to-school-day-math.md)
 - [Integrate structured physical activity programs into the daily school curriculum to sustain MVPA](structured-daily-school-physical-activity-programs.md)
+- [Incorporate vigorous intensity activity when possible and schedule muscle- and bone-strengthening activities on at least 3 days of the week](vigorous-and-muscle-bone-strengthening-youth-strategy.md)
 
 ## Examples
 -

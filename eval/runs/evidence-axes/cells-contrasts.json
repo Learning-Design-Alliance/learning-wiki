@@ -136794,5 +136794,181 @@
  "media-design\tvideos shorter than 6 minutes\tvideos 12–40 minutes long": {
   "label": "Videos shorter than 6 minutes vs 12–40 minute videos",
   "treatment_is_a": true
+ },
+ "active-learning\t6-week web-based course with collaborative online chat\tsame course completed independently": {
+  "label": "collaborative online learning vs independent online learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS six-stage teaching strategy\ttraditional lecture-based learning": {
+  "label": "BOPPPS teaching vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS teaching for undergraduates\tlecture-based learning for undergraduates": {
+  "label": "BOPPPS teaching vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS teaching for university graduates\tlecture-based learning for university graduates": {
+  "label": "BOPPPS teaching vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS teaching strategy\tlecture-based learning": {
+  "label": "BOPPPS teaching vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS teaching strategy\ttraditional lecture-based learning": {
+  "label": "BOPPPS teaching vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tCBL course\tprevious year's LBL course": {
+  "label": "case-based learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tThink-Pair-Share instruction\tconventional teacher-centered instruction": {
+  "label": "Think-Pair-Share vs teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated light unit with hands-on, reading, writing, and discourse sessions\tcontrol instruction": {
+  "label": "integrated active-learning instruction vs control instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tpassive eLearning intervention\tinteractive eLearning intervention": {
+  "label": "interactive eLearning vs passive eLearning",
+  "treatment_is_a": false
+ },
+ "active-learning\tteam-based learning\tlecture-based learning combined with WebQuest": {
+  "label": "team-based learning vs lecture-based learning with WebQuest",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tCPR feedback devices during training\tNo CPR feedback devices during training": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tCPR feedback devices during training\tno CPR feedback devices": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tCPR feedback devices during training\tno CPR feedback devices during training": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tCPR feedback devices during training\tno feedback devices during training": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tCPR training with feedback devices\tCPR training without feedback devices": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tIC with feedback (ICWF)\tIC with no feedback (ICNF)": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tICWF version with immediate feedback\tICNF version without immediate feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcases plus opinion-leader feedback\tcontrol": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tempirical feedback\tno empirical feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback during self-assessment\tno feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tadaptive item selection policy\tfixed sequence of the same items": {
+  "label": "adaptive item selection vs fixed item sequence",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative self-assessment\texternal evaluators’ assessments": {
+  "label": "formative self-assessment vs external assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tguided rubric- or criteria-referenced self-assessment followed by revision\tcomparison or control condition": {
+  "label": "guided criteria-referenced self-assessment with revision vs comparison/control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\trubric-referenced self-assessment activities\tnot stated": {
+  "label": "structured rubric-referenced self-assessment vs comparison/control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment using rubrics or criteria scripts\tcomparison or control groups": {
+  "label": "structured rubric- or criteria-based self-assessment vs comparison/control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment using scripts, rubrics, or checklists\tcomparison or control groups": {
+  "label": "structured script-, rubric-, or checklist-based self-assessment vs comparison/control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tstudent self-assessment\tcomparison condition": {
+  "label": "student self-assessment vs comparison/control",
+  "treatment_is_a": true
+ },
+ "gamification\tcooperation\tinterpersonal competition": {
+  "label": "cooperation vs interpersonal competition",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification during initial use\tcontinued or longer-term use": {
+  "label": "initial gamification use vs continued or longer-term gamification use",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification implementation\tcomparison condition or baseline, varied or not stated": {
+  "label": "gamification vs non-gamified or baseline condition",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification in a utilitarian service setting\tnot stated": {
+  "label": "gamification vs no stated gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification retained\tgamification removed": {
+  "label": "gamification retained vs gamification removed",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified education or learning implementation\tnon-gamified or baseline learning condition": {
+  "label": "gamification vs non-gamified or baseline condition",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified implementation\tnon-gamified or baseline condition": {
+  "label": "gamification vs non-gamified or baseline condition",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified implementations\tstudy-specific comparison or baseline": {
+  "label": "gamification vs study-specific comparison or baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning\tnon-gamified learning or other condition": {
+  "label": "gamification vs non-gamified or other condition",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning implementations\tnon-gamified or other conditions": {
+  "label": "gamification vs non-gamified or other condition",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning with increased competition\tless competitive or non-gamified learning": {
+  "label": "more competitive gamified learning vs less competitive or non-gamified learning",
+  "treatment_is_a": true
+ },
+ "gamification\thybrid coopetition\tother coopetition settings": {
+  "label": "hybrid coopetition vs other coopetition settings",
+  "treatment_is_a": true
+ },
+ "gamification\thybrid coopetition\tother social-interaction configurations": {
+  "label": "hybrid coopetition vs other social-interaction configurations",
+  "treatment_is_a": true
+ },
+ "gamification\tonline spaced-education game\tonline posting": {
+  "label": "online spaced-education game vs online posting",
+  "treatment_is_a": true
+ },
+ "media-design\taudio narration\tno audio narration": {
+  "label": "audio narration vs no audio narration",
+  "treatment_is_a": true
+ },
+ "media-design\twarm bright colors, visual illustrations, or animation\tgreyscale or no visual/animation enhancement": {
+  "label": "enhanced visual design vs minimal visual design",
+  "treatment_is_a": true
  }
 }

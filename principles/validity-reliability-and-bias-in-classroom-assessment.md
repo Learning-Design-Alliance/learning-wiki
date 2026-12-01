@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 527 claims (286 for, 212 mixed, 29 against) · 396 studies (126 associational, 101 design, 69 causal, 49 review, 31 theoretical, 14 quant-synthesis, 6 qualitative), `q1`–`q3` · 39 of 396 report an effect size · 516 claims rest on one study
+> **Evidence** · 530 claims (288 for, 213 mixed, 29 against) · 398 studies (127 associational, 101 design, 70 causal, 49 review, 31 theoretical, 14 quant-synthesis, 6 qualitative), `q1`–`q3` · 39 of 398 report an effect size · 519 claims rest on one study
 
 ## Conditional relationship
 
@@ -371,6 +371,9 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](../claims/low-inter-rater-reliability-grading-cs1.md) [+W] — attached 2026-12-01 from How consistent are humans when grading programming assignments? ACM Transactions on Comput, which proposed "A shared rubric alone does not ensure consistent grading; assessor training and alternative grading practices need exploration"; tests this page's relationship.
 - [Individual graders were rarely self-consistent when regrading a duplicated assignment](../claims/individual-graders-self-inconsistent-duplicate.md) [+M] — attached 2026-12-01 from How consistent are humans when grading programming assignments? ACM Transactions on Comput, which proposed "A shared rubric alone does not ensure consistent grading; assessor training and alternative grading practices need exploration"; tests this page's relationship.
 - [Correctness was the most consistently graded of the four assessed skills](../claims/correctness-most-consistently-graded-skill.md) [+W] — attached 2026-12-01 from How consistent are humans when grading programming assignments? ACM Transactions on Comput, which proposed "A shared rubric alone does not ensure consistent grading; assessor training and alternative grading practices need exploration".
+- [Probability of exact agreement between the first examiner mark and the final mark generally reduces exponentially with the maximum mark of the item](../claims/seed-agreement-decreases-item-maximum-mark.md) [+W] — attached 2026-12-01 from Stephen Rhead et al. (2016), which proposed "Use of marking consistency metrics must not compromise live on-line marker monitoring procedures".
+- [Trained nonphysician assessors and physician examiners produce checklist scores with no significant main-effect difference in a high-stakes OSCE history-taking stations](../claims/ta-pe-checklist-no-main-effect-difference.md) [~W] — attached 2026-12-01 from Susan Humphrey-Murto et al. (2005), which proposed "Use trained nonphysician assessors with medical backgrounds as a valid alternative to physician examiners for scoring checklists in high-stakes OSCE history-taking stations"; tests this page's relationship.
+- [Pass/fail agreement between scorer types was poor, with opposing classifications at every station, and physician examiners failed more examinees in every station](../claims/pass-fail-misclassification-trained-assessors.md) [+W] — attached 2026-12-01 from Susan Humphrey-Murto et al. (2005), which proposed "Use trained nonphysician assessors with medical backgrounds as a valid alternative to physician examiners for scoring checklists in high-stakes OSCE history-taking stations"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

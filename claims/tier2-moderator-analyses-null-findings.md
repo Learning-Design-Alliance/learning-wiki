@@ -1,0 +1,55 @@
+---
+type: claim
+title: No moderator variable (intervention type, group size, grade level, implementer, or hours of intervention) significantly explained variance in Tier 2 intervention effects, though statistical power was limited
+description: No moderator variable (intervention type, group size, grade level, implementer, or hours of intervention) significantly explained variance in Tier 2 intervention effects, though statistical power was limited
+id: tier2-moderator-analyses-null-findings
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: weak
+newest_evidence: 2015
+sources:
+  - id: wanzek-2015
+    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5007082/"
+    title: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5007082/"
+    author: "Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P."
+    q: 3
+    i: "?"
+    kind: quant-synthesis
+    rigour: 3
+---
+
+# No moderator variable (intervention type, group size, grade level, implementer, or hours of intervention) significantly explained variance in Tier 2 intervention effects, though statistical power was limited
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Intervention effectiveness did not differ significantly by intervention type, size of instructional group, grade level, implementer, or number of hours of intervention. [→ Wanzek 2015](#wanzek-2015)
+
+## Evidence
+
+### Wanzek 2015
+
+Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2015). Meta-Analyses of the Effects of Tier 2 Type Reading Interventions in Grades K-3. Educational Psychology Review. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5007082/
+
+`q3 · i?` · `quant-synthesis · r3`
+
+Mixed-effects moderator analyses across the four meta-analyses tested intervention type, group size (1:1, 2–3, 4–5), grade level, implementer (researcher vs. school personnel), and total hours. The article reports "No statistically significant differences were found between groups based on any moderator variable"; no effect sizes are printed for these tests.
+
+> "No statistically significant differences were found between groups based on any moderator variable, meaning there was no evidence that intervention effectiveness differed by intervention type, size of instructional group, grade level, implementer, or the number of hours of intervention."
+
+## Discussion
+
+
+## Related Claims
+- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — possibly the same claim (merge candidate)
+- [No significant moderators of effects among research design features or intervention characteristics](integrated-instruction-no-significant-moderators.md) — related
+- [No instruction characteristic (dosage, program availability, literacy domain) significantly moderated effects, though phonics and spelling instruction approached significance descriptively favoring treatments that included them](no-instruction-moderators-phonics-spelling-marginal.md) — related
+- [No study or participant characteristic (publication type, research design, sample size, grade level, reading difficulties) significantly moderated effects of technology-delivered literacy instruction](no-study-participant-moderators.md) — related
+- [Most study, measurement, and intervention moderators did not explain significant variance in SRL intervention effect sizes](srl-intervention-moderators-most-nonsignificant.md) — related
+- [Grade level, number of sessions, group size, and study quality did not significantly predict intervention effectiveness in this corpus](grade-sessions-group-size-quality-null-moderators.md) — related
+- [Number of treatment sessions received was not associated with end-of-treatment performance](dosage-not-associated-with-outcomes.md) — related
+- [Writing intervention effects for US ELL students do not vary significantly by study quality indicators, participant characteristics, or intervention characteristics](no-significant-moderators-ell-writing-effects.md) — related

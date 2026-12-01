@@ -52,3 +52,4 @@ Descriptive synthesis of the 20 included studies' characteristics. The review re
 - [Students from nursing, pharmacy, and physical therapy expressed slightly higher satisfaction than other programs](program-differences-satisfaction.md) — related
 - [Self-rated self-efficacy did not change from pre-test to post-test among medical and nursing clinicians but changed among allied health and psychology clinicians, in one uncontrolled pre-post study](self-efficacy-gains-vary-by-profession.md) — related
 - [Evidence that interactional skills can be acquired through training exists across health disciplines, but the volume of high-quality trials is small](interactional-skills-acquirable-through-training.md) — related
+- [Blended learning effects on knowledge outcomes differ by health discipline: medicine SMD 0.91, nursing 0.75, dentistry 0.35](discipline-subgroup-effect-differences.md) — related

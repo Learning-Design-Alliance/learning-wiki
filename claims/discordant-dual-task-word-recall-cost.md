@@ -48,3 +48,4 @@ The article reports, citing Goldin-Meadow, Nusbaum, Garber and Church (1993), a 
 - [Children who produce many gesture-speech mismatches (discordant) benefit more from instruction in mathematical equivalence than children who produce few (concordant)](discordant-children-more-receptive-to-instruction.md) — related
 - [Dual-task (secondary-task) measures offer concurrent cognitive load assessment but are rarely used](dual-task-concurrent-load-measurement.md) — related
 - [Most children who learn mathematical equivalence follow a path from a single incorrect procedure, through a discordant gesture-speech state, to a single correct procedure](microgenetic-path-incorrect-discordant-correct.md) — related
+- [Gesturing during explanation reduces cognitive load, freeing resources for a concurrent memory task](gesturing-reduces-cognitive-load-dual-task.md) — related

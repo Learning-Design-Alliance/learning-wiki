@@ -75,3 +75,5 @@ The authors' own study of "some 80 undergraduates" measured math anxiety and WRA
 - [Test anxiety correlates negatively with math achievement at a pooled r = −.23, weaker than math anxiety's correlation](test-anxiety-negative-correlation-math-achievement.md) — related
 - [Mathematics anxiety is negatively correlated with learning engagement and mathematics achievement among high school students.](math-anxiety-negative-correlation-engagement-achievement.md) — a narrower finding that bears on this claim
 - [Reading anxiety is moderately negatively correlated with reading achievement (r = −.30)](reading-anxiety-negative-correlation-achievement.md) — a narrower finding that bears on this claim
+- [Enjoyment of learning shows a moderate positive meta-analytic correlation with academic performance (ρ = .27)](enjoyment-positive-correlation-academic-performance-meta-analysis.md) — related
+- [Math anxiety correlates negatively with math performance across studies published 2000-2018](meta-analytic-negative-math-anxiety-performance-link.md) — related

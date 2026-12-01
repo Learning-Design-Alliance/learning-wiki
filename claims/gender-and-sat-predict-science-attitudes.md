@@ -50,3 +50,4 @@ Secondary findings from the multilevel models (n=501): the article reports signi
 - [Female students were less confident in their choice of major than male students before participating in informal physics programs, and this difference disappeared after participation](female-confidence-choice-major-gap-closed-by-outreach.md) — related
 - [The Einstein-First programme improved students' interest in physics, with female students' interest rising from 50% to nearly match males' initial 80%](einstein-first-female-interest-increase.md) — related
 - [Self-efficacy declines for both genders over the first CEGEP semester, with males consistently more confident than females](self-efficacy-declines-first-semester-gender-gap.md) — related
+- [Male and female learners do not differ in their enjoyment or anxiety within technology-based learning settings](tble-gender-null-enjoyment-anxiety.md) — reports the opposite

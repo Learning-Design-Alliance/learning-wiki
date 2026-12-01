@@ -50,3 +50,4 @@ Univariate ANOVA comparing 110 EG and 74 CG students on Summ_2 (a longer-text su
 - [The summarizing training advantage did not persist at three-month follow-up](summarizing-training-effect-fades-followup.md) — related
 - [Trained students included more main ideas, fewer unimportant ideas, and more coherent summaries, but did not differ on titles](summary-elements-main-ideas-coherence.md) — a narrower finding that bears on this claim
 - [Experimental-group students improved significantly from pretest to follow-up while control-group improvement was not significant](eg-significant-pretest-followup-gain.md) — related
+- [Self-regulated comprehension strategy instruction (TWA) outperformed reciprocal questioning at posttest and 3-week follow-up](twa-strategy-outperforms-reciprocal-questioning.md) — related

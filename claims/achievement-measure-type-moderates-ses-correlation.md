@@ -48,3 +48,4 @@ Separate moderator database of 167 independent correlations; Qb(4, 167) = 884.21
 - [How SES is operationalized moderates the SES-achievement correlation: home-resources measures yield the largest correlations and range restriction attenuates them](ses-operationalization-moderates-achievement-correlation.md) — related
 - [Minority status moderates the SES-achievement correlation, which is smaller for minority students and declines as the proportion of minority students in a sample rises](minority-status-moderates-ses-achievement-correlation.md) — related
 - [SES shows a medium correlation with academic achievement at the student level and a much larger correlation when SES is aggregated at the school or district level](ses-achievement-correlation-student-and-aggregated-levels.md) — related
+- [Treatment-inherent outcome measures produce far larger effect sizes than measures of content taught in both groups](treatment-inherent-measures-inflate-effects.md) — related

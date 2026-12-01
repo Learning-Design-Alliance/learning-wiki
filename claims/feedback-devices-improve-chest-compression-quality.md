@@ -64,3 +64,7 @@ Manual chest compression tests at Resusci Anne QCPR stations with Session Viewer
 - [The most frequent CPR training mistake in the sample was compressing the chest too fast, with a mean compression rate of 121.59 per minute, slightly above guideline range](most-common-mistake-compressing-too-fast.md) — related
 - [No statistically significant difference between simulation and standard training groups in compression rate or chest recoil](no-difference-compression-rate-recoil.md) — related
 - [In an intention-to-treat analysis, lowering the bed and pre-positioning a step stool did not significantly increase mean chest compression depth compared to control](bed-lowering-step-stool-intervention-null-compression-depth.md) — related
+- [CPR feedback devices during training improve compression depth compliance immediately after training (SMD 0.98)](feedback-devices-improve-depth-compliance-acquisition.md) — related
+- [CPR feedback devices during training improve mean compression depth immediately after training (SMD 0.76)](feedback-devices-improve-mean-compression-depth-acquisition.md) — related
+- [CPR feedback devices during training improve chest recoil compliance, with a larger effect in healthcare professionals (SMD 0.53)](feedback-devices-improve-recoil-compliance-acquisition.md) — a broader claim this one bears on
+- [CPR feedback devices during training lower mean compression rate immediately after training (SMD −0.29)](feedback-devices-lower-mean-compression-rate-acquisition.md) — related

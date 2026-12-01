@@ -55,3 +55,4 @@ Descriptive reporting of posttest outcomes in the randomized study: the authors 
 - [A three-year response-based, tiered intervention outperformed business as usual for middle school struggling readers (Hedges's g = 0.26)](response-tiered-reading-es-26-vs-bau.md) — related
 - [A smaller proportion of Tier 3 students than hoped met benchmarks for adequate response, and proportions did not differ from typical school instruction](tier3-adequate-response-proportions-not-different.md) — related
 - [Despite faster growth, treated struggling readers remained well below typical readers in reading ability at the end of eighth grade](treated-readers-remained-behind-typical-peers-eighth-grade.md) — related
+- [Reading interventions for struggling readers in Grades 4–12 produce a mean effect of 0.49 standard deviations across all outcome measures](reading-interventions-grades-4-12-mean-effect-0-49.md) — related

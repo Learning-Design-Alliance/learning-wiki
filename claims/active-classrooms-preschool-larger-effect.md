@@ -53,3 +53,4 @@ Subgroup meta-analysis by grade. Six preschool studies (cluster-adjusted n = 122
 - [Students report higher enjoyment of active classrooms than of traditional classrooms](active-classrooms-higher-enjoyment.md) — related
 - [In-classroom physical activity breaks significantly improve primary school children's spelling performance](icpab-improve-spelling.md) — related
 - [Interventions lasting ≥24 weeks show larger effects on mathematics and overall academic achievement than shorter interventions](longer-interventions-improve-mathematics-and-overall-achievement.md) — related
+- [Physically active lessons produce a large, significant effect on lesson-time educational outcomes (time-on-task), with shorter interventions showing larger effects](active-lessons-large-effect-time-on-task.md) — related

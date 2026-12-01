@@ -54,6 +54,7 @@ The authors recommend that, given the established non-inferiority of EMERGE, "fu
 - [Conduct well-designed long-term randomized controlled trials of PBL in oral radiology](long-term-rcts-pbl-oral-radiology.md)
 - [Embed the evolutive patient model in computer-based simulations and serious games for major incident management training, then assess teaching impact through randomized trials](embed-evolutive-patient-model-in-simulations.md)
 - [Integrate VR with traditional training methods and validate with large-scale multicenter trials before wide promotion](cautious-multimethod-vr-integration-strategy.md)
+- [Design future serious gaming/gamification studies as theory-driven, adequately powered RCTs with validated outcome tools, including low- and middle-income settings](future-serious-gaming-research-recommendations.md)
 
 ## Examples
 -

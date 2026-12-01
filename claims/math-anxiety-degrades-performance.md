@@ -127,3 +127,7 @@ Multilevel meta-analysis of 223 studies from research conducted 1992–2018 (pub
 - [Students' anxiety associations centre on testing and assessment rather than on physics or maths, suggesting distinct types of anxiety](test-anxiety-assessment-not-stem-subjects.md) — related
 - [Negative thoughts about struggling lead to anxiety and disengagement that occupy limited cognitive resources during problem solving](negative-thoughts-anxiety-detrimental-loop.md) — related
 - [Reading anxiety is moderately negatively correlated with reading achievement (r = −.30)](reading-anxiety-negative-correlation-achievement.md) — a narrower finding that bears on this claim
+- [No effect of the choice of math anxiety scale on the math anxiety-performance link](ma-scale-choice-no-moderation-effect.md) — related
+- [The math anxiety-performance link is stronger when performance tests assess problem solving than calculation, and with custom than standardized tests](math-performance-measurement-moderates-anxiety-link.md) — a narrower finding that bears on this claim
+- [Math anxiety correlates negatively with math performance across studies published 2000-2018](meta-analytic-negative-math-anxiety-performance-link.md) — possibly the same claim (merge candidate)
+- [No effect of publication year on the math anxiety-performance link across 2000-2018](publication-year-no-moderation-math-anxiety-performance.md) — related

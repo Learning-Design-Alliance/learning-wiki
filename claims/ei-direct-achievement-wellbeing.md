@@ -58,3 +58,4 @@ SEM direct-effect estimates in Table 3 show EI→Academic Achievement of 0.330**
 - [Emotional intelligence is positively associated with positive emotions, self-determined motivation, resilience, academic performance and intention to be physically active among PE students](ei-positive-associations-pe-outcomes.md) — related
 - [Optimal best practice positively predicts personal well-being (β = .28) but not academic striving directly](optimal-best-predicts-well-being.md) — related
 - [Self-perceived multiple intelligences correlate positively with polytechnic students' CGPA, with correlations the authors describe as significant, positive, moderate or weak](all-mi-types-correlate-with-achievement.md) — related
+- [Emotional intelligence is positively associated with academic performance (ρ = .20)](ei-associates-with-academic-performance-rho-20.md) — possibly the same claim (merge candidate)

@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 370 claims (256 show a difference, 70 mixed, 44 no difference) · 243 studies (99 associational, 62 causal, 30 review, 18 qualitative, 15 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 55 of 243 report an effect size · 361 claims rest on one study
+> **Evidence** · 373 claims (257 show a difference, 71 mixed, 45 no difference) · 245 studies (99 associational, 62 causal, 30 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 57 of 245 report an effect size · 364 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -428,6 +428,9 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Math anxiety is negatively related to math achievement in both grade five and grade eight students](../claims/math-anxiety-negatively-related-math-achievement-grades-5-8.md) [+M] — learners who differ on it differ in outcomes
 - [Combined SA+PA (mixed) interventions showed no statistically significant effect on affective outcomes (g = 0.130, p = .534), based on only two studies](../claims/sa-pa-mixed-no-significant-affective-effect.md) [-W] — measured as an outcome of the instruction studied
 - [Self-assessment and peer-assessment interventions have positive effects on self-regulated learning strategies and affective outcomes (Hedges' g = 0.205 to 0.683)](../claims/sa-pa-positive-effects-srl-strategies-affective-outcomes.md) [+W] — measured as an outcome of the instruction studied
+- [Frustration shows a near-zero, non-significant meta-analytic correlation with academic performance (ρ = -.02)](../claims/frustration-near-zero-correlation-academic-performance.md) [-M] — learners who differ on it differ in outcomes
+- [Math anxiety correlates negatively with math performance across studies published 2000-2018](../claims/meta-analytic-negative-math-anxiety-performance-link.md) [+M] — learners who differ on it differ in outcomes
+- [The math anxiety-performance link is stronger when performance tests assess problem solving than calculation, and with custom than standardized tests](../claims/math-performance-measurement-moderates-anxiety-link.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

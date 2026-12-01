@@ -60,3 +60,4 @@ The review reports, citing Pavo et al. (2016), that in a two-rescuer scenario wi
 - [During CPR training, mean compression depth and chest recoil rose and compression rate fell from pre-test to post-test with real-time feedback devices, in one uncontrolled pre-post study](feedback-devices-improve-chest-compression-quality.md) — related
 - [Simultaneous REBOA performance did not interfere with ACLS quality in simulated cardiac arrest resuscitation](reboa-did-not-interfere-acls-quality.md) — related
 - [Previous observational studies report associations between pit-crew implementation and improved outcomes, but they bundled pit-crew training with other interventions](pit-crew-observational-studies-bundled-interventions.md) — related
+- [No included RCT evaluated patient survival, real-resuscitation performance, or cost-effectiveness of feedback-device training](no-evidence-patient-outcomes-cost-effectiveness-feedback-training.md) — related

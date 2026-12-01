@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/error-belief-manipulation-positive-effect-faded.md
+---
+
+# Revision history: [claims/error-belief-manipulation-positive-effect-faded](../claims/error-belief-manipulation-positive-effect-faded.md)
+
+### 2026-12-01 · ingest · process:wiki-ingest
+Ingested from fc-tulis-2024-effects-on-and-consequences-of-responses-to-errors-results (Effects on and consequences of responses to errors: Results from two experimental studies) via eval_harness.py + ingest_extractions.py

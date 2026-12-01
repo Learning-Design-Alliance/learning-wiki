@@ -56,3 +56,4 @@ Meta-analytic synthesis across 86 RCTs and 450 outcomes found that "intervention
 - [Personality changes achieved through digital VPC interventions persist, remaining sustained or amplified at three-month and one-year follow-ups](vpc-change-persistence-follow-ups.md) — reports the opposite
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — reports the opposite
 - [Social-emotional skill impacts are smaller, on average, than cognitive skill impacts](se-impacts-smaller-than-cognitive.md) — related
+- [Positive long-term impacts arise for a preschool intervention that improves adolescent behavioral outcomes but not test scores, suggesting test score fadeout may mask persistent effects on skill formation.](preschool-fadeout-masks-persistent-skill-effects.md) — a narrower finding that bears on this claim

@@ -47,3 +47,4 @@ Authors' discussion statement drawing on the post-hoc subgroup analysis (Fig 3) 
 ## Related Claims
 - [Post-hoc subgroup analysis suggests task-relevant active math improves math scores while extra physical education alone does not, and combining both is most beneficial](task-relevant-versus-general-pa-math.md) — related
 - [Greater exercise intensity, not merely increased frequency, is associated with larger academic gains](exercise-intensity-moderates-academic-gains.md) — related
+- [School-based physical education is either positively associated with academic performance or associated with no change, and increased time in physical education does not detract from academic performance](physical-education-time-does-not-detract-academic-performance.md) — a broader claim this one bears on

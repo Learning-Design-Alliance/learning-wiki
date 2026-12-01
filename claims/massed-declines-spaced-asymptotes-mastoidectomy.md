@@ -53,3 +53,4 @@ Prospective cohort study (n=43 undergraduate medical students) using a visible e
 - [Residents reached the expert benchmark on small-intestine suturing after a median of 11 repetitions, with a plateau after roughly 11 repetitions](rostrac-learning-curve-suturing-plateau.md) — related
 - [Tablet-based training reaches peak accuracy faster in training time than real-world practice, with similar repetitions-to-plateau but more total repetitions](tablet-faster-peak-performance-time.md) — related
 - [Prolonged layoff degrades surgical skills, with complex fine-motor and decision-making skills declining more than routine ones](surgical-layoff-skills-fade-complex-skills.md) — related
+- [Novice VR mastoidectomy learning curves show steep improvement across the first training block, then a plateau at roughly 68% and 65% of maximum score, below clinical competency](novice-mastoidectomy-learning-plateau-below-competency.md) — related

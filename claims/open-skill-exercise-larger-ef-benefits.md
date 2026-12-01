@@ -73,3 +73,6 @@ Subgroup analysis of chronic exercise effects on working memory by intervention 
 - [Chronic exercise significantly improves working memory, inhibitory control, and cognitive flexibility in children and adolescents](chronic-exercise-improves-executive-function-children.md) — related
 - [Experts' complex movements are flexibly controlled via mental basic action concepts stored in long-term memory, as shown with tennis serves](bacs-long-term-memory-experts.md) — related
 - [Music interventions show moderately strong evidence for EF change including inhibitory control, possibly stronger with greater intensity and longevity](music-interventions-preschool-ef-efficacy.md) — related
+- [Cognitively engaging physical activity shows tentative benefits for executive function, but acute-study evidence is equivocal](cognitively-engaging-exercise-ef-mixed-evidence.md) — a broader claim this one bears on
+- [Mindfulness meditation training shows a small-to-medium pooled effect on inhibitory control (g = 0.42)](mindfulness-inhibitory-control-effect.md) — related
+- [Motor skill interventions show medium-to-large effects versus no treatment or academic instruction and small effects versus aerobic PA, with one comparison favoring traditional PE](motor-skill-interventions-effects-by-comparator.md) — related

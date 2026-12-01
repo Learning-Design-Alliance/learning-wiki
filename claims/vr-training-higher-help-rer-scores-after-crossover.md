@@ -50,3 +50,4 @@ Randomized crossover trial of 61 caregivers at a university obstetric unit; afte
 - [In multivariable regression, 360°-VR training and more than 10 years of clinical expertise were independently associated with higher HELP-RER(2) scores](regression-vr-and-expertise-predict-help-rer.md) — reports the opposite
 - [VR training after crossover was associated with significantly lower subjective workload (TLX) than theory-based training](vr-training-lower-subjective-workload-tlx.md) — related
 - [VR training after crossover was associated with a significantly shorter diagnosis-to-delivery time, driven by the control group](vr-training-shorter-diagnosis-to-delivery-time.md) — related
+- [Caregiver training programs that include an individual training component yield higher effect sizes than programs without one](individual-training-component-moderator.md) — related

@@ -52,3 +52,4 @@ Correlational analysis relating each child's behavioral ratio effect (accuracy o
 - [Neural ratio sensitivity in parietal cortex, including bilateral IPS, increases with development from childhood into adulthood](parietal-nre-increases-with-development.md) — related
 - [A reliable positive relationship between parietal NRE and math achievement appears only in children, not adolescents or adults](nre-math-achievement-link-only-in-children.md) — related
 - [Children and adults engage a common network of occipito-temporal, precentral, and superior parietal cortices during numerical judgments of both Arabic numerals and dot arrays](common-notation-independent-cortical-network-children-adults.md) — related
+- [The degree of parietal brain activation during numerical magnitude processing relates to individual differences in children's mathematics achievement](parietal-activation-relates-math-achievement.md) — related

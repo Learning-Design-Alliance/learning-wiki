@@ -81,3 +81,4 @@ Study 1 TAM questionnaire (N=16, within-subjects): V1 rated higher on usefulness
 - [In Study 1, learners preferred Penquiry V1 for part-scoped, specific-target and short questions, and favored the baseline for general topics and longer interpretive questions](penquiry-v1-question-type-preferences.md) — related
 - [In the TAM structural model, satisfaction mediated sustained use: usability strongly predicted usefulness (β = 0.93), usefulness predicted satisfaction (β = 0.76), but usefulness did not directly predict use intention (β = 0.02, p = .896)](satisfaction-mediates-agent-use.md) — related
 - [Unmediated pen input introduced new pen-specific barriers: lack of visual feedback on referential intent and high interaction cost of handwriting complex queries](pen-specific-barriers-unmediated-ink.md) — related
+- [Both conditions significantly preferred the 3D-printed haptic burette interface over the keyboard](device-preference-3d-printed-burette.md) — related

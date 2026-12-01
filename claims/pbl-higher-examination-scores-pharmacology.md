@@ -79,3 +79,4 @@ Meta-analysis of 30 comparative studies involving 4119 participants reporting ex
 - [Pharmacology, theoretical semiology, and pathology scores rose from pre-test to post-test after e-learning in one uncontrolled pre-post study (P < 0.001)](e-learning-significant-theoretical-course-gains.md) — related
 - [Students in an integrated PBL pharmacology/CPT programme had significantly higher prescribing knowledge scores than students in a traditional programme](pbl-programme-higher-prescribing-knowledge.md) — a narrower finding that bears on this claim
 - [PBL effect sizes on examination scores increase with the methodological quality score of the included studies](pbl-effect-larger-higher-quality-studies.md) — related
+- [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related

@@ -56,3 +56,4 @@ Moderated mediation analysis in the same 480-student cross-sectional survey. The
 - [Cognitive load is negatively associated with critical thinking and with self-regulated learning](cognitive-load-negatively-associated-critical-thinking.md) — related
 - [Affect, motivation, and cognitive load did not mediate the relationship between error condition and CVS learning](no-mediation-affect-motivation-cognitive-load.md) — related
 - [Lower cognitive load mediates the effect of tool type on conceptual understanding, supporting annotation-based conceptual learning only under low load](cognitive-load-mediates-conceptual-understanding.md) — related
+- [In the SRL condition, germane cognitive load fully mediated the relationship between control and active learning and low-level knowledge](germane-load-mediation-control-active-learning-knowledge.md) — related

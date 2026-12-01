@@ -55,3 +55,4 @@ A systematic review of 13 randomised controlled trials and prospective cohort st
 - [SDVT matches traditional learning for basic surgical tasks but underperforms for complex procedures](sdvt-basic-equivalent-advanced-underperforms.md) — a narrower finding that bears on this claim
 - [Comparative studies found mixed results when comparing online active learning with in-person active learning.](oal-dental-education-mixed-vs-in-person-active.md) — related
 - [Video review improves knowledge and skills outcomes (Kirkpatrick level 2), with mixed findings across studies](video-review-kirkpatrick-level-2-knowledge-skills.md) — a narrower finding that bears on this claim
+- [No included study reported student attitudes significantly favouring online eLearning over traditional learning](online-elearning-attitudes-no-advantage.md) — related
