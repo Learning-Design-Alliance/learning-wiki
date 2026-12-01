@@ -191,10 +191,49 @@ observations:
       implementation_detail: observed
       outcome_timing: observed
       effect_size: observed
+    observability_notes: >-
+      The same item is printed again under H10 on p. 214 as "r= 0.13,
+      F(1,323)=5.7, p=0.02", with the opposite sign and the same F and p. The
+      source does not say which sign is right; this record keeps the H3
+      printing (p. 210).
     source_quote: "“I work hard at math.” o r= -0.13, F(1,323)=5.7, p=0.02"
     source_location: "Results, H3: Disliking math, p. 210"
 
+  - id: h10-learn-new-things-goal-gaming
+    comparison_ref: whole-sample
+    outcome:
+      construct: "Frequency of gaming the system"
+      source_language: "each student’s frequency of gaming behavior, as detected by the models of gaming"
+      measure: "Knowledge-engineered ASSISTments gaming model rate, against the single Likert item “My goal when using the ASSISTment system was to learn new things.” (1-5), grouped by the authors under H10 (lack of educational self-drive)"
+      scale: "correlation r with the survey item"
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "gaming over the 2004-2005 school year; survey at its end"
+    result:
+      measure_type: correlation
+      estimate: 0.03
+      statistic: "F(1,323)=0.24"
+      p_value: "p=0.62"
+      interpretation: "Not significant"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: >-
+      The item states a learning goal, but the authors list it under H10 (lack
+      of self-drive), not under H1 (performance goals). The record keeps their
+      grouping and does not relabel the construct as a mastery-goal measure.
+    source_quote: "“My goal when using the ASSISTment system was to learn new things.” o r=0.03, F(1,323)=0.24, p=0.62"
+    source_location: "Results, Student Approaches: H10 and H11, p. 214"
+
 not_yet_extracted:
   - "The four other H1 performance-goal items: reported as not significant, values not printed"
-  - "This study's items for H4-H8 and H10-H12 (liking computers, the system, importance of maths, innate ability, helpfulness, self-drive, passive-aggressiveness, frustration): item-level correlations printed in the Results section, not recorded here"
+  - "This study's items for H4-H8 and H10-H12 (liking computers, the system, importance of maths, innate ability, helpfulness, self-drive, passive-aggressiveness, frustration): item-level correlations printed in the Results section, not recorded here, except H10's \"learn new things\" item (h10-learn-new-things-goal-gaming); the other seven H10 items (p. 214) are not recorded"
   - "Open-response tallies (about 8% of top-quartile gamers listed maths among their dislikes): anecdotal, not recorded"

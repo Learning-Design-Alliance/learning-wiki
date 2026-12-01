@@ -10,7 +10,6 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
 sources:
   - id: mutlu-cukurova-2026
     resource: "https://orcid.org/0000-0001-5843-4854"
@@ -50,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 theoretical `r3`, 1 review `r2`, 1 qualitative `r1` · `q1`–`q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -68,11 +67,11 @@ sources:
 
 `q2 i?` The whitepaper reports that a randomized controlled trial with nearly 1,000 students found unrestricted GPT-4 access improved practice performance by 48% but led to a 17% decline in exam scores when AI was removed, and that a guardrail version providing hints rather than direct answers mitigated these negative effects. [→ Reshaping Undergraduate Computer Science Education in the Generative AI Era 2026](#reshaping-undergraduate-computer-science-education-in-the-generative-ai-era-2026)
 
-`q1 i?` The review reports, citing Bastani et al. (2025), that relative to traditional instruction, generative AI raised students' immediate performance but impaired delayed exam scores when AI access was removed. [→ Zemin Guo 2026](#zemin-guo-2026)
+`q1 i?` The review reports, citing Bastani et al. (2025), that relative to traditional instruction, generative AI raised students' immediate performance but impaired delayed exam scores when AI access was removed (the review's wording; the trial's exam was the closing test of the same session). [→ Zemin Guo 2026](#zemin-guo-2026)
 
-`q2 i?` Students given access to an AI assistant in high school mathematics showed improved problem-solving during learning but significant harm to durable independent learning once the AI was removed. [→ Khosravi 2026](#khosravi-2026)
+`q2 i?` Students given access to an AI assistant in high school mathematics showed improved problem-solving during learning but significant harm to durable independent learning once the AI was removed (the review's wording; the trial's exam was the closing test of the same session). [→ Khosravi 2026](#khosravi-2026)
 
-`q2 i?` In a large randomised high school mathematics experiment, students with AI access improved problem-solving during learning but showed significant harm to durable independent learning after AI removal. [→ Khosravi 2026](#khosravi-2026)
+`q2 i?` In a large randomised high school mathematics experiment, students with AI access improved problem-solving during learning but showed significant harm to durable independent learning after AI removal (the review's wording; the trial's exam was the closing test of the same session). [→ Khosravi 2026](#khosravi-2026)
 
 ## Evidence
 
@@ -201,6 +200,8 @@ The paper reports, citing a large randomised experiment in high school mathemati
 ## Discussion
 
 Every entry this page had was a second-hand report of one trial (Bastani et al., 2025, high-school mathematics, nearly 1,000 students), so they are kept as one entry; the other five reports are in comments under it. The trial itself has no entry here yet.
+
+The trial itself (Bastani et al. 2025, PNAS) tested students in the closing, closed-laptop part of the same 90-minute session, after the teacher had reviewed the practice answers; there was no delayed test, and the authors describe their outcome as short-term learning. The reviews' "delayed exam scores" and "durable independent learning" are their wording, not the trial's.
 
 ## Related Claims
 

@@ -44,6 +44,7 @@ Preregistered primary analysis: intention-to-treat regression on unassisted exam
 
 ## Discussion
 
+The exam is the closing, closed-book and closed-laptop part of the same 90-minute session, taken after the teacher reviewed the practice answers. It is not a delayed or retention test: the authors describe their outcome as short-term learning.
 
 ## Related Claims
 - [Access to a standard GPT-4 chat tutor during practice substantially improves practice performance in high school mathematics](gpt-base-improves-assisted-practice-performance.md) — related
