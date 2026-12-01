@@ -91,3 +91,4 @@ Vote-count synthesis of pre-1975 studies. "All 11 comparisons of spelling reveal
 - [There is no agreement across tests on which subject is most prone to summer loss](summer-loss-subject-disagreement.md) — related
 - [Teachers reported learning losses of similar severity across Math, Reading, and Spelling, with no significant domain differences](no-domain-differences-in-reported-learning-losses.md) — reports the opposite
 - [Teacher fixed effects are significant predictors of student test scores in all subject areas](teacher-fixed-effects-significant-all-subjects.md) — related
+- [Spelling deteriorated over the nine-week summer vacation and slightly exceeded pre-vacation levels nine weeks after school restarted](spelling-loss-nine-week-summer-vacation.md) — related

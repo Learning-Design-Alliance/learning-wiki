@@ -17,7 +17,7 @@ sources:
 # Match varied teaching strategies and methods to learners' preferred learning styles so all students can grasp the subject matter
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 4 studies (2 review, 1 causal, 1 theoretical), `q1`–`q3` · 0 of 4 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 5 studies (3 review, 1 causal, 1 theoretical), `q1`–`q3` · 0 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors recommend deliberately combining instructional modes within a course so each learner type is served: PowerPoint slides and group discussion for auditory learners, YouTube video clips and hardcopy slides plus case-study scenarios for visual learners, and examination-format questions requiring role-playing for kinesthetic learners. They state the aim is that "all students have an equal chance to grasp the subject matter and participate actively in the lesson."

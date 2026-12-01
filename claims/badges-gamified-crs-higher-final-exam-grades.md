@@ -50,3 +50,4 @@ Post-hoc Mann–Whitney U comparisons of final exam grades across three academic
 - [Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5.](students-satisfied-gamified-crs-anatomy.md) — related
 - [Gamified group achieved significantly better final-exam performance than the control group](gamification-better-final-exam-performance-university-pe.md) — related
 - [Badges were the strongest predictor of learning outcomes among gamification elements (β = 0.54)](badges-strongest-predictor-hijaiyah-outcomes.md) — related
+- [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related

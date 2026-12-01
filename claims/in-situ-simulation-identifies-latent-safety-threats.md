@@ -54,3 +54,4 @@ Quality improvement observation from the in-situ simulation program. The article
 - [In situ simulations identified latent safety threats on the unit, which were reviewed with leadership and addressed through mitigation strategies](in-situ-simulation-latent-safety-threats.md) — related
 - [The PDSA ramp simulations identified knowledge gaps, performance deficiencies, and latent safety threats that were addressed in real time and through later cycles.](pdsa-simulations-identified-gaps-and-lsts.md) — related
 - [In situ simulation postcourse reports in operating theaters frequently record latent safety threats, with 77 of 103 reports containing codable LSTs across all London Protocol factor types](insitu-sim-reports-frequently-record-lsts.md) — related
+- [The review attributes to Adler the finding that simulation before a new hospital's opening identified approximately 641 unique latent safety issues](simulation-identifies-latent-safety-threats-641.md) — related

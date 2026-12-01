@@ -63,3 +63,5 @@ The study compared rates of rapid guessing, a behavioral proxy for test effort, 
 - [Noncognitive skills, test-taking strategies, and test effort do not explain the female advantage in sustaining performance](determinants-of-sustained-performance-unexplained.md) — related
 - [Gender and grade interact: fourth-grade males show higher disengagement and maladaptive motivation than females, but the gender gap narrows in higher grades](gender-grade-interaction-mes.md) — related
 - [Gender is not significantly related to rapid-guessing behavior or its onset](gender-not-significantly-related-rgb.md) — related
+- [Gender and parental SES did not significantly predict rapid guessing, except girls' higher engagement in Grade 2 mathematics](gender-ses-not-predictors-rapid-guessing-children.md) — reports the opposite
+- [Accounting for rapid guessing left estimated ability differences between girls and boys essentially unchanged](rapid-guessing-filtering-minimal-impact-gender-ability-gaps.md) — related

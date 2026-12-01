@@ -75,3 +75,4 @@ The authors' interpretation of the non-significant time (P = 0.6) and image-coun
 - [Three of five fluoroscopic views (PA, straight lateral, lateral facet) discriminate experience level on the simulator, while tangential and AP views do not](three-of-five-fluoroscopic-views-discriminate.md) — related
 - [Procedure time did not differ significantly between simulation and control groups](procedure-time-no-significant-difference.md) — related
 - [Dose measures and procedure time correlated negatively with the number of patients treated (accumulating operator experience)](pae-dose-negative-correlation-experience.md) — reports the opposite
+- [Prior operative experience (below vs above 130 procedures) showed no significant differential effect on improvement](experience-threshold-130-null-secondary.md) — related

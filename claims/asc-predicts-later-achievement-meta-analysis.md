@@ -55,3 +55,4 @@ Separate OSMASEM analysis of the path from ASC to achievement (N = 62 studies, 6
 - [Reanalyses of simulated and PALMA data provide converging support for the extended reciprocal effects model, including an effect of academic self-concept on achievement](reanalyses-converging-support-extended-rem-asc-effect.md) — related
 - [A meta-analysis of 68 longitudinal studies found prior achievement predicted subsequent self-concept and prior self-concept predicted subsequent achievement](wu-2021-meta-analysis-reciprocal-self-concept-achievement.md) — a broader claim this one bears on
 - [With young primary-school readers, REM support appeared in CLPMs but not RI-CLPMs, motivating tests with older students](ehm-reading-rem-clpm-not-ri-clpm.md) — related
+- [A majority of longitudinal samples report reciprocal motivation–achievement relations, with a stronger pathway from achievement to motivation](systematic-review-reciprocity-majority.md) — related

@@ -54,3 +54,4 @@ Regression on the interest/enjoyment subscale of the intrinsic motivation invent
 - [Extraneous cognitive load did not mediate the detrimental effect of seductive details in this online study](ecl-mediation-not-replicated-online.md) — related
 - [No seductive details effect on transfer was observed, and no definitive conclusions about comprehension effects can be drawn from the multiple-choice transfer data](no-transfer-effect-seductive-details.md) — related
 - [Choice increased task engagement and end-of-semester interest, and task engagement mediated the effect of choice on course performance](uv-choice-engagement-mediation.md) — related
+- [For Grade 8 students facing high intrinsic load, the multimedia appeared to act as seductive details, with traditional direct instruction yielding significantly higher immediate retrieval scores](grade8-multimedia-seductive-details-direct-instruction-higher.md) — related

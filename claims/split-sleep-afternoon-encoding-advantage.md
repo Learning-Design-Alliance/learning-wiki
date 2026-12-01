@@ -55,3 +55,4 @@ Controlled laboratory-classroom experiment of incidental picture encoding (build
 - [Adolescents on a split sleep schedule remember more educationally realistic factual material learned in the afternoon than peers given the same total sleep opportunity as continuous nocturnal sleep](split-sleep-afternoon-factual-memory.md) — related
 - [Splitting sleep with an afternoon nap does not impair morning learning in sleep-restricted adolescents despite reduced nocturnal sleep](split-sleep-no-morning-learning-cost.md) — related
 - [A split sleep schedule reduces 24-hour total sleep time and REM sleep duration relative to equal-duration continuous nocturnal sleep, with no consistent reduction in other sleep stages](split-sleep-reduces-total-and-rem-sleep.md) — related
+- [Sleep deprivation after learning detrimentally affects memory even after a night of recovery sleep](sleep-deprivation-detrimental-after-recovery-sleep.md) — related

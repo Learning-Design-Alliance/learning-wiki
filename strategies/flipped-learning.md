@@ -101,6 +101,7 @@ Flipped learning works because it reallocates scarce, socially rich classroom ti
 - [Assign pre-class draft answers with attempt credit to ensure preparation for in-class problem solving](attempt-credit-flipped-classroom-preparation.md)
 - [Use short screencasts plus flipped-classroom homework to deliver computational tool instruction without lecture time](screencasts-flipped-homework-computation-strategy.md)
 - [Deploy the module in full, partial, or flipped modes with a minute-by-minute 50-minute timing plan](superposition-module-deployment-modes.md)
+- [Implement flipped language classrooms with sufficient face-to-face time, learner pre-training, pre-class quizzes and practices, and first-language scaffolding for lower achievers](flipped-language-classroom-implementation-strategy.md)
 
 ## Examples
 - **[Clintondale High School](https://flippedhighschool.com) (Michigan)** — flipped its entire curriculum school-wide; failure rates dropped substantially (reported ~33% in some subjects) in the first year.

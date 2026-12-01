@@ -56,3 +56,4 @@ Editorial synthesis citing Eitel and Kühl (2015) and Rummer et al. (2015, Exp. 
 - [Low to medium disfluency does not harm learning and sometimes descriptively improves it, though the effect is unstable](disfluency-low-levels-not-harm-learning.md) — reports the opposite
 - [Addressing did not enhance transfer performance in study 1](addressing-no-transfer-effect.md) — related
 - [Longer time on task in the RL condition occurred across all pretest groups, so time on task is unlikely to be the primary reason for the low performers' benefit](time-on-task-not-primary-mechanism.md) — related
+- [Perceptual disfluency effects on memory are inconsistent and moderated by cognitive load: beneficial under low load, reversed under high load](disfluency-memory-load-moderated.md) — reports the opposite

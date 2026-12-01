@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 715 claims (391 show a difference, 185 mixed, 139 no difference) · 505 studies (294 associational, 131 causal, 25 review, 18 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 70 of 505 report an effect size · 707 claims rest on one study
+> **Evidence** · 717 claims (391 show a difference, 186 mixed, 140 no difference) · 507 studies (294 associational, 132 causal, 26 review, 18 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 70 of 507 report an effect size · 709 claims rest on one study
 
 ## How to read this page
 
@@ -847,6 +847,8 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Gender gaps in elementary reading and math are small at kindergarten entry and change little afterward, with little seasonality](../claims/gender-gaps-small-and-static-after-kindergarten.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Interactive engagement narrowed the gender gap in quantum physics learning outcomes among senior secondary students](../claims/interactive-engagement-narrows-gender-gap.md) [+M] — an instructional effect differs by group
 - [High-stakes examinations can disadvantage marginalised groups, including gendered performance differences in STEM](../claims/high-stakes-exams-disadvantage-marginalised-groups.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Gender differences in STEM-related expectations of success are small and moderated by socioeconomic status, ethnic diversity, and national gender equality](../claims/gender-differences-stem-expectations-small-moderated.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [No reliable differences in programme effect by sex, and comparisons involving the eight students with SpLD were imprecise](../claims/no-sex-differences-spld-imprecise.md) [-M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

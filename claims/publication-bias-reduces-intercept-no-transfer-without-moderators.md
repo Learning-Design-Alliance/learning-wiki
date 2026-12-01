@@ -57,3 +57,4 @@ Two publication-bias assessments using PET-PEESE and various selection methods w
 - [Publication bias is minimal in the meta-analytic estimate of the inhibitory control–mathematical ability correlation](minimal-publication-bias-ic-math-meta-analysis.md) — related
 - Publication bias tests found no statistically significant evidence of publication bias — related
 - [The authors conclude education is the most consistent, robust, and durable method yet identified for raising intelligence](education-most-durable-method-raising-intelligence.md) — related
+- [A small positive follow-up effect is observed, on average, beyond what is predicted by the post-test impact](positive-intercept-beyond-post-test-prediction.md) — related

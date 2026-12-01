@@ -55,3 +55,4 @@ Random-effects meta-analysis across 113 independent samples (total unique N = 28
 - [Entity theory correlates positively with performance goal orientation and incremental theory with learning goal orientation among student teachers](mindset-goal-orientation-correlation-student-teachers.md) — related
 - [Implicit theories predict distinct self-regulatory processes, which in turn predict goal achievement](implicit-theories-predict-processes-predict-achievement.md) — a broader claim this one bears on
 - [Learning and performance goal orientations are highly positively correlated and not mutually exclusive in adults](learning-and-performance-goals-correlated-adults.md) — related
+- [Growth mindset weakly predicts learning goals and resilience, and mindset accounted for only about 1% of variance in goal proclivities, contradicting the theory's mechanism chain](mindset-mechanism-chain-unsupported.md) — possibly the same claim (merge candidate)

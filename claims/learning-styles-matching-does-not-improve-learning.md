@@ -6,9 +6,9 @@ generated:
   by: claude/unspecified
   at: 2026-09-25
 id: learning-styles-matching-does-not-improve-learning
-aliases: [learning-styles-matching-yields-no-benefit, matching-instruction-to-styles-no-effect]
+aliases: [learning-styles-matching-yields-no-benefit, matching-instruction-to-styles-no-effect, no-empirical-support-meshing-hypothesis]
 evidence_strength: strong
-newest_evidence: 2020
+newest_evidence: 2023
 sources:
   - id: pashler-et-al-2008
     resource: "https://doi.org/10.1111/j.1539-6053.2009.01038.x"
@@ -36,13 +36,21 @@ sources:
     i: "?"
     kind: review
     rigour: 1
+  - id: brown-sbre-2023
+    resource: "https://doi.org/10.3389/feduc.2023.1147498"
+    title: "Brown SBRE (2023). The persistence of matching teaching and learning styles: A review of the ubiquity of this neuromyth, predictors of its endorsement, and recommendations to end it. Frontiers in Education 8:1147498. https://doi.org/10.3389/feduc.2023.1147498"
+    author: Brown SBRE
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 2
 ---
 
 # Learning Styles Matching Does Not Improve Learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies · 2 review `r1`–`r3`, 1 causal `r2` · `q2`–`q3`
-> **Currency** · newest study 2020 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies · 3 review `r1`–`r3`, 1 causal `r2` · `q2`–`q3`
+> **Currency** · newest study 2023 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Matching instruction to a learner's purported "learning style" (visual, auditory, kinesthetic, etc.) does not improve learning outcomes; learners learn best when content is matched to the *nature of the material*, not to a self-reported style preference.
 
@@ -53,6 +61,8 @@ Matching instruction to a learner's purported "learning style" (visual, auditory
 `q3 i?` A crossover experiment with 5th-grade students (modality randomly assigned, learning style measured) found no learning-style × instructional-modality interaction: visual learners outperformed auditory learners on *both* listening and reading comprehension, the opposite of the crossover pattern the meshing hypothesis predicts. [→ Rogowsky et al. 2020](#rogowsky-et-al-2020)
 
 `q2 i?` The review reports, citing Stahl (1999) and Willingham (2005), that finding students' learning styles or intelligences and matching instructional methods to them has no effect on learning. [→ Peariso 2008](#peariso-2008)
+
+`q2 i?` Studies using the crossover interaction method and other designs found no reliable relationship between learning styles and academic outcomes. [→ Brown SBRE 2023](#brown-sbre-2023)
 
 ## Evidence
 
@@ -82,16 +92,27 @@ The review attributes this to Stahl (1999), a reading researcher, and notes Will
 
 > "finding out what student's learning styles are or which "intelligences" they have and then matching instructional methods to them, has absolutely no effect on their learning"
 
+### Brown SBRE 2023
+
+Brown SBRE (2023). The persistence of matching teaching and learning styles: A review of the ubiquity of this neuromyth, predictors of its endorsement, and recommendations to end it. Frontiers in Education 8:1147498. https://doi.org/10.3389/feduc.2023.1147498
+
+`q2 · i?` · `review · r2`
+
+The review's synthesis of experimental tests of the meshing hypothesis, including Rogowsky et al.'s studies of adults and fifth graders and Massa and Mayer's help-screen study, concludes there is "no evidence has been reported that suggests a reliable relationship between learning styles and academic outcomes."
+
+> "using diﬀerent instruments to classify learning styles, and sampling diﬀerent populations of participants of diﬀerent ages, no evidence has been reported that suggests a reliable relationship between learning styles and academic outcomes."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does assigning tasks or formats to match a learner's measured style improve learning more than giving every learner the same well-chosen task?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (5 causal, 2 review), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does assigning tasks or formats to match a learner's measured style improve learning more than giving every learner the same well-chosen task?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (5 causal, 2 review, 1 kind not coded), `q2`–`q3`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Pashler et al. 2008](https://doi.org/10.1111/j.1539-6053.2009.01038.x) | q3 · review · r3 | i? | this claim |
 | [Rogowsky et al. 2020](https://doi.org/10.3389/fpsyg.2020.00164) | q3 · causal · r2 | i? | this claim |
 | Peariso 2008 | q2 · review · r1 | i? | this claim |
+| [Brown SBRE 2023](https://doi.org/10.3389/feduc.2023.1147498) | q2 | i? | this claim |
 | Alty 2002 | q3 · causal · r? | i? | [In one author's classroom media experiments, intuitive learners tended to score above sens](intuitive-learners-outperform-sensing-learners.md) (qualifies) |
 | [Chwen Jen Chen 2005](https://doi.org/10.1080/15391523.2005.10782453) | q3 · causal · r2 | i?; i1 · η² = .032, not significant; i3; i2 | [No significant interaction between learning mode and learning style on gain scores, while ](no-mode-by-style-interaction-vr-gains.md) (supports); [In the VR (guided exploration) mode, assimilator and accommodator learners did not differ ](guided-vr-no-learning-style-difference.md) (supports); [Assimilator learners gained significantly more in the VR (guided exploration) mode than in](assimilators-gain-most-vr-guided-exploration.md) (supports); [Accommodator learners gained significantly more in the VR (guided exploration) mode than i](accommodators-gain-most-vr-guided-exploration.md) (supports) |
 | [Lee 2017](https://doi.org/10.15858/engtea.72.2.201706.29) | q3 · causal · r2 | i0 | [Learning style (visual-verbal) shows no significant correlation with the effectiveness of ](learning-style-no-correlation-pictorial-elucidation-effect.md) (supports) |
@@ -123,6 +144,7 @@ The review attributes this to Stahl (1999), a reading researcher, and notes Will
 **Open questions.** Some researchers argue that *preferences* are real and measurable even if matching them does not aid learning; whether preference data could serve motivational or metacognitive purposes remains underexplored. The core claim here — that matching yields no learning benefit — is not in dispute in the experimental literature.
 
 ## Learner Variables
+
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — moderator: an effect differed by reported style in this study; matching to style is not supported overall
 
 ## Related Claims
@@ -174,3 +196,8 @@ The review attributes this to Stahl (1999), a reading researcher, and notes Will
 - [The learning activity may be a stronger factor for student learning than the modality of instruction](activity-stronger-factor-than-modality.md) — related
 - [Learners perform best when supplementary material format matches their stated text or image preference](preference-congruent-supplements-raise-scores.md) — reports the opposite
 - [No modality-congruence advantage: congruent DT and intelligence task modalities did not yield stronger correlations](no-modality-congruence-effect-dt-intelligence.md) — a narrower finding that bears on this claim
+- [Belief in the meshing hypothesis does not necessarily translate into classroom practice](belief-versus-practice-meshing.md) — related
+- [Presenting material in multiple sensory modalities remains useful even though learning styles lack support](multimodal-presentation-still-useful.md) — related
+- [Educators overwhelmingly endorse the learning styles neuromyth across countries](educators-endorse-learning-styles-neuromyth.md) — related
+- [Abundant non-peer-reviewed literature appears to endorse the meshing hypothesis without testing it](eric-literature-appears-to-endorse-meshing.md) — related
+- [Aptitude-by-treatment interactions for instructional structure show mixed support: crossovers in some studies, nulls in others](ati-structure-ability-interactions-mixed.md) — related

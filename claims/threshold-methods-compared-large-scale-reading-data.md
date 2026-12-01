@@ -56,3 +56,4 @@ The article's abstract describes a large-scale comparison of response-time thres
 - [Information-based rapid-guessing threshold methods set thresholds more reliably than methods based on response accuracy or visual inspection](information-based-thresholds-more-reliable-than-accuracy-visual-methods.md) — related
 - [Unmotivated examinees present a major threat to the validity of scores in low-stakes testing programs](unmotivated-examinees-threaten-low-stakes-score-validity.md) — related
 - [The general effort-measurement process is illustrated with data from a large-scale assessment program](effort-process-illustrated-large-scale-assessment-data.md) — possibly the same claim (merge candidate)
+- [Threshold validation favored NT20 in reading, VICS in Grade 2 mathematics, and NT10 in Grade 4 mathematics, while VIB misclassified engagement](threshold-methods-validation-elementary-rapid-guessing.md) — related

@@ -84,3 +84,4 @@ The chapter's own methodological argument: because restudy reexposes the whole s
 - [Retrieval practice produced a reliable overall testing effect and a main effect of working memory capacity on final-test accuracy](main-effect-testing-effect-wm-capacity.md) — a narrower finding that bears on this claim
 - [Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures](time-dependent-forgetting-across-intervals.md) — related
 - [Final test scores were significantly lower than practice test scores over retention intervals of three to six weeks in a single-group pre-test/post-test study with no comparison group](final-test-lower-than-practice-scores.md) — related
+- [Initial learning criterion effects do not reemerge after a one-month retention interval, and forgetting rates seem equivalent regardless of prior learning level](no-criterion-effect-reemergence-one-month-delay.md) — related

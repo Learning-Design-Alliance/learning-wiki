@@ -53,3 +53,4 @@ Matched VCR analysis by NCES locale (Figure 8) for brick-and-mortar charters onl
 - No real district–charter difference in benchmark shares, but urban, virtual and high schools show lower shares — related
 - [Three of nine Washington charter schools showed significantly stronger academic progress than local district options in both reading and math](wa-charter-school-level-variation-three-of-nine.md) — related
 - [Washington charter students' overall annual reading and math gains do not differ statistically from matched TPS peers](wa-charter-overall-gains-no-significant-difference.md) — related
+- [Absences reduce achievement similarly in urban, rural, and suburban schools, and disproportionately harm low-income students in rural as well as urban districts](absences-harm-all-school-locales.md) — related

@@ -53,3 +53,4 @@ Random-effects moderator analysis over all effect measures combined; Table 1 rep
 - [TEPBLL promotes eight language skills and knowledge areas: speaking, listening, reading, writing, vocabulary, creative and critical thinking, intercultural awareness, and content knowledge](tepbll-eight-skills-knowledge-promoted.md) — related
 - [Enhanced extensive reading yields small-to-large effect sizes across writing subscales, with the largest effects in spelling/mechanics and fluency](er-writing-effect-sizes-small-to-large.md) — a narrower finding that bears on this claim
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — a narrower finding that bears on this claim
+- [Flipped instruction is most effective for writing outcomes and least conclusively effective for vocabulary/grammar outcomes](flipped-instruction-writing-speaking-strongest.md) — related

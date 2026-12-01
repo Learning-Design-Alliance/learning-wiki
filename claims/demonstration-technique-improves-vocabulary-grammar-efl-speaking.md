@@ -57,3 +57,4 @@ True-experimental study with 32 experimental (class IIA) and 32 control (class I
 - The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers — related
 - [Experimental group showed significant pre-to-post gains on vocabulary test score](experimental-group-pre-post-vocabulary-gains.md) — related
 - [Direct vocabulary learning strategies (Structured Reviewing and Using Mechanical Techniques) significantly improve vocabulary acquisition of pre-intermediate EFL learners](direct-strategies-improve-vocabulary-acquisition-pre-intermediate.md) — related
+- [Flipped instruction is most effective for writing outcomes and least conclusively effective for vocabulary/grammar outcomes](flipped-instruction-writing-speaking-strongest.md) — related

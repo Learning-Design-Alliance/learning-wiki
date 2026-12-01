@@ -51,3 +51,4 @@ The review attributes this conclusion to Cook et al.'s meta-analysis of quantita
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — related
 - [Expert instructor presence, repetitive practice and multiple learning strategies were the most common instructional design features](usra-common-design-features.md) — related
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — related
+- [Reviewed evidence supports positive effects of computer-assisted instruction, project-based instruction, and educational games on STEM education](cai-pbl-games-positive-effects-stem.md) — related

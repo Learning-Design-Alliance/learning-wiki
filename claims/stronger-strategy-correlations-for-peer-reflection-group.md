@@ -52,3 +52,4 @@ Table 3 correlational analysis; the article further reports quantitative-only sc
 - [Scratchwork amounts do not differ significantly between the peer reflection and traditional groups](no-group-difference-in-scratchwork-amount.md) — related
 - [Students in a peer-reflection recitation group drew diagrams on significantly more final-exam problems than students in a traditional recitation group](peer-reflection-group-more-diagrams-final-exam.md) — related
 - [Across both groups, students who drew more diagrams or did more scratch work performed better on the final exam and improved more from midterm to final](diagram-scratch-work-correlates-with-exam-performance.md) — a broader claim this one bears on
+- [Students in tutorial sections performed much better on quantitative exam problems than students in traditional problem-solving recitations](tutorials-improve-quantitative-problem-performance.md) — related

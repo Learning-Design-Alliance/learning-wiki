@@ -55,3 +55,4 @@ Publication-bias analysis using Egger's regression test and Duval & Tweedie's tr
 - Trim-and-fill analyses suggest publication bias affected three of the four meta-analyses, indicating true mean effects may be lower than originally reported. — related
 - Publication bias affects several blended BOPPPS outcome syntheses but trim-and-fill does not change significance — related
 - [Publication bias and sensitivity checks do not overturn the positive effect of refutation text, though trim-and-fill lowers the estimate](refutation-text-publication-bias-minimal.md) — related
+- [Game-based learning in STEM education has a moderately positive effect on cognition, motivation, and behaviour, with stronger outcomes for primary school students](game-based-learning-moderate-effect-stem.md) — related

@@ -17,7 +17,7 @@ sources:
 # Online SAT preparatory course offered as complimentary field experimental treatment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size
 
 ## Description
 A commercial online SAT preparation course from a well-known test prep company, including "practice exams, a library of prerecorded videos and instructional content, live online class sessions, analysis of individual performance, and test-taking strategy". It was offered free to eleventh graders in four low-income Los Angeles high schools as the field experiment's investment opportunity; students valued it highly, estimating its cost at $260 on average, and none of the schools had purchased it before.

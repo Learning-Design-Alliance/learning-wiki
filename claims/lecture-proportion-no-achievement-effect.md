@@ -49,3 +49,4 @@ Semester 2013 comparison of two redesigned classes taught by one instructor with
 - [A flipped redesigned introductory physics class achieved higher final exam scores than a traditional lecture-based class, with no midterm difference](flipped-class-outperforms-traditional-final-exam.md) — related
 - [Flipped classroom students spent more time preparing before class but less time reviewing after class than lecture students](flipped-classroom-shifts-study-time-pre-post.md) — related
 - [Midterm exam averages were higher in classes whose learning was developed based on identified student intelligence levels than in classes that did not use it](midterm-gains-when-learning-based-on-intelligence-level.md) — related
+- [Flipped classrooms that keep face-to-face time equal to traditional classrooms outperform those with reduced face-to-face time](equal-face-to-face-time-flipped-larger-effect.md) — reports the opposite

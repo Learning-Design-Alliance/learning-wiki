@@ -70,3 +70,4 @@ Authors' interpretive argument in the framework section, not a tested result: th
 - [Continuous improvement can fall short when it becomes a compliance-based checklist activity detached from purpose and equity](ci-compliance-activity-undermines-equity.md) — related
 - [Practitioners recommended replacing quiz-style comprehension checks with interactive follow-up activities and separate behavior tracking](comprehension-separate-from-behavior-tracking.md) — related
 - [Screening alone does not improve depression outcomes without organizational changes](screening-alone-no-outcome-improvement.md) — a narrower finding that bears on this claim
+- [Success rate in the data set must be interpreted with care because the adaptive system actively targets a predetermined success rate](slepemapy-success-rate-complicates-interpretation.md) — related

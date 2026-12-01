@@ -52,3 +52,4 @@ Descriptive comparison of z-standardized pre/post-test and survey variables acro
 - [Confused guessers had significantly lower pre- and post-test skill scores than most other clusters, but their science learning gains were not significantly different from those of Clusters 1, 2, and 4.](confused-guessers-lower-skills-similar-gains.md) — related
 - Reading comprehension, self-concept and interest were collected prior to learning only to ensure comparability of conditions — related
 - [Cluster analysis of coherence metrics on 98 students revealed five distinct behavior profiles, with engaged and efficient students showing the highest reading scores and significantly higher science gains than all other clusters.](coherence-cluster-five-behavior-profiles-outcomes.md) — related
+- [Three distinct clusters of students emerge from prior knowledge, self-concept, and interest profiles](three-clusters-knowledge-self-concept-interest.md) — related

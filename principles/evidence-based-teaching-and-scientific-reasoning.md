@@ -23,7 +23,7 @@ sources:
 # Evidence-Based Teaching and Scientific Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 53 claims (31 for, 19 mixed, 3 against) · 50 studies (11 causal, 11 review, 11 theoretical, 7 associational, 5 design, 4 qualitative, 1 quant-synthesis), `q1`–`q4` · 1 of 50 report an effect size · 51 claims rest on one study
+> **Evidence** · 53 claims (31 for, 19 mixed, 3 against) · 51 studies (12 review, 11 causal, 11 theoretical, 7 associational, 5 design, 4 qualitative, 1 quant-synthesis), `q1`–`q4` · 1 of 51 report an effect size · 51 claims rest on one study
 
 ## Conditional relationship
 

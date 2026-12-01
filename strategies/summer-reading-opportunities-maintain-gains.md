@@ -44,6 +44,7 @@ The authors note that "in order to help maintain the progress at-risk students m
 - [Provide summer support to help English Learners maintain and develop academic skills](summer-support-english-learners-skill-maintenance.md)
 - [Offer summer and out-of-school-time programs for current-ELs and dually-identified students](summer-programs-for-els.md)
 - [Provide summer learning opportunities as a lever for improving educational outcomes for students with disabilities](summer-learning-opportunities-students-disabilities.md)
+- [Offer free summer programs open to all students regardless of parents' socio-economic background](free-summer-programs-for-all-students.md)
 
 ## Examples
 -

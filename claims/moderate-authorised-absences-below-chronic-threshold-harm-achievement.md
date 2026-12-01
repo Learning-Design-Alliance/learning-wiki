@@ -52,3 +52,4 @@ RWR-adjusted regression across the four continuous outcomes (Attainment 8, Engli
 - [Students highly absent (5-9.9% of days) in the prior year, below the chronic threshold, start the next year .14 to .22 SDs lower in mathematics than no-absence peers](highly-absent-below-threshold-lower-starting-math.md) — related
 - [Even moderately absent students (0.1-4.9% of days) start the following year at significantly lower mathematics achievement (.07 to .15 SDs) than no-absence peers](moderate-absence-significant-starting-deficit.md) — related
 - [Each single prior-year absence is associated with a .010 to .016 SD decrease in fall mathematics starting achievement the following year](single-absence-cumulative-fall-math-decline.md) — related
+- [ELA absences harm achievement only in high school, and absence effects show no significant differences by gender, race, or school poverty](ela-absences-harmful-only-in-high-school-no-demographic-heterogeneity.md) — related

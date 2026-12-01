@@ -59,3 +59,4 @@ Moderator analysis of pictorial components: without images (g = 0.45) or animati
 - [NEA-funded evaluation finds presenting astronomy via animation highly attractive to audiences, but specific science learning benefits from an additional scientific presentation alongside the screening](astro-animation-screening-attractive-science-learning-needs-support.md) — related
 - [Adherence to the Redundancy and Spatial Contiguity principles shows small negative effects on quiz performance in this physics seminar context](redundancy-spatial-contiguity-negative-effects.md) — related
 - [Physical integration of text and diagrams yields no benefit when the sources of information are independently intelligible (redundant)](integration-no-benefit-redundant-sources-exp2.md) — related
+- [When content is identical, modal redundancy enhances and codal redundancy impairs construction-task learning](modal-codal-redundancy-opposing-effects-construction-learning.md) — related

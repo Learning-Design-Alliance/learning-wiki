@@ -55,3 +55,4 @@ Latent correlations from the second-order CFA (Model FO-4V) in 1,868 ninth-grade
 - [Math self-concept and language arts utility value are the strongest single correlates of the corresponding final grades](domain-self-concept-utility-strongest-grade-correlates.md) — related
 - [Within each school subject, self-concept and the three value facets correlate positively with one another and negatively with opportunity cost](within-subject-value-facets-positive-cost-negative.md) — related
 - [Higher high-school math grades and advanced math course-taking predict higher test-specific motivation even after controlling for test performance](prior-math-achievement-predicts-test-specific-motivation-beyond-performance.md) — related
+- [Self-concept and intrinsic value form separate but highly correlated factors within domains, with self-concepts more strongly achievement-related](self-concept-intrinsic-value-separate-factors.md) — related

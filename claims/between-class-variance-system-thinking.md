@@ -52,3 +52,4 @@ Unconditional multilevel models decomposing variance in structural system thinki
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
 - [About 14% of literacy and 19% of math achievement variability lies between schools in the KELS 6th-grade sample](icc-between-school-variability-kels.md) — related
 - [Course-level features explain 29% of variance in student physics performance, student-level features 71%](course-features-explain-29-percent-variance.md) — related
+- [Group membership and pre-test score were the only substantial predictors of post-test achievement in simultaneous regression models](group-and-pretest-only-substantial-predictors.md) — related

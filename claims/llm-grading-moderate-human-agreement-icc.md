@@ -57,3 +57,4 @@ Comparison of each model's grades with human teachers' grades using ICC(2,1) ove
 - [Claude3 and PaLM2 show substantial agreement but fall short on identifying failing grades](claude3-palm2-substantial-agreement-failing-grades.md) — reports the opposite
 - [Claude-3.7-Sonnet LLM grading preserved student performance rankings relative to human graders (R² = 0.83) while being systematically more stringent](claude-llm-grading-rank-preservation.md) — reports the opposite
 - [Frontier open-source LLMs translated complex typed student physics responses at about 88% accuracy, 8.5% below the 96.5% human-grader agreement threshold](llm-equation-extraction-88-percent-below-human-threshold.md) — related
+- [Even the best LLM reaches only moderate agreement with human teacher grades (claude-haiku-3.5 ICC 0.470), and teachers assign systematically higher mean scores (0.726) than all models](moderate-human-ai-grading-agreement.md) — possibly the same claim (merge candidate)

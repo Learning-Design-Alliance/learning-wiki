@@ -48,3 +48,4 @@ Heterogeneity test within the random-effects meta-analysis of 28 studies. The ar
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — related
 - [Flipped classrooms are associated with higher theoretical knowledge scores than lecture-based teaching in medical education (pooled SMD = 1.26), with very high heterogeneity](flipped-classroom-theoretical-knowledge-medical-education.md) — related
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related
+- [Effects of flipped language classrooms are heterogeneous across studies, with substantial between-study variability](flipped-language-classroom-effect-heterogeneity.md) — a broader claim this one bears on

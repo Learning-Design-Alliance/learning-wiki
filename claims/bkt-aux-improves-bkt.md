@@ -48,3 +48,4 @@ Downstream-task evaluation (Table 3) in which unaltered BKT is trained with adde
 ## Related Claims
 - [Augmenting DKT with auxiliary KCs improves AUC on all datasets except Algebra2005, where it performs slightly worse than original DKT](dkt-aux-mixed-gains.md) — related
 - [The quantization layer is important to SBRKT: removing it (dense variant) underperforms significantly, and auxiliary KCs from quantized variants transfer better](quantization-layer-ablation.md) — related
+- [Augmenting DLKT models with XES3G5M auxiliary information improves AUC, with early fusion performing best](auxiliary-info-early-fusion-improves-kt.md) — related

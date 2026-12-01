@@ -52,3 +52,4 @@ Percent-correct results from the five conceptual multiple-choice questions about
 - [Only 31% of graduate students correctly answered the identity operator and continuous-observable probability question](dirac-question3-identity-operator-low-performance.md) — related
 - [Only 41% answered the quantum measurement probability question correctly, with difficulty translating probability densities between representations](dirac-question5-measurement-probability-difficulty.md) — related
 - [Upper-level students recognize and recall translations of a generic state vector between Dirac notation and position/momentum representations far better than they can generate them](recognize-recall-easier-than-generate-generic-state.md) — related
+- [Students answer essentially identical physics questions inconsistently depending on question context](context-triggers-inconsistent-physics-answers.md) — related

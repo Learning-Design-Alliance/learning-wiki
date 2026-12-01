@@ -13,7 +13,7 @@ generated:
 # Learning-Style Preferences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 81 claims (41 show a difference, 17 mixed, 23 no difference) · 49 studies (24 causal, 10 associational, 6 review, 4 design, 2 qualitative, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 11 of 49 report an effect size · 80 claims rest on one study
+> **Evidence** · 81 claims (41 show a difference, 17 mixed, 23 no difference) · 50 studies (24 causal, 10 associational, 7 review, 4 design, 2 qualitative, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 11 of 50 report an effect size · 80 claims rest on one study
 
 ## Bottom line
 

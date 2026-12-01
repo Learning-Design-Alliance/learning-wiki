@@ -68,3 +68,4 @@ Country-level test results (Table 2) show RF "achieved the highest test 𝑅2 va
 - [Visual diagnostics show CatBoost predictions align tightly with actual scores, with regression-to-the-mean errors at the score extremes, while ANN predictions show greater scatter](catboost-hexbin-tight-alignment-tail-errors.md) — related
 - [Machine learning methods outperformed logistic regression in classification accuracy across reviewed studies](ml-outperforms-logistic-regression-aied.md) — related
 - [CatBoost achieved the best classification performance among tested algorithms for predicting course completion risk (F-measure .77, accuracy 78%, AUC .87)](catboost-best-performing-risk-classifier.md) — related
+- [In model selection on the Chess in Schools data, MLM achieved the lowest average prediction error for post-test scores (MSE 0.42) versus GLM (0.49) and RF (0.5), yet random forests were chosen for ITE prediction](mlm-best-mse-rf-chosen-for-ites.md) — related

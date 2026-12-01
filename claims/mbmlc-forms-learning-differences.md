@@ -71,3 +71,4 @@ Linear mixed models on pre-test, post-test and gain by curve form (Tables 11-13,
 - [The form of moment-by-moment learning curves depends on problem difficulty: immediate drops concentrate on easy problems, while spike forms become more frequent as difficulty increases.](mbmlc-forms-problem-difficulty-interaction.md) — related
 - [Evidence on online activity as a predictor of learning outcomes is mixed: 54% of studies measuring activity found no relationship with outcomes](online-activity-outcome-correlations-mixed.md) — related
 - [Negative associations of plateau and close multi-spike forms with posttests are partly explained by lower pretest knowledge](low-entry-knowledge-explains-negative-curve-associations.md) — related
+- [Clusters differed in learning gains, with Struggling students gaining the most and prior knowledge negatively correlated with gains](learning-gains-inverse-prior-knowledge-cluster.md) — related

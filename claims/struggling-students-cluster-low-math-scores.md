@@ -69,3 +69,4 @@ Comparison of mean mathematics exam scores across the three clusters (Table 4): 
 - [Adults with low literacy using AutoTutor fall into four behavioral clusters: higher performers, conscientious readers, under-engaged readers, and struggling readers](four-behavioral-clusters-adult-literacy-autotutor.md) — related
 - [Latent profile analysis of 2015 PISA data identifies four collaborative problem-solver profiles among Chinese 15-year-old students](four-collaborative-problem-solver-profiles-pisa.md) — related
 - [In an online introductory statistics course, the model automatically identified four distinct learner profiles without a prespecified cluster count](four-learner-profiles-coursekata-statistics.md) — related
+- [Clusters differed in learning gains, with Struggling students gaining the most and prior knowledge negatively correlated with gains](learning-gains-inverse-prior-knowledge-cluster.md) — related

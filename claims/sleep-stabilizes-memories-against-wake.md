@@ -74,3 +74,4 @@ Forgetting across sleep-filled 12 hr intervals was similar regardless of timing 
 - [At 12 hr retest, word pair recall is superior after a night of sleep than after a day of wakefulness, driven by a sleep-wake difference for unrelated but not related pairs](sleep-vs-wake-12hr-word-pair-recall.md) — related
 - [Time spent awake between encoding and sleep significantly reduces the beneficial effect of sleep on retention](wake-delay-reduces-sleep-benefit.md) — related
 - [In the Sleep-Wake condition, children's recall increased significantly after the post-learning sleep interval but showed no further increase after the subsequent wake interval](sleep-wake-condition-recall-gain-after-sleep-only.md) — related
+- [The sleep effect on declarative vocabulary memory is independent of time of day and of interference during retention](sleep-effect-independent-of-time-of-day-and-interference.md) — reports the opposite

@@ -53,3 +53,4 @@ Regression-based mediation (PROCESS) with cognitive load as mediator between Too
 - [Affect, motivation, and cognitive load did not mediate the relationship between error condition and CVS learning](no-mediation-affect-motivation-cognitive-load.md) — related
 - [Self-regulated learning moderates the indirect effect of AI use on critical thinking through cognitive load](srl-moderates-indirect-ai-effect.md) — related
 - [Germane cognitive load fully mediates the effect of information-search tool on justification quality (exploratory analysis)](germane-load-mediates-tool-effect-on-justification-quality.md) — related
+- [Experimentation skills did not mediate the relationship between student characteristics and conceptual knowledge posttest scores](experimentation-skills-no-mediation-posttest.md) — reports the opposite

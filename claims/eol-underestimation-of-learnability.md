@@ -51,3 +51,4 @@ Absolute-accuracy secondary analysis in Experiment 1 compared mean TTL judgments
 - [Underconfidence-with-practice effect: learners overestimate learning after one study trial but underestimate it after repeated restudying](underconfidence-with-practice-effect-jols.md) — related
 - [Metacognitive monitoring bias and precision modulate when students stop studying relative to their goals](comsa-metacognitive-monitoring-stopping.md) — related
 - [Students underestimate their retrospective use of distributed practice compared with daily experience-sampling reports](retrospective-underestimation-distributed-practice.md) — related
+- [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](genai-feedback-monitoring-bias-underestimation.md) — related

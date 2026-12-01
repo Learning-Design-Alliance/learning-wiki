@@ -3,6 +3,7 @@ type: claim
 title: Full-scale LLM versions consistently achieve higher agreement with human grades than their mini and nano counterparts
 description: Full-scale LLM versions consistently achieve higher agreement with human grades than their mini and nano counterparts
 id: full-scale-llms-outperform-mini-nano-grading
+aliases: [model-size-grading-agreement]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -19,16 +20,27 @@ sources:
     i: "?"
     kind: associational
     rigour: 2
+  - id: jukiewicz-2025
+    resource: "https://arxiv.org/abs/2509.26483"
+    title: "Marcin Jukiewicz. (2025). A systematic comparison of Large Language Models for automated assignment assessment in programming education: Exploring the importance of architecture and vendor. arXiv preprint. https://arxiv.org/abs/2509.26483"
+    author: Marcin Jukiewicz
+    q: 2
+    i: "?"
+    kind: associational
+    rigour: 2
 ---
 
 # Full-scale LLM versions consistently achieve higher agreement with human grades than their mini and nano counterparts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
+
 `q2 i?` Full-scale models outperform their simplified counterparts on human-agreement ICC: gpt-4.1 (0.421) vs gpt-4.1-nano (0.204), gpt-5 (0.378) vs gpt-5-nano (0.314), gpt-4o (0.438) vs gpt-4o-mini (0.365). [→ Marcin Jukiewicz 2025](#marcin-jukiewicz-2025)
+
+`q2 i?` Full-scale models outperform their mini and nano counterparts on ICC(2,1) agreement with human teacher grades. [→ Jukiewicz 2025](#jukiewicz-2025)
 
 ## Evidence
 
@@ -44,10 +56,22 @@ ICC(2,1) comparison with human grades across model size variants (Table 5). The 
 Similarly, gpt-5 (0.378) performs better than gpt-5-nano (0.314), and gpt-4o
 (0.438) outperforms gpt-4o-mini (0.365)."
 
+### Jukiewicz 2025
+
+Marcin Jukiewicz. (2025). A systematic comparison of Large Language Models for automated assignment assessment in programming education: Exploring the importance of architecture and vendor. arXiv preprint. https://arxiv.org/abs/2509.26483
+
+`q2 · i?` · `associational · r2`
+
+ICC(2,1) comparison of each model's grades against human teacher grades (Table 5). The printed ICC values for each full-scale/small pair are reported verbatim; the article suggests reducing model complexity diminishes consistency. ICC values are printed as agreement indices; no standardized effect size.
+
+> "For instance, the full gpt-4.1 (0.421) significantly outperforms gpt-4.1-nano (0.204). Similarly, gpt-5 (0.378) performs better than gpt-5-nano (0.314), and gpt-4o (0.438) outperforms gpt-4o-mini (0.365)"
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [LLMs agree strongly with their own consensus grades (most ICC > 0.8), far more than with human teachers' grades](llm-high-consensus-agreement-circularity-risk.md) — related
 - [Even the best LLM grader reaches only moderate agreement with human teachers, below the threshold for good reliability](llm-grading-moderate-human-agreement-icc.md) — related
 - [LLM ratings of classroom transcripts are more correlated with each other than with expert human ratings, across the same and different tasks](llm-llm-agreement-exceeds-llm-human-classroom-ratings.md) — related

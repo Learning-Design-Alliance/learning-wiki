@@ -77,3 +77,5 @@ ANOVA on immediate retrieval data with time of learning (morning/evening) as bet
 - [A night of sleep improves auditory declarative memory in early adolescents, with a 20.6% advantage in paired-associate recall over an equal interval without sleep](sleep-improves-declarative-memory-adolescents.md) — related
 - [Sleep shortly after learning stabilizes declarative memories, slowing the rate of forgetting during subsequent wakefulness](sleep-stabilizes-memories-against-wake.md) — possibly the same claim (merge candidate)
 - [At 12 hr retest, word pair recall is superior after a night of sleep than after a day of wakefulness, driven by a sleep-wake difference for unrelated but not related pairs](sleep-vs-wake-12hr-word-pair-recall.md) — related
+- [Sleep deprivation after learning detrimentally affects memory even after a night of recovery sleep](sleep-deprivation-detrimental-after-recovery-sleep.md) — related
+- [The sleep effect on declarative vocabulary memory is independent of time of day and of interference during retention](sleep-effect-independent-of-time-of-day-and-interference.md) — related

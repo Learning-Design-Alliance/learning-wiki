@@ -55,3 +55,4 @@ In the classroom study applying coherence analysis (Segedy et al. 2015, describe
 - [Concept-map and causal-chain scoring of text-based science explanations show high interrater reliability and predict comprehension test performance](concept-map-causal-chain-scoring-explanations.md) — related
 - [Students who changed one parameter at a time in model fitting were more efficient than those changing multiple parameters](parameter-fitting-strategy-efficiency.md) — related
 - [Clusters differ in learner characteristics: Cluster 2 and 5 differ in chemistry self-concept and interest, Cluster 0 shows higher reading ability, and Cluster 1 shows below-average post-test scores](cluster-learner-characteristic-differences.md) — related
+- [Clusters differed in learning gains, with Struggling students gaining the most and prior knowledge negatively correlated with gains](learning-gains-inverse-prior-knowledge-cluster.md) — related

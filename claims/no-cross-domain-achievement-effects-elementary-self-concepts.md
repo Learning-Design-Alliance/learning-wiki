@@ -56,3 +56,4 @@ Path analysis (Model 2) with 200 fourth graders found positive within-domain gra
 - [Achievement shows positive within-domain and negative cross-domain effects on academic self-concept and value, replicating dimensional comparison theory](dimensional-comparison-achievement-self-concept-paths.md) — related
 - [Achievement is positively related to self-concept in the corresponding domain at all grade levels, with the association strengthening from grade 1 to grade 3](corresponding-achievement-self-concept-paths-strengthen-with-grade.md) — related
 - [Dimensional contrast effects between math and reading self-concepts emerge in grade 3 of elementary school, not earlier](math-reading-contrast-effects-onset-grade-3.md) — related
+- [The classic I/E model applies to third-grade elementary school students, with positive within-domain and negative cross-domain achievement–self-concept relations](ie-model-holds-third-grade.md) — related

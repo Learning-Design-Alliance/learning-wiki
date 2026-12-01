@@ -51,3 +51,4 @@ Correlational analysis of final-exam scores against the number of problems with 
 - [Students draw more diagrams and do more scratchworks on quantitative than conceptual multiple-choice questions](more-diagrams-on-quantitative-than-conceptual-questions.md) — related
 - [Scratchwork amounts do not differ significantly between the peer reflection and traditional groups](no-group-difference-in-scratchwork-amount.md) — related
 - [Students in a peer-reflection recitation group drew diagrams on significantly more final-exam problems than students in a traditional recitation group](peer-reflection-group-more-diagrams-final-exam.md) — related
+- [Students in tutorial sections performed much better on quantitative exam problems than students in traditional problem-solving recitations](tutorials-improve-quantitative-problem-performance.md) — related

@@ -53,3 +53,4 @@ One-way ANOVA on the IMI interest/enjoyment subscale across the three randomly a
 - [Teachers perceive 360° VR videos as engaging, feasible, and useful for explaining concepts difficult to demonstrate traditionally](teacher-focus-groups-vr-engagement.md) — related
 - [Teaching Arabic oral skills with a Virtual Trip Model produces significantly higher post-test achievement than traditional teaching among third graders](vtm-improves-arabic-oral-skills-post-test.md) — related
 - [The virtual learning resource was feasible and perceived as more engaging than traditional teaching in a 12-student pilot](vr-resource-feasibility-pilot-engagement.md) — related
+- [Situated 360° scenes increased enjoyment and drew attention to environmental features but did not improve learning and impaired it when content was coherent](situated-scenes-enjoyment-not-learning.md) — related

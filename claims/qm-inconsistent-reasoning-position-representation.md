@@ -65,3 +65,4 @@ Conceptual multiple-choice survey administered to 39 upper-level students, with 
 - [Student performance depends on whether students must generate or only recognize a representation: 89% recognized the correct position-space wavefunction but only 43% could generate it](recognize-versus-generate-quantum-representations.md) — related
 - [Students answer sound-wave questions inconsistently, mixing object-like and wave-like reasoning both before and after instruction](inconsistent-object-and-event-reasoning-sound-waves.md) — a narrower finding that bears on this claim
 - [Students frequently use multiple mental models inconsistently across expert-equivalent questions](mixed-model-states-student-reasoning.md) — a broader claim this one bears on
+- [Students answer essentially identical physics questions inconsistently depending on question context](context-triggers-inconsistent-physics-answers.md) — a broader claim this one bears on

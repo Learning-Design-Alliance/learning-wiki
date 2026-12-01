@@ -64,3 +64,5 @@ Theoretical argument reviewing expertise research: adaptive experts' knowledge i
 - [ICC students transferred an understanding of ratio rather than a multiple-case strategy, maintaining their advantage on a single-case transfer problem](transferred-ratio-not-case-strategy.md) — a narrower finding that bears on this claim
 - [Better schema abstraction is associated with greater transfer of the principle to a novel problem](schema-quality-predicts-transfer.md) — a narrower finding that bears on this claim
 - [Comparing two cases yields a marked advantage over studying the same two cases separately for schema abstraction and transfer](comparison-beats-separate-case-study.md) — a narrower finding that bears on this claim
+- [Students in constructivist classrooms tend to show deeper understanding through connecting new information to prior knowledge](constructivist-classrooms-deeper-understanding-prior-knowledge.md) — related
+- [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](worked-examples-foster-pattern-matching-schemas.md) — a narrower finding that bears on this claim

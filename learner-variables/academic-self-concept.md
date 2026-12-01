@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 222 claims (153 show a difference, 51 mixed, 18 no difference) · 119 studies (62 associational, 30 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 32 of 119 report an effect size · 219 claims rest on one study
+> **Evidence** · 225 claims (156 show a difference, 51 mixed, 18 no difference) · 120 studies (63 associational, 30 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 33 of 120 report an effect size · 222 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -260,6 +260,9 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [Dimensional contrast effects between math and reading self-concepts emerge in grade 3 of elementary school, not earlier](../claims/math-reading-contrast-effects-onset-grade-3.md) [~W] — measured as an outcome of the instruction studied
 - [No dimensional contrast effects appear between math and writing achievement and self-concepts in grades 1 to 3](../claims/no-math-writing-contrast-effects.md) [-W] — measured as an outcome of the instruction studied
 - [Writing achievement positively influences reading self-concept from grade 1 onward, while reading achievement does not contribute to writing self-concept](../claims/writing-achievement-boosts-reading-self-concept.md) [~W] — measured as an outcome of the instruction studied
+- [Physical education achievement relates positively to physical ability self-concept and intrinsic value in third graders](../claims/physical-ability-within-domain-relations.md) [+M] — learners who differ on it differ in outcomes
+- [Self-concept and intrinsic value form separate but highly correlated factors within domains, with self-concepts more strongly achievement-related](../claims/self-concept-intrinsic-value-separate-factors.md) [+M] — learners who differ on it differ in outcomes
+- [The classic I/E model applies to third-grade elementary school students, with positive within-domain and negative cross-domain achievement–self-concept relations](../claims/ie-model-holds-third-grade.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

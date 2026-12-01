@@ -56,3 +56,4 @@ For the postdiction bias of factual questions, which slightly tended toward unde
 - [Female first-semester medical students tend to overestimate their performance while male students tend to underestimate theirs, with realistic self-assessment more common among women](gender-differences-over-underestimation-first-semester.md) — reports the opposite
 - [On the knowledge test, the highest performers significantly underestimated their scores while lower performers significantly overestimated theirs](high-performers-underestimate-low-overestimate-knowledge-test.md) — related
 - [The only significantly female-biased iCMA questions involve careful reading, with small bias magnitude](female-bias-careful-reading-questions.md) — related
+- [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](genai-feedback-monitoring-bias-underestimation.md) — related

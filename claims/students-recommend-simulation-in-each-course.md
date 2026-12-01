@@ -66,3 +66,4 @@ Focus-group theme from the qualitative pilot; one participant suggested each cla
 - [HCPs want interactive components and personal exchange in e-learning to enhance knowledge-practice transfer](interactive-components-knowledge-practice-transfer.md) — a narrower finding that bears on this claim
 - [Fellows strongly agreed that fellow-developed simulation cases were relevant, challenging, and would improve their clinical practice (cases 1 and 2)](pcc-fellow-simulation-relevant-challenging-ratings.md) — related
 - [Student and teacher feedback suggests computational simulation projects can improve the learning experience in a materials science course](micromagnetics-projects-improve-learning-experience.md) — related
+- [The closer the overall curricular context is to the topic of PC, the more effective and successful the online module is](curricular-contextualization-closeness-effectiveness.md) — related

@@ -58,3 +58,4 @@ Within the Sleep-Wake condition of the 27-child experiment, paired t-tests showe
 - [A night of sleep improves auditory declarative memory in early adolescents, with a 20.6% advantage in paired-associate recall over an equal interval without sleep](sleep-improves-declarative-memory-adolescents.md) — related
 - [Sleep shortly after learning stabilizes declarative memories, slowing the rate of forgetting during subsequent wakefulness](sleep-stabilizes-memories-against-wake.md) — related
 - [At 12 hr retest, word pair recall is superior after a night of sleep than after a day of wakefulness, driven by a sleep-wake difference for unrelated but not related pairs](sleep-vs-wake-12hr-word-pair-recall.md) — related
+- [Sleep following learning within a few hours enhances hippocampus-dependent declarative vocabulary memory in high school students](sleep-after-learning-enhances-declarative-vocabulary-memory.md) — related

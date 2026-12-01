@@ -3,6 +3,7 @@ type: claim
 title: DIF analyses indicate the vast majority of MAP Growth items show negligible differential item functioning across gender and racial/ethnic groups
 description: DIF analyses indicate the vast majority of MAP Growth items show negligible differential item functioning across gender and racial/ethnic groups
 id: map-growth-negligible-dif-gender-race-ethnicity
+aliases: [negligible-dif-gender-race]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -28,7 +29,10 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
+
 `q2 i?` Differential item functioning analyses indicate the vast majority of items show negligible DIF across gender and racial/ethnic groups. [→ MAP Growth Technical Report for 2024–2025 2026](#map-growth-technical-report-for-20242025-2026)
+
+`q2 i?` DIF analyses indicate the vast majority of items show negligible DIF across gender and racial/ethnic groups. [→ MAP Growth Technical Report for 2024–2025 2026](#map-growth-technical-report-for-20242025-2026)
 
 ## Evidence
 
@@ -42,10 +46,24 @@ The fairness chapter reports Mantel-Haenszel DIF analyses using ETS classificati
 
 > "Item content is reviewed for bias and sensitivity, with differential item functioning (DIF) analyses indicating that the vast majority of items show negligible DIF across gender and racial/ethnic groups."
 
+<!-- merged 2026-12-01 from negligible-dif-gender-race: that page's entry for this study, which differed from the one above, kept verbatim.
+### MAP Growth Technical Report for 2024–2025 2026
+
+MAP Growth Technical Report for 2024–2025. (2026). HMH Education Company. https://www.nwea.org/uploads/MAP-Growth-Technical-Report-2025.pdf
+
+`q2 · i?`
+
+Summary of the fairness chapter (§9.4), which uses the Mantel-Haenszel procedure and ETS DIF classification levels. The report characterizes most items as showing negligible DIF across the examined groups.
+
+> "Item content is reviewed for bias and sensitivity, with differential item functioning (DIF) analyses indicating that the vast majority of items show negligible DIF across gender and racial/ethnic groups."
+-->
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Cultivate survey items function without systematic bias across student groups by race/ethnicity, gender, economic disadvantage, learning differences, or EL status](cultivate-items-no-bias-across-student-groups.md) — related
 - [Most Spanish test items show negligible differential item functioning across gender and Hispanic–White comparisons](spanish-dif-negligible-most-items.md) — related
 - [The vast majority of Spanish Math (91%) and Reading (98%) items show no misfit across fall, winter, and spring terms](spanish-items-longitudinal-fit-no-misfit.md) — related

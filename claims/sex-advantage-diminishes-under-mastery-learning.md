@@ -85,3 +85,4 @@ Authors' interpretation of the treatment-group correlation comparisons (Table 4)
 - [Female students increased their attitudes toward physical education classes more than male students.](female-students-greater-attitude-increase.md) — related
 - [Being female is positively associated with academic achievement in all models except Physical Education](female-gender-positive-achievement-except-pe.md) — a narrower finding that bears on this claim
 - [Female Spanish undergraduates report higher academic confidence than male students in grades, studying and attendance, while male students report higher verbalising confidence](sex-differences-abc-subscale-confidence-spanish-undergraduates.md) — related
+- [Absences after the annual state testing window do not affect test scores but do affect course grades, supporting a causal interpretation](post-testing-window-absences-falsification-test.md) — related

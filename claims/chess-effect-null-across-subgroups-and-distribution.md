@@ -67,3 +67,8 @@ Quantile regression estimates of the treatment effect at each decile of the Key 
 - The chess intervention showed no evidence of a positive impact on Key Stage 2 scores for children eligible for free school meals — a narrower finding that bears on this claim
 - [Chess instruction had no lasting impact on primary school children's mathematics test scores one year after a large-scale RCT intervention in England](chess-primary-schools-no-impact-ks2-maths.md) — related
 - Quest showed no differential effects by gender, FSM eligibility, or prior reading attainment — related
+- [Prior large-scale studies of chess in schools reported positive attainment effects, in contrast to this trial's null result](chess-attainment-prior-positive-studies-contrast.md) — related
+- [In the Chess in Schools trial, individualised treatment effects show 36% of FSM students benefited by at least 0.01 sd versus 27% of Non-FSM students, despite a null average effect](chess-ite-fsm-benefit-pattern.md) — reports the opposite
+- [No evidence of a positive impact on Key Stage 2 scores for FSM pupils, and a similar null result for boys and girls](chess-primary-schools-null-fsm-gender.md) — possibly the same claim (merge candidate)
+- [One year of chess lessons had no positive impact on Key Stage 2 maths, reading or science attainment in a large English clustered RCT](chess-primary-schools-null-ks2-attainment.md) — a broader claim this one bears on
+- [Predicted ITEs in the Chess in Schools trial are higher at higher KS1 maths scores, with an FSM-by-KS1-maths interaction favouring FSM students scoring between 10 and 20](ite-associated-with-k1m-and-fsm-interaction.md) — related

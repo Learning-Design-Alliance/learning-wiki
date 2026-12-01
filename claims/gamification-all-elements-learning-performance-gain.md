@@ -1,0 +1,55 @@
+---
+type: claim
+title: Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control
+description: Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control
+id: gamification-all-elements-learning-performance-gain
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: coelho-2025
+    resource: "https://doi.org/10.1007/s40692-025-00366-x"
+    title: "Coelho, F., Rando, B., Aparício, D., Pontífice-Sousa, P., Gonçalves, D., & Abreu, A. M. (2025). The impact of educational gamification on cognition, emotions, and motivation: a randomized controlled trial. Journal of Computers in Education. https://doi.org/10.1007/s40692-025-00366-x"
+    author: "Coelho, F., Rando, B., Aparício, D., Pontífice-Sousa, P., Gonçalves, D., & Abreu, A. M."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` IGAll significantly outperformed the control group on learning performance (post-hoc p = 0.009), while the isolated-element groups did not outperform control, partially supporting H1. [→ Coelho 2025](#coelho-2025)
+
+## Evidence
+
+### Coelho 2025
+
+Coelho, F., Rando, B., Aparício, D., Pontífice-Sousa, P., Gonçalves, D., & Abreu, A. M. (2025). The impact of educational gamification on cognition, emotions, and motivation: a randomized controlled trial. Journal of Computers in Education. https://doi.org/10.1007/s40692-025-00366-x
+
+`q3 · i?` · `causal · r2`
+
+Post-hoc Tukey comparison from the RCT Results section, comparing the combined-elements group (IGAll) with the non-gamified control group on change-score learning performance from two 10-item exams. The article reports "a significant difference ... with a higher value in IGAll".
+
+> "Also, when the mean of Learning Performance in CG is compared to the mean in IGAll, there is a significant difference (I.C. 95% − 3.83, − 0.38; p = 0.009), with a higher value in IGAll."
+
+## Discussion
+
+
+## Related Claims
+- [Badges alone significantly raised cognitive load compared to the challenges group and the all-elements group, contrary to the hypothesis that gamification reduces load](badges-alone-increase-cognitive-load.md) — related
+- [Badges were the strongest predictor of learning outcomes among gamification elements (β = 0.54)](badges-strongest-predictor-hijaiyah-outcomes.md) — related
+- [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — a broader claim this one bears on
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
+- [Students using the badge-equipped gamified response system RB-G-SIDRA obtained higher final exam grades than students using the non-gamified SIDRA and the ranking-only R-G-SIDRA.](badges-gamified-crs-higher-final-exam-grades.md) — related
+- [MCQ test scores were higher with both gamified systems than with the non-gamified SIDRA, but ranking plus teams plus points without badges did not differ from badges.](gamified-crs-higher-mcq-scores.md) — related
+- [The games' knowledge gains are attributed to the single game element of rules and goals, with competition intentionally omitted over anxiety concerns](rules-and-goals-element-attributed-gains-competition-omitted.md) — related
+- [Pearson correlation between total gamification points earned and post-test score was r = 0.812](points-posttest-correlation-r-0812.md) — related

@@ -51,3 +51,4 @@ A regression discontinuity study of students who attended threatened elementary 
 - [Reformed elementary schools made significant test-score improvements versus matched comparison schools, with gains growing gradually over four years](chicago-turnaround-elementary-test-score-gains-gradual.md) — related
 - [The study evaluates the relative importance of educational reforms and gaming behavior in generating test score gains by threatened schools](evaluating-reforms-versus-gaming-in-threatened-schools.md) — related
 - [Schools that missed AYP showed some positive subsequent achievement impacts under NCLB accountability](missing-ayp-positive-achievement-impacts.md) — related
+- [General persistence of student knowledge is far higher than teacher-induced persistence: OLS estimates of 0.66 for reading and 0.62 for math, with long-run knowledge persistence close to one](general-knowledge-persistence-benchmarks.md) — related

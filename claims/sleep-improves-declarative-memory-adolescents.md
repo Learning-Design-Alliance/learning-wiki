@@ -56,3 +56,5 @@ Randomized parallel-group experiment: 19 sleep and 18 no-sleep adolescents (outl
 - [In the Sleep-Wake condition, children's recall increased significantly after the post-learning sleep interval but showed no further increase after the subsequent wake interval](sleep-wake-condition-recall-gain-after-sleep-only.md) — related
 - [Cued recall of face–location associations shows significantly less forgetting over a 12-h interval containing sleep than over an equally long waking interval](sleep-12h-less-forgetting-face-location.md) — related
 - [The sleep advantage in paired-associate recall remains significant when outliers are included, with a 32.7% increase for the sleep group](sleep-memory-advantage-with-outliers-included.md) — related
+- [Sleep following learning within a few hours enhances hippocampus-dependent declarative vocabulary memory in high school students](sleep-after-learning-enhances-declarative-vocabulary-memory.md) — related
+- [Sleep deprivation after learning detrimentally affects memory even after a night of recovery sleep](sleep-deprivation-detrimental-after-recovery-sleep.md) — related

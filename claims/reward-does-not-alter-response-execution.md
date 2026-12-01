@@ -77,3 +77,4 @@ Repeated measures ANOVA of the standard deviation of go reaction time across rew
 - [SSRT was faster in the cancellation task than in the restraint task, supporting inhibition as a non-unitary construct](ssrt-faster-cancellation-than-restraint.md) — related
 - [Participants respond faster to happy go trials than neutral go trials, and happy faces are rated as rewarding](faster-responses-rewarding-happy-faces.md) — related
 - [Reward reduced RT variability (tau and CV) on executive-function tasks for all children, but differentially benefited the ADHD groups only on SST CV](reward-reduces-rt-variability-executive-tasks.md) — reports the opposite
+- [Rewarding effort increased hard-task choices without reducing task accuracy relative to the other conditions](effort-reward-no-accuracy-cost.md) — related

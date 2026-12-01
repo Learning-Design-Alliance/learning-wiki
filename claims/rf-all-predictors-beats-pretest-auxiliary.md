@@ -72,3 +72,4 @@ Cross-validation (10-fold) model development on auxiliary Texas schools (Table 1
 - [A U.S.-trained ridge regression model explains 60.8% of variance in U.S. science achievement and outperforms a forward-selected OLS model](ridge-model-60-8-variance-outperforms-ols.md) — related
 - [The LOOP estimator provides an unbiased ATE estimate with greater precision than the Student's t-test when covariate imputation improves on mean imputation](loop-estimator-unbiased-precise.md) — related
 - [Single-mean imputation improved machine learning performance for academic performance prediction but not enough to outperform regression](imputation-improves-ml-not-enough.md) — related
+- [In model selection on the Chess in Schools data, MLM achieved the lowest average prediction error for post-test scores (MSE 0.42) versus GLM (0.49) and RF (0.5), yet random forests were chosen for ITE prediction](mlm-best-mse-rf-chosen-for-ites.md) — related

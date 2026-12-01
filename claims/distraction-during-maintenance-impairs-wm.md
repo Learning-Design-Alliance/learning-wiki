@@ -56,3 +56,5 @@ Review synthesis of ERP and fMRI studies of delay-period distraction. The review
 - [Irrelevant visual stimuli present during a memory test diminish the fidelity of episodic details retrieved from long-term memory in younger adults](visual-distractors-reduce-ltm-retrieval-fidelity.md) — related
 - [rTMS of right IFJ causally reduces top-down modulation during encoding and working memory accuracy](rtms-ifj-causal-top-down-modulation-wm.md) — related
 - [Retro-cues during maintenance dynamically modulate working memory representations and confer large performance benefits](retro-cues-dynamically-modulate-wm-maintenance.md) — related
+- [Dividing attention during encoding impairs subsequent long-term memory compared with full attention](divided-attention-impairs-subsequent-memory.md) — related
+- [Task switching impairs memory for task-relevant targets but improves memory for task-irrelevant information, reducing memory selectivity](task-switching-target-cost-distractor-benefit.md) — related

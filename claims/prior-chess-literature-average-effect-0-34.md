@@ -46,3 +46,5 @@ The article reports, citing the Sala and Gobet (2016) meta-analysis of 24 studie
 
 ## Related Claims
 - [Chess instruction had no lasting impact on primary school children's mathematics test scores one year after a large-scale RCT intervention in England](chess-primary-schools-no-impact-ks2-maths.md) — reports the opposite
+- [Prior large-scale studies of chess in schools reported positive attainment effects, in contrast to this trial's null result](chess-attainment-prior-positive-studies-contrast.md) — related
+- [One year of chess lessons had no positive impact on Key Stage 2 maths, reading or science attainment in a large English clustered RCT](chess-primary-schools-null-ks2-attainment.md) — related

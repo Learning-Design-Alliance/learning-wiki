@@ -68,3 +68,4 @@ Descriptive analysis of yielding in the taped interactions: the article reports 
 - [Posttest conservation change after a single dyadic discussion is modest, with better performance on the discussed problem than on the second trial](modest-posttest-change-single-dyadic-discussion.md) — related
 - [LLMs expressed unjustified confidence in recommendations based on visual inputs, asserting incorrect pin-connection diagnoses with high stated certainty](llm-unjustified-confidence-visual-recommendations.md) — related
 - [On weight trials, the eventual winner of the dyadic argument was more likely to utter the first task-relevant statement and first explanation](winner-speaks-first-weight-trials.md) — related
+- [For many nonconservers, mere exposure to an opposing answer was sufficient to produce giving in without explanation or assertion.](mere-contradiction-produces-yielding.md) — a narrower finding that bears on this claim

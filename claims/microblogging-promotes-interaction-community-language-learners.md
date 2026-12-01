@@ -99,3 +99,4 @@ The review reports Petersen, Divitini, and Chabert's (2009) evaluation of a mobi
 - Blog commenting promoted interaction among participants but did not achieve collaboration for social construction of knowledge or higher-order competencies such as coaching — related
 - [Other online technologies (blogging, podcasts, wikis, ARS) show mixed or null effects on grades and exam scores](other-technologies-mixed-null-effects.md) — related
 - [The article concludes that reading comprehension in general is enhanced through collaboration and interaction](comprehension-enhanced-through-collaboration-interpretation.md) — related
+- [Technology affordances such as synchronous discussion, video assessment, and mobile or blog support enhance peer feedback outcomes](technology-affordances-enhance-peer-feedback-outcomes.md) — related

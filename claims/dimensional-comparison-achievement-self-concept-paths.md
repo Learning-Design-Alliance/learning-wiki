@@ -62,3 +62,5 @@ SEM path analysis of the longitudinal sample (N = 519) testing the I/E pattern. 
 - [Fourth-graders show assimilating dimensional comparisons between science and reading but contrasting comparisons between mathematics and science](assimilation-science-reading-contrast-math-science-primary.md) — related
 - [Dimensional contrast effects between math and reading self-concepts emerge in grade 3 of elementary school, not earlier](math-reading-contrast-effects-onset-grade-3.md) — related
 - [No dimensional contrast effects appear between math and writing achievement and self-concepts in grades 1 to 3](no-math-writing-contrast-effects.md) — related
+- [A GI/E-model-like pattern holds for intrinsic value in third graders: positive within-domain and negative cross-domain achievement–intrinsic value relations](gie-pattern-intrinsic-value-third-grade.md) — related
+- [Physical education achievement relates positively to physical ability self-concept and intrinsic value in third graders](physical-ability-within-domain-relations.md) — a narrower finding that bears on this claim

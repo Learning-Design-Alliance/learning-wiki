@@ -51,3 +51,4 @@ Experiment 3 measured use of the mathematically correct but unnecessary expansio
 - [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) — related
 - [Increased expertise in algebra manipulation is associated with greater resistance to Einstellung effects](einstellung-resistance-indicates-expertise.md) — related
 - [Studying worked examples improves novices' algebra performance on problems with the same structure as the examples](worked-examples-improve-math-performance.md) — related
+- [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](worked-examples-foster-pattern-matching-schemas.md) — reports the opposite

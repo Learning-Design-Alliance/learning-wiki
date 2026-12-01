@@ -63,3 +63,4 @@ Randomized experiment with 88 university students (29 control, 29 drawing-from-s
 - [Little or no relation between absolute and relative accuracy in metacomprehension research](little-relation-absolute-relative-accuracy.md) — related
 - [Instructing students to draw relations between text ideas (organizational drawing) improves relative monitoring accuracy more than representational drawing](organizational-drawing-instruction-improves-monitoring-accuracy.md) — related
 - The talking drawings technique significantly improves five-year-old children's mental models of the water cycle relative to a matched control group — related
+- [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related

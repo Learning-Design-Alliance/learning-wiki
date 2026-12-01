@@ -51,3 +51,4 @@ Qualitative coding of the open-ended critical thinking questionnaire given to pe
 - [PLTL peer leaders show no significant overall critical thinking difference from a matched non-PLTL control group, though controls trended toward negative gains](pltl-vs-control-cctst-no-significant-interaction.md) — related
 - [Users report that Disha's Socratic hint-based guidance fosters independent thinking and critical problem-solving](disha-socratic-hints-foster-independent-thinking.md) — related
 - [Fourteen shared competency themes emerge from analysis of formal and informal learning goals](fourteen-learning-goal-themes-astro.md) — related
+- [The review reports that constructivist approaches such as problem-based, inquiry-based, and collaborative learning enhance critical thinking and engagement](constructivist-strategies-enhance-critical-thinking-engagement.md) — related

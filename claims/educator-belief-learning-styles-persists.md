@@ -51,3 +51,4 @@ The review reports, citing Newton and Salvi (2020), a systematic review of 37 st
 - [Inaccurate prior beliefs undermine readers' ability to question online misinformation](inaccurate-beliefs-undermine-misinformation-questioning.md) — related
 - [Learning-styles models (particularly VAK) continue to be believed in by most teachers and persist in teacher training despite evidence of no positive impact on educational outcomes](learning-styles-vak-persist-teacher-training.md) — possibly the same claim (merge candidate)
 - Prior studies report low understanding of climate change among students and pre-service or early-career teachers — related
+- [Belief in the meshing hypothesis does not necessarily translate into classroom practice](belief-versus-practice-meshing.md) — related

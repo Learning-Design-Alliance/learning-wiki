@@ -47,3 +47,4 @@ Confirmatory factor analysis of SAS responses from 559 fifth-graders compared te
 ## Related Claims
 - [A disposition to attribute success to internal causes is positively correlated with self-concept](success-internal-attribution-positively-correlated-self-concept.md) — related
 - [Cross-situational consistency is weakest for the internality dimension of the ASQ](internality-weakest-consistency-dimension.md) — related
+- [A single internal-external attribution disposition of the kind proposed in locus-of-control research fails to describe children's academic self-attributions](sas-single-internal-external-model-rejected.md) — possibly the same claim (merge candidate)

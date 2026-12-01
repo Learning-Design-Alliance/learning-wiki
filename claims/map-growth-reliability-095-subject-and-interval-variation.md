@@ -57,3 +57,4 @@ The report's reliability chapter summary reports marginal (IRT internal consiste
 - [The study's self-developed achievement test was judged reliable with a printed correlation coefficient of 0.69](self-developed-test-reliability-069.md) — related
 - [The CSL-LTS demonstrates strong temporal stability with an intraclass correlation coefficient of 0.991 over a 15-day test–retest interval](csl-lts-temporal-stability-icc.md) — related
 - [Students testing as Apparent-expert have a high probability (around 90%) of retesting as A on their next test, regardless of initial grade level](apparent-expert-persistence-90-percent.md) — related
+- [MAP Growth score reliability averages about 0.95, with slightly lower values in Science and early grades](map-growth-reliability-0-95.md) — possibly the same claim (merge candidate)

@@ -59,3 +59,4 @@ T2 structural mediation model (N = 216) testing H5–H7; the article reports DE 
 - [Academic motivation significantly and positively predicts students' mental well-being (β = 0.317)](acm-positive-predicts-mental-wellbeing.md) — related
 - [Medical students' academic adaptability positively predicts immersion in learning (Beta = 0.655, P<0.01)](adaptability-positively-predicts-immersion-learning.md) — related
 - [Math self-efficacy positively predicted behavioral, cognitive, emotional, and social engagement in math](math-self-efficacy-predicts-all-engagement-dimensions.md) — related
+- [Daily automated feedback did not affect intrinsic motivation, effort, or procrastination in daily process data](daily-feedback-no-effect-motivation-effort-procrastination.md) — related

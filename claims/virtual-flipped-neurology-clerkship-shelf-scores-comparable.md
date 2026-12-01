@@ -51,3 +51,4 @@ Retrospective observational cohort comparing 37 EBC students to 284 EAC students
 - [Students perceived time allocations in the virtual rotation as appropriate, with most reporting daily or weekly use of prespecified resources](virtual-rotation-time-and-resource-perceptions-favorable.md) — related
 - [Active learning and team-based learning interventions have not consistently improved shelf exam scores](active-learning-no-consistent-shelf-improvement.md) — a broader claim this one bears on
 - [Number of prior shelf exams completed is positively associated with higher scores](prior-clerkships-higher-shelf-scores.md) — related
+- [Flipped classrooms that keep face-to-face time equal to traditional classrooms outperform those with reduced face-to-face time](equal-face-to-face-time-flipped-larger-effect.md) — related

@@ -67,3 +67,5 @@ Observational analysis of teacher value-added estimates under multiple model spe
 - [School effects from different VAMs correlate highly but individual schools, especially grammar schools, can be dramatically affected by each set of adjustments](vam-school-effect-correlations-high-but-schools-shift.md) — related
 - [Controls for prior achievement are the most important covariates in value-added models, and omitting them raises estimated bias substantially](prior-achievement-controls-most-important-vam.md) — reports the opposite
 - [Random-assignment experiments find non-experimental teacher value-added predicts student achievement under random assignment, with coefficients statistically indistinguishable from one](vam-experimental-predictive-validity.md) — related
+- [Other measures of teacher quality produce similar or lower persistence estimates](other-teacher-quality-measures-similar-or-lower-persistence.md) — related
+- [Contemporary teacher value-added measures may overstate teachers' ability to influence ultimate student knowledge because they conflate short-term and long-term knowledge](value-added-conflates-short-long-term-knowledge.md) — related

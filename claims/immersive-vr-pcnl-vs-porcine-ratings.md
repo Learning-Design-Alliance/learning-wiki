@@ -53,3 +53,4 @@ A study comparing a porcine tissue simulator, the PercMentor VR simulator and th
 - [Novice trainees completing a structured VR simulation curriculum achieved significantly higher total GOALS scores than controls in a porcine cholecystectomy post-test](structured-vrst-curriculum-higher-goals-total.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — a broader claim this one bears on
 - No significant difference was found between the traditional-method control group and the VRS experimental group on any of five phlebotomy performance metrics measured on actual patients — related
+- [Instructor-led VR training alone appeared sufficient, whereas co-regulated VR training alone was markedly insufficient](instructor-vr-sufficient-crl-insufficient-alone.md) — related

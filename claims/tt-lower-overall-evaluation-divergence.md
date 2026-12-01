@@ -50,3 +50,4 @@ Linear mixed-effects model for single-item overall evaluation (N = 222; Marginal
 - [Student–student and teacher–teacher dialogue formats elicited significantly higher ARCS motivation than the teacher–student format](ss-tt-higher-motivation-than-ts.md) — related
 - [In TTS dialogue-based lessons, the teacher–teacher format significantly moderates the motivation effects of both the CE factor (positive) and the RCE factor (negative)](tt-format-moderates-ce-rce-motivation.md) — related
 - [Free-response improvement comments differed by format: stiffness of speech dominated for teacher–teacher and unnatural manner of speaking for student–student](free-response-improvement-labels-by-format.md) — related
+- [In Study 1, prior knowledge and critical thinking disposition did not moderate the effect of learning condition on critical reading comprehension](no-moderation-prior-knowledge-critical-thinking-study1.md) — related

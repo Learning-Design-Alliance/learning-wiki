@@ -250,3 +250,5 @@ There is also a cultural dimension: in high-power-distance educational contexts,
 - [Integrating hard scaffolds such as worksheets into PBL may reduce students' feelings of choice and autonomy](worksheets-may-reduce-autonomy-in-pbl.md) — a narrower finding that bears on this claim
 - [Engagement and motivation outcomes vary by age group and cultural background](engagement-outcomes-vary-by-age-and-culture.md) — related
 - [Gamification shows a double-edged dynamic: controlling rewards can undermine intrinsic interest, and leaderboards cause anxiety more pronounced in undergraduates than graduate students](gamification-leaderboard-anxiety-intrinsic-motivation-tradeoff.md) — a narrower finding that bears on this claim
+- [The review reports that constructivist approaches foster intrinsic motivation through autonomy over learning](constructivist-approaches-foster-intrinsic-motivation.md) — a narrower finding that bears on this claim
+- [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related

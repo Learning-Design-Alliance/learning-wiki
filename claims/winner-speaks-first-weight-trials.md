@@ -49,3 +49,6 @@ Winner-versus-loser comparison in the taped interaction analysis, weight trials:
 - [Conserver winners distinguish themselves by rebutting the partner's explanation, manipulating stimuli, and generating varied explanations rather than by asserting more](conserver-persuasion-process-rebuttal-variety.md) — related
 - [Posttest conservation change after a single dyadic discussion is modest, with better performance on the discussed problem than on the second trial](modest-posttest-change-single-dyadic-discussion.md) — related
 - [Conservers' certainty over conservation is relative: they seldom express feelings of logical necessity, and mere exposure to an opposing answer often suffices for yielding](relative-certainty-necessity-statements-rare.md) — related
+- [Conservers are more likely than nonconservers to counter the other child's explanation and to manipulate the stimuli during length-trial discussions.](conservers-interaction-advantages-counters-stimuli.md) — related
+- [Conservers' answers prevail significantly more often than nonconservers' in dyadic discussion of conservation of weight.](conservers-prevail-dyadic-conservation-arguments.md) — related
+- [Conservation of weight is significantly easier than conservation of length for second graders.](weight-conservation-easier-than-length.md) — related

@@ -55,7 +55,7 @@ sources:
 # Interleaving
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 61 claims (28 for, 30 mixed, 3 against) · 38 studies (19 causal, 8 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 21 of 38 report an effect size · 56 claims rest on one study
+> **Evidence** · 62 claims (29 for, 30 mixed, 3 against) · 39 studies (20 causal, 8 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 21 of 39 report an effect size · 57 claims rest on one study
 
 ## Conditional relationship
 
@@ -163,6 +163,7 @@ Taken together: mixing kinds in practice reliably helps learners tell confusable
 - [Interleaving exposures to similar concepts produces higher final test scores than blocking for category identification tasks](../claims/interleaving-beats-blocking-similar-concepts.md) [+W] — attached 2026-11-29 from Rohrer (2012), which proposed "Interleave at least a portion of exposures to related concepts rather than blocking all of them"; tests this page's relationship.
 - [Interleaved study yields better generalization for high-similarity categories, whereas blocked study yields better generalization for low-similarity categories in successive presentation](../claims/category-structure-moderates-interleaving-benefit.md) [+M] — attached 2026-11-29 from Carvalho et al. (2014), which proposed "Sequence category exemplars according to category similarity structure: interleave high-similarity categories and block low-similarity categories"; tests this page's relationship.
 - [Direct comparison shows blocked study beats interleaved study for low-similarity categories under both successive and simultaneous presentation](../claims/blocked-beats-interleaved-low-similarity-both-modes.md) [~M] — attached 2026-11-29 from Carvalho et al. (2014), which proposed "Sequence category exemplars according to category similarity structure: interleave high-similarity categories and block low-similarity categories"; tests this page's relationship.
+- [Interleaved practice yields better auscultation performance than blocked practice in nursing students' diagnostic training](../claims/interleaved-practice-better-auscultation-than-blocked.md) [+M] — attached 2026-12-01 from Onan E. et al. (2025), which proposed "Use interleaved practice as a viable instructional method for authentic clinical skills training"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

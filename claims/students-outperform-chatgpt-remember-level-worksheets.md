@@ -47,3 +47,4 @@ Blind-graded comparison of randomly selected student responses (n = 45 blanks pe
 
 ## Related Claims
 - [ChatGPT underperforms doctoral students on long-answer experimental design questions, driven by poor apply-level control answers](chatgpt-underperforms-long-answer-apply-level-controls.md) — related
+- [XES3G5M has data imbalance and lacks interaction durations, limiting modeling](xes3g5m-imbalance-and-duration-limitations.md) — related

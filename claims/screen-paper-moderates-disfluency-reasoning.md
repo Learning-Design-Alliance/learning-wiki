@@ -58,3 +58,4 @@ Narrative review of Sidi et al. (2015), university students solving CRT reasonin
 - [Neither disfluency nor distinctiveness affected memory across three experiments with alien-list stimuli](disfluency-distinctiveness-null-rummer.md) — related
 - [Low to medium disfluency does not harm learning and sometimes descriptively improves it, though the effect is unstable](disfluency-low-levels-not-harm-learning.md) — related
 - [Readers have better calibrated (more accurate) judgement of their performance when reading from paper compared to screens (g = .20)](paper-better-calibration-metacognition.md) — related
+- [Perceptual disfluency effects on memory are inconsistent and moderated by cognitive load: beneficial under low load, reversed under high load](disfluency-memory-load-moderated.md) — related

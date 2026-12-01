@@ -55,3 +55,4 @@ Score-precision analysis (Chapter 7) based on the standard error of measurement 
 - [EISA-based MAP Growth testing produced slightly lower fall Mathematics scores but higher winter and spring Mathematics scores than traditional MAP Growth, and equipercentile linking was used to align the two versions for norming](eisa-fall-math-dip-winter-spring-higher-equipercentile-linking.md) — related
 - [The enhanced item-selection algorithm (EISA) causes shifts in math scores that were fully accounted for in the 2025 norms and the dashboard](eisa-causes-math-score-shifts-accounted-in-2025-norms.md) — related
 - The electric circuit interpretation test is suitable for students with lower to moderate ability levels (-2.7 ≤ θ ≤ 1.8) — related
+- [MAP Growth's adaptive engine produces better measurement precision across the scale than a same-length fixed-form test](cat-better-precision-than-fixed-form.md) — possibly the same claim (merge candidate)

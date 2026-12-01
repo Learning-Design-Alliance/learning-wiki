@@ -45,6 +45,7 @@ The article's lessons-learned section recommends that educators using teacher-pr
 ## Related Strategies
 
 - [Pair erroneous examples with prompts that require learners to identify, explain, correct, or reflect on errors, while monitoring complexity to avoid overload](prompt-identify-explain-correct-reflect-errors.md)
+- [Engineer generative-AI video prompts with positive constraints and negative prompts to exclude seductive details](ai-prompt-constraints-exclude-seductive-details.md)
 
 ## Examples
 -

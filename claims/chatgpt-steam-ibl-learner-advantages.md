@@ -62,3 +62,4 @@ The review's synthesis of cross-phase advantages, mentioned in 104 instances acr
 - [GenAI in CS education is argued to enhance student engagement, support equitable learning, and relieve instructional burden](genai-engagement-equity-instructional-burden-benefits.md) — related
 - [Students rate GenAI's creativity enhancement in programming significantly above neutral](genai-creativity-enhancement-perceptions.md) — related
 - [Using the IBL Educator GPT improved science educators' perspectives on adopting AI-based tools for personalizing teaching](ibl-gpt-improves-ai-adoption-perspectives.md) — related
+- [The review reports that constructivist approaches such as problem-based, inquiry-based, and collaborative learning enhance critical thinking and engagement](constructivist-strategies-enhance-critical-thinking-engagement.md) — related

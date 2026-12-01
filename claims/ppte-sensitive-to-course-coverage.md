@@ -48,3 +48,4 @@ Within-subject comparison of PPTE binnings across sessions C, D, and J for two w
 - [After work-energy instruction, students retained a strong inclination to react to an energy problem as a kinematics exercise](kinematics-inclination-persists-after-energy-instruction.md) — related
 - [Without intervening course coverage, PPTE responses to the same problem are stable across consecutive weeks](ppte-stable-without-coverage.md) — reports the opposite
 - [Grade 2 intervention effects persist in the medium term while grade 8 effects fade out and become non-significant](grade2-effects-persist-grade8-fade-out.md) — a broader claim this one bears on
+- [Teacher-induced learning has low persistence, with three-quarters or more fading out within one year](teacher-induced-learning-low-persistence.md) — reports the opposite

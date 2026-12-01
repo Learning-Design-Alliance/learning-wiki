@@ -51,3 +51,4 @@ BIC-based forward and backward stepwise regression on the Cognitive Tutor datase
 - [Delayed start during math practice predicts standardized math test performance (β=-.07 SD, p=.02)](delayed-start-predicts-math-outcomes.md) — related
 - [Early starters (<5 min delay) show greater outcome growth while chronic delayers (>13 min) show negative trends relative to regular starters](early-starter-chronic-delayer-subgroups.md) — related
 - [Classroom-relativized delayed start shows stronger predictive power and model fit than raw minutes, especially for ELA outcomes](relative-delayed-start-stronger-fit.md) — related
+- [BIC stepwise search simplified canonical AFM and BestLR starting models, and empty starts matched expert-chosen starts](stepwise-simplifies-canonical-lkt-models.md) — related

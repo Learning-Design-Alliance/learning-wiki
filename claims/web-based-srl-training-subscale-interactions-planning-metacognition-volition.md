@@ -82,3 +82,4 @@ Same univariate ANOVAs: "For the subscales goal-setting and reflection, the inte
 - [Learning plans helped students as a framework and focus for learning, but effects were limited to setting a wide range of learning objectives and increased focus](learning-plans-effects-limited-goal-setting.md) — related
 - Reflective journal writing significantly improved the learning strategies subscale of self-regulation — related
 - [The teaching-method effect on self-regulation differed across the three groups, with a significant group-by-test interaction](self-regulation-group-test-interaction-significant.md) — related
+- [Daily automated feedback had no effect on trait-level self-reported SRL strategies measured pre to post](feedback-no-effect-trait-srl.md) — related

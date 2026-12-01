@@ -52,3 +52,4 @@ Quantitative comparison on two tutor-student dialogue datasets (QATD2k: 1,573 tr
 - [Case study shows tutor scaffolding lowers estimated task difficulty after errors while student ability rises steadily](case-study-scaffolding-lowers-difficulty-ability-rises.md) — related
 - [Existing KT methods fail to beat a majority-class baseline on the small CoMTA dialogue dataset but perform significantly better on the larger MathDial dataset.](existing-kt-methods-fail-on-small-comta-but-improve-with-more-data-on-mathdial.md) — related
 - [ParLD (GPT-4.1) outperforms traditional knowledge-tracing baselines on final-turn performance prediction on MathDial and CoMTA](parld-outperforms-kt-baselines-performance-prediction.md) — related
+- [RA4KT outperforms mainstream reverse attribution baselines on core metrics across two KT datasets](ra4kt-outperforms-reverse-attribution-baselines.md) — related

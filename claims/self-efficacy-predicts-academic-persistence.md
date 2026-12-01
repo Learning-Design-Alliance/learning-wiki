@@ -241,3 +241,4 @@ The key constraint is specificity: telling learners they are "smart" or "good at
 - [Domain- and task-specific self-efficacy measures predict outcomes better than global 'omnibus' measures](domain-specific-efficacy-measures-better-predictors.md) — a broader claim this one bears on
 - [Students high in academic self-efficacy engage more, exert more and better-quality effort, and persist longer at challenging tasks](high-efficacy-effort-persistence-engagement.md) — possibly the same claim (merge candidate)
 - [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related
+- [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related

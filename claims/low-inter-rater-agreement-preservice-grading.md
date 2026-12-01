@@ -67,3 +67,4 @@ Inter-rater analysis of rubric-component scores from 231 pre-service teachers gr
 - [Inter-rater agreement among PBL tutors is low for most groups, with only three groups reaching moderate agreement](low-icc-agreement-pbl-tutor-ratings.md) — possibly the same claim (merge candidate)
 - [Session-rating measures of therapy quality have unsatisfactory inter-rater reliability, unestablished validity, and narrow content](session-rating-measures-shortcomings.md) — related
 - [Experts distinguished a strong student submission from a weak one, confirming the rubric separates quality levels](experts-distinguished-strong-weak-submission.md) — related
+- [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — related

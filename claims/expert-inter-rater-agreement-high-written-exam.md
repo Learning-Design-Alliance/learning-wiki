@@ -56,3 +56,4 @@ In the evaluation, the written exam "was graded by three experts", providing the
 - [Human Graders of Open-Ended Work Agree With Each Other Less Than Treating One Grade as Ground Truth Implies](human-graders-agree-less-than-single-grade-ground-truth-implies.md) — related
 - [Posttest scoring by three judges showed high inter-judge reliability across all four poster dimensions](posttest-judge-reliability-kendall-w.md) — a narrower finding that bears on this claim
 - [Inter-rater reliability of the drawing assessments was high, with an average-measures ICC of 0.988 for the total score](high-inter-rater-reliability-drawing-assessments.md) — related
+- [Higher degree level and prior grading experience did not increase grading consistency](degree-level-not-increase-grading-consistency.md) — reports the opposite

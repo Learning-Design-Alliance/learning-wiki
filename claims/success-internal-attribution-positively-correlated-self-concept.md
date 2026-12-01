@@ -54,3 +54,4 @@ The article's interpretive synthesis of the attribution/self-concept literature,
 - [Academic self-concept is positively correlated with success/ability and success/effort attributions, negatively with failure/ability, less negatively with failure/effort, and nearly uncorrelated with external attributions](self-concept-attribution-correlation-pattern.md) — related
 - [Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation](reading-failure-fixed-ability-attribution.md) — related
 - [Academic self-attributions and self-concepts are content-specific: attributions in verbal areas do not generalize to math outcomes](content-specificity-attributions-self-concepts.md) — related
+- [A single internal-external attribution disposition of the kind proposed in locus-of-control research fails to describe children's academic self-attributions](sas-single-internal-external-model-rejected.md) — related

@@ -54,3 +54,4 @@ Theoretical argument in the goal-driven approach section: the article attributes
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
 - [Learners' interview responses indicated schema construction linking novel problems to worked-out examples](interview-responses-indicate-schema-construction.md) — related
 - [The authors report that prior knowledge has a positive impact on acquiring new information and that motivation appears to facilitate this association](prior-knowledge-motivation-facilitate-new-learning.md) — related
+- [Worked examples and argumentative feedback scripts improve argumentative essay quality and domain knowledge](worked-examples-scripting-improve-argumentative-essays.md) — a narrower finding that bears on this claim

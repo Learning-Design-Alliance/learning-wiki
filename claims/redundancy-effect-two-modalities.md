@@ -54,3 +54,4 @@ The review reports, citing prior work, that a redundancy effect can occur when u
 - [Observing gestures embedded in instruction aids learning, especially when gestures convey a different strategy than speech](observing-gestures-in-instruction-aids-learning.md) — related
 - [Poorly matched vibration feedback modalities may deteriorate laparoscopic performance rather than improve it](mismatched-vibration-feedback-may-deteriorate-performance.md) — a narrower finding that bears on this claim
 - [Cognitive Load Theory effects constrain the design of multiple external representations in QIST teaching](clt-effects-constrain-mer-design-qist.md) — possibly the same claim (merge candidate)
+- [Presenting material in multiple sensory modalities remains useful even though learning styles lack support](multimodal-presentation-still-useful.md) — related

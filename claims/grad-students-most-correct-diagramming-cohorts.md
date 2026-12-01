@@ -49,3 +49,4 @@ Fisher Exact tests with Monte Carlo-simulated p-values, Bonferroni-adjusted to a
 - [Only 45% of upper-level undergraduate students selected the correct answer on a multiple-choice question about the identity operator and expectation value expression in Dirac notation](only-45-percent-correct-q1-expectation-value.md) — related
 - [Only 51% answered the inner product/Fourier transform question correctly, with responses inconsistent with their correct answers to the preceding question](dirac-question2-inconsistency-inner-product.md) — related
 - [Only 31% of graduate students correctly answered the identity operator and continuous-observable probability question](dirac-question3-identity-operator-low-performance.md) — related
+- [Students answer essentially identical physics questions inconsistently depending on question context](context-triggers-inconsistent-physics-answers.md) — related

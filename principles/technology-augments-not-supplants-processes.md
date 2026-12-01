@@ -31,7 +31,7 @@ sources:
 # Technology should augment, not supplant, learning processes in student-centered environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 187 claims (119 for, 55 mixed, 13 against) · 154 studies (34 causal, 30 review, 30 qualitative, 30 theoretical, 17 design, 12 associational, 1 quant-synthesis), `q1`–`q4` · 10 of 154 report an effect size · 182 claims rest on one study
+> **Evidence** · 188 claims (120 for, 55 mixed, 13 against) · 155 studies (34 causal, 31 review, 30 qualitative, 30 theoretical, 17 design, 12 associational, 1 quant-synthesis), `q1`–`q4` · 10 of 155 report an effect size · 183 claims rest on one study
 
 ## Conditional relationship
 
@@ -281,6 +281,7 @@ Claims this page cited that the model above does not use. Each keeps its old mar
 - [Post-course survey medians indicated maintained problem-solving independence despite LLM use and a positively impactful documentation requirement](../claims/survey-medians-ai-literacy-dimensions.md) [+W] — attached 2026-11-21 from Yuan-Sen Ting et al. (2025), which proposed "Require documented LLM use with critical reflection to foster independence rather than dependence in AI-assisted learning"; tests this page's relationship.
 - [A proactive Proberbot (VoiceViz) that intervenes with open-ended questions when teams appear stuck engendered more collaborative interactions, deeper discussions and more hypotheses](../claims/proberbot-probing-engenders-deeper-discussion.md) [+W] — attached 2026-11-21 from Yvonne Rogers (2025), which proposed "Five design approaches for GenAI tools that deliberately require more effort to deepen learning"; tests this page's relationship.
 - [An AI assistant requiring users to state their own rationale first (ExtendAI) integrated better into decision-making than one giving direct recommendations (RecommendAI), though the extra effort was found burdensome](../claims/extendai-rationale-first-beats-recommendations.md) [~W] — attached 2026-11-21 from Yvonne Rogers (2025), which proposed "Five design approaches for GenAI tools that deliberately require more effort to deepen learning"; tests this page's relationship.
+- [The simple use of IT-DL is not an additional value per se; it should have an enhancement effect or overcome limits of face-to-face activities](../claims/itdl-no-value-per-se-needs-enhancement.md) [+W] — attached 2026-12-01 from Gianfranco Martucci et al. (2023), which proposed "Plan online palliative care curricula by working through key questions on theory of reference, added value of technology, curricular position, and time"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

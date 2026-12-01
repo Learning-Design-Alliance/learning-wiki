@@ -43,7 +43,8 @@ LKT is a theoretically motivated framework for systematic specification and eval
 - 
 
 ## Examples
--
+
+- [Build knowledge-tracing models by searching a theoretically justified feature set with stepwise or LASSO methods in LKT](../strategies/theoretically-justified-feature-search-lkt.md)
 
 ## Key Sources
 - Philip I. Pavlik, Jr., Luke G. Eglington, and Leigh M. Harrell-Williams. (2021). Logistic Knowledge Tracing: A Constrained Framework for Learner Modeling. IEEE Transactions on Learning Technologies. https://doi.org/10.1109/TLT.2021.3128569

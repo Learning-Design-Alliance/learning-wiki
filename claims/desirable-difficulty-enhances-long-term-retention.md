@@ -60,3 +60,4 @@ The article reports, citing Schneider et al. (2002), a vocabulary learning study
 - [Problem isomorphs with identical structure differ greatly in difficulty; Monster Change took 16 times as long to solve as the standard problem](isomorph-difficulty-rule-learning-working-memory.md) — related
 - [Spacing study opportunities impairs short-term performance but enhances long-term retention of verbal material, including complex materials](spacing-effect-learning-performance-dissociation.md) — related
 - [A difficulty is desirable only if the learner has the prior knowledge or skills to respond to it successfully; optimal difficulty varies with prior learning](desirable-difficulties-depend-on-prior-learning.md) — related
+- [Dividing attention during encoding impairs subsequent long-term memory compared with full attention](divided-attention-impairs-subsequent-memory.md) — related

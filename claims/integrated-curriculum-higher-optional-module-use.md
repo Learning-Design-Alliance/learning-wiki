@@ -51,3 +51,4 @@ Self-reported usage of the voluntary Nutrition in Medicine online modules, compa
 - [Nutrition knowledge scores do not differ between students from a dedicated versus an integrated nutrition curriculum](integrated-vs-dedicated-nutrition-knowledge-null.md) — related
 - [Medical students taught nutrition in an integrated curriculum show no difference in nutrition-in-patient-care attitudes from students taught in a dedicated nutrition course](integrated-vs-dedicated-nutrition-attitudes-null.md) — related
 - [A transition from a dedicated to an integrated nutrition curriculum does not necessarily harm student attitudes and knowledge, though students may perceive their education as inadequate](integrated-nutrition-transition-not-detrimental.md) — related
+- [The closer the overall curricular context is to the topic of PC, the more effective and successful the online module is](curricular-contextualization-closeness-effectiveness.md) — related

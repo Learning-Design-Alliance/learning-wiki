@@ -38,7 +38,8 @@ For RL-based learning path recommendation, where evaluating a tutoring strategy 
 - tutoring policy training
 
 ## Related Strategies
-- 
+
+- [Build student simulators from EdNet's feature levels to train RL policies for learning path recommendation](ednet-student-simulators-rl-recommendation.md)
 
 ## Examples
 -

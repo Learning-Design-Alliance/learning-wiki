@@ -56,3 +56,4 @@ In the Texas 7th-grade experiment data, the article reports that "91% of 7th gra
 - [An adapted SimCalc linear-function unit in England produced significant posttest gains versus Texas-control predictions (ES = 0.57), with no significant gain differences by poverty or prior achievement](simcalc-uk-extension-gains.md) — related
 - [SimCalc scale-up study showed significant positive impacts on curriculum-aligned conceptual items but no significant difference on state test items](simcalc-aligned-vs-state-test-impacts.md) — related
 - [Experimental-group post-test descriptive scores on conceptual understanding exceeded control-group scores](bbl-polyhedron-descriptive-means-higher.md) — related
+- [Cluster-level sensitivity analyses support the programme effect, with the experimental classroom gaining more than its paired control classroom in all four schools](cluster-level-analysis-confirms-programme-effect.md) — related

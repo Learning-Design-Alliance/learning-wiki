@@ -13,7 +13,7 @@ generated:
 # ELBench
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 associational, 1 design), `q2` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (2 design), `q2` · 1 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 ELBench is a four-module, 2,939-item benchmark developed by Yilin Jiang et al. for assessing education-facing large language models on general capability, safety and trustworthiness, basic education, and high-level cultivation.

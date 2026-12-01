@@ -50,3 +50,4 @@ Qualitative analysis of graduate-student interview episodes on MoI problems, map
 - [Graduate students solving Laplace’s equation problems play nested epistemic games, with the Pictorial Analysis game prominent from the very beginning](nested-epistemic-games-laplace-sensemaking.md) — related
 - [Graduate students’ intuitive knowledge during Laplace’s equation sensemaking often came from patterns internalized from previous formal learning rather than everyday experiences](graduate-intuitive-knowledge-formal-learning-patterns.md) — related
 - [Video study of student groups identified six commonly used epistemic games in algebra-based physics problem solving](six-epistemic-games-identified-in-video-study.md) — related
+- [Physics students exhibit local coherence but not global coherence in their physics knowledge](local-not-global-coherence-physics-knowledge.md) — related

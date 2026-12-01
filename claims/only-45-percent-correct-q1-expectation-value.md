@@ -58,3 +58,4 @@ Multiple-choice quiz question Q1 administered to 184 upper-level UG students at 
 - [Graduate students answered more multiple-choice problems correctly than any other cohort (78.7%)](grad-students-most-correct-diagramming-cohorts.md) — related
 - [Inconsistent notations across various texts and online resources confused students and made it difficult to balance learning from multiple resources](notation-inconsistency-confusion-qc.md) — related
 - [Upper-level undergraduate students show severe difficulty translating quantum state vectors between Dirac notation and position/momentum representations after traditional lecture-based instruction](undergrad-difficulty-translating-quantum-representations.md) — related
+- [Students answer essentially identical physics questions inconsistently depending on question context](context-triggers-inconsistent-physics-answers.md) — related

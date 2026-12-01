@@ -62,3 +62,4 @@ ing good agreement with the consensus."
 - [ChatGPT LLM scores showed only moderate agreement with human transcript scores.](llm-moderate-agreement-human-scores.md) — related
 - [Raters agreed more consistently when evaluating SP performances (ICC 0.588–0.594) than when evaluating student performances (ICC 0.34–0.469)](icc-higher-for-sp-than-student-evaluations.md) — a narrower finding that bears on this claim
 - [The custom-made anatomical recognition score agrees strongly with the reference TTE quality score](reference-custom-tte-score-agreement.md) — related
+- [Most LLMs show high agreement with their own consensus (most models ICC > 0.8), but the article cautions this may reflect consistent replication of shared systematic errors rather than correctness](model-consensus-circularity-risk.md) — possibly the same claim (merge candidate)

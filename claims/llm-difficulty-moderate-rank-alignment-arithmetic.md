@@ -55,3 +55,4 @@ Comparison of difficulty ratings from four LLM systems (four repetitions per ite
 - [LLM difficulty predictions for fraction items are less stable across repeated runs than for the overall item set](llm-fraction-predictions-run-to-run-instability.md) — related
 - [Item-difficulty orderings diverge across cohorts, with the weakest correlation between academics and students (r = 0.188) and no stable shared developmental hierarchy](cohort-difficulty-ordering-correlations-diverge.md) — related
 - Systems that both beat the baselines learn similar curricula across disjoint feature groups, as shown by positive Spearman rank correlations between their orderings — related
+- [Grading patterns of LLMs from the same vendor correlate strongly, with Spearman coefficients up to about 0.89 within the gpt-5 family](vendor-specific-grading-correlations.md) — related

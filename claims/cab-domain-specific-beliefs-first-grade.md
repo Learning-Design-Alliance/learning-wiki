@@ -50,3 +50,4 @@ The Childhood and Beyond cohort-sequential study measured children yearly from f
 - [Student-level achievement positively predicts enjoyment in math, science, and reading among fourth graders](student-achievement-positively-predicts-enjoyment-three-domains.md) — related
 - [Self-concept residual correlations are lower in higher elementary school grades, indicating increasing differentiation of domain-specific self-concepts](self-concept-residual-correlations-lower-higher-grades.md) — related
 - [Task, performance-approach, and performance-avoid goal scales factor as three distinct factors among sixth-grade math students](three-achievement-goal-scales-factor-separately-middle-school.md) — related
+- [Self-concept and intrinsic value form separate but highly correlated factors within domains, with self-concepts more strongly achievement-related](self-concept-intrinsic-value-separate-factors.md) — related

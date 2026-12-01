@@ -55,3 +55,5 @@ Level-1 analysis (Model 1) of the TIMSS 2011 Taiwan sample with grand-mean cente
 - [School computer resources predict only a very small amount of math achievement in Taiwan, inconsistent with previous findings](school-computers-small-coefficient-taiwan-math.md) — related
 - [Parental educational level was strongly associated with children's school test scores in the adjusted models](parental-education-associated-with-test-scores.md) — possibly the same claim (merge candidate)
 - [Mother's master-level education, self-reported exercise, television and computer use, hand strength, and Stroop performance predicted academic performance in adjusted models](lifestyle-parental-education-predict-academic-performance.md) — related
+- [Mother's educational background modestly predicted post-vacation arithmetic achievement, while gender and a stimulating vacation predicted reading achievement](mothers-education-predicts-arithmetic-summer-loss.md) — related
+- [Prior achievement was the only measured predictor of achievement nine weeks after the re-start of school](prior-achievement-only-t3-predictor.md) — related

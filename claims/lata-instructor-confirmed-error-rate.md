@@ -53,3 +53,4 @@ Regrade-request audit across the eight Winter 2026 assignments: the instructor c
 - [Instructor grading practices vary extremely, with some instructors awarding no honor grades and others awarding honor grades to over half their students](extreme-instructor-grading-variation-carnegie-1917.md) — related
 - [Human-graded short-answer questions draw more student regrade requests than AI-graded ones](ai-graded-saqs-fewer-regrade-requests.md) — related
 - [After expert regrading, the quality of student work rapidly improved after the first project and continued improving through the last class project](rapid-improvement-after-first-project.md) — related
+- [Individual graders were rarely self-consistent when regrading a duplicated assignment](individual-graders-self-inconsistent-duplicate.md) — related

@@ -86,3 +86,5 @@ The review's summary of studies including mediation findings (Gniewosz et al., 2
 - [Cross-sectional dimensional effects of math grades on German self-concepts exist, but not of German grades on math self-concepts](cross-sectional-dimensional-effects-asymmetric.md) — related
 - [Achievement gains in one subject raise self-concept in the same subject but usually do not affect self-concept in another subject](temporal-comparisons-no-cross-subject-side-effects.md) — related
 - [Dimensional comparison effects include a decrease in the weaker domain, distinguishing them from compensatory self-enhancement](dimensional-comparison-not-compensatory-self-enhancement.md) — related
+- [Physical education achievement relates positively to physical ability self-concept and intrinsic value in third graders](physical-ability-within-domain-relations.md) — a narrower finding that bears on this claim
+- [Self-concept and intrinsic value form separate but highly correlated factors within domains, with self-concepts more strongly achievement-related](self-concept-intrinsic-value-separate-factors.md) — related

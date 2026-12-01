@@ -99,3 +99,5 @@ Robustness analysis via Two-Stage Least Squares instrumental variables, using in
 - [The null effect of chess instruction held across pre-specified sub-groups (gender, FSM eligibility) and across the attainment distribution](chess-effect-null-across-subgroups-and-distribution.md) — related
 - [The prior chess-instruction literature reports mostly positive effects, averaging +0.34 standard deviations, based largely on small and methodologically limited studies](prior-chess-literature-average-effect-0-34.md) — reports the opposite
 - [Pupils reported high enjoyment of the chess lessons and many continued playing months after the intervention ended](chess-lessons-high-pupil-enjoyment.md) — related
+- [Prior large-scale studies of chess in schools reported positive attainment effects, in contrast to this trial's null result](chess-attainment-prior-positive-studies-contrast.md) — related
+- [One year of chess lessons had no positive impact on Key Stage 2 maths, reading or science attainment in a large English clustered RCT](chess-primary-schools-null-ks2-attainment.md) — possibly the same claim (merge candidate)

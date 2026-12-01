@@ -35,7 +35,7 @@ sources:
 # Universal Design For Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (18 for, 8 mixed) · 38 studies (14 review, 8 causal, 5 quant-synthesis, 4 theoretical, 3 qualitative, 3 design, 1 associational), `q1`–`q4` · 6 of 38 report an effect size · 18 claims rest on one study
+> **Evidence** · 26 claims (18 for, 8 mixed) · 39 studies (15 review, 8 causal, 5 quant-synthesis, 4 theoretical, 3 qualitative, 3 design, 1 associational), `q1`–`q4` · 6 of 39 report an effect size · 18 claims rest on one study
 
 ## Conditional relationship
 

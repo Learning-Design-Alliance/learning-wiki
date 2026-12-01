@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 130 claims (74 for, 53 mixed, 3 against) · 99 studies (45 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 27 of 99 report an effect size · 124 claims rest on one study
+> **Evidence** · 131 claims (74 for, 54 mixed, 3 against) · 100 studies (46 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 27 of 100 report an effect size · 125 claims rest on one study
 
 ## Conditional relationship
 
@@ -193,6 +193,7 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Motivation, ease of use, required help, and platform integration show no significant difference between face-to-face and online game-based learning](../claims/motivation-usability-no-format-difference.md) [~W] — attached 2026-11-20 from Daniel López-Fernández et al. (2023), which proposed "Teachers combining face-to-face and online formats can rely on teacher-authored educational video games in either format".
 - [Students perceive some aspects of game-based learning (overall opinion, learning effectiveness, fun, future use, preference) more favorably in face-to-face than online format](../claims/face-to-face-more-favorable-perceptions-gbl.md) [~W] — attached 2026-11-20 from Daniel López-Fernández et al. (2023), which proposed "Teachers combining face-to-face and online formats can rely on teacher-authored educational video games in either format".
 - [Participants who completed more levels and in-game quizzes achieved higher post-game scores](../claims/qubitquest-completion-linked-higher-scores.md) [+W] — attached 2026-11-21 from Bella Hill et al. (2026), which proposed "Small learning units of progressive difficulty as a mini-game architecture".
+- [After accounting for pretest performance, the adjusted posttest difference favoring Edu-Board Game-Assisted STAD over PBL was not statistically significant](../claims/adjusted-posttest-difference-not-significant-stad-pbl.md) [~W] — attached 2026-12-01 from Lestari et al. (2026), which proposed "Game features alone should not be expected to produce a large advantage over another well-designed active instructional approach"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -17,7 +17,7 @@ sources:
 # Learning styles theory as a theoretical framework for K-12 assessment and instruction
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 4 studies (2 review, 1 causal, 1 theoretical), `q1`–`q3` · 0 of 4 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 5 studies (3 review, 1 causal, 1 theoretical), `q1`–`q3` · 0 of 5 report an effect size · 3 claims rest on one study
 
 ## Description
 The article discusses learning styles theory as its theoretical framework for examining how students are classified by preferences for taking in, processing, and demonstrating information in education. The abstract states that "The theoretical framework of LS theory is discussed" and that the paper investigates the role of LS in K-12 education, including how student LS are assessed and the extent to which they have informed instruction. The framework serves as the basis for the article's argument about adapting assessment to student learning styles.

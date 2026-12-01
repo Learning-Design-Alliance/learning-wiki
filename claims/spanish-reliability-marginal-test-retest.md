@@ -86,3 +86,4 @@ Test-retest reliability with alternate forms across consecutive windows (Table 4
 - [The PRO-SDLS showed a high degree of reliability in this study's test-retest sample, with a Pearson coefficient of 0.91.](pro-sdls-reliability-confirmed-study-sample.md) — related
 - [Test–retest reliability of rater scores declined across the four clinical rotations, from 0.81–0.98 in Rotation 1 to 0.47–0.65 in Rotation 4](test-retest-reliability-declines-across-rotations.md) — related
 - [Students testing as Apparent-expert have a high probability (around 90%) of retesting as A on their next test, regardless of initial grade level](apparent-expert-persistence-90-percent.md) — related
+- [MAP Growth score reliability averages about 0.95, with slightly lower values in Science and early grades](map-growth-reliability-0-95.md) — related

@@ -54,3 +54,4 @@ Descriptive gender pattern from Study 1 covariate correlations (no inferential t
 - [Girls and boys differ substantially in A-level subject choices (e.g. biology 63% girls vs 37% boys; physics 23% girls vs 77% boys) but not much in A-level results](sex-differences-in-subject-choice-not-achievement.md) — related
 - [High school girls and boys take largely similar math and science coursework, with girls more likely to complete biology and chemistry and boys more likely to complete physics and calculus](gender-parity-high-school-math-science-course-taking.md) — related
 - [Dimensional comparisons: achievement–self-concept paths are positive in similar subjects but negative in dissimilar subjects](moller-2020-dimensional-comparisons-path-coefficients.md) — related
+- [Boys and girls differ in mean levels of self-concepts, intrinsic values, and grades, consistent with gender stereotypes](gender-mean-differences-self-concept-third-grade.md) — related

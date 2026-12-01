@@ -50,3 +50,4 @@ Correlational analysis of final-exam scores against counted diagrams and scratch
 - [The PR group showed stronger correlations between diagrams/scratchworks and exam performance than the traditional group, and scratchworks correlate more strongly on quantitative questions](stronger-strategy-correlations-for-peer-reflection-group.md) — related
 - [Students draw more diagrams and do more scratchworks on quantitative than conceptual multiple-choice questions](more-diagrams-on-quantitative-than-conceptual-questions.md) — related
 - [Students in a peer-reflection recitation group drew diagrams on significantly more final-exam problems than students in a traditional recitation group](peer-reflection-group-more-diagrams-final-exam.md) — related
+- [Students in tutorial sections performed much better on quantitative exam problems than students in traditional problem-solving recitations](tutorials-improve-quantitative-problem-performance.md) — related

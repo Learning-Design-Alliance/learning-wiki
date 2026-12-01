@@ -68,6 +68,7 @@ Working out loud externalizes the learning process, converting private struggle 
 - [Solicit and formally review unsolicited scholarly responses when publishing a controversial position](solicit-reviewed-responses-to-controversial-positions.md)
 - [Shared online reflective journals for the instructional team](shared-reflective-journaling-strategy.md)
 - [Make student process visible in online science courses through discussion forums and process-sharing assignments](process-visibility-discussion-forums-strategy.md)
+- [Match the visibility of academic-effort decisions to the prevailing peer norm of the setting](match-decision-visibility-to-peer-norm.md)
 
 ## Examples
 - **Stepper's Working Out Loud circles** ([workingoutloud.com](https://workingoutloud.com)) — peer groups meeting weekly for 12 weeks, each member working toward a goal while sharing progress and making contributions to others.

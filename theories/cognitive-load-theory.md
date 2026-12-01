@@ -35,7 +35,7 @@ moved_from: [pattern/cognitive-load-theory]
 # Cognitive Load Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 161 claims (109 for, 40 mixed, 12 against) · 129 studies (56 causal, 28 review, 20 theoretical, 14 quant-synthesis, 5 associational, 4 design, 2 qualitative), `q1`–`q4` · 26 of 129 report an effect size · 149 claims rest on one study
+> **Evidence** · 164 claims (111 for, 41 mixed, 12 against) · 131 studies (58 causal, 28 review, 20 theoretical, 14 quant-synthesis, 5 associational, 4 design, 2 qualitative), `q1`–`q4` · 27 of 131 report an effect size · 152 claims rest on one study
 
 ## Description
 Cognitive Load Theory (CLT) proposes that learning is constrained by the limited capacity of working memory. When the total cognitive demand of a learning task exceeds that capacity, learning breaks down — not because the learner lacks ability, but because the instructional design has exhausted the resources available for processing. The theory distinguishes three sources of load and argues that effective instruction reduces unnecessary load to free capacity for the mental work that actually builds schema.
@@ -233,6 +233,9 @@ CLT was developed by John Sweller and colleagues in the 1980s–1990s, drawing o
 - [Worked example groups used fewer unnecessary expansion moves, indicating less inappropriate application of previously acquired schemas](../claims/worked-examples-reduce-unnecessary-expansion.md) [+W] — attached 2026-11-26 from John Sweller et al. (1985), which proposed "Schema-acquisition account: goal-directed problem-solving search interferes with learning problem-state patterns and associated moves".
 - [Humans process approximately four dimensions in parallel, a soft limit corresponding to one quaternary relation](../claims/four-dimensions-parallel-soft-limit.md) [+W] — attached 2026-11-28 from Graeme S. Halford et al. (1998), which proposed "Processing capacity is defined by relational complexity: demand is a function of the number of interacting variables processed in parallel".
 - [Multimedia task design features and computer-based testing selectively disadvantage learners with lower working memory capacity](../claims/cbt-disadvantages-lower-wmc.md) [+W] — attached 2026-12-01 from Pengelley et al. (2024), which proposed "Tripartite model of cognitive load: intrinsic, extraneous and germane load"; tests this page's relationship.
+- [When content is identical, modal redundancy enhances and codal redundancy impairs construction-task learning](../claims/modal-codal-redundancy-opposing-effects-construction-learning.md) [+W] — attached 2026-12-01 from Trypke et al. (2024), which proposed "Taxonomy of modal and codal working-memory-channel redundancy in multimedia learning"; tests this page's relationship.
+- [Modal and codal redundancy interacted on construction learning, with modal redundancy mitigating codal redundancy's negative effect](../claims/modal-codal-redundancy-interaction-construction-learning.md) [+M] — attached 2026-12-01 from Trypke et al. (2024), which proposed "Taxonomy of modal and codal working-memory-channel redundancy in multimedia learning"; tests this page's relationship.
+- [A developmental interaction effect driven by intrinsic cognitive load emerged between grade level and multimedia-integrated instruction on immediate retrieval scores](../claims/developmental-interaction-intrinsic-load-multimedia.md) [~W] — attached 2026-12-01 from Silva (2026), which proposed "Conceptual framework linking instructional method, multimedia features, cognitive load management, and academic retention"; tests this page's relationship.
 
 ## The evidence by question
 

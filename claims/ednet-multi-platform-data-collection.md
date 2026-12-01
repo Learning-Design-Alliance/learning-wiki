@@ -47,3 +47,4 @@ A property-level descriptive statement in Section 2.1: because Santa is "a multi
 ## Related Claims
 - [EdNet is the largest public interactive educational system dataset, with 131,441,538 interactions from 784,309 students](ednet-largest-public-ies-dataset.md) — related
 - [Small device displays and limited input create interface challenges for implementing mobile tutors designed as multi-region desktop interfaces](mobile-tutor-small-display-interface-challenge.md) — related
+- [EdNet records richer and more varied learning behaviors than other public IES datasets](ednet-diverse-behavior-logs.md) — related

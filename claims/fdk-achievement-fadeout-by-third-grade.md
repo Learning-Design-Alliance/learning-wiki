@@ -53,3 +53,4 @@ The meta-analysis reports that the kindergarten-year achievement advantage of "a
 - [Assignment to full-day kindergarten raises end-of-kindergarten literacy skills by 0.31 standard deviations relative to half-day assignment within the same school](full-day-kindergarten-assignment-literacy-0-31sd.md) — related
 - [Full-day kindergarten attendance has no effect on the likelihood that a student is retained by third grade](full-day-kindergarten-no-effect-grade-retention.md) — related
 - [Out-of-school contexts — home cognitive stimulation and household poverty — partly explain both the kindergarten-year advantage of full-day kindergarten and its later fade-out](home-contexts-explain-part-of-full-day-advantage.md) — related
+- [Teacher-induced learning has low persistence, with three-quarters or more fading out within one year](teacher-induced-learning-low-persistence.md) — related

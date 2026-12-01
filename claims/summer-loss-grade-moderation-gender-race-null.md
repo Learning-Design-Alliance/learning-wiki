@@ -48,3 +48,4 @@ Meta-analysis of the 13 most recent studies testing moderators of summer loss. T
 - [Summer vacation effects differ by socioeconomic status: middle-class students gain on grade-level equivalent reading recognition tests over summer while lower-class students lose](summer-loss-ses-divergence-reading.md) — related
 - [Low-income children's test scores drop relative to higher-income peers during the summer months](low-income-summer-test-score-drop.md) — related
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — related
+- [Mother's educational background modestly predicted post-vacation arithmetic achievement, while gender and a stimulating vacation predicted reading achievement](mothers-education-predicts-arithmetic-summer-loss.md) — related

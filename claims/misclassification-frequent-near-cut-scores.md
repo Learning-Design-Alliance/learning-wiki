@@ -48,3 +48,4 @@ Analytical probability table (Table 1) of downward misclassifications as a funct
 ## Related Claims
 - [The mean of the array of scores on one scale associated with a given score on another fallible measure tends to be nearer the overall mean than the truly corresponding value is, so the regression line does not show true correspondence](otis-1922-array-means-regress-toward-mean.md) — related
 - [Most frequent mis-classifications by the BERT + Action method involve ambiguous or overlapping error classes, suggesting an upper limit on dataset performance](misclassification-ambiguous-error-classes.md) — related
+- [Probability of receiving the definitive grade dips near grade boundaries, and wider grade boundary spacing gives candidates a greater probability of the definitive grade](grade-boundary-probability-dips.md) — related

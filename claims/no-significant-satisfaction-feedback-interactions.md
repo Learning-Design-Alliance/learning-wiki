@@ -51,3 +51,4 @@ Interaction tests in the HLM models for the post-actional to pre-actional transi
 - [Transformative feedback attenuated the positive association between joy and regulatory behavior, and adaptive feedback moderation was otherwise limited, not supporting H2](transformative-feedback-attenuates-joy-regulation-link.md) — related
 - [The course showed no significant pre-post interaction effects on intercultural sensitivity, with only a marginal endpoint difference on acceptance and adaptation](sis-course-no-intercultural-sensitivity-interaction.md) — related
 - [Same-day repeated questions show only a marginal positive trend while different-day repeats show a non-significant negative trend for learning](same-day-repeats-marginal-different-day-null.md) — a narrower finding that bears on this claim
+- [Confirmative and transformative feedback predicted better next-day SRL, whereas informative feedback largely did not](feedback-type-differential-next-day-effects.md) — related

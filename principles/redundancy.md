@@ -50,7 +50,7 @@ sources:
 # Redundancy Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 23 claims (7 for, 16 mixed) · 21 studies (7 causal, 6 review, 5 quant-synthesis, 3 theoretical), `q1`–`q4` · 7 of 21 report an effect size · 18 claims rest on one study
+> **Evidence** · 24 claims (8 for, 16 mixed) · 22 studies (8 causal, 6 review, 5 quant-synthesis, 3 theoretical), `q1`–`q4` · 8 of 22 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 
@@ -158,6 +158,7 @@ Each question links a general claim that gathers the studies behind it (this pag
 - [Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text](../claims/spoken-versus-signaled-written-null.md) [~M]: Kutbay & Akpınar (2020); signalling the written text did not change written-plus-spoken results.
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](../claims/modality-effect-narration-over-text.md) [~M]: the modality neighbour.
 - [Redundancy effect on comprehension: TP and TO conditions outperformed the TPO condition in a mobile learning experiment](../claims/redundancy-effect-comprehension-mobile-learning.md) [+M] — attached 2026-10-29 from Liu et al. (2011), which proposed "Provide complementary rather than similar information when combining media in mobile learning environments"; tests this page's relationship.
+- [When content is identical, modal redundancy enhances and codal redundancy impairs construction-task learning](../claims/modal-codal-redundancy-opposing-effects-construction-learning.md) [+W] — attached 2026-12-01 from Trypke et al. (2024), which proposed "Strategically combine modal and codal redundancy to optimize learning outcomes and cognitive load"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

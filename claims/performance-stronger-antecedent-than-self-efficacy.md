@@ -53,3 +53,4 @@ Meta-analytic CLPA on pooled correlations from k=11 panel studies (N=2,688). The
 - [Academic self-efficacy and academic performance reciprocally influence each other over time in two-wave panel data](self-efficacy-performance-reciprocal-effects.md) — related
 - [Matched specificity between self-efficacy and performance measures is associated with larger reciprocal effects, though not statistically significant](specificity-match-larger-effects-not-significant.md) — related
 - [Shorter lags between measurement waves are associated with stronger reciprocal self-efficacy–performance effects](short-lag-strengthens-cross-lagged-effects.md) — related
+- [Prior academic achievement has a stronger longitudinal effect on subsequent motivation (b = 0.176) than prior motivation has on subsequent achievement (b = 0.096)](achievement-motivation-reciprocity-asymmetric.md) — possibly the same claim (merge candidate)

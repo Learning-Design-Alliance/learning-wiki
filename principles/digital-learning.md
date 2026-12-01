@@ -31,7 +31,7 @@ sources:
 # Digital Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 105 claims (46 for, 52 mixed, 7 against) · 114 studies (31 causal, 24 review, 19 theoretical, 16 quant-synthesis, 9 associational, 8 qualitative, 7 design), `q1`–`q4` · 14 of 114 report an effect size · 94 claims rest on one study
+> **Evidence** · 106 claims (47 for, 52 mixed, 7 against) · 115 studies (31 causal, 24 review, 19 theoretical, 16 quant-synthesis, 10 associational, 8 qualitative, 7 design), `q1`–`q4` · 14 of 115 report an effect size · 95 claims rest on one study
 
 ## Conditional relationship
 
@@ -173,6 +173,7 @@ Claims read against this model that bear on it only at the edges, or not at all.
 - [Downloading and editing online video to a local file is presented as the optimum route, solving reliability, cropping, display and portability problems, but it violates most sites' terms of use and likely copyright unless the owner grants permission](../claims/download-edit-video-optimum-but-legally-limited.md) [+W] — attached 2026-11-10 from Micolich (2008), which proposed "Use online video footage in higher-year physics lectures to provide a visual, dynamic substitute for live demonstrations that become impractical as the physics and equipment grow more complex".
 - [No significant difference in case presentation scores when video use is summed across the entire rotation](../claims/no-rotation-long-benefit-of-mobile-videos.md) [~W] — attached 2026-12-01 from Tews Matthew et al. (2011), which proposed "Use just-in-time mobile videos as a supplemental strategy when direct bedside teaching is unavailable".
 - [Self-reported change in clinical practice did not differ significantly between Web-based and face-to-face groups (linear regression P = .89)](../claims/web-face-to-face-practice-change-equivalent.md) [~W] — attached 2026-12-01 from Maloney S et al. (2011), which proposed "Let practical considerations drive choice between Web-based and face-to-face CPD delivery when outcomes are equivalent"; tests this page's relationship.
+- [Girls faced disadvantaged access when household phones were shared, and women shouldered a larger household-work burden than men during online teaching](../claims/gendered-device-access-and-household-burden.md) [+W] — attached 2026-12-01 from V. Madhurima et al. (2021), which proposed "Online teaching requires institutional infrastructural and financial support so teachers and students do not fund resources personally".
 
 ## Objective and learner-valued goal
 

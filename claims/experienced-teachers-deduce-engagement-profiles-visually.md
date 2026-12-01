@@ -55,3 +55,4 @@ The review reports Seidel, Schnitzler, Kosel, Stürmer, and Holzberger's study, 
 - [In the LeActiveMaths knowledge-elicitation studies, tutors' feedback became more positive, more elaborate, and more targeted to situational diagnoses over successive interactions](leam-ke-improved-tutor-feedback.md) — related
 - Some tutors, particularly those less experienced with groups of primary school children, needed more guidance, and some strings workshops struggled to keep pupils on task — related
 - Students were observed to be engaged throughout the story-based lesson, beginning discussion before being prompted — related
+- [Chess tutors without strong class management and teaching skills struggled to keep all children engaged in the lessons](chess-tutors-class-management-engagement.md) — related
