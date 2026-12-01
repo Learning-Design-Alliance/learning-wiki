@@ -50,3 +50,4 @@ Randomized trial with 21 nurses per group comparing eBook, eCase, and classroom 
 - [Students spent significantly less time on the eBook than on eCase or classroom teaching, and eCase students spent the most time](time-on-task-varies-by-method.md) — related
 - [eCase students logged into the learning platform significantly more often than eBook students (2.8 vs 1.6 logins)](ecase-more-logins-than-ebook.md) — related
 - [Task nature modulates brain activation: problem-solving tasks and difficult cases induced higher activation than simple recall or routine cases, and incorrect answers induced higher PFC activation than correct answers](task-difficulty-modulates-brain-activation.md) — related
+- [Case-based e-learning (eCases) yielded significantly larger test improvements than electronic textbook material at each matched level](ecases-improvement-beats-etextbook.md) — related

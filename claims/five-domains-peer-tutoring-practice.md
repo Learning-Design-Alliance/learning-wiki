@@ -50,3 +50,4 @@ Thematic analysis of 24 tutor activity reports from two one-semester cycles (sev
 - [Tutees in the program reported improvements in study methods, time management, motivation, and confidence, with high satisfaction and willingness to recommend](tutee-descriptive-survey-improvements.md) — related
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — a broader claim this one bears on
 - [Regardless of resource-use profile, students reported more frequent use of near-peer social resources (e.g., classmates) than non-peer supports such as instructors or tutoring centers.](near-peer-social-resource-preference.md) — related
+- [The near-peer teaching course was feasible in a resource-constrained setting without disturbing ward routine, and was well accepted by students, tutors and clinicians](near-peer-course-feasible-accepted.md) — related

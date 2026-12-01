@@ -64,4 +64,6 @@ The review reports that a randomized evaluation of the prekindergarten version "
 
 
 ## Related Claims
--
+- [Academic benefits of Tools of the Mind are sustained and increase into first grade, including faster growth in reading](tools-mind-gains-sustain-first-grade.md) — related
+- [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary and fluid-reasoning gains specific to high-poverty schools](tools-mind-kindergarten-academic-gains.md) — related
+- [Tools of the Mind alters stress response physiology in high-poverty schools: higher cortisol and lower salivary alpha amylase during assessment](tools-mind-stress-physiology-high-poverty.md) — related

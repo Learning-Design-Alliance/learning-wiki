@@ -121,3 +121,4 @@ A meta-analysis of 24 identified studies (15 quasi-experimental and 9 randomized
 - [Explicit GPC instruction boosts reading acquisition, but spelling-sound regularities can also be learned implicitly from text exposure](explicit-plus-implicit-gpc-learning.md) — related
 - [Remediation programs with cognitive skill goals showed significant positive effects, while programs with non-cognitive goals showed no significant effects on test scores](cognitive-goals-effective-non-cognitive-null.md) — related
 - [Individual remediation programs benefited reading while small groups of roughly 2-5 students benefited mathematics](group-size-individual-reading-small-group-math.md) — related
+- [An 8-month Grade 2-3 explicit reading intervention yields statistically significant word-recognition advantages over comparison peers more than a decade later](long-term-word-recognition-advantage-decade-after-remediation.md) — related

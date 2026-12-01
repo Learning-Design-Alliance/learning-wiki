@@ -93,3 +93,4 @@ Evaluation of the Vantage collaboration protocol with 188 Prolific-recruited par
 - [LLM-derived rubric scores show strong agreement with expert judgments in a field study of middle school students](llm-rubric-scores-agree-with-expert-judgments.md) — related
 - [Unadjusted foundation models achieve only moderate agreement (Cohen's κ = 0.38–0.58) with expert annotations when classifying instructional moves in authentic classroom transcripts](llm-baseline-moderate-kappa-talk-moves.md) — related
 - [A hosting platform's built-in session-review feature rated every simulated cheater as honest, while rubric-based transcript review discriminated](platform-review-tools-rate-cheaters-honest.md) — related
+- [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related

@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 713 claims (389 show a difference, 185 mixed, 139 no difference) · 503 studies (294 associational, 130 causal, 24 review, 18 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 70 of 503 report an effect size · 705 claims rest on one study
+> **Evidence** · 714 claims (390 show a difference, 185 mixed, 139 no difference) · 504 studies (294 associational, 131 causal, 24 review, 18 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 70 of 504 report an effect size · 706 claims rest on one study
 
 ## How to read this page
 
@@ -845,6 +845,7 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [In Study 1, boys had lower achievement than girls in all subjects but maths and higher self-concepts in math and biology, while girls had higher self-concepts in German and English](../claims/gender-differences-achievement-selfconcept-study1.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [No sex difference in performance on either the paired-associate or letter-number task in the adolescent sample](../claims/no-sex-difference-memory-tasks-adolescents.md) [-W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Gender gaps in elementary reading and math are small at kindergarten entry and change little afterward, with little seasonality](../claims/gender-gaps-small-and-static-after-kindergarten.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Interactive engagement narrowed the gender gap in quantum physics learning outcomes among senior secondary students](../claims/interactive-engagement-narrows-gender-gap.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

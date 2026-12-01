@@ -51,3 +51,4 @@ Self-developed questionnaire on subjective safety rated on a four-point Likert s
 - [Immediately after zone 1 training, competence did not differ significantly between groups despite 100% vs 84% competence](zone0-iv-cpr-competence-immediate-nonsignificant.md) — related
 - [Virtual on-call simulations yield self-reported confidence outcomes consistent with in-situ models and offer greater scalability](virtual-on-call-simulation-consistent-with-in-situ.md) — related
 - [Classical CPR training produces higher self-assessed CPR competence and teaching-effectiveness ratings despite worse objective performance](classical-cpr-training-overestimates-self-confidence.md) — related
+- [Simulator-access students reported significantly lower subjective confidence after the Mega Code than controls despite outperforming them](simulator-access-lower-confidence-despite-performance.md) — reports the opposite

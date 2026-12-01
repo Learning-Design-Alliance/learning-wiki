@@ -48,3 +48,4 @@ Same KLLR observational analysis of PR study logs. Fitting around the median NQ,
 - [Novice quiz performance rises after a one-hour static mechanics lesson and then declines over subsequent weeks, following a quadratic learning curve](quadratic-quiz-learning-curve-brief-stem-lesson.md) — related
 - [Quadratic latent growth fits MAP longitudinal achievement data better than linear growth across ten states](quadratic-growth-fits-map-better-than-linear.md) — related
 - [No diminishing return relation between self-explanations and learning gains was found](no-diminishing-return-self-explanations.md) — related
+- [Quiz-module learning gains show diminishing returns after about 17 tests, with no obvious difference between competition and non-competition groups before that point](quiz-diminishing-returns-after-17-tests.md) — related

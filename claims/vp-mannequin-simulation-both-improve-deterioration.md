@@ -48,3 +48,4 @@ Randomized controlled trial with 57 third-year nursing students randomized to a 
 - [Clinical performance gains after virtual patient simulation decayed significantly at 2.5 months, while mannequin-based simulation gains were sustained](virtual-simulation-gain-decay-2-5-months.md) — reports the opposite
 - [Desktop VR and face-to-face simulation produce no significant difference in clinical performance outcomes for assessing and managing clinical deterioration](desktop-vr-similar-performance-to-face-to-face-simulation.md) — related
 - [Virtual simulations and mannequins or real persons show no significant difference in improving knowledge in medical and nursing education](vs-mannequin-rp-no-difference-knowledge.md) — related
+- [Web-based simulation significantly improved hospital nurses' clinical performance in managing deteriorating patients within the experimental group](web-simulation-improves-nurse-clinical-performance-within-group.md) — related

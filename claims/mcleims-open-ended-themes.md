@@ -73,3 +73,4 @@ Thematic analysis of open-ended responses from 97 students (response rate 89.8%)
 - [Thematic analysis of open-ended responses identifies communication, leadership and teamwork as the most valued learning outcomes, especially in IP courses](simulation-debrief-themes-communication-leadership-teamwork.md) — related
 - [Free-text responses highlighted realistic physical sensations from the 3D space and psychological closeness to the lecturer as key differences from face-to-face and conventional online events](vrchat-realism-and-closeness-themes.md) — related
 - [Students cite prior knowledge, peer support, instructor support, and clear instructions as the main factors contributing to lab comfort](lab-comfort-factors-themes.md) — related
+- [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related

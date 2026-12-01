@@ -56,3 +56,4 @@ Repeated measures ANOVA of self-assessment survey data from six participants wit
 - [Patients reported that POCUS-assisted cannulation supported nurse competency and increased their confidence in needle placement (n = 17)](patients-report-pocus-improves-cannulation-experience.md) — related
 - [Hybrid-group learners reported significantly higher satisfaction with the module than conventional-group learners, while confidence to pass the final test did not differ](hybridlab-satisfaction-higher-confidence-similar.md) — related
 - [SAT participants showed significant increases in teaching confidence and self-perceived teaching skills over the 7-month program](sat-significant-confidence-teaching-skill-gains.md) — related
+- [Trained teachers reported feeling more competent and self-confident, but their overall satisfaction with the teaching session did not differ from untrained teachers](trained-teacher-self-perception-competence-confidence.md) — related

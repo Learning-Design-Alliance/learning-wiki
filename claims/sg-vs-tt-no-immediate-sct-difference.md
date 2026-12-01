@@ -54,3 +54,4 @@ Primary outcome of a multicenter randomized controlled trial in which 73 nursing
 - [Patient safety knowledge improved equally after the serious game and the e-module compared with a no-extra-education control group](game-and-e-module-equal-knowledge-gains-patient-safety.md) — related
 - [Simulator training outcomes were comparable to alternative training methods in the concordance-validity studies](ips-concordance-validity-comparable-outcomes.md) — related
 - [The second simulation week improved acquisition of new knowledge and clinical reasoning (MCQ4 and SCQ4)](cleims-year4-knowledge-reasoning-gains.md) — related
+- [Computer game-based learning is comparable to traditional learning for short-term knowledge gains in head and neck Anatomy and Physiology](cgblm-comparable-short-term-gains-anatomy-physiology.md) — related

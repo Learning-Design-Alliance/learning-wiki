@@ -1,0 +1,55 @@
+---
+type: claim
+title: In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA
+description: In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA
+id: blended-learning-raises-course-point-total-d-0-57
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2014
+sources:
+  - id: kiviniemi-marc-t-2014
+    resource: "https://doi.org/10.1186/1472-6920-14-47"
+    title: "Kiviniemi Marc T. (2014). Effects of a blended learning approach on student outcomes in a graduate-level public health course. BMC Medical Education, 14, 47. https://doi.org/10.1186/1472-6920-14-47"
+    author: Kiviniemi Marc T.
+    q: 2
+    i: 2
+    kind: causal
+    rigour: 2
+---
+
+# In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i2` Overall course point totals were significantly higher in the blended learning semester than in the baseline traditional semester, a medium effect of d = 0.57, even after accounting for undergraduate GPA. [→ Kiviniemi Marc T 2014](#kiviniemi-marc-t-2014)
+
+## Evidence
+
+### Kiviniemi Marc T 2014
+
+Kiviniemi Marc T. (2014). Effects of a blended learning approach on student outcomes in a graduate-level public health course. BMC Medical Education, 14, 47. https://doi.org/10.1186/1472-6920-14-47
+
+`q2 · i2` · `causal · r2`
+
+Quasi-experimental, non-equivalent control group comparison of a traditional baseline semester (n = 28) with a blended semester (n = 38) in a masters-level public health course; ANCOVA controlling undergraduate GPA showed the total was "significantly higher during the blended learning semester", Cohen's d = 0.57.
+
+> "The overall course total was significantly higher during the blended learning semester relative to during the baseline semester, Cohen's d = 0.57, a medium effect [11]."
+
+## Discussion
+
+
+## Related Claims
+- [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — related
+- [Students in the PBL-online group had significantly higher grade point averages in their internship semester than the traditional group, but the two groups were not equivalent at baseline](pbl-online-group-gpa-difference.md) — related
+- [Students with access to problem-based learning modules in the blended course had a significantly higher total medical statistics score than blended-learning-only students](pbl-modules-higher-total-medical-statistics-score.md) — related
+- [Hybrid-section students earned significantly fewer extra-credit points, and attendance correlated with total points across the cohort](engagement-measures-extra-credit-attendance.md) — related
+- [FC+CBL students scored lower on the final exam than traditional-method students in Introduction to Environmental Health Science](fc-cbl-lower-final-exam-score-mph.md) — related
+- [Medical students given access to problem-based learning modules within a blended learning course had a significantly higher problem solving score than students in the blended-learning-only course](pbl-modules-higher-problem-solving-score-medical-statistics.md) — related
+- [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
+- [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related

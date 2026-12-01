@@ -47,3 +47,4 @@ The review's synthesis of Aguiar and Aguiar's (2020) systematic review plus an u
 ## Related Claims
 - [Children's challenging behaviour, not ability (IQ), is the major source of demand on teachers, and one child's disruptive behaviour can reduce classmates' access to the educator](challenging-behaviour-major-teacher-demand.md) — related
 - [Classroom composition (prior achievement, race, socioeconomic status, gender) showed virtually no relationship to exposure to high-quality assignments](classroom-composition-not-linked-assignment-quality.md) — reports the opposite
+- [MTP-S program effectiveness shows no significant moderation by teacher characteristics (age, education, gender, minority status) or classroom characteristics (size, grade level, composition)](mtp-s-no-teacher-classroom-moderation.md) — related

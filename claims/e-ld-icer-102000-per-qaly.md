@@ -48,3 +48,4 @@ Discrete event simulation economic model (e-LEEM) run to a lifetime horizon for 
 - [The cost-effectiveness acceptability frontier shows conventional care preferred up to about £200,000 per QALY with high residual uncertainty around e-LDs](ceaf-cc-preferred-up-to-200000-qaly.md) — related
 - [E-learning devices for weight loss appear cost-effective only when their fixed cost is removed or substantially lowered](e-ld-cost-effective-only-lower-fixed-cost.md) — related
 - [In a crude sensitivity comparison, orlistat dominated e-learning devices and cost almost £6,000 per additional QALY against conventional care](orlistat-dominated-e-ld-sensitivity.md) — related
+- [Cost per QALY for universal FLNP was £34 913 over 5 years and £18 954 over 10 years, with cost-effectiveness probabilities below conventional thresholds](flnp-cost-per-qaly-uncertain-value.md) — related

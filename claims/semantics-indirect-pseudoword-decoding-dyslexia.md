@@ -54,3 +54,4 @@ Second mediation analysis with pseudoword decoding as dependent variable in the 
 - [Semantic ability correlates with phonological awareness, rapid naming, and both decoding measures in children with dyslexia](semantics-correlates-pa-ran-decoding.md) — a broader claim this one bears on
 - [Semantic abilities indirectly predict word decoding efficiency in children with dyslexia via phonological awareness and rapid naming](semantics-indirect-word-decoding-dyslexia.md) — related
 - [Child cognitive skills other than initial word reading (phonemic decoding, working memory, phonological awareness, rapid letter naming) did not significantly predict exposures to mastery](non-significant-child-predictors-exposures.md) — related
+- [Music training improves phonological awareness (pseudoword repetition and phonemic blending) more than painting training](music-training-phonological-awareness-dyslexia.md) — related

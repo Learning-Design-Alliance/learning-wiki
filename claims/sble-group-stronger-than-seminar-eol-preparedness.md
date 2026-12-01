@@ -54,3 +54,4 @@ Level 3 (BEHAVIOR) evaluation reported in the review: face-to-face semistructure
 - [Simulation-based education contributes to developing communication, interviewing and therapeutic engagement skills in undergraduate psychiatry](simulation-develops-clinical-skills-undergraduate-psychiatry.md) — related
 - [Students evaluate structured debriefing positively across knowledge, emotional attitude, and nursing skills](debriefing-positive-student-evaluations.md) — related
 - [SBLE significantly reduces emotional exhaustion among nursing students compared with traditional instruction](sble-reduces-emotional-exhaustion-nursing-students.md) — related
+- [Exposure to a social and emotional learning curriculum during the first semester at college may contribute to the development of social and emotional competence in students](sel-seminar-competence-growth-freshmen.md) — related

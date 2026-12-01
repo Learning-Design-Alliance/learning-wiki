@@ -49,3 +49,4 @@ Randomized controlled trial of 60 robotic-naive undergraduates assigned to indep
 - [On the harder Thread-the-Rings-1 task the competition group ended with significantly higher scores, but its scoring-efficiency advantage was only slight and not statistically significant](tr-end-scores-higher-efficiency-not-significant.md) — related
 - [Competition training produced significantly better arm-movement work habits, though the workspace-range clutch-pedal parameter itself showed no group difference](competition-better-arm-movement-habits.md) — related
 - [Competition training reduced the total duration of unsafe equipment use at end of study despite no significant difference in the raw totals](competition-reduced-unsafe-equipment-duration.md) — related
+- [Competition-widget users show better overall learning efficiency (improvement per hour and per test across total study time)](competition-better-total-learning-efficiency.md) — related

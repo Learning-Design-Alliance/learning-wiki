@@ -61,3 +61,4 @@ Randomized experiment in one urban middle school: 38 students in grades 6–8 ra
 - ECHOS teachers significantly improved their PreSCOT scores in predicting, investigating, and evaluating across the year while control teachers did not — related
 - [Anticipatory reading guides significantly improve reading comprehension scores for third-grade struggling readers compared to traditional instruction.](anticipatory-reading-guides-improve-third-grade-comprehension.md) — related
 - [The timing and organization of remediation programs were not related to participants' learning growth, and gains were largest in higher grades](timing-organization-null-higher-grades-larger.md) — related
+- [A smaller proportion of Tier 3 students than hoped met benchmarks for adequate response, and proportions did not differ from typical school instruction](tier3-adequate-response-proportions-not-different.md) — related

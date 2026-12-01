@@ -1,0 +1,55 @@
+---
+type: claim
+title: "Among participating physicians, mean scores on identical multiple-choice tests rose from 43.9% before to 62.6% after a team-based, case-based CPD course on diabetes care; this was a short-term pre-test-to-post-test measurement within the participating group"
+description: "Among participating physicians, mean scores on identical multiple-choice tests rose from 43.9% before to 62.6% after a team-based, case-based CPD course on diabetes care; this was a short-term pre-test-to-post-test measurement within the participating group"
+id: tbl-cpd-knowledge-gain-43-9-to-62-6-percent
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2013
+sources:
+  - id: kühne-eversmann-2013
+    resource: "https://doi.org/10.1186/1756-0500-6-14"
+    title: "Kühne-Eversmann, L., Fischer, M.R. (2013). Improving knowledge and changing behavior towards guideline based decisions in diabetes care: a controlled intervention study of a team-based learning approach for continuous professional development of physicians. BMC Research Notes. https://doi.org/10.1186/1756-0500-6-14"
+    author: Kühne-Eversmann, L., Fischer, M.R.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Among participating physicians, mean scores on identical multiple-choice tests rose from 43.9% before to 62.6% after a team-based, case-based CPD course on diabetes care; this was a short-term pre-test-to-post-test measurement within the participating group
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Participants' mean score on identical pre- and post-course multiple-choice tests rose from 43.9% to 62.6% right answers, an overall improvement of 42.9% (SD=16.9, p<0.001). [→ Kühne-Eversmann 2013](#kuhne-eversmann-2013)
+
+## Evidence
+
+### Kühne-Eversmann 2013
+
+Kühne-Eversmann, L., Fischer, M.R. (2013). Improving knowledge and changing behavior towards guideline based decisions in diabetes care: a controlled intervention study of a team-based learning approach for continuous professional development of physicians. BMC Research Notes. https://doi.org/10.1186/1756-0500-6-14
+
+`q3 · i?` · `causal · r2`
+
+Pre- and post-course knowledge test of ten identical MC questions answered via an electronic audience response system by 103 voluntary participants in a five-hour team-based, case-based seminar, showing "an overall improvement of knowledge about presented and discussed topics of 42.9% (SD=16.9, p<0.001)".
+
+> "they achieved a mean of 43.9% right answers and in the post-course test a mean of 62.6% right answers. That means an overall improvement of knowledge about presented and discussed topics of 42.9% (SD=16.9, p<0.001)."
+
+## Discussion
+
+
+## Related Claims
+- [Participants strongly agreed that the cases enhanced thinking and learning and highly expected the course to change their professional behavior](tbl-cpd-high-acceptance-cases-enhanced-learning.md) — related
+- [Physicians' self-rated intention to adopt targeted behaviors rose from pre-test to post-test after CPD courses in one uncontrolled pre-post study when all nine courses were analyzed together](cpd-courses-increase-physician-intention.md) — related
+- [Asynchronous E-learning improved TB knowledge among primary care workers but not clinicians or public health physicians](asynchronous-elearning-raises-primary-care-tb-knowledge.md) — related
+- [A supplementary TBL class produced no significant difference in multiple-choice examination scores of factual and conceptual knowledge](supplementary-tbl-no-mcq-knowledge-difference.md) — related
+- [Knowledge test scores increased significantly post-course, from a mean of 11.4 to approximately 13 out of 15 points (p<0.001)](simulation-ecmo-course-improves-knowledge-test-scores.md) — related
+- [In-service nurses' clinical reasoning case-management scores rose significantly from pre-test to post-test for all four illness areas after completing virtual patient cases, in one single-group pre-post study (p < 0.001)](vp-cases-increase-nurse-clinical-reasoning-scores.md) — related
+- [Self-rated intention scores varied across individual CPD courses from pre-test to post-test, with a significant increase only for the sports injuries course, and scores were more homogeneous across courses after than before, in one pre-post study with no comparison group](intention-gain-varied-by-course-sports-injuries-only-significant.md) — related
+- [A 3-h mixed interactive and didactic diabetic foot workshop significantly increased rural and remote health professionals' knowledge scores](diabetic-foot-workshop-knowledge-score-increase.md) — related

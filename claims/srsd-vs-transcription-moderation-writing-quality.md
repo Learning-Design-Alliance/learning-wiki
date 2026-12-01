@@ -49,3 +49,4 @@ Meta-regression of instructional focus by writing skill status for writing quali
 - [Writing instruction effects on quality were descriptively larger for weak writers (0.47) than typical writers (0.08), but not statistically significant without considering instructional focus](weak-writers-larger-quality-effects-descriptive.md) — related
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
 - SRSD interventions produce large effect sizes on writing outcomes for students with EBD and meet standards for an evidence-based practice — related
+- [Students' cognitive capability is a weak and inconsistent predictor of writing gains from SRSD instruction](cognitive-ability-weak-inconsistent-predictor-srsd-gains.md) — related

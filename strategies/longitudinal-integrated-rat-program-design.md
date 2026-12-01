@@ -57,6 +57,7 @@ This strategy captures the review's core design recommendation: residents-as-tea
 - [Integrate longitudinal support such as group mentorship into change-agent training to foster lasting skill development](longitudinal-support-agency-training.md)
 - [Implement a brief SNAPPS lecture within a resident-as-teacher program to improve teaching of clinical reasoning](snapps-rat-45min-lecture-strategy.md)
 - [Integrate EBM training into clinical care and spread it across residency rather than relying on a single workshop](integrate-ebm-training-into-clinical-care.md)
+- [Apply emotional skills training consistently across the curriculum with teacher involvement](consistent-curriculum-wide-emotional-skills-training.md)
 
 ## Examples
 -

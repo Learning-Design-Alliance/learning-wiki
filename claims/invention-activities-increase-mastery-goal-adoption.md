@@ -74,3 +74,4 @@ Third activity-questionnaire item in the same laboratory experiment: invention s
 - [Telling first and inventing first produce equal proficiency at applying the formulas on standard word problems](equal-word-problem-proficiency.md) — related
 - [Inventing with contrasting cases before being told produces more spontaneous transfer to semantically unrelated ratio phenomena than being told first](icc-greater-ratio-transfer.md) — related
 - [Students rate faded worked examples as more helpful than prediction and tell-then-practice activities for mastering the material in a large genetics course](worked-examples-rated-most-helpful-mastery-genetics.md) — related
+- [A pilot study confirmed the continuous assessment was perceived as more mastery-goal oriented than the final exam](pilot-manipulation-check-mastery-orientation.md) — related

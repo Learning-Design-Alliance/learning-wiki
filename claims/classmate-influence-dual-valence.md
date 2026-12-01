@@ -68,3 +68,4 @@ In the same interview study, language barriers and social grouping between Afric
 - Videogame play in class fostered peer competition, peer support, and student attention and immersion — related
 - [Pre-med aspiration, excitement about learning, and competitiveness each predict higher engagement; gender, race, and most pre-college measures do not](motivation-and-background-predictors-engagement.md) — related
 - [The effectiveness of gamification in medical education is context-dependent, with design choices such as competition versus collaboration and personalization moderating outcomes](gamification-effectiveness-context-dependent.md) — a broader claim this one bears on
+- [Interviewed students perceived mainly positive effects of the small-subset intervention with negligible negative side effects](interviews-positive-perceptions.md) — related

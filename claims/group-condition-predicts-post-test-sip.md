@@ -66,3 +66,4 @@ The same hierarchical regression showed that for ToM Task Battery and ToMI, once
 ## Related Claims
 - [Middle-term ToM and SIP training improves preschoolers' social problem solving more than free play](middle-term-sip-training-improves-preschool-social-problem-solving.md) — related
 - [Preschoolers' social cognition correlates with age, IQ, personality factors and social adjustment](preschool-social-cognition-correlates-age-iq-personality.md) — related
+- [Short-term ToM and SIP trainings produced differential improvements in pre-schoolers' social cognition, with gains in social problem-solving for both experimental groups](differential-effects-short-term-tom-sip-training-preschoolers.md) — related

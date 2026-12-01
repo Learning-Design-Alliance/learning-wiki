@@ -50,3 +50,7 @@ Within the same randomized controlled trial, repeated-measures ANOVA of RAPIDS t
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
+- [Knowledge retention after virtual versus traditional learning remained similar between the immediate and two-month post-tests](virtual-learning-knowledge-retention-two-months.md) — related
+- [Prior studies found Web-based simulations at least as good as, if not better than, mannequin-based simulations for teaching nursing skills and knowledge](web-simulation-at-least-as-good-as-mannequin-review.md) — reports the opposite
+- [Web-based simulation significantly improved hospital nurses' clinical performance in managing deteriorating patients within the experimental group](web-simulation-improves-nurse-clinical-performance-within-group.md) — related
+- [Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores](web-simulation-outperforms-control-ancova.md) — related

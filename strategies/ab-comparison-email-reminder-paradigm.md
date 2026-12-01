@@ -53,6 +53,7 @@ The article demonstrates randomized A/B comparisons of email reminder messages a
 - [Communicate Quickly and Easily Through Mobile Apps](communicate_quickly_and_easily_through_mobile_apps.md)
 - [Utilizing Mobile Communication Apps for Parent Engagement](utilizing_mobile_communication_apps_for_parent_engagement.md)
 - [Mobile Communication for Family Engagement](mobile_communication_for_family_engagement.md)
+- [Personal guidance of course participants by email or MMS, including discussion of real practice cases with photographs](email-mms-personal-guidance-cme.md)
 
 ## Examples
 -

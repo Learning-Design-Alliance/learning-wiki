@@ -53,3 +53,4 @@ Descriptive adequate-response rates reported in the discussion of the randomized
 - [The CCT intervention showed no statistically significant effect on posttest oral reading fluency, including within the low-fluency region of significance](cct-no-posttest-orf-effect.md) — related
 - [The CCT treatment effect on comprehension was statistically significant only for students with pretest ORF up to 0.20 SD above the sample mean (64.0% of the sample), and not for higher-fluency students](orf-region-of-significance-cct-effect.md) — related
 - [First-grade at-risk readers showed no significant reading outcome differences across extended, concentrated, and distributed Tier 2 intervention schedules](tier2-schedule-no-reading-outcome-differences.md) — related
+- [A smaller proportion of Tier 3 students than hoped met benchmarks for adequate response, and proportions did not differ from typical school instruction](tier3-adequate-response-proportions-not-different.md) — related

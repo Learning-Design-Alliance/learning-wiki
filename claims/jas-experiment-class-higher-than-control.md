@@ -58,3 +58,4 @@ The review's Conclusion, summarising 106 research reports of several designs (qu
 - [Experimental-class students scored higher on average (78 vs 70) on the science process skills test](recycle-practicum-higher-average-score.md) — a narrower finding that bears on this claim
 - Polytechnic knowledge and skills in experimental classes increased on average by 16% relative to control classes — related
 - [Students using the developed learning material produced higher-marked exposition essays than control students across four writing projects](exposition-material-higher-essay-marks.md) — related
+- [Students in the experimental classes scored significantly higher on the final history content exam than the control class](embedding-evaluation-skills-higher-history-exam.md) — a narrower finding that bears on this claim

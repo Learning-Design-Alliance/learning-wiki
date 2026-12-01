@@ -50,3 +50,4 @@ Umbrella review of 95 STEM meta-analyses summarizing 5,956 effect sizes; the art
 - [Cognitive, metacognitive, and strategic learning supports show the largest intervention-category benchmarks, while assessment and contextual interventions show the smallest](intervention-category-benchmark-heterogeneity.md) — a narrower finding that bears on this claim
 - [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — related
 - [STEM field benchmarks differ markedly: science shows the largest quartiles and mathematics the smallest](stem-field-benchmark-heterogeneity.md) — a narrower finding that bears on this claim
+- [MTP-S coaching significantly raises secondary students' end-of-year standardized achievement, with a covariate-adjusted effect of Hedge's g = .48 (50th to 59th percentile)](mtp-s-coaching-raises-secondary-achievement-g48.md) — related

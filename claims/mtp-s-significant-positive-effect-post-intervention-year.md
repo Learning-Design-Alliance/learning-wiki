@@ -72,3 +72,4 @@ Randomized controlled trial with 78 secondary teachers randomly assigned to MTP-
 - [WWC rates MTP-S as having potentially positive effects on general achievement, with a small extent of evidence](mtp-s-potentially-positive-general-achievement.md) — a broader claim this one bears on
 - [The MTP-S intervention showed no significant effect on student achievement during the intervention year itself](mtp-s-no-intervention-year-effect.md) — related
 - [Changes in observed teacher-student interaction qualities mediated the intervention's effect on post-intervention-year achievement](mtp-s-interaction-mediation.md) — related
+- [MTP-S coaching significantly raises secondary students' end-of-year standardized achievement, with a covariate-adjusted effect of Hedge's g = .48 (50th to 59th percentile)](mtp-s-coaching-raises-secondary-achievement-g48.md) — related

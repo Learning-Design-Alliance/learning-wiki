@@ -65,3 +65,4 @@ Inductive thematic analysis of free-text post-simulation questionnaire responses
 - [Feedback is a prerequisite for all identified aspects of deliberate practice and plays a facilitative role in developing practice habits.](feedback-prerequisite-deliberate-practice.md) — related
 - [Students in the CT-based capstone course reported high satisfaction, with choice, learning, structure, and examples as the best elements](student-feedback-choice-learning-structure.md) — related
 - [Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth](siren-qualitative-four-themes.md) — related
+- [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related

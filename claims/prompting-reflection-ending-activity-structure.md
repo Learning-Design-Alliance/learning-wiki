@@ -50,3 +50,5 @@ Process models built with the Fuzzy Miner Algorithm in Disco from coded think-al
 - [Students' learning strategies can be detected and interpreted from activity sequences in the Betty's Brain open-ended learning environment](bettys-brain-strategy-detection-activity-sequences.md) — related
 - [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](video-review-structured-reflective-behavior-patterns.md) — related
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
+- [Process mining shows differences in the process models of prompted and unprompted learners, demonstrating the added value of activity order](process-models-differ-eg-cg-regulatory-patterns.md) — a broader claim this one bears on
+- [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related

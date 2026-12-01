@@ -136010,5 +136010,317 @@
  "media-design\tworksheet learn-before-lecture format\tnarrated PowerPoint video learn-before-lecture format": {
   "label": "worksheet vs narrated PowerPoint video",
   "treatment_is_a": true
+ },
+ "active-learning\tBlended format with prerecorded online lectures and more in-class active learning\tTraditional classroom-based format with more in-class lecturing": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tBlended format with prerecorded online lectures and mostly active in-class learning\tTraditional format with in-class lectures and some active learning": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tLevel 2 eCases with peer forum and messaging\tLevel 2 eCases without peer interaction": {
+  "label": "Peer interaction vs no peer interaction in eCases",
+  "treatment_is_a": true
+ },
+ "active-learning\tLevel 2 eTextbook with peer forum and messaging\tLevel 2 eTextbook without peer interaction": {
+  "label": "Peer interaction vs no peer interaction in eTextbooks",
+  "treatment_is_a": true
+ },
+ "active-learning\tSocio-scientific issues integrated through argumentation/debate, case analysis, and moral games\tConventional biology instruction": {
+  "label": "Socio-scientific-issues instruction with argumentation/case analysis/moral games vs conventional biology instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended format\tmore traditional lecture-in-class format": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended format with online recorded lectures and mostly active in-class learning\ttraditional format with in-class lectures and some active learning": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended learning approach\tmore traditional classroom-based format": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended learning approach\tmore traditional lecture-in-class format": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended learning course format\ttraditional course format": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended learning with online lectures and mostly active in-class sessions\ttraditional classroom delivery with in-class lectures and some active learning": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended learning with online prerecorded lectures and mostly active in-class learning\ttraditional classroom delivery with mostly in-class lectures": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended learning with prerecorded online lectures and freed in-class time for active learning\ttraditional classroom delivery": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended learning with prerecorded online lectures and mostly active in-class learning\ttraditional classroom delivery with mostly in-class lecturing": {
+  "label": "Blended/flipped active-learning format vs traditional lecture-based format",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist simulation-based training\ttraditional lecture-based simulation training": {
+  "label": "Constructivist simulation-based training vs traditional lecture-based simulation training",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist simulation-based training with collaborative problem solving\ttraditional lecture-based simulation training": {
+  "label": "Constructivist simulation-based training vs traditional lecture-based simulation training",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning model with realistic-context instruction\ttraditional ways": {
+  "label": "Realistic-context cooperative instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tdiscussing problems with classmates\tgoing to the teacher for help": {
+  "label": "Discussing problems with classmates vs seeking help from the teacher",
+  "treatment_is_a": true
+ },
+ "active-learning\teCases level 2+ with peer interaction\teCases level 2 without peer interaction": {
+  "label": "Peer interaction vs no peer interaction in eCases",
+  "treatment_is_a": true
+ },
+ "active-learning\teTextbook level 2+ with peer interaction\teTextbook level 2 without peer interaction": {
+  "label": "Peer interaction vs no peer interaction in eTextbooks",
+  "treatment_is_a": true
+ },
+ "active-learning\tgroup exercise with an external representation\tpretest before the group exercise": {
+  "label": "Group exercise with an external representation vs pretest before the group exercise",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive engagement\ttraditional lecture method": {
+  "label": "Interactive engagement vs traditional lecture method",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive team- and case-based CPD course\tmatched nonparticipant control group": {
+  "label": "Interactive team- and case-based CPD vs matched nonparticipant control",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive team- and case-based CPD course\tpre-course test": {
+  "label": "Interactive team- and case-based CPD vs pre-course baseline assessment",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive team-based, case-based CPD course\tmatched nonparticipant physician control group": {
+  "label": "Interactive team- and case-based CPD vs matched nonparticipant control",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive team-based, case-based CPD course\tpre-course baseline": {
+  "label": "Interactive team- and case-based CPD vs pre-course baseline assessment",
+  "treatment_is_a": true
+ },
+ "active-learning\tjigsaw cooperative learning\tlecture-based teaching": {
+  "label": "Jigsaw cooperative learning vs lecture-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tposttest after group exercise\tpretest before group exercise": {
+  "label": "Posttest after group exercise vs pretest before group exercise",
+  "treatment_is_a": true
+ },
+ "active-learning\trealistic-context cooperative instruction\ttraditional instruction with original textbook content": {
+  "label": "Realistic-context cooperative instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tsocio-scientific issues integrated through argumentation, case analysis, and moral games\tconventional biology instruction": {
+  "label": "Socio-scientific-issues instruction with argumentation/case analysis/moral games vs conventional biology instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based, case-based CPD seminar\tmatched control group": {
+  "label": "Team- and case-based CPD vs matched control",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based, case-based CPD seminar\tmatched control physicians": {
+  "label": "Team- and case-based CPD vs matched control",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based, case-based CPD seminar\tpre-course assessment before the seminar": {
+  "label": "Team- and case-based CPD vs pre-course baseline assessment",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based, case-based CPD seminar\tpre-course knowledge test": {
+  "label": "Team- and case-based CPD vs pre-course baseline assessment",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based, case-based CPD seminar\tpre-course test": {
+  "label": "Team- and case-based CPD vs pre-course baseline assessment",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tCORI instruction\ttraditional instruction": {
+  "label": "autonomy-supportive instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t12-week teacher-delivered morphological instruction\tscience instruction without morphological intervention": {
+  "label": "teacher-delivered morphological instruction vs science instruction without morphological intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t12-week teacher-delivered morphological instruction integrated with science lessons\tscience instruction without the morphological intervention": {
+  "label": "morphological instruction integrated with science lessons vs science-only instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t15-lesson Internet information evaluation program\tusual instruction in the control class": {
+  "label": "Internet-information-evaluation instruction vs usual instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t15-lesson program integrating history content and Internet-evaluation instruction\tcontrol class": {
+  "label": "history-integrated Internet-evaluation instruction vs usual instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t24-session supplemental multi-component reading intervention\ttypical classroom instruction": {
+  "label": "supplemental multi-component reading intervention vs typical classroom instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t8 months of explicit one-to-one reading tutoring\tregular school-based intervention": {
+  "label": "explicit one-to-one reading tutoring vs regular school-based intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t8-month explicit reading tutoring\tregular school-based intervention": {
+  "label": "explicit one-to-one reading tutoring vs regular school-based intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tComparison/Control approach\tExtensive Reading": {
+  "label": "Extensive Reading vs comparison/control instruction",
+  "treatment_is_a": false
+ },
+ "explicit-instruction\tDecoding and Fluency\tExtensive Reading": {
+  "label": "decoding-and-fluency instruction vs Extensive Reading",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tDecoding, Comprehension, Extensive Reading, and Fluency\tExtensive Reading": {
+  "label": "multi-component reading instruction vs Extensive Reading",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcombined high-road and rich-representation Internet-evaluation program\tcontrol class": {
+  "label": "combined high-road and rich-representation Internet-evaluation instruction vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmorphological instruction integrated with science\tscience instruction without morphological intervention": {
+  "label": "morphological instruction integrated with science lessons vs science-only instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmorphological instruction integrated with science lessons\tscience instruction without morphological intervention": {
+  "label": "morphological instruction integrated with science lessons vs science-only instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsmall-group number sense intervention\tbusiness-as-usual control": {
+  "label": "small-group number-sense intervention vs business-as-usual instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-delivered morphological instruction\tscience instruction without morphological intervention": {
+  "label": "teacher-delivered morphological instruction vs science instruction without morphological intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-implemented SRSD story or opinion writing instruction\tthe alternative SRSD writing condition": {
+  "label": "teacher-implemented SRSD writing instruction vs alternative SRSD writing instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-implemented SRSD writing instruction\tcomparison condition": {
+  "label": "teacher-implemented SRSD writing instruction vs comparison instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-implemented SRSD writing instruction\tpre-intervention writing performance": {
+  "label": "teacher-implemented SRSD writing instruction vs pre-intervention writing performance",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tTutor formative feedback on each discussion posting\tNo facilitator feedback; automatic grading by posting length and login time": {
+  "label": "Facilitator feedback vs no facilitator feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfacilitating feedback from an online tutor\tno facilitator or substantive feedback": {
+  "label": "Facilitator feedback vs no facilitator feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfacilitating tutor feedback\tno facilitating feedback": {
+  "label": "Facilitator feedback vs no facilitator feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfacilitating tutor feedback\tno facilitator feedback": {
+  "label": "Facilitator feedback vs no facilitator feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfacilitating tutor feedback on postings\tautomatic length-based grading without tutor feedback": {
+  "label": "Facilitator feedback vs no facilitator feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfacilitating tutor feedback on postings\tno facilitator; automatic length-based grading": {
+  "label": "Facilitator feedback vs no facilitator feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tvideo-recorded oral presentation with formal video-based feedback\tusual oral presentation without filming or formal feedback": {
+  "label": "Formal video-based feedback vs no formal feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tvideo-recorded presentation plus formal feedback\tusual presentation without filming or formal feedback": {
+  "label": "Formal video-based feedback vs no formal feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tKP on 66% of attempts\tKP on 100% of attempts": {
+  "label": "more frequent vs less frequent feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tKP on 66% of attempts\tKP on 33% of attempts": {
+  "label": "more frequent vs less frequent feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tnormative feedback\tself-referential feedback": {
+  "label": "normative vs self-referential feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself-referential feedback\tnormative feedback": {
+  "label": "normative vs self-referential feedback",
+  "treatment_is_a": false
+ },
+ "formative-assessment\tdynamic assessment\tbaseline performance before dynamic assessment": {
+  "label": "dynamic assessment vs baseline performance before dynamic assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tdynamic assessment with mediation\tnon-dynamic assessment without intervention": {
+  "label": "mediated dynamic assessment vs non-dynamic assessment without intervention",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmastery-oriented continuous assessment\ttraditional multiple-choice norm-based final exam": {
+  "label": "mastery-oriented continuous assessment vs traditional norm-based final exam",
+  "treatment_is_a": true
+ },
+ "gamification\tcomputer game-based learning method\ttraditional learning method": {
+  "label": "game-based learning vs traditional learning",
+  "treatment_is_a": true
+ },
+ "gamification\tquiz module with competition widgets\tquiz module without competition widgets": {
+  "label": "competition-enhanced quiz vs non-competitive quiz",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tVan Hiele five-phase tangram activities\tpre-intervention figural test": {
+  "label": "guided discovery vs pre-intervention assessment",
+  "treatment_is_a": true
+ },
+ "media-design\tGSLC epigenetics curricular module\tNOVA scienceNOW epigenetics materials": {
+  "label": "Curriculum-designed instructional media vs popular-science media",
+  "treatment_is_a": true
+ },
+ "media-design\teCases level 2\teCases level 1": {
+  "label": "Multimedia-enhanced presentation vs basic presentation",
+  "treatment_is_a": true
+ },
+ "media-design\teCases level 2 with video, animations, individualized slides, and guided questions\teCases level 1 keynote presentation with text, images, and template-based slides": {
+  "label": "Multimedia-enhanced presentation vs basic presentation",
+  "treatment_is_a": true
+ },
+ "media-design\teTextbook level 2\teTextbook level 1": {
+  "label": "Multimedia-enhanced presentation vs basic presentation",
+  "treatment_is_a": true
+ },
+ "media-design\teTextbook level 2 with video, animations, individualized slides, and voice-over\teTextbook level 1 with text, pictures, drawings, and template-based presentation": {
+  "label": "Multimedia-enhanced presentation vs basic presentation",
+  "treatment_is_a": true
+ },
+ "media-design\tinteractive tangible three-dimensional model\tstatic two-dimensional image": {
+  "label": "Interactive 3D model vs static 2D image",
+  "treatment_is_a": true
  }
 }

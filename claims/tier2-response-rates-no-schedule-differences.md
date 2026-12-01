@@ -48,3 +48,4 @@ Chi-square comparisons at the final time point of the proportions of students in
 - [Tier2 Schedule No Reading Outcome Differences](tier2-schedule-no-reading-outcome-differences.md)
 - [Adequate response on an oral reading fluency benchmark was low, with only 32% of extended-schedule and 20% of concentrated-schedule students meeting the 35 wcpm criterion](low-orf-adequate-response-first-grade-tier2.md) — a narrower finding that bears on this claim
 - [Only one of 38 severely struggling middle school readers met a standard-score benchmark of 93 for adequate response to intervention after the study](benchmark-93-adequate-response-met-by-one-student.md) — related
+- [A smaller proportion of Tier 3 students than hoped met benchmarks for adequate response, and proportions did not differ from typical school instruction](tier3-adequate-response-proportions-not-different.md) — related

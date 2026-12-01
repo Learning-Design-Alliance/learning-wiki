@@ -76,3 +76,4 @@ Mann–Whitney U test comparing post-test PSIC total scores between the experime
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](concept-cartoons-increase-cct-x-experimental-group.md) — related
 - Using cartoons in social studies lessons significantly increases grade 4 students' awareness of water issues compared with traditional teaching — related
 - [The group-by-measurement interaction in CCT-X scores significantly favoured the concept cartoon group](group-measurement-interaction-favours-cartoons.md) — related
+- [Control-group children receiving only traditional pre-school education showed no significant pre-test to post-test change in social skills, psycho-social development or social problem solving](control-group-no-significant-social-development-change.md) — related

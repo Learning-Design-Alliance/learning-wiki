@@ -55,3 +55,4 @@ Cost analysis based on program records and study data: total per-pupil cost $184
 - [NBA Math Hoops math gains are larger for students entering with stronger incoming math scores, with no significant variation by gender, IEP status, or incoming SEL](nba-math-hoops-greater-gains-stronger-incoming-math.md) — related
 - [High-quality tutoring produces large learning gains cost-effectively, in person and virtually](tutoring-large-cost-effective-gains.md) — related
 - The Discover Summer School was relatively expensive compared to other literacy catch-up approaches, at an estimated cost of about £1,790 per pupil — related
+- [The cost of the intervention was Rs.382.97 per 0.1 SD increase in composite test score without kits, and Rs.480.59 with kits](stripes-cost-per-0-1-sd.md) — related

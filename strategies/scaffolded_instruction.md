@@ -69,6 +69,7 @@ Scaffolding works because it keeps tasks within the learner's zone of proximal d
 - [Teach cognitive, metacognitive, and self-regulation reading strategies within a gradual responsibility transfer model](teach-reading-strategies-gradual-responsibility-transfer.md)
 - [Four-step scaffolded explanation sequence for comparing fraction magnitudes](four-step-fraction-explanation-sequence.md)
 - [Graduated prompts training hierarchy: general metacognitive prompts, then explicit cognitive prompts, then direct scaffolding](graduated-prompts-hierarchy-tablet.md)
+- [Use worked cases, part task practice, hints and gradually increasing task complexity to prepare novices for open cases](scaffold-open-cases-worked-examples-hints.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md) (Palincsar & Brown)** — teachers scaffold reading-comprehension strategies through dialogue, then transfer the teacher role to student groups as independence grows.

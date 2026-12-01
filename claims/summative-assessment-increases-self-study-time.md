@@ -49,3 +49,4 @@ Secondary outcome (self-reported study time) in the same adjusted multivariate r
 - [Summative examinations nearly triple the odds of students using additional ECG learning material](summative-assessment-increases-additional-material-use.md) — related
 - [Each additional hour of pre-exam study increased odds of poor sleep quality by 10%, and needing more than 30 minutes to feel rested or waking ≥2 times per night roughly doubled the odds](study-hours-and-sleep-disruption-predict-poor-sleep.md) — related
 - [Lectures and small-group peer teaching did not augment ECG examination performance compared with self-directed learning](teaching-format-did-not-augment-examination-performance.md) — related
+- [The majority of students independently use supplementary textbooks and online resources, spending a median extra 1–2 hours per day](students-supplement-dermatology-teaching-with-external-resources.md) — related

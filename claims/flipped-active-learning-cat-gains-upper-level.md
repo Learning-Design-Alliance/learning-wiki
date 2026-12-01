@@ -49,3 +49,4 @@ Matched pretest/posttest CAT analysis of three Fall 2015 flipped courses (BI 125
 - [First-year students in an introductory flipped course gained critical thinking skills while sophomores and juniors in the same course did not](first-year-students-greater-cat-gains-introductory.md) — related
 - [Student self-reported learning gains on the SALG survey do not accurately predict objective CAT gains in critical thinking](self-report-inaccurate-critical-thinking-gains.md) — related
 - [None of the three flipped courses produced significant gains in identifying additional information needed to evaluate a hypothesis or evaluating whether spurious information supports a hypothesis](no-gains-hypothesis-evaluation-cat-questions.md) — related
+- [Freshmen in a one-semester CREATE literature-analysis course made significant gains in critical thinking on the CAT, with a large effect size (0.97)](create-cornerstone-cat-gains.md) — related

@@ -51,3 +51,4 @@ Intent-to-treat HLM analyses for the Infant 1 and 2 survey version of the cluste
 - For Standards 1-3, the omnibus CREST score showed a positive but statistically non-significant treatment effect, and the mirrored Feel composite showed no significant effect — related
 - Post hoc univariate HLM analyses on Standards 4-6 composites revealed no statistically significant treatment effects despite the significant multivariate effect — related
 - Two standard Research Use factor measures tested in the E4F baseline and follow-up surveys showed mixed results with low reliability and need further development before use in a future trial — related
+- [No instructional-group differences persisted at six-month follow-up, and HLM found no significant Level-3 predictors](no-followup-group-differences-hlm-null.md) — related

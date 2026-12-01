@@ -47,3 +47,4 @@ Quasi-experimental comparison of two intact groups of 22 freshmen each, scored w
 ## Related Claims
 - The experimental group showed a significant pretest-to-posttest gain in writing scores — related
 - Emotionalized dynamic assessment produces higher posttest trait emotional intelligence scores than pure dynamic assessment and normal instruction in intermediate EFL learners — related
+- [Previous dynamic assessment studies reported improved language abilities, in line with this study's findings](prior-da-studies-reported-ability-improvements.md) — related

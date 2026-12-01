@@ -67,3 +67,4 @@ Step 2 of the first-year hierarchical regression: previous AP was the only signi
 - [Bronchopulmonary dysplasia explains 44% of between-study variance in academic performance](bpd-explains-44-percent-academic-variance.md) — related
 - [Leaving Certificate Examination scores significantly predict Year 1 clinical MCQ performance, but with small explained variance](lce-predicts-year1-mcq.md) — related
 - [Students' performance in the previous year's final examination is the strongest predictor of MCQ performance in the trial](prior-exam-performance-predicts-lecture-mcq.md) — a narrower finding that bears on this claim
+- [GPA was the only significant predictor of clinical skill level, and game time correlated with clinical competencies](gpa-predicts-skill-game-time-correlates.md) — related

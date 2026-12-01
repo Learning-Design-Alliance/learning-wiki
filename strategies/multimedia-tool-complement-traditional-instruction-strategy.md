@@ -53,6 +53,7 @@ The study's implementation assigned Osmosis videos alongside, not instead of, di
 - [Use Edpuzzle's embedded questions, analytics, and LMS integration to support differentiation](edpuzzle-embedded-questions-analytics-differentiation.md)
 - [Cumulative Review Quizzes](cumulative-review-quizzes.md)
 - [Differentiate Google Classroom use by study year: multimedia library for freshmen, source-supported analysis for second years, complex use for senior students](year-differentiated-google-classroom-uses.md)
+- [Implement E-learning in pharmacology as a blended complement to didactic teaching, attending to self-directed learning dimensions, IT access and user support](blended-elearning-complement-didactic-pharmacology.md)
 
 ## Examples
 -

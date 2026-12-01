@@ -48,3 +48,4 @@ One-way sensitivity analyses on the scenario A base case (Table 5). With "£0 in
 - [The cost-effectiveness acceptability frontier shows conventional care preferred up to about £200,000 per QALY with high residual uncertainty around e-LDs](ceaf-cc-preferred-up-to-200000-qaly.md) — related
 - [In a crude sensitivity comparison, orlistat dominated e-learning devices and cost almost £6,000 per additional QALY against conventional care](orlistat-dominated-e-ld-sensitivity.md) — related
 - [The e-LEEM base case suggests e-learning devices cost approximately £102,000 per additional QALY compared with conventional care in obese adults](e-ld-icer-102000-per-qaly.md) — related
+- [Cost per QALY for universal FLNP was £34 913 over 5 years and £18 954 over 10 years, with cost-effectiveness probabilities below conventional thresholds](flnp-cost-per-qaly-uncertain-value.md) — related

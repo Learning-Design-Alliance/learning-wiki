@@ -56,3 +56,4 @@ Secondary analysis replicating the appointed evaluators' intention-to-treat impa
 - Texting parents about tests, homework and lesson content produced a small positive effect on maths attainment (ES 0.067) in a cluster RCT — related
 - [Assigning K–2 nonresponders to gamification plus parent text messages, rather than gamification alone, raised one fall reading-comprehension subscore; the overall MAP gain was marginal](gamification-plus-texting-beats-gamification-only.md) — related
 - [Neither the SEMLA nor the DIL intervention produced measurable effects on preschool children's language, communication, executive functions, socioemotional comprehension, or early math skills](semla-dil-preschool-intervention-null-effects.md) — related
+- [The language intervention group did not differ from controls on any math-related measures, indicating small-group instruction alone did not drive gains](language-intervention-no-math-gains.md) — related

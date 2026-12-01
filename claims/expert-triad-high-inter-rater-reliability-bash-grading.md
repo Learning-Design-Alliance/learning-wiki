@@ -120,3 +120,4 @@ Inter-rater reliability analysis of the three instructors' independent blind gra
 - [The Evaluation Agent's post-session feedback was rated appropriate in 87% of 60 sampled sessions with substantial inter-expert agreement (κ = 0.76)](evaluation-agent-feedback-validation.md) — related
 - [Inter-rater reliability of expert rubric scoring was excellent for AP Physics 1 (all ICC > 0.90) and generally strong but more variable for AP Physics 2](expert-rubric-scoring-reliability-icc.md) — related
 - [Blind human validation establishes near-perfect inter-rater reliability and 98–99% accuracy of the grounded competency extraction](grounded-extraction-blind-validation-accuracy.md) — related
+- [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related

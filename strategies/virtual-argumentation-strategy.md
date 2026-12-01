@@ -45,7 +45,8 @@ The VA strategy is a six-week online argumentation process in which teacher cand
 - [VA strategy significantly improves teacher candidates' argumentation skills with large effect sizes](../claims/va-strategy-improves-argumentation-skills.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Integrate socio-scientific issues through argumentation or debate activities, case analyses, and moral games](ssi-argumentation-case-moral-games-strategy.md)
 
 ## Examples
 -

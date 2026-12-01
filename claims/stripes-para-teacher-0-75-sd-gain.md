@@ -46,4 +46,4 @@ The protocol reports the authors' own prior cluster randomized controlled trial 
 
 
 ## Related Claims
--
+- [An 18-month programme of supplementary remedial teaching and learning materials significantly raised composite language and mathematics test scores (0.75 SD) in rural Indian primary schools](stripes-supplementary-teaching-composite-gain.md) — possibly the same claim (merge candidate)

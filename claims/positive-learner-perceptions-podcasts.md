@@ -50,3 +50,4 @@ Likert-scale podcasting contribution questionnaire given to the 17 male experime
 - [Most interviewed HIL students perceived that effortfully replaying podcasts enhanced their learning](podcast-replaying-effortful-engagement.md) — related
 - [First-year medical students perceived 3-minute podcasts mainly as a supplementary revision and assessment-preparation tool](short-podcasts-perceived-revision-tool.md) — a narrower finding that bears on this claim
 - [Students value video podcasts mainly for convenience of on-the-go, anywhere learning](podcast-valued-for-convenience.md) — a narrower finding that bears on this claim
+- [Saudi EFL students reported positive motivation toward podcast-based listening learning (overall M = 3.77)](podcast-motivation-positive-efl-students.md) — related

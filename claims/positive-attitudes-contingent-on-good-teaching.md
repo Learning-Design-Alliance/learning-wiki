@@ -48,3 +48,4 @@ The article reports that in its previous study (Tran & Lewis, 2012), students in
 - [Jigsaw cooperative learning produces more positive student attitudes toward learning than traditional lecture-based instruction in Vietnamese higher education.](jigsaw-learning-positive-attitudes-vietnamese-higher-ed.md) — related
 - [Jigsaw group students reported mostly positive opinions, most commonly easier experiments, exchange of ideas, and shorter experiment duration](jigsaw-positive-student-opinions.md) — related
 - [Jigsaw I produced no significant difference in attitudes toward the Turkish course compared with conventional teaching](jigsaw-i-no-attitude-difference-turkish-course.md) — related
+- [Jigsaw students perceive instruction as more student-centered, while perceptions of generic teaching quality do not differ from lecture students](jigsaw-perceived-student-centered-instruction.md) — possibly the same claim (merge candidate)

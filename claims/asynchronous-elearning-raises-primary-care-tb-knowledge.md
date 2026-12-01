@@ -71,3 +71,4 @@ Same regression model in the quasi-experiment, dose-response specification: the 
 - [Public health physicians showed no statistically significant knowledge improvement under any training format](public-health-physicians-no-benefit-any-format.md) — related
 - [Non-participation in diabetes training is a significant predictor of poor diabetes care knowledge among primary care physicians](diabetes-training-nonparticipation-predicts-poor-knowledge.md) — related
 - [Lay health workers reported increased TB and HIV knowledge and job-specific knowledge after the training](lhw-reported-knowledge-gains-tb-hiv.md) — related
+- [Among participating physicians, mean scores on identical multiple-choice tests rose from 43.9% before to 62.6% after a team-based, case-based CPD course on diabetes care; this was a short-term pre-test-to-post-test measurement within the participating group](tbl-cpd-knowledge-gain-43-9-to-62-6-percent.md) — related

@@ -54,3 +54,4 @@ One-factor ANOVA results for the three remaining TTCT dimensions in the 34-versu
 - [Unmedicated children with ADHD aged 8-13 score higher than matched controls on TTCT-Figurative Fluency](adhd-children-higher-ttct-fluency.md) — related
 - [Unmedicated children with ADHD obtain a higher overall TTCT Creativity Index than controls](adhd-children-higher-creativity-index.md) — related
 - [Premature closure occurred significantly more often in group W than group S, and confidence differed across groups](premature-closure-more-likely-group-w.md) — related
+- [No significant change in fluency or abstractness of title after the tangram intervention](tangram-intervention-fluency-abstractness-no-change.md) — related

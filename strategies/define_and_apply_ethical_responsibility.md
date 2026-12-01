@@ -97,6 +97,7 @@ The applying half works largely through argument. Requiring learners to construc
 - [Stage GAI use in assessment: permit exploration, restrict independent reasoning, require justification](staged-gai-permission-assessment-strategy.md)
 - [Embed ethics framing into technical accounting courses using disguised, ambiguous scenarios rather than obvious ethical dilemmas](disguised-scenario-ethics-strategy.md)
 - [Moral dilemma discussion with structured steps](moral-dilemma-discussion-steps.md)
+- [Integrate socio-scientific issues through argumentation or debate activities, case analyses, and moral games](ssi-argumentation-case-moral-games-strategy.md)
 
 ## Examples
 

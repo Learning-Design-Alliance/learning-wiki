@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 319 claims (153 for, 151 mixed, 15 against) · 233 studies (72 associational, 69 causal, 28 review, 19 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 53 of 233 report an effect size · 303 claims rest on one study
+> **Evidence** · 320 claims (154 for, 151 mixed, 15 against) · 234 studies (72 associational, 70 causal, 28 review, 19 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 53 of 234 report an effect size · 304 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -367,6 +367,7 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [In the pre-guardrail baseline corpus, self-regulated-learning behaviors were nearly absent: hint utilization was not observed and self-evaluation appeared in only two messages](../claims/srl-behaviors-absent-baseline-corpus.md) [+W] — attached 2026-11-21 from Belle Li; Lily Tan; Wei Zakharov; Colby Ben Acton; Qiang Qiu (2026), which proposed "Self-regulated learning as a cyclical forethought–performance–self-reflection process operationalized in AI-mediated dialogue".
 - [Implicit theories predict distinct self-regulatory processes, which in turn predict goal achievement](../claims/implicit-theories-predict-processes-predict-achievement.md) [+W] — attached 2026-11-26 from Burnette et al. (2012), which proposed "SOMA Model: Setting/Operating/Monitoring/Achievement framework integrating implicit theories with self-control theory"; tests this page's relationship.
 - [Perceived benefits partially mediate the effect of task-focused goals on adaptive help seeking](../claims/benefits-partially-mediate-task-goals-adaptive-help-seeking.md) [+W] — attached 2026-11-29 from Ryan et al. (1997), which proposed "Motivational-affective model of adolescent help seeking linking competence perceptions, achievement goals, attitudes, and help-seeking behavior".
+- [Process mining shows differences in the process models of prompted and unprompted learners, demonstrating the added value of activity order](../claims/process-models-differ-eg-cg-regulatory-patterns.md) [+W] — attached 2026-12-01 from Sonnenberg et al. (2015), which proposed "Self-regulated learning as a specific sequence of regulatory activities".
 
 ## The evidence by question
 

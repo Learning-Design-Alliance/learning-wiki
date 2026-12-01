@@ -83,3 +83,4 @@ The review's challenges analysis states that CST research shows positive short-t
 - [Premature antidepressant discontinuation has distinct leading reasons with short median times, suggesting clinician communication skill matters more than treatment properties](antidepressant-discontinuation-reasons-timing.md) — related
 - [Goal setting was difficult for clinicians to incorporate into practice where long intervals between visits prevented regular review](goal-setting-difficult-with-long-visit-intervals.md) — related
 - [After brief training, clinicians reported shifting consultations from the clinician’s agenda to the patient’s agenda using Socratic questioning](socratic-questioning-shifts-consultation-to-patient-agenda.md) — a narrower finding that bears on this claim
+- [Communication areas that were not taught, or taught inconsistently between lecturers, remained insufficient after the course](untaught-communication-items-remained-insufficient.md) — related

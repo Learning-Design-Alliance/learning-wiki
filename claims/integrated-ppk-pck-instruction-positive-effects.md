@@ -47,3 +47,5 @@ Experimental study (Harr et al., 2014) with a computer-assisted working memory t
 ## Related Claims
 - [Pre-service teachers' second-order knowledge integration is mediated by their first-order knowledge integration](first-order-knowledge-integration-mediation.md) — related
 - [Gymnasium-qualified mathematics teachers show higher cognitive connectedness between PCK and CK](gymnasium-teachers-higher-pck-ck-connectedness.md) — related
+- [Integrated presentation increases simultaneous application of PPK and PCK to classroom teaching problems](integrated-presentation-increases-simultaneous-application.md) — a narrower finding that bears on this claim
+- [Integrated presentation does not improve application of PCK aspects relative to separated presentation](integration-no-pck-application-effect.md) — a narrower finding that bears on this claim

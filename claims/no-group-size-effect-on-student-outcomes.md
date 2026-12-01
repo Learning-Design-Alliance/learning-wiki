@@ -53,3 +53,4 @@ Fully nested multilevel Time × Condition analysis comparing the 120 two-student
 - [ROOTS and control students were statistically equivalent at pretest on all measures](roots-replication-pretest-equivalence.md) — related
 - [ROOTS effects on mathematics achievement were not detected on first-grade follow-up measures](roots-no-first-grade-follow-up-effect.md) — related
 - [ROOTS students also had higher covariate-adjusted SESAT posttest scores than control students](roots-replication-sesat-advantage.md) — related
+- [The language intervention group did not differ from controls on any math-related measures, indicating small-group instruction alone did not drive gains](language-intervention-no-math-gains.md) — related

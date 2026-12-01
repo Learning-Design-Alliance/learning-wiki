@@ -58,3 +58,4 @@ Prospective observational cohort of 51 final-year RCSI medical students who volu
 - [Lung isolation insertion time increased from post-test to 2-month follow-up in one group with no comparison group](lung-isolation-insertion-time-decay-two-months.md) — a narrower finding that bears on this claim
 - [Skills taught with hands-on simulator practice are retained better at 4 weeks, and lecture-only teaching shows the greatest learning decay](simulator-practice-better-four-week-retention.md) — reports the opposite
 - [Concepts learned with the framework were retained after one week, with pass rates equal or better except a 4.2% drop on compilation](scratch-quantum-one-week-retention.md) — related
+- [Half of the attachment's diagnostic-accuracy effect disappears within 12 months, with accuracy dropping to 24%](diagnostic-gain-halved-after-twelve-months.md) — related

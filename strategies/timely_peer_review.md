@@ -64,6 +64,7 @@ Peer review works because reviewers must evaluate work against criteria, which a
 - [Collaborative Learning](../patterns/collaborative-learning.md) — review rounds are structured peer collaboration with an evaluative task
 - [Alternating inter- and intra-lab peer-review critique groups with guided feedback rounds](alternating-interlab-intralab-peer-review-groups.md)
 - [Simulate the peer-review process for lab reports as part of assessment](peer-review-simulation-lab-report-assessment.md)
+- [Use formative facilitating feedback strategies to nurture in-depth online discussion](formative-facilitating-feedback-strategies-online-discussion.md)
 
 ## Related Elements
 - [Assess Performance](../elements/assess-performance.md) — the rubric-based evaluation act at the core of each round

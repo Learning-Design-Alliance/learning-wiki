@@ -50,3 +50,4 @@ Stepwise forward multiple linear regression with achievement score as dependent 
 ## Related Claims
 - [Neither negative nor positive emotional functioning alone was statistically powerful enough to explain achievement scores independently of the other](single-emotional-dimensions-insufficient-predictors.md) — reports the opposite
 - [Academic achievement and executive functioning correlate positively with gender, serotonin and physical activity score, and negatively with age, BMI and salivary cortisol](achievement-correlates-gender-serotonin-pa-negative-age-bmi-cortisol.md) — related
+- [Social-emotional intelligence predicts only part of effective teaching, with the interpersonal component the sole stepwise predictor](ei-predicts-effective-teaching-partially.md) — related

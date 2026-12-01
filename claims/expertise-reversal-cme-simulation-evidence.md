@@ -53,3 +53,4 @@ Theoretical argument in the discussion, citing the expertise reversal effect lit
 - [Collaboration facilitates learning only under specific knowledge and experience conditions; with advanced learners it can be detrimental via the expertise reversal effect](collaboration-beneficial-conditions-expertise-reversal.md) — related
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — a narrower finding that bears on this claim
 - [LM judgments are internally consistent: SEEs designed to replicate the Variability Effect also replicate the Expertise Reversal Effect](see-judgments-consistent-across-replications.md) — related
+- [The same simulation game that improved residents' skills showed no benefit for novice students, illustrating the expertise reversal effect](expertise-reversal-simulation-game-novices-residents.md) — related

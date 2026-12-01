@@ -74,3 +74,4 @@ Same survey's engagement category: the prize-focus item was the lowest-rated, at
 - [Participants rate the VR learning experience as enjoyable, with more than 75% agreeing or strongly agreeing](vr-enjoyment-high-ratings.md) — related
 - [Students enjoyed the first day's microcycle lectures and activities (lecture ratings 3.71–4.42 on a 5-point scale), but second-day competition participants were neutral on feeling motivated to complete challenges](quantum-hackathon-enjoyment-motivation-ratings.md) — related
 - [Preliminary survey preferences shaped QubitQuest's design: visualisations and feedback ranked most helpful, narrative and leaderboards least valued](qubitquest-survey-informed-design.md) — related
+- [Competition-widget users report significantly higher motivation and stronger competitive drive, with equal enjoyment and relevance ratings](competition-widgets-higher-motivation-ratings.md) — related

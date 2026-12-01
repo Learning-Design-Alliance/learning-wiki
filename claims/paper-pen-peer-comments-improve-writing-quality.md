@@ -60,3 +60,5 @@ Paired-sample t-test on the control group (n=40) in a 15-week quasi-experiment a
 - Both wiki-based and traditional pen-and-paper process-based writing instruction improve EFL writing achievement across all measured subskills. — a broader claim this one bears on
 - Wiki-based writing environments increase EFL writing achievement in content compared with traditional pen-and-paper process writing. — related
 - Providing corrective feedback via e-portfolio improves intermediate EFL students' overall writing performance more than traditional paper-and-pen portfolio — related
+- [Blogging and pen-and-paper groups show no significant difference in posttest overall essay writing performance](blogging-pen-paper-no-posttest-overall-difference.md) — related
+- [Both blogging and pen-and-paper groups improve significantly from pretest to posttest in overall writing performance and all five domains](both-groups-pre-post-writing-gains.md) — possibly the same claim (merge candidate)

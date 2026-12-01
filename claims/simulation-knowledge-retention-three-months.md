@@ -55,3 +55,4 @@ Follow-up assessment of the same quasi-experimental cohort: 36 of 43 students (8
 - [CBT plus high-fidelity simulation significantly improved nurses' sepsis knowledge immediately after the intervention, but the improvement was not sustained at 90 days](cbt-hfs-improved-sepsis-knowledge-not-sustained-90-days.md) — reports the opposite
 - [Participants in same-day simulator training showed lower performance after training than at baseline, in one single-group pre-post study](same-day-training-fatigue-negative-learning-effects.md) — related
 - [Confidence scores continued to increase from immediately after the course to long-term follow-up](hds-e-curriculum-confidence-gains-long-term.md) — a narrower finding that bears on this claim
+- [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related

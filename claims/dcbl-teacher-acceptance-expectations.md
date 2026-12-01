@@ -50,3 +50,4 @@ Online questionnaire survey of 53 clinical dermatologists with teaching experien
 - [Teachers rated the DCBL model as more promising than LBL and PBL for student interest, understanding depth, and diagnostic-treatment level](dcbl-teacher-comparison-lbl-pbl.md) — related
 - [Teachers identified limited clinical time, passive learning, and static case exposure as key problems of the LBL model, and time demands and weak guidance as problems of PBL](teacher-identified-lbl-pbl-problems-dermatology.md) — related
 - [Teachers rated the TCLEBL class significantly higher than the LBL class on all five feedback items](tclebl-teacher-satisfaction-higher-than-lbl.md) — related
+- [A two-week dermatology attachment raises students' skin lesion diagnostic accuracy from 11% to 33% (effect size +2.72)](dermatology-attachment-accuracy-11-to-33-percent.md) — related

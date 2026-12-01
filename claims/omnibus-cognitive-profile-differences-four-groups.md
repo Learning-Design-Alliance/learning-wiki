@@ -57,3 +57,4 @@ MANOVA profile analysis across six cognitive attributes (working memory, nonverb
 - [K-Means clustering of LIME feature-importance profiles identifies 2 responder and 4 non-responder subgroups within binary intervention-response classes](lime-clustering-dyslexia-subgroups.md) — possibly the same claim (merge candidate)
 - [The omnibus multivariate tests detected significant differences among the three groups at both post-test and postponed test](omnibus-manconva-group-differences.md) — related
 - [A significant multivariate group effect emerged on post-test cognitive and affective variables after groups were confirmed equivalent at pre-test](manova-multivariate-group-effect-post-test-support-conditions.md) — related
+- [Cognitive profiles of inadequate responders to Tier 3 intervention reflect a continuum of severity, with greater prior language and reading impairment rather than qualitative differences](tier3-inadequate-responders-continuum-of-severity.md) — related

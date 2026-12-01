@@ -49,6 +49,7 @@ After each team scenario, residents reviewed a video recording of their performa
 - [Include an immediate, structured debriefing session with descriptive, analysis and application phases in every high-fidelity simulation training](immediate-structured-debriefing-hf-simulation.md)
 - [Debriefing](debriefing.md)
 - [Use a structured debrief based on PEARLS covering teamwork, communication, and clinical reasoning](pearls-structured-debrief-strategy.md)
+- [Deliver video-based feedback as a composite teaching tool: record the oral presentation, then hold an immediate group debriefing led by a senior physician](vbf-composite-teaching-tool-strategy.md)
 
 ## Examples
 -

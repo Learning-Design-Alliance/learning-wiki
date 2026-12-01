@@ -68,3 +68,4 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [The effect of academic interest on academic performance varies across disciplines, largest in natural sciences and smallest in social sciences](academic-interest-effect-varies-by-discipline.md) — related
 - [Students judge infographics most useful in natural science courses and least useful in social science courses](infographics-usefulness-varies-by-discipline.md) — related
 - [Intervention effectiveness did not differ by subject area, course change, or teacher and classroom sociodemographic characteristics](mtp-s-no-moderation-subject-demographics.md) — related
+- [MTP-S effects on achievement do not differ significantly across content areas (math/science vs. English/social studies)](mtp-s-effects-content-area-null-moderation.md) — related

@@ -50,6 +50,7 @@ The article's forward-looking recommendations: developers of teacher preparation
 - [Add CMODS-related topics to pre-service and in-service teacher training programs](cmods-teacher-training-topics.md)
 - [Provide continuing education in ICT so teachers can integrate simulations appropriately into science teaching](ict-continuing-education-for-science-teachers.md)
 - [Prioritize research on technology integration in PjBL to determine student success and motivation outcomes](prioritize-pjbl-technology-integration-research.md)
+- [Provide pre-service training and professional development in CAI for teachers](pre-service-and-pd-training-in-cai.md)
 
 ## Examples
 -

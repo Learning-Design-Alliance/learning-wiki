@@ -51,3 +51,4 @@ In the mixed ANOVA on 60 management students, the DMC Test interaction "approach
 - [All three facets of decision-making competence improved from pre- to post-intervention at the omnibus level](omnibus-improvement-decision-making-competence.md) — related
 - [Uni-modal HICRT fitness training improves belief assessment and information integration in healthy adults](hicrt-improves-belief-assessment-information-integration.md) — related
 - [A prior meta-analysis found tactical interventions significantly improved decision-making but not skill execution compared with technical approaches](prior-meta-analysis-decision-making-not-skill-execution.md) — related
+- [Integrating decision-skills instruction into U.S. History improved students' decision-making competence more than standard history instruction](decision-focused-curriculum-improved-decision-competence.md) — related

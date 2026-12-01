@@ -49,6 +49,7 @@ From the Patient-centeredness and Teaching/Assessment categories, the authors re
 
 - [Advance clinical reasoning learning in VPs by providing large VP pools with selectable complexity, adaptive context and time pressure, and flexible feedback and activity recommendation](vp-advancement-strategy-adaptive-context-feedback.md)
 - [Populate VP collections with multiple cases per key symptom to enable comparing and contrasting, and treat the blueprint as a dynamic document](comparing-contrasting-vp-collection-strategy.md)
+- [Design virtual patients with interactivity, repetitive practice in multiple varied scenarios, and both verification and elaborated feedback](virtual-patient-design-features-strategy.md)
 
 ## Examples
 -

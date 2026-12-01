@@ -13,7 +13,7 @@ generated:
 # Concrete Modeling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 22 claims (13 for, 6 mixed, 3 against) · 16 studies (7 causal, 3 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 2 of 16 report an effect size · 22 claims rest on one study
+> **Evidence** · 24 claims (15 for, 6 mixed, 3 against) · 17 studies (8 causal, 3 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 2 of 17 report an effect size · 24 claims rest on one study
 
 ## Description
 Concrete modeling is the element in which physical or tangible representations are used to make abstract relationships visible.
@@ -47,6 +47,8 @@ Concrete modeling is the element in which physical or tangible representations a
 - [The majority of surveyed students (94%) rated plastinated prosections as a useful anatomical training tool but perceived limitations in tactile and emotional experience](../claims/plastinated-prosections-useful-limited-tactile.md) [~W] — attached 2026-11-10 from Papa Veronica (2013), which proposed "Plastination as an anatomy teaching technique preserving biological variance and pathology".
 - [La excentricidad de la órbita terrestre (0,0167) es tan baja que una órbita circular es aceptable para fines didácticos en la maqueta](../claims/excentricidad-orbita-terrestre-00167-modelo-circular.md) [+W] — attached 2026-11-10 from Alejandro Gangui (2009), which proposed "Maqueta de mini sistema solar Sol-Tierra con eje inclinado fijo y Tierra orientable sobre alambre orbital".
 - [In structured usability sessions, 90% of students including 100% of students with some vision could distinguish features on the 3D prints and identify individual textures](../claims/structured-students-90-percent-distinguish-3d-print-textures.md) [+M] — attached 2026-11-21 from Carol A. Christian et al. (2024), which proposed "Textured 3D prints of HST star cluster and galaxy imagery with a standard texture vocabulary"; tests this page's relationship.
+- [The tangible model particularly supported learning of dynamic aspects of self-assembly, especially randomness and reversibility](../claims/tangible-model-supports-dynamic-facets.md) [+W] — attached 2026-12-01 from Höst et al. (2013), which proposed "Interactive tangible model of poliovirus capsid self-assembly"; tests this page's relationship.
+- [Tangible model condition students used self-assembly facets more frequently in open-ended posttest explanations than image condition students](../claims/tangible-model-more-facet-use-posttest.md) [+W] — attached 2026-12-01 from Höst et al. (2013), which proposed "Interactive tangible model of poliovirus capsid self-assembly"; tests this page's relationship.
 
 ## Related Elements
 - [Conceptual Overviews](conceptual-overviews.md)

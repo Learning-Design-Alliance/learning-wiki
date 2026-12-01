@@ -70,3 +70,4 @@ The review's stated boundary condition on JITT effectiveness, naming pediatric i
 - [The first attempt success benefit of just-in-time coaching was significant among residents but not among fellows or student registered nurse anesthetists](jit-coaching-resident-subgroup-benefit.md) — related
 - [Just-in-time expert coaching on a manikin within one hour of clinical care increases first attempt success of infant intubation by inexperienced clinicians](just-in-time-coaching-improves-first-attempt-infant-intubation.md) — related
 - [Video-group participants largely watched the training videos on the assessment day, amounting to just-in-time training](just-in-time-video-viewing-assessment-day.md) — related
+- [Watching a five-minute instructional video immediately before the first clinical UC performance does not significantly improve performance compared with no preparation](pre-performance-video-no-significant-gain-uc.md) — related

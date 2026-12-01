@@ -50,3 +50,4 @@ Omnibus ANCOVA results for the three A-DMC facets in the RCT; all remained signi
 - [Pre-intervention executive function correlates with information integration, but not value assessment or belief assessment](pre-intervention-set-shifting-correlates-information-integration.md) — related
 - [Uni- and multimodal interventions improve executive function (switch cost) relative to active control](multimodal-training-improves-executive-function-switch-cost.md) — related
 - [Decision-making competence improved over the intervention but the Group × Time interaction only approached significance](active-breaks-decision-making-trend.md) — related
+- [Integrating decision-skills instruction into U.S. History improved students' decision-making competence more than standard history instruction](decision-focused-curriculum-improved-decision-competence.md) — a broader claim this one bears on

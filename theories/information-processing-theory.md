@@ -18,7 +18,7 @@ sources:
 # Information Processing Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 149 claims (87 for, 60 mixed, 2 against) · 98 studies (46 causal, 28 associational, 14 review, 4 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 23 of 98 report an effect size · 146 claims rest on one study
+> **Evidence** · 150 claims (88 for, 60 mixed, 2 against) · 99 studies (47 causal, 28 associational, 14 review, 4 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 23 of 99 report an effect size · 147 claims rest on one study
 
 ## Description
 Information Processing Theory treats learning as the movement and transformation of information through attention, working memory, encoding, storage, and retrieval. In broad terms, the theory asks what learners notice, how much they can actively process at once, how they organize new information, and how it becomes retrievable later.
@@ -213,6 +213,7 @@ Information processing models are often criticized as overly linear and serial, 
 - [Mind wandering during encoding shifts memory retrieval toward familiarity rather than recollection](../claims/mind-wandering-familiarity-based-retrieval.md) [+W] — attached 2026-11-29 from Smallwood et al. (2006), which proposed "Mind wandering as executive control shifting from a primary task to personally relevant goals".
 - [Over 75% of the master's chunks belong to three familiar, stereotyped configuration types: pawn chains, castled-King positions, and clusters of pieces of the same color](../claims/masters-chunks-familiar-stereotyped-configurations.md) [+W] — attached 2026-11-29 from Chase et al. (1971), which proposed "Perceptual chunking account of chess expertise".
 - [Chunk size is larger for more skilled players and the number of chunks is within the memory span, but the number of chunks is not invariant over skill levels](../claims/chunk-size-larger-for-skilled-players-chunk-count-not-invariant.md) [+W] — attached 2026-11-29 from Chase et al. (1971), which proposed "Perceptual chunking account of chess expertise"; tests this page's relationship.
+- [The repetition effect is specific to individual stimuli: repeated items speed up relative to new-item controls](../claims/repetition-effect-item-specific.md) [+W] — attached 2026-12-01 from Logan (1988), which proposed "Instance theory of automatization: automaticity is single-step direct-access retrieval of stored processing episodes".
 
 ## The evidence by question
 - *How large should a unit be, and does grouping static material help?* [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S]

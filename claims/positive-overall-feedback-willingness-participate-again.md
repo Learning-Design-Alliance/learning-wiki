@@ -56,3 +56,4 @@ Descriptive feedback from the 76-answer questionnaire: 66 students (86.8%) would
 - 94% of all participants and 100% of African-affiliated/origin participants said they would be interested in attending a similar conference in future — related
 - [BFP students reported high satisfaction and retention: 94% perceived learning useful skills, 98% would recommend the program, and 98% of 196 students completed both quarters](bfp-satisfaction-retention.md) — related
 - [Users are much more likely than non-users to say they will use academic detailing in the future](users-more-likely-than-nonusers-future-use.md) — related
+- [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related

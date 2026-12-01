@@ -65,3 +65,4 @@ Ordered logistic regressions repeated with OSCE subpart scores as dependent vari
 
 ## Related Claims
 - [NC and selection students have a significantly higher probability of very good or good OSCE grades even after controlling for Abitur grade, age and other factors](ordered-logit-osce-grade-probabilities.md) — related
+- [Near-peer course participants received substantially higher OSCE grades, with 18 of 25 earning 'very good' versus none in the control group](near-peer-higher-osce-grades.md) — related

@@ -71,3 +71,4 @@ Between-course comparison of calculus-based CSEM posttest scores (Table IV), sam
 - [The FCI gender gap in algebra-based courses is more pronounced at higher ability levels based on pretest scores](fci-gender-gap-larger-high-ability.md) — related
 - [Large gender differences on FCI and CSEM appear on both pretest and post-test in introductory physics courses, with FCI gaps of 10%–20%](gender-gap-fci-csem-pre-post.md) — related
 - [EBAE instruction benefits students at all pretest performance levels, with higher gains in every pretest third](ebae-benefits-all-pretest-levels.md) — related
+- [Within the interactive engagement group, female students scored slightly higher than male students in quantum physics](interactive-engagement-females-slightly-higher.md) — related

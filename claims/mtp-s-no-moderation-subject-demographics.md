@@ -48,3 +48,4 @@ Moderation analyses in the RCT tested subject area, course change between years,
 - [Five measured school sociodemographic characteristics do not explain the EA-PGI-by-school interaction](school-sociodemographics-do-not-explain-pgi-interaction.md) — related
 - [The EA-PGI-by-school interaction is stronger for maths and reading than for English](pgi-school-interaction-subject-specific.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
+- [MTP-S effects on achievement do not differ significantly across content areas (math/science vs. English/social studies)](mtp-s-effects-content-area-null-moderation.md) — possibly the same claim (merge candidate)

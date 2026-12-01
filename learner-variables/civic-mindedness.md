@@ -13,7 +13,7 @@ generated:
 # Civic Mindedness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 53 claims (35 show a difference, 9 mixed, 9 no difference) · 26 studies (10 causal, 7 associational, 3 qualitative, 3 theoretical, 2 review, 1 quant-synthesis), `q1`–`q4` · 6 of 26 report an effect size · 51 claims rest on one study
+> **Evidence** · 58 claims (40 show a difference, 9 mixed, 9 no difference) · 28 studies (12 causal, 7 associational, 3 qualitative, 3 theoretical, 2 review, 1 quant-synthesis), `q1`–`q4` · 8 of 28 report an effect size · 56 claims rest on one study
 
 ## Description
 Civic mindedness is a learner's orientation toward their community: seeing themselves as someone who can contribute, being informed about and attentive to the needs and goals of others (including needs that differ from their own), and joining with others to pursue shared aims. It includes thinking critically about civic content and social movements and about the democratic systems that govern communities, including the inequities those systems can produce and how they might be addressed. Prosocial behaviour, acting with others in mind, is described as one of its foundations. It is measured with sets of civic-outcome instruments for elementary classrooms (knowledge, thinking, dispositions and participation) and with critical-consciousness scales for older adolescents and adults.
@@ -96,6 +96,11 @@ It is related to [social awareness and relationship skills](social-awareness-and
 - [Encouragements increase the likelihood of searching, and the compliance effect is larger for individuals with lower civic knowledge](../claims/encouragement-compliance-reverse-civic-knowledge-gradient.md) [~M] — an instructional effect differs with it
 - [Higher educational attainment and greater baseline civic knowledge are both positively associated with policy knowledge scores](../claims/education-civic-knowledge-positively-associated-knowledge.md) [+M] — learners who differ on it differ in outcomes
 - [Some physicians' perspectives evolved from individualistic merit-based frameworks toward systemic understanding through patient care, educational and professional experiences](../claims/perspective-evolution-toward-systemic-understanding.md) [+M] — measured as an outcome of the instruction studied
+- [Football United boys report significantly fewer peer problems and more prosocial behaviour than comparison boys](../claims/football-united-boys-peer-problems-prosocial.md) [+M] — measured as an outcome of the instruction studied
+- [Higher participation and more regular attendance at Football United are linearly associated with more positive other-group orientation, peer problems and prosocial behaviour](../claims/football-united-participation-dose-response.md) [+W] — measured as an outcome of the instruction studied
+- [MindUP children improved on most peer-nominated prosocial behaviors and decreased in peer-nominated aggression, and increased in peer acceptance, relative to BAU children](../claims/mindup-peer-nominated-prosociality-aggression.md) [+M] — measured as an outcome of the instruction studied
+- [Qualitative interview data support the quantitative findings, with peer-relationship proactivity graded by attendance regularity](../claims/football-united-qualitative-peer-gradient.md) [+W] — measured as an outcome of the instruction studied
+- [Young people participating in Football United report significantly higher other-group orientation than comparison-school peers](../claims/football-united-higher-other-group-orientation.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Civic Outcomes for Elementary School** (Chi et al., 2006): instruments for civic knowledge, thinking, dispositions and participation in elementary classrooms.

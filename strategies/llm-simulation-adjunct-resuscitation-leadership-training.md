@@ -47,6 +47,7 @@ The article proposes LLM-based simulation as a complement to mannequin- and inst
 - [Use remote instructor-led AR simulation to deliver standardized team-leader assessment where in-person simulation access is limited](remote-ar-assessment-resource-limited-settings-strategy.md)
 - [Use LLM-based simulation to let trainees practise PFA conversations repeatedly, flexibly, and remotely](llm-simulation-scalable-pfa-practice.md)
 - [Use computer simulation as a foundational prerequisite before scenario-based ACLS simulation](computer-simulation-as-foundational-prerequisite.md)
+- [Add an online computer-based ACLS simulator as a supplement to high-fidelity mannequin-based ACLS training](online-simulator-supplement-to-hfmb-acls-training.md)
 
 ## Examples
 -

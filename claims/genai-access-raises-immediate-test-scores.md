@@ -79,3 +79,4 @@ Intent-to-treat estimate from a proctored, in-person randomized experiment (211 
 - [Immediate post-test scores rose from traditional video instruction to AI-augmented video instruction in a pilot within-subjects study](ai-augmented-video-higher-immediate-post-test-pilot.md) — a narrower finding that bears on this claim
 - [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
 - [Adaptive LLM-guided problem sequencing improves unassisted final exam performance by 0.156 SD relative to a fixed easy-to-hard sequence](adaptive-problem-sequencing-exam-gain-0-15sd.md) — related
+- [The intervention increases science content knowledge, showing students learned content during a reading-focused intervention](tier2-intervention-increases-science-knowledge.md) — related

@@ -71,3 +71,4 @@ MANCOVA repeated measures on a composite media print exposure score with group a
 - [Low literate adults in an extensive reading intervention read more books than no-ER peers after treatment and at 6-month follow-up](er-group-read-more-books-post-followup.md) — related
 - [The ER group showed more bookstore and library visiting than the no-ER group, with the library difference significant at follow-up](er-bookstore-library-visits.md) — related
 - [The ER group developed book-completion behavior after treatment, and the difference persisted at 6-month follow-up](er-book-completion-gains.md) — related
+- [Word attack outcomes favored the C/C, DCEF, and DF groups over the Extensive Reading group](word-attack-cc-df-dcef-beat-extensive-reading.md) — related

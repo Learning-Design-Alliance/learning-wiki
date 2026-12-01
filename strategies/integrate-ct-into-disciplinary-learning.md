@@ -65,6 +65,7 @@ The guide recommends that educators embed computational thinking into topics the
 - [Embed quantum computing modules into existing statistical physics courses rather than teaching quantum computing in isolation](embed-qc-in-statistical-physics-courses-strategy.md)
 - [Develop modular quantum sensing curricular resources that integrate into existing undergraduate quantum-related courses](modular-quantum-sensing-curricular-resources.md)
 - [Embed probabilistic, conditional language into day-to-day science teaching without changing curriculum content](probabilistic-language-embedding-strategy.md)
+- [Integrate decision training into existing subject courses by having students analyze decisions faced by historical figures](integrate-decision-training-into-existing-courses.md)
 
 ## Examples
 -

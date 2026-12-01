@@ -50,3 +50,4 @@ Mixed-methods study of 54 female EFL students at an Iranian language institute; 
 - [Comprehension of audio-only podcast-style clips is not significantly impaired at playback speeds up to 2.5x, though performance numerically declines with speed](audio-only-comprehension-preserved-up-to-2-5x.md) — related
 - [Using podcasts as a motivational teaching strategy significantly increased Iranian EFL learners' motivation for listening (ELCMS)](podcasts-increase-listening-motivation-efl.md) — related
 - [Nine papers reported improved test scores with podcasts, but few used control groups, and overall evidence for podcasts as educational tools is weak and mixed](podcast-learning-outcomes-mixed-weak.md) — related
+- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — related

@@ -49,3 +49,6 @@ Paired-samples t-test on the 14 experimental-group learners' pretest and post-te
 - [Dynamic assessment procedures produce significant effects on mathematics achievement among elementary school students](dynamic-assessment-improves-elementary-math-achievement.md) — related
 - Students' self-assessment scores rose significantly from before to after studying through blended e-learning, with medium-to-large gains on all three aspects — related
 - [Scores in all three experimental groups rose significantly from pretest to posttest, with gains between 25% and 35%](proof-blocks-within-group-induction-gains.md) — related
+- [Kozulin and Grab's dynamic assessment study found a negative high pretest-posttest correlation, reported as evidence that a static pretest cannot predict learners' potential](da-pretest-poor-predictor-of-potential-kozulin-grab.md) — related
+- [Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215](dynamic-assessment-immediate-effect-large-eta-squared.md) — related
+- [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — related

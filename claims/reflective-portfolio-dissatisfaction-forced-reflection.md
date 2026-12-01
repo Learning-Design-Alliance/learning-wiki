@@ -48,3 +48,4 @@ Narrative synthesis in the Public relations section, citing Arntfield et al. (20
 - Review-reported studies: writing portfolios were valued for improving writing and reflection and reported to reduce EFL learners' test anxiety — reports the opposite
 - [Reflective methods must be internalized as habit to operate in everyday moral choice, and internalization depends on supportive social arrangements](reflective-methods-internalized-as-habit.md) — related
 - [Learning goals in GP trainee e-portfolios lack specificity but are mostly challenging and mutually congruent](goal-specificity-low-challenge-high-in-eportfolios.md) — related
+- [Observer ratings of teachers' motivational-engagement support correlated with students' perceived support (r = .51) and with the richness of students' portfolios (r = .65).](fidelity-observer-ratings-correlate-student-perceptions-portfolios.md) — related

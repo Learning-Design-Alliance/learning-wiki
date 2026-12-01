@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 133 claims (84 show a difference, 26 mixed, 23 no difference) · 84 studies (39 causal, 18 associational, 13 review, 9 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 20 of 84 report an effect size · 132 claims rest on one study
+> **Evidence** · 137 claims (85 show a difference, 27 mixed, 25 no difference) · 86 studies (41 causal, 18 associational, 13 review, 9 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 20 of 86 report an effect size · 136 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -185,6 +185,10 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Parent ratings of home reading behavior moderate response to intervention on decodable word fluency](../claims/parent-home-reading-rating-moderates-word-fluency-response.md) [~M] — an instructional effect differs with it
 - [Reading speed of poor readers improved from pretest to posttest after the flashcard training](../claims/reading-speed-improved-pre-to-posttest-flashcard-training.md) [+M] — measured as an outcome of the instruction studied
 - [The sight word fluency advantage is maintained 4 months after intervention ends, per latent variable growth modeling](../claims/sight-word-advantage-maintained-followup.md) [+M] — measured as an outcome of the instruction studied
+- [Font type (serif vs. sans serif) has no significant effect on EFL learners' reading speed](../claims/font-type-no-effect-reading-speed-efl.md) [-W] — measured as an outcome of the instruction studied
+- [Line spacing (set solid vs. double) has no significant effect on EFL learners' reading speed](../claims/line-spacing-no-effect-reading-speed-efl.md) [-W] — measured as an outcome of the instruction studied
+- [Reading speed (legibility) is more sensitive to typographical factors than comprehension and recall](../claims/legibility-more-sensitive-than-comprehension-recall.md) [+M] — measured as an outcome of the instruction studied
+- [Tier 3 intervention effects were not statistically significant on phonemic decoding efficiency, text reading fluency, or comprehension of extended text, though effect sizes met substantive-importance criteria](../claims/tier3-nonsignificant-fluency-extended-text-outcomes.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

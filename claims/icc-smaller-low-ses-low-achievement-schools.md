@@ -69,3 +69,4 @@ In schools in the bottom half of the school mean mathematics achievement distrib
 - [Except in low-achievement schools, the compiled intraclass correlation values are somewhat higher than the .05-.15 guidelines often used for planning.](icc-exceeds-05-15-guidelines.md) — related
 - [Demographic characteristics are less effective covariates than pretests, explaining up to one half of between-school variance but little additional variance beyond the pretest.](demographic-covariates-little-beyond-pretest.md) — related
 - [Pretest scores used as covariates typically explain over three quarters of between-school variance and over one half of within-school variance in all and low-SES schools, but somewhat less in low-achievement schools.](pretest-covariates-explain-school-variance.md) — related
+- [Classroom nesting within schools shows no significant school-level effects on end-of-year achievement in this trial](mtp-s-no-school-level-effects.md) — related

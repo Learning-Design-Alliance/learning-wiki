@@ -55,3 +55,4 @@ Independent-samples t-test comparing post-test scores of the DA experimental gro
 - [Task-based reading instruction produces significantly higher reading post-test scores than traditional reading instruction for intermediate Iranian EFL learners](tblt-reading-outperforms-traditional-instruction-iranian-efl.md) — related
 - [Contemplative teaching with transformative instruction significantly improved EFL reading comprehension compared with a conventional reading program](contemplative-teaching-improves-reading-comprehension.md) — related
 - [Dynamic assessment significantly improves ESP learners' incidental vocabulary learning.](da-improves-esp-incidental-vocabulary.md) — related
+- [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — possibly the same claim (merge candidate)

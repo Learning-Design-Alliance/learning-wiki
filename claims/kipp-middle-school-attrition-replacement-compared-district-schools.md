@@ -52,3 +52,4 @@ The paper's own abstract describes an observational analysis of longitudinal, st
 - KIPP middle schools admit students disadvantaged in ways similar to other local students — related
 - [In the vast majority of 22 KIPP middle schools, impacts on students' state assessment scores in math and reading are positive, statistically significant, and educationally substantial](kipp-middle-schools-positive-significant-math-reading-impacts.md) — related
 - [The second phase of the national KIPP evaluation nearly doubled the sample to 43 KIPP middle schools and estimated achievement impacts in four subjects](kipp-evaluation-43-middle-schools-four-subjects.md) — related
+- [Study attrition was correlated with lower achievement on the National Board of Medical Examiners subject exam](attrition-correlated-lower-nbme-achievement.md) — related

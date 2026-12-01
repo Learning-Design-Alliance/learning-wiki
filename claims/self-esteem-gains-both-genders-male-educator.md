@@ -70,3 +70,4 @@ Because of group size, gender effects could only be analyzed within the PC clust
 - The gap in self-esteem between intellectually able and less able students narrowed after character education — related
 - Character education activities improved self-esteem of intellectually less able students but decreased self-esteem of intellectually able students — related
 - [Baseline self-efficacy and knowledge differed by university type and GPA, and gain patterns differed: public students started higher while private students and low-GPA students gained more](demographic-moderators-of-training-gains.md) — related
+- [Among male students the leadership programme produced no significant differences in self-esteem or self-efficacy changes, and both scores decreased](leadership-programme-male-students-no-gains.md) — reports the opposite

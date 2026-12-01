@@ -51,3 +51,4 @@ Ventricular fibrillation scenario with 10 teams per arm. "The only notable perfo
 - [Technical performance during the simulated cardiac arrest was low, with a mean of 16 of 42 points](technical-performance-16-of-42-points-during-simulation.md) — related
 - [App-guided laypersons significantly delayed the call for help and first chest compression compared with unassisted controls in a simulated cardiac arrest](app-use-delays-call-and-first-compression.md) — related
 - [Intervention teams initiated cardiac compressions 41 seconds faster than Control teams at the end of the first simulation week](cleims-resuscitation-compressions-year3.md) — reports the opposite
+- [Medical students with access to an online computer-based ACLS simulator defibrillated ventricular fibrillation significantly faster in a Mega Code assessment than students without access](online-acls-simulator-faster-defibrillation.md) — related

@@ -51,3 +51,4 @@ Regression-adjusted impact analysis of parent ratings on the CBCL aggressive beh
 - [Swimming training reduces parent-rated externalizing behavior problems in children with ADHD](swimming-reduces-externalizing-behavior-adhd.md) — related
 - [Supplemental analyses show statistically significant positive Head Start effects on one social-emotional subscale and two mothers' race/ethnicity subgroup comparisons for the 3-year-old cohort](head-start-supplemental-subgroup-subscale-effects.md) — related
 - [Early Head Start showed no difference in children's parent-rated health status and only a marginal immunization difference at age 3](ehs-no-child-health-impact.md) — related
+- [Parents of programme participants reported that children’s appropriate behaviours increased and undesired behaviours decreased after the Values Education Programme](parents-report-behaviour-changes-after-values-education.md) — related

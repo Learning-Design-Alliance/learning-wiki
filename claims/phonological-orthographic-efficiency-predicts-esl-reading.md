@@ -62,3 +62,4 @@ Correlational and hierarchical multiple-regression study of 60 ESL graduate stud
 - ESL participants showed significantly higher posttest word attack scores than native English speakers — related
 - [In Morris et al. (2012), the phonological (phonics-including) intervention alone showed no significant reading benefits, while conditions adding orthographic and semantic instruction did](morris-2012-phonology-alone-not-significant.md) — related
 - [Text reading efficiency shows a stronger relation with reading comprehension than accuracy or rate](text-reading-efficiency-stronger-relation-than-accuracy-rate.md) — related
+- [ESL adult readers outperformed native English speakers on word attack at posttest](esl-adults-higher-word-attack-than-native-speakers.md) — related

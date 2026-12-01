@@ -55,3 +55,4 @@ Randomized four-condition experiment with 104 adult ESL learners; the results co
 - [No differential effect of explicit instruction depending on the variable complexity](no-differential-explicit-instruction-effect-complexity.md) — reports the opposite
 - [Simple-before-complex training order yields better grammar learning than complex-before-simple order, driven by the simple rule](simple-first-training-order-better-grammar-learning.md) — related
 - [Mixing teaching signals (demonstrations and instructions) is superior to using demonstrations only or instructions only for goal-conditioned agents](mixing-demonstrations-instructions-superior.md) — related
+- [The hypothesis that combined explicit and implicit instruction (DCEF) would be most effective was not supported](dcef-combined-instruction-hypothesis-not-supported.md) — related

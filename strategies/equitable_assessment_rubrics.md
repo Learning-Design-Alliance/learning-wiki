@@ -65,6 +65,7 @@ Well-designed rubrics make evaluation criteria transparent before students begin
 - [Pair convenient platform analytics with transparent, education-specific evaluation criteria rather than trusting either alone](pair-platform-analytics-with-transparent-criteria.md)
 - [Clearly explain the purpose, benefits, challenges, and evaluation criteria of group work, and use detailed rubrics, training, and practice to support equitable peer evaluation.](transparent-communication-peer-evaluation-rubrics.md)
 - [Weekly individualized formative feedback on group work using three criteria](weekly-formative-feedback-group-work-p3.md)
+- [Use formative facilitating feedback strategies to nurture in-depth online discussion](formative-facilitating-feedback-strategies-online-discussion.md)
 
 ## Examples
 - Elementary (grades 3–5) writing rubrics aligned to grade-level standards, shared at assignment launch and used for peer review before drafting ends

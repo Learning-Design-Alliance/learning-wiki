@@ -109,3 +109,4 @@ Early exam performance added 9% variance to Time 2 performance-avoidance goal pu
 - [Goal switching from performance-approach to performance-avoidance goals is uncommon](goal-switching-performance-to-avoidance-uncommon.md) — related
 - [Most motivational and self-regulation measures did not differ by competitive preference, though overall interest in educational psychology declined over the semester](no-competitiveness-differences-motivation-measures.md) — related
 - [The apparent benefit of late-measured mastery goals for exam performance is illusory, an artifact of goal regulation in response to earlier exam performance](illusory-late-measured-mastery-goal-effect.md) — related
+- [In Study 2, the SES gap on a final exam was reduced among students who strongly endorsed self-set mastery goals](ses-gap-reduced-self-set-mastery-goals-study2.md) — related

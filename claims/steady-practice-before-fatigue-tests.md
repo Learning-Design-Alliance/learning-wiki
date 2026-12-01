@@ -58,3 +58,4 @@ The correlations show only that the class's rank order had settled after five pr
 - The equal-group tests showed high test-retest and between-group correlations, supporting the reliability of the arithmetical-reasoning marking method. — related
 - [Settling on final age-range or universal test scales is premature while competing test systems correlate over 90 per cent](premature-universal-test-scales-high-correlations.md) — related
 - [Test fatigue does not affect item difficulty among students who devote effort, but students who quit midway show order effects](fatigue-no-effect-effortful-students-order-effects-quitters.md) — related
+- [Case scenario scores decline with later position in the administration order, suggesting participant fatigue influences scores](scenario-order-fatigue-effect.md) — related

@@ -49,3 +49,4 @@ Two-level multiple linear regression ITT models in a 2-year cluster-randomized t
 - [CACE estimation reveals a small sleeper effect of the Good Behavior Game on reading attainment among moderate compliers at 1-year follow-up](gbg-cace-sleeper-effect-moderate-compliers.md) — related
 - [No intervention effect among high compliers at follow-up, suggesting an optimal dosage range of 1030–1347 minutes over two years](gbg-no-high-complier-effect-optimal-dosage.md) — related
 - [No CACE intervention effects on reading at immediate post-test for either moderate or high compliance levels](gbg-no-cace-effect-post-test.md) — related
+- [Music education showed no significant effect on non-word reading accuracy under either ITT or CACE analysis, with negative point estimates](non-word-accuracy-null-effect-music-education.md) — related

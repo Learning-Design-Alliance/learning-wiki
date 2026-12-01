@@ -65,6 +65,7 @@ Mindfulness practice targets the attentional and regulatory substrate on which a
 - [Begin remote lessons with grounding and centering exercises to help students focus](grounding-centering-exercises-remote-lessons.md)
 - [Deliver scalable socio-emotional support in ITSs via LLM-based mindful chat, breathing exercises, and mindful hint language](llm-mindfulness-layer-in-its.md)
 - [Incorporate self-regulation or classroom-management components into mathematics interventions for lower-achieving students](self-regulation-components-for-low-attention-math-students.md)
+- [Include a parent component when extending child mindfulness and self-regulation training](add-parent-component-to-child-mindfulness-training.md)
 
 ## Examples
 - **[MindUP](https://mindup.org)** — published PreK–8 curriculum pairing daily "Core Practice" breathing with neuroscience lessons on the brain's stress response.

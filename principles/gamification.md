@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 83 claims (47 for, 33 mixed, 3 against) · 72 studies (32 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 18 of 72 report an effect size · 75 claims rest on one study
+> **Evidence** · 85 claims (49 for, 33 mixed, 3 against) · 73 studies (33 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 19 of 73 report an effect size · 77 claims rest on one study
 
 ## Conditional relationship
 
@@ -144,6 +144,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [A 15-week gamification-based physical activity program improves college students' cardiorespiratory fitness more than traditional lectures](../claims/gamification-program-improves-crf-college-students.md) [+W] — attached 2026-11-08 from Mora-Gonzalez Jose et al. (2020), which proposed "Narrative-embedded gamification with roles, scores, and weekly progression"; tests this page's relationship.
 - [First-year medical students largely perceived gamified TurningPoint ARS games as engaging and as an effective learning tool in medical microbiology lectures.](../claims/gamified-ars-games-engaging-learning-medical-students.md) [+W] — attached 2026-11-09 from Pettit RK et al. (2015), which proposed "Gamified ARS interaction pattern: multiple varied game elements and mechanics embedded in clicker presentations".
 - [Variety of gamified TP interactions ranked in the top three for both engagement and learning, with 91% finding the variety engaging.](../claims/variety-of-tp-interactions-top-rated.md) [+W] — attached 2026-11-09 from Pettit RK et al. (2015), which proposed "Gamified ARS interaction pattern: multiple varied game elements and mechanics embedded in clicker presentations".
+- [Competition widgets in e-learning quiz modules produce significantly higher post-test and follow-up test scores than modules without competition](../claims/competition-widgets-higher-post-followup-scores.md) [+W] — attached 2026-12-01 from Worm BS (2014), which proposed "Add score-comparison competition widgets to e-learning quiz modules to motivate activity and improve learning efficiency"; tests this page's relationship.
+- [Competition-widget users show better overall learning efficiency (improvement per hour and per test across total study time)](../claims/competition-better-total-learning-efficiency.md) [+W] — attached 2026-12-01 from Worm BS (2014), which proposed "Add score-comparison competition widgets to e-learning quiz modules to motivate activity and improve learning efficiency"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

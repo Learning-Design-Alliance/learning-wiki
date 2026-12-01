@@ -50,3 +50,4 @@ Qualitative observation from a "work together" problem in a large lecture for li
 - [Students videotaped in a UNH cooling lab showed intense engagement and negotiation of meaning while connecting equation parameters to physical quantities](unh-cooling-lab-engagement.md) — related
 - [Standard textbook presentation of SHM as a differential equation is alien to most first-course students](shm-differential-equation-alien-to-introductory-students.md) — related
 - [Fewer than half of introductory students could solve two equations symbolically for wavelength in the physics context, though most could solve an isomorphic purely mathematical system](poor-symbolic-manipulation-transfer-to-physics.md) — related
+- [Formulating equations was the most common learning problem, and most students solved problems by discussing with classmates](equation-listing-problem-solved-by-peer-discussion.md) — related

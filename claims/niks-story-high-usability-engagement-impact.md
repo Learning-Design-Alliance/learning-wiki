@@ -73,3 +73,4 @@ Descriptive post-simulation item from the same 47-participant study: 46 particip
 - [Nursing students rated the virtual patient simulation positively on system quality, information quality, satisfaction, and net benefit](e-rapids-positive-learner-ratings.md) — related
 - [Students rated the automated testing station very positively, with mean scores of 5.3/6 for instructional organisation and 5.0/6 for usability](students-rate-automated-bls-testing-positively.md) — related
 - [High learning experience and engagement scores from WBLT questionnaire](gamedevdojo-high-wblt-scores.md) — related
+- [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — related

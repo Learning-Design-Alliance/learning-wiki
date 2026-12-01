@@ -57,3 +57,5 @@ Open-ended Jigsaw Opinion Scale given only to the 32-student jigsaw group at the
 - [Students' positive attitudes toward jigsaw learning depend on the teacher being good, with no difference in teacher skills rated between conditions.](positive-attitudes-contingent-on-good-teaching.md) — related
 - [Most undergraduate dental students in the jigsaw group reported that the method enhanced their understanding, provided adequate discussion time, and allowed effective contribution](jigsaw-student-feedback-dental.md) — related
 - [Students consistently evaluated the course positively, with laboratory work described as the moment when theoretical concepts became meaningful](lab-work-makes-concepts-meaningful.md) — related
+- [Eighth graders perceived the realistic-context material as lifelike and easier to comprehend and valued the cooperative group work](8th-graders-perceived-realistic-context-material-lifelike-easier.md) — related
+- [Interviewed students perceived mainly positive effects of the small-subset intervention with negligible negative side effects](interviews-positive-perceptions.md) — related

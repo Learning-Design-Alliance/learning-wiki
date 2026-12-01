@@ -47,6 +47,7 @@ The article treats debate and educational discussion as methods creating a situa
 - [SEL Discussions on Ethical Dilemmas](sel_discussions_on_ethical_dilemmas.md)
 - [Use the case method, theory-of-inventive-problems methods, and organizational-activity games as the core interactive methods for forming social tolerance](interactive-methods-case-triz-org-games-tolerance.md)
 - [Use integrated-skills project work on environmental topics to raise awareness and language skills](integrated-skills-project-work-environmental-topics.md)
+- [Integrate socio-scientific issues through argumentation or debate activities, case analyses, and moral games](ssi-argumentation-case-moral-games-strategy.md)
 
 ## Examples
 -

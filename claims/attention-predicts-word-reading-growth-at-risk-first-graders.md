@@ -58,3 +58,4 @@ Multivariate path analysis (Mplus, FIML, bootstrapped 95% CIs with 5,000 draws) 
 - At-risk first graders who received 47 hours of one-on-one tutoring read significantly more proficiently than matched at-risk non-tutored peers — related
 - [Parent ratings of home reading behavior moderate response to intervention on decodable word fluency](parent-home-reading-rating-moderates-word-fluency-response.md) — related
 - [A short-term supplemental reading intervention significantly improves growth in decodable word fluency for at-risk first graders](short-term-intervention-decodable-word-fluency-growth.md) — related
+- [Tutor ratings of student attention show marginal relations to responsiveness on comprehension measures (exploratory)](tutor-rated-attention-marginal-responsiveness-predictor.md) — related

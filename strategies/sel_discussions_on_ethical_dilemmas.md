@@ -68,6 +68,8 @@ Structured dilemma discussions work because they require learners to articulate 
 - [Design and implement ethics games with attention to facilitation, clarity of instructions, alignment of goals, and social dynamics](ethics-game-design-recommendations-facilitation-goals-social.md)
 - [Use educational discussion and debate to form ecological and moral convictions](discussion-debate-ecological-convictions.md)
 - [Use a choice-based serious game as an elective course assignment to introduce software engineering ethics](serious-game-elective-assignment-se-ethics.md)
+- [Integrate decision training into existing subject courses by having students analyze decisions faced by historical figures](integrate-decision-training-into-existing-courses.md)
+- [Integrate socio-scientific issues through argumentation or debate activities, case analyses, and moral games](ssi-argumentation-case-moral-games-strategy.md)
 
 ## Related Elements
 - [Case Study](../elements/case-study.md) — the dilemma itself is a short case with an ethical core

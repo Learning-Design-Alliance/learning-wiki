@@ -91,3 +91,4 @@ CDI gain comparison in the toddler experiment: Study group (n=52) showed greater
 - [A brief tablet-based fast-mapping game improves preschoolers' speech comprehension (TECAL vocabulary and total scores)](tablet-fast-mapping-improves-preschooler-comprehension.md) — related
 - [Language gains are weakly correlated with in-game performance, suggesting transfer relies on general-domain mechanisms](weak-correlation-gains-game-performance-general-domain.md) — related
 - [Children retain trained word-object and letter-sound associations four to six months after the intervention](long-term-memory-trained-associations-4-6-months.md) — related
+- [A proposed sweet spot: children retain fast-mapped targets with a small number of competitors but fail with none or with many](sweet-spot-competitors-retention.md) — related

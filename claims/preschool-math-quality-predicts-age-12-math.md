@@ -48,3 +48,4 @@ Three separate pathway models (models 2-4) predicting age-12 mathematics from av
 - [Attendance at the KiDZ preschool intervention is positively associated with mathematical competencies at age 12](kidz-attendance-associated-math-age-12.md) — related
 - [The association between KiDZ attendance and age-12 mathematics is mediated by preschool process quality](kidz-effect-mediated-preschool-quality.md) — related
 - [Previous domain knowledge accounts for most of the variance in later achievement, considerably reducing the predictive impact of IQ and WM](domain-knowledge-dominates-later-achievement.md) — related
+- [Currently available preschool quality measures may inadequately capture the instructional practices that foster school readiness skills](quality-measures-miss-instructional-practices.md) — related

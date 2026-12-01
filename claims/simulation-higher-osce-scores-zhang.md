@@ -83,3 +83,4 @@ Narrative review attributing this to Zhang et al.'s study in which students were
 - [Medical students using the e-learning module scored significantly higher on the reproductive health knowledge questionnaire than students receiving traditional lectures only](e-learning-group-higher-knowledge-scores.md) — related
 - [Students using a voluntary virtual patient module achieved significantly higher BLS-AED knowledge post-test scores than controls (ES = 0.73)](voluntary-vp-module-higher-bls-knowledge-posttest.md) — a narrower finding that bears on this claim
 - [A practical exam assessing experimental skills yields usually good scores for first-year students](practical-exam-good-scores-first-year-optics.md) — related
+- [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, did not improve novice medical students' emergency care skills over an e-module alone](open-cases-no-skill-gain-novices-emergency-care.md) — related

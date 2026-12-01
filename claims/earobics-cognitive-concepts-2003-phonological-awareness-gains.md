@@ -80,3 +80,4 @@ Same RCT analysis sample of 74 students. Appendix A3.1 shows effect sizes of 0.0
 - [Early reading interventions in grades K–2 increase foundational reading processes with an average effect size of 0.51](k2-spanish-reading-interventions-es-051.md) — related
 - [The multi-component intervention produced statistically significant advantages over business-as-usual on one decoding measure (ES = 0.58) and one fluency measure (ES = 0.46), but not on reading comprehension](intervention-gains-decoding-fluency-not-comprehension.md) — related
 - [Speechreading training shows no consistent benefit for phonological awareness, letter-sound knowledge, or word reading](speechreading-training-no-reading-phonological-benefit.md) — related
+- [Medium value-added effect sizes favor ABRA intervention over control teaching on three of five early literacy outcome measures](abra-value-added-effect-sizes-three-of-five.md) — related

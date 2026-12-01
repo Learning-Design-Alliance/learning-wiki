@@ -53,3 +53,4 @@ Six-month long-term test covering FC #1 and #2 topics, second semester, 15 quest
 - [Participants judged pharmacology teaching insufficient, recommending it be taught for more than one semester](nqn-pharmacology-insufficient-content.md) — related
 - [Long-term learning at eight months did not differ significantly between flipped classroom and lecture-based groups](flipped-classroom-no-long-term-learning-difference.md) — related
 - [A higher percentage of flipped learning participants called emergency services immediately after training, a difference that disappeared at 6 months](flipped-learning-call-119-immediate-advantage.md) — related
+- [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related

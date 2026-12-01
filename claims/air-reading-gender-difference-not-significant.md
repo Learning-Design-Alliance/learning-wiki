@@ -59,3 +59,5 @@ Subgroup analysis by gender within the main RCT model with interaction terms; th
 - [Treatment effects on evaluations of female instructors appear concentrated among male students, though the male-versus-female difference is not statistically significant](student-sex-moderation-female-instructor-ratings.md) — related
 - [Normalized gain g overestimates gender inequities in student learning compared to Cohen's d](normalized-gain-overestimates-gender-inequities.md) — related
 - [Male participants showed significantly larger normalized gains than female participants in the dataset activity](gender-gap-dataset-activity-gains.md) — related
+- [The intervention's effect on composite scores appeared larger for girls than boys before baseline adjustment, but this gender interaction was not significant after adjustment](stripes-gender-interaction-composite.md) — reports the opposite
+- [The supplementary teaching intervention significantly improved maths and language scores separately, with unadjusted effects appearing larger for girls than boys](stripes-maths-language-secondary-outcomes.md) — related

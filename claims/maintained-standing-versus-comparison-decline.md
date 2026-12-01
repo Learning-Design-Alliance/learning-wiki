@@ -49,3 +49,4 @@ The authors' interpretation of the Year 3 randomized trial results, in the Discu
 - [Most adolescents with cochlear implants maintain their reading standing relative to hearing norms from elementary school to high school](ci-students-maintain-reading-standing-over-time.md) — related
 - [PAL lesson plans delivered in a Tier 2 RtI model produced an accelerated rate of growth in writing skills for at-risk second graders](pal-tier2-accelerated-writing-growth.md) — reports the opposite
 - [Students remained interested in learning to read and enjoyed participating in the intensive reading intervention class despite eighth-grade status and persistent difficulties](student-motivation-and-interest-in-intervention.md) — related
+- [Initial Tier 2 responders maintained their relative standing in years 2 and 3 without further intervention](initial-tier2-responders-maintained-gains-without-further-intervention.md) — related

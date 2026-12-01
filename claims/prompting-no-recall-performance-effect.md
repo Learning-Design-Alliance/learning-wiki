@@ -48,3 +48,4 @@ Posttest analysis of the 10-min recall knowledge test after the 30-min CBLE sess
 - [Metacognitive prompting increases domain-general metacognitive SRL activities (goal specification and strategic planning) in young learners in a CBLE](prompting-increases-domain-general-metacognitive-srl.md) — related
 - [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities in main categories and subcategories](prompting-no-overall-srl-frequency-difference.md) — related
 - [Cognitive and metacognitive prompts did not increase self-reported online strategy use, the quality of strategies in learners' notes, or learning outcomes in hypermedia learning](prompts-no-effect-strategy-use-outcomes-hypermedia.md) — a broader claim this one bears on
+- [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related

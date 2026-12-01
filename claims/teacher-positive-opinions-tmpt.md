@@ -47,3 +47,4 @@ Qualitative teacher feedback gathered at an end-of-program evaluation meeting wi
 ## Related Claims
 - [Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism](positive-student-teacher-opinions-design.md) — related
 - [The TMPT Program improves 5-6-year-old children's social problem-solving skills relative to a control group](tmpt-program-improves-preschool-social-problem-solving.md) — related
+- [A systematic Values Education Programme raises pre-school children’s social skills, psycho-social development and social problem solving skills significantly more than regular pre-school education](values-education-programme-improves-preschool-social-development.md) — related

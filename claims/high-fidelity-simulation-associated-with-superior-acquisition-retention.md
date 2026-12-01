@@ -97,3 +97,4 @@ The review reports contradictory individual findings: Zhao et al (2021), Ochoa e
 - [As a single intervention, high-fidelity simulation is not significantly different from case-based discussion in knowledge acquisition or retention for pediatric emergency topics](simulation-vs-case-discussion-no-knowledge-difference.md) — related
 - [Cadaver models were helpful for teaching ultrasound-guided thoracentesis but less effective for teaching paracentesis](cadavers-helpful-thoracentesis-less-paracentesis.md) — related
 - [Blending e-learning before and simulation-based hands-on training afterwards enhances engagement, performance, and skill acquisition](blended-elearning-simulation-enhances-engagement-performance.md) — related
+- [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, did not improve novice medical students' emergency care skills over an e-module alone](open-cases-no-skill-gain-novices-emergency-care.md) — related

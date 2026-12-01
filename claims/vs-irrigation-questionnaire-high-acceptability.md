@@ -100,3 +100,5 @@ Reliability analysis of the four questionnaire domains (perceived learning effec
 - [Participants rated the modelling course highly, with over 90% rating sessions highly for satisfaction, engagement, and applicability](high-engagement-feedback-modelling-onboarding-course.md) — related
 - [User satisfaction and motivation metrics consistently exceeded 4.75/5 across all measured dimensions](satisfaction-motivation-above-4-75.md) — related
 - [Participants and program directors perceive strong educational value in the one-day bronchoscopy course](bronchoscopy-course-strong-perceived-educational-value.md) — related
+- [Both CSBT and TSBT groups report high satisfaction with simulation-based training usefulness, realism, and teaching quality](high-satisfaction-both-csbt-and-tsbt-groups.md) — related
+- [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — related

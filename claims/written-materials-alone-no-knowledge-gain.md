@@ -47,3 +47,4 @@ Observational comparison within the trial at follow-up I among 26 non in-charges
 ## Related Claims
 - [The peer-educational programme changed correctly reported provider performance on only two of nine items among non in-charges at 27 months, with no significant differences among all providers](peer-education-reported-performance-mostly-unchanged.md) — related
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — a broader claim this one bears on
+- [The language intervention group did not differ from controls on any math-related measures, indicating small-group instruction alone did not drive gains](language-intervention-no-math-gains.md) — related

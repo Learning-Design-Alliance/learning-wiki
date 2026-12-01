@@ -13,7 +13,7 @@ generated:
 # Epistemic Beliefs
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 84 claims (60 show a difference, 16 mixed, 8 no difference) · 60 studies (16 qualitative, 10 causal, 10 design, 8 review, 8 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q3` · 3 of 60 report an effect size · 84 claims rest on one study
+> **Evidence** · 85 claims (61 show a difference, 16 mixed, 8 no difference) · 61 studies (16 qualitative, 11 design, 10 causal, 8 review, 8 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q3` · 4 of 61 report an effect size · 85 claims rest on one study
 
 ## Description
 Epistemic (or epistemological) beliefs are what a learner takes knowledge and knowing to be. Learners who see knowledge as certain, simple and given by authority tend to read conflicting sources less critically and to expect quick answers; learners who see it as tentative and evidence-based integrate sources and argue more. Beliefs are measured by questionnaires and interviews and vary by domain. They predict comprehension of conflicting texts and argumentation, moderate inquiry-based designs, and are an outcome that instruction in the nature of science or in sourcing can change.
@@ -120,6 +120,7 @@ Epistemic (or epistemological) beliefs are what a learner takes knowledge and kn
 - [Traditional modern physics courses produced large statistically significant shifts toward novice-like beliefs on CLASS, while reformed courses showed no statistically significant shifts](../claims/reformed-course-eliminates-belief-decline.md) [~M] — measured as an outcome of the instruction studied
 - [Students' epistemic aims can diverge from their other epistemic beliefs, shaping how they approach learning tasks](../claims/epistemic-aims-diverge-from-beliefs.md) [+W] — learners who differ on it differ in outcomes
 - [Gains in evaluativist epistemological understanding occur only in the intervention's own domain, with the greatest change in the science domain among science-condition participants](../claims/epistemological-advance-domain-specific.md) [~M] — measured as an outcome of the instruction studied
+- [Freshmen's epistemological beliefs about science gained sophistication in four of seven SAAB categories after the CREATE Cornerstone course](../claims/create-cornerstone-epistemological-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Can instruction shift learners' views of how scientific knowledge is made and judged, and do the shifts last?* [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](../claims/both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) [+M]

@@ -48,3 +48,4 @@ additional benefit compared to baseline ( 𝛽 = 0.049,𝑝 = 0.067)."
 - [Descriptive learning-gain trends favored combined slide+AI feedback (14.8%) over AI-only (13.4%), slide-only (12.5%), and human feedback (9.49%), but did not reach significance](slideitright-descriptive-gain-trend-combined-highest.md) — related
 - [The spacing incentive benefits lower-GPA students more, nearly equalizing exam performance across prior GPA levels](counting-days-benefits-lower-gpa-students.md) — related
 - [In one randomized working-paper experiment, conceptual-map scaffolding gave LLM-using novices marginally higher scores (p < .10) and lower score variance, with a marginal benefit concentrated among low-AIC novices](conceptual-map-scaffolding-reduces-novice-variance.md) — related
+- [Group potency and group learning behaviour differences reached significance only when both intervention groups were combined](potency-glb-significant-when-combined.md) — related

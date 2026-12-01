@@ -74,3 +74,4 @@ Wilcoxon signed-rank tests on self-reported perceived competence (15 items, Cron
 - [Post-course self-reported competency and confidence in managing emergency situations increased after HASU simulation training](hasu-simulation-confidence-increase.md) — related
 - [Paramedics trained with extended skills can autonomously assess and manage elderly patients with minor acute conditions, reducing ED attendance and hospital admission](paramedic-extended-skills-reduce-ed-conveyance.md) — related
 - [Paramedics trained in specialised skills for children with special healthcare needs made more appropriate interventions, but this did not change transport or admission rates](specialised-training-children-appropriate-care.md) — related
+- [Trained teachers reported feeling more competent and self-confident, but their overall satisfaction with the teaching session did not differ from untrained teachers](trained-teacher-self-perception-competence-confidence.md) — related

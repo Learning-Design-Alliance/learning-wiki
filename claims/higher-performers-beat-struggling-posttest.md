@@ -67,3 +67,5 @@ General linear model on log-transformed RAPID scores predicting posttest from pr
 - [Adults with low literacy using AutoTutor fall into four behavioral clusters: higher performers, conscientious readers, under-engaged readers, and struggling readers](four-behavioral-clusters-adult-literacy-autotutor.md) — a broader claim this one bears on
 - [Only one of 38 severely struggling middle school readers met a standard-score benchmark of 93 for adequate response to intervention after the study](benchmark-93-adequate-response-met-by-one-student.md) — related
 - [Neither treatment nor typical-practice students with severe reading difficulties demonstrated significant standard-score growth over the 13-week study](no-significant-growth-severe-adolescent-readers-either-condition.md) — related
+- [Struggling adult readers make significant reading gains across all instructional groups, but with small effect sizes](adult-literacy-significant-gains-small-effect-sizes.md) — related
+- [Students at the larger study site made greater gains on WJ III Passage Comprehension than students at the smaller site](site-main-effect-passage-comprehension.md) — related

@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 188 claims (106 show a difference, 55 mixed, 27 no difference) · 79 studies (34 associational, 23 causal, 10 review, 8 quant-synthesis, 4 theoretical), `q1`–`q4` · 31 of 79 report an effect size · 184 claims rest on one study
+> **Evidence** · 193 claims (110 show a difference, 55 mixed, 28 no difference) · 82 studies (35 associational, 25 causal, 10 review, 8 quant-synthesis, 4 theoretical), `q1`–`q4` · 33 of 82 report an effect size · 189 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -227,6 +227,11 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [Task goal orientation positively predicts academic efficacy and self-regulated learning and negatively predicts avoiding help-seeking](../claims/task-goals-predict-adaptive-outcomes.md) [+M] — learners who differ on it differ in outcomes
 - [The apparent benefit of late-measured mastery goals for exam performance is illusory, an artifact of goal regulation in response to earlier exam performance](../claims/illusory-late-measured-mastery-goal-effect.md) [-M] — learners who differ on it differ in outcomes
 - [Time 1 goals show nonoverlapping benefits: performance-approach goals predict exam success, mastery goals predict course interest, and performance-avoidance goals predict poorer exam performance](../claims/nonoverlapping-benefits-mastery-performance-approach-goals.md) [+M] — learners who differ on it differ in outcomes
+- [A pilot study confirmed the continuous assessment was perceived as more mastery-goal oriented than the final exam](../claims/pilot-manipulation-check-mastery-orientation.md) [+M] — measured as an outcome of the instruction studied
+- [Achievement goals mediate the influence of anticipated feedback on achievement emotions, with mediation documented for seven of eight focal emotions](../claims/goals-mediate-feedback-emotion-link.md) [+M] — learners who differ on it differ in outcomes
+- [Anticipated self-referential feedback promotes mastery goal adoption, whereas anticipated normative feedback promotes performance-approach and performance-avoidance goal adoption](../claims/anticipated-feedback-shapes-goal-adoption.md) [+M] — measured as an outcome of the instruction studied
+- [In Study 2, the SES gap on a final exam was reduced among students who strongly endorsed self-set mastery goals](../claims/ses-gap-reduced-self-set-mastery-goals-study2.md) [+W] — an instructional effect differs with it
+- [Students who dropped out of the trial scored lower on entry measures of self-regulation, self-efficacy and task value, but not mastery or performance goal orientation](../claims/attrition-linked-to-lower-self-regulation-self-efficacy-task-value.md) [-M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

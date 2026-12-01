@@ -68,3 +68,4 @@ Part B of the attitude scale showed participants enjoyed the tools, felt comfort
 - [Students identified peer interaction and writing outlet/access as the most positive features of the e-course tools](blackboard-cmc-part-c-features.md) — a narrower finding that bears on this claim
 - [Four EFL learners interviewed about synchronous online forum discussion described seven themes: positive feelings, motivation, interaction, writing-skill gains and autonomy, alongside practical challenges and a cultural issue](ofd-learner-perceptions-seven-themes.md) — related
 - [Blog activities significantly improved students’ attitudes toward the environment](blog-activities-improve-environmental-attitude.md) — related
+- [Students in the blog-integrated condition reported largely positive attitudes toward blog writing instruction](blog-writing-questionnaire-positive-attitudes.md) — related

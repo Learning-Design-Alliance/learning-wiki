@@ -50,3 +50,4 @@ Baseline production data from the typically developing Cantonese comparison grou
 - [Lab perceptual training improves autistic children's use of duration and intensity to mark on-focus words in speech production](lab-perceptual-training-improves-focus-duration-intensity.md) — related
 - [Autistic children receiving no training show no significant improvement in on-focus expansion of f0, duration or intensity](asd-control-no-improvement-focus-marking.md) — related
 - [Robot-assisted training effects on on-focus expansion are limited to contrastive focus and do not extend to narrow focus](robot-training-effects-limited-to-contrastive-focus.md) — related
+- [Sequence durations were longer under focus conditions than under move-only and dual-task conditions in both groups](focus-conditions-longer-durations.md) — related

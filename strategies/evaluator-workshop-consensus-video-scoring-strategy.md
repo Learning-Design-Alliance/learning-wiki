@@ -46,6 +46,7 @@ Before administering the Mini-CEX, evaluators attend a two-session workshop: fir
 ## Related Strategies
 
 - [Hold evaluator workshops with video-based consensus scoring before administering the Mini-CEX](evaluator-workshop-video-consensus-scoring.md)
+- [Use standardized video-recorded performance assessment with dual independent scoring and third-instructor arbitration](dual-independent-video-recorded-performance-scoring.md)
 
 ## Examples
 -

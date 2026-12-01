@@ -73,3 +73,4 @@ Independent-samples t-test on post-test scores of the male and female Telegram e
 - [Female students report significantly higher learning environment perceptions than male students, though post-test performance does not differ by gender](female-students-higher-perceptions-exploratory.md) — related
 - [Female students scored significantly higher than males on several post-test competency domains despite no pre-test gender differences](sbl-gender-differences-post-test-females-higher.md) — related
 - [Within the MIND model group, learning outcomes did not differ significantly by gender, locality, or employment status](mind-outcomes-consistent-gender-locality-employment.md) — related
+- [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — related

@@ -49,3 +49,4 @@ Planned pairwise contrast from the MANOVA profile analysis comparing adequate re
 - [The multivariate omnibus test shows significant cognitive profile differences across the four reader groups](omnibus-cognitive-profile-differences-four-groups.md) — a broader claim this one bears on
 - [Phonological awareness and rapid naming differentiate inadequate responders with word reading deficits from those without](phonological-processing-separates-inadequate-responder-subgroups.md) — related
 - [Both inadequate responder groups show more teacher-rated attention problems and lower self-reported self-efficacy than typical readers](inadequate-responders-attention-self-efficacy-deficits.md) — related
+- [Cognitive profiles of inadequate responders to Tier 3 intervention reflect a continuum of severity, with greater prior language and reading impairment rather than qualitative differences](tier3-inadequate-responders-continuum-of-severity.md) — related

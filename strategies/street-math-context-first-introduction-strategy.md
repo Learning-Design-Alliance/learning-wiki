@@ -47,6 +47,7 @@ The authors' forward-looking recommendation for mathematics educators: do not tr
 ## Related Strategies
 
 - [Introduce mathematical and physical formalism only after intuitive understanding based on applications has been aroused.](applications-before-formalism-quantum-moocs.md)
+- [Apply theories of far transfer from pedagogical and psychological research to design and evaluate CPD for behavior change](apply-far-transfer-theory-to-cpd-design.md)
 
 ## Examples
 -

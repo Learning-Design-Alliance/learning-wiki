@@ -56,6 +56,7 @@ In the Limitations section, the authors recommend strategies to sustain long-ter
 - [Provide consistent support and assistance to maintain learner eagerness with mobile skills](consistent-support-assistance-mobile-skill-eagerness.md)
 - [Offer continuous digital self-management programs to support long-term adherence where face-to-face programs are inaccessible](digital-oa-program-long-term-access-strategy.md)
 - [Provide periodic contacts with older adults via service learning activities to sustain attitude change toward older adults](periodic-older-adult-contacts-sustain-attitudes.md)
+- [Formulate a medium-term social cognition training program for pre-schoolers at risk of externalizing behavior disorders](medium-term-social-cognition-training-at-risk-preschoolers.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Inductive grounded-theory analysis of three focus groups with 23 physiotherapy s
 - [Students in a large analytical chemistry course preferred synchronous videoconference lectures over pre-recorded asynchronous lectures](students-prefer-synchronous-lectures-large-course.md) — related
 - [Focus groups identified student preference for blended-learning EBM delivery because it linked theory to bedside practice](focus-groups-prefer-blended-ebm-theory-practice-link.md) — related
 - [80% of University of Ghana distance education is delivered in blended mode, with about 5600 students learning via a flipped format](ug-distance-education-80-percent-blended.md) — related
+- [83% of students in the blended semester preferred the blended format over a traditional lecture format when given the option](students-prefer-blended-format-83-percent.md) — related

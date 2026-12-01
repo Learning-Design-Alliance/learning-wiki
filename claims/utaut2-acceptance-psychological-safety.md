@@ -58,3 +58,4 @@ Descriptive analysis of a modified 18-item UTAUT2 questionnaire completed post-i
 - [Participants rate the vENC app positively, with ease of navigation lower and some VR-mode discomfort reported](venc-participant-feedback-acceptable.md) — related
 - [80% of digital-group students strongly endorse the use of digital-human simulation for echocardiography teaching](digital-human-high-acceptance.md) — related
 - [Students perceived improvements in academic reading, writing, presentation, collaboration, and digital literacy skills after the immersive flipped course](immersive-flipped-perceived-learning-outcomes.md) — related
+- [Students in small subsets reported higher psychological safety and social cohesion than the control group at the start of year-two modules](small-subsets-higher-safety-cohesion.md) — related

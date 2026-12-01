@@ -81,3 +81,4 @@ Descriptive results from the attitude items (A1–A5) of the cross-sectional que
 - [Most students who completed the RTR lab found it interesting and wanted more simulations in their studies](rtr-student-attitudes-interest.md) — a narrower finding that bears on this claim
 - [End-of-course surveys showed most students favored the method, but a minority reported no change or worse results](smartphone-app-method-survey-perceptions.md) — related
 - [Most student participants are extremely willing to use pedagogical prompts in future learning, though a minority express reluctance](student-willingness-to-use-pedagogical-prompts.md) — related
+- [Students' attitudes, willingness to refer the course, and likelihood of taking a similar course were considerably lower in the simulation condition than in flipped or regular classrooms](simulation-condition-lower-attitudes-referral.md) — related

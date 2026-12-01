@@ -51,3 +51,4 @@ Background literature cited in the article's introduction to support the experie
 - [Family stress and family investment models explain mediating processes of SES influence](ses-family-stress-investment-mediation.md) — a broader claim this one bears on
 - [An SEL program with mindfulness training (MindUP) improved diurnal cortisol slopes and social-emotional, self-concept, and math outcomes versus an active control](mindup-cortisol-randomized-trial.md) — related
 - Family Rewards reduced current poverty and hardship and increased receipt of preventive healthcare but did not improve school outcomes overall for elementary, middle, or high school students — related
+- [MindUP children maintained a steeper (healthier) diurnal cortisol slope over the school day whereas BAU children's slopes flattened, d = .51](mindup-diurnal-cortisol-slope.md) — related

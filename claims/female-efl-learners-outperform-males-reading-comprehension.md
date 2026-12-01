@@ -62,3 +62,4 @@ Between-gender comparison of 60 experimental-group students (30 male, 30 female)
 - Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension — related
 - [In AI-mediated active learning, female EFL students show higher engagement and greater improvement than male students](ai-active-learning-gender-engagement-females.md) — related
 - [Parenting style's association with academic performance is almost identical for male and female students, with no significant gender difference in performance](no-gender-difference-parenting-performance.md) — related
+- [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — related

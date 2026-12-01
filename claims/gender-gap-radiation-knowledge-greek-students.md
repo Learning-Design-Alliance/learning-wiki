@@ -51,3 +51,4 @@ Subgroup analysis of the 313-student survey (34% female, 66% male) by gender. Th
 - [Greek technology-oriented undergraduates show low correct-response rates on most radiation and nuclear knowledge questions](greek-students-low-radiation-knowledge.md) — related
 - Female students had significantly higher electrochemistry retention scores than male students. — related
 - [Female and male participants scored similarly on quantum outreach satisfaction measures](gender-similar-scores-quantum-outreach.md) — related
+- [Within the interactive engagement group, female students scored slightly higher than male students in quantum physics](interactive-engagement-females-slightly-higher.md) — reports the opposite

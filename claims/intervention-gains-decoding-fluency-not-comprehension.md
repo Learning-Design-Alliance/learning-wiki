@@ -63,3 +63,6 @@ Outcome results from the Vaughn et al. (2019) RCT on which this sample was based
 - [RAVE instruction did not improve standardized general reading comprehension in Year 1](rave-no-gmrt-effect-year1.md) — related
 - [A higher percentage of intervention children moved from below the sample mean at pretest to above it at posttest, with a median group difference of 54.7%](individual-responsiveness-favors-intervention-group.md) — related
 - [Despite intervention gains, roughly half of students in both conditions remained below a standard score of 85 in reading at posttest](students-remain-below-grade-level-posttest.md) — related
+- [Intervention students used more correctly spelled forms of instructed words in extended writing, with no difference in general vocabulary or writing fluency](morphological-instruction-extended-writing-transfer-limited.md) — related
+- [A three-year response-based, tiered intervention outperformed business as usual for middle school struggling readers (Hedges's g = 0.26)](response-tiered-reading-es-26-vs-bau.md) — related
+- [A Tier 2 multi-component intervention improves fourth-grade at-risk readers' knowledge and use of expository comprehension strategies on a researcher-developed measure](tier2-intervention-improves-askit-comprehension.md) — reports the opposite

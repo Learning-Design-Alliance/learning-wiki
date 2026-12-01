@@ -52,3 +52,4 @@ Descriptive statistics (Table 1) show absolute regulation accuracy improved from
 - [Regulation accuracy rose from pre-test to post-test after self-scoring for the whole sample, but not significantly for low- and high-performing students on division tasks, in one single-group pre-post study](self-scoring-regulation-accuracy-limited-division.md) — related
 - [Self-scoring improved regulation accuracy awareness only for students whose regulation judgment accuracy increased or stayed maximally accurate](self-scoring-improves-regulation-awareness-conditionally.md) — related
 - [Task performance does not affect primary school students' regulation accuracy awareness](task-performance-no-effect-regulation-awareness.md) — related
+- [Students using competition widgets predict their own post-test scores significantly more accurately, indicating better self-awareness](competition-widgets-better-self-prediction.md) — related

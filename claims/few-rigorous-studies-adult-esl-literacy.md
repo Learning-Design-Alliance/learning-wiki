@@ -48,3 +48,4 @@ Narrative literature review (Condelli & Wrigley, 2004) of literacy interventions
 - [Nearly 43 million U.S. adults lack the basic English literacy skills required to succeed in the workforce and achieve economic self-sufficiency](43-million-adults-lack-basic-english-literacy.md) — related
 - ESL participants showed significantly higher posttest word attack scores than native English speakers — related
 - [Educational apps produce a positive mean effect of about +0.31 standard deviations on preschool to Grade 3 children's literacy and math achievement](educational-apps-mean-effect-0-31-preschool-grade3.md) — related
+- [ESL adult readers outperformed native English speakers on word attack at posttest](esl-adults-higher-word-attack-than-native-speakers.md) — related

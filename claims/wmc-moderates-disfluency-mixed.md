@@ -63,3 +63,4 @@ Narrative review of Lehmann et al. (2015), an aptitude-treatment-interaction stu
 - [The learning benefits of perceptual disfluency reported by Diemand-Yauman et al. (2011) do not replicate in any general way](disfluency-benefits-do-not-replicate.md) — related
 - [Eye tracking shows fluency does not affect recall but learners spend more time on later sentences of degraded text](eye-tracking-degraded-text-later-sentences.md) — related
 - [Disfluency benefits retention and comprehension only for learners with high working memory capacity](disfluency-benefits-high-working-memory-only.md) — a narrower finding that bears on this claim
+- [Working memory capacity does not moderate the effect of integrated presentation on knowledge application](working-memory-no-moderation-integration.md) — related

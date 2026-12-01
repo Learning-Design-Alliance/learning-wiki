@@ -51,3 +51,5 @@ Within-experimental-group comparison across posttest 1 (after three meaning expo
 - [The more often learners meet a word while reading, the more likely they are to learn it incidentally; a meta-analysis of correlational studies finds a moderate correlation](exposure-frequency-predicts-incidental-gains.md) — a broader claim this one bears on
 - [Neither rereading nor self-explanation changed comprehension test performance itself; effects were specific to monitoring accuracy](monitoring-effects-without-test-performance-gains.md) — related
 - [Rereading significantly improves metacomprehension monitoring accuracy relative to reading once (Experiment 1)](rereading-improves-metacomprehension-accuracy.md) — related
+- [Classroom study: six- and seven-year-olds learn more words from the same book read repeatedly than from three different books with equal word exposures](classroom-repeated-book-word-learning.md) — related
+- [With total exposures held constant, preschoolers learn more words from three readings of one story than from one reading containing each word three times](mcleod-mcdade-repeated-story-exposures.md) — related

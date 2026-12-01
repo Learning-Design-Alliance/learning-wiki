@@ -51,3 +51,4 @@ Randomized controlled pilot trial of 53 third-year medical students randomized t
 - [Multivariate regression shows total medical statistics score was independently associated with access to PBL modules and with higher grade point average](regression-total-score-hpbl-gpa.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [Multivariate regression shows problem solving score was independently associated with being in the hPBL group and with higher grade point average](regression-problem-solving-hpbl-gpa.md) — related
+- [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](blended-learning-raises-course-point-total-d-0-57.md) — related
