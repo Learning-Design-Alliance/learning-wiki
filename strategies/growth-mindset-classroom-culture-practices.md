@@ -51,6 +51,7 @@ This strategy treats mindsets as shared classroom beliefs rather than individual
 - [Promote a Growth Mindset in Math](promote_a_growth_mindset_in_math.md)
 - [Growth Mindset Development](growth_mindset_development.md)
 - [Design classroom contexts that align activity goals and practices with student goals to promote belonging](align-context-goals-practices-belonging.md)
+- [Communicate growth mindset norms and use open-ended, challenging mathematics tasks](growth-mindset-classroom-norms-open-ended-tasks.md)
 
 ## Examples
 -

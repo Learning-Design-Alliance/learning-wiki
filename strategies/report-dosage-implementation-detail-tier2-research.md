@@ -49,6 +49,7 @@ The authors recommend that future intervention publications provide more precise
 - [Report research methods in full detail to enable replication](report-methods-for-replication-strategy.md)
 - [Develop a checklist to facilitate detailed description of health-education interventions and promote replicability](checklist-intervention-reporting-replicability.md)
 - [Future PjBL research should use active control groups, random assignment, blinding, validated measures, and report replication details and intervention fidelity](future-pjbl-research-design-recommendations.md)
+- [Intervention researchers should report comprehensive study and intervention descriptions to enable moderator analysis](ilst-comprehensive-reporting-strategy.md)
 
 ## Examples
 -

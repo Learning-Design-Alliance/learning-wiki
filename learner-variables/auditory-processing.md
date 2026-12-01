@@ -135,5 +135,7 @@ Auditory processing is what the brain does with sound once it has been heard: lo
 
 ## Examples
 
+- [Auditory discrimination training before production: build perceptual sensitivity to voicing contrasts through systematic listening practice](../strategies/auditory-discrimination-training-voicing.md)
+
 ## Key Sources
 - Digital Promise. *Learner Variability Navigator*: Auditory Processing (Adult Learner, Building Literacy 4-6, Building Literacy 7-12, Building Literacy PK-3, Portrait of a Learner 4-8, Portrait of a Learner 9-12, Portrait of a Learner PK-3). [lvp.digitalpromiseglobal.org](https://lvp.digitalpromiseglobal.org/content-area/adult-learner/factors/auditory-processing-adult-learner/summary). Licensed CC BY-NC 4.0.

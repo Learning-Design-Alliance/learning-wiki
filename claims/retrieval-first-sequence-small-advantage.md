@@ -47,3 +47,4 @@ The review reports that observations attributed to Roelle et al. (2022a) "seem t
 ## Related Claims
 - [Retrieval practice produces reliable positive effects at short delays, although some forgetting must set in so that the final test is not at ceiling](retrieval-practice-effects-occur-at-short-delays-when-final-tests-avoid-ceiling.md) — related
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related
+- [Spaced retrieval practice shows promise as a low-cost method for improving performance in at least some STEM courses, but optimal application conditions remain undetermined](spaced-retrieval-promise-low-cost-some-stem-courses.md) — related

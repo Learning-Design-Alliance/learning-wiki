@@ -80,3 +80,5 @@ The source proposes lowering intrinsic load early in training for novices, for e
 - [Lecture-based and 4C/ID-based training produced comparable knowledge retention among emergency care professionals](no-knowledge-difference-lecture-vs-4cid-consent-training.md) — related
 - [The 4C/ID group scored higher on consent-taking OSCEs than the lecture group, but the difference was not statistically significant](osce-advantage-4cid-not-significant.md) — related
 - [The advantage of the 4C/ID-based environment over conventional instruction was much larger on learning transfer than on knowledge reproduction](4cid-transfer-advantage-exceeds-reproduction-advantage.md) — a narrower finding that bears on this claim
+- [4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills](4cid-integrated-holistic-complex-skill-teaching.md) — related
+- [Review reports that three higher-education cases across IT, the humanities and medicine successfully built authentic tasks and varied support; part-task practice could be absent](4cid-three-cases-authentic-tasks-part-task-optional.md) — related

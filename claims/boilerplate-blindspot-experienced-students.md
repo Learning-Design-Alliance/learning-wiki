@@ -60,3 +60,4 @@ Interview, interaction-log, and Git-history analysis of experienced AI-section s
 - [Exit interviews showed limited reflection: most ChatGPT users showed no sign of actively engaging with the physics exercises](exit-interviews-limited-reflection-chatgpt.md) — related
 - [Physics educators without programming experience can use ChatGPT and Cursor to generate a functional interactive Python teaching tool for square wave synthesis](llm-assisted-tool-development-non-programmer-educators.md) — related
 - [Professors framed GenAI as a coding tool for writing, editing, and debugging code, with nine experimenting with it and seven encouraging students to do so](genai-coding-tool-framing-specialization.md) — related
+- [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — related

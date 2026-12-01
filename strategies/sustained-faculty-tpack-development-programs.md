@@ -55,6 +55,7 @@ Based on the identified importance-performance gap in faculty competence, the ar
 - [Prioritize intervention and comparison studies on PCK/TPACK effects in mathematics classrooms](prioritize-pck-tpack-intervention-comparison-studies.md)
 - [Align infrastructural AI investment with sustained teacher professional capacity development in vocational institutions](align-infrastructure-investment-with-teacher-capacity-development.md)
 - [Implement blended simulation and e-learning through faculty development, infrastructure investment, and CBME alignment](blended-simulation-elearning-implementation-strategy.md)
+- [Invest in teacher professional development and data-driven decision-making to implement personalized learning](teacher-pd-data-decisions-personalization-strategy.md)
 
 ## Examples
 -

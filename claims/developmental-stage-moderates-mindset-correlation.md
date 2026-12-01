@@ -55,3 +55,4 @@ Mixed-effects moderator analysis of developmental stage in Meta-Analysis 1 was s
 - [Academic risk status does not significantly moderate the mind-set–achievement correlation](academic-risk-not-moderator-mindset-correlation.md) — related
 - [Type of achievement measure moderates the correlation only when laboratory measures are excluded; course-exam correlation drops to r = .04](achievement-measure-moderator-lab-exclusion.md) — related
 - [No correlation between an intervention's attitude effect and its achievement effect across studies](no-attitude-achievement-correlation-across-studies.md) — related
+- [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — related

@@ -64,3 +64,4 @@ The review attributes this to Bahrick, Bahrick, Bahrick and Phelps (1993), descr
 - [Naturalistic studies show a triphasic retention curve including a flat permastore phase from about 6 to 25–30 years after learning](permastore-triphasic-retention-curve.md) — related
 - [The extended ACT–R model generalized to Bahrick's Spanish–English data and Rumelhart's paired-associate data with few parameters varied](act-r-generalizes-to-bahrick-and-rumelhart-data.md) — related
 - [The model captures Bahrick's crossover interaction between spacing and 30-day retention in Spanish–English vocabulary data](model-captures-bahrick-crossover.md) — related
+- [MAVL with spaced repetition supports long-term retention over 3- and 6-month periods (review citing Xodabande and Atai, 2022; Boroughani et al., 2023)](mavl-long-term-retention-three-six-months.md) — related

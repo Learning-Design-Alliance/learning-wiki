@@ -60,3 +60,4 @@ The article reports, citing an international study, that growth mindset beliefs 
 - [Academic risk status does not significantly moderate the mind-set–achievement correlation](academic-risk-not-moderator-mindset-correlation.md) — reports the opposite
 - [Students with stronger growth mindsets show better overall academic performance at university](growth-mindset-better-overall-performance.md) — a narrower finding that bears on this claim
 - [Postsurvey growth-mindset beliefs are only weakly correlated with final course grades (ρ = 0.2)](mindset-beliefs-weakly-correlated-final-grades-astronomy.md) — reports the opposite
+- [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](socioeconomic-disadvantage-may-moderate-mindset-srl.md) — reports the opposite

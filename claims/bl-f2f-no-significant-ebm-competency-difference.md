@@ -52,3 +52,4 @@ Follow-up competency assessments within the randomized trial, measured with the 
 - [Blended and didactic learning produce no significant difference in EBM competency on the ACE tool](bl-vs-dl-no-competency-difference-ace.md) — related
 - [Blended-learning and didactic EBM courses produced no difference in EBM competency measured with the Berlin tool in graduate medical students](blended-vs-didactic-ebm-berlin-no-difference.md) — related
 - [Focus groups identified student preference for blended-learning EBM delivery because it linked theory to bedside practice](focus-groups-prefer-blended-ebm-theory-practice-link.md) — related
+- [OTPD participation increases teachers' self-efficacy in many studies, but the proportion varies and one f2f-versus-BL comparison found higher increases in the f2f format](otpd-self-efficacy-gains-vary-by-format.md) — related

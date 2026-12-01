@@ -53,3 +53,4 @@ The article's own boundary-condition argument, citing Leahy and Sweller (2011): 
 - [Working-memory limitations can be circumvented by schema construction, automation, and multiple presentation modalities](clt-circumvent-working-memory-limits.md) — related
 - [Expertise reversal effect: benefits of two modalities and worked examples diminish or reverse as learner expertise increases](expertise-reversal-modality-worked-examples.md) — related
 - [The modality effect: complex visual displays are better understood when explanatory words are presented auditorily rather than visually](modality-effect-audiovisual-superiority.md) — related
+- [Functional alignment and cognitive-load displacement are key boundary conditions for embodied learning](functional-alignment-boundary-condition-embodied.md) — related

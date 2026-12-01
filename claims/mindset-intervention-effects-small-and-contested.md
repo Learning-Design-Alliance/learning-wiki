@@ -1,0 +1,70 @@
+---
+type: claim
+title: Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites
+description: Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites
+id: mindset-intervention-effects-small-and-contested
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: weak
+newest_evidence: 2025
+sources:
+  - id: xu-km-2025
+    title: Xu KM 2025
+    q: 2
+    i: 1
+    kind: quant-synthesis
+    rigour: 1
+  - id: xu-km-2025-2
+    title: Xu KM 2025 (2)
+    q: 2
+    i: 0
+    kind: quant-synthesis
+    rigour: 1
+---
+
+# Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 2 studies · 2 quant-synthesis `r1` · `q2` · `i0`–`i1`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i1` The review reports, citing Sisk et al. (2018), a weak overall correlation between mindset and academic achievement (r = 0.10) and a small average intervention effect (d = 0.08) with many null effects. [→ Xu KM 2025](#xu-km-2025)
+`q2 i0` The review reports, citing Macnamara and Burgoyne (2023), a small effect of mindset interventions on academic achievement (d = 0.05) that became non-significant after adjusting for publication bias. [→ Xu KM 2025 (2)](#xu-km-2025-2)
+
+## Evidence
+
+### Xu KM 2025
+
+Xu KM, Leferink J and Wijnia L (2025) A review of the relationship between student growth mindset and self-regulated learning. Front. Educ. 10:1539639. https://doi.org/10.3389/feduc.2025.1539639
+
+`q2 · i1` · `quant-synthesis · r1`
+
+Narrative review attribution: the review reports Sisk et al.'s (2018) meta-analytic findings without recomputing them. Sisk et al. found "only a weak overall correlation between mindset and academic achievement ( r = 0.10)" and a small average intervention effect of d = 0.08 with many null effects.
+
+> "Sisk et al. (2018)  found only a weak overall correlation between mindset and academic achievement ( r = 0.10), with substantial heterogeneity across studies. Their meta-analysis of mindset interventions revealed a small average effect on academic performance (d = 0.08), with many studies reporting null effects."
+
+### Xu KM 2025 (2)
+
+Xu KM, Leferink J and Wijnia L (2025) A review of the relationship between student growth mindset and self-regulated learning. Front. Educ. 10:1539639. https://doi.org/10.3389/feduc.2025.1539639
+
+`q2 · i0` · `quant-synthesis · r1`
+
+Narrative review attribution: the review reports Macnamara and Burgoyne's (2023) finding of a small intervention effect of d = 0.05 that "became non-significant after adjusting for publication bias".
+
+> "Similarly, Macnamara and Burgoyne (2023) reported a small effect of mindset interventions on academic achievement ( d = 0.05), which became non-significant after adjusting for publication bias."
+
+## Discussion
+
+
+## Related Claims
+- [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — a narrower finding that bears on this claim
+- [Mind-set interventions show weak overall effects on achievement, with some support that low-SES or academically at-risk students might benefit](mindset-intervention-effects-weak-subgroup-benefit.md) — related
+- [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — related
+- [Academic risk status does not significantly moderate the mind-set–achievement correlation](academic-risk-not-moderator-mindset-correlation.md) — related
+- [Socioeconomic status does not significantly moderate the mind-set–achievement correlation](ses-not-moderator-mindset-correlation.md) — related
+- [Developmental stage moderates the mind-set–achievement correlation, which is nonsignificant for adults](developmental-stage-moderates-mindset-correlation.md) — related
+- [Effect sizes linking growth mind-set to achievement are highly heterogeneous and often nonsignificant](mindset-achievement-heterogeneity-high.md) — related
+- [Type of achievement measure moderates the correlation only when laboratory measures are excluded; course-exam correlation drops to r = .04](achievement-measure-moderator-lab-exclusion.md) — related

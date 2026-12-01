@@ -18,8 +18,11 @@
 # about 50%; cued recall's chance level was set at zero from a control group.
 # The recognition and recall tests also sampled different names and concepts.
 # The authors warn about intertest comparisons (footnote 4). Nothing here
-# corrects one for the other. The article prints hit percentages and d′ but
-# no false-alarm rate.
+# corrects one for the other. The article prints mean percentages of
+# "correctly recognized" items, glossed only as "correctly recognized old
+# items" (p. 400); this record reads them as hits, which the article does
+# not define further. It prints d′ but no false-alarm rate, so no d′ is
+# derived here from a percentage.
 #
 # AGE: the article prints mean age at retrieval for each retention-interval
 # cohort (Table 1, 39.6 to 58.9 years), and says all students were "mature

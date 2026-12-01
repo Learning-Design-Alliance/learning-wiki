@@ -57,3 +57,4 @@ Authors' theoretical interpretation, drawing on self-determination theory, of wh
 - [Experts agreed that literacy motivation and engagement are fostered through offering children choices in reading and writing](experts-agree-choice-fosters-motivation-engagement.md) — related
 - [Self-determination theory needs of competence, relatedness, and autonomy drive participants' motivation to engage in DBER](sdt-needs-drive-dber-motivation.md) — related
 - [The findings challenge self-determination theory's assumption that intrinsic motivation leads to higher mathematics achievement in early elementary school](findings-challenge-sdt-motivation-drives-achievement.md) — related
+- [Reviewed BCTs leverage SDT to optimise engagement with the technology itself rather than to help users internalise the target behaviour](bcts-sdt-optimise-engagement-not-internalisation.md) — related

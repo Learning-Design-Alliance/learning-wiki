@@ -50,3 +50,4 @@ Survey results (Table 5) show the receptive architecture had the highest mean (4
 - [Guided discovery outperformed both unguided discovery and direct instruction in classic studies](guided-discovery-outperformed-both-extremes.md) — related
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related
 - [Unguided or minimally guided instructional approaches are popular and intuitively appealing but ignore human cognitive architecture and the empirical evidence](minimally-guided-approaches-ignore-cognitive-architecture.md) — related
+- [Guided discovery is the most frequently used classroom methodology in K-6 CT interventions (63 of 207 studies), with an overall emphasis on interactive, student-centered approaches](guided-discovery-most-common-methodology-k6-ct.md) — reports the opposite

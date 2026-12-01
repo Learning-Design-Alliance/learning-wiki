@@ -69,3 +69,4 @@ The article advances this as "a conceptual hypothesis for future inquiry," expli
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — related
 - [Teachers' engagement growth was negotiated through balancing challenges and cognitive load, with some experiences of strain and isolation](ai-pd-cognitive-strain-isolation.md) — related
 - [AI functioned primarily as a source of preliminary ideas and cognitive support rather than as a substitute for professional judgment, with students identifying contextual limitations of AI recommendations](ai-as-support-not-substitute-for-judgment.md) — related
+- [AI chatbots used as substitutes for human social support are associated with isolation, reduced well-being, and diminished belonging](ai-chatbot-substitution-loneliness-belonging.md) — related

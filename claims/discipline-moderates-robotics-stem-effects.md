@@ -59,3 +59,5 @@ Omnibus moderator analysis across 30 effect sizes in the multilevel model. Disci
 - [Relational-understanding technologies show the most divergent effects (.09 to 1.02), moderated by grade level, duration, and mathematics subject matter](relational-technology-divergent-effects-subject-matter.md) — related
 - [Flipped classrooms benefit students in STEM subjects such as chemistry, engineering, mathematics, and physics less than students in other subjects](flipped-classroom-smaller-effects-stem-subjects.md) — reports the opposite
 - [Disciplinary background moderates ChatGPT effects on engagement: non-STEM students were more engaged without ChatGPT, STEM students showed no difference](chatgpt-discipline-interaction-engagement.md) — a narrower finding that bears on this claim
+- [MR effectiveness is notably moderated only in STEM subjects, while STEAM subjects did not show a moderating effect](stem-moderates-mr-effectiveness-steam-does-not.md) — related
+- [Interventions conducted in the USA within STEM subjects are more effective than those in other continents](usa-stem-mr-interventions-more-effective.md) — related

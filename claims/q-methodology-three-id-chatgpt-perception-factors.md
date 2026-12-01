@@ -55,3 +55,4 @@ Q-methodology study in which 19 practicing instructional designers sorted 25 sta
 - [University students held positive attitudes toward GAI in DST creation but expressed moderate concern about over-reliance and low concern about reduced social interaction](student-perceptions-gai-dst-mixed-attitudes.md) — related
 - [Scholars raise three main concerns about AI chatbots in education: reliability and accuracy, fair assessment, and ethical issues](chatbot-concerns-reliability-assessment-ethics.md) — related
 - [Latent profile analysis identifies three learner profiles differing in cognitive factors, self-concept, and extraneous load, with significant performance differences](three-inquiry-learner-profiles-lpa.md) — related
+- [Faculty AI adoption falls into four distinct profiles, with AI literacy gaps the primary barrier and most faculty seeking professional development](faculty-ai-adoption-four-profiles.md) — related

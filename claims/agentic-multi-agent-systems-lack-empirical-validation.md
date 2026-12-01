@@ -65,3 +65,4 @@ Theme 2 of the article's thematic analysis, covering the evolution from single-a
 - [CLICS's architectural distinctions from structured reflective CME remain a theoretical argument, not a demonstrated finding](clics-distinctions-untested.md) — related
 - [The authors report AI-Tutor outperforms state-of-the-art baselines on engagement, retention, and final outcomes in a large-scale empirical evaluation](ai-tutor-outperforms-baselines-large-scale-evaluation.md) — related
 - [Medical AI laboratory teaching exhibits three separable structural gaps — modality, authenticity and deployment — each requiring a distinct remedy](three-structural-gaps-medical-ai-lab-teaching.md) — related
+- [Intelligent tutoring systems and adaptive platforms improve mastery of pharmacology and pathophysiology through real-time gap detection and personalized remediation](its-adaptive-platforms-domain-knowledge.md) — related

@@ -53,3 +53,4 @@ The authors' own district-wide randomized trial: 7th-grade students in an urban 
 - [Cohort 1 self-affirmation students received significantly higher grades in 8th grade (d=0.152), supporting persistent benefits from the prior study.](cohort-1-grade8-persistent-benefit.md) — related
 - Self-affirmation writing showed no overall average effect on seventh-grade state test scores in a district-wide randomized trial — related
 - [Values affirmation substantially reduced the male-female performance and learning difference in college introductory physics (Miyake et al.)](values-affirmation-reduced-gender-gap-introductory-physics.md) — related
+- [Self-affirmation effects are mixed in some contexts: Dee (2015) found positive outcomes for Hispanic 8th graders but negative effects for female 8th graders, and four studies found no attendance improvement](affirmation-mixed-null-subgroup-effects.md) — related

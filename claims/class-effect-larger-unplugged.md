@@ -47,3 +47,4 @@ Class-by-class comparison within each condition found "a significant class effec
 ## Related Claims
 - [Plugged-in Scratch learning yields better mastery of computational concepts than unplugged learning in primary students](plugged-in-better-computational-concepts.md) — related
 - [Plugged-in Scratch learning yields higher algorithmic problem-solving scores than unplugged learning, especially on complex exercises](plugged-in-better-algorithmic-problem-solving.md) — related
+- [Review-reported evidence suggests unplugged CT activities can be as effective as computer programming for K-6 learners, and unplugged programming improved creativity and collaboration but not problem solving](unplugged-ct-activities-effectiveness-k6.md) — related

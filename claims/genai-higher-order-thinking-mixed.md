@@ -84,3 +84,4 @@ The review reports Scala et al.'s (2025) randomised experiment comparing human-o
 - [GenAI cognitive offloading of lower-order tasks frees cognitive resources but risks reduced human evaluation skills](genai-cognitive-offloading-benefits-and-risks.md) — related
 - [GenAI was less fruitful in the definition stage of design, where students reflected it did not support critical thinking and risked shallow learning](genai-definition-stage-shallow-learning-risk.md) — a narrower finding that bears on this claim
 - [High dependence on AI correlates with lower critical-thinking performance, mediated by cognitive offloading, and AI tools that minimize cognitive struggle risk weakening critical thinking](ai-cognitive-offloading-lower-critical-thinking.md) — related
+- [AI yields overall learning gains that are attenuated or negative for higher-order skills, and decline under prolonged or substitutive use](ai-learning-gains-attenuated-higher-order-skills.md) — related

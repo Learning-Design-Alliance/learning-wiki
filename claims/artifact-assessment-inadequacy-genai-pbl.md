@@ -53,3 +53,4 @@ In the assessment-transformation activity, "Most participants felt that traditio
 - [Students proposed new assessment traits for an AI-rich future, with efficacy in using AI the most frequently mentioned](new-assessment-traits-ai-adoption-pbl.md) — related
 - [Students proposed analyzing task allocation between humans and AI in PBL reports because tasks differ in the skills they nurture](task-allocation-analysis-human-ai-pbl.md) — related
 - [Misuse of GenAI has the potential to undermine critical thinking and creativity skills nurtured through traditional teaching methods](genai-misuse-may-undermine-critical-thinking-creativity.md) — related
+- [EFL teachers value PBL for fostering critical thinking and creativity but face assessment design and implementation challenges](efl-teachers-pbl-assessment-challenges.md) — related

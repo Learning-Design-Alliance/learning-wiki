@@ -63,3 +63,4 @@ Thematic synthesis of the 50 included studies in this systematic review; the rev
 - [AI supporting SRL aims at end outcomes beyond SRL itself, most frequently improved academic performance](ai-srl-end-outcomes-academic-performance-most-frequent.md) — related
 - [A systematic review identifies four overarching themes of factors affecting student engagement in adaptive learning platforms: system quality, information quality, learner characteristics and preferences, and affordances that mimic real-life social interactions](four-themes-engagement-adaptive-platforms.md) — related
 - [Case studies linking physics concepts to real-world pharmaceutical problems improve student engagement and comprehension](physics-case-studies-improve-engagement-comprehension.md) — related
+- [Learner-centered teaching dominates the cognitive learning key concept (97 of 110 passages) but carries stated limitations](learner-centered-teaching-cognitive-theme-with-limitations.md) — related

@@ -59,3 +59,4 @@ Systematic review synthesis of reported outcomes across the 23 studies (RQ4, Fig
 - [As cited second-hand in an AI-literacy framework paper: ChatGPT use improved short-term essay scores but triggered metacognitive laziness with no significant knowledge-transfer gains](chatgpt-metacognitive-laziness-fan-2025.md) — related
 - [A review of 50 studies reports that AWE tools can improve the organization and overall quality of writing and encourage self-directed learning](awe-enhance-organization-quality-self-directed-learning.md) — related
 - [AWE is more effective for surface-level writing skills than for higher-order skills such as argumentation and coherence](awe-surface-level-stronger-than-higher-order.md) — related
+- [Educators in the reviewed studies identify enhanced personalized instruction as the most emphasized benefit of AI-automated feedback in higher education](personalization-most-emphasized-ai-feedback-benefit.md) — related

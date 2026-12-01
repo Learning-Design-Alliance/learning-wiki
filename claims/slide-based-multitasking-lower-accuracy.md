@@ -53,3 +53,4 @@ A multilevel regression on 2343 probe-quiz data points from Study 2, with partic
 - [Media multitasking rates increase over time during live university lectures](media-multitasking-increases-over-lecture-time.md) — related
 - [Media multitasking, but not mind wandering, is negatively associated with quiz performance](media-multitasking-negative-quiz-performance.md) — related
 - [Media multitasking is more detrimental to quiz performance than mind wandering](multitasking-worse-than-mind-wandering.md) — related
+- [Media multitasking shows small-to-moderate negative effects on attention, with stronger impairments when tasks are unrelated, complex, or span different sensory channels](media-multitasking-small-moderate-attention-impairments.md) — related

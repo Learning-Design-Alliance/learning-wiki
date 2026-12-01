@@ -68,3 +68,4 @@ Repeated measures ANOVA on the processed matched sample of thirty-nine students 
 - [Second-semester students start the semester with lower perceived stress than first-semester students, but levels match from the second period onward and rise again at semester's end](first-versus-second-semester-stress.md) — related
 - [Self-estimated workload rises from about twenty to about fifty hours per week in the first lecture weeks and correlates strongly with perceived stress](workload-trajectory-stress-correlation.md) — related
 - [Perceived stress trajectories do not differ between two cohorts of first-semester physics students](stress-trajectory-cohort-invariance.md) — related
+- [Examination periods are associated with elevated physiological stress and self-reported anxiety](exam-periods-elevated-physiological-stress-anxiety.md) — a broader claim this one bears on

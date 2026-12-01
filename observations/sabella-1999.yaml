@@ -1,0 +1,362 @@
+# Sabella (1999), doctoral dissertation, chapter 4: "Using Context to Probe for
+# Coherence within Physics Topics".
+#
+# NOT AN INDEPENDENT STUDY. Most of chapter 4 reports the same students as
+# Steinberg & Sabella (1997), recorded in observations/steinberg-1997.yaml:
+# the spring 1996 Physics 161 class (28 students who took both the FCI and the
+# final exam) and the fall 1995 Newton's Third Law sample (128 students). Its
+# Tables 4-2 and 4-3 give the counts behind the article's figures, and Table
+# 4-6 repeats the article's Table I. A reader counting studies counts these
+# once, under steinberg-1997. The record exists for what the dissertation adds:
+# the count tables, and a NEW spring 1999 study of the direction of motion
+# (Fig. 4-3), which is a separate sample.
+#
+# SOURCE TEXT: the PER Central copy of the dissertation (University of
+# Maryland, 1999; directed by E. F. Redish), 237 pages, read through its PDF
+# text layer. Page numbers are the dissertation's printed page numbers (the
+# PDF page is the printed page plus 17). No DOI is registered for it.
+#
+# DERIVED FIGURES ARE NOT RECORDED. The simulator registry cites gaps of +11,
+# +14 (Table 4-3 against FCI questions 9 and 22) and -2 (Table 4-6); the
+# dissertation prints none of them, so this record keeps the printed counts
+# and percentages and computes nothing. The motion-diagram comparison
+# (pp. 43-44) prints only "61%" against "about half", so no gap is recorded
+# for it either.
+#
+# THE 1999 DIRECTION STUDY (p. 41): one class took an open-ended diagnostic and
+# another the FCI, in the last week of lecture, ungraded. The open-ended class
+# saw both versions of the ball-platform question; on the FCI, versions of the
+# elevator item were given in different tutorial sections. Group sizes are
+# not printed, and the error estimate is referred to chapter 3. The original
+# FCI item has the elevator moving UP (60% correct); the reversed version (DOWN)
+# had 40%. On the open-ended item the original exam version (ball moving DOWN)
+# had 84% and the reversed version (UP) 76%, "not significant".
+
+schema_version: 2
+
+study:
+  key: sabella-1999
+  citation: "Sabella, M. S. (1999). Using the context of physics problem solving to evaluate the coherence of student knowledge [Doctoral dissertation, University of Maryland, College Park]. PER Central."
+  doi: null
+  url: "https://www.per-central.org/document/ServeFile.cfm?ID=10057&DocID=3077"
+  design:
+    family: observational
+    design_detail: >-
+      Descriptive comparison of the same students' answers to FCI items and to
+      matched open-ended exam problems (the 1995 and 1996 samples also reported
+      by Steinberg & Sabella 1997), and a between-class comparison in spring
+      1999 of two versions of each item differing only in the direction of
+      motion. No inferential statistics are printed for the count tables.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-01
+  extraction_method: manual-from-repository-copy
+  verification: unverified
+
+evidence_base:
+  unit: participants
+  size:
+    value: 28
+    unit: participants
+  additional_sizes:
+    - value: 128
+      unit: participants
+      note: "fall 1995 Newton's Third Law sample (Table 4-6), the same students as steinberg-1997's 128"
+  population:
+    description: >-
+      Students in first-semester introductory calculus-based physics (Physics
+      161) at the University of Maryland: the spring 1996 class (28 who took
+      both FCI and final exam), the fall 1995 classes (128), and two spring
+      1999 classes (sizes not printed). The 1995 and 1996 students are the
+      samples of Steinberg & Sabella (1997).
+    age_or_stage: "University, first-semester introductory calculus-based physics; no age printed"
+    age: unreported
+  context:
+    setting: "End of the semester: FCI in the last week, final exam the following week (1995, 1996); ungraded diagnostics in the last week of lecture (1999)"
+  arms:
+    - id: fci-diagnostic
+      description: "Spring 1996: FCI items (multiple choice), ungraded, last week of the semester."
+      size:
+        value: 28
+        unit: participants
+    - id: final-exam-problem
+      description: "Spring 1996: exam problem 1 (open-ended), graded final exam the following week."
+      size:
+        value: 28
+        unit: participants
+    - id: fci-q13
+      description: "Fall 1995: FCI question 13 (Newton's Third Law), ungraded, last week of the semester."
+      size:
+        value: 128
+        unit: participants
+    - id: final-exam-problem-2
+      description: "Fall 1995: exam problem 2 (open-ended, Newton's Third Law), graded final exam."
+      size:
+        value: 128
+        unit: participants
+    - id: mc-elevator-up
+      description: "Spring 1999, FCI class: the original FCI elevator item, elevator moving up at constant speed."
+    - id: mc-elevator-down
+      description: "Spring 1999, FCI class: the same item with the elevator moving down, given in other tutorial sections."
+    - id: oe-ball-down
+      description: "Spring 1999, open-ended class: the ball-platform question with the ball moving down at constant velocity (the exam's original version)."
+    - id: oe-ball-up
+      description: "Spring 1999, open-ended class: the same question with the ball moving up; both versions given in every tutorial section."
+
+comparisons:
+  - id: fci-vs-exam
+    kind: other
+    index_arm: final-exam-problem
+    reference_arm: fci-diagnostic
+    description: "Spring 1996: the same students on FCI items and the corresponding parts of exam problem 1; format, framing, stakes and timing all differ."
+  - id: q13-vs-exam2
+    kind: other
+    index_arm: final-exam-problem-2
+    reference_arm: fci-q13
+    description: "Fall 1995: the same students on FCI question 13 and exam problem 2."
+  - id: mc-direction
+    kind: other
+    index_arm: mc-elevator-down
+    reference_arm: mc-elevator-up
+    description: "Spring 1999: the FCI elevator item with the direction of motion reversed, between tutorial sections."
+  - id: oe-direction
+    kind: other
+    index_arm: oe-ball-up
+    reference_arm: oe-ball-down
+    description: "Spring 1999: the open-ended ball-platform question with the direction of motion reversed."
+
+observations:
+
+  - id: first-law-fci-exam-crosstab
+    sample:
+      value: 28
+      unit: participants
+    comparison_ref: fci-vs-exam
+    outcome:
+      construct: "Consistency of response across matched FCI and exam items (Newton's first law)"
+      source_language: "How students answered the FCI question on Newton's 1st Law and how they answered on the corresponding open-ended problem."
+      measure: "FCI question 18 (elevator) correct or incorrect, by exam problem 1 part A (steel ball on a platform lowered at constant speed) correct or incorrect"
+      scale: "number of students in each combination"
+      direction: contextual
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "FCI in the last week of the semester; final exam the following week"
+    result:
+      measure_type: other
+      descriptives: >-
+        Table 4-2 (N=28), rows = exam question, columns = FCI. Exam correct:
+        FCI correct 14, FCI incorrect 11. Exam incorrect: FCI correct 1, FCI
+        incorrect 2. The text gives 54% correct on the FCI question and 90% on
+        the open-ended question.
+      unit: "students"
+      note: "Counts as printed. The same students and figures as steinberg-1997 (fci-q18-first-law-correct, exam1-part-a-first-law-correct), which prints only the percentages."
+    moderators:
+      reported: []
+      candidate:
+        - "Direction of motion differs between the two items (elevator up, ball down); the 1999 study in this record tests it"
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Of the twenty-eight students who answered both the FCI question and the exam question we see 54% of the students answering the FCI question correctly and 90% of the students answering the open-ended question correctly."
+    source_location: "Chapter 4, p. 40; Table 4-2, p. 41"
+
+  - id: impetus-fci-exam-crosstab
+    sample:
+      value: 28
+      unit: participants
+    comparison_ref: fci-vs-exam
+    outcome:
+      construct: "Consistency of response across two FCI impetus items and a matched exam item"
+      source_language: "The relationship between how students answered the three questions"
+      measure: "Number of FCI questions 9 (hockey puck) and 22 (golf ball) answered correctly (0, 1, 2), by exam problem 1 part B (ball after the bullet strike) correct or incorrect"
+      scale: "number of students in each combination"
+      direction: contextual
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "FCI in the last week of the semester; final exam the following week"
+    result:
+      measure_type: other
+      descriptives: >-
+        Table 4-3, rows = exam question, columns = FCI questions correct.
+        Exam correct: 0 FCI correct 1, 1 FCI correct 7, 2 FCI correct 8. Exam
+        incorrect: 0 FCI correct 10, 1 FCI correct 2, 2 FCI correct 0. The text
+        gives 46% correct on question 9, 43% on question 22 and 29% on both.
+      unit: "students"
+      interpretation: "The authors: everyone who answered both FCI questions correctly answered the exam question correctly, no one who answered neither did, and over one third answered the three questions differently."
+      note: "Counts as printed. No difference between the exam and either FCI item is computed here."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "The correct response was given by 46% of the students for the question about the hockey puck. Students answered the question about the golf ball correctly 43% of the time."
+    source_location: "Chapter 4, p. 42; Table 4-3, p. 43"
+
+  - id: third-law-q13-exam-matrix
+    sample:
+      value: 128
+      unit: participants
+    comparison_ref: q13-vs-exam2
+    outcome:
+      construct: "Consistency of response across matched FCI and exam items (Newton's Third Law)"
+      source_language: "Comparison of how students responded on FCI question 13 and on the open-ended problem."
+      measure: "FCI question 13 response (columns) by exam problem 2 response (rows), each coded correct / forces not equal / no contact forces shown / other"
+      scale: "percent of students in each response combination"
+      direction: contextual
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "FCI in the last week of the semester; final exam the following week"
+    result:
+      measure_type: other
+      descriptives: >-
+        Table 4-6 (N=128), rows = exam response, columns = FCI question 13
+        response (correct / forces not equal / no contact forces shown /
+        other). Exam correct: 33%, 16%, 0%, 1%. Exam forces not equal: 12%,
+        20%, 0%, 0%. Exam no contact forces shown: 2%, 2%, 0%, 0%. Exam other:
+        5%, 9%, 0%, 1%.
+      unit: "percent of students"
+      interpretation: "The authors: approximately half of the students answered inconsistently on the two instruments."
+      note: "The same table as steinberg-1997's Table I (q13-exam2-response-matrix). No marginal or difference is computed here."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Approximately half of the students answered inconsistently on the two instruments."
+    source_location: "Chapter 4, Table 4-6, p. 47"
+
+  - id: mc-elevator-up-correct
+    arm_ref: mc-elevator-up
+    outcome:
+      construct: "Newton's first law, forces at constant velocity"
+      source_language: "answered correctly with the elevator moving up"
+      measure: "FCI elevator-tension item, original version (elevator moving up)"
+      scale: "percent of students correct"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "last week of lecture, spring 1999, ungraded"
+    result:
+      measure_type: mean
+      estimate: 60
+      unit: "percent of students correct"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+      sample_size: unreported
+    source_quote: "On the multiple choice question 40% answered correctly with the elevator moving down, while 60% answered correctly with the elevator moving up."
+    source_location: "Chapter 4, p. 41; Figure 4-3, p. 42"
+
+  - id: mc-elevator-down-correct
+    arm_ref: mc-elevator-down
+    outcome:
+      construct: "Newton's first law, forces at constant velocity"
+      source_language: "answered correctly with the elevator moving down"
+      measure: "FCI elevator-tension item, reversed version (elevator moving down)"
+      scale: "percent of students correct"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "last week of lecture, spring 1999, ungraded"
+    result:
+      measure_type: mean
+      estimate: 40
+      unit: "percent of students correct"
+      interpretation: "The author: on the multiple-choice question the direction of the elevator's motion made a difference; students answered correctly more often when it moved up."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+      sample_size: unreported
+    source_quote: "On the multiple choice question 40% answered correctly with the elevator moving down, while 60% answered correctly with the elevator moving up."
+    source_location: "Chapter 4, p. 41; Figure 4-3, p. 42"
+
+  - id: oe-ball-down-correct
+    arm_ref: oe-ball-down
+    outcome:
+      construct: "Newton's first law, forces at constant velocity"
+      source_language: "answering the question correctly on the version with the platform moving down"
+      measure: "Open-ended ball-platform question, original version (moving down)"
+      scale: "percent of students correct"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "last week of lecture, spring 1999, ungraded"
+    result:
+      measure_type: mean
+      estimate: 84
+      unit: "percent of students correct"
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+      sample_size: unreported
+    source_quote: "On the open-ended question, 84% of the students are answering the question correctly on the version with the platform moving down and 76% answered correctly on the version with the ball going up."
+    source_location: "Chapter 4, p. 41; Figure 4-3, p. 42"
+
+  - id: oe-ball-up-correct
+    arm_ref: oe-ball-up
+    outcome:
+      construct: "Newton's first law, forces at constant velocity"
+      source_language: "answered correctly on the version with the ball going up"
+      measure: "Open-ended ball-platform question, reversed version (moving up)"
+      scale: "percent of students correct"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "last week of lecture, spring 1999, ungraded"
+    result:
+      measure_type: mean
+      estimate: 76
+      unit: "percent of students correct"
+      interpretation: "The author: differences on the open-ended question are not significant (no test statistic printed; the error estimate is referred to chapter 3)."
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+      sample_size: unreported
+    source_quote: "Differences on the open-ended question are not significant."
+    source_location: "Chapter 4, p. 41; Figure 4-3, p. 42"

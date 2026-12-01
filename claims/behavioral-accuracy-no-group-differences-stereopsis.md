@@ -52,3 +52,4 @@ Module 1 learning-curve analysis of proportion-correct across five blocks: accur
 - [Spatial ability correlated positively with neuroanatomy performance across pretest and both quizzes in a crossover 3D-module study (Allen et al.)](allen-spatial-ability-correlates-neuroanatomy-performance.md) — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [In preliminary acoustic testing, stereo position was interpreted as 3D rather than 2D, and loudness and pitch differences were hardly quantifiable](acoustic-stereo-3d-misperception-loudness-pitch-hard.md) — related
+- [Children under 30 months learn significantly less from 2D screens than from real 3D models and struggle to transfer digital information to the real world](toddlers-under-30-months-2d-screens-learning-deficit.md) — related

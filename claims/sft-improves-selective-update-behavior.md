@@ -58,3 +58,4 @@ Post-training experiment on Qwen3-4B and Llama3.1-8B-Instruct across Malrule and
 - [Hallucination tokens substantially improve performance across benchmarks but do not fully restore baseline performance](hallucination-tokens-partial-recovery.md) — related
 - [DPO training brings the pedagogical rubric performance of an 8B open-source LLM to the level of GPT-4o while improving over SFT and distillation-only training](dpo-matches-gpt4o-pedagogical-rubric.md) — related
 - [Generated feedback across models shows a considerable gap from teacher-written feedback: fine-tuned models score near zero on LLM rating, and human experts rate all model feedback below the ideal score of 3](mathedu-feedback-generation-gap-from-teachers.md) — related
+- [GenAI tools reliably fail to identify and correct math misconceptions, though a fine-tuned advanced model succeeded](genai-fails-math-misconception-identification.md) — reports the opposite

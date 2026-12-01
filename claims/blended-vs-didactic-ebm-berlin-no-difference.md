@@ -51,3 +51,4 @@ Controlled trial (not randomised) with 61 of 71 eligible second-year graduate MB
 - [Blended learning remains more cost-effective to operate only up to staffing levels 20% higher than face-to-face delivery](bl-cost-effective-up-to-20-percent-higher-staffing.md) — related
 - [Blended learning students report significantly higher self-efficacy, attitudes and behaviour toward EBM than didactic learning students](bl-higher-self-efficacy-attitudes-behaviour.md) — related
 - [Didactic-group students reported higher self-perceived competence in constructing clinical questions and searching the literature than blended-learning students](didactic-higher-question-construction-confidence.md) — related
+- [OTPD participation increases teachers' self-efficacy in many studies, but the proportion varies and one f2f-versus-BL comparison found higher increases in the f2f format](otpd-self-efficacy-gains-vary-by-format.md) — related

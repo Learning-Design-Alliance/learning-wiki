@@ -77,3 +77,4 @@ Blinded Bayesian machine-learning robustness analysis (Bayesian causal forest) r
 - [Growth mindset beliefs are positively associated with academic achievement in nearly all nations, with stronger associations among structurally disadvantaged students](growth-mindset-achievement-association-global.md) — related
 - [Prior academic achievement is the most important predictor of growth mindset intervention effectiveness on GPA.](prior-achievement-predicts-mindset-intervention-effectiveness.md) — related
 - [The growth mindset intervention had a small but statistically significant positive effect on GPA.](small-significant-gpa-effect-of-mindset-intervention.md) — related
+- [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — possibly the same claim (merge candidate)

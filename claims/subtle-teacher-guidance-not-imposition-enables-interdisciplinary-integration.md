@@ -73,3 +73,4 @@ The mechanism is illustrated through two carefully transcribed, representative e
 - [Teacher role grows more concrete from low-structured sensemaking to high-structured deliberation and vanishes in dialectic deliberation](teacher-role-shift-across-lta-patterns.md) — related
 - [Case complexity was rated as a comparatively underdeveloped aspect of the SCL session](scl-case-complexity-underdeveloped-aspect.md) — related
 - [The QED teaching sequence, applied dialogically, produced high engagement and indicators of scientific literacy in a public-school case study](qed-sequence-engagement-literacy-case-study.md) — related
+- [Three interrelated factors contribute to interdisciplinary competence at the middle school level: disciplinary grounding, attitudes towards interdisciplinary approaches, and opportunities for interdisciplinary learning](three-factors-interdisciplinary-competence.md) — related

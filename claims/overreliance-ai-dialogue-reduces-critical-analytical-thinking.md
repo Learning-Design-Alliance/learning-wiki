@@ -68,3 +68,4 @@ Systematic review synthesis answering research question 1, integrating findings 
 - [GenAI was less fruitful in the definition stage of design, where students reflected it did not support critical thinking and risked shallow learning](genai-definition-stage-shallow-learning-risk.md) — a narrower finding that bears on this claim
 - [The article argues that fading scaffolding and non-expert constraints mitigate the risk that AI assistance erodes critical thinking](scaffolding-fade-mitigates-ai-dependence-risk.md) — related
 - [Without scaffolding, students risk becoming overly reliant on AI explanations in ways that bypass deeper physics engagement](overreliance-risk-without-scaffolding.md) — a narrower finding that bears on this claim
+- [Review warns excessive dependence on AI-generated feedback may reduce opportunities for critical thinking and independent problem solving](llm-feedback-overreliance-critical-thinking.md) — possibly the same claim (merge candidate)

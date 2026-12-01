@@ -46,7 +46,7 @@ Multiple regression analyses on the 42-pupil QUADRATIC log data (§3.1). The mod
 
 
 ## Related Claims
-- [Aptitude-process interactions: help seeking predicts better outcomes for low-knowledge learners, errors for high-knowledge learners predict worse](aptitude-process-interactions-help-seeking.md) — related
+- [Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse outcomes and help seeking better ones](aptitude-process-interactions-help-seeking.md) — related
 - [After partialling out prior knowledge, errors remain a negative correlate of outcomes while slower operation predicts better outcomes](partialled-process-measures-reverse-associations.md) — related
 - [Learners with more prior algebra knowledge work faster through the contingent tutor, make fewer errors and request help less often](prior-knowledge-predicts-tutor-process-measures.md) — related
 - [Students' SRL scores significantly predict post-curriculum test performance above and beyond prior knowledge](srl-scores-predict-post-test-above-prior-knowledge.md) — related

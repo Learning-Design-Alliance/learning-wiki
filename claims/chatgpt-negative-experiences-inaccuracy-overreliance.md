@@ -156,3 +156,5 @@ Participants also reported "the lack of emotional connection and dependence on t
 - [Open-ended survey feedback praised real-time stepwise feedback and reduced instructor reliance while flagging handwriting input, interface lag, and unreliable AI responses](open-ended-feedback-strengths-usability-issues.md) — related
 - [Students engaged in evaluative and verification practices when encountering unreliable AI-generated writing content](visar-students-verify-ai-outputs.md) — related
 - [Students' principal concerns about P-A.I.R. were mismatch between AI solutions and in-class methods, and AI accuracy and trust](pair-ai-alignment-accuracy-concerns.md) — related
+- [GenAI writing support shows mixed evidence: drafting time falls but accuracy and independent skill development are threatened](genai-writing-support-mixed-evidence.md) — related
+- [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — related

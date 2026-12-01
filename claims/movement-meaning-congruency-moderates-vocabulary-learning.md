@@ -68,3 +68,4 @@ Within-subject meta-regression of movement-meaning congruency. Congruent movemen
 - [Embodied learning significantly improves vocabulary learning outcomes compared with non-embodied conditions in between-subject designs (Hedges' g = 0.65)](embodied-learning-between-subject-vocabulary-g-0-65.md) — related
 - [Amount of sensorimotor engagement, target language, proficiency, and type of embodied interaction do not significantly moderate embodied vocabulary learning effects](non-significant-moderators-embodied-vocabulary.md) — related
 - [In exploratory between-subject analyses, embodied learning showed larger effects against passive non-embodied controls (g = 0.43) than against active non-embodied controls (g = 0.86)](control-group-characteristics-moderate-embodied-effects.md) — related
+- [Key moderators of embodied learning effects include age, domain, embodiment type, engagement degree, and functional alignment](moderators-embodied-learning-effects.md) — related

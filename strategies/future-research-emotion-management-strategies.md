@@ -49,6 +49,7 @@ The review identifies a lack of research on effective emotion regulation strateg
 - [Medical educators should account for incidental emotions during clinical training by incorporating realistic clinical distractors into simulation](train-with-realistic-clinical-distractors.md)
 - [Design future pedagogical interventions aligned with the integrative model: case discussions requiring epistemological/ontological reflection, debriefings stimulating emotional and psychomotor awareness, and triangulated multi-dimensional assessment](model-aligned-mr-pedagogical-interventions-pt.md)
 - [Confront Fears](confront_fears.md)
+- [Build awareness of emotion targeting and practise mindfulness to regulate responses to emotionally provocative disinformation](mindfulness-and-emotion-targeting-awareness.md)
 
 ## Examples
 -

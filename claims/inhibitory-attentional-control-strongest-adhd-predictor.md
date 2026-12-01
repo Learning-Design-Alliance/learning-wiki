@@ -56,3 +56,4 @@ Hierarchical regressions in a longitudinal sample of 131 preschoolers (96 at Tim
 - [Lower temperamental effortful control at 36 months directly predicts reduced N2 amplitude in adolescence, above and beyond ADHD symptoms](early-effortful-control-predicts-adolescent-n2.md) — related
 - [Early precursors predict adolescent N2 directly, not indirectly through childhood inattention symptoms](direct-not-indirect-paths-early-precursors-n2.md) — related
 - [Inhibitory and attentional control deficit, delay aversion, and time perception/working memory deficit are three dissociable neuropsychological factors in preschoolers](three-dissociable-neuropsychological-factors-preschool-adhd.md) — related
+- [In early childhood, mobile device use for more than 2 hours per day is strongly associated with inattention and hyperactivity symptoms](early-childhood-mobile-use-2h-inattention-hyperactivity.md) — related

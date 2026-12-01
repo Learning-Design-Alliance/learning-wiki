@@ -58,3 +58,4 @@ Quasi-experiment with 98 pre-service teachers (52 SWBL, 46 TT) in an ICT course;
 - [Computer-assisted mathematics instruction through a computer algebra system at the transformation level produces higher parabola achievement than traditional teaching with ICT at the replacement level](cami-cas-transformation-beats-replacement-parabola-achievement.md) — related
 - [Pre-service teachers in PBL groups achieve significantly higher post-test scores than those in lecture-based computer course groups](pbl-higher-achievement-than-lbcc-pre-service-teachers.md) — related
 - [Teachers reported high student motivation and self-directed learning when teaching through ICT tools](teacher-reports-high-motivation-ict-teaching.md) — related
+- [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — related

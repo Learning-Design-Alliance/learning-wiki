@@ -60,3 +60,4 @@ Review synthesis of limitations and risks across included studies, which also re
 - [An experienced supervisor linked rising student writing proficiency to AI tools while flagging copy-pasting and undetectable AI-generated content](expert-flags-copy-pasting-undetectable-ai-content.md) — a narrower finding that bears on this claim
 - [In API-based evaluation, ChatGPT's assessment of technical and conceptual content is irregular and often inaccurate](chatgpt-api-unreliable-technical-assessment.md) — related
 - [Recording written predictions before observation improves conceptual engagement and reduces uncritical acceptance of confirming outcomes (attributed to prior literature)](prediction-before-observation-improves-engagement.md) — related
+- [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — a narrower finding that bears on this claim

@@ -56,3 +56,4 @@ Classification of learning stage from 10-s EEG segments (84 relative-PSD feature
 - [Cognitive and behavioral metrics via EEG and eye-tracking with machine learning predicted surgical training outcomes with 72.5% accuracy](eeg-eye-metrics-ml-predict-training-outcomes.md) — related
 - [A linear support vector machine using 4 performance metrics classified skilled versus novice participants in a virtual reality brain tumor resection task with 92% accuracy, 100% sensitivity and 82% specificity](svm-classifies-skilled-novice-vr-neurosurgery-92-accuracy.md) — related
 - [EEG features classify which virtual classroom design a participant is experiencing significantly above scrambled-data chance levels](eeg-classifies-virtual-classroom-design-conditions.md) — related
+- [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related

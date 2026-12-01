@@ -46,3 +46,4 @@ Descriptive summary of the eleven studies included in the systematic review (PRI
 
 ## Related Claims
 - [Systematic review finds that studies of PjBL in kindergarten and elementary students yield inconclusive results, with six of eleven studies showing significant improvement for PjBL groups](pjbl-kindergarten-elementary-inconclusive-results.md) — related
+- [Evidence base on chatbot-supported flipped learning is small and mostly self-reported, limiting generalizability](chatbot-flipped-learning-evidence-base-scarce.md) — related

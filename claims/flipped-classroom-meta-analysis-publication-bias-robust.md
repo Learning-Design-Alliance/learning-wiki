@@ -56,3 +56,4 @@ Publication bias assessment (Figure 2 funnel plot plus Egger test) of the 20 inc
 - [Publication bias is present in the flipped classroom meta-analysis evidence base](publication-bias-flipped-classroom-meta-analysis.md) — reports the opposite
 - Funnel plots suggest potential publication bias across the meta-analysis outcomes — reports the opposite
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — related
+- [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related

@@ -82,3 +82,4 @@ Random effects meta-analysis of 360 comparisons from 56 studies comparing enhanc
 - Guided discovery most effectively facilitates transfer of knowledge in physics, followed by demonstration, with expository least effective — a narrower finding that bears on this claim
 - [Effectiveness of inquiry-based curricula in K–12 is higher when learners receive more guidance and when learners are older, but meta-analytic findings are mixed and underwhelming](inquiry-k12-effectiveness-higher-with-guidance-and-age.md) — related
 - [Students and teachers reported a need to balance student-directed inquiry with teacher-directed instruction when using the simulation](fgd-balance-student-inquiry-teacher-instruction.md) — related
+- [Guided discovery is the most frequently used classroom methodology in K-6 CT interventions (63 of 207 studies), with an overall emphasis on interactive, student-centered approaches](guided-discovery-most-common-methodology-k6-ct.md) — related

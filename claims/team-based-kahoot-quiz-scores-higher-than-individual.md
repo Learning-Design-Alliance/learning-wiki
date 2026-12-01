@@ -54,3 +54,4 @@ Quasi-experimental study randomly dividing 215 first-year medical and dental stu
 - [Participation in the voluntary gamified quizzes was very high, with 93% of students taking part](high-voluntary-participation-kahoot-quizzes.md) — related
 - [Students perceived the gamified quizzes as a risk-free anonymous environment for practicing histology without fear of judgment](kahoot-risk-free-anonymous-practice-environment.md) — related
 - [A course section that reviewed with Kahoot no-stakes quizzes differed significantly in high-stakes multiple-choice exam scores from a section that reviewed with a study guide and lecture, a difference the authors report as improvement without printing group means](kahoot-testing-effect-higher-exam-scores.md) — related
+- [Kahoot!-based formative assessment in a Romanian pre-university college fostered motivation and class participation during the pandemic](kahoot-formative-assessment-motivation-romania.md) — related

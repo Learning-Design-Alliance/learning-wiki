@@ -58,3 +58,5 @@ Moderation models (Model 2) adding a growth mindset √ó socioeconomic status i
 - [Growth mindset mediates only a small share (about 2.9–3.2%) of the effect of SES on academic achievement across 73 countries](growth-mindset-mediation-of-ses-effect-small-pisa-2022.md) — related
 - [Country affluence significantly moderated the growth mindset associations with all three outcomes, providing strong support for the rich get richer hypothesis](country-affluence-moderates-mindset-all-outcomes.md) — related
 - [The study found almost no support for the compensatory hypothesis that growth mindsets benefit disadvantaged students more](no-support-compensatory-hypothesis-correlational.md) — related
+- [Socioeconomic status moderates the growth mindset–achievement relationship, with benefits concentrated among lower-SES or higher-SES students depending on study](ses-moderates-growth-mindset-effects.md) — related
+- [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](socioeconomic-disadvantage-may-moderate-mindset-srl.md) — related

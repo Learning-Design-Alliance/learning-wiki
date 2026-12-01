@@ -71,6 +71,7 @@ Giving learners authentic decision rights increases ownership and intrinsic moti
 - [Engage faculty in reviewing student perception data at a curriculum retreat as an ongoing student-faculty partnership for curricular assessment](faculty-retreat-review-of-student-perception-data.md)
 - [Student/TA one-on-one conferences as a mentoring and student-voice strategy in collegiate science courses](student-ta-conferences-strategy.md)
 - [Redirect pseudo-scientific or already-covered project topics toward new material or scientific counterarguments](redirect-pseudoscience-topics-counterarguments.md)
+- [Diversify assessment modes, involve students in assessment planning, and allow negotiated grading and deadlines](flexible-assessment-planning-and-choice-strategy.md)
 
 ## Examples
 - **Students as Partners (International)** — a global movement documented by Cook-Sather and colleagues in which undergraduates co-design courses and curriculum with faculty; many institutions (e.g., McMaster's Student Partners Program) run formal partnership programs.

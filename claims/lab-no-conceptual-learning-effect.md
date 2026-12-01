@@ -50,3 +50,4 @@ Question-by-question analysis of the 20 multiple-choice physics 2 final exam ite
 - [The final exam multiple-choice set showed acceptable internal consistency (KR-20 = 0.63) and item-total correlations from 0.15 to 0.51](final-exam-kr20-reliability-063.md) — related
 - [Taking a stand-alone introductory electricity and magnetism lab course produced no measurable difference in normalized final exam performance on lab-related questions in physics 2](physics2-lab-no-exam-effect.md) — possibly the same claim (merge candidate)
 - [The null lab effect persists when final-exam analysis is restricted to conceptual questions only](labs-no-conceptual-benefit-final-exams.md) — related
+- [The review reports, citing Holmes and Wieman, that traditional cookbook labs often show no measurable impact on student learning outcomes.](smartipl-review-cookbook-labs-null-learning.md) — a broader claim this one bears on

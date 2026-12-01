@@ -74,3 +74,4 @@ Supplementary path analyses replaced the effortful-control factor with its four 
 - [Lower inhibitory control in early adolescence predicts greater increases in delinquency from middle adolescence to emerging adulthood](early-adolescent-inhibitory-control-predicts-delinquency-increase.md) — related
 - [Children's third-party intervention is not associated with impulsivity or inhibitory control over negative emotion indexed by frontal N2](intervention-not-impulsivity-n2.md) — related
 - [Inhibitory and attentional control deficit at age 5 is the strongest neuropsychological predictor of ADHD symptoms concurrently and one year later](inhibitory-attentional-control-strongest-adhd-predictor.md) — related
+- [In early childhood, mobile device use for more than 2 hours per day is strongly associated with inattention and hyperactivity symptoms](early-childhood-mobile-use-2h-inattention-hyperactivity.md) — related

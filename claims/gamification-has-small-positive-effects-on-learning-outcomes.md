@@ -150,3 +150,7 @@ gamified vocabulary practice.
 - [Quiz grades stayed similar after gamification, suggesting students engaged meaningfully rather than gaming the leaderboard](meaningful-engagement-quiz-grades-similar.md) — a narrower finding that bears on this claim
 - [Badges were the strongest predictor of learning outcomes among gamification elements (β = 0.54)](badges-strongest-predictor-hijaiyah-outcomes.md) — a narrower finding that bears on this claim
 - [Motivation interventions tested in ecologically valid educational contexts are generally effective, with an average effect size of d = 0.49](motivation-interventions-average-d-0-49.md) — related
+- [AI-enhanced gamification yields more consistent and sustainable educational outcomes than standalone gamification, though efficacy depends on instructional design quality](ai-gamification-outperforms-standalone.md) — related
+- [Gamification reliably improves behavioral engagement, while effects on deeper cognitive involvement are more variable](gamification-reliably-improves-behavioral-engagement.md) — related
+- [Gamified instruction improved standardized test scores among high school students](gamified-instruction-improved-standardized-test-scores.md) — a narrower finding that bears on this claim
+- [Gamified MAVL tools raise motivation and out-of-class study compared with paper flashcards (review citing Boroughani et al., 2023)](gamified-mavl-motivation-out-of-class-study.md) — a narrower finding that bears on this claim

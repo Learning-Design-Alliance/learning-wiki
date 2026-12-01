@@ -52,3 +52,4 @@ Chain mediation (PROCESS model 6, 5000 bootstrap samples) tested whether DDM dif
 - [Mathematical metacognition statistically mediates the association between mathematics anxiety and children's word problem solving after controlling for IQ](metacognition-mediates-ma-wps-children.md)
 - [Under high task difficulty, HMA individuals accept significantly fewer math problem challenges than LMA individuals, with no group difference under low difficulty](hma-avoid-high-difficulty-math-acceptance.md)
 - [HMA individuals show weaker brain activation discrepancy between high and low task difficulty than LMA peers in valuation and cognitive control regions](hma-weaker-activation-discrepancy-difficulty.md)
+- [Math anxiety is associated with effort avoidance and less effortful learning strategies](math-anxiety-effort-avoidance.md) — related

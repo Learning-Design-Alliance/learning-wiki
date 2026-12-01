@@ -52,3 +52,4 @@ T-test comparison of mid-semester mean scores between the 2020 online open book 
 - [Students prefer open-book exams, citing reduced stress and less intrusive oversight, and OBEs offer institutions logistical advantages](student-preference-and-logistical-advantages-of-obe.md) — related
 - [Second-semester course marks in 2020 were not appreciably different from 2019 despite the online transition, though the exam entrance threshold was lowered](2020-marks-comparable-to-2019-online-transition.md) — related
 - [Perceived cheating was negatively correlated with fully online and open-book exams and positively correlated with semi-online asynchronous exams](assessment-method-perceived-cheating-correlation.md) — related
+- [Undetected cheating occurs in invigilated examinations at higher rates than in other assessment types](undetected-cheating-higher-in-invigilated-exams.md) — reports the opposite

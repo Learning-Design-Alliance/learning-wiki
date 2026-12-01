@@ -51,3 +51,4 @@ Thematic analysis of six interviews found OUA systematised existing monitoring p
 - [Students positively perceived YouTube's usefulness, ease of use, and their attitude toward it for vocabulary learning](student-positive-perceptions-youtube-vocabulary.md) — related
 - [Learners rate the AI-Mentor cognitive core highly on technology acceptance](ai-mentor-high-tam-acceptance.md) — related
 - [Students disagree that ABCD-based assessment tools are easy to use, with overall Perceived Ease of Use below the agreement threshold](peou-overall-disagreement-abcd-tools.md) — related
+- [Teachers evaluate digital professional development positively overall, though often with criticism or suggestions for improvement](otpd-positive-teacher-evaluations.md) — a broader claim this one bears on

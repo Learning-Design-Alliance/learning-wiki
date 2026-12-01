@@ -76,3 +76,5 @@ The paper, a conceptual discussion of adult education policy drawing on literatu
 - [Including videos of the students' own human teacher giving motivational feedback was more effective than an animated pedagogical agent and improved homework completion rates](teacher-videos-beat-pedagogical-agent-motivation.md) — related
 - [Sustained interactive dialogue with generative AI over 14 weeks may catalyze rather than constrain learner agency, unlike shorter one-way automated feedback](sustained-ai-dialogue-catalyzes-agency.md) — reports the opposite
 - [Residents experience EPAs as compliance-driven documentation that thwarts autonomy](epas-experienced-as-compliance-documentation.md) — related
+- [AI chatbots used as substitutes for human social support are associated with isolation, reduced well-being, and diminished belonging](ai-chatbot-substitution-loneliness-belonging.md) — a narrower finding that bears on this claim
+- [Review warns excessive dependence on AI-generated feedback may reduce opportunities for critical thinking and independent problem solving](llm-feedback-overreliance-critical-thinking.md) — related

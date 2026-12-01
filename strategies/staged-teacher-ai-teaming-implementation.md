@@ -61,6 +61,7 @@ The chapter recommends institutions translate the teaming framework into practic
 - [Implement GenAI literacy in teacher education through a scaffolded four-step approach](scaffolded-genai-literacy-implementation-strategy.md)
 - [Institutional adoption strategy for ABCD assessments: infrastructure, policy, faculty development, audits, and hybrid human-AI grading](abcd-assessment-institutional-adoption-strategy.md)
 - [Standards-by-design: embed compliance checklists and audit hooks into data and MLOps pipelines](standards-by-design-ai-pipelines.md)
+- [Use the synthesized AIL/AITC domain mapping to structure faculty development pathways, curriculum review, and institutional AI governance in higher education](use-domain-mapping-faculty-development.md)
 
 ## Examples
 -

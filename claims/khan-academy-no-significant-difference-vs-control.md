@@ -49,3 +49,4 @@ Post-test only control-group quasi-experiment in a large suburban North Carolina
 - [Khan Academy supplemental instruction produced no difference in test scores compared with traditional teacher-led supplemental mathematics instruction](khan-academy-no-worse-than-traditional-supplement.md) — related
 - [Supplemental mathematics instruction (any format) showed no statistically significant score difference compared with ELA enrichment](math-supplement-no-better-than-ela-enrichment.md) — a broader claim this one bears on
 - [Minutes spent using Khan Academy was strongly associated with topics mastered but unrelated to test scores](minutes-spent-topics-mastered-strong-correlation.md) — related
+- [The review reports case study evidence that Summit Learning and Khan Academy implementations improved engagement and performance](summit-khan-case-study-outcomes-review.md) — reports the opposite

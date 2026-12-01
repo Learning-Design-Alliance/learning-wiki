@@ -66,3 +66,4 @@ Bonferroni-corrected univariate follow-up of the same MANOVA on questionnaire ra
 ## Related Claims
 - [Most students' opinions of computer-based exams become or remain positive after taking one, with no midterm-final difference](opinion-change-after-taking-cbe.md) — related
 - [Students rate their test-taking experience more favorably on paper-based exams than on computer-based exams, with medium-to-large effects](paper-exams-better-test-taking-experience.md) — related
+- [Computer-based testing tends to produce poorer test scores than paper-based testing for primary and lower secondary school-aged learners](cbt-poorer-scores-school-aged.md) — related

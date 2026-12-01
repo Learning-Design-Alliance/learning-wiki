@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 218 claims (159 show a difference, 24 mixed, 35 no difference) · 178 studies (92 causal, 22 review, 15 associational, 15 qualitative, 15 design, 12 quant-synthesis, 6 theoretical), `q1`–`q4` · 32 of 178 report an effect size · 212 claims rest on one study
+> **Evidence** · 220 claims (159 show a difference, 25 mixed, 36 no difference) · 180 studies (92 causal, 24 review, 15 associational, 15 qualitative, 15 design, 12 quant-synthesis, 6 theoretical), `q1`–`q4` · 32 of 180 report an effect size · 214 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -275,6 +275,8 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Gains from the Values Education Programme in social skills, psycho-social development and social problem solving were maintained three months after the programme ended](../claims/values-education-gains-retained-three-months.md) [+M] — measured as an outcome of the instruction studied
 - [Integrating decision-skills instruction into U.S. History improved students' decision-making competence more than standard history instruction](../claims/decision-focused-curriculum-improved-decision-competence.md) [+M] — measured as an outcome of the instruction studied
 - [Integrating socio-scientific issues in biology lessons significantly improves Grade 8 students' bioethical decision-making skills compared with conventional instruction](../claims/ssi-integration-improves-bioethical-decision-making.md) [+M] — measured as an outcome of the instruction studied
+- [Review-reported evidence suggests unplugged CT activities can be as effective as computer programming for K-6 learners, and unplugged programming improved creativity and collaboration but not problem solving](../claims/unplugged-ct-activities-effectiveness-k6.md) [-W] — measured as an outcome of the instruction studied
+- [Within-study contrasts suggest task structure shapes scrutiny, but substitution in convergent tasks remains a hypothesis](../claims/task-structure-within-study-contrasts-hypothesis.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

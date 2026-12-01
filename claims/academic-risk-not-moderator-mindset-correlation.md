@@ -57,3 +57,5 @@ Moderator analysis of academic risk status in Meta-Analysis 1: "Academic risk st
 - [Effect sizes linking growth mind-set to achievement are highly heterogeneous and often nonsignificant](mindset-achievement-heterogeneity-high.md) — related
 - [Sample characteristics (immigrant/minority status, L2 status, age) show no significant moderator effects, and several program and delivery features are also nonsignificant](flp-nonsignificant-moderators.md) — related
 - [Growth mindset beliefs are positively associated with academic achievement in nearly all nations, with stronger associations among structurally disadvantaged students](growth-mindset-achievement-association-global.md) — reports the opposite
+- [Achievement level does not appear to moderate the growth mindset–SRL association: positive associations hold for low, average, and high achievers with comparable magnitudes](achievement-level-does-not-moderate-mindset-srl.md) — related
+- [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — related

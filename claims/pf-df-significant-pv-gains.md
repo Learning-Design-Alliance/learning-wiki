@@ -68,3 +68,4 @@ Paired t-test within the DF group (n = 26) studying with Quizlet and Cram. The a
 - [Receptive vocabulary scores rose significantly from pre-test to post-test within both paper-flashcard and digital-flashcard groups over 12 weeks](pf-df-significant-rv-gains.md) — related
 - [The PF and DF groups were unequal at pre-test, with the DF group scoring significantly higher in both receptive and productive vocabulary](pretest-inequality-pf-df-groups.md) — related
 - [A larger percentage of the paper-flashcard group studied the target vocabulary outside class than the digital-flashcard group](pf-group-more-out-of-class-study-time.md) — related
+- [Digital flashcards on mobile devices improve receptive vocabulary knowledge more than paper-based word lists (review citing Rahmani et al., 2022)](digital-flashcards-receptive-vocabulary-rahmani.md) — related

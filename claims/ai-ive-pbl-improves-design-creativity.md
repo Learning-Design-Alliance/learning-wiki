@@ -61,3 +61,4 @@ Two-group quasi-experiment in a Public Space Interior Design course at a vocatio
 - [Virtual problem-based learning was equally as effective as text-based PBL for enhancing student learning and learning environment](vpbl-equally-effective-as-text-based-pbl.md) — related
 - [The article reports that PBL raised average creative thinking ability above a class taught with the ATI model, which it calls the control class](pbl-above-control-creative-thinking.md) — related
 - [Students' mathematical creative thinking ability is lowest on complex tasks requiring idea extension and linking facts to mathematical models](creative-thinking-lowest-on-complex-tasks.md) — related
+- [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — related

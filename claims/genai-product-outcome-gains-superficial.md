@@ -61,3 +61,4 @@ Narrative review attribution: the article reports, citing Mariñoso et al. (2025
 - [When AI assistance is withdrawn, student performance tends to decline, revealing a lack of internalized learning strategies](ai-assistance-withdrawal-performance-decline.md) — related
 - [LLM use as a supplementary learning aid yields modest short-term knowledge gains (d = 0.31–0.71) that attenuate without durable retention](llm-shortterm-knowledge-gains-no-retention.md) — a narrower finding that bears on this claim
 - [AR training accelerates learning curves, with gains retained when AR is removed](ar-accelerates-learning-curve-retention.md) — related
+- [AI yields overall learning gains that are attenuated or negative for higher-order skills, and decline under prolonged or substitutive use](ai-learning-gains-attenuated-higher-order-skills.md) — related

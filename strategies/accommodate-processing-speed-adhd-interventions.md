@@ -47,6 +47,7 @@ The article recommends that academic interventions for underperformance in child
 - [Monitor working memory and processing speed in girls with ADHD and provide accommodations such as breaking down instructions into manageable pieces](wm-ps-accommodations-adhd-girls-math.md)
 - [Use WM capacity measures for early identification and give clear, one-item-at-a-time instructions to children with attention deficits](wm-screening-and-clear-instructions-attention-deficits.md)
 - [Support children with working memory difficulties in the classroom through approaches other than WM training, including teacher training about WM](classroom-support-working-memory-difficulties.md)
+- [Accommodate computer-based tests for school-aged learners by allowing additional reading time and on-screen working space](cbt-accommodations-reading-time-working-space.md)
 
 ## Examples
 -

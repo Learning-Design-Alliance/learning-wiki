@@ -53,3 +53,4 @@ The report cites an observational analysis tracking adult outcomes for 15,000 ch
 - Increases in per-pupil spending improve educational attainment, wages, and adult poverty outcomes, with stronger effects for low-income children — related
 - Research shows need-based aid increases likelihood of graduation, improves time to graduation, and increases earnings — related
 - [Exploratory analysis found lower-funded schools (below $14,000 per pupil) grew graduation rates faster (1.4%) than higher-funded schools (0.75%), suggesting compensatory funding does not explain the negative spending trend](exploratory-growth-rate-by-funding-level.md) — reports the opposite
+- [Systemic barriers in India include public education spending around 3.5% of GDP against the recommended 6% benchmark, and rural tele-density of 59.06 percent in 2025](india-systemic-barriers-funding-tele-density.md) — related

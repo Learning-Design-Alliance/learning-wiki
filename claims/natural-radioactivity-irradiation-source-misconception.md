@@ -54,3 +54,5 @@ Survey item Q3 on the main contributor to lifetime human irradiation: 34% correc
 - [Students' self-assessed knowledge of radioactivity is low and declines with formal training, with lower-level students possibly overestimating their knowledge](self-assessed-knowledge-low-declines-with-level.md) — related
 - [Students confuse ionizing and non-ionizing radiation about genetic mutation and radioactive emissions](students-confuse-ionizing-nonionizing-radiation.md) — related
 - [Greek technology-oriented undergraduates show low correct-response rates on most radiation and nuclear knowledge questions](greek-students-low-radiation-knowledge.md) — a broader claim this one bears on
+- [University students attribute headaches after phone use to radiation without conclusive evidence](symptoms-attributed-to-phone-radiation.md) — related
+- [Students believe all medical imaging techniques emit harmful radiation, including ultrasounds](ultrasounds-believed-harmful-radiation.md) — related

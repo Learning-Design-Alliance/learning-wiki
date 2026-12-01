@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 295 claims (196 show a difference, 61 mixed, 38 no difference) · 204 studies (66 causal, 49 associational, 44 review, 17 quant-synthesis, 16 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 54 of 204 report an effect size · 288 claims rest on one study
+> **Evidence** · 296 claims (197 show a difference, 61 mixed, 38 no difference) · 205 studies (66 causal, 49 associational, 44 review, 17 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 54 of 205 report an effect size · 289 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -350,6 +350,7 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Ten-session social-emotional skills training significantly increased elementary teachers' total social-emotional intelligence and its components compared to control](../claims/sel-training-increases-teacher-social-emotional-intelligence.md) [+M] — measured as an outcome of the instruction studied
 - [The authors posit a potential relationship between social and emotional competence and academic success](../claims/sel-competence-academic-success-potential-relationship.md) [+W] — learners who differ on it differ in outcomes
 - [Young people participating in Football United report significantly higher other-group orientation than comparison-school peers](../claims/football-united-higher-other-group-orientation.md) [+M] — measured as an outcome of the instruction studied
+- [MTED most frequently produces positive effects on mentors' understanding, confidence, skills and on mentoring relationships and practices](../claims/mted-effects-on-mentors-and-relationships.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

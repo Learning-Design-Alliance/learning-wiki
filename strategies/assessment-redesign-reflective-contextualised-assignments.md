@@ -57,6 +57,7 @@ The article recommends accommodating generative AI rather than trying to detect 
 - [Institutional recommendations: shift from detection to process-oriented assessment, transparent AI-use protocols, and revised integrity policies](institutional-gai-process-assessment-recommendations.md)
 - [Adapt non-invigilated written assessments and their marking criteria in response to Gen-AI susceptibility](adapt-non-invigilated-assessments-marking-criteria-for-genai.md)
 - [Replace or supplement essay assessment with interactive oral assessments (viva voces) where writing is not the skill being assessed](oral-viva-assessment-replace-essays.md)
+- [Redesign assessment toward process- and performance-based, synchronous, and interpersonal formats rather than output-based detection](process-performance-assessment-redesign-strategy.md)
 
 ## Examples
 -

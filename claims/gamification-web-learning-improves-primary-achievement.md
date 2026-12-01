@@ -49,3 +49,4 @@ Quasi-experiment with 60 primary students (30 experimental, 30 control) learning
 - [Quizizz-based gamification improved word memorization over traditional methods for intermediate learners](quizizz-gamification-better-memorization.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
+- [Gamified instruction improved standardized test scores among high school students](gamified-instruction-improved-standardized-test-scores.md) — related

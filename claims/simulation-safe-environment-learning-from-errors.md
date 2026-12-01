@@ -97,3 +97,4 @@ Theme 2 (learning from error) of the qualitative analysis. One participant said 
 - [Virtual patients provide a safe environment that allows learners to make and learn from errors without threatening patient safety](vp-safe-environment-for-error-learning.md) — possibly the same claim (merge candidate)
 - [Neither class showed 'conceptual debugging': no more elaborate investigative strategy was observed in any group after interacting with the environments](gt-no-conceptual-debugging.md) — related
 - [KSP lets students see orbital mechanics happen in real time, experiment with complex missions independently, and learn from mistakes in a low-stakes environment](ksp-real-time-sandbox-conclusion.md) — related
+- [AI-supported tutoring and simulation environments develop nursing students' clinical self-efficacy by providing psychologically safe, risk-free practice settings](ai-learning-environments-build-self-efficacy.md) — related

@@ -44,7 +44,8 @@ The review's future-directions section recommends two research priorities: genet
 - [Associations between early pubertal timing and negative outcomes differ across racial and ethnic groups, with null findings among African American girls](../claims/pubertal-timing-racial-ethnic-differences.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Future research priorities: adolescents, experimental paradigms, and intervention studies of epistemic stances](epistemic-trust-future-research-priorities.md)
 
 ## Examples
 -

@@ -66,3 +66,4 @@ Survey item on seminar attitudes (Figure 4b). The article reports 65% definite o
 ## Related Claims
 - [98% of surveyed students believe seminars on general-interest issues such as nuclear energy should be organized at their institution, indicating a positive attitude toward non-formal learning](student-demand-general-interest-seminars.md) — possibly the same claim (merge candidate)
 - [Students' main information source about radioactivity is mass media and the internet (73%), with only 14% citing school, which the author reads as the educational system failing as an information source](media-outperforms-school-nuclear-information.md) — possibly the same claim (merge candidate)
+- [Students and teachers commonly believe all radiation is harmful, associating it with nuclear energy and danger](all-radiation-believed-harmful.md) — related

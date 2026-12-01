@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 289 claims (172 show a difference, 70 mixed, 47 no difference) · 191 studies (106 causal, 36 review, 17 quant-synthesis, 13 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 60 of 191 report an effect size · 280 claims rest on one study
+> **Evidence** · 290 claims (173 show a difference, 70 mixed, 47 no difference) · 192 studies (106 causal, 37 review, 17 quant-synthesis, 13 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 60 of 192 report an effect size · 281 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -339,6 +339,7 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [The benefit of spacing shifted from a retention advantage at short retention intervals to a relearning advantage at long retention intervals across the trials of the retention tests (significant ITI × RI × trial interaction)](../claims/iti-ri-trial-interaction-retention-to-relearning-shift.md) [~M] — measured as an outcome of the instruction studied
 - [None of the typographical factors (font type, font size, line spacing) significantly affects EFL learners' delayed recalling](../claims/typography-no-effect-recalling-efl.md) [-W] — measured as an outcome of the instruction studied
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](../claims/traditional-method-long-term-retention-gains.md) [~W] — measured as an outcome of the instruction studied
+- [Spaced repetition via mobile platforms improves both immediate recall and delayed retention (review citing Lei and Reynolds, 2022)](../claims/spaced-repetition-mobile-immediate-delayed-retention.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

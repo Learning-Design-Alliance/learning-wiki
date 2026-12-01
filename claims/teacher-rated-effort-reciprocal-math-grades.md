@@ -51,3 +51,4 @@ Structural model results for the 179-child Estonian sample: "Only teacher-rated 
 - [Enjoyment and math grades are linked by positive reciprocal effects over time](enjoyment-grades-positive-reciprocal-effects.md) — related
 - [Boredom and anxiety have negative reciprocal effects with math grades over time](boredom-anxiety-grades-negative-reciprocal.md) — related
 - [Test performance predicts subsequent enjoyment, boredom, and anxiety in primary school students, but only anxiety relates reciprocally to performance](performance-predicts-subsequent-emotions.md) — related
+- [Effort and math achievement show a reciprocal longitudinal relationship](reciprocal-effort-achievement-relationship.md) — possibly the same claim (merge candidate)

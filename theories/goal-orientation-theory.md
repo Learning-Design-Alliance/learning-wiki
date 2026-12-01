@@ -161,6 +161,7 @@ Because mastery-approach goals reliably support the more sustained, thoughtful l
 - [Standards/Mastery-Based Grading](../strategies/standards-based-grading.md)
 - [Intervene by reframing performance-avoidant students' motivations toward mastery and teaching them relationship-initiation strategies](../strategies/reframing-performance-avoidance-and-social-skills-intervention.md)
 - [Support low-efficacy and socially anxious students with low-stakes mastery-focused assignments and by mitigating anxiety-exacerbating classroom features](../strategies/low-stakes-mastery-assignments-support-anxious-students.md)
+- [Emphasize mastery-oriented classroom goal structures to promote effort investment in math](../strategies/mastery-classroom-goals-promote-math-effort.md)
 
 ## Key Sources
 - Locke, E. A., & Latham, G. P. (1984). *Goal setting: A motivational technique that works!* Prentice Hall.

@@ -90,3 +90,4 @@ Participant quote (P15) in the overreliance theme. Another participant warned of
 - [Human-machine collaboration raises the demand for emergency nurses' critical thinking in recognizing AI output information](critical-thinking-demand-for-ai-output-recognition.md) — related
 - [UK medical graduates are generally unprepared for safe and legal prescribing, clinical reasoning and early management of emergency conditions](uk-graduates-unprepared-prescribing-reasoning-emergencies.md) — related
 - [Misuse of GenAI has the potential to undermine critical thinking and creativity skills nurtured through traditional teaching methods](genai-misuse-may-undermine-critical-thinking-creativity.md) — related
+- [AI-constructivist integration in TVET is associated with career readiness, critical thinking, and collaboration, reported mainly through perceptions rather than measured outcomes](career-readiness-most-prevalent-transferable-competency.md) — related

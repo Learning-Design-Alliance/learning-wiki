@@ -45,7 +45,8 @@ To make the measurement scheme usable on unseen problems without per-problem man
 - [Machine-learning-supported grading with complete manual review of all classifier output reduced total exam grading time by 74% (or 64% under a conservative estimate) compared with fully manual grading](../claims/ml-supported-grading-cuts-exam-workload-64-74-percent.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use trained supervised ML algorithms to semi-automate abstract screening when updating existing systematic reviews or meta-analyses](ml-semi-automated-abstract-screening-updates.md)
 
 ## Examples
 -

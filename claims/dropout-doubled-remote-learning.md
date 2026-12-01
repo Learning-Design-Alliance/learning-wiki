@@ -47,3 +47,4 @@ Comparison of pass counts and dropout rates across the four cohorts (Table II): 
 ## Related Claims
 - [CLASS scores predicted course grades only for the fully remote cohort, with R = 0.65 for post-survey overall score](class-grade-correlation-stronger-remote-cohort.md) — related
 - [A year of fully remote learning systematically decreased expert-like thinking in first-year physics majors, with no category showing positive gains](remote-year-decreased-expert-like-thinking.md) — related
+- [Remote learning in Brazil was associated with increased dropout risk and reduced standardised test scores relative to in-person learning](brazil-remote-learning-dropout-and-test-score-decline.md) — related

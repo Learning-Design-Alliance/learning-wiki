@@ -53,3 +53,4 @@ Thematic synthesis of the motivational pathway codes 39 studies to learning moti
 - [AI-powered corrective feedback and repeated practice enhance oral language skills (Communicative Capacity Pathway)](ai-improves-speaking-proficiency-feedback-practice.md) — related
 - [The review reports mixed findings on AI's motivational effects: some studies show enhancement, others nonsignificant or negative effects](ai-motivation-effects-mixed-evidence.md) — related
 - [Review reports contradictory findings in prior literature on whether gamification yields long-term benefits for motivation and learning outcomes](prior-literature-contradictory-long-term-benefits-gamification.md) — related
+- [AI-enhanced gamification yields more consistent and sustainable educational outcomes than standalone gamification, though efficacy depends on instructional design quality](ai-gamification-outperforms-standalone.md) — a broader claim this one bears on

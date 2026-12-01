@@ -49,3 +49,4 @@ Syed Tanzim Mubarrat, Byung-Cheol Min, Tianyu Shao, E. Cho Smith, Bedrich Benes,
 - [GBL approaches are more prevalent in informal settings while gamification dominates formal classrooms in robotics education](gbl-informal-gamification-formal-robotics-coupling.md) — related
 - [Gamified robotics studies skew toward higher programming/software development skill tiers than GBL studies](gamified-studies-higher-programming-skill-tiers.md) — related
 - [Robotics systems skill levels do not differ between GBL and gamified studies](robotics-systems-skill-levels-no-approach-difference.md) — related
+- [Problem/project-based learning is the most prevalent constructivist pedagogy integrated with AI in TVET](pbl-pjbl-dominant-ai-constructivist-pedagogy-tvet.md) — related

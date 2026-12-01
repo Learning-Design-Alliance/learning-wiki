@@ -54,3 +54,4 @@ Authors' theoretical interpretation offered in the Discussion, not a separately 
 - [Undergraduate students taught with the Sim + LBL hybrid model achieved higher total post-class test scores than students taught with traditional LBL in dermatology and venereology](sim-lbl-higher-total-post-class-scores.md) — related
 - [Self-determination theory needs of competence, relatedness, and autonomy drive participants' motivation to engage in DBER](sdt-needs-drive-dber-motivation.md) — related
 - [The findings challenge self-determination theory's assumption that intrinsic motivation leads to higher mathematics achievement in early elementary school](findings-challenge-sdt-motivation-drives-achievement.md) — related
+- [HCI researchers sometimes employ SDT-related design features by association, without measures verifying that the features support the intended construct](sdt-features-by-association-without-measures.md) — related

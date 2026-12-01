@@ -50,6 +50,7 @@ Because teachers without cooperative learning experience are not expected to app
 - [Embed metacognition-based applications across faculties of education during pre-service teacher training](embed-metacognition-applications-faculties-education.md)
 - [Give pre-service teachers feedback on their teaching practice through focus group discussions based on their diaries and observation records](feedback-via-focus-group-discussions-strategy.md)
 - [Organize workshops and in-service training for small groups of pre-school teachers to increase use of cooperative group work](workshops-to-increase-preschool-cooperative-group-work.md)
+- [Adopt concept mapping and cooperative mastery learning in biology teaching and train prospective teachers in them](adopt-cm-cml-and-train-trainee-teachers.md)
 
 ## Examples
 -

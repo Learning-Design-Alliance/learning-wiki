@@ -37,7 +37,7 @@ grain_size: unit
 # 4C/ID (Four-Component Instructional Design)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (15 for, 13 mixed, 1 against) · 30 studies (12 causal, 6 theoretical, 4 review, 4 design, 2 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q4` · 4 of 30 report an effect size · 26 claims rest on one study
+> **Evidence** · 30 claims (16 for, 13 mixed, 1 against) · 31 studies (12 causal, 6 theoretical, 5 review, 4 design, 2 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q4` · 4 of 31 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -115,6 +115,7 @@ Every claim this page cited before the rewrite has been read against the model a
 - [Four interrelated components are essential in blueprints for complex learning](../claims/four-components-essential-complex-learning-blueprints.md) [+W] — attached 2026-10-15 from van Merriënboer et al. (2002), which proposed "Training blueprint structure for complex learning with associated instructional methods".
 - [Real-life complex tasks carry high intrinsic cognitive load, requiring new load-management methods](../claims/real-life-tasks-high-intrinsic-load-need-management.md) [+W] — attached 2026-10-15 from van Merriënboer et al. (2005), which proposed "Use real-life tasks as the driving force for complex learning".
 - [The stepwise ramp let critical team skills be taught and reinforced in a manageable way, with leadership skills easier in smaller team structures before commanding larger teams in later cycles.](../claims/stepwise-complexity-eases-leadership-skill-teaching.md) [+W] — attached 2026-11-07 from Meshel Alexander MD et al. (2023), which proposed "Escalating-complexity layering pattern: each simulation cycle adds team members and resources on top of the previous level".
+- [4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills](../claims/4cid-integrated-holistic-complex-skill-teaching.md) [+W] — attached 2026-12-01 from Drugova et al. (2023), which proposed "Authentic tasks as the core, grouped into task classes sequenced simple-to-complex with decreasing support"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -163,6 +164,7 @@ This pattern is scoped to complex skills where whole-task transfer is the object
 - Clinical training where learners analyze a case, study demonstrations, practice decisions, and reflect on use in real settings.
 - Technical lessons that begin with a real task, activate prior knowledge, model performance, and then move into coached application.
 - Adult education modules that connect existing experience to a new strategy and then ask learners to apply it in work or life.
+- [Implementation recommendations for 4C/ID: authentic-problem research first, pre-built materials, explicit framing of task-based learning, and multi-role preparation for teachers and students](../strategies/4cid-implementation-recommendations-review.md)
 
 ## Key Sources
 - van Merrienboer, J. J. G. (1997). *Training complex cognitive skills*. Educational Technology Publications.

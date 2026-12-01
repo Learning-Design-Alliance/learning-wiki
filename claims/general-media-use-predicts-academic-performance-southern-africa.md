@@ -53,3 +53,4 @@ Cross-sectional survey regression of the full sample of undergraduates from thre
 - [Country differences in media use, multitasking, vigilance and academic performance are statistically significant but small in magnitude](country-differences-small-media-variables.md) — related
 - [Grit is negatively associated with media multitasking during lectures](grit-negative-media-multitasking.md) — related
 - [Media multitasking, but not mind wandering, is negatively associated with quiz performance](media-multitasking-negative-quiz-performance.md) — related
+- [Media multitasking shows small-to-moderate negative effects on attention, with stronger impairments when tasks are unrelated, complex, or span different sensory channels](media-multitasking-small-moderate-attention-impairments.md) — related

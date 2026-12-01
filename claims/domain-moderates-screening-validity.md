@@ -51,3 +51,4 @@ Single moderator analyses (not meta-regression, due to insufficient eligible stu
 - [Very few studies (18 of 127) provide validity data for screening tools used in tier assignment, and none test whether screening itself improves achievement](few-studies-assess-screening-validity.md) — related
 - [Sensitivity and specificity of Three Tier screening tools vary widely, and no studies report language-domain-only accuracy](screening-sensitivity-specificity-vary-widely.md) — related
 - [Cognitive and academic performance correlate moderately in this adolescent sample](cognition-grades-moderate-correlation.md) — related
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — related

@@ -48,3 +48,4 @@ Scoping review synthesis of 54 experiments with primary school children (Mage = 
 - Grouping the reviewed experiments revealed 15 distinct primary school learning topics involving inhibitory control — related
 - [Incongruent items in school-topic tasks are generally associated with longer response times and lower accuracy, patterns consistent with inhibitory control recruitment](incongruent-items-longer-rt-lower-accuracy.md) — a narrower finding that bears on this claim
 - [Negative priming effects are generally larger in mathematics than in language or science, particularly in arithmetic tasks](np-effects-larger-mathematics-arithmetic.md) — related
+- [Mathematics is the school subject most frequently integrated with CT in K-6 (30 of 207 studies, 15%)](mathematics-most-frequent-ct-subject-k6.md) — related

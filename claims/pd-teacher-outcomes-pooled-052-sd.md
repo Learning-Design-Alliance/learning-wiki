@@ -53,3 +53,4 @@ Meta-analysis of 46 randomized experiments of PK-12 mathematics and science PD, 
 - [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](coaching-pooled-achievement-effect-0-18-sd.md) — related
 - [The PD improved teachers' Richness of Mathematics in classroom instruction but not Student Participation or Errors and Imprecision](pd-improved-richness-of-mathematics-practice.md) — a narrower finding that bears on this claim
 - Students of LTG treatment teachers gained 6.55 percentage points more than students of comparison teachers on a similarity assessment — a narrower finding that bears on this claim
+- [Intervention effects are stronger for proximal teacher outcomes than for student learning](proximal-outcomes-stronger-than-student-learning.md) — a broader claim this one bears on

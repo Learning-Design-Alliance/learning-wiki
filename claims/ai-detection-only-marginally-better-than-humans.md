@@ -67,3 +67,4 @@ The article reports, citing Wahle et al. (2022), that detection tools show "only
 - [ChatGPT writes essays of comparable quality to human authors, which markers rarely flag as AI-generated](chatgpt-essay-quality-equivalent-human.md) — a narrower finding that bears on this claim
 - [The AI text classifier flagged more ChatGPT-group essays as likely AI-generated, but also produced false positives in the control group](ai-classifier-flags-more-gpt-essays-false-positives.md) — related
 - [Human markers identified AI versus human authorship only marginally better than random chance](human-judgment-ai-authorship-near-chance.md) — related
+- [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — related

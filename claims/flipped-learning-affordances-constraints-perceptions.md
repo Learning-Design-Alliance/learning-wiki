@@ -97,3 +97,4 @@ Same thematic analysis of open-ended responses: constraints included needing mor
 - [Students perceived the mathcast videos as more understandable and helpful as the semester progressed](mathcast-perceived-helpfulness-increased.md) — related
 - [Technology-enhanced pre-instructional peer assessment helps students prepare for new content acquisition in the following lesson, per students' perceptions](pre-instructional-peer-assessment-prepares-content-acquisition.md) — related
 - [In an example flipped assignment, four students produced 40 comments, 5 questions, and maximum-score completion over an average reading time of 2.5 hours](mdt-2022-assignment-formative-data-example.md) — related
+- [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](pace-flexibility-appreciated-language-learning-study.md) — related

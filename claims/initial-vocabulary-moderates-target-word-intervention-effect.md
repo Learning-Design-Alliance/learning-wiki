@@ -56,3 +56,4 @@ Multilevel moderation analysis of the efficacy and replication studies using the
 - [Tier-2 intervention closed the target word learning gap between at-risk treatment students and not-at-risk reference students, but not the listening comprehension gap](tier2-closes-target-word-gap-not-comprehension-gap.md) — related
 - Students with underdeveloped initial vocabulary knowledge show greater response to the intervention — reports the opposite
 - [Extra services moderate the intervention effect on comprehension strategy use, with a negligible effect for children receiving fewer extra services](extra-services-moderate-comprehension-intervention-effect.md) — related
+- [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related

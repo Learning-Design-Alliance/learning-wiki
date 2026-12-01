@@ -52,3 +52,5 @@ Main-effects analysis from the parent RCT (Fogarty et al., 2017) using latent va
 - [The intervention showed no significant effects on distal, norm-referenced reading measures](plug-in-no-distal-effects-norm-referenced.md) — reports the opposite
 - [CCT lessons provided suggestive evidence of greater science vocabulary and content learning than LT lessons](cct-suggestive-science-vocabulary-gain.md) — reports the opposite
 - Partially mastering the instructed skills helped students with high-functioning ASD improve reading comprehension, with a moderate effect size — related
+- [Interventions targeting anxiety alongside reading show preliminary benefits for reading outcomes](anxiety-reading-intervention-preliminary-evidence.md) — related
+- [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — a broader claim this one bears on

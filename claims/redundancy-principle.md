@@ -180,3 +180,5 @@ The page records one review (Trypke et al. 2023); the classic primary experiment
 - [Adherence to the Redundancy and Spatial Contiguity principles shows small negative effects on quiz performance in this physics seminar context](redundancy-spatial-contiguity-negative-effects.md) — related
 - [The expertise reversal effect extends beyond the redundancy principle to other cognitive-load design principles, with direction depending on the principle](expertise-reversal-generalizes-across-principles.md) — related
 - [Novices benefit from additional on-screen text explaining animations while experts are impaired by it on the retention test (expertise reversal for the redundancy principle)](expertise-reversal-redundancy-retention.md) — related
+- [Multimedia task design features and computer-based testing selectively disadvantage learners with lower working memory capacity](cbt-disadvantages-lower-wmc.md) — related
+- [Functional alignment and cognitive-load displacement are key boundary conditions for embodied learning](functional-alignment-boundary-condition-embodied.md) — related

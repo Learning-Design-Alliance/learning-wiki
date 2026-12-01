@@ -53,3 +53,4 @@ The review states this as a methodological limitation of the field, citing prior
 - [Self-report measures of SRL capture perceptions of strategy use rather than implementation quality, and a combined trace-data approach may be best](self-report-srl-limitations-combined-approach.md) — related
 - [Questionnaire data may capture learners' perceptions rather than the strategies they actually performed](questionnaires-measure-perception-not-performed-strategies.md) — possibly the same claim (merge candidate)
 - [Beliefs surveys measure only professed beliefs and cannot capture enacted beliefs, which may differ from what students profess](surveys-cannot-capture-enacted-beliefs.md) — a narrower finding that bears on this claim
+- [Metacognition is the sole regulatory-learning theme, framed as self-assessment and self-regulation practices that equitize learning opportunities](metacognition-regulatory-theme-ei-classrooms.md) — related

@@ -129,6 +129,10 @@ Learning-style preferences are learners' reported preferences for one mode or fo
 ## The evidence by question
 - *What should the adaptation be based on: responses, or learner styles and preferences?* [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [+S]
 
+## Examples
+
+- [Match varied teaching strategies and methods to learners' preferred learning styles so all students can grasp the subject matter](../strategies/match-strategies-to-learning-styles.md)
+
 ## Related Learner Variables
 - [Prior Knowledge](prior-knowledge.md)
 - [Motivation](motivation.md)

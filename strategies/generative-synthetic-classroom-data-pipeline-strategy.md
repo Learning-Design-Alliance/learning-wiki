@@ -44,6 +44,7 @@ A reusable recipe for building synthetic training data for classroom understandi
 - [Center co-design with teachers and students throughout AI tool R&D, using human-in-the-loop workflows as a primary risk mitigation](co-design-human-in-the-loop-ai-edtech-strategy.md)
 - [Automated Grading Workflow: teachers evaluate the model on their own data, set a disagreement threshold, and choose which predictions to review](hybrid-grading-workflow-teacher-control.md)
 - [Involve the course instructor in rating and tuning visualization and model parameters](instructor-in-the-loop-visualization-tuning.md)
+- [Integrate human expertise at each AIG stage in a human-in-the-loop approach](human-in-the-loop-aig-expertise.md)
 
 ## Examples
 -

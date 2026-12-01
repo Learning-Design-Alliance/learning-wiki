@@ -45,8 +45,8 @@ Correlational analysis of learner-system interaction logs from 42 pupils using Q
 
 
 ## Related Claims
-- [Aptitude-process interactions: help seeking predicts better outcomes for low-knowledge learners, errors for high-knowledge learners predict worse](aptitude-process-interactions-help-seeking.md) — related
-- [Higher-knowledge learners are more likely to seek help after an error, despite objectively needing it less](high-knowledge-learners-seek-help-after-error.md) — reports the opposite
+- [Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse outcomes and help seeking better ones](aptitude-process-interactions-help-seeking.md) — related
+- [Higher-knowledge learners are more likely to seek help after an error, despite objectively needing it less](high-knowledge-learners-seek-help-after-error.md) — qualifies (a different rate: help after an error, not overall)
 - [Simple on-line process measures (time per operation, errors, help seeking) model prior knowledge and predict probe-test outcomes](process-measures-model-ability-and-outcomes.md) — related
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — reports the opposite
 - [After partialling out prior knowledge, errors remain a negative correlate of outcomes while slower operation predicts better outcomes](partialled-process-measures-reverse-associations.md) — related

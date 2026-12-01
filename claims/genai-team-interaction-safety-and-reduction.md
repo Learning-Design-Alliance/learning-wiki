@@ -86,3 +86,4 @@ The review reports concerns from He et al. (2024) and Kiesler et al. (2025) that
 - [Students perceived the gamified quizzes as a risk-free anonymous environment for practicing histology without fear of judgment](kahoot-risk-free-anonymous-practice-environment.md) — related
 - [Groups with higher levels of psychological safety tend to have higher levels of trust, and psychologically safe environments encourage authenticity and risk-taking](psychological-safety-higher-group-trust.md) — related
 - [Anonymous peer assessment via CRT reduces pupils' fear of disapproval when evaluating peers](crt-anonymity-reduces-fear-of-disapproval.md) — related
+- [AI chatbots used as substitutes for human social support are associated with isolation, reduced well-being, and diminished belonging](ai-chatbot-substitution-loneliness-belonging.md) — related

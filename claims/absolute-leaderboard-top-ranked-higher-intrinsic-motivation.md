@@ -48,3 +48,4 @@ Quasi-experiment with 24 postgraduate students in a fully online course using an
 - [On a relative leaderboard, intrinsic motivation is equal across top, middle, and bottom ranked students](relative-leaderboard-equal-intrinsic-motivation.md) — related
 - [Two major challenges undermine gamification's effect on intrinsic motivation: students' lack of perceived competence and lack of perceived autonomy](gamification-challenges-competence-autonomy.md) — related
 - [Leaderboards prompt upward comparison with group members, continued effort, and forum-based opinion comparison in fully online courses](leaderboard-upward-comparison-and-effort-perceptions.md) — related
+- [Gamification shows a double-edged dynamic: controlling rewards can undermine intrinsic interest, and leaderboards cause anxiety more pronounced in undergraduates than graduate students](gamification-leaderboard-anxiety-intrinsic-motivation-tradeoff.md) — related

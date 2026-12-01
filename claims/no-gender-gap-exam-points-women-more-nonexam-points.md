@@ -72,3 +72,4 @@ Same control-section regression applied to low-stakes non-exam points: "women ea
 - [Gender differences in assessment points earned remained small but statistically significant after controlling for math course type and level](gender-gap-persists-controlling-course-enrollment.md) — related
 - [Undergraduate women earned slightly but significantly higher course grades than men in both life and physical science STEM courses](women-higher-course-grades-stem-courses.md) — related
 - [The high-stakes final exam gender gap is about 50% larger than the medium-stakes in-term exam gap and is not removed by controlling for in-term exam scores](final-exam-higher-stakes-larger-gap.md) — related
+- [High-stakes examinations can disadvantage marginalised groups, including gendered performance differences in STEM](high-stakes-exams-disadvantage-marginalised-groups.md) — related

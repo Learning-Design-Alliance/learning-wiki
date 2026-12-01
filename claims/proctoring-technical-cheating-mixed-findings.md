@@ -72,3 +72,4 @@ Narrative synthesis of practical issues in online OBE delivery. The review repor
 - [The most commonly reported difficulty with online exams was the limited allocated time for each exam](limited-allocated-time-main-online-exam-difficulty.md) — related
 - [The 2020 online open book mid-semester mean score (62.8%) was statistically significantly lower than the 2019 invigilated mid-semester mean (71.8%), a pattern the author reads as evidence against cheating](online-open-book-midsemester-lower-mean-no-cheating.md) — related
 - [Perceived cheating was negatively correlated with fully online and open-book exams and positively correlated with semi-online asynchronous exams](assessment-method-perceived-cheating-correlation.md) — related
+- [Undetected cheating occurs in invigilated examinations at higher rates than in other assessment types](undetected-cheating-higher-in-invigilated-exams.md) — related

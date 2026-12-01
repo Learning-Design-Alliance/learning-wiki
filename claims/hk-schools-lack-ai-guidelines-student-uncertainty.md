@@ -50,3 +50,4 @@ Analysis of responses to the third open-ended question about ethical guidelines.
 - [Practitioner governance activity in Australian Group of Eight institutions outpaces what the published GenAI literature has documented, while Indonesian participants report less formal scaffolding](governance-practice-outpaces-genai-scholarship.md) — related
 - [Institutional AI policy formation lags behind practical AI presence in coursework, leaving many faculty in policy vacuums](institutional-ai-policy-maturity-lags-adoption.md) — related
 - [Institutions have expanded student access to generative AI tools faster than they have developed policies, guidance, and shared learning goals for their use](ai-access-outpaced-guidance.md) — related
+- [Conceptual ambiguity of personalized learning is a main gap that can lead to superficial implementation and leaves educators uncertain about roles and the extent of student freedom](pl-ambiguity-gap-superficial-implementation.md) — related

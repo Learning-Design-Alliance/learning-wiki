@@ -52,3 +52,4 @@ ENA comparison of Week 2 and Week 3 group chat discourse networks shows the scaf
 - [Students perceived the teacher’s modeling with contrasting cases as a turning point that repositioned them as active gatekeepers of AI-generated content](contrasting-cases-gatekeeper-repositioning.md) — related
 - [Positive GenAI personalization outcomes commonly co-occur with artifact grounding, quality assurance loops, graduated scaffolding, and AI literacy integration](implementation-conditions-positive-outcomes.md) — a broader claim this one bears on
 - [Epistemic prompting differs from prompt engineering in evaluative orientation: epistemic adequacy versus output quality](epistemic-prompting-vs-prompt-engineering-distinction.md) — related
+- [Within-study contrasts suggest task structure shapes scrutiny, but substitution in convergent tasks remains a hypothesis](task-structure-within-study-contrasts-hypothesis.md) — related

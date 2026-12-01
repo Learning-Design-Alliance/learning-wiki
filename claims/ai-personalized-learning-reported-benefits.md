@@ -75,3 +75,4 @@ The review reports, citing Essel et al. (2022), that intelligent tutoring system
 - [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](gpt4-access-harms-learning-after-withdrawal.md) — reports the opposite
 - [Adaptive feedback outperforms generic feedback for pre-service teachers' noticing in a virtual classroom](adaptive-noticing-feedback-outperforms-generic.md) — a narrower finding that bears on this claim
 - [The placement developed multiple facets of communication skills, including adapting explanations to diverse learner needs](anatomy-ems-communication-development.md) — related
+- [Adaptive learning paths significantly outperformed other strategies in accommodating diverse learner needs and preferences](adaptive-paths-outperform-diverse-needs-liu.md) — related

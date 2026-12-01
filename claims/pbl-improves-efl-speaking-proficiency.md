@@ -56,3 +56,4 @@ Narrative synthesis of five studies (Studies 7, 16, 20, 22, 26) on speaking flue
 - The Small Group Activity group outperformed the Individual Activity group on all five measured speaking aspects (vocabulary, fluency, grammar, pronunciation, comprehension) — related
 - [In one group with no comparison group, vocabulary and pronunciation scores rose from pre-test to post-test after project-based CLIL, while grammar, fluency, and comprehensibility scores did not change](clil-gains-vocabulary-pronunciation-only.md) — related
 - [S&I test scores reflect holistic speaking constructs including language resource, coherence, hesitation and task achievement](si-holistic-speaking-score-constructs.md) — related
+- [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — a broader claim this one bears on

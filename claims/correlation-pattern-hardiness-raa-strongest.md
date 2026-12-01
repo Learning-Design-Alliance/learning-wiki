@@ -74,3 +74,4 @@ Correlational analysis of the same survey sample. AI-assisted autonomous learnin
 - [Teacher burnout dimensions show the strongest correlations with CMSE among teacher-level psychometric constructs](cmse-teacher-burnout-strongest-teacher-level-correlate.md) — related
 - [Study demands lead to exhaustion and self-undermining behaviors, instigating a loss spiral](self-undermining-loss-spiral-students.md) — related
 - [Burnout affects up to 70% of residents and negatively affects clinical performance and decision-making](resident-burnout-up-to-70-percent-impairs-performance.md) — related
+- [Digitally mediated learning is associated with academic burnout reported by over 75% of surveyed university students and emotional exhaustion reported by nearly 70% of surveyed teachers](digital-learning-burnout-students-faculty-survey-percentages.md) — related

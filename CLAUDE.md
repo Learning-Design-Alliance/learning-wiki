@@ -83,7 +83,7 @@ work is done, not that the check is broken.
   count stays near zero. It is reported, not lint-failing, on purpose.
 
 - **A simulator discovery enters the wiki as a principle flagged as a hypothesis, and nothing else of the
-  simulator does** (maintainer, 2026-11-27). The learning-graph simulator keeps its simulation index,
+  simulator does** (maintainer, 2026-11-27). The learning-graph simulator (LearnerSim, the `learnersim` repository, formerly `learning-simulator`) keeps its simulation index,
   configurations and ensemble results in its own repository. A pattern it finds is written here as a
   principle page carrying `hypothesis: simulated`, `hypothesis_status` (open / under-test / supported /
   refuted), `simulated_by: <repo>@<version>` (the simulator tag anyone can check out) and `proposed_study` (the simulator's `experiment` issue,
@@ -284,7 +284,7 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   out of scope; being written for a classroom does not bring a physics result in. The arXiv universe was
   rescreened on the subject alone (`screen_sources.py --rescope`); a split vote keeps a source.
 - **A methods paper from outside learning is ingested only if it sets a formula or configuration in the
-  simulator** (maintainer, 2026-11-24). The learning-graph simulator in Learning-engineering-research cites
+  simulator** (maintainer, 2026-11-24). The learning-graph simulator (LearnerSim) cites
   ecology, geophysics, network-science and machine-learning methods papers in its literature notes and
   theory pages. Such a paper comes into the wiki only when the simulator's code or configuration
   (`mechanisms.yaml`, a `.py` module, a target table) takes a formula or setting from it, as MacKay (1992)

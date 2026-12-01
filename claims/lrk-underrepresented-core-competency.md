@@ -55,3 +55,5 @@ Finding from the integrative literature review's thematic coding (Table 1). The 
 - [The EU AI Act's ban on emotion recognition in education restricts an area of potential application for learning analytics](eu-emotion-recognition-ban-limits-la-applications.md) — related
 - [AIED, as a small academic society, is in a weak position to regulate the AI-in-education market](aied-weak-position-regulate-market.md) — related
 - Most reviewed studies define digital competence by citing both research and EU policy documents — related
+- [Four AIL domains—Application & Tool Usage, Critical Evaluation & Interpretation, Ethical/Legal/Societal Judgment, and Foundational AI Knowledge—appear in more than 70% of reviewed constructs, forming a baseline profile.](ail-baseline-profile-four-domains.md) — related
+- [A scoping review of 25 AI literacy constructs synthesizes eight recurring competency domains, from Foundational AI Knowledge to Reflective, Self-Regulated & Adaptive AI Engagement.](eight-ail-domains-synthesized.md) — related

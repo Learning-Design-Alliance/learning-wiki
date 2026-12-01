@@ -51,3 +51,4 @@ Descriptive survey results across 24 units assessing systematic approach per the
 - [High staff SBMT involvement is associated with French-speaking Switzerland, low-technology equipment and less instructor protected time, while low involvement units use high-technology equipment and more protected instructor time](high-vs-low-staff-involvement-sbmt-differences.md) — related
 - [Swiss pediatric SBMT prioritizes both technical skills and non-technical skills, with communication, leadership and role clarity as top priorities](sbmt-technical-and-nontechnical-skill-priorities.md) — related
 - [Swiss pediatric SBMT is predominantly in-situ based, with most units conducting training in the actual clinical environment](swiss-pediatric-sbmt-predominantly-in-situ.md) — related
+- [Validation of high-stakes university examinations is neither required nor routinely undertaken](university-exam-validation-not-routinely-undertaken.md) — related

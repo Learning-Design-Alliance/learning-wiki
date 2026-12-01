@@ -77,3 +77,4 @@ The brief reports, citing Mayer and Leone (1999), that "students are more likely
 - Hardening strategies such as police in schools and metal detectors intervene too late in the pathway to violence to prevent attacks — related
 - [Security cameras show no evidence of improving school safety, and evidence does not support expanding metal detector use](security-cameras-and-metal-detectors-lack-safety-evidence.md) — related
 - [Students in schools with SBLE tended to feel safer, but this finding rests on very little data](sble-students-feel-safer-limited-data.md) — related
+- [Improvements in academic outcomes can be a causal factor for decreased violence and greater school safety, rather than safety driving learning](academic-improvements-causal-for-school-safety.md) — related

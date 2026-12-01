@@ -52,6 +52,7 @@ The article recommends a decisive, discontinuous response to AI capability growt
 - [Redesign assessment toward progressive, authentic, and reflective methods rather than intensive paperwork](redesign-assessment-authentic-progressive-methods.md)
 - [Rethink physics assessment for the LLM era: protect summative assessment authenticity in unsupervised settings and exploit LLMs for formative support of self-evaluation](llm-era-physics-assessment-rethinking-strategy.md)
 - [Match exam format to question type: use open-book for long-answer deep-thinking questions and closed-book or AI-restricted invigilated formats for short-answer recall questions](match-exam-format-to-question-type-llm-era.md)
+- [Redesign assessment toward process- and performance-based, synchronous, and interpersonal formats rather than output-based detection](process-performance-assessment-redesign-strategy.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ Questionnaire item Q11 asked whether students would have believed the alternate 
 - [Students were far more likely to accept peer-written alternative endings as valid conclusions to the novel than ChatGPT-generated endings](peer-endings-accepted-more-than-chatgpt-endings.md) — related
 - [Students trusted the plot plausibility of peer-written alternative endings more than ChatGPT-generated endings](peer-endings-more-plausible-than-chatgpt.md) — related
 - [Students rated ChatGPT-generated narrative endings equal to or higher than student-written endings on setting, themes, clarity of language and tone](chatgpt-endings-rated-higher-narrative-elements.md) — related
+- [Students develop misconceptions about GenAI itself, believing it reasons like—or better than—a human and is practically infallible](student-misconceptions-genai-infallibility.md) — related

@@ -143,3 +143,4 @@ The review reports Spanjers et al.'s (2010) experiment on probability calculatio
 - [LM-based simulated expert evaluations replicate the Expertise Reversal Effect: low-expertise learners benefit more from worked examples than practice, with no such difference among high-expertise learners](see-replicates-expertise-reversal-effect.md) — related
 - [Undergraduates chose Segmentation-aligned material more often than teachers (100% vs 60%), attributed to expertise reversal](segmentation-choice-undergraduates-exceed-teachers.md) — a narrower finding that bears on this claim
 - [Load-reducing training strategies benefited low-experienced learners more than the full learner sample, consistent with cognitive load theory](id-ptt-experience-moderator.md) — related
+- [Functional alignment and cognitive-load displacement are key boundary conditions for embodied learning](functional-alignment-boundary-condition-embodied.md) — related

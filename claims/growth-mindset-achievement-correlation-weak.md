@@ -95,3 +95,6 @@ Random-effects meta-analysis of 273 effect sizes from 162 independent samples (N
 - [Self-efficacy shows the highest correlation with achievement (r = 0.555) among the measured beliefs, with performance goals ahead of learning goals](self-efficacy-highest-belief-correlation-grades.md) — related
 - [Growth mindset relates weakly to commitment and engagement and is nonsignificant for course outcomes once trust is modeled](growth-mindset-weak-predictor-active-learning.md) — related
 - [Postsurvey growth-mindset beliefs are only weakly correlated with final course grades (ρ = 0.2)](mindset-beliefs-weakly-correlated-final-grades-astronomy.md) — a narrower finding that bears on this claim
+- [Achievement level does not appear to moderate the growth mindset–SRL association: positive associations hold for low, average, and high achievers with comparable magnitudes](achievement-level-does-not-moderate-mindset-srl.md) — related
+- [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — related
+- [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — related

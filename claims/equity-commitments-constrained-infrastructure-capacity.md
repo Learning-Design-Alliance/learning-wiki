@@ -73,3 +73,4 @@ Focus group finding: virtually every participant stressed equity, but campuses l
 - [The representation matters facilitator persona needs autonomy support: funding, institutional buy-in, and infrastructure for informal physics](tracy-representation-matters-needs.md) — related
 - [Course implementation faced four challenge types, each addressed with targeted pedagogical solutions](implementation-challenges-heterogeneous-backgrounds-resources.md) — related
 - [Incorporating space science and technology into university-level curricula serves a dual purpose of exploiting technology benefits and revitalizing educational systems to build national capacity](space-science-curricula-dual-purpose-national-capacity.md) — related
+- [Successful AI feedback adoption is conditional on teacher preparedness, institutional support and governance, pedagogical fit, and infrastructure](conditional-ai-feedback-implementation-conditions.md) — related

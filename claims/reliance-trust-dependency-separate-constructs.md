@@ -82,3 +82,4 @@ Review's synthesis of the Generative AI Dependency Scale (Goh et al., 2025), dev
 - Acceptance of individual and collective cheating form two distinct factors in students' responses — related
 - [Alongside criticism, students voiced an apologetic discourse trusting the system's wisdom, the protective function of knowledge, and the developmental value of unsupervised responsibility](apologetic-discourse-trust-system.md) — related
 - [The survey instrument separates into three distinct scales: pure calculus, applied calculus, and calculus self-efficacy](three-scales-calculus-survey-validation.md) — related
+- [No coded moderator shows an interpretable corpus-level association with cognitive substitution](no-corpus-level-moderator-association-substitution.md) — related

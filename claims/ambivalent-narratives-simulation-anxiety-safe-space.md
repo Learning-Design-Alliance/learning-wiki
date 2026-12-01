@@ -64,3 +64,4 @@ Bardin's content analysis of free narratives on simulation days (Table 3) identi
 - [Students perceived the gamified quizzes as a risk-free anonymous environment for practicing histology without fear of judgment](kahoot-risk-free-anonymous-practice-environment.md) — related
 - [Neither class showed 'conceptual debugging': no more elaborate investigative strategy was observed in any group after interacting with the environments](gt-no-conceptual-debugging.md) — related
 - [Students framed \"simulation\" as exams and quizzes eliciting test anxiety, with no association to data or computer experiments](students-simulation-exam-frame-no-data-link.md) — related
+- [AI-supported tutoring and simulation environments develop nursing students' clinical self-efficacy by providing psychologically safe, risk-free practice settings](ai-learning-environments-build-self-efficacy.md) — related

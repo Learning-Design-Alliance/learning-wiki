@@ -47,3 +47,4 @@ Longitudinal analysis of the LIFE Child cohort (N = 512) with approximately 12 m
 ## Related Claims
 - [Physical activity shows no association with subsequent grades in Mathematics and German, and screen time shows no association with subsequent German grades](null-associations-with-major-subject-grades.md) — related
 - [PC/internet consumption, but not other screen media, predicts lower Mathematics grades one year later](pc-internet-use-predicts-lower-mathematics-grades.md) — related
+- [Screen time at 24 and 36 months predicted poorer later developmental screening performance, with no evidence of reverse causality](early-screen-time-predicts-developmental-delays.md) — related

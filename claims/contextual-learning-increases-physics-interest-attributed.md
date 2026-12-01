@@ -47,3 +47,4 @@ The article's introductory assertion, attributed in the surrounding text to prio
 ## Related Claims
 - [Prior research found context personalization to student interests associated with improved engagement, performance, and learning outcomes in algebra](walkington-interest-contextualization-engagement-performance.md) — related
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — related
+- [Integration of flexibility in courses is reported to have positive outcomes in engagement, motivation, and performance](flexibility-positive-engagement-motivation-outcomes.md) — related

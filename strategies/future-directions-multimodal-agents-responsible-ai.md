@@ -44,6 +44,7 @@ The article identifies four areas for course enhancement. "Multimodal Model Inte
 - [Prioritize inclusive-by-design architectures, interoperable agent frameworks, human-AI collaboration models, and real-world implementation studies](future-directions-inclusive-by-design-agentic-ai.md)
 - [Planned enhancements: multi-turn conversational follow-up, RAG-based personalization, and feedback analytics for AI-assisted instruction](planned-ai-instruction-enhancements-rag-multiturn.md)
 - [Culminate engineering learning tasks in action within real contexts through industry, government, and NGO partnerships](real-context-action-tasks-engineering.md)
+- [Future educational LLM deployments: interactive multimodal environments, collaborative teacher-AI tools, and longitudinal feedback mechanisms](llm-education-future-enhancements-strategy.md)
 
 ## Examples
 -

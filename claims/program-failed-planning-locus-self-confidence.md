@@ -53,3 +53,4 @@ Null findings on three of the six scale dimensions (Table 1 F-values 0.39, 0.5, 
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related
 - Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
 - [Neither age (within 7-13) nor prior knowledge played a significant role in achieving high post-test outcomes](age-and-prior-knowledge-not-significant.md) — related
+- [Providing constructive feedback and role-playing opportunities is reported to have a significant and positive impact on students' confidence and self-esteem](feedback-role-playing-confidence-self-esteem.md) — reports the opposite

@@ -41,7 +41,8 @@ The review identifies several areas where new intervention research should focus
 - [Institutional support and opportunities to teach were identified as key facilitators, while time constraints were the primary barrier to sustained skill application](../claims/facilitators-and-barriers-to-sustained-teaching-skills.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Future research priorities: adolescents, experimental paradigms, and intervention studies of epistemic stances](epistemic-trust-future-research-priorities.md)
 
 ## Examples
 -

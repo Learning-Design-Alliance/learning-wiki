@@ -55,6 +55,7 @@ During DBR refinement, when students "relied heavily on AI-generated responses a
 - [Craft educational LLM prompts using iterative refinement, role-playing, and constraints with suitable context](three-pillar-educational-prompting-strategy.md)
 - [Add introductory Colabs for standard EDA tools and peer evaluation before GenAI tasks](introductory-eda-colabs-peer-evaluation-strategy.md)
 - [Add instructor-designed prompt scaffolds, verification steps, and instructor oversight to structured AI-use implementations](instructor-scaffolds-verification-structured-ai-use.md)
+- [Use AI to support iterative project development and reflection within authentic vocational tasks, not direct answer generation](use-ai-for-iteration-reflection-not-answers.md)
 
 ## Examples
 -

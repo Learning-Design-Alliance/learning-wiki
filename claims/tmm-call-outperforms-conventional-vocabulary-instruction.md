@@ -77,3 +77,4 @@ Quasi-experimental control-group study: 31 experimental learners used TMM softwa
 - No practice-and-drill software group (RS, TMM, MEM) significantly outperformed the reference group (WOW) on high-stakes English test performance — related
 - Post-test achievement of the e-TLM experimental group (86.78) exceeded that of the conventionally taught control group (47.30) — related
 - The WOW group showed significant improvement in writing, listening, and speaking, and overall — related
+- [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related

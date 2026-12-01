@@ -50,3 +50,4 @@ Case-study comparison of two SATTAA iterations via constant comparative coding o
 - [Mixed teams of preservice and inservice teachers were appreciated by all participants, though inservice teachers saw added value in inservice-only grouping](sattaa-mixed-teacher-teams-feedback.md) — related
 - [Virtual field trips were rated slightly lower than in-person field trips by online-iteration participants](virtual-field-trips-rated-lower-than-f2f.md) — related
 - [Technology was highlighted as a key benefit only in the online (2020) iteration, mentioned in 13.7% of benefit statements, versus none in 2019](technology-key-benefit-emerged-online-only.md) — related
+- [Comparative studies of delivery formats show mixed results: one found higher competency gains online-only, others found no format differences or f2f-driven gains](otpd-format-comparison-mixed-findings.md) — related

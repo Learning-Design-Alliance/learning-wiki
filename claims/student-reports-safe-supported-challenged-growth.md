@@ -85,3 +85,4 @@ The agenda further reports, citing Hart et al. (2020) and Jackson, Porter, Easto
 - [The Cultivate Survey's impact question indicates whether students experience authentic voice and influence in school improvement](cultivate-impact-question-authentic-voice.md) — related
 - [Large majorities of Gateway students report feeling cared for, part of the school, safe, and connected](gateway-climate-survey-belonging.md) — related
 - [Perceived collaboration among peers positively predicts academic engagement, but competitive climates can undercut collaboration](peer-collaboration-predicts-engagement.md) — related
+- [Improvements in academic outcomes can be a causal factor for decreased violence and greater school safety, rather than safety driving learning](academic-improvements-causal-for-school-safety.md) — related

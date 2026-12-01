@@ -49,3 +49,4 @@ Quasi-experimental comparison across two semesters of two courses (Course A post
 - [Producing an AI-generated instructional video with the workflow takes roughly 3-4 times less instructor time than recording a human instructional video](aiiv-production-three-to-four-times-faster.md) — related
 - [Students report highly positive perceptions of AI-generated instructional videos on clarity, coherence, alignment and usability](aiiv-positive-student-survey-perceptions.md) — related
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](video-views-declined-across-quarter.md) — related
+- [Roughly three-quarters of reviewed studies report AI tools increasing student motivation and participation, but these findings remain perception-based](ai-feedback-engagement-perception-based.md) — related

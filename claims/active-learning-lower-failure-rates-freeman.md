@@ -51,3 +51,4 @@ The article reports, citing Freeman and collaborators, a study on 225 students i
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
 - [Active learning produces better student outcomes than lecture across STEM, including lower failure rates and higher test performance](active-learning-superior-to-lecture-stem.md) — related
 - [A 2014 meta-analysis summarized 225 research studies showing strong positive student effects of active learning across STEM](active-learning-effective-across-stem-freeman-2014.md) — a broader claim this one bears on
+- [Active learning in STEM significantly lowers failure rates and raises exam performance by nearly half a standard deviation compared to traditional lectures, as the review reports citing Freeman et al. (2014)](review-active-learning-half-sd-stem-freeman.md) — a broader claim this one bears on

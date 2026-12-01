@@ -55,6 +55,7 @@ The article presents corroboration—verifying the accuracy of information using
 - [Reading Laterally](reading_laterally.md)
 - [Website Evaluation Checklist](website_evaluation_checklist.md)
 - [3-Source Rule](3-source_rule.md)
+- [Teach lateral reading — leaving the source to verify claims via external websites — as an alternative or addition to checklists](lateral-reading-strategy-disinformation.md)
 
 ## Examples
 -

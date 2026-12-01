@@ -62,6 +62,8 @@ Drawing on the converging gaps across the reviewed literature, the review recomm
 - [Prioritize future research on ChatGPT's efficacy in STEM subjects and its support for collaborative learning and mental health](future-chatgpt-research-stem-collaboration-mental-health.md)
 - [Prioritize robust ethical frameworks, enhanced memory architectures, and culturally adaptive designs coordinating cultural intelligence, emotional responsiveness, and memory-driven personalization in virtual and robotic AI agents](future-priorities-culturally-adaptive-ai-agents.md)
 - [Evaluate AI tutoring with consistent support assignments over months and external standardized assessments](longitudinal-consistent-support-ai-tutoring-evaluation.md)
+- [Future research priorities: adolescents, experimental paradigms, and intervention studies of epistemic stances](epistemic-trust-future-research-priorities.md)
+- [Future educational LLM deployments: interactive multimodal environments, collaborative teacher-AI tools, and longitudinal feedback mechanisms](llm-education-future-enhancements-strategy.md)
 
 ## Examples
 -

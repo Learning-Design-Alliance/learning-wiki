@@ -52,3 +52,4 @@ Systematic literature review of 81 studies on personalized gamification in progr
 - [Students reported that D-VSim provided multi-sensory (visual and auditory) immersive opportunities for repeated activity, while the authors caution gamification can undermine motivation](dvsim-multisensory-immersion-gamification-caveat.md) — related
 - [Immersive technologies are rarely adopted in robotics GBL/gamification but studies using them report heightened engagement, improved spatial reasoning, and enhanced perceived realism](immersive-tech-underused-positive-outcomes-robotics.md) — related
 - [PBL and flipped classrooms frequently show better post-test performance and knowledge retention than traditional methods](pbl-flipped-better-post-test-performance.md) — reports the opposite
+- [Gamification reliably improves behavioral engagement, while effects on deeper cognitive involvement are more variable](gamification-reliably-improves-behavioral-engagement.md) — related

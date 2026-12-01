@@ -85,3 +85,4 @@ Construct profile plot (Fig. 4) of mean scores per cluster on the original unsca
 - [STEM faculty show cautious adoption of genAI for teaching, mostly for preparing materials rather than student-facing tasks](faculty-cautious-genai-teaching-adoption.md) — related
 - [Cluster analysis of MCA coordinates identifies four student profiles differing in food access, dietary habits, and faculty composition](four-student-cluster-profiles-nutrition-academic.md) — related
 - [Two types of effective learners can be identified: anticipative reasoners and principle-based explorers](two-types-effective-learners.md) — related
+- [Faculty AI adoption falls into four distinct profiles, with AI literacy gaps the primary barrier and most faculty seeking professional development](faculty-ai-adoption-four-profiles.md) — related

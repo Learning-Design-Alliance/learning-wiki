@@ -49,3 +49,4 @@ Narrative review statement reporting multiple meta-analyses (Cheng et al. 2019; 
 - [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
 - [Better online learning outcomes in a flipped course tend to produce better in-class readiness, which further leads to better after-class performance and exam grades](spencer-2022-accumulative-fc-achievements.md) — related
 - [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
+- [Blended learning and flipped classroom formats are more effective than face-to-face teaching, but reported effect sizes are predominantly small](blended-flipped-small-advantage-over-presence.md) — a broader claim this one bears on

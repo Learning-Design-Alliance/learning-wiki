@@ -82,3 +82,4 @@ Dependent-samples comparison of correlations on the same 32 tasks: the mental-ef
 - [The four exam subjects differed in perceived task difficulty, cognitive load, and strategy use, with Mathematics and the profile subject rated more difficult than English](exam-subjects-differ-difficulty-load-strategies.md) — related
 - [Structuring means interdependence via Jigsaw in Minecraft increased learning outcomes and invested mental effort but not perceived cognitive load](jigsaw-interdependence-mental-effort.md) — related
 - [Working memory and perceived cognitive load were not significantly correlated in this sample](wm-cognitive-load-uncorrelated.md) — related
+- [Subjective rating scales, especially the Paas scale, are the most efficient measures of cognitive load in authentic assessment settings](paas-scale-authentic-cl-measurement.md) — related

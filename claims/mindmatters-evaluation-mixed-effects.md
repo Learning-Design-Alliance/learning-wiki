@@ -68,3 +68,4 @@ Narrative review reporting the Australian National Implementation Study, a four-
 - [High implementation of trauma-engaged practices was associated with higher elementary students' caring-others perceptions](implementation-associated-elementary-caring-others.md) — related
 - [Trauma-informed practices such as safe environments and positive relationships can mitigate the effects of trauma and promote resilience](trauma-informed-practices-mitigate-trauma-promote-resilience.md) — related
 - A three-month teacher-delivered resiliency module significantly increased overall academic resilience of non-resilient at-risk secondary students compared with traditional instruction — related
+- [An evaluation of the Healthy Environments and Response to Trauma in Schools programme found significant increases in educators' self-reported trauma knowledge, ability to help, and use of trauma-sensitive practices](hearts-evaluation-educator-knowledge-gains.md) — related

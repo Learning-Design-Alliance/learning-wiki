@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 176 claims (102 show a difference, 49 mixed, 25 no difference) · 142 studies (53 causal, 36 associational, 25 review, 14 quant-synthesis, 9 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 28 of 142 report an effect size · 168 claims rest on one study
+> **Evidence** · 177 claims (103 show a difference, 49 mixed, 25 no difference) · 143 studies (53 causal, 36 associational, 26 review, 14 quant-synthesis, 9 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 28 of 143 report an effect size · 169 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -222,6 +222,7 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [Lower working-memory capacity predicts earlier rapid-guessing onset, and remains predictive when all covariates are modeled jointly](../claims/working-memory-predicts-rgb-onset.md) [+M] — learners who differ on it differ in outcomes
 - [Working memory capacity correlates strongly with fluid intelligence (r between .72 and .85 in meta-analyses) but less with g (r = .48)](../claims/wmc-fluid-reasoning-meta-analytic-correlation.md) [+M] — learners who differ on it differ in outcomes
 - [Working memory capacity does not moderate the effect of integrated presentation on knowledge application](../claims/working-memory-no-moderation-integration.md) [-M] — an instructional effect differs with it
+- [Multimedia task design features and computer-based testing selectively disadvantage learners with lower working memory capacity](../claims/cbt-disadvantages-lower-wmc.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 

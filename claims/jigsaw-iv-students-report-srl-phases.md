@@ -51,3 +51,5 @@ Qualitative descriptive analysis of semi-structured interviews with 6 randomly s
 - [Identified SRL interventions all focused on goal setting and monitoring and none on supporting self-evaluation](srl-interventions-neglect-self-evaluation.md) — related
 - [Student interview themes indicated the HGCs were fun, easy to use, novel, challenging, provided choice and allowed students to develop strategies and self-regulate their efforts](student-interview-themes-hgc-engagement.md) — related
 - [Medical students in a flipped competency-based curriculum frequently report planning and reflection strategies but rarely report monitoring strategies during pre-class independent learning](medical-students-srl-planning-reflection-over-monitoring.md) — related
+- [Growth mindset is positively associated with SRL strategies across all three phases of Zimmerman's cycle, with pooled correlations of r = 0.55 (forethought), r = 0.49 (performance), and r = 0.52 (self-reflection)](growth-mindset-positive-across-srl-phases.md) — related
+- [SRL outcomes co-occur with pathway: Path B studies report enhanced codes on every dimension](srl-outcomes-by-pathway.md) — related

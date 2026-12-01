@@ -50,3 +50,4 @@ Independent-samples t-test comparing the Khan Academy treatment class with the t
 - [Minutes spent using Khan Academy was strongly associated with topics mastered but unrelated to test scores](minutes-spent-topics-mastered-strong-correlation.md) — related
 - [Cornelius (2013) finds a positive, statistically significant effect of Odyssey® Math versus teacher-directed supplemental instruction on STAR Math scores](cornelius-2013-significant-positive-effect-star-math.md) — reports the opposite
 - [Supplemental mathematics instruction (any format) showed no statistically significant score difference compared with ELA enrichment](math-supplement-no-better-than-ela-enrichment.md) — related
+- [The review reports case study evidence that Summit Learning and Khan Academy implementations improved engagement and performance](summit-khan-case-study-outcomes-review.md) — reports the opposite

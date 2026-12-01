@@ -50,3 +50,5 @@ Random effects model analysis of 6 collaborative learning studies (95% CI 0.448�
 - [Creative drama-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.712)](creative-drama-large-effect-turkish.md) — related
 - [Self-regulated learning strategies have a large pooled effect (d = 0.859) on academic achievement across 21 Turkish studies](srl-strategies-large-effect-academic-achievement.md) — related
 - [Student-centered methods have an overall positive and high-level effect on academic success in Turkish language instruction](student-centered-methods-positive-effect-turkish-instruction.md) — a broader claim this one bears on
+- [Peer learning effects are high in Mathematics but weak in Physical Education and Language in Turkish higher education](peer-learning-effect-varies-by-discipline-turkiye.md) — reports the opposite
+- [Peer learning has a low overall effect (ES=0.33) on student outcomes in Turkish higher education](peer-learning-turkiye-overall-effect-es-033.md) — related

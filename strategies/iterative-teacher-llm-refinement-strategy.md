@@ -58,6 +58,7 @@ The article recommends that teachers treat LLM output as a starting point for co
 - [Craft educational LLM prompts using iterative refinement, role-playing, and constraints with suitable context](three-pillar-educational-prompting-strategy.md)
 - [Iteratively develop and refine a pedagogical Training Manual by observing the tutor's actual behavior in preliminary tests](iterative-training-manual-refinement-strategy.md)
 - [Stepwise prompt-dialogue workflow: start with a comprehensive prompt, then refine through focused interactive dialogue](stepwise-mllm-prompt-dialogue-analysis.md)
+- [Use AI to support iterative project development and reflection within authentic vocational tasks, not direct answer generation](use-ai-for-iteration-reflection-not-answers.md)
 
 ## Examples
 -

@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Perceived high task value is associated with greater effort and higher achievement relative to perceived low value. [→ Belland Brian R. 2013](#belland-brian-r-2013)
@@ -70,3 +70,7 @@ Additional review attribution, citing Wigfield and Cambria (2010), that task val
 - [Student-level achievement and aspirations positively predict subsequent expectancy and utility value, but not effort cost](achievement-aspirations-predict-beliefs-reciprocal.md) — related
 - Emotional attitude is claimed to be of the greatest importance in learning — related
 - [High SRL students report significantly more interest/enjoyment, effort/importance, and value/usefulness than Medium or Low SRL students](high-srl-higher-motivation-subscale-scores.md) — related
+- [High effort benefits math performance regardless of ability level, with an ability-by-effort interaction](ability-effort-interaction-math-performance.md) — related
+- [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related
+- [Exerted physical effort adds value to outcomes](exerted-effort-adds-value-to-outcomes.md) — related
+- [Physical effort can be inherently rewarding: people sometimes exert more effort than required and training reduces effort-cost sensitivity](physical-effort-can-be-inherently-rewarding.md) — related

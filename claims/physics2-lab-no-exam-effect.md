@@ -55,3 +55,4 @@ Comparison on the physics 2 final exam between lab takers (N=169 per course enro
 - [Students who enroll in optional labs differ systematically from non-enrolled students, requiring normalization before any lab-effect comparison](lab-enrollment-selection-effects.md) — related
 - [The null lab effect persists when final-exam analysis is restricted to conceptual questions only](labs-no-conceptual-benefit-final-exams.md) — related
 - [In an electric-potentials laboratory, students who used either a prebuilt simulation or an AI-generated simulation scored significantly higher on immediate conceptual questions than students using physical equipment (η² = 0.359).](ai-and-prebuilt-sims-outperform-physical-lab-on-conceptual-questions.md) — related
+- [The review reports, citing Holmes and Wieman, that traditional cookbook labs often show no measurable impact on student learning outcomes.](smartipl-review-cookbook-labs-null-learning.md) — a broader claim this one bears on

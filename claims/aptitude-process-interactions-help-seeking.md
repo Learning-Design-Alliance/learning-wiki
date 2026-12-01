@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Aptitude-process interactions: help seeking predicts better outcomes for low-knowledge learners, errors for high-knowledge learners predict worse"
-description: "Aptitude-process interactions: help seeking predicts better outcomes for low-knowledge learners, errors for high-knowledge learners predict worse"
+title: "Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse outcomes and help seeking better ones"
+description: "Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse outcomes and help seeking better ones"
 id: aptitude-process-interactions-help-seeking
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Aptitude-process interactions: help seeking predicts better outcomes for low-knowledge learners, errors for high-knowledge learners predict worse
+# Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse outcomes and help seeking better ones
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -50,4 +50,4 @@ Partial correlations for the average probe test measure split by prior knowledge
 - [Learners with more prior algebra knowledge work faster through the contingent tutor, make fewer errors and request help less often](prior-knowledge-predicts-tutor-process-measures.md) — related
 - [Process-related questioning predicts better problem-solving performance only for students given learning goals](process-questions-performance-moderated-by-goal.md) — related
 - [Simple on-line process measures (time per operation, errors, help seeking) model prior knowledge and predict probe-test outcomes](process-measures-model-ability-and-outcomes.md) — related
-- [Higher-knowledge learners are more likely to seek help after an error, despite objectively needing it less](high-knowledge-learners-seek-help-after-error.md) — reports the opposite
+- [Higher-knowledge learners are more likely to seek help after an error, despite objectively needing it less](high-knowledge-learners-seek-help-after-error.md) — qualifies (a different rate: help after an error, not overall)

@@ -86,3 +86,4 @@ Qualitative thematic finding from focus group discussions with 40 nursing studen
 - [Learning in the peer assessment program was facilitated by psychological safety and the quality of feedback](psychological-safety-and-feedback-quality-facilitate-pa-learning.md) — related
 - [Critical reflection during debriefing requires facilitators and peers because individual reflection is biased by prior conceptualisation](facilitated-group-debriefing-critical-reflection.md) — related
 - [Clinicians valued brief self-management training that balanced theory with opportunities to practise skills, receive feedback, and work through case studies](theory-practice-balance-valued-in-brief-skills-training.md) — related
+- [Providing constructive feedback and role-playing opportunities is reported to have a significant and positive impact on students' confidence and self-esteem](feedback-role-playing-confidence-self-esteem.md) — related

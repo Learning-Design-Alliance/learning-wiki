@@ -53,3 +53,4 @@ The article's Background section reports on the Healthy Start Program, the only 
 - [Mental Health First Aid training increases high school teachers' mental health knowledge, with gains sustained at 6 months](mhfa-training-increases-teacher-mental-health-knowledge.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
+- [An evaluation of the Healthy Environments and Response to Trauma in Schools programme found significant increases in educators' self-reported trauma knowledge, ability to help, and use of trauma-sensitive practices](hearts-evaluation-educator-knowledge-gains.md) — related

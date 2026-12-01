@@ -77,10 +77,12 @@ Extended wait-time after questions shifts classroom discourse from rapid recall 
 5. Build re-reading into [Practice](../elements/practice.md) cycles rather than treating it as remediation.
 
 ## Related Strategies
+
 - [Activating Background Knowledge](activate_background_knowledge.md) — a purposeful first-pass re-read often serves to connect new text to prior knowledge
 - [Chunking](../principles/chunking.md) — breaking text into segments makes targeted re-reading manageable within working-memory limits [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) [+S]
 - [Self-Explanation](../elements/self-explanation.md) — prompts learners to use think-time productively by explaining the text to themselves [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — think-time gives learners the space to retrieve relevant prior knowledge before new input
+- [Accommodate computer-based tests for school-aged learners by allowing additional reading time and on-screen working space](cbt-accommodations-reading-time-working-space.md)
 
 ## Examples
 - **Wait-time in science discourse** — Rowe's classic classroom studies trained teachers to hold 3-second pauses after questions and after student answers, producing longer student utterances and more student-initiated questions.

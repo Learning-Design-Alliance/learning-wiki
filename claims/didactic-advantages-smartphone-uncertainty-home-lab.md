@@ -68,3 +68,4 @@ Authors' comparative impression in the closing remarks: students "show more inte
 - [Smartphone sensor fluctuations, rather than mean values alone, can be used to teach fundamental error-analysis concepts](smartphone-sensor-fluctuations-error-analysis.md) — related
 - [Some advanced students conflate reduction of standard error with reduction of standard deviation, expecting more data to narrow the histogram's spread](standard-error-standard-deviation-conflation.md) — related
 - [Students reported the laboratory helped them understand the scientific method, data analysis and how to carry out research](lab-improved-scientific-method-understanding.md) — related
+- [The review reports that smartphone-generated physics data has been validated by comparison with conventional laboratory equipment, confirming reliable and accurate measurements.](smartipl-data-validated-vs-lab-equipment.md) — related

@@ -67,3 +67,5 @@ Heterogeneity assessment in the CHE meta-analysis of 60 effect sizes nested in n
 - [Individual gains in skills and knowledge were highly heterogeneous, ranging from 13% to 48%](individual-gain-heterogeneity-13-48-percent.md) — a narrower finding that bears on this claim
 - True effects in the choice-making re-analysis are highly heterogeneous across cases — related
 - [Effect sizes linking self-handicapping to achievement are highly heterogeneous across studies](self-handicapping-effect-heterogeneity.md) — a narrower finding that bears on this claim
+- [Effect sizes linking reading anxiety to reading achievement are highly heterogeneous across studies](reading-anxiety-effect-heterogeneity.md) — a narrower finding that bears on this claim
+- [Effects of writing interventions are highly heterogeneous across Turkish thesis studies (I² = 88.2% for all outcomes)](substantial-heterogeneity-writing-intervention-effects.md) — related

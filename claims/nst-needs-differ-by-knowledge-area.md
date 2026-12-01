@@ -67,3 +67,4 @@ In the subgroup regressions, Humanities is the only area where AUTON_1 is positi
 - [Perceived autonomy support and provision of good materials are not directly linked to higher achievement once fixed effects are included](autonomy-support-materials-not-linked-achievement.md) — related
 - [Students’ perception that teachers are available and helpful when questions arise (involvement) is positively related to achievement in higher education, controlling for subject, year and lecturer fixed effects](teacher-involvement-positively-related-achievement-higher-education.md) — related
 - [HET's three principles conceptually align with SDT's autonomy support, structure, and involvement](het-sdt-teaching-practices-converge.md) — related
+- [Instructor support is a key influencing factor for OTPD success, and the way the instructor is involved matters, not only their presence](otpd-instructor-support-effectiveness.md) — related

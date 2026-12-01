@@ -54,3 +54,5 @@ Survey item Q6 on radionuclides released in a nuclear accident: 58% chose pluton
 - [Students confuse ionizing and non-ionizing radiation about genetic mutation and radioactive emissions](students-confuse-ionizing-nonionizing-radiation.md) — related
 - [Students confuse nuclear fuel with reaction products regarding radioactive elements released in nuclear accidents](students-confuse-nuclear-fuel-reaction-products.md) — possibly the same claim (merge candidate)
 - [Pre-service teachers describe radioactive materials in terms of elements, usually with atomic number greater than 84](radioactive-materials-described-as-heavy-elements.md) — related
+- [Students and teachers commonly believe all radiation is harmful, associating it with nuclear energy and danger](all-radiation-believed-harmful.md) — related
+- [Students believe all medical imaging techniques emit harmful radiation, including ultrasounds](ultrasounds-believed-harmful-radiation.md) — related

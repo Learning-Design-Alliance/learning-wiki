@@ -75,3 +75,4 @@ Path analyses showed significant indirect effects of feedback on willingness to 
 - [Negative feedback lowered math self-concept indirectly via enjoyment and hope; positive feedback raised it via hope](feedback-indirect-effects-math-self-concept.md) — related
 - [Student ethnicity had no influence on the valence of examiners' feedback, with all performances receiving more negative than positive feedback](no-ethnicity-effect-feedback-valence.md) — related
 - [Appreciation predicted participants' willingness to invest further effort, whereas additional completed effort did not consistently increase appreciation](appreciation-drives-willingness-not-vice-versa.md) — related
+- [Positive math attitudes enhance performance through increased effort investment](attitudes-enhance-performance-through-effort.md) — related

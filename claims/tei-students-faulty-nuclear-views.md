@@ -58,3 +58,7 @@ Preliminary web-based survey of 131 TEI Piraeus engineering students answering a
 - [Students confuse ionizing and non-ionizing radiation about genetic mutation and radioactive emissions](students-confuse-ionizing-nonionizing-radiation.md) — a narrower finding that bears on this claim
 - [Pre-service teachers inadequately differentiate between radioactive matter and ionizing radiation and between fission and decay](pre-service-teachers-matter-radiation-fission-decay-conflation.md) — a narrower finding that bears on this claim
 - [Pre-service teachers describe radioactive materials in terms of elements, usually with atomic number greater than 84](radioactive-materials-described-as-heavy-elements.md) — related
+- [Students and teachers commonly believe all radiation is harmful, associating it with nuclear energy and danger](all-radiation-believed-harmful.md) — a narrower finding that bears on this claim
+- [University students attribute headaches after phone use to radiation without conclusive evidence](symptoms-attributed-to-phone-radiation.md) — related
+- [Students believe all medical imaging techniques emit harmful radiation, including ultrasounds](ultrasounds-believed-harmful-radiation.md) — related
+- [Greek university students incorrectly believe mobile phones and Wi-Fi emit radioactivity](wifi-phones-emit-radioactivity-belief.md) — a narrower finding that bears on this claim

@@ -67,3 +67,6 @@ Second meta-analysis of mind-set interventions (k = 43 effect sizes, N = 57,155)
 - [ITS effects are similar for low-achieving students and the general student population](its-effects-similar-low-achievers-general-population.md) — related
 - Pupils in both interventions achieved higher growth mindset scores than controls, but with low security — a narrower finding that bears on this claim
 - [The study found almost no support for the compensatory hypothesis that growth mindsets benefit disadvantaged students more](no-support-compensatory-hypothesis-correlational.md) — related
+- [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — related
+- [Socioeconomic status moderates the growth mindset–achievement relationship, with benefits concentrated among lower-SES or higher-SES students depending on study](ses-moderates-growth-mindset-effects.md) — possibly the same claim (merge candidate)
+- [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](socioeconomic-disadvantage-may-moderate-mindset-srl.md) — related

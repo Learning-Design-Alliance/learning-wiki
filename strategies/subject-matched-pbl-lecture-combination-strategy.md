@@ -43,7 +43,8 @@ The article recommends tailoring the teaching method to the subject rather than 
 - [Understanding and knowledge retention is the same for basic-science topics taught by PBL and by lectures among Nepalese medical students](../claims/pbl-lecture-equal-retention-basic-science-nepal.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Match varied teaching strategies and methods to learners' preferred learning styles so all students can grasp the subject matter](match-strategies-to-learning-styles.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ A questionnaire of all 49 experiment group students using Likert-5 scale items. 
 - [The WeChat mobile learning mode helped students learn literature in interest stimulation, ability improvement, and content learning](wechat-mobile-learning-literature-benefits.md) — related
 - [Students viewed WeChat mobile learning as a supplement to, not a substitute for, traditional classroom teaching](wechat-mobile-learning-supplement-not-substitute.md) — related
 - [Text story modules were rated the most helpful content type in WeChat literature articles, ahead of pictures and audio-video](wechat-text-story-most-helpful-module.md) — related
+- [Student feedback improves most teaching quality aspects similarly, with no stable effect for overall ratings of teaching](student-feedback-aspects-differential-effect.md) — related

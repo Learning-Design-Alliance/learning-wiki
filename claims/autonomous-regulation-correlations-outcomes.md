@@ -74,3 +74,4 @@ Correlational analysis of all measured variables (Table 1) among 188 adult learn
 - [Autonomous motivation, controlled motivation, and study strategy are not associated with clerkship performance](motivation-strategy-not-associated-clerkship-performance.md) — related
 - [Dashboard use raises self-efficacy and cognitive strategy use but not intrinsic motivation](srl-lad-raises-self-efficacy-strategies.md) — related
 - [The AES correlates positively with autonomous motivation and negatively with controlled motivation (Study 2)](aes-correlates-autonomous-controlled-motivation.md) — related
+- [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](high-stakes-exams-reduce-intrinsic-motivation.md) — related

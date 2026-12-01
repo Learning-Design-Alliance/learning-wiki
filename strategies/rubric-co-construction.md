@@ -87,6 +87,7 @@ Co constructing rubrics makes evaluative criteria explicit and gives learners pr
 - [Safeguard equity in performance assessment systems through non-negotiables, clear rubrics, normed scoring, multiple pathways, and inclusive design](equity-safeguards-performance-assessment-implementation.md)
 - [Clearly explain the purpose, benefits, challenges, and evaluation criteria of group work, and use detailed rubrics, training, and practice to support equitable peer evaluation.](transparent-communication-peer-evaluation-rubrics.md)
 - [Use element-weighted rubrics and social moderation to standardise interpretation of marking criteria](rubric-elemental-weighting-social-moderation.md)
+- [Diversify assessment modes, involve students in assessment planning, and allow negotiated grading and deadlines](flexible-assessment-planning-and-choice-strategy.md)
 
 ## Examples
 - **Writing instruction**: Andrade's work with middle-school English learners had students co construct rubrics for essays, then self-assess drafts against them before revision, improving writing quality and student understanding of "good writing"

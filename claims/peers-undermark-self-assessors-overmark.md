@@ -74,3 +74,4 @@ Descriptive mean difference from the same CA-2006 item analysis: self-assessors 
 - [Showing an LLM Grader a Learner's Prior Performance Biases the Grade](showing-a-grader-a-learners-prior-performance-biases-the-grade.md) — related
 - Item analysis flags items whose marking instructions mislead peer assessors — related
 - [In the authors' protocol, teacher's instruction produced a statistically significant Q1-to-Q2 mark improvement while peer instruction did not](wilcoxon-significant-for-ti-not-pi.md) — related
+- [Reviews from the 1980s found higher-performing students were better self-assessors than poorer-performing students](higher-performers-better-self-assessors.md) — related

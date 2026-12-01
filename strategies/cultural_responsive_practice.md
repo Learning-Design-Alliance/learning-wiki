@@ -67,6 +67,7 @@ Culturally responsive practice improves engagement and achievement when it conne
 - [Support teachers to customize curriculum for local relevance and cultural responsiveness](teacher-supports-curriculum-customization.md)
 - [Panel protocol: open with community cultural resources, then moderated discussion connecting community assets to computing education](community-cultural-resources-panel-protocol.md)
 - [Integrate students' home languages into math instruction to build trust and participation](multilingualism-integration-math-trust.md)
+- [Incorporate student cultural identities and perspectives into course content to build personal relevance](incorporate-cultural-identities-personal-relevance.md)
 
 ## Examples
 - **Funds of Knowledge units (Moll et al., Tucson, AZ)** — Teachers interviewed families about household practices (mechanics, farming, finance) and built math and literacy units around them, positioning students' households as intellectual resources.

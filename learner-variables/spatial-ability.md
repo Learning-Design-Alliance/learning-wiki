@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 137 claims (90 show a difference, 29 mixed, 18 no difference) · 85 studies (37 causal, 28 associational, 11 review, 4 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 21 of 85 report an effect size · 136 claims rest on one study
+> **Evidence** · 138 claims (90 show a difference, 30 mixed, 18 no difference) · 87 studies (37 causal, 28 associational, 13 review, 4 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 21 of 87 report an effect size · 136 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -182,6 +182,7 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Mental rotation ability does not significantly moderate the accuracy or cognitive-load benefits of DCN visualization](../claims/mra-no-moderator-effect-dcn.md) [-M] — an instructional effect differs with it
 - [VR-based medical education with interactive 3D visualization enhances spatial comprehension of anatomy](../claims/vr-3d-visualization-enhances-anatomical-spatial-comprehension.md) [+W] — measured as an outcome of the instruction studied
 - [Music training improves working memory (inverse digit span) while painting improves visuo-spatial reasoning, with no group differences in verbal comprehension or self-esteem](../claims/music-training-working-memory-specific-effects.md) [+W] — measured as an outcome of the instruction studied
+- [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](../claims/cognitive-offloading-gesture-vs-manipulatives.md) [~M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

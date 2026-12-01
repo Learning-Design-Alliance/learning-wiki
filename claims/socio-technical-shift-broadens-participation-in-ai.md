@@ -47,3 +47,4 @@ Abstract-level position statement: the authors state their advocacy for a shift 
 ## Related Claims
 - [Existing AI literacy frameworks predate public Gen-AI tools, leaving a gap the socio-technical curriculum addresses](ai-literacy-frameworks-predate-genai-gap.md) — related
 - [Faculty attitudes toward AI fall into four profiles—optimistic, critical, critically reflective, and neutral—and optimistic faculty with high AI self-efficacy are more likely to adopt AI](faculty-four-ai-attitude-profiles.md) — related
+- [Faculty AI adoption falls into four distinct profiles, with AI literacy gaps the primary barrier and most faculty seeking professional development](faculty-ai-adoption-four-profiles.md) — related

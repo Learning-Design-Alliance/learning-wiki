@@ -50,3 +50,4 @@ Based on the authors' previous work (Church & Goldin-Meadow, 1986; Goldin-Meadow
 - [Most children who learn mathematical equivalence follow a path from a single incorrect procedure, through a discordant gesture-speech state, to a single correct procedure](microgenetic-path-incorrect-discordant-correct.md) — related
 - [Observing gestures embedded in instruction aids learning, especially when gestures convey a different strategy than speech](observing-gestures-in-instruction-aids-learning.md) — related
 - [Training on conservation is predicted to benefit only transitional children, confounding training studies](training-benefits-only-transitional-children.md) — related
+- [Gesture–speech mismatches on mathematical tasks signal readiness to learn and targeting them yields stronger gains](gesture-speech-mismatch-readiness-math-review.md) — a broader claim this one bears on

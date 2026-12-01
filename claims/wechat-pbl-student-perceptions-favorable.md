@@ -67,3 +67,4 @@ Questionnaire (adapted from the Course Experience Questionnaire and Study Proces
 - [Element-level PBL studies show that problem quality, group functioning and prior knowledge predict interest, and familiar, learning-aligned, critical-reasoning problems raise interest and autonomous motivation](element-level-pbl-studies-predictors-of-interest.md) — related
 - [The article claims the WeChat–PBL model increases learning enthusiasm and works for students with poor self-motivation](wechat-pbl-learning-enthusiasm.md) — related
 - [The article claims WeChat–PBL stimulates learning interest and enthusiasm, improves self-directed learning and enhances peer collaboration](wechat-pbl-overall-benefits-claim.md) — possibly the same claim (merge candidate)
+- [EFL learners generally hold positive perceptions of PBL, while also reporting time-management and teamwork challenges](efl-learners-positive-pbl-perceptions.md) — related

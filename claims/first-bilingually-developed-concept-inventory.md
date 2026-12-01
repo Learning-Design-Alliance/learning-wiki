@@ -50,3 +50,4 @@ A literature search (ERIC and Google Scholar, 2022-01-15) using PRISMA-inspired 
 - [No Concept Inventory for flight physics existed when the FliP-CoIn project began, leaving a research gap in assessing flight physics understanding](no-flight-physics-concept-inventory-existed.md) — related
 - [In the ToTAL trial, instruction in the mother tongue of Haitian Creole was associated with gains in French on skills that were not explicitly taught.](haitian-creole-instruction-french-gains.md) — related
 - Haitian national exam pass rates were extremely low in 2003, which the article links to the language of instruction — related
+- [Evidence base on chatbot-supported flipped learning is small and mostly self-reported, limiting generalizability](chatbot-flipped-learning-evidence-base-scarce.md) — related

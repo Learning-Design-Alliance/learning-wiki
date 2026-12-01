@@ -57,3 +57,4 @@ In the same quasi-experiment, blinded trained raters scored blueprint-aligned OS
 - [A 4C/ID-based online learning environment improves upper secondary students' research skills test scores from pretest to posttest](4cid-environment-improves-lrst-scores.md) — related
 - [Improvement in Orthopaedic In-Training Examination scores showed no significant correlation with OSCE scores](oite-improvement-no-osce-correlation.md) — related
 - [Informed consent chart documentation OSCE scores correlate significantly with clerkship performance](informed-consent-documentation-correlates-with-clerkship.md) — related
+- [4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills](4cid-integrated-holistic-complex-skill-teaching.md) — related

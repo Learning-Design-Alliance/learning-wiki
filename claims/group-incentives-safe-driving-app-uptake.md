@@ -50,3 +50,4 @@ The review reports the Musicant et al longitudinal study with young scouts and c
 - [In reviewed in-vehicle studies, family feedback with parental involvement lowered risky-event rates relative to no-feedback controls](family-feedback-lowers-teen-risky-events.md) — related
 - [Gamified driving interventions may reduce unsafe driving by reducing boredom, but visual cues can increase cognitive workload and slow reaction times](gamification-reduces-boredom-visual-cues-workload.md) — related
 - [Extrinsic incentives have mixed results on effort and achievement, working better when immediate and larger](extrinsic-incentives-mixed-results-effort-achievement.md) — a broader claim this one bears on
+- [Behaviour change apps are frequently abandoned, with boredom and loss of motivation commonly reported as reasons](mhealth-apps-abandonment-boredom-motivation.md) — related

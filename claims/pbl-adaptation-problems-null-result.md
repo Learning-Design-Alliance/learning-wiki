@@ -49,3 +49,4 @@ Authors' interpretation in the discussion, offered as the first of ten possible 
 - [The review finds flipped learning, PBL, gamification, and collaborative learning adapted to digital environments produced positive effects on motivation, participation, and transversal competences](flipped-pbl-gamification-collaborative-digital-effects.md) — related
 - [The authors attribute the null effect to off-topic group talk and inadequate participation, citing discussion-practice conditions](null-effect-attributed-off-topic-talk-participation.md) — related
 - [Small sample size and slight pretest imbalance may have masked potential positive effects of computer games](small-sample-limits-game-effect-detection.md) — related
+- [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — reports the opposite

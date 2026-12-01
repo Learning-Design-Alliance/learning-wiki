@@ -49,3 +49,4 @@ The article reports, citing Perry et al. (1988), a study of 9- to 10-year-olds s
 - [Most children who learn mathematical equivalence follow a path from a single incorrect procedure, through a discordant gesture-speech state, to a single correct procedure](microgenetic-path-incorrect-discordant-correct.md) — related
 - [Under dual-task load, discordant children recall words less well than concordant children while both fail the math task, suggesting extra cognitive effort from concurrent hypotheses](discordant-dual-task-word-recall-cost.md) — related
 - [Gesture-speech mismatches index transitional knowledge and can predict subsequent learning](gesture-speech-mismatch-predicts-learning.md) — related
+- [Gesture–speech mismatches on mathematical tasks signal readiness to learn and targeting them yields stronger gains](gesture-speech-mismatch-readiness-math-review.md) — possibly the same claim (merge candidate)

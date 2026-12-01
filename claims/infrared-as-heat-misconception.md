@@ -51,3 +51,5 @@ Qualitative analysis of Survey 1 open-ended responses found students described t
 - [Students persist in interpreting infrared-camera images in terms of temperature despite initial clarification](students-interpret-ir-images-as-temperature.md) — related
 - [High-school students commonly hold unclear or erroneous concepts of heat, work and energy, treating heat and work as forms of energy](students-confuse-heat-work-energy-forms.md) — related
 - [Only 49% of Boyacá secondary students correctly order the electromagnetic spectrum regions by wavelength, and methods for studying stellar chemical composition are unclear to most](boyaca-students-em-spectrum-stellar-methods-weak.md) — related
+- [Students and teachers commonly believe all radiation is harmful, associating it with nuclear energy and danger](all-radiation-believed-harmful.md) — related
+- [Students believe all medical imaging techniques emit harmful radiation, including ultrasounds](ultrasounds-believed-harmful-radiation.md) — related

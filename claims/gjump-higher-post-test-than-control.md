@@ -50,3 +50,4 @@ Quasi-experiment with 45 anesthesia students in three groups of 15 (control, TJE
 - [Performance differences remained significant after controlling for age and GPA, and no gender effects were observed](gjump-effects-robust-to-gpa-age-gender.md) — related
 - [G-Jump participants reported high satisfaction, with a mean Vidakis questionnaire score of 34.8 out of 40 and 93.3% in the high-satisfaction range](gjump-high-satisfaction-vidakis.md) — related
 - [Only 26.6% of students used credible scientific sources in the open-book stage, revealing limited information-seeking skills even within a gamified high-engagement environment](limited-information-seeking-skills-open-book-stage.md) — related
+- [Gamified instruction improved standardized test scores among high school students](gamified-instruction-improved-standardized-test-scores.md) — related

@@ -56,3 +56,4 @@ The review's synthesis identifies "the second-level digital divide, which relate
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related
 - [Family–school partnerships are empirically linked to children's academic success (as the review states the background evidence)](family-school-partnerships-linked-academic-success.md) — related
 - [The usage gap in online resources, marked by gender, educational level and age, has profound impact on social inequality](usage-gap-profound-impact-social-inequality.md) — related
+- [The review reports that unequal technology access limits benefits of personalized learning for low-income students](equity-access-limit-personalized-learning-review.md) — related

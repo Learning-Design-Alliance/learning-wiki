@@ -53,3 +53,5 @@ Within-participants classroom experiment in a Fall 2020 calculus course for engi
 - [Massed review at end of film produced significantly greater learning than no review or spaced review](massed-review-greater-learning-than-spaced-or-none.md) — reports the opposite
 - [Quiz-only testing with open-ended questions produced a modest but statistically significant increase in recall accuracy across spaced sessions](quiz-only-modest-recall-increase.md) — related
 - [Benefits of testing extend to classroom settings, including daily exams, online quizzes, and end-of-lecture recall (review-reported)](testing-benefits-extend-to-classroom.md) — related
+- [Single-paper meta-analysis of nine courses (including calculus) showed a significant positive spacing effect on criterial-test performance](meta-analysis-nine-courses-significant-spacing-effect.md) — a broader claim this one bears on
+- [Spaced retrieval practice did not significantly improve criterial-test performance in any of eight STEM courses in the full dataset](no-significant-spacing-effect-criterial-test-full-dataset.md) — related

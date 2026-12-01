@@ -49,3 +49,4 @@ Pre/post comparison of the Motivation and self-belief Test found "a significant 
 - [Gender differences in post-test motivation and willingness to continue programming appear only in the plugged-in condition](gendered-motivation-plugged-in-only.md) — related
 - [Attitude toward science and self-belief show no significant change in either condition](no-change-attitude-self-belief.md) — related
 - [Plugged-in Scratch learning yields higher algorithmic problem-solving scores than unplugged learning, especially on complex exercises](plugged-in-better-algorithmic-problem-solving.md) — related
+- [Review-reported evidence suggests unplugged CT activities can be as effective as computer programming for K-6 learners, and unplugged programming improved creativity and collaboration but not problem solving](unplugged-ct-activities-effectiveness-k6.md) — related

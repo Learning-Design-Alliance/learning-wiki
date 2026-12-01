@@ -47,3 +47,4 @@ This is a theoretical argument (type e), not an empirical test. The authors take
 ## Related Claims
 - [Instruction should present the learning task as engaging and meaningful and promote positive expectations of success, because effort requires that learners value the task and believe they can succeed](effort-requires-task-value-and-expectation-of-success-arcs-rationale.md) — related
 - [Extrinsic incentives have mixed results on effort and achievement, working better when immediate and larger](extrinsic-incentives-mixed-results-effort-achievement.md) — related
+- [Exerted physical effort adds value to outcomes](exerted-effort-adds-value-to-outcomes.md) — related

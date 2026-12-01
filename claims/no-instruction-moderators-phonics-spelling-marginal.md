@@ -59,3 +59,4 @@ Instruction-characteristic moderator analyses (Table 6) across the 53 studies. T
 - An on-treatment analysis found no significant effect of intervention dosage on reading outcomes — related
 - [Treatment dosage (percentage of BELA activities completed) showed no reliable effect on reading achievement change](belai-dosage-no-reliable-effect-reading.md) — related
 - [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — related
+- [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related

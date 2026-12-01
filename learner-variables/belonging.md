@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 197 claims (134 show a difference, 45 mixed, 18 no difference) · 139 studies (34 associational, 27 review, 25 qualitative, 23 causal, 14 design, 8 quant-synthesis, 8 theoretical), `q1`–`q4` · 12 of 139 report an effect size · 192 claims rest on one study
+> **Evidence** · 199 claims (136 show a difference, 45 mixed, 18 no difference) · 141 studies (34 associational, 29 review, 25 qualitative, 23 causal, 14 design, 8 quant-synthesis, 8 theoretical), `q1`–`q4` · 12 of 141 report an effect size · 194 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -238,6 +238,8 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [Lowered sense of belonging mediated women's desire to pursue math and their math grades](../claims/belonging-mediation-women-math-outcomes.md) [~M] — learners who differ on it differ in outcomes
 - [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](../claims/entity-stereotyping-erode-women-belonging.md) [~M] — measured as an outcome of the instruction studied
 - [Perceived malleable-ability environments buffered women's sense of belonging against perceived stereotyping](../claims/malleable-environment-buffers-women-belonging.md) [~M] — measured as an outcome of the instruction studied
+- [AI chatbots used as substitutes for human social support are associated with isolation, reduced well-being, and diminished belonging](../claims/ai-chatbot-substitution-loneliness-belonging.md) [+M] — measured as an outcome of the instruction studied
+- [Self-affirmation improves school belonging (all eight assessing studies) and reduces disciplinary incidents, with effects stronger for belonging than psychological distress](../claims/affirmation-belonging-discipline-effects.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

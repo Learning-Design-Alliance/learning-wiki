@@ -52,6 +52,7 @@ The article proposes that instructors and researchers attend to students' episte
 
 - [Instructors nudge students into more productive frames to resolve framing-based impasses](instructor-nudge-frame-transitions.md)
 - [Create instructional environments that trigger and stabilize the productive aspects of students' existing epistemological views rather than confronting and replacing problematic beliefs](trigger-stabilize-productive-epistemological-stances.md)
+- [Future research priorities: adolescents, experimental paradigms, and intervention studies of epistemic stances](epistemic-trust-future-research-priorities.md)
 
 ## Examples
 -

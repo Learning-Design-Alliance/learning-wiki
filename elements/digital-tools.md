@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 167 claims (93 for, 63 mixed, 11 against) · 141 studies (56 causal, 24 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 17 of 141 report an effect size · 166 claims rest on one study
+> **Evidence** · 168 claims (94 for, 63 mixed, 11 against) · 142 studies (56 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 17 of 142 report an effect size · 167 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.
@@ -208,6 +208,7 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [Learning AI is argued to motivate students in STEM subjects by letting them meaningfully explore real-world applications of what they study](../claims/ai-learning-motivates-stem-students.md) [+W] — attached 2026-11-19 from Nathan Wang et al. (2022), which proposed "Accessible AI development tools for K-12: free cloud platforms and visual drag-and-drop software".
 - [Pre-school children practicing English vocabulary pronunciation with a mobile app (with or without hologram) scored significantly higher on the post-test than children using traditional image-based methods, with the holographic group highest](../claims/holographic-app-outperforms-traditional-pronunciation-practice.md) [+W] — attached 2026-11-20 from Rebeca Cerezo et al. (2017), which proposed "Arturito: an Android holographic mobile app for practicing English vocabulary pronunciation with speech recognition"; tests this page's relationship.
 - [For an EBAU geometry exercise, the optimal solution combines Geogebra for the visual relative-position part and WxMaxima for the calculation part](../claims/geogebra-wxmaxima-complement-ebau-geometry.md) [+W] — attached 2026-11-20 from José Manuel Fernández-Barroso (2024), which proposed "WxMaxima and Geogebra as free didactic tools for secondary mathematics".
+- [The review reports that smartphone-generated physics data has been validated by comparison with conventional laboratory equipment, confirming reliable and accurate measurements.](../claims/smartipl-data-validated-vs-lab-equipment.md) [+W] — attached 2026-12-01 from Yiping Zhao (2025), which proposed "SmartIPL app ecosystem: Phyphox, Tracker, Physics Toolbox, and related data-acquisition tools".
 
 ## The evidence by question
 - *Does putting instruction on a digital medium change learning by itself, or only through the method, time and teaching it carries?* [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]

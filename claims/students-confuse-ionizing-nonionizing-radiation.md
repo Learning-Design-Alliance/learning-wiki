@@ -72,3 +72,8 @@ Survey question B2 on which radiations are emitted by radioactive nucleus. Only 
 - [Greek non-physics-major undergraduate students hold inadequate and confused knowledge of general-interest nuclear issues, with incorrect answers exceeding correct ones in more than half of the questions](tei-students-faulty-nuclear-views.md) — a broader claim this one bears on
 - [The conception of activation of materials can reemerge in particular framings despite prior denial](activation-conception-reemerges-particular-framings.md) — related
 - [Pre-service teachers inadequately differentiate between radioactive matter and ionizing radiation and between fission and decay](pre-service-teachers-matter-radiation-fission-decay-conflation.md) — related
+- [Students and teachers commonly believe all radiation is harmful, associating it with nuclear energy and danger](all-radiation-believed-harmful.md) — related
+- [Students commonly confuse irradiation with contamination, believing irradiated objects become radioactive](irradiation-contamination-confusion.md) — related
+- [University students attribute headaches after phone use to radiation without conclusive evidence](symptoms-attributed-to-phone-radiation.md) — related
+- [Students believe all medical imaging techniques emit harmful radiation, including ultrasounds](ultrasounds-believed-harmful-radiation.md) — related
+- [Greek university students incorrectly believe mobile phones and Wi-Fi emit radioactivity](wifi-phones-emit-radioactivity-belief.md) — related

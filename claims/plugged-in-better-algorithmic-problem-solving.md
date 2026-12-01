@@ -67,3 +67,4 @@ Basic exercises showed no significant group difference, while "significant diffe
 - [Class-level performance variation is much larger in the unplugged condition than in the plugged-in condition](class-effect-larger-unplugged.md) — related
 - [Plugged-in Scratch learning yields better mastery of computational concepts than unplugged learning in primary students](plugged-in-better-computational-concepts.md) — related
 - [Motivation drops significantly in the unplugged group but not in the plugged-in group](motivation-drop-unplugged-only.md) — related
+- [Review-reported evidence suggests unplugged CT activities can be as effective as computer programming for K-6 learners, and unplugged programming improved creativity and collaboration but not problem solving](unplugged-ct-activities-effectiveness-k6.md) — reports the opposite

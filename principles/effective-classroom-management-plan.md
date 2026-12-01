@@ -23,7 +23,7 @@ sources:
 # Effective Classroom Management Plan Criteria
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 36 claims (21 for, 12 mixed, 3 against) · 42 studies (15 quant-synthesis, 10 causal, 9 review, 4 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 42 report an effect size · 29 claims rest on one study
+> **Evidence** · 37 claims (21 for, 13 mixed, 3 against) · 43 studies (15 quant-synthesis, 11 causal, 9 review, 4 qualitative, 2 design, 1 associational, 1 theoretical), `q1`–`q4` · 8 of 43 report an effect size · 30 claims rest on one study
 
 ## Conditional relationship
 
@@ -143,6 +143,7 @@ Read against the model on 2026-10-15 and left here because none can carry a step
 - [Structure can be characterized by seven practice components: expectation/goal-setting, rules and routines, organization of lessons and materials, monitoring and signals, feedback, rewards and punishment, and eliciting student involvement](../claims/structure-seven-component-taxonomy.md) [+W] — attached 2026-10-31 from Patall et al. (2023), which proposed "Classroom structure practices combine anticipatory, organizational, monitoring, feedback, and involvement components at lesson and unit level".
 - [CW-FIT significantly increases teacher praise and attention to appropriate behaviors](../claims/cw-fit-increases-teacher-praise.md) [+W] — attached 2026-11-03 from Debra Kamps et al. (2015), which proposed "Increase teacher attention to appropriate behavior rather than negative behavior in classroom management".
 - [CW-FIT significantly decreases teacher reprimands](../claims/cw-fit-decreases-reprimands.md) [+W] — attached 2026-11-03 from Debra Kamps et al. (2015), which proposed "Increase teacher attention to appropriate behavior rather than negative behavior in classroom management".
+- [The classroom-centered first-grade intervention is associated with higher Grade 12 reading and math achievement roughly a decade later.](../claims/cc-first-grade-intervention-higher-grade-12-achievement.md) [~W] — attached 2026-12-01 from Bradshaw et al. (2009), which proposed "Combine classroom behavior management with an enhanced academic curriculum for durable early-intervention effects".
 
 ## Objective and learner-valued goal
 

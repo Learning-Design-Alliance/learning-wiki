@@ -56,6 +56,7 @@ The article's future directions section recommends four research and development
 - [Prioritize robust ethical frameworks, enhanced memory architectures, and culturally adaptive designs coordinating cultural intelligence, emotional responsiveness, and memory-driven personalization in virtual and robotic AI agents](future-priorities-culturally-adaptive-ai-agents.md)
 - [Govern behavioural architecture in education at EU level through three mechanisms: portable inferred data, independent certification, and interoperability standards](eu-level-governance-behavioural-architecture.md)
 - [Prioritize six coordinated future directions: equity, evidence-based design, curriculum coherence, workforce alignment, educator support, and infrastructure sharing](quantum-education-ecosystem-future-directions.md)
+- [Future educational LLM deployments: interactive multimodal environments, collaborative teacher-AI tools, and longitudinal feedback mechanisms](llm-education-future-enhancements-strategy.md)
 
 ## Examples
 -

@@ -94,3 +94,4 @@ Study of 15 non-native English speaking EFL learners using AI dialogue systems f
 - [The review reports that overuse of ChatGPT can have detrimental effects on critical thinking abilities and problem-solving inventiveness](chatgpt-overuse-harms-critical-thinking.md) — possibly the same claim (merge candidate)
 - [AI dependency and overtrust erode learner agency: excessive reliance undermines independent problem-solving, and explicit instruction about AI's statistical nature can restore critical engagement](ai-dependency-overtrust-erode-agency.md) — possibly the same claim (merge candidate)
 - [Higher learned dependency weakens sensitivity to information accuracy (negative accuracy × dependency interaction)](dependency-weakens-trust-calibration.md) — related
+- [Review warns excessive dependence on AI-generated feedback may reduce opportunities for critical thinking and independent problem solving](llm-feedback-overreliance-critical-thinking.md) — related

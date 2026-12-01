@@ -49,3 +49,4 @@ Random-effects meta-analysis with robust variance estimation of 28 intervention 
 - [Providing feedback on lesson plans amplifies the intervention effect on teacher self-efficacy (large effect, near-significant)](feedback-lesson-plans-amplifies-self-efficacy-effect.md) — related
 - Publication-bias tests found no evidence of substantial publication bias in the meta-analytic sample — related
 - [Guided reflection was the most frequently applied individual support activity in the included interventions](guided-reflection-most-frequent-support-activity.md) — related
+- [Teacher education interventions show an overall significant moderate effect in a meta-meta-analysis of 14 reviews](teacher-education-interventions-moderate-overall-effect.md) — related

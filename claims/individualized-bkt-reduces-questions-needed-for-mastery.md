@@ -54,3 +54,4 @@ Narrative review attributing this to Lee and Brunskill, who "suggest" individual
 - [An intelligent reading tutor used 20 minutes a day offered time efficiencies over conventional human tutoring of 30 or more minutes a day](intelligent-reading-tutor-time-efficiency-over-human-tutoring.md) — related
 - [Intelligent tutoring systems are reported to improve learning outcomes, especially in structured knowledge domains](its-improve-outcomes-structured-domains.md) — a broader claim this one bears on
 - [BKT is the most efficient knowledge tracing approach overall in simulated online mastery learning, though DKT is more efficient for AS and M problems](bkt-most-efficient-online-mastery-learning.md) — related
+- [Intelligent tutoring systems and adaptive platforms improve mastery of pharmacology and pathophysiology through real-time gap detection and personalized remediation](its-adaptive-platforms-domain-knowledge.md) — a broader claim this one bears on

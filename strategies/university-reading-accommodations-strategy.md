@@ -48,6 +48,7 @@ The article recommends that poor readers at university seek special consideratio
 - [Text-to-Speech (TTS) Software](text-to-speech-tts-software.md)
 - [Read Aloud with Highlighting](read_aloud_with_highlighting.md)
 - [Implement proactive inclusive support: early identification, flexible assessment design, structured mentoring, and increased staff awareness](proactive-inclusive-support-spld-medical-education.md)
+- [Accommodate computer-based tests for school-aged learners by allowing additional reading time and on-screen working space](cbt-accommodations-reading-time-working-space.md)
 
 ## Examples
 -

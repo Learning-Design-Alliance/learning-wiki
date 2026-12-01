@@ -51,3 +51,4 @@ Summary of the repeated-measures ANCovas on retention and transfer scores (short
 - [Children with dyslexia show a reversed redundancy effect on study time, spending more time in the text condition than in the combined text-and-audio condition](dyslexia-reversed-redundancy-study-time.md) — related
 - [Study time was not correlated with retention or transfer knowledge in either group](study-time-uncorrelated-knowledge-gain.md) — related
 - [Working memory capacity did not influence the size of the modality or redundancy effects on study time or knowledge gain, despite children with dyslexia having weaker working memory](working-memory-no-relation-modality-redundancy-effects.md) — related
+- [Multimedia task design features and computer-based testing selectively disadvantage learners with lower working memory capacity](cbt-disadvantages-lower-wmc.md) — reports the opposite

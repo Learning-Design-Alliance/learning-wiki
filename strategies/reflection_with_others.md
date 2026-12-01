@@ -89,6 +89,7 @@ Collaborative reflection works because it combines external perspective with soc
 - [Lesson-sharing with structured reflection prompts as a professional development activity for refining conceptions of inquiry](lesson-sharing-reflection-prompts-strategy.md)
 - [Incorporate unguided peer collaboration into professional development programs for early educators, supported by communities of practice](unguided-peer-collaboration-in-educator-pd-strategy.md)
 - [Video-based consultant coaching cycle with prompted teacher reflection and phone conferences](video-consultant-coaching-cycle-strategy.md)
+- [Build observation, practice, critical reflection and feedback on mentoring into MTED activities](observe-practice-reflect-feedback-mentoring-mted.md)
 
 ## Examples
 - **Lesson study in Japan and the U.S.** — Teams of teachers jointly plan a "research lesson," observe it live while collecting data on student thinking, then revise and reteach it in another class. Documented in the U.S. via the Mills College Lesson Study Group ([lessonresearch.net](https://www.lessonresearch.net)).

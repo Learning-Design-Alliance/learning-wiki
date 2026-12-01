@@ -51,3 +51,4 @@ Clinical-case knowledge test within the cross-sectional survey; answers were gro
 - [A large proportion of medical students perceive their university training on antibiotic use and bacterial resistance as insufficient, most notably in interpreting antibiograms](medical-students-perceive-insufficient-antibiotic-training.md) — related
 - [Final-year students report low confidence in prescription writing and feel underprepared for prescribing](students-underprepared-prescription-writing-confidence.md) — related
 - [Final-year medical students report lower confidence in infectious diseases knowledge than in cardiovascular diseases knowledge](lower-id-confidence-than-cardiology.md) — related
+- [Low-cost cell-free, lyophilized education kits support short classroom activities, with reported gains in student confidence about antibiotic resistance and CRISPR-Cas9 mechanisms](cell-free-lyophilized-kits-classroom.md) — related

@@ -57,3 +57,4 @@ Longitudinal structural equation model of 179 Estonian primary-grade children ac
 - [Performance-approach goal orientation was not negatively related to math achievement in this primary-grade sample](performance-approach-not-negative-primary-math.md) — related
 - [Teacher-rated effort has a reciprocal relationship with children's math grades across the primary years](teacher-rated-effort-reciprocal-math-grades.md) — related
 - [Performance-approach goals are not the strongest predictor of the studied outcomes; their only significant regression prediction is a weak one for test anxiety](performance-approach-goals-weak-predictor.md) — related
+- [Math anxiety is associated with effort avoidance and less effortful learning strategies](math-anxiety-effort-avoidance.md) — related

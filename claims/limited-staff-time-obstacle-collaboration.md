@@ -55,3 +55,4 @@ Obstacle identified through the implementation study's interviews, focus groups,
 - [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](whole-person-initiatives-fragmented-siloes-fail.md) — related
 - [Cross-sector committee members report that an organizing intermediary's structure made collaboration generative and productive](intermediary-structure-supports-cross-sector-codesign.md) — related
 - [Respondents viewed local foundations, businesses, and community groups as promoting cross-sector collaboration, while competition, political divisions, and teachers' unions may hinder it](community-actors-promote-competition-unions-hinder-collaboration.md) — related
+- [Senior leaders' understanding of and commitment to mentoring enhances potential MTED effects, while lack of commitment impedes them](senior-leader-support-enhances-mted-effects.md) — related

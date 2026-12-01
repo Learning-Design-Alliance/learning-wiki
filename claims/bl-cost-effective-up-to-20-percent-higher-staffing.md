@@ -50,3 +50,4 @@ Multivariate sensitivity analysis (Table 4) constructing scenarios around increa
 - [The sunk cost of transitioning to blended learning is recovered by lower running costs in the third program iteration, with growing present-value savings thereafter](bl-transition-cost-recovered-third-year.md) — related
 - [Blended learning is no more effective than didactic learning at increasing medical students' EBM competency as measured by the Berlin Questionnaire](bl-vs-dl-no-competency-difference-berlin.md) — related
 - [Blended-learning and didactic EBM courses produced no difference in EBM competency measured with the Berlin tool in graduate medical students](blended-vs-didactic-ebm-berlin-no-difference.md) — related
+- [OTPD participation increases teachers' self-efficacy in many studies, but the proportion varies and one f2f-versus-BL comparison found higher increases in the f2f format](otpd-self-efficacy-gains-vary-by-format.md) — related

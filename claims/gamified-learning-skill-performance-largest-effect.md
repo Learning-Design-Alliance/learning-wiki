@@ -53,3 +53,4 @@ Random-effects meta-analysis of 10 randomized controlled trials pooling 856 unde
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related
 - [Structured clinical performance shows the largest pooled signal (SMD 3.39) but rests on a very small evidence base](llm-teaching-structured-clinical-performance-large-signal.md) — related
 - [IVR simulation does not significantly improve nursing students' skill performance](ivr-no-significant-skill-performance-effect.md) — related
+- [Gamified instruction improved standardized test scores among high school students](gamified-instruction-improved-standardized-test-scores.md) — related

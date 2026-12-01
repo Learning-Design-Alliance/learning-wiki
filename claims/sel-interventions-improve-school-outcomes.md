@@ -61,3 +61,4 @@ The review reports, citing Durlak et al. (2022)'s review of meta-analyses of edu
 - [Experiential learning interventions show medium effects on children's physical activity attitudes in two of three studies](experiential-learning-child-pa-attitudes.md) — related
 - [Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses](sel-meta-analyses-significant-positive-effects.md) — related
 - [Universal school intervention programs typically show small average effect sizes, with median effects between d = 0.07 and d = 0.16 per a cited review of 74 meta-analyses](universal-interventions-median-effect-sizes-small.md) — related
+- [Reviews report self-assessment promotes desirable psychological outcomes such as self-regulation and self-efficacy](self-assessment-promotes-self-regulation-self-efficacy.md) — related

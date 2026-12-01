@@ -65,6 +65,7 @@ Co-construction operationalizes [Assessment for Learning](../principles/assessme
 - [Use instructor-defined labeled rubric with ordinal levels to structure peer assessment and feedback](labeled-rubric-ordinal-peer-assessment.md)
 - [Clearly explain the purpose, benefits, challenges, and evaluation criteria of group work, and use detailed rubrics, training, and practice to support equitable peer evaluation.](transparent-communication-peer-evaluation-rubrics.md)
 - [Share evaluation rubrics with students at course start and use them for feedback sessions](rubrics-shared-upfront-pbl-feedback.md)
+- [Diversify assessment modes, involve students in assessment planning, and allow negotiated grading and deadlines](flexible-assessment-planning-and-choice-strategy.md)
 
 ## Examples
 - **Writing workshops** (e.g., National Writing Project classrooms): teachers and students examine mentor texts, name the moves that make them effective, and build the rubric used for peer response and revision

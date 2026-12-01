@@ -75,3 +75,4 @@ Meta-analysis of 97 reports contributing 105 independent samples (N = 19,933) fr
 - [Research shows a significant negative correlation between foreign language listening anxiety and listening proficiency](listening-anxiety-negative-correlation-proficiency.md) — a narrower finding that bears on this claim
 - Foreign language classroom anxiety correlates negatively with English exam performance among Thai secondary students — a narrower finding that bears on this claim
 - No correlation found between foreign language classroom anxiety and maths performance — related
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — related

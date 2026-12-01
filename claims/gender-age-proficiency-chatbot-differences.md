@@ -103,3 +103,4 @@ Age ANOVA on concern about being accused of breaching academic integrity (F = 2.
 - [Perceived obstacles to online learning differ by grade level and computer/internet ability, and satisfaction differs by region, university type, and technology ability](group-differences-obstacles-satisfaction-characteristics.md) — related
 - [Males reported a significantly higher post-session belief than females that chatbots can improve learning, with a large effect size.](gender-difference-improve-learning-perception.md) — related
 - [Younger and male postgraduate students reported more negative academic effects of blended learning, with females studying longer](age-gender-study-time-performance-differences.md) — related
+- [An AI chatbot-based language learning companion (Ellie) was associated with significant improvements in English proficiency among Korean high school students](ellie-chatbot-english-proficiency-gains.md) — related

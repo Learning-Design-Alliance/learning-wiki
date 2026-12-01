@@ -51,3 +51,4 @@ Semi-structured interviews with 14 third-year medical students (8 interviews, in
 - [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — related
 - [Technical obstacles with the Prezi presentation hindered rather than supported some students' learning](prezi-technical-obstacles-hindered-learning.md) — reports the opposite
 - [Students spontaneously set their own challenges and take ownership when exploring PhET simulations](students-self-challenges-phet-sims-ownership.md) — related
+- [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](pace-flexibility-appreciated-language-learning-study.md) — related

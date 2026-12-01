@@ -40,6 +40,7 @@ The article recommends that learners be involved in decision making about the co
 
 - [Use group interaction, peer evaluation and shared productions in task-based grammar teaching](group-interaction-peer-evaluation-task-based-grammar.md)
 - [Student Voice In Curriculum Planning](student-voice-in-curriculum-planning.md)
+- [Diversify assessment modes, involve students in assessment planning, and allow negotiated grading and deadlines](flexible-assessment-planning-and-choice-strategy.md)
 
 ## Examples
 -

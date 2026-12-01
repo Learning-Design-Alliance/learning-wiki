@@ -268,6 +268,7 @@ The expectation should weaken if controlled comparisons of the same practice wit
 - [Design gamified activities with progressive sequenced levels through which learners advance at their own pace](../strategies/progressive-sequenced-levels-own-pace-gamification.md)
 - [Gamified team point system with public tracking and a final excellence award](../strategies/gamified-team-points-excellence-award.md)
 - [Use a gamified quiz platform (Kahoot!) as a playful learning check after the calculation tasks](../strategies/kahoot-quiz-learning-check-strategy.md)
+- [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](../strategies/gamification-design-for-sustainable-engagement.md)
 
 ### Illustrative
 

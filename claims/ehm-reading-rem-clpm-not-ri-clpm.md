@@ -58,3 +58,4 @@ The review reports, citing Ehm et al. (2019), that RI-CLPMs showed no statistica
 - [Controlled motivation and mathematics achievement show no reciprocal cross-lagged relations in RI-CLPM models](no-reciprocal-relation-controlled-motivation-achievement.md) — related
 - [Prior academic self-concept significantly predicts later achievement after controlling for initial achievement (β = 0.08)](asc-predicts-later-achievement-meta-analysis.md) — related
 - [Estimated persistent effects of a kindergarten math boost on grade 3 achievement are dramatically smaller in RI-CLPM/ST-CLPM models (.06 or below) than in CLPM estimates](kindergarten-math-boost-persistent-effects-model-dependent.md) — related
+- [Longitudinal studies of the anxiety–achievement direction yield mixed evidence: one bidirectional, one achievement-to-anxiety only](reading-anxiety-longitudinal-direction-mixed.md) — related

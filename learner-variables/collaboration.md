@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 211 claims (166 show a difference, 31 mixed, 14 no difference) · 182 studies (63 causal, 29 review, 27 qualitative, 22 associational, 20 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 21 of 182 report an effect size · 211 claims rest on one study
+> **Evidence** · 212 claims (167 show a difference, 31 mixed, 14 no difference) · 183 studies (63 causal, 30 review, 27 qualitative, 22 associational, 20 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 21 of 183 report an effect size · 212 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -267,6 +267,7 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [The proportional frequency of individual argumentative utterances during group work predicted delayed content knowledge scores, even when controlling for pre-test scores and total time devoted to group work](../claims/argumentation-frequency-predicts-delayed-dck.md) [+M] — learners who differ on it differ in outcomes
 - [Students who copied others' work or did not contribute to group discussion obtained high group scores but low individual test scores](../claims/copiers-and-noncontributors-low-individual-scores.md) [+M] — learners who differ on it differ in outcomes
 - [Full-day kindergarten shows a positive association with children's ability to work and play with others (d ≈ 0.55–0.67)](../claims/fdk-work-play-with-others-positive-association.md) [+M] — measured as an outcome of the instruction studied
+- [Review-reported evidence suggests unplugged CT activities can be as effective as computer programming for K-6 learners, and unplugged programming improved creativity and collaboration but not problem solving](../claims/unplugged-ct-activities-effectiveness-k6.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

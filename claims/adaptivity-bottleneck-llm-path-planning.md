@@ -52,3 +52,4 @@ Results section analysis of Table 4 pass rates across the three evaluation dimen
 - [Chain-of-Thought prompting improves KC planning for Qwen models but its effect varies by model and educational stage](cot-effect-varies-model-stage-kc-planning.md) — related
 - [Removing explicit mastery information from learner profiles mainly degrades Adaptivity](mastery-information-needed-for-adaptivity.md) — a narrower finding that bears on this claim
 - [Retrieval augmentation raises path Validity but not the joint Final Pass rate](rag-raises-validity-not-final-pass.md) — related
+- [Adaptive learning paths significantly outperformed other strategies in accommodating diverse learner needs and preferences](adaptive-paths-outperform-diverse-needs-liu.md) — related

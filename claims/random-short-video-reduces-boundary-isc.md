@@ -51,3 +51,4 @@ Mixed repeated-measures ANOVA on ISC across time (pre-boundary vs. boundary) and
 - [Eye-tracking findings survive correction for low-level stimulus confounds (luminance, motion energy, audio volume)](eye-tracking-findings-robust-low-level-confounds.md) — related
 - [Learning content via fragmented short videos yields lower immediate memory accuracy than learning the same content via a continuous long video](short-video-fragmented-learning-lower-memory-accuracy.md) — related
 - [Short-video exposure does not impair memory encoding of static pictures (Study 2 null result)](short-video-no-effect-static-picture-encoding.md) — related
+- [Inoculation videos describing rhetorical markers of disinformation reduced perceived reliability, agreement, and sharing of extremist content](inoculation-video-reduces-extremist-content-reliability.md) — related
