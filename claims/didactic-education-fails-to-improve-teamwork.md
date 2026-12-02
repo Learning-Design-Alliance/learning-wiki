@@ -63,3 +63,4 @@ Moderator analysis (Table 3) of training method in the teamwork pool: workshop d
 - Synectics workshops significantly increase perceived supportive communication skills, retained three months later — a narrower finding that bears on this claim
 - [A single didactic NTS seminar significantly improved medical students' teamwork, situational awareness and error handling, but decision making and patient outcomes did not differ from control](didactic-seminar-improves-teamwork-situational-awareness.md) — reports the opposite
 - [Teamwork safety-relevant attitudes largely unchanged after the NTS seminar; handling errors improved but the teamwork attitude decreased in the NTS group](nts-seminar-attitude-changes-mixed.md) — a narrower finding that bears on this claim
+- [Simulation-based team training did not add benefits over classroom-based team training in one randomized controlled trial](simulation-team-training-no-added-benefit.md) — reports the opposite

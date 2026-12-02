@@ -59,3 +59,4 @@ One-way ANCOVA on posttest cognitive engagement with pretest covariate in the qu
 - [Studies report experiment classes using JAS achieve higher average study results than control classes](jas-experiment-class-higher-than-control.md) — related
 - [Introducing regular formative self-assessment significantly improves EFL learners' self-efficacy in a quasi-experimental institute setting](self-assessment-improves-efl-self-efficacy.md) — related
 - Both DS-integrated and traditional writing instruction significantly improved narrative writing scores from pre-test to post-test — related
+- [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — a broader claim this one bears on

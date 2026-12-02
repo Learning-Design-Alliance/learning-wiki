@@ -43,7 +43,8 @@ The authors' forward-looking recommendations from this trial: "Future studies sh
 - [A 6-month school-based leadership training and service learning programme did not significantly improve overall self-esteem or self-efficacy among secondary school adolescents](../claims/leadership-training-programme-no-overall-self-esteem-self-efficacy-gain.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Future studies of physical activity and adolescent cognition should measure activity objectively and routinely analyze sex as a moderator](future-pa-cognition-studies-objective-measurement-sex-moderation.md)
 
 ## Examples
 -

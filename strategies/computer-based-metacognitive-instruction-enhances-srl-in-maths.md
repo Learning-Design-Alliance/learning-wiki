@@ -42,6 +42,7 @@ The review identifies computer-based and online instructional methods as viable 
 ## Related Strategies
 
 - [Provide explicit teaching of SRL methods as structured guidance for regulating learning in online and blended settings](explicit-teaching-srl-methods-online-blended.md)
+- [Blend collaborative, technological, and self-regulated learning strategies in middle-school math instruction](blend-collaboration-technology-self-regulation-math.md)
 
 ## Examples
 -

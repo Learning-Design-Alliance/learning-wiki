@@ -53,6 +53,8 @@ The review recommends that future research move beyond passive, low-interactivit
 - [Pilot-test media format before adopting mobile social learning technologies, and log time-on-viewing in future studies](pilot-media-format-and-time-on-viewing-strategy.md)
 - [Disseminate updated clinical guidelines through mobile notifications and periodic quick examinations, and revise nursing curricula toward practical, motivational training](guideline-dissemination-mobile-notification-nurse-curriculum-revision.md)
 - [Deliver training as self-paced, mobile-accessible modules at learners' convenience](self-paced-mobile-accessible-modules.md)
+- [Prioritize methodologically sound research on long-term effectiveness, other outcomes, cost-effectiveness, and untested forms of digital education for communication skills training](future-research-needs-communication-digital-education.md)
+- [Deliver spaced digital education via newer, more interactive and gamified platforms rather than email alone](newer-interactive-platforms-for-spaced-digital-education.md)
 
 ## Examples
 -

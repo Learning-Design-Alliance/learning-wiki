@@ -48,3 +48,4 @@ SRQ-A scores for mathematics motivation, collected one week before and one week 
 - [An 8-week basketball mathematics intervention improves fraction performance more than control conditions in 11–13-year-olds](basketball-mathematics-improves-fraction-performance.md) — related
 - [Psychological needs correlate more strongly with more self-determined motivation types, from intrinsic motivation down to near-zero with external regulation](needs-gradient-correlations-motivation-types.md) — related
 - [Need satisfaction and autonomy support did not predict external regulation, and introjected associations did not hold in the full model](needs-autonomy-support-not-predict-external-regulation.md) — related
+- [Basketball-math integration increased perceived autonomy, competence, and intrinsic motivation for mathematics (review reports Wienecke et al., 2021)](basketball-math-motivation-gains.md) — related

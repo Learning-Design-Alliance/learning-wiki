@@ -54,3 +54,4 @@ The review reports, citing Sun et al., a three-level meta-analysis of GenAI and 
 - [Prior meta-analytic evidence indicates chatbot technology has a substantial positive effect on overall learning outcomes and knowledge retention, but not on critical thinking, engagement, or motivation](chatbot-meta-analysis-learning-outcomes-retention.md) — related
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — related
 - [Effects of the 5E model on science outcomes are highly heterogeneous, with a 95% prediction interval spanning −0.38 to 1.92](5e-science-effect-heterogeneity.md) — a narrower finding that bears on this claim
+- [Effect sizes show substantial unexplained heterogeneity in both synergy and augmentation](human-ai-synergy-effect-heterogeneity-high.md) — related

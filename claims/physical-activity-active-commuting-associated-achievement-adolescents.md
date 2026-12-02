@@ -73,3 +73,4 @@ Cross-sectional analysis of physical activity measures against grades, adjusted 
 - [Regular physical activity is significantly positively associated with academic performance in both French and mathematics](physical-activity-positive-academic-performance.md) — related
 - [Low leisure screen time is associated with high academic performance after one year regardless of physical activity level](low-screen-time-associated-regardless-of-physical-activity.md) — related
 - [Physical activity is positively associated with academic performance, but the article could not demonstrate an association for team sports specifically](physical-activity-associated-academic-performance-team-sports-not.md) — a broader claim this one bears on
+- [Associations between physical activity and cognitive or academic performance are found more frequently in adolescent girls than in boys](pa-cognition-association-more-frequent-in-girls.md) — related

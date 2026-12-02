@@ -48,3 +48,4 @@ Heterogeneity assessment across the 16 pooled randomized controlled trials using
 - [PBL is associated with higher theoretical examination scores than traditional lecture-based teaching in Chinese pharmacy education (SMD = 1.17)](pbl-higher-theoretical-scores-chinese-pharmacy.md) — related
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [PBL's examination-score advantage holds across student majors, publication years, and class sizes, but heterogeneity remains high in all subgroups](pbl-exam-subgroup-analyses-heterogeneity.md) — related
+- [High heterogeneity (I2=93%, p<0.00001) among the studies of case-based learning effectiveness](high-heterogeneity-i2-93-cbl-studies.md) — related

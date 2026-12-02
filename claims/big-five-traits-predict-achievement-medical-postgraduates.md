@@ -70,3 +70,4 @@ Regression analyses in the cross-sectional survey (Table 2). All five Big Five t
 - [Neuroticism is negatively related to academic satisfaction (corrected mean correlation –.369)](neuroticism-academic-satisfaction-negative.md) — related
 - [Study period moderates the Agreeableness–grades relationship, with higher correlations for basic/Bachelor than main/Master studies](study-period-moderates-agreeableness-grades.md) — related
 - [Big Five traits do not predict academic retention; Conscientiousness–retention could not be meta-analyzed for lack of coefficients](big-five-no-retention-prediction.md) — related
+- [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](personality-traits-correlate-with-gpa.md) — related

@@ -53,3 +53,4 @@ Meta-analytic moderator test of test difficulty across three difficulty bands. T
 - [Stereotype threat activation strength moderates the effect: subtle cues produce the weakest effects (d = -.17) versus moderately explicit (d = -.38) and blatant (d = -.41) cues](activation-strength-moderates-stereotype-threat.md) — related
 - [In a post hoc analysis, the bar-graph bias was stronger on harder questions than on easier questions](bar-graph-bias-stronger-on-harder-questions.md) — related
 - [Task difficulty moderated the detrimental effect of fixation, which was stronger for easier compared to harder tasks](difficulty-moderates-fixation-effect-easier-tasks.md) — related
+- [Harder goals produce higher task performance, with a corrected effect size of d = 0.5813 across 70 studies](goal-difficulty-performance-d-0-5813.md) — related

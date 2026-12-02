@@ -96,6 +96,7 @@ The review's design recommendation is that educators should not seek to replace 
 - [Add an online discussion-seminar adjunct aligned weekly with face-to-face dermatology teaching](weekly-aligned-online-seminar-adjunct-strategy.md)
 - [Add an online computer-based ACLS simulator as a supplement to high-fidelity mannequin-based ACLS training](online-simulator-supplement-to-hfmb-acls-training.md)
 - [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
+- [Blend collaborative, technological, and self-regulated learning strategies in middle-school math instruction](blend-collaboration-technology-self-regulation-math.md)
 
 ## Examples
 -

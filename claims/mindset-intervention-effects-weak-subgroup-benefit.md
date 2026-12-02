@@ -72,3 +72,6 @@ Second meta-analysis of mind-set interventions (k = 43 effect sizes, N = 57,155)
 - [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](socioeconomic-disadvantage-may-moderate-mindset-srl.md) — related
 - [Across all growth mindset intervention studies, the meta-analytic effect on academic achievement is small (d = 0.05) and non-significant after correcting for potential publication bias](growth-mindset-interventions-small-effect-d005.md) — related
 - [The meta-analytic relationship between SES and academic performance in higher education is positive but weak (ES = .06)](ses-weak-positive-relationship-higher-education.md) — related
+- [Across all growth mindset intervention studies, the meta-analytic effect on academic achievement is small and non-significant after correcting for publication bias](growth-mindset-interventions-small-effect-nonsignificant-after-bias-correction.md) — related
+- [The association between students' mindsets and academic achievement is weak, accounting for about 1% of variance](mindset-achievement-association-weak.md) — related
+- [No theoretically-meaningful moderators of the growth mindset intervention effect were significant](no-significant-theoretical-moderators.md) — related

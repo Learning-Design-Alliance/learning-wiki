@@ -66,3 +66,4 @@ The review's cross-study synthesis of the included literature found modality–o
 - [The review reports, citing Imam and Jarus, that stroke rehabilitation VR interventions showed significant improvement in outcomes favouring the VR group over control](vr-stroke-rehabilitation-outcomes-favour-vr-group.md) — related
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — a narrower finding that bears on this claim
+- [Clinical simulation improves student nurses' self-confidence in carrying out clinical tasks, per most studies in the review](simulation-improves-confidence-clinical-tasks.md) — related

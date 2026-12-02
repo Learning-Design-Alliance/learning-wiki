@@ -99,3 +99,4 @@ Single-centre two-arm RCT randomizing 13 participants to VR training or no addit
 - [Supplemental VR simulator training produced no statistically significant difference in novices' first clinical USgABPB performance versus standard training alone in this discontinued pilot RCT](vr-simulation-no-gain-first-usgabpb-performance-pilot.md) — related
 - [Multimedia-based training significantly improves surgical performance of laparoscopic cholecystectomy in a Pelvi-Trainer, with the highest pre-to-post OSATS checklist gain of the four groups](multimedia-training-improves-laparoscopic-osats-gain.md) — related
 - [In the full virtual cholecystectomy task, Wii training reduced perforations and unsafe cautery compared with controls](wii-training-reduces-cholecystectomy-errors.md) — related
+- [Self-assessment during simulation training reduces needed repetitions and completion time, indicating behavioral change](sa-behavior-level-training-efficiency.md) — related

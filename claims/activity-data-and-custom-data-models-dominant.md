@@ -68,3 +68,4 @@ Data Models subsection of the review. The majority implemented custom data model
 - [Basic data visualization is the most common analysis type and static web dashboards the most common visualization setting in LA tools](basic-visualization-static-dashboards-dominant-methods.md) — related
 - [Formal learning environments such as LMS and VLE are the most common data source for learning analytics tools, used by 82 of 137 reviewed tools](formal-environments-dominant-la-data-source.md) — related
 - [Monitoring and analysis is the dominant LA objective, and surveyed tools support predefined objectives with a lack of flexible mechanisms for new objectives](monitoring-analysis-dominant-la-objective.md) — related
+- [LMS activity logs dominate LAD data sources, and data inputs have remained stable over time](lad-data-sources-lms-dominant-stable.md) — a narrower finding that bears on this claim

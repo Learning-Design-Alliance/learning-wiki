@@ -49,3 +49,4 @@ Cross-sectional serial mediation SEM in a sample of 624 German university studen
 - [Parental negative conditional regard at school age is associated with cynicism at university via academic self-esteem contingency, but not via excessive study behaviour](parental-negative-conditional-regard-cynicism-mediation.md) — related
 - [Excessive study behaviour partially mediates the effect of academic self-esteem contingency on reduced self-efficacy, but the effect on cynicism is exclusively direct](self-esteem-contingency-reduced-self-efficacy-cynicism-paths.md) — related
 - [No significant associations between GPA and relationship status, parental status, academic year, residence, self-esteem, competence, well-being, or life satisfaction](null-associations-gpa-demographic-psychosocial.md) — related
+- [Interventions show no significant effects on exhaustion, cynicism, or reduced efficacy in students](interventions-nonsignificant-burnout-symptoms.md) — related

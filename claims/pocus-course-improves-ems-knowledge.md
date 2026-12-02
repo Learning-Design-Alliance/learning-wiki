@@ -48,3 +48,4 @@ Single-group quasi-experimental pretest-posttest study of 128 EMS providers acro
 ## Related Claims
 - [In one single-group pre-post study, knowledge scores rose significantly from pre-test to post-test in five of six content areas after the POCUS course, but did not change significantly for the suprapubic/pelvic view](pocus-content-area-gains-mixed.md) — related
 - [Among 43 neonatal care providers, hands-on simulator training improved image quality scores and the number of acceptable or good views in a pre-post study reported by the review](simulation-training-improves-image-quality-neonatal-providers.md) — related
+- [Online-only e-learning effectively teaches POCUS knowledge and image interpretation but shows mixed results for image acquisition](online-only-pocus-knowledge-interpretation-effective-acquisition-mixed.md) — related

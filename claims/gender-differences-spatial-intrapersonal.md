@@ -56,3 +56,4 @@ Independent-samples t-test comparing male (n=58) and female (n=50) students acro
 - Female students score significantly higher than male counterparts in the experiment group, but show no differential experiment-class gains in regression — reports the opposite
 - [CT self-efficacy gains varied by gender, grade, and prior Minecraft experience, with significant increases for female students, Grade 8 students, and students with limited Minecraft experience](gbl-ct-self-efficacy-moderators.md) — related
 - [Gender and expertise domain are the most robust grade predictors; females outperform males in 9 of 13 subjects with negligible effects](gender-and-expertise-robust-grade-predictors.md) — related
+- [Male participants significantly outperform female participants on large-scale spatial navigation tasks, with a small-to-medium effect size (d = 0.341 to 0.381)](meta-analysis-male-advantage-navigation-d-034.md) — related

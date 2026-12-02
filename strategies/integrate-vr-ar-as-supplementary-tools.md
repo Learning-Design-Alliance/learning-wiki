@@ -84,6 +84,7 @@ The review recommends that immersive technologies like VR and AR be used as supp
 - [Pair traditional quantum computation lecture topics with hands-on activities on real quantum systems](pair-lectures-with-hands-on-quantum-activities.md)
 - [Offer VR-modified 3D instructional video as a viable supplementary learning tool while retaining traditional 2D lecture for knowledge acquisition](vr-video-supplementary-training-strategy.md)
 - [Introduce new learning technologies to practicing physicians through blended learning combining lectures with matching e-learning sessions](blended-learning-introduction-for-practicing-gps.md)
+- [Use VS as a supplement to, not a replacement for, hands-on clinical practice, and keep VS learning voluntary](vs-supplement-not-replacement-voluntary.md)
 
 ## Examples
 -

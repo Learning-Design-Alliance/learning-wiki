@@ -61,3 +61,4 @@ Publication-bias assessment within the three-level model: funnel plots showed no
 - [Higher caregiver salary is associated with higher interactive skills, though causality cannot be determined](salary-interactive-skills-positive-association.md) — related
 - Interest as well as association may partly account for the correlation between accuracy in computation and reasoning — related
 - Publication bias tests found no statistically significant evidence of publication bias — reports the opposite
+- [Process quality is negatively associated with child–caregiver ratio: quality is higher when fewer children are cared for by one caregiver](ers-ratio-negatively-associated-process-quality.md) — related

@@ -48,7 +48,8 @@ The article recommends raising awareness of PSU's potential negative impact on a
 - [The PSU–achievement relationship is not significantly moderated by sex, region, age, year of publication, study quality, achievement indicator, PSU assessment format, or publication status](../claims/psu-achievement-link-robust-to-methodological-demographic-moderators.md) [~M]
 
 ## Related Strategies
-- 
+
+- [Make students aware of the negative impact of social network addiction and identify and follow up students prone to addiction](identify-and-follow-up-students-prone-to-addiction.md)
 
 ## Examples
 -

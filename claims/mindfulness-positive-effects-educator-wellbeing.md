@@ -83,3 +83,4 @@ The review-style brief reports, citing Frank, Reibel, Broderick, Cantrell, and M
 - [Teachers comply with MBSR home practice and report high satisfaction, but see the course as suited to interested volunteers rather than a requirement](mbsr-teacher-compliance-satisfaction.md) — related
 - [Primary school teachers report higher stress than secondary school teachers, who report moderate levels](primary-teachers-more-stressed-than-secondary.md) — related
 - [High workload and classroom demands are associated with stress, burnout, and mental health problems, while reduced workload and job resources relate to better health and job satisfaction](teacher-workload-burnout-wellbeing.md) — related
+- [Eight longitudinal and controlled studies indicate teacher wellbeing positively influences sleep quality, intention to stay in the job, perceived student engagement, enthusiasm, self-efficacy, and behavior](teacher-wellbeing-causal-evidence-longitudinal.md) — related

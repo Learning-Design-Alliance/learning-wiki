@@ -48,3 +48,4 @@ Subgroup analysis of the same 59-video, seven-rater reliability study. Agreement
 ## Related Claims
 - [Inter-rater agreement on five POCUS clinical-competence checklist items is fair to moderate (κ = 0.32 to 0.55)](pocus-checklist-fair-moderate-rater-agreement.md) — related
 - [Agreement on the global rating scale is only slight to fair (κ = 0.12 to 0.31)](pocus-grs-slight-fair-agreement.md) — related
+- [Novice learners benefit most from e-learning for POCUS](novices-benefit-most-pocus-e-learning.md) — related

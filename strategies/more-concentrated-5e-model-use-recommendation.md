@@ -49,6 +49,7 @@ Based on the pooled positive effect sizes for achievement, retention and attitud
 ## Related Strategies
 
 - [Teachers should prepare active learning environments and create 5E-based techniques across subjects](prepare-active-5e-learning-environments.md)
+- [Promote constructivist learning applications and expand international meta-analytic evidence](promote-constructivist-applications-and-international-research.md)
 
 ## Examples
 -

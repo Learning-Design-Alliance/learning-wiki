@@ -83,3 +83,4 @@ Subgroup analysis by intervention duration (Table 4): 1–4 weeks (4 effect quan
 - [SDL modality and teacher role do not significantly moderate SDL effectiveness](sdl-modality-teacher-role-no-significant-moderation.md) — related
 - [ITS effect sizes decrease as intervention duration increases](its-effects-decrease-longer-duration.md) — related
 - [Behavioral/advance organizers show an effect size of ES = 0.41 that increases with prolonged use](advance-organizers-effect-increases-with-use.md) — related
+- [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related

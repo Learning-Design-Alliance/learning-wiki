@@ -54,3 +54,4 @@ Analysis of the ChatGPT-4 response in the first session. The article reports it 
 - [The zero-velocity/zero-acceleration misconception at maximum height was virtually absent in this sample](absence-zero-velocity-acceleration-misconception.md) — related
 - [ChatGPT-4 outperformed Bing Chat in response quality, context understanding, subject comprehension, and overall performance in Physics problem dialogues.](chatgpt4-outperformed-bing-chat-physics-responses.md) — related
 - [Superfluous everyday details in a problem prompt distract ChatGPT-4 and degrade the physics quality of its responses](superfluous-context-degrades-chatgpt4-physics-responses.md) — related
+- [Effectiveness of different AI models varies across studies, with performance disparities among chatbots addressing subject-related problems](ai-model-performance-variability-science.md) — a broader claim this one bears on

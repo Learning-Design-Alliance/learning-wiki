@@ -94,3 +94,4 @@ The commentary reports, citing Pouta et al. in the Special Issue, a mobile eye t
 - Some tutors, particularly those less experienced with groups of primary school children, needed more guidance, and some strings workshops struggled to keep pupils on task — related
 - [The expert leader established eye contact with team members more frequently during direct orders](fpa-expert-eye-contact-during-direct-orders.md) — related
 - [Graduate students' inconsistent reasoning on quantum formalism mirrors Siegler's finding that children in an intermediate expertise state apply control of variables correctly on some tasks but not others](intermediate-expertise-inconsistency-analogy-siegler.md) — related
+- [Expert teachers do not necessarily outperform novices in noticing; effects depend on domain and cultural context](expert-novice-noticing-mixed-findings.md) — related

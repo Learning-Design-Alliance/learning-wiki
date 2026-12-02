@@ -53,3 +53,4 @@ Randomized controlled trial by Lonigan et al. (1999) with 66 children in the Dia
 - [Dialogic Reading has positive effects on preschool children's oral language, per WWC synthesis of five studies](dialogic-reading-positive-oral-language-effects.md) — related
 - [Literacy Express has positive effects on phonological processing for preschool children, with significant effects in two of three studies](literacy-express-positive-phonological-processing.md) — related
 - [Parent-implemented dialogic reading showed no statistically significant differences from a group story-time comparison on any language measure (Crain-Thoreson & Dale, 1999)](crain-thoreson-dale-1999-parent-led-null-effects.md) — related
+- [Read-aloud interventions produce a large positive effect on phonological awareness, and repeated reading interventions outperformed dialogic reading on this outcome](read-alouds-phonological-awareness-repeated-reading-stronger.md) — related

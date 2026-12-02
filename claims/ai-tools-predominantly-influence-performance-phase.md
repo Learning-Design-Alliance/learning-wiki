@@ -51,3 +51,5 @@ The review's cross-application synthesis (Fig. 3). It reports that "Evaluation s
 - [Identified SRL interventions all focused on goal setting and monitoring and none on supporting self-evaluation](srl-interventions-neglect-self-evaluation.md) — related
 - [Before PEER, all three participants shared a common need for research project design support, especially research question refinement](pre-peer-common-need-research-design-support.md) — related
 - [Growth mindset is positively associated with SRL strategies across all three phases of Zimmerman's cycle, with pooled correlations of r = 0.55 (forethought), r = 0.49 (performance), and r = 0.52 (self-reflection)](growth-mindset-positive-across-srl-phases.md) — related
+- [No reviewed educational chatbot provided SRL support across all four Winne and Hadwin phases; most supported only the strategy enactment phase](chatbots-no-comprehensive-four-phase-srl-support.md) — related
+- [Reviewed chatbots supported the cognitive SRL facets (conditions, operations, products) in all studies, with 16 supporting evaluations and 14 supporting standards](chatbots-srl-facet-coverage-cognitive-heavy.md) — related

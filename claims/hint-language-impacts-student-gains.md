@@ -50,3 +50,4 @@ Table 1 analysis of hint language effects with LLaMA-3.3-70B; the authors find t
 - [Gold answer leakage in generated hints is low for the main tutor model but higher for low-resource languages](gold-answer-leakage-low-lrl-higher.md) — related
 - [A larger tutor model (LLaMA-3.3-70B) yields greater student gains than a smaller one, especially for low-resource languages](larger-tutor-model-greater-student-gains.md) — related
 - [Multilingual student models perform better for low-resource languages while monolingual models suit high-resource languages](multilingual-student-models-lrl-monolingual-hrl.md) — related
+- [Positive findings varied by task: code comprehension (80%) and learning resources (86%) fared best, while hint generation (50%) was weakest in the reviewed studies](genai-task-type-outcomes-vary.md) — related

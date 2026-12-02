@@ -47,3 +47,4 @@ Per-discipline pre-post comparisons (Wilcoxon signed-rank tests) in the same pil
 ## Related Claims
 - [Urology interns taught with ChatGPT-assisted PBL scored significantly higher on the post-course theoretical exam than interns taught with traditional teaching](pbl-chatgpt-higher-post-course-theory-exam-than-traditional.md) — related
 - [Four dimension-specific specialty associations survived FDR correction, including less improvement for plastic surgery in patient encounter but greater improvement in specialty-specific clinical reasoning](dimension-specific-specialty-improvement-associations.md) — related
+- [Moulage improves self-reported preparedness for practice, though one study reported increased distraction after seeing an open wound](moulage-preparedness-gains-with-distraction-caveat.md) — related

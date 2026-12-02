@@ -49,3 +49,4 @@ Numerical evaluation on theme word pairs from Rubenstein and Goodenough's 'Conte
 ## Related Claims
 - [Corpus disambiguation can assign inaccurate word senses, which frequency statistics partly mitigate](corpus-disambiguation-inaccuracies.md) — related
 - [The underlying sentence similarity algorithm achieves Pearson correlations of 0.8753 for word similarity and 0.8794 for sentence similarity against benchmarks](sentence-similarity-benchmark-correlations.md) — related
+- [Assigning explicit roles, active-voice verb sentences and stacked synonyms strongly increased chatbot response alignment with goal fidelity, cognitive guidance and social-emotional support indicators](role-personification-prompts-improve-alignment.md) — related

@@ -64,3 +64,4 @@ The umbrella review reports this meta-analysis of 46 correlation matrices on in-
 - [The TAM model explains e-learning continuance intention among students with general anxiety, with all hypotheses supported](tam-applicable-anxiety-group.md) — a narrower finding that bears on this claim
 - [Gender had no impact on students' acceptance of using Zoom for language learning, per the article's conclusion](gender-no-impact-tam-zoom-acceptance.md) — related
 - [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related
+- [Science teachers hold high acceptance and positive attitudes toward AI, correlated with self-efficacy, ease of use, and perceived reduced effort](positive-teacher-attitudes-ai-science.md) — a narrower finding that bears on this claim

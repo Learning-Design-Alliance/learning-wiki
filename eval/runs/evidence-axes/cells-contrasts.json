@@ -137154,5 +137154,193 @@
  "media-design\tinstructor-present videos\tvideos without instructor presence": {
   "label": "instructor-present vs instructor-absent video",
   "treatment_is_a": true
+ },
+ "active-learning\tCBL alone or combined with PBL or STEM\ttraditional teaching or blended learning": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning\ttraditional classes": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning by doing with small-group activities, discussion, role-play, and simulated-patient interviews\tmainly lectures and instructions": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase-based learning\tother teaching approaches": {
+  "label": "case-based learning vs other teaching approaches",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase-based learning\tsimulated teaching": {
+  "label": "case-based learning vs simulated teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase-based learning\ttraditional and simulated teaching": {
+  "label": "case-based learning vs traditional or simulated teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase-based learning\ttraditional didactic lecturing": {
+  "label": "case-based learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase-based learning\ttraditional learning": {
+  "label": "case-based learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase-based learning\ttraditional or simulated teaching": {
+  "label": "case-based learning vs traditional or simulated teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning\talternative or business-as-usual instruction": {
+  "label": "cooperative learning vs usual instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tdigital technology affording more advanced learning activities\tdigital technology affording less advanced learning activities": {
+  "label": "more advanced learning activities vs less advanced learning activities",
+  "treatment_is_a": true
+ },
+ "active-learning\tevidence-based active engagement courses using flipped classes, clicker questions, peer discussions and collaborative problem-solving\ttraditional lecture-based courses": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive engagement methods\tcomparison condition not stated": {
+  "label": "interactive engagement vs comparison condition",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer tutoring sessions\tcontrol group": {
+  "label": "peer tutoring vs control",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning (PBL)\ttraditional lectures": {
+  "label": "problem-based learning vs traditional lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-solving group\tindependent teaching group": {
+  "label": "group problem-solving vs individual instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-based learning with team work\tinteractive engagement courses": {
+  "label": "project-based learning with teamwork vs interactive engagement",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-based learning with team work\ttraditional courses": {
+  "label": "project-based learning with teamwork vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy support\tlower autonomy support": {
+  "label": "autonomy support vs lower autonomy support",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tcompulsory participation\tvoluntary participation": {
+  "label": "voluntary participation vs compulsory participation",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tinterpersonal support for autonomy, competence, and relatedness\tlower or absent interpersonal support": {
+  "label": "interpersonal support for autonomy, competence, and relatedness vs lower or absent interpersonal support",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tpreferred PE kit\tschool uniform": {
+  "label": "preferred PE kit vs school uniform",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfocused history and physical exam scripts\tother randomized group condition, not described": {
+  "label": "explicit instruction vs instruction not reported",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tformal empathy teaching\tnot stated": {
+  "label": "explicit instruction vs instruction not reported",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstudents instructed how to use GenAI\tinstruction not reported": {
+  "label": "explicit instruction vs instruction not reported",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback condition\tother feedback conditions": {
+  "label": "one feedback condition vs other feedback conditions",
+  "treatment_is_a": true
+ },
+ "feedback-presence\trole-play with videotape review and facilitator and group feedback\twaiting control": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tshort-answer testing with feedback\tshort-answer testing without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tspecific hard goals with feedback\tspecific hard goals without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tcomments only\tother feedback conditions": {
+  "label": "comments-only vs other feedback conditions",
+  "treatment_is_a": true
+ },
+ "feedback-type\tgrades and comments\tother feedback conditions": {
+  "label": "grades-and-comments vs other feedback conditions",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself-referenced feedback\tnorm-referenced feedback": {
+  "label": "self-referenced vs norm-referenced feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tverbal plus visual videotape feedback\tverbal feedback alone": {
+  "label": "verbal-plus-visual vs verbal-only feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tSA\tnot stated": {
+  "label": "self-assessment vs no/unspecified self-assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tbenchmark assessment programs\tcomparison condition": {
+  "label": "benchmark assessment program vs comparison condition",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tstructured self-assessment after simulation-based surgical procedures\tcounterparts who did not conduct self-assessment": {
+  "label": "structured self-assessment vs no self-assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tweekly SA\tlower or no participation in weekly SA": {
+  "label": "weekly self-assessment vs lower/no self-assessment participation",
+  "treatment_is_a": true
+ },
+ "gamification\tFraction Ball basketball-based game\tcomparison condition": {
+  "label": "game-based learning vs non-game-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tGamified or ramified learning strategies\tTraditional strategies or alternative applications": {
+  "label": "gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tbasketball games mixed with math\tcomparison math condition": {
+  "label": "game-based learning vs non-game-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital game-based learning\tcomparison condition": {
+  "label": "game-based learning vs non-game-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital game-based learning\tcomparison condition, including traditional science teaching in two studies": {
+  "label": "game-based learning vs non-game-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdisconnected/analog and connected gamification\tnot stated": {
+  "label": "gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based learning\tcontrol group or baseline measure": {
+  "label": "game-based learning vs non-game-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification\ttraditional strategies": {
+  "label": "gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified strategies\ttraditional strategies": {
+  "label": "gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tramified strategies\tnot stated": {
+  "label": "gamification vs non-gamified instruction",
+  "treatment_is_a": true
  }
 }

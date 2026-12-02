@@ -55,6 +55,7 @@ The review closes with an enumerated agenda of research practices needed to prod
 - [Future research should use standardized validated outcome measures, longitudinal follow-up designs, and methods linking learner gains to patient-relevant outcomes](vp-communication-future-research-validated-longitudinal.md)
 - [Future online-training trials should follow TIDieR reporting, match comparison arms on duration and content, use Kirkpatrick's outcome hierarchy, and run factorial experiments optimising online features](tidier-reporting-and-factorial-designs-for-online-training-trials.md)
 - [Prioritize rigorous RCTs with retention tests and transfer measures before expanding distance simulation programs](rigorous-rcts-for-distance-simulation-retention-transfer.md)
+- [Prioritize methodologically sound research on long-term effectiveness, other outcomes, cost-effectiveness, and untested forms of digital education for communication skills training](future-research-needs-communication-digital-education.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Pooled result from the review's Results section (Table 1 category) covering ten 
 - [Science IDEAS, a science-reading integration program with daily blocks and extensive professional development, improved science achievement (ES=+0.66)](science-ideas-improves-science-achievement.md) — a narrower finding that bears on this claim
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — related
 - [ILS&T instruction with inquiry- or design-based pedagogy yields higher student learning achievement than non-integrated instruction (mean ES d = 0.43)](ilst-instruction-mean-effect-0-43.md) — related
+- [Professional development for classroom organization and management (e.g., cooperative learning) shows positive outcomes in elementary mathematics (ES=+0.19)](pd-classroom-organization-elementary-math-es-019.md) — related

@@ -63,3 +63,4 @@ Correlation analysis of the four study variables in the 221-participant sample. 
 - [Time spent on homework is negatively associated with academic performance, while attending extracurricular activities is positively associated](homework-time-negative-extracurricular-positive-aps.md) — related
 - [Stress mediates the negative paths from psychological distress and workload to academic performance, with motivation buffering the workload path](stress-mediation-motivation-moderation-blended.md) — related
 - [Higher physical activity and lower TV/video consumption at baseline predict better Physical Education grades one year later](physical-activity-and-tv-viewing-predict-pe-grades.md) — related
+- [Participation in extracurricular physical activity is related to better cognitive performance at younger adolescent ages](pa-extracurricular-activity-age-moderation-cognition.md) — related

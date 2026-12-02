@@ -55,3 +55,4 @@ The review's knowledge synthesis, drawing on controlled anatomy comparisons incl
 - [Most studies of XR head-mounted devices in medical education find HMD-based interventions effective](hmd-interventions-found-effective-majority.md) — reports the opposite
 - [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — related
 - [Evidence on HMDs in medical education comes overwhelmingly from high-income countries](hmd-evidence-scarce-in-lmics.md) — related
+- [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — reports the opposite

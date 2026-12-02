@@ -64,3 +64,4 @@ Weighted linear regression moderator analysis across cross-sectional effect size
 - [The negative math anxiety-performance link is strongest in studies with Asian samples and weakest in studies with European samples](geographic-region-moderates-math-anxiety-performance.md) — related
 - [Country of origin moderates the validity of Extraversion for college grades, with substantial positive validity only for East Asian studies](country-moderates-extraversion-grades-validity.md) — related
 - [The effect of embodied learning does not vary significantly across regions](embodied-learning-region-null-moderator.md) — related
+- [Variance in ERS scores is higher within North America than within Europe and Asia](ers-score-variance-higher-north-america.md) — related

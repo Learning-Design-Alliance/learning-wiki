@@ -50,3 +50,4 @@ Independent t-tests on dental students (Table 1: N=38 male, N=47 female) and med
 - [Visual memory and spatial intelligence scores are weakly positively correlated in both medical and dental students](visual-memory-spatial-intelligence-weak-positive-correlation.md) — related
 - [Visual memory and spatial intelligence are significant regression predictors of anatomy scores, with visual memory the better predictor in medicine and spatial intelligence in dentistry](regression-predictors-anatomy-scores-discipline-specific.md) — related
 - [Males outperformed females on all six spatial orientation tests, with effect sizes ranging from small to moderate (R2 = 0.03 to 0.17)](sex-differences-spatial-orientation-tests-males-outperform.md) — reports the opposite
+- [Males show a small but significant overall advantage over females in visual-spatial working memory (mean d = 0.155)](small-male-advantage-visual-spatial-working-memory.md) — related

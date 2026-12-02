@@ -50,3 +50,4 @@ Open-ended questionnaire comments and structured feedback from both Slovak- and 
 - The authors interpret the null between-group result as reflecting the program's short duration and students' lack of experience with critical thinking tasks — related
 - [Students expressed interest in broader use of simulation across physiology practicals](student-demand-for-broader-simulation-use.md) — related
 - [A minority of students (3.9%, n = 4) found the first-week simulation too challenging, and some found the pre-brief too short](minority-found-simulation-too-challenging-prebrief-short.md) — related
+- [Reviewed studies report that application times of gamified strategies were too short to notice significant changes, and researchers recommend larger groups and longer durations](short-application-times-limit-gamification-effects.md) — related

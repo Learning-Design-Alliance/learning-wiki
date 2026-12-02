@@ -54,3 +54,4 @@ Review synthesis of dose–response evidence for ACS and cognition. One study ca
 - [Referred students reported significantly longer commute times and slightly longer sleep duration than non-referred students](commute-time-sleep-associated-referral-ghana-nursing.md) — related
 - [The negative effect of commuting time on rural students' outcomes is significant for girls and particularly pronounced among 5th graders.](commuting-time-girls-fifth-graders-heterogeneity.md) — related
 - [Physical activity promotes academic achievement significantly among boys but shows no significant positive effect among girls, whose duration coefficient was negative in linear models](physical-activity-gender-heterogeneity-boys-girls.md) — related
+- [Associations between physical activity and cognitive or academic performance are found more frequently in adolescent girls than in boys](pa-cognition-association-more-frequent-in-girls.md) — related

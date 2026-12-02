@@ -105,3 +105,4 @@ The chapter reports Little et al. (2012), who found multiple-choice better witho
 - [Adding self-assessment questions did not lead to better exam performance in 2023](saqs-no-exam-improvement.md) — related
 - [In Experiment 4, piloted question selection and shorter texts narrowed but did not eliminate the initial retrieval success gap between multiple-choice and short-answer formats](exp4-pilot-equated-initial-success.md) — related
 - [Retrieval during short-answer questions is more difficult (slower response times) than during multiple-choice questions, yet difficulty did not predict greater delayed retention](short-answer-more-difficult-by-response-time.md) — related
+- [Feedback appears important for short-answer retrieval practice in classrooms, occurring only when feedback was present in the contrasting studies](feedback-important-short-answer-classroom.md) — related

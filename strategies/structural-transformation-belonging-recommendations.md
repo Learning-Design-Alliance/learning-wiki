@@ -40,7 +40,8 @@ The article's concluding recommendation is that research, policy, and practice s
 - [Iebm Intersectional Ecological Belonging Model](../theories/bioecological-model-of-human-development.md)
 
 ## Related Strategies
-- 
+
+- [Departments and instructors should transform physics culture through holistic, evidence-based recommendations for equitable and inclusive learning environments](department-instructor-equity-recommendations-physics.md)
 
 ## Examples
 -

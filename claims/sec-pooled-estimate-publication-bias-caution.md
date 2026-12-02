@@ -65,3 +65,4 @@ Publication-bias assessment used publication status as a moderator, funnel plot 
 - [Study quality and publication status do not drive the pooled tutoring estimate; unpublished studies show slightly larger effects](no-publication-bias-in-tutoring-meta-analysis.md) — related
 - [Publication bias is evident for the social and emotional competence and well-being effects of teacher SEL interventions](publication-bias-sel-teacher-sec-wellbeing.md) — related
 - [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related
+- [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — related

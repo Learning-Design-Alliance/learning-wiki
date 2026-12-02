@@ -59,6 +59,7 @@ The article recommends that boosting the value of and access to capital is neces
 - [Improve equity and inclusion in introductory physics, including interventions to boost self-efficacy, growth mindset and sense of belonging](equity-inclusion-interventions-introductory-physics.md)
 - [Frame physics as a science that benefits society to boost female students' engagement](frame-physics-as-benefiting-society-strategy.md)
 - [Shift physics culture to value technical and software contributions, via cross-department courses, rigorous computing training, and reevaluated thesis requirements](value-technical-contributions-cultural-shift-strategy.md)
+- [Departments and instructors should transform physics culture through holistic, evidence-based recommendations for equitable and inclusive learning environments](department-instructor-equity-recommendations-physics.md)
 
 ## Examples
 -

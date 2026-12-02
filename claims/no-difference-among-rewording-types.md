@@ -47,3 +47,4 @@ Post-hoc Tukey's HSD compared the six pairs of the four groups (Table 3). Pairs 
 ## Related Claims
 - [Rewording word problems (contextual, conceptual, or combined) significantly reduces seventh-grade students' problem-solving errors compared with a control group](rewording-reduces-word-problem-errors.md) — a broader claim this one bears on
 - [Minor rewording of structurally identical change problems raises children's success from 36% to 55%](rewording-raises-change-problem-success.md) — related
+- [Conceptual rewording that makes semantic relations more explicit improves children's word problem performance](conceptual-rewording-improves-wp-performance.md) — related

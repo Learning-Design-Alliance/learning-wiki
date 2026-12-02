@@ -55,6 +55,7 @@ The authors recommend that VR simulation "could complement legacy mannequin simu
 - [Implement nodal point operation primers in self-educational simulation-based laparoscopic teaching programs](implement-operation-primers-in-laparoscopic-self-training.md)
 - [Implement E-learning in pharmacology as a blended complement to didactic teaching, attending to self-directed learning dimensions, IT access and user support](blended-elearning-complement-didactic-pharmacology.md)
 - [Add an online computer-based ACLS simulator as a supplement to high-fidelity mannequin-based ACLS training](online-simulator-supplement-to-hfmb-acls-training.md)
+- [Position ExR-HMD training as a complement to traditional surgical teaching rather than a replacement](exr-complement-not-replacement.md)
 
 ## Examples
 -

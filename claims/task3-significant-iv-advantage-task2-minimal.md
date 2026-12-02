@@ -67,3 +67,4 @@ The same per-task analysis found "minimal differences between groups" for task 2
 - [Interactive photorealistic 3D visualization produces a significantly greater pre-to-post learning effect than flyover video across THA tasks](iv-greater-learning-effect-than-flyover-video.md) — a broader claim this one bears on
 - [Task completion time for nail insertion decreased significantly across simulation runs and remained stable during retention](ar-simulator-insertion-time-decrease-retention.md) — related
 - [Experts consistently performed faster than non-experts, with performance differences decreasing across runs](ar-simulator-expert-non-expert-gap-narrowing.md) — related
+- [AR-assisted training reduced average acetabular component orientation error in THA to 1° ± 1° versus 6° ± 4° for traditionally trained trainees](ar-tha-acetabular-orientation-error.md) — related

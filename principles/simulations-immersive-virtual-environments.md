@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 583 claims (374 for, 184 mixed, 25 against) · 376 studies (169 causal, 81 review, 45 design, 40 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 65 of 376 report an effect size · 577 claims rest on one study
+> **Evidence** · 586 claims (376 for, 185 mixed, 25 against) · 378 studies (169 causal, 82 review, 45 design, 41 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 378 report an effect size · 580 claims rest on one study
 
 ## Conditional relationship
 
@@ -581,6 +581,9 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Virtual simulation is more effective for patient management content than for clinical procedural skills content](../claims/virtual-simulation-patient-management-content-more-effective.md) [+W] — attached 2026-12-01 from Sim Jia Jia Marcia et al. (2022), which proposed "Design virtual simulation with patient management content, multiple scenarios, over 30 minutes, nonimmersive, and postscenario feedback".
 - [Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions](../claims/virtual-simulation-duration-over-30-minutes-skills.md) [+W] — attached 2026-12-01 from Sim Jia Jia Marcia et al. (2022), which proposed "Design virtual simulation with patient management content, multiple scenarios, over 30 minutes, nonimmersive, and postscenario feedback".
 - [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](../claims/nonimmersive-virtual-simulation-more-effective-than-immersive.md) [~W] — attached 2026-12-01 from Sim Jia Jia Marcia et al. (2022), which proposed "Design virtual simulation with patient management content, multiple scenarios, over 30 minutes, nonimmersive, and postscenario feedback".
+- [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](../claims/less-immersive-vr-better-for-knowledge.md) [+M] — attached 2026-12-02 from Kim Hyeon-Young (2023), which proposed "Choose VR immersion level according to learning goal: less-immersive for knowledge, immersive options for skills"; tests this page's relationship.
+- [VR medical education significantly improves skills of current and prospective health personnel (g = 0.72)](../claims/vr-education-improves-health-personnel-skills.md) [+M] — attached 2026-12-02 from Kim Hyeon-Young (2023), which proposed "Choose VR immersion level according to learning goal: less-immersive for knowledge, immersive options for skills".
+- [Active-engagement IVR learning environments are on par with or superior to other media, while passive IVR environments show no clear advantage](../claims/ivr-active-engagement-environments-superior.md) [~W] — attached 2026-12-02 from Matthias Conrad et al. (2024), which proposed "Base didactic planning of IVR interventions on established engagement models such as ICAP and CAMIL".
 
 ## Objective and learner-valued goal
 

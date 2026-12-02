@@ -74,3 +74,4 @@ The review attributes to Blanch-Hartigan's three meta-analyses the finding that 
 - [Self-assessment of theoretical and practical competences agreed with externally assessed exam results at moderate rates (64.3–82.5%), differing only slightly between courses](self-external-assessment-agreement-dental-propaedeutics.md) — related
 - [Participants rated their prior theoretical and practical programming knowledge around average](apc-participants-prior-knowledge-average.md) — related
 - [Managers' self‐assessments may overestimate competence relative to staff experiences](self-assessment-may-overestimate-competence.md) — related
+- [Coupling self-assessment with external feedback and explicit benchmarks improves learners' self-assessment accuracy and dialogue quality](sa-feedback-benchmarks-improve-accuracy.md) — reports the opposite

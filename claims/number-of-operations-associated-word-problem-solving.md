@@ -51,3 +51,4 @@ Meta-analysis (K = 69) of standardized mean differences between single-step and 
 - [Learners benefited more from metacognitive instruction on complex, multi-operation and linguistically inconsistent word problems than on simple one-operation problems](metacognitive-instruction-benefits-complex-problems.md) — related
 - [Extending learning from a two-step solved problem to a three-step problem is much harder than transferring between two two-step problems](two-to-three-step-transfer-harder.md) — a narrower finding that bears on this claim
 - [GPT-4 performs exceptionally well on coding tasks and simple single-step problems, but poorly on multi-step problems, longer prose, and interdisciplinary problems.](gpt4-strong-coding-weak-multistep-prose.md) — related
+- [Irrelevant numerical or linguistic distractors and extra solution steps increase word problem error rates](distractors-and-extra-steps-increase-wp-errors.md) — related

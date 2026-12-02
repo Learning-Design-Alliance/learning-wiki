@@ -60,6 +60,7 @@ The article recommends institutional-level responses to staff survey findings: c
 - [Institutions should actively disseminate exemplar prompts and provide secure platforms, faculty development, and quality-assurance mechanisms](institutional-responsibilities-genai-item-writing.md)
 - [Use faculty development programs to provide structured training in teaching skills and support the transition from teacher to facilitator](faculty-development-teaching-style-transition-strategy.md)
 - [Use the synthesized AIL/AITC domain mapping to structure faculty development pathways, curriculum review, and institutional AI governance in higher education](use-domain-mapping-faculty-development.md)
+- [Provide educator training and establish clear ethical guidelines for responsible AI use in science education](ai-teacher-training-ethical-guidelines-strategy.md)
 
 ## Examples
 -

@@ -67,3 +67,4 @@ The review reports, citing Li & Bates (2019, 2020), that four large-sample studi
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — possibly the same claim (merge candidate)
 - [Growth mindset weakly predicts learning goals and resilience, and mindset accounted for only about 1% of variance in goal proclivities, contradicting the theory's mechanism chain](mindset-mechanism-chain-unsupported.md) — related
 - [Mindset interventions have only a weak effect on later academic achievement](mindset-interventions-weak-effect.md) — related
+- [The association between students' mindsets and academic achievement is weak, accounting for about 1% of variance](mindset-achievement-association-weak.md) — possibly the same claim (merge candidate)

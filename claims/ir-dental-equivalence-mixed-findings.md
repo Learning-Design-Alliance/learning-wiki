@@ -111,3 +111,4 @@ The review reports Dwisaptarini et al.'s RCT of minimal invasive caries removal 
 - [Technical skills scores after VR-based training were slightly lower than after conventional training, attributed to reduced skills-practice time](vr-group-technical-skills-slightly-lower.md) — related
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — related
 - [HMD-based training is effective or noninferior for practical skills, especially in surgery](hmd-skills-training-noninferior.md) — related
+- [In surgical education studies, ExR-HMD training was superior or at least advantageous in one skill aspect compared to traditional methods in 21 of 24 skills-assessment studies](exr-hmd-skills-superior-21-of-24.md) — related

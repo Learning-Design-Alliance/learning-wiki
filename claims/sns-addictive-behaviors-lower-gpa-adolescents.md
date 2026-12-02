@@ -51,3 +51,4 @@ Cross-sectional analysis of 583 EHDLA adolescents; addictive behaviors measured 
 - [Social networking addiction is negatively and significantly correlated with academic performance (GPA) among medical sciences students](social-networking-addiction-negative-gpa-correlation.md) — related
 - [All six BSMAS subscales (salience, tolerance, mood modification, withdrawal, relapse, conflict) correlate negatively and significantly with GPA](bsmas-subscales-negative-gpa-correlations.md) — related
 - [Instagram, Snapchat, and Facebook use, but not TikTok, Twitter, or WhatsApp use, are significantly negatively associated with adolescent GPA](platform-specific-sns-use-gpa-associations.md) — related
+- [The review attributes harm to academic achievement via academic procrastination, academic stress, and lower classroom concentration among heavy social network users](academic-procrastination-stress-mechanism-addiction-achievement.md) — related

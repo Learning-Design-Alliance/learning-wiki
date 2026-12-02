@@ -48,3 +48,4 @@ Cross-sectional descriptive study of 93 middle-level managers (25 hospital, 68 c
 - [Combined-colleague assessment scores were consistently and significantly higher than managers' self-assessment scores](colleague-ratings-higher-than-self-assessment.md) — related
 - [Peer and report (staff) assessments rated managers significantly higher than managers rated themselves on all six competencies, while only knowledge differed significantly for supervisors](peer-report-ratings-higher-than-self-all-competencies.md) — related
 - [Substantial minorities of managers score below competent in evidence-informed decision-making, resource management and healthcare environment knowledge](hsm-competency-gaps-evidence-resources-knowledge.md) — related
+- [Most of the 39 reviewed studies found positive effects of self-assessment on attitudes and skills, while a minority found no significant associations linked to contextual variables](sa-majority-positive-effects-review.md) — related

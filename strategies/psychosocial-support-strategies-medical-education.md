@@ -84,6 +84,7 @@ Based on the review's findings that distress and burnout hinder performance whil
 - [Joint psychological, behavioral and academic support interventions targeting social anxiety and social media addiction to improve academic engagement](joint-intervention-social-anxiety-sma-engagement.md)
 - [Deploy multifaceted preventive measures — extracurricular activities, stressor reduction, social support, and community service — to reduce medical student burnout](multifaceted-burnout-prevention-medical-students.md)
 - [Strengthen organisational support for teachers through professional workshops, intervention and training programmes, workload review, and socioemotional competence enhancement](organisational-support-teacher-wellbeing-strategy.md)
+- [Make burnout interventions readily accessible to students and promote burnout awareness among educators and students](accessible-burnout-support-and-awareness-programs.md)
 
 ## Examples
 -

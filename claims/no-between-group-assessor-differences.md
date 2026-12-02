@@ -48,3 +48,4 @@ Between-group comparison in the randomized controlled trial of 52 students (27 s
 - [History taking ability scores improved significantly in both feedback groups, while communication scores did not differ between groups](history-taking-ability-gains-both-groups.md) — related
 - [Verbal feedback alone produced no significant improvement in assessor-rated scores except for the history taking ability score](verbal-feedback-alone-limited-gains.md) — related
 - [Student self-assessment gains showed an almost opposite pattern to assessor ratings, rising significantly in the control group but not the video-feedback group](self-assessment-opposite-pattern.md) — related
+- [Feedback based on videotaped interviews was more successful than verbal feedback alone in teaching clinical skills (Ozcakar 2009)](videotape-feedback-superior-verbal-alone.md) — reports the opposite

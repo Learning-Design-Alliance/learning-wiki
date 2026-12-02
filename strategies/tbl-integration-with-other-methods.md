@@ -69,6 +69,7 @@ The authors recommend integrating TBL with other teaching methods such as Proble
 - [Use PBL-structured case studies to teach emerging, rapidly changing fields like nanotechnology](pbl-case-studies-emerging-fields-strategy.md)
 - [Mix and match assessment activities and forms for better coverage of students' understanding of computation](multiple-assessment-methods-computation.md)
 - [Combine learning approaches, orientations, and instruction duration to maximize STEM education effectiveness](combine-approaches-duration-stem-effectiveness.md)
+- [Integrate case-based learning with problem-based learning in clinical nursing teaching](integrate-cbl-with-pbl-nursing.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ The commentary cites Goodman et al.'s (2005) question about applying ITS skills 
 - [AI-generated diagnostic information is inherently incomplete, focusing on performance data and omitting contextual and motivational information](ai-diagnostic-information-incomplete-contextual-knowledge-needed.md) — a broader claim this one bears on
 - [The editors identify sequentiality of CSCL discourse — how one action takes up a previous action in online interaction — as a central, under-theorized problem](sequentiality-central-problem-cscl-discourse.md) — related
 - [The system has no empirical evaluation yet: profile accuracy has not been assessed and learning outcomes remain an open question](ecnuclaw-no-empirical-evaluation-yet.md) — related
+- [Sentence-opener structured interfaces let a system understand the basic flow of collaborative dialog without natural language parsers](sentence-openers-dialog-understanding.md) — related

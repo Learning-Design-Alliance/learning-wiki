@@ -50,3 +50,4 @@ Experiment 2 replicated Experiment 1 with 114 undergraduates and a five-question
 - [Making the text available during practice improves later comprehension, but the multiple-choice advantage over true—false remains regardless of text availability (Experiment 4)](text-availability-improves-comprehension-mc-advantage-remains.md) — related
 - [The multiple-choice practice advantage over true—false practice on comprehension outcomes was consistently observed across Experiments 2, 3, and 4](mc-over-tf-advantage-consistent-across-experiments.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — a broader claim this one bears on
+- [Multiple-choice tests are at least as effective as short-answer tests in classroom comparisons, with one study showing an advantage for multiple-choice](multiple-choice-at-least-as-effective-short-answer.md) — related

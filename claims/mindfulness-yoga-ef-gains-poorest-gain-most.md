@@ -78,3 +78,4 @@ The review reports girls aged 10 and 13 randomly assigned to yoga or physical tr
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — related
 - [Cognitively engaging PA in the form of yoga combined with meditation showed a moderate effect (g=0.54) versus no treatment in two studies](cognitively-engaging-yoga-pa-large-effects.md) — related
 - [Mindfulness meditation training shows no significant pooled effect on cognitive flexibility (g = 0.09)](mindfulness-cognitive-flexibility-null-effect.md) — related
+- [Yoga and regular PE classes both improved body image and mood with no significant difference between groups (review reports Halliwell et al., 2018)](yoga-versus-pe-body-image-null-difference.md) — related

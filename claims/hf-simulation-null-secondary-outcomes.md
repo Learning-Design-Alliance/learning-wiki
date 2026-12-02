@@ -91,3 +91,4 @@ Retention analysis of four RCTs measuring knowledge three months after training.
 - [HF and LF simulation training produce equivalent gains in theoretical ALS knowledge in fourth-year medical students](hf-lf-simulation-equivalent-knowledge-gains.md) — related
 - [VR education shows no significant difference from other education methods in learners' confidence (pooled SMD=0.00)](vr-confidence-no-difference.md) — related
 - [VR education shows no overall difference in participants' satisfaction compared with controls, with high heterogeneity and one study favouring VR](vr-satisfaction-no-difference-heterogeneous.md) — related
+- [Simulation-based team training did not add benefits over classroom-based team training in one randomized controlled trial](simulation-team-training-no-added-benefit.md) — related

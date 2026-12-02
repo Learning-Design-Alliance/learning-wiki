@@ -64,6 +64,7 @@ Text Talk converts a passive listening activity into an active, dialogic one: ch
 - Robust Vocabulary Instruction — the companion word-learning routine from the same research program
 - Reciprocal Teaching — extends interactive comprehension questioning to independent readers
 - [Implement structured read-aloud with planned stops, guiding and higher-order questions, and modeled vocabulary meaning-finding](structured-read-aloud-stops-questions-strategy.md)
+- [Use extended vocabulary instruction during read alouds to strengthen word learning](extended-vocabulary-read-aloud-strategy.md)
 
 ## Examples
 - **Text Talk research program** — Beck & McKeown's studies with kindergarten and first-grade classrooms showed substantial gains in vocabulary and story comprehension over a year of implementation.

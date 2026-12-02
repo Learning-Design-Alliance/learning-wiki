@@ -57,3 +57,4 @@ Three-level multilevel meta-analysis of 20 studies (105 effect sizes; N = 4,227)
 - [Achievement and aptitude test scores show significant but weaker positive correlations with dental students' GPA](test-scores-weaker-positive-correlation-dental-gpa.md) — related
 - [Emotional intelligence is significantly, low-to-moderately associated with academic performance in secondary education (Z = 0.26)](ei-academic-performance-meta-association-z026.md) — related
 - [Emotional intelligence is positively associated with academic performance (ρ = .20)](ei-associates-with-academic-performance-rho-20.md) — a broader claim this one bears on
+- [Intelligence shows a significant, positive, moderate correlation with academic performance (r = 0.367)](intelligence-moderate-correlation-academic-performance.md) — related

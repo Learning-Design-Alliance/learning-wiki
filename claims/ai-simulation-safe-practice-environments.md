@@ -145,3 +145,4 @@ Thematic analysis of qualitative data from 11 studies (focus groups, think-aloud
 - [High-stakes examinations have limited capacity to foster authentic skills such as listening and communication](exams-limited-authentic-skills-listening-communication.md) — related
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
+- [Clinical simulation training increases student nurses' self-confidence to work in teams](simulation-confidence-teamwork.md) — related

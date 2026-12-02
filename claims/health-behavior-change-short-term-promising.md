@@ -53,3 +53,4 @@ Narrative synthesis of health behavior-change pilots: studies reported increased
 - [Evidence for sustained or clinically meaningful outcomes of AI chatbot coaching is mixed and does not guarantee improvement across outcomes](sustained-clinical-outcomes-mixed-ai-coaching.md) — related
 - [In a six-week within-subject study, the Empathetic PA coaching chatbot improves intention to follow and self-efficacy faster over time than the Non-Empathetic condition](empathetic-chatbot-faster-intention-selfefficacy-growth.md) — related
 - Exploratory analyses found that only nonusers' dietary behavior rose significantly from pre-test to post-test, while only users' physical activity behavior rose significantly from pre-test to post-test — a narrower finding that bears on this claim
+- [Chatbot use showed mixed effects on SRL processing and learning performance, with several non-significant results](chatbot-srl-effects-mixed.md) — related

@@ -56,3 +56,4 @@ Paired pre/post questionnaires from 74 GP trainers; knowledge items analysed wit
 - [Post-test percentage correct ranged from 63% to 89% on every item, up from widely varying pre-test scores of 8% to 60%](interferometry-test-item-difficulty-63-89-post.md) — related
 - [After the ILS implementation, all five questionnaire items moved to higher Bao concentration-score zones, with students shifting from random answering to the correct model](bao-vectors-postest-higher-comprehension-zones.md) — related
 - [Question-level shifts: eight of 14 BEDCI questions improved significantly at posttest, while Random Sampling question 8 shifted significantly away from expert-like responses](bedci-question-level-shifts.md) — related
+- [Moulage shows minimal improvement in knowledge, with varied results across pre-post-test studies](moulage-minimal-knowledge-improvement.md) — related

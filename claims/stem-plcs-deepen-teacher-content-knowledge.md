@@ -56,3 +56,4 @@ Knowledge synthesis of empirical studies and expert advice on STEM PLCs. The syn
 - [Evidence on teacher attitude change as an outcome of team-based professional development in higher education is insufficient; only one study mentioned attitudes](team-pd-attitude-outcome-insufficient-evidence.md) — related
 - [Comprehensive induction had no impact on teacher satisfaction or feelings of preparedness](induction-no-impact-satisfaction-preparedness.md) — related
 - [After the PSC Summer Camp, 85% of participants reported increased understanding and competency, with 80% feeling part of a team](psc-summer-camp-understanding-gains.md) — related
+- [Professional development focused on teachers' understanding of mathematics content and pedagogy had little impact on student achievement](pd-content-pedagogy-little-impact-elementary-math.md) — related

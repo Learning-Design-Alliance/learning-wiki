@@ -58,3 +58,4 @@ Correlational analysis relating diffusion-based centralities to coded interactio
 - [Correlation analysis yields six composite variables but no strong positive correlations between ILE elements](ile-psychomotor-correlation-composite-variables.md) — related
 - [Students' SNA centrality measures (participation, information exchange, connectedness, social capital) correlate moderately to strongly with grades in online PBL](sna-centrality-correlates-with-pbl-performance.md) — related
 - [Social network analysis holds promise for describing student learning communities and informing departmental support decisions](sna-promising-for-learning-communities.md) — related
+- [Included HELA studies report positive correlations between LMS activity and academic performance, ranging from moderate (r = 0.42) to strong (r = 0.71)](hela-lms-activity-grade-correlations.md) — related

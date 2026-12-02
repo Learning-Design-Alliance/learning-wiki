@@ -17,7 +17,7 @@ sources:
 # Hold workshops developing emotional and spiritual intelligence to support academic achievement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 quant-synthesis), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 quant-synthesis), `q3` · 2 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's authors recommend implementing workshops that develop students' emotional and spiritual intelligence as a route to better academic outcomes. They write that "It is possible to augment academic performance and status, as well as education quality, in students by implementing workshops to escalate different types of intelligence and their applications," and repeat the recommendation in the discussion. This is an author recommendation, not an intervention the review tested.

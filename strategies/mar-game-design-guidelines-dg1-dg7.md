@@ -46,7 +46,8 @@ From the evaluation results the authors derive seven design lessons for competit
 - [The game sessions showed high attendance, engagement, and enjoyment, with no differences among conditions](../claims/board-game-high-engagement-enjoyment-attendance.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Pair game-based learning with educator-guided gameplay and scaffolding to maximize learning gains](educator-guided-gameplay-scaffolding-gbl.md)
 
 ## Examples
 -

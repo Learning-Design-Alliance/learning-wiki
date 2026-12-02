@@ -112,3 +112,5 @@ A systematic review and random-effects meta-analysis of randomized controlled tr
 - [Forming implementation intentions (if-then plans) improves goal attainment](implementation-intentions-improve-goal-attainment.md) — related
 - [All students in the self-determination skill intervention achieved their goals at better than average levels](students-achieved-goals-better-than-average.md) — related
 - [Goal setting shows a moderate effect size of ES = 0.56 on student performance](goal-setting-moderate-effect-size.md) — related
+- [Specific hard goals produce higher task performance than general goals, with a corrected effect size of d = 0.4441 across 49 studies](goal-specificity-difficulty-performance-d-0-4441.md) — a narrower finding that bears on this claim
+- [Study setting (laboratory versus field) significantly moderates the goal specificity/difficulty-performance relationship](setting-moderates-goal-specificity-performance.md) — a narrower finding that bears on this claim

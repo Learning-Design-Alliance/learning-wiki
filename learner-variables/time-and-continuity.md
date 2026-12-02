@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 277 claims (175 show a difference, 68 mixed, 34 no difference) · 231 studies (98 causal, 60 associational, 26 review, 17 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 42 of 231 report an effect size · 273 claims rest on one study
+> **Evidence** · 279 claims (176 show a difference, 69 mixed, 34 no difference) · 233 studies (98 causal, 60 associational, 26 review, 19 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 42 of 233 report an effect size · 275 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -367,6 +367,8 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Learning loss was not universal: some subjects, grade levels, and subgroups showed insignificant impacts or gains](../claims/learning-loss-not-universal.md) [~M] — learners who differ on it differ in outcomes
 - [Recorded Covid-19 learning losses include 0.19 SD in math and 0.29 SD in Dutch for Belgian Grade 6 students and an average 0.08 SD loss for Dutch Grade 4–7 students](../claims/recorded-loss-magnitudes-belgium-netherlands.md) [+M] — learners who differ on it differ in outcomes
 - [Seven of eight early Covid-19 studies recorded student learning loss among at least some participants](../claims/seven-of-eight-studies-learning-loss.md) [+M] — learners who differ on it differ in outcomes
+- [Time pressure moderates the relative effectiveness of induced achievement goals on task performance](../claims/time-pressure-moderates-goal-effects.md) [+M] — an instructional effect differs with it
+- [Timing condition significantly moderates sex differences: timed tasks show larger male advantages than untimed tasks, but in verbal-instruction tasks timed conditions produced a female advantage](../claims/timing-moderates-navigation-sex-differences.md) [~M] — an instructional effect differs with it
 
 ## The evidence by question
 

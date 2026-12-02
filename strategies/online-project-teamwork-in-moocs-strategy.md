@@ -45,7 +45,8 @@ The author recommends extending the collaborative blended design to MOOCs: "onli
 - [A student-facing chatbot was pulled after it reinforced a student's self-deprecating views about math, illustrating substantial risk of direct AI engagement with students](../claims/student-facing-chatbot-toxicity-risk.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Use effective curriculum design and MOOC-based blending to increase engagement in blended learning programs](curriculum-design-and-moocs-increase-blended-engagement.md)
 
 ## Examples
 -

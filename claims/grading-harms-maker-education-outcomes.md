@@ -52,3 +52,4 @@ A literature-based argument in the paper's section on foundational principles. T
 - [Grades themselves, regardless of formula, detrimentally affect creative thinking, long-term retention, interest in learning, and preference for challenging tasks](grades-detrimental-creative-thinking-retention.md) — possibly the same claim (merge candidate)
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](high-stakes-exams-reduce-intrinsic-motivation.md) — a narrower finding that bears on this claim
 - [Overreliance on extrinsic rewards may diminish intrinsic interest, known as the overjustification effect](overreliance-extrinsic-rewards-undermines-intrinsic-motivation.md) — related
+- [Formal empathy teaching, role models, and encouragement can each either enhance or diminish medical student empathy depending on their quality](bidirectional-empathy-influences.md) — a narrower finding that bears on this claim

@@ -55,3 +55,4 @@ Null result from the less restrictive multilevel Model 1 on TALIS video study da
 - [Students' interest directly after the lesson is positively related to their interest six weeks later](post-lesson-interest-predicts-six-week-interest.md) — related
 - [Teachers' self-efficacy for student engagement before the lesson is positively related to their machine-learning assessed nonverbal immediacy during the lesson](tsese-related-to-machine-learning-nvi.md) — related
 - [Neither teaching motivation nor teaching self-efficacy is directly associated with students' ratings of teaching quality in bedside teaching](no-direct-motivation-self-efficacy-effect-on-teaching-quality.md) — related
+- [Eight longitudinal and controlled studies indicate teacher wellbeing positively influences sleep quality, intention to stay in the job, perceived student engagement, enthusiasm, self-efficacy, and behavior](teacher-wellbeing-causal-evidence-longitudinal.md) — related

@@ -49,3 +49,4 @@ Overall qualitative finding of the single-case study, based on analysis of exten
 - [Adult learners expect AI to support problem-centered learning by activating background knowledge, generating diagnostic insights, and strengthening critical thinking](ai-supports-problem-centered-critical-thinking.md) — related
 - [Adult learners view AI as a collaborative learning agent for solving complex problems, sharing knowledge, and honing higher-order thinking](ai-as-collaborative-learning-agent.md) — related
 - [Personalized feedback from anthropomorphized agents can enhance understanding and retention of information](anthropomorphic-personalized-feedback-retention.md) — related
+- [Effectiveness of different AI models varies across studies, with performance disparities among chatbots addressing subject-related problems](ai-model-performance-variability-science.md) — related

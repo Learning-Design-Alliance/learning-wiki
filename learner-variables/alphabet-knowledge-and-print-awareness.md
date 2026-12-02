@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 78 claims (42 show a difference, 16 mixed, 20 no difference) · 41 studies (26 causal, 6 quant-synthesis, 6 associational, 1 review, 1 qualitative, 1 design), `q1`–`q4` · 24 of 41 report an effect size · 77 claims rest on one study
+> **Evidence** · 79 claims (43 show a difference, 16 mixed, 20 no difference) · 42 studies (26 causal, 6 quant-synthesis, 6 associational, 2 review, 1 qualitative, 1 design), `q1`–`q4` · 25 of 42 report an effect size · 78 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.
@@ -119,6 +119,7 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [At-risk kindergartners using Living Letters outperformed controls on phonological skills, invented spelling and word recognition, with a marginal effect on decoding and no effect on letter knowledge](../claims/living-letters-short-term-code-related-gains.md) [-M] — measured as an outcome of the instruction studied
 - [The intervention did not improve letter knowledge relative to the treated control](../claims/living-letters-letter-knowledge-null.md) [-M] — measured as an outcome of the instruction studied
 - [Teacher-delivered whole-class ABRA instruction yields significantly greater letter-sound knowledge at post-test than regular teaching in a cluster RCT](../claims/abra-cluster-rct-letter-sound-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Whole-body and hand motor interventions improved letter-sound knowledge with long-term retention for whole-body movement, but no immediate word-reading gains (review reports Damsgaard et al., 2022)](../claims/motor-movement-letter-sound-knowledge-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Concepts About Print (CAP)** (Clay, 2000): informal assessment of print awareness for kindergarten and first-grade children.

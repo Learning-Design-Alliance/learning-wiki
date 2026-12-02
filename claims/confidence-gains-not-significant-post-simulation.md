@@ -54,3 +54,4 @@ Pre/post self-assessment analysis of the confidence items of the eight-item ques
 - [Interns' knowledge and confidence questionnaire scores rose from pre-test to post-test in all three ENT scenarios regardless of training method, in one uncontrolled pre-post study](ent-post-test-improvement-all-groups.md) — related
 - [Confidence in managing ENT scenarios is higher among participants who received simulation training](simulation-raises-ent-confidence.md) — related
 - [Agreement with confidence statements improved in six of seven areas, significantly for perceived ability to care for a child, to communicate with parents, and to not make things worse](confidence-statements-significant-gains-three-areas.md) — related
+- [Confidence improvements with moulage are widely reported but reach statistical significance in only a minority of studies](moulage-confidence-gains-inconsistent.md) — related

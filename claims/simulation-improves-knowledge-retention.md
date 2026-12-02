@@ -61,3 +61,4 @@ Retention theme within the Time dimension synthesis; the review cites a randomiz
 - [Component-level retention shows the same pattern: LTM superior except knowledge, where the traditional method is superior](ltm-component-retention-pattern.md) — related
 - [Technology-enhanced simulation improves knowledge, procedural skills, teamwork behaviors, and transfer to practice](simulation-improves-knowledge-skills-teamwork-transfer.md) — related
 - [High-fidelity simulation improves skill acquisition and retention compared with traditional training methods](high-fidelity-sim-improves-skill-acquisition.md) — a narrower finding that bears on this claim
+- [Knowledge outcomes of ExR-HMD training are mixed: seven studies reported improved knowledge acquisition while five found no significant superiority and one found traditional teaching more effective](exr-hmd-knowledge-outcomes-mixed.md) — related

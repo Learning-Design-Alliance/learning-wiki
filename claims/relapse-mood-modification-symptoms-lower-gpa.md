@@ -49,3 +49,4 @@ Symptom-level generalized linear models in the 583-adolescent EHDLA sample using
 - [Social networking addiction is negatively and significantly correlated with academic performance (GPA) among medical sciences students](social-networking-addiction-negative-gpa-correlation.md) — a broader claim this one bears on
 - [Higher addictive behaviors related to social network use are significantly associated with lower GPA in adolescents](sns-addictive-behaviors-lower-gpa-adolescents.md) — a broader claim this one bears on
 - [Social networking use relates to GPA differently by user profile: engaged users show higher GPA, addicted users lower](sns-user-profile-gpa-moderation-qatar.md) — related
+- [The review attributes harm to academic achievement via academic procrastination, academic stress, and lower classroom concentration among heavy social network users](academic-procrastination-stress-mechanism-addiction-achievement.md) — related

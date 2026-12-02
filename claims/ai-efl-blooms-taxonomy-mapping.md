@@ -49,3 +49,4 @@ This is the review's own interpretive mapping (Table 4) of reviewed studies' out
 - [AI-enabled EFL teaching in schools is associated with improvements in student engagement, motivation, and language proficiency, per a systematic review of 22 empirical studies](ai-efl-engagement-motivation-proficiency-review.md) — related
 - [AI-peer integrated feedback produces significantly higher posttest affective engagement than conventional peer feedback in EFL writing](ai-peer-feedback-higher-affective-engagement.md) — related
 - [In one quasi-experiment in EFL writing classes, students given AI-peer integrated feedback reported higher posttest cognitive engagement than students given conventional peer feedback](ai-peer-feedback-higher-cognitive-engagement.md) — related
+- [ChatGPT can engage EFL students in the writing classroom but its use can impose heavy cognitive demands](chatgpt-engagement-cognitive-load-tradeoff.md) — related

@@ -1,0 +1,50 @@
+---
+type: claim
+title: Case-based learning significantly improves critical thinking dispositions among Chinese nursing students (pooled MD = 26.39 on CTDI-CV)
+description: Case-based learning significantly improves critical thinking dispositions among Chinese nursing students (pooled MD = 26.39 on CTDI-CV)
+id: cbl-improves-ctdi-cv-chinese-nursing
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: xiang-y-2025
+    title: Xiang Y 2025
+    q: 3
+    i: "?"
+    kind: quant-synthesis
+    rigour: 3
+---
+
+# Case-based learning significantly improves critical thinking dispositions among Chinese nursing students (pooled MD = 26.39 on CTDI-CV)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Across 13 studies, CBL interventions produced a significant pooled improvement in CTDI-CV critical thinking disposition scores versus traditional teaching. [→ Xiang Y 2025](#xiang-y-2025)
+
+## Evidence
+
+### Xiang Y 2025
+
+Xiang Y, Liu D, Liu L, Liu I-C, Wu L and Fan H (2025) Impact of case-based learning on critical thinking dispositions in Chinese nursing education: a systematic review and meta-analysis. Front. Med. 12:1452051. https://doi.org/10.3389/fmed.2025.1452051
+
+`q3 · i?` · `quant-synthesis · r3`
+
+Random-effects meta-analysis (DerSimonian-Laird) of 13 controlled studies, 1,396 participants, using the CTDI-CV. The pooled "significant overall mean difference (MD) in critical thinking scores of 26.39" was confirmed by z = 6.74, p < 0.01; no standardized effect size was printed.
+
+> "the analysis revealed a significant overall mean difference (MD) in critical thinking scores of 26.39 (95% CI 18.71 to 34.06). Individual study contributions varied, with MD ranging from a low of 3.13 to a high of 57.20"
+
+## Discussion
+
+
+## Learner Variables
+- [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
+- [Critical thinking gains favour TA+CBL rounds on six of seven dimensions, with no significant difference on cognitive maturity](ta-cbl-critical-thinking-dimensions-cognitive-maturity-null.md) — related

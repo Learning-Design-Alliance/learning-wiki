@@ -72,3 +72,4 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [MR effectiveness is notably moderated only in STEM subjects, while STEAM subjects did not show a moderating effect](stem-moderates-mr-effectiveness-steam-does-not.md) — related
 - [The effect of embodied learning is greater in the humanities than in other disciplines, with no significant effect in computing](embodied-learning-discipline-moderator.md) — related
 - [Effect of PBL on attitude does not vary significantly by scientific field (science, mathematics, social sciences)](pbl-attitude-scientific-field-moderator-null.md) — related
+- [Informal PjBL has a significantly greater impact for general science subjects than for engineering, mathematics, or STEM](general-science-subjects-greater-pjbl-impact.md) — reports the opposite

@@ -47,3 +47,4 @@ Heterogeneity analysis in the same random-effects meta-analysis of secondary-edu
 ## Related Claims
 - [The EI–AP association is larger for ability-stream EI instruments (Z = 0.31) than self-report (Z = 0.26) or mixed (Z = 0.24) streams, though between-stream differences are non-significant](ability-ei-stream-larger-association-ap.md) — related
 - [Pooled EI–AP associations differ substantially across specific EI instruments, from Z = 0.02 (EM) to Z = 0.94 (EQBI)](ei-instrument-variation-ap-association.md) — related
+- [Heterogeneity across studies in the EI-academic performance meta-analysis was significantly high](high-heterogeneity-ei-performance-meta-analysis.md) — possibly the same claim (merge candidate)

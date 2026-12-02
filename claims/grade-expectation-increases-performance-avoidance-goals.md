@@ -55,3 +55,5 @@ Field experiment in a Swiss professional school: 115 EFL students in eight class
 - [Manipulated performance-approach (vs. avoidance) goals increase preference for a self-confirmatory model over a compliant one with a more-competent partner (Study 2)](manipulated-performance-goals-model-preference-competence.md) — related
 - [Older children increasingly prefer easy work, suggesting a growing work-avoidance orientation](preference-easy-work-increases-with-age.md) — related
 - [Anticipated self-referential feedback promotes mastery goal adoption, whereas anticipated normative feedback promotes performance-approach and performance-avoidance goal adoption](anticipated-feedback-shapes-goal-adoption.md) — related
+- [Feedback anticipation moderates the relative effectiveness of induced achievement goals on task performance](feedback-anticipation-moderates-goal-effects.md) — related
+- [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) — related

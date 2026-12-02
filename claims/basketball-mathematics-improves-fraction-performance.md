@@ -57,3 +57,4 @@ Linear mixed-model analysis of the cluster-randomized (with quasi-experimental C
 - [Integrating task-relevant physical activity into math lessons for one school year improves math achievement in 7-year-old children more than regular math teaching](active-math-improves-math-achievement-rct.md) — related
 - [Post-hoc subgroup analysis suggests task-relevant active math improves math scores while extra physical education alone does not, and combining both is most beneficial](task-relevant-versus-general-pa-math.md) — related
 - [The basketball context yields higher-level verbal reasoning than the color mixing context, mediating better fraction outcomes](basketball-context-better-verbal-reasoning-fractions.md) — related
+- [Basketball-math integration increased perceived autonomy, competence, and intrinsic motivation for mathematics (review reports Wienecke et al., 2021)](basketball-math-motivation-gains.md) — related

@@ -3,6 +3,7 @@ type: claim
 title: VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation
 description: VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation
 id: vr-noninferior-live-simulation-team-communication
+aliases: [vr-interprofessional-no-difference-live-simulation]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -19,16 +20,25 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: wu-q-2022
+    title: Wu Q 2022
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 2
 ---
 
 # VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-10-31 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 2 review `r2` · `q2`–`q3`
+> **Currency** · newest study 2025 · checked against its sources 2026-10-31 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
+
 `q3 i?` A scoping review reports an included RCT of medical and nursing students (Liaw et al., 2020) in which communication performance did not differ significantly between virtual and live simulation groups, and both groups showed significant increases in interprofessional attitudes with no significant between-group differences. [→ Deng Jing 2025](#deng-jing-2025)
+
+`q2 i?` The review reports (citing Liaw et al.) no difference between virtual and live simulations in attitudes toward teamwork and communication skill performances, suggesting VR could substitute conventional simulation in interprofessional education. [→ Wu Q 2022](#wu-q-2022)
 
 ## Evidence
 
@@ -42,10 +52,22 @@ Scoping review of seven studies of VR communication training for undergraduate n
 
 > "There were no significant differences in the communication performance between virtual and simulation groups. Both groups showed significant increases in interprofessional attitudes, and no significant differences were reported between the groups over the 3 time points."
 
+### Wu Q 2022
+
+Wu Q, Wang Y, Lu L, Chen Y, Long H and Wang J (2022) Virtual Simulation in Undergraduate Medical Education: A Scoping Review of Recent Practice. Front. Med. 9:855403. https://doi.org/10.3389/fmed.2022.855403
+
+`q2 · i?` · `review · r2`
+
+The review attributes this to Liaw et al.'s 2020 integration of computer-based VR into interprofessional team training for undergraduate medical and nursing students. The null comparison is reported second-hand; no effect size is printed.
+
+> "Liaw et al. (91) reported an integration of computer-based VR into interprofessional team training curriculum among undergraduate medical and nursing students. No difference between virtual and live simulations was found in terms of students' attitudes toward teamwork and communication skill performances"
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Simulation increases participants' empathy, communication and interpersonal skills and decreases anxiety](simulation-increases-empathy-communication-skills.md) — related
 - [VR simulation shows signals of benefit for communication training in undergraduate nursing students, especially for self-reported knowledge, self-efficacy, attitudes and confidence](vr-communication-training-nursing-benefit-signals.md) — related
 - [Immersive VR simulation is noninferior to live simulation for developing teamwork and communication skills](vr-noninferior-to-live-simulation-teamwork-communication.md) — possibly the same claim (merge candidate)
@@ -61,3 +83,5 @@ Scoping review of seven studies of VR communication training for undergraduate n
 - [Communication and interprofessional skills showed the smallest self-efficacy improvements after SBE, possibly due to a ceiling effect](sbe-smallest-gains-communication-interprofessional-skills.md) — related
 - [Medical students' total interpersonal communication competence scores on the GICC-15 rose from pre-test to post-test after a 3-hour interprofessional communication training, in one single-group pre-post study](ipe-training-improves-total-gicc-15-scores.md) — related
 - [No statistically significant differences in self-efficacy between professional groups](se-12-profession-ranking-not-significant.md) — related
+- [Technology-enhanced simulation improves knowledge, procedural skills, teamwork behaviors, and transfer to practice](simulation-improves-knowledge-skills-teamwork-transfer.md) — a broader claim this one bears on
+- [Desktop VR and face-to-face simulation with simulated patients produce no significant difference in psychological stress responses during team training for clinical deterioration](desktop-vr-similar-psychological-stress-to-face-to-face-simulation.md) — related

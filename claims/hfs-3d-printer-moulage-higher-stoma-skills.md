@@ -52,3 +52,4 @@ Between-group comparison using Mann–Whitney U test on the 23-item Stoma Care S
 - [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
 - [High-fidelity simulation improved pharmacology learning and retention compared to low-fidelity and sham groups](high-fidelity-simulation-improves-pharmacology-retention.md) — related
 - [Simulation training increased nursing students' confidence in cardiopulmonary physical examination skills more than traditional training (Tawalbeh et al. study)](simulation-confidence-cardiopulmonary-tawalbeh.md) — related
+- [Moulage produces statistically significant higher learner satisfaction than comparator scenarios in simulation-based education](moulage-higher-learner-satisfaction-vs-comparator.md) — related

@@ -46,6 +46,7 @@ The article recommends that future scaffolding benchmarks and alignment datasets
 ## Related Strategies
 
 - [Incorporate pre-delivery LLM-based evaluation approaches into GenAI-powered personalised SRL scaffolding systems to mitigate hallucinations](pre-delivery-llm-evaluation-mitigate-hallucinations.md)
+- [Future SRL chatbots should elicit evolving internal conditions and incorporate digital trace-data alongside self-reports](chatbot-trace-data-internal-conditions-strategy.md)
 
 ## Examples
 -

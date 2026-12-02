@@ -52,3 +52,4 @@ T-tests on task logs from both sessions found no group differences in completed 
 - [Scripting collaboration via role-assigned interfaces produced little difference in learning outcomes compared with an unscripted self-organized condition in a semester-long course](scripting-little-difference-learning-outcomes.md) — a broader claim this one bears on
 - [Understanding-focused prompts predict higher learning gains, and clarity amplifies the benefits of development and understanding prompts](understanding-clarity-prompts-predict-learning-gains.md) — related
 - [Pretesting before accessing ChatGPT significantly improves final test performance compared with immediate AI access in a structured statistics task](pretest-before-chatgpt-improves-final-test.md) — related
+- [Structured CRISPE-framework prompts elicited more complete and in-depth ChatGPT answers than free-style unstructured prompts](crispe-prompts-beat-freestyle.md) — reports the opposite

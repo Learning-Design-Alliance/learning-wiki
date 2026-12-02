@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 322 claims (156 for, 151 mixed, 15 against) · 239 studies (72 associational, 70 causal, 30 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 57 of 239 report an effect size · 304 claims rest on one study
+> **Evidence** · 325 claims (156 for, 154 mixed, 15 against) · 241 studies (72 associational, 70 causal, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 57 of 241 report an effect size · 307 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -370,6 +370,9 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Process mining shows differences in the process models of prompted and unprompted learners, demonstrating the added value of activity order](../claims/process-models-differ-eg-cg-regulatory-patterns.md) [+W] — attached 2026-12-01 from Sonnenberg et al. (2015), which proposed "Self-regulated learning as a specific sequence of regulatory activities".
 - [Growth mindset is positively associated with SRL strategies across all three phases of Zimmerman's cycle, with pooled correlations of r = 0.55 (forethought), r = 0.49 (performance), and r = 0.52 (self-reflection)](../claims/growth-mindset-positive-across-srl-phases.md) [+W] — attached 2026-12-01 from Xu KM et al. (2025), which proposed "Zimmerman's three-phase cyclical model of self-regulated learning".
 - [Self-assessment using scripts or rubrics is associated with being more self-regulated, with very small to moderate statistically significant effects](../claims/rubric-script-self-assessment-srl.md) [+M] — attached 2026-12-01 from Andrade HL (2019), which proposed "A taxonomy of self-assessment organized by object (competence, processes, products), purpose (formative or summative), and method (with or without standards)".
+- [Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework](../claims/sa-alone-insufficient-for-performance.md) [~W] — attached 2026-12-02 from Zheng B et al. (2024), which proposed "Self-assessment as a cyclical component of self-regulated learning spanning forethought, performance, and reflection phases".
+- [No reviewed educational chatbot provided SRL support across all four Winne and Hadwin phases; most supported only the strategy enactment phase](../claims/chatbots-no-comprehensive-four-phase-srl-support.md) [~W] — attached 2026-12-02 from Rui Guan et al. (2024), which proposed "Winne and Hadwin's SRL model as the review's organizing framework (four phases, five COPES facets)".
+- [Reviewed chatbots supported the cognitive SRL facets (conditions, operations, products) in all studies, with 16 supporting evaluations and 14 supporting standards](../claims/chatbots-srl-facet-coverage-cognitive-heavy.md) [~W] — attached 2026-12-02 from Rui Guan et al. (2024), which proposed "Winne and Hadwin's SRL model as the review's organizing framework (four phases, five COPES facets)".
 
 ## The evidence by question
 

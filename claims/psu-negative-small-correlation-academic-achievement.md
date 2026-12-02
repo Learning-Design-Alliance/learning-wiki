@@ -53,3 +53,4 @@ Meta-analysis of 33 effect sizes from 29 cross-sectional studies (N = 48,490) re
 - [Exploratory meta-analysis yields a small, non-significant pooled negative PSMU–AP correlation with substantial heterogeneity](psmu-ap-pooled-r-nonsignificant-heterogeneous.md) — related
 - [Smartphone addiction has a negative, statistically significant direct and total effect on academic achievement in secondary school students](smartphone-addiction-negative-direct-effect-achievement.md) — a narrower finding that bears on this claim
 - [The passive brain drain effect of mere smartphone presence is highly susceptible to publication bias and often statistically indistinguishable from zero](smartphone-presence-brain-drain-publication-bias-null.md) — related
+- [Social media addiction shows a small negative pooled correlation with university students' academic achievement across 16 studies](social-media-addiction-negative-pooled-correlation-academic-performance.md) — related

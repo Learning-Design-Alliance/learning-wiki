@@ -61,3 +61,4 @@ Within-group Friedman ANOVA comparisons across the three test moments. The contr
 - [Across trials, instrument entropy decreased and jerk increased at retention, with no between-group differences in movement parameters](entropy-decreased-jerk-increased-across-trials.md) — related
 - [Both simulation-based interventions improved simulator-measured camera navigation speed versus no training, with no difference between them](simulation-training-faster-than-control-on-lastt.md) — related
 - [Task completion time decreased across sessions for both systems, with no statistically significant effect of task complexity and no significant difference between systems](no-significant-timing-difference-systems.md) — related
+- [Self-assessment during simulation training reduces needed repetitions and completion time, indicating behavioral change](sa-behavior-level-training-efficiency.md) — related

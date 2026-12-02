@@ -69,3 +69,4 @@ Effect sizes calculated from gain scores of the experimental group (n = 188), re
 ## Related Claims
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — a broader claim this one bears on
 - [Students who played the tutor role in fixed-role peer tutoring show statistically significant Reading Self-Concept gains, whereas tutees in fixed tutoring and students in reciprocal tutoring show no significant gains](tutor-role-fixed-tutoring-rsc-significant-gains.md) — reports the opposite
+- [Collaborative learning interventions are effective in enhancing middle schoolers' math self-competence beliefs](collaborative-learning-boosts-math-self-competence-beliefs.md) — a broader claim this one bears on

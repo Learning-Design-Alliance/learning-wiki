@@ -43,6 +43,7 @@ The article's future-directions section recommends extending its observed practi
 - [Use multimodal data and time-sensitive analyses to capture situational motivational processes](multimodal-data-time-sensitive-analyses-motivation.md)
 - [Use behavioral data alongside self-report measures when assessing trait mindfulness in adolescents](behavioral-data-trait-mindfulness-assessment.md)
 - [Analyse detailed simulation interaction logs to identify learning challenges and improve simulation design, especially in distance-learning scenarios](simulation-log-analysis-for-design-improvement.md)
+- [Combine LMS log data with self-reports or other measures, since LMS data alone reflects only a uni-dimensional aspect of engagement](combine-lms-data-with-self-reports.md)
 
 ## Examples
 -

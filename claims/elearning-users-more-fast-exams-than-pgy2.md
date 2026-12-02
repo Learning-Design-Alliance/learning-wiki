@@ -50,3 +50,4 @@ Prospective observational study at a Taiwanese ED; 170 PGY-1 (736 FAST exams) an
 - [PGY-1 e-learning users achieved better FAST image quality than both non-users and PGY-2 residents, and e-learning use remained associated with image quality after adjustment](elearning-better-fast-image-quality.md) — related
 - [Structured tutoring raises the median number of supervised POCUS examinations performed over 6 months (27 vs 0)](tutoring-increases-supervised-examination-volume.md) — related
 - [Structured POCUS tutoring with scheduled supervision increases the proportion of residents completing at least 25 supervised examinations at 6 months (70% vs 0%)](structured-pocus-tutoring-25-examinations-primary-outcome.md) — related
+- [Novice learners benefit most from e-learning for POCUS](novices-benefit-most-pocus-e-learning.md) — related

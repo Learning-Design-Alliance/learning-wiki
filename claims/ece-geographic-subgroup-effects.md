@@ -53,3 +53,4 @@ Geographic subgroup analysis of the meta-analysis. The Americas subgroup had an 
 - [Similar behavioural domains improved across diverse organisational cultures in North America, Europe, and Asia, suggesting core NTS constructs are portable and adaptable locally.](nts-constructs-portable-across-cultures.md) — related
 - [Neither geographical location nor assessment timing moderated the comparative effectiveness of GAI-based teaching on knowledge scores](gai-knowledge-no-location-timing-moderation.md) — related
 - [Study location has significant moderating effects on the effectiveness of MR interventions at grade level](location-moderates-mr-effectiveness-asia-europe-usa.md) — related
+- [Child care quality differs across geographic regions, with Australia/New Zealand highest and North America above Europe, South America, and Asia](ers-quality-regional-differences.md) — related

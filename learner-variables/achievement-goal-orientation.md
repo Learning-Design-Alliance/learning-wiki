@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 195 claims (112 show a difference, 55 mixed, 28 no difference) · 83 studies (36 associational, 25 causal, 10 review, 8 quant-synthesis, 4 theoretical), `q1`–`q4` · 33 of 83 report an effect size · 191 claims rest on one study
+> **Evidence** · 200 claims (114 show a difference, 58 mixed, 28 no difference) · 85 studies (36 associational, 25 causal, 11 review, 9 quant-synthesis, 4 theoretical), `q1`–`q4` · 33 of 85 report an effect size · 196 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -234,6 +234,11 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [Students who dropped out of the trial scored lower on entry measures of self-regulation, self-efficacy and task value, but not mastery or performance goal orientation](../claims/attrition-linked-to-lower-self-regulation-self-efficacy-task-value.md) [-M] — learners who differ on it differ in outcomes
 - [In secondary school, students with higher average mastery goals show better daily WM performance](../claims/average-mastery-goals-predict-daily-wm-secondary-school.md) [+W] — learners who differ on it differ in outcomes
 - [On days when students report higher mastery goals, they also report higher daily self-regulation, at both within- and between-person levels in primary and secondary school](../claims/daily-mastery-goals-predict-daily-self-regulation.md) [+W] — learners who differ on it differ in outcomes
+- [Experimentally induced approach goals enhance task performance relative to avoidance goals](../claims/approach-goals-enhance-task-performance-over-avoidance.md) [+M] — learners who differ on it differ in outcomes
+- [Feedback anticipation moderates the relative effectiveness of induced achievement goals on task performance](../claims/feedback-anticipation-moderates-goal-effects.md) [~M] — an instructional effect differs with it
+- [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](../claims/mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) [~M] — learners who differ on it differ in outcomes
+- [Positive teacher feedback increases mastery and performance-approach goals and reduces performance-avoidance goals, while negative feedback does the reverse](../claims/positive-negative-feedback-goal-orientations.md) [+W] — measured as an outcome of the instruction studied
+- [Time pressure moderates the relative effectiveness of induced achievement goals on task performance](../claims/time-pressure-moderates-goal-effects.md) [~M] — an instructional effect differs with it
 
 ## Related Learner Variables
 

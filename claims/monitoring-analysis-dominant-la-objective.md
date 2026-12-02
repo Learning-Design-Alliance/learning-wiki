@@ -68,3 +68,4 @@ Same objectives analysis, reviewing 137 tools. The review concludes objectives a
 - [Formal learning environments such as LMS and VLE are the most common data source for learning analytics tools, used by 82 of 137 reviewed tools](formal-environments-dominant-la-data-source.md) — related
 - [Activity data from default logging mechanisms is the dominant data type in LA tools, and most tools implement custom data models rather than standards](activity-data-and-custom-data-models-dominant.md) — related
 - [Basic data visualization is the most common analysis type and static web dashboards the most common visualization setting in LA tools](basic-visualization-static-dashboards-dominant-methods.md) — related
+- [The dominant LAD affordances are comparison, awareness and monitoring, all oriented toward describing practice](lad-affordances-describe-practice.md) — related

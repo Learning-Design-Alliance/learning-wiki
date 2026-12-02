@@ -49,3 +49,4 @@ The review reports Agarwal et al.'s cross-sectional study comparing Chat-GPT 3.5
 - [No significant difference in accuracy between ChatGPT 3.5 and Bard 1.0 generated MCQs](chatgpt-35-bard-accuracy-no-difference.md) — reports the opposite
 - [In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
 - [Blind expert assessment of GPT-4-generated MCQs found the majority valid as exam questions, with problematic-question rates varying by field](gpt4-blind-assessment-majority-valid.md) — related
+- [Effectiveness of different AI models varies across studies, with performance disparities among chatbots addressing subject-related problems](ai-model-performance-variability-science.md) — a broader claim this one bears on

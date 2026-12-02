@@ -47,3 +47,4 @@ Meta-analysis of 3 trials using performance time as an outcome, using a random-e
 ## Related Claims
 - [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — related
 - [VR instruction shows a statistically significant difference in nursing students' practical skills versus traditional methods, though the pooled estimate is small (SMD = 0.15)](vr-practical-skills-pooled-effect.md) — related
+- [Effect sizes show substantial unexplained heterogeneity in both synergy and augmentation](human-ai-synergy-effect-heterogeneity-high.md) — related

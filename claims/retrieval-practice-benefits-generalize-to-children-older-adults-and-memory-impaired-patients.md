@@ -114,3 +114,5 @@ The chapter reports that "Several recent studies have shown promising results us
 - [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](testing-effect-generalizes-education-levels.md) — related
 - [Younger children are much more suggestible than older children or adults in response to suggestive questions](age-gradient-in-suggestibility.md) — related
 - [The forward testing effect generalizes to individuals with traumatic brain injury but is absent for younger children's single item learning](forward-testing-individual-differences.md) — related
+- [Multiple-choice retrieval practice benefited learning in all seven reviewed classroom studies, across young adults and children](multiple-choice-tests-beneficial-classroom.md) — a narrower finding that bears on this claim
+- [Short-answer retrieval practice benefited young adults and older students, but evidence is mixed for children below 8th grade](short-answer-tests-mixed-younger-children.md) — related

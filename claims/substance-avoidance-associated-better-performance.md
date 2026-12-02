@@ -55,3 +55,4 @@ Cross-sectional study at Hawassa University (n = 592) reviewed in the synthesis:
 - [Sensitivity analysis using Odds Ratios suggests substance use is linked to poorer academic performance, while the cannabis subgroup was inconclusive](sensitivity-or-analysis-substance-poorer-performance.md) — related
 - [The authors propose that longer breastfeeding and lower maternal tobacco and alcohol use may partially contribute to LBOTE children's NAPLAN performance](maternal-factors-may-partially-explain-lbote-performance.md) — related
 - [Use of tobacco, alcohol and other substances, and earlier age of substance-use onset, are associated with worse academic performance in adolescents](substance-use-early-onset-worse-academic-performance.md) — a broader claim this one bears on
+- [Marijuana and alcohol use are associated with lower attendance, homework completion and grades, per the review's report](substance-use-associated-with-lower-achievement.md) — related

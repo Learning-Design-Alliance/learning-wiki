@@ -52,3 +52,4 @@ Survey two weeks after the exam with 36 control and 13 experimental responses on
 - [Experimental-group students showed an emerging trend toward scrutinizing untested components, associating positive emotions with debugging, and valuing debugging more than controls](debugging-mindset-trend-experimental.md) — related
 - Pupils in both interventions achieved higher growth mindset scores than controls, but with low security — related
 - [Introductory astronomy students strongly agree with standard growth-mindset statements, stably across semesters and course delivery modes](astronomy-students-strong-growth-mindset-endorsement.md) — related
+- [Many growth mindset studies fail to demonstrate or report that the intervention changed students' mindsets, and mindset measures have validity problems](manipulation-checks-often-missing-or-failed.md) — related

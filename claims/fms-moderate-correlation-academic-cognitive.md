@@ -64,3 +64,4 @@ Multilevel null mixed-effects meta-analysis of 1110 effect sizes from 143 sample
 - [Total gross motor scores show a very weak to moderate positive association with mathematical skills despite conflicting findings](total-gross-motor-scores-mathematics-association.md) — related
 - [Cognitive and academic performance correlate moderately in this adolescent sample](cognition-grades-moderate-correlation.md) — related
 - [Whole-body gross motor competence tasks are more consistently related to academic performance than more specific motor competence tasks, per the authors' interpretation](whole-body-motor-tasks-more-consistently-related-academic-performance.md) — reports the opposite
+- [Longitudinal observational evidence for domain-specific and global associations between motor competence and cognitive and social-emotional development is indeterminate](motor-competence-cognitive-observational-evidence-indeterminate.md) — related

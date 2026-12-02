@@ -54,3 +54,4 @@ Cross-sectional institutional-data analysis of grade anomalies by gender across 
 - [Women earn higher grades than men in foundational mathematics, engineering, and chemistry courses, while men earn higher grades only in the two introductory physics courses](grade-gender-differences-vary-by-discipline.md) — related
 - [Undergraduate women earned slightly but significantly higher course grades than men in both life and physical science STEM courses](women-higher-course-grades-stem-courses.md) — related
 - [Course grades for bioscience and health-related majors were generally highest during COVID-19 remote instruction, and post-remote grades tended to be the same or a fraction of a letter grade lower than pre-remote grades](grades-highest-during-remote-bioscience-majors.md) — related
+- [Women often receive larger physics grade penalties than men, especially in introductory courses](women-larger-physics-grade-penalty.md) — possibly the same claim (merge candidate)

@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 481 claims (311 show a difference, 121 mixed, 49 no difference) · 344 studies (139 associational, 98 causal, 45 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 93 of 344 report an effect size · 469 claims rest on one study
+> **Evidence** · 482 claims (312 show a difference, 121 mixed, 49 no difference) · 345 studies (139 associational, 98 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 93 of 345 report an effect size · 470 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -557,6 +557,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [The decrease in examinee effort and the individual differences in persistence are larger in countries with lower PISA national reading scores](../claims/persistence-related-to-national-reading-score.md) [~M] — learners who differ on it differ in outcomes
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](../claims/high-stakes-exams-reduce-intrinsic-motivation.md) [+M] — measured as an outcome of the instruction studied
 - [The review reports that constructivist approaches foster intrinsic motivation through autonomy over learning](../claims/constructivist-approaches-foster-intrinsic-motivation.md) [+M] — measured as an outcome of the instruction studied
+- [Comments-only feedback raises intrinsic motivation, while grades alone yield less favorable motivational outcomes than comments](../claims/grades-versus-comments-motivation.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

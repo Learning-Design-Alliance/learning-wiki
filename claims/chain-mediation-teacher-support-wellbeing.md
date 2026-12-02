@@ -50,3 +50,4 @@ Bootstrap mediation test (5,000 resamples) in the SEM of 518 students. The artic
 - [Teacher support, basic psychological needs, learning motivation, and psychological well-being differ significantly across demographic subgroups](demographic-differences-embodied-tai-chi.md) — related
 - [In bilingual Tai Chi instruction, teacher support has significant positive direct effects on basic psychological needs, learning motivation, and psychological well-being](teacher-support-direct-effects-embodied-bilingual.md) — related
 - [School climate partially mediates the link between academic self-concept and psychological truancy](school-climate-mediation-asc-truancy.md) — related
+- [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — related

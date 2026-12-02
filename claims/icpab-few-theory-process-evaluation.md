@@ -46,3 +46,4 @@ Qualitative synthesis of the characteristics of ten included RCTs (Table 2). Onl
 
 ## Related Claims
 - [Only eight of 43 theory-informed IPP education initiatives used an EL-specific theory or model (KELT or the Leicester Model)](only-eight-articles-el-specific-theory.md) — related
+- [Pedagogical theory is rarely used in moulage interventions, and using theory to evaluate was associated with greater performance despite no knowledge difference](limited-pedagogical-theory-use-in-moulage-studies.md) — related

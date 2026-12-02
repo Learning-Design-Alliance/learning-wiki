@@ -58,3 +58,4 @@ Moderation analyses in the same survey (Table 2, Models 1–4). The article repo
 - [No relationship between students' personality traits and their grades was unveiled, except a marginal negative agreeableness correlation in the first study](personality-traits-no-grade-relationship.md) — related
 - [Trait-aware advising: conscientiousness and neuroticism jointly moderate the workload–achievement relation, and self-efficacy relates to workload choice and grades](trait-moderation-of-workload-achievement-relation-advising.md) — related
 - [Big Five traits do not predict academic retention; Conscientiousness–retention could not be meta-analyzed for lack of coefficients](big-five-no-retention-prediction.md) — related
+- [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](personality-traits-correlate-with-gpa.md) — related

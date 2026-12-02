@@ -54,3 +54,4 @@ The authors report this pattern from their analysis of correlational studies of 
 - [The elaborated SVR model explains 94% to 98% of variance in reading comprehension for struggling ELs and non-ELs](svr-explains-nearly-all-variance-struggling-readers.md) — related
 - [SES longitudinally predicts later reading (r = 0.24), and phonological awareness and vocabulary jointly explain about 45% of that association](longitudinal-ses-predicts-reading-linguistic-skills-explain-variance.md) — related
 - [Literacy, phonological awareness, oral language and PWM abilities share a large proportion of underlying genetic variation in unrelated youth](shared-genetic-factor-literacy-language-pwm.md) — related
+- [Intervention type accounts for only a small proportion of the variance in read-aloud outcomes](read-alouds-intervention-type-small-variance.md) — related

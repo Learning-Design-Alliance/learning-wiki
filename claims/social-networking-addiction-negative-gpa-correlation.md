@@ -52,3 +52,4 @@ Cross-sectional study of 360 students at KUMS sampled by stratified random sampl
 - [Psychosocial factors (social networks, anxiety, depression) do not predict GPA in older learners](psychosocial-factors-not-predict-gpa-older-learners.md) — related
 - [The relapse and mood-modification addiction symptoms show significant negative associations with adolescent GPA](relapse-mood-modification-symptoms-lower-gpa.md) — a narrower finding that bears on this claim
 - [Higher addictive behaviors related to social network use are significantly associated with lower GPA in adolescents](sns-addictive-behaviors-lower-gpa-adolescents.md) — related
+- [The review attributes harm to academic achievement via academic procrastination, academic stress, and lower classroom concentration among heavy social network users](academic-procrastination-stress-mechanism-addiction-achievement.md) — related

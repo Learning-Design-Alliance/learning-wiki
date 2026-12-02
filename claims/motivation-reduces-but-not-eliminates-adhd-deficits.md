@@ -70,3 +70,4 @@ Simple main effects under increased motivation in the same study; the multitaski
 - [Under normal conditions children with ADHD show deficits in vigilance, visual search and divided attention relative to TD children](adhd-attention-deficits-normal-conditions.md) — related
 - [Increasing extrinsic motivation via reward and competition interacts with group membership in reducing attention-task differences between children with ADHD and TD children](motivation-group-interaction-attention-adhd.md) — a broader claim this one bears on
 - [Omission and commission errors in n-back tasks have different correlates and may represent different processes](nback-omission-commission-different-correlates.md) — related
+- [Corrected population effect sizes for children with ADHD's overall CPT performance are large, ranging from δ = 0.61 (RT) to δ = 1.34 (omissions)](large-corrected-cpt-effect-sizes-adhd.md) — related

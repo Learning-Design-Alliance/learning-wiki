@@ -51,3 +51,4 @@ Same quasi-experiment (N = 65); confidence measured with Yoo's 15-item Confidenc
 - [Flipped-learning pre-simulation briefing did not lower anxiety relative to a general briefing](flipped-briefing-no-anxiety-reduction.md) — related
 - [Flipped-learning pre-simulation briefing did not change satisfaction with simulation practice relative to a general briefing](flipped-briefing-no-satisfaction-difference.md) — related
 - [Screen-based 360° contextual simulation videos yield higher posttest Student Satisfaction and Self-Confidence in Learning scores than dose-matched 2D videos](360-video-higher-scls-nursing.md) — related
+- [Clinical simulation improves student nurses' self-confidence in carrying out clinical tasks, per most studies in the review](simulation-improves-confidence-clinical-tasks.md) — related

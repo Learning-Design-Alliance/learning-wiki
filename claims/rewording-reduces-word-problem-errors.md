@@ -87,3 +87,4 @@ A one-way ANOVA on pretest scores of the four groups showed no significant diffe
 - [No significant differences exist among contextual, conceptual, and combined contextual/conceptual rewording in reducing student errors](no-difference-among-rewording-types.md) — a narrower finding that bears on this claim
 - [Minor rewording of structurally identical change problems raises children's success from 36% to 55%](rewording-raises-change-problem-success.md) — related
 - [Most errors sixth graders made on mixed-type word problems were non-computational, involving problem understanding and equation setup](sixth-grade-word-problem-errors-noncomputational.md) — related
+- [Conceptual rewording that makes semantic relations more explicit improves children's word problem performance](conceptual-rewording-improves-wp-performance.md) — related

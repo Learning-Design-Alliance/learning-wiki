@@ -54,3 +54,4 @@ In the domain model, all FiMS and GMS associations were significantly above zero
 - [Early fine motor skills predict later arithmetic skills in most longitudinal studies, but not when executive functions are controlled](fms-predict-later-arithmetic.md) — related
 - Domain-specific ASQ gains favoured Montessori but were not statistically significant for communication, gross motor, fine motor, or problem solving — related
 - [Whole-body gross motor competence tasks are more consistently related to academic performance than more specific motor competence tasks, per the authors' interpretation](whole-body-motor-tasks-more-consistently-related-academic-performance.md) — reports the opposite
+- [Longitudinal observational evidence for domain-specific and global associations between motor competence and cognitive and social-emotional development is indeterminate](motor-competence-cognitive-observational-evidence-indeterminate.md) — related

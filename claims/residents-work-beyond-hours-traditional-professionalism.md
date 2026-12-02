@@ -69,3 +69,4 @@ The review reports, citing Szymczak and colleagues' ethnographic observations in
 - [A three-month ethnographic study found no evidence of a shift-work mentality among residents, who instead lied when reporting duty hours](ethnography-no-shift-work-mentality.md) — related
 - [Key clinical faculty reported a decline in residents' professionalism after duty-hour regulation, especially in accountability](faculty-report-professionalism-decline-post-regulation.md) — related
 - [More than five years after duty-hour restrictions, surgical residents still felt that working longer hours was more professional](residents-equate-longer-hours-professionalism.md) — related
+- [The 80-hour workweek improved resident wellness, but 16-hour duty maximums showed little improvement or negative effects on wellness](rdh-wellness-80-hour-gain-16-hour-flat.md) — related

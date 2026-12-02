@@ -43,6 +43,7 @@ The review's future research section identifies priorities for strengthening thi
 - [Future CB-PA research and practice should use standardized, ecologically valid outcome measures, objective activity parameters, and longitudinal designs](standardized-ecologically-valid-cbpa-measures-strategy.md)
 - [Support teachers and schools to increase physical activity through training, practical guidance, and intersectoral policy approaches](school-pa-implementation-support-strategy.md)
 - [Future research priorities: adolescents, experimental paradigms, and intervention studies of epistemic stances](epistemic-trust-future-research-priorities.md)
+- [Future studies of physical activity and adolescent cognition should measure activity objectively and routinely analyze sex as a moderator](future-pa-cognition-studies-objective-measurement-sex-moderation.md)
 
 ## Examples
 -

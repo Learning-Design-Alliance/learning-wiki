@@ -54,3 +54,4 @@ Cross-sectional SEM (maximum likelihood with bootstrapping) on 3451 secondary st
 - [Emotional intelligence is positively and significantly linked with self-efficacy, motivation, and resilience among both undergraduate and postgraduate students](ei-positive-links-self-efficacy-motivation-resilience.md) — related
 - [Emotional intelligence is positively associated with positive emotions, self-determined motivation, resilience, academic performance and intention to be physically active among PE students](ei-positive-associations-pe-outcomes.md) — related
 - [Emotional intelligence is significantly, low-to-moderately associated with academic performance in secondary education (Z = 0.26)](ei-academic-performance-meta-association-z026.md) — related
+- [Intelligence shows a significant, positive, moderate correlation with academic performance (r = 0.367)](intelligence-moderate-correlation-academic-performance.md) — related

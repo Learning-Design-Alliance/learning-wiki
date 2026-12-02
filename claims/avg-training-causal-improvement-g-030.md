@@ -55,3 +55,4 @@ Intervention meta-analysis of 91 effect sizes from 28 studies with active contro
 - [Spatial training causally improves mathematics performance, with an overall effect size of Hedges's g = 0.28](spatial-training-improves-math-performance.md) — related
 - [Cohort 1 DPT students' self-rated confidence rose from pre-test to post-test in all measured domains after embedding active video gaming experiences in a PBL curriculum, in a single-group pre-post study](avg-pbl-increased-dpt-confidence-cohort1.md) — related
 - [Action-video-game training improves only the cognitive abilities targeted by the specific game played, supporting common-elements theory](video-game-training-domain-specific-gains.md) — related
+- [Action video game play robustly enhances top-down attention and spatial cognition, with encouraging signs for perception](avgp-robust-domains-attention-spatial.md) — related

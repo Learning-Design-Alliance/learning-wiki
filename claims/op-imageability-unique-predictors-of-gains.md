@@ -54,3 +54,4 @@ Supplementary regression models added WASI-II vocabulary, NEPSY-II auditory atte
 - [Child cognitive skills other than initial word reading (phonemic decoding, working memory, phonological awareness, rapid letter naming) did not significantly predict exposures to mastery](non-significant-child-predictors-exposures.md) — related
 - [Semantic ability correlates with phonological awareness, rapid naming, and both decoding measures in children with dyslexia](semantics-correlates-pa-ran-decoding.md) — related
 - [Greater pre-intervention reliance on O-P regularities, and larger increases in O-P reliance over the intervention, predict greater residualized gains in pseudoword reading among children with reading disabilities](op-reliance-predicts-pseudoword-gains.md) — a narrower finding that bears on this claim
+- [Intervention type accounts for only a small proportion of the variance in read-aloud outcomes](read-alouds-intervention-type-small-variance.md) — related

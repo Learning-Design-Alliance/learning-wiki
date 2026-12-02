@@ -47,3 +47,4 @@ Random-effects meta-analysis of 8 studies (n=504) comparing blended learning wit
 ## Related Claims
 - [mLearning outperforms traditional learning for postintervention skill acquisition (pooled SMD=1.12, moderate-quality evidence)](mlearning-beats-traditional-skills-smd-1-12.md) — related
 - [Blended learning shows no significant knowledge advantage over traditional learning (pooled SMD=0.20, low-quality evidence)](blended-learning-no-knowledge-advantage.md) — related
+- [Blended digital education showed no statistically significant difference from traditional learning in postintervention communication skills (pooled SMD=0.15)](blended-de-vs-traditional-skills-null-smd-015.md) — reports the opposite

@@ -52,3 +52,4 @@ Q-between moderator analysis of the 21 effect sizes grouped by outcome type (ach
 - The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156). — related
 - [Flipped classrooms in higher education show a medium overall positive effect on student outcomes compared with traditional lecture-based classrooms](flipped-classroom-medium-overall-effect-higher-education.md) — related
 - Brain-based learning has a moderate positive effect on attitude in science education in Turkey (ES = 0.466) — related
+- [Constructivist instruction shows a medium random-effects effect size on learner attitudes (ES = 0.4394)](constructivist-approach-attitude-es-0-4394.md) — related

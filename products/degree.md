@@ -32,3 +32,4 @@ DEGREE is a collaborative-learning environment and scenario-authoring framework 
 
 ## Key Sources
 - B. Barros & M. F. Verdejo (2015). Computer-Based Interaction Analysis with DEGREE Revisited. Int J Artif Intell Educ (2016) 26:113–123. https://doi.org/10.1007/s40593-015-0063-y
+- Patrick Jermann, Amy Soller, and Martin Muehlenbrock. (2001). From Mirroring to Guiding: A Review of State of the Art Technology for Supporting Collaborative Learning. European Conference on Computer-Supported Collaborative Learning EuroCSCL-2001, Maastricht, Netherlands. https://telearn.hal.science/hal-00197377v1

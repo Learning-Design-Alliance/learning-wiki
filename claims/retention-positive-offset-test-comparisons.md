@@ -49,3 +49,4 @@ Offset comparisons (conducted separately for retention groups in Years 5-7; not 
 - [Retention improves perceived positive teacher support, but not perceived parental assistance or peer appreciation of math](retention-teacher-support-improves-parent-peer-null.md) — related
 - [Retention effects are developmentally invariant across students retained in Years 5, 6, 7, and 8, and mostly positive overall](retention-effects-developmentally-invariant.md) — a broader claim this one bears on
 - [Grade retention has positive effects on math self-concept in the first year following retention, maintained over subsequent years](retention-positive-math-self-concept-lag1.md) — related
+- [The grade at which students were retained is not significantly associated with retention effect size, contradicting the belief that early-grade retention is more beneficial](grade-retained-not-associated-with-retention-effects.md) — related

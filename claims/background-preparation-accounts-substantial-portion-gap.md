@@ -64,3 +64,4 @@ Kost et al.'s regression models on FMCE and BEMA posttest scores used predictive
 - [Prior physics and math preparation differed significantly by gender and race/ethnicity at course entry](prior-preparation-gaps-gender-race.md) — related
 - [Controlling for SES or SAT scores largely eliminated ethnic disparities in physics learning gains](controlling-ses-sat-eliminates-ethnic-learning-gaps.md) — related
 - [Including test anxiety or self-efficacy in regression models eliminates the significant gender difference in Physics 1 high-stakes scores](motivational-constructs-account-for-gender-exam-gap.md) — related
+- [Statistically significant gender gaps favoring men appear on physics concept inventories at pretest and posttest](gender-gaps-physics-concept-inventories.md) — related

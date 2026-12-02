@@ -48,3 +48,4 @@ Prospective single-center study of 34 ophthalmology trainees completing a 90-min
 ## Related Claims
 - [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](vrs-simulator-performance-curves-improve.md) — a broader claim this one bears on
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](eyesi-differentiates-novices-from-experts-vrs.md) — related
+- [Basic-skills pre-training in a VR vitreoretinal simulator showed no positive skill transfer to procedure-specific modules](vr-basic-skills-pretraining-no-transfer-vitreoretinal.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-02
 sources:
   - id: tudor-car-lorainne-2019
     resource: "https://doi.org/10.1186/s12916-019-1370-1"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Of nine studies evaluating behaviour change, only the study comparing email-delivered spaced education to no intervention reported improvement (RR 0.75, 95% CI 0.69–0.82), sustained at 18 months. [→ Tudor Car Lorainne 2019](#tudor-car-lorainne-2019)
@@ -69,3 +70,4 @@ Narrative synthesis: three RCTs comparing digital education with traditional lea
 - [More interactive digital education interventions mostly show no advantage over less interactive forms, with attrition and low usage challenging low-interactivity interventions](interactivity-digital-education-guidelines-mixed.md) — related
 - [Digital education on clinical practice guidelines improves healthcare professionals' knowledge more than no intervention (pooled SMD 0.85)](digital-education-guidelines-knowledge-vs-no-intervention.md) — related
 - [Interventions that only aimed to improve nutrition knowledge were less likely to change healthcare professionals' nutrition care practice behaviour](knowledge-only-nutrition-training-insufficient-practice-change.md) — related
+- [Spaced online education produces a moderate change in clinicians' clinical behavior compared with no intervention](spaced-online-education-promotes-clinical-behavior-change.md) — a broader claim this one bears on

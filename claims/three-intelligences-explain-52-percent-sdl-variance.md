@@ -50,3 +50,4 @@ Multiple regression analysis in a cross-sectional study of 300 nursing students.
 ## Related Claims
 - [Emotional intelligence is the strongest predictor of self-directed learning in the regression model](ei-strongest-sdl-predictor.md) — related
 - [Emotional intelligence correlates positively with self-directed learning among nursing students (r = 0.63)](ei-sdl-positive-correlation-nursing-students.md) — related
+- [Emotional intelligence and multiple intelligences show no remarkable values in this meta-analysis, with mixed evidence in the literature](emotional-multiple-intelligences-not-significant.md) — reports the opposite

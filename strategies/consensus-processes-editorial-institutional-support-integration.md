@@ -44,6 +44,7 @@ The article recommends concerted community efforts to overcome fragmentation, mo
 - [Advance CSCL impact on schooling through multi-disciplinary design-based research networks that package effective collaborative-learning models for teachers everywhere](dbr-networks-scale-collaborative-learning-models.md)
 - [Foster communities of practice for AI governance instead of rigid top-down policies](communities-of-practice-for-ai-governance.md)
 - [Resolve jingle-jangle fallacies by merging jangle terms and differentiating jingle terms before integrating propositions](resolve-jingle-jangle-fallacies-before-integration.md)
+- [Future research should focus on the noticing–knowledge–beliefs interplay, expertise characteristics, and clear terminology to reduce the jingle-jangle fallacy](future-noticing-research-interplay-terminology-strategy.md)
 
 ## Examples
 -

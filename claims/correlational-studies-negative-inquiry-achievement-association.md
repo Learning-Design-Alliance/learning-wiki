@@ -47,3 +47,4 @@ The commentary's review of correlational analyses of TIMSS and PISA data across 
 ## Related Claims
 - [Previous research found a meaningful correlation between countries' mean engagement and mean performance on large-scale international assessments, motivating validity questions about aggregated scores](engagement-performance-correlation-countries.md) — related
 - [Student-led inquiry-based investigation is identified as the least effective instructional element in PISA 2015 analyses](student-led-inquiry-least-effective-instructional-element.md) — possibly the same claim (merge candidate)
+- [PISA-based observational analyses consistently find a negative relationship between student-reported teacher feedback and achievement, likely because lower-competence students receive feedback more frequently](pisa-negative-feedback-achievement-association.md) — related

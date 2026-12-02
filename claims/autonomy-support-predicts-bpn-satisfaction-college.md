@@ -57,3 +57,4 @@ Structural equation model (SEM) with the MLR estimator in a survey of 443 Sports
 - [Perceived autonomy-supportive teaching negatively predicts students' basic psychological need frustration in physical education classes](autonomy-supportive-teaching-predicts-need-frustration-pe.md) — related
 - [Perceived autonomy-supportive teaching positively predicts students' basic psychological need satisfaction in physical education classes](autonomy-supportive-teaching-predicts-need-satisfaction-pe.md) — related
 - [Trait mindfulness positively predicts need satisfaction and negatively predicts need frustration among PE students](mindfulness-predicts-need-satisfaction-frustration.md) — related
+- [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — related

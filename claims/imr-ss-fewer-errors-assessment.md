@@ -56,3 +56,4 @@ Safety errors (pedicle breaches, collisions) were auto-flagged by the IMR system
 - [IMR-SS trainees show significantly smaller transverse screw placement angles in the unassisted assessment session](imr-ss-smaller-transverse-angle-assessment.md) — related
 - [SA training reduces errors in laparoscopic cholecystectomy without lengthening procedure time](sa-training-reduces-errors-same-time.md) — related
 - [IVR-trained residents made fewer critical procedural errors in guide pin insertion, glenoid reaming, and baseplate sizing than video-trained controls](ivr-training-fewer-critical-errors-rsa.md) — related
+- [Self-assessment during simulation training reduces needed repetitions and completion time, indicating behavioral change](sa-behavior-level-training-efficiency.md) — related

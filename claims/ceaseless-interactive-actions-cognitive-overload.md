@@ -53,3 +53,4 @@ Authors' interpretation based on field notes of classroom observations, offered 
 - The authors interpret the Vitamin-based triangles teaching as more effective because multi-sensory materials raise attention and motivation — related
 - [Flipped learning using pre-session video is effective, but students report the pre-session video volume can cause cognitive overload](flipped-learning-video-overload-caution.md) — related
 - [Focus group participants identified attention switches and cognitive overload from caption designs as key disruptions, with needs depending on situation and learner](focus-group-caption-disruption-requirements.md) — related
+- [ChatGPT can engage EFL students in the writing classroom but its use can impose heavy cognitive demands](chatgpt-engagement-cognitive-load-tradeoff.md) — related

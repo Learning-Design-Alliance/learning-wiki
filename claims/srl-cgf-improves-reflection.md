@@ -51,3 +51,4 @@ Independent samples t test on the Kember et al. reflective-thinking questionnair
 - [Chatbot-guided feedback SRL improved university students' multimedia knowledge performance more than conventional SRL](srl-cgf-improves-multimedia-knowledge-performance.md) — related
 - [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](journaling-system-improves-srl-all-groups.md) — related
 - [In a randomised control study, university students in the combined condition (online SRL training with mobile-app diaries) improved more than participants in the other conditions](combined-srl-training-with-app-diaries-improved-more.md) — related
+- [Chatbot use showed mixed effects on SRL processing and learning performance, with several non-significant results](chatbot-srl-effects-mixed.md) — related

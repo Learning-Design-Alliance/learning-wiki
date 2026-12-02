@@ -51,3 +51,5 @@ A quasi-experimental study of 120 7th-grade students in two Turkish secondary sc
 - [Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test](both-groups-attitude-gains-significant.md) — related
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — related
 - [Component-level privacy outcomes favor group discussion, with non-significant attitude differences in social privacy and practice differences significant only in physical and social privacy](privacy-component-level-results-mixed.md) — related
+- [SEM significantly outperforms Traditional Teaching in enhancing students' affective attitudes toward physical education in 11 of 13 reviewed studies](sem-outperforms-tt-affective-attitudes.md) — related
+- [SEM outperforms Traditional Teaching on the cognitive component of attitudes toward physical education in most reviewed studies](sem-outperforms-tt-cognitive-attitudes.md) — related

@@ -51,3 +51,4 @@ Indirect-effect tests (Table 2) from the parallel mediation model with 10,000 bo
 - [SOBOSM is negatively associated with educational achievement, directly and via heightened social media use and addiction](sobosm-negative-association-grades.md) — related
 - [Sense of belonging at school is strongly negatively correlated with adolescent psychosocial maladjustment](sobas-strong-negative-correlation-maladjustment.md) — related
 - [SOBAS is positively associated with school grades in a parallel mediation model controlling for age and gender](sobas-positive-association-grades.md) — related
+- [Social media addiction shows a small negative pooled correlation with university students' academic achievement across 16 studies](social-media-addiction-negative-pooled-correlation-academic-performance.md) — related

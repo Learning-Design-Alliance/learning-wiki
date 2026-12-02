@@ -50,3 +50,4 @@ Theoretical argument in the Training Frame section: errors serve as salient feed
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Process-focused praise and practices foster mastery orientation, persistence, and better performance under failure compared with person-focused ones](process-focus-better-than-person-focus.md) — related
+- [Positive teacher feedback increases mastery and performance-approach goals and reduces performance-avoidance goals, while negative feedback does the reverse](positive-negative-feedback-goal-orientations.md) — related

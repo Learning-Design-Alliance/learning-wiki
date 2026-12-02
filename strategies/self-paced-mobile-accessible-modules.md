@@ -45,6 +45,7 @@ The article recommends a screen-based delivery model to upskill a workforce it d
 - [Use screen-based 360° contextual simulation videos as a scalable supplement when supervised practice opportunities are constrained](360-video-scalable-supplement-nursing.md)
 - [Deliver time-limited, self-paced electronic tutorials to dispersed health workers via tablet computers during epidemics](tablet-tutorial-dispersed-health-workers-strategy.md)
 - [Evaluate interactive, simulation-based, spaced and mobile forms of digital education for guideline adoption, reporting skills, behaviour, patient and cost outcomes](strategy-future-digital-education-guidelines-research.md)
+- [Deliver spaced digital education via newer, more interactive and gamified platforms rather than email alone](newer-interactive-platforms-for-spaced-digital-education.md)
 
 ## Examples
 -

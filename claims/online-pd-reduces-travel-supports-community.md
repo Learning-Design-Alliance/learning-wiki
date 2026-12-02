@@ -64,3 +64,4 @@ The brief's framing statement, offered without supporting data or argument, list
 - [Suggestions for improving the intervention were less consistent across participants, including longer training, off-site venues, stipends, and added HIV and drug dosing content, while onsite no-stipend training proved acceptable to many](lhw-mixed-suggestions-intervention-improvement.md) — related
 - [Students value video podcasts mainly for convenience of on-the-go, anywhere learning](podcast-valued-for-convenience.md) — related
 - [E-learning in Nigeria is argued to offer increased access, convenience of time and place, varied resources and individualised learning, but few universities use ICT](e-learning-nigeria-access-benefits-low-adoption.md) — related
+- [Digital education carries stated potential advantages and disadvantages for health professions education](dhec-potential-advantages-disadvantages-digital-education.md) — a broader claim this one bears on

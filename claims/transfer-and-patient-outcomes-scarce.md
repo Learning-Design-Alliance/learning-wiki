@@ -79,3 +79,5 @@ Review synthesis using Kirkpatrick's framework across 104 studies; the review re
 - [The indicator system's predictive validity — whether scores correlate with clinical performance and patient outcomes — remains unverified and requires future multi-center testing](indicator-system-predictive-validity-unverified.md) — related
 - [Transfer of VR training gains to real clinical practice remains unconfirmed](vr-training-transfer-unconfirmed.md) — possibly the same claim (merge candidate)
 - [UC performance scores showed no significant difference between the simulation posttest and clinical transfer test on real patients, measured within one group](uc-simulation-skills-transfer-to-real-patients.md) — a narrower finding that bears on this claim
+- [E-learning for POCUS research lacks Kirkpatrick level 3 and level 4 outcomes](pocus-e-learning-kirkpatrick-level-3-4-gap.md) — related
+- [Evidence for VS effectiveness in undergraduate medical education concentrates at Kirkpatrick Level 2b (knowledge/skills), with no studies reaching practice-change or patient-outcome levels](vs-review-kirkpatrick-level-2b-dominance.md) — related

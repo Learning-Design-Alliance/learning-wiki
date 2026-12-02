@@ -69,6 +69,7 @@ Authentic tasks support transfer because knowledge encoded in the context of use
 - [Replace textbook problems with authentic real-world problems that require deciding what information is needed and justifying assumptions](authentic-real-world-problems-strategy.md)
 - [Anchor career development in problem-solving on a foundation of physical fundamentals](anchor-problem-solving-on-fundamentals.md)
 - [Use realistic scenario-based learning, digital access, and modeling of clear communication in health literacy instruction](scenario-based-learning-modeling-hl-instruction.md)
+- [Design case-based learning cases to be relevant, realistic, engaging, and grounded in real-world professional contexts, delivered participatory](ideal-cbl-case-design-characteristics.md)
 
 ## Patterns That Use This Strategy
 - [Anchored Instruction](../patterns/anchored-instruction.md) — realistic narrative scenarios anchor problem solving

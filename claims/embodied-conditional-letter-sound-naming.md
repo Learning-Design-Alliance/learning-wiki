@@ -54,3 +54,4 @@ Between-group mixed-model contrasts from the same RCT on the conditional letter-
 - [A 4-week embodied learning intervention with movement-phonemes improves grade 1 children's letter-sound knowledge more than regular classroom teaching](movement-phonemes-improve-letter-sound-knowledge-grade-1.md) — related
 - [Eight weeks of embodied letter-sound teaching produced no transfer effect on word reading in 5–6-year-olds](embodied-phonics-no-word-reading-transfer.md) — related
 - [Teacher-delivered whole-class ABRA instruction yields significantly greater letter-sound knowledge at post-test than regular teaching in a cluster RCT](abra-cluster-rct-letter-sound-gain.md) — related
+- [Whole-body and hand motor interventions improved letter-sound knowledge with long-term retention for whole-body movement, but no immediate word-reading gains (review reports Damsgaard et al., 2022)](motor-movement-letter-sound-knowledge-gains.md) — a broader claim this one bears on

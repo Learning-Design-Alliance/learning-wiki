@@ -55,3 +55,5 @@ Subgroup meta-regression across intervention duration levels (K=12, 12, 38, 15 e
 - [Intervention duration of 3–9 weeks yields the greatest AWE gains, with diminishing returns beyond 10 weeks](awe-duration-3-9-weeks-optimal.md) — related
 - [Shorter flipped interventions (1–10 weeks) yield larger effects than longer interventions (over 10 weeks)](shorter-flipped-intervention-larger-effect.md) — related
 - [Reporting accuracy is not significantly moderated by medium or use category](no-significant-moderators-of-reporting-accuracy.md) — related
+- [Interventions lasting longer than half a year show a non-significantly higher effect than shorter interventions](cbl-duration-subgroup-non-significant.md) — reports the opposite
+- [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related

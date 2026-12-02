@@ -73,3 +73,4 @@ Moderated mediation analysis (Figure 10) of the survey data found workload incre
 - [Psychological distress shows no significant total or mediated association with suspensions among Black adolescents](no-significant-distress-suspension-mediation.md) — related
 - [Mental health does not significantly mediate the association between extracurricular physical activity and later academic performance in adolescents with high BMI](mental-health-no-standalone-mediation.md) — related
 - [Increased stress and workload are negatively associated with academic performance in postgraduate blended learning](stress-workload-undermine-blended-performance.md) — a narrower finding that bears on this claim
+- [Childhood stress is inversely related to academic achievement, with learning strategies and motivation buffering its effects, per the review's report](childhood-stress-negatively-related-to-achievement.md) — a broader claim this one bears on

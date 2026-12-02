@@ -94,3 +94,4 @@ collaboration."
 - [The modified 17-item ICAR showed high internal consistency overall (α = .981) and across all six domains (α = .881–.963)](icar-high-internal-consistency.md) — related
 - [SEPCQ-27 internal consistencies are acceptable for both medical students and physicians](sepcq-27-acceptable-internal-consistencies.md) — related
 - [TOSLS shows acceptable psychometric properties: reliability 0.731–0.748, average item difficulty 0.59–0.68, and average item discrimination 0.26–0.27](tosls-psychometric-properties.md) — related
+- [SDL instruments show good internal consistency, with Cronbach's alpha above 0.71 and reliability estimates from 0.73 to 0.91](sdl-instruments-internal-consistency-good.md) — related

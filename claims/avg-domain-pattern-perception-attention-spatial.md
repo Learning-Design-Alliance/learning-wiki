@@ -54,3 +54,5 @@ Cross-sectional moderator analysis by cognitive domain (Table 3): perception g =
 - [No significant moderators of the action video game effect were found in either meta-analysis](no-significant-moderators-avg-meta-analysis.md) — reports the opposite
 - [Students' spatial skills moderate their benefit from understanding-activities and perception-activities](spatial-skills-moderate-connection-activities.md) — related
 - [The immediate IVR advantage held across all three question types, with the largest gaps in spatial location and labeling of brain areas](ivr-advantage-across-question-types.md) — related
+- [Habitual action video game players show a positive average cognitive advantage of about half a standard deviation (g = 0.55) in cross-sectional studies](avgp-cross-sectional-g-055.md) — a broader claim this one bears on
+- [Action video game play robustly enhances top-down attention and spatial cognition, with encouraging signs for perception](avgp-robust-domains-attention-spatial.md) — related

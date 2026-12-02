@@ -146,3 +146,6 @@ Pashler, H., Cepeda, N. J., Wixted, J. T., & Rohrer, D. (2005). When does feedba
 - [Regular low-stakes tests during the semester support knowledge retention better than single high-stakes final examinations](low-stakes-regular-tests-beat-final-exams-for-retention.md) — related
 - [Question type and feedback availability may moderate the spacing effect in classroom settings, forming a three-way boundary condition](question-type-feedback-moderate-classroom-spacing-effect.md) — related
 - [Classroom retrieval practice studies without feedback yielded mostly small or very small effects, and optimal feedback timing could not be established](feedback-moderator-no-feedback-small-effects.md) — related
+- [Feedback appears important for short-answer retrieval practice in classrooms, occurring only when feedback was present in the contrasting studies](feedback-important-short-answer-classroom.md) — a narrower finding that bears on this claim
+- [Fill-in-the-gaps retrieval practice produced testing effects after one week in the two reviewed classroom studies, including third-grade children without feedback](fill-in-gaps-testing-effect-classroom.md) — related
+- [Multiple-choice retrieval practice benefited learning in all seven reviewed classroom studies, across young adults and children](multiple-choice-tests-beneficial-classroom.md) — related

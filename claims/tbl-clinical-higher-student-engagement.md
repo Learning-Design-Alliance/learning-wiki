@@ -51,3 +51,4 @@ The review reports Alimoglu et al.'s observational study using the STROBE tool, 
 - [TBL shows favorable outcomes for clinical performance, skills and learner engagement](tbl-performance-engagement-favorable.md) — a broader claim this one bears on
 - [Most studies report positive student satisfaction with TBL in clinical disciplines, but firm conclusions are limited by uncontrolled designs](tbl-clinical-student-satisfaction-positive-limited-comparators.md) — related
 - [TBL in clinical disciplines is associated with increased knowledge acquisition in many studies, but findings on long-term knowledge retention are contradictory](tbl-clinical-knowledge-acquisition-mixed-retention.md) — related
+- [Behavioral engagement measured by direct observation (STROBE, IEM) shows greater engagement in active learning formats than lectures, per the reviewed studies](observation-shows-greater-engagement-active-learning.md) — a broader claim this one bears on

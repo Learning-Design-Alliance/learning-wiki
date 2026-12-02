@@ -47,3 +47,4 @@ Regression model 6 added federal-state dummy variables to predictors of zOutcome
 ## Related Claims
 - [Secondary school achievement directly predicts early medical school exam performance among admitted students](secondary-school-achievement-predicts-m1-performance.md) — related
 - [Reciprocal suppression between HAM-Nat and pre-university educational attainment raises both beta weights in predicting study outcome](reciprocal-suppression-ham-nat-pea.md) — related
+- [Performance gaps between demographic student groups vary substantially across Germany's 16 federal states (e.g., reading gender gaps 0.15 in Bremen to 0.33 in Lower Saxony; migration gaps 0.19 to 0.78)](german-demographic-gaps-vary-across-federal-states.md) — related

@@ -53,6 +53,7 @@ The article recommends that OT educators integrate AI tools to reinforce foundat
 - [Pair LLM-assisted learning with VR/AR or simulation-based training for procedural skills](llm-plus-vrar-for-procedural-skills.md)
 - [Design blended learning environments that allocate AI tools to foundational knowledge and human expertise to conceptually challenging areas](blended-ai-human-allocation-strategy-medical-education.md)
 - [Use AI-generated responses on visual and spatial reasoning questions as worked examples of common misconceptions](ai-errors-as-misconception-worked-examples.md)
+- [Use VS as a supplement to, not a replacement for, hands-on clinical practice, and keep VS learning voluntary](vs-supplement-not-replacement-voluntary.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Correlation analysis (Table 4) of the 75-student questionnaire data testing Hypo
 - [Gender had no impact on students' acceptance of using Zoom for language learning, per the article's conclusion](gender-no-impact-tam-zoom-acceptance.md) — related
 - [Availability of IT services and computer self-efficacy strongly predict perceived ease of use of online mathematical assessments](ait-cse-predict-ease-of-use.md) — related
 - [Computer self-efficacy influences e-learning intention indirectly through perceived usefulness and perceived ease of use more strongly for non-STEM students than for STEM students](cse-effects-stronger-non-stem.md) — related
+- [Science teachers hold high acceptance and positive attitudes toward AI, correlated with self-efficacy, ease of use, and perceived reduced effort](positive-teacher-attitudes-ai-science.md) — related

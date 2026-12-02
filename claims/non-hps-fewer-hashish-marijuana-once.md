@@ -52,3 +52,4 @@ Substance use subscale comparison in the lifestyle habits dimension. The Results
 - [Parents of non-HPS students had a higher level of education than parents of HPS students](non-hps-parents-higher-education-level.md) — related
 - [Non-HPS students demonstrated higher self-efficacy than HPS students](non-hps-students-higher-self-efficacy.md) — related
 - [Use of tobacco, alcohol and other substances, and earlier age of substance-use onset, are associated with worse academic performance in adolescents](substance-use-early-onset-worse-academic-performance.md) — related
+- [Marijuana and alcohol use are associated with lower attendance, homework completion and grades, per the review's report](substance-use-associated-with-lower-achievement.md) — related

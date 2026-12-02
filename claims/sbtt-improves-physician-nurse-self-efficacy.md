@@ -49,3 +49,4 @@ Pre/post matched-questionnaire analysis (n=102) using a four-item seven-point se
 - [SBTT improved nurse assistants' teamwork climate, safety climate and working conditions, and nurses' safety climate, but not physicians' SAQ scores](sbtt-saq-factors-profession-divergence.md) — related
 - [After SBTT, nurse assistants reported better collaboration and communication with physician specialists](sbtt-nurse-assistant-collaboration-physicians.md) — related
 - [Nurse turnover declined in the SBTT intervention ICU relative to the control ICU, with no significant change for nurse assistants](sbtt-nurse-turnover-reduction.md) — related
+- [Clinical simulation training increases student nurses' self-confidence to work in teams](simulation-confidence-teamwork.md) — related

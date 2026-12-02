@@ -68,3 +68,4 @@ The review reports Bernardo's analysis of 7,233 fifteen-year-old Filipino studen
 - [Mind-set interventions show weak overall effects on achievement, with some support that low-SES or academically at-risk students might benefit](mindset-intervention-effects-weak-subgroup-benefit.md) — possibly the same claim (merge candidate)
 - [In 26 countries growth mindsets benefited higher-SES students more, while in 7 countries they benefited lower-SES students more](ses-moderation-direction-split-26-7.md) — reports the opposite
 - [Socioeconomic status significantly moderated the growth mindset–math achievement association in 33 of 74 countries, with no consistent direction](ses-moderates-mindset-33-of-74.md) — related
+- [No theoretically-meaningful moderators of the growth mindset intervention effect were significant](no-significant-theoretical-moderators.md) — reports the opposite

@@ -48,7 +48,8 @@ The article reports that implicit theories, though often dispositional, can be c
 - [Incremental (vs. entity) theories significantly predict goal setting: negatively with performance goals (r = -.151) and positively with learning goals (r = .187)](../claims/incremental-theories-predict-goal-setting.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Implement interventions improving students' beliefs about their subject-specific mastery skills](interventions-improving-ability-beliefs.md)
 
 ## Examples
 -

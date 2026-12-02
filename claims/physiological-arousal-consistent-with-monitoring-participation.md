@@ -52,3 +52,4 @@ The review reports, citing Malmberg et al. (2019), a study aligning individuals'
 - [Neither physiological arousal nor physiological synchrony predicts equality of participation in monitoring interactions](no-physiological-prediction-equality-participation.md) — reports the opposite
 - [Increased physiological arousal and higher physiological synchrony relate to more monitoring with negative valence](arousal-synchrony-negative-valence-monitoring.md) — related
 - [Individual students exhibit unique physiological synchrony patterns across courses](unique-per-student-synchrony-patterns.md) — related
+- [In one included study, no clear alignment was found between collaborative monitoring events and physiological synchrony](no-alignment-monitoring-physiological-synchrony.md) — related

@@ -52,3 +52,4 @@ Omnibus statement of the Model 2 interaction results across all three moderators
 - [In 26 countries growth mindsets benefited higher-SES students more, while in 7 countries they benefited lower-SES students more](ses-moderation-direction-split-26-7.md) — reports the opposite
 - [Socioeconomic status significantly moderated the growth mindset–math achievement association in 33 of 74 countries, with no consistent direction](ses-moderates-mindset-33-of-74.md) — related
 - [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](socioeconomic-disadvantage-may-moderate-mindset-srl.md) — reports the opposite
+- [No theoretically-meaningful moderators of the growth mindset intervention effect were significant](no-significant-theoretical-moderators.md) — related

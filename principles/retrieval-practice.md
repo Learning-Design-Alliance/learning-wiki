@@ -23,7 +23,7 @@ sources:
 # Retrieval Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 168 claims (77 for, 81 mixed, 10 against) · 89 studies (48 causal, 16 review, 10 quant-synthesis, 6 associational, 6 theoretical, 3 qualitative), `q1`–`q4` · 29 of 89 report an effect size · 160 claims rest on one study
+> **Evidence** · 169 claims (77 for, 82 mixed, 10 against) · 91 studies (48 causal, 18 review, 10 quant-synthesis, 6 associational, 6 theoretical, 3 qualitative), `q1`–`q4` · 29 of 91 report an effect size · 160 claims rest on one study
 
 ## Conditional relationship
 
@@ -128,6 +128,7 @@ None at present. The sixteen restored claims were read on 2026-10-15; the eleven
 - [Retrieval during short-answer questions is more difficult (slower response times) than during multiple-choice questions, yet difficulty did not predict greater delayed retention](../claims/short-answer-more-difficult-by-response-time.md) [~M] — attached 2026-11-25 from Megan A. Smith et al. (2014), which proposed "Design retrieval practice so that retrieval is successful; greater retrieval difficulty does not by itself produce better learning".
 - [In Experiment 3, restudy plus a second retrieval attempt increased short-answer retrieval success, and final performance showed a format × question type interaction in which multiple-choice outperformed short-answer on inference questions](../claims/exp3-restudy-interaction-inference.md) [+M] — attached 2026-11-25 from Megan A. Smith et al. (2014), which proposed "Design retrieval practice so that retrieval is successful; greater retrieval difficulty does not by itself produce better learning"; tests this page's relationship.
 - [In Experiment 4, piloted question selection and shorter texts narrowed but did not eliminate the initial retrieval success gap between multiple-choice and short-answer formats](../claims/exp4-pilot-equated-initial-success.md) [+M] — attached 2026-11-25 from Megan A. Smith et al. (2014), which proposed "Design retrieval practice so that retrieval is successful; greater retrieval difficulty does not by itself produce better learning".
+- [Retrieval practice's advantage over alternative learning strategies in classrooms is unresolved, with studies using stronger controls less conclusive](../claims/retrieval-practice-vs-alternative-strategies-unresolved.md) [~W] — attached 2026-12-02 from Moreira BFT et al. (2019), which proposed "Treat retrieval practice as a promising but not yet preferred classroom strategy until compared against alternative learning activities"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

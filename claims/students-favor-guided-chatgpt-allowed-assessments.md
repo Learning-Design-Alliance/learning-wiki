@@ -53,3 +53,4 @@ Descriptive result from Question 9 on how educators should create assessments to
 - [Students regard reduced critical thinking and originality as the biggest threat of ChatGPT use in academia](students-see-reduced-critical-thinking-as-biggest-chatgpt-threat.md) — related
 - [Students strongly oppose allowing AI chatbots to complete entire assignments, with 82.73% saying it should never be allowed, while supporting AI for concept explanation and brainstorming](students-oppose-ai-complete-entire-assignments.md) — related
 - [Work on assessing computational thinking is in its infancy and built-for-purpose assessment tools may be required](ct-assessment-in-infancy-review-2017.md) — related
+- [In most reviewed studies, students were not instructed on how to use generative AI](most-studies-lacked-guidance-on-genai-use.md) — related

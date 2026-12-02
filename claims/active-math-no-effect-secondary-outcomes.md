@@ -59,3 +59,4 @@ Mixed effects models on the same cluster-randomized trial (Table 4): interventio
 - [Aerobically focused physical education improved CANTAB and ANT measures but not CAS scores](aerobically-focused-pe-cantab-ant-improved-cas-not.md) — related
 - [Children performing regular integrated aerobic activity performed significantly better on intelligence testing and state social studies tests, with non-significant gains in English/language arts, math, and science](integrated-apa-better-intelligence-social-studies-not-ela-math-science.md) — related
 - [Integrating task-relevant physical activity into academic lessons improves achievement and health outcomes](integrated-pa-lessons-improve-achievement.md) — reports the opposite
+- [Task-relevant physical activity integrated into math teaching increased math achievement (review reports Have et al., 2018)](task-relevant-activity-math-achievement-gain.md) — related

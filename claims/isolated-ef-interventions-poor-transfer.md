@@ -63,3 +63,4 @@ Review synthesis of EF intervention studies and meta-analyses (e.g. Melby-Lervå
 - [Training produces near transfer to an untrained switching task, limited to switch cost at short CSIs](near-transfer-switch-cost-short-csi.md) — related
 - [The REPeaT trial hypothesizes that improvements in working memory will be associated with gains in decision-making, mathematics achievement, social skills, behaviour, and quality of life (far transfer)](wm-gains-hypothesized-transfer-functional-outcomes-tbi.md) — reports the opposite
 - [Short-term cognitive training rarely transfers to academics, but direct academic instruction improves cognitive abilities](academic-instruction-improves-cognitive-abilities.md) — possibly the same claim (merge candidate)
+- [Technology-based interventions generally improve math self-efficacy but show limited transfer to math outcomes](technology-interventions-raise-self-efficacy-limited-outcome-transfer.md) — related

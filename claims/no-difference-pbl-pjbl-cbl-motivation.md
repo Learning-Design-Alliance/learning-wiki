@@ -48,3 +48,4 @@ Moderator analysis of instructional method type in the three-level and CHE model
 - [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](problem-driven-learning-small-positive-effect-motivation.md) — a broader claim this one bears on
 - [Creating products as part of problem-driven learning does not change its effect on motivation](product-creation-no-motivation-difference.md) — related
 - [Problem-driven learning shows significantly smaller effects on students' reasons for studying than on other motivation constructs](reasons-for-studying-smaller-effect.md) — related
+- [Informal STEM project-based learning shows a small-to-moderate positive effect on students' learning gains compared to traditional classroom settings (d = 0.248)](informal-pjbl-moderate-effect-learning-gains.md) — related

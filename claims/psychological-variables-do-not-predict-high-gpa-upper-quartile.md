@@ -71,3 +71,4 @@ The discussion attributes the weak prediction of high GPA to unexplored factors 
 - [Depression and anxiety are prevalent among medical students and generally negatively associated with academic performance, though findings are mixed](depression-anxiety-negative-academic-performance-medical-students.md) — related
 - [High-risk students (high stress plus elevated cortisol) show increased risk of lower GPA in both semesters (RR 3.10 and 2.54)](high-risk-profile-lower-gpa-two-semesters.md) — related
 - [Perceived stress correlates negatively with GPA only in clinical medical students, suggesting a cumulative effect of preclinical stress](stress-gpa-negative-correlation-only-clinical-students.md) — related
+- [Positive school climate predicts GPA and subjective well-being beyond other variables, per the review's report](positive-school-climate-predicts-gpa-and-wellbeing.md) — related

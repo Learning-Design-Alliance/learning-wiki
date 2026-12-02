@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/exclusive-pjbl-beats-integrated-pjbl.md
+---
+
+# Revision history: [claims/exclusive-pjbl-beats-integrated-pjbl](../claims/exclusive-pjbl-beats-integrated-pjbl.md)
+
+### 2026-12-02 · ingest · process:wiki-ingest
+Ingested from cc-santhosh-2023-a-meta-analysis-to-gauge-the-effectiveness-of-stem-infor (A Meta-Analysis to Gauge the Effectiveness of STEM Informal Project-Based Learning: Investigating the Potential Moderator Variables) via eval_harness.py + ingest_extractions.py

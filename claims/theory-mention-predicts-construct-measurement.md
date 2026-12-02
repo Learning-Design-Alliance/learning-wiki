@@ -49,3 +49,4 @@ The review's measurement classification across the included CBIs. It reports tha
 - [Most CBIs provide little to no information about how theory was applied in their design](cbis-lack-theory-application-detail.md) — related
 - [Just over half of computer-based alcohol interventions for youth explicitly name a broad theoretical framework](half-of-youth-alcohol-cbis-name-broad-theory.md) — related
 - [Personalized normative feedback is the dominant technique among CBIs lacking a broad theory](personalized-normative-feedback-dominant-technique.md) — related
+- [Pedagogical theory is rarely used in moulage interventions, and using theory to evaluate was associated with greater performance despite no knowledge difference](limited-pedagogical-theory-use-in-moulage-studies.md) — related

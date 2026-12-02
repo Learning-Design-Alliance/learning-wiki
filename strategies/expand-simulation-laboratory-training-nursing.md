@@ -55,6 +55,7 @@ The article recommends increasing laboratory practice hours and expanding simula
 - [Expand affordable, accessible Makaton training and embed it in undergraduate professional education](expand-makaton-training-embed-curricula.md)
 - [Use computer-aided simulations in nursing skills laboratories and support practical training with simulation](support-nursing-practical-training-with-simulation.md)
 - [Integrate SBLE into nursing curricula to strengthen emotional resilience and prepare students for clinical psychological demands](integrate-sble-nursing-curricula-burnout-strategy.md)
+- [Integrate clinical simulation into the nursing curriculum to build student self-confidence](integrate-simulation-nursing-curriculum-saudi.md)
 
 ## Examples
 -

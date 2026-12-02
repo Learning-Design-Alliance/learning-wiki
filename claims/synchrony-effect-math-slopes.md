@@ -75,3 +75,4 @@ In 1st year, chronotype slopes differ from zero only for morning math (β = −0
 - [All chronotypes exhibit significant academic improvement in later classes, with evening class grades at least 0.27 points higher than morning class grades](grades-improve-later-class-times.md) — related
 - [Unsupervised clustering of CS1 keystroke data yields four chronotypes matching those reported for general populations](cs1-keystroke-clustering-four-chronotypes.md) — related
 - [Students with a morning chronotype achieve better academic results than evening-chronotype students, with a small effect size](morning-chronotype-better-academic-results.md) — related
+- [Timing of physical education classes during the school day is related to adolescent cognitive performance, with later-day classes showing decreases](pe-class-timing-cognitive-performance.md) — related

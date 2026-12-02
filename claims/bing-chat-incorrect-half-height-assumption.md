@@ -48,3 +48,4 @@ Analysis of the second session's multiple-choice projectile problem. The article
 ## Related Claims
 - [Bard gave an incorrect answer to the teddy bear acceleration problem, reproducing the misconception that acceleration is zero at the highest point of a trajectory.](bard-incorrect-zero-acceleration-highest-point.md) — related
 - [ChatGPT-4 outperformed Bing Chat in response quality, context understanding, subject comprehension, and overall performance in Physics problem dialogues.](chatgpt4-outperformed-bing-chat-physics-responses.md) — related
+- [Effectiveness of different AI models varies across studies, with performance disparities among chatbots addressing subject-related problems](ai-model-performance-variability-science.md) — a broader claim this one bears on

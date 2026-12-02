@@ -87,3 +87,6 @@ Null direct association between global trait EI (TEIQue) and GPA in this sample,
 - [The EI–AP association varies by academic performance measure, with GPA the most used (Z = 0.28, K = 30) and WAEC the largest (Z = 0.74, K = 1)](ap-measure-variation-ei-association.md) — reports the opposite
 - [Emotional intelligence is positively associated with academic performance (ρ = .20)](ei-associates-with-academic-performance-rho-20.md) — reports the opposite
 - [EI explains additional variance in academic performance after controlling for intelligence and Big Five personality](ei-incremental-validity-over-intelligence-personality.md) — related
+- [Emotional intelligence and multiple intelligences show no remarkable values in this meta-analysis, with mixed evidence in the literature](emotional-multiple-intelligences-not-significant.md) — related
+- [Meta-regression Model 8 found no differences concerning Language- and Maths-measured performance](performance-type-no-moderator-ei-correlation.md) — related
+- [Positive school climate predicts GPA and subjective well-being beyond other variables, per the review's report](positive-school-climate-predicts-gpa-and-wellbeing.md) — related

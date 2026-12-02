@@ -57,3 +57,4 @@ Anonymous end-of-rotation survey collected over nine months (97 surveys); studen
 - [Students expressed a preference for combined assessment techniques over a single format](students-prefer-combined-assessment-formats.md) — related
 - [Students report high confidence, preference for video review, and positive perceptions of the iPod touch videos](student-perceptions-favor-just-in-time-videos.md) — related
 - [83% of students in the blended semester preferred the blended format over a traditional lecture format when given the option](students-prefer-blended-format-83-percent.md) — related
+- [Students prefer case-based learning to traditional didactic lecturing (review-reported)](students-prefer-cbl-over-didactic-lecturing.md) — related

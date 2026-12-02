@@ -48,3 +48,4 @@ Interaction analysis in the prospective observational study of 845 adolescents, 
 - [No longitudinal moderation of the MVPA–course marks relationship from Grade 4 to Grade 5 by any student or school characteristic](no-longitudinal-moderation-course-marks.md) — related
 - [The overall prospective relationship between physical activity and academic achievement is effectively null in this population sample](pa-academic-relationship-effectively-null.md) — related
 - [MVPA at 14.5y is not significantly associated with GCSE academic performance at 16y in British adolescents](mvpa-not-associated-gcse-performance.md) — related
+- [Physical activity is positively associated with academic performance in adolescents, with eleven studies positive, four null, and one negative](pa-academic-performance-adolescents-majority-positive.md) — related

@@ -50,3 +50,4 @@ Survey comparison of the two online modalities offered concurrently; "64 (55%) s
 ## Related Claims
 - [Post-intervention, a majority of students preferred the virtual learning module over traditional teaching and VR headset over desktop delivery](post-intervention-preference-vl-and-vr.md) — related
 - [A minority of participants disliked the simulation modality and preferred alternative learning approaches](vital-coms-minority-dislike-simulation.md) — related
+- [During the COVID-19 pandemic, 84% of surveyed pre-graduated medical students considered future VS training useful in addition to bedside apprenticeship](covid-survey-84-percent-vs-useful.md) — related

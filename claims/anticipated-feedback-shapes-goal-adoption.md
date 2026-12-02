@@ -51,3 +51,6 @@ Randomized experiment with 153 Irish secondary students assigned to self-referen
 - [Anticipated feedback condition affects test-related achievement emotions: self-referential feedback raises hope and pride and lowers anger, anxiety, hopelessness, and shame, while normative feedback raises negative emotions](anticipated-feedback-shapes-achievement-emotions.md) — related
 - [Achievement goals mediate the influence of anticipated feedback on achievement emotions, with mediation documented for seven of eight focal emotions](goals-mediate-feedback-emotion-link.md) — related
 - [Expecting a grade for a task increases students' pretask performance-avoidance goals compared with no grade](grade-expectation-increases-performance-avoidance-goals.md) — related
+- [Feedback anticipation moderates the relative effectiveness of induced achievement goals on task performance](feedback-anticipation-moderates-goal-effects.md) — related
+- [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) — related
+- [Self-referenced feedback increases self-efficacy and control beliefs, while norm-referenced feedback reduces them](self-vs-norm-referenced-feedback-self-efficacy.md) — related

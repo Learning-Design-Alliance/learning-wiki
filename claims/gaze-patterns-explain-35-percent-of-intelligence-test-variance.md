@@ -50,3 +50,4 @@ Eye-tracking analysis of 182 adults completing the timed CFT 20-R; scanpath simi
 - [Gaze patterns during intelligence test completion are unrelated to Big Five personality traits, though several facets are linked to gaze](gaze-patterns-unrelated-to-big-five-traits.md) — related
 - [Gaze patterns on a timed intelligence test partially reflect constructive matching and response elimination strategies, with constructive-matching-like patterns more successful](gaze-reflects-constructive-matching-and-response-elimination.md) — related
 - [Facet-level personality measures explain more than twice the variance of trait-level measures in intelligence test scores (7.67% vs 3.18%)](personality-facets-explain-more-variance-than-traits.md) — related
+- [Type of intelligence moderates the intelligence–performance relationship, explaining 35% of variance, with general and implicit intelligence significant](intelligence-type-moderator-35-percent.md) — related

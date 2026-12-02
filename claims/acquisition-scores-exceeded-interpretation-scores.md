@@ -49,3 +49,4 @@ Comparative observation within the same nine-resident cohort assessed by OSCE ac
 - [Senior residents scored an average of 76% on a multiple-choice POC ultrasound image interpretation exam](senior-residents-76-percent-image-interpretation.md) — related
 - [Emergency medicine residents assessed during real clinical practice achieved satisfactory image acquisition, satisfactory image interpretation, and good clinical integration after a mandatory POCUS course](pocus-real-practice-competence-satisfactory-overall.md) — related
 - [Residents performed strongest on central line and FAST image acquisition, with all residents scoring 100% on central line placement](central-line-and-fast-strongest-acquisition-scores.md) — related
+- [Online-only e-learning effectively teaches POCUS knowledge and image interpretation but shows mixed results for image acquisition](online-only-pocus-knowledge-interpretation-effective-acquisition-mixed.md) — related

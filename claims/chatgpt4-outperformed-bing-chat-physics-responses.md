@@ -54,3 +54,4 @@ Qualitative comparative case study reporting a summary table of ChatGPT-4 versus
 - [Students rate human teachers higher than ChatGPT on problem-solving proficiency and prefer dialogues with human teachers](students-prefer-human-teacher-dialogue.md) — related
 - [Integrating teaching agents with a knowledge graph significantly enhanced the quality of Socratic teaching dialogue compared with agent-only and no-agent configurations](kg-integration-enhanced-teaching-dialogue-quality.md) — related
 - [ChatGPT-3.5's explanations were rated effective, detailed, and comprehensible across four studies](chatgpt-explanations-rated-effective.md) — related
+- [Effectiveness of different AI models varies across studies, with performance disparities among chatbots addressing subject-related problems](ai-model-performance-variability-science.md) — a broader claim this one bears on

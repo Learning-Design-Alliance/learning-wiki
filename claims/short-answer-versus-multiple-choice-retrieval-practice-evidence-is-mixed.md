@@ -164,3 +164,5 @@ The chapter reports laboratory experiments by Smith and Karpicke (2014), includi
 - [Retrieval during short-answer questions is more difficult (slower response times) than during multiple-choice questions, yet difficulty did not predict greater delayed retention](short-answer-more-difficult-by-response-time.md) — related
 - [Question type and feedback availability may moderate the spacing effect in classroom settings, forming a three-way boundary condition](question-type-feedback-moderate-classroom-spacing-effect.md) — related
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — related
+- [Multiple-choice tests are at least as effective as short-answer tests in classroom comparisons, with one study showing an advantage for multiple-choice](multiple-choice-at-least-as-effective-short-answer.md) — related
+- [Short-answer retrieval practice benefited young adults and older students, but evidence is mixed for children below 8th grade](short-answer-tests-mixed-younger-children.md) — related
