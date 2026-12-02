@@ -55,3 +55,4 @@ Fixed-response items on the post-intervention questionnaire (N=20). "post-interv
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [Virtual patient simulations were delivered via immersive systems (nine studies) or desktop-based platforms (ten studies), all as single-session interventions](vp-technology-modalities-single-session.md) — related
 - [A majority of students preferred online virtual patient training over online formal teaching given in the same period](preference-vr-over-formal-online-teaching.md) — related
+- [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — related

@@ -74,3 +74,4 @@ Beta 1 collected responses from students in eight courses at eight different ins
 - [LLM-generated categories of incorrect explanations do not align with the multiple-choice distractors of the original EMCS questions](llm-incorrect-explanation-categories-differ-from-mc-distractors.md) — reports the opposite
 - [Item 15 v2.2 distractor patterns align with specific incorrect conceptions, peaking at different achievement levels](qccs-item15-distractor-conceptions.md) — related
 - [The most frequent incorrect responses differ between open-ended and multiple-choice formats, with open-ended categories lacking equivalent FCI choices](incorrect-response-distribution-varies-by-format.md) — reports the opposite
+- [A partial mastery structure, in which students answer TTFF by holding a misconception about the most attractive distractor, best fits a subset of questions](partial-mastery-most-attractive-distractor.md) — related

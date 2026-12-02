@@ -61,3 +61,4 @@ Dimension-level comparison in the 77-student comparative study (Table 3); e.g., 
 - [Students showed a modest increase from retrospective pre-training to post-training in perspective taking, compassionate care, and willingness to show empathic behaviour](modest-pre-post-increase-empathy-factors.md) — related
 - [Empathy development is a perceived gain of dramatization-based simulation, measured during role play in some studies](empathy-gain-role-play-simulation.md) — a broader claim this one bears on
 - The intervention group improved significantly in three adaptive CERQ strategies (positive refocusing p=.017, positive reappraisal p=.028, perspective-taking p=.034) while other dimensions did not reach significance — related
+- [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](doremifa-delayed-perspective-taking-effect.md) — related

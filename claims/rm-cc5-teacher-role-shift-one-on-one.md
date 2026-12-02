@@ -53,3 +53,4 @@ Exploratory RQ3 analysis of daily teacher implementation logs (average 13.4 vs. 
 - [Whole-group instruction was the most common grouping structure in elementary resource-room reading instruction despite small class sizes](whole-group-most-common-resource-room-grouping.md) — related
 - UDL implementation shifted instructional grouping: treatment classes spent significantly more time in small groups while control classes spent more time in whole class and independent structures — related
 - [Third-grade classrooms provided far more whole-class teacher-managed instruction than small-group code-focused instruction, with wide variation across classrooms](third-grade-literacy-instruction-amounts-descriptive.md) — related
+- [ESL lessons shift teacher proxemics toward addressing groups and occupying the central classroom space](esl-shifts-teacher-proxemics-toward-groups.md) — related

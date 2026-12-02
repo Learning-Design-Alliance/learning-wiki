@@ -49,3 +49,4 @@ Grade distribution (distinction, pass, borderline, fail) from the same randomize
 - [No significant differences between AISP and control groups in any individual vCSA domain](aisp-no-domain-differences.md) — related
 - [AISP-based self-directed learning is statistically noninferior to standard online SDL resources in vCSA scores among fourth-year surgical students](aisp-noninferior-vcsa-scores.md) — related
 - [Qualitative themes of performance, learning and interaction characterise student experience of AISP learning](aisp-qualitative-themes.md) — related
+- [Video and bedside teaching groups did not differ significantly in pass/fail or distinction rates on the clinical examination](video-bedside-pass-distinction-rates-nonsignificant.md) — related

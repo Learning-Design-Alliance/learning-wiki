@@ -71,3 +71,4 @@ Authors' interpretation of the post-test level distribution: the low percentages
 - [Pre-service teachers taught with van Hiele Phase-based Instruction attained significantly higher van Hiele levels of geometric thinking than those taught with conventional instruction](vhpi-higher-geometric-thinking-levels-than-conventional.md) — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
 - [Paired-samples t-tests show a significant mean-score gain from pre- to post-test in the VHPI group but not in the conventional-instruction group](vhpi-significant-mean-score-gain-paired-ttest.md) — related
+- [Before intervention, Malaysian Year Five students operated mostly at the lower van Hiele levels, with 71.9% at the Analysis level (L1) and 18.7% at Visualisation (L0)](malaysian-elementary-lower-vanhiele-levels-pretest.md) — related

@@ -54,3 +54,4 @@ Omnibus MANCOVA (Willis' lambda) on the postponed administration of the science 
 - No significant instructional-group effects were detected at the six-month follow-up assessment — related
 - [A significant multivariate group effect emerged on post-test cognitive and affective variables after groups were confirmed equivalent at pre-test](manova-multivariate-group-effect-post-test-support-conditions.md) — related
 - [No instructional-group differences persisted at six-month follow-up, and HLM found no significant Level-3 predictors](no-followup-group-differences-hlm-null.md) — reports the opposite
+- [At the one-month retention test the between-groups difference remained significant, F(2,91) = 3.98, p < .05, partial η² = .080, but only VH-GSU was significantly different from NVH-CI](retention-test-only-vh-gsu-significant.md) — related

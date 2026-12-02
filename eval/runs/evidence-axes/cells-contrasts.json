@@ -138498,5 +138498,269 @@
  "media-design\tvisually-aided versions of four mathematics problems\tthe same problems without visuals": {
   "label": "visually aided mathematics problems vs same problems without visuals",
   "treatment_is_a": true
+ },
+ "active-learning\tElaborative Storytelling\tInteractive Elaborative Storytelling": {
+  "label": "Interactive elaborative storytelling vs elaborative storytelling",
+  "treatment_is_a": false
+ },
+ "active-learning\tEpisodes of Situated Learning (ESL) lessons\tusual lessons": {
+  "label": "Situated learning lessons vs usual lessons",
+  "treatment_is_a": true
+ },
+ "active-learning\tEpisodes of Situated Learning lessons\ttraditional lessons": {
+  "label": "Situated learning lessons vs traditional lessons",
+  "treatment_is_a": true
+ },
+ "active-learning\tInteractive Elaborative Storytelling with child retelling\tElaborative Storytelling without child retelling": {
+  "label": "Child retelling vs no child retelling",
+  "treatment_is_a": true
+ },
+ "active-learning\tInteractive Elaborative Storytelling with child retelling and elaborative techniques\tRead-Aloud without additional techniques": {
+  "label": "Interactive elaborative storytelling with child retelling and elaborative techniques vs read-aloud without additional techniques",
+  "treatment_is_a": true
+ },
+ "active-learning\tYLSECS facilitatory, participatory life-skills training\tpre-training baseline": {
+  "label": "Facilitatory, participatory life-skills training vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tYLSECS facilitatory, participatory training\tpre-training baseline": {
+  "label": "Facilitatory, participatory training vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive student learning\tcontrasting teacher-preparation practices": {
+  "label": "Active student learning vs teacher-preparation practices",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaboration TPS model with Android m-Learning\tconventional expository teaching": {
+  "label": "Collaborative TPS with Android m-learning vs conventional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative TPS with Android m-learning\tconventional expository teaching": {
+  "label": "Collaborative TPS with Android m-learning vs conventional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tfacilitatory, active participatory training grounded in Kolb’s learning theory\tpre-training baseline": {
+  "label": "Facilitatory, active participatory training vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with interactive group learning\tlecture-based learning": {
+  "label": "Flipped learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with online self-learning and interactive group activities\tlecture-based learning": {
+  "label": "Flipped learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with self-learning, presentations, group discussion, and problem-solving\tlecture-based learning": {
+  "label": "Flipped learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with student presentations, group discussions and problem-solving\tlecture-based learning": {
+  "label": "Flipped learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning model\ttraditional or control instruction": {
+  "label": "Flipped learning vs traditional or control instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer instruction incorporated into traditional classroom instruction\ttraditional classroom instruction": {
+  "label": "Peer instruction vs traditional classroom instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tprospective faculty- and student-blinded case-based discussions\tnon-participant controls receiving the required curriculum": {
+  "label": "Case-based discussions vs required curriculum without participation",
+  "treatment_is_a": true
+ },
+ "active-learning\treciprocal instruction\tdirect instruction": {
+  "label": "Reciprocal instruction vs direct instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\treciprocal instruction for high-interpersonal-intelligence students\tdirect instruction for high-interpersonal-intelligence students": {
+  "label": "Reciprocal instruction vs direct instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\treciprocal instruction for low-interpersonal-intelligence students\tdirect instruction for low-interpersonal-intelligence students": {
+  "label": "Reciprocal instruction vs direct instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\treciprocal instruction model\tdirect instruction model": {
+  "label": "Reciprocal instruction vs direct instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-cooperative Greek traditional dance instruction\tteacher-oriented order-style dance instruction": {
+  "label": "Team-cooperative dance instruction vs teacher-oriented order-style dance instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-cooperative Greek traditional-dance instruction\tteacher-oriented order-style traditional-dance instruction": {
+  "label": "Team-cooperative dance instruction vs teacher-oriented order-style dance instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tJUMP Math direct instruction\tSB2 facilitation/problem-based instruction": {
+  "label": "explicit instruction vs facilitation/problem-based instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSRSD writing instruction\tweekly journal writing": {
+  "label": "explicit writing instruction vs journal writing",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsix-month SRCC CME course\tno SRCC training": {
+  "label": "CME training vs no CME training",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfaculty member feedback on student performance\tnot stated": {
+  "label": "instructor feedback on student performance vs no instructor feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tstudent feedback on faculty member instruction\tnot stated": {
+  "label": "student feedback on faculty instruction vs no student feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tnegative verbal feedback\tpositive verbal feedback": {
+  "label": "negative vs positive verbal feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tFormative E-Assessment integrated with Modeling Instruction\tPretest before the learning intervention": {
+  "label": "formative assessment vs pretest",
+  "treatment_is_a": true
+ },
+ "gamification\tFinal-exam questions previously answered with Kahoot!\tOther final-exam questions": {
+  "label": "Kahoot-practised exam questions vs non-Kahoot exam questions",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! game-based learning\tno comparison condition reported": {
+  "label": "Kahoot! game-based learning vs no comparison condition reported",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! questions with lower response time\tKahoot! questions with higher response time": {
+  "label": "Lower response time vs higher response time",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot-exposed exam questions\texam questions not previously used in Kahoot!": {
+  "label": "Kahoot-exposed exam questions vs non-Kahoot-exposed exam questions",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital game-based and school-based intervention\tcontrol condition": {
+  "label": "Digital game-based intervention vs control",
+  "treatment_is_a": true
+ },
+ "gamification\texam questions previously practised with Kahoot!\tother final-exam questions": {
+  "label": "Kahoot-practised exam questions vs other final-exam questions",
+  "treatment_is_a": true
+ },
+ "gamification\tfinal-exam questions previously played with Kahoot!\tother final-exam questions not played with Kahoot!": {
+  "label": "Kahoot-played exam questions vs non-Kahoot-played exam questions",
+  "treatment_is_a": true
+ },
+ "gamification\tfour exam questions previously practised with Kahoot!\tsixteen exam questions not practised with Kahoot!": {
+  "label": "Kahoot-practised exam questions vs non-Kahoot-practised exam questions",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified Natural Sciences examination\ttraditional written examination": {
+  "label": "Gamified examination vs traditional written examination",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified examination\ttraditional written examination": {
+  "label": "Gamified examination vs traditional written examination",
+  "treatment_is_a": true
+ },
+ "gamification\thigher average number of levels purchased\tlower average number of levels purchased": {
+  "label": "Higher average number of levels purchased vs lower average number of levels purchased",
+  "treatment_is_a": true
+ },
+ "gamification\thigher average number of pets with a cosmetic item\tlower average number of pets with a cosmetic item": {
+  "label": "Higher average number of pets with cosmetic items vs lower average number of pets with cosmetic items",
+  "treatment_is_a": true
+ },
+ "gamification\tscenario simulation game-based instruction\tofficial e-textbook instruction": {
+  "label": "Scenario simulation game-based instruction vs official e-textbook instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tscenario simulation game-based instruction\tofficial e-textbook materials": {
+  "label": "Scenario simulation game-based instruction vs official e-textbook materials",
+  "treatment_is_a": true
+ },
+ "gamification\tsmall-group executive-function game training\tusual preschool practice": {
+  "label": "Play-based executive-function game training vs usual practice",
+  "treatment_is_a": true
+ },
+ "gamification\tsystematic play-based EF games\tcontrol classroom activities": {
+  "label": "Play-based executive-function game activities vs control classroom activities",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided-inquiry laboratory module, highest pretest quartile\tsame students’ pretest scores": {
+  "label": "guided-discovery vs pretest/baseline",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided-inquiry laboratory module, lowest pretest quartile\tsame students’ pretest scores": {
+  "label": "guided-discovery vs pretest/baseline",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided-inquiry laboratory module, second pretest quartile\tsame students’ pretest scores": {
+  "label": "guided-discovery vs pretest/baseline",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided-inquiry laboratory modules\tpretest baseline": {
+  "label": "guided-discovery vs pretest/baseline",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided-inquiry laboratory modules\tpretest before the modules": {
+  "label": "guided-discovery vs pretest/baseline",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tInspire Maths mastery-oriented materials and teaching approach\tbusiness-as-usual delayed treatment": {
+  "label": "mastery learning vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "media-design\t0.5× slow-presentation video\t1.0× normal-presentation video": {
+  "label": "slower vs normal video presentation speed",
+  "treatment_is_a": true
+ },
+ "media-design\tDirect-Exploration paper-presented materials\texpository learning without exploration materials": {
+  "label": "direct exploration vs expository learning",
+  "treatment_is_a": true
+ },
+ "media-design\tSCT-Exploration cube-presented materials\tDirect-Exploration paper-presented materials": {
+  "label": "SCT-guided exploration vs direct exploration",
+  "treatment_is_a": true
+ },
+ "media-design\tSCT-Exploration cube-presented materials\texpository learning without exploration materials": {
+  "label": "SCT-guided exploration vs expository learning",
+  "treatment_is_a": true
+ },
+ "media-design\tbolded words and pictures in textbook excerpt\tabsence or less helpful presentation of these features": {
+  "label": "bolded/helpfully illustrated vs unbolded/less helpfully presented textbook content",
+  "treatment_is_a": true
+ },
+ "media-design\tcommercial textbook excerpt\topen textbook excerpt": {
+  "label": "commercial vs open textbook",
+  "treatment_is_a": true
+ },
+ "media-design\topen textbook excerpt\tcommercial textbook excerpt": {
+  "label": "commercial vs open textbook",
+  "treatment_is_a": false
+ },
+ "media-design\tslow video presentation (0.5× normal)\tnormal video presentation (1.0×)": {
+  "label": "slower vs normal video presentation speed",
+  "treatment_is_a": true
+ },
+ "media-design\tslow-presentation speed\tnormal-presentation speed": {
+  "label": "slower vs normal presentation speed",
+  "treatment_is_a": true
+ },
+ "media-design\tslow-presentation video speed\tnormal-presentation video speed": {
+  "label": "slower vs normal video presentation speed",
+  "treatment_is_a": true
+ },
+ "media-design\tslow-speed video for high-complexity content\tnormal-speed video for high-complexity content": {
+  "label": "slower vs normal video presentation speed",
+  "treatment_is_a": true
+ },
+ "media-design\tslow-speed video for medium-complexity content\tnormal-speed video for medium-complexity content": {
+  "label": "slower vs normal video presentation speed",
+  "treatment_is_a": true
+ },
+ "media-design\tvisually-based learning\tother course-based learning methods": {
+  "label": "visually based learning vs other course-based learning methods",
+  "treatment_is_a": true
  }
 }

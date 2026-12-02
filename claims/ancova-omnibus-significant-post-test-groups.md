@@ -50,3 +50,4 @@ Omnibus ANCOVA of post-test scores among the three treatment groups (N = 405), u
 - [There was no significant difference in music theory post-test scores between pupils using the text-and-image (TI) mode and the audio-image-text (AIT) mode](ti-vs-ait-no-significant-difference.md) — a narrower finding that bears on this claim
 - [There were no significant differences in pupils' attitude scores toward the courseware across the three presentation modes](no-attitude-differences-three-modes.md) — related
 - Pre-test achievement significantly predicted post-test achievement in the ANCOVA model — related
+- [ANCOVA showed a statistically significant post-test difference between the three groups, F(2,91) = 6.29, p < .05, partial η² = .121, with VH-GSU significantly higher than both VH-PL and NVH-CI](ancova-posttest-significant-group-difference.md) — related

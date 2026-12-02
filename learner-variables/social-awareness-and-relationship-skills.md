@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 310 claims (204 show a difference, 66 mixed, 40 no difference) · 215 studies (72 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 60 of 215 report an effect size · 301 claims rest on one study
+> **Evidence** · 313 claims (206 show a difference, 66 mixed, 41 no difference) · 217 studies (74 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 60 of 217 report an effect size · 304 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -365,6 +365,9 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Students' initial basic social skills predict outcomes only in unstructured traditional group work, where low-skill students decline most; under cooperative learning starting skill level is not a determining factor](../claims/basic-social-skills-moderate-only-unstructured-groups.md) [~M] — learners who differ on it differ in outcomes
 - [Emotion regulation and social competence subscales showed no statistically significant change, and the global QDE-SEC score was not significant](../claims/happy-12-16-regulation-social-null-results.md) [-W] — measured as an outcome of the instruction studied
 - [The Happy 12–16 gamified program significantly improved emotional awareness in experimental versus control students](../claims/happy-12-16-emotional-awareness-gains.md) [+W] — measured as an outcome of the instruction studied
+- [A 4-week structured playful activity program during schoolyard breaks improves kindergarten children's total social skills](../claims/structured-playfulness-program-improves-kindergarten-social-skills.md) [+M] — measured as an outcome of the instruction studied
+- [Participation in organized out-of-school-time physical activity shows no significant correlation with social skill development during breaks](../claims/no-ost-physical-activity-correlation-social-skills.md) [-M] — measured as an outcome of the instruction studied
+- [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](../claims/doremifa-delayed-perspective-taking-effect.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

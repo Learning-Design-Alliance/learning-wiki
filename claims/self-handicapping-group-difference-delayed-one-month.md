@@ -49,3 +49,4 @@ Independent samples t-test comparing the intervention and control groups' mean s
 - [Teaching problem solving skills significantly decreased nursing students' self-handicapping scores within the intervention group, while the control group showed no significant change](problem-solving-training-decreases-self-handicapping-nursing-students.md) — related
 - [Before the intervention, intervention and control groups did not differ significantly in crisis management score (P = 0.761)](earthquake-simulation-training-baseline-equivalence.md) — related
 - [Crisis management scores increased significantly over time in the intervention group but not in the control group](earthquake-simulation-training-within-group-over-time-gain.md) — related
+- [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](doremifa-delayed-perspective-taking-effect.md) — related

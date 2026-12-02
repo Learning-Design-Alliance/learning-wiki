@@ -48,3 +48,4 @@ Multiple regression analysis of clerkship grades against SDLRS subscales in four
 - [Conventional medical school evaluation metrics only vaguely capture students' self-directed learning readiness, with no combination of grades or test scores strongly predicting it](assessment-metrics-vaguely-capture-sdlr-medical-students.md) — a broader claim this one bears on
 - [Pediatrics clerkship grade inversely and modestly predicted critical self-evaluation among fourth-year medical students](pediatrics-clerkship-inverse-critical-self-evaluation.md) — related
 - [Junior Surgery clerkship grade positively and nominally predicted effective organization for learning](surgery-clerkship-positive-effective-organization.md) — related
+- [Interactive video cases in preparatory lectures significantly increased medical students' self-efficacy in patient-centredness during a psychiatry clerkship](video-cases-increase-patient-centredness-self-efficacy.md) — related

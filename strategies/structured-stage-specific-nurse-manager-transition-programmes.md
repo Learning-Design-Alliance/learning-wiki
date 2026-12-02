@@ -63,6 +63,7 @@ The article recommends structured training programmes for newly appointed nurse 
 - [Provide separate training programmes tailored to different provider groups to improve refresher attendance and performance](provider-role-tailored-separate-training.md)
 - [Stagger training sessions and tailor content to lower academic levels](staggered-training-tailored-content-strategy.md)
 - [Training programmes for nurse managers should target emotional intelligence, ethical leadership and adaptability to develop conflict management competency](training-emotional-intelligence-ethical-leadership-conflict-management.md)
+- [Implement a systematic mentoring model in the integrated teacher-education curriculum](systematic-mentoring-in-teacher-education-curriculum.md)
 
 ## Examples
 -

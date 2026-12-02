@@ -55,3 +55,4 @@ A narrative-review assertion attributed to Dutcher (2004), quoted in the theoret
 - [Teachers in South African multilingual classrooms use code-switching, offering English content but switching to the mother tongue for elaboration and discussion](teachers-code-switch-english-to-mother-tongue.md) — related
 - Implementation challenges of mother tongue-based multilingual education stem mainly from poor or absent policy planning — related
 - Rwanda adopted English as the sole language of instruction from Grade 1 under its New Language Policy, discarding French in 2008 — related
+- [Language of instruction is a barrier in Nepal, with basic-education textbooks published in only 24 of 123 identified languages](language-barrier-textbooks-24-languages-nepal.md) — a narrower finding that bears on this claim

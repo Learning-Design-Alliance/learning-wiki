@@ -48,6 +48,7 @@ The report recommends concrete relationship-building strategies: empathy-enhanci
 - [Teacher Racial Identity Work](racial_identity_work.md)
 - [Start with Yourself (Identity Mapping)](start-with-yourself-identity-mapping.md)
 - [Institutional debiasing: give teachers time to reflect on biases, reduce cognitive load and provide clear evaluation rubrics, and use values affirmation to lower defensiveness](institutional-teacher-debiasing-strategy.md)
+- [Teachers should build positive disposition through awareness, optimized mental functions, and their own positive disposition and social/communication skills](teacher-disposition-awareness-and-skills-recommendations.md)
 
 ## Examples
 -

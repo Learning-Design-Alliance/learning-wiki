@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 209 claims (152 show a difference, 29 mixed, 28 no difference) · 145 studies (82 causal, 31 associational, 15 quant-synthesis, 12 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 33 of 145 report an effect size · 204 claims rest on one study
+> **Evidence** · 215 claims (155 show a difference, 30 mixed, 30 no difference) · 149 studies (85 causal, 32 associational, 15 quant-synthesis, 12 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 34 of 149 report an effect size · 210 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -280,6 +280,12 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [Increased naturalistic L2 input in a normal first-grade curriculum significantly increases receptive English vocabulary over 8 months](../claims/increased-naturalistic-input-significant-vocabulary-gain-first-grade.md) [+M] — measured as an outcome of the instruction studied
 - [On correct words read in an English dialog, the group effect was significant after the intervention but no pre-post differences remained when prior knowledge was controlled, with a trend toward the largest increase in the non-musical group](../claims/dialog-reading-no-controlled-training-effect.md) [~W] — measured as an outcome of the instruction studied
 - [The increased-input group significantly outperformed the standard-instruction group on receptive vocabulary at post-test](../claims/between-group-posttest-vocabulary-difference.md) [+M] — measured as an outcome of the instruction studied
+- [All three experimental groups made comparable pre-to-posttest gains on receptive and expressive target vocabulary, with no group-by-time interactions](../claims/comparable-vocabulary-gains-across-storytelling-conditions.md) [-M] — measured as an outcome of the instruction studied
+- [Despite random assignment, the Read-Aloud group displayed significantly lower general receptive vocabulary than the other two groups](../claims/read-aloud-group-lower-general-vocabulary.md) [+M] — measured as an outcome of the instruction studied
+- [Dyslexic groups differed significantly from controls in literacy, working-memory, and phonological measures but not in nonverbal intelligence or receptive vocabulary](../claims/dyslexics-profile-literacy-wm-phonology.md) [-M] — learners who differ on it differ in outcomes
+- [Expressive vocabulary of treated children with CG was mixed: two treated children scored within normal limits while the control child and two treated children scored below expectation](../claims/bbc-expressive-vocabulary-mixed.md) [~M] — measured as an outcome of the instruction studied
+- [In HSIS grantee fixed-effects models, children in Scholastic and HighScope classrooms outperformed children in Creative Curriculum classrooms on some academic subtests, while High Reach children scored worse on receptive vocabulary](../claims/hsis-grantee-fe-curricular-package-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [The IES group scored marginally significantly higher than the Read-Aloud group on expressive target vocabulary (group effect, not a gain difference)](../claims/ies-marginal-expressive-vocabulary-advantage.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

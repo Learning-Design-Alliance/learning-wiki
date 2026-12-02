@@ -56,3 +56,4 @@ Baseline comparison in the prospective two-group study using a t test or Mann-Wh
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [Preclinical medical students randomized to access a dermatology e-module scored significantly higher than controls on both module-related and nonmodule exam questions](e-module-group-outperformed-conventional-exam-scores.md) — related
 - [A difference-score analysis indicated a significant training effect of the dermatology e-module in the interventional group relative to the conventional group](dermatology-e-module-training-effect-difference-score.md) — related
+- [The mentoring and conventional groups did not differ significantly in pedagogical knowledge at pretest.](mentoring-pretest-no-significant-difference.md) — related

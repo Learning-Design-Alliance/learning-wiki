@@ -59,3 +59,4 @@ Hierarchical regression analyses in the cross-sectional study of 187 Belgian, Ch
 - [A combination of specific mathematical cognition measures predicts subsequent mathematics achievement better than prior mathematics achievement scores alone](cognition-measures-beat-prior-achievement.md) — related
 - [Fractions knowledge is a critical domain-specific predictor of mathematics achievement in later grades](fractions-knowledge-predicts-later-achievement.md) — related
 - [Pretest fraction knowledge was correlated with pretest recall accuracy, extending the number-magnitude-memory relation from whole numbers to fractions](fraction-knowledge-recall-correlation.md) — related
+- [Circle models lead students to focus on the number of segments rather than their equality, so square models and number lines are more accurate fraction depictions](circle-models-fraction-equality-errors.md) — related

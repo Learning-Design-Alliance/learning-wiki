@@ -208,3 +208,5 @@ Open questions: how much guidance is optimal (over-guidance may trigger its own 
 - [Meaningfulness has opposite effects for the two groups: anchoring helps working children but hurts non-working school children](anchoring-helps-working-hurts-school-children.md) — a narrower finding that bears on this claim
 - [Functional alignment and cognitive-load displacement are key boundary conditions for embodied learning](functional-alignment-boundary-condition-embodied.md) — related
 - [Math game training confers no advantage in subsequent learning of the language and concepts of school mathematics](math-games-no-formal-math-advantage.md) — related
+- [Using concrete objects increased third graders' engagement in fraction lessons](concrete-objects-increase-engagement-fractions.md) — related
+- [Qualitatively, CPA-taught students showed deeper understanding of fractions and gradually increasing mathematical representation across meetings](cpa-qualitative-deeper-understanding-mr-growth.md) — a narrower finding that bears on this claim

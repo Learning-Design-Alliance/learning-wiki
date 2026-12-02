@@ -44,3 +44,4 @@ Quasi-experimental pretest-posttest pilot; six Rehabilitation Sciences graduate 
 
 ## Related Claims
 - [Domain-level knowledge gains after the Hybrid Course were mixed: significant increases in Prescription, User Training and Process, but not in Assessment and Fitting](domain-level-knowledge-gains-mixed-wheelchair-test.md) — related
+- [Both the Hybrid and In-person wheelchair service training courses produced statistically significant pre-to-post knowledge gains (p<0.0001)](both-hybrid-and-in-person-wheelchair-training-increase-knowledge.md) — a broader claim this one bears on

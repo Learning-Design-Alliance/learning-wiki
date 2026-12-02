@@ -48,3 +48,4 @@ Content analysis of focus group interviews with the experimental group: "managem
 - [Flipped Classroom Increased Self Directed Learning Readiness](flipped-classroom-increased-self-directed-learning-readiness.md)
 - [Students valued flexibility and self-directed learning but desired more in-person interaction and better lecture recordings in the hybrid flipped course](student-themes-flexibility-interaction-recordings.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
+- [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — related

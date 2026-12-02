@@ -87,3 +87,4 @@ Five-point Likert self-ratings (assigned −2 to +2) were collected before and a
 - [On-line Biostatistics knowledge scores rose from baseline to 3 months (48% to 63%) within the on-line course group](online-biostatistics-knowledge-gain-sustained.md) — related
 - [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — reports the opposite
 - [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related
+- [Perceived ability to conduct life skills workshops without assistance increased only modestly after training, reaching 29.8–36.8% across domains](ylsecs-modest-increase-independent-workshop-ability.md) — a narrower finding that bears on this claim

@@ -114,3 +114,5 @@ Discussion-level interpretation (attributed by the review to Hamilton et al., 20
 - [Augmentations that add cognitive support through digital technology show significant positive effects on cognitive learning outcomes in higher education](tel-augmentations-cognitive-support-significant.md) — related
 - [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](tel-substitutions-nonsignificant-effects.md) — related
 - [Virtual technologies improved dental education outcomes in a majority of reviewed studies and were positively perceived by participants](vr-improves-dental-education-outcomes-review.md) — related
+- [An immersive first-person simulated MCI experience differs from abstract learning methods such as didactics and tabletop exercises](immersive-first-person-mci-simulation.md) — a narrower finding that bears on this claim
+- [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — related

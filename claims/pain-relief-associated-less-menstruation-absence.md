@@ -50,3 +50,4 @@ Negative binomial regression analysis of retrospective absenteeism data among 26
 - [Poorer mental health, menstrual knowledge, knowledge of pain management and menstrual self-efficacy are associated with lower use of effective pain management and lower reported pain relief.](mental-health-knowledge-self-efficacy-pain-management.md) — related
 - [Severe menstrual pain in adolescence is associated with more school absence, including persistent absence](menstrual-pain-school-absence-alspac.md) — related
 - [Little quantitative evidence exists that menstrual pain or pain management is associated with educational examination performance among Ugandan secondary school girls.](little-evidence-pain-educational-performance.md) — related
+- [Inadequate sanitation facilities discourage girls' attendance, with 99% of girls' toilets unsuitable for menstrual hygiene management](girls-toilets-menstrual-hygiene-barrier-nepal.md) — related

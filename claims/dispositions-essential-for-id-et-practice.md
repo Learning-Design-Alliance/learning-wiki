@@ -54,3 +54,4 @@ In the dispositions findings, the article reports that “Thirteen individuals m
 - [Working adult learners perceive content mastery and developing a lifelong habit of learning as the optimal learning goals for AI-powered learning](adult-learners-ai-learning-goals-mastery-lifelong.md) — related
 - [Maintaining competence through lifelong learning was accompanied by a sense of never doing enough and difficulty staying up to date](never-enough-staying-up-to-date.md) — related
 - [No universal framework exists for planning surgical services, and proposed return models omit surgeon personal currency](no-universal-framework-surgical-return-planning.md) — related
+- [The dispositional indicators with the largest score differences between positive- and negative-disposition groups were connections, attitude, self-concept, and effort/persistence](disposition-indicator-differences-connections-attitude-self-concept-effort.md) — related

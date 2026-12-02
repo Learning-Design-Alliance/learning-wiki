@@ -47,3 +47,4 @@ Qualitative thematic analysis following Braun and Clarke's six-step framework of
 ## Related Claims
 - [Students' lowest ratings fell in the intra-personal behavior category, indicating a need for further PBL faculty development](intra-personal-behavior-lowest-rated-category.md) — related
 - Open-ended student feedback yielded four themes: PBL is acceptable, challenging but beneficial, improves soft skills, and suits only students with basic accounting knowledge — related
+- [Focus group faculty in Bhutan accepted the FDPs as important for quality improvement, professional development and communication skills, and reported a shift to workplace-based teaching and assessment.](fgd-fdp-acceptance-workplace-shift-bhutan.md) — related

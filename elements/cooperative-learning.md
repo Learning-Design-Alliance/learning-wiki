@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 40 claims (27 for, 11 mixed, 2 against) · 32 studies (19 causal, 9 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 9 of 32 report an effect size · 38 claims rest on one study
+> **Evidence** · 41 claims (28 for, 11 mixed, 2 against) · 33 studies (20 causal, 9 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 9 of 33 report an effect size · 39 claims rest on one study
 
 ## Description
 Cooperative learning organizes instruction so that small groups of learners work interdependently toward a shared goal, with each member responsible for both their own learning and their teammates' learning. It is distinguished from mere group work by deliberate structuring: positive interdependence, individual accountability, promotive interaction, social skills, and group processing (Johnson & Johnson's five elements).
@@ -93,6 +93,7 @@ Cooperative learning reliably improves achievement when group goals and individu
 - [The study's results contrast with claims that students in Islamic countries cannot be taught through cooperative learning](../claims/ctbl-contradicts-ab-raza-islamic-countries-claim.md) [+W]
 - [A 10-week structured intervention including cooperative learning produced no statistically significant main effects on non-counting computation competence of grade-2 persistent counters relative to a control group at posttest](../claims/structured-cooperative-intervention-no-main-effect-posttest.md) [-W]
 - [Both CTBL and GI groups improved significantly from pre-test to post-test](../claims/ctbl-gi-both-significant-gains.md) [+W]
+- [An eight-week Greek traditional dance program taught with the team-cooperative method significantly reduced hostile social skills in elementary pupils compared with order-style teaching](../claims/traditional-dance-cooperative-reduces-hostile-skills.md) [+W] — attached 2026-12-02 from Masadis et al. (2019), which proposed "Interdisciplinary Greek traditional dance social-skills program with team-cooperative grouping"; tests this page's relationship.
 
 ## Related Elements
 - [Coaching](coaching.md) — the teacher's role shifts to monitoring groups and intervening at the process level

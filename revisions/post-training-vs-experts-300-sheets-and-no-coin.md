@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/post-training-vs-experts-300-sheets-and-no-coin.md
+---
+
+# Revision history: [claims/post-training-vs-experts-300-sheets-and-no-coin](../claims/post-training-vs-experts-300-sheets-and-no-coin.md)
+
+### 2026-12-02 · ingest · process:wiki-ingest
+Ingested from oa-w2947947112 (“Princess and the pea” – an assessment tool for palpation skills in postgraduate education) via eval_harness.py + ingest_extractions.py

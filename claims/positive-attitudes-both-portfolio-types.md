@@ -49,3 +49,4 @@ Questionnaire survey of the same 60 students using 26 five-point Likert items on
 - [Paper-based and weblog-based electronic portfolios produce no significant difference in writing achievement among limited English proficiency students](paper-vs-weblog-portfolio-writing-achievement-no-difference.md) — related
 - [Students perceived portfolio benefits in concrete outcomes rather than as a learning tool](portfolio-benefits-seen-as-concrete-outcomes.md) — reports the opposite
 - [Weblog-based electronic portfolio students wrote substantially longer reflections and showed greater pride, ownership, and out-of-class engagement than paper-based portfolio students](weblog-portfolio-longer-reflections-pride-ownership.md) — related
+- [Portfolio assessment scores (completeness and section evaluations) did not change significantly from the paper-based portfolio to the e-portfolio in one group with no comparison group.](eportfolio-assessment-scores-unchanged.md) — related

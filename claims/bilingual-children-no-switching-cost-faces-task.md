@@ -56,3 +56,4 @@ Cost analysis of the faces task in ninety 8-year-olds across three language grou
 - [Bilingually educated high-school students show smaller switching costs (greater cognitive flexibility) than regularly educated peers](bilingual-education-smaller-switching-costs.md) — related
 - [Target-alone RT is approximately 30 msec faster in blocked no-noise trials than in trials intermixed with noise conditions, indicating a preparatory inhibitory set](eriksen-1974-blocked-vs-mixed-control-30-msec.md) — reports the opposite
 - Evidence on bilingual cognitive advantages is mixed, so no definitive conclusion on whether bilingualism confers cognitive advantages is currently possible — related
+- [Bilingual children were faster than monolinguals in reaction times on the modified Simon task, irrespective of dyslexia](bilinguals-faster-simon-task-rt.md) — related

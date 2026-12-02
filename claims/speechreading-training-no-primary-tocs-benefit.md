@@ -50,3 +50,4 @@ Intention-to-treat ANCOVAs in the RCT compared the speechreading and maths group
 - [In completers-only analyses, speechreading training shows large effects on everyday-questions speechreading that persist as medium effects at 11 months](completers-analyses-larger-speechreading-effects.md) — related
 - [Speechreading training shows no consistent benefit for phonological awareness, letter-sound knowledge, or word reading](speechreading-training-no-reading-phonological-benefit.md) — related
 - [Speechreading training improves audiovisual speech production for children who started with the lowest scores, indicating improved specificity of phonological representations](speechreading-training-av-production-low-baseline.md) — related
+- [Language performance at follow-up did not differ significantly between the experimental and control groups](no-language-difference-t3.md) — related

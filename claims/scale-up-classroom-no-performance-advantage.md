@@ -76,3 +76,4 @@ Linear regression on postcourse knowledge from the same two-section study found 
 - [Students in both sections believed SCALE-UP infrastructure would enhance their performance even though measured performance did not differ](students-prefer-scale-up-perceptions.md) — related
 - [Class size and classroom layout do not seem related to conceptual learning gains in this Peer Instruction sample](class-size-layout-not-related-to-gains.md) — related
 - [Students in the Physics in Films course scored higher on nearly identical exams than students in a traditional section of the same course taught by the same instructor](physics-in-films-higher-exam-averages.md) — related
+- [Students in both PALS and control environments attributed their learning more to instructor effectiveness than to classroom format](instructor-effectiveness-over-classroom-format.md) — related

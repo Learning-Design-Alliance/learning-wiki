@@ -75,3 +75,4 @@ Taylor and Kuo (2009) as tabulated: 17 children with ADHD walking alternately in
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related
 - [In university students, walks or sitting in natural settings after cognitive fatigue improve some attention and working memory measures, with null results for others](green-exposure-university-cognitive-benefits.md) — related
 - [Yoga and regular PE classes both improved body image and mood with no significant difference between groups (review reports Halliwell et al., 2018)](yoga-versus-pe-body-image-null-difference.md) — related
+- [12 weeks of Kindergarten-based yoga reduces teacher-rated inattention and hyperactivity behavior compared with both PE and control, with all effects surviving correction](yoga-reduces-inattention-hyperactivity.md) — related

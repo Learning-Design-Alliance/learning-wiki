@@ -49,3 +49,4 @@ Descriptive statistics from a nonequivalent pretest-posttest quasi-experiment wi
 - [The two intact classes differed significantly in pretest mathematical problem-solving performance, favoring the experimental group](baseline-difference-intact-classes-lcm-gcf.md) — related
 - [The experimental group achieved a significantly higher normalized gain than the PBL comparison group, with a large standardized difference](n-gain-significantly-higher-edu-board-game-stad.md) — related
 - [Students taught through the STAD model of cooperative learning achieved significantly higher problem solving ability than students taught through problem-based learning.](stad-cooperative-learning-higher-problem-solving-than-pbl.md) — related
+- [The mentoring class showed a large post-test gain while the conventional class showed little gain.](mentoring-class-large-posttest-gain.md) — related

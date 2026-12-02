@@ -47,3 +47,4 @@ Mann–Whitney analyses supporting the visual interpretation of the prox_close v
 ## Related Claims
 - [When groups are physically far apart, mutual gaze forms the dominant pathway into monitoring, and behavioral challenges dominate](prox-far-mutual-gaze-monitoring-pathway.md) — related
 - [Adaptive AI support directs regulatory activity toward monitoring while static AI support produces strategy-focused, procedural regulation](adaptive-ai-monitoring-static-strategy-networks.md) — related
+- [ESL lessons shift teacher proxemics toward addressing groups and occupying the central classroom space](esl-shifts-teacher-proxemics-toward-groups.md) — related

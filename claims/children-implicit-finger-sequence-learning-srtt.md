@@ -51,3 +51,4 @@ Pre-intervention serial reaction time task data from all 65 children. Sequence-c
 - [The typing intervention did not improve performance on the serial reaction time tapping task](typing-intervention-no-tapping-task-effect.md) — related
 - [Explicitly instructed students memorized more movement-related rules than implicitly instructed students after three training sessions](explicit-group-recalled-more-rules.md) — related
 - [Explicit awareness of a repeating sequence strengthens dPMC, SMA, SPL and thalamus activation during SRTT variants, while implicit variants recruit the head of the left caudate more consistently](explicit-vs-implicit-srtt-contrast.md) — related
+- [Children in all groups had lower reaction times from pre-test to post-test in the modified Simon task, measured within each group with no comparison group](implicit-learning-fibonacci-grammar-srt-children.md) — a narrower finding that bears on this claim

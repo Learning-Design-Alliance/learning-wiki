@@ -49,3 +49,4 @@ SAAB administered to 23 volunteers in an Organismic Biology course with a weekly
 - [CREATE Cornerstone freshmen reported significant gains in all six self-rated skills and attitudes categories, with large effect sizes in five](create-cornerstone-saab-skills-gains.md) — reports the opposite
 - [Community college CREATE students showed significant self-rated gains in reading primary literature, understanding research, and maturation of epistemological beliefs, with no change in the knowledge-is-certain category](cc-create-saab-affective-epistemological-gains.md) — reports the opposite
 - [Nonmajors in community college CREATE courses made larger self-rated gains than majors on SAAB and SALG measures](cc-create-nonmajors-gains-exceed-majors.md) — related
+- [Course-level effects on gains were contrasting and variable across the two studies, suggesting course- or institution-level confounding](course-level-effects-contrasting-across-studies.md) — related

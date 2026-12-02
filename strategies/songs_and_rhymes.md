@@ -57,9 +57,11 @@ Melodic and rhythmic structure acts as a retrieval scaffold: melody is recalled 
 4. Pair the song with meaning-making — a demonstration, example, or discussion — so recall is anchored to understanding, not just sound ([Act It Out](../elements/act-it-out.md)).
 
 ## Related Strategies
+
 - [Acronyms and Acrostics](acronyms_and_acrostics.md) — sibling verbal mnemonic; keyword-based rather than prosodic
 - [Spaced Repetition](../elements/spaced-repetition.md) — schedules the rehearsal that consolidates the song–content link
 - [Choral Reading](choral-reading.md) — group rhythmic oral rehearsal with similar prosodic benefits
+- [Use familiar songs as mnemonic devices for practicing and memorizing vocabulary](familiar-song-mnemonic-vocabulary-practice-strategy.md)
 
 ## Examples
 - **The Alphabet Song** — the canonical case: melody chunks the 26 letters into the "LMNOP" group, and generations of learners retrieve the sequence via the tune.

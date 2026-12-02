@@ -48,6 +48,7 @@ The article recommends adding dynamic test procedures with graduated prompts sce
 ## Related Strategies
 
 - [Prepare teachers and school support specialists in the balanced use of static and dynamic assessment within teacher training programs](teacher-training-dynamic-assessment-techniques.md)
+- [Use graduated prompting mediation in three steps per task during individual dynamic assessment sessions](graduated-prompting-three-step-mediation-strategy.md)
 
 ## Examples
 -

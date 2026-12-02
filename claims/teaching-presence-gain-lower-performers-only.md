@@ -51,3 +51,4 @@ Within-group paired t-tests from Table 3 (high performers n = 26, low performers
 - [Student sense of community of inquiry in flipped classrooms increases significantly in teaching, social, and cognitive presence](flipped-classroom-coi-all-three-presences-increase.md) — a broader claim this one bears on
 - [Self-reported perceptions of student-centeredness and community of inquiry rose significantly from pre-test to post-test in flipped classrooms among both high-achieving and low-achieving students, in one uncontrolled pre-post study](flipped-classroom-gains-both-achievement-groups.md) — related
 - [Student perceptions of design and organization of instruction show no significant change in the flipped classroom](no-change-design-organization-subscale.md) — related
+- [FCM learners reported higher satisfaction with instruction than UCM learners on the Community of Inquiry questionnaire](coi-fcm-higher-satisfaction-than-ucm.md) — related

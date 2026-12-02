@@ -53,3 +53,4 @@ Prospective controlled study of 55 third-year students (42 consenting: 19 interv
 - [Students who consented to analysis scored lower on the SP case than non-consenting students](consenting-students-scored-lower-sp-case.md) — related
 - [Neither the intervention nor rotation order produced significant differences on the 13 technology-item sub-score of the SP case](technology-subscore-no-group-or-rotation-differences.md) — related
 - [A 12-week communication course measurably improved third-year medical students' history-taking and communication skills on all 28 CCOG items](communication-course-improves-medical-student-ccog-scores.md) — related
+- [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](cl-first-year-blinded-cbl-reasoning-gains.md) — related

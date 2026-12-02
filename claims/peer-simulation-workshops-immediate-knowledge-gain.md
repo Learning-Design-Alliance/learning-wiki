@@ -52,3 +52,4 @@ Prospective single-group pre–post study without a control group; 425 paired pr
 - [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — related
 - [A one-hour BMAT simulation program significantly improves medical students' self-evaluation, self-confidence, interest, and knowledge (p≤0.001)](bmat-simulation-improves-student-self-report-and-knowledge.md) — related
 - [A short simulation-based ophthalmology workshop immediately improves medical students' ophthalmology knowledge, confidence, and interest in the specialty](sbe-ophthalmology-workshop-immediate-gains.md) — a narrower finding that bears on this claim
+- [Perceived ability to conduct life skills workshops without assistance increased only modestly after training, reaching 29.8–36.8% across domains](ylsecs-modest-increase-independent-workshop-ability.md) — related

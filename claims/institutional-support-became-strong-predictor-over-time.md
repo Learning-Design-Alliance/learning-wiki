@@ -88,3 +88,4 @@ Predictive discriminant analysis comparing cluster structures across snapshots. 
 - [One year into the pandemic, faculty clustered into four new profiles (Struggling, Self-reliant, Complying, Thriving) that differed in technology-engagement practices measured with the ICAP scale](four-faculty-profiles-stasis-phase-online-teaching.md) — related
 - [Higher education teachers entered the pandemic with heterogeneous self-perceived digital pedagogical skills, which shaped their ability to respond to the disruption](heterogeneous-teacher-digital-skills-at-got-onset.md) — related
 - [Faculty dispositions and use of technological affordances for online teaching changed over time during the pandemic](faculty-dispositions-change-over-time-pandemic.md) — a broader claim this one bears on
+- [Cognitive, affective and connative dispositional mental functions worked together when mathematical disposition was developed](three-dispositional-functions-work-together.md) — related

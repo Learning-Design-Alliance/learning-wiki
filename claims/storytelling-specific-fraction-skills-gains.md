@@ -72,3 +72,4 @@ Mann Whitney comparisons (Table 4) showed part-whole interpretation U=683.50, p=
 ## Related Claims
 - [Storytelling-based introduction of fraction concepts produced significantly higher post-test achievement than manipulative-based introduction in third graders](storytelling-improves-fraction-achievement-third-grade.md) — related
 - [Improvement in fractions magnitude understanding, but not part-whole understanding, mediates the intervention's effects on fraction outcomes](magnitude-understanding-mediation.md) — related
+- [The CPA strategy significantly improves third-grade students' mathematical conceptual understanding and mathematical representation on fractions compared with conventional instruction](cpa-improves-mcu-mr-fractions-grade3.md) — related

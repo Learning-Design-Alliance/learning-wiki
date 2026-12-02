@@ -56,3 +56,4 @@ Likert-type perception items in the survey of 93 undergraduates, summarized as a
 - Rubric use liberated students from the narrow grammar-based perception of writing but not from the teacher's authority — related
 - [The AI feedback agent reliably detected empathy, reassurance, clarity, and tone balance but inconsistently assessed SPIKES adherence, improving when SPIKES was spelled out as a 6-step bulleted list](ai-feedback-agent-spikes-accuracy-mixed.md) — related
 - [Students trust blockchain for assessment integrity but are skeptical of AI fairness and personalized feedback in learning assessments](student-perceptions-blockchain-trusted-ai-fairness-skepticism.md) — related
+- [The writing scoring rubric weighted content most heavily, with five components adapted from Reid (1993) and Brown (2006)](five-component-writing-rubric-procedure-text.md) — related

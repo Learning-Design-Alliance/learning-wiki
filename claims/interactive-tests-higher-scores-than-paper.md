@@ -49,3 +49,4 @@ Experiment B analysed points awarded across 9 tests (8 interactive, 1 multiple-a
 - [Interactive electronic tests take significantly longer to complete than equivalent paper tests](interactive-tests-slower-than-paper-tests.md) — related
 - [The authors report interactive testing lowers critical thinking and formal notation while increasing motivation and cognitive development](interactive-testing-lowers-critical-thinking-raises-motivation.md) — related
 - [In repeated testing after one month, paper-form students did not reach their earlier score while electronic-form students had no problems gaining a satisfactory score](repeated-testing-electronic-satisfactory-score.md) — related
+- [Electronic testing produced significantly higher marks than paper-and-pen testing on the linguistic category in middle-school Arabic, with η² = 0.14](electronic-test-linguistic-category-significant-effect.md) — a narrower finding that bears on this claim

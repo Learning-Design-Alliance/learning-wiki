@@ -6,10 +6,10 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **20,568 distinct studies** behind 90,143 claims. What they add up to (the sections below have the detail):
+The wiki holds **20,670 distinct studies** behind 90,599 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 31% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 59% are quasi-experiments, observational studies or narrative reviews, and 10% are case studies, opinion or theory.
-- **Few print an effect size.** 4,977 of 20,568 studies (24%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Few print an effect size.** 5,015 of 20,670 studies (24%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
 - **Strong work is not only trials.** 2,313 studies are rated `r3`, done well for their kind; 1,555 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 99% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
 - **Not all research reaches design.** 77% of studies, and 51% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
@@ -21,23 +21,23 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 90,143 |
-| Evidence entries | 106,953 |
-| Distinct studies | 20,568 |
-| Claims resting on one study | 89,205 (99%) |
+| Claims | 90,599 |
+| Evidence entries | 107,475 |
+| Distinct studies | 20,670 |
+| Claims resting on one study | 89,653 (99%) |
 | Claims with no coded evidence | 3 |
-| Studies reporting an effect size | 4,977 of 20,568 (24%) |
+| Studies reporting an effect size | 5,015 of 20,670 (24%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 189 | 3,555 | 2,501 | 471 | 6,716 |
-| quant-synthesis | 269 | 511 | 97 | 151 | 1,028 |
-| review | 405 | 1,188 | 186 | 160 | 1,939 |
-| associational | 300 | 2,746 | 1,497 | 319 | 4,862 |
+| causal | 189 | 3,600 | 2,546 | 472 | 6,807 |
+| quant-synthesis | 269 | 512 | 97 | 151 | 1,029 |
+| review | 405 | 1,190 | 186 | 160 | 1,941 |
+| associational | 300 | 2,748 | 1,502 | 319 | 4,869 |
 | qualitative | 589 | 716 | 121 | 124 | 1,550 |
-| design | 255 | 2,366 | 583 | 82 | 3,286 |
+| design | 255 | 2,367 | 583 | 82 | 3,287 |
 | theoretical | 306 | 688 | 108 | 84 | 1,186 |
 | not yet coded | | | | | 1 |
 
@@ -45,9 +45,9 @@ These figures describe two things at once: what education research has produced,
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,078 (10%) | 12,073 (59%) | 6,183 (30%) | 234 (1%) |
+| 2,078 (10%) | 12,126 (59%) | 6,232 (30%) | 234 (1%) |
 
-**Studies per claim:** 0: 3, 1: 89,205, 2: 824, 3: 86, 4 or more: 25.
+**Studies per claim:** 0: 3, 1: 89,653, 2: 832, 3: 86, 4 or more: 25.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 
@@ -116,7 +116,7 @@ Of the 41 claims cited from 50 or more pages, **6 rest on one study or none**: [
 
 Claims cited as support on some pages and as counter-evidence on others (`[+]` and `[-]` markers on the same claim). The disagreement is in how pages use the claim, which is often the point: a boundary condition cited against a strategy it limits. It is still where a reader should look twice.
 
-972 claims are cited both ways.
+978 claims are cited both ways.
 
 | Claim | For | Mixed | Against | Studies |
 |---|---|---|---|---|
@@ -149,15 +149,15 @@ Each page that cites claims carries its own profile under its title. Summarised 
 |---|---|---|---|---|
 | [principles](principles/index.md) | 170 | 170 | 36 | 0 |
 | [elements](elements/index.md) | 1,057 | 798 | 2 | 0 |
-| [patterns](patterns/index.md) | 54 | 54 | 39.5 | 0 |
-| [strategies](strategies/index.md) | 18,227 | 13,045 | 1 | 0 |
+| [patterns](patterns/index.md) | 54 | 54 | 40.5 | 0 |
+| [strategies](strategies/index.md) | 18,281 | 13,098 | 1 | 0 |
 | [processes](processes/index.md) | 18 | 17 | 14 | 0 |
 | [methods](methods/index.md) | 37 | 22 | 1.5 | 0 |
 | [theories](theories/index.md) | 1,368 | 932 | 1 | 0 |
-| [learner-variables](learner-variables/index.md) | 75 | 75 | 109 | 0 |
-| [designs](designs/index.md) | 6,110 | 3,713 | 1 | 1 |
-| [products](products/index.md) | 6,059 | 3,932 | 1 | 1 |
-| [research-methods](research-methods/index.md) | 1,624 | 1,192 | 1 | 0 |
+| [learner-variables](learner-variables/index.md) | 75 | 75 | 110 | 0 |
+| [designs](designs/index.md) | 6,145 | 3,738 | 1 | 1 |
+| [products](products/index.md) | 6,091 | 3,956 | 1 | 1 |
+| [research-methods](research-methods/index.md) | 1,629 | 1,197 | 1 | 0 |
 
 ## Toward pooled estimates
 

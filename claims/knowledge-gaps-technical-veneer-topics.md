@@ -50,3 +50,4 @@ Descriptive analysis of objective item responses (Table 2, n = 134) in the same 
 - [Dental interns report limited clinical exposure and low self-perceived preparedness for laminate veneer treatment](low-self-perceived-clinical-preparedness-veneers.md) — related
 - [Correct-answer-trap cases concentrate in specific question types where common flawed reasoning happens to produce the correct numerical answer, with the top two question types accounting for 71% of all TM cases](cat-failures-concentrate-in-two-question-types.md) — a broader claim this one bears on
 - [Item-level analysis shows the simulation group answered more knowledge questions correctly, with gains concentrated in treatment and follow-up items](item-level-knowledge-gains-treatment-followup-questions.md) — related
+- [Correct answer rates in the Kahoot! quiz exceeded 50% for all questions except one (28.8%)](kahoot-correct-answer-rates.md) — related

@@ -50,3 +50,4 @@ Repeated measures ANOVAs run separately by gender on each factor; female experim
 - [The interdisciplinary dance program significantly reduces cognitive anxiety in 8th-grade students](interdisciplinary-dance-reduces-cognitive-anxiety.md) — a broader claim this one bears on
 - [The interdisciplinary dance program significantly increases students' self-confidence](interdisciplinary-dance-increases-self-confidence.md) — a broader claim this one bears on
 - [Student satisfaction correlates positively with self-confidence and negatively with somatic and cognitive anxiety](satisfaction-correlates-self-confidence-anxiety.md) — related
+- [The dance intervention's effect on social skills was similar for boys and girls in the experimental group](dance-intervention-effect-similar-boys-girls.md) — possibly the same claim (merge candidate)

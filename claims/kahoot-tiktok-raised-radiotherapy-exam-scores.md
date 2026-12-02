@@ -61,3 +61,4 @@ Retrospective quasi-experimental cross-sectional comparison of two academic-year
 - [The Study Smart cohort showed greater knowledge growth across exams than the prior, untrained cohort](study-smart-cohort-greater-exam-growth.md) — related
 - [Block cohort exam scores were higher than traditional cohort scores (69.49 vs. 65.32 on a hundred-mark system)](block-cohort-higher-exam-scores.md) — related
 - [Introducing Kahoot into theoretical sessions produced a significant time-of-assessment by group interaction on examination scores (η² = 0.105)](kahoot-repeated-measures-interaction-effect.md) — related
+- [Final-exam questions previously answered with Kahoot! showed a significantly higher difficulty index (were easier) than the rest of the exam questions](kahoot-questions-easier-on-final-exam.md) — related

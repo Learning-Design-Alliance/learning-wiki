@@ -50,3 +50,4 @@ Synthesis of nine digitalised task training studies, all exclusively targeting E
 - [Transfer from computer-based working-memory and reasoning training in children is narrow: gains stay within the trained domain](narrow-transfer-computerized-ef-training.md) — related
 - [Computer-based training reliably improves children's working memory and reasoning, but computerized training has not succeeded in improving 4- to 6-year-olds' inhibitory control](computerized-training-wm-reasoning-not-young-inhibition.md) — reports the opposite
 - [Most preschool SR/EF interventions report at least one significant outcome, but only about half of evaluated effects are significant](preschool-sr-ef-intervention-efficacy-overview.md) — a broader claim this one bears on
+- [Teacher-delivered EF training did not improve response inhibition or working memory in preschoolers](ef-training-no-response-inhibition-wm-gains.md) — related

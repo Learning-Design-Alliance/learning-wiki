@@ -61,3 +61,4 @@ Same exploratory domain-level analysis in the six-participant pilot; the "Assess
 
 ## Related Claims
 - [Basic wheelchair service provision knowledge scores rose significantly from pre-test to post-test after the Hybrid Course, in one uncontrolled pre-post study of six rehabilitation science graduate students](hybrid-course-increased-basic-wheelchair-knowledge.md) — related
+- [Both the Hybrid and In-person wheelchair service training courses produced statistically significant pre-to-post knowledge gains (p<0.0001)](both-hybrid-and-in-person-wheelchair-training-increase-knowledge.md) — related

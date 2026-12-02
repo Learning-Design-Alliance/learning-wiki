@@ -69,3 +69,4 @@ Multisite study of 30 TRPs and their current and former participants reports ret
 - [Effective, supportive principals retain teachers, with the largest effects in high-need schools](supportive-principals-retain-teachers.md) — related
 - [UCLA-CS reports high teacher retention and above-district student and parent satisfaction alongside its academic outcomes](ucla-cs-teacher-retention-and-satisfaction.md) — related
 - [Fully prepared novice teachers are less than half as likely to leave teaching after their first year than those lacking key training elements](full-preparation-retention-first-year.md) — related
+- [Graduates of professional development schools persist in teaching longer than graduates of traditional teacher preparation programs](professional-development-schools-retention.md) — related

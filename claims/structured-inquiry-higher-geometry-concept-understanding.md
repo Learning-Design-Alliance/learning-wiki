@@ -61,3 +61,4 @@ Quasi-experimental posttest-only control study with 58 students (29 experimental
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — a narrower finding that bears on this claim
 - [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](mastery-learning-improves-circle-geometry-achievement.md) — related
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related
+- [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related

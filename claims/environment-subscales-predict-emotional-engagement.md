@@ -50,3 +50,4 @@ Cross-sectional path analysis (SEM) of self-report data from 554 HPE students at
 - [Students perceived the educational environment as generally positive (median DREEM 115), with lowest scores in academic and social self-perception](dreem-positive-environment-low-self-perception-scores.md) — related
 - [DREEM and MCPI subscale correlations are weaker than the total-score correlation (atmosphere–learning r = 0.63; teachers–training r = 0.50)](dreem-mcpi-subscale-correlations-weaker.md) — related
 - [Personality, motivation and emotion shape learning outcomes as strongly as cognitive ability, yet are ignored in AI-in-education design](engagement-dimensions-shape-learning-as-strongly-as-cognition.md) — related
+- [ESL didactics significantly increase students' behavioral, emotional, and cognitive engagement](esl-increases-student-engagement-all-components.md) — related

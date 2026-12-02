@@ -56,3 +56,4 @@ Authors' interpretation of the randomized experiment's results: the positive mat
 - [Secondary math students taught by Teaching Fellows teachers had test scores similar to peers taught by traditional-route teachers](teaching-fellows-secondary-math-similar-traditional.md) — related
 - [Secondary math students taught by Teach For America teachers outperformed peers taught by traditional-route teachers by 0.06 standard deviations](tfa-secondary-math-outperforms-traditional-006-sd.md) — a narrower finding that bears on this claim
 - Within-school random assignment studies such as the TFA evaluation are challenging but may be feasible and generate useful evidence — related
+- [No type of teacher certification shows an appreciable advantage for preschool to 12th grade student achievement](teacher-certification-type-negligible-effects.md) — related

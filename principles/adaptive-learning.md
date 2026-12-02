@@ -36,7 +36,7 @@ sources:
 # Adaptive Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 96 claims (53 for, 39 mixed, 4 against) · 90 studies (31 causal, 21 review, 14 design, 10 quant-synthesis, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 15 of 90 report an effect size · 88 claims rest on one study
+> **Evidence** · 97 claims (54 for, 39 mixed, 4 against) · 91 studies (31 causal, 21 review, 14 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 15 of 91 report an effect size · 89 claims rest on one study
 
 ## Conditional relationship
 
@@ -147,6 +147,7 @@ Re-read 2026-10-15: the claims below were read against the model above and do no
 - [Both moderate and high adaptivity significantly increase total VR session time compared with a non-adaptive baseline in Neapolitan Pizza VR](../claims/adaptive-gen-ai-increases-session-duration-vr.md) [+W] — attached 2026-11-20 from Ka Hei Carrie Lau et al. (2024), which proposed "Balance adaptivity level: moderate, action-driven AI guidance best supports engagement in procedural VR".
 - [High prior knowledge learners show worse learning outcomes under high-assistance than low-assistance instruction (d = −0.428)](../claims/high-prior-knowledge-learners-benefit-from-low-assistance.md) [+W] — attached 2026-11-24 from Leonard Tetzlaff et al. (2025), which proposed "Adjust the amount of instructional assistance to learners' domain knowledge, providing more assistance the lower the domain knowledge"; tests this page's relationship.
 - [The expertise reversal effect is asymmetric: providing novices with assistance has a stronger effect than withholding assistance from experts](../claims/expertise-reversal-asymmetric-provide-assistance.md) [+W] — attached 2026-11-24 from Leonard Tetzlaff et al. (2025), which proposed "Adjust the amount of instructional assistance to learners' domain knowledge, providing more assistance the lower the domain knowledge"; tests this page's relationship.
+- [The adaptive-difficulty steering game induced a high and stable mean level of Flow across all sessions](../claims/adaptive-steering-game-induces-stable-flow.md) [+W] — attached 2026-12-02 from Cowley BU et al. (2019), which proposed "Design Flow-inducing learning tasks by continually adapting challenge to the learner's current skill with clear goals and immediate feedback".
 
 ## Objective and learner-valued goal
 

@@ -52,3 +52,4 @@ Pre-registered correlational analysis of N = 147 kindergarten children (Mage = 6
 - [Verbal WM correlates with intelligence but visuospatial WM does not in kindergarten children](verbal-wm-intelligence-visuospatial-null.md) — related
 - [Shifting accuracy and shift cost show no association with intelligence or WM in kindergarten children](shifting-null-intelligence-wm.md) — related
 - [Post-error slowing in EF shows no significant association with intelligence or WM in kindergarten children](pes-null-intelligence-wm-kindergarten.md) — related
+- [EFs measured at baseline significantly predicted mathematics performance at follow-up but had no predictive value for language performance](t1-efs-predict-math-not-language.md) — related

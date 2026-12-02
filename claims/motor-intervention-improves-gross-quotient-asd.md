@@ -50,3 +50,4 @@ Repeated-measures ANCOVA of the pilot intervention; the gross quotient is the co
 - [Locomotor skill gains plateau after about 4 weeks of the high-dosage intervention, while object control gains continue between weeks 4 and 8](motor-intervention-dosage-plateau-pattern.md) — related
 - [The motor skill intervention does not significantly change accelerometer-measured physical activity levels in young children with ASD](motor-intervention-no-pa-change-asd.md) — related
 - [LEAPS effect sizes on IDELA subtests ranged from 0.1 for fine and gross motor skills to 0.6 for socioemotional skills](leaps-idela-subtest-effect-gradient.md) — related
+- [A 16-week physical education program raises the quotient of gross motor development (QGMD) more in intervention children than in controls](pep-raises-qgmd-preschoolers.md) — related

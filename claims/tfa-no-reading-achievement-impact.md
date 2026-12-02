@@ -58,3 +58,4 @@ Randomized experiment on the impact of Teach For America on student achievement.
 - [Secondary math students taught by Teach For America teachers outperformed peers taught by traditional-route teachers by 0.06 standard deviations](tfa-secondary-math-outperforms-traditional-006-sd.md) — related
 - [TFA teachers in grades 1 and 2 had a positive effect on math achievement of 0.16 standard deviations that was almost statistically significant (p-value = 0.054)](tfa-grades-1-2-math-effect-016-sd-marginal.md) — related
 - [No statistically significant TFA impacts were found for upper elementary grades (3 through 5) in reading or math or for other examined subgroups](tfa-no-significant-impacts-upper-elementary-other-subgroups.md) — a narrower finding that bears on this claim
+- [No type of teacher certification shows an appreciable advantage for preschool to 12th grade student achievement](teacher-certification-type-negligible-effects.md) — a broader claim this one bears on

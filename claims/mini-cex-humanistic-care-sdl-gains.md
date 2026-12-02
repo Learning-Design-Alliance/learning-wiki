@@ -48,3 +48,4 @@ SDL competence was assessed with a 20-item scale (Cronbach's α 0.983) in the qu
 - [Humanistic care-integrated Mini-CEX teaching improves humanistic care ability across cognition, courage, and patience dimensions](mini-cex-humanistic-care-ability-gains.md) — related
 - [Humanistic care-integrated Mini-CEX teaching yields higher core competency total scores than conventional instruction in nursing students](mini-cex-humanistic-care-higher-core-competency.md) — related
 - [Humanistic care-integrated Mini-CEX teaching improves Mini-CEX scores and comprehensive course performance but not the personal traits dimension](mini-cex-humanistic-care-minicex-course-gains.md) — related
+- [SDL_BC improves the implementation subscale of self-directed learning competency in nursing students during clinical practice](sdl-bc-improves-implementation-competency.md) — related

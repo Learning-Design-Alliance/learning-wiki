@@ -56,3 +56,4 @@ Qualitative thematic analysis of open-ended questionnaire explanations from both
 - Turkish B1 students report focusing on single words and fast speech as more frequent listening difficulties than text length — related
 - [Participants found the true/false quizzes relatively easy but the detailed descriptions difficult because they contained many technical words, and sentences were too long](ebm-elearning-quizzes-easy-explanations-technical-words-difficult.md) — related
 - [Key feature arm students experienced more time pressure and perceived the material as more difficult than systematic arm students](kf-arm-time-pressure-difficulty-evaluation.md) — related
+- [Open-ended responses identified four themes, with bolded words reported as helpful and pictures as distracting for both textbook types](open-ended-textbook-perception-themes.md) — related

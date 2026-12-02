@@ -57,3 +57,4 @@ Semi-experimental post-measure study of 120 third graders in two Irbid schools, 
 - The thinking loudly strategy produced statistically significant post-test gains in analytical reading over traditional teaching among second middle grade female students — related
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related
 - [Think-Pair-Share instruction produces significantly higher eleventh-grade EFL speaking performance than conventional teacher-centered instruction in this study context](tps-improves-efl-speaking-performance-sman5-palu.md) — related
+- [A Generative Learning-based biology module improves students' analytical thinking skills more than a conventional module](generative-learning-module-improves-analytical-thinking.md) — related

@@ -78,3 +78,4 @@ The review reports, citing Shute and Ke (2012) and Wouters et al. (2013), that f
 - [Debriefing is a critical component of learning in simulation-based education, consistent with prior randomized trials of observer versus active roles](debriefing-critical-component-simulation-learning.md) — a narrower finding that bears on this claim
 - [Participants recommend embedding simulation in curricula with structured goals, protected time and tailored facilitator feedback](simulation-curriculum-integration-protected-time-feedback.md) — related
 - [Students preferred structured consolidation tasks over open-ended exploration of the exercise scripts](students-prefer-structured-tasks-over-open-exploration.md) — a narrower finding that bears on this claim
+- [Students preferred learning by doing over observational learning and reflecting over not reflecting for satisfaction with the learning activities](satisfaction-learning-by-doing-and-reflection-preferred.md) — related

@@ -48,3 +48,4 @@ Post-project questionnaire with 70 answers (m=42, f=28) collected April-June 202
 ## Related Claims
 - ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
 - Project based learning has a positive effect on students' attitudes towards classification of organisms — related
+- [Only half of the enrolled students completed both questionnaires, and the calculated effect size was 0.28 (small to moderate)](fifty-percent-completion-effect-size-028.md) — related

@@ -70,3 +70,4 @@ Bonferroni-corrected paired comparison within the experimental group across time
 - [Overall PFA competence (total score) is significantly higher in the trained group only immediately after training, not at the 2-month follow-up](pfa-total-competence-t1-only.md) — related
 - [CBT plus high-fidelity simulation significantly improved nurses' sepsis knowledge immediately after the intervention, but the improvement was not sustained at 90 days](cbt-hfs-improved-sepsis-knowledge-not-sustained-90-days.md) — related
 - [A 4-hour WHO-based PFA training program significantly increases community nurses' PFA knowledge immediately after training, with a smaller but sustained advantage at 2 months](pfa-training-increases-community-nurse-knowledge.md) — related
+- [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](doremifa-delayed-perspective-taking-effect.md) — related

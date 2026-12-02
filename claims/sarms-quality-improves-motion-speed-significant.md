@@ -71,3 +71,4 @@ Paired t-tests compared session 1 and 3 means for all ten SARMS categories; "The
 - [From pre-test to post-test, fellows' global rating scale scores rose in all domains except Preparation, while the most senior group continues to lead in Time and Motion, Flow, and Overall performance](global-rating-improvements-seniority-gaps-persist.md) — related
 - [Scores rose from first to second session and from second to third session in one uncontrolled pre-post study; first-to-second d = 0.89 and second-to-third d = 1.07](5cardsgame-score-effect-sizes.md) — related
 - [Serious-game training improved economy of time and motion and reduced the help needed from the supervising surgeon](serious-game-economy-and-independence.md) — related
+- [Self-reported Flow did not increase with skill acquisition across sessions despite performance improvement](flow-not-increasing-with-skill-acquisition.md) — related

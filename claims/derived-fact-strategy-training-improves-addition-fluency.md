@@ -50,3 +50,4 @@ Repeated-measures ANCOVA comparing the math intervention group (N=69) with the r
 - [Strategy training shifts strategy use: increases in fact retrieval and derived fact/decomposition and decreases in counting-based strategies among math intervention children](strategy-use-shift-toward-retrieval-and-derived-fact.md) — related
 - [Addition fluency gains from strategy training are maintained at 5-month follow-up but children do not continue to develop after the intensive training ends](fluency-gains-maintained-not-extended-follow-up.md) — related
 - [No transfer effect from addition strategy training to subtraction fluency](no-transfer-to-subtraction-fluency.md) — related
+- [In the pilot cluster-RCT, grade 5 students taught with JUMP Math progressed significantly more than school-board peers on math fluency over about 5 months](jump-pilot-math-fluency-gains.md) — related

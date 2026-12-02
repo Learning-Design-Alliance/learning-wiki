@@ -56,3 +56,5 @@ Two-way MANCOVA and ANCOVA of posttest scores, adjusted for pretest, from an exp
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - [Purposely teaching for higher order thinking skills enhances high school students' critical thinking compared with traditional teaching](hots-teaching-enhances-critical-thinking.md) — a broader claim this one bears on
 - Team-teaching students reported substantially higher rates of note supervision, class participation, work coverage, teacher supervision, and perceived improvement than traditional-method students — related
+- [The earthcomm learning model significantly improves high school students' environmental knowledge compared to conventional learning](earthcomm-improves-environmental-knowledge.md) — related
+- [The earthcomm learning model significantly improves high school students' environmental problem-solving skills compared to conventional learning](earthcomm-improves-environmental-problem-solving-skills.md) — related

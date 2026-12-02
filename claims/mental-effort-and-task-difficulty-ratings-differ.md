@@ -83,3 +83,4 @@ Dependent-samples comparison of correlations on the same 32 tasks: the mental-ef
 - [Structuring means interdependence via Jigsaw in Minecraft increased learning outcomes and invested mental effort but not perceived cognitive load](jigsaw-interdependence-mental-effort.md) — related
 - [Working memory and perceived cognitive load were not significantly correlated in this sample](wm-cognitive-load-uncorrelated.md) — related
 - [Subjective rating scales, especially the Paas scale, are the most efficient measures of cognitive load in authentic assessment settings](paas-scale-authentic-cl-measurement.md) — related
+- [Students rate their amount of invested mental effort higher for the expository writing task than for the Intus 3 video program](intus3-text-task-higher-mental-effort.md) — related

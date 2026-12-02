@@ -57,3 +57,4 @@ Meta-analysis of 98 papers, 112 samples, 33,983 participants, and 295 effect siz
 - [Mastery goals are often unrelated to academic achievement](mastery-goals-often-unrelated-achievement.md) — reports the opposite
 - [Normative and competence-demonstration performance goals correlate oppositely with achievement](normative-vs-appearance-goal-achievement-correlations.md) — related
 - [Surface learning does not explain the normative goal link with achievement](surface-learning-does-not-explain-normative-goal-link.md) — related
+- [Self-direction values are positively related to mastery goal orientation across all three studies](self-direction-values-related-mastery.md) — related

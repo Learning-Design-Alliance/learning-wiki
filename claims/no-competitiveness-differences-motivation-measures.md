@@ -79,3 +79,4 @@ A 2x2 mixed ANOVA on educational psychology interest (η2 = 0.084 time effect) s
 - [The article argues that timed rank competition should be deferred, not eliminated, in introductory competitive programming courses](defer-competition-introductory-cp.md) — related
 - [Achievement goal pursuit is largely stable across a semester, yet poor early exam performance predicts decreased mastery and performance-approach goal pursuit and increased performance-avoidance goal pursuit](exam-feedback-regulates-achievement-goals.md) — related
 - [Over a semester, endorsement of mastery and performance-approach goals declined while performance-avoidance goal endorsement increased](semester-decline-approach-goals-increase-avoidance.md) — related
+- [Equivalence across goal orientations holds except for a mastery-orientation-by-setting interaction on self-efficacy](mastery-orientation-self-efficacy-interaction-setting.md) — related

@@ -48,4 +48,4 @@ Secondary-outcome analyses of the RCT comparing scores on curriculum-covered que
 - [Operations and Place Value](../learner-variables/operations-and-place-value.md) — outcome: instruction changes it
 
 ## Related Claims
--
+- [Using the Inspire Maths materials and teaching approach from September produced a small but significant positive effect on Year 1 pupils' mathematics progress by Term 3](inspire-maths-term3-significant-progress-gain.md) — related

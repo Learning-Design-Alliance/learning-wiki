@@ -53,3 +53,4 @@ SEM mediation analysis using AMOS with a 95% confidence interval for the indirec
 - [Self-directed learning ability is positively associated with perceived clinical competence among nursing students](sdl-associated-with-perceived-clinical-competence-nursing.md) — related
 - [AI trust partially mediates the relationship between AI uncertainty and AI competence among nurses](ai-trust-partially-medaiates-aiu-aic-nurses.md) — related
 - [Professional recognition partially mediates the relationship between psychological quality and entrepreneurial competence](professional-recognition-partial-mediation.md) — related
+- [SDL_BC does not significantly change perceived clinical competency compared with offline self-directed learning](sdl-bc-no-clinical-competency-gain.md) — related

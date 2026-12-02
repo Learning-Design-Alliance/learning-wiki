@@ -53,3 +53,4 @@ The report’s narrative review synthesizes correlational studies showing that i
 - [Interventions targeting SRL or EF show little evidence of far transfer to the other construct](srl-ef-interventions-no-far-transfer.md) — related
 - [Training executive function shows mixed effects: near transfer in children without far transfer, near and far transfer in adults, and no causal evidence that EF training improves academic achievement](ef-training-mixed-transfer-and-achievement.md) — related
 - [Developmental trends for inhibitory-control and shifting relations with academics vary by academic skill, while EF–math relations show few developmental changes](ef-component-developmental-trends-vary-by-academic-skill.md) — a narrower finding that bears on this claim
+- [The EF training produced far transfer gains in early literacy skills in preschoolers](ef-training-far-transfer-literacy.md) — related

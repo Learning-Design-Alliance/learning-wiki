@@ -59,3 +59,4 @@ Study-level finding from pre- and post-semester surveys of commencing university
 - [AI-augmented instructional design creates tensions between generative affordances and student agency, identity, and academic integrity](genai-instructional-design-tensions-agency-authorship.md) — related
 - [Case-based learning benefits were reported particularly when GenAI was embedded in faculty-guided teaching, while complex cases and team workflows showed null or unfavorable effects](genai-cbl-faculty-guided-conditional-benefits.md) — related
 - [Unguided, open-ended GAI exploration of broad topics was viewed unfavorably by students relative to narrower, guided uses](unguided-gai-exploration-viewed-unfavorably.md) — related
+- [The authors conclude that reflection by itself may not suffice for helping students learn a complex writing task](reflection-alone-insufficient-complex-writing.md) — related

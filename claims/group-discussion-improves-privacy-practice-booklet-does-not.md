@@ -49,3 +49,4 @@ Covert observations of student–patient interactions using the 11-item SPTPP ch
 - [Educational booklets may affect knowledge but are limited for changing practice because learners are passive and reading is uncontrolled](booklet-limits-for-practice-change.md) — a broader claim this one bears on
 - [Component-level privacy outcomes favor group discussion, with non-significant attitude differences in social privacy and practice differences significant only in physical and social privacy](privacy-component-level-results-mixed.md) — a narrower finding that bears on this claim
 - [Nursing students show low baseline attitude and practice scores regarding patient privacy before any targeted education](low-baseline-privacy-attitude-practice.md) — related
+- [Attitude and practice scores also improved significantly within each group from baseline to post-intervention (p < 0.001).](smartphone-cme-attitude-practice-gains.md) — related

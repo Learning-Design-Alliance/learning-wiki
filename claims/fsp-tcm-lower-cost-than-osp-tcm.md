@@ -49,3 +49,4 @@ Cost comparison based on detailed expenditure records covering training expense,
 - [Most teachers favored FSP-TCM: 83% were willing to continue using it and 91.66% agreed it supplements bedside teaching and reduces costs](teachers-favor-fsp-tcm-continuation.md) — related
 - [The riAniMO approach was cost-saving, training 322 more HCPs and saving €61.7 per participant versus standard BLSD retraining](rianimo-cost-savings-per-participant.md) — related
 - [The VR-based station saves approximately €750 per semester in recurring costs, which must be weighed against approximately €25,000 in development costs](vrs-cost-savings-offset-development.md) — related
+- [The Hybrid course cost roughly 40% less to deliver than the In-person course in both countries](hybrid-course-cost-savings-40-percent.md) — related

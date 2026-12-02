@@ -51,3 +51,4 @@ Null cost analysis from the faces task with ninety 8-year-olds in three groups. 
 - [Faces-task accuracy was near ceiling with no language-group or gender differences, and gender was dropped from RT analyses](faces-task-accuracy-ceiling-no-group-differences.md) — related
 - [No bilingual advantage in executive control or working memory in Experiment 2](no-bilingual-advantage-executive-control.md) — related
 - Evidence on bilingual cognitive advantages is mixed, so no definitive conclusion on whether bilingualism confers cognitive advantages is currently possible — related
+- [Bilingual children were faster than monolinguals in reaction times on the modified Simon task, irrespective of dyslexia](bilinguals-faster-simon-task-rt.md) — related

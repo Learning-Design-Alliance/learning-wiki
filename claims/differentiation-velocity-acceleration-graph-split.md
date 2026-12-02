@@ -66,3 +66,4 @@ The article positions differentiation as novel, applying the representation "to 
 ## Related Claims
 - [Cascade conceptual change: remapping a readout can set off a connected series of resource changes, as in the truck–car collision activity](cascade-change-readout-remap-truck-car.md) — related
 - [Students generally have difficulty distinguishing the concepts of velocity and acceleration](students-difficulty-velocity-acceleration-discrimination.md) — a broader claim this one bears on
+- [After instruction, students still had difficulty distinguishing between speed and acceleration when interpreting velocity-time graphs](difficulty-distinguishing-speed-and-acceleration-vt-graph.md) — related

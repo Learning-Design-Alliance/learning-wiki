@@ -72,3 +72,4 @@ This RCT randomly assigned students in 45 secondary schools to a math class taug
 - [TFA teachers in grades 1 and 2 had a positive effect on math achievement of 0.16 standard deviations that was almost statistically significant (p-value = 0.054)](tfa-grades-1-2-math-effect-016-sd-marginal.md) — related
 - [TFA teachers show potentially positive effects on science achievement, based on one study](tfa-potentially-positive-science-effects.md) — related
 - [Teach For America teachers had no impacts on other outcomes such as attendance, promotion, or disciplinary incidents](tfa-no-impacts-attendance-promotion-discipline.md) — related
+- [No type of teacher certification shows an appreciable advantage for preschool to 12th grade student achievement](teacher-certification-type-negligible-effects.md) — reports the opposite

@@ -48,3 +48,5 @@ Descriptive comparison of student performance in the same three courses before a
 ## Related Claims
 - [Among GPs and internists, test-based clinical decision-making scores and pass rates rose from pre-test to post-test after informed AI use following a tailored AI training course, in one uncontrolled pre-post study](informed-ai-use-raises-clinical-competence-scores.md) — related
 - [Faculty self-rated attitudes toward the formative function and overall clinical supervision rose from pre-test to post-test, while normative and restorative attitude scores rose without statistically significant gains, in one uncontrolled pre-post study](formative-attitude-gain-significant-restorative-not.md) — related
+- [A structured faculty development programme significantly increased teacher self-efficacy scores among Bhutanese medical faculty, from 31 to 34 out of 40.](fdp-increased-teacher-self-efficacy-bhutan.md) — related
+- [The faculty development programme significantly increased teaching competency scores among Bhutanese medical faculty, from 56 to 64 out of 80.](fdp-increased-teaching-competency-bhutan.md) — related

@@ -56,3 +56,4 @@ Three-group randomized trial of 120 undergraduates stratified by baseline scores
 - [FC+CBL students scored higher on design questions than traditional-method students in Introduction to Environmental Health Science](fc-cbl-higher-design-question-scores-mph.md) — related
 - [FC+CBL advantage over LBC in pathology lies in clinical case-analysis questions, not basic theoretical knowledge](fc-cbl-advantage-case-analysis-not-basic-knowledge.md) — related
 - [The post-quiz advantage of the combined flipped classroom + PBL group is confined to clinical case analysis, with no significant difference in basic theoretical knowledge](flipped-pbl-advantage-clinical-case-analysis-only.md) — possibly the same claim (merge candidate)
+- [No significant difference between FC and LBL groups on multiple-choice question scores](fc-no-difference-multiple-choice-scores.md) — related

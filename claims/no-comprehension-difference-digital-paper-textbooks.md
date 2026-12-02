@@ -50,3 +50,4 @@ Randomized experiment: 74 introductory psychology students read a microeconomics
 - [No significant interactions emerged between text medium and any other variable (test time, complexity, engagement)](no-interactions-with-text-medium.md) — a broader claim this one bears on
 - [Engagement via annotation (underlining, highlighting, notes) shows no significant effect on comprehension](annotation-engagement-no-comprehension-effect.md) — related
 - [Reading comprehension is significantly better on paper than on digital devices in between-participants comparisons (Hedges' g = -0.21)](paper-advantage-between-participants-meta-analysis.md) — related
+- [College students randomized to read an open versus commercial textbook excerpt show no statistically significant difference in learning performance on a standardized assessment](randomized-open-vs-commercial-textbook-learning-null.md) — related

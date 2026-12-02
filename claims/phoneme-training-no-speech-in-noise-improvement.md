@@ -50,3 +50,4 @@ Within the same RCT, speech-in-noise SRTs were measured at each visit for both g
 ## Related Claims
 - [Neither speech therapy nor serious non-action video games produced significant phonemic awareness gains in at-risk pre-readers](active-controls-no-phonemic-awareness-gain.md) — related
 - [Speech-in-noise perception improves significantly after a short-term immersive auditory-cognitive training, but not after an audio-only training session](immersive-act-improves-speech-in-noise.md) — related
+- [ASTM improves phoneme discrimination with and without background noise in preschool children with SLI, with controls showing no gain](astm-improves-phoneme-discrimination-sli.md) — reports the opposite

@@ -47,6 +47,7 @@ The article demonstrates a step-by-step hint procedure during DA mediation, illu
 
 - [Hint Design](hint-design.md)
 - [Deliver interventionist dynamic assessment mediation as written hint forms graduated from the most implicit to the most explicit hint](interventionist-da-graduated-written-hint-forms.md)
+- [Use graduated prompting mediation in three steps per task during individual dynamic assessment sessions](graduated-prompting-three-step-mediation-strategy.md)
 
 ## Examples
 -

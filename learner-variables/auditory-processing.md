@@ -13,7 +13,7 @@ generated:
 # Auditory Processing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 72 claims (43 show a difference, 20 mixed, 9 no difference) · 38 studies (23 causal, 9 associational, 3 review, 2 quant-synthesis, 1 theoretical), `q2`–`q3` · 15 of 38 report an effect size · 70 claims rest on one study
+> **Evidence** · 79 claims (48 show a difference, 20 mixed, 11 no difference) · 41 studies (26 causal, 9 associational, 3 review, 2 quant-synthesis, 1 theoretical), `q2`–`q3` · 16 of 41 report an effect size · 77 claims rest on one study
 
 ## Description
 Auditory processing is what the brain does with sound once it has been heard: locating sounds, telling them apart and interpreting them as meaningful, so that a listener can attend to, understand and remember speech and control their own speaking. It underpins spoken language and listening comprehension and lays the foundation for reading and writing, including [phonological awareness](phonological-awareness.md), at every age the LVN covers from pre-kindergarten to adulthood. It is still developing through adolescence, when academic demands on listening rise. Difficulties show up most where speech must be followed against background noise, as in a busy classroom, and learners with dyslexia may process speech sounds differently. It is measured with standardised batteries of auditory attention, auditory memory and phonological skills, and with tests of auditory processing speed. It is distinct from hearing itself, which [access](access.md) covers, though hearing loss affects it; in older adults, age-related decline in hearing speech in noise is part of the picture.
@@ -114,6 +114,13 @@ Auditory processing is what the brain does with sound once it has been heard: lo
 - [Among boys, elevated high-frequency thresholds and speech-in-noise thresholds are associated with higher parent-reported total, social, attention, internalizing, and externalizing problem scores](../claims/boys-hpta-srt-higher-cbcl-problem-scores.md) [+W] — learners who differ on it differ in outcomes
 - Ten weeks of MMB instruction for L2 listening comprehension produces a statistically significant difference between pre- and post-test in primary schools, per the study's main hypothesis [+M] — measured as an outcome of the instruction studied
 - The review reports that digital stories significantly improved English listening comprehension of 6-year-old Spanish learners versus no multimedia lessons [+M] — measured as an outcome of the instruction studied
+- [The placebo group showed no statistically significant pre-to-post change in temporal ordering or writing measures](../claims/placebo-training-no-significant-change.md) [-M] — measured as an outcome of the instruction studied
+- [An auditory temporal training program improves the auditory temporal ordering skill (PPST performance) of children with voiceless/voiced-based orthographic errors](../claims/attp-improves-temporal-ordering-ppst.md) [+M] — measured as an outcome of the instruction studied
+- [ASTM improves phoneme discrimination with and without background noise in preschool children with SLI, with controls showing no gain](../claims/astm-improves-phoneme-discrimination-sli.md) [+M] — measured as an outcome of the instruction studied
+- [ASTM improves speech perception at high frequencies (4,000 and 3,000 Hz) in preschool children with SLI beyond both control groups](../claims/astm-improves-speech-perception-high-frequencies.md) [+M] — measured as an outcome of the instruction studied
+- [Speech perception at 2,000 Hz improves in both ASTM and PA groups but shows no significant group x time interaction](../claims/speech-perception-2000hz-no-interaction.md) [-M] — measured as an outcome of the instruction studied
+- [Iranian intermediate EFL learners' listening comprehension scores rose significantly from pre-test to post-test after twelve weeks of vodcasting tasks, in one uncontrolled pre-post study](../claims/vodcasting-tasks-improve-efl-listening-comprehension.md) [+M] — measured as an outcome of the instruction studied
+- [Voiceless/voiced-based orthographic errors are believed to be related to auditory temporal processing impairments](../claims/voicing-errors-linked-to-temporal-processing.md) [+W] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Test of Auditory Processing Skills** (Martin, Brownell & Hamaguchi, 2018): auditory attention, auditory memory and phonological skills for ages 4 to 18.

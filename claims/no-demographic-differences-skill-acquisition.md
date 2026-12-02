@@ -99,3 +99,4 @@ ANOVA across majors (English, Journalism, Education, Arabic, Others) in the expe
 - [Training type has a significant positive effect on examination scores independent of gender and academic year (ANCOVA)](ancova-training-effect-independent-gender-year.md) — related
 - [Improvement factor showed no correlation with sex, age, non-traditional status, accelerated degree participation, or undergraduate GPA](improvement-factor-uncorrelated-background-variables.md) — related
 - [Inferential analysis found no significant differences in knowledge across the demographic variables examined](no-significant-differences-demographic-variables.md) — related
+- [Knowledge, attitude, and practice improvements were independent of physician background factors in each study group.](cme-gains-independent-of-background.md) — related

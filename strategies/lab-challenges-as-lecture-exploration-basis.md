@@ -46,6 +46,7 @@ When students struggled during the dynamic friction activity, the authors recomm
 
 - [Incorporate individual and group activities about introductory student difficulties using conceptual assessments like the TUG-K into TA training and professional development](pck-tugk-activities-ta-training-strategy.md)
 - [Revise the Entanglement simulation to target the difficulties found: a coefficient-changing view, help texts on factorization and basis conversion, and a Challenges view](entanglement-simulation-revision-strategy.md)
+- [Train students to interpret real motion as graphs and diagrams and vice versa, and emphasize the difference between position, speed, and acceleration](train-graph-diagram-interpretation-and-magnitude-distinctions.md)
 
 ## Examples
 -

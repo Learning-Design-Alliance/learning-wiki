@@ -49,3 +49,4 @@ A correlational analysis of the combined sample of children who played the game 
 - [In Study 1, fraction number line estimation accuracy rose greatly from pretest to posttest after a brief fraction number line game intervention, in one group with no comparison group](fraction-game-large-number-line-gains-study1.md) — related
 - [Initial level and growth were negatively related within phonological awareness and letter-name knowledge, consistent with a compensatory pattern](negative-intercept-slope-within-code-related-skills.md) — possibly the same claim (merge candidate)
 - [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — related
+- [Children with lower prior certainty beliefs benefited more from the intervention than those with higher prior certainty beliefs](lower-prior-certainty-benefited-more.md) — related

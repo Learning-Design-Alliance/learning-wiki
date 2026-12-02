@@ -49,3 +49,4 @@ Paired-sample analysis of the low-proficiency group (n = 24) in the quasi-experi
 - [The frequency effect was significant for the picture identification test but not for the L1 meaning-matching test](frequency-effect-picture-identification-only.md) — related
 - [No significant differences between conditions on the retention test, and scores of the Visual and Timeline conditions decreased significantly from post-test to retention](timeline-effect-disappears-at-retention.md) — related
 - [Increasing the frequency of teachers' story read-aloud with word-meaning explanations yields greater word-learning gains for EFL fourth graders, but gains stagnate after the third session](read-aloud-frequency-word-learning-gains-efl.md) — reports the opposite
+- [Children were least restless in the Elaborative Storytelling condition, and the third story session was the most restless](elaborative-storytelling-least-restless.md) — related

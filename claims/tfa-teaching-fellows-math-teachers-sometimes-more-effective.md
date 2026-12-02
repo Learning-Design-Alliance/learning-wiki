@@ -59,3 +59,4 @@ The random assignment study reports that the alternative-certification teachers 
 - Within-school random assignment studies such as the TFA evaluation are challenging but may be feasible and generate useful evidence — related
 - Students of TFA teachers did not perform significantly differently from students of other under-certified teachers — reports the opposite
 - [Study designs that randomly assign students within schools involve trade-offs, illustrated by the Teach For America evaluation experience](within-school-randomization-trade-offs-tfa.md) — related
+- [No type of teacher certification shows an appreciable advantage for preschool to 12th grade student achievement](teacher-certification-type-negligible-effects.md) — reports the opposite

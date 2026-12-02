@@ -73,3 +73,5 @@ Within-Montessori analysis in the same longitudinal study: classroom-level perce
 - Montessori students lessened or closed the baseline gap across all five ASQ domains — related
 - Overall ASQ gains for Montessori students were not statistically significant in the standard difference-in-difference analysis — related
 - Montessori classroom conversion improved personal-social development in displaced refugee children — a narrower finding that bears on this claim
+- [Montessori preschool children show steeper academic achievement growth than lottery-loser controls, with significant differences emerging by ages 4 and 5](montessori-preschool-academic-achievement-growth.md) — related
+- [Montessori preschool halves the income–achievement correlation and closes the income achievement gap by the end of preschool](montessori-preschool-income-achievement-gap.md) — related

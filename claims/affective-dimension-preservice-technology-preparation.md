@@ -71,3 +71,4 @@ The review reports the sensitivity-to-tech-gaps sub-category was often framed in
 - [Teachers described an ideal technology coach as prepared, patient, observant, and using current research-based methods](pr-ideal-coach-characteristics-teacher-voice.md) — related
 - [An institutional vision of digital technology use, supported by group commitment and professional learning, is needed to train teachers for the future of educational technology](institutional-vision-group-commitment-digital-technology.md) — related
 - [Successful e-learning students were characterised by technology competence, high motivation and open attitudes, while preceptors guided, supported and gave feedback](elearning-learner-preceptor-characteristics.md) — related
+- [Extended teacher preparation programs show no discernible advantage over traditional bachelor's programs and a negative effect on career-satisfaction attitudes](extended-teacher-preparation-programs-no-advantage.md) — related

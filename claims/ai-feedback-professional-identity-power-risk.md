@@ -52,3 +52,4 @@ The article's risk analysis notes these dynamics suggest plausible downstream ri
 - [Motivation, affect, and learner beliefs shape whether AI evidence is accepted, resisted, or used in singing training](motivation-affect-beliefs-shape-ai-feedback-use.md) — related
 - [Teachers retain ultimate control over AI systems because professional responsibility cannot be delegated](teachers-retain-ultimate-control-responsibility-not-delegable.md) — related
 - [Both students and teachers believe AI cannot capture social dynamics and emotional feelings, but only teachers additionally feared AI use would reduce interpersonal interactions in class](ai-cannot-capture-social-emotional-dynamics.md) — related
+- [Faculty coaching, mentoring, and feedback practices are positively related to student performance and to students' judgments of faculty instruction](faculty-coaching-feedback-student-outcomes.md) — related

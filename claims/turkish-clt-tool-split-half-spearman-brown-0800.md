@@ -55,3 +55,4 @@ Split-half reliability analysis (odd versus even items) of the 101 students' res
 - [Overall LBCS internal consistency was good (α = 0.796) but the knowledge and skills dimension alone was not supported (α = 0.56)](lbcs-internal-consistency-alpha.md) — related
 - [Split-half administration shows comparable performance on the 22 common items regardless of item order, supporting reliability](stpfasllong-split-half-reliability-common-items.md) — related
 - [The C-SCCS shows high internal consistency (Cronbach's alpha .93, .92, .89) and split-half reliability of .84](c-sccs-internal-consistency-alphas-split-half.md) — related
+- [The posttest instrument showed high reliability and validity coefficients (Pearson .987; Spearman-Brown .985)](yati-posttest-reliability-validity.md) — related

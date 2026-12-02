@@ -50,3 +50,4 @@ Pretest–posttest ANCOVAs comparing experimental boys (n = 37 at pretest per Ta
 - [Indirect effects from emotional regulation and parent-child relationship to later worries through online learning self-efficacy are significantly stronger for girls than boys](indirect-effects-stronger-girls.md) — related
 - [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — a broader claim this one bears on
 - [The program significantly increased assertive social-conflict resolution strategies in adolescents](ei-program-increases-assertive-strategies.md) — related
+- [The dance intervention's effect on social skills was similar for boys and girls in the experimental group](dance-intervention-effect-similar-boys-girls.md) — related

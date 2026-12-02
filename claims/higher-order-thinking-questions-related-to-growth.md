@@ -56,3 +56,4 @@ The Key Findings list includes this higher-order questioning practice among thos
 - A 40-hour critical thinking workshop intervention significantly increases educators' use of higher-order questions compared with a control group — a narrower finding that bears on this claim
 - [Trainers stimulate collaborative learning and reflection by asking questions, promoting dialog, and encouraging thinking aloud](sbl-collaborative-learning-reflection-questioning.md) — a narrower finding that bears on this claim
 - [The Five Design-Sheet method helped students explore alternative ideas and articulate them clearly](fds-explores-alternative-ideas-clearly.md) — a narrower finding that bears on this claim
+- [During enactment of the Lego® simulation, students asked questions at both lower (entities) and higher (interactions, purpose) levels of mechanistic reasoning](lego-simulation-questions-mechanistic-levels.md) — related

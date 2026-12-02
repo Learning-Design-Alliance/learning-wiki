@@ -43,7 +43,8 @@ The review identifies a recurring bundle of instructional strategies for remedia
 - [Across remediation programs reviewed, 55%–100% of residents successfully completed remediation and finished residency in good standing, while 4%–23% did not](../claims/remediation-completion-rates-residents-good-standing.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Structured deliberate reflection procedure on clinical cases as a motivation strategy for clinical teachers](structured-deliberate-reflection-procedure-strategy.md)
 
 ## Examples
 -

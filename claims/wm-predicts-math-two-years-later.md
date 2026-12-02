@@ -52,3 +52,4 @@ Longitudinal SEM (N = 159, FIML estimation) with three latent working memory fac
 - [Spatial–sequential working memory remains influential in 9–10-year-olds beyond the age at which the declarative shift from visuospatial to verbal reliance is predicted (around 7 years)](sequential-wm-past-declarative-shift.md) — related
 - [All correlations between working memory measures and mathematics at both time points are statistically significant](wm-math-correlations-all-significant.md) — related
 - [Working memory factor relationships are similar across mathematical subdomains at age 9–10, with one exception: the verbal working memory link to operations is higher](wm-betas-similar-across-math-domains.md) — related
+- [EFs measured at baseline significantly predicted mathematics performance at follow-up but had no predictive value for language performance](t1-efs-predict-math-not-language.md) — related

@@ -170,3 +170,5 @@ gamified vocabulary practice.
 - [Gamification did not increase behavioral engagement, enjoyment, usability, or satisfaction in a single session](gamification-no-behavioral-engagement-effect.md) — reports the opposite
 - [GBL and gamification produced significantly higher sexual health post-test scores than traditional teaching in a Tanzanian secondary school RCT](gbl-gamification-higher-sexual-health-posttest-than-traditional.md) — a narrower finding that bears on this claim
 - [The laboratory pilot experiment showed no significant differences between the gamified and nongamified conditions, likely a power issue](pilot-experiment-no-gamification-differences.md) — reports the opposite
+- [Teachers perceive significantly higher student motivation in gamified examinations than in traditional examinations](gamified-exams-higher-perceived-motivation.md) — a narrower finding that bears on this claim
+- [Teachers find little difference in student performance between gamified and traditional examinations](gamified-exams-performance-little-difference.md) — related

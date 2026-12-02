@@ -56,6 +56,7 @@ Based on the identified importance-performance gap in faculty competence, the ar
 - [Align infrastructural AI investment with sustained teacher professional capacity development in vocational institutions](align-infrastructure-investment-with-teacher-capacity-development.md)
 - [Implement blended simulation and e-learning through faculty development, infrastructure investment, and CBME alignment](blended-simulation-elearning-implementation-strategy.md)
 - [Invest in teacher professional development and data-driven decision-making to implement personalized learning](teacher-pd-data-decisions-personalization-strategy.md)
+- [Establish a dedicated medical education centre to sustain faculty development gains and combine workplace-based with conventional assessment](dedicated-medical-education-centre-strategy.md)
 
 ## Examples
 -

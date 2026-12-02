@@ -55,3 +55,4 @@ Paired t-test in the intervention group (n = 133) of the experimental study, com
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](pre-post-sble-gains-mixed.md) — related
 - [Interventions to reduce burnout are effective in reducing total burnout in students (g+ = 0.90)](interventions-reduce-total-student-burnout.md) — a broader claim this one bears on
 - [Balint group participation increased psychosocial self-efficacy and possibly decreased burnout, but did not increase knowledge](balint-groups-reflective-outcomes.md) — related
+- [In Study 2, attending a reflection-oriented seminar accompanying an internship was related to a decrease in perceived emotional exhaustion at the end of the semester](reflective-seminar-lowered-emotional-exhaustion.md) — related

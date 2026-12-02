@@ -50,6 +50,7 @@ Based on their reflections, the authors recommend: a) "start using Tracker for e
 - [Pair-of-teachers co-teaching with professional learning community preparation for new technology lessons](teacher-pairing-plc-strategy-new-tech-lessons.md)
 - [Scaffold student question-asking by guiding questions toward model-able or complex phenomena suited to Tracker](scaffold-modelable-question-asking-tracker.md)
 - [60-minute inquiry lesson using video analysis and modeling with Tracker on real-life motion examples](tracker-video-analysis-inquiry-lesson.md)
+- [Train students to interpret real motion as graphs and diagrams and vice versa, and emphasize the difference between position, speed, and acceleration](train-graph-diagram-interpretation-and-magnitude-distinctions.md)
 
 ## Examples
 -

@@ -51,6 +51,7 @@ The article's authors advise encouraging teachers to use FCM in the classroom, a
 
 - [Blend flipped and traditional models, and supplement with online materials like videos and podcasts to address individual needs](blend-flipped-traditional-and-supplementary-media.md)
 - [Phased implementation strategy for adopting design-thinking flipped classrooms: pilot small, train teachers, provide demonstrations and feedback](phased-dt-flipped-adoption-strategy.md)
+- [Recommendations for implementing non-conventional instruction: FCM for lower-confidence speakers, structured lesson plans for unplugged teaching](nonconventional-implementation-recommendations.md)
 
 ## Examples
 -

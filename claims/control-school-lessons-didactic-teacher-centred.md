@@ -48,3 +48,4 @@ The first author observed one lesson per control teacher (four teachers) to clas
 ## Related Claims
 - [Interviewed learners in experimental schools preferred the group approach and valued peer explanation, while control school learners reported teacher-dominated lessons](learners-preferred-group-approach-peer-explanations.md) — related
 - In the frontal-instruction control lesson, teacher attention concentrated on the student at the blackboard and most students remained passive — related
+- [ESL lessons replace teacher presentation with listening, clarification, and personal student work](esl-shifts-teacher-actions-from-presentation-to-listening.md) — related

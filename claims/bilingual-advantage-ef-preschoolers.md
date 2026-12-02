@@ -53,3 +53,4 @@ The report reviews a study of 50 kindergarteners comparing native Spanish/Englis
 - After propensity score matching, bilingual kindergarteners show greater teacher-rated attentional focus than matched monolinguals, but this effect is not robust to unmeasured confounds — related
 - [Bilingual 8-year-olds show smaller inhibitory-control costs than monolinguals on the faces task](bilingual-children-inhibitory-control-advantage-faces-task.md) — related
 - [No bilingual advantage in executive control or working memory in Experiment 2](no-bilingual-advantage-executive-control.md) — reports the opposite
+- [Bilingualism × Dyslexia interaction in accuracy: the negative effect of dyslexia was limited to monolingual children, with bilingual dyslexics performing more accurately than monolingual dyslexics](bilingual-dyslexics-more-accurate-than-monolingual-dyslexics.md) — a narrower finding that bears on this claim

@@ -49,3 +49,4 @@ Quasi-experiment comparing a WBI experimental group with a traditionally taught 
 - Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — a broader claim this one bears on
 - [Students learning a system analysis unit with a 3D game-based learning system achieve higher post-test scores than students taught by traditional face-to-face instruction](3d-game-based-learning-higher-posttest-software-engineering.md) — related
 - [Post-SCT scores were significantly higher after e-LbC instruction of painless vision loss than after interactive lecture instruction of painful vision loss](elbc-post-sct-higher-than-lecture.md) — related
+- [Web media produces higher scientific literacy than traditional media in chemistry learning of molecule shapes](web-media-higher-scientific-literacy-than-traditional.md) — related

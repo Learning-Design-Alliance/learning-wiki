@@ -68,3 +68,4 @@ This is a systematic review synthesis (WWC Intervention Report, mathematics achi
 - Students of certified teachers outperformed students of under-certified teachers, including TFA teachers, on all three SAT-9 subtests in low-income districts — reports the opposite
 - Students of TFA teachers did not perform significantly differently from students of other under-certified teachers — reports the opposite
 - [TFA teachers in grades 1 and 2 had a positive effect on math achievement of 0.16 standard deviations that was almost statistically significant (p-value = 0.054)](tfa-grades-1-2-math-effect-016-sd-marginal.md) — a narrower finding that bears on this claim
+- [No type of teacher certification shows an appreciable advantage for preschool to 12th grade student achievement](teacher-certification-type-negligible-effects.md) — reports the opposite

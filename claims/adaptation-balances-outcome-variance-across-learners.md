@@ -52,3 +52,4 @@ F-tests of equality of variances across the nine level pairs showed "significant
 - [Major downward difficulty adaptation increases situational interest in game-based math learning, while major upward adaptation decreases it and minor adaptation has no effect](difficulty-adaptation-strength-direction-situational-interest.md) — related
 - [There is a boundary condition for adaptive difficulty effects: adaptation strength must surpass a threshold to influence motivational outcomes](difficulty-adaptation-strength-threshold-boundary-condition.md) — related
 - [No significant difference in learning gain, flow, or perceived difficulty between predefined, self-determined, and DDA difficulty adjustment in an open-ended reasoning task](difficulty-adjustment-methods-no-difference-open-ended-task.md) — related
+- [The adaptive-difficulty steering game induced a high and stable mean level of Flow across all sessions](adaptive-steering-game-induces-stable-flow.md) — related

@@ -89,6 +89,7 @@ Home visits operate on the relationship-first logic that trust between educators
 - [Coordinate services across programs and agencies to reinforce parent and child outcomes](coordinate-services-across-programs-and-agencies-two-generation.md)
 - [Provide universal well-baby screening and home-visit services regardless of income, following Victoria, Australia's model](universal-well-baby-home-visits-victoria-model.md)
 - [Student-designed community walks that flip teacher and learner roles to build cultural humility](student-led-community-walks-cultural-humility.md)
+- [Deliver parenting guidance through structured Tip Sheets during home visits, using role modeling, coaching, discussion, encouragement, and feedback](pfl-tip-sheets-home-visit-strategy.md)
 
 ## Examples
 - **[Parent Teacher Home Visits](https://www.pthvp.org)** — The best-documented model, originating in Sacramento in 1998 and now used in hundreds of districts; studies in Sacramento City Unified and other districts link participation to reduced chronic absenteeism.

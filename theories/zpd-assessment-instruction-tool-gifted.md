@@ -18,7 +18,7 @@ sources:
 # Zone of Proximal Development as an assessment and instruction tool
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 16 claims (12 for, 4 mixed) · 12 studies (6 causal, 3 design, 2 theoretical, 1 review), `q1`–`q3` · 2 of 12 report an effect size · 16 claims rest on one study
+> **Evidence** · 17 claims (13 for, 4 mixed) · 13 studies (7 causal, 3 design, 2 theoretical, 1 review), `q1`–`q3` · 2 of 13 report an effect size · 17 claims rest on one study
 
 ## Description
 The ZPD is defined by Vygotsky as "the distance between the actual developmental level as determined by independent problem-solving and the level of potential development as determined through problem-solving under adult guidance or in collaboration with more capable peers." The essay presents it as "an analytical tool necessary to plan instruction and to explain its results," applicable to assessment, individualizing learning, monitoring progress, and addressing gifted children's social and emotional needs.
@@ -55,6 +55,7 @@ The ZPD is defined by Vygotsky as "the distance between the actual developmental
 - [Asymmetrical scaffolding produced higher EFL reading comprehension post-test scores than symmetrical scaffolding](../claims/asymmetrical-scaffolding-outperforms-symmetrical-reading-comprehension.md) [+W] — attached 2026-11-03 from Pishghadam et al. (2011), which proposed "Zone of Proximal Development and symmetrical vs. asymmetrical peer interaction"; tests this page's relationship.
 - [Additional scaffolding on a twelve-fold symmetry problem in the tutorial improved interviewed students' performance on the six-fold symmetry posttest problem](../claims/twelve-fold-scaffolding-improved-six-fold-posttest.md) [+W] — attached 2026-11-21 from Kashyap et al. (2026), which proposed "Vygotsky's Zone of Proximal Development as the framework for scaffolding inquiry-based physics tutorials".
 - [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](../claims/dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) [+W] — attached 2026-12-01 from Ajideh et al. (2012), which proposed "Dynamic assessment: an interactive, mediation-based assessment procedure grounded in Vygotsky's zone of proximal development".
+- [Mediation in dynamic assessment significantly improved the DA group's creative potential on all EPoC subscores compared to the control group](../claims/da-mediation-improves-epoc-creative-potential.md) [+W] — attached 2026-12-02 from Zbainos D et al. (2019), which proposed "Confluence theory of creative potential as the framework relating creative potential to Vygotskian potential"; tests this page's relationship.
 
 ## Related Theories
 

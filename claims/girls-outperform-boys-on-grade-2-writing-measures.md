@@ -53,3 +53,4 @@ Student-level covariate results from the three-level regression models (Table 3)
 - [Bilingual students scored significantly lower on text quality than L1 students, with L2 differences marginal for text quality and handwriting fluency](language-background-text-quality-differences.md) — related
 - [Gender and socioeconomic differences in handwriting are concentrated in kinematic components](gender-ses-effects-kinematic-components.md) — related
 - [Girls outperform boys in overall handwriting total score among second graders](girls-outperform-boys-handwriting-total-score.md) — related
+- [Self-regulation in writing, self-efficacy, attitude toward writing, prior achievement, and gender were each significantly related to writing quality in the growth model](covariates-of-writing-quality-growth-model.md) — related

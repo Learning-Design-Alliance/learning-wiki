@@ -47,3 +47,4 @@ Theme from workshop group discussions on delivery environment; participants sugg
 ## Related Claims
 - [The intended intensity of PAL depends on the desired learning outcome, setting, and teacher capability](pal-intensity-learning-outcome-dependence.md) — related
 - [A multi-stakeholder design-thinking workshop identifies PAL implementation themes across design, practice, policy, and research](pal-multi-stakeholder-workshop-themes.md) — related
+- [Gamified examinations extend learning beyond the classroom (ubiquity) more than traditional examinations](gamified-exams-ubiquity-beyond-classroom.md) — related

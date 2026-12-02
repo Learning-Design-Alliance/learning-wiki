@@ -48,3 +48,4 @@ Systematic review by Van Roy, Vanheule and Inslegers examining the relationship 
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [SBLE significantly reduces emotional exhaustion among nursing students compared with traditional instruction](sble-reduces-emotional-exhaustion-nursing-students.md) — related
 - [The intervention did not affect school burnout symptoms; both conditions reported increased burnout from pre to 1-year follow-up.](explore-your-brain-no-burnout-effect.md) — related
+- [In Study 2, attending a reflection-oriented seminar accompanying an internship was related to a decrease in perceived emotional exhaustion at the end of the semester](reflective-seminar-lowered-emotional-exhaustion.md) — related

@@ -50,3 +50,4 @@ Quasi-experiment with 8 intact pre-intermediate classes (experimental N = 58, co
 - [Before treatment, experimental and control groups did not differ significantly in Willingness to Communicate](cs-study-pretest-no-difference.md) — related
 - [Group dynamics-oriented instruction significantly improves Iranian EFL learners' willingness to communicate](gdoi-improves-wtc-iranian-efl.md) — related
 - [ESL learners' self-reported Willingness to Communicate scores rose from pre-test to post-test within the Debate and Philosophy Inquiry groups over a semester](debate-and-pi-increase-esl-wtc.md) — related
+- [Flipped classroom instruction increases Iranian eleventh-grade EFL students' willingness to communicate compared with traditional instruction](flipped-classroom-increases-efl-willingness-to-communicate.md) — related

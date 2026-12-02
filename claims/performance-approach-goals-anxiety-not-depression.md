@@ -72,3 +72,4 @@ Random-effects meta-analysis of 34 samples relating performance-approach goals t
 - [Mastery-avoidance goals are not significantly related to anxiety or depression](mastery-avoidance-goals-null-internalizing.md) — related
 - [Performance-avoidance goals are positively related to both anxiety (r = .25) and depression (r = .16)](performance-avoidance-goals-positive-internalizing-meta.md) — related
 - Adding medication to CBT yields significant attendance gains but no significant anxiety effect relative to placebo-plus-CBT — related
+- [Security values are positively related to performance-avoidance goal orientation, but this held only in the academic samples and not in the work sample](security-values-related-performance-avoidance.md) — related

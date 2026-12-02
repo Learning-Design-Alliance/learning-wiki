@@ -75,3 +75,4 @@ Authors' qualitative class observations during the treatment (students' activiti
 - [Students participated enthusiastically in physical science discussions when topics were familiar from TV shows or movies](familiar-media-topics-drive-enthusiastic-discussion.md) — related
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related
 - [Interactive media alone did not increase questioning and opinion expression; verbal interaction still depended on teacher prompting](sahat-verbal-interaction-teacher-prompting.md) — related
+- [Students taught with cube-presented materials showed more enthusiasm and engagement than students given the same exploration materials on paper worksheets](cube-presentation-engagement-observation.md) — related

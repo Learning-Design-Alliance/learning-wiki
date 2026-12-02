@@ -15,7 +15,7 @@ grain_size: lesson
 # Think-Pair-Share
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 23 claims (10 for, 13 mixed) · 40 studies (15 causal, 11 review, 6 quant-synthesis, 2 associational, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 8 of 40 report an effect size · 13 claims rest on one study
+> **Evidence** · 24 claims (11 for, 13 mixed) · 41 studies (16 causal, 11 review, 6 quant-synthesis, 2 associational, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 8 of 41 report an effect size · 14 claims rest on one study
 
 ## Description and scope
 
@@ -96,6 +96,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](../claims/tps-greater-ct-gain-nursing-students.md) [+W] — attached 2026-11-01 from Mahmoud Kaddoura (2013), which proposed "Educators should incorporate active cooperative strategies such as TPS to foster learners' critical thinking"; tests this page's relationship.
 - [TPS students scored significantly higher than Non-TPS students on posttest CT subscale scores](../claims/tps-posttest-subscale-significant.md) [+W] — attached 2026-11-01 from Mahmoud Kaddoura (2013), which proposed "Educators should incorporate active cooperative strategies such as TPS to foster learners' critical thinking"; tests this page's relationship.
 - [Think–Pair–Share instruction produces a large statistically significant achievement advantage over traditional teaching in third-grade science](../claims/tps-large-achievement-advantage-third-grade-science.md) [+W] — attached 2026-11-01 from Dr. Ribhi Khaleel Ahmad Hamdan (2017), which proposed "Think–Pair–Share three-step discussion pattern: individual thinking, pair discussion, whole-class sharing".
+- [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](../claims/tps-android-mlearning-trigonometry-understanding.md) [+W] — attached 2026-12-02 from Jelatu et al. (2019), which proposed "Think Pair Share three-stage structure integrated with mobile media".
 
 ## Illustrative design instance and observation record
 

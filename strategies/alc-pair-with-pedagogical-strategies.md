@@ -48,6 +48,7 @@ The review recommends that improving PA outcomes in ALCs "may require the implem
 
 - [Ample Space](ample_space.md)
 - [Five strategies for improving the pedagogic framework of school spaces (after Martin-Moreno)](martin-moreno-pedagogic-space-strategies.md)
+- [Retrofit existing computer or engineering labs into collaborative ALC-style spaces by rearranging furniture and adding commodity displays and whiteboards](retrofit-lab-into-economy-alc-strategy.md)
 
 ## Examples
 -

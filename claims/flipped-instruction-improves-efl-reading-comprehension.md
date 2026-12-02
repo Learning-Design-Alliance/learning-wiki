@@ -48,3 +48,4 @@ ANCOVA on posttest reading comprehension with pretest as covariate, 25 learners 
 - [Genre-based reading instruction produces significantly higher reading posttest scores than traditional instruction for Iranian female high school EFL learners](gbi-outperforms-traditional-reading-instruction-iranian-high-school.md) — related
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [EFL learners taught reading comprehension with animation films outperformed traditionally taught controls on a posttest](animation-films-improve-efl-reading-comprehension-posttest.md) — related
+- [Flipped classroom instruction increases Iranian eleventh-grade EFL students' willingness to communicate compared with traditional instruction](flipped-classroom-increases-efl-willingness-to-communicate.md) — related

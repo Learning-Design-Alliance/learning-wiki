@@ -45,6 +45,7 @@ The article describes using Moodle to organize video clips into categories with 
 ## Related Strategies
 
 - [Audio + Structured Activity](audio-structured-activity.md)
+- [Deliver imitation materials (YouTube clips and audio tracks with transcripts) via WhatsApp for out-of-class listening before in-class imitation](yati-whatsapp-imitation-delivery-strategy.md)
 
 ## Examples
 -

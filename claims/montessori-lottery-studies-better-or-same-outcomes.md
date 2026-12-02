@@ -59,3 +59,8 @@ The review reports the Lillard and Else-Quest (2006) lottery study of 5- and 12-
 - [Montessori schoolchildren score higher than traditionally schooled peers on language and math at both kindergarten and elementary age](montessori-higher-language-math-both-ages.md) — a narrower finding that bears on this claim
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings](montessori-social-skills-training-improves-understanding-feelings.md) — related
 - [No significant difference in EF scores between mixed-age (3–6) and single-age (3-year-olds only) Montessori classrooms](no-ef-difference-mixed-vs-single-age-classroom.md) — related
+- [In Montessori classrooms, initial executive function does not predict academic achievement growth, unlike in conventional schools](montessori-executive-function-achievement-decoupling.md) — related
+- [Montessori and control preschool children show no differences in social problem-solving or creativity across the study](montessori-null-social-problem-solving-creativity.md) — a narrower finding that bears on this claim
+- [Montessori preschool children show steeper academic achievement growth than lottery-loser controls, with significant differences emerging by ages 4 and 5](montessori-preschool-academic-achievement-growth.md) — a narrower finding that bears on this claim
+- [Montessori preschool halves the income–achievement correlation and closes the income achievement gap by the end of preschool](montessori-preschool-income-achievement-gap.md) — related
+- [Montessori preschool children show steeper theory-of-mind growth than lottery-loser controls](montessori-preschool-theory-of-mind-growth.md) — a narrower finding that bears on this claim

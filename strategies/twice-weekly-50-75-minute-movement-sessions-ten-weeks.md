@@ -44,6 +44,7 @@ This is the dosage recipe the article used for its special movement training pro
 ## Related Strategies
 
 - [Deliver an 8-week music and movement program of twice-weekly 50-minute sessions with tempo-structured phases](eight-week-ras-session-structure-strategy.md)
+- [Implement a 12-week structured game education program of 40-minute sessions twice weekly to develop pre-school motor skills](twelve-week-game-education-program-strategy.md)
 
 ## Examples
 -

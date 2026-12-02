@@ -50,3 +50,4 @@ Randomized comparison of 62 fourth-year medical students (control n=30, e-learni
 - [A dermatology E-learning programme produced a significant pre-to-post knowledge gain in GP residents (Cohen's d = 0.51)](elearning-significant-prepost-knowledge-gain-gp-residents.md) — related
 - [Students' main incentive for using the program was unfamiliarity with and limited instruction in dermatology, plus its perceived relevance for careers and assessments](ed-incentive-unfamiliarity-dermatology.md) — related
 - [Clinical-phase students report that the e-learning program's cases, visual images and stepped questions support learning during use (pure-learning effects)](ed-pure-learning-effects.md) — related
+- [The mentoring class showed a large post-test gain while the conventional class showed little gain.](mentoring-class-large-posttest-gain.md) — related

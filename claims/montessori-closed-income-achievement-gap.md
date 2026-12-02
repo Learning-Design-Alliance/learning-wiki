@@ -54,3 +54,6 @@ The review reports the Lillard et al. (2017) longitudinal lottery study in Hartf
 - [Children in high-fidelity Montessori classrooms show significantly greater gains in school readiness skills than children in supplemented Montessori or conventional classrooms](montessori-fidelity-greater-school-readiness-gains.md) — related
 - [In a lottery-based comparison, Montessori children showed advantages on academic, executive function, social and theory-of-mind measures, with no differences on all measures](montessori-lottery-study-advantages.md) — related
 - [The stronger a school's adherence to Montessori principles (implementation fidelity), the stronger its positive impact on maths](montessori-fidelity-moderates-maths-impact.md) — related
+- [Montessori preschool children show steeper academic achievement growth than lottery-loser controls, with significant differences emerging by ages 4 and 5](montessori-preschool-academic-achievement-growth.md) — related
+- [Montessori preschool halves the income–achievement correlation and closes the income achievement gap by the end of preschool](montessori-preschool-income-achievement-gap.md) — possibly the same claim (merge candidate)
+- [Montessori preschool children show greater mastery orientation by the latter half of preschool](montessori-preschool-mastery-orientation.md) — related

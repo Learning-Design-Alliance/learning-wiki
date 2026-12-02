@@ -104,3 +104,4 @@ Same longitudinal survey analysis (Lowell, 2022); the review notes confidence in
 - [Course participants shifted toward constructivist conceptions of teaching and reported improved teaching ability](tlp-teaching-conceptions-shift.md) — related
 - [Prior evaluation found Teaching and Learning Physics increased student mastery of physics, teaching proficiency, and shifted views from transmissionist to constructivist perspectives](tlp-ucsd-evaluation-outcomes.md) — related
 - [Reflective techniques in healthcare education are associated with learning, changed attitudes, and organisational-level impact](reflective-techniques-associated-with-learning.md) — related
+- [Extended teacher preparation programs show no discernible advantage over traditional bachelor's programs and a negative effect on career-satisfaction attitudes](extended-teacher-preparation-programs-no-advantage.md) — related

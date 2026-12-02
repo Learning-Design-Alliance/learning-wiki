@@ -60,6 +60,7 @@ The authors' six-step recommendation set for teachers or administrators wishing 
 - [Three deployment modes for a single-meeting quantum module: full, compressed, and flipped](three-deployment-modes-quantum-module.md)
 - [Three-step quick-start process for educators adopting the NuPaD methodology](nupad-three-step-educator-quickstart.md)
 - [Implement learn-before-lecture incrementally, starting with difficult topics, using the easiest format, and not reteaching in class](incremental-lbl-implementation-strategy.md)
+- [Assign effective, guidance-rich science simulations as unsupervised home activities to free class time and widen access](assign-simulations-as-home-homework.md)
 
 ## Examples
 -

@@ -99,3 +99,5 @@ The review reports, citing Zinke et al. (2012), task-switching training in 10- t
 - [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — reports the opposite
 - [N-back training produces very small transfer effects to fluid intelligence and cognitive control tasks](nback-training-very-small-far-transfer-gf-control.md) — related
 - [Cognitive training in preschoolers shows significant far-transfer effects to untrained executive processes, with no significant difference between near and far transfer](far-transfer-among-executive-processes-preschoolers.md) — related
+- [Teacher-delivered EF training did not improve response inhibition or working memory in preschoolers](ef-training-no-response-inhibition-wm-gains.md) — related
+- [A short-term EF training administered by regular preschool teachers improves 5-year-olds' interference suppression more than usual practice](teacher-delivered-ef-training-improves-interference-suppression.md) — related

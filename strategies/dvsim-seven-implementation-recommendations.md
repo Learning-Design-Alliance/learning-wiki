@@ -54,6 +54,7 @@ Based on the study's findings, the authors give educators seven recommendations:
 - [Motivate students and lower access barriers when integrating voluntary virtual patients into a course](motivate-students-voluntary-vp-integration.md)
 - [Use MVW-CPR team training as pre-training before, or repetitive training after, conventional CPR courses](mvw-cpr-pretraining-before-conventional-courses-strategy.md)
 - [Adoption can begin with one class meeting: tiered classroom-use patterns from prediction demo to independent project](gravitas-tiered-classroom-adoption.md)
+- [Four implications for designing and deploying simulations of complex science topics](simulation-design-implications-for-practice.md)
 
 ## Examples
 -

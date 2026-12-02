@@ -52,3 +52,4 @@ Paired-samples t-test on the 14 experimental-group learners' pretest and post-te
 - [Kozulin and Grab's dynamic assessment study found a negative high pretest-posttest correlation, reported as evidence that a static pretest cannot predict learners' potential](da-pretest-poor-predictor-of-potential-kozulin-grab.md) — related
 - [Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215](dynamic-assessment-immediate-effect-large-eta-squared.md) — related
 - [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — related
+- [Mediation effects varied among students, with variance explained by pre–post correlations ranging from 4.9 to 43.5%](mediation-effects-varied-among-students.md) — related

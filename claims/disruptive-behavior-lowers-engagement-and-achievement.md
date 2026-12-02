@@ -59,3 +59,4 @@ Background statement in the Campbell review's executive summary, attributed to S
 - [Baseline classroom management was low: teachers responded appropriately to less than 30% of student rule violations on average](teachers-respond-appropriately-under-30-percent-violations.md) — related
 - [Students in classrooms of coached teachers showed more cooperation, less noncooperation, and fewer socially disruptive behaviors than students in comparison classrooms](coaching-improves-observed-student-behavior.md) — a narrower finding that bears on this claim
 - [Participation in MTP-S eliminates the negative association between student disruptive behavior and teacher attainment projections](mtp-s-eliminates-disruptive-behavior-projection-link.md) — related
+- [Field observations showed high time on task, no disruptive behavior, and a teacher role shift from instructor to coach during the simulation](lego-simulation-field-observations.md) — related

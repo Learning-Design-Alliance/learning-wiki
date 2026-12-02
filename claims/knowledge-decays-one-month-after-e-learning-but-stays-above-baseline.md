@@ -70,3 +70,4 @@ Bonferroni post hoc within-group pairwise comparisons of knowledge scores in the
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
 - [Knowledge gains from the blended program partially decay at two-month follow-up, though scores remain above baseline](pivc-knowledge-decay-follow-up.md) — related
 - [Theoretical and OSCE scores declined at the 2-month follow-up in both instruction groups, with no significant time-by-instruction-type interaction](scores-declined-2-months-no-time-type-interaction.md) — related
+- [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](doremifa-delayed-perspective-taking-effect.md) — related

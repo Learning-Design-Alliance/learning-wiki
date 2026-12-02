@@ -98,3 +98,4 @@ Hierarchical regression analyses of the LOGIC longitudinal sample (assessments a
 - [Threshold theory is not supported: correlations below and above IQ 120 do not differ significantly, and the threshold variable does not explain variance in the correlation](threshold-theory-not-supported-iq-120.md) — related
 - [Residual verbal ability (orthogonal to g) adds a small, significant contribution to GCSE performance, from zero in Mathematics to about 7% in English](residual-verbal-adds-small-gcse-variance.md) — related
 - [Average working memory performance predicts report card grades beyond prior grades, but average self-regulation and achievement goals do not](average-wm-predicts-report-card-grades.md) — related
+- [EFs measured at baseline significantly predicted mathematics performance at follow-up but had no predictive value for language performance](t1-efs-predict-math-not-language.md) — related

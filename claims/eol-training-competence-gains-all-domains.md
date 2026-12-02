@@ -54,3 +54,4 @@ Self-rated competence survey (36-item, 5-point Likert) administered pre and post
 - [Healthcare professionals' confidence, competence and knowledge scores rose across all 14 end-of-life care topics from pre-test to post-test after course participation, in one single-group pre-post study](teolc-course-improved-self-rated-eolc-confidence.md) — related
 - [The training workshop significantly improves healthcare workers' self-assessed diabetes care and psychosocial skills](filtdare-workshop-improves-self-assessed-skills.md) — related
 - [Self-assessment of knowledge improved in all branches, led by the e-learning group](self-assessment-improved-el-led.md) — related
+- [Perceived ability to conduct life skills workshops without assistance increased only modestly after training, reaching 29.8–36.8% across domains](ylsecs-modest-increase-independent-workshop-ability.md) — related

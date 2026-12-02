@@ -50,6 +50,7 @@ The article's implementable session recipe runs in three phases. Phase 1 spends 
 - [Structure a remote AR simulation session as orientation, preparatory video, simulation, structured debriefing, and post-intervention questionnaires](remote-ar-session-structure-strategy.md)
 - [Implement SST as pre-class self-study, a scenario simulation with role players and mannequin deterioration, debriefing, and post-class personalized feedback](sst-session-recipe-emergency-residents.md)
 - [Run in-situ simulation sessions in five stages from pre-briefing to immediate feedback](five-stage-insitu-simulation-session-structure.md)
+- [Standardized-patient simulation sessions with demonstration, practice, self-evaluation, teacher evaluation, and reflection diaries](sp-simulation-session-structure-nursing.md)
 
 ## Examples
 -

@@ -91,3 +91,4 @@ In the 32-intern study, knowledge (8.7 ± 1.4 to 8.4 ± 1.3), self-efficacy (36.
 - [Among the nine studies using objective measures, six reported significant grade improvement, two no noticeable difference, and one a slight drop](objective-measures-six-of-nine-grade-improvement.md) — related
 - [Balint group participation increased psychosocial self-efficacy and possibly decreased burnout, but did not increase knowledge](balint-groups-reflective-outcomes.md) — related
 - [Writing self-efficacy improves from pre- to post-course in first-year nursing students taking a discipline-specific scholarly writing course, but remains stable during a time-control period](wse-improves-pre-post-discipline-specific-writing-course.md) — related
+- [Attitude and practice scores also improved significantly within each group from baseline to post-intervention (p < 0.001).](smartphone-cme-attitude-practice-gains.md) — related

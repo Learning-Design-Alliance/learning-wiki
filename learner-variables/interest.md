@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 319 claims (232 show a difference, 50 mixed, 37 no difference) · 223 studies (92 causal, 63 associational, 22 review, 21 design, 12 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 54 of 223 report an effect size · 313 claims rest on one study
+> **Evidence** · 321 claims (233 show a difference, 50 mixed, 38 no difference) · 225 studies (94 causal, 63 associational, 22 review, 21 design, 12 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 55 of 225 report an effect size · 315 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -364,6 +364,8 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Presence explains additional variance in posttest interest in VR for learning beyond pretest interest and group](../claims/presence-predicts-posttest-vr-interest.md) [+M] — measured as an outcome of the instruction studied
 - [Concept map teaching significantly raised Form Two students' interest in learning History compared with conventional teaching](../claims/concept-maps-raise-interest-in-history.md) [+M] — measured as an outcome of the instruction studied
 - [The formative assessment intervention marginally increased interest and had a statistically significant total effect on interest change](../claims/fa-intervention-total-effect-on-interest.md) [+W] — measured as an outcome of the instruction studied
+- [Both groups rated the topic as highly meaningful in real life (situational interest-value), with no significant difference between simulation and control conditions](../claims/si-value-high-both-groups-no-difference.md) [-M] — measured as an outcome of the instruction studied
+- [Pre-service teachers report higher cognitive and affective situational interest when working with the video-based Intus 3 program than with a text-based task on teacher-student relationships](../claims/intus3-video-higher-situational-interest-than-text.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

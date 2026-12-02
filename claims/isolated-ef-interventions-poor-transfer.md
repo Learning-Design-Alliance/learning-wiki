@@ -66,3 +66,5 @@ Review synthesis of EF intervention studies and meta-analyses (e.g. Melby-Lervå
 - [Technology-based interventions generally improve math self-efficacy but show limited transfer to math outcomes](technology-interventions-raise-self-efficacy-limited-outcome-transfer.md) — related
 - [Cognitive training in preschoolers shows significant far-transfer effects to untrained executive processes, with no significant difference between near and far transfer](far-transfer-among-executive-processes-preschoolers.md) — reports the opposite
 - [Individual (vs. group) sessions and longer training duration significantly moderate EF training effects in preschoolers, while number of sessions and computerization do not](moderators-individual-length-significant.md) — related
+- [The EF training produced far transfer gains in early literacy skills in preschoolers](ef-training-far-transfer-literacy.md) — related
+- [A short-term EF training administered by regular preschool teachers improves 5-year-olds' interference suppression more than usual practice](teacher-delivered-ef-training-improves-interference-suppression.md) — a narrower finding that bears on this claim

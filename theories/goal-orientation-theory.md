@@ -13,7 +13,7 @@ generated:
 # Goal Orientation Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 85 claims (63 for, 21 mixed, 1 against) · 46 studies (25 associational, 11 causal, 5 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 12 of 46 report an effect size · 85 claims rest on one study
+> **Evidence** · 88 claims (65 for, 22 mixed, 1 against) · 47 studies (26 associational, 11 causal, 5 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 13 of 47 report an effect size · 88 claims rest on one study
 
 ## Description
 Goal setting is itself a key motivational process (Locke & Latham, 1984, 2006) — the goals learners choose, and how committed they are to attaining them, shape motivation to learn (Wentzel, 2000). But beyond goal *content* (what a learner wants to achieve), goal orientation theory argues that the *reason* a learner pursues a goal has its own independent effect on learning and performance, explaining differences in how individuals approach and respond to achievement situations (Ames & Archer, 1988; Meece, Anderman, & Anderman, 2006).
@@ -147,6 +147,9 @@ Because mastery-approach goals reliably support the more sustained, thoughtful l
 - [Experimentally induced approach goals enhance task performance relative to avoidance goals](../claims/approach-goals-enhance-task-performance-over-avoidance.md) [+W] — attached 2026-12-02 from Van Yperen et al. (2015), which proposed "Achievement goal theory: approach versus avoidance and mastery versus performance goal states causally affect task performance"; tests this page's relationship.
 - [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](../claims/mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) [+W] — attached 2026-12-02 from Van Yperen et al. (2015), which proposed "Achievement goal theory: approach versus avoidance and mastery versus performance goal states causally affect task performance"; tests this page's relationship.
 - [Mastery goals had no effect on reading comprehension test scores](../claims/mastery-goals-no-effect-test-scores.md) [-W] — attached 2026-12-02 from Andrew Wilson et al. (2016), which proposed "Goal orientation theory: intrinsic motivation maps to mastery goals, extrinsic motivation to performance goals"; tests this page's relationship.
+- [Power values are positively related to performance-approach goal orientation, though the relation was only marginal in the work sample](../claims/power-values-related-performance-approach.md) [+W] — attached 2026-12-02 from Levontin L et al. (2019), which proposed "Values as the motivational basis of achievement goal orientations".
+- [Self-direction values are positively related to mastery goal orientation across all three studies](../claims/self-direction-values-related-mastery.md) [+M] — attached 2026-12-02 from Levontin L et al. (2019), which proposed "Values as the motivational basis of achievement goal orientations".
+- [Security values are positively related to performance-avoidance goal orientation, but this held only in the academic samples and not in the work sample](../claims/security-values-related-performance-avoidance.md) [~W] — attached 2026-12-02 from Levontin L et al. (2019), which proposed "Values as the motivational basis of achievement goal orientations".
 
 ## The evidence by question
 

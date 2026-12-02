@@ -66,6 +66,7 @@ Manipulatives work as *symbols* for mathematical ideas, not as self-interpreting
 - [Self-Explanation](../elements/self-explanation.md) — prompts learners to articulate the mapping between object and symbol, the step most often skipped
 - [Comparing Cases](../elements/comparing-cases.md) — contrasting two manipulative representations of the same concept supports abstraction
 - [Research-based instructional strategies: jigsaw, discovery-based learning, CRA manipulatives, and technology](focus-instructional-strategies-strategy.md)
+- [Teach fractions through the three-stage CPA sequence: concrete objects, then pictorial representation, then abstract writing](cpa-three-stage-fraction-sequence.md)
 
 ## Examples
 - **Base-10 blocks for regrouping**: learners trade ten units for one "long" while recording the symbolic exchange in the same step, then solve subtraction problems with blocks removed.

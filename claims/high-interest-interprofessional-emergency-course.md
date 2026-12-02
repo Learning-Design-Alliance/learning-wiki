@@ -51,3 +51,4 @@ Likert-scale item from the individual needs assessment in Table 1, compared betw
 - [Self-assessed knowledge and skills for pediatric emergencies differed significantly by profession and qualification level, with residents reporting the lowest preparedness](self-assessed-emergency-preparedness-residents-lowest.md) — related
 - [Teamwork and communication were the major issues arising from previous pediatric emergencies, but physicians and nurses perceived the sources of insecurity differently](teamwork-communication-emergency-insecurity-profession-differences.md) — related
 - Nurses are more favorable than physicians toward establishing a physical activity program in the hospital (Mann-Whitney test, p = 0.04) — related
+- [Both groups rated the topic as highly meaningful in real life (situational interest-value), with no significant difference between simulation and control conditions](si-value-high-both-groups-no-difference.md) — related

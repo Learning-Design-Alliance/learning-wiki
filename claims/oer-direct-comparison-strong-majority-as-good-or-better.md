@@ -57,3 +57,5 @@ The synthesis's aggregate finding across the direct-comparison perceptions studi
 - [Concerns about whether OER decrease the effectiveness of student learning remain unsolved](oer-effectiveness-concerns-unsolved.md) — related
 - [Most U.S. higher education faculty believe OER are a good idea but few actually use them](faculty-believe-oer-but-few-use-them.md) — related
 - [No included study reported worse results for simulation education: all 42 studies reported good or better results for simulation](no-study-worse-for-simulation.md) — related
+- [Students rate the commercial textbook excerpt higher than the open textbook excerpt on relevant and well-placed photographs, visual appeal, and engaging and clear writing](commercial-textbook-rated-higher-visuals-writing.md) — related
+- [Students rate the open textbook excerpt higher than the commercial textbook excerpt on how well research findings explain the material and how recent the research findings are](open-textbook-rated-higher-research-findings.md) — a narrower finding that bears on this claim

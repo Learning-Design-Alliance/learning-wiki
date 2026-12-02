@@ -23,7 +23,7 @@ sources:
 # Evidence-Based Teaching and Scientific Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 54 claims (32 for, 19 mixed, 3 against) · 52 studies (12 causal, 12 review, 11 theoretical, 7 associational, 5 design, 4 qualitative, 1 quant-synthesis), `q1`–`q4` · 1 of 52 report an effect size · 52 claims rest on one study
+> **Evidence** · 56 claims (33 for, 20 mixed, 3 against) · 53 studies (12 causal, 12 review, 11 theoretical, 8 associational, 5 design, 4 qualitative, 1 quant-synthesis), `q1`–`q4` · 1 of 53 report an effect size · 54 claims rest on one study
 
 ## Conditional relationship
 
@@ -178,6 +178,8 @@ Claims the earlier page cited, or that bear on the decision, that are used above
 - [When science education lacks theories offering generalized explanations, teachers construct personal theories that can become educational myths](../claims/missing-theories-fuel-teacher-educational-myths.md) [+W] — attached 2026-11-21 from Christoph Kulgemeyer et al. (2026), which proposed "Evidence-based science education should be theory-guided: theories bridge meta-studies and teaching practice".
 - [HCI researchers sometimes employ SDT-related design features by association, without measures verifying that the features support the intended construct](../claims/sdt-features-by-association-without-measures.md) [+W] — attached 2026-12-01 from Lize Alberts et al. (2024), which proposed "Validate SDT-based design claims with SDT-related measures, with autonomy measurement especially important to avoid backfire".
 - [An e-learning course on breast imaging improves senology knowledge of radiographers and radiology students in a stratified RCT](../claims/elearning-breast-imaging-knowledge-gain.md) [+W] — attached 2026-12-02 from Moreira IC et al. (2015), which proposed "Use randomized controlled trials with pre- and post-knowledge tests to evaluate e-learning systems".
+- [Across all five samples, whole-child curricular packages differed significantly in math activity quantity and classroom quality, but no package was a consistent top performer](../claims/package-anova-differences-no-top-performer.md) [~M] — attached 2026-12-02 from Jenkins et al. (2019), which proposed "Use empirically derived curricula guidance to improve preschool program consistency and effectiveness".
+- [In HSIS grantee fixed-effects models, children in Scholastic and HighScope classrooms outperformed children in Creative Curriculum classrooms on some academic subtests, while High Reach children scored worse on receptive vocabulary](../claims/hsis-grantee-fe-curricular-package-outcomes.md) [+M] — attached 2026-12-02 from Jenkins et al. (2019), which proposed "Use empirically derived curricula guidance to improve preschool program consistency and effectiveness".
 
 ## Objective and learner-valued goal
 

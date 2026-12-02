@@ -48,3 +48,4 @@ Random-effects subgroup meta-analysis of theoretical scores by student type: sev
 - [Flipped classroom benefits both theory-oriented and experiment-oriented pharmacy curricula](fc-benefits-theory-and-experiment-oriented-curricula.md) — related
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — a broader claim this one bears on
+- [Flipped classroom students scored significantly higher than lecture-based learning students on a pharmaceutical marketing test](fc-higher-test-scores-pharmaceutical-marketing.md) — a narrower finding that bears on this claim

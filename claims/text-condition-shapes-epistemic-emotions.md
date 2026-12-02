@@ -72,3 +72,4 @@ Same text-level mixed-model analyses: positive refutation texts raised curiosity
 - [Attending a game session rather than a lecture increased all epistemic emotions except boredom among university students in a Diplomacy-based international relations course.](game-sessions-increase-epistemic-emotions-except-boredom.md) — related
 - [Epistemic emotions showed no significant carry-over (autoregressive) stability from one course session to the next, except boredom after session type was included.](no-carry-over-effect-epistemic-emotions-sessions.md) — related
 - [Reading standard, positive, or negative refutation texts yields significantly higher open-ended explanation scores than reading non-refutation texts in adults](refutation-texts-explanation-knowledge-revision-adults.md) — related
+- [Negative feedback elicits stronger negative emotional responses than positive feedback.](negative-feedback-stronger-negative-emotions.md) — related

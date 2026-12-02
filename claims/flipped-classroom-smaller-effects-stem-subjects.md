@@ -54,3 +54,4 @@ Random effects subgroup analysis by subject area across the 43 studies (Table 6)
 - [The flipped classroom effect on knowledge scores is larger in basic science subjects than in clinical or public health subjects.](flipped-classroom-larger-effect-basic-science-subjects.md) — related
 - [No statistically significant difference in calculus achievement was found among students by major (medicine, applied medical science, engineering, computer science, science)](no-achievement-difference-by-major-flipped-calculus.md) — related
 - [Students judge infographics most useful in natural science courses and least useful in social science courses](infographics-usefulness-varies-by-discipline.md) — related
+- [Flipped learning practices concentrate in English, Mathematics, Science Education and IT courses](flipped-learning-discipline-distribution.md) — related

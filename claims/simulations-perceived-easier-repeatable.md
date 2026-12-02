@@ -53,3 +53,4 @@ Survey results (§3.3, Figures 3c–3d) on perceived simplicity and advantages o
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Graduate SLP students perceive the learning mode of computer-based simulation as highly beneficial because it allows unlimited attempts without grade penalty](simucase-learning-mode-perceived-beneficial.md) — related
 - [Improvements in logical and visual thinking are observed with 3D-lab use](3dl-logical-visual-thinking-improvements.md) — related
+- [Most focus-group students wanted the electronic test repeated and suggested practice, prior explanation, and immediate final scores](students-favor-repeating-electronic-testing.md) — related

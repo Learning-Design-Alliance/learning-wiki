@@ -52,3 +52,4 @@ SEM path analysis from the same 659-student survey; all six engagement→outcome
 - [All three academic enthusiasm dimensions significantly predict academic performance, led by cognitive enthusiasm (β = 0.662)](enthusiasm-dimensions-predict-performance-jiroft.md) — related
 - [Behavioral engagement, but not emotional or cognitive engagement, positively predicts essay-based performance in collaborative learning](behavioral-engagement-predicts-performance-collaborative.md) — reports the opposite
 - [Intrinsic interpersonal motivation positively predicts emotional engagement, but not behavioral or cognitive engagement, in collaborative learning](intrinsic-motivation-predicts-emotional-engagement-only.md) — related
+- [ESL didactics significantly increase students' behavioral, emotional, and cognitive engagement](esl-increases-student-engagement-all-components.md) — related

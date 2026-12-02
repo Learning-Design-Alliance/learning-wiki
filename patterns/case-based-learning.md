@@ -37,7 +37,7 @@ sources:
 # Case-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 104 claims (60 for, 42 mixed, 2 against) · 79 studies (43 causal, 15 quant-synthesis, 10 review, 5 design, 3 associational, 2 qualitative, 1 theoretical), `q1`–`q4` · 23 of 79 report an effect size · 98 claims rest on one study
+> **Evidence** · 105 claims (61 for, 42 mixed, 2 against) · 80 studies (44 causal, 15 quant-synthesis, 10 review, 5 design, 3 associational, 2 qualitative, 1 theoretical), `q1`–`q4` · 24 of 80 report an effect size · 99 claims rest on one study
 
 ## Description and scope
 
@@ -172,6 +172,7 @@ Claims this page cited before it was rewritten as a conditional model. Both clai
 - [Experimental batches trained with COPT outperformed the control batch on post-block clinically oriented essay exams.](../claims/copt-experimental-outperformed-control.md) [+W] — attached 2026-12-01 from Abraham R et al. (2008), which proposed "Clinically Oriented Physiology Teaching: cases plus critical thinking questions as an adjunct to didactic physiology lectures."; tests this page's relationship.
 - [GPs' COPD management knowledge scores were significantly higher at 12 months than at baseline in the case method and traditional lecture CME arms, in within-arm pre-test–post-test comparisons](../claims/copd-cme-small-gains-both-methods.md) [+W] — attached 2026-12-02 from Sandelowsky Hanna et al. (2018), which proposed "Challenge single-method short CME sessions as a standalone strategy for improving GPs' management of COPD and other complex chronic diseases characterised by multimorbidity"; tests this page's relationship.
 - [No statistically significant difference between case method and traditional lecture CME in improving GPs' COPD knowledge, and no significant change in the no-CME reference group](../claims/no-difference-case-method-vs-lectures-copd.md) [~W] — attached 2026-12-02 from Sandelowsky Hanna et al. (2018), which proposed "Challenge single-method short CME sessions as a standalone strategy for improving GPs' management of COPD and other complex chronic diseases characterised by multimorbidity"; tests this page's relationship.
+- [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](../claims/cl-first-year-blinded-cbl-reasoning-gains.md) [+W] — attached 2026-12-02 from Waliany S et al. (2019), which proposed "Emphasize longitudinal patient care and chronic illness management in preclinical case-based curricula".
 
 ## Illustrative design instance and observation record
 

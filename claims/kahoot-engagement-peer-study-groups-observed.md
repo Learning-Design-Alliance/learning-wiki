@@ -52,3 +52,4 @@ Authors' observational interpretation from the discussion section, not a tested 
 - Experimental-group students most frequently named Kahoot as what helped them prepare for the exam — related
 - [A course section that reviewed with Kahoot no-stakes quizzes differed significantly in high-stakes multiple-choice exam scores from a section that reviewed with a study guide and lecture, a difference the authors report as improvement without printing group means](kahoot-testing-effect-higher-exam-scores.md) — related
 - The authors report that multimedia use appeared to include more students in the learning process and increase interest, motivation and participation — related
+- [Students taught with cube-presented materials showed more enthusiasm and engagement than students given the same exploration materials on paper worksheets](cube-presentation-engagement-observation.md) — related

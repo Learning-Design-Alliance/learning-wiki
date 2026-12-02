@@ -49,6 +49,7 @@ The article's closing recommendation: repeat performance-based clinical skills a
 - [Screen for SMA and nomophobia and build academic self-efficacy through mastery experiences, role models, feedback, and coaching](ase-building-and-digital-wellbeing-strategy-nursing-interns.md)
 - [Reducing Test Anxiety](reducing-test-anxiety.md)
 - [Repeatedly expose medical students to high-fidelity simulation to build psychological stability before clinical encounters](repeated-high-fidelity-simulation-exposure-strategy.md)
+- [Provide performance feedback in an emotionally safe environment while working to close the gap between self-rated and objective assessments.](emotionally-safe-feedback-strategy.md)
 
 ## Examples
 -

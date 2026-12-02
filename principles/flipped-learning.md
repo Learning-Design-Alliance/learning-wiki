@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 213 claims (130 for, 78 mixed, 5 against) · 139 studies (82 causal, 22 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 40 of 139 report an effect size · 205 claims rest on one study
+> **Evidence** · 215 claims (132 for, 78 mixed, 5 against) · 140 studies (83 causal, 22 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 40 of 140 report an effect size · 207 claims rest on one study
 
 ## Conditional relationship
 
@@ -254,6 +254,8 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Students rate instructor-generated videos as more valuable preclass assignments than other reading or textbook reading](../claims/videos-rated-more-valuable-than-reading-preclass.md) [~M] — attached 2026-12-02 from Cooper Katelyn M. et al. (2018), which proposed "Use instructor-only videos for preclass assignments when student acceptance and lower-achiever performance are the goals".
 - [Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course](../claims/mbfl-higher-posttest-than-traditional-classroom.md) [+W] — attached 2026-12-02 from Wang et al. (2019), which proposed "MOOC-based flipped learning pattern: pre-class micro-lectures and online exercises followed by in-class group discussion and teacher explanation"; tests this page's relationship.
 - [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](../claims/mbfl-participation-videos-vs-exercises.md) [~W] — attached 2026-12-02 from Wang et al. (2019), which proposed "MOOC-based flipped learning pattern: pre-class micro-lectures and online exercises followed by in-class group discussion and teacher explanation".
+- [Flipped classroom students scored significantly higher than lecture-based learning students on a pharmaceutical marketing test](../claims/fc-higher-test-scores-pharmaceutical-marketing.md) [+W] — attached 2026-12-02 from He Y et al. (2019), which proposed "Three-phase flipped classroom structure: knowledge delivery out of class, knowledge internalization in class, knowledge consolidation after class"; tests this page's relationship.
+- [Teacher talk dropped from 96% of verbal behavior in LBL classes to 21% in flipped classes, while student talk rose from 2.6% to 75%](../claims/fc-shifts-teacher-student-talk-ratios.md) [+W] — attached 2026-12-02 from He Y et al. (2019), which proposed "Three-phase flipped classroom structure: knowledge delivery out of class, knowledge internalization in class, knowledge consolidation after class".
 
 ## Objective and learner-valued goal
 

@@ -39,7 +39,7 @@ sources:
 # Cognitive Load Management
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 102 claims (47 for, 52 mixed, 3 against) · 87 studies (40 causal, 18 review, 10 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 25 of 87 report an effect size · 93 claims rest on one study
+> **Evidence** · 105 claims (50 for, 52 mixed, 3 against) · 88 studies (41 causal, 18 review, 10 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 26 of 88 report an effect size · 96 claims rest on one study
 
 ## Conditional relationship
 
@@ -152,6 +152,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [In the mechanics experiment, instructional modality significantly affected perceived intrinsic cognitive load, with design-based labs highest and game-based labs lowest](../claims/mechanics-modality-icl-difference.md) [+W] — attached 2026-11-21 from Razan Hamed et al. (2026), which proposed "Select and combine physics lab modalities by considering the fit between modality, instructional goals, and students' cognitive demands".
 - [Adults typically retain only about 3 or 4 pre-existing chunks in working memory when chunking and covert verbal rehearsal cannot help](../claims/adult-working-memory-limit-three-to-four-chunks.md) [+W] — attached 2026-11-28 from What is Working Memory? An Introduction et al. (2012), which proposed "Adjust instructional materials to the learner's working memory abilities rather than trying to train capacity".
 - [Functional alignment and cognitive-load displacement are key boundary conditions for embodied learning](../claims/functional-alignment-boundary-condition-embodied.md) [+W] — attached 2026-12-01 from Kougioumtzis K (2026), which proposed "Design embodied learning so bodily activity is functionally aligned with representational demands and supplants rather than compounds cognitive load"; tests this page's relationship.
+- [Slow video presentation speed produces more efficient learning (game performance per unit mental effort) for medium and high complexity content, with no difference for low complexity content](../claims/slow-speed-learning-efficiency-complexity-interaction.md) [+M] — attached 2026-12-02 from Jarraya M et al. (2019), which proposed "Use slow-speed video modeling examples when teaching complex tactical playing systems in physical education"; tests this page's relationship.
+- [Slow video presentation speed yields higher game performance scores for medium and high complexity basketball tactical content, but not for low complexity content](../claims/slow-speed-improves-game-performance-complex-content.md) [+M] — attached 2026-12-02 from Jarraya M et al. (2019), which proposed "Use slow-speed video modeling examples when teaching complex tactical playing systems in physical education"; tests this page's relationship.
+- [Slow video presentation speed reduces invested mental effort for medium and high complexity basketball tactical content, but not for low complexity content](../claims/slow-speed-reduces-mental-effort-medium-high-complexity.md) [+M] — attached 2026-12-02 from Jarraya M et al. (2019), which proposed "Use slow-speed video modeling examples when teaching complex tactical playing systems in physical education"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

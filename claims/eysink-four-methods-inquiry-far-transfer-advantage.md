@@ -71,3 +71,4 @@ A follow-up think-aloud study (N = 40) using the same four environments found st
 - [Guided discovery outperformed both unguided discovery and direct instruction in classic studies](guided-discovery-outperformed-both-extremes.md) — a broader claim this one bears on
 - [The elaboration intervention is necessary for far transfer: only the group with instructional support outperformed control on the complex transfer task](elaboration-intervention-necessary-far-transfer.md) — a narrower finding that bears on this claim
 - [Guided inquiry in chemistry actively involves students, increases learning independence, and is associated with higher learning achievement](guided-inquiry-advantages-achievement.md) — related
+- [Inquiry-based learning shows the largest course-based learning method effects, and active learning methods outperform visually based and explanation based learning on student performance](inquiry-based-learning-largest-course-method-effect.md) — related

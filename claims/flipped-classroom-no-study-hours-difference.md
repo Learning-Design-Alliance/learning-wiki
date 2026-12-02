@@ -53,3 +53,4 @@ Self-reported approximate study hours collected after the seven weeks of teachin
 - [Self-reported exam preparation time did not differ between groups and did not positively correlate with examination scores](prep-time-null-correlation.md) — related
 - [AVT learners were more motivated to prepare and found the experience more enjoyable than learners who did a practice exam](avt-motivating-and-enjoyable.md) — reports the opposite
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — reports the opposite
+- [Flipped classroom students invested more study time before class while LBL students invested more after class](fc-shifts-study-time-before-class.md) — related

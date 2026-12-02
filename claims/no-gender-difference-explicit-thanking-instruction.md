@@ -54,3 +54,4 @@ Post-hoc multiple comparisons following the ANOVA on the 30 learners' posttest s
 - [Male and female experimental and control students were homogeneous in reading comprehension before the treatment](pretest-homogeneity-blog-reading-study.md) — related
 - Gender did not significantly affect free active vocabulary scores — related
 - [Knowledge scores rose from pre-test to post-test in one group with no comparison group: male students had greater gains than female students, and second-year students had greater gains than third-year students](knowledge-gain-gender-academic-year-subgroups.md) — reports the opposite
+- [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](gender-no-significant-effect-game-based-outcomes.md) — related

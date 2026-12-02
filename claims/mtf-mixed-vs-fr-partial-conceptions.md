@@ -70,3 +70,4 @@ Question-level classification of full FR answers (Figure 5): "a substantial numb
 - [Incorrect response rates do not correlate significantly between MTF and FR formats](mtf-fr-incorrect-response-rates-uncorrelated.md) — related
 - [Correct response rates correlate moderately between MTF and FR formats, with MTF correct rates generally higher than FR rates](mtf-fr-correct-response-rates-correlate.md) — related
 - [A relatively high percentage of correct-choice-incorrect-explanation (CI) answers appeared across many problems, revealing false positives invisible to answer-only scoring](high-percentage-ci-answers-free-response.md) — related
+- [MC correct-answer rates overestimate inferred mastery to a large and varying degree, while MTF fully correct response rates closely track inferred mastery](mc-overestimates-mastery-mtf-tracks-mastery.md) — related

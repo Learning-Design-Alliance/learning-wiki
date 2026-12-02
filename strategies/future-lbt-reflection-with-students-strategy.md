@@ -48,7 +48,8 @@ Based on their null results with residents, the authors recommend two adjustment
 - [Most residents in the learning-by-teaching condition could describe the deliberate reflection procedure after the learning phase, but not all described it completely](../claims/residents-learned-reflection-steps-in-learning-phase.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Structured deliberate reflection procedure on clinical cases as a motivation strategy for clinical teachers](structured-deliberate-reflection-procedure-strategy.md)
 
 ## Examples
 -

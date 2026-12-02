@@ -48,3 +48,4 @@ Active-control arm of the same four-arm RCT, using myATLS and Trauma Life Suppor
 - [Game effects on undertriage are larger for nonrepresentative severe-injury cases, with the adventure game ineffective for representative cases](game-effects-larger-nonrepresentative-cases.md) — related
 - [Physicians exposed to either serious video game undertriage fewer severely injured patients than passive controls on a virtual trauma triage simulation](serious-games-reduce-undertriage-vs-passive-control.md) — related
 - [A six-month SMS-based mCME intervention, in both passive and interactive models, did not improve medical knowledge examination scores compared with control among Vietnamese CBPAs](mcme-sms-cme-no-endline-knowledge-gain.md) — related
+- [The smartphone application group's knowledge improvement did not differ significantly from the conventional CME group's (difference 0.84, 95% CI −0.35 to 2.02).](smartphone-not-superior-knowledge.md) — related

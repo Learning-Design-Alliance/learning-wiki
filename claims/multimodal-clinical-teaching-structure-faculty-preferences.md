@@ -52,3 +52,4 @@ Theme 5 faculty interview data on balancing teaching modalities; one faculty mem
 - [A focus group of radiotherapy education experts favoured the end-to-end case study approach using an anthropomorphic phantom in simulation-based learning](focus-group-favors-end-to-end-phantom-sbl.md) — related
 - [Students recommended blended learning with supervised skills-lab practice, peer pairing for videoing, and earlier curricular inclusion of surgical skills](student-recommendations-blended-peer-pairing.md) — related
 - Surgeons spend under 2 min 30 s per patient at the bedside on ward rounds, less than a third of the recommended 9–10 min — related
+- [Students judged that videos cannot replace bedside tutorials but could supplement them, citing flexible access, better audio-visual features, better organisation, and provision of theory](students-videos-supplement-not-replace-bedside.md) — related

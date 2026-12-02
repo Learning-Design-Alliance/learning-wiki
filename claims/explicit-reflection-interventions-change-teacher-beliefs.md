@@ -50,3 +50,4 @@ Narrative review evidence: the article reports that Deniz (2011) and Güven, Sü
 ## Related Claims
 - [Quasi-experimental and experimental interventions can positively change epistemic cognition, but the theory-of-change remains unidentified](interventions-change-epistemic-cognition.md) — a broader claim this one bears on
 - [Training facilitates belief change particularly when it encourages reflection of beliefs and teachers gain practical experience in inclusive classrooms](belief-change-reflection-plus-practical-inclusive-experience.md) — related
+- [A 10-week inquiry-based science intervention improved elementary school children's certainty, development, and justification of knowledge beliefs versus a treated control group](science-intervention-improves-three-eb-dimensions.md) — related

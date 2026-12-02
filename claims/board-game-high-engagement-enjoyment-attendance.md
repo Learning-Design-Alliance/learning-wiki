@@ -96,3 +96,5 @@ Post-test enjoyment ratings (two smiley-scale questions averaged) analyzed in a 
 - [The three instructional conditions did not differ significantly in cognitive, emotional, or behavioral engagement](no-group-differences-engagement.md) — related
 - [Instructional moderators — tutor assignment, attendance, and school-provided additional intervention — did not significantly affect reading gains in the Tier 3 trial](tier3-instructional-moderators-null.md) — related
 - [Gamification did not increase behavioral engagement, enjoyment, usability, or satisfaction in a single session](gamification-no-behavioral-engagement-effect.md) — related
+- [The adaptive-difficulty steering game induced a high and stable mean level of Flow across all sessions](adaptive-steering-game-induces-stable-flow.md) — related
+- [Diary completion duration and usability ratings did not differ between ePRO and Game-Motivated ePRO groups, though age and gender effects appeared](no-duration-or-sus-difference-between-diary-formats.md) — related

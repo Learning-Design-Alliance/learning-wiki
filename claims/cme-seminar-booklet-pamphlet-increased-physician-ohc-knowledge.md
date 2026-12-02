@@ -67,3 +67,4 @@ Analysis of variance compared knowledge change scores across the three study gro
 - [Pamphlet Only No Physician Knowledge Gain](pamphlet-only-no-physician-knowledge-gain.md)
 - [No associations between physicians' age, gender or working profile and their oral health knowledge change](no-background-association-knowledge-change.md) — related
 - [Physicians with lower baseline oral health knowledge showed a higher knowledge increase after the intervention](lower-baseline-knowledge-greater-knowledge-increase.md) — related
+- [Attitude and practice scores also improved significantly within each group from baseline to post-intervention (p < 0.001).](smartphone-cme-attitude-practice-gains.md) — related

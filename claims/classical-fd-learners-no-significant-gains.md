@@ -67,3 +67,5 @@ Between-group comparison of percentage changes between the classical FD and FI g
 - [Modified cognitive style and learning module each have significant effects on knowledge gain and satisfaction in Friedman two-way analysis](cognitive-style-module-friedman-effects.md) — related
 - [A 100-minute mobile e-learning course produces significant gains in knowledge (median 50%) and competence (median 13%) in novice undergraduate medical students](mtel-knowledge-competence-gains-orl.md) — a broader claim this one bears on
 - The effect of learning mode on preschoolers' working memory capacity did not differ by cognitive style (field-dependent vs field-independent) — related
+- [Field independent students outperform field dependent students on trigonometry concept understanding in both conditions](fi-outperform-fd-trigonometry-understanding.md) — related
+- [No interaction between collaborative TPS/m-Learning instruction and cognitive style on trigonometry concept understanding](no-interaction-tps-mlearning-cognitive-style.md) — related

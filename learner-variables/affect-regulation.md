@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 378 claims (261 show a difference, 72 mixed, 45 no difference) · 249 studies (99 associational, 65 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 59 of 249 report an effect size · 369 claims rest on one study
+> **Evidence** · 379 claims (262 show a difference, 72 mixed, 45 no difference) · 250 studies (100 associational, 65 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 60 of 250 report an effect size · 370 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -436,6 +436,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [A 20-minute IBSR intervention reduces thought-related test anxiety relative to pooled reflection and distraction control groups, immediately and 2 days later](../claims/ibsr-reduces-test-anxiety-vs-pooled-controls.md) [+M] — measured as an outcome of the instruction studied
 - [Emotion regulation interventions increase lower-income students' reappraisal of test anxiety as enhancing rather than debilitating](../claims/emotion-regulation-increases-lower-income-anxiety-reappraisal.md) [~M] — measured as an outcome of the instruction studied
 - [Thought-related test anxiety decreased for all three groups at the 2-day online follow-up, indicating a systematic effect of time regardless of condition](../claims/universal-follow-up-anxiety-drop-all-groups.md) [+W] — measured as an outcome of the instruction studied
+- [Higher personal self-regulation levels are associated with more positive and fewer negative class, study and test achievement emotions](../claims/self-regulation-level-achievement-emotions.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

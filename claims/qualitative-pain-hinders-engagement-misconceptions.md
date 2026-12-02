@@ -48,3 +48,4 @@ Thematic framework analysis of 8 focus group discussions and 12 in-depth intervi
 ## Related Claims
 - [Little quantitative evidence exists that menstrual pain or pain management is associated with educational examination performance among Ugandan secondary school girls.](little-evidence-pain-educational-performance.md) — related
 - [Among Ugandan secondary school girls, menstrual pain during the last menstrual period is associated with increased school absence overall and during menstruation.](menstrual-pain-associated-increased-school-absence-uganda.md) — related
+- [Inadequate sanitation facilities discourage girls' attendance, with 99% of girls' toilets unsuitable for menstrual hygiene management](girls-toilets-menstrual-hygiene-barrier-nepal.md) — related

@@ -77,3 +77,5 @@ The review reports, citing Yu (2023), a mixed-methods study of university studen
 - [Gamified MAVL tools raise motivation and out-of-class study compared with paper flashcards (review citing Boroughani et al., 2023)](gamified-mavl-motivation-out-of-class-study.md) — related
 - [MAVL with digital flashcards yields higher vocabulary gains than traditional methods in EFL contexts](mavl-higher-vocabulary-gains-than-traditional.md) — related
 - [The review reports contradictory evidence on whether gamification-driven motivation translates into academic achievement compared with traditional strategies](gamification-motivation-achievement-contradictory.md) — a broader claim this one bears on
+- [Teachers perceive significantly higher student motivation in gamified examinations than in traditional examinations](gamified-exams-higher-perceived-motivation.md) — related
+- [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related

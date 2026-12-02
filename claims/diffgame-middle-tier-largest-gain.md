@@ -47,3 +47,4 @@ In the second test with 117 students, gains within 20% percentiles based on over
 ## Related Claims
 - [Students at all performance tiers demonstrate a large learning gain (average 0.65) after playing DiffGame](diffgame-117-student-average-gain.md) — related
 - [Pilot testing showed that game frames lacking a well-defined objective leave students stuck because they do not know when to proceed](pilot-frames-lack-defined-objective.md) — related
+- [Within SCT-Exploration learning, middle category school students gained significantly more than top and lower category students, with no significant difference between top and lower](sct-middle-category-best-gain.md) — related

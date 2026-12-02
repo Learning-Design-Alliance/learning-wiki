@@ -53,3 +53,4 @@ The article attributes this to Kozulin and Grab (2002), whose interventionist DA
 - [The number of prompts children needed during training predicted mathematics and technical reading achievement, while static pre- and post-test scores did not](prompt-count-predicts-math-reading.md) — related
 - [Static individual assessment misses developing functions; ZPD-based assessment reveals potential competencies](static-assessment-misses-emerging-functions.md) — a broader claim this one bears on
 - [Pretest, quiz 1, and quiz 2 scores significantly predict posttest, while female and English-language-learner indicators do not](prior-scores-predict-posttest-gender-ell-do-not.md) — reports the opposite
+- [Mediation effects varied among students, with variance explained by pre–post correlations ranging from 4.9 to 43.5%](mediation-effects-varied-among-students.md) — related

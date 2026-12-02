@@ -54,3 +54,4 @@ Results of measurements in the control group (CG) and experimental group (EG) re
 - [Engagement and interest scores rose markedly in the scenario-based group after training](engagement-rose-scenario-group.md) — related
 - [Students' self-assessed vaccination knowledge shifted significantly after the seminar, from 46% to 5% rating it poor/insufficient and 54% to 95% rating it sufficient or higher](self-assessed-vaccination-knowledge-rose-after-seminar.md) — related
 - [After the programme, the share of students at the Initial achievement level fell from 95.3% to 1.6% and 65.6% reached the Achieved level](achievement-level-shift-initial-to-achieved.md) — related
+- [Over the experiment, the share of students reaching a high self-regulation level rose on average by 14% in experimental groups versus 4% in control groups](high-self-regulation-share-rose-more-in-experimental-groups.md) — related

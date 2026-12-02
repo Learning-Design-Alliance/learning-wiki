@@ -51,3 +51,4 @@ Discussion synthesis of Phase 1 assessment data from Table 2. The article states
 - [Across four Southeast Asian dental schools, 31 subjects contained DMT content, but only one course was dedicated to dental traumatology](sea-dmt-content-31-subjects-one-dedicated-course.md) — related
 - [Assessment of undergraduate US skills was mostly non-standardized; only a minority used OSCE or DOPS](us-assessment-mostly-nonstandardized.md) — related
 - [Both systems share a two-year basic-science phase before clinical training and standardized board examinations, enabling away rotations](shared-basic-science-phase-and-board-exams.md) — related
+- [Palpation assessment should be embedded in a programmatic, multi-method assessment system rather than relied on as a single atomized test](programmatic-multimethod-palpation-assessment.md) — related

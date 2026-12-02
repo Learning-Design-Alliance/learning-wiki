@@ -75,3 +75,4 @@ From the qualitative section on the HMD 360-degree video experience: "Several pa
 - [Students report a learning–realism trade-off: branching cases feel more realistic but the linear case was judged the better learning experience](vp-learning-realism-tradeoff.md) — related
 - [Severe start-up difficulties, in which students did not know what to do, occurred exclusively in the computer simulations, while defective equipment problems occurred far more often in real experiments](planlessness-only-in-simulations-defects-only-in-experiments.md) — related
 - [Students rated the platform highly usable and realistic, though only a minority gave realism the highest rating](openphys-ease-realism-ratings.md) — related
+- [Both groups rated the topic as highly meaningful in real life (situational interest-value), with no significant difference between simulation and control conditions](si-value-high-both-groups-no-difference.md) — related

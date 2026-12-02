@@ -66,3 +66,4 @@ ANOVA by academic year (Table 1), n = 776: multitasking F = 37.165, η² = .046;
 
 ## Related Claims
 - Media multitasking during academic tasks, phubbing, and cybergossip form a single construct of habitual digital behavior in secondary students — related
+- [Media multitasking level in school-age children is related to age but not to sex, with older children multitasking more](mml-related-to-age-not-sex.md) — related

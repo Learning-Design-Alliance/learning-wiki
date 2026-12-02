@@ -1,0 +1,71 @@
+---
+type: claim
+title: Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders
+description: Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders
+id: game-based-instruction-beats-etextbook-science-outcomes
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2019
+sources:
+  - id: ming-hsiu-mia-chen-shih-ting-tsai-chi-cheng-chang-2019
+    resource: "https://doi.org/10.3390/educsci9020079"
+    title: "Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang. (2019). Effects of Game-Based Instruction on the Results of Primary School Children Taking a Natural Science Course. Educ. Sci. 9(2), 79. https://doi.org/10.3390/educsci9020079"
+    author: Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+  - id: ming-hsiu-mia-chen-shih-ting-tsai-chi-cheng-chang-2019-2
+    resource: "https://doi.org/10.3390/educsci9020079"
+    title: "Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang. (2019). Effects of Game-Based Instruction on the Results of Primary School Children Taking a Natural Science Course. Educ. Sci. 9(2), 79. https://doi.org/10.3390/educsci9020079"
+    author: Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Currency** · newest study 2019 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+
+## Subclaims
+`q2 i?` The experimental group's pre- and post-test results differed significantly (t = −5.221, p < 0.001) while the control group's did not (t = −1.559, p = 0.13). [→ Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang 2019](#ming-hsiu-mia-chen-shih-ting-tsai-chi-cheng-chang-2019)
+`q2 i?` With pre-test scores as a covariate, the experimental group performed better than the control group on the post-test. [→ Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang 2019 (2)](#ming-hsiu-mia-chen-shih-ting-tsai-chi-cheng-chang-2019-2)
+
+## Evidence
+
+### Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang 2019
+
+Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang. (2019). Effects of Game-Based Instruction on the Results of Primary School Children Taking a Natural Science Course. Educ. Sci. 9(2), 79. https://doi.org/10.3390/educsci9020079
+
+`q2 · i?` · `causal · r1`
+
+Quasi-experiment with 60 fifth graders in two classes (30 per group); experimental group means rose from 79.8 to 86.8 and control from 80.8 to 84.3, per Table 1. The article reports the paired-samples t-tests quoted here: "did show a significant difference ( t = −5.221, p < 0.001)".
+
+> "the pre- and post-test results of the control group, who used the e-textbook, did not differ significantly ( t = −1.559, p = 0.13). However, the pre- and post-test results of the experimental group, who received the game-based instruction, did show a significant difference ( t = −5.221, p < 0.001)."
+
+### Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang 2019 (2)
+
+Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang. (2019). Effects of Game-Based Instruction on the Results of Primary School Children Taking a Natural Science Course. Educ. Sci. 9(2), 79. https://doi.org/10.3390/educsci9020079
+
+`q2 · i?` · `causal · r1`
+
+ANCOVA with pre-test as covariate was run because the control group's pre-test average was slightly higher (80.8 vs 79.8). The article states "The experimental group performed better than the control group the post-test" after covariate adjustment; no adjusted effect size is printed.
+
+> "pre-test scores were included as a covariate in in analysis of covariance (ANCOVA), and prior knowledge was shown to have affected the post-test results ( p < 0.05). The experimental group performed better than the control group the post-test, showing that our game-based instruction intervention enhanced learning outcomes."
+
+## Discussion
+
+
+## Related Claims
+- [In the e-textbook control group, the low-score subgroup improved significantly while the average/high-score subgroup did not](etextbook-low-score-subgroup-significant-gain.md) — related
+- [Computer game-based instruction produced significantly better nutrition knowledge than multimedia PowerPoint instruction in third graders](game-based-nutrition-knowledge-better-than-powerpoint.md) — related
+- [A two-week footprinting unit in a college energy course left every student able to independently complete process-based carbon footprint calculations, and students reported changed perspectives on energy use](footprinting-unit-independent-calculations.md) — related
+- [In an uncontrolled pre–post study, both lecture and simulation cohorts had statistically significantly higher self-reported knowledge, competence, and comfort with breaking bad news after training than before (p < 0.001)](bbn-both-modalities-significant-prepost-gains.md) — related
+- [Low-scoring students (pre-test 60–79) improved more than average/high-scoring students under game-based instruction](low-score-group-gains-game-based-instruction.md) — a narrower finding that bears on this claim

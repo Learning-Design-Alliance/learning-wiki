@@ -55,6 +55,7 @@ The author recommends that educators and academic institutions implement mindful
 - [Train university students in stress-coping techniques alongside early screening for attention or learning difficulties](coping-training-plus-attention-screening-strategy.md)
 - [Integrate mindfulness throughout the school day via mindful moments, pausing before reacting, and reflective norms](integrate-mindfulness-schoolwide-daily-routines.md)
 - [Integrate resilience-building strategies into teacher training programs, prioritizing psychosocial facets of academic success and pairing them with study-skill instruction when grade improvement is the goal](resilience-building-teacher-training-strategy.md)
+- [Integrate self-regulation into the educational process and remove marks to focus students on personal progress](integrate-self-regulation-remove-marks-strategy.md)
 
 ## Examples
 -

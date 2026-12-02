@@ -49,3 +49,4 @@ Random-effects subgroup meta-analysis by curriculum type: three experiment-orien
 - [Flipped classroom benefits both undergraduate and 3-year junior-college pharmacy students](fc-benefits-undergraduate-and-junior-college-students.md) — related
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — related
 - [Flipped classroom improves theoretical test scores over lecture-based learning in Chinese pharmacy education (SMD = 1.08)](fc-improves-theoretical-test-scores-chinese-pharmacy.md) — related
+- [Flipped classroom students scored significantly higher than lecture-based learning students on a pharmaceutical marketing test](fc-higher-test-scores-pharmaceutical-marketing.md) — a narrower finding that bears on this claim

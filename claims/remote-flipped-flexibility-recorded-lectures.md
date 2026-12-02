@@ -57,3 +57,4 @@ Focus group study of 20 Bachelor of Pharmacy students in 8 groups over 2 rounds;
 - [Students perceived peer instruction and group discussion as motivating and helpful in the flipped statistics class](flipped-peer-instruction-group-discussion-perceived-positive.md) — related
 - [More than 75% of remote-learning students wanted continued access to recorded lectures, review sessions, and online course materials after classes return to face-to-face format](students-want-recorded-lectures-kept.md) — related
 - [Mentees appreciated the remote REU format for flexibility and developing as independent learners](remote-format-independence-benefits.md) — related
+- [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — a broader claim this one bears on

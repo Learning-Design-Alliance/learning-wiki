@@ -79,3 +79,4 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 - [At two-month follow-up, 91.9% of commitments were reported at least partly realized, with emergency nursing trainees reporting the best full-implementation rate](c2c-followup-realization-rate.md) — related
 - [The VR group showed larger but non-significant cognitive gains than the control group overall and in each cognitive category](vr-larger-cognitive-gains-non-significant.md) — related
 - [Python data-analysis skills acquired in the first semester were largely retained after a three-month interruption, though retention varied across groups](python-skill-retention-three-month-break.md) — related
+- [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](doremifa-delayed-perspective-taking-effect.md) — related

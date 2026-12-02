@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 142 claims (87 show a difference, 28 mixed, 27 no difference) · 90 studies (44 causal, 18 associational, 13 review, 10 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 22 of 90 report an effect size · 141 claims rest on one study
+> **Evidence** · 145 claims (90 show a difference, 28 mixed, 27 no difference) · 92 studies (46 causal, 18 associational, 13 review, 10 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 24 of 92 report an effect size · 144 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -194,6 +194,9 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Phonemic awareness training alone has a limited impact on reading, especially fluent reading](../claims/phonemic-awareness-alone-limited-reading-impact.md) [-M] — measured as an outcome of the instruction studied
 - [Reading fluency gains from the paired reading program did not last at five-month follow-up](../claims/paired-reading-fluency-gains-not-maintained-follow-up.md) [-M] — measured as an outcome of the instruction studied
 - [The intervention significantly improved oral reading fluency on AIMSweb progress-monitoring probes (ES = 0.46)](../claims/word-text-intervention-oral-reading-fluency-gain.md) [+M] — measured as an outcome of the instruction studied
+- [In a Grade 2 randomized quasi-experiment, MVRC produced significantly greater reading-fluency improvement than an alternative online reading program and instruction as usual](../claims/mvrc-grade2-fluency-gains-exceed-controls.md) [+M] — measured as an outcome of the instruction studied
+- [Magnocellular training improved reading accuracy in Persian children with reading difficulty, with gains persisting at follow-up](../claims/magnocellular-training-improves-reading-accuracy.md) [+M] — measured as an outcome of the instruction studied
+- [MVRC time and condition affected reading-fluency improvement more than phonics or listening-vocabulary improvement](../claims/mvrc-affects-fluency-more-than-control-measures.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

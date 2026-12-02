@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 148 claims (98 show a difference, 31 mixed, 19 no difference) · 92 studies (38 causal, 28 associational, 13 review, 8 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 22 of 92 report an effect size · 146 claims rest on one study
+> **Evidence** · 150 claims (99 show a difference, 31 mixed, 20 no difference) · 93 studies (39 causal, 28 associational, 13 review, 8 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 22 of 93 report an effect size · 148 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -193,6 +193,8 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](../claims/haptic-technology-force-feedback-dental-training.md) [+M] — measured as an outcome of the instruction studied
 - [No interaction between learning strategy and spatial ability on understanding of geometry concepts: the GeoGebra-aided REACT advantage holds for both high and low spatial ability students](../claims/no-strategy-spatial-ability-interaction-geometry.md) [-M] — an instructional effect differs with it
 - [Students with high spatial ability score higher on understanding of geometry concepts than students with low spatial ability in both teaching conditions](../claims/spatial-ability-main-effect-geometry-understanding.md) [+M] — learners who differ on it differ in outcomes
+- [No significant between-group difference in pre-literacy visual analysis and spatial orientation skills after the physical education program](../claims/pep-no-between-group-pre-literacy-difference.md) [-M] — measured as an outcome of the instruction studied
+- [Preschool children in the intervention group had decreased errors or execution times on visual analysis and spatial orientation pre-literacy tasks from baseline to post-test](../claims/pep-within-group-pre-literacy-improvements.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -47,6 +47,7 @@ The paper recommends embedding original media-production projects in undergradua
 
 - [Budget extra schedule time for scripting and coding in media-production projects](budget-extra-time-for-scripting-and-coding.md)
 - [Design lab courses so notebooks are an essential, authentic part of lab activities via multi-week projects and peer-reliant collaboration](authentic-notebook-use-multi-week-collaborative-labs.md)
+- [Recommendations for EFL instruction: producers of content, online reading, and multimodal projects](efl-producer-multimodal-recommendations.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Group-randomized trial of 113 fourth-year medical students randomized by clerksh
 - [Student self-confidence is higher after the SP module than after the peer role-play module (d = 0.37)](sp-module-higher-self-confidence-than-role-play.md) — related
 - [OSCE scores and fail rates did not differ pairwise between standardised patient scenario groups and the peer role play group, with Intervention B scoring lowest](sp-vs-peer-role-play-osce-no-difference.md) — related
 - [In a four-week randomized crossover study, EasyMED training produced OSCE gains comparable to human SP training (16.89 vs 15.36 points)](easymed-comparable-osce-gains-human-sp.md) — related
+- [Attitude and practice scores also improved significantly within each group from baseline to post-intervention (p < 0.001).](smartphone-cme-attitude-practice-gains.md) — related

@@ -54,3 +54,4 @@ Paired t-tests on the four OSCE components (patient satisfaction, history taking
 - [In the shoulder pain OSCE scenario, the AI chatbot group recorded higher patient education and physician-patient interaction scores than the PRP group, with large and moderate effect sizes but no adjusted significance](chatbot-tends-higher-patient-education-ppi-shoulder-osce.md) — related
 - [Lower-baseline students show larger OSCE gains after AISP practice, narrowing the performance gap](aisp-cortex-catch-up-effect-low-performers.md) — related
 - [Fourth-year medical students' OSCE tobacco-cessation counseling scores rose significantly from baseline to post-intervention within both the SP and peer role-play groups](sp-and-role-play-modules-increase-osce-counseling-scores.md) — a broader claim this one bears on
+- [SRCC participation significantly improved clinical and soft skills (OSCE) of physicians and nurses](srcc-improved-osce-skills.md) — related

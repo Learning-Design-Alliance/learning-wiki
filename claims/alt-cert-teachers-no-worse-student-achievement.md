@@ -66,3 +66,4 @@ Mathematica's random assignment study of alternative routes to teacher certifica
 - Students of TFA teachers did not perform significantly differently from students of other under-certified teachers — related
 - Students of under-certified teachers made about 20% less academic growth per year than students of regularly certified teachers — reports the opposite
 - [Little is known about teachers certified through alternative certification programs and their experiences after certification](limited-knowledge-alt-cert-teachers-experiences.md) — related
+- [No type of teacher certification shows an appreciable advantage for preschool to 12th grade student achievement](teacher-certification-type-negligible-effects.md) — a broader claim this one bears on

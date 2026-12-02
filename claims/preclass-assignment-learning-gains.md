@@ -67,3 +67,4 @@ Table I prints a Wilcoxon effect size for each topic, e.g. "Masses and Springs 3
 - [Undergraduates in a service-learning peer-teaching program showed significant pre-to-post gains on content questions related to the genetics curriculum they taught, in two consecutive years](slp-peer-teaching-prepost-gains.md) — related
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](giblei-within-group-sps-gain-wilcoxon.md) — related
 - [Inquiry learning in a virtual laboratory on Archimedes' principle produces significant conceptual knowledge gains in all three guidance conditions](significant-learning-gains-all-inquiry-conditions-archimedes.md) — related
+- [The mentoring class showed a large post-test gain while the conventional class showed little gain.](mentoring-class-large-posttest-gain.md) — related

@@ -78,3 +78,4 @@ Homogeneity check using the Oxford/Cambridge placement test before instruction; 
 - [The three correction groups did not differ in general proficiency before treatment](correction-groups-homogeneous-proficiency-pet.md) — related
 - [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
 - [Caption type produced no differences in vocabulary recall scores, with clear ceiling effects in the tested vocabulary](no-vocabulary-recall-differences-ceiling-effects.md) — related
+- [Experimental and control intact classes were comparable in English level before treatment, with no significant OPT difference](opt-comparability-no-significant-difference.md) — related

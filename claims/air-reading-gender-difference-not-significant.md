@@ -61,3 +61,5 @@ Subgroup analysis by gender within the main RCT model with interaction terms; th
 - [Male participants showed significantly larger normalized gains than female participants in the dataset activity](gender-gap-dataset-activity-gains.md) — related
 - [The intervention's effect on composite scores appeared larger for girls than boys before baseline adjustment, but this gender interaction was not significant after adjustment](stripes-gender-interaction-composite.md) — reports the opposite
 - [The supplementary teaching intervention significantly improved maths and language scores separately, with unadjusted effects appearing larger for girls than boys](stripes-maths-language-secondary-outcomes.md) — related
+- [The dance intervention's effect on social skills was similar for boys and girls in the experimental group](dance-intervention-effect-similar-boys-girls.md) — related
+- [No gender difference in social skill development except a marginal one in hyperactivity favoring girls](no-gender-difference-social-skill-development-except-hyperactivity.md) — related

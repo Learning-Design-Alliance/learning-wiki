@@ -52,3 +52,4 @@ Pearson bivariate correlation matrix (Table 3) relating the three MBI-SS burnout
 - [ER difficulties are positively associated with each burnout dimension: cynicism, emotional exhaustion, and lack of efficacy](er-difficulties-burnout-dimensions.md) — possibly the same claim (merge candidate)
 - [Stress management mediates the relationship between failing a subject and all three burnout dimensions, and adaptability mediates the failing–self-efficacy path](stress-management-mediates-failing-burnout.md) — related
 - [Stress management mediates the relationship between repeating a year and all three burnout dimensions](stress-management-mediates-repeat-year-burnout.md) — related
+- [Higher self-regulation is associated with higher engagement and lower burnout in university students](self-regulation-engagement-burnout.md) — related

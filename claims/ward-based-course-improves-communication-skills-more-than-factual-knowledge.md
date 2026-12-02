@@ -48,3 +48,4 @@ Post-hoc division of the practical OSCE tasks into hard skills (factual knowledg
 - [A ward-based clinical pharmacy course on a psychiatric ward significantly improves pharmacy students' overall OSCE performance compared with lecture-only preparation](ward-based-clinical-pharmacy-course-improves-osce-performance.md) — a broader claim this one bears on
 - [The ward-based course's largest effect is on practical OSCE tasks involving patient interaction, rather than theoretical paper-case tasks](ward-based-course-largest-effect-practical-osce-tasks.md) — related
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related
+- [SRCC participation significantly improved clinical and soft skills (OSCE) of physicians and nurses](srcc-improved-osce-skills.md) — related

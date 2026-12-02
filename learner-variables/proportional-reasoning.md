@@ -13,7 +13,7 @@ generated:
 # Proportional Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 78 claims (51 show a difference, 21 mixed, 6 no difference) · 38 studies (17 causal, 9 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 13 of 38 report an effect size · 78 claims rest on one study
+> **Evidence** · 81 claims (54 show a difference, 21 mixed, 6 no difference) · 39 studies (18 causal, 9 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 13 of 39 report an effect size · 81 claims rest on one study
 
 ## Description
 Proportional reasoning is understanding ratio and how ratios relate to one another. The Learner Variability Navigator describes a ratio as a relationship between parts and wholes that can be written as a fraction, a percentage or a rate. It is assessed with tasks that ask learners to rank fractions shown in different forms (shaded shapes, numerals, decimals) by size, and with missing-value problems in which one quantity in a pair of equivalent ratios must be found.
@@ -119,6 +119,9 @@ LVN treats it as an essential part of arithmetic proficiency in primary school a
 - [In a randomized comparison, the game intervention improved number line estimation while practice without feedback did not (condition × time interaction)](../claims/feedback-condition-interaction-number-line-study2.md) [+W] — measured as an outcome of the instruction studied
 - [Pretest fraction knowledge was correlated with pretest recall accuracy, extending the number-magnitude-memory relation from whole numbers to fractions](../claims/fraction-knowledge-recall-correlation.md) [+M] — learners who differ on it differ in outcomes
 - [The intervention produced a smaller, condition × time interaction on fraction magnitude comparison, with the experimental group's gain only marginal](../claims/magnitude-comparison-interaction-study2.md) [~M] — measured as an outcome of the instruction studied
+- [Circle models lead students to focus on the number of segments rather than their equality, so square models and number lines are more accurate fraction depictions](../claims/circle-models-fraction-equality-errors.md) [+M] — measured as an outcome of the instruction studied
+- [Qualitatively, CPA-taught students showed deeper understanding of fractions and gradually increasing mathematical representation across meetings](../claims/cpa-qualitative-deeper-understanding-mr-growth.md) [+M] — measured as an outcome of the instruction studied
+- [The CPA strategy significantly improves third-grade students' mathematical conceptual understanding and mathematical representation on fractions compared with conventional instruction](../claims/cpa-improves-mcu-mr-fractions-grade3.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Ranking Proportions Task** (e.g., Mazzocco & Devlin, 2008): Magnitude comparison for fractions and rational numbers where students rank order different representations of fractions including shaded circles, numerical fractions, and decimals.

@@ -50,3 +50,4 @@ Randomized study (Collet et al., 2012): eighteen 9-year-old children with SLI an
 - [Phoneme discrimination training produces robust on-task learning across all 11 trained phoneme pairs, with the largest improvements in adults with the poorest initial thresholds](phoneme-discrimination-on-task-learning-poorest-gain-most.md) — related
 - [Phonemic awareness training alone has a limited impact on reading, especially fluent reading](phonemic-awareness-alone-limited-reading-impact.md) — related
 - [Children with specific language impairment show reduced selective attention to and integration of audiovisual speech](sli-reduced-audiovisual-speech-attention-integration.md) — related
+- [ASTM improves phoneme discrimination with and without background noise in preschool children with SLI, with controls showing no gain](astm-improves-phoneme-discrimination-sli.md) — related

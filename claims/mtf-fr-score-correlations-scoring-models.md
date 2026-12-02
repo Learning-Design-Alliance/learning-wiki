@@ -71,3 +71,4 @@ Score comparison of MTF all-or-nothing scoring to FR partial-credit scoring acro
 - [The good MC–FR correlations may not generalize when the MC and FR questions differ more in context or representation](mc-fr-correlation-context-dependent-scope.md) — related
 - [Weighted simulated multiple-choice scores correlate more highly with rubric-graded free-response performance than dichotomous simulated scores](weighted-mc-correlation-higher-than-dichotomous.md) — related
 - [MTF questions reveal predominantly mixed conceptions (66%) while FR answers reveal predominantly partial conceptions (58%)](mtf-mixed-vs-fr-partial-conceptions.md) — related
+- [MC correct-answer rates overestimate inferred mastery to a large and varying degree, while MTF fully correct response rates closely track inferred mastery](mc-overestimates-mastery-mtf-tracks-mastery.md) — related

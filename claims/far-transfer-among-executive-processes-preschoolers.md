@@ -50,3 +50,4 @@ Meta-analytic comparison of near- versus far-transfer effect sizes on executive 
 - [Isolated EF interventions show robust near-term EF gains but poor transfer, including to early mathematics](isolated-ef-interventions-poor-transfer.md) — reports the opposite
 - [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — related
 - [Interventions targeting SRL or EF show little evidence of far transfer to the other construct](srl-ef-interventions-no-far-transfer.md) — reports the opposite
+- [The EF training produced far transfer gains in early literacy skills in preschoolers](ef-training-far-transfer-literacy.md) — reports the opposite

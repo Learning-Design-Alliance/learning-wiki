@@ -49,3 +49,4 @@ Intention-to-treat ANCOVA comparisons on the 74-item trained-vocabulary naming t
 - [The experiential learning program improves patient health engagement at the immediate posttest, but the difference is no longer significant 3 months later](elt-ehealth-program-patient-engagement-mixed.md) — a broader claim this one bears on
 - [Overall PFA competence (total score) is significantly higher in the trained group only immediately after training, not at the 2-month follow-up](pfa-total-competence-t1-only.md) — a broader claim this one bears on
 - [SVVR training produces a larger immediate increase in nurses' confidence in delirium management than noninteractive video, but the between-group difference is not sustained at 1-month follow-up](svvr-immediate-confidence-gain-not-sustained.md) — a broader claim this one bears on
+- [Language performance at follow-up did not differ significantly between the experimental and control groups](no-language-difference-t3.md) — related

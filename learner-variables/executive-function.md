@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 199 claims (118 show a difference, 40 mixed, 41 no difference) · 126 studies (44 associational, 39 causal, 20 review, 17 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 34 of 126 report an effect size · 196 claims rest on one study
+> **Evidence** · 200 claims (118 show a difference, 40 mixed, 42 no difference) · 127 studies (44 associational, 40 causal, 20 review, 17 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 34 of 127 report an effect size · 197 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -237,6 +237,7 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [LEAPS produced small significant improvements in children's working memory (Cohen's d = 0.1) and inhibitory control (Cohen's d = 0.2)](../claims/leaps-executive-function-small-effects.md) [+W] — measured as an outcome of the instruction studied
 - [On the hardest cognitive flexibility task (DCCS level three), intervention children scored significantly lower than control children, though fewer control children progressed to that task](../claims/leaps-cognitive-flexibility-final-subset-lower.md) [~M] — measured as an outcome of the instruction studied
 - [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](../claims/ssel-increased-preschool-executive-functioning.md) [+M] — measured as an outcome of the instruction studied
+- [In Montessori classrooms, initial executive function does not predict academic achievement growth, unlike in conventional schools](../claims/montessori-executive-function-achievement-decoupling.md) [-W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

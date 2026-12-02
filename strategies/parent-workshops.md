@@ -75,6 +75,7 @@ Parent workshops work when they change what parents *do*, not just what they kno
 - [Involve parents through post-session education and environment customization so execution strategies transfer to home homework routines](parent-education-home-strategy-transfer-cog-fun.md)
 - [Parent-implemented at-home active motor training with sticky mittens](parent-implemented-sticky-mittens-home-training.md)
 - [Educators encourage parents to engage in collaborative tasks with their children at home through school-family cooperation](school-family-collaborative-task-encouragement.md)
+- [Teach-model-coach-review parent training cycle delivered via weekly telepractice](teach-model-coach-review-telepractice-parent-training.md)
 
 ## Examples
 - **Dialogic reading workshops** based on Whitehurst's shared-reading research: parents learn to ask expansion questions ("What happened next? Why?") during read-alouds; randomized trials show gains in children's expressive language when parents are trained with modeling and feedback.

@@ -65,3 +65,4 @@ Bardin's content analysis of free narratives on simulation days (Table 3) identi
 - [Neither class showed 'conceptual debugging': no more elaborate investigative strategy was observed in any group after interacting with the environments](gt-no-conceptual-debugging.md) — related
 - [Students framed \"simulation\" as exams and quizzes eliciting test anxiety, with no association to data or computer experiments](students-simulation-exam-frame-no-data-link.md) — related
 - [AI-supported tutoring and simulation environments develop nursing students' clinical self-efficacy by providing psychologically safe, risk-free practice settings](ai-learning-environments-build-self-efficacy.md) — related
+- [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related

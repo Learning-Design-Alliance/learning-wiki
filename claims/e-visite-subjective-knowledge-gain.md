@@ -50,3 +50,4 @@ Prospective single-center evaluation of the electronic ward round in winter seme
 - [Students rated video and audio transmission quality, connection stability, case comprehensibility and interaction options consistently good to very good](e-visite-technical-quality-ratings.md) — related
 - [Scenario-based simulation ward rounds combined with video feedback increase teaching satisfaction among gastroenterology residents](simulation-ward-rounds-video-feedback-increase-teaching-satisfaction.md) — related
 - [Blended teaching (TBL plus feedback and reflection) outperformed traditional bedside teaching on clinical reasoning performance](blended-teaching-tbl-feedback-reflection-beats-bedside-teaching.md) — related
+- [Students judged that videos cannot replace bedside tutorials but could supplement them, citing flexible access, better audio-visual features, better organisation, and provision of theory](students-videos-supplement-not-replace-bedside.md) — related

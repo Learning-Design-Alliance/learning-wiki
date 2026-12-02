@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 340 claims (214 show a difference, 62 mixed, 64 no difference) · 241 studies (93 causal, 60 associational, 37 quant-synthesis, 32 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 54 of 241 report an effect size · 329 claims rest on one study
+> **Evidence** · 344 claims (217 show a difference, 63 mixed, 64 no difference) · 243 studies (95 causal, 60 associational, 37 quant-synthesis, 32 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 56 of 243 report an effect size · 333 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -418,6 +418,10 @@ What a learner can read without effort, and whether the language of instruction 
 - [Heritage bilinguals assign gender to novel nonce words in accordance with morphophonological cues, with RR bilinguals patterning with monolinguals in opaque conditions](../claims/nonce-word-gender-cue-sensitivity-heritage-russian.md) [~M] — learners who differ on it differ in outcomes
 - [Reading fluency gains from the paired reading program did not last at five-month follow-up](../claims/paired-reading-fluency-gains-not-maintained-follow-up.md) [~M] — measured as an outcome of the instruction studied
 - [The paired reading program produced no effects on general reading ability at post-test or follow-up](../claims/paired-reading-no-effect-general-reading-ability.md) [-M] — measured as an outcome of the instruction studied
+- [Bilingual children were faster than monolinguals in reaction times on the modified Simon task, irrespective of dyslexia](../claims/bilinguals-faster-simon-task-rt.md) [+M] — learners who differ on it differ in outcomes
+- [Bilingualism × Dyslexia interaction in accuracy: the negative effect of dyslexia was limited to monolingual children, with bilingual dyslexics performing more accurately than monolingual dyslexics](../claims/bilingual-dyslexics-more-accurate-than-monolingual-dyslexics.md) [~M] — an instructional effect differs with it
+- [In a Grade 2 randomized quasi-experiment, MVRC produced significantly greater reading-fluency improvement than an alternative online reading program and instruction as usual](../claims/mvrc-grade2-fluency-gains-exceed-controls.md) [+M] — measured as an outcome of the instruction studied
+- [MVRC time and condition affected reading-fluency improvement more than phonics or listening-vocabulary improvement](../claims/mvrc-affects-fluency-more-than-control-measures.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

@@ -68,3 +68,4 @@ Interview theme: PLCs afforded teachers with different experience and content kn
 - [Most surveyed teachers make small customizations to OpenSciEd materials often or daily, commonly to shorten lessons, increase engagement, support prior knowledge and increase relevance](teacher-customizations-storyline-curriculum.md) — related
 - [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) — related
 - [Consistent participation in a cross-grade, cross-school professional learning community supported PKTP implementation and teacher learning](pktp-plc-supported-implementation.md) — related
+- [Teacher-led class-management time fell from 89.5% during traditional lessons to 8.8% during ESL lessons in one classroom observed before and after ESL lessons](esl-reduces-teacher-led-class-management.md) — related

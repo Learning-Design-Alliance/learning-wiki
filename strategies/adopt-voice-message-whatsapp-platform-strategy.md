@@ -49,6 +49,7 @@ The article recommends that EFL teachers "should adopt voice message chat on Wha
 
 - [Specify adapted lessons for discussion on the WhatsApp group to increase student engagement](adapted-lessons-whatsapp-discussion-strategy.md)
 - [Adopt mobile messaging applications, especially WhatsApp, across English-language teaching](adopt-whatsapp-mobile-apps-elt-strategy.md)
+- [Use the YATI approach in EFL speaking classes to help students overcome speaking problems](yati-recommendation-efl-speaking-classes.md)
 
 ## Examples
 -

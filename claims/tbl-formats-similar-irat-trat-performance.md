@@ -55,3 +55,4 @@ The comparison is between two non-randomised cohorts, medical students in the or
 - [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](team-rat-scores-higher-than-individual-rat.md) — related
 - [Merely modifying teaching methods in medical and dental schools has limited merit for steering students' learning approaches; no one-size-fits-all teaching method exists](teaching-method-modification-limited-merit.md) — related
 - [Dental students in a revised low-stress TBL format rated its effectiveness for learning more positively than medical students rated the original format, in a non-randomised comparison of two cohorts](low-stress-tbl-higher-perceived-effectiveness.md) — related
+- [Grading the iRAT improves iRAT performance in team-based learning, even after controlling for cohort effects](graded-irat-improves-irat-performance.md) — related

@@ -48,3 +48,4 @@ Seven-month post-course online test of 15 multiple-choice questions on basic con
 - [FC-TBL students achieved significantly higher molecular biology laboratory exam scores than LBL students](fc-tbl-higher-lab-exam-scores.md) — related
 - [FC-TBL students outperformed LBL students in four subsequent molecular-biology-related courses in the seventh and eighth semesters](fc-tbl-improves-subsequent-course-outcomes.md) — related
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — related
+- [No significant difference between FC and LBL groups on multiple-choice question scores](fc-no-difference-multiple-choice-scores.md) — related

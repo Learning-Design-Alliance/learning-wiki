@@ -52,3 +52,4 @@ Five-item intrinsic motivation scale (omega = 0.91) administered post-lesson; th
 - [Financial incentives do not decrease intrinsic motivation, though point estimates are too imprecise to detect any effect](incentives-no-intrinsic-motivation-harm.md) — related
 - [Terminology test advantage of tracing and pointing is not robust to adjustment for prior knowledge](tracing-pointing-terminology-not-robust-ancova.md) — related
 - [Adjusted self-evaluation of algorithmic thinking difference favoring inquiry was 0.35 points but was not robust to class composition](self-evaluation-difference-non-robust.md) — related
+- [Intrinsic motivation does not differ between students completing a science simulation at home and in class](simulation-motivation-equivalent-home-classroom.md) — related

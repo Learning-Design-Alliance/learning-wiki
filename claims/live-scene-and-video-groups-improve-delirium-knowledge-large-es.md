@@ -51,3 +51,4 @@ Quasi-experimental pre/post study of 131 physiotherapy and medicine students in 
 - [Score gains from before to after the seminar did not differ significantly between the scene and video groups](no-significant-gain-difference-between-scene-and-video-groups.md) — related
 - [Knowledge scores rose significantly within the live demonstration group from pre- to postdemonstration, with a large effect size](ld-within-group-knowledge-improvement-dental.md) — related
 - [Students rated the live scene as more useful for learning than the video (9.04 vs 8.21, p = 0.001)](live-scene-rated-more-useful-than-video.md) — related
+- [Attitude and practice scores also improved significantly within each group from baseline to post-intervention (p < 0.001).](smartphone-cme-attitude-practice-gains.md) — related

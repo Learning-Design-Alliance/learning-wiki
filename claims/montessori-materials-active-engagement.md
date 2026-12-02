@@ -49,3 +49,4 @@ The authors' mapping argument: the fetch-and-match activity "requires holding th
 - [Montessori materials support attention by isolating a single quality, so children focus on one new thing at a time](montessori-materials-attention-single-quality-isolation.md) — related
 - [Children who actively generate their own predictions show better conceptual learning about water displacement than children who observe matched predictions from another learner](diy-prediction-better-conceptual-learning-than-yoked-observation.md) — a broader claim this one bears on
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on
+- [The Montessori approach in this study was implemented through a specially furnished Montessori Hall with six activity corners, whose materials students selected themselves without teacher interference.](montessori-hall-six-corners-implementation.md) — related

@@ -71,3 +71,4 @@ Item characteristic curve for item 47 comparing the mirt 3PL model curve with em
 - [On ENEM 2009_Q27, most completers chose a distractor reflecting the misconception that gravity requires an atmosphere, and the item showed slightly negative discrimination](enem-gravity-atmosphere-misconception-2009-q27.md) — related
 - [Everyday heat and temperature conceptions remain highly relevant at the end of secondary school on ENEM items 2010_Q50 and 2013_Q48](enem-heat-temperature-conceptions.md) — related
 - [Brazilian high-school graduating students answer on average only about one third of Enem Natural Sciences items correctly, with the mean slowly decreasing from 2009 to 2014](enem-natural-sciences-one-third-correct-answers.md) — related
+- [A partial mastery structure, in which students answer TTFF by holding a misconception about the most attractive distractor, best fits a subset of questions](partial-mastery-most-attractive-distractor.md) — related

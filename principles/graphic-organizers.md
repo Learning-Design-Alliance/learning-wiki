@@ -224,6 +224,7 @@ A filled-in organizer, immediate comprehension, delayed retention, transfer and 
 - [Use digital graphic organizer applications for collaborative concept mapping](../strategies/digital-graphic-organizer-applications-strategy.md)
 - [Progress from small-group domain-specific mind maps to class-wide integration to fade scaffolding](../strategies/small-group-to-class-wide-mind-map-fading.md)
 - [Concept-map group construction, presentation and reflection lesson sequence for History lessons](../strategies/concept-map-group-construction-lesson-sequence.md)
+- [Use student-generated, unfixed semantic maps rather than teacher pre-planned maps when teaching L2 vocabulary](../strategies/student-generated-semantic-maps-strategy.md)
 
 ## Key Sources
 - Hall, T., & Strangman, N. (2002). *Graphic organizers*. National Center on Accessing the General Curriculum.

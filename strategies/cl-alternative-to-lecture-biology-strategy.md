@@ -51,6 +51,7 @@ The article recommends that "biology and science teachers in general are encoura
 - [Adopt cooperative TGT as an alternative mathematics teaching approach, supported by teacher training and ministry guidelines](tgt-implementation-strategy-religious-schools.md)
 - [Mathematics teachers should incorporate concept mapping and cooperative learning strategies in senior secondary trigonometry instruction](incorporate-concept-mapping-cooperative-learning-trigonometry.md)
 - [Train students in cooperative learning before applying cooperative techniques](train-students-before-cooperative-learning.md)
+- [Recommend mathematics lecturers adopt TPS collaboration with Android m-Learning for trigonometry teaching](recommend-tps-android-trigonometry-teaching.md)
 
 ## Examples
 -

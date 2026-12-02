@@ -48,3 +48,4 @@ Student-choice data from the subsequent Physics 2 semester, after complaints in 
 - [CAPA students devoted 3-6 hours weekly to physics self-study and complained of being overburdened relative to other courses](capa-students-3-6-hours-weekly-overburdened.md) — related
 - [Implementing the CAPA online homework system in Physics 1 was followed by higher final-exam grades, with the median rising by 8-10 points out of 100](capa-physics1-median-exam-gain-8-10-points.md) — related
 - [In Physics 2, final-exam grades correlated positively with CAPA use, though the small number of non-CAPA students made statistical assessment weak](capa-use-positively-correlated-physics2-grades.md) — related
+- [Teachers assigned to MVRC reported concerns and none chose to continue using the program, unlike teachers of the alternative technology](teacher-concerns-mvrc-adoption-refusal.md) — related

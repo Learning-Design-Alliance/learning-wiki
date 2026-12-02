@@ -57,3 +57,4 @@ Nine-question five-point Likert questionnaire completed by 87, 71 and 38 student
 - [Student evaluation of increased desire to learn about the subject was high (4.9 of 5) after the embedded research experience](cures-increased-desire-to-learn-4-9.md) — related
 - [Social gamification was associated with more students completing the course and engaging with advanced topics than in previous editions](social-gamification-completion-engagement.md) — related
 - [Task completion rate was higher on gamified platforms than in the non-gamified condition](gamified-higher-task-completion-rate.md) — related
+- [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related

@@ -53,3 +53,4 @@ The review's third section examines hypothesized links between selective attenti
 - [Early math and literacy development intertwine in early childhood](early-math-literacy-development-intertwine.md) — related
 - [Classic African board games function as learning spaces where multidomain learning occurs](classic-african-board-games-learning-spaces.md) — related
 - [The article hypothesizes cognitive mechanisms linking physical activity to academic achievement but offers no direct test of them](physical-activity-cognitive-mechanisms-hypothesized.md) — related
+- [The authors attribute the yoga effects to physical-activity-related brain changes, while noting research on mechanisms in children is very limited](yoga-mechanism-brain-changes-hypothesis.md) — related

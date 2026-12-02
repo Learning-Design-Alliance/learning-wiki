@@ -60,3 +60,4 @@ Web-based randomized controlled trial in 3 Swiss university hospitals; 43 e-lear
 - [Video materials preferentially promote clinical skill acquisition over written materials](video-materials-better-skill-acquisition-than-written.md) — related
 - [Didactic lectures produced greater knowledge gain than asynchronous computer-based modules for novice learners in an acute care course](didactic-beats-asynchronous-knowledge-gain-novices.md) — reports the opposite
 - [Introductory students who completed Direct Measurement Video model-making activities outperformed those who did not](dmv-model-making-activities-outperformance.md) — related
+- [Students who completed at least half the Web-based modules showed greater immediate gains in mental health knowledge and positive automatic thoughts than low completers, with no sustained difference at 6 months](doremifa-high-completion-immediate-gains.md) — related

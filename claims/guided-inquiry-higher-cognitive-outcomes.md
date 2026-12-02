@@ -72,3 +72,5 @@ A countervailing comparison reported in the review's Table 6: on the photosynthe
 - Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
 - [Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science](guided-inquiry-beats-conventional-science-achievement.md) — a narrower finding that bears on this claim
 - [Guided inquiry significantly outperformed conventional teaching among reflective-style students (simple effect)](guided-inquiry-favors-reflective-simple-effect.md) — related
+- [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
+- [The three levels of inquiry sequence is more effective than conventional teaching for scientific reasoning overall](three-levels-inquiry-more-effective-than-conventional.md) — related
