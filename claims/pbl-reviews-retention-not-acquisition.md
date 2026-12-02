@@ -52,3 +52,4 @@ Background synthesis in the article's introduction, attributing these conclusion
 - [PBL is superior to conventional instruction for long-term retention, according to a meta-synthesis of meta-analyses](pbl-superior-long-term-retention.md) — possibly the same claim (merge candidate)
 - [Problem-based learning is reported to have positive effects on class attendance, student retention, knowledge retention, and conceptual understanding](problem-based-learning-positive-effects.md) — related
 - [A special-issue study devised an item-level causal model testing how individual problem characteristics influence student learning and achievement in PBL](problem-characteristics-item-level-causal-model-study.md) — related
+- [Students familiar with the PBL approach and having prior subject knowledge are not influenced by application duration](pbl-familiarity-buffers-duration-effect.md) — related

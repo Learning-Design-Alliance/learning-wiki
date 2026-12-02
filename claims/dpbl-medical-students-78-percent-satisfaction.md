@@ -47,3 +47,4 @@ A meta-analysis of satisfaction percentages and converted Likert-scale values ac
 ## Related Claims
 - [Medical students' satisfaction scores with DPBL exhibit marked variability ranging from 50 to 100%](dpbl-satisfaction-scores-marked-variability.md) — related
 - [Students report that feedback in DPBL is occasionally lacking despite general contentment with tasks](dpbl-feedback-occasionally-lacking.md) — related
+- [Findings on satisfaction and attitude outcomes of DPBL are mixed, and no studies reported cost or adverse effects](dpbl-satisfaction-attitudes-mixed.md) — related

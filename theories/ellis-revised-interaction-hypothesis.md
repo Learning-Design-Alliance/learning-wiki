@@ -49,7 +49,8 @@ Rod Ellis critically evaluates the Interaction Hypothesis and argues that becaus
 - [Interaction hypothesis (Long): negotiation of meaning during interaction generates comprehensible input that drives L2 acquisition](interaction-hypothesis-negotiation-comprehensible-input.md)
 
 ## Examples
--
+
+- [Use INS as a neural biomarker to investigate second-language teaching-learning interaction](../strategies/ins-biomarker-l2-teaching-learning-research-strategy.md)
 
 ## Key Sources
 - Sadtono, Eugenius, Ed. (1991). Language Acquisition and the Second/Foreign Language Classroom. Anthology Series 28. SEAMEO Regional Language Centre. https://eric.ed.gov/?id=ED367161

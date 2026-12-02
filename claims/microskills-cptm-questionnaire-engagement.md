@@ -82,3 +82,4 @@ Resource utilization showed "no statistically significant difference", which the
 - [Students in the CBL multimodal imaging group reported higher learning interest, study ability, clinical thinking and case analysis ability than traditional-group students](cbl-multimodal-higher-subjective-evaluations.md) — related
 - [The improvement in theoretical and skill test scores over the internship was significantly greater in the combined CBL and clinical pathway group than in the traditional teaching group](cbl-clinical-pathway-greater-score-improvement.md) — related
 - [Satisfaction with practical teaching was significantly higher in the combined CBL and clinical pathway group (4.80 ± 0.61) than in the traditional teaching group (3.69 ± 0.82)](cbl-clinical-pathway-higher-satisfaction.md) — related
+- [Experimental evaluations of educational chatbots primarily point to improved learning and subjective satisfaction](chatbot-experiments-improved-learning.md) — related

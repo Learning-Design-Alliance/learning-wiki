@@ -52,3 +52,4 @@ Random-effects meta-analysis of seven studies comparing active and passive commu
 - [Pooled analysis finds no significant association between active commuting to school and mathematics performance](acs-math-pooled-odds-ratio-null.md) — possibly the same claim (merge candidate)
 - [Among younger children, active commuting shows negative associations with grades and reading comprehension in some studies](acs-negative-associations-younger-children.md) — related
 - [Active commuting to and from school is not associated with improvements in mathematics and language achievement](active-commuting-not-associated-math-language.md) — a broader claim this one bears on
+- [Physical activity interventions do not significantly improve language-related skills (pooled ES 0.16, CI crossing zero)](pa-interventions-language-skills-null.md) — related

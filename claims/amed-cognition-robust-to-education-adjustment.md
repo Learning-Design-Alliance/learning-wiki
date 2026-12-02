@@ -52,3 +52,4 @@ Sensitivity analyses (Table S4 in supporting information) repeating the cross-se
 - [Higher Mediterranean diet adherence is not associated with slower cognitive decline over 5 to 10 years](mediterranean-diet-not-associated-slower-decline.md) — related
 - [Higher fish intake is associated with slower cognitive decline over 5 to 10 years in AREDS2](fish-intake-slower-cognitive-decline.md) — related
 - [Higher fish intake is associated with lower risk of cognitive impairment in older adults](fish-intake-lower-cognitive-impairment-risk.md) — related
+- [Greater amounts of PA are associated with reduced risk of cognitive impairment and dementia, with strong evidence](pa-reduces-dementia-risk.md) — related

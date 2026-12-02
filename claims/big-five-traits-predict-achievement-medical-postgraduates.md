@@ -66,3 +66,7 @@ Regression analyses in the cross-sectional survey (Table 2). All five Big Five t
 - [Perceived positive personality factors correlate positively with learning outcomes, strongest for conscientiousness and the dialogue-only model](trait-learning-correlations-dialogue-only-strongest.md) — related
 - [No pre-existing personality, motivation, self-efficacy, or attitude-toward-AI differences distinguished dropouts from completers](no-preexisting-traits-dropout-completer-maic.md) — related
 - [Trait-aware advising: conscientiousness and neuroticism jointly moderate the workload–achievement relation, and self-efficacy relates to workload choice and grades](trait-moderation-of-workload-achievement-relation-advising.md) — related
+- [Extraversion, Openness to Experience, and Agreeableness show no generalizable validity for college grades](extraversion-openness-agreeableness-no-grades-validity.md) — reports the opposite
+- [Neuroticism is negatively related to academic satisfaction (corrected mean correlation –.369)](neuroticism-academic-satisfaction-negative.md) — related
+- [Study period moderates the Agreeableness–grades relationship, with higher correlations for basic/Bachelor than main/Master studies](study-period-moderates-agreeableness-grades.md) — related
+- [Big Five traits do not predict academic retention; Conscientiousness–retention could not be meta-analyzed for lack of coefficients](big-five-no-retention-prediction.md) — related

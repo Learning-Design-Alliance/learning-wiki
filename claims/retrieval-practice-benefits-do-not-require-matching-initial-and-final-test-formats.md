@@ -106,3 +106,4 @@ The chapter reports Rohrer et al. (2010), where "this retrieval practice activit
 - [Student answers depend on the representational format and context of FMCE questions](fmce-representational-contextual-dependence.md) — related
 - [Performance trends across expertise groups are similar regardless of whether students received multiple-choice or free-response question formats](similar-performance-trends-mc-vs-free-response.md) — related
 - [Practising retrieval in any question format enhances 1-week retention on both verbatim and inference questions relative to a no-retrieval study-only control](retrieval-practice-all-formats-enhance-retention.md) — related
+- [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — reports the opposite

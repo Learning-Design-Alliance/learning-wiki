@@ -57,3 +57,4 @@ Meta-analysis of 6 mathematical-fluency studies (n = 1369): pooled g = 0.03 unde
 - [In-classroom physical activity breaks significantly improve primary school children's spelling performance](icpab-improve-spelling.md) — related
 - [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](icpab-no-effect-mathematics.md) — a broader claim this one bears on
 - [In-classroom physical activity breaks show no significant effect on primary school children's reading performance](icpab-no-effect-reading.md) — related
+- [Physical activity interventions show a small pooled improvement in reading (pooled ES 0.13)](pa-interventions-improve-reading.md) — related

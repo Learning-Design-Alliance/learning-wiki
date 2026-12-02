@@ -55,3 +55,6 @@ Narrative review synthesis of recent declarative-memory TMR studies (word pairs,
 - [TMR during REM sleep, but not SWS, reduces arousal ratings of negative emotional pictures](tmr-rem-reduces-emotional-arousal.md) — related
 - [Full word-pair cues can promote rather than disrupt reactivation when delivered with sufficient spacing and during stable NREM sleep](full-pair-cues-effective-under-boundary-conditions.md) — related
 - [Sleep following learning within a few hours enhances hippocampus-dependent declarative vocabulary memory in high school students](sleep-after-learning-enhances-declarative-vocabulary-memory.md) — related
+- [Focal analyses: NREM TMR significantly benefits spatial memory, associative learning, language acquisition, skill learning, and cognitive bias modification, but not false memories or fear extinction](tmr-focal-analyses-nrem-domains.md) — related
+- [TMR influences declarative memory, skill learning, and other learning types, but not conditioning](tmr-learning-type-moderator.md) — a broader claim this one bears on
+- [TMR effectiveness depends on cueing stage: significant for N2 and SWS, not for REM, unsupervised cueing, or wakefulness](tmr-cueing-stage-nrem-effective-rem-wake-not.md) — a narrower finding that bears on this claim

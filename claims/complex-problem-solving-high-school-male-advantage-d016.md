@@ -47,3 +47,4 @@ Study 1 age-by-depth-of-knowledge analysis (Table 3), limited because many artic
 ## Related Claims
 - [Prior research attributes growing male superiority in word problem solving to age, with onset debated between sixth grade and high school](gender-gap-word-problems-increases-with-age.md) — related
 - [Basic conclusions about male-female achievement gaps and changes in gaps as students progress through school may change when models account for test effort](male-female-gap-conclusions-sensitive-to-test-effort.md) — related
+- [Depth of knowledge alone did not significantly predict gender differences in Study 1, but tests with a higher proportion of Level 3 or 4 items yielded larger male-favoring effect sizes in Study 2, and a small male advantage (d = +0.16) on complex problems appears in high school](depth-of-knowledge-complex-problem-solving-gender-gap.md) — possibly the same claim (merge candidate)

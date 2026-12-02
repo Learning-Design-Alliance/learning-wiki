@@ -59,3 +59,4 @@ Quasi-experimental study (Omlor et al., 2022) summarized in the review's VR tabl
 - [iVR training has been reported as 34 times more cost-effective than a traditional course format](ivr-34x-more-cost-effective-than-traditional-course.md) — related
 - [Trainees support extending the 3D video format to other medical procedures](support-extending-vr-to-other-procedures.md) — related
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — related
+- [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related

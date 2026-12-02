@@ -59,3 +59,8 @@ Random-effects meta-analysis combining five acute and chronic studies (fewer tha
 - [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](active-lessons-no-effect-cognition.md) — related
 - [Chronic physical activity interventions have a significant small-to-medium pooled positive effect on cognitive function in children and adolescents (ES=0.46), with high heterogeneity](chronic-pa-interventions-positive-cognition-youth-pooled-es.md) — a broader claim this one bears on
 - [Classroom-based physical activity breaks show favorable associations with cognitive functioning, academic behaviors, and/or academic achievement in eight of nine studies, with 40% of associations positive and none negative](classroom-activity-breaks-favorable-associations.md) — related
+- [Physical activity interventions significantly improve composite academic scores (pooled ES 0.26)](pa-interventions-improve-composite-scores.md) — related
+- [Physical activity interventions show a small pooled improvement in reading (pooled ES 0.13)](pa-interventions-improve-reading.md) — related
+- [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](pa-interventions-increase-on-task-behavior.md) — related
+- [Physical activity interventions do not significantly improve language-related skills (pooled ES 0.16, CI crossing zero)](pa-interventions-language-skills-null.md) — related
+- [Physical activity interventions significantly improve mathematics-related skills in children (pooled ES 0.21)](pa-interventions-improve-mathematics-skills.md) — related

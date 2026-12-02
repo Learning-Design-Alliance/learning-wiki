@@ -69,3 +69,4 @@ The report describes a correlation between loan-related and job-related stress: 
 - [Black teachers were more likely than other teachers to have borrowed for their education and to report high stress from student loan debt](black-teachers-student-loan-burden.md) — related
 - [Black teachers have the highest borrowing and repayment rates of all subgroups studied, with 31.4% still owing their entire balance — nearly 3 times the share of all teachers](black-teachers-disproportionate-loan-debt.md) — related
 - [Over a third (36.7%) of borrowing teachers have worked multiple jobs because of student loans, and the share rises with monthly repayment amounts](loan-debt-multiple-jobs-teachers.md) — related
+- [Primary school teachers report higher stress than secondary school teachers, who report moderate levels](primary-teachers-more-stressed-than-secondary.md) — related

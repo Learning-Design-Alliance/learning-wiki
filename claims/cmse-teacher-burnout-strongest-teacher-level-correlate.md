@@ -60,3 +60,6 @@ Random-effects meta-analysis of teacher-level factors across the 87 included stu
 - [Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion](teaching-self-efficacy-emotional-exhaustion-null.md) — related
 - [After happiness training, depersonalization declined significantly and personal accomplishment rose significantly from pre-test to post-test among primary school teachers in one uncontrolled pre-post study; personal accomplishment remained high at follow-up](happiness-training-depersonalization-personal-accomplishment.md) — related
 - [Lifestyle factors predict emotional exhaustion and depersonalization differently](lifestyle-ee-dp-subscale-differences.md) — related
+- [All three burnout dimensions show medium negative relationships with job satisfaction in teachers](burnout-dimensions-negative-job-satisfaction.md) — related
+- [High teacher self-efficacy is associated with quality teaching, positive emotions, and low burnout, while low self-efficacy precedes burnout, particularly among younger teachers](teacher-self-efficacy-wellbeing-burnout.md) — related
+- [High workload and classroom demands are associated with stress, burnout, and mental health problems, while reduced workload and job resources relate to better health and job satisfaction](teacher-workload-burnout-wellbeing.md) — related

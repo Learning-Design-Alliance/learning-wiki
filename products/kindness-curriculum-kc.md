@@ -33,4 +33,4 @@ A secular 12-week mindfulness-based curriculum for preschool classrooms that dev
 
 ## Key Sources
 - Flook Lisa, Goldberg Simon B., Pinger Laura, Davidson Richard J. (2015). Promoting prosocial behavior and self-regulatory skills in preschool children through a mindfulness-based kindness curriculum. Developmental Psychology. https://doi.org/10.1037/a0038256
-- Courbet, O., Daviot, Q., Kalamarides, V., Habib, M., & Villemonteix, T. (2025). Promoting psychological well-being in preschoolers through mindfulness-based socioemotional learning: A randomized-controlled trial.
+- Courbet, O., Daviot, Q., Kalamarides, V., Habib, M., & Villemonteix, T. (2025). Promoting psychological well-being in preschoolers through mindfulness-based socioemotional learning: A randomized-controlled trial. [doi:10.1007/s10802-024-01220-x](https://doi.org/10.1007/s10802-024-01220-x)

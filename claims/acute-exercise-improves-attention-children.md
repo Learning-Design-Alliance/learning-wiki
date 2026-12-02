@@ -54,3 +54,5 @@ The review attributes to Hillman et al. (2009) the finding that "single, acute b
 - [Exercise intensity differentially moderates acute exercise cognitive benefits, with moderate intensity favoring executive functions and high intensity favoring information processing](exercise-intensity-moderates-cognitive-benefits.md) — related
 - [Evidence for effects of acute bouts of physical activity on children's attention is weak and inconclusive](acute-physical-activity-children-attention-weak-evidence.md) — reports the opposite
 - [Two 20-min MVPA bouts in a school morning yielded better selective attention than one bout or remaining seated (B = −0.26; 95% CI (−0.52, −0.00))](two-bouts-better-than-one-selective-attention.md) — a narrower finding that bears on this claim
+- [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — a broader claim this one bears on
+- [In preadolescent children (6-13 years), PA shows small-to-moderate effects on cognitive and academic outcomes (effect sizes 0.13-0.30)](pa-preadolescent-cognition-small-effects.md) — related

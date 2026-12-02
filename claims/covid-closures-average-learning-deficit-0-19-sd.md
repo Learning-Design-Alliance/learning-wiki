@@ -62,3 +62,4 @@ Random-effects robust-variance-estimation meta-analysis of 239 effect sizes from
 - [Post-COVID boys showed no significant literacy or schooling-attainment loss and had 2% lower out-of-school rates](post-covid-boys-no-literacy-loss.md) — a narrower finding that bears on this claim
 - [The COVID-19 school closures in the Netherlands produced declines in learning gains in reading, spelling and math for almost 300,000 primary students](covid-dutch-primary-learning-gain-declines-three-domains.md) — a narrower finding that bears on this claim
 - [Whether longer school closures cause larger learning deficits remains an open question requiring cross-country comparison](longer-lockdowns-larger-learning-deficits-open-question.md) — related
+- [Recorded Covid-19 learning losses include 0.19 SD in math and 0.29 SD in Dutch for Belgian Grade 6 students and an average 0.08 SD loss for Dutch Grade 4–7 students](recorded-loss-magnitudes-belgium-netherlands.md) — related

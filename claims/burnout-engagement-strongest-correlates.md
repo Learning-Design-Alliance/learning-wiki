@@ -51,3 +51,4 @@ Correlates results (Table 3): "The strongest significant correlate with all five
 - [Teacher-student relationships are the strongest interpersonal predictor of hedonic, occupational, and overall teacher wellbeing](teacher-student-relationships-strongest-interpersonal.md) — related
 - [Occupational commitment is the strongest positive consequence and turnover intentions the strongest negative consequence of teacher wellbeing](wellbeing-consequences-commitment-turnover.md) — related
 - [Magnitude of competency change correlated positively with age and job satisfaction and negatively with burnout and complaints](change-magnitude-correlates-sociodemographic-organizational.md) — related
+- [High workload and classroom demands are associated with stress, burnout, and mental health problems, while reduced workload and job resources relate to better health and job satisfaction](teacher-workload-burnout-wellbeing.md) — possibly the same claim (merge candidate)

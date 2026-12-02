@@ -87,3 +87,6 @@ Narrative synthesis of 9 USMLE benchmark evaluation studies within the review's 
 - [Re-evaluated ChatGPT GPT-3.5 showed no marked improvement (38.8% vs 35.4%), while all models released after September 2024 met the examination's passing criteria](gpt35-stagnant-post-september-2024-models-pass.md) — related
 - [Six of seven LLMs exceeded the CNMLE passing threshold under zero-shot settings, with Chinese-corpus model Baichuan achieving the highest accuracy (86.67%)](llm-cnmle-zero-shot-accuracy-baichuan-highest.md) — related
 - [On the LearnArena benchmark, GPT-4o achieves the best average win rate (0.77), and learning ability improves with model scale but with diminishing gains](learnarena-gpt4o-best-scale-diminishing-gains.md) — related
+- [Across 12 studies, ChatGPT-3.5 performed well in 4 medical exams, average in 4, and badly in 4](chatgpt-35-mixed-performance-twelve-medical-exams.md) — related
+- [GPT-4 outperformed ChatGPT-3.5 on medical exams, while ChatGPT-3.5 outperformed earlier GPT models](gpt-4-outperformed-chatgpt-35-medical-exams.md) — possibly the same claim (merge candidate)
+- [Large language models achieve a pooled accuracy of 0.51 on United States Medical Licensing Examination questions](llm-usmle-pooled-accuracy-0-51.md) — a broader claim this one bears on

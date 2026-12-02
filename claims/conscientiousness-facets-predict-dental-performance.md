@@ -53,3 +53,4 @@ Facet-level correlational analysis (Table 6, N = 144) of NEO-PI-R conscientiousn
 - [Conscientiousness shows the strongest links to SRL and robustly predicts academic performance even after accounting for cognitive ability](conscientiousness-predicts-achievement-srl-link.md) — a broader claim this one bears on
 - [Agreeableness predicts clinical performance while extraversion and openness relate only to academic achievement and neuroticism to neither](other-big-five-domains-dental-performance-patterns.md) — related
 - [Deliberation failed to predict any success criterion, diverging from previous dental-education findings](deliberation-null-dental-performance.md) — related
+- [Facet-level analyses show only openness to ideas among Openness facets, and four of six Neuroticism facets, have significant validity for grades](facet-level-validity-openness-neuroticism.md) — related

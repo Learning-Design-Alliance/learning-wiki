@@ -58,3 +58,4 @@ The review derives this hypothesis from prior empirical work it cites (e.g., Hom
 - [Teacher-student interaction has a positive and significant influence on student interaction in work groups during online collaborative learning.](teacher-student-interaction-boosts-group-interaction.md) — a narrower finding that bears on this claim
 - [Emotional engagement positively influences active learning and mediates the effects of interactions and social presence](emotional-engagement-mediation-active-learning.md) — a narrower finding that bears on this claim
 - [Social presence positively influences active learning in social web-based collaborative learning](social-presence-positive-influence-active-learning-swbcl.md) — a narrower finding that bears on this claim
+- [Findings on social presence and parasocial interaction from instructor presence are inconclusive](instructor-presence-social-outcomes-inconclusive.md) — a narrower finding that bears on this claim

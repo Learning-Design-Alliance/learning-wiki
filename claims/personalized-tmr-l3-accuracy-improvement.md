@@ -72,3 +72,4 @@ Two-way ANOVA (group × time) on L3 accuracy in the word-pair memory task; the o
 - [Full word-pair cues can promote rather than disrupt reactivation when delivered with sufficient spacing and during stable NREM sleep](full-pair-cues-effective-under-boundary-conditions.md) — related
 - [Multivariate classification of SW power, spindle power, and SW-spindle coupling distinguishes the personalized TMR, TMR, and control groups above chance, peaking around 3 s after cue onset](svm-classification-personalized-tmr-signatures.md) — related
 - [Hippocampal sharp-wave ripples during SWS and waking support memory consolidation and spatial task performance](swr-replay-supports-consolidation-and-spatial-memory.md) — related
+- [Focal analyses: NREM TMR significantly benefits spatial memory, associative learning, language acquisition, skill learning, and cognitive bias modification, but not false memories or fear extinction](tmr-focal-analyses-nrem-domains.md) — related

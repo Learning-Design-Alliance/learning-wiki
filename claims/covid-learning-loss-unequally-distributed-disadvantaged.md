@@ -51,3 +51,5 @@ Difference-in-differences regression analysis comparing the 2019/2020 cohort's m
 - [Students in The Netherlands lost on average 3.16 percentile points (0.08 SD) in achievement during the 8-week COVID-19 lockdown](dutch-lockdown-learning-loss-3-percentile-points.md) — related
 - [COVID-19-related school closures in spring 2020 had a negative overall effect on student achievement (median −0.08 SD across eleven studies)](covid-school-closures-negative-achievement-effect.md) — a broader claim this one bears on
 - [Social and physical isolationism during COVID-19 is disadvantageous to educational engagement in OMS](social-distancing-harms-educational-engagement.md) — related
+- [Four of eight studies observed increased inequality, with disadvantaged demographics experiencing larger Covid-19 learning losses](covid-learning-loss-inequality-increase.md) — a broader claim this one bears on
+- [Recorded Covid-19 learning losses include 0.19 SD in math and 0.29 SD in Dutch for Belgian Grade 6 students and an average 0.08 SD loss for Dutch Grade 4–7 students](recorded-loss-magnitudes-belgium-netherlands.md) — related

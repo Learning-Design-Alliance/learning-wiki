@@ -68,3 +68,4 @@ Heterogeneity assessment using I², Cochrane's Q and Tau statistics (REML) acros
 - [Cheat sheet type was not significantly associated with exam performance on either exam, though a moderate non-significant trend favoured self-created sheets on the final](cheatsheet-type-no-significant-performance-difference.md) — related
 - [Sub-group analysis: observational studies show a larger OBE advantage (MD 6.89) than quasi-experimental studies (MD 3.79), with no statistically significant difference between designs](obe-subgroup-observational-versus-quasi-experimental.md) — related
 - [Students prefer open-book exams, citing reduced stress and less intrusive oversight, and OBEs offer institutions logistical advantages](student-preference-and-logistical-advantages-of-obe.md) — related
+- [Open-book assessment was reported by most participants as less stressful than closed-book assessment](open-book-assessment-less-stressful.md) — related

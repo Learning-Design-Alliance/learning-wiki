@@ -51,3 +51,4 @@ Narrative review of prior literature in the introduction; the article reports th
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - [Six component reading skills show strong average relationships with reading comprehension in struggling adult readers (rs ≥ .50)](six-strong-component-skills-adult-reading-comprehension.md) — reports the opposite
 - [Phonemic segmentation training favored over rhyme/alliteration training on print knowledge, phonological processing, and early reading/writing (Yeh 2003), with substantively important but non-significant differences](phonemic-segmentation-favored-over-rhyme-alliteration-yeh.md) — related
+- [Within-domain correlations exceed between-domain correlations, supporting overlapping components especially for reading](within-domain-correlations-exceed-between-domain.md) — related

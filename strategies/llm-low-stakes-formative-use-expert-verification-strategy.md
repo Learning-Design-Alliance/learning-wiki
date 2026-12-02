@@ -61,6 +61,7 @@ The article recommends that LLM use in foundational biomedical education focus o
 - [Position AI writing-support systems as adjuncts to supervision and prompts for reflective dialogue rather than authoritative sources of truth](ai-writing-support-as-adjunct-to-supervision.md)
 - [Verify LLM outputs against primary sources, cross-check models against each other, prompt for reasoning, and start a new chat when errors persist](llm-research-verification-practices-strategy.md)
 - [Add instructor-designed prompt scaffolds, verification steps, and instructor oversight to structured AI-use implementations](instructor-scaffolds-verification-structured-ai-use.md)
+- [Provide postscenario feedback that lets learners review errors, rationales, and expert responses](postscenario-feedback-review-errors-rationales.md)
 
 ## Examples
 -

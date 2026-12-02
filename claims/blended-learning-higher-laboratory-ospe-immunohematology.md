@@ -66,3 +66,4 @@ Parallel-group randomized controlled study over five fall semesters (2020–2024
 - [Blended learning is as effective as face-to-face lecture and e-learning alone for acquiring practical local anaesthesia skills](blended-equal-practical-skills-local-anaesthesia.md) — related
 - [Blended GC-plus-traditional teaching produced non-inferior learning satisfaction and academic achievement compared with traditional teaching, with no significant between-group differences in progress](blended-gc-non-inferior-outcomes.md) — related
 - [Repeated testing added to a blended learning course significantly improves risk estimation and communication achievement in medical students (d = .94)](repeated-testing-improves-re-c-achievement-blended.md) — related
+- [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related

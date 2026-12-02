@@ -44,7 +44,8 @@ The article describes a virtual TBL implementation designed to mirror face-to-fa
 - [P1 Virtual Tbl Higher Irat Trat Lower Tapp](../claims/p1-virtual-tbl-higher-irat-trat-lower-tapp.md) [~M]
 
 ## Related Designs
-- 
+
+- [Three-phase blended learning design: pre-class self-directed materials, in-class TBL, post-class team review](fc-tbl-three-phase-blended-design.md)
 
 ## Examples
 -

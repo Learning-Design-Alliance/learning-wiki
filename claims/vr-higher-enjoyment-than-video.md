@@ -61,3 +61,4 @@ MANCOVA in the same randomized experiment (N = 91) using five enjoyment items fr
 - [The VR simulation produced a significantly increased feeling of presence compared with 360-degree NRP video](vr-nrp-higher-presence-than-360-video.md) — related
 - [Immersive VR conditions outperform 2D video on knowledge retention, and Game-VR yields the highest overall preparedness](game-vr-highest-preparedness.md) — related
 - [Self-rated interest in VR for learning rose from pretest to posttest in the full sample while exploring an educational VR environment via HMD](vr-hmd-increases-situational-interest-in-vr-learning.md) — related
+- [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — a broader claim this one bears on

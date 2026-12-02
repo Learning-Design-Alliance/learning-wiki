@@ -54,3 +54,6 @@ Systematic review synthesis of 29 experimental or quasi-experimental studies com
 - [Umbrella review by Tene et al. found no significant association between immersive technologies and improvements in medical education and training versus traditional methods](immersive-technologies-no-significant-association-umbrella-review.md) — reports the opposite
 - [Three of four procedural-skill studies showed I-VR superior to less immersive methods for task performance](ivr-procedural-skill-advantage.md) — a narrower finding that bears on this claim
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — reports the opposite
+- [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — reports the opposite
+- [HMD-based training is effective or noninferior for practical skills, especially in surgery](hmd-skills-training-noninferior.md) — a narrower finding that bears on this claim
+- [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — related

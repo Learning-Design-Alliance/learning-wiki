@@ -51,3 +51,6 @@ Random-effects meta-analysis of 28 effect sizes from 21 chronic PA intervention 
 - [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](icpab-no-effect-cognition.md) — related
 - [Active commuting to and from school is not significantly associated with cognitive performance in children and adolescents (pooled ES = −0.02)](acs-not-associated-cognitive-performance-pooled.md) — related
 - [Classroom-based physical activity showed no statistically significant pooled effect on cognitive function in primary school children (SMD = 0.33, CI crossing zero)](classroom-physical-activity-no-effect-cognitive-function.md) — a narrower finding that bears on this claim
+- [Intervention effects on academic achievement are not associated with children's age or intervention length](pa-effect-not-associated-age-length.md) — related
+- [Physical activity interventions significantly improve mathematics-related skills in children (pooled ES 0.21)](pa-interventions-improve-mathematics-skills.md) — related
+- [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](pa-interventions-increase-on-task-behavior.md) — related

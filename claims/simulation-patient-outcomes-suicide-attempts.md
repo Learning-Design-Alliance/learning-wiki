@@ -47,3 +47,4 @@ Narrative synthesis of 3 RCTs (n = 13,401) assessing patient outcomes; two found
 ## Related Claims
 - [RCTs report objective behavioral changes after simulation training, including increased peer referral, longer crisis-line calls, and improved management of suicidal crises](simulation-behavior-changes-rcts-suicide.md) — related
 - [Secondary students in PUSD reported declining rates of chronic sadness/hopelessness and suicidal ideation from 2020/21 to 2022/23](pusd-chks-declining-sadness-suicidal-ideation.md) — related
+- [Client-level change following therapist training was absent or small in the two studies measuring client variables as outcomes](client-level-change-absent-after-training.md) — reports the opposite

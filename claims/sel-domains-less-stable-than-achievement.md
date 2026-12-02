@@ -62,3 +62,4 @@ The study's abstract reports a comparison of stability of academic achievement r
 - [Internalizing and externalizing behavioral problems show moderate to strong rank-order stability from grade 1 to grade 4](behavior-problems-stability-elementary.md) — related
 - [The striking short-term improvements of early educational interventions fade out over time, with pre-existing child differences explaining much of the fade-out in math](early-intervention-fade-out-preexisting-differences.md) — related
 - [The mutualism model predicts low or zero correlation between early-childhood and adult performance, with stability of intelligence increasing during development](mutualism-low-early-predictability-increasing-stability.md) — reports the opposite
+- [Narrow facet-level and maladaptive trait measures are less rank-order stable than broader domain and adaptive trait measures](facet-maladaptive-measures-less-stable.md) — related

@@ -51,3 +51,4 @@ Hierarchical linear modelling of 30-day ambulatory assessment data from 231 univ
 - [Negative affect is particularly high when students study many hours with low concentration, and particularly low when they study few hours and procrastinate less](study-time-strategies-interact-negative-affect.md) — related
 - [Perceived study time predicts higher same-day goal achievement at the within-person level but not at the between-person level](within-person-study-time-goal-achievement.md) — related
 - [Day-to-day physical activity shows no significant total association with daily learning goal achievement, reflecting inconsistent mediation via affect](daily-physical-activity-inconsistent-mediation-learning-goal.md) — related
+- [Procrastination is highly prevalent, affecting the large majority of college students and roughly 15-20% of adults chronically](procrastination-prevalence-college-students-adults.md) — related

@@ -59,3 +59,7 @@ Random-effects subgroup analysis comparing the two ChatGPT model versions across
 - [Frontier LLM scores on the FRCS Urology examination represent a substantial improvement over ChatGPT-3.5's reported 35% failure](frontier-llms-improve-over-chatgpt-3-5-frcs-urol.md) — a narrower finding that bears on this claim
 - [ChatGPT-3.5 performed significantly worse on Arabic-language medical questions (43.9%) than its pooled published accuracy on English-language medical questions (60.7%)](chatgpt-arabic-lower-than-english-medical-accuracy.md) — related
 - [LLMs answer diagnosis questions significantly better than treatment questions in medical multiple-choice items](treatment-questions-solved-worse-than-diagnosis.md) — related
+- [In a systematic review of 60 records on ChatGPT in health care, benefits were cited in 51 records (85.0%) and concerns in 58 records (96.7%)](chatgpt-benefits-51-of-60-concerns-58-of-60.md) — related
+- [Large language models achieve a pooled overall accuracy of 0.61 on health care examination questions](llm-medical-exam-pooled-accuracy-0-61.md) — related
+- [ChatGPT achieves an overall integrated accuracy of 56% in answering medical questions across 17 pooled studies](chatgpt-pooled-medical-accuracy-56-percent.md) — related
+- [Large language models achieve a pooled accuracy of 0.51 on United States Medical Licensing Examination questions](llm-usmle-pooled-accuracy-0-51.md) — related

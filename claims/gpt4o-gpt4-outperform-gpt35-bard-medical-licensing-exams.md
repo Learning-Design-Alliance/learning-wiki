@@ -56,3 +56,5 @@ Cross-sectional evaluation conducted in June 2023 in which four LLMs answered mu
 - [Bard achieves an integrated accuracy of 56% on dental licensing examinations](bard-integrated-accuracy-56-percent-dental-licensing.md) — related
 - [All four LLMs showed a decline in accuracy on the Chinese-language NMLE, with GPT-4, GPT-3.5 and Bard failing to reach the 70% accuracy threshold](llm-accuracy-declines-on-chinese-nmle.md) — related
 - [ChatGPT 4.0 significantly outperforms ChatGPT 3.5 and Google Bard in accuracy on English NCLEX-RN practice MCQs](chatgpt-4-highest-accuracy-english-nclex-rn-mcqs.md) — related
+- [Large language models achieve a pooled accuracy of 0.51 on United States Medical Licensing Examination questions](llm-usmle-pooled-accuracy-0-51.md) — related
+- [ChatGPT achieves an overall integrated accuracy of 56% in answering medical questions across 17 pooled studies](chatgpt-pooled-medical-accuracy-56-percent.md) — related

@@ -53,3 +53,6 @@ Random-effects meta-analysis of four included studies (total 1952 participants) 
 - [Classroom-based physical activity shows no improvement in academic achievement when measured with national standardised tests (pooled SMD = −1.13, CI crossing zero)](no-achievement-gain-standardised-tests.md) — related
 - [School-based physical activity shows no significant effect on reading comprehension achievement](school-based-physical-activity-no-effect-reading-comprehension.md) — related
 - [Only one included study examined the tridirectional PA–stress–AP relationship, finding stress mediated the PA–AP relation](tridirectional-relationship-single-study-mediation.md) — related
+- [Physical activity interventions significantly improve composite academic scores (pooled ES 0.26)](pa-interventions-improve-composite-scores.md) — related
+- [Physical activity interventions do not significantly improve language-related skills (pooled ES 0.16, CI crossing zero)](pa-interventions-language-skills-null.md) — related
+- [The meta-analytic relationship between SES and academic performance in higher education is positive but weak (ES = .06)](ses-weak-positive-relationship-higher-education.md) — related

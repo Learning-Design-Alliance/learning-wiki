@@ -53,3 +53,4 @@ Unannounced voluntary follow-up test taken by 106 of the 109 students eight days
 - [Lung isolation insertion time increased from post-test to 2-month follow-up in one group with no comparison group](lung-isolation-insertion-time-decay-two-months.md) — related
 - [Concepts learned with the framework were retained after one week, with pass rates equal or better except a 4.2% drop on compilation](scratch-quantum-one-week-retention.md) — related
 - [Half of the attachment's diagnostic-accuracy effect disappears within 12 months, with accuracy dropping to 24%](diagnostic-gain-halved-after-twelve-months.md) — related
+- [Retention at performance benchmarks is mixed: about 85% of participants maintained benchmarks at 12 months in two studies, while only 54.5% did in another](benchmark-retention-mixed-at-12-months.md) — related

@@ -48,3 +48,4 @@ Random-effects meta-analysis of 8 randomized trials (603 participants) comparing
 - [VR shows no difference from traditional learning on postintervention attitude scores, and satisfaction findings are inconclusive](vr-attitude-satisfaction-inconclusive.md) — related
 - [VR produces a large improvement in postintervention cognitive skills compared with traditional learning (SMD=1.12)](vr-large-skill-gains-versus-traditional-learning.md) — related
 - [VR modestly improves postintervention knowledge compared with other digital education (SMD=0.43), with high heterogeneity](vr-knowledge-versus-other-digital-education.md) — related
+- [DPBL may slightly improve postintervention skills compared with traditional PBL](dpbl-skills-versus-traditional-pbl.md) — related

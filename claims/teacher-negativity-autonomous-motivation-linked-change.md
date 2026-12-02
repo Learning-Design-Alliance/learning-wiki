@@ -55,3 +55,4 @@ Bivariate latent growth curve models in the four-wave study of 290 adolescents (
 - [Peer victimization shows no statistically significant association with the level or change of either controlled or autonomous academic motivation across the secondary school transition](peer-victimization-no-motivation-association.md) — related
 - [No significant effect on focal students' perceived relationship negativity](spt-induction-no-student-negativity-effect.md) — related
 - [Between-person baseline levels: autonomous motivation and achievement correlate positively, controlled motivation and achievement weakly negatively](trait-level-correlations-motivation-achievement.md) — related
+- [The direct association between positive teacher–student relationships and engagement is stronger in secondary school than in primary school](positive-tsr-engagement-stronger-secondary.md) — related

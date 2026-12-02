@@ -48,3 +48,4 @@ A meta-analysis of 47 neuroimaging studies of metacognitive judgements, reviewed
 
 ## Related Claims
 - [Neural contrasts: confident trials recruit widespread fronto-parietal activation; confident-error trials recruit medial frontal and bilateral inferior prefrontal/insular regions; overconfidence differences are confined to the lingual gyrus](neural-contrasts-confidence-error-lingual-gyrus.md) — related
+- [Reverse inference maps identify regions selectively associated with working memory, emotion, and pain that differ from forward inference maps](neurosynth-reverse-inference-selective-regions.md) — related

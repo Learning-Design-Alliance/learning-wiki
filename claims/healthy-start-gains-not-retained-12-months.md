@@ -54,3 +54,4 @@ The article's Background section reports on the Healthy Start Program, the only 
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - [An evaluation of the Healthy Environments and Response to Trauma in Schools programme found significant increases in educators' self-reported trauma knowledge, ability to help, and use of trauma-sensitive practices](hearts-evaluation-educator-knowledge-gains.md) — related
+- [Web-based tf-CBT training raised declarative knowledge from 61.9% to 82.1%, reaching proficiency](tf-cbt-web-training-knowledge-proficiency.md) — related

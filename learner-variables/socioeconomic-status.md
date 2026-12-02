@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 282 claims (174 show a difference, 58 mixed, 50 no difference) · 209 studies (121 associational, 48 causal, 17 review, 13 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 27 of 209 report an effect size · 281 claims rest on one study
+> **Evidence** · 283 claims (174 show a difference, 59 mixed, 50 no difference) · 210 studies (121 associational, 48 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 27 of 210 report an effect size · 282 claims rest on one study
 
 ## How to read this page
 
@@ -411,6 +411,7 @@ A learner's economic and social position: family income or poverty (often measur
 - [Gender differences in STEM-related expectations of success are small and moderated by socioeconomic status, ethnic diversity, and national gender equality](../claims/gender-differences-stem-expectations-small-moderated.md) [~W] — an instructional effect differs by group
 - [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](../claims/only-6-of-84-eef-outcomes-significant-fsm.md) [~M] — an instructional effect differs by group
 - [No evidence of a positive impact on Key Stage 2 scores for FSM pupils, and a similar null result for boys and girls](../claims/chess-primary-schools-null-fsm-gender.md) [-M] — an instructional effect differs by group
+- [Some students transform early socio-economic disadvantage into better academic performance, described as educational resilience](../claims/educational-resilience-ses-disadvantage.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

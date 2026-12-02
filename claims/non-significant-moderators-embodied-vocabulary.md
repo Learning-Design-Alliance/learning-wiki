@@ -73,3 +73,5 @@ Between-subject meta-regressions found no significant moderation by target langu
 - [Background variables (need for cognition, test anxiety, mindset, puzzle experience) showed no consistent moderating patterns across the three experiments](background-moderators-no-consistent-patterns.md) — related
 - [Key moderators of embodied learning effects include age, domain, embodiment type, engagement degree, and functional alignment](moderators-embodied-learning-effects.md) — reports the opposite
 - [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — related
+- [Active embodied learning has a greater effect than passive embodied learning](embodied-learning-active-vs-passive.md) — related
+- [High-level embodied learning has a greater effect than low-level embodied learning](embodied-learning-level-moderator.md) — reports the opposite

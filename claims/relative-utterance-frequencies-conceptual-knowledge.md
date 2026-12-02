@@ -48,3 +48,4 @@ Exploratory correlational analysis at the individual level (n = 68) linking code
 - [Collaborative versus individual problem solving during PF showed no significant benefit for young students' conceptual knowledge or number of generated solution ideas](collaboration-null-effects-pf-young-students.md) — related
 - [In young students' collaborative PF, dyads that produced more constructive utterances generated more solution ideas](constructive-utterances-solution-ideas-correlation.md) — related
 - [Interactive engagement requires both partners' utterances to be primarily constructive and a sufficient degree of turn taking](interactive-requires-constructive-turn-taking.md) — related
+- [Interaction mode moderates the INS-learning-outcome relationship: high turn-taking frequency yields a significant pooled correlation](high-turn-taking-mode-moderates-ins-outcome-relation.md) — related

@@ -62,3 +62,4 @@ Meta-analysis of 15 RCTs with 1237 students (619 TBL, 618 LBL) using a random-ef
 - [TBL pedagogy yields higher objective theoretical test scores than traditional LBL in Chinese pharmacy education](tbl-higher-theoretical-test-scores-than-lbl-chinese-pharmacy.md) — related
 - [TBL significantly increases students' learning skill compared with LBL (pooled SMD = 2.70)](tbl-increases-learning-skill.md) — related
 - [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related
+- [Evidence is not sufficiently strong to warrant that TBL is more effective than other teaching methods in undergraduate nursing education](tbl-not-proven-superior-other-methods-nursing.md) — related

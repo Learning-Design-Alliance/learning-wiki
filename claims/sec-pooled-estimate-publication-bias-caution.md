@@ -63,3 +63,5 @@ Publication-bias assessment used publication status as a moderator, funnel plot 
 - [The pooled PBL effect is robust to exclusion of any single study, and no publication bias is detected](pbl-pooled-effect-robust-no-publication-bias.md) — related
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — reports the opposite
 - [Study quality and publication status do not drive the pooled tutoring estimate; unpublished studies show slightly larger effects](no-publication-bias-in-tutoring-meta-analysis.md) — related
+- [Publication bias is evident for the social and emotional competence and well-being effects of teacher SEL interventions](publication-bias-sel-teacher-sec-wellbeing.md) — related
+- [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related

@@ -82,3 +82,5 @@ Meta-analytic moderator analysis of quiz–exam format consistency; the review r
 - [Performance trends across expertise groups are similar regardless of whether students received multiple-choice or free-response question formats](similar-performance-trends-mc-vs-free-response.md) — related
 - [Students in large-enrollment flipped introductory physics classes performed significantly better than students in traditional classes by the same instructors on identical quiz and final-exam questions](flipped-identical-questions-significant-gains.md) — related
 - [The clicker question bank also works well as a source of quiz and test questions, revealed by the pandemic shift online](clicker-bank-repurposed-for-online-quizzes.md) — related
+- [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — possibly the same claim (merge candidate)
+- [Retrieval practice in classroom settings consistently improves student learning, with the majority of effect sizes medium or large](retrieval-practice-classroom-benefits-majority-medium-large.md) — related

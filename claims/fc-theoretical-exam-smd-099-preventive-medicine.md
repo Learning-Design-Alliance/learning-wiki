@@ -90,3 +90,5 @@ Meta-analysis of 24 studies comparing theoretical exam scores between FC and LBL
 - [Flipped classroom meta-analyses report predominantly small effect sizes, with six outlier meta-analyses showing high effects, most restricted to Chinese nursing education samples](flipped-classroom-small-effects-chinese-nursing-outliers.md) — a broader claim this one bears on
 - [Blended learning produces significantly better knowledge outcomes than traditional learning in health professions education (pooled SMD 1.07)](blended-learning-knowledge-outcomes-meta-analysis.md) — related
 - [Blended learning effects on knowledge outcomes differ by health discipline: medicine SMD 0.91, nursing 0.75, dentistry 0.35](discipline-subgroup-effect-differences.md) — related
+- [Blended learning (flipped classroom with team-based learning) improved nursing students' knowledge more than traditional lectures in a public healthcare course](fc-tbl-improved-knowledge-nursing.md) — related
+- [The FC with TBL blended learning group reported higher learning satisfaction than the traditional lecture group](fc-tbl-improved-learning-satisfaction.md) — related

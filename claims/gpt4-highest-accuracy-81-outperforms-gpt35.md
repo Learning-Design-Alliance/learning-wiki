@@ -92,3 +92,4 @@ Subgroup analysis by LLM type across the 36 included studies (GPT-4 n=30, GPT-3.
 - [Re-evaluated ChatGPT GPT-3.5 showed no marked improvement (38.8% vs 35.4%), while all models released after September 2024 met the examination's passing criteria](gpt35-stagnant-post-september-2024-models-pass.md) — related
 - [Six of seven LLMs exceeded the CNMLE passing threshold under zero-shot settings, with Chinese-corpus model Baichuan achieving the highest accuracy (86.67%)](llm-cnmle-zero-shot-accuracy-baichuan-highest.md) — related
 - [Large language models scored at or above passing thresholds on some medical exams but performed modestly or poorly on others, with highly variable performance in non-English languages](llm-medical-exam-performance-mixed.md) — related
+- [GPT-4 outperformed ChatGPT-3.5 on medical exams, while ChatGPT-3.5 outperformed earlier GPT models](gpt-4-outperformed-chatgpt-35-medical-exams.md) — possibly the same claim (merge candidate)

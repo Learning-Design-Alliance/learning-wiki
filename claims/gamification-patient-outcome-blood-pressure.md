@@ -48,3 +48,4 @@ Review reports the single included study measuring patient outcomes (Kerfoot et 
 - [Time from blood pressure measurement to antihypertensive administration decreased non-significantly in simulated PE/E cases](time-to-antihypertensive-decreased-nonsignificant.md) — related
 - [Treatment-target testing gaps: in Germany HbA1c was tested in only 68% of patients, and target blood pressure and LDL-C were reached by few patients](germany-treatment-target-testing-shortfalls.md) — related
 - [A web-based CBL intervention with virtual patient cases improved diabetes care processes, with a decline in hemoglobin A1C in the software-only group](cbl-diabetes-care-patient-outcomes.md) — related
+- [Research quality on gamification in health professions education is low, with few well-controlled studies](gamification-research-quality-low-mersqi.md) — related

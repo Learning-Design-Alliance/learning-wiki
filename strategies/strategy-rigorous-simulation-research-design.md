@@ -67,6 +67,8 @@ The review recommends that future research strengthen study designs through adeq
 - [Use multiple actors, accent types, scripts and OSCE scenarios in future examiner-bias experiments to improve blinding and validity](multi-video-variations-examiner-bias-studies.md)
 - [Evaluate teaching skills programs with valid, reliable, objective outcome measures and report results using the Kirkpatrick model](validated-outcome-measures-kirkpatrick-reporting.md)
 - [Extend training time, improve simulator transparency, and evaluate the simulator from a teaching perspective in future studies](future-simulator-studies-extend-time-and-transparency.md)
+- [Use XR-based HMDs as an additional tool for teaching complex spatial structures, and evaluate rigorously especially in LMICs](hmd-additional-tool-spatial-structures-strategy.md)
+- [Develop and adopt standardized guidelines for implementing and reporting LLM assessments in medical domains](standardized-llm-medical-reporting-guidelines.md)
 
 ## Examples
 -

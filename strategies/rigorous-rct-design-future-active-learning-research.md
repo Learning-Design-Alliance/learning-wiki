@@ -72,6 +72,7 @@ The review recommends that future research adopt more rigorous methodologies, in
 - [Future simulation evaluations should use rigorous designs, reduce attrition, and add booster practice, team dynamics, and distraction](future-simulation-evaluation-design-recommendations.md)
 - [Design future Serious Game versus traditional teaching trials as randomised studies with pre-tests and learning-time data](randomised-pretest-design-for-serious-game-trials.md)
 - [Report control-condition context fully and adapt comparative methods to information completeness](report-control-context-recommendations.md)
+- [Design critical procedure simulation studies with larger samples, evidence-based benchmarks, and translational outcomes](design-recommendations-procedure-retention-research.md)
 
 ## Examples
 -

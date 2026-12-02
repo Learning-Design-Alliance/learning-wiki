@@ -51,3 +51,4 @@ Mixed-effects moderator analysis (main effect Z = −14.56, p < 0.001; Q = 11.07
 - [Geographical region moderated several engagement-correlate relations, with Eastern students showing higher relations than Western students](region-moderates-engagement-correlate-relations.md) — related
 - [The magnitude of sex differences in mathematics varies across geographical regions, with larger estimated effects in Central Europe (d = 0.164) and Central and South America (d = 0.153) than in North America (d = 0.047)](geographic-region-moderation-sex-differences-mathematics.md) — related
 - [The negative math anxiety-performance link is strongest in studies with Asian samples and weakest in studies with European samples](geographic-region-moderates-math-anxiety-performance.md) — related
+- [The effect of embodied learning does not vary significantly across regions](embodied-learning-region-null-moderator.md) — related

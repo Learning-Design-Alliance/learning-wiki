@@ -92,3 +92,4 @@ Review synthesis of predictive studies (Box 1.1), citing University of Californi
 - [A unified model combining affect, disengaged behaviour, and in-system performance achieves high overall correlation to standardized exam scores](unified-affect-behavior-performance-model-predicts-exam-scores.md) — related
 - [Students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar](sel-seminar-higher-gpa-four-semesters.md) — related
 - [Self-rated EI predicts grades more strongly than standardized test scores](self-rated-ei-stronger-for-grades-than-test-scores.md) — related
+- [Prior academic achievement (e.g., HSGPA, entrance exams) is more strongly related to academic performance than SES](prior-achievement-stronger-than-ses.md) — related

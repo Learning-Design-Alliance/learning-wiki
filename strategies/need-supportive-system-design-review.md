@@ -53,6 +53,7 @@ The article recommends that institutions examine the conditions that make contro
 - [Staff development should make teaching principles explicit through articulation, reflection and evaluation, supported by institutional incentives and training](staff-development-articulate-teaching-principles.md)
 - [Faculty development organized around authentic situations where autonomy support and authority are hard to distinguish](faculty-development-authentic-control-dilemmas.md)
 - [Reduce subjectivity in workplace-based assessment through clear rating criteria, reduced performance pressure, and programmatic assessment](reduce-wba-subjectivity-equity-strategies.md)
+- [Strengthen organisational support for teachers through professional workshops, intervention and training programmes, workload review, and socioemotional competence enhancement](organisational-support-teacher-wellbeing-strategy.md)
 
 ## Examples
 -

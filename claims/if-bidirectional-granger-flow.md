@@ -50,3 +50,4 @@ Granger causality analysis of fNIRS signals between providers and receivers, wit
 - [INS at CH6–CH14 correlated with creativity enhancement, and INS was amplified when feedback was applied rather than ignored](ins-tracks-creativity-and-uptake.md) — related
 - [Interpersonal feedback improved creativity acquisition more than one-way feedback, irrelevant communication, or no feedback](if-improves-creativity-acquisition.md) — related
 - [Interpersonal feedback improved creativity transfer to novel tasks more than all control conditions](if-improves-creativity-transfer.md) — related
+- [Interpersonal neural synchronization during teaching-learning interaction is positively correlated with learning outcomes (r = 0.444)](ins-positive-correlation-learning-outcomes-meta-analysis.md) — related

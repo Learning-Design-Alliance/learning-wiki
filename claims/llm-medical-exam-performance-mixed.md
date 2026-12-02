@@ -72,3 +72,5 @@ The review reports language effects: "Their performance in other languages was h
 - [GPT-4 exceeds pass marks on India NEET-PG and UK PLAB 1 but falls below pass on clinical reasoning and procedural items](gpt4-neetpg-plab-pass-clinical-reasoning-below.md) — a narrower finding that bears on this claim
 - [All four LLMs passed both JNME exams under official scoring, with near-perfect scores in essential sections](llms-pass-jnme-official-scoring.md) — a narrower finding that bears on this claim
 - [GPT-4 performed comparably to average human NMLE examinees, DeepSeek slightly exceeded them, and no tested LLM reached the top-10% human threshold](llm-nmle-performance-versus-human-examinees.md) — related
+- [ChatGPT-3.5 underperformed its human counterparts on several exams but performed comparably on others](chatgpt-underperformed-human-counterpart-some-exams.md) — a narrower finding that bears on this claim
+- [GPT-4 outperformed ChatGPT-3.5 on medical exams, while ChatGPT-3.5 outperformed earlier GPT models](gpt-4-outperformed-chatgpt-35-medical-exams.md) — a narrower finding that bears on this claim

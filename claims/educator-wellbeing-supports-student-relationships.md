@@ -63,3 +63,5 @@ The brief asserts, citing prior work (endnote 2), that educator wellbeing contri
 - [DLG participation is associated with increased self-esteem across primary, special, and adult education](dlg-increase-self-esteem.md) — related
 - [Conflictual teacher-student relationships are more strongly linked to teacher stress and burnout than relationship closeness](conflict-tsr-stronger-link-stress-burnout.md) — related
 - [Exposure to a social and emotional learning curriculum during the first semester at college may contribute to the development of social and emotional competence in students](sel-seminar-competence-growth-freshmen.md) — related
+- [Positive teacher–student relationships foster teacher occupational wellbeing, while student misbehaviour and difficulty regulating emotions are associated with stress](teacher-student-relationships-wellbeing.md) — related
+- [Primary school teachers report higher stress than secondary school teachers, who report moderate levels](primary-teachers-more-stressed-than-secondary.md) — related

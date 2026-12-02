@@ -58,3 +58,4 @@ Sensitivity analysis of the exam-performance outcome across the included RCTs. S
 - [Performance on non-integrated factual recall questions remained relatively stable or showed a slight decline under case discussions](cbl-non-integrated-questions-stable-or-slight-decline.md) — related
 - [The modified model's advantage on the primary endpoint remained statistically significant across both high- and low-engagement strata, suggesting the effect is not solely dependent on engagement levels](modified-boppps-effect-robust-across-engagement-strata.md) — related
 - [The pooled PBL effect is robust to exclusion of any single study, and no publication bias is detected](pbl-pooled-effect-robust-no-publication-bias.md) — related
+- [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related

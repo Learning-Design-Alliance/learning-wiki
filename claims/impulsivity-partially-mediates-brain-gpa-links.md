@@ -51,3 +51,4 @@ Mediation analysis (Mediation Toolbox, bootstrapping with 10,000 samples for 95%
 - The study's brain–GPA and impulsivity findings are limited to young adults and cannot support causal claims — related
 - [Trait impulsivity is negatively associated with college GPA](impulsivity-negatively-associated-college-gpa.md) — related
 - [Trait conscientiousness mediates the influence of bilateral SPL and right MFG gray matter volume on academic performance](conscientiousness-mediation-brain-achievement.md) — related
+- [Explicit awareness of a repeating sequence strengthens dPMC, SMA, SPL and thalamus activation during SRTT variants, while implicit variants recruit the head of the left caudate more consistently](explicit-vs-implicit-srtt-contrast.md) — related

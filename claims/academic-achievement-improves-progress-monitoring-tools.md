@@ -58,3 +58,5 @@ Random-effects meta-analysis of 4 studies using progress monitoring tools as the
 - [A 12-week classroom-based physical activity break program significantly improves objective study-test performance (comprehension and memorization) in adolescents](active-breaks-improve-objective-study-tests.md) — a narrower finding that bears on this claim
 - [Elementary classrooms that are physically active support greater academic achievement compared to traditional sedentary elementary classrooms](active-elementary-classrooms-greater-academic-achievement.md) — a broader claim this one bears on
 - [Twenty weeks of classroom PA breaks did not improve children's spelling or reading performance in any condition](pa-breaks-no-spelling-reading-gains.md) — related
+- [Physical activity interventions show a small pooled improvement in reading (pooled ES 0.13)](pa-interventions-improve-reading.md) — related
+- [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](pa-interventions-increase-on-task-behavior.md) — related

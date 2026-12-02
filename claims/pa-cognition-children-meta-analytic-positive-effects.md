@@ -48,3 +48,4 @@ The review reports meta-analytic evidence, citing Etnier and colleagues, of a si
 - [Acute physical activity has a positive effect on attention in preadolescent children (g = 0.43)](acute-physical-activity-improves-attention-preadolescents.md) — a narrower finding that bears on this claim
 - [Meta-analyses of physical activity effects on youth cognition and academic performance show small effect sizes (0.1–0.3) with substantial heterogeneity](pa-metaanalyses-small-effects-high-heterogeneity.md) — a broader claim this one bears on
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related
+- [In preadolescent children (6-13 years), PA shows small-to-moderate effects on cognitive and academic outcomes (effect sizes 0.13-0.30)](pa-preadolescent-cognition-small-effects.md) — related

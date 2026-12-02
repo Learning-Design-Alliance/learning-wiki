@@ -70,3 +70,4 @@ The review attributes to Vidal and colleagues a secondary-school history lesson 
 - [Closed-loop TMR timed to the slow-oscillation up-state improves memory consolidation relative to down-state cueing, though direct up-vs-down comparisons yield mixed results](closed-loop-tmr-so-up-state-timing.md) — related
 - [TMR enhances declarative memory after one night of sleep across paradigms, though some recent studies did not replicate the effect](tmr-enhances-declarative-memory.md) — a broader claim this one bears on
 - [Sleep following learning within a few hours enhances hippocampus-dependent declarative vocabulary memory in high school students](sleep-after-learning-enhances-declarative-vocabulary-memory.md) — related
+- [TMR influences declarative memory, skill learning, and other learning types, but not conditioning](tmr-learning-type-moderator.md) — a broader claim this one bears on

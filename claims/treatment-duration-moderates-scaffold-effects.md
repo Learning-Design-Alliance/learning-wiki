@@ -66,3 +66,4 @@ Moderator analysis of treatment duration across six coded bands in the 29 studie
 - [Delivery-quality improvements are highest in the medium term (6–12 months) and decrease by 12 months](delivery-quality-improvements-highest-medium-term-decrease-long-term.md) — related
 - [ITS effect sizes decrease as intervention duration increases](its-effects-decrease-longer-duration.md) — related
 - [Frequency of explicit mediational strategies decreased dramatically by the last G-DA session](explicit-mediation-decreased-last-session.md) — related
+- [Long AWE interventions show a large significant effect while short interventions show a small non-significant effect, but the difference is not statistically significant](awe-treatment-duration-moderator.md) — related

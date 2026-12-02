@@ -75,3 +75,4 @@ Same cross-sectional sample and adjusted multilevel models; the VPA rows in Tabl
 - [Mathematics outcomes benefit from PA with academic instruction of 6–10-week duration at moderate or moderate-to-vigorous intensity, and language outcomes from enriched PA programmes](pa-academic-instruction-benefits-maths-enriched-benefits-language.md) — reports the opposite
 - [The HIIT-style VPA intervention did not significantly improve internalising or externalising symptoms or self-esteem in young adolescents](fit-to-study-null-mental-health.md) — related
 - [The Fit to Study trial hypothesises that a one-year programme of vigorous physical activity delivered during PE lessons improves maths attainment in Year 8 pupils relative to control](fit-to-study-vpa-maths-attainment-hypothesis.md) — related
+- [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — reports the opposite

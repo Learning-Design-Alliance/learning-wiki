@@ -57,3 +57,4 @@ Simple slope analysis of the latent interaction BI × LGA (b = −0.137, 95%CI [
 - [GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning](genai-use-positively-associated-tpb-constructs.md) — related
 - [Scovel argued anxiety is not a simple, unitary construct quantifiable into high or low amounts](scovel-anxiety-not-unitary-construct.md) — related
 - [Prior comparative evidence shows small intention–norm and intention–control associations and a TPB model significant in Thailand but not South Africa](comparative-tpb-evidence-thailand-south-africa.md) — related
+- [Procrastination is highly prevalent, affecting the large majority of college students and roughly 15-20% of adults chronically](procrastination-prevalence-college-students-adults.md) — related

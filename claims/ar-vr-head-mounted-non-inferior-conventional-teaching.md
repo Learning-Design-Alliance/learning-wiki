@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-01
 sources:
   - id: nikas-dimitrios-2025
     resource: "https://doi.org/10.5644/ama2006-124.481"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most studies of AR and VR head-mounted devices for medical education showed results at least non-inferior to conventional teaching and training. [→ Nikas Dimitrios 2025](#nikas-dimitrios-2025)
@@ -51,3 +52,6 @@ The review reports, citing Barteit et al., a systematic review of head-mounted d
 - [Immersive and non-immersive VR video formats showed no significant difference in learning success for clinical procedures, though immersive VR was rated more positively](immersive-vs-non-immersive-vr-no-learning-difference.md) — related
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [A planned multi-centre, non-inferiority educational interventional study with historical controls will evaluate whether fully remote, unsupervised VR training is non-inferior to traditional tracheostomy training](vr-tracheostomy-non-inferiority-protocol-69-participants.md) — a narrower finding that bears on this claim
+- [Most studies of XR head-mounted devices in medical education find HMD-based interventions effective](hmd-interventions-found-effective-majority.md) — possibly the same claim (merge candidate)
+- [HMD-based training is effective or noninferior for practical skills, especially in surgery](hmd-skills-training-noninferior.md) — possibly the same claim (merge candidate)
+- [Evidence on HMDs in medical education comes overwhelmingly from high-income countries](hmd-evidence-scarce-in-lmics.md) — related

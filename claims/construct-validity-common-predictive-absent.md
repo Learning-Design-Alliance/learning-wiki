@@ -58,3 +58,4 @@ Systematic review synthesis of validity evidence by tool category. For APMs the 
 - [Validity evidence for the CBL module was gathered across six domains, with internal structure supported by significant quiz gains](cbl-meningitis-six-domain-validity.md) — related
 - [Virtual reality simulation is a valid training tool for the early phase of robotic surgery training, with validity established for six major commercial simulators](vr-simulation-validity-robotic-training.md) — related
 - [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — related
+- [Validity evidence for patient-outcome measures is rarely reported](validity-evidence-rarely-reported-patient-outcomes.md) — related

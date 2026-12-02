@@ -54,3 +54,4 @@ Moderator analysis comparing pooled effect sizes across four class-size groups i
 - [Shift-class stratification shows a larger effect (SMD = 0.99) than in-class stratification (SMD = 0.51), though the between-group difference is not statistically significant](shift-class-stratification-larger-effect-than-in-class.md) — related
 - [Group learning yields a larger effect (SMD = 0.678) than independent learning (SMD = 0.584) in blended instruction, without significant between-group difference](group-learning-larger-effect-than-individual-in-blended-instruction.md) — related
 - [Blended instruction yields an above-moderate positive effect on student performance versus traditional teaching (SMD = 0.669)](blended-instruction-above-moderate-effect-smd-0669.md) — a broader claim this one bears on
+- [Embodied intervention groups with more than 50 participants show the best effect on learning performance](embodied-learning-sample-size-moderator.md) — related

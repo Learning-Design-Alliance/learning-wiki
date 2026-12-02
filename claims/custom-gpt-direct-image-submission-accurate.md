@@ -50,3 +50,4 @@ Qualitative case within the customized GPT modality's system limitations section
 - [API-based evaluation fails on graphical and mathematical content because the model cannot parse images, tables, graphs and embedded equations](chatgpt-api-cannot-parse-figures-equations.md) — reports the opposite
 - [LLM factual errors during collaborative circuit debugging occurred almost exclusively after image inputs, attributed to limited 3D spatial reasoning from breadboard or PCB photos](llm-factual-errors-after-image-inputs-3d-reasoning.md) — related
 - [LLMs expressed unjustified confidence in recommendations based on visual inputs, asserting incorrect pin-connection diagnoses with high stated certainty](llm-unjustified-confidence-visual-recommendations.md) — related
+- [ChatGPT-3.5 failed image-based questions and lacked insight and critical thinking](chatgpt-fails-image-questions-lacks-insight.md) — reports the opposite

@@ -77,3 +77,4 @@ Reverse preference question from the same survey: conventional methods remained 
 - [A surgeon-authored virtual reality adrenalectomy training module significantly improved trainees' quiz performance and was preferred over conventional training materials](tips-vr-module-improved-quiz-preference.md) — related
 - [VR simulation is not effective as a replacement for conventional endoscopy teaching](vr-sbt-not-a-replacement-for-conventional-teaching.md) — related
 - [Midwives valued face-to-face training as essential for learning about NIPT, with e-learning seen as a useful adjunct rather than a replacement](face-to-face-nipt-training-preferred.md) — a narrower finding that bears on this claim
+- [Digital tools show a larger effect when used in addition to other instruction methods rather than as a substitute (descriptive)](supplemental-use-larger-effect-descriptive.md) — related

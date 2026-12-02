@@ -77,3 +77,4 @@ The review's synthesis of prevalence across retrieved articles reports "prevalen
 - [Among low-performing medical undergraduates (lower GPA quartile), low optimism, low resilience and high perceived stress predict poor academic performance](low-optimism-low-resilience-high-stress-predict-poor-gpa-medical-students.md) — a narrower finding that bears on this claim
 - [High academic performance (upper GPA quartile) in medical undergraduates is not predicted by self-efficacy, optimism, resilience or perceived stress](psychological-variables-do-not-predict-high-gpa-upper-quartile.md) — related
 - [Depression shows a significant negative direct association with academic performance (GPA)](depression-negative-direct-association-gpa.md) — related
+- [Academic assessment invokes stress or anxiety among medical students](assessment-invokes-stress-anxiety-medical-students.md) — related

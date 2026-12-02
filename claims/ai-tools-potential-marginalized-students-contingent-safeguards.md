@@ -53,3 +53,4 @@ Theme 2 of the review's thematic synthesis, the most strongly supported theme (1
 - [Eight AI-driven factors positively influence learner satisfaction and engagement in online higher education](eight-ai-factors-positive-engagement-satisfaction.md) — related
 - [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [AI outcomes in higher education are shaped by leadership capacity, infrastructure readiness, and governance structures rather than functioning independently](ai-outcomes-shaped-by-leadership-infrastructure-governance.md) — a broader claim this one bears on
+- [Intelligent tutoring systems and simulations such as dynamic mathematical tools are significantly more beneficial than hypermedia systems](its-simulations-beat-hypermedia.md) — related

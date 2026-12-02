@@ -51,3 +51,4 @@ Sensitivity analyses deleting one study at a time, plus Begg's funnel plot and E
 - [The CBL exam-score advantage is robust to subgroup and leave-one-out sensitivity analyses but shows potential publication bias](cbl-exam-effect-robustness-publication-bias.md) — related
 - [Pooled gamification effects remain stable when high-risk-of-bias studies are excluded and in leave-one-out and fixed-effect sensitivity analyses](gamification-sensitivity-analyses-stable-pooled-effects.md) — related
 - [Publication bias could not be ruled out in the pooled teacher-student SEC estimate, though the association persisted across sensitivity analyses](sec-pooled-estimate-publication-bias-caution.md) — related
+- [No publication bias was detected and leave-one-out sensitivity analysis confirmed robustness of the pooled accuracy estimate](chatgpt-meta-no-publication-bias-robust.md) — related

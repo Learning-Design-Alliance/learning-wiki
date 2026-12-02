@@ -1,0 +1,55 @@
+---
+type: design
+id: rudimentary-flipped-classroom-model-k12
+title: Rudimentary model of K-12 flipped classroom approach
+description: A proposed model (Fig.
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-01
+sources:
+  - id: chung-kwan-lo-and-khe-foon-hew-2017
+    resource: "https://doi.org/10.1186/s41039-016-0044-2"
+    title: "Chung Kwan Lo and Khe Foon Hew. (2017). A critical review of flipped classroom challenges in K-12 education: possible solutions and recommendations for future research. Research and Practice in Technology Enhanced Learning. https://doi.org/10.1186/s41039-016-0044-2"
+    author: Chung Kwan Lo and Khe Foon Hew
+---
+
+# Rudimentary model of K-12 flipped classroom approach
+
+> **Design** · [All designs](index.md)
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+
+## Description
+A proposed model (Fig. 3) built from the practices reported in the reviewed studies. Out-of-class learning centers on direct instruction via videos targeting remembering and understanding, supported by content notes for note-taking and online exercises for evaluation, with a communication platform for questions. In-class learning begins with a brief review, then spends most time on group learning activities applying knowledge and solving advanced problems, with individual practice, occasional short lectures for difficult concepts, and a conclusion or preview. The authors state it is "a rudimentary model of flipped classroom approach" designed to be practical in typical K-12 contexts.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Basic IT resources such as video production and Internet access
+- The flipped course is taught by only one teacher
+#### Constraints
+- The model does not draw on special functions of self-developed systems
+- Team teaching practices are not considered
+
+### Target Learners
+- K-12 students, typically grades 4-12
+
+### Learning Goals
+- Remembering and understanding of course content before class
+- Application of knowledge and solving advanced problems in class
+
+### Claims
+- [K12 Flipped Learning Activities Inventory](../claims/k12-flipped-learning-activities-inventory.md) [+M]
+- [K12 Flipped Challenges Three Themes](../claims/k12-flipped-challenges-three-themes.md) [+M]
+
+## Related Designs
+
+- [Grenoble-Alpes 4-step flipped-classroom hybrid learning method with a local LMS](grenoble-4-step-flipped-classroom-lms.md)
+- [Integrated flipped classroom design framework combining FL cycles, SRL cycles, and metacognitive FC orientation](shen-2025-integrated-fc-design-framework.md)
+
+## Examples
+-
+
+## Key Sources
+- Chung Kwan Lo and Khe Foon Hew. (2017). A critical review of flipped classroom challenges in K-12 education: possible solutions and recommendations for future research. Research and Practice in Technology Enhanced Learning. https://doi.org/10.1186/s41039-016-0044-2

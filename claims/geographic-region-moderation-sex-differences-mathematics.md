@@ -59,3 +59,4 @@ Meta-regression moderator analysis with geographical region (7 levels) entered j
 - [Nationality and publication status moderate mastery-based goal–performance correlations; age and sex do not](nationality-publication-moderate-mastery-goals.md) — related
 - [Student location significantly moderates the BFLPE, which is strongest in Asia (β = −0.35) and weakest in North America (β = −0.20)](bflpe-moderated-by-student-location.md) — related
 - [The negative math anxiety-performance link is strongest in studies with Asian samples and weakest in studies with European samples](geographic-region-moderates-math-anxiety-performance.md) — related
+- [The effect of embodied learning does not vary significantly across regions](embodied-learning-region-null-moderator.md) — related

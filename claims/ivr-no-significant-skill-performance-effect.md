@@ -48,3 +48,4 @@ Random-effects meta-analysis of 7 RCTs assessing skill performance in nursing st
 - [IVR simulation significantly improves nursing students' knowledge acquisition with a small-to-medium effect](ivr-improves-nursing-knowledge-acquisition.md) — related
 - [IVR simulation significantly improves nursing students' self-efficacy but not satisfaction or confidence](ivr-improves-self-efficacy-not-satisfaction-confidence.md) — related
 - [Gamified clinical skill learning produces the largest effects on skill performance, with very high between-study heterogeneity](gamified-learning-skill-performance-largest-effect.md) — related
+- [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — reports the opposite

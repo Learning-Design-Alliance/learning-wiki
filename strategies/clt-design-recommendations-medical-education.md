@@ -51,7 +51,8 @@ The article presents CLT-derived design recommendations for medical education, d
 - [Cognitive Overload Degrades Learning](../claims/cognitive-overload-degrades-learning.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use strategic (intermittent) instructor presentation to guide attention and reduce cognitive load](strategic-instructor-presentation-strategy.md)
 
 ## Examples
 -

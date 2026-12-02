@@ -48,6 +48,7 @@ The review recommends adoption supports for TBL in nursing education: instructor
 - [Adopt a flipped classroom combined with hybrid teaching methods as a suitable learning strategy for RN-to-BSN nursing programs](flipped-classroom-hybrid-rnbsn-strategy.md)
 - [Adopt the flipped classroom when sufficient teaching resources are available, and design distance courses progressively with clearly instructed in-class group activities](adopt-flipped-classroom-with-sufficient-resources.md)
 - [Provide adaptive online support and targeted guidance for students with weaker self-study motivation in blended flipped courses](adaptive-online-support-varied-self-study-strategy.md)
+- [Use team-based learning inside the flipped classroom to promote active learning where limited pre-class participation is a risk](tbl-within-flipped-classroom-strategy.md)
 
 ## Examples
 -

@@ -103,3 +103,4 @@ Random-effects meta-analysis of randomized trials comparing virtual patients wit
 - [Prior studies found Web-based simulations at least as good as, if not better than, mannequin-based simulations for teaching nursing skills and knowledge](web-simulation-at-least-as-good-as-mannequin-review.md) — related
 - [Blended learning produces significantly better knowledge outcomes than traditional learning in health professions education (pooled SMD 1.07)](blended-learning-knowledge-outcomes-meta-analysis.md) — related
 - [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — reports the opposite
+- [Virtual simulation improves applied knowledge (clinical reasoning know-how) compared with control groups](virtual-simulation-improves-applied-knowledge-clinical-reasoning.md) — related

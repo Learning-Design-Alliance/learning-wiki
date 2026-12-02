@@ -128,3 +128,4 @@ Between-subjects pilot by Verret et al. of a 10-week moderate- to high-intensity
 - [Aerobic exercise did not significantly improve math test performance or Stroop performance compared to non-exercise in this sample](aerobic-exercise-not-significant-vs-non-exercise.md) — related
 - [Teachers view physically active VFTs as inclusive lessons accommodating visual and kinaesthetic learners and pupils with attention disorders](vfts-inclusive-learning-teachers.md) — a narrower finding that bears on this claim
 - [A child-centered combination therapy of executive-function and sensory-integration activities reduces attention deficit in primary-school children with ADHD (η² = .82)](combination-ef-si-therapy-reduces-attention-deficit.md) — related
+- [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — a broader claim this one bears on

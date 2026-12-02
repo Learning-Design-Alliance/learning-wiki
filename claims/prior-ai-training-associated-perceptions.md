@@ -51,3 +51,4 @@ Independent-samples t-tests by prior AI training status in the quantitative phas
 - [Participants with prior communication-training experience achieved higher overall 3E scores than those without](prior-training-higher-3e-scores.md) — related
 - [Educational background relates only to the personal-experiences dimension of AI perception, with master's degree holders scoring higher than bachelor's degree holders](educational-background-limited-ai-perception-effect.md) — related
 - [Teachers evaluate digital professional development positively overall, though often with criticism or suggestions for improvement](otpd-positive-teacher-evaluations.md) — related
+- [Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning](teacher-training-moderates-digital-tool-effect.md) — related

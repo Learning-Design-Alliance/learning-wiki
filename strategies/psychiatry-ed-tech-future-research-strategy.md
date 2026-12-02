@@ -66,6 +66,7 @@ The review recommends that future research focus on large-scale, well-controlled
 - [Future RCDP research should assess long-term effects, dose-response across sessions, and standardized protocols with larger randomized samples](rcdp-future-research-recommendations.md)
 - [Standardize educational video production methodologies and conduct further studies on process organization](standardize-educational-video-production-methodologies.md)
 - [Adopt delayed post-tests and longitudinal designs as standard practice when evaluating LLM writing interventions](delayed-post-tests-standard-evaluation-strategy.md)
+- [Develop and adopt standardized guidelines for implementing and reporting LLM assessments in medical domains](standardized-llm-medical-reporting-guidelines.md)
 
 ## Examples
 -

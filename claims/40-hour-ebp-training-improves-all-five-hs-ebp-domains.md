@@ -56,3 +56,4 @@ Posttest analysis of the quasi-experimental study with 80 clinical nurses (40 ex
 - [Knowledge, skill and experience domain scores rose significantly from pre-test to post-test, while attitude and value domain scores did not show a statistically significant change, in one self-rated uncontrolled pre-post study](iccn-domain-mixed-gains-attitude-value-null.md) — reports the opposite
 - [At post-intervention the intervention group scored significantly higher than the control group on EBP knowledge and skills](ebp-posttest-group-difference.md) — related
 - [An EBP educational program produces a statistically significant intervention-by-time interaction on undergraduate nursing students' EBP knowledge and skills](ebp-program-interaction-ebp-knowledge-skills.md) — related
+- [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related

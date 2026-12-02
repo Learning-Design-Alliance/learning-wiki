@@ -107,3 +107,4 @@ Meta-analysis of 13 randomized controlled trials with 2030 students pooling tota
 - [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](boppps-improves-skill-scores-vs-lbl.md) — related
 - [BOPPPS teaching model improves theoretical scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-theoretical-scores-fundamentals-nursing.md) — related
 - [BOPPPS effect on knowledge examination scores is larger for undergraduates (SMD 1.75) than for university graduates (SMD 0.80)](boppps-kes-larger-effect-undergraduates-than-graduates.md) — related
+- [Objective outcome assessment is associated with larger blended learning effect sizes than subjective assessment](objective-assessment-larger-effects.md) — related

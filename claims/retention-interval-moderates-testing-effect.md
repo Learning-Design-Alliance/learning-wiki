@@ -77,3 +77,4 @@ Meta-analytic review of testing versus restudy (159 effect sizes from 61 studies
 - [Shorter retention intervals predict higher quiz grades, and the spacing benefit holds even at short retention intervals](retention-interval-no-spacing-interaction.md) — related
 - [Final test scores were significantly lower than practice test scores over retention intervals of three to six weeks in a single-group pre-test/post-test study with no comparison group](final-test-lower-than-practice-scores.md) — related
 - [Overall forgetting rates are similar for item and associative recognition over retention intervals up to 7 days](item-associative-similar-long-term-forgetting.md) — related
+- [Classroom retrieval practice benefits are larger at shorter delays (1-3 days) than end-of-semester delays, opposite to laboratory findings](classroom-delay-shorter-larger-benefit.md) — reports the opposite

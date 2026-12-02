@@ -72,3 +72,4 @@ The review's Research Question 6 synthesis of nine ITS studies, which the review
 - [The prototype offers more comprehensive support to diverse learners than existing AI tutors such as Quizlet's Q-Chat](prototype-more-comprehensive-than-qchat.md) — related
 - [Explainable AI contributes to improved learning outcomes by helping educators identify student strengths and weaknesses and tailor interventions](explainable-ai-supports-tailored-learning-interventions.md) — a narrower finding that bears on this claim
 - [Learning companion systems extend intelligent tutoring systems by adding social presence through a simulated companion agent](lcs-extends-its-with-social-presence.md) — related
+- [Intelligent tutoring systems and simulations such as dynamic mathematical tools are significantly more beneficial than hypermedia systems](its-simulations-beat-hypermedia.md) — related

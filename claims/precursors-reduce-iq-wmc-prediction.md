@@ -56,3 +56,4 @@ Regression analyses from the LOGIC reanalysis predicting later achievement with 
 - [In SEM, only teachers' SEL reports significantly predicted students' academic scores, with students' and parents' contributions non-significant](sem-only-teachers-sel-predicts-academic-scores.md) — related
 - [Parental education explains 14% and child intelligence 34% of the variance in school achievement, while each parenting practice explains around 1%](variance-explained-education-iq-parenting.md) — related
 - [IQ accounts for about 3% of variance in reading intervention response after controlling for prior achievement, and only about 0.5% to 1% uniquely when additional covariates are included](iq-small-unique-variance-reading-intervention-response.md) — related
+- [A domain-general factor explains most of the covariance between reading and mathematics, leaving only 8% residual variance](domain-general-factor-explains-reading-math-covariance.md) — related

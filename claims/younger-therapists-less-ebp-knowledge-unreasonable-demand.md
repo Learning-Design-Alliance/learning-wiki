@@ -53,3 +53,4 @@ Cross-tab trend analyses (Table 6) of associations between demographics and EBP 
 - [Vietnamese physical therapists rely on personal experience, peers, and textbooks rather than research literature for clinical decision-making](pts-rely-on-experience-peers-textbooks-not-research.md) — related
 - [Agreement with introducing CSA varies by age and years since licensure, with DKMs younger than 40 or licensed under 10 years more likely to agree](csa-agreement-varies-age-licensure-years.md) — related
 - [Younger nurses (<20 years) had significantly higher odds of NCI-prevention knowledge than nurses aged 20–40 and 41–60, contrary to prior literature](younger-nurses-higher-nci-knowledge-odds.md) — related
+- [Therapist and organizational variables predicted adoption of and adherence to contingency management after a one-day workshop](therapist-organizational-predictors-cm-adoption.md) — related

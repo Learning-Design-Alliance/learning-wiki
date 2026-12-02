@@ -55,3 +55,4 @@ Two-proportion Z test on ChatGPT-4's 16 incorrect MRCP Part 1 questions (4 factu
 - [The evaluated LLMs show higher accuracy on knowledge-based than case-based DUS questions, indicating a limitation in clinically oriented reasoning](llm-knowledge-beats-case-based-prosthodontics.md) — related
 - [Question type reliably accounts for variation in assessment performance within each test and combined](question-type-accounts-for-performance-variance.md) — related
 - [Teachers found it difficult to find questions ChatGPT-3.5 answers incorrectly because it is stronger on factual than conceptual questions](chatgpt35-factual-stronger-than-conceptual.md) — reports the opposite
+- [ChatGPT-3.5's exam performance was directly proportional to question difficulty, though one study found no difficulty effect](chatgpt-performance-proportional-question-difficulty.md) — related

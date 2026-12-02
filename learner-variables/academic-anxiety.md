@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 338 claims (223 show a difference, 62 mixed, 53 no difference) · 217 studies (84 associational, 67 causal, 28 review, 13 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 55 of 217 report an effect size · 328 claims rest on one study
+> **Evidence** · 339 claims (224 show a difference, 62 mixed, 53 no difference) · 218 studies (84 associational, 67 causal, 29 review, 13 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 55 of 218 report an effect size · 329 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -393,6 +393,7 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [Perceived fixed-mindset teacher climates are associated with greater stereotype threat and mathematics anxiety](../claims/fixed-teacher-climate-stereotype-threat-math-anxiety.md) [+M] — measured as an outcome of the instruction studied
 - [Math anxiety correlates negatively with math performance across studies published 2000-2018](../claims/meta-analytic-negative-math-anxiety-performance-link.md) [+M] — learners who differ on it differ in outcomes
 - [TBLEs show slightly more enjoyment and slightly less anxiety than non-TBLEs, but these differences are not statistically significant](../claims/tble-vs-nontble-enjoyment-anxiety-nonsignificant.md) [-M] — measured as an outcome of the instruction studied
+- [Academic assessment invokes stress or anxiety among medical students](../claims/assessment-invokes-stress-anxiety-medical-students.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

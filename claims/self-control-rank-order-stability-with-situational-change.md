@@ -52,3 +52,4 @@ Descriptive stability statistics from Study 2's summary correlations; Study 1 re
 - [Perceived stress mediates the effect of negative life events on self-control decreases when measured at temporally separated occasions (Study 3)](perceived-stress-mediation-study3.md) — related
 - [Learning patterns are moderately stable over months but changeable, and more stable in constant than in changing educational contexts](learning-pattern-stability-moderate-but-changeable.md) — related
 - [Internalizing and externalizing behavioral problems show moderate to strong rank-order stability from grade 1 to grade 4](behavior-problems-stability-elementary.md) — related
+- [Narrow facet-level and maladaptive trait measures are less rank-order stable than broader domain and adaptive trait measures](facet-maladaptive-measures-less-stable.md) — related

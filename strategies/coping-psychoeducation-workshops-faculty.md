@@ -56,6 +56,7 @@ The article recommends that "academic support systems could integrate psychoeduc
 - [Institutional wellness and support measures: diet, activity, sleep, task management, counseling, peer mentoring, flexible scheduling, and participatory teaching](wellness-support-measures-nursing-students-strategy.md)
 - [Provide workshops, training, and counseling sessions to help students overcome communication apprehension, and train instructors to handle stress and CA during educational activities](workshops-counseling-overcome-communication-apprehension-strategy.md)
 - [Improve student well-being and adjustment by promoting social support seeking and reducing disengaged and avoidant coping](promote-support-seeking-reduce-avoidant-coping-strategy.md)
+- [Faculty should consider assessment impact on student stress and provide coping support such as counselling and stress management programmes](faculty-support-student-assessment-coping.md)
 
 ## Examples
 -

@@ -56,3 +56,5 @@ Meta-analysis of laboratory outcomes across the 16 RCTs (8 trials verbal WM, 5 v
 - [Multitasking training transferred to untrained working memory and sustained attention tasks in older adults, unlike control training](multitasking-training-transfers-working-memory-sustained-attention.md) — reports the opposite
 - [Training targeting multiple neuropsychological domains shows a large effect on ADHD symptoms rated by most proximal assessors, uncorroborated by blinded measures](multi-process-training-large-proximal-effect.md) — related
 - [Working memory training on its own has no effect on ADHD symptoms, even by most proximal raters](wm-training-alone-no-adhd-symptom-effect.md) — related
+- [N-back training produces only a small transfer effect to structurally different working memory tasks](nback-training-small-transfer-other-wm-tasks.md) — a narrower finding that bears on this claim
+- [N-back working memory training produces a medium-sized transfer effect to untrained n-back tasks in healthy adults](nback-training-medium-task-specific-transfer.md) — related

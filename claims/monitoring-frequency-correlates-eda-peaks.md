@@ -51,3 +51,4 @@ Correlational analysis contrasted individual EDA peak counts (detected at minimu
 - [Increased physiological arousal and higher physiological synchrony relate to more monitoring with negative valence](arousal-synchrony-negative-valence-monitoring.md) — related
 - [Phasic EDA correlated with achievement (r = .66) in a small classroom physics study](phasic-eda-achievement-correlation.md) — related
 - [Phasic, not tonic, EDA correlates with cognitive stress in a reported diver study](phasic-eda-correlates-cognitive-stress.md) — related
+- [The frequency of arousal episodes during an exam significantly correlated with exam grade (r = 0.66, p = 0.02).](eda-arousal-episodes-exam-grade-correlation.md) — related

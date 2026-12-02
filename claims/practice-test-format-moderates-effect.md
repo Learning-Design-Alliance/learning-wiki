@@ -61,3 +61,4 @@ Moderator analysis of practice test format (Table 2): free-recall g = 0.62, cued
 - [Initial retrieval practice format (short-answer, multiple-choice, hybrid-massed, hybrid-spaced) produced little or no difference in delayed meaningful learning in Experiments 1 and 2 and in a combined analysis](no-format-effect-experiments-1-2.md) — reports the opposite
 - [Naturalistic retention shows no statistically significant difference in decline between recall and recognition test formats](recall-recognition-equal-decline-naturalistic.md) — related
 - [Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance](problem-type-moderates-gender-difference.md) — related
+- [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — related

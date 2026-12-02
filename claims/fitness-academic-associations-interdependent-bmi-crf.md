@@ -84,3 +84,4 @@ Cross-sectional regression (Model 2) in 106 children with overweight/obesity. Re
 - [The fitness-academic performance relationship was strongest for aerobic fitness and weakest for muscular strength and flexibility](aerobic-fitness-strongest-relationship.md) — related
 - [Students high-fit in muscular strength in both years outperformed other strength-change groups on the exam](muscular-strength-hh-outperforms-exam.md) — related
 - [Children performing regular integrated aerobic activity performed significantly better on intelligence testing and state social studies tests, with non-significant gains in English/language arts, math, and science](integrated-apa-better-intelligence-social-studies-not-ela-math-science.md) — related
+- [Benefits of PA programs for children with overweight or obesity are at least as great as for normal-weight children](pa-benefits-overweight-children-at-least-equal.md) — related

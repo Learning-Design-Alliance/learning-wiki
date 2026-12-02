@@ -52,3 +52,4 @@ The projection analysis indicates losses were not uniform across students: "the 
 - [COVID-19 school closures will likely impact student academic achievement](covid-closures-likely-impact-achievement.md) — a broader claim this one bears on
 - [Research on seasonal learning and summer learning loss offers insights into the potential achievement impacts of COVID-19 school closures](summer-learning-loss-insights-covid-closures.md) — a broader claim this one bears on
 - [Projected fall 2020 mathematics gains for returning students are approximately 37 to 50% of a typical school year's learning gains](covid-closures-projected-math-gains-37-50-percent.md) — related
+- [Learning loss was not universal: some subjects, grade levels, and subgroups showed insignificant impacts or gains](learning-loss-not-universal.md) — a broader claim this one bears on

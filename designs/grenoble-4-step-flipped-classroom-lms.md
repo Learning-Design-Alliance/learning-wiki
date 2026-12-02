@@ -42,7 +42,8 @@ A hybrid learning model used in health studies at Grenoble-Alpes University sinc
 - 
 
 ## Related Designs
-- 
+
+- [Rudimentary model of K-12 flipped classroom approach](rudimentary-flipped-classroom-model-k12.md)
 
 ## Examples
 -

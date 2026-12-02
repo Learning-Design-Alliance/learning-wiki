@@ -60,3 +60,5 @@ Narrative review synthesis of computer-based training studies; the review report
 - [Digitalised task training shows highly inconsistent evidence, appearing particularly suited to improving working memory](digitalised-task-training-inconsistent-wm.md) — related
 - [Working memory training produces a robust near-transfer effect on other memory tasks regardless of control-group type](wm-training-near-transfer-memory-tasks.md) — related
 - [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — a broader claim this one bears on
+- [N-back training produces only a small transfer effect to structurally different working memory tasks](nback-training-small-transfer-other-wm-tasks.md) — a narrower finding that bears on this claim
+- [Task-specific transfer to untrained n-back tasks is significantly larger than transfer to all other cognitive domains](nback-transfer-larger-than-other-domains.md) — a narrower finding that bears on this claim

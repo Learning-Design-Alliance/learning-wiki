@@ -14,7 +14,7 @@ generated:
 # Peyton's four-step approach
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 12 claims (10 for, 1 mixed, 1 against) · 9 studies (5 causal, 2 review, 2 design), `q2`–`q3` · 2 of 9 report an effect size · 11 claims rest on one study
+> **Evidence** · 14 claims (12 for, 1 mixed, 1 against) · 10 studies (5 causal, 2 review, 2 design, 1 quant-synthesis), `q2`–`q3` · 3 of 10 report an effect size · 13 claims rest on one study
 
 ## Description
 A structured clinical-skills teaching framework that sequences demonstration, deconstruction, comprehension, and independent performance, used by instructors to teach procedural skills.
@@ -28,6 +28,8 @@ A structured clinical-skills teaching framework that sequences demonstration, de
 - **Peyton's Four-Step Approach to teaching clinical technical skills**: Peyton's Four-Step Approach is a four-step instructional model for conveying clinical technical skills, increasingly prevalent in medical education and standard in European Society of Cardiology training courses since 2000. "Peyton's Four-Step Approach consists of four clearly defined instructional steps": demonstration at normal pace without comments, repetition with description of all sub-steps (deconstruction), the student explaining each sub-step while the teacher follows, and independent student performance. It was designed for a 1:1 teacher-to-student ratio, which motivated the present modification for small groups. (Nikendei C et al. (2014))
 - **Peyton's 4-stage approach to teaching practical skills**: The 4-stage approach, "proposed by R. Peyton (Royal College of Surgeons) in 1998," breaks skills teaching into four stages: "demonstration, deconstruction, formulation, and performance." The teacher first shows the skill at normal speed without commentary, then demonstrates it in simple steps with commentary, then demonstrates while being guided through the steps by the student, and finally the student demonstrates and comments on the procedure. It contrasts with the conventional 2-stage approach of instructor demonstration with commentary followed by supervised student performance. (Jenko Matej et al. (2012))
 - **Peyton’s “Four-Step-Approach” for teaching procedural clinical skills**: Peyton’s “Four-Step-Approach” is a four-stage instruction method for procedural skills used as a core component of the “best practice” skills lab training in this trial. As the article describes it, “1. The teacher demonstrates the skill at his normal speed without any comments (“Demonstration”). 2. The teacher repeats the procedure, this time describing all necessary sub-steps (“Deconstruction”). 3. The student has to explain each sub-step with the teacher following the student’s instructions (“Comprehension”). 4. The student performs the complete skill on his own (“Performance”).” Step 3 gives students “learning through teaching” opportunities with immediate feedback. (Herrmann-Werner A et al. (2013))
+- **Peyton’s 4-step teaching approach: a stepwise instructional model for procedural skill acquisition**: Peyton’s teaching approach is a stepwise model for teaching procedural skills consisting of four steps: demonstration, deconstruction, comprehension and performance. In step 3 the student talks the teacher through the procedure, which the review links to organising thoughts, mental practice and working-memory manipulation; in step 4 the teacher provides feedback. The review evaluates this model against standard teaching across 14 RCTs and finds its effectiveness depends on teacher type and student-teacher ratio. (Giacomino Katia et al. (2020))
+- **Use Peyton’s teaching approach in small groups of 1 to 3 students per teacher**: The review recommends that when Peyton’s teaching approach is used, the number of students per teacher should be small to be more effective than standard teaching. The meta-regression showed the effect size was reduced by 0.08 for each additional student per teacher, and the highest effect sizes appeared in studies using a 3:1 ratio. The review states the approach "should ideally be used in groups with 1 to 3 students per teacher". (Giacomino Katia et al. (2020))
 
 ### Claims
 - [Residents taught with Peyton's four-step approach plus flipped classroom and CBL scored higher on ultrasound skills assessment than residents taught with traditional methods](../claims/peyton-flipped-higher-skill-assessment-ultrasound.md) [+M]
@@ -42,6 +44,8 @@ A structured clinical-skills teaching framework that sequences demonstration, de
 - [Best-practice skills lab training produces significantly higher checklist performance than a “see one, do one” approach for both nasogastric tube insertion and i.v. cannulation, with large effect sizes at training and follow-up](../claims/bpsl-immediate-checklist-superiority.md) [+M]
 - [BPSL-trained students show significantly better skill retention than TRAD students at 3-month follow-up](../claims/bpsl-better-retention-3-months.md) [+M]
 - [BPSL-trained students show significantly better skill retention than TRAD students at 6-month follow-up](../claims/bpsl-better-retention-6-months.md) [+M]
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](../claims/peyton-four-step-post-acquisition-skill-acquisition.md) [+M]
+- [The effectiveness of Peyton’s teaching approach decreases as the number of students per teacher increases](../claims/student-teacher-ratio-moderates-peyton-effect.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -57,6 +61,7 @@ A structured clinical-skills teaching framework that sequences demonstration, de
 - Nikendei C, Huber J, Stiepak J, Huhn D, Lauter J, Herzog W, Jünger J, Krautter M. (2014). Modification of Peyton's four-step approach for small group teaching – a descriptive study. BMC Medical Education. https://doi.org/10.1186/1472-6920-14-68
 - Jenko Matej, Frangež Maja, Manohin Aleksander. (2012). Four-stage teaching technique and chest compression performance of medical students compared to conventional technique. Croatian Medical Journal. https://doi.org/10.3325/cmj.2012.53.486
 - Herrmann-Werner A, Nikendei C, Keifenheim K, Bosse HM, Lund F, Wagner R, Celebi N, Zipfel S, Weyrich P. (2013). “Best Practice” Skills Lab Training vs. a “see one, do one” Approach in Undergraduate Medical Education: An RCT on Students’ Long-Term Ability to Perform Procedural Clinical Skills. PLoS ONE. https://doi.org/10.1371/journal.pone.0076354
+- Giacomino Katia, Caliesch Rahel, Sattelmayer Karl Martin, Sewall Julia. (2020). The effectiveness of the Peyton’s 4-step teaching approach on skill acquisition of procedures in health professions education: A systematic review and meta-analysis with integrated meta-regression. PeerJ. https://doi.org/10.7717/peerj.10129
 
 # Peyton's four-step model
 

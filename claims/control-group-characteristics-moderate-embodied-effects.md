@@ -50,3 +50,5 @@ Exploratory between-subject meta-regression of control group characteristics. Ef
 - [Movement-meaning congruency is the only moderator consistently associated with stronger embodied vocabulary learning effects across both research designs](movement-meaning-congruency-moderates-vocabulary-learning.md) — related
 - [Instructional moderators: effects significant against passive controls and for researcher-delivered, high-dose, and experimenter-designed trained-item tasks, but moderator contrasts not significant](morphology-moderators-control-type-dose-instructor-task.md) — related
 - [Key moderators of embodied learning effects include age, domain, embodiment type, engagement degree, and functional alignment](moderators-embodied-learning-effects.md) — related
+- [Control-group type (active vs. passive) slightly but significantly moderates n-back training transfer, with passive-control estimates higher](control-group-type-moderates-nback-transfer.md) — related
+- [Active embodied learning has a greater effect than passive embodied learning](embodied-learning-active-vs-passive.md) — related

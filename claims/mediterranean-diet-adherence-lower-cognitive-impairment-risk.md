@@ -75,3 +75,4 @@ Cross-sectional analysis in AREDS2 (3,326 participants analyzed) using telephone
 - [Higher fish intake is associated with slower cognitive decline over 5 to 10 years in AREDS2](fish-intake-slower-cognitive-decline.md) — related
 - [Increases in adherence to the Mediterranean diet are associated with increases in academic achievement among Lebanese adolescents at both 6- and 12-month follow-up](mediterranean-diet-adherence-increase-associated-academic-achievement.md) — related
 - [Higher adherence to the Mediterranean diet is associated with higher odds of high academic achievement among Lebanese adolescents](mediterranean-diet-adherence-academic-achievement-lebanon.md) — related
+- [Greater amounts of PA are associated with reduced risk of cognitive impairment and dementia, with strong evidence](pa-reduces-dementia-risk.md) — related

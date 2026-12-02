@@ -42,6 +42,7 @@ The review's search strategy is developed with the help of experienced librarian
 ## Related Strategies
 
 - [Librarians teaching librarians as peer knowledge sharing for systematic review training](librarians-teaching-librarians-peer-knowledge-sharing.md)
+- [Consult a librarian before the literature search and a statistician before coding effect sizes](consult-librarian-and-statistician-for-meta-analysis.md)
 
 ## Examples
 -

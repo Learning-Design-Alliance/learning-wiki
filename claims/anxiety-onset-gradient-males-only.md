@@ -49,3 +49,4 @@ Gender-stratified age-at-onset analyses in the nationwide cohort (Table 2, Figur
 - [Later age at first mental disorder diagnosis is associated with progressively lower comprehensive school achievement](later-onset-mental-disorder-lower-gpa.md) — related
 - [The association between mental disorder diagnosis and lower school achievement is more pronounced in female than male students](gender-difference-mental-disorder-gpa-females-stronger.md) — related
 - [Students diagnosed with a mental disorder during childhood or adolescence have lower comprehensive school achievement than peers without a diagnosis](mental-disorder-lower-comprehensive-school-gpa.md) — related
+- [Neurodevelopmental disorders and anxiety/fear-related disorders have the earliest peak ages at onset (5.5 years), with medians of 12 and 17 years](earliest-onset-peaks-neurodevelopmental-anxiety.md) — related

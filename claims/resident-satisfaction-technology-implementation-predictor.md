@@ -73,3 +73,4 @@ Multiple regression on the same satisfaction survey data. The article reports "t
 - [Students in an immersive flipped online course reported high engagement, with all 25 survey items rated significantly above the scale midpoint](immersive-flipped-course-high-engagement-survey.md) — related
 - [Post-program perceptions of the SIREN program were significantly higher than the neutral midpoint across all 15 post-only survey items](siren-post-survey-endorsement-above-midpoint.md) — a narrower finding that bears on this claim
 - [Post-engagement problem-solving self-confidence clustered above the scale midpoint, with no responses below 5](pair-post-engagement-confidence-above-midpoint.md) — related
+- [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related

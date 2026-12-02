@@ -78,3 +78,4 @@ Theme 4 of the qualitative content analysis on barriers to the LDHF/m-mentoring 
 - [Trainees in the ETATMBA programme reported using newly learned emergency obstetric skills in clinical practice, including PPH management and neonatal resuscitation](etatmba-trainees-implemented-clinical-skills.md) — a narrower finding that bears on this claim
 - [The authors hypothesize simulation-based LDHF/m-Mentoring will yield better satisfaction, knowledge and skill outcomes and greater cost-effectiveness than group-based training](ldhf-hypothesis-better-outcomes-cost.md) — related
 - [A cluster randomized trial is planned comparing LDHF/m-Mentoring versus traditional group-based training across 60 Nigerian health facilities (protocol, no results yet)](ldhf-vs-trad-cluster-rct-protocol.md) — related
+- [mLearning did not significantly reduce perinatal mortality or stillbirth rates in the one patient-outcome study](mlearning-patient-outcomes-not-significant.md) — related

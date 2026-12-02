@@ -65,3 +65,4 @@ Level-1 results of the same PSE regressions, where student-level variables predi
 - [Neuroticism correlates negatively with achievement overall, most strongly with STEM test scores](neuroticism-negative-achievement-association.md) — related
 - [Teacher personality does not predict student academic achievement when previous achievement is controlled](teacher-personality-no-achievement-effect.md) — related
 - [Neuroticism and self-efficacy are substantially negatively correlated](neuroticism-self-efficacy-negative-correlation.md) — related
+- [Neuroticism is negatively related to academic satisfaction (corrected mean correlation –.369)](neuroticism-academic-satisfaction-negative.md) — related

@@ -71,3 +71,4 @@ Umbrella review synthesis: one meta-analysis reported freshmen derived greater b
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related
 - [Female students are more negative about their overall integrated TBL experience than male students.](female-students-more-negative-overall-tbl-experience.md) — related
 - [TBL's effect on knowledge scores is larger in academically weaker students than strong students](tbl-larger-effect-academically-weaker-students.md) — a narrower finding that bears on this claim
+- [Evidence is not sufficiently strong to warrant that TBL is more effective than other teaching methods in undergraduate nursing education](tbl-not-proven-superior-other-methods-nursing.md) — related

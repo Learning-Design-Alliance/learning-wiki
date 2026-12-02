@@ -54,3 +54,4 @@ Hierarchical multiple regression on the 100-face sample predicting actual GPA. T
 - [A reduced set of non-cognitive factors alone explains 17–25% of the variance in university GPA across three years of a degree](noncognitive-factors-explain-17-25-percent-gpa-variance-three-years.md) — related
 - [Narrow conscientiousness traits add incremental prediction of dental performance beyond global conscientiousness](narrow-traits-incremental-validity-dental-performance.md) — related
 - [Perceived intelligence and perceived academic performance from faces do not significantly predict actual academic performance after controlling for attractiveness, age and sex](perceived-intelligence-performance-no-significant-prediction.md) — related
+- [Adding Conscientiousness to high school GPA yields only marginal incremental validity for predicting university grades, so its admission benefit is fairly small](conscientiousness-small-incremental-validity-over-school-gpa.md) — related

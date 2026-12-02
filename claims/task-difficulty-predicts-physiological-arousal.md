@@ -50,3 +50,5 @@ GEE models with gamma log link on clustered repeated measures; Table 1 shows pre
 - [Students perceive collaborative physics tasks as less difficult after completing them](task-difficulty-decreases-after-collaborative-task.md)
 - [Session-level physiological synchrony occurred in the two groups that struggled with the collaborative exam, while the two groups that found the task easy showed no synchrony.](physiological-synchrony-occurs-with-difficulties.md)
 - [Physiological arousal is higher in sessions where the task is perceived as less difficult at the end](higher-eda-when-task-perceived-easier-at-end.md) — possibly the same claim (merge candidate)
+- [A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end.](u-shaped-eda-curve-physics-tasks.md) — related
+- [Nine of fourteen studies found a significant relationship between physiological arousal as measured by EDA and learning outcomes, while three reported no significant relations.](nine-of-fourteen-eda-learning-outcome-significant.md) — related

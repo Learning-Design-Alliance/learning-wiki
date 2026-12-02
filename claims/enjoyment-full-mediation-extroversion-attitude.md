@@ -52,3 +52,4 @@ Mediation analysis following Preacher and Hayes (2008) with bootstrapping of 500
 - [In a cross-sectional survey, attitude statistically fully mediated the associations of perceived relative advantages and enjoyment with satisfaction](attitude-full-mediation-advantages-enjoyment-satisfaction.md) — related
 - [Extroversion has no direct effect on attitude toward the combined use of video recording and a wiki](extroversion-no-direct-attitude-effect.md) — possibly the same claim (merge candidate)
 - [More extroverted students perceive greater enjoyment in the combined use of video recording and a wiki](extroversion-increases-enjoyment-wiki-video-activity.md) — related
+- [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](instructor-presence-positive-affective-outcomes.md) — related

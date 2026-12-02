@@ -68,3 +68,4 @@ Influence diagnostics for the ROLARR learning effects model identified overly in
 - [Imputing missing predictor values without conditioning on the outcome variable biases estimates toward zero even when data are missing completely at random](imputation-omitting-outcome-biases-toward-zero.md) — related
 - [The competency-rating–prescribing association is consistent across sensitivity analyses using raw ratings, individual domains, imputed counts, and inverse-probability weighting](sensitivity-analyses-competency-prescribing-robust.md) — related
 - [The game-based learning treatment effects remain statistically significant under worst-case attrition imputation scenarios](gbl-effects-robust-to-attrition.md) — related
+- [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related

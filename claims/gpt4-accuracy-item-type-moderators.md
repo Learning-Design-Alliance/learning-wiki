@@ -64,3 +64,4 @@ Narrative synthesis of performance moderators across 19 examination studies in t
 - [LLM accuracy degrades on finite-rate, non-quasistatic thermodynamics scenarios, with recurring error patterns in quasistatic template misuse and entropy bookkeeping](finite-rate-irreversible-scenario-errors.md) — a narrower finding that bears on this claim
 - [Error type depends on question style: explain and define questions fail mainly through conceptual and exam-technique errors](question-style-predicts-error-type-gravity.md) — related
 - [Student responses to equivalent physics questions show strong context dependence](context-dependence-physics-responses.md) — related
+- [ChatGPT showed moderate accuracy in determining appropriate imaging steps in breast cancer screening and evaluation of breast pain, but could provide justification for incorrect decisions](chatgpt-radiology-moderate-accuracy.md) — a narrower finding that bears on this claim

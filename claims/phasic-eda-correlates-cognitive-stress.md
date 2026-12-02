@@ -53,3 +53,4 @@ The supplementary materials report, citing Posada-Quintero et al. (2018), a stud
 - [Improved post-task understanding, higher task difficulty ratings and higher physiological arousal predict better learning outcomes](arousal-and-task-perceptions-predict-learning-outcomes.md) — related
 - [Teacher-rated inhibition (BRIEF) does not correlate with stroop-based cognitive inhibition measures](brief-uncorrelated-stroop-inhibition.md) — related
 - [Hormone-based stress monitoring showed no statistically significant changes in several reviewed studies despite being the second most used physiological method](hormone-monitoring-null-changes-acute-stress.md) — related
+- [Phasic EDA was a significant predictor of performance on easy aviation tasks, accounting for 30.4% of variance; for harder tasks, no significant predictive model was found.](phasic-eda-predicts-easy-aviation-task-variance.md) — related

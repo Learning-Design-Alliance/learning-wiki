@@ -48,3 +48,4 @@ Random-effects meta-analysis in Review Manager of 4 studies with separate compar
 ## Related Claims
 - [Physically active classrooms produce a small improvement in academic performance compared with traditional sedentary classrooms](active-classrooms-small-academic-gain.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — possibly the same claim (merge candidate)
+- [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](pa-interventions-increase-on-task-behavior.md) — a broader claim this one bears on

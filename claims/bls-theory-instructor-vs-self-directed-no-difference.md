@@ -52,3 +52,4 @@ The review's conclusions section synthesises knowledge outcomes across the inclu
 - Interactive multimedia CD-ROM self-learning produced higher achievement than online self-learning with mentor support, with no significant differences between CD and print or between print and online — related
 - [Community health professionals and laymen learned BLS effectively from student-led courses](community-learns-bls-from-student-teachers.md) — related
 - [HPS and CD-ROM teaching strategies produce no statistically significant difference in lower-level cognition scores](hps-cdrom-no-difference-lower-level-cognition.md) — related
+- [Students who received a skill demonstration video on a smartphone scored higher than students who received the same video on a DVD](smartphone-video-higher-scores-than-dvd.md) — related

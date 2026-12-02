@@ -145,3 +145,4 @@ Pashler, H., Cepeda, N. J., Wixted, J. T., & Rohrer, D. (2005). When does feedba
 - [Podcasts combined with quizzes prior to medical instruction positively influence short- and medium-term knowledge retention (as reported by the review)](podcasts-quizzes-knowledge-retention.md) — related
 - [Regular low-stakes tests during the semester support knowledge retention better than single high-stakes final examinations](low-stakes-regular-tests-beat-final-exams-for-retention.md) — related
 - [Question type and feedback availability may moderate the spacing effect in classroom settings, forming a three-way boundary condition](question-type-feedback-moderate-classroom-spacing-effect.md) — related
+- [Classroom retrieval practice studies without feedback yielded mostly small or very small effects, and optimal feedback timing could not be established](feedback-moderator-no-feedback-small-effects.md) — related

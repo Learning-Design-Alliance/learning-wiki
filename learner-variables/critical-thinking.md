@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 214 claims (158 show a difference, 33 mixed, 23 no difference) · 151 studies (69 causal, 27 review, 20 associational, 12 design, 9 theoretical, 7 quant-synthesis, 7 qualitative), `q1`–`q3` · 30 of 151 report an effect size · 212 claims rest on one study
+> **Evidence** · 215 claims (158 show a difference, 34 mixed, 23 no difference) · 152 studies (69 causal, 27 review, 20 associational, 12 design, 9 theoretical, 8 quant-synthesis, 7 qualitative), `q1`–`q3` · 30 of 152 report an effect size · 213 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -272,6 +272,7 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [The evaluation program improved 9th graders' evaluation of websites and information in the domain of instruction, driven by increasing experimental scores and decreasing control scores](../claims/evaluation-program-improved-website-information-evaluation.md) [+M] — measured as an outcome of the instruction studied
 - [PBL activities improve EFL learners' critical thinking skills compared with traditional teaching methods, according to studies the review narrates](../claims/pbl-enhances-cts-versus-traditional-teaching-song-2024.md) [+M] — measured as an outcome of the instruction studied
 - [In Study 1, prior knowledge and critical thinking disposition did not moderate the effect of learning condition on critical reading comprehension](../claims/no-moderation-prior-knowledge-critical-thinking-study1.md) [-M] — an instructional effect differs with it
+- [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](../claims/tbl-problem-solving-critical-thinking-divergent.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

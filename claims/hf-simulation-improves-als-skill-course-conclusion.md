@@ -66,3 +66,5 @@ Meta-analysis of 21 RCTs measuring skill performance at course conclusion. The p
 - [HF and LF simulation training produce equivalent gains in theoretical ALS knowledge in fourth-year medical students](hf-lf-simulation-equivalent-knowledge-gains.md) — related
 - [LF participants' fear of being disadvantaged decreased significantly after experiencing LF training](lf-fear-of-disadvantage-decreased.md) — related
 - [Prior trials cited by the authors report equivalent HF and LF outcomes, with one exception favoring HF practical performance in interns](mixed-prior-evidence-on-fidelity.md) — reports the opposite
+- [Simulation-based education shows a small-moderate pooled patient benefit versus no intervention (Hedges' g = 0.47)](simulation-patient-outcomes-vs-no-intervention-g047.md) — related
+- [Simulation versus non-simulation instruction shows a small, non-significant pooled patient benefit (g = 0.36)](simulation-vs-nonsimulation-patient-outcomes-g036.md) — related

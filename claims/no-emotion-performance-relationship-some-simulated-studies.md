@@ -47,3 +47,4 @@ The review reports that "Four studies failed to find a relationship between emot
 ## Related Claims
 - [Negative emotions, most commonly stress, were inversely correlated with clinical performance in some simulated or educational acute care settings](negative-emotions-inversely-correlated-performance-simulated-acute-care.md) — related
 - [The effects of emotions on non-procedural skills in real-world clinical settings were inconclusive, with contrasting findings on stress and performance](stress-nonprocedural-skills-real-world-inconclusive.md) — related
+- [The relationship between assessment stress or anxiety and performance is inconsistent across studies](assessment-stress-performance-relationship-inconsistent.md) — a broader claim this one bears on

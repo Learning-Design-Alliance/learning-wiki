@@ -53,3 +53,4 @@ Domain-specific random-effects meta-analysis of 33 studies reporting processing 
 - [Training more than three sessions per week neutralizes CCT efficacy, while one or 2–3 sessions per week are effective](cct-frequency-above-three-sessions-ineffective.md) — related
 - [Working-memory-only training shows no positive evidence of efficacy in healthy older adults](wm-only-training-ineffective-older-adults.md) — related
 - [Video games improved reaction time, processing speed, executive function, and global cognition in older adults, with largest effects on reaction time and processing speed](video-games-improve-cognition-older-adults.md) — related
+- [In older adults (>50 years), long-term moderate-to-vigorous PA improves cognition with small-to-moderate effects, moderated by sex and cognitive domain](pa-older-adults-cognition-moderate-effects.md) — related

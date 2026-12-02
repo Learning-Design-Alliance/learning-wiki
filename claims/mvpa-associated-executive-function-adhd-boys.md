@@ -58,3 +58,4 @@ Cross-sectional correlational study by Gapin and Etnier of 18 school-age boys wi
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
 - Physical activity did not increase and was unrelated to self-efficacy changes — related
 - [Higher BMI z-score is associated with lower Stroop score and greater moderate-to-vigorous physical activity with higher Stroop score](bmi-and-mvpa-stroop-associations.md) — related
+- [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — a broader claim this one bears on

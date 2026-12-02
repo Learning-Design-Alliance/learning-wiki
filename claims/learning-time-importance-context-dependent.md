@@ -47,3 +47,4 @@ Country-level feature-importance profiles (Figures 2–4). The article reports M
 ## Related Claims
 - [Socio-economic status (ESCS) is the most influential predictor of math performance in virtually all countries studied](escs-top-predictor-pisa-math-xai.md) — related
 - [Student engagement and motivation factors, especially test-taking effort, rank among the strongest predictors of math scores](student-effort-engagement-top-predictors.md) — related
+- [Country of origin moderates the validity of Extraversion for college grades, with substantial positive validity only for East Asian studies](country-moderates-extraversion-grades-validity.md) — related

@@ -63,3 +63,4 @@ Multi-level model analysis of the experiment with N = 77 university students per
 - Tokenizer vocabulary size exhibits a concave-down (Goldilocks) relationship with LLM scoring agreement, with diminishing returns beyond moderate sizes — a narrower finding that bears on this claim
 - The multimedia advantage was concentrated on tasks demanding visual and spatial comprehension, while scores on definitional tasks were similar between groups — related
 - [Stress affects performance in an inverted-U fashion, so increased stress does not necessarily impair performance](stress-performance-inverted-u.md) — related
+- [Where measured, spatial ability favors learning from both dynamic and static formats, and no study found spatial ability helping only dynamic visualizations](spatial-ability-favors-both-visualization-formats.md) — related

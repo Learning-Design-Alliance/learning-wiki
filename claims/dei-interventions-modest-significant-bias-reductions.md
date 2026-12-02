@@ -46,3 +46,7 @@ The review reports two meta-analyses of experimentally tested DEI interventions 
 
 ## Related Claims
 - [Changes in implicit bias are essentially uncorrelated with changes in explicit bias and are not associated with behavior change](implicit-bias-changes-uncorrelated-with-behavior.md) — related
+- [Procedures changed explicit measures less consistently and to a smaller degree than implicit measures, and generally produced trivial changes in behavior](explicit-and-behavior-change-weaker-than-implicit.md) — reports the opposite
+- [Changes in implicit measures did not mediate changes in explicit measures or behavior](implicit-change-no-mediation.md) — related
+- [Bias tests suggest reported implicit-measure effects could be inflated relative to their true population values](implicit-effect-inflation-bias.md) — related
+- [Implicit measures can be changed by experimental procedures, but effects are often relatively weak (|ds| < .30)](implicit-measures-changeable-but-weak-effects.md) — related

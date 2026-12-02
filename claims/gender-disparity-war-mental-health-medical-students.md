@@ -53,3 +53,4 @@ Chi-square comparison of DASS-21 severity levels between 180 male and 596 female
 - [Women showed more severe depression levels and better visual memory retention than men in the sample](gender-differences-severe-depression-visual-memory.md) — related
 - [Female medical students report higher Year-1 stress perception than male students](female-students-higher-year1-stress.md) — related
 - [Oral case presentations are a major source of anxiety for medical students, with baseline state anxiety comparable to that of burn-injury and pre-surgical patients](oral-presentation-major-anxiety-source.md) — related
+- [Female medical students tend to experience higher assessment stress or anxiety, but the gender effect is inconsistent across studies](gender-effect-assessment-anxiety-inconsistent.md) — a broader claim this one bears on

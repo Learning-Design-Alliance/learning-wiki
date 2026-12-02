@@ -79,3 +79,4 @@ Subgroup analysis by intervention duration for overall academic achievement. The
 - [High-duration structured PA is associated with higher mathematical self-concept than low-duration structured PA, with no difference between low-duration participants and non-participants](high-duration-structured-pa-higher-math-self-concept.md) — reports the opposite
 - [The Summer 2015 in-person workshop showed anomalously low gain and effect size, attributed to its shorter one-week duration or improving program implementation](summer-2015-workshop-anomalous-low-gain.md) — related
 - [Physically active lessons produce a large, significant effect on lesson-time educational outcomes (time-on-task), with shorter interventions showing larger effects](active-lessons-large-effect-time-on-task.md) — related
+- [Physical activity interventions show a small pooled improvement in reading (pooled ES 0.13)](pa-interventions-improve-reading.md) — related

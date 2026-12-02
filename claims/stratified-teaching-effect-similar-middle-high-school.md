@@ -48,3 +48,4 @@ Moderator analysis of the 22 included studies split by school stage (middle scho
 - [Stratified teaching has a larger effect in medium-size classes (SMD = 0.64) than in large classes (SMD = 0.44)](stratified-teaching-medium-class-size-larger-effect.md) — related
 - [Shift-class stratification shows a larger effect (SMD = 0.99) than in-class stratification (SMD = 0.51), though the between-group difference is not statistically significant](shift-class-stratification-larger-effect-than-in-class.md) — related
 - [Stratified teaching positively affects all seven studied subjects, with larger effects in English, physics, and geography than in chemistry, biology, and mathematics](stratified-teaching-subject-effects-english-physics-geography.md) — related
+- [Embodied learning has the greatest impact on high school students’ learning performance among educational levels](embodied-learning-educational-level-moderator.md) — related

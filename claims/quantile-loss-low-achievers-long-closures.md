@@ -9,6 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-01
 recheck_by: 2030
 sources:
   - id: maciej-jakubowski-2025
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Losses for the lowest achievers ranged from 8 points in shortest-closure countries to 33 points in longest-closure countries; top students lost around 8–9 points in all countries. [→ Maciej Jakubowski 2025](#maciej-jakubowski-2025)

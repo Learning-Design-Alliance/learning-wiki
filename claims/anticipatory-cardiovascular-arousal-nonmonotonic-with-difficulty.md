@@ -69,3 +69,4 @@ The review reports, citing Contrada et al (1984), an experiment offering $3.00 f
 - [Goal attractiveness rises with task difficulty only before performance, peaking at difficult tasks](goal-attractiveness-nonmonotonic-pretask.md) — related
 - [Subjective aversiveness of outcomes rises with difficulty only when potential motivation is high](aversive-appraisal-difficulty-expectancy-interaction.md) — related
 - [Subjective aversiveness of an outcome depends on the interaction of task difficulty and expectancy of motive satisfaction (potential motivation)](difficulty-expectancy-interaction-subjective-aversiveness.md) — related
+- [Anticipatory anxiety peaks shortly before an assessment and subsides as the assessment proceeds](anticipatory-anxiety-peaks-before-assessment.md) — related

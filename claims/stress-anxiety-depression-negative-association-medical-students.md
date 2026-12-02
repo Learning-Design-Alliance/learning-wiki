@@ -59,3 +59,4 @@ Systematic review of 45 observational studies, most cross-sectional, synthesized
 - [Higher perceived stress is associated with lower e-learning satisfaction in university students](stress-inversely-associated-e-learning-satisfaction.md) — a narrower finding that bears on this claim
 - [Graduate students report notably higher rates of depression and anxiety symptoms than the general population, and many who seek help feel unsupported](grad-mental-health-unsupported-counseling-need.md) — related
 - [Depression shows a significant negative direct association with academic performance (GPA)](depression-negative-direct-association-gpa.md) — a narrower finding that bears on this claim
+- [Academic assessment invokes stress or anxiety among medical students](assessment-invokes-stress-anxiety-medical-students.md) — related

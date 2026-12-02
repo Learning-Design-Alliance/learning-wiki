@@ -73,3 +73,5 @@ The review reports that in Wang and colleagues' word-pair closed-loop study, "No
 - [TMR enhances declarative memory after one night of sleep across paradigms, though some recent studies did not replicate the effect](tmr-enhances-declarative-memory.md) — related
 - [Full word-pair cues can promote rather than disrupt reactivation when delivered with sufficient spacing and during stable NREM sleep](full-pair-cues-effective-under-boundary-conditions.md) — related
 - [Cortical delta oscillations during slow-wave sleep support declarative memory consolidation](delta-sws-declarative-consolidation.md) — related
+- [TMR influences declarative memory, skill learning, and other learning types, but not conditioning](tmr-learning-type-moderator.md) — related
+- [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related

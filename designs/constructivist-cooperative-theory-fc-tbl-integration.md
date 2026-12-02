@@ -44,7 +44,8 @@ The authors ground their FC-TBL instructional model in constructivist and cooper
 - [Fc Tbl Seminar Improves Research Self Efficacy Nursing Graduates](../claims/fc-tbl-seminar-improves-research-self-efficacy-nursing-graduates.md) [+M]
 
 ## Related Designs
-- 
+
+- [FC with TBL model grounded in Piaget's active learning theory and Bloom's taxonomy](fc-tbl-pedagogical-theory-basis.md)
 
 ## Examples
 -

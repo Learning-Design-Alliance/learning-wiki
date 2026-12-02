@@ -47,3 +47,4 @@ Cost-effectiveness analysis using quality-adjusted students educated (QASE = num
 ## Related Claims
 - [Break-even analysis from the provider perspective showed Web-based delivery required fewer enrollments to break even than face-to-face delivery](breakeven-web-superior-provider-perspective.md) — related
 - [Cost-benefit analysis from the participant perspective favored face-to-face delivery, with a net benefit of AUD $60.88 in the primary scenario](cba-participant-favors-f2f.md) — related
+- [Cost-effectiveness evidence for mLearning is conflicting: one study favored traditional learning, another favored mLearning](mlearning-cost-effectiveness-conflicting.md) — possibly the same claim (merge candidate)

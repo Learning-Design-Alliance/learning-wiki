@@ -74,3 +74,4 @@ The same decision-tree analysis split participants by spoken-cue count for the r
 - [The TMR cuing effect on name recall is positively correlated with the duration of stage N3 (slow-wave) sleep during the nap](tmr-recall-cuing-effect-correlates-with-n3-duration.md) — related
 - [Learners recall more object locations than non-learners, with no difference in recalled object names](object-location-recall-trending-object-names-null.md) — related
 - [Sleep-stage durations, sleep fragmentation, and pre- and post-cue EEG band power were not significantly correlated with forgetting of cued items or the TMR-SD effect](sleep-measures-uncorrelated-with-tmr-sd-outcomes.md) — related
+- [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — related

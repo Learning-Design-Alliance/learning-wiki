@@ -54,3 +54,7 @@ Random-effects subgroup analysis by field of health licensing examination. Poole
 - [Large language models achieve a pooled accuracy of 72% on medical licensing examination questions across 36 studies](llm-pooled-accuracy-72-medical-licensing-exams.md) — related
 - [LLM accuracy on the EUS varies by subject area, with pharmacy legislation/ethics lowest (DeepSeek-R1 at 20%)](eus-subject-area-accuracy-variation.md) — a narrower finding that bears on this claim
 - [ChatGPT's reported accuracy on medical licensing examinations varies widely across countries, from 22% (France) to 73% (Italy)](chatgpt-medical-exam-accuracy-varies-by-country.md) — related
+- [ChatGPT's accuracy is higher in internal medicine (63%) than in surgery (49%), and internal medicine significantly predicts accuracy in meta-regression](chatgpt-internal-medicine-beats-surgery-accuracy.md) — related
+- [Pooled LLM examination precision is 0.61 and pooled sensitivity is 1.00, each from only two studies](llm-exam-pooled-precision-sensitivity.md) — related
+- [Large language models achieve a pooled overall accuracy of 0.61 on health care examination questions](llm-medical-exam-pooled-accuracy-0-61.md) — related
+- [ChatGPT achieves a pooled overall accuracy of 0.64 on medical examinations](chatgpt-medical-exam-pooled-accuracy-0-64.md) — related

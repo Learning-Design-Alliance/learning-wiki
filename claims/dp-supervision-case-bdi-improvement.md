@@ -50,3 +50,5 @@ Single-case report of one client (34-year-old male with MDD) treated by one ther
 - [Psychotherapy regulation and supervision requirements vary across Canadian provinces, potentially limiting skill acquisition](inconsistent-provincial-psychotherapy-regulation-supervision.md) — related
 - [Experienced occupational therapists are more likely to feel competent delivering psychotherapy](experience-linked-ot-psychotherapy-competence-confidence.md) — a broader claim this one bears on
 - [The review literature indicates didactic methods and supervision alone are insufficient to change trainee behavior or improve client outcomes, motivating experiential supplements](didactic-training-insufficient-for-procedural-skill.md) — related
+- [Client-level change following therapist training was absent or small in the two studies measuring client variables as outcomes](client-level-change-absent-after-training.md) — reports the opposite
+- [Change in therapist behavior and client outcomes occurs only when training addresses each SC level and includes active learning](behavior-change-requires-all-sc-levels-active-learning.md) — related

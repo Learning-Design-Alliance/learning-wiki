@@ -66,3 +66,4 @@ Hierarchical multiple regression analyses on the TMS and HAM-Nat samples control
 - [Summary scales built from the HAM-Nat item pool predict qualification for the first medical exam after two years in first-year medical students](hamnat-summary-scales-predict-success-two-years.md) — related
 - [Grade inflation erodes both the external screening function of grades for employers and admissions and the internal feedback function for students](grade-inflation-erodes-signaling-and-feedback.md) — related
 - [The MAT generalizably predicts graduate academic performance, with corrected validities of .39 for graduate GPA, .41 for first-year GPA, and .37 for faculty ratings](mat-predicts-graduate-academic-criteria.md) — related
+- [Adding Conscientiousness to high school GPA yields only marginal incremental validity for predicting university grades, so its admission benefit is fairly small](conscientiousness-small-incremental-validity-over-school-gpa.md) — related

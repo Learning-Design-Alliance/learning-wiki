@@ -55,3 +55,4 @@ Moderator analysis of outcome constructs and test formats (Table 6): retention o
 - [Short-answer (production) and multiple-choice (recognition) retrieval practice produce no statistically significant difference in undergraduates' reading comprehension on a final MCQ test](production-vs-recognition-retrieval-practice-no-significant-difference-reading-comprehension.md) — related
 - [Misalignment between learning-strategy modality and test modality can mask or distort the detected benefits of drawing](modality-alignment-moderates-drawing-benefits.md) — related
 - [Transfer from mini-game practice to spoken production is smaller than transfer to written tasks](spoken-transfer-weaker-than-written-transfer.md) — related
+- [Objective outcome assessment is associated with larger blended learning effect sizes than subjective assessment](objective-assessment-larger-effects.md) — related

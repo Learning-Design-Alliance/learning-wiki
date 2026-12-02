@@ -49,3 +49,4 @@ Grounded-theory content analysis of semi-standardized interviews with all traine
 - [Trainees' self-efficacy for IV catheter insertion increased significantly after skills-lab training using the modified Peyton's Approach for small groups](modified-peyton-small-group-self-efficacy-gain.md) — related
 - [Tutors reported trainees stayed highly attentive throughout the small-group sessions and saw repeated observation as valuable preparation for their own performance](tutors-reported-high-attention-and-preparation.md) — related
 - [Participating international medical students reported benefiting from technical and didactic as well as social learning experiences in the peer-guided course](peerguided-course-qualitative-benefits-international-students.md) — related
+- [Peyton’s teaching approach is less clearly effective when peer students or student tutors deliver the teaching](peyton-peer-teacher-effectiveness-unclear.md) — related

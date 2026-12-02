@@ -53,3 +53,4 @@ Correlational analysis (H2) using the NEO-FFI-30 in the same student cohort. The
 - [Neuroticism and self-efficacy are substantially negatively correlated](neuroticism-self-efficacy-negative-correlation.md) — related
 - [Comfort in group learning settings is positively correlated with self-assessed learning success](comfort-group-learning-positive-learning-success-correlation.md) — related
 - [Comfort in group learning settings is positively associated with general self-efficacy in medical students](comfort-group-learning-positive-self-efficacy-correlation.md) — related
+- [Neuroticism is negatively related to academic satisfaction (corrected mean correlation –.369)](neuroticism-academic-satisfaction-negative.md) — related

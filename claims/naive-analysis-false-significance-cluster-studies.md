@@ -50,3 +50,4 @@ Methodological claim from the statistical analysis section, supported by citatio
 - [Uncontrolled estimates of retention effects on dropout are larger than propensity-adjusted estimates, suggesting confounding inflates naive associations](confounding-inflates-retention-dropout-estimates.md) — related
 - [Ignoring ceiling effects in bounded-scale outcomes can mask intervention effects in a standard average-treatment-effect approach](endpoint-inflation-masks-intervention-effects.md) — related
 - [PPMC-N detects local dependence in dichotomous IRT models comparably to the Bayesian PPMC approach](ppmc-n-comparable-to-bayesian-ppmc-local-dependence.md) — related
+- [Excluding pre-test information inflates the estimated effect of AWE feedback (g = 0.77 vs. g = 0.55)](pretest-adjustment-reduces-awe-effect-estimate.md) — a narrower finding that bears on this claim

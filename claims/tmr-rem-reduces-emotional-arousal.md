@@ -50,3 +50,4 @@ The review attributes this to Hutchison and colleagues, who tested a sleep-to-fo
 ## Related Claims
 - [TMR enhances declarative memory after one night of sleep across paradigms, though some recent studies did not replicate the effect](tmr-enhances-declarative-memory.md) — related
 - [TMR can be used to selectively weaken or promote forgetting of specific memories during sleep](tmr-promotes-selective-forgetting.md) — related
+- [TMR influences declarative memory, skill learning, and other learning types, but not conditioning](tmr-learning-type-moderator.md) — related

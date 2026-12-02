@@ -51,3 +51,4 @@ Proof-of-concept study in which a small group of molecular biology graduate stud
 - [Students found ChatGPT responses useful but insufficient in depth and detail compared with TA responses](students-find-chatgpt-useful-but-lacking-depth.md) — related
 - [When GPT-4V answered incorrectly, its explanations frequently contained image misunderstandings, reasoning errors, and hallucinations](gpt4v-poor-explanations-incorrect-answers.md) — related
 - [LLMs provide more detailed explanations for incorrect answers than correct ones in dental licensing examinations](llms-more-detailed-explanations-incorrect-answers-dental.md) — related
+- [ChatGPT-3.5's explanations were rated effective, detailed, and comprehensible across four studies](chatgpt-explanations-rated-effective.md) — related

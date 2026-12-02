@@ -75,3 +75,5 @@ Combined analysis across eleven examinations (Table 1) showing ChatGPT-4 passed 
 - [Frontier LLM scores on the FRCS Urology examination represent a substantial improvement over ChatGPT-3.5's reported 35% failure](frontier-llms-improve-over-chatgpt-3-5-frcs-urol.md) — related
 - [Performance on MRCGP and MRCP(UK) is highly correlated, with disattenuated correlations of .748 and .698 between the knowledge examinations and .636 between the clinical examinations](mr-cgp-mrcp-uk-high-correlations-validity.md) — related
 - [Re-evaluated ChatGPT GPT-3.5 showed no marked improvement (38.8% vs 35.4%), while all models released after September 2024 met the examination's passing criteria](gpt35-stagnant-post-september-2024-models-pass.md) — related
+- [Across 12 studies, ChatGPT-3.5 performed well in 4 medical exams, average in 4, and badly in 4](chatgpt-35-mixed-performance-twelve-medical-exams.md) — related
+- [GPT-4 outperformed ChatGPT-3.5 on medical exams, while ChatGPT-3.5 outperformed earlier GPT models](gpt-4-outperformed-chatgpt-35-medical-exams.md) — related

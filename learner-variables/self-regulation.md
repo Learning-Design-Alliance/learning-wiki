@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 278 claims (198 show a difference, 47 mixed, 33 no difference) · 201 studies (70 causal, 49 associational, 40 review, 16 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 38 of 201 report an effect size · 269 claims rest on one study
+> **Evidence** · 279 claims (198 show a difference, 48 mixed, 33 no difference) · 202 studies (70 causal, 49 associational, 40 review, 17 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 38 of 202 report an effect size · 270 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -337,6 +337,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Executive functions show a moderate positive correlation with academic performance in primary education (r = 0.365)](../claims/ef-academic-performance-correlation-primary.md) [+M] — learners who differ on it differ in outcomes
 - [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](../claims/active-lessons-no-effect-cognition.md) [-M] — measured as an outcome of the instruction studied
 - [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](../claims/tailored-scaffolding-self-regulation-effects.md) [~M] — measured as an outcome of the instruction studied
+- [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](../claims/executive-function-most-consistent-pa-domain.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

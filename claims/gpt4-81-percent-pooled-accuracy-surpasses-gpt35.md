@@ -66,3 +66,5 @@ Meta-analysis of 25 studies reporting GPT-3.5 accuracy and 29 reporting GPT-4 ac
 - [ChatGPT-4o mini outperformed the average human candidate on part 2 of the 2023 PNA, while ChatGPT-3.5 Turbo scored significantly below humans on part 1](chatgpt-4o-mini-outperformed-human-pna-candidates.md) — a narrower finding that bears on this claim
 - [GPT-4.0-Turbo outperformed GPT-3.5-Turbo in dialogue authenticity, user experience, and feedback quality](gpt4-outperforms-gpt35-vp-quality.md) — a narrower finding that bears on this claim
 - [GPT-4o and GPT-4 significantly outperform the medical student average accuracy of 59.3% on the same question set](gpt-4o-and-gpt-4-outperform-medical-student-average.md) — a narrower finding that bears on this claim
+- [ChatGPT achieves an overall integrated accuracy of 56% in answering medical questions across 17 pooled studies](chatgpt-pooled-medical-accuracy-56-percent.md) — related
+- [Large language models achieve a pooled accuracy of 0.51 on United States Medical Licensing Examination questions](llm-usmle-pooled-accuracy-0-51.md) — related

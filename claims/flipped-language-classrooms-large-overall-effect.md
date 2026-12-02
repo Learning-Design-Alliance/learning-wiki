@@ -50,3 +50,4 @@ Bayesian random-effects meta-analysis of 26 effect sizes from higher-education f
 - [Intervention duration, target language, outcome type, allocation, and school location significantly moderate flipped language classroom effects](flipped-language-classroom-significant-moderators.md) — related
 - [Shorter flipped interventions (1–10 weeks) yield larger effects than longer interventions (over 10 weeks)](shorter-flipped-intervention-larger-effect.md) — related
 - [Flipped classrooms in higher education show a medium overall positive effect on student outcomes compared with traditional lecture-based classrooms](flipped-classroom-medium-overall-effect-higher-education.md) — related
+- [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related

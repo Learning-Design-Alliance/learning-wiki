@@ -110,3 +110,8 @@ Review synthesis reporting the grade-by-SES interaction from the Australian stud
 - [The pandemic negatively affected most children's lifestyle domains regardless of vulnerability status](pandemic-negative-lifestyle-effects-across-groups.md) — reports the opposite
 - [Income-related differences in COVID-19 learning losses were estimated net of parental education via additional interaction controls](covid-income-effects-net-of-parental-education.md) — a narrower finding that bears on this claim
 - [COVID-19 learning losses in Dutch primary education were larger for students from disadvantaged backgrounds than for their fellow students](covid-learning-loss-unequally-distributed-disadvantaged.md) — possibly the same claim (merge candidate)
+- [Four of eight studies observed increased inequality, with disadvantaged demographics experiencing larger Covid-19 learning losses](covid-learning-loss-inequality-increase.md) — a broader claim this one bears on
+- [Learning loss was not universal: some subjects, grade levels, and subgroups showed insignificant impacts or gains](learning-loss-not-universal.md) — a broader claim this one bears on
+- [Some students transform early socio-economic disadvantage into better academic performance, described as educational resilience](educational-resilience-ses-disadvantage.md) — related
+- [Recorded Covid-19 learning losses include 0.19 SD in math and 0.29 SD in Dutch for Belgian Grade 6 students and an average 0.08 SD loss for Dutch Grade 4–7 students](recorded-loss-magnitudes-belgium-netherlands.md) — related
+- [Seven of eight early Covid-19 studies recorded student learning loss among at least some participants](seven-of-eight-studies-learning-loss.md) — related

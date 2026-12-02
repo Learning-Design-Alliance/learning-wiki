@@ -52,3 +52,4 @@ This is a narrative-review claim: the article attributes, citing Hanus et al. (2
 - [Gamification of education/learning was the most common study context, with mostly positive learning outcomes but noted negative outcomes such as increased competition](gamification-education-most-common-context-mixed-outcomes.md) — a broader claim this one bears on
 - [Gamification effects may be short-term novelty effects, and removing gamification can detrimentally affect users still engaged by it](gamification-novelty-effect-and-removal-detriment.md) — related
 - [Cooperation and interpersonal competition, separately implemented, lead to differential instrumental gamification outcomes in the fitness context](sim-separate-differential-instrumental-outcomes.md) — related
+- [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — a broader claim this one bears on

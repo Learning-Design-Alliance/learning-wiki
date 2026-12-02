@@ -49,3 +49,4 @@ Moderator analyses (Q tests between subsets) across the broad included corpus, c
 - [Working memory training produces no reliable immediate far-transfer gains versus treated controls on nonverbal ability, verbal ability, word decoding, or arithmetic](wm-training-no-far-transfer-treated-controls.md) — related
 - [Near transfer from cognitive training is real and appears moderated by participant age, unlike far transfer](near-transfer-real-age-moderated.md) — related
 - [Gains on working memory measures do not mediate far-transfer gains across studies](wm-gains-do-not-mediate-far-transfer.md) — related
+- [Moderator analyses show no effects of age, training dose, training type (single vs. dual), or transfer task content on n-back training transfer](no-moderator-effects-nback-training.md) — possibly the same claim (merge candidate)

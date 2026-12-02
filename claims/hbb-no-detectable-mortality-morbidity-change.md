@@ -53,3 +53,4 @@ Descriptive comparison of IRMNCH program CMW Management Information System month
 - [A cluster-randomized PRONTO-based quality improvement package in Kenya and Uganda reduced neonatal mortality and stillbirth among intervention facilities](pronto-cluster-randomized-reduced-neonatal-mortality.md) — reports the opposite
 - [Receiving bag and mask ventilation is the only HBB process indicator significantly associated with in-facility neonatal mortality, with lower survival among ventilated neonates](ventilation-associated-with-lower-survival.md) — related
 - [LDHF/m-mentoring trainees reported reductions in maternal and neonatal morbidity and mortality and improved knowledge and skills in qualitative follow-up](qualitative-trainee-reported-outcome-improvements.md) — related
+- [mLearning did not significantly reduce perinatal mortality or stillbirth rates in the one patient-outcome study](mlearning-patient-outcomes-not-significant.md) — related

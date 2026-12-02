@@ -62,3 +62,6 @@ RVE meta-regression Model 2 (Table 6) with dosage moderators; log2 duration coef
 - [Short improv exposure (under 10 hours) produced gains consistent with meta-analytic findings that moderate drama instruction durations are most effective](short-exposure-sufficient-gains.md) — related
 - [The review concludes that interventions with higher integration levels, short duration, and teacher professional development produce higher effect sizes](ilst-moderators-integration-duration-tpd.md) — related
 - [Intervention duration, target language, outcome type, allocation, and school location significantly moderate flipped language classroom effects](flipped-language-classroom-significant-moderators.md) — related
+- [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — reports the opposite
+- [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — possibly the same claim (merge candidate)
+- [Tested covariates do not significantly predict the effects of SEL interventions for teachers](sel-teacher-intervention-covariates-non-significant.md) — related

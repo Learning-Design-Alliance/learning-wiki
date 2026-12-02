@@ -26,7 +26,8 @@ The article organizes its analysis through three complementary frameworks in a h
 - [Procedural knowledge engaged through applying tasks is hypothesized to function as a cognitive bridge between domain-specific reasoning processes, pending empirical validation](../claims/procedural-knowledge-bridge-hypothesis.md) [+W]
 
 ## Related Research Methods
--
+
+- [Webb's four-level Depth of Knowledge framework](webbs-four-level-depth-of-knowledge-framework.md)
 
 ## Key Sources
 - Kyong Mi Choi, Jin Mun, Brian Hand. (2026). Bridging Reasoning in Mathematics and Science: a Document Analysis of Applying and Reasoning in the TIMSS Assessment Framework and the Case for Utilization of Resources. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10115-2

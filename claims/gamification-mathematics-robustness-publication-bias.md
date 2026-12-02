@@ -58,3 +58,4 @@ Publication-bias assessment within the meta-analysis: an Egger-type meta-regress
 - Sensitivity and publication-bias analyses support the robustness of the pooled accuracy estimate — related
 - Publication bias tests found no statistically significant evidence of publication bias — related
 - The meta-analysis results are statistically stable under sensitivity analysis and show no evidence of publication bias — related
+- [No publication bias was detected and leave-one-out sensitivity analysis confirmed robustness of the pooled accuracy estimate](chatgpt-meta-no-publication-bias-robust.md) — related

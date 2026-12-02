@@ -51,3 +51,4 @@ Three-level meta-regressions across 47 academic achievement studies (114 effect 
 - [Higher-creativity physical activity interventions showed a small significant negative effect on cognitive flexibility](higher-creativity-pa-negative-cognitive-flexibility.md) — related
 - [The extent to which physical activity interventions foster creativity does not associate with their effect size on executive functions in children](pa-creativity-rating-no-association-executive-functions.md) — related
 - [Creativity rating does not associate with effect sizes on fluid intelligence or on-task behaviour](pa-creativity-no-association-fluid-intelligence-on-task.md) — related
+- [Intervention effects on academic achievement are not associated with children's age or intervention length](pa-effect-not-associated-age-length.md) — related

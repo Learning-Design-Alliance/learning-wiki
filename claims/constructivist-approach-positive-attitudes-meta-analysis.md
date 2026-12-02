@@ -60,3 +60,4 @@ Meta-analysis of 43 studies (28 theses, 15 articles) conducted in Turkey between
 - Reciprocal teaching produced significantly more favourable attitudes towards Islamic culture than the traditional method — a narrower finding that bears on this claim
 - Constructivist-trained teachers show significantly more positive teaching attitudes than conventionally trained teachers — a narrower finding that bears on this claim
 - TAI and framing strategies were more effective than the traditional method in promoting students' attitudes toward mathematics — related
+- [Problem-based learning has a low positive effect on students' attitudes toward courses compared to traditional teaching (random effects g = 0.44)](pbl-low-positive-effect-attitude-meta-analysis.md) — a narrower finding that bears on this claim

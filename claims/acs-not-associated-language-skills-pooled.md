@@ -55,3 +55,4 @@ Random-effects meta-analysis of six studies comparing active and passive commute
 - [Subgroup analyses by mode of ACS, age, and sex show no significant differences in pooled effect sizes for academic outcomes](acs-subgroup-analyses-no-significant-differences.md)
 - [Active commuting to and from school is not associated with improvements in mathematics and language achievement](active-commuting-not-associated-math-language.md)
 - [Among younger children, active commuting shows negative associations with grades and reading comprehension in some studies](acs-negative-associations-younger-children.md) — related
+- [Physical activity interventions do not significantly improve language-related skills (pooled ES 0.16, CI crossing zero)](pa-interventions-language-skills-null.md) — related

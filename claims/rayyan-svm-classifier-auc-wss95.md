@@ -49,3 +49,4 @@ Classifier evaluation on test collections built for 15 review topics from a publ
 - [Applying trained ML algorithms to a follow-up meta-analysis reduced manual screening from 2373 to 711 abstracts and saved approximately two-thirds of screening time](ml-screening-reduces-workload-follow-up.md) — related
 - [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related
 - [Surveyed Rayyan users report an average 40% time savings compared to other tools, with 37% reporting more than 50% savings](rayyan-user-survey-40-percent-time-savings.md) — related
+- [In ASReview simulation studies on four labelled datasets, average work saved over sampling at 95% recall was 83% (range 67–92%), with 70–100% of relevant abstracts found in the first 10% screened](asreview-simulation-wss95-average-83-percent.md) — related

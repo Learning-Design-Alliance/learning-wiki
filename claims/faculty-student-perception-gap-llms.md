@@ -54,3 +54,4 @@ Narrative synthesis of 11 faculty perception studies within the review's Results
 - [Students perceive LLM chatbots as useful for learning but requiring critical use, reporting hallucinations, overconfidence, and dependency risks](students-view-llms-useful-but-requiring-critical-use.md) — related
 - [Potential negative consequences of LLM use in nursing education include academic integrity concerns, inaccurate output, bias, and over-reliance](llm-nursing-education-negative-consequences.md) — related
 - [Educators proactively raise concerns that LLMs could inhibit student learning, especially critical thinking, and most respond by limiting classroom LLM use](educators-concern-llms-inhibit-student-learning.md) — related
+- [In a systematic review of 60 records on ChatGPT in health care, benefits were cited in 51 records (85.0%) and concerns in 58 records (96.7%)](chatgpt-benefits-51-of-60-concerns-58-of-60.md) — related

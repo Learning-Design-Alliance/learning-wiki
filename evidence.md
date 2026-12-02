@@ -6,13 +6,13 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **20,070 distinct studies** behind 87,932 claims. What they add up to (the sections below have the detail):
+The wiki holds **20,127 distinct studies** behind 88,232 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 31% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 59% are quasi-experiments, observational studies or narrative reviews, and 10% are case studies, opinion or theory.
-- **Few print an effect size.** 4,778 of 20,070 studies (24%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
-- **Strong work is not only trials.** 2,234 studies are rated `r3`, done well for their kind; 1,520 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
+- **Few print an effect size.** 4,803 of 20,127 studies (24%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Strong work is not only trials.** 2,259 studies are rated `r3`, done well for their kind; 1,529 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 99% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
-- **Not all research reaches design.** 78% of studies, and 51% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
+- **Not all research reaches design.** 77% of studies, and 51% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
 - **Principles and patterns.** Of 224 pages written in the conditional format, 106 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 3% strong, 29% moderate and 68% weak, and 54% supporting, 41% conditional and 5% against.
 
 These figures describe two things at once: what education research has produced, and what this wiki has collected so far. As inclusion is held to a higher standard the second will move; the first is why it has to.
@@ -21,23 +21,23 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 87,932 |
-| Evidence entries | 104,262 |
-| Distinct studies | 20,070 |
-| Claims resting on one study | 87,072 (99%) |
+| Claims | 88,232 |
+| Evidence entries | 104,619 |
+| Distinct studies | 20,127 |
+| Claims resting on one study | 87,368 (99%) |
 | Claims with no coded evidence | 3 |
-| Studies reporting an effect size | 4,778 of 20,070 (24%) |
+| Studies reporting an effect size | 4,803 of 20,127 (24%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 183 | 3,390 | 2,413 | 463 | 6,449 |
-| quant-synthesis | 231 | 440 | 94 | 148 | 913 |
-| review | 379 | 1,136 | 184 | 160 | 1,859 |
+| causal | 183 | 3,391 | 2,413 | 463 | 6,450 |
+| quant-synthesis | 247 | 464 | 94 | 148 | 953 |
+| review | 388 | 1,142 | 184 | 160 | 1,874 |
 | associational | 300 | 2,739 | 1,494 | 319 | 4,852 |
 | qualitative | 583 | 714 | 121 | 123 | 1,541 |
-| design | 253 | 2,354 | 583 | 82 | 3,272 |
+| design | 253 | 2,355 | 583 | 82 | 3,273 |
 | theoretical | 305 | 687 | 107 | 84 | 1,183 |
 | not yet coded | | | | | 1 |
 
@@ -45,9 +45,9 @@ These figures describe two things at once: what education research has produced,
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,064 (10%) | 11,859 (59%) | 5,928 (30%) | 219 (1%) |
+| 2,066 (10%) | 11,878 (59%) | 5,959 (30%) | 224 (1%) |
 
-**Studies per claim:** 0: 3, 1: 87,072, 2: 751, 3: 81, 4 or more: 25.
+**Studies per claim:** 0: 3, 1: 87,368, 2: 755, 3: 81, 4 or more: 25.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 
@@ -63,8 +63,8 @@ The studies the most claims rest on. A study that many claims *rest on alone* is
 | [ClassWide Peer Tutoring: WWC Intervention Report. (2007). What Works Clearinghouse, U.S. Department of …](claims/cwpt-ctbs-effect-significance-discrepancy.md) | q3 | 25 | 25 |
 | [John Q. Easton, Stephen Ponisciak, Stuart Luppescu. (2008). From High School to the Future: The Pathway to …](claims/academic-culture-raises-act-scores.md) | q2 | 20 | 20 |
 | [Financial Incentives for Teen Parents to Stay in School. (2006). What Works Clearinghouse Intervention …](claims/cal-learn-evidence-standards-reservations-attrition.md) | q3 | 18 | 17 |
+| [Bobos Pavlos, Pouliopoulou Dimitra V., Harriss Alexandra, Sadi Jackie, Rushton Alison, MacDermid Joy C. …](claims/canada-only-country-clinical-competency-exam-pt-licensure.md) | q3 | 18 | 18 |
 | [Frith Chris D. (2012). The role of metacognition in human social interactions. Philosophical Transactions of …](claims/agency-responsibility-altruistic-punishment.md) | q2 | 17 | 17 |
-| [Bobos Pavlos, Pouliopoulou Dimitra V., Harriss Alexandra, Sadi Jackie, Rushton Alison, MacDermid Joy C. …](claims/canada-only-country-clinical-competency-exam-pt-licensure.md) | q3 | 17 | 17 |
 | [Kohs, S. C. (1917). An annotated bibliography of recent literature on the Binet-Simon scale (1913-1917). Part …](claims/binet-alone-insufficient-rough-diagnosis.md) | q2 | 16 | 16 |
 | [Chandralekha Singh and Guangtian Zhu. (2016). Improving Students’ Understanding of Quantum Mechanics by Using …](claims/bound-scattering-state-misconceptions.md) | q2 | 15 | 14 |
 | [Price, H., Burns, D., Loewe, S., Shields, P., Kaplan, J., & Lee, H. (2024). Long-term English learners in …](claims/boys-disproportionately-represented-ltel7-california.md) | q2 | 15 | 15 |
@@ -116,7 +116,7 @@ Of the 40 claims cited from 50 or more pages, **6 rest on one study or none**: [
 
 Claims cited as support on some pages and as counter-evidence on others (`[+]` and `[-]` markers on the same claim). The disagreement is in how pages use the claim, which is often the point: a boundary condition cited against a strategy it limits. It is still where a reader should look twice.
 
-940 claims are cited both ways.
+941 claims are cited both ways.
 
 | Claim | For | Mixed | Against | Studies |
 |---|---|---|---|---|
@@ -150,14 +150,14 @@ Each page that cites claims carries its own profile under its title. Summarised 
 | [principles](principles/index.md) | 170 | 170 | 36 | 0 |
 | [elements](elements/index.md) | 1,057 | 797 | 2 | 0 |
 | [patterns](patterns/index.md) | 54 | 54 | 39.5 | 0 |
-| [strategies](strategies/index.md) | 17,936 | 12,783 | 1 | 0 |
+| [strategies](strategies/index.md) | 17,964 | 12,809 | 1 | 0 |
 | [processes](processes/index.md) | 18 | 17 | 14 | 0 |
 | [methods](methods/index.md) | 37 | 22 | 1.5 | 0 |
 | [theories](theories/index.md) | 1,368 | 932 | 1 | 0 |
 | [learner-variables](learner-variables/index.md) | 75 | 75 | 109 | 0 |
-| [designs](designs/index.md) | 6,003 | 3,625 | 1 | 1 |
-| [products](products/index.md) | 5,944 | 3,854 | 1 | 1 |
-| [research-methods](research-methods/index.md) | 1,587 | 1,168 | 1 | 0 |
+| [designs](designs/index.md) | 6,007 | 3,629 | 1 | 1 |
+| [products](products/index.md) | 5,948 | 3,857 | 1 | 1 |
+| [research-methods](research-methods/index.md) | 1,599 | 1,180 | 1 | 0 |
 
 ## Toward pooled estimates
 

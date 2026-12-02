@@ -54,3 +54,4 @@ ANOVA/t-test comparisons across demographic groups (Table 3) in the 1,377-teache
 - [Teacher pedagogical competence mediates the relationship between teacher resilience and professional well-being](pedagogical-competence-mediation-resilience-wellbeing.md) — related
 - [Resilience, professional well-being and pedagogical competence are significantly positively intercorrelated among early childhood teachers](resilience-wellbeing-competence-correlations.md) — related
 - [Instructor e-readiness differed significantly by gender, age, teaching method, university type, and prior experience](instructor-ereadiness-significant-group-differences.md) — related
+- [Across 38 studies, four factor groups were identified as impacting teachers' occupational wellbeing, with high self-efficacy for instruction and behavioural management critically significant](review-38-studies-four-factors-wellbeing.md) — related

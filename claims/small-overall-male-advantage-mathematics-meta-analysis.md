@@ -48,3 +48,4 @@ Random-effects multilevel meta-analysis (intercept-only model) of 440 studies, 7
 ## Related Claims
 - [Gender disparities in CT education show a very small but statistically significant overall effect favoring males (g = 0.106)](small-significant-gender-gap-ct-overall.md) — related
 - [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](pisa-sex-differences-math-small-reading-three-times-larger.md) — related
+- [Across 242 studies published 1990–2007, the overall gender difference in mathematics performance is negligible (d = +0.05)](meta-analysis-negligible-gender-difference-math-d005.md) — reports the opposite

@@ -27,7 +27,8 @@ The review's moderator results yield a methodological recommendation: "researche
 - [SES shows a medium correlation with academic achievement at the student level and a much larger correlation when SES is aggregated at the school or district level](../claims/ses-achievement-correlation-student-and-aggregated-levels.md) [+M]
 
 ## Related Research Methods
--
+
+- [Five-indicator, three-level model for measuring SES in higher education research](five-indicator-three-level-model-for-measuring-ses-in-higher-education-research.md)
 
 ## Key Sources
 - Sirin, S. R. (2005). Socioeconomic Status and Academic Achievement: A Meta-Analytic Review of Research. Review of Educational Research, 75(3), 417-453. https://doi.org/10.3102/00346543075003417

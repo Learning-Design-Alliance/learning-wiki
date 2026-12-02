@@ -28,6 +28,7 @@ A 20-item binary observational assessment instrument developed by Mai AM et al. 
 ## Related Products and Programmes
 
 - [Sexual Counseling Skills Evaluation Form](sexual-counseling-skills-evaluation-form.md)
+- [20-item, four-section checklist for appraising large language model performance in medicine](20-item-four-section-checklist-for-appraising-large-language-model-performance-in-medicine.md)
 
 ## Key Sources
 - Mai AM, Molina RL, Aguayo-Mazzucato C, Diaz AA, Canenguez K, Cheung HC, Graupera NR, Martel B, Bonilla S. (2025). A Standardized Clinical Case-Based Assessment for Evaluating Medical Students' Oral Spanish Communication Skills. MedEdPORTAL. https://doi.org/10.15766/mep_2374-8265.11518

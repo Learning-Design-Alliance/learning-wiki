@@ -79,3 +79,4 @@ Pearson/Spearman correlation analysis in the Results section of the same cohort.
 - [UCAT cognitive total and verbal reasoning subtests show the most evidence of predictive validity across outcome measures, with abstract reasoning showing the least](ucat-cognitive-total-verbal-reasoning-most-predictive.md) — related
 - [The UCAT situational judgment subtest weakly predicts professional behaviour in medical school, whilst the cognitive subtests did not](ucat-sjt-weakly-predicts-professional-behaviour.md) — related
 - [SJT score shows no significant relationship with UKCAT cognitive ability scores](integrity-sjt-no-ukcat-relationship.md) — reports the opposite
+- [SJT validity coefficients show no significant association with test medium (video vs text), cross-sectional design, or one-off vs longer-term assessment](sjt-validity-null-moderators-medium-design-period.md) — related

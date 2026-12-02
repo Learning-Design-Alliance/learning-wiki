@@ -109,3 +109,4 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [IRES research-abroad experiences produce increased knowledge, statistically significant gains in international-collaboration skills and confidence, and increased desire to work with scientists from other countries](ires-research-abroad-gains.md) — related
 - [Students reported majority-positive experiences with the peer review process and perceived experiential learning in the video project](positive-peer-review-experience-experiential-learning.md) — a narrower finding that bears on this claim
 - [High-stakes examinations have limited capacity to foster authentic skills such as listening and communication](exams-limited-authentic-skills-listening-communication.md) — related
+- [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related

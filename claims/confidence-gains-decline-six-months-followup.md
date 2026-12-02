@@ -55,3 +55,4 @@ The review reports this finding from Carpenter et al.'s longitudinal mixed-metho
 - [Confidence in operating a syringe pump declines substantially in the two weeks after e-Learning-based device training, regardless of learning method](confidence-declines-after-device-training.md) — related
 - [Confidence gains from data linkage ethics training persist 8-17 months after the workshop for the majority of respondents](deferred-survey-confidence-gains-persist.md) — reports the opposite
 - [Confidence scores continued to increase from immediately after the course to long-term follow-up](hds-e-curriculum-confidence-gains-long-term.md) — reports the opposite
+- [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — a narrower finding that bears on this claim

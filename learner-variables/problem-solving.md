@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 221 claims (160 show a difference, 25 mixed, 36 no difference) · 181 studies (92 causal, 24 review, 16 qualitative, 15 associational, 15 design, 12 quant-synthesis, 6 theoretical), `q1`–`q4` · 32 of 181 report an effect size · 215 claims rest on one study
+> **Evidence** · 222 claims (160 show a difference, 26 mixed, 36 no difference) · 182 studies (92 causal, 24 review, 16 qualitative, 15 associational, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 32 of 182 report an effect size · 216 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -278,6 +278,7 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Review-reported evidence suggests unplugged CT activities can be as effective as computer programming for K-6 learners, and unplugged programming improved creativity and collaboration but not problem solving](../claims/unplugged-ct-activities-effectiveness-k6.md) [-W] — measured as an outcome of the instruction studied
 - [Within-study contrasts suggest task structure shapes scrutiny, but substitution in convergent tasks remains a hypothesis](../claims/task-structure-within-study-contrasts-hypothesis.md) [~M] — measured as an outcome of the instruction studied
 - [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](../claims/worked-examples-foster-pattern-matching-schemas.md) [+W] — measured as an outcome of the instruction studied
+- [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](../claims/tbl-problem-solving-critical-thinking-divergent.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

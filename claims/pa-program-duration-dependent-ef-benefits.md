@@ -76,3 +76,5 @@ Narrative attribution in the discussion: the article reports, citing reference 2
 - [Acute resistance exercise improves middle school students' standardized math test performance compared to non-exercise](resistance-exercise-improves-math-scores-vs-non-exercise.md) — a narrower finding that bears on this claim
 - [Training duration may moderate durability of role-playing empathy gains: a 40-minute workshop's gains were not persistent, unlike 12- and 20-hour programs](training-duration-moderates-empathy-gain-durability.md) — related
 - [Meta-analyses report small-to-moderate positive effects of physical activity and acute exercise on children's cognitive performance](pa-cognition-children-meta-analytic-positive-effects.md) — related
+- [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](executive-function-most-consistent-pa-domain.md) — related
+- [Intervention effects on academic achievement are not associated with children's age or intervention length](pa-effect-not-associated-age-length.md) — related

@@ -50,3 +50,4 @@ Results analysis categorizing the 124 exam items into multiple-choice, open one-
 - [GPT-4 significantly outperforms the average Dutch student on VWO English reading comprehension, scoring 8.3 (March) and 8.1 (June) without re-prompting](gpt4-outperforms-average-student-english-exams.md) — related
 - [Question type affects accuracy: feature-to-concept questions are answered best and applied questions worst](question-type-accuracy-ordering.md) — related
 - [ChatGPT underperforms doctoral students on long-answer experimental design questions, driven by poor apply-level control answers](chatgpt-underperforms-long-answer-apply-level-controls.md) — related
+- [ChatGPT-3.5 underperformed its human counterparts on several exams but performed comparably on others](chatgpt-underperformed-human-counterpart-some-exams.md) — related

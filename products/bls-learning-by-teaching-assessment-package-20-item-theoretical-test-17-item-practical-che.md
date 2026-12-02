@@ -26,7 +26,8 @@ An assessment package developed by Veloso Sérgio Geraldo et al. for evaluating 
 - [Medical students who taught BLS to community members achieved superior practical performance to students reassessed before teaching](../claims/teaching-bls-improves-student-practical-skills.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [20-item, four-section checklist for appraising large language model performance in medicine](20-item-four-section-checklist-for-appraising-large-language-model-performance-in-medicine.md)
 
 ## Key Sources
 - Veloso Sérgio Geraldo, Pereira Gabriel Santos, Vasconcelos Nathália Nascimento, Senger Maria Helena, de Faria Rosa Malena Delbone. (2019). Learning by teaching basic life support: a non-randomized controlled trial with medical students. BMC Medical Education. https://doi.org/10.1186/s12909-019-1500-7

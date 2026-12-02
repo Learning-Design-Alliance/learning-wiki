@@ -53,3 +53,4 @@ One-way ANOVAs on fNIRS hyperscanning INS in task-relevant frequency bands acros
 - [INS at CH6–CH14 correlated with creativity enhancement, and INS was amplified when feedback was applied rather than ignored](ins-tracks-creativity-and-uptake.md) — related
 - [Teacher–student interpersonal neural synchronization in the left prefrontal cortex is higher under autonomy-supportive teaching than under a controlling style, with significant task-related INS only in the autonomy-support group](autonomy-support-enhances-lpfc-ins.md) — related
 - [No-Go accuracy correlates with R SMA beta-power connectivity: positive with right parahippocampal gyrus and negative with left SFG and anterior cingulate cortex](nosma-beta-nogo-accuracy-correlations.md) — related
+- [Interpersonal neural synchronization during teaching-learning interaction is positively correlated with learning outcomes (r = 0.444)](ins-positive-correlation-learning-outcomes-meta-analysis.md) — related

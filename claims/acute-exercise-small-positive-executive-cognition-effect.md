@@ -80,3 +80,4 @@ Narrative review synthesis of narrative and meta-analytic reviews of acute exerc
 - [Acute moderate-intensity exercise prior to encoding produced a significant but small main effect on memory in Experiment 3 only](acute-moderate-exercise-small-memory-effect-exp3.md) — a narrower finding that bears on this claim
 - [Acute aerobic exercise shows inconsistent short-term cognitive effects in crossover trials of children and adolescents](acute-apa-crossover-inconsistent-cognitive-effects.md) — reports the opposite
 - [Cognitively engaging physical activity shows tentative benefits for executive function, but acute-study evidence is equivocal](cognitively-engaging-exercise-ef-mixed-evidence.md) — related
+- [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](executive-function-most-consistent-pa-domain.md) — related

@@ -54,3 +54,5 @@ Multiple regression on data from the same nap experiment, motivated by high inte
 - [The TMR cuing effect on name recall is positively correlated with the duration of stage N3 (slow-wave) sleep during the nap](tmr-recall-cuing-effect-correlates-with-n3-duration.md) — related
 - [TMR benefits on name recall are negatively correlated with post-cue sleep disruption and post-cue beta-band EEG power, suggesting reactivation depends on undisturbed sleep](tmr-benefit-negatively-correlated-with-sleep-disruption.md) — related
 - [Sleep-stage durations, sleep fragmentation, and pre- and post-cue EEG band power were not significantly correlated with forgetting of cued items or the TMR-SD effect](sleep-measures-uncorrelated-with-tmr-sd-outcomes.md) — related
+- [Sleep duration does not significantly moderate TMR effects (0.67-hour naps to 8-hour nights)](tmr-sleep-duration-no-moderation.md) — related
+- [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — related

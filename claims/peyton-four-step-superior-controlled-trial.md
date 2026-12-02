@@ -83,3 +83,5 @@ The review reports, citing controlled trials by Krautter and colleagues, that Pe
 - [Peyton's four-step approach yields significantly higher practical skill scores than conventional instruction for complex spinal manipulation](peyton-four-step-superior-ospe-spinal-manipulation.md) — a narrower finding that bears on this claim
 - [One year after training, residents taught with the refined Peyton method scored higher on direct observation of procedural skills than traditionally taught residents](refined-peyton-higher-dops-one-year.md) — related
 - [Trainees accept Peyton's approach well: Peyton-group students felt they learned more and control-group women preferred the Peyton group](peyton-approach-acceptance-evaluation.md) — related
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — a broader claim this one bears on
+- [Learners taught with Peyton’s approach need considerably less time to perform procedures at post-acquisition testing](peyton-four-step-less-performance-time.md) — related

@@ -51,3 +51,4 @@ Qualitative interview study of 18 STEM undergraduates; content analysis coded re
 - [Students perceived traditional grading practices as harmful to motivation and well-being](traditional-grading-harms-motivation-wellbeing.md) — related
 - [Most students participated in in-class quiz retakes and most retakers improved their quiz scores across five course offerings](retake-participation-and-improvement-quantitative.md) — related
 - [Students accepted acceptable/unacceptable quiz grading only when retake exams were offered](students-accept-coarse-grading-only-with-retakes.md) — related
+- [Autonomy is critical to teacher occupational wellbeing, increasing motivation and job satisfaction, while bureaucratic processes and unclear role expectations decrease autonomy](teacher-autonomy-wellbeing.md) — related

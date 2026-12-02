@@ -68,3 +68,4 @@ Systematic review and meta-analysis pooling 13 RCTs on mathematics outcomes usin
 - [No published studies examine classroom-based physical activity in high school classrooms on adolescent cognitive and academic outcomes](no-high-school-classroom-physical-activity-studies.md) — related
 - [Physical activity interventions show beneficial effects on academic outcomes in pediatric populations](physical-activity-interventions-benefit-academic-outcomes.md) — a broader claim this one bears on
 - [Cognitive training shows no significant effects on standardized measures of reading or arithmetic in children with ADHD](cognitive-training-no-academic-gains.md) — related
+- [Physical activity interventions do not significantly improve language-related skills (pooled ES 0.16, CI crossing zero)](pa-interventions-language-skills-null.md) — related

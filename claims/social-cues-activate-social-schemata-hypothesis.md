@@ -50,3 +50,4 @@ Theoretical derivation in the review, drawn from the CASA paradigm and media equ
 - [Minimal human-like cues suffice to trigger automatic social reactions to embodied agents, though the role of visual social cues remains contested](minimal-social-cues-trigger-automatic-social-reactions.md) — related
 - [The review reports no evidence that the mere visual presence of a human-like body produces distinct effects, though likeable appearance improves motivation and transfer](no-evidence-mere-visual-presence-social-cue-hypothesis.md) — related
 - [CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes](social-processes-interact-with-motivational-emotional-metacognitive.md) — related
+- [Findings on social presence and parasocial interaction from instructor presence are inconclusive](instructor-presence-social-outcomes-inconclusive.md) — a narrower finding that bears on this claim

@@ -54,3 +54,5 @@ Moderator analysis by educational level across 52 elementary, 21 high-school and
 - The effect of multiple intelligence practices does not differ significantly by type of study (article, master's thesis, doctoral thesis) — related
 - [Effect of MIT-based instruction does not differ significantly by course type, though foreign-language courses show the largest point estimate (d = 1.958)](mit-effect-homogeneous-course-type.md) — related
 - [The relationship between student characteristics and academic achievement is strongest at kindergarten level and declines through elementary and secondary school](school-level-moderates-characteristics-achievement-link.md) — related
+- [Classroom retrieval practice effect sizes vary by education level, largest in middle school and smallest at undergraduate level](education-level-moderator-middle-school-largest.md) — a narrower finding that bears on this claim
+- [The dynamic-over-static advantage declines with educational level: largest for elementary school, smallest for university students](educational-level-moderates-dynamic-static-effect.md) — related

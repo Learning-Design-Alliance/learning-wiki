@@ -65,3 +65,4 @@ Repeated measures ANOVAs across the matched groups found no significant differen
 
 ## Related Claims
 - [Experimental group students' interest in physics and chemistry declined significantly during the first half of the school year while their interest in biology increased](physics-chemistry-interest-decline-biology-increase-mobile-inquiry.md) — a narrower finding that bears on this claim
+- [Student interest in a language-learning chatbot significantly declined over an 8-week longitudinal study](chatbot-interest-declined-eight-weeks.md) — related

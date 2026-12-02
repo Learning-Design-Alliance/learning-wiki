@@ -62,3 +62,7 @@ Exploratory Spearman rank correlations with Benjamini-Hochberg corrections acros
 - [The TMR-SD memory effect differed by post-learning delay: memory weakening occurred with a 1-hour delay but not with a 1-week delay](tmr-sd-effect-varies-with-post-learning-delay.md) — related
 - [TMR efficacy depends on memory strength and task difficulty: benefits concentrate on moderately strong and challenging items, with limited advantage for easy (L1) items](tmr-efficacy-depends-memory-strength-difficulty.md) — related
 - [Lower pre-sleep performance predicts larger TMR memory benefit in night 3](negative-presleep-performance-tmr-benefit-correlation.md) — related
+- [TMR effectiveness depends on cueing stage: significant for N2 and SWS, not for REM, unsupervised cueing, or wakefulness](tmr-cueing-stage-nrem-effective-rem-wake-not.md) — related
+- [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related
+- [Sleep duration does not significantly moderate TMR effects (0.67-hour naps to 8-hour nights)](tmr-sleep-duration-no-moderation.md) — a broader claim this one bears on
+- [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — related

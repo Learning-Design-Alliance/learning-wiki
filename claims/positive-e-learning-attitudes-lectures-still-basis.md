@@ -68,3 +68,4 @@ Attitude questionnaire items 5 and 8, answered by both groups before and after t
 - Iranian EFL learners held predominantly positive attitudes toward blended vocabulary learning, citing flexible timing, personalized learning, and the systematic app design — related
 - [Kuwaiti pre-service teachers held favourable perceptions of flipped learning, with over 90% agreement on six questionnaire items](positive-student-perceptions-flipped-learning.md) — related
 - Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
+- [Digital tool use shows predominantly positive effects on student attitudes toward the subject](digital-tools-positive-attitude-effects.md) — a broader claim this one bears on

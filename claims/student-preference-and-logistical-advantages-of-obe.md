@@ -61,3 +61,4 @@ Discussion-section assertion of the review, attributed to prior literature (Stow
 - [A hybrid take-home/in-class exam produced lower self-reported stress while completing the exam than a traditional in-class exam in introductory physics (pMW = 0.019)](hybrid-exam-lower-completion-stress.md) — a narrower finding that bears on this claim
 - [Preparing for a hybrid take-home/in-class exam increased self-reported mastery of physics more than preparing for a traditional exam (pMW = 0.031)](hybrid-exam-preparation-mastery.md) — related
 - [The hybrid exam did not induce significantly more preparation stress than traditional testing (pMW = 0.492)](hybrid-exam-preparation-stress-null.md) — a narrower finding that bears on this claim
+- [Open-book assessment was reported by most participants as less stressful than closed-book assessment](open-book-assessment-less-stressful.md) — related

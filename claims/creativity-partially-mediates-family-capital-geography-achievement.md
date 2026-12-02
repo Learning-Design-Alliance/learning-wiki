@@ -67,3 +67,4 @@ The same bootstrap analysis reports "The total effect of the mediation was (β =
 - [Family capital positively and significantly predicts academic achievement in geography among Chinese high-school students](family-capital-predicts-geography-achievement.md) — related
 - [Creativity positively predicts academic achievement in geography](creativity-predicts-geography-achievement.md) — related
 - [Family capital positively predicts creativity in high-school students](family-capital-predicts-creativity.md) — related
+- [Effect sizes for the SES–performance relationship are heterogeneous across studies (Q = 460.30)](ses-performance-heterogeneous-effect-sizes.md) — related

@@ -54,3 +54,4 @@ Blinded rubric marking of AI business case submissions in the pilot quasi-experi
 - [Students perceived the automated personalized feedback as too general and lacking personal response](automated-feedback-perceived-too-general.md) — related
 - [ChatGPT performs poorly on health database SQL programming tasks, with the best AI version scoring 56% against a top student score of 100%](chatgpt-sql-programming-weak.md) — related
 - [ChatGPT scores 100% on most database-course labs but fails UML/ER diagram tasks, scoring 28.5/30 on midterm 1 and 17/30 on midterm 2](chatgpt-database-course-variable-performance.md) — related
+- [ChatGPT-3.5 failed image-based questions and lacked insight and critical thinking](chatgpt-fails-image-questions-lacks-insight.md) — related

@@ -48,3 +48,5 @@ Three-level meta-analysis of 186 articles and 811 effect sizes from 355,637 teac
 - [Teacher ill-being shows a small negative association with student motivation and achievement (r = –.13)](teacher-ill-being-negative-student-outcomes-r13.md) — related
 - [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — related
 - [Perceived faculty-student relationships show a small but statistically significant positive correlation with postsecondary students' academic outcomes (r = .18)](fsr-positive-correlation-academic-outcomes-meta-analysis.md) — related
+- [SEL interventions for teachers show a statistically significant pooled effect on teachers' well-being (g = 0.35)](sel-teachers-wellbeing-g035.md) — related
+- [SEL interventions for teachers show a statistically significant pooled reduction in teachers' psychological distress (g = −0.34)](sel-teachers-psychological-distress-g034.md) — related

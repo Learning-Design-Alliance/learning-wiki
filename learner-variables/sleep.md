@@ -13,7 +13,7 @@ generated:
 # Sleep
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 141 claims (90 show a difference, 34 mixed, 17 no difference) · 67 studies (37 associational, 22 causal, 7 review, 1 quant-synthesis), `q2`–`q3` · 19 of 67 report an effect size · 140 claims rest on one study
+> **Evidence** · 142 claims (90 show a difference, 34 mixed, 18 no difference) · 68 studies (37 associational, 22 causal, 7 review, 2 quant-synthesis), `q2`–`q3` · 19 of 68 report an effect size · 141 claims rest on one study
 
 ## Description
 Sleep is the period in which consciousness is suspended and the body and brain rest and recuperate. During sleep the brain consolidates memories, the body heals and recovers energy, and waste products of brain activity may be cleared. Its quantity, regularity and quality matter for nearly every aspect of cognition, as well as for physical and emotional well-being. When learners do not get enough good sleep, mood and cognitive skills suffer and focus is lost more easily. Sleep is measured with self-report and parent-report questionnaires on sleep habits, timing, quality and daytime sleepiness. The LVN treats it as relevant from pre-kindergarten to adulthood, and suggests extra cognitive supports, such as redirecting attention when a learner's mind wanders, for students who are short of sleep. It overlaps with [physical well-being](physical-wellbeing.md), of which adequate sleep is a part, and with [long-term memory](long-term-memory.md) through consolidation.
@@ -178,6 +178,7 @@ Sleep is the period in which consciousness is suspended and the body and brain r
 - [The sleep advantage in paired-associate recall remains significant when outliers are included, with a 32.7% increase for the sleep group](../claims/sleep-memory-advantage-with-outliers-included.md) [+W] — learners who differ on it differ in outcomes
 - [Yo-yo sleeping — relative under-sleeping Sunday to Thursday with catch-up on Friday and Saturday — increases with age and is linked to poorer school attendance and performance](../claims/yo-yo-sleeping-school-performance.md) [+M] — learners who differ on it differ in outcomes
 - [Sleep deprivation after learning detrimentally affects memory even after a night of recovery sleep](../claims/sleep-deprivation-detrimental-after-recovery-sleep.md) [+M] — learners who differ on it differ in outcomes
+- [Sleep duration does not significantly moderate TMR effects (0.67-hour naps to 8-hour nights)](../claims/tmr-sleep-duration-no-moderation.md) [-W] — an instructional effect differs with it
 
 ## Measures
 - **Sleep Timing Questionnaire** (Monk et al., 2003): self-report of sleep-wake patterns on weekdays and weekends.

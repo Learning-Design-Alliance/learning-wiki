@@ -136970,5 +136970,189 @@
  "media-design\twarm bright colors, visual illustrations, or animation\tgreyscale or no visual/animation enhancement": {
   "label": "enhanced visual design vs minimal visual design",
   "treatment_is_a": true
+ },
+ "active-learning\tQPR training\tcomparison condition": {
+  "label": "QPR training vs comparison condition",
+  "treatment_is_a": true
+ },
+ "active-learning\tTeam-Based Learning\tother teaching methods": {
+  "label": "Team-based learning vs other teaching methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tTeam-Based Learning (TBL)\tcomparison teaching methods": {
+  "label": "Team-based learning vs other teaching methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tTeam-Based Learning (TBL)\tother teaching methods": {
+  "label": "Team-based learning vs other teaching methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with team-based learning\ttraditional lecture": {
+  "label": "Flipped classroom with team-based learning vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\thigh turn-taking frequency\tlow turn-taking frequency": {
+  "label": "High turn-taking frequency vs low turn-taking frequency",
+  "treatment_is_a": true
+ },
+ "active-learning\thigh turn-taking frequency or interactive/scaffolding teaching\tlow turn-taking frequency or lecturing/explanation-based teaching": {
+  "label": "Interactive/scaffolding teaching vs lecturing/explanation-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tparticipating as a student-teacher\tnon-teaching or control condition": {
+  "label": "Peer teaching vs non-teaching or control condition",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer-teaching or peer-assisted learning\tfaculty-based or conventional teaching": {
+  "label": "Peer teaching or peer-assisted learning vs faculty-based or conventional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent participation in peer-teaching\tcontrols or student-learners": {
+  "label": "Student participation in peer teaching vs control or student-learner condition",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tincreased teacher autonomy\treduced autonomy": {
+  "label": "increased teacher autonomy vs reduced autonomy",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPeyton’s 4-step teaching approach\tstandard teaching approaches": {
+  "label": "Peyton’s 4-step explicit instruction vs standard instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit awareness of a repeating sequence\timplicit SRTT without awareness of a repeating sequence": {
+  "label": "explicit awareness of the sequence vs implicit learning without awareness",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\timplicit SRTT without awareness of a repeating sequence\texplicit awareness of a repeating sequence": {
+  "label": "explicit awareness of the sequence vs implicit learning without awareness",
+  "treatment_is_a": false
+ },
+ "feedback-presence\tautomated writing evaluation feedback\tno feedback, non-automated feedback, or less extensive AWE feedback": {
+  "label": "automated feedback vs no or less extensive feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\tvirtual simulation with postscenario feedback\tvirtual simulation with non-postscenario feedback": {
+  "label": "postscenario vs non-postscenario feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tautomated feedback\tno, non-automated, or less extensive feedback": {
+  "label": "automated feedback vs no, non-automated, or less extensive feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tautomated feedback versus no feedback\tautomated feedback versus other feedback": {
+  "label": "automated feedback vs no, other, or less extensive feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tautomated writing evaluation feedback\tno feedback, non-automated feedback, or less extensive AWE feedback": {
+  "label": "automated writing-evaluation feedback vs no, non-automated, or less extensive feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tautomated writing evaluation feedback\tno feedback, non-automated feedback, or less extensive automated feedback": {
+  "label": "automated writing-evaluation feedback vs no, non-automated, or less extensive feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tautomated writing-evaluation feedback\tno feedback or non-automated/less extensive feedback": {
+  "label": "automated writing-evaluation feedback vs no, non-automated, or less extensive feedback",
+  "treatment_is_a": true
+ },
+ "gamification\tAssessment plus conflict/challenge game attributes\tNon-gamified or control condition": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tGamified learning intervention\tControl group or comparable non-gamified condition": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tassessment and conflict/challenge game attributes\tno gamification or control activity": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tassessment plus conflict/challenge game attributes\tcontrols without gamification": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tassessment plus conflict/challenge game attributes\tnon-gamified or control condition": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetition and scoring in gamified learning\tnon-gamified control or comparable non-gamified condition": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetition, spaced learning and scoring\tthe same spaced education through online postings": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetition, spaced learning and scoring in an online learning activity\tthe same spaced education through online postings without the gamification intervention": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning interventions\tcontrol group not using gamification": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning materials using assessment and conflict/challenge attributes\tnon-gamified learning materials or control": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning sessions\tcontrol groups": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning with assessment and conflict/challenge attributes\tnon-gamified or control learning": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning with game attributes\tnon-gamified or control learning": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "gamification\trepetition with competition or other gamification\trepetition without competition": {
+  "label": "gamified vs non-gamified",
+  "treatment_is_a": true
+ },
+ "media-design\tdynamic visualizations for biology and medicine science\tstatic visualizations for biology and medicine science": {
+  "label": "dynamic vs static visualizations",
+  "treatment_is_a": true
+ },
+ "media-design\tdynamic visualizations for geology and other sciences\tstatic visualizations for geology and other sciences": {
+  "label": "dynamic vs static visualizations",
+  "treatment_is_a": true
+ },
+ "media-design\tdynamic visualizations for nonsyllabi manipulative-procedural tasks\tstatic visualizations for nonsyllabi manipulative-procedural tasks": {
+  "label": "dynamic vs static visualizations",
+  "treatment_is_a": true
+ },
+ "media-design\tdynamic visualizations for syllabi manipulative-procedural tasks\tstatic visualizations for syllabi manipulative-procedural tasks": {
+  "label": "dynamic vs static visualizations",
+  "treatment_is_a": true
+ },
+ "media-design\tdynamic visualizations presented in the same medium\tstatic visualizations presented in the same medium": {
+  "label": "dynamic vs static visualizations",
+  "treatment_is_a": true
+ },
+ "media-design\tdynamic visualizations using one medium\tstatic visualizations using a different medium": {
+  "label": "dynamic vs static visualizations",
+  "treatment_is_a": true
+ },
+ "media-design\tinstructor-present video\tinstructor-absent or alternative presentation video": {
+  "label": "instructor-present vs instructor-absent video",
+  "treatment_is_a": true
+ },
+ "media-design\tinstructor-present video\tinstructor-absent or voiceover video": {
+  "label": "instructor-present vs instructor-absent video",
+  "treatment_is_a": true
+ },
+ "media-design\tinstructor-present video\tvoiceover or no-instructor video": {
+  "label": "instructor-present vs instructor-absent video",
+  "treatment_is_a": true
+ },
+ "media-design\tinstructor-present videos\tface-to-face instruction": {
+  "label": "instructor-present video vs face-to-face instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tinstructor-present videos\tvideos without instructor presence": {
+  "label": "instructor-present vs instructor-absent video",
+  "treatment_is_a": true
  }
 }

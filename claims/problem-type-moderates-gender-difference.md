@@ -3,6 +3,7 @@ type: claim
 title: "Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance"
 description: "Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance"
 id: problem-type-moderates-gender-difference
+aliases: [problem-type-moderates-gender-math-gap]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -35,8 +36,13 @@ sources:
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q3 i?` In Study 1, problem type was the only test characteristic significantly predicting heterogeneity, with multiple-choice presence predicting better male performance (β = .16) and short-answer/open-ended presence predicting better female performance (βs = −.02 and −.06). [→ Lindberg 2010](#lindberg-2010)
 `q3 i?` In the NAEP-only analysis of Study 2, males did better on tests with a greater proportion of multiple-choice items (β = +.29) and females did better with greater proportions of short-answer and open-ended items (βs = −.32 and −.19). [→ Lindberg 2010 (2)](#lindberg-2010-2)
+
+`q3 i?` In Study 1, problem type was the only test characteristic significantly predicting heterogeneity; multiple-choice presence predicted better male performance (β = .16) and short-answer/open-ended presence better female performance (βs = −.02 and −.06). [→ Lindberg 2010](#lindberg-2010-2)
+
+`q3 i?` In the 36 NAEP effect sizes, males did better on tests with a greater proportion of multiple-choice items (β = +.29) and females did better with greater proportions of short-answer and open-ended items (βs = −.32 and −.19). [→ Lindberg 2010 (2)](#lindberg-2010-2)
 
 ## Evidence
 
@@ -60,10 +66,36 @@ Study 2 follow-up regression restricted to the 36 NAEP effect sizes, conducted b
 
 > "When looking at just the NAEP effect sizes, we found a different pattern of results, such that males did better on tests with a greater proportion of multiple choice items (β = +.29), and females did better on tests with a greater proportion of short answer and open-ended items (βs = −.32 and −.19, respectively)."
 
+<!-- merged 2026-12-01 from problem-type-moderates-gender-math-gap: that page's entry for this study, which differed from the one above, kept verbatim.
+### Lindberg 2010 (2)
+
+Lindberg, Sara M.; Hyde, Janet Shibley; Petersen, Jennifer L.; Linn, Marcia C. (2010). New Trends in Gender and Mathematics Performance: A Meta-Analysis. Psychological Bulletin. https://doi.org/10.1037/a0021276
+
+`q3 · i?`
+
+Supplementary weighted regression restricted to the 36 NAEP effect sizes, run because the authors were surprised the full-dataset pattern differed from expectations; problem type had "a similar effect on gender differences in the NAEP as were found in study 1."
+
+> "When looking at just the NAEP effect sizes, we found a different pattern of results, such that males did better on tests with a greater proportion of multiple choice items (β = +.29), and females did better on tests with a greater proportion of short answer and open-ended items (βs = −.32 and −.19, respectively)."
+-->
+
+<!-- merged 2026-12-01 from problem-type-moderates-gender-math-gap: that page's entry for this study, which differed from the one above, kept verbatim.
+### Lindberg 2010
+
+Lindberg, Sara M.; Hyde, Janet Shibley; Petersen, Jennifer L.; Linn, Marcia C. (2010). New Trends in Gender and Mathematics Performance: A Meta-Analysis. Psychological Bulletin. https://doi.org/10.1037/a0021276
+
+`q3 · i?`
+
+Categorical moderator analysis in Study 1; the presence of "multiple choice questions on exams predicted relatively better performance by males (β = .16)" while short-answer and open-ended presence predicted relatively better female performance (βs = −.02 and −.06). Regression betas are unstandardized effect indicators, so no standardized effect size applies.
+
+> "Problem type (presence of multiple choice, short answer, and open ended questions) was the only aspect of the tests that significantly predicted heterogeneity among the effects, Qb (3, 178) = 8.11, p < .05. The presence of multiple choice questions on exams predicted relatively better performance by males (β = .16)"
+-->
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Large U.S. probability-sample datasets show small or negligible gender differences (average d = +0.07)](national-datasets-gender-difference-d007.md) — related
 - [Multiple-choice question format shows no evidence of disadvantaging female students](no-female-disadvantage-multiple-choice.md) — reports the opposite
 - [In one German secondary-school chemistry test, multiple-choice single-select items were less difficult than open-ended items, and delayed perceived task difficulty ratings related more strongly to relative item difficulty for open-ended items](answer-format-availability-affects-difficulty-and-ratings.md) — related
@@ -71,3 +103,4 @@ Study 2 follow-up regression restricted to the 36 NAEP effect sizes, conducted b
 - [In the 2021 in-person implementation, gains were polarized by question format: open-ended questions showed effect sizes of 1.5-2.0 while multiple-choice questions showed 0.30-0.80](inperson-gains-polarized-open-ended-vs-multiple-choice.md) — related
 - [Neither multiple-choice format nor scaffolding level sufficiently explains the physics gender gap](neither-mc-nor-scaffolding-explains-gender-gap.md) — reports the opposite
 - [Practice test format moderates the testing effect: mixed-format (g = 0.80) and multiple-choice (g = 0.70) practice tests produced larger effects than short-answer tests (g = 0.48)](practice-test-format-moderates-effect.md) — related
+- [Depth of knowledge alone did not significantly predict gender differences in Study 1, but tests with a higher proportion of Level 3 or 4 items yielded larger male-favoring effect sizes in Study 2, and a small male advantage (d = +0.16) on complex problems appears in high school](depth-of-knowledge-complex-problem-solving-gender-gap.md) — related

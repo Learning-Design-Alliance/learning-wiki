@@ -51,3 +51,4 @@ The review's validity synthesis, using Messick's unitary construct validity conc
 - [Safety competency scores correlate highly with technical skills but lowly or modestly with written examination scores](safety-scores-correlate-technical-skills-not-written-exams.md) — related
 - [AI-based assessment systems show strong internal performance and early real-time deployment for critical view of safety detection, but lack external validation and clinical impact evidence](ai-lc-assessment-strong-internal-weak-external.md) — related
 - [No reliable and valid summative toolbox covering all patient safety domains at all four Miller levels can yet be constructed, but many tools are useful for formative feedback](no-summative-toolbox-yet-formative-feedback-possible.md) — a broader claim this one bears on
+- [Validity evidence for patient-outcome measures is rarely reported](validity-evidence-rarely-reported-patient-outcomes.md) — related

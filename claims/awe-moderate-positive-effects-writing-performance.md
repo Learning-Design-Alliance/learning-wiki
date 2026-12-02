@@ -46,3 +46,4 @@ Meta-analytic synthesis of five meta-analyses reporting pooled effect sizes for 
 
 ## Related Claims
 - [Educational level moderates AWE effectiveness: university students show larger effects (g = 0.58–0.62) than junior and senior high students (0.25–0.50)](awe-educational-level-moderator.md) — related
+- [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.55)](awe-feedback-medium-overall-effect-writing.md) — possibly the same claim (merge candidate)
