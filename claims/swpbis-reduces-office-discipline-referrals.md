@@ -81,3 +81,4 @@ Multilevel logistic regression in the 4-year group RCT on aggregated dichotomous
 - [SW-PBIS is theorized to improve academic achievement indirectly by reducing problem behavior and lost instructional time](swpbis-theorized-mechanism-reduced-problem-behavior-instructional-time.md) — related
 - No statistically significant differences were found between HIPPY and comparison children on discipline referrals — related
 - [In the same sample, the RP intervention reduced discipline incident records (ODRs) even though suspensions did not decline overall](rp-reduced-odr-same-sample.md) — related
+- [The belonging intervention reduces absences and behavioral referrals among transitioning sixth graders](belonging-reappraisal-reduces-absences-referrals.md) — related

@@ -245,3 +245,4 @@ The key constraint is specificity: telling learners they are "smart" or "good at
 - [Math self-concept and math self-efficacy are distinct constructs with different measurement and predictive profiles](self-concept-versus-self-efficacy-distinct-constructs.md) — related
 - [Self-regulation and instructional teaching interventions improve math outcomes more reliably than self-competence beliefs](self-regulation-instructional-improve-outcomes-over-beliefs.md) — related
 - [Self-referenced feedback increases self-efficacy and control beliefs, while norm-referenced feedback reduces them](self-vs-norm-referenced-feedback-self-efficacy.md) — related
+- [Efficacy beliefs predict more positive emotions during a reading task for students with No or Mild reading difficulties but not for students with Severe reading difficulties](efficacy-beliefs-positive-emotions-moderated-by-rd.md) — a narrower finding that bears on this claim

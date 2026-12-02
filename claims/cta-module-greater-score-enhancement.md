@@ -70,3 +70,5 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Control group students began the study with significantly higher pre-test scores than intervention group students (28.4 vs 23.6, p = 0.004)](control-group-higher-pretest-scores.md) — related
 - [Training significantly enhanced meaning of compounds in both grades, with the largest gains of the study](compound-meaning-training-gains-both-grades.md) — related
 - [Experimental class writing quality exceeded control class writing quality across both assignments](writing-quality-experimental-exceeds-control.md) — related
+- [Planning and doing investigations was the weakest pretest inquiry aspect and showed the largest illustrated contrast at posttest](planning-investigations-weakest-aspect-mssitp-contrast.md) — related
+- [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related

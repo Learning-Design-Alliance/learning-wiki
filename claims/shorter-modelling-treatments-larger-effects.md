@@ -50,3 +50,4 @@ Subgroup moderator analysis of the study pool split into semester-length (8 stud
 - [High school students show a larger achievement effect from mathematical modelling than college students](modelling-effect-high-school-larger-than-college.md) — related
 - Courses shorter than one semester showed larger synchronous-learning effect sizes than semester-or-longer courses — related
 - [Courses shorter than one semester show larger synchronous learning effects than semester-long or longer courses](course-duration-moderates-sol-effects.md) — related
+- [Placing the simulation week after the physical experiment week (E-to-S) shows a slightly larger posttest effect (d = 1.46) than simulation first (S-to-E, d = 1.11), a small 0.35 difference of uncertain meaning](simulation-order-e-to-s-slightly-larger-effect.md) — related

@@ -61,3 +61,4 @@ ANCOVA on the researcher-made 15-item Likert attitude scale for the experimental
 - [Traditional teaching strategies dominated the classroom (87%) with no multiple intelligences activities before the intervention](traditional-strategies-dominated-baseline.md) — related
 - [Service learning participation is associated with more positive attitudes and greater willingness toward oral health practice](service-learning-improves-attitudes-willingness.md) — a narrower finding that bears on this claim
 - [Problem-based learning has a low positive effect on students' attitudes toward courses compared to traditional teaching (random effects g = 0.44)](pbl-low-positive-effect-attitude-meta-analysis.md) — related
+- [Project-based learning significantly improved grade-10 students’ attitudes towards English classes from pre-test to post-test](pbl-improves-attitude-toward-english-pre-post.md) — related

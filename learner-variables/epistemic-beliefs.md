@@ -13,7 +13,7 @@ generated:
 # Epistemic Beliefs
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 89 claims (63 show a difference, 17 mixed, 9 no difference) · 66 studies (16 qualitative, 14 causal, 11 design, 9 review, 8 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q3` · 6 of 66 report an effect size · 88 claims rest on one study
+> **Evidence** · 93 claims (65 show a difference, 18 mixed, 10 no difference) · 68 studies (16 causal, 16 qualitative, 11 design, 9 review, 8 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q3` · 6 of 68 report an effect size · 91 claims rest on one study
 
 ## Description
 Epistemic (or epistemological) beliefs are what a learner takes knowledge and knowing to be. Learners who see knowledge as certain, simple and given by authority tend to read conflicting sources less critically and to expect quick answers; learners who see it as tentative and evidence-based integrate sources and argue more. Beliefs are measured by questionnaires and interviews and vary by domain. They predict comprehension of conflicting texts and argumentation, moderate inquiry-based designs, and are an outcome that instruction in the nature of science or in sourcing can change.
@@ -125,6 +125,10 @@ Epistemic (or epistemological) beliefs are what a learner takes knowledge and kn
 - [Constructivist beliefs correlate moderately with noticing, and including beliefs renders the knowledge effect on noticing non-significant](../claims/beliefs-moderate-noticing-knowledge-link.md) [+M] — learners who differ on it differ in outcomes
 - [The largest pre-to-post gains in the summer program occurred in the nature-of-science and interconnectivity dimensions](../claims/spfa-nos-interconnectivity-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Nature of science understanding increased within the treatment group but showed no treatment-control difference for students with ECBD](../claims/nature-of-science-gain-treatment-only.md) [-M] — an instructional effect differs with it
+- [Across all experimental groups, absolutism and multiplism declined while evaluativism increased on both topic-specific and domain-specific measures](../claims/within-group-change-toward-advanced-beliefs.md) [+S] — measured as an outcome of the instruction studied
+- [Exploratory D-index analyses indicate presenting diverging information produced stronger change toward advanced topic-specific beliefs than control, with no differences among treatment groups](../claims/diverging-information-dindex-exploratory-advantage.md) [+M] — measured as an outcome of the instruction studied
+- [Preregistered confirmatory analyses show no significant group differences in epistemic change across intervention conditions differing in resolvability and reflection](../claims/no-group-differences-epistemic-change-confirmatory.md) [-M] — measured as an outcome of the instruction studied
+- [Topic-specific diverging-information interventions appear more pronounced on topic-specific epistemic belief measures, though this may vary by belief dimension](../claims/topic-specific-interventions-topic-specific-measures.md) [~W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Can instruction shift learners' views of how scientific knowledge is made and judged, and do the shifts last?* [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](../claims/both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) [+M]

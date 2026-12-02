@@ -52,3 +52,4 @@ Secondhand evidence reported in the Discussion, attributed by the article to a c
 - [Most Australian podiatrists are willing to receive further education on DCD, preferring clinical guidelines, factsheets and online presentations](podiatrists-willing-further-dcd-education.md) — related
 - [Seventy percent of surveyed students believed they learned better from the gaming format than from didactic lectures, and most favored reward points for game activities](students-prefer-games-over-lectures-points.md) — reports the opposite
 - [Students at DICAM preferred synchronous online lectures with recordings available afterwards, expressed in the ex ante survey AS1](students-preferred-synchronous-lectures-with-recordings-as1.md) — related
+- [Students who met via videoconference were more likely to prefer online meetings than students who met in person](mcf-online-meeters-prefer-online-meetings.md) — reports the opposite

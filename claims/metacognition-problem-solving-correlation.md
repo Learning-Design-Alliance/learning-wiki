@@ -89,3 +89,4 @@ Correlational analysis of Qualtrics trace data and task scores. The article repo
 - [Critical thinking skills and problem solving skills are highly positively and significantly correlated in preservice elementary teachers](cts-pss-high-positive-correlation-preservice-teachers.md) — related
 - [Academic stress negatively predicts motivation, metacognitive strategies, critical thinking and academic performance](academic-stress-negatively-predicts-motivation-strategies-thinking-performance.md) — related
 - [Stateful behavioural classification predicts success in other parts of the course, with the fitted metric applicable to groups A and B but not group C](stateful-classification-predicts-course-success.md) — related
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — related

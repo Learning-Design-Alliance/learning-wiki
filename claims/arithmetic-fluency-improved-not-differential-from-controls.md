@@ -1,0 +1,52 @@
+---
+type: claim
+title: Arithmetic fluency improved during the intervention but progress did not differ from business-as-usual controls
+description: Arithmetic fluency improved during the intervention but progress did not differ from business-as-usual controls
+id: arithmetic-fluency-improved-not-differential-from-controls
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: weak
+newest_evidence: 2018
+sources:
+  - id: koponen-tk-2018
+    title: Koponen TK 2018
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Arithmetic fluency improved during the intervention but progress did not differ from business-as-usual controls
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The math intervention group improved significantly in arithmetic fluency during the intervention period with a significant time × group interaction versus the reading group, but their progress did not differ from business-as-usual controls. [→ Koponen TK 2018](#koponen-tk-2018)
+
+## Evidence
+
+### Koponen TK 2018
+
+Koponen TK, Sorvo R, Dowker A, Räikkönen E, Viholainen H, Aro M and Aro T (2018) Does Multi-Component Strategy Training Improve Calculation Fluency Among Poor Performing Elementary School Children? Front. Psychol. 9:1187. https://doi.org/10.3389/fpsyg.2018.01187
+
+`q3 · i?` · `causal · r2`
+
+Arithmetic fluency (3-min Basic Arithmetic test covering all four operations) analyzed using repeated-measures ANCOVA/ANOVA. The group × time interaction was significant versus the reading group during the intervention but "not signiﬁcant compared to the Math intervention group and Business-as-usual controls."
+
+> "In contrast, the group× time interaction was not signiﬁcant compared to the Math intervention group and Business-as-usual controls."
+
+## Discussion
+
+
+## Learner Variables
+- [Arithmetic Fact Retrieval](../learner-variables/arithmetic-fact-retrieval.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Multi-component derived fact strategy training improves addition fluency in children with poor calculation fluency more than business-as-usual or reading intervention controls during the intervention period](derived-fact-strategy-training-improves-addition-fluency.md) — possibly the same claim (merge candidate)
+- [The multi-component intervention produced statistically significant advantages over business-as-usual on one decoding measure (ES = 0.58) and one fluency measure (ES = 0.46), but not on reading comprehension](intervention-gains-decoding-fluency-not-comprehension.md) — related
+- [Assigning schools to use RM-CC5 as their core Grade 5 mathematics curriculum for a full year did not significantly change state assessment achievement compared with business-as-usual schools](rm-cc5-core-curriculum-null-achievement-effect.md) — related
+- [No transfer effect from addition strategy training to subtraction fluency](no-transfer-to-subtraction-fluency.md) — related

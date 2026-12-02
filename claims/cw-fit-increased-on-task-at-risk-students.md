@@ -68,3 +68,4 @@ Adjusted least-squares means from the same model: intervention students rose "fr
 - [CW-FIT group contingency intervention significantly increases class-wide on-task behavior in elementary classrooms](cw-fit-increases-class-wide-on-task-behavior.md) — related
 - [In a multisite randomized replication trial, CW-FIT increased the percentage of time on-task in classes in kindergarten through grade 6](cw-fit-increases-on-task-behavior-wills-2018.md) — related
 - [Students unresponsive to class-wide CW-FIT improved further with the tier 2 self-management enhancement](cw-fit-tier2-self-management-gains.md) — related
+- [CW-FIT significantly increased engagement of students at risk for behavioral problems relative to comparison classrooms (d = .94)](cw-fit-increased-engagement-high-risk-students.md) — possibly the same claim (merge candidate)

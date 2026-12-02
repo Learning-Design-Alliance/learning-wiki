@@ -60,3 +60,4 @@ Controlled pre/post-test pedagogical experiment in English classes in Bishkek, K
 - [Explicit discourse-markers instruction improves EFL learners' ability to produce cohesive and coherent text on discourse cloze tests](dm-instruction-improves-cohesive-writing.md) — related
 - [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [Discussion-based instruction improves theme-related essay performance over basal instruction](discussion-based-instruction-improves-theme-essays-efl.md) — related
+- [Strategy-focused planning instruction improves first-graders' narrative structure, coherence, and holistic quality immediately after intervention](planning-strategy-instruction-first-grade-holistic-gains.md) — related

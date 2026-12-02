@@ -65,3 +65,4 @@ Chi-square analyses of Phase 1 survey data dichotomised competency into high (n 
 - [High school participants' self-identified quantum computing level was comparable to that of participants with other education levels and occupations](high-school-quantum-level-comparable-other-education-levels.md) — a narrower finding that bears on this claim
 - [No other background variables show statistically significant associations with KM competence dimensions](other-background-variables-null-associations.md) — related
 - [Working shift shows no significant difference in hospital nurses' clinical competence or any of its dimensions](shift-null-clinical-competence.md) — related
+- [Parent and volunteer tutors differed in occupational status, book ownership, age, reading motivation, reading amount, and number of training sessions](tutor-characteristics-parent-volunteer-differences.md) — related

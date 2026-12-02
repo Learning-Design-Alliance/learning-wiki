@@ -52,6 +52,7 @@ The article recommends that AI-based coding platforms balance AI assistance with
 - [Frame learner and automated feedback as complementary rather than conflicting](frame-feedback-sources-as-complementary.md)
 - [Treat AI as a guided support tool and explicitly build verification and skepticism into learning goals](ai-as-guided-support-tool-build-verification.md)
 - [Calibrate assistant support forms to preserve users' cognitive participation rather than making every interaction tutor-like](calibrate-llm-support-forms-for-cognitive-participation.md)
+- [Balance guidance and self-generation demands in inquiry learning at a mid-level of assistance](mid-level-assistance-inquiry-balance.md)
 
 ## Examples
 -

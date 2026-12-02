@@ -69,3 +69,4 @@ Same randomized trial, Kirkpatrick level 1 domain satisfaction with course facil
 - [Applied exercise-design assignment scores were comparable between Web-based and face-to-face groups (rank sum P = .61), with moderate correlation to knowledge test scores (Pearson r = .44)](web-face-to-face-assignment-comparable.md) — related
 - [Knowledge test scores were comparable between Web-based and face-to-face groups one week after course completion (rank sum P = .07)](web-face-to-face-knowledge-test-comparable.md) — related
 - [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related
+- [Qualitative data identified the facilitator as a key learning resource across delivery modes, with face-to-face and videoconference participants describing the facilitator's value most explicitly](facilitator-key-resource-all-training-modes.md) — related

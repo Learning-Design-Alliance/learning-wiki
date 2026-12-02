@@ -49,3 +49,4 @@ Thematic analysis of open-ended responses, feedback forms and emails from the Vi
 - [Some midwives began incorporating oral health promotion into their practice after completing the MIOH program](midwives-intentions-change-practice.md) — related
 - [Completing the MIOH online education program significantly increased Victorian midwives' mean confidence to perform oral health promotion tasks](mioh-training-increased-midwife-confidence.md) — related
 - [All participating midwives would recommend the MIOH education program to other Victorian midwives](midwives-recommend-mioh-program.md) — related
+- [In the full-intervention group the largest item-level gain in correct responses was 68%, for the item on bacterial transmission from mother to child](group-a-largest-item-gain-68-percent.md) — related

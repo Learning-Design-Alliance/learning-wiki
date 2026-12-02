@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/efficacy-beliefs-positive-emotions-moderated-by-rd.md
+---
+
+# Revision history: [claims/efficacy-beliefs-positive-emotions-moderated-by-rd](../claims/efficacy-beliefs-positive-emotions-moderated-by-rd.md)
+
+### 2026-12-02 · ingest · process:wiki-ingest
+Ingested from oa-w2903475054 (The role of reading difficulties in the associations between task values, efficacy beliefs, and achievement emotions) via eval_harness.py + ingest_extractions.py

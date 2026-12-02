@@ -71,3 +71,5 @@ Thematic grouping of 28 free-text responses to the question comparing the VI wit
 - [Most participants found first VR engagement exciting and easy to use, though a minority reported discomfort and initial difficulty](vtracs-excitement-with-minority-adverse-experiences.md) — related
 - [Participants rate the vENC app positively, with ease of navigation lower and some VR-mode discomfort reported](venc-participant-feedback-acceptable.md) — related
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
+- [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
+- [Seven of 67 videoconference MCF participants reported technical difficulties in free-text survey responses](videoconference-mcf-technical-difficulties-reported.md) — related

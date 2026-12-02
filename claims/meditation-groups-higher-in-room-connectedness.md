@@ -50,3 +50,4 @@ In the pilot randomized trial, ANCOVA on the single-item postcourse connectednes
 ## Related Claims
 - [A brief FAP-informed interpersonal meditation reduced experiential avoidance relative to control at post-intervention and 48-hour follow-up, but not at 2 weeks](fap-im-lower-experiential-avoidance-short-term.md) — related
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — a broader claim this one bears on
+- [The intervention improved school connectedness and valuing the profession at 10 weeks, but not student support or teacher relatedness](intervention-improved-connectedness-valuing-profession-only.md) — related

@@ -50,3 +50,4 @@ One-way ANOVA comparing knowledge level shift across the three groups (Children 
 - [Responses adopted by less-knowledgeable children led predominantly to positive knowledge level shifts, indicating adoption of mostly correct information](adopted-responses-led-to-positive-knowledge-gains.md) — related
 - [The knowledge-level gap between members of dyads of children narrows after minutes of peer interaction](dyad-knowledge-gap-narrows-after-peer-interaction.md) — related
 - [After interaction, dyad members' knowledge representations become more similar because less-knowledgeable children adopt their partners' responses, not the reverse](response-adoption-by-less-knowledgeable-children.md) — related
+- [Dyad composition shifts toward both-correct after peer instruction, including among initially both-incorrect dyads](dyad-composition-shifts-toward-correct.md) — related

@@ -52,3 +52,4 @@ Two descriptive survey findings from the pilot (n = 62): pre-class preparation (
 - [Most pharmacy students (93.5%) rated real prescriptions as highly effective for course engagement](real-prescriptions-engagement-rating-pilot.md) — related
 - [Students judged the module's time scope appropriate and prior knowledge sufficient, but rated content difficulty as slightly too high](time-difficulty-ratings-radiotherapy-module.md) — related
 - [Participants rated the liver model positively and 93% deemed it helpful preparation for clinical practice](participants-rate-liver-model-helpful.md) — related
+- [Students rate instructor-generated videos as more valuable preclass assignments than other reading or textbook reading](videos-rated-more-valuable-than-reading-preclass.md) — related

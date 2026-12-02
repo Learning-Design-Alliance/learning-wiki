@@ -67,3 +67,5 @@ Pretest equivalence check on the 60 matched and randomly assigned teachers: Leve
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](no-significant-posttest-difference-elearning-vs-traditional.md) — related
 - [No statistically significant difference existed between the blended and control groups on the pretest (p=0.7)](no-pretest-difference-dermatology-groups.md) — related
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related
+- [Emergent literacy and emergent numeracy are distinct domains: baseline skills were equivalent across groups and measures were largely intercorrelated](emergent-literacy-numeracy-distinct-domains.md) — related
+- [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related

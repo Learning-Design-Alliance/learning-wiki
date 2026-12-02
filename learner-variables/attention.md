@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 256 claims (163 show a difference, 56 mixed, 37 no difference) · 189 studies (67 causal, 44 associational, 34 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 39 of 189 report an effect size · 248 claims rest on one study
+> **Evidence** · 258 claims (165 show a difference, 56 mixed, 37 no difference) · 190 studies (68 causal, 44 associational, 34 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 40 of 190 report an effect size · 250 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -303,6 +303,8 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Active breaks produce a statistically significant moderate improvement in selective attention versus control conditions (pooled ES = 0.61)](../claims/active-breaks-selective-attention-significant.md) [+M] — measured as an outcome of the instruction studied
 - [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](../claims/ei-program-increases-adolescent-ei.md) [+M] — measured as an outcome of the instruction studied
 - [No treatment-control differences in changes in teacher-reported classroom attention or behavior for students with ECBD](../claims/no-classroom-attention-behavior-treatment-effect.md) [-M] — measured as an outcome of the instruction studied
+- [A 28-session serious-game intervention based on multiple intelligences produced significantly higher posttest visual attention performance than control in students with ADHD and SLD](../claims/serious-game-mi-intervention-improves-d2-attention.md) [+M] — measured as an outcome of the instruction studied
+- [Both experimental and control groups improved on D2 attention performance over time, with the greater gain in the experimental group once pretest levels were controlled](../claims/both-groups-improved-d2-gain-greater-experimental.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

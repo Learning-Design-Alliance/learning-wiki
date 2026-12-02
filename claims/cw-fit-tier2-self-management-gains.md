@@ -68,3 +68,4 @@ Disruptions for the same students fell from a baseline average of 21.3 to 11.9 d
 - [CW-FIT group contingency intervention significantly increases class-wide on-task behavior in elementary classrooms](cw-fit-increases-class-wide-on-task-behavior.md) — related
 - [CW-FIT significantly increased on-task behavior of students at risk for EBD compared with comparison classes](cw-fit-increased-on-task-at-risk-students.md) — related
 - [In a multisite randomized replication trial, CW-FIT increased the percentage of time on-task in classes in kindergarten through grade 6](cw-fit-increases-on-task-behavior-wills-2018.md) — related
+- [Tier 2 self-management and help cards added only slight additional improvement beyond class-wide CW-FIT](cw-fit-tier2-small-additional-gains.md) — related

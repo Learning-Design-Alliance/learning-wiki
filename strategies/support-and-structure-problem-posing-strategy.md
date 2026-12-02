@@ -46,6 +46,7 @@ The article recommends that teachers implementing the problem posing learning mo
 ## Related Strategies
 
 - [Adopt flipped classroom instruction, with particular attention to at-risk students, supported by institutional infrastructure and teacher video-design training](adopt-flipped-classroom-at-risk-infrastructure-strategy.md)
+- [Adopt online problem posing as an innovative mathematics teaching approach in schools](adopt-online-problem-posing-mathematics-strategy.md)
 
 ## Examples
 -

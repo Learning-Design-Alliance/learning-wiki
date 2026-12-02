@@ -41,6 +41,7 @@ The article recommends dynamically adjusting GenAI workshop modules during a des
 
 - [Educators share experiences, strategies, and insights about generative AI tools to keep the education community informed](educator-collaboration-sharing-genai-tool-insights.md)
 - [Use AI to analyse learning data and dynamically adjust task demands to individual proficiency](ai-adaptive-task-demand-adjustment.md)
+- [Keep communication skills training flexible and responsive to each physician's evolving learning goals and prior skills](flexible-training-individual-learning-goals.md)
 
 ## Examples
 -

@@ -55,3 +55,4 @@ Validation study sampling 60 complete practice sessions from the user study; two
 - [Overall impression reliability substantial (Kappa 0.65) and most sessions rated average-to-excellent](overall-impression-ratings-good-delivery.md) — related
 - [Blinded dual-rater scoring shows near-perfect interobserver agreement (ICC 0.98 for total PS, 0.99 for GRS)](otoskills-high-interobserver-agreement.md) — related
 - [Inter-rater reliability was high for both Team OSCE (Kappa 0.80 pre, 0.76 post) and TPOT (ICC 0.94 pre, 0.93 post)](ipstar-interrater-reliability.md) — related
+- [The Hybrid Course met Quality Matters standards in two of three blinded external reviews, with 84% agreement between evaluators](qm-rubric-quality-evaluation-hybrid-course.md) — related

@@ -79,3 +79,5 @@ Same ITT HLM analysis of the CSRP cluster-randomized trial: the treatment-contro
 - [End-of-preschool evaluations of CSRP reported reduced behavioral problems (ds = 0.53–0.89) and boosted EF, reading, language, and math skills (ds = 0.20–0.63)](csrp-end-of-preschool-initial-impacts.md) — related
 - [CSRP assignment produced a marginally significant long-term improvement in adolescent executive function (H&F mixed-trial accuracy) once baseline covariates were included](csrp-long-term-executive-function-gain.md) — related
 - [CSRP showed no long-run effects on adolescent internalizing or externalizing behavioral problems](csrp-no-long-term-behavior-effects.md) — related
+- [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](ssel-increased-preschool-executive-functioning.md) — related
+- [By Spring, children in Tools classrooms showed better real-world self-regulation than control children: they got back to work after breaks and could work unsupervised far longer](tools-rct-real-world-self-regulation.md) — related

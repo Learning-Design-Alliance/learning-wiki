@@ -71,3 +71,4 @@ Descriptive analysis of end-activity evaluation semantic-differential ratings sh
 - A majority (65.5%) of the experimental group gave positive remarks that VRS exposure helped their actual practice, most often citing learning proper sequence (94.7%) — related
 - [Students produced 33 varied health education videos using everyday tools, with quality ranging from good to very good](thirty-three-videos-everyday-tools.md) — related
 - [Interviewed students gave majority-positive feedback on the RTP lab format, reporting modified preconceptions and improved understanding](student-interviews-positive-rtp-feedback.md) — related
+- [More than 80% of participants gave positive responses to all assessed components of MSSITP](mssitp-high-teacher-approval-components.md) — related

@@ -49,3 +49,4 @@ Two-way ANOVA interaction test (Table 3 and text) on 140 students. Both the text
 - [Learning approach and KAM show a significant interaction effect on teachers' mathematical questioning ability, though the article's text is internally inconsistent about it](learning-kam-interaction-questioning-ability.md) — related
 - [Prior mathematical ability had a significant main effect on mathematics critical thinking ability](pma-significant-main-effect-critical-thinking.md) — related
 - Instructional model interacts with critical thinking ability in affecting argumentative writing skill — related
+- [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related

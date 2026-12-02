@@ -59,3 +59,4 @@ The introduction reports, citing Sijmkens et al. (2023), a study with university
 - [Insufficient prior conceptual understanding (solid angle and steradians) blocked accurate model construction in the LED lab](insufficient-conceptual-knowledge-blocks-model-construction.md) — related
 - [Problem modifiers scored about 90% versus about 58% for the rest of the class on Angular Momentum final-exam problems](angular-momentum-modders-versus-class.md) — related
 - [Textbook writers often fail to provide prompts for explicit reflection on NoS despite the explicit-reflective approach being essential](nos-textbooks-lack-explicit-reflection-prompts.md) — related
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — related

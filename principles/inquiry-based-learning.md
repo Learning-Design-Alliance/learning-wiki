@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 114 claims (69 for, 35 mixed, 10 against) · 112 studies (45 causal, 20 quant-synthesis, 13 theoretical, 12 review, 11 design, 7 qualitative, 4 associational), `q1`–`q4` · 28 of 112 report an effect size · 100 claims rest on one study
+> **Evidence** · 115 claims (70 for, 35 mixed, 10 against) · 113 studies (46 causal, 20 quant-synthesis, 13 theoretical, 12 review, 11 design, 7 qualitative, 4 associational), `q1`–`q4` · 28 of 113 report an effect size · 101 claims rest on one study
 
 ## Conditional relationship
 
@@ -187,6 +187,7 @@ The heading is kept because tools look for it; new links land here unread. Re-re
 - [9th-grade students' photosynthesis knowledge was statistically significantly higher after a three-hour inquiry-based photosynthesis intervention via the Go-LAB platform than before it, in one single-group pre-post study with no comparison group](../claims/golab-inquiry-photosynthesis-pre-post-gain.md) [+W] — attached 2026-12-01 from Maria Fermani (2023), which proposed "Inquiry learning space cycle: hypothesis, experimentation, conclusion with hypothesis-comparison".
 - [Fewer students held the alternative idea that plants get their food from the soil at post-test than at pre-test after the Go-LAB inquiry intervention, in one uncontrolled pre-post study](../claims/golab-intervention-overturned-soil-food-idea.md) [+W] — attached 2026-12-01 from Maria Fermani (2023), which proposed "Inquiry learning space cycle: hypothesis, experimentation, conclusion with hypothesis-comparison".
 - [Pretest-adjusted algorithm development performance favored the data-driven inquiry condition by 4.90 points on a 24-point proximal measure](../claims/adjusted-algorithm-development-gain-inquiry-condition.md) [+M] — attached 2026-12-01 from Haeyoung Park et al. (2026), which proposed "Efficiency can become an object of empirical inquiry in regular elementary classrooms without formal analytic tools".
+- [Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science](../claims/guided-inquiry-beats-conventional-science-achievement.md) [+W] — attached 2026-12-02 from Margunayasa et al. (2019), which proposed "Six-stage guided inquiry cycle (Inquisition to Exhibition)"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

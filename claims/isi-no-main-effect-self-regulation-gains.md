@@ -54,3 +54,4 @@ Cluster randomized control field trial with 445 first graders in 46 classrooms a
 - [HTKS scores show validity evidence for first graders, associating with teacher-rated social skills and problem behavior](htks-validity-first-graders.md) — related
 - [ISI teachers demonstrate stronger classroom management than control teachers, with more instructional time and fewer disruptions](isi-teachers-stronger-classroom-management.md) — related
 - [No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)](transmedia-math-supplement-no-htks-effect.md) — related
+- [By Spring, children in Tools classrooms showed better real-world self-regulation than control children: they got back to work after breaks and could work unsupervised far longer](tools-rct-real-world-self-regulation.md) — related

@@ -52,3 +52,5 @@ A paired-samples t-test in a single-group pre–post quasi-experimental study of
 - [No significant association was observed between student perceptions and measured learning gains.](perceptions-not-aligned-with-gains.md) — related
 - [Experimental-group quiz scores rose significantly from before to after each PA-PBL session](pa-pbl-quiz-gains-pre-post.md) — related
 - [First-year medical students' quiz scores on decision-making biases and decision science concepts rose from pre-test to post-test after an outdoor experiential learning workshop, in one uncontrolled pre-post study](outdoor-experiential-workshop-improved-decision-making-quiz-scores.md) — related
+- [Both peer instruction and self-explanation significantly improve post-test comprehension scores relative to pre-test](pi-and-se-improve-comprehension-prepost.md) — related
+- [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](pi-outperforms-se-physiology-comprehension.md) — related

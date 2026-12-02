@@ -48,6 +48,7 @@ Based on evaluation findings, the authors recommend specific future modification
 - [Add tutor interaction channels (virtual forum and optional in-person sessions) and strengthen statistical explanations in online critical appraisal courses](tutor-forum-and-statistics-support-strategy.md)
 - [Refine assignment-only assessment by adding a written or oral exam and motivating course evaluation participation](add-exam-and-motivate-evaluation-strategy.md)
 - [Iteratively refine virtual laboratory teaching using student feedback: add group discussions, advance reading materials, and clearer in-experiment guidance](feedback-driven-vlab-refinement-strategy.md)
+- [Add a website forum to a virtual course so students can interact with peers and the mentor](website-forum-compensate-group-discussion.md)
 
 ## Examples
 -

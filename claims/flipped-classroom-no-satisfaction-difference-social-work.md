@@ -48,3 +48,4 @@ Null result from the cluster-randomized trial, measured with a seven-item Likert
 - [Flipped classroom residents reported significantly higher overall satisfaction with teaching than lecture-based residents](fc-higher-overall-teaching-satisfaction.md) — reports the opposite
 - [Student satisfaction was significantly lower in the flipped classroom group than in the lecture group on course content, learning, prepared content, and total satisfaction](flipped-classroom-lower-satisfaction-than-lecture.md) — reports the opposite
 - [Students in both the flipped classroom and jigsaw groups reported high satisfaction and preferred these active methods over lecture-based teaching](high-satisfaction-fc-and-jigsaw.md) — related
+- [Student satisfaction does not differ significantly between flipped and traditional ACLS classrooms](flipped-classroom-acls-satisfaction-null.md) — related

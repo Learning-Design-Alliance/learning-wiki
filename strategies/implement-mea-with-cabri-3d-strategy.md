@@ -44,7 +44,8 @@ The article recommends that mathematics teachers implement instruction with Mode
 - [DGS (Cabri II Plus) instruction produced the highest overall transformational geometry achievement, followed by manipulatives, with traditional instruction last](../claims/dgs-outperforms-manipulatives-traditional-total-test.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use a multi-week dynamic geometry software workshop to build 3D shape drawing skills of teacher candidates](multi-week-dynamic-geometry-workshop-strategy.md)
 
 ## Examples
 -

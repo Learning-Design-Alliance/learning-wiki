@@ -56,3 +56,4 @@ Coding of 39 principal interviews in the year-one qualitative study showed "Fift
 - Principals of the paradigm-shift type reported high buy-in and a paradigm shift, and their reported influence on instructional grouping, assessment, planning, and general instructional practice was rated high — related
 - [Most principals in EPIC sites have positive attitudes toward EPIC and merit pay in general](epic-principals-positive-attitudes-merit-pay.md) — related
 - [Most treatment teachers and principals rated the study's feedback as more useful, specific, objective, and actionable than their districts' existing feedback](educators-rated-study-feedback-more-useful.md) — related
+- [By May, Tools teachers were still enthusiastic about teaching while all control teachers were exhausted, with over three-quarters of Tools teachers but no control teachers choosing the most positive ratings](tools-rct-teacher-enthusiasm-burnout.md) — related

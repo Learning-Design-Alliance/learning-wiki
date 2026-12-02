@@ -67,3 +67,4 @@ Data triangulation (Table 4) links Student JC's reported skipping to logged beha
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](sensor-free-disengagement-detectors-accuracy.md) — related
 - [Strategy freedom leads students to skip unit and substance steps, reducing conceptual practice opportunities](strategy-freedom-skips-unit-substance-steps.md) — related
 - [The supplemental model risks students skipping online work and course overload](supplemental-model-challenges.md) — related
+- [Reflective summaries reported both merits (improved access, self-paced study) and risks (skipping content, distractibility, competing priorities) of online training](online-training-merits-and-risks-self-reported.md) — related

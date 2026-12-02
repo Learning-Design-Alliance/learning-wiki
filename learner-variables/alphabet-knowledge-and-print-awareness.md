@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 83 claims (45 show a difference, 17 mixed, 21 no difference) · 47 studies (28 causal, 9 quant-synthesis, 6 associational, 2 review, 1 qualitative, 1 design), `q1`–`q4` · 28 of 47 report an effect size · 81 claims rest on one study
+> **Evidence** · 85 claims (47 show a difference, 17 mixed, 21 no difference) · 49 studies (30 causal, 9 quant-synthesis, 6 associational, 2 review, 1 qualitative, 1 design), `q1`–`q4` · 28 of 49 report an effect size · 82 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.
@@ -124,6 +124,8 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [Effects of phonological-based instruction on rhyme awareness and letter knowledge are inconsistent across EFL comparisons, with only some significant](../claims/rhyme-letter-knowledge-effects-inconsistent-efl.md) [~M] — measured as an outcome of the instruction studied
 - [Form-taking and integrated picture-cue versions of the same application did not differ significantly from each other](../claims/form-taking-vs-integrated-cues-no-significant-difference.md) [-W] — measured as an outcome of the instruction studied
 - [Teacher-led instruction significantly outperformed self-directed use of a phonics application using integrated picture cues in first-year letter-sound learning](../claims/tli-outperformed-integrated-cue-phonics-app.md) [+W] — measured as an outcome of the instruction studied
+- [PASSI produced large significant gains in kindergarteners' knowledge of letters](../claims/passi-improves-knowledge-of-letters.md) [+M] — measured as an outcome of the instruction studied
+- [PASSI significantly improved kindergarteners' orthographic awareness, with growth also explained by pre-test letter knowledge and visual-motor integration](../claims/passi-improves-orthographic-awareness.md) [+S] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Concepts About Print (CAP)** (Clay, 2000): informal assessment of print awareness for kindergarten and first-grade children.

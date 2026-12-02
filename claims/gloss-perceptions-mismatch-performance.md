@@ -61,3 +61,4 @@ Descriptive questionnaire (24 items, in Chinese) administered to all subjects af
 - [In Salem's (2006) CALL study, adding more gloss types beyond L1 textual glosses progressively lowered reading comprehension scores](salem-more-gloss-types-lower-scores.md) — related
 - [Progress is greatest when vocabulary questions match the student's proficiency level while grammar and reading comprehension questions are set one level lower](personalized-strategy-vocabulary-matched-grammar-reading-lower.md) — related
 - [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related
+- [93.05% of the tertiary Saudi EFL learners preferred reading glossed texts over non-glossed texts.](saudi-efl-learners-prefer-glossed-texts-93-percent.md) — related

@@ -49,3 +49,4 @@ Separate correlational analysis linking reading efficacy survey scores with MAP 
 - [Writing self-efficacy correlates weakly with writing performance in postsecondary studies, with most correlations below 0.25](writing-self-efficacy-weak-performance-correlation.md) — related
 - [Knowledge and practice scores correlate positively, and attitude correlates weakly with practice](knowledge-practice-spearman-correlation-wound-care.md) — related
 - [Anxiety weakly positively correlated with semester achievement in all subjects, but at the state exam only for Latvian language](weak-positive-anxiety-semester-correlation.md) — related
+- [Academic self-efficacy correlates with academic performance in online learning settings in four of six reviewed studies](ase-correlates-online-performance-four-of-six.md) — related

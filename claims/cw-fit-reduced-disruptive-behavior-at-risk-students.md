@@ -67,3 +67,5 @@ Adjusted means from the same model showed intervention disruptions "decreasing f
 - [CW-FIT significantly increased on-task behavior of students at risk for EBD compared with comparison classes](cw-fit-increased-on-task-at-risk-students.md) — related
 - [In a cluster randomized trial, CW-FIT classes showed a lower percentage of time displaying disruptive behaviors than comparison classes over six months](cw-fit-reduces-disruptive-behaviors-wills-2016.md) — related
 - [CW-FIT shows no significant effect on teacher ratings of problem behaviors at post-test](cw-fit-no-effect-teacher-rated-problem-behaviors.md) — related
+- [CW-FIT significantly increased engagement of students at risk for behavioral problems relative to comparison classrooms (d = .94)](cw-fit-increased-engagement-high-risk-students.md) — related
+- [CW-FIT significantly reduced disruptive behavior of high-risk students relative to comparison classrooms (d = .58)](cw-fit-reduced-disruptive-behavior.md) — possibly the same claim (merge candidate)

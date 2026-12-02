@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1623 entries** · 0 stable · 1623 in review · 0 drafts
+**1624 entries** · 0 stable · 1624 in review · 0 drafts
 
 ---
 
@@ -1009,6 +1009,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [On-line versus off-line methods for assessing strategy use](on-line-versus-off-line-methods-for-assessing-strategy-use.md) - The article distinguishes two families of strategy-use assessment.
 * [One-shot GPT-4o-mini codebook-based annotation of LLM math-tutor dialogue](one-shot-gpt-4o-mini-codebook-based-annotation-of-llm-math-tutor-dialogue.md) - The article reproduces an 82-code educational codebook organised into 7 major categories (MPS, MKT, Cognition, Metacognition, PIU, Student Intent Utterance, Interaction/Discourse) by inlining it into a single GPT-4o-mini prompt at temperature 0: \"we reproduce an 82-code educational codebook on119,00
 * [Online Markov-based all-cohort graduation rate estimation](online-markov-based-all-cohort-graduation-rate-estimation.md) - Placeholder description field replaced below in assembly.
+* [Operational definition of Deliberate Practice Procedures (DP1–DP4) for codifying training tasks in text corpora](operational-definition-of-deliberate-practice-procedures-dp1dp4-for-codifying-training-tas.md) - The article defines a Deliberate Practice Procedure as an explicit training task design meeting four criteria drawn from the academic DP literature: DP1 Structured activity, DP2 Goal oriented, DP3 Clear feedback, and DP4 Repetition.
 * [Operationalisation and description of instructional treatments in effect-of-instruction research](operationalisation-and-description-of-instructional-treatments-in-effect-of-instruction-re.md) - Because active learning is rarely defined and interpreted in many different ways, the article advocates that BER concerning active learning provide a cited definition and that authors define and describe the active-learning strategies used in experimental research.
 * [Operationalisation framework for observing adaptive practices in clinical settings](operationalisation-framework-for-observing-adaptive-practices-in-clinical-settings.md) - An observational instrument developed in the study that translates the adaptive expert framework into observable behavioural markers for cognitive ethnography.
 * [Operationalization and description of instructional treatments in effect-of-instruction research](operationalization-and-description-of-instructional-treatments-in-effect-of-instruction-re.md) - The article argues that effect-of-instruction studies fail when instruction is merely given a methods label.

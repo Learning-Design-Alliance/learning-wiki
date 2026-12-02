@@ -54,3 +54,4 @@ Regression of post-course trait anxiety on treatment controlling for pre-course 
 - [Female students report significantly higher trait anxiety than male students](female-students-higher-trait-anxiety.md) — related
 - [Learning strategies relate to test anxiety: persistence positively, environmental structuring negatively, time management not significantly, and women report higher test anxiety](learning-strategies-test-anxiety-effects.md) — related
 - [Combined expressive writing and arousal reappraisal interventions raised exam points for all students, with no differential benefit for women or highly anxious students](test-anxiety-interventions-raise-exam-points-for-all-students.md) — related
+- [Combining expressive writing with arousal reappraisal yields no additional benefit over either intervention alone](combined-expressive-writing-reappraisal-no-added-benefit.md) — related

@@ -59,3 +59,4 @@ The editorial reports the Steier, Kersting, and Silseth qualitative study of a w
 - [Manipulating objects during learning improves comprehension, and virtual manipulation can be as effective as physical manipulation](object-manipulation-improves-comprehension.md) — related
 - [Teacher-guided whole-class discussion and collaborative evaluation of student representations were largely absent from the online unit's implementation](teacher-guided-discussion-limited-online-rca.md) — related
 - [3D printed models served as an additional modality helping learners connect knowledge across different sources and knowledge types](3d-printed-models-connecting-knowledge.md) — a narrower finding that bears on this claim
+- [A three-week Cabri 3D Plus workshop affected pre-service elementary mathematics teachers' drawing of three-dimensional geometric shapes](cabri-3d-workshop-effect-3d-shape-drawing.md) — related

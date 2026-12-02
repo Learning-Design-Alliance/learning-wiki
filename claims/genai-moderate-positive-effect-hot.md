@@ -65,3 +65,4 @@ Random-effects meta-analysis of 59 effect sizes from 29 experimental and quasi-e
 - [Collaborative problem-solving significantly improves students' critical thinking overall (ES = 0.82)](collaborative-problem-solving-improves-critical-thinking-overall.md) — related
 - [ITS use has a significant positive effect on U.S. K-12 students' learning outcomes (g=0.271)](its-positive-effect-us-k12-achievement.md) — related
 - [AI yields overall learning gains that are attenuated or negative for higher-order skills, and decline under prolonged or substitutive use](ai-learning-gains-attenuated-higher-order-skills.md) — reports the opposite
+- [The learning model had a large effect on empowering critical-thinking skills (Cohen's d = 0.876, Hedges's g = 0.866, Glass's = 0.740)](stim-hots-large-effect-size-critical-thinking.md) — a narrower finding that bears on this claim

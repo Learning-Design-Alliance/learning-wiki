@@ -73,3 +73,4 @@ YouTube analytics across two course offerings (534 students). The article report
 - [Before gamification, engagement with pre-lecture quizzes in the flipped statistics course was extremely low and declined across the semester](low-baseline-pre-lecture-quiz-engagement.md) — related
 - [Assignment completion declined over the semester, but post-test completers largely completed all assignments, so low participation does not explain the null result](assignment-completion-declined-but-completers-did-all.md) — related
 - [Students taught with AI-generated instructional videos perform comparably to students taught with human instructional videos on course quizzes](aiiv-comparable-quiz-performance-hiv.md) — related
+- [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](mbfl-participation-videos-vs-exercises.md) — related

@@ -66,6 +66,7 @@ Brief expressive writing about worries reliably improves performance under press
 - Pre-exam worry writing — a targeted, single-session application with experimental support
 - Mindfulness and self-regulation routines — alternative routes to the same affective-regulation goal
 - [Use expressive writing before math situations to offload worry and protect working memory resources](expressive-writing-before-math.md)
+- [Implement a 20-minute structured IBSR self-inquiry on an individual worry thought as a test-anxiety coping strategy for students](ibsr-short-intervention-test-anxiety-strategy.md)
 
 ## Examples
 - **Ramirez & Beilock's pre-exam writing protocol** — students write about exam worries for 10 minutes immediately before a test; field studies in real classrooms showed reduced failure rates among anxious students ([Scientific American summary](https://www.scientificamerican.com/article/write-your-anxiety-away/)).

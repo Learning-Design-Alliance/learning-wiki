@@ -47,6 +47,7 @@ For physicians already in service, the article recommends that "In-service physi
 - [Bundle recurrent hands-on hypertension training, simplified point-of-care guidelines, and facility chronic care systems (registers, recall, referral protocols) for PHC workers](bundled-hypertension-capacity-strategy-phc.md)
 - [Targeted continuing education, structured sexual health training, and standardized screening protocols to strengthen STI prevention in primary care](targeted-sti-training-screening-protocols-strategy.md)
 - [Strengthen theoretical and clinical training in hyperuricemia and rheumatology for primary health care physicians to reduce misprescribing risk](strengthened-hyperuricemia-rheumatology-training-phc-physicians.md)
+- [Include oral health care topics in physicians' CME programs and medical curricula to promote oral health](include-ohc-topics-in-cme-and-curricula.md)
 
 ## Examples
 -

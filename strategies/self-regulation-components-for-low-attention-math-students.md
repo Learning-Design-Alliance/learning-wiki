@@ -48,6 +48,7 @@ Based on the finding that even low-attentive students with average or better six
 - [Interaction with Natural Environment](interaction_with_natural_environment.md)
 - [Mindfulness Techniques for Managing Emotional Impulses](mindfulness_techniques_for_managing_emotional_impulses.md)
 - [Math Anxiety Reduction](math-anxiety-reduction.md)
+- [Implement competency-adapted mathematics interventions before formal diagnosis of MLD or ADHD](early-intervention-before-diagnosis-low-competency.md)
 
 ## Examples
 -

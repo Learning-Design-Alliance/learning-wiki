@@ -54,3 +54,4 @@ In the language post-test ANCOVA (Table 2), the GROUP * CS interaction was signi
 - Teaching type interacts with attribution style and academic achievement in the global-local favorable condition — related
 - No significant main effect of style of categorisation on students' attitudes toward mathematics — related
 - Significant interaction effect of treatment and style of categorisation on students' attitudes toward mathematics — related
+- [Teaching model and cognitive style interacted in their effect on science learning achievement](teaching-model-cognitive-style-interaction-science-achievement.md) — related

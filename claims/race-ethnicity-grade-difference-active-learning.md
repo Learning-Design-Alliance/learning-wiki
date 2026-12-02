@@ -55,3 +55,4 @@ One-way ANOVAs by race/ethnicity in the N = 245 survey: only final grade differe
 - [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — related
 - [Communication Access scores were higher for underrepresented-minority mentees, a difference the authors attribute to chance](communication-access-minority-chance-finding.md) — related
 - [White students earned higher final course grades than underrepresented minority students in this course](racial-grade-gap-active-learning-course.md) — possibly the same claim (merge candidate)
+- [Content knowledge gains were larger for URM students than white students (β = 0.27), while research skills gains did not differ by race/ethnicity.](pathways-over-time-urm-larger-content-gains.md) — related

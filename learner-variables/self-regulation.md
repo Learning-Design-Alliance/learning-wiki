@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 284 claims (201 show a difference, 50 mixed, 33 no difference) · 207 studies (73 causal, 49 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 40 of 207 report an effect size · 275 claims rest on one study
+> **Evidence** · 285 claims (202 show a difference, 50 mixed, 33 no difference) · 208 studies (74 causal, 49 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 40 of 208 report an effect size · 276 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -343,6 +343,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [CSRP assignment produced a marginally significant long-term improvement in adolescent executive function (H&F mixed-trial accuracy) once baseline covariates were included](../claims/csrp-long-term-executive-function-gain.md) [~M] — measured as an outcome of the instruction studied
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ metacognitive awareness](../claims/metacognitive-strategies-increased-prospective-teacher-metacognitive-awareness.md) [+M] — measured as an outcome of the instruction studied
 - [Participation in a self-regulated learning course (either format) produced significantly higher self-efficacy for self-regulated learning gains than no course among Brazilian preservice teachers](../claims/srl-course-raises-self-efficacy-preservice-teachers.md) [+W] — measured as an outcome of the instruction studied
+- [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](../claims/ssel-increased-preschool-executive-functioning.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

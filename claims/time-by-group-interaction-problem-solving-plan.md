@@ -90,3 +90,4 @@ The interaction is described as disordinal and strongest for females who receive
 - [Both groups improved from pre- to post-intervention, with a larger within-group effect in the intervention group](ebp-within-group-gains-both-groups.md) — related
 - [Course-script knowledge shows a significant time-by-condition interaction: the treatment group increases continuously while the control group first decreases](time-condition-interaction-course-script-knowledge.md) — related
 - [A significant mastery-by-time interaction emerged for substance use knowledge in repeated measures ANOVA](mastery-by-time-interaction-substance-use-knowledge.md) — related
+- [No significant Time × Group interactions for any of the four components of mathematical proficiency](no-component-specific-interaction-four-math-components.md) — reports the opposite

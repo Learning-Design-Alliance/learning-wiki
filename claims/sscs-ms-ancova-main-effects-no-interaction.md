@@ -54,3 +54,6 @@ Two-way ANCOVA on creative thinking scores printed in Table 2: Model F=115.503, 
 - [Gender does not significantly affect students' creative thinking in problem solving](gender-no-effect-creative-thinking-problem-solving.md) — related
 - [SSCS+MS learning improves low academic students' creative thinking ability 36.18% more than high academic students](sscs-ms-creative-thinking-low-academic-36-percent.md) — related
 - [Under SSCS+MS, low academic students' creative thinking improvement exceeded high academic students' (descriptive corrected means)](sscs-ms-low-academic-exceeds-high-corrected-means.md) — related
+- [High academic ability students show higher critical thinking skills than low academic ability students](academic-ability-critical-thinking-gap.md) — related
+- [Ethnicity (Dayak vs Malay) does not significantly affect students' science process skills](ethnicity-no-effect-science-process-skills.md) — related
+- [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related

@@ -49,3 +49,4 @@ Gül Kaleli Yılmaz. (2015). The Effect of Dynamic Geometry Software and Physica
 - [In the construction section, DGS and manipulatives instruction were equally effective and both significantly outperformed traditional instruction](construction-dgs-equals-manipulatives-beat-traditional.md) — related
 - [DGS instruction was most effective for recognizing transformations and stating their features, where it beat both manipulatives and traditional instruction](dgs-best-recognition-features-sections.md) — related
 - [The three groups were statistically equivalent in transformational geometry achievement before instruction](pretest-equivalence-three-groups-tg.md) — related
+- [A three-week Cabri 3D Plus workshop affected pre-service elementary mathematics teachers' drawing of three-dimensional geometric shapes](cabri-3d-workshop-effect-3d-shape-drawing.md) — related

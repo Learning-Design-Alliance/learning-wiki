@@ -51,3 +51,4 @@ Two-Way ANOVA interaction term (A x B) in the 82-teacher experiment: RJK 3,883, 
 - [Prior mathematical ability (KAM) significantly affects teachers' mathematical questioning ability, with Good and Low KAM differing significantly](kam-affects-teacher-questioning-ability.md) — related
 - [No interaction was found between learning approach and students' prior mathematical ability on critical thinking (with inconsistent printed F values)](no-interaction-learning-pma.md) — related
 - [Junior high mathematics teachers taught with metaphorical thinking learning show better mathematical questioning ability than teachers taught conventionally](metaphorical-thinking-improves-teacher-questioning-ability.md) — related
+- [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related

@@ -138170,5 +138170,333 @@
  "media-design\tphysician pictured wearing a white coat\tphysician pictured without a white coat": {
   "label": "physician pictured with a white coat vs without a white coat",
   "treatment_is_a": true
+ },
+ "active-learning\tCongruent intervention trajectory\tIncongruent trajectory without intervention on that concept": {
+  "label": "Intervention on concept vs no intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tIntervention on the concept (PI or SE)\tNo intervention on the concept": {
+  "label": "Intervention on concept vs no intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tJigsaw cooperative learning combined with problem-based learning\tpre-treatment baseline": {
+  "label": "Jigsaw cooperative problem-based learning vs baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tMOOC-based flipped learning\ttraditional face-to-face instruction": {
+  "label": "Flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tMOOC-based flipped learning\ttraditional face-to-face teaching": {
+  "label": "Flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tMOOC-based flipped learning after the course\tbefore the course": {
+  "label": "Post-intervention vs pre-intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tMOOC-based flipped learning post-test\tMOOC-based flipped learning pre-test": {
+  "label": "Post-intervention vs pre-intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tPAL-supported simulator practice\tsimulator practice without PAL": {
+  "label": "Peer-assisted learning vs practice without peer-assisted learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tPI or SE applied to the concept\tno intervention on the other concept": {
+  "label": "Intervention on target concept vs no intervention on comparison concept",
+  "treatment_is_a": true
+ },
+ "active-learning\tPI or SE on the target concept\tNo intervention on the other concept": {
+  "label": "Intervention on target concept vs no intervention on comparison concept",
+  "treatment_is_a": true
+ },
+ "active-learning\tPeer instruction\tSelf-explanation": {
+  "label": "Peer instruction vs self-explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tPeer instruction\tself-explanation": {
+  "label": "Peer instruction vs self-explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tThinking Together intervention\tcontrol": {
+  "label": "Thinking Together vs control",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase method learning\tno CME": {
+  "label": "Case method learning vs no case-method learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase method learning\ttraditional lectures": {
+  "label": "Case method learning vs traditional lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase-method seminars\tbaseline before CME": {
+  "label": "Case-method seminars vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tdialogic teaching\tusual teaching": {
+  "label": "Dialogic teaching vs usual teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped ACLS classroom with pre-class recorded material and in-class group error-correction discussion\ttraditional lecture-based ACLS classroom with Q&A": {
+  "label": "Flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped ACLS classroom with pre-class study and in-class group discussion\ttraditional lecture-based ACLS classroom": {
+  "label": "Flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with Blackboard materials and collaborative in-class activities\ttraditional lecture-based classroom": {
+  "label": "Flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with preclass study and in-class group discussion\ttraditional lecture-based classroom": {
+  "label": "Flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tfull peer-assisted learning with reminder calls\tpre-intervention baseline": {
+  "label": "Full peer-assisted learning with reminders vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tfull peer-assisted learning with reminder calls\ttraining and simulator practice without peer-assisted learning": {
+  "label": "Peer-assisted learning vs practice without peer-assisted learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tfull peer-assisted learning with telephone reminders\tpartial peer-assisted learning without telephone reminders": {
+  "label": "Full peer-assisted learning with reminders vs partial peer-assisted learning without reminders",
+  "treatment_is_a": true
+ },
+ "active-learning\tfull peer-assisted learning with telephone reminders\ttraining and simulator practice alone": {
+  "label": "Peer-assisted learning vs practice without peer-assisted learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tfull peer-assisted learning with telephone reminders\ttraining and simulator practice without peer-assisted learning": {
+  "label": "Peer-assisted learning vs practice without peer-assisted learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tpartial PAL intervention\tcontrol training and practice": {
+  "label": "Partial peer-assisted learning vs control training and practice",
+  "treatment_is_a": true
+ },
+ "active-learning\tpartial peer-assisted learning without telephone reminders\ttraining and simulator practice alone": {
+  "label": "Partial peer-assisted learning without reminders vs practice without peer-assisted learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer instruction discussion\tpre-intervention answers": {
+  "label": "Peer instruction discussion vs pre-intervention answers",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer instruction with peer discussion\tindividual self-explanation": {
+  "label": "Peer instruction vs self-explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer-assisted learning after onsite simulation training\ttraining and simulator practice without peer-assisted learning": {
+  "label": "Peer-assisted learning vs practice without peer-assisted learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tphilosophy-for-children discussion\tno training": {
+  "label": "Philosophy-for-children discussion vs no training",
+  "treatment_is_a": true
+ },
+ "active-learning\tself-generation with feedback\treading/direct instruction": {
+  "label": "Self-generation with feedback vs reading/direct instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\teducator-child dyads\tparent-child dyads": {
+  "label": "educator-child dyads vs parent-child dyads",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tself-paced access to the e-learning program\tsupervisor- or program-directed learning": {
+  "label": "self-paced vs supervisor- or program-directed learning",
+  "treatment_is_a": true
+ },
+ "debriefing\tSMART Goal Enhanced Debriefing\tstandard debriefing": {
+  "label": "SMART goal-enhanced debriefing vs standard debriefing",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tBooklet plus interactive CME seminar and pamphlet reminder\tNo OHC information": {
+  "label": "Interactive CME seminar plus reminders vs no OHC information",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPASSI embedded-explicit intervention\tcontrol classroom curriculum": {
+  "label": "PASSI embedded-explicit intervention vs control curriculum",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPASSI embedded-explicit intervention\tcontrol curriculum": {
+  "label": "PASSI embedded-explicit intervention vs control curriculum",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSecond Step Early Learning curriculum\tcomparison classrooms": {
+  "label": "Second Step Early Learning curriculum vs comparison classrooms",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tbooklet, interactive CME seminar, and reminder pamphlet\tno OHC information": {
+  "label": "Interactive CME seminar plus reminders vs no OHC information",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect instruction\tnot stated": {
+  "label": "Direct instruction vs unspecified instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit planning-strategy instruction\tpractice-matched control activities": {
+  "label": "Explicit planning-strategy instruction vs practice-matched control activities",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmetalinguistic training\tworking-memory training and waitlist control": {
+  "label": "Metalinguistic training vs working-memory training or waitlist control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmulti-component derived-fact strategy training\tbusiness-as-usual classmates": {
+  "label": "Multi-component derived-fact strategy training vs business-as-usual instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmulti-component derived-fact strategy training\tpost-intervention performance": {
+  "label": "Multi-component derived-fact strategy training vs post-intervention performance",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmulti-component derived-fact strategy training\treading intervention and business-as-usual classmate controls": {
+  "label": "Multi-component derived-fact strategy training vs reading intervention and business-as-usual controls",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmulti-component derived-fact strategy training\treading intervention controls": {
+  "label": "Multi-component derived-fact strategy training vs reading intervention controls",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tplanning-strategy instruction\tpractice-matched control": {
+  "label": "Explicit planning-strategy instruction vs practice-matched control activities",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tplanning-strategy instruction\tpractice-matched control activities": {
+  "label": "Explicit planning-strategy instruction vs practice-matched control activities",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tplanning-strategy instruction\tpractice-matched narrative activities": {
+  "label": "Explicit planning-strategy instruction vs practice-matched narrative activities",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttraditional lecture sessions\tbaseline before CME": {
+  "label": "Traditional lecture sessions vs pre-CME baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttraditional lectures\tbaseline before CME": {
+  "label": "Traditional lecture sessions vs pre-CME baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttraditional lectures\tno CME": {
+  "label": "Traditional lectures vs no CME",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\twriting instruction explicitly integrating critical-thinking skills\twriting instruction without reference to critical-thinking skills": {
+  "label": "Writing instruction explicitly integrating critical-thinking skills vs writing instruction without critical-thinking instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\twriting instruction with explicit critical-thinking skills\twriting instruction without critical-thinking training": {
+  "label": "Writing instruction explicitly integrating critical-thinking skills vs writing instruction without critical-thinking instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\twriting instruction with explicit critical-thinking skills\twriting instruction without reference to critical-thinking skills": {
+  "label": "Writing instruction explicitly integrating critical-thinking skills vs writing instruction without critical-thinking instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\twriting taught with critical thinking skills\twriting with no reference to these skills": {
+  "label": "Writing instruction explicitly integrating critical-thinking skills vs writing instruction without critical-thinking instruction",
+  "treatment_is_a": true
+ },
+ "feedback-type\tanswers, feedback, and links to references in the e-learning program\tno e-learning program": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "gamification\tHappy 12–16 gamified emotion-education program\tcontrol group": {
+  "label": "gamified emotion-education program vs no program/usual schooling",
+  "treatment_is_a": true
+ },
+ "gamification\tHappy 12–16 gamified emotion-education program\tcontrol group without the program": {
+  "label": "gamified emotion-education program vs no program/usual schooling",
+  "treatment_is_a": true
+ },
+ "gamification\tHappy 12–16 gamified emotion-education program\tusual schooling control": {
+  "label": "gamified emotion-education program vs no program/usual schooling",
+  "treatment_is_a": true
+ },
+ "gamification\tHappy 12–16 gamified emotion-education software\tcontrol group without the program": {
+  "label": "gamified emotion-education program vs no program/usual schooling",
+  "treatment_is_a": true
+ },
+ "gamification\tHappy 12–16 gamified program\tcontrol group without the program": {
+  "label": "gamified emotion-education program vs no program/usual schooling",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot quizzes in theoretical sessions\tno Kahoot comparison": {
+  "label": "Kahoot quizzes vs no Kahoot",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot quizzes with a leaderboard during theory sessions\tprevious academic-year cohort without the serious-game experience": {
+  "label": "Kahoot quizzes with leaderboard vs no serious-game experience",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot quizzes with leaderboard\tprevious academic year without the serious-game experience": {
+  "label": "Kahoot quizzes with leaderboard vs no serious-game experience",
+  "treatment_is_a": true
+ },
+ "gamification\tSystematic Kahoot quizzes with leaderboard points\tPrevious academic year without the serious-game experience": {
+  "label": "Kahoot quizzes with leaderboard vs no serious-game experience",
+  "treatment_is_a": true
+ },
+ "gamification\tadventure video game\tno-intervention passive control": {
+  "label": "adventure video game vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tpuzzle video game\tno-intervention passive control": {
+  "label": "puzzle-based video game vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tpuzzle-based serious video game\tno-intervention passive control": {
+  "label": "puzzle-based video game vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tpuzzle-based video game\tno-intervention passive control": {
+  "label": "puzzle-based video game vs no intervention",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided inquiry learning model\tconventional teaching model": {
+  "label": "guided inquiry learning vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided inquiry learning model for impulsive students\tconventional teaching for impulsive students": {
+  "label": "guided inquiry learning vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided inquiry learning model for reflective students\tconventional teaching for reflective students": {
+  "label": "guided inquiry learning vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery learning approach\tconventional method": {
+  "label": "mastery learning vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tinstructor-only videos\tinstructor–tutee videos": {
+  "label": "instructor–tutee videos vs instructor-only videos",
+  "treatment_is_a": false
+ },
+ "media-design\tvisual images combined with patient history in e-learning cases\tconventional teaching": {
+  "label": "visual images combined with patient history in e-learning cases vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "media-design\tvisual representations\tunspecified comparison condition": {
+  "label": "visual representations vs unspecified comparison condition",
+  "treatment_is_a": true
+ },
+ "media-design\tvisually aided mathematics problems\tsame problems without visuals": {
+  "label": "visually aided mathematics problems vs same problems without visuals",
+  "treatment_is_a": true
+ },
+ "media-design\tvisually-aided mathematics problems\tsame problems without visuals": {
+  "label": "visually aided mathematics problems vs same problems without visuals",
+  "treatment_is_a": true
+ },
+ "media-design\tvisually-aided versions of four mathematics problems\tthe same problems without visuals": {
+  "label": "visually aided mathematics problems vs same problems without visuals",
+  "treatment_is_a": true
  }
 }

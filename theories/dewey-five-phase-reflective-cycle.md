@@ -54,6 +54,7 @@ The paper describes Dewey's (1933) account of disciplined, problem-centered refl
 
 - [Wholetheme K-12 classroom pattern: theme plus multidisciplinary projects in an action research cycle](../designs/wholetheme-k12-action-research-cycle.md)
 - [Five-Stage Problem-Solving Model](../strategies/five-stage_problem-solving_model.md)
+- [Teach critical thinking explicitly through sequenced problem-solving stages with reading, questioning, and solution review](../strategies/explicit-critical-thinking-via-pbl-stages.md)
 
 ## Key Sources
 - Heflich, David A. & Iran-Nejad, Asghar. (1995). Reflective Educational Practice from the Perspective of Wholetheme Constructivism. https://eric.ed.gov/?id=ED393851

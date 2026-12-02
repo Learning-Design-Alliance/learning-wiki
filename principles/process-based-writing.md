@@ -28,7 +28,7 @@ sources:
 # Process-based Writing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 48 claims (26 for, 20 mixed, 2 against) · 63 studies (25 causal, 11 quant-synthesis, 8 review, 6 associational, 6 theoretical, 5 qualitative, 2 design), `q1`–`q4` · 14 of 63 report an effect size · 38 claims rest on one study
+> **Evidence** · 50 claims (28 for, 20 mixed, 2 against) · 64 studies (26 causal, 11 quant-synthesis, 8 review, 6 associational, 6 theoretical, 5 qualitative, 2 design), `q1`–`q4` · 15 of 64 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -140,6 +140,8 @@ Claims this page cited before it was rewritten, and claims found for it that bea
 - [The process writing approach significantly improved academic writing success among first-year preschool teaching students relative to traditional instruction](../claims/process-writing-improves-academic-writing-success.md) [+W] — attached 2026-11-02 from Nihat BAYAT (2014), which proposed "Five-stage process writing cycle with peer and self evaluation in small groups"; tests this page's relationship.
 - [The process writing approach significantly decreased writing anxiety relative to traditional instruction](../claims/process-writing-decreases-writing-anxiety.md) [+W] — attached 2026-11-02 from Nihat BAYAT (2014), which proposed "Five-stage process writing cycle with peer and self evaluation in small groups".
 - [Under the BW intervention the two student subgroups grew similarly (no significant difference), whereas under PW general education students outperformed special education/at-risk students](../claims/bw-closes-subgroup-gap-pw-does-not.md) [~W] — attached 2026-11-03 from Fontenot et al. (2015), which proposed "Embed research-validated teaching strategies into a standard writing-process curriculum rather than replacing it".
+- [Strategy-focused planning instruction improves first-graders' narrative structure, coherence, and holistic quality immediately after intervention](../claims/planning-strategy-instruction-first-grade-holistic-gains.md) [+M] — attached 2026-12-02 from María Arrimada et al. (2019), which proposed "Teach explicit planning strategies for content and structure from the start of writing instruction, before transcription automaticity"; tests this page's relationship.
+- [Holistic writing gains from first-grade planning-strategy instruction persist at 7-week follow-up](../claims/planning-instruction-gains-sustained-follow-up.md) [+M] — attached 2026-12-02 from María Arrimada et al. (2019), which proposed "Teach explicit planning strategies for content and structure from the start of writing instruction, before transcription automaticity"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

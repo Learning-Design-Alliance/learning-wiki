@@ -73,3 +73,4 @@ Same post hoc mediation analysis of the CSRP trial: the effortful control pathwa
 - [CSRP improved low-income children's executive function and pre-academic skills from fall to spring of the Head Start year, with effect sizes ranging from .34 to .63](csrp-improved-executive-function-and-preacademic-skills.md) — related
 - [The socioemotionally oriented CSRP intervention significantly improved low-income preschoolers' vocabulary, letter-naming, and math skills without any academic instruction](csrp-improved-preacademic-skills.md) — related
 - [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular classrooms, with CSRP's academic gains mediated largely via EF improvement](paths-csrp-addon-ef-improvement.md) — related
+- [Cross-lagged analyses support the direction of effects from EF to pre-math rather than the reverse](ef-premath-direction-crosslagged.md) — related

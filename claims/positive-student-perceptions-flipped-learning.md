@@ -87,3 +87,4 @@ Same questionnaire's lower-agreement items: adequate time to view videos (Q2, 78
 - [Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates](positive-attitudes-flipped-classroom-efl-communication.md) — related
 - [Female English majors in both flipped courses reported positive attitudes and satisfaction toward the flipped learning model](positive-student-attitudes-toward-flipped-learning.md) — a narrower finding that bears on this claim
 - [Students valued the teacher's lecture on key points and question-and-answer sessions above peer discussion in the flipped classroom](teacher-lecture-qa-rated-above-peer-discussion.md) — related
+- [Students responded positively to MS-PDCA learning, with 93% reporting the learning phases helped them understand the topic](ms-pdca-positive-student-responses.md) — related

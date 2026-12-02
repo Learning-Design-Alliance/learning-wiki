@@ -60,3 +60,4 @@ Intent-to-treat regression analyses of the randomized trial (N = 87) controlling
 - [Tools of the Mind and Montessori curricula improve children's EFs, with Tools children outperforming controls especially on more EF-demanding conditions](tools-montessori-curricula-improve-efs.md) — related
 - [Improvements in executive function mediate the intervention's effects on learning-related behaviors and problem behaviors](ef-improvement-mediates-classroom-behavior.md) — related
 - [Cognitive training in preschoolers shows no significant additional effects on behavioral and learning-related outcomes](no-far-transfer-behavior-learning-outcomes.md) — related
+- [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](ssel-increased-preschool-executive-functioning.md) — related

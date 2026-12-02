@@ -72,6 +72,7 @@ Communication channels are the element in which learners use designated tools or
 - [Add tutor interaction channels (virtual forum and optional in-person sessions) and strengthen statistical explanations in online critical appraisal courses](../strategies/tutor-forum-and-statistics-support-strategy.md)
 - [Tailor each communication channel to a specific audience and purpose](../strategies/audience-tailored-channel-selection.md)
 - [Provide text-based recording and annotation tools matched to how players actually share strategies](../strategies/text-based-strategy-recording-tools-strategy.md)
+- [Pair asynchronous online modules with synchronous recitations and monitored discussion forums to support interaction in blended training](../strategies/recitations-and-discussion-forums-blended-support.md)
 
 ## Related Elements
 - [Collaboration](collaboration.md)

@@ -52,3 +52,4 @@ WWC systematic review synthesizing eight studies (two group design, six single-c
 - [CW-FIT significantly decreases teacher reprimands](cw-fit-decreases-reprimands.md) — a narrower finding that bears on this claim
 - [CW-FIT group contingency intervention significantly increases class-wide on-task behavior in elementary classrooms](cw-fit-increases-class-wide-on-task-behavior.md) — a narrower finding that bears on this claim
 - [CW-FIT significantly increases teacher praise and attention to appropriate behaviors](cw-fit-increases-teacher-praise.md) — related
+- [CW-FIT effects replicated across three sites and across lower and upper elementary grade levels](cw-fit-effects-across-sites-and-grades.md) — a narrower finding that bears on this claim

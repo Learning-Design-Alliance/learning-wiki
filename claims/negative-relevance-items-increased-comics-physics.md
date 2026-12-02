@@ -53,3 +53,4 @@ Pre/post Likert survey of negatively worded attitude items; two items tapping pe
 - [After the visit, students describe learning quantum physics as more useful, interesting or important, and almost none become more negative](learning-quantum-valued-more-positively-after-visit.md) — related
 - [Personal Interest and Real-World Connections CLASS clusters show the strongest differences for perceived relevance](relevance-strongest-personal-interest-real-world-clusters.md) — related
 - [Positively worded motivation items increased after the comic-based workshops, largest for \"I learn Physics easily\" (1.53 to 2.38)](positive-motivation-items-increased-comics-physics.md) — related
+- [Teachers' perceptions of inquiry-based learning changed after training, with reduced endorsement that inquiry is a waste of time](teacher-perceptions-inquiry-changed-after-training.md) — related

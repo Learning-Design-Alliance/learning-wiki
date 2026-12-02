@@ -54,3 +54,4 @@ The authors' mapping argument for the consolidation pillar: sequences such as Nu
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Montessori maths materials embed error feedback through in-built control of error, e.g., the Spindle Box's fixed count of 55 spindles](montessori-materials-error-feedback-control-of-error.md) — related
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — related
+- [Use of visual representations and concrete materials shows positive effects in RCTs and meta-analysis, though usually studied in isolation](representations-manipulatives-positive-effects.md) — related

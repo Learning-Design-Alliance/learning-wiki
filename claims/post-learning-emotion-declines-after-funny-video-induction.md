@@ -76,3 +76,5 @@ GEE pairwise comparisons within the experimental group across time points; the a
 - [During the course, curiosity, enjoyment, confusion and anxiety decreased over time, boredom increased, and surprise and frustration remained stationary.](time-trends-epistemic-emotions-decline-course.md) — related
 - [Happiness scores rose from before to after Kinetiq use in one group with no comparison group](kinetiq-happiness-increase-pre-post.md) — related
 - [The process-focused simulation instruction and assessments frustrated students and decreased their motivation to learn](simulation-process-focus-frustrated-students.md) — related
+- [The Happy 12–16 gamified program significantly improved emotional awareness in experimental versus control students](happy-12-16-emotional-awareness-gains.md) — related
+- [The article claims constant use of the interactive tool enhances student motivation and the learning process](happy-12-16-motivation-learning-claim.md) — related

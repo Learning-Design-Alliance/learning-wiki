@@ -50,3 +50,4 @@ Omnibus repeated-measures MANOVA over Lower-Level Cognition, Higher-Level Cognit
 - [Significant multivariate pre-post changes occurred only in participants without dementia; in the dementia group changes were not significant, though observed power was low and the effect size was high](multivariate-changes-only-in-healthy-group.md) — related
 - [Treatment condition interacted with time: the paired session had a powerful, stable impact on children's rule use](time-condition-interaction-rule-use.md) — related
 - [The transitional support intervention showed no significant treatment effect on attendance, discipline, or credit accrual](transitional-support-intervention-no-effect-behavioral-outcomes.md) — related
+- [The omnibus multivariate test showed an overall treatment effect across eight reading outcomes (Wilks's λ = 0.58)](manova-omnibus-treatment-effect-reading-outcomes.md) — related

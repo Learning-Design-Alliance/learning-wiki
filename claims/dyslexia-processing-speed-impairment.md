@@ -54,3 +54,4 @@ Case-control ANOVA on the computerized coding task (Wechsler, 2003), scored as t
 - [Children with DD show slower reaction times than TD children during arithmetic problem solving, with no operation-specific RT effect](dd-slower-reaction-times-arithmetic.md) — related
 - [Youths' response times increase linearly as a function of adults' response times in corresponding conditions, supporting a general processing-speed factor](youth-rt-linear-function-of-adult-rt.md) — related
 - [Reading deficiencies in higher-education students with dyslexia are most pronounced in speed measures, with smaller but substantial accuracy effects](dyslexia-he-reading-speed-deficit.md) — related
+- [Reading deficits in dyslexia and combined reading-plus-numerical deficits in mixed-pattern children are each fit by a single regression line in Brinley plots](dyslexia-mixed-reading-single-regression-brinley.md) — related

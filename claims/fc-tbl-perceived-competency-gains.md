@@ -69,3 +69,4 @@ Questionnaire survey of all 109 students (100% response rate, Cronbach's alpha 0
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — related
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — reports the opposite
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](tbl-engagement-not-better-outcomes.md) — related
+- [Flipped learning did not significantly improve critical thinking, problem resolution, class time (primary), content interaction (primary), or evaluation-test ratings in physical education](flipped-pe-null-critical-thinking-ratings.md) — related

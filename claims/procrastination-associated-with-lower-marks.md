@@ -51,3 +51,4 @@ The article's discussion of the procrastination variable states that "students w
 - [Counting questions students procrastinate, practicing little until late in the semester, while counting days spreads practice across the term](counting-questions-procrastination-pattern.md) — related
 - [Earlier participation relative to project deadlines (higher APTTD) predicts higher project grades](early-posting-apttd-predicts-grades.md) — related
 - [Procrastination is the strongest negative predictor of daily study satisfaction, reducing satisfaction above and beyond time investment, planning, and effort](procrastination-strongest-negative-predictor-satisfaction.md) — related
+- [Goal-setting participation, word count, and GAP predict taking scheduled exams on time, suggesting reduced procrastination](goal-setting-predicts-taking-exams-on-time.md) — related

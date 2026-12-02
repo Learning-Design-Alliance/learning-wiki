@@ -47,3 +47,4 @@ Program report on 10Academy, a not-for-profit building Africa's workforce in AI,
 ## Related Claims
 - [People and connections were the most-used learning transition supports among HSE participant-advisors](people-connections-top-transition-support.md) — related
 - [Interpersonal and social factors — mentors, peers, leaders, living pressure, social consensus and life goals — influence trainees' SDL](interpersonal-social-factors-sdl.md) — related
+- [Postdocs perceived the productivity demands of the academic discourses as requiring personal sacrifices in salary, work–life balance, and stability.](postdoc-productivity-sacrifices.md) — related

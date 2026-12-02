@@ -49,3 +49,4 @@ Baseline comparison of the randomized groups (A n = 37, B n = 42): mean age 27.6
 - [The randomized trial assigned 70 residents equally to BOPPPS-plus-flipped-classroom or traditional teaching with no significant baseline differences](boppps-flipped-og-trial-baseline-comparable.md) — related
 - [Baseline characteristics of the integrated PBL + LBC and LBC groups did not differ significantly in gender, nationality, or age](baseline-equivalence-integrated-pbl-groups.md) — related
 - [No significant difference between flipped and traditional classroom interns in neurological physical examination or CPR OSCE scores](fc-tc-no-difference-neuro-cpr-osce.md) — related
+- [The virtual and traditional groups did not differ significantly in GPA, age or sex at baseline](groups-matched-gpa-age-sex-baseline.md) — related

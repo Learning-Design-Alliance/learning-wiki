@@ -69,3 +69,4 @@ In the models for refocus on planning and positive reappraisal, higher test anxi
 - [Emotion regulation is concurrently associated with executive performance in the reverse direction, with habitual suppression linked to diminished EF](reappraisal-and-suppression-reverse-linked-to-ef.md) — related
 - [Higher parental expectations contemporaneously predict more positive and fewer negative mathematics achievement emotions, with boredom an exception](parental-expectations-contemporaneous-achievement-emotions.md) — related
 - [Test anxiety and the emotion regulation strategies rumination and catastrophizing show positive contemporaneous reciprocal relations](test-anxiety-rumination-catastrophizing-reciprocal.md) — related
+- [Emotion regulation interventions increase lower-income students' reappraisal of test anxiety as enhancing rather than debilitating](emotion-regulation-increases-lower-income-anxiety-reappraisal.md) — related

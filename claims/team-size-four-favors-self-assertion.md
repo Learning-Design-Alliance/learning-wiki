@@ -70,3 +70,4 @@ Univariate contrasts in the same MANCOVA showed, per the article's text, differe
 - [Continuity of cooperative methodology over a full academic year produces greater social-skill gains than one semester of use](cooperative-learning-duration-continuity-effect.md) — related
 - [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](cooperative-learning-improves-teamwork-social-skills-university.md) — related
 - [Working in stable formal groups versus changing informal groups shows no significant difference in social-skill development](formal-informal-grouping-no-effect.md) — related
+- [The sport education programme produced significant overall pre-test–post-test differences between conditions across the five outcome measures](sport-education-manicova-omnibus-effect.md) — related

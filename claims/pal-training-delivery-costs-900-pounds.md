@@ -46,3 +46,4 @@ Cost analysis reported in the overall discussion, covering trainer staff time an
 
 ## Related Claims
 - [Steady-state direct delivery cost per student was substantially lower for AI-driven virtual patient simulator training than for actor-based simulation](ai-cst-direct-cost-half-of-ab-cst.md) — related
+- [The belonging intervention is highly cost-effective and scalable, at approximately $1.35 per student per academic year](belonging-intervention-low-cost-scalable.md) — related

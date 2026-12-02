@@ -53,3 +53,4 @@ The chapter reports, citing Karakus, Inal and Cagiltay (2008), a descriptive stu
 - [Players decided to engage in gaming primarily for escapism and fun, social connectivity, and achievement of task-related goals through control](gaming-engagement-decision-factors.md) — related
 - [Recognition of AI's role in entertainment platforms rose from pre-test to post-test for both genders after the workshop, and females' recognition of TikTok also rose, in one uncontrolled pre-post study](platform-recognition-gains-netflix-spotify.md) — related
 - [Deepfake behaviours show gender patterns: males more likely to have shared deepfakes, females more likely to have reported them](gender-patterns-deepfake-behaviours.md) — related
+- [Male adults (fathers and male educators) act more competitively and lead more, while female adults maintain eye contact and allow children to participate and collaborate](adult-gender-competitive-versus-collaborative-style.md) — related

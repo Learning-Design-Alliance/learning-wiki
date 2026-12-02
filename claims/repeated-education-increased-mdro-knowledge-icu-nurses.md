@@ -76,3 +76,4 @@ Bonferroni-adjusted pairwise comparison in the same repeated measures ANOVA show
 - [A 1-hour framework workshop improves faculty confidence in writing narrative evaluations, sustained at 3 months](framework-workshop-improves-faculty-confidence-sustained.md) — a narrower finding that bears on this claim
 - [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - [Dementia knowledge increased after training in both groups, but at three months only the intervention group's knowledge gain remained significant](knowledge-gain-fades-in-control-group.md) — related
+- [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related

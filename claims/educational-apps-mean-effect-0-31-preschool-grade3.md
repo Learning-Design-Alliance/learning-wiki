@@ -50,3 +50,4 @@ Random effects meta-analysis with RVE of 36 studies and 285 effect sizes. The RV
 - [App effects are larger in studies of preschool children than kindergarten to Grade 3 children](apps-larger-effects-preschool-than-k3.md) — related
 - Studies using researcher-developed outcomes yield effects about 0.42 SD larger than studies using standardized outcomes — related
 - [Rigorous effectiveness research on literacy instruction for adult ESL learners was nearly absent prior to this study](few-rigorous-studies-adult-esl-literacy.md) — related
+- [Low-achieving children showed much stronger learning gains when using the math apps, though this observation is weakly secured](low-achievers-stronger-gains-math-apps-weak-observation.md) — related

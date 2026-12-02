@@ -92,3 +92,4 @@ This is a single case study of four graduate students already trained in embodie
 - [All student groups constructed a functional black box and engaged in authentic experimental reasoning, inferring hidden obstacle shapes from marble scattering](black-box-scientific-reasoning-groups.md) — related
 - [Many workshop participants could articulate new scientific concepts post-workshop, often grounded in visual or embodied understanding](workshop-learning-gains-embodied-understanding.md) — related
 - [Perceptual–spatial embodied mechanisms show strongest support in physics and spatial reasoning domains](perceptual-spatial-mechanisms-physics-strongest.md) — a broader claim this one bears on
+- [A three-week Cabri 3D Plus workshop affected pre-service elementary mathematics teachers' drawing of three-dimensional geometric shapes](cabri-3d-workshop-effect-3d-shape-drawing.md) — related

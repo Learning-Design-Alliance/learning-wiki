@@ -63,3 +63,6 @@ Descriptive statistics from Table 2 of the quasi-experiment (experimental n = 30
 - [The eBook and PowerPoint groups did not differ in pre-test cell identification scores](no-pretest-difference-ime-tpp.md) — related
 - [DSI alone improves critical thinking skills more than conventional instruction](dsi-beats-conventional-critical-thinking.md) — related
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related
+- [Control group showed no significant improvement in CT skills after a writing course without CT instruction](control-group-no-ct-gain.md) — related
+- [Experimental group's CT scores rose significantly from pretest to posttest after CT-infused writing instruction](eg-prepost-significant-gain.md) — related
+- [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related

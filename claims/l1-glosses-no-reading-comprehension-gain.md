@@ -60,3 +60,5 @@ Reading comprehension posttest (5 multiple-choice items) for the combined 135 pa
 - [L1 glossing produces a medium-to-large overall improvement in L2 reading comprehension (g = .68) across experimental and quasi-experimental studies](l1-glossing-overall-effect-size-068.md) — reports the opposite
 - [In Salem's (2006) CALL study, adding more gloss types beyond L1 textual glosses progressively lowered reading comprehension scores](salem-more-gloss-types-lower-scores.md) — related
 - [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related
+- [A one-way ANOVA reveals a statistically significant difference in reading comprehension among Saudi EFL students reading under four gloss conditions (L1, L2, combined L1 and L2, no gloss).](gloss-conditions-omnibus-anova-reading-comprehension.md) — reports the opposite
+- [Saudi EFL learners in glossed-text groups scored significantly higher on reading comprehension than learners in the no-gloss control group.](gloss-groups-outperform-no-gloss-saudi-efl.md) — reports the opposite

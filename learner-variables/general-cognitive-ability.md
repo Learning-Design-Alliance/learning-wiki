@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 257 claims (163 show a difference, 54 mixed, 40 no difference) · 173 studies (69 associational, 58 causal, 23 quant-synthesis, 15 review, 4 design, 4 theoretical), `q1`–`q4` · 42 of 173 report an effect size · 254 claims rest on one study
+> **Evidence** · 261 claims (167 show a difference, 54 mixed, 40 no difference) · 175 studies (69 associational, 60 causal, 23 quant-synthesis, 15 review, 4 design, 4 theoretical), `q1`–`q4` · 42 of 175 report an effect size · 258 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -313,6 +313,10 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [Implicit intelligence predicts academic achievement better than global intelligence, supporting belief-focused interventions](../claims/implicit-intelligence-beats-global.md) [+M] — learners who differ on it differ in outcomes
 - [Type of intelligence moderates the intelligence–performance relationship, explaining 35% of variance, with general and implicit intelligence significant](../claims/intelligence-type-moderator-35-percent.md) [+M] — an instructional effect differs with it
 - [Process-based training generalizes to fluid intelligence with a non-negligible gain of about 0.35 SD](../claims/fluid-intelligence-gain-process-based-training.md) [+W] — measured as an outcome of the instruction studied
+- [Among the four model-by-ability groups, open inquiry with high academic ability scored highest and conventional with low ability lowest](../claims/open-inquiry-high-group-highest-metacognitive.md) [+W] — an instructional effect differs with it
+- [High academic ability students show higher critical thinking skills than low academic ability students](../claims/academic-ability-critical-thinking-gap.md) [+W] — learners who differ on it differ in outcomes
+- [RICOSRE raises low-ability students' critical thinking to the level high-ability students attain under conventional instruction](../claims/ricosre-closes-critical-thinking-gap.md) [+W] — an instructional effect differs with it
+- [Students with high academic ability show higher metacognitive skills than students with low academic ability](../claims/high-ability-higher-metacognitive-skills.md) [+W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

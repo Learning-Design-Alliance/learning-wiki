@@ -61,3 +61,4 @@ Paired t-test on pre-test versus post-test mean scores of the 19-student experim
 - Seventh-graders using the CWB online interactive writing system significantly outperform the paper-and-pencil control group in text organization and structure on the post-test — related
 - Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students — related
 - [Students reported positive perceptions of VISAR, particularly for visual reasoning and argument-structure features](visar-positive-perceived-utility.md) — related
+- [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related

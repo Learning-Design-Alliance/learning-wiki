@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 87 claims (52 for, 30 mixed, 5 against) · 53 studies (33 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 16 of 53 report an effect size · 85 claims rest on one study
+> **Evidence** · 90 claims (54 for, 30 mixed, 6 against) · 55 studies (35 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 16 of 55 report an effect size · 88 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -113,6 +113,13 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Flipped learning shows a statistically significant medium overall effect (Hedges' g = 0.68) on nursing education outcomes compared with lecture-style instruction](../claims/flipped-learning-nursing-overall-effect-0-68.md) [+M] — attached 2026-12-02 from Park Inhee (2021), which proposed "Corpus of 18 controlled flipped-learning studies in nursing education (2 RCTs, 16 NRCTs)"; tests this page's relationship.
 - [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](../claims/flipped-em-clerkship-no-exam-improvement.md) [-W] — attached 2026-12-02 from Heitz C et al. (2015), which proposed "Chief-complaint-themed clinical shifts with pre-shift asynchronous web modules (the flipped clerkship)"; tests this page's relationship.
 - [Nearly one third of students (31.1%) reported being unable to adhere to the flipped-clerkship protocol](../claims/third-of-students-unable-to-adhere-flipped-protocol.md) [~M] — attached 2026-12-02 from Heitz C et al. (2015), which proposed "Chief-complaint-themed clinical shifts with pre-shift asynchronous web modules (the flipped clerkship)".
+- [Flipped classroom instruction had a medium effect on higher-education students' academic achievement in English grammar compared with traditional instruction](../claims/flipped-classroom-medium-effect-english-grammar-achievement.md) [+W] — attached 2026-12-02 from Duygu Saglam (2018), which proposed "Flipped classroom model for English grammar instruction in higher-education preparatory classes".
+- [Flipped classroom instruction had a medium effect on higher-education students' attitudes towards the English course compared with traditional instruction](../claims/flipped-classroom-medium-effect-attitudes-english-course.md) [+W] — attached 2026-12-02 from Duygu Saglam (2018), which proposed "Flipped classroom model for English grammar instruction in higher-education preparatory classes".
+- [Flipped-classroom ACLS instruction produces no statistically significant difference in simulation-based competency scores versus lecture-based instruction among senior medical students](../claims/flipped-classroom-acls-simulation-competency-null.md) [-W] — attached 2026-12-02 from Beom JH et al. (2018), which proposed "Flipped-classroom ACLS training protocol with pre-class recorded materials, error-finding video discussion, and simulation-based team assessment"; tests this page's relationship.
+
+## Examples
+
+- [Implement flipped learning in physical education sessions to improve academic indicators](../strategies/flipped-pe-session-implementation-strategy.md)
 
 ## Related Elements
 - [Pre-Class Preparation](pre-class-preparation.md)

@@ -58,3 +58,4 @@ Multimodal analysis of 108 episodes of video from three groups of in-service tea
 - [In the motion capture game The Hidden Village, pose creation spurred gesturally embodied argumentation expressed more in gesture than in precise mathematical speech](thv-gesturally-embodied-argumentation.md) — related
 - [In shared VR, teacher-learners showed a recurring multimodal sequence of discussion before embodied action on virtual objects](vr-discussion-before-embodied-action.md) — related
 - [Interacting with geometric abstract concepts during VR precedent exploration was associated with faster assemblage and higher reported understanding and motivation than building geometry alone](abstract-concepts-vr-precedent-faster-assemblage.md) — related
+- [A three-week Cabri 3D Plus workshop affected pre-service elementary mathematics teachers' drawing of three-dimensional geometric shapes](cabri-3d-workshop-effect-3d-shape-drawing.md) — related

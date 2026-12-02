@@ -42,6 +42,7 @@ From their implementation experience the authors recommend that a gaming activit
 - [Implementation recommendations for asynchronous two-stage exams: onboarding, complex questions, 15-20% collaborative weighting, groups of four, and clear communication](async-two-stage-exam-implementation-recommendations.md)
 - [Implementation recommendations for WeChat-based PBL: small teams, 1-week advance materials, active facilitation, and workload refinements](wechat-pbl-implementation-recommendations.md)
 - [When implementing DwGJ-based simulation with CBL, structure teaching hours and expand trained instructor capacity](dwgj-cbl-implementation-recommendations.md)
+- [Plan generous time allocations and solid preparation when enacting the Jigsaw-PBL collaboration](time-planning-jigsaw-pbl-implementation.md)
 
 ## Examples
 -

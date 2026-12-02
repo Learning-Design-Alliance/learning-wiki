@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 308 claims (203 show a difference, 66 mixed, 39 no difference) · 213 studies (70 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 58 of 213 report an effect size · 300 claims rest on one study
+> **Evidence** · 310 claims (204 show a difference, 66 mixed, 40 no difference) · 215 studies (72 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 60 of 215 report an effect size · 301 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -363,6 +363,8 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings](../claims/montessori-social-skills-training-improves-understanding-feelings.md) [+M] — measured as an outcome of the instruction studied
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's social problem-solving skills](../claims/montessori-social-skills-training-improves-social-problem-solving.md) [+M] — measured as an outcome of the instruction studied
 - [Students' initial basic social skills predict outcomes only in unstructured traditional group work, where low-skill students decline most; under cooperative learning starting skill level is not a determining factor](../claims/basic-social-skills-moderate-only-unstructured-groups.md) [~M] — learners who differ on it differ in outcomes
+- [Emotion regulation and social competence subscales showed no statistically significant change, and the global QDE-SEC score was not significant](../claims/happy-12-16-regulation-social-null-results.md) [-W] — measured as an outcome of the instruction studied
+- [The Happy 12–16 gamified program significantly improved emotional awareness in experimental versus control students](../claims/happy-12-16-emotional-awareness-gains.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

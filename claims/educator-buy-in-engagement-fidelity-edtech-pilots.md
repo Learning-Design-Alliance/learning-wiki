@@ -86,3 +86,4 @@ Discussion section example: Highline teachers who reviewed and recommended Ratio
 - [Participants with disabilities reported that SonoUno allowed them to explore data and choose options at will, an autonomy they said few research tools offer](sonouno-choice-needs-autonomy.md) — related
 - [Teachers were more involved with students who felt less competent, performed lower, and were less task-focused](teacher-involvement-lower-competence-students.md) — related
 - [Integrating hard scaffolds such as worksheets into PBL may reduce students' feelings of choice and autonomy](worksheets-may-reduce-autonomy-in-pbl.md) — related
+- [By May, Tools teachers were still enthusiastic about teaching while all control teachers were exhausted, with over three-quarters of Tools teachers but no control teachers choosing the most positive ratings](tools-rct-teacher-enthusiasm-burnout.md) — related

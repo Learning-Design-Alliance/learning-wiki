@@ -53,3 +53,4 @@ Wick Katharina, Faude Oliver, Manes Susanne, Zahner Lukas, Donath Lars. (2018). 
 - [Children using cycling desks showed improved inhibitory control and selective attention on some tasks](cycling-desks-improve-inhibitory-control-attention.md) — related
 - [Standing desks are associated with higher academic engagement in primary-school classrooms](standing-desks-higher-academic-engagement.md) — related
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
+- [Three-year-olds in a public Montessori preschool had significantly higher Flanker inhibitory control task scores at post-test than at pre-test over one school year in a one-group pre-post study with no comparison group, with a large effect size](montessori-3yo-flanker-improvement.md) — related

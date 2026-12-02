@@ -56,3 +56,4 @@ Multiple-group analysis by child gender with Wald tests of eight paths; only the
 - [Chinese parents show gendered involvement patterns: more educational trips, discussion, and control for daughters, more school contact for sons](gendered-forms-of-parental-involvement.md) — related
 - [Gender moderates only the path from prior academic performance to later behavioral control, which is significant for boys but not girls](gender-moderates-performance-to-control-path.md) — related
 - [Parent engagement in physical activity promotion increases child physical activity and intervention efficacy](parent-engagement-increases-child-physical-activity.md) — related
+- [No significant differences were found in parents' and educators' interactive behavior with boys versus girls](no-significant-differences-by-child-gender.md) — related

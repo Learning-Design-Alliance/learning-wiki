@@ -50,6 +50,7 @@ Based on null treatment effects despite substantial growth in both conditions, t
 
 - [Individualize intervention component time and intensity for students at the lowest achievement levels rather than relying on a standardized protocol](individualize-component-time-lowest-achievers.md)
 - [Intensify standard reading interventions by adjusting dosage, alignment, transfer scaffolding, behavior supports, and data-based individualization](intensify-reading-intervention-taxonomy-dimensions.md)
+- [Intensify upper-elementary reading interventions through longer duration, smaller groups, customization, and cross-content instruction](intensify-reading-interventions-strategy.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Arithmetic Fact Retrieval
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 53 claims (34 show a difference, 8 mixed, 11 no difference) · 23 studies (11 causal, 11 associational, 1 review), `q2`–`q3` · 7 of 23 report an effect size · 51 claims rest on one study
+> **Evidence** · 58 claims (36 show a difference, 9 mixed, 13 no difference) · 24 studies (12 causal, 11 associational, 1 review), `q2`–`q3` · 8 of 24 report an effect size · 56 claims rest on one study
 
 ## Description
 Arithmetic fact retrieval is the ability to pull basic number combinations (3 + 4, 6 × 7) from long-term memory efficiently, accurately and flexibly, rather than working them out each time, so that they can be used inside larger calculations. It is usually assessed by having learners solve simple problems while their strategy is observed or self-reported (did they retrieve the answer or count it out?), and, for a fuller picture of accuracy, flexibility and efficiency, through interviews, observations and short untimed quizzes.
@@ -100,6 +100,11 @@ Facts are usually in place by the end of primary school, but the Learner Variabi
 - [Students with mathematics difficulty alone outperform students with mathematics plus reading difficulty on number-combination fluency at posttest](../claims/md-outperform-mdrd-on-nc-fluency.md) [+M] — measured as an outcome of the instruction studied
 - [Post-training fact-learning did not differ significantly among the SMART, rote memory, and control groups](../claims/no-group-effect-fact-learning.md) [-M] — measured as an outcome of the instruction studied
 - [Standardized pre-to-post quiz change favored SNT over MM by about two-tenths of a standard deviation](../claims/z-score-quiz-change-favors-snt-over-mm.md) [+M] — measured as an outcome of the instruction studied
+- [Addition fluency gains from strategy training are maintained at 5-month follow-up but children do not continue to develop after the intensive training ends](../claims/fluency-gains-maintained-not-extended-follow-up.md) [~W] — measured as an outcome of the instruction studied
+- [Arithmetic fluency improved during the intervention but progress did not differ from business-as-usual controls](../claims/arithmetic-fluency-improved-not-differential-from-controls.md) [-W] — measured as an outcome of the instruction studied
+- [Multi-component derived fact strategy training improves addition fluency in children with poor calculation fluency more than business-as-usual or reading intervention controls during the intervention period](../claims/derived-fact-strategy-training-improves-addition-fluency.md) [+M] — measured as an outcome of the instruction studied
+- [No transfer effect from addition strategy training to subtraction fluency](../claims/no-transfer-to-subtraction-fluency.md) [-W] — measured as an outcome of the instruction studied
+- [Strategy training shifts strategy use: increases in fact retrieval and derived fact/decomposition and decreases in counting-based strategies among math intervention children](../claims/strategy-use-shift-toward-retrieval-and-derived-fact.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Open-ended formats** (Kling & Bay-William, 2014): Using a range of measures including student interviews, observations, writing prompts, and short, untimed quizzes around solving simple arithmetic problems can help capture students' accuracy, flexibility, and efficiency which are core components of Arithmetic Fact Retrieval.

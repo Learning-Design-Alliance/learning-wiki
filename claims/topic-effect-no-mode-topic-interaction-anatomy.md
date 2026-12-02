@@ -48,3 +48,4 @@ The same linear mixed-effects model found "a significant main effect of the exam
 - [No significant main effect of participation mode (online vs face-to-face) on microscopic anatomy learning outcomes](no-significant-main-effect-participation-mode-anatomy.md) — related
 - [No significant interaction between learning mode and learning style on gain scores, while the learning-mode main effect was significant](no-mode-by-style-interaction-vr-gains.md) — related
 - [The online TBL knowledge benefit was topic-specific, with no difference on untaught-topic test items](tbl-knowledge-benefit-topic-specific-negative-control.md) — related
+- [No statistically significant difference in self-rated confidence or knowledge outcomes across face-to-face, videoconference, online and blended training modes](four-modes-comparable-training-outcomes.md) — related

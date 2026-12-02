@@ -51,3 +51,5 @@ Authors' summary of the three t-test contrasts in the Discussion section: margin
 - [Extended audio gloss (audio plus an L2 example sentence) significantly improves Iranian upper-intermediate EFL learners' reading comprehension compared with no gloss](extended-audio-gloss-improves-reading-comprehension.md) — a narrower finding that bears on this claim
 - [Post-test reading comprehension differed significantly across the three multimedia-gloss groups](gloss-type-post-test-anova-significant.md) — related
 - [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related
+- [A one-way ANOVA reveals a statistically significant difference in reading comprehension among Saudi EFL students reading under four gloss conditions (L1, L2, combined L1 and L2, no gloss).](gloss-conditions-omnibus-anova-reading-comprehension.md) — related
+- [Gloss groups recalled significantly more ideas from the passage than the no-gloss group, with the L1 Arabic gloss group recalling the most ideas.](gloss-groups-recall-more-ideas-saudi-efl.md) — related

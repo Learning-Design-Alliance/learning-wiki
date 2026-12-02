@@ -90,3 +90,5 @@ Anonymous learning-management-system survey on preferred lecture format for spri
 - [Ethel's course-specific chatbot was deployed to over 1500 students across six courses, and a survey found the majority of students found it helpful or very helpful](ethel-chatbot-deployment-helpfulness.md) — related
 - [84% of students preferred scheduling their collaborative exam asynchronously at their own convenience over fixed instructor-scheduled evening times](students-prefer-async-scheduling.md) — related
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related
+- [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — related
+- [Students who met via videoconference were more likely to prefer online meetings than students who met in person](mcf-online-meeters-prefer-online-meetings.md) — related

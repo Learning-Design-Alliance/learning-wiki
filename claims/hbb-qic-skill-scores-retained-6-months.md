@@ -58,3 +58,5 @@ In the same 137-worker time-series evaluation, mean scores on checklists and two
 - [Effective bag-and-mask ventilation skill among birth attendants rose from very low baseline to near-universal passing after initial HBB training, in a single-group pre-post study](hbb-initial-training-raises-bmv-skills.md) — related
 - [Among birth attendants, OSCE B resuscitation skill pass rates rose from 81% before to 99% after a half-day refresher training, in one group with no comparison group](hbb-refresher-training-restores-skills.md) — related
 - [Fourteen days after teacher training, students of trained teachers scored significantly worse in the SCE domains 'alarm call' and 'bag-mask ventilation' than students of untrained teachers](trained-teachers-students-worse-alarm-call-ventilation.md) — related
+- [Simulated AMTSL skills remained high 7 to 8 months after training in all three study groups](amtsl-osce-skills-maintained-all-groups.md) — related
+- [Simulated newborn bag-and-mask ventilation skills were maintained 3 to 4 months after training only in the full intervention group](hbb-osce-skills-maintained-only-full-group.md) — related

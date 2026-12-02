@@ -41,6 +41,7 @@ The damping-time measurement is deliberately qualitative: students judge when th
 
 - [Deliberately engineer a systematic error in students' first rough measurements to force discussion of the theory-practice gap](engineered-systematic-error-strategy.md)
 - [Have groups record data summaries on the board for plenary statistical discussion at critical points](board-data-plenary-discussion-strategy.md)
+- [A roughly 4-hour student activity combining a wireless acquisition board with spreadsheet-based experimental modelling of pendulum data](spreadsheet-modelling-pendulum-4h-activity.md)
 
 ## Examples
 -

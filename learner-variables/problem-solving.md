@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 226 claims (162 show a difference, 26 mixed, 38 no difference) · 184 studies (93 causal, 24 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 32 of 184 report an effect size · 220 claims rest on one study
+> **Evidence** · 230 claims (165 show a difference, 27 mixed, 38 no difference) · 188 studies (96 causal, 25 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 32 of 188 report an effect size · 224 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -283,6 +283,10 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's social problem-solving skills](../claims/montessori-social-skills-training-improves-social-problem-solving.md) [+M] — measured as an outcome of the instruction studied
 - [Primary school teacher candidates with high and low problem-solving success levels show no significant belief differences on the mathematical skill, place of mathematics, and problem-solving skills dimensions](../claims/no-belief-difference-skill-place-problem-solving-dimensions.md) [-M] — learners who differ on it differ in outcomes
 - [Teacher candidates with high problem-solving success levels differ significantly on the understanding-the-problem and importance-of-mathematics belief sub-dimensions](../claims/high-success-candidates-differ-understanding-importance-subdimensions.md) [+M] — learners who differ on it differ in outcomes
+- [In the Soil case, apparent early success in evaluating alternatives was attributed to ready-made matrix tables, while by the last activity the group's decision matrices reflected multi-criteria decision making](../claims/dbl-case-decision-matrix-development.md) [~W] — measured as an outcome of the instruction studied
+- [Social problem-solving gains from the IY program were maintained at permanence measurement, while behavioral problem differences were not reported as significant at follow-up](../claims/iy-social-problem-solving-gains-permanence.md) [+M] — measured as an outcome of the instruction studied
+- [Students taught with problem posing achieved better problem-solving ability than students taught conventionally](../claims/problem-posing-better-than-conventional.md) [+M] — measured as an outcome of the instruction studied
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](../claims/problem-solving-strategies-positive-effects.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

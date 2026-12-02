@@ -49,3 +49,4 @@ Quasi-experiment with 84 students pseudo-randomly assigned to four sections; 61 
 - [N-coding CGPS groups significantly outperformed conventional CGPS (MANOVA p=0.003), with final exam as the only singly significant measure](n-coding-cgps-outperformed-conventional-cgps.md) — a narrower finding that bears on this claim
 - [All CGPS (interactive engagement) groups significantly outperformed traditional instruction (p=0.0497), extending to weighted FCI gains](cgps-groups-outperformed-traditional-instruction.md) — a narrower finding that bears on this claim
 - [Learning gains increased with the level of n-coding across the four sections](greater-n-coding-greater-learning-gains.md) — related
+- [The omnibus multivariate test showed an overall treatment effect across eight reading outcomes (Wilks's λ = 0.58)](manova-omnibus-treatment-effect-reading-outcomes.md) — related

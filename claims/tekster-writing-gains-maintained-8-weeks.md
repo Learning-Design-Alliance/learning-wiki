@@ -52,3 +52,4 @@ Specific contrast analysis of Group 1 students, who completed Tekster in the fir
 - [Tekster, a strategy-focused writing instruction program, statistically significantly improves the writing quality of upper-elementary students, with an overall effect size of 0.32](tekster-improves-writing-quality-es-032.md) — related
 - [The effect of Tekster does not depend on students' initial writing proficiency](tekster-effect-independent-of-writing-proficiency.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related
+- [Holistic writing gains from first-grade planning-strategy instruction persist at 7-week follow-up](planning-instruction-gains-sustained-follow-up.md) — related

@@ -52,3 +52,4 @@ Follow-up testing of the experimental group six weeks after the educational prog
 - [Social skills scores did not change from post-test to follow-up in the experimental group, with no statistically significant post-to-follow-up differences](social-skills-gains-maintained-follow-up.md) — related
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's social problem-solving skills](montessori-social-skills-training-improves-social-problem-solving.md) — related
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings](montessori-social-skills-training-improves-understanding-feelings.md) — related
+- [Social problem-solving gains from the IY program were maintained at permanence measurement, while behavioral problem differences were not reported as significant at follow-up](iy-social-problem-solving-gains-permanence.md) — related

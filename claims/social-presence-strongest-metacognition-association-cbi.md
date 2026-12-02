@@ -76,3 +76,4 @@ Correlational analysis under RQ3 in the survey of 47 graduate students in the on
 - [Students in higher SRL profiles perceive significantly higher teaching, social, and cognitive presence than students in lower SRL profiles](higher-srl-profiles-higher-coi-perceptions.md) — related
 - [SRL sub-constructs correlate substantially with all three CoI presences, and a seven-factor OSLQ model fits better than the original six-factor model](srl-coi-correlations-seven-factor-oslq.md) — reports the opposite
 - [Teaching, social, and cognitive presence each significantly positively predict learning performance in blended learning](three-presences-predict-performance-blended.md) — related
+- [Experimental-group students reported a high level of social presence, with feeling respected and valued by the Web learning community scoring highest and perceived group-project quality benefit scoring lowest](vba-high-social-presence-scores.md) — related

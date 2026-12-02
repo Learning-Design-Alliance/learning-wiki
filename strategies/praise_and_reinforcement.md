@@ -66,6 +66,7 @@ Praise works as a reinforcer only when learners perceive it as informative and s
 - [Classroom strategy set for supporting students in foster care: buddies, helper tasks, structure, earned rewards, small successes, sincere praise, kept promises, high expectations, clean slates, and assumption-free assignments](foster-care-classroom-strategy-set.md)
 - [Top up intelligence interventions with process feedback when students receive grades](process-feedback-top-up-strategy.md)
 - [Provide honest, performance-contingent feedback and support accurate self-efficacy calibration](honest-feedback-and-efficacy-calibration-strategy.md)
+- [Introduce a token economy to motivate children with school failure during training](token-economy-motivate-school-failure-training.md)
 
 ## Examples
 - **ClassDojo (https://www.classdojo.com)** — a points-based reinforcement system for classroom behaviors; effective when points are tied to specific, explained behaviors and faded over time, counterproductive when used as public standing comparison.

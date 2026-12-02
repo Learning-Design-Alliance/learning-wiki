@@ -53,3 +53,4 @@ The review reports the Lillard and Heise (2016) experimental implementation stud
 - [In a lottery-based comparison, Montessori children showed advantages on academic, executive function, social and theory-of-mind measures, with no differences on all measures](montessori-lottery-study-advantages.md) — related
 - [The stronger a school's adherence to Montessori principles (implementation fidelity), the stronger its positive impact on maths](montessori-fidelity-moderates-maths-impact.md) — related
 - [Use of educational materials in classroom instruction has a large positive effect on students' academic achievement (g = 1.269)](material-use-large-positive-effect-achievement.md) — related
+- [No significant difference in EF scores between mixed-age (3–6) and single-age (3-year-olds only) Montessori classrooms](no-ef-difference-mixed-vs-single-age-classroom.md) — related

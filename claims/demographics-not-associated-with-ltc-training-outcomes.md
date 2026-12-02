@@ -63,3 +63,4 @@ Multivariate linear regression in the 90-student study, controlling for gender, 
 - [Effects of LP-based personalization are robust to individual characteristics such as school satisfaction, technology experience, gender and age](personalization-effects-robust-to-individual-characteristics.md) — related
 - [Exam performance and High satisfaction showed no clear differences by STEM major status, gender, or race after covariate adjustment](bayes-outcomes-no-demographic-differences.md) — related
 - [No other background variables show statistically significant associations with KM competence dimensions](other-background-variables-null-associations.md) — related
+- [Covariates age and work location showed no significant relationship with baseline confidence or knowledge](covariates-not-related-outcomes-supervision-training.md) — a narrower finding that bears on this claim

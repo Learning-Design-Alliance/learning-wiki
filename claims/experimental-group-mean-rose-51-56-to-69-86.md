@@ -50,3 +50,4 @@ Descriptive statistics of pre-test and post-test scores for all groups (Table 5)
 - The experimental group's language development total scores rise significantly from pre-test to post-test after the audio-visual intervention — related
 - Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
 - [The experimental group's total score increased 510 points (32.58%) under CIRC versus 225 points (16.69%) for the control group](circ-larger-score-gain-than-classical-method.md) — related
+- [Experimental-group students' mean knowledge scores rose from 54.78 to 81.69 after using the interactive e-book](ebook-within-group-gain-26-91.md) — related

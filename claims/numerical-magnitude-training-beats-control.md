@@ -79,3 +79,5 @@ In the randomized training study, gains appeared in the trained tasks: collectio
 - [Symbolic training produced modest improvement in some non-symbolic magnitude processing, consistent with symbolic learning refining the ANS](symbolic-training-refines-non-symbolic-processing.md) — a narrower finding that bears on this claim
 - [The intervention produced a smaller, condition × time interaction on fraction magnitude comparison, with the experimental group's gain only marginal](magnitude-comparison-interaction-study2.md) — related
 - [In a randomized comparison, the game intervention improved number line estimation while practice without feedback did not (condition × time interaction)](feedback-condition-interaction-number-line-study2.md) — related
+- [Counting training produced significantly greater gains on the symbolic number line task than the control condition](counting-training-greater-symbolic-number-line-gains.md) — related
+- [Number line training did not produce significantly greater gains than the control condition on any outcome measure](number-line-training-no-gains-over-control.md) — reports the opposite

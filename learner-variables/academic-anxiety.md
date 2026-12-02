@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 340 claims (224 show a difference, 62 mixed, 54 no difference) · 219 studies (84 associational, 67 causal, 29 review, 14 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 55 of 219 report an effect size · 330 claims rest on one study
+> **Evidence** · 345 claims (228 show a difference, 62 mixed, 55 no difference) · 222 studies (84 associational, 70 causal, 29 review, 14 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 56 of 222 report an effect size · 335 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -395,6 +395,11 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [TBLEs show slightly more enjoyment and slightly less anxiety than non-TBLEs, but these differences are not statistically significant](../claims/tble-vs-nontble-enjoyment-anxiety-nonsignificant.md) [-M] — measured as an outcome of the instruction studied
 - [Academic assessment invokes stress or anxiety among medical students](../claims/assessment-invokes-stress-anxiety-medical-students.md) [+M] — measured as an outcome of the instruction studied
 - [VR medical education reduces anxiety but not statistically significantly (g = 0.35, ns)](../claims/vr-education-anxiety-not-significant.md) [-M] — measured as an outcome of the instruction studied
+- [A 20-minute IBSR intervention reduces thought-related test anxiety relative to pooled reflection and distraction control groups, immediately and 2 days later](../claims/ibsr-reduces-test-anxiety-vs-pooled-controls.md) [+M] — measured as an outcome of the instruction studied
+- [IBSR shows no statistically significant advantage over distraction from the worry thought](../claims/ibsr-no-significant-advantage-over-distraction.md) [-M] — measured as an outcome of the instruction studied
+- [The belonging intervention improves end-of-year school trust, social belonging, identification with school, and lowers evaluation anxiety](../claims/belonging-reappraisal-improves-wellbeing-attitudes.md) [+M] — measured as an outcome of the instruction studied
+- [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](../claims/reduced-anxiety-voice-chat-rooms.md) [+W] — measured as an outcome of the instruction studied
+- [Thought-related test anxiety decreased for all three groups at the 2-day online follow-up, indicating a systematic effect of time regardless of condition](../claims/universal-follow-up-anxiety-drop-all-groups.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

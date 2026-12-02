@@ -56,3 +56,4 @@ Same pre-test/post-test control-group experiment (87 prospective teachers); the 
 - [Before the intervention, the experimental and control groups did not differ significantly in self-efficacy toward science education](pretest-equivalence-self-efficacy-groups.md) — related
 - [Within the control group receiving current-curriculum instruction, prospective teachers' self-reported self-efficacy showed no significant change from pretest to posttest and follow-up](current-curriculum-no-self-efficacy-change.md) — related
 - [Teacher education workshop paired with robot curriculum improves teachers' relevance and self-efficacy beliefs](teacher-workshop-improves-relevance-and-self-efficacy.md) — related
+- [Argumentation implementation in an environmental science course statistically improved science teacher candidates' environmental education self-efficacy beliefs in favor of the post-test](argumentation-improved-environmental-education-self-efficacy.md) — related

@@ -55,3 +55,4 @@ Meta-analysis of WM training in typically developing children found a robust nea
 - [Working memory training improves children's working memory performance relative to an adaptive control group, immediately and at 3 months](wm-training-near-transfer-adaptive-control-children.md) — related
 - [Control-group type (active vs. passive) slightly but significantly moderates n-back training transfer, with passive-control estimates higher](control-group-type-moderates-nback-transfer.md) — reports the opposite
 - [N-back training produces only a small transfer effect to structurally different working memory tasks](nback-training-small-transfer-other-wm-tasks.md) — a narrower finding that bears on this claim
+- [LEAPS produced small significant improvements in children's working memory (Cohen's d = 0.1) and inhibitory control (Cohen's d = 0.2)](leaps-executive-function-small-effects.md) — a narrower finding that bears on this claim

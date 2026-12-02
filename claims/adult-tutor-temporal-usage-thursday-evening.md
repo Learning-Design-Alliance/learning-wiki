@@ -51,3 +51,4 @@ Descriptive usage analysis of logged tutor transactions by day of week and time 
 - [Chatbot usage analytics show substantial after-hours demand, with 36.8% of interactions occurring outside standard working hours](chatbot-after-hours-usage-demand.md) — related
 - [Voluntary tutor usage is positively correlated with Unit 1 assessment grades among adult learners (Transactions coefficient 0.26, p < 0.001)](tutor-transactions-positive-grade-correlation.md) — related
 - [Tutor usage concentrates in the course unit with the highest tutor-topic coverage, exceeding combined usage of all other units](tutor-usage-concentrates-highest-coverage-unit.md) — related
+- [Interaction on the WhatsApp groups was time- and place-independent, peaking in the evening and at night](whatsapp-interaction-time-place-independent.md) — related

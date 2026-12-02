@@ -51,3 +51,4 @@ Thematic synthesis of the 27 included studies in this systematic review, spannin
 - [Active methodologies show no definitive superiority over traditional teaching in undergraduate dentistry](no-definitive-superiority-active-methods-dentistry.md) — related
 - [Meta-analyses of several active-learning methods (flipped classroom, team-based learning, simulation-based medical education with deliberate practice, problem-based learning) suggest improvement over traditional teaching](active-learning-meta-analyses-improvement.md) — related
 - [Flipped and blended learning shows mixed effectiveness in diabetes education, dependent on learner preparation and integration with experiential practice](flipped-blended-mixed-preparation-dependent.md) — related
+- [Evidence on flipped-classroom effects in medical education is mixed, with several studies showing no difference in test scores or satisfaction](flipped-classroom-medical-education-mixed-evidence.md) — related

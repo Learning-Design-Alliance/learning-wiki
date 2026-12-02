@@ -56,3 +56,5 @@ Three-way ANOVA with one repeated measure on pretest/posttest critical thinking 
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [The effect of the integrated approach on critical thinking differed between the two universities (three-way interaction)](integrated-approach-critical-thinking-school-interaction.md) — related
 - [The control group taught with the conventional method showed no changes in the learning environment on the integrative collaboration criteria](control-group-no-changes-conventional-teaching.md) — related
+- [MSSITP produced significantly greater gains in elementary teachers' inquiry skills than conventional SITP](mssitp-outperformed-conventional-sitp-inquiry-skills.md) — related
+- [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related

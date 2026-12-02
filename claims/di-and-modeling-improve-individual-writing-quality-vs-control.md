@@ -50,3 +50,4 @@ Randomized experiment with six intact classes of 133 upper-primary students assi
 - [Collaborative writing improved on all measures except text length in both intervention conditions](collaborative-writing-improved-all-measures-except-length.md) — related
 - [No statistically significant difference between Direct Instruction and Modeling effects on writing quality in either individual or collaborative tasks](direct-instruction-versus-modeling-no-difference-writing-quality.md) — related
 - [Neither intervention increased the length of texts students wrote](no-effect-on-text-length.md) — related
+- [Strategy-focused planning instruction improves first-graders' narrative structure, coherence, and holistic quality immediately after intervention](planning-strategy-instruction-first-grade-holistic-gains.md) — related

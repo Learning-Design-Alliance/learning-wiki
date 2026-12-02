@@ -49,6 +49,7 @@ The review's future research section recommends that, because most existing stud
 - [Future gamification research should use more rigorous methodologies: proper experiments, validated psychometric measurements, adequate samples, and longer timeframes](rigorous-gamification-research-methods-recommendation.md)
 - [Incorporate time-matched active control conditions and adequately powered designs when evaluating serious games as instructional add-ons](time-matched-controls-serious-game-evaluation.md)
 - [Design future Serious Game versus traditional teaching trials as randomised studies with pre-tests and learning-time data](randomised-pretest-design-for-serious-game-trials.md)
+- [Design serious-game interventions through a structured, theory-based development process](serious-game-design-process-strategy.md)
 
 ## Examples
 -

@@ -43,6 +43,7 @@ The course interrupts individual group work so that data become a shared object 
 - [Multiple Display Boards/Screens](multiple-display-boards-screens.md)
 - [Deliberately engineer a systematic error in students' first rough measurements to force discussion of the theory-practice gap](engineered-systematic-error-strategy.md)
 - [Include a judgment-based measurement checked by two independent methods to teach observer-dependent error](judgment-based-damping-two-methods-strategy.md)
+- [Use a cross-section data-sharing wiki so students judge whether unexpected results are meaningful negative results or errors](pathways-over-time-data-sharing-site-strategy.md)
 
 ## Examples
 -

@@ -68,3 +68,4 @@ Same teacher models: group praise rose significantly "from a mean of .83 to 12.6
 - [CW-FIT substantially increases teacher praise statements but shows no statistically significant effect on some reprimand measures](cw-fit-increases-teacher-praise-not-reprimands.md) — related
 - [CW-FIT significantly decreases teacher reprimands](cw-fit-decreases-reprimands.md) — related
 - [CW-FIT has positive effects on teacher practice, with promising WWC evidence across five studies in prekindergarten through grade 7](cw-fit-positive-effects-teacher-practice.md) — a broader claim this one bears on
+- [CW-FIT significantly increased teacher praise to target students (total praise d = 1.71; individual praise d = .249)](cw-fit-multisite-replication-teacher-praise.md) — related

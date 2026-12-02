@@ -61,3 +61,5 @@ ANCOVA results in the randomized Year 3 trial across five additional standardize
 - [School-provided additional reading intervention (ARI) was negatively related to decoding and fluency outcomes in exploratory covariate models](ari-negatively-related-to-reading-outcomes.md) — related
 - [Adult struggling readers taught morpho-phonemic analysis make greater gains on standardized word attack and word recognition than those taught whole word study](mpa-greater-word-reading-gains-adults.md) — related
 - [Morpho-phonemic and whole word instruction groups did not differ significantly on standardized vocabulary, spelling, or comprehension measures](no-group-differences-vocab-spelling-comprehension.md) — related
+- [The intervention produced no statistically significant effects on standardized reading comprehension measures, with mixed effects (ES = −0.02, 0.14)](no-significant-comprehension-effects-standardized-measures.md) — related
+- [The intervention produced no statistically significant effects on standardized decoding, sight-word reading, or spelling measures (ES = 0.06–0.10)](no-significant-effects-standardized-decoding-spelling.md) — related

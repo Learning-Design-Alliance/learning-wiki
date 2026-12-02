@@ -70,3 +70,4 @@ Observation-phase tally reported by the authors: of approximately 20 students id
 - [Being the only woman in an introductory physics lab course led one student to work alone, feel excluded, and ultimately withdraw from the course](isolation-only-woman-lab-withdrawal.md) — related
 - [The authors interpret that lab tasks are not inherently gendered and that mixed-gender role divisions reflect students enacting gender](lab-tasks-not-inherently-gendered-interpretation.md) — related
 - [Preliminary observation: the inequitable trio had two men and one woman while the equitable trio had two women and one man](gender-ratio-preliminary-lab-equity.md) — related
+- [Adult gender creates reversed participation opportunities by child gender: girls partner with men while boys are relegated to observing, and this reverses with women](gendered-participation-opportunities-boys-girls.md) — related

@@ -57,3 +57,5 @@ Repeated-measures ANCOVA on retention scores in the modality analysis of the exp
 - [Knowledge gains from the liquid crystals module faded between the immediate post-test and an exam four weeks later](lc-knowledge-gains-fade-by-delayed-test.md) — a narrower finding that bears on this claim
 - [Students demonstrated considerable short-term and long-term transfer of MSS skills after one directed self-guided activity](mss-short-long-term-transfer-one-activity.md) — reports the opposite
 - [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related
+- [Prior knowledge and self-generation success are the strongest predictors of short- and long-term CVS retention in the generation condition](pretest-and-success-predict-retention.md) — related
+- [Retention of CVS declined over one week in the reading condition but remained stable in the self-generation condition](retention-decline-reading-stable-generation.md) — reports the opposite

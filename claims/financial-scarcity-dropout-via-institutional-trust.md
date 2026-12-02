@@ -50,3 +50,4 @@ Mediation path model M2c (n = 1,218) in the vocational-student study tested inst
 - [Experienced financial scarcity, but not perceived family wealth, predicts school dropout among tertiary vocational students](financial-scarcity-predicts-vocational-dropout.md) — related
 - [The indirect effects of family wealth on dropout via institutional trust are robust to controlling for mental health problems](scarcity-trust-dropout-robust-mental-health.md) — related
 - [Trust in teachers neither predicts dropout nor buffers the effect of civic attitudes on dropout](trust-in-teachers-no-buffer-dropout.md) — related
+- [School connectedness mediated the intervention effect on dropout; no mediation was found for the other wellbeing factors](school-connectedness-mediated-dropout-effect.md) — related

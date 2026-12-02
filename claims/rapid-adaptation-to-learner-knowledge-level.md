@@ -47,3 +47,4 @@ Controller-adaptability analysis of the 63-participant training logs: all partic
 
 ## Related Claims
 - [A second training session two days later further increases reasoning accuracy beyond the first session, though less strongly](second-training-session-further-boosts-accuracy.md) — related
+- [In Study 1, correct responses increased after training in every case, with most children reaching the 80% criterion within 8 to 20 sessions](bst-study1-all-cases-improved-8-20-sessions.md) — related

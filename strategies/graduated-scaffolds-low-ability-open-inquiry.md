@@ -51,6 +51,7 @@ The review recommends adapting and modifying open inquiry for students with lowe
 - [Tiered Assignments](tiered-assignments.md)
 - [Low Floor, High Ceiling Tasks](low-floor_high-ceiling_tasks.md)
 - [Adapt open-endedness to learner skill level and scaffold exploration with graduated guidance](adapt-open-endedness-to-skill-level.md)
+- [Adapt open inquiry for low-ability students with advance instructions, general procedures and example observation before class](adapt-open-inquiry-low-ability-students.md)
 
 ## Examples
 -

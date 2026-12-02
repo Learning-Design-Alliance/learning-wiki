@@ -179,3 +179,4 @@ Two meta-analyses: the first (k=273 studies, N=365,915) examined the correlation
 - [The association between students' mindsets and academic achievement is weak, accounting for about 1% of variance](mindset-achievement-association-weak.md) — related
 - [Self-regulation and instructional teaching interventions improve math outcomes more reliably than self-competence beliefs](self-regulation-instructional-improve-outcomes-over-beliefs.md) — related
 - [Growth mindset shifts indirectly predicted higher final 10th-grade averages, though the total effect on grades was not significant](mindset-indirect-effect-grades.md) — related
+- [Brief pre-exam emotion regulation writing exercises significantly improve final examination performance for lower-income ninth-grade students](pre-exam-emotion-regulation-boosts-lower-income-exam-performance.md) — related

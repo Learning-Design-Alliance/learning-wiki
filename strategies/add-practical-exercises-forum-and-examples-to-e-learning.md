@@ -47,6 +47,7 @@ The article reports that learners' "suggestions for improvements mainly concerne
 
 - [Extend online stroke training with practical content, deeper explanations and longer duration, and keep the programme accessible beyond the research period](extend-online-stroke-training-practical-content.md)
 - [Add tutor interaction channels (virtual forum and optional in-person sessions) and strengthen statistical explanations in online critical appraisal courses](tutor-forum-and-statistics-support-strategy.md)
+- [Add a website forum to a virtual course so students can interact with peers and the mentor](website-forum-compensate-group-discussion.md)
 
 ## Examples
 -

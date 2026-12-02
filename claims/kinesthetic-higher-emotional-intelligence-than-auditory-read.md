@@ -51,3 +51,4 @@ LSD post-hoc test following ANOVA in the quasi-experiment (210 students) showed 
 ## Related Claims
 - [Learning style (auditory, read, kinesthetic) has a statistically significant effect on elementary students' emotional intelligence](learning-style-significant-effect-emotional-intelligence.md) — a broader claim this one bears on
 - [The interaction between learning model and learning style on emotional intelligence is not significant](model-by-learning-style-interaction-not-significant.md) — related
+- [Learning styles responded differently to the podcasts: kinesthetic types were a minority attracted by portability while auditory learners were best activated by narrative podcasts](learning-styles-respond-differently-podcasts-greek-secondary.md) — reports the opposite

@@ -47,3 +47,4 @@ Baseline comparison of cohorts using the Wilcoxon rank-sum exact test and Fisher
 
 ## Related Claims
 - [Pharmacy students' performance in virtual versus face-to-face TBL varies depending on course content, academic year, and type of assessment](virtual-tbl-performance-varies-by-year-course-assessment.md) — related
+- [The virtual and traditional groups did not differ significantly in GPA, age or sex at baseline](groups-matched-gpa-age-sex-baseline.md) — related

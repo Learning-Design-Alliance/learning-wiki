@@ -53,3 +53,4 @@ Quasi-experimental 3x3 factorial study of 210 fifth-grade students in Ambon-Indo
 - [The interaction between learning model and learning style on emotional intelligence is not significant](model-by-learning-style-interaction-not-significant.md) — related
 - Kinesthetic learners in the experiment class score worse than kinesthetic learners in the non-experiment class — related
 - [No single MBTI preference combination is best: each learning style has strengths and weaknesses, challenging the reduction of learning potential to a single dimension such as intelligence](no-best-learning-style-combination.md) — related
+- [Learning styles responded differently to the podcasts: kinesthetic types were a minority attracted by portability while auditory learners were best activated by narrative podcasts](learning-styles-respond-differently-podcasts-greek-secondary.md) — related

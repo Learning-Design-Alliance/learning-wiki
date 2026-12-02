@@ -47,3 +47,4 @@ Comparative quasi-experimental pre–post study (Dorigatti et al. 2018, Brazil) 
 ## Related Claims
 - [An 8-hour online educational program significantly improved emergency nurses' knowledge, skills, and personal preparedness, though scores remained moderate](online-program-improved-knowledge-skills-preparedness.md) — related
 - [A fully online interprofessional disaster simulation produced higher interprofessional collaborative skills than in-person cohorts](online-interprofessional-disaster-simulation-higher-collaborative-skills.md) — related
+- [Both modality groups increased Family Health knowledge from baseline to course end, though the differences were not statistically significant](knowledge-gains-both-modalities-not-significant.md) — related

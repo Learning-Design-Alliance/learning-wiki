@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-02
 sources:
   - id: ataman-karacop-2017
     resource: "https://eric.ed.gov/?id=EJ1133003"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Jigsaw group student teachers most frequently complained about the high number of experiments (f=9) and lack of time (f=5), while also reporting benefits of having an expert for each topic. [→ Ataman Karacop 2017](#ataman-karacop-2017)
@@ -56,3 +57,4 @@ We got bored as we conducted some of the experiments in the previous laboratory 
 - [Students report uneven workload within PBL groups and insufficient time allocated per topic](pbl-group-workload-and-time-limitations.md) — related
 - [Students valued individual presentations in the tutorial as a good idea but mostly declined to give them because preparation was too time-consuming](individual-presentations-valued-but-skipped-time-cost.md) — related
 - [The main drawbacks teachers identified were the limited number of students who can participate at once and a too-passive role for some participants](vr-lab-visit-capacity-and-passivity-drawbacks.md) — related
+- [Only two groups presented their discussion results, and most groups did not receive whole-class feedback; the authors noted that this did not align with ideal Jigsaw and PBL theory, in one single-group pre-post study](two-groups-only-presented-time-limit.md) — related

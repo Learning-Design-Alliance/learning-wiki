@@ -62,3 +62,4 @@ Pretest/post-test control-group quasi-experiment with 35 experimental and 35 con
 - [A ChatGPT-supported virtual manipulative learning environment produces higher anatomy academic achievement than simulation-only and traditional teaching](chatgpt-virtual-manipulatives-higher-anatomy-achievement.md) — related
 - [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](cl-raised-grade10-biology-achievement-bhutan.md) — related
+- [Technology-enriched science teaching raised 7th-grade achievement significantly above student-centered teaching without experimental procedures over 13 weeks](technology-enriched-science-teaching-higher-achievement-grade7.md) — related

@@ -56,3 +56,4 @@ Mixed-effects moderator analyses across the four meta-analyses of 72 studies, te
 - [No moderator variable (intervention type, group size, grade level, implementer, or hours of intervention) significantly explained variance in Tier 2 intervention effects, though statistical power was limited](tier2-moderator-analyses-null-findings.md) — possibly the same claim (merge candidate)
 - [Student grade level did not significantly moderate intervention effects, though Grade 3–5 studies descriptively showed smaller effects (g = 0.16) than Grade K-2 studies (g = 0.36)](grade-level-moderator-not-significant-dyslexia.md) — related
 - [Tested covariates do not significantly predict the effects of SEL interventions for teachers](sel-teacher-intervention-covariates-non-significant.md) — related
+- [The number of training sessions did not predict or moderate reading gains](training-sessions-not-predicting-reading-gains.md) — a narrower finding that bears on this claim

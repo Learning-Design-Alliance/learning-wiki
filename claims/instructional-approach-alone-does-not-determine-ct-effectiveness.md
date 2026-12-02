@@ -51,3 +51,4 @@ The review's descriptive categorization of 33 studies by approach reports 80% of
 - [Critical thinking improvement differed by proficiency level: high-level students gained 18%, intermediate 12%, and low-level 8%, with asymmetric feedback adaptation](wise-agent-differential-proficiency-trajectories.md) — related
 - [The type of CT measure employed (standardized vs. non-standardized; item format) influences evaluation of intervention effectiveness](ct-measure-type-influences-effectiveness-evaluation.md) — related
 - [GBL and gamified approaches show comparable rates of quantifiable learning gains and affective outcomes in robotics education](comparable-outcomes-gbl-versus-gamified-robotics.md) — related
+- [Systematic reviews report explicit CT instruction outperforms no instruction, but the mixed approach shows stronger effects than the explicit approach](explicit-vs-mixed-ct-approaches.md) — related

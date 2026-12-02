@@ -52,3 +52,4 @@ In the RCT, the combined modality group did not outperform the single-modality g
 - [Combined traditional plus simulator training did not improve FAST skills over either training alone, suggesting the US simulator alone may be sufficient](combined-training-no-benefit-simulator-alone-sufficient.md) — possibly the same claim (merge candidate)
 - [An interactive practice exercise with expert-normed feedback did not improve AGREE II outcomes over a tutorial alone or a PDF User's Manual in this randomized trial](elearning-practice-exercise-no-benefit-over-manual.md) — related
 - [Instructor-led VR training alone appeared sufficient, whereas co-regulated VR training alone was markedly insufficient](instructor-vr-sufficient-crl-insufficient-alone.md) — related
+- [Combining expressive writing with arousal reappraisal yields no additional benefit over either intervention alone](combined-expressive-writing-reappraisal-no-added-benefit.md) — related

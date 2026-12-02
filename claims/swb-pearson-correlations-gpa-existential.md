@@ -51,3 +51,4 @@ Pearson correlation matrix (Table 3) of the 362-student sample: "SWB showed a si
 - [Waterpipe smoking, physical activity, and BMI relate to academic achievement in bivariate analysis but do not remain significant in the multivariable model](bivariate-only-health-factors-saas.md) — related
 - [Academic achievement correlated inversely with depression, anxiety, stress, and hyperarousal, most strongly with stress (r = −0.632)](inverse-correlation-mental-health-gpa-wartime-students.md) — related
 - [Smoking is significantly negatively associated with academic performance](smoking-negative-academic-performance.md) — related
+- [Changes in student attitudes and behaviors mediate 80% of the intervention's effect on GPA](attitudes-behaviors-mediate-gpa-effect.md) — related

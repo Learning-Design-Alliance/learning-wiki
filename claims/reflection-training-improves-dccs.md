@@ -103,3 +103,4 @@ The review reports, citing Chevalier and Blaye (2016), a study recording gaze po
 - [Experimental studies report transfer of training across diverse operations, from sensory discrimination to memorizing](transfer-of-training-diverse-operations-review.md) — related
 - [Four weeks of cognitive training produced larger increases in growth mindset in children than business-as-usual schooling](cognitive-training-increases-growth-mindset-children.md) — related
 - [The untrained control group improved substantially from repeated exposure to the assessment tasks, which may have underestimated differences between structured and unstructured training](control-group-improvement-repeated-exposure.md) — related
+- [Three-year-olds in the same Montessori preschool improved significantly on the DCCS cognitive flexibility task, with a robust effect size](montessori-3yo-dccs-improvement.md) — related

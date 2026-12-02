@@ -104,3 +104,4 @@ The article reports eye-tracking research (Wolff et al. 2016) showing novices' s
 - [Students focused mainly on the relevant visualization features of the Composer flowscene](composer-students-focus-relevant-features.md) — related
 - [Novices fixate the middle capacitor circuit while experts also attend the upper coil circuit; upper-circuit focus correlates weakly, non-significantly with electricity knowledge (r=0.41)](novice-expert-gaze-differences-electric-circuit.md) — a narrower finding that bears on this claim
 - [Highlighting a feature by drawing a line in the dirt establishes a figure that becomes a public event guiding others' perception](highlighting-line-in-dirt-public-event.md) — related
+- [Expert-level driving skill is dependent on a vast body of knowledge and driven by top-down information, not just reactive tracking](expert-driving-top-down-knowledge-driven.md) — a narrower finding that bears on this claim

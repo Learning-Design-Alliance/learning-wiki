@@ -52,3 +52,4 @@ An online survey administered with the post-test collected perceived enjoyment a
 - [PhET engagement, as measured by reported time, showed no effect on learning from the pre-class assignment](phet-engagement-no-learning-effect.md) — related
 - [Adding a PhET activity to pre-class reading, in either order, did not significantly affect post-test learning](phet-preclass-no-posttest-treatment-effect.md) — related
 - [For the Resonance topic, pre-class assignments including a PhET activity drew more reported time on task](phet-resonance-longer-time-on-task.md) — related
+- [Students rate instructor-generated videos as more valuable preclass assignments than other reading or textbook reading](videos-rated-more-valuable-than-reading-preclass.md) — related

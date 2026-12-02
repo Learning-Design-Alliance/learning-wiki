@@ -58,3 +58,4 @@ Logistic regression at the trial level, where each trial comparing conditions A 
 - [In multiple regression, the percentage of exploratory experiments was the strongest predictor of performance success, negatively related to it](exploratory-experiments-negative-predictor-of-success.md)
 - [Students' CVS understanding positively predicts their content knowledge profile at pretest: higher CVS scores go with more proficient prior knowledge profiles](cvs-predicts-pretest-knowledge-profiles.md) — related
 - [A traditional regression-based change score model attributes only low explained variance in knowledge change to CVS scores (1–2%)](regression-low-cvs-explained-variance.md) — related
+- [Prior knowledge and self-generation success are the strongest predictors of short- and long-term CVS retention in the generation condition](pretest-and-success-predict-retention.md) — related

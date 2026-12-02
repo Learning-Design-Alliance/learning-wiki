@@ -72,3 +72,4 @@ At 6 months the composite equilibrium score gain was maintained only in the FMT 
 - [Knee extensor peak force improved only in the FMPT group at 3 months, without significant between-group differences](fmpt-increases-knee-extensor-peak-force-3-months.md) — related
 - [FMT yields better MABC balance subscores than no training in children with DCD at 3 and 6 months](fmt-improves-mabc-balance-subscore-dcd.md) — related
 - [FMT produces no change in MABC total impairment score in children with DCD over 6 months](fmt-no-mabc-tis-change-dcd.md) — related
+- [Adapted Taekwondo training does not improve static standing balance, EHC reaction time, or finger-pointing accuracy in children with DCD](adapted-tkd-no-balance-reaction-time-accuracy-gains.md) — related

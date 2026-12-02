@@ -52,3 +52,4 @@ MANCOVA on self-report cognitive load (Leppink-adapted questionnaire) in the 2×
 - [Higher germane load and lower extraneous load mediate the effect of instructional guidance on conceptual knowledge](cognitive-load-mediates-guidance-effect.md) — related
 - [High- and low-prior-knowledge learners differ significantly on an algebra posttest and on intrinsic and germane cognitive load, but not on extraneous load](high-and-low-prior-knowledge-learners-differ-in-posttest-intrinsic-and-germane-load.md) — related
 - [Timing of instructional input (before vs. after case comparison) did not significantly affect conceptual knowledge acquisition](input-timing-no-effect-knowledge-case-comparison.md) — related
+- [Self-generation with feedback raises intrinsic, extraneous and overall cognitive load and lowers germane load compared to reading](generation-raises-cognitive-load-lowers-germane.md) — related

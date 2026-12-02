@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 154 claims (96 for, 56 mixed, 2 against) · 139 studies (39 causal, 31 review, 27 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 21 of 139 report an effect size · 139 claims rest on one study
+> **Evidence** · 156 claims (98 for, 56 mixed, 2 against) · 140 studies (40 causal, 31 review, 27 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 22 of 140 report an effect size · 141 claims rest on one study
 
 ## Conditional relationship
 
@@ -235,6 +235,8 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Rewarding effort increased post-training hard-task choice relative to performance rewards (near-transfer) but not relative to neutral rewards](../claims/post-training-near-transfer-effort-vs-performance-only.md) [~W] — attached 2026-12-01 from Hause Lin et al. (2024), which proposed "Reward choosing effortful challenges directly rather than rewarding performance, if the goal is to reduce effort-avoidance"; tests this page's relationship.
 - [Competence- and relatedness-supportive behaviors explain incremental variance in basic need satisfaction beyond autonomy support](../claims/competence-relatedness-support-incremental-over-autonomy.md) [+W] — attached 2026-12-02 from Slemp et al. (2024), which proposed "Support all three basic psychological needs from multiple interpersonal sources to foster motivation, well-being, and performance".
 - [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](../claims/self-belief-constructs-stronger-reciprocity.md) [+W] — attached 2026-12-02 from Tuong Van Vu et al. (2024), which proposed "Prioritise building academic skills first, then help students integrate those achievements into their academic self-concept".
+- [Among sixth-graders with severe reading difficulties, higher attainment value in reading is related to more positive emotions during a reading task, whereas attainment value is unrelated to positive emotions for students with No or Mild RD](../claims/severe-rd-attainment-value-positive-emotions-during-task.md) [+W] — attached 2026-12-02 from Maria Päivinen et al. (2019), which proposed "When rehabilitating students with reading difficulties, support the attainment value students attribute to reading".
+- [Among students with severe reading difficulties, higher attainment value is related to fewer negative emotions before a reading task, while attainment value is unrelated to anticipatory negative emotions for students with No or Mild RD](../claims/severe-rd-attainment-value-negative-emotions-before-task.md) [+W] — attached 2026-12-02 from Maria Päivinen et al. (2019), which proposed "When rehabilitating students with reading difficulties, support the attainment value students attribute to reading".
 
 ## Objective and learner-valued goal
 

@@ -49,3 +49,4 @@ Authors' conclusion from the full set of repeated measures ANCOVAs, MANCOVAs, an
 - [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](direct-ct-instruction-outperforms-implicit-strategies.md) — related
 - [Instructed learners outperform all other condition groups in learning simple second language rules](instructed-learners-outperform-others-simple-rules.md) — related
 - [Word attack outcomes favored the C/C, DCEF, and DF groups over the Extensive Reading group](word-attack-cc-df-dcef-beat-extensive-reading.md) — related
+- [Systematic reviews report explicit CT instruction outperforms no instruction, but the mixed approach shows stronger effects than the explicit approach](explicit-vs-mixed-ct-approaches.md) — related

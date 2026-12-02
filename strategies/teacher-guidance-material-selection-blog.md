@@ -42,6 +42,7 @@ The article notes that although the internet offers abundant resources, students
 - [Guide parents toward reliable, evidence-based online resources to strengthen digital health literacy](guide-parents-reliable-online-vaccine-resources.md)
 - [Organized Online Resources](organized_online_resources.md)
 - [Select simple, typical, important authentic cases and sequence them from simple to complex, starting text-based before immersive modalities](sequenced-authentic-whole-task-cases-flipped-learning.md)
+- [Choose online learning software with valuable content and tasks, and support learners unfamiliar with online devices](choose-valuable-online-software-support-device-familiarity.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ One-way ANOVAs with ethnicity as the factor for school belonging, centrality, an
 - [Ethnic-minority children report higher intrinsic motivation than European-American children despite higher stigma awareness](ethnic-minority-children-higher-intrinsic-motivation.md) — related
 - [Ethnic-minority elementary-age children report higher awareness of ethnicity-based stigma than European-American children](ethnic-minority-children-higher-stigma-awareness-middle-childhood.md) — related
 - [School belonging and centrality are associated with higher intrinsic motivation, but neither buffers the associations between stigma awareness and academic attitudes](school-belonging-centrality-compensation-no-buffering.md) — related
+- [The belonging intervention improves end-of-year school trust, social belonging, identification with school, and lowers evaluation anxiety](belonging-reappraisal-improves-wellbeing-attitudes.md) — related

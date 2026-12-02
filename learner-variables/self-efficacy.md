@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 389 claims (301 show a difference, 51 mixed, 37 no difference) · 306 studies (102 associational, 93 causal, 37 review, 29 qualitative, 23 design, 12 quant-synthesis, 9 theoretical), `q1`–`q4` · 60 of 306 report an effect size · 385 claims rest on one study
+> **Evidence** · 395 claims (303 show a difference, 55 mixed, 37 no difference) · 309 studies (102 associational, 96 causal, 37 review, 29 qualitative, 23 design, 12 quant-synthesis, 9 theoretical), `q1`–`q4` · 61 of 309 report an effect size · 391 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -438,6 +438,12 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Metacognitive strategies did not significantly change prospective teachers’ science teaching self efficacy belief](../claims/metacognitive-strategies-no-significant-science-teaching-self-efficacy-gain.md) [-M] — measured as an outcome of the instruction studied
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](../claims/metacognitive-strategies-increased-teacher-self-efficacy-belief.md) [+M] — measured as an outcome of the instruction studied
 - [Effects of family-centered practices on parent-child interactions and child development are mediated by parents' self-efficacy beliefs and well-being](../claims/family-centered-practices-mediated-by-parent-beliefs.md) [+W] — learners who differ on it differ in outcomes
+- [After the argumentation implementation, science teacher candidates' perceptions of environmental problems differed according to their self-efficacy beliefs](../claims/environmental-problem-perceptions-differ-by-self-efficacy.md) [+M] — learners who differ on it differ in outcomes
+- [Argumentation implementation in an environmental science course statistically improved science teacher candidates' environmental education self-efficacy beliefs in favor of the post-test](../claims/argumentation-improved-environmental-education-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
+- [Efficacy beliefs predict more positive emotions during a reading task for students with No or Mild reading difficulties but not for students with Severe reading difficulties](../claims/efficacy-beliefs-positive-emotions-moderated-by-rd.md) [~M] — learners who differ on it differ in outcomes
+- [Higher efficacy beliefs predict fewer negative emotions before a reading task and especially during a challenging reading task, with no such association for the non-challenging task](../claims/efficacy-beliefs-negative-emotions-challenging-task.md) [~M] — learners who differ on it differ in outcomes
+- [Task difficulty moderates the associations of task values, efficacy beliefs, and RD with negative emotions during the reading task, via a significant attainment value × RD group × task difficulty interaction](../claims/task-difficulty-moderates-negative-emotions-associations.md) [~M] — learners who differ on it differ in outcomes
+- [The current curriculum produced significant gains on positive and general self-efficacy but no significant difference on geometry knowledge use and negative self-efficacy sub-dimensions](../claims/control-curriculum-mixed-self-efficacy-gains.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

@@ -71,3 +71,5 @@ Within the teaching-methodologies theme, students valued videoconferences most: 
 - [Students expressed a clear preference for traditional blackboard lectures and most did not want to attend lectures only online (AS1)](students-preferred-blackboard-lectures-not-online-only-as1.md) — related
 - [Students at DICAM preferred synchronous online lectures with recordings available afterwards, expressed in the ex ante survey AS1](students-preferred-synchronous-lectures-with-recordings-as1.md) — related
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related
+- [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — related
+- [Students who met via videoconference were more likely to prefer online meetings than students who met in person](mcf-online-meeters-prefer-online-meetings.md) — reports the opposite

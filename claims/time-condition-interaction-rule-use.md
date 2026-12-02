@@ -49,3 +49,4 @@ Multivariate repeated-measures MANOVA (condition x gender x age group x time) on
 - Intervention outcomes did not depend on grade level: no grade differences and no condition-by-grade interactions — related
 - [Equal-rule pairs showed no development; children paired with a same-rule partner declined slightly on average](equal-rule-pairs-no-development.md) — related
 - [A significant multivariate group-by-time effect across the three outcome instruments](rmanova-omnibus-group-time-effect.md) — related
+- [The omnibus multivariate test showed an overall treatment effect across eight reading outcomes (Wilks's λ = 0.58)](manova-omnibus-treatment-effect-reading-outcomes.md) — related

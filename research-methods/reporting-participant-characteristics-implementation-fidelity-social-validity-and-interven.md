@@ -12,7 +12,7 @@ generated:
 # Reporting participant characteristics, implementation fidelity, social validity, and intervention duration
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (1 causal, 1 quant-synthesis, 1 associational), `q2`–`q3` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (2 causal, 1 quant-synthesis, 1 associational), `q2`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that intervention research with students with or at-risk of EBD consistently report participant demographics, fidelity of implementation, social validity, and intervention duration. It argues these data are needed "to help identify for whom and under what conditions interventions are most effective" and to ensure practices are acceptable and consistently used. Few studies across the included reviews reported these variables.

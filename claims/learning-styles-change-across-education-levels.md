@@ -51,3 +51,4 @@ Narrative synthesis in the discussion, drawing on cited studies (Leasa 2014; Saa
 - [Visual learning styles are dominant among surveyed physics students, reaching 53.06% at SHS A](visual-learning-style-dominant-physics-survey.md) — a narrower finding that bears on this claim
 - [In this Informatics sample, Kinesthetic was the predominant VARK preference (72.97%), reflecting disciplinary context](kinesthetic-predominant-vark-informatics-sample.md) — related
 - [Self-reported learning style distribution: kinesthetic most common (48%), visual second (43%), auditory least (5%)](learning-style-distribution-medical-students.md) — related
+- [Learning styles responded differently to the podcasts: kinesthetic types were a minority attracted by portability while auditory learners were best activated by narrative podcasts](learning-styles-respond-differently-podcasts-greek-secondary.md) — related

@@ -70,3 +70,4 @@ The article's results text, contradicted in part by its Table 2:
 - [Knowledge-question performance rose significantly for every question after the programme, while attitude items showed minimal to no significant change](knowledge-gained-attitudes-unchanged.md) — related
 - [Statistically significant pre-post knowledge gains were concentrated on the questions with the most pre-course errors, while items on sensitivity and specificity remained very low (14.9% correct).](knowledge-gains-concentrated-initially-hard-items.md) — related
 - [CBL showed higher scores than lecture-based learning only on higher-order SOLO taxonomy questions in a dental course](cbl-solo-taxonomy-deeper-learning.md) — related
+- [In the full-intervention group the largest item-level gain in correct responses was 68%, for the item on bacterial transmission from mother to child](group-a-largest-item-gain-68-percent.md) — related

@@ -51,3 +51,4 @@ Wilcoxon signed-rank comparison of pre- and post-intervention total scores (n = 
 - [After controlling for highest level completed, students in the self-explanation condition scored higher on near-transfer post-test items than students in the explanatory feedback condition](self-explanation-advantage-near-transfer-controlling-levels.md) — related
 - [Initial patient impressions improved significantly for far transfer (r = 0.73) but not for near transfer (p = 0.12)](initial-impressions-far-transfer-gain.md) — related
 - [Tumour-stage reasoning scores rose significantly from pre-test to post-test for both near transfer (r = 0.75) and far transfer (r = 0.78), in one uncontrolled pre-post study](tumour-stage-reasoning-gains-near-far-transfer.md) — related
+- [Near transfer questions are answered better than far transfer questions regardless of intervention](near-transfer-exceeds-far-transfer.md) — reports the opposite

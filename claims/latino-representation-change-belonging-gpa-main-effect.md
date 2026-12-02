@@ -52,3 +52,4 @@ Hierarchical regression (Model 2, REML mixed-effects) of 1,552 students nested i
 - School racial/ethnic diversity and same-racial/ethnic peer proportion jointly predict higher reading achievement in kindergarten, with matching benefits concentrated in more diverse schools — related
 - [Racial/ethnic composition of classrooms and schools shapes Black and Latine students' sense of belonging in mathematics](racial-ethnic-composition-shapes-math-belonging.md) — related
 - Ingroup representation and racial/ethnic diversity are distinct constructs that are often conflated in school diversity research — related
+- [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related

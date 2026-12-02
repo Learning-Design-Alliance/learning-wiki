@@ -49,3 +49,4 @@ Paired-samples t test over 15 dyads of second graders comparing knowledge level 
 - [After interaction, dyad members' knowledge representations become more similar because less-knowledgeable children adopt their partners' responses, not the reverse](response-adoption-by-less-knowledgeable-children.md) — possibly the same claim (merge candidate)
 - [Responses adopted by less-knowledgeable children led predominantly to positive knowledge level shifts, indicating adoption of mostly correct information](adopted-responses-led-to-positive-knowledge-gains.md) — related
 - [Knowledge level shift differs significantly across peer-interaction and control groups, with less-knowledgeable children differing from both controls and more-knowledgeable peers](group-effect-knowledge-shift-anova.md) — related
+- [Dyad composition shifts toward both-correct after peer instruction, including among initially both-incorrect dyads](dyad-composition-shifts-toward-correct.md) — related

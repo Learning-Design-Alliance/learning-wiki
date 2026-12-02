@@ -56,3 +56,4 @@ Class rhythm heatmap analysis (Figure 3) of the pilot cohort's temporal interact
 - [Health professional students' use of an online learning repository peaks at times of increased academic need such as examinations](repository-usage-peaks-exam-periods.md) — related
 - [Questions peaked 2–3 minutes after a new topic was introduced and at the video's final minute](sam-question-timing-peaks.md) — related
 - [Platform chat activity follows a structured pattern, peaking at 5 PM and dropping nearly to zero by 9 PM](hourly-chat-activity-peak-evening.md) — related
+- [Interaction on the WhatsApp groups was time- and place-independent, peaking in the evening and at night](whatsapp-interaction-time-place-independent.md) — a narrower finding that bears on this claim

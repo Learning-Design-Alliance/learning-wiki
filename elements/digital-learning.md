@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 75 claims (41 for, 31 mixed, 3 against) · 60 studies (26 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 6 of 60 report an effect size · 74 claims rest on one study
+> **Evidence** · 77 claims (42 for, 31 mixed, 4 against) · 61 studies (27 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 6 of 61 report an effect size · 76 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -114,6 +114,8 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [Text message delivery did not enhance emergency medicine residents' knowledge retention more than email delivery](../claims/text-messaging-no-better-than-email-resident-knowledge-retention.md) [~W] — attached 2026-11-09 from Hoonpongsimanont W et al. (2016), which proposed "Text-message and email delivery intervention for EM resident knowledge retention".
 - [Computer-based EBM teaching produces knowledge gains equivalent to lecture-based teaching in postgraduate doctors](../claims/computer-based-ebm-teaching-equivalent-knowledge-gains.md) [~W] — attached 2026-12-01 from Davis J et al. (2007), which proposed "CD-ROM-based EBM teaching package with recorded talking-head lecture, slides and navigation controls".
 - [Virtual language learning produced higher posttest writing scores than regular classroom instruction in a small Iranian EFL quasi-experiment](../claims/virtual-learning-outperformed-regular-writing-instruction-iranian-efl.md) [+W] — attached 2026-12-02 from Hooshang Khoshsima (2016), which proposed "Email-delivered PowerPoint virtual writing instruction (Chabahar Maritime University study treatment)"; tests this page's relationship.
+- [Podcasting produced a statistically significant motivation difference between experimental and control group students in Greek secondary ESL classes](../claims/podcasting-motivation-eg-cg-significant-greek-secondary-esl.md) [+W] — attached 2026-12-02 from Nikolou et al. (2018), which proposed "Five-week 5E-based podcasting intervention for Greek secondary ESL"; tests this page's relationship.
+- [No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention](../claims/podcasting-no-achievement-difference-greek-secondary-esl.md) [-W] — attached 2026-12-02 from Nikolou et al. (2018), which proposed "Five-week 5E-based podcasting intervention for Greek secondary ESL"; tests this page's relationship.
 
 ## Related Elements
 

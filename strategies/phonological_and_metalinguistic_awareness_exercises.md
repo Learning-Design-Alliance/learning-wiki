@@ -64,6 +64,7 @@ Phonological awareness is one of the strongest predictors of early reading succe
 - [Accessible Syntax](../strategies/accessible_syntax.md) — complementary language-support strategy for ELLs
 - [Assess all students and form small groups with similar abilities so phonological awareness instruction can be provided at the appropriate level](assess-and-group-for-phonological-awareness.md)
 - [Combine translation-based contrastive analysis with phonological-awareness instruction when teaching formulaic sequences](combine-pbi-tbi-chunk-instruction.md)
+- [Activate both coding and decoding hypotheses to trigger metalinguistic reflection on the writing system](activate-coding-and-decoding-hypotheses.md)
 
 ## Examples
 - **WIDA-aligned ELL instruction**: teachers use home-language sound comparisons during phonics blocks, asking students to sort picture cards by initial sound in either language.

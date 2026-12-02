@@ -49,3 +49,4 @@ Qualitative Phase 1 needs assessment using interviewing and observing forms with
 
 ## Related Claims
 - [Teachers perceived that beginning a lesson with a challenging task fosters more creative and empowered mathematical thinking in students](task-first-fosters-creativity-empowerment.md) — related
+- [The article reports that interactive e-book use encourages teachers to be more creative in providing learning materials suited to student needs](ebook-encourages-teacher-creativity.md) — related

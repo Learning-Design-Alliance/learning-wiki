@@ -58,3 +58,4 @@ Children were semi-randomly assigned to work with a (grand)parent or a stranger,
 - [Perspective taking increases the creativity of dyadic interactions](perspective-taking-increases-dyad-creativity.md) — a broader claim this one bears on
 - [In young students' collaborative PF, dyads that produced more constructive utterances generated more solution ideas](constructive-utterances-solution-ideas-correlation.md) — related
 - [Cognitive conflict from differing group opinions motivates students to revise their ideas in ILSC learning](cognitive-conflict-drives-idea-revision-ilsc.md) — related
+- [Children are more likely to be main authors of the product with educators, whereas with parents children mostly observe while the parent creates](child-authorship-educators-versus-parents.md) — related

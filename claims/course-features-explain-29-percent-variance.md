@@ -52,3 +52,4 @@ Variance decomposition from the unconditional HLM (Model 1) fit to the 4,365-stu
 - [Between-class variance accounts for roughly a quarter of variance in students' system-thinking performance measures](between-class-variance-system-thinking.md) — related
 - [Approximately 13–14% of total variance in first-grade written composition is attributable to differences among classrooms](classroom-level-variance-written-composition-first-grade.md) — related
 - [Neighbourhood, district, and municipality variation contributes little to achievement (under 2% of variance collectively) and does not interact with student EA-PGI](residential-areas-small-effects-no-pgi-interaction.md) — related
+- [Content knowledge gains, but not research skills gains, varied significantly by course section (intraclass correlation 0.21).](pathways-over-time-section-variation-content-gains.md) — related

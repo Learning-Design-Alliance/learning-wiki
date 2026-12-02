@@ -50,3 +50,4 @@ Perceived effectiveness measured with the DASH-SV questionnaire (1–7 scale) in
 - [Students in flipped college algebra rated 'Overall, the instructor effectively facilitated my learning' significantly lower despite higher exam achievement (p = .04)](flipped-lower-facilitation-rating-despite-higher-achievement.md) — related
 - [Self-guided and facilitator-guided debriefing showed no significant difference in paediatric emergency performance outcomes](no-performance-difference-between-debriefing-methods.md) — related
 - [ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences](ervipe-burnout-reduction-versus-control.md) — related
+- [Debriefing quality was equivalent across study groups as rated by residents on the DASH instrument](dash-ratings-similar-across-debriefing-groups.md) — reports the opposite

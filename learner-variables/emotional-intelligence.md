@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 156 claims (110 show a difference, 28 mixed, 18 no difference) · 92 studies (29 associational, 28 causal, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 28 of 92 report an effect size · 154 claims rest on one study
+> **Evidence** · 159 claims (112 show a difference, 28 mixed, 19 no difference) · 96 studies (32 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 31 of 96 report an effect size · 156 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -200,6 +200,9 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Emotional competence can be taught and effectively learned by university students](../claims/emotional-competence-can-be-taught-higher-education.md) [+M] — measured as an outcome of the instruction studied
 - [The coaching modality achieved the best results in teaching emotional intelligence among the three EITP modalities](../claims/coaching-modality-best-ei-results.md) [+M] — measured as an outcome of the instruction studied
 - [The EITP significantly improves university students' emotional intelligence in all three delivery modalities compared with a control group](../claims/eitp-improves-ei-three-modalities.md) [+M] — measured as an outcome of the instruction studied
+- [A sport education model physical education programme significantly improved adolescents' trait emotional intelligence, with a medium effect size](../claims/sport-education-programme-improved-trait-emotional-intelligence.md) [+M] — measured as an outcome of the instruction studied
+- [Emotion regulation and social competence subscales showed no statistically significant change, and the global QDE-SEC score was not significant](../claims/happy-12-16-regulation-social-null-results.md) [-W] — measured as an outcome of the instruction studied
+- [Social-emotional skills directly predicted kindergarten readiness although SSEL did not improve them](../claims/se-directly-predicts-readiness.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

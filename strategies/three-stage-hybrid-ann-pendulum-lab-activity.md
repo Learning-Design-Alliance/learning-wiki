@@ -50,6 +50,7 @@ The article proposes a structured classroom implementation blending theoretical 
 ## Related Strategies
 
 - [Restrict initial pendulum displacement according to timing precision: 10° for photodiode, 15° for accelerometer, no restriction below 45° for stopwatch](timing-precision-displacement-restriction-strategy.md)
+- [A roughly 4-hour student activity combining a wireless acquisition board with spreadsheet-based experimental modelling of pendulum data](spreadsheet-modelling-pendulum-4h-activity.md)
 
 ## Examples
 -

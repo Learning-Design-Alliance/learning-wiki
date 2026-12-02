@@ -50,3 +50,4 @@ Implementation study of TFA's i3 scale-up during the first two years of the gran
 - [TFA corps members hired in the first two years of the i3 scale-up were as effective as other teachers in the same high-poverty schools in teaching reading and math](tfa-i3-scale-up-teachers-as-effective-as-peers-high-poverty-schools.md) — related
 - [As it scaled, TFA generally maintained fidelity to its core program model, with small changes to its pre-service training program](tfa-i3-scale-up-maintained-program-fidelity.md) — related
 - The authors propose creating America's Teacher Corps through federal legislation to recognize highly effective K-12 public school teachers — related
+- [Donor-funded training programs fell far short of their committed teacher-training targets](donor-training-target-shortfalls.md) — related

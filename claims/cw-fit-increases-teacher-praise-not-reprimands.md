@@ -89,3 +89,4 @@ From the cluster randomized trial (Wills et al., 2016), reprimands to a group of
 - [CW-FIT significantly increases teacher praise and attention to appropriate behaviors](cw-fit-increases-teacher-praise.md) — related
 - [Teachers in CW-FIT classes significantly increased praise to individuals and groups while comparison teachers did not change](cw-fit-increased-teacher-praise.md) — related
 - [CW-FIT teachers reduced individual reprimands more than comparison teachers, with no group effect for group reprimands](cw-fit-reduced-individual-reprimands.md) — related
+- [CW-FIT significantly increased teacher praise to target students (total praise d = 1.71; individual praise d = .249)](cw-fit-multisite-replication-teacher-praise.md) — related

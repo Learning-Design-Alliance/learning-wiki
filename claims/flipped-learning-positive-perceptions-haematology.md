@@ -85,3 +85,4 @@ Within the same perception survey, descriptive results show a minority neutralit
 - [Students reported that well-organized pre-lecture notes improved course clarity, though some students used them to be more passive in class](pre-lecture-notes-organization-clarity.md) — related
 - [Students report high confidence, preference for video review, and positive perceptions of the iPod touch videos](student-perceptions-favor-just-in-time-videos.md) — related
 - [A retracted study examined the effectiveness of using a flipped classroom strategy on academic achievement and self-efficacy among education students of Princess Nourah bint Abdulrahman University](retracted-flipped-classroom-achievement-self-efficacy-study.md) — related
+- [Students rated student-student interaction, learning materials and effort positively, but only a minority wanted to continue studying in the MOOC-based flipped format](mbfl-experience-survey-mixed.md) — related

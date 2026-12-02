@@ -144,3 +144,5 @@ In the randomized controlled trial of booster modalities (N = 44 family medicine
 - [Procedural skill performance declines significantly from immediately after simulation to 3 months after training](skill-decay-3-months-after-simulation.md) — related
 - [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — related
 - [Among the nine studies using objective measures, six reported significant grade improvement, two no noticeable difference, and one a slight drop](objective-measures-six-of-nine-grade-improvement.md) — related
+- [Simulated AMTSL skills remained high 7 to 8 months after training in all three study groups](amtsl-osce-skills-maintained-all-groups.md) — related
+- [Theoretical and OSCE scores declined at the 2-month follow-up in both instruction groups, with no significant time-by-instruction-type interaction](scores-declined-2-months-no-time-type-interaction.md) — a narrower finding that bears on this claim

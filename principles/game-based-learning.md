@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 132 claims (75 for, 54 mixed, 3 against) · 101 studies (47 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 27 of 101 report an effect size · 126 claims rest on one study
+> **Evidence** · 133 claims (76 for, 54 mixed, 3 against) · 102 studies (48 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 28 of 102 report an effect size · 127 claims rest on one study
 
 ## Conditional relationship
 
@@ -195,6 +195,7 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Participants who completed more levels and in-game quizzes achieved higher post-game scores](../claims/qubitquest-completion-linked-higher-scores.md) [+W] — attached 2026-11-21 from Bella Hill et al. (2026), which proposed "Small learning units of progressive difficulty as a mini-game architecture".
 - [After accounting for pretest performance, the adjusted posttest difference favoring Edu-Board Game-Assisted STAD over PBL was not statistically significant](../claims/adjusted-posttest-difference-not-significant-stad-pbl.md) [~W] — attached 2026-12-01 from Lestari et al. (2026), which proposed "Game features alone should not be expected to produce a large advantage over another well-designed active instructional approach"; tests this page's relationship.
 - [Four months of preschool math game play yields marked and enduring improvement on exercised intuitive mathematical abilities relative to no-treatment and active controls](../claims/math-games-durable-intuitive-gains.md) [+W] — attached 2026-12-02 from Dillon et al. (2017), which proposed "Engage children's spontaneous, nonsymbolic mathematical concepts with numerate adults in preschool pedagogy"; tests this page's relationship.
+- [A 28-session serious-game intervention based on multiple intelligences produced significantly higher posttest visual attention performance than control in students with ADHD and SLD](../claims/serious-game-mi-intervention-improves-d2-attention.md) [+W] — attached 2026-12-02 from Patricia García-Redondo et al. (2019), which proposed "Use serious games as intervention alternatives for cognitive deficits only when objectives, content, assessment, and skills are well defined"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

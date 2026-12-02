@@ -48,3 +48,4 @@ Central review sample analysis linking tool-use documentation to grading outcome
 - Central pathology review found 95% of submitted DCIS cases correctly graded as grade 1 or 2 in RTOG 98-04 — related
 - [The web-based teaching tool was underused, with only 13% of reviewed cases documenting website use](rtog-teaching-tool-underused-13-percent.md) — related
 - 89% of centrally reviewed cases were pathologically appropriate for RTOG 98-04 enrolment — related
+- [Use of the e-learning program produced post-learning effects: students consulted references, created overview documents, discussed cases with colleagues and professionals, and recognized diseases in practice](ed-post-learning-effects.md) — related

@@ -50,3 +50,4 @@ Pearson correlations among pre-test standard scores in the 311-child sample; all
 - [School subjects intercorrelate lowly except reading comprehension with reading rate (0.85)](low-school-subject-intercorrelations.md) — related
 - [Verbal achievement, reading and language abilities correlate strongly with mathematics achievement (r = .42 to .67)](verbal-and-reading-skills-correlate-strongly-with-math-achievement.md) — related
 - [Reading comprehension correlates 0.40 with spelling, 0.24 with arithmetic, and 0.10 with writing](reading-school-subject-correlations-low.md) — related
+- [Emergent literacy and emergent numeracy are distinct domains: baseline skills were equivalent across groups and measures were largely intercorrelated](emergent-literacy-numeracy-distinct-domains.md) — related

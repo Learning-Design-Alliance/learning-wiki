@@ -51,3 +51,4 @@ RM-ANOVA on behavioral accuracy in the RCT ERP subsample. Children also "perform
 - [The KITS intervention shows no statistically significant effect on children's self-regulation immediately before kindergarten entry](kits-no-effect-t2-self-regulation.md) — related
 - [A possible ceiling effect in baseline Flanker accuracy may explain the lack of intervention effects on cognition](ceiling-effect-flanker-baseline-accuracy.md) — related
 - [Cognitive performance improved significantly within all four intervention groups over the 12-week intervention](cognitive-improvement-all-groups-flanker.md) — related
+- [Three-year-olds in a public Montessori preschool had significantly higher Flanker inhibitory control task scores at post-test than at pre-test over one school year in a one-group pre-post study with no comparison group, with a large effect size](montessori-3yo-flanker-improvement.md) — related

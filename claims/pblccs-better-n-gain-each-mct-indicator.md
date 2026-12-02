@@ -49,3 +49,4 @@ Per-indicator descriptive analysis (Table 4) covering identification, connection
 - [PBLCCS yields greater gains in mathematical critical thinking skill than Explicit Direct Instruction in a Number Theory course](pblccs-improves-mct-more-than-edi.md) — related
 - [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](direct-ct-instruction-outperforms-implicit-strategies.md) — related
 - [PBLCCS shows no significant advantage over EDI for mathematical curiosity attitude gains](pblccs-no-mca-advantage-over-edi.md) — related
+- [Critical thinking is teachable in L2 classes, and longer integration periods may yield stronger outcomes](ct-teachable-in-l2.md) — a broader claim this one bears on

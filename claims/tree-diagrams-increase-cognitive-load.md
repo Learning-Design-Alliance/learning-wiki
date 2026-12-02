@@ -53,3 +53,4 @@ Self-report cognitive load questionnaire (9-point Likert scales, six items) admi
 - [In inquiry learning of combinatorics, learners given a Text + Arithmetic representation outperformed learners given tree diagrams on total post-test scores](text-arithmetic-outperformed-diagram-total-posttest.md) — related
 - [Reducing extraneous load can also remove affordances for germane processes](extraneous-load-reduction-may-remove-germane-affordances.md) — related
 - [Adaptive training reduces extraneous load but increases intrinsic load, so cognitive-load effects diverge by subscale](adaptive-training-load-subscales-diverge.md) — related
+- [Self-generation with feedback raises intrinsic, extraneous and overall cognitive load and lowers germane load compared to reading](generation-raises-cognitive-load-lowers-germane.md) — related

@@ -53,3 +53,4 @@ Unconditional multilevel models decomposing variance in structural system thinki
 - [About 14% of literacy and 19% of math achievement variability lies between schools in the KELS 6th-grade sample](icc-between-school-variability-kels.md) — related
 - [Course-level features explain 29% of variance in student physics performance, student-level features 71%](course-features-explain-29-percent-variance.md) — related
 - [Group membership and pre-test score were the only substantial predictors of post-test achievement in simultaneous regression models](group-and-pretest-only-substantial-predictors.md) — related
+- [Content knowledge gains, but not research skills gains, varied significantly by course section (intraclass correlation 0.21).](pathways-over-time-section-variation-content-gains.md) — related

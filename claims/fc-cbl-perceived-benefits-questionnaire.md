@@ -78,3 +78,4 @@ Same questionnaire: no significant group difference on self-active study (P = .2
 - [FC-TCLEBL students self-reported improved clinical thinking ability and independent learning ability after class, while LBC students did not](fc-tclebl-self-evaluated-ability-gains.md) — related
 - [Teachers rated the FC-TCLEBL class more favorably than the LBC class on student understanding, enjoyment, and expectations](fc-tclebl-teacher-feedback-favorable.md) — related
 - [Flipped classroom enhances undergraduate nursing students' attitudes, including motivation, satisfaction, engagement and critical thinking, though some studies favour traditional lectures](flipped-classroom-positive-attitudes-nursing-students.md) — related
+- [Flipped learning did not significantly improve critical thinking, problem resolution, class time (primary), content interaction (primary), or evaluation-test ratings in physical education](flipped-pe-null-critical-thinking-ratings.md) — related

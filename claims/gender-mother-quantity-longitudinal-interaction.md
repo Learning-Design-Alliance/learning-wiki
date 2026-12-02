@@ -77,3 +77,4 @@ Exploratory correlations of mother spatial language quantity at 24 months with c
 - [Boys and girls show comparable spatial language use at 24 and 48 months during structured DUPLO play](no-sex-differences-child-spatial-language-duplo.md) — related
 - [Parents used more spatial language at 24 months than at 48 months, an effect attributable to differences in overall talkativeness](parent-spatial-language-timepoint-talkativeness.md) — related
 - [Parental education positively predicts spatial ability in high school students](parental-education-predicts-spatial-ability-adolescents.md) — related
+- [No significant differences were found in parents' and educators' interactive behavior with boys versus girls](no-significant-differences-by-child-gender.md) — related

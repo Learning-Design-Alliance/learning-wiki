@@ -50,3 +50,4 @@ In path model M2c of the vocational-student study, perceived family wealth had a
 - [The indirect effects of family wealth on dropout via institutional trust are robust to controlling for mental health problems](scarcity-trust-dropout-robust-mental-health.md) — related
 - [System justification does not mediate the family wealth–dropout association once institutional trust is accounted for](system-justification-no-mediation-dropout.md) — related
 - [Trust in teachers neither predicts dropout nor buffers the effect of civic attitudes on dropout](trust-in-teachers-no-buffer-dropout.md) — related
+- [School connectedness mediated the intervention effect on dropout; no mediation was found for the other wellbeing factors](school-connectedness-mediated-dropout-effect.md) — related

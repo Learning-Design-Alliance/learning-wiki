@@ -55,3 +55,5 @@ Independent-samples t-test comparing post-test listening scores of the podcast g
 - [Mobile podcast-based listening practice reduces EFL learners' listening anxiety more than desktop computer-based practice](mobile-podcasts-reduce-listening-anxiety.md) — related
 - Guessing and making-inference strategy instruction in L1 significantly improves EFL listening comprehension — related
 - [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — possibly the same claim (merge candidate)
+- [Podcasting produced a statistically significant motivation difference between experimental and control group students in Greek secondary ESL classes](podcasting-motivation-eg-cg-significant-greek-secondary-esl.md) — related
+- [No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention](podcasting-no-achievement-difference-greek-secondary-esl.md) — reports the opposite

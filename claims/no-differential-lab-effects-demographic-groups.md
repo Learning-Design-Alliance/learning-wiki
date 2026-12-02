@@ -49,3 +49,4 @@ Exploratory estimated marginal means analysis (Fig. 5) from the hierarchical mod
 - [Physics majors in the PEPPER condition scored lower than physics majors in SALT on the PLIC](physics-majors-pepper-lower-plic.md) — reports the opposite
 - [Under listwise deletion, PEPPER students scored significantly lower than SALT students on the PLIC](plic-negative-effect-listwise-deletion.md) — reports the opposite
 - [In an upper-division TBL biochemistry course, student gender, historically marginalized status, and generational status did not statistically explain differences in exam performance.](tbl-demographics-not-explain-exam-performance.md) — related
+- [Students not majoring in biology or biochemistry showed significantly stronger growth in collaboration skills and marginally stronger growth in experimental design skills.](pathways-over-time-non-bio-majors-collaboration-gains.md) — related

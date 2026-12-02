@@ -58,3 +58,4 @@ The article's synthesis of expert-novice research (citing Sabers et al. 1991) re
 - [Novices prefer positive feedback while experts seek out negative feedback](novices-prefer-positive-experts-seek-negative-feedback.md) — related
 - [Novice and expert problem solvers differ in how they characterize complex problems and in the skills they employ](expert-novice-differences-complex-problem-characterization.md) — a broader claim this one bears on
 - [Problem detection and diagnosis are the hardest revision steps, and novices focus on surface changes](revision-problem-detection-novice-difficulty.md) — related
+- [Expert-level driving skill is dependent on a vast body of knowledge and driven by top-down information, not just reactive tracking](expert-driving-top-down-knowledge-driven.md) — related

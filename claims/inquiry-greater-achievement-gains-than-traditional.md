@@ -52,3 +52,4 @@ Quasi-experimental nonequivalent control group study of 95 7th-grade students; a
 - Adding web-assisted alternative assessment activities to a flipped classroom produces significantly higher unit achievement than video lessons alone in 7th-grade science — related
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Computer assisted project-based instruction produced significantly higher science achievement than traditional project-based instruction in seventh-grade science](ca-pbi-higher-science-achievement.md) — related
+- [Technology-enriched science teaching raised 7th-grade achievement significantly above student-centered teaching without experimental procedures over 13 weeks](technology-enriched-science-teaching-higher-achievement-grade7.md) — related

@@ -41,6 +41,7 @@ Briya's Digital Literacy Coordinator surveys adult learners each year "to determ
 - [Scaffold adults from beginning users to confident digital citizens with hands-on, competency-based classes and layered teacher support](scaffold-confidence-hands-on-digital-literacy-classes.md)
 - [Consider Socio-Cultural Factors](consider_socio-cultural_factors.md)
 - [Technology Accessibility](technology_accessibility.md)
+- [Choose online learning software with valuable content and tasks, and support learners unfamiliar with online devices](choose-valuable-online-software-support-device-familiarity.md)
 
 ## Examples
 -

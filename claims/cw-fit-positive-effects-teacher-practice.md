@@ -51,3 +51,4 @@ WWC synthesis of five studies meeting standards, covering 10 measures of teacher
 - [CW-FIT group contingency intervention significantly increases class-wide on-task behavior in elementary classrooms](cw-fit-increases-class-wide-on-task-behavior.md) — related
 - [CW-FIT significantly increases teacher praise and attention to appropriate behaviors](cw-fit-increases-teacher-praise.md) — a narrower finding that bears on this claim
 - [Teachers in CW-FIT classes significantly increased praise to individuals and groups while comparison teachers did not change](cw-fit-increased-teacher-praise.md) — a narrower finding that bears on this claim
+- [CW-FIT significantly increased teacher praise to target students (total praise d = 1.71; individual praise d = .249)](cw-fit-multisite-replication-teacher-praise.md) — a narrower finding that bears on this claim

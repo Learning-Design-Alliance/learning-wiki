@@ -48,3 +48,4 @@ Follow-up interview analysis of students whose career plans conflicted with thei
 - [Coaching support was not always perceived as needed or accessible: some students relied on supportive mentors, and others could not engage due to time constraints and infrequent group meetings](coaching-support-not-always-accessible.md) — related
 - [Coaching provided informational support to URM PhD students, including advice on fellowships, grant writing, and diversity issues unavailable at their home institutions](coaching-informational-support-urm-phd-students.md) — related
 - [Coaches provided dedicated time for career-related discussions, enabling vicarious learning unavailable from busy research mentors](coaches-dedicated-career-time.md) — related
+- [Postdocs held an implied hierarchy of career goals, ranking research-intensive PI positions above combined teaching-research, teaching-intensive, and industry positions.](postdoc-career-goal-hierarchy.md) — related

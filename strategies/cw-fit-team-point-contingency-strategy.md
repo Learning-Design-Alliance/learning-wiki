@@ -17,7 +17,7 @@ sources:
 # Implement CW-FIT's team point contingency with timer, daily goals, and immediate team rewards
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article describes a concrete classroom routine: teachers state daily point goals set at approximately 75-85% of the possible intervals, sound a timer at approximately 3-min intervals, scan teams of two to six students, praise and mark points for teams whose every member is on task, and give teams meeting the goal an immediate reward. Points earned are never taken away for misbehavior. This routine establishes the interdependent group contingency at the heart of CW-FIT tier 1.

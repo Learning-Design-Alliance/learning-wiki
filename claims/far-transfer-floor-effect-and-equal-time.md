@@ -80,3 +80,4 @@ This page records two separate results from one experiment (Reisslein, Atkinson 
 - [Test-score increases occurred only for identical and near-transfer problems; no increases were found for far-transfer problems in any of the three conditions](germane-load-gains-limited-to-identical-and-near-transfer-problems.md) — related
 - [Overall performance improved significantly for far transfer (r = 0.53) but not for near transfer (r = 0.30, p = 0.19)](far-transfer-total-score-gain-not-near.md) — related
 - [No significant difference between training conditions on far transfer problems overall](no-far-transfer-difference-overall.md) — related
+- [Near transfer questions are answered better than far transfer questions regardless of intervention](near-transfer-exceeds-far-transfer.md) — related
