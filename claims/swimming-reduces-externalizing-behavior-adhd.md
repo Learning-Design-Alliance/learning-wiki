@@ -54,3 +54,5 @@ Parents completed the CBCL/4–18 (Arabic form) pre and post in the cluster-rand
 - [In a one-group pre-test/post-test study, CBCL scores for children’s withdrawn, social, attention, rule-breaking and aggressive behaviour problems decreased significantly from baseline to six months after a 24-week support group intervention](support-group-intervention-decreases-cbcl-behaviour-problems.md) — related
 - [Early Head Start 3-year-olds were rated by their parents as lower in aggressive behavior than control children](ehs-age3-lower-aggressive-behavior.md) — related
 - [Parents of programme participants reported that children’s appropriate behaviours increased and undesired behaviours decreased after the Values Education Programme](parents-report-behaviour-changes-after-values-education.md) — related
+- [EMT reduces parent-reported externalizing behaviors 12 months after intervention](emt-reduces-externalizing-behaviors-12-months.md) — related
+- [Behavioral problem scores (externalizing, internalizing, hyperactivity) decreased after the playful program](playful-program-reduces-behavioral-problem-scores.md) — related

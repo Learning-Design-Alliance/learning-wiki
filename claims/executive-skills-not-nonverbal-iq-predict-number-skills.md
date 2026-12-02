@@ -56,3 +56,5 @@ In the preliminary path model, nonverbal IQ (WPPSI-III Block Design and Object A
 - [Preschool counting skills and number knowledge directly predict formal arithmetic skills in primary school, together accounting for 40–46% of variance](counting-number-knowledge-predict-arithmetic.md) — related
 - [Motivation's effect on later mathematical performance is indirect, mediated by executive functioning and early numeracy skills](motivation-indirect-effect-mediated-by-ef-and-numeracy.md) — related
 - [Executive functions and intelligence quotient show similar predictive capacity for primary-school performance](ef-and-iq-similar-predictive-capacity.md) — related
+- [Dyslexic groups differed significantly from controls in literacy, working-memory, and phonological measures but not in nonverbal intelligence or receptive vocabulary](dyslexics-profile-literacy-wm-phonology.md) — related
+- [EFs measured at baseline significantly predicted mathematics performance at follow-up but had no predictive value for language performance](t1-efs-predict-math-not-language.md) — related

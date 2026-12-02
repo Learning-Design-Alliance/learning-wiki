@@ -52,3 +52,4 @@ True experimental pre-test/post-test control-group study with 32 eleventh-grade 
 - An audio-visual intervention program produces significantly higher post-test language development, listening comprehension and vocabulary in preschool children than no treatment — related
 - [Learners value classroom listening practice and prefer video or equal weighting over audio-only materials](learners-prefer-video-over-audio-materials.md) — related
 - [Audio-only listening test group outperformed video-only group on overall listening comprehension scores](audio-outperforms-video-efl-listening-test.md) — reports the opposite
+- [Process writing approach combined with video-based mobile learning produced higher post-test writing scores than conventional process writing instruction for Indonesian vocational EFL learners](video-based-mobile-learning-process-writing-improves-efl-writing.md) — related

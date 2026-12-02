@@ -56,6 +56,7 @@ The ONE programme delivered four weekly 30-minute face-to-face workshop-style pr
 - [Design professional development that is intensive, on-site, peer-based, responsive, and grounded in teachers' real classroom experiences](tefa-pd-design-strategy.md)
 - [Implement simulation-based education with targeted interventions, high-intensity low-dose high-frequency training, and strong integration and support](three-features-effective-sbe-programs.md)
 - [Integrate CT activities into weekly mathematics lessons with teacher workshops and reflective cycles](ct-math-integration-workshop-reflection-strategy.md)
+- [Deliver EF training through regular classroom teachers supported by a manual and a brief concurrent in-service course](teacher-delivered-ef-training-implementation-strategy.md)
 
 ## Examples
 -

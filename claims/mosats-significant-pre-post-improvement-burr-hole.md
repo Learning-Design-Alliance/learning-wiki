@@ -50,3 +50,4 @@ Quantitative mOSATS assessment of a 10-delegate cohort (four foundation year doc
 - [A one-day cadaveric neurosurgical workshop significantly increases general and pediatric surgeons' immediate self-rated confidence across most life-saving cranial trauma procedural steps](neurosave-immediate-confidence-gains.md) — related
 - [Feedback-driven refinement across three workshops raised overall delegate ratings, which plateaued at a high level](workshop-ratings-improved-across-iterations-plateau.md) — related
 - [Neurosurgical simulation improves procedural knowledge, with a pooled 50.2% improvement in objective structured assessments](simulation-improves-procedural-knowledge-neurosurgery.md) — a broader claim this one bears on
+- [Perceived ability to conduct life skills workshops without assistance increased only modestly after training, reaching 29.8–36.8% across domains](ylsecs-modest-increase-independent-workshop-ability.md) — related

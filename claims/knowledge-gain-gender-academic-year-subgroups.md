@@ -71,3 +71,4 @@ Subgroup analysis of paired pre–post scores by academic year of study, reporte
 - [Males scored significantly lower than females on skills scores one year after implementation, independent of other factors](males-lower-one-year-skill-scores.md) — related
 - [Second-year students and male students report higher gerontological nursing competence than first-year and female students respectively](grade-and-gender-competence-differences.md) — related
 - [Male students reported higher perceived skill improvements and more favorable domain scores than female students across all journal club domains](journal-club-gender-differences-self-reported.md) — related
+- [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related

@@ -53,3 +53,4 @@ Homeroom teacher ADHD-RS ratings in the same RCT. For teacher-rated inattention 
 - [By parent report, 62% of intervention children versus 21% of controls responded or improved on ADHD symptom criteria](pfs-responder-analysis-parent-report-clinical-response.md) — related
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — reports the opposite
 - [The serious-game intervention produced no statistically significant group differences on parent-rated observation measures of attention deficit and hyperactivity/impulsivity (EDAH)](serious-game-intervention-no-edah-observation-change.md) — related
+- [12 weeks of Kindergarten-based yoga reduces teacher-rated inattention and hyperactivity behavior compared with both PE and control, with all effects surviving correction](yoga-reduces-inattention-hyperactivity.md) — a broader claim this one bears on

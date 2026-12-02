@@ -52,3 +52,4 @@ Item-level pre-posttest analysis in the discussion section. The article reports 
 - [Constructing timelike geodesics on a spacetime sector model shows that free-fall geodesics produce the expected up-and-down motion in space](sector-model-timelike-geodesics-free-fall.md) — related
 - [Bard gave an incorrect answer to the teddy bear acceleration problem, reproducing the misconception that acceleration is zero at the highest point of a trajectory.](bard-incorrect-zero-acceleration-highest-point.md) — related
 - [ChatGPT-4's teddy bear answer was correct and detailed, addressing the common free-fall misconception and supporting critical thinking.](chatgpt4-correct-detailed-teddy-bear-answer.md) — related
+- [Students had difficulty interpreting motion diagrams, assuming speed is proportional to acceleration](difficulty-interpreting-motion-diagrams.md) — related

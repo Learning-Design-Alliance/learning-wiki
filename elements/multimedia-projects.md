@@ -13,7 +13,7 @@ generated:
 # Multimedia Projects
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (5 for, 2 mixed) · 5 studies (2 causal, 2 design, 1 associational), `q2`–`q3` · 0 of 5 report an effect size · 7 claims rest on one study
+> **Evidence** · 9 claims (7 for, 2 mixed) · 6 studies (3 causal, 2 design, 1 associational), `q2`–`q3` · 0 of 6 report an effect size · 9 claims rest on one study
 
 ## Description
 Multimedia projects are the element in which learners create artifacts that combine text, visuals, audio, video, or interaction.
@@ -32,6 +32,8 @@ Multimedia projects are the element in which learners create artifacts that comb
 - [Student-produced physics videos reveal learning difficulties that formal assessments such as tests and questionnaires do not expose](../claims/videos-reveal-difficulties-hidden-from-tests.md) [+W] — attached 2026-11-17 from Eduardo Gama (2013), which proposed "Student video production activity as an assessment component in high school physics".
 - [Technical quality of student physics videos correlates with the exactness of the physics discussed](../claims/technical-quality-correlates-with-physics-correctness.md) [+W] — attached 2026-11-17 from Eduardo Gama (2013), which proposed "Student video production activity as an assessment component in high school physics".
 - [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](../claims/podcast-listening-comprehension-gain-saudi-efl.md) [+W] — attached 2026-12-01 from Nada Al Qasim et al. (2013), which proposed "Room 409: a student-produced audio podcast channel distributed via iTunes and an RSS-fed blog"; tests this page's relationship.
+- [Digital-poster production improved EFL college students' reading comprehension more than regular instruction over 12 weeks](../claims/digital-posters-improve-efl-reading-comprehension.md) [+W] — attached 2026-12-02 from Samah Zakareya Ahmad (2019), which proposed "GlogsterEDU digital posters as a multimodal EFL learning tool"; tests this page's relationship.
+- [Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks](../claims/digital-posters-improve-efl-engagement.md) [+W] — attached 2026-12-02 from Samah Zakareya Ahmad (2019), which proposed "GlogsterEDU digital posters as a multimodal EFL learning tool"; tests this page's relationship.
 
 ## Related Elements
 - [Multimedia Learning](multimedia-learning.md)

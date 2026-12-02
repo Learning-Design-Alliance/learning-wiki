@@ -99,3 +99,4 @@ Format-acceptance item in the same gender breakdown of the N=50 survey. Female p
 - [Most students, and significantly more females than males, did not enjoy calculations, while both genders strongly preferred activity-based learning](students-dislike-calculations-prefer-activities.md) — related
 - [Pre-session interest in puzzle games predicts completion of puzzle 17, while the gender difference in completion is not statistically significant](puzzle-game-interest-predicts-quantum-puzzle-success.md) — related
 - [Female students reported significantly higher satisfaction with the course's online resources than male students](gender-gap-online-resource-satisfaction.md) — related
+- [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](gender-no-significant-effect-game-based-outcomes.md) — related

@@ -13,7 +13,7 @@ generated:
 # Modeling instruction
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (2 associational, 1 causal, 1 design), `q2`–`q3` · 1 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 5 studies (2 causal, 2 associational, 1 design), `q2`–`q3` · 1 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 A research-based, guided-inquiry science-teaching pedagogy in which students collaboratively develop, test, defend, and deploy models, supported by teacher facilitation and professional training.
@@ -33,6 +33,7 @@ A research-based, guided-inquiry science-teaching pedagogy in which students col
 - [Modeling Instruction students of novice MI teachers scored about 10% higher on the FCI posttest than students in traditional lecture classrooms](../claims/modeling-instruction-fci-gains.md) [+M]
 - [Higher indegree, outdegree, and closeness at the end of a first-semester Modeling Instruction course predict enrolling in the second MI course](../claims/centrality-predicts-mi-persistence.md) [+M]
 - [The relationship between classroom engagement and future academic performance does not emerge until the second half of the semester](../claims/engagement-performance-link-emerges-late.md) [+M]
+- [Learning with Formative E-Assessment integrated in Modeling Instruction significantly improved students' understanding of straight-line motion concepts (N-gain = 0.41, d = 1.902) in a single-group study](../claims/formative-e-assessment-modeling-instruction-improved-motion-concepts.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -46,3 +47,4 @@ A research-based, guided-inquiry science-teaching pedagogy in which students col
 - Zwolak, J. P., Dou, R., Williams, E. A., & Brewe, E. (2016). Students' network integration as a predictor of persistence in introductory physics courses. arXiv preprint. https://arxiv.org/abs/1611.00668. [doi:10.1103/physrevphyseducres.13.010113](https://doi.org/10.1103/physrevphyseducres.13.010113)
 - Williams, E. A., Zwolak, J. P., Dou, R., & Brewe, E. (2021). Linking engagement and performance: The social network analysis perspective. https://arxiv.org/abs/1706.04121
 - Eric Brewe. (2006). Modeling theory applied; modeling instruction in university physics. http://modeling.asu.edu/rup_workshop
+- Kusairi, S., Novandari, L., Parno, & Pratiwi, H. Y. (2019). Analysis of Students' Understanding of Motion in Straight Line Concepts: Modeling Instruction with Formative E-Assessment. International Journal of Instruction, 12(4), 353-364. https://doi.org/10.29333/iji.2019.12423a

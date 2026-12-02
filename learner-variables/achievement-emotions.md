@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 303 claims (209 show a difference, 64 mixed, 30 no difference) · 193 studies (71 associational, 59 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 3 quant-synthesis), `q1`–`q4` · 42 of 193 report an effect size · 300 claims rest on one study
+> **Evidence** · 306 claims (212 show a difference, 64 mixed, 30 no difference) · 195 studies (72 associational, 60 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 3 quant-synthesis), `q1`–`q4` · 43 of 195 report an effect size · 303 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -348,6 +348,9 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [Confusion in TBLEs is negatively related to (meta-)cognitive support but only weakly related to cognitive conflict](../claims/confusion-cognitive-support-negative-conflict-weak.md) [~W] — measured as an outcome of the instruction studied
 - [Frustration shows a near-zero, non-significant meta-analytic correlation with academic performance (ρ = -.02)](../claims/frustration-near-zero-correlation-academic-performance.md) [-W] — learners who differ on it differ in outcomes
 - [Weblog-based electronic portfolio students wrote substantially longer reflections and showed greater pride, ownership, and out-of-class engagement than paper-based portfolio students](../claims/weblog-portfolio-longer-reflections-pride-ownership.md) [+W] — measured as an outcome of the instruction studied
+- [Higher personal self-regulation levels are associated with more positive and fewer negative class, study and test achievement emotions](../claims/self-regulation-level-achievement-emotions.md) [+M] — measured as an outcome of the instruction studied
+- [Higher regulatory teaching levels are associated with more positive and fewer negative achievement emotions](../claims/regulatory-teaching-level-achievement-emotions.md) [+M] — measured as an outcome of the instruction studied
+- [Negative feedback elicits stronger negative emotional responses than positive feedback.](../claims/negative-feedback-stronger-negative-emotions.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -142,3 +142,4 @@ The one meta-analysis recorded above (Carbonneau et al., 2013) supports a small-
 - [Qualitative accounts indicate contextual anchoring — examples tied to a student's own interests and background — made abstract concepts feel concrete and reduced cognitive load](contextual-anchoring-aha-moments-cognitive-load.md) — a narrower finding that bears on this claim
 - [Perceptual–spatial embodied mechanisms show strongest support in physics and spatial reasoning domains](perceptual-spatial-mechanisms-physics-strongest.md) — a narrower finding that bears on this claim
 - [Use of visual representations and concrete materials shows positive effects in RCTs and meta-analysis, though usually studied in isolation](representations-manipulatives-positive-effects.md) — related
+- [Using concrete objects increased third graders' engagement in fraction lessons](concrete-objects-increase-engagement-fractions.md) — related

@@ -18,7 +18,7 @@ sources:
 # Problem-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 30 claims (21 for, 8 mixed, 1 against) · 17 studies (11 causal, 4 quant-synthesis, 2 design), `q1`–`q3` · 7 of 17 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (21 for, 9 mixed, 1 against) · 18 studies (12 causal, 4 quant-synthesis, 2 design), `q1`–`q3` · 8 of 18 report an effect size · 31 claims rest on one study
 
 ## Description
 Problem-based learning, as an element, refers to the use of an authentic or ill-structured problem as the immediate driver of inquiry, information seeking, and solution development inside a larger design. This page serves as the canonical short-form target for element links that point to PBL-style problem framing.
@@ -77,6 +77,7 @@ Problem-based learning, as an element, refers to the use of an authentic or ill-
 - [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](../claims/pbl-improves-nursing-critical-thinking-small-effect.md) [+W] — attached 2026-12-02 from Song et al. (2020), which proposed "Evidence base of 10 PBL intervention studies in nursing students (952 students, 8 Korean, 1 RCT)"; tests this page's relationship.
 - [PBL shows no statistically significant effect on nursing students' problem solving compared with traditional lectures (ES=0.39, p=.11).](../claims/pbl-no-significant-effect-problem-solving.md) [~W] — attached 2026-12-02 from Song et al. (2020), which proposed "Evidence base of 10 PBL intervention studies in nursing students (952 students, 8 Korean, 1 RCT)"; tests this page's relationship.
 - [PBL shows no statistically significant effect on nursing students' self-directed learning compared with traditional lectures (ES=0.35, p=.23).](../claims/pbl-no-significant-effect-self-directed-learning.md) [~W] — attached 2026-12-02 from Song et al. (2020), which proposed "Evidence base of 10 PBL intervention studies in nursing students (952 students, 8 Korean, 1 RCT)"; tests this page's relationship.
+- [A PBL-based biotechnology module with socioscientific cases produced significantly higher socioscientific decision-making skill scores than school biology textbooks in a quasi-experiment](../claims/pbl-biotech-module-higher-ssi-decision-scores.md) [~M] — attached 2026-12-02 from Luthfiana Nurtamara et al. (2020), which proposed "PBL-based biotechnology module with socioscientific cases (experimental instructional material)".
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

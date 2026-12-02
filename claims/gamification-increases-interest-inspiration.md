@@ -49,3 +49,4 @@ Exploratory Mann Whitney U item-level analyses of PANAS single items in the real
 - [Gamification did not increase behavioral engagement, enjoyment, usability, or satisfaction in a single session](gamification-no-behavioral-engagement-effect.md) — related
 - [In a single real-life session, a gamified Web-based well-being intervention produced higher cognitive engagement (involvement) than the nongamified version of the same intervention](gamification-increases-involvement-single-session.md) — related
 - [A gamified Web-based well-being intervention produced higher flow, a combination of cognitive and affective engagement, than the nongamified version in a single real-life session](gamification-increases-flow-single-session.md) — related
+- [The intervention did not affect children's investigative interests](no-effect-on-investigative-interests.md) — related

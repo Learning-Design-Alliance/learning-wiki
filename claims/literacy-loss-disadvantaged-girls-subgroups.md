@@ -55,3 +55,4 @@ Subgroup PSM/IPW analysis of NFHS-5 girls' data by wealth quintile, residence, a
 - [The pandemic's adverse effects on track recommendation and seventh-grade enrollment were largest for socioeconomically disadvantaged students, enlarging existing inequalities](pandemic-tracking-effects-largest-disadvantaged.md) — related
 - [Post-COVID boys showed no significant literacy or schooling-attainment loss and had 2% lower out-of-school rates](post-covid-boys-no-literacy-loss.md) — related
 - [Post-COVID girls completed 0.08–0.1 fewer years of schooling than matched pre-COVID girls, with no difference in out-of-school rates](post-covid-girls-schooling-attainment-loss.md) — related
+- [Available studies suggest caste has a strong effect on school participation in Nepal](caste-strong-effect-school-participation-nepal.md) — related

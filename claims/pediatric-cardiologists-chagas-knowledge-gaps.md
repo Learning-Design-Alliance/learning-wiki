@@ -51,3 +51,4 @@ Survey knowledge quiz on cardiac presentations of Chagas disease (Table 2). Corr
 - [Most surveyed pediatric cardiologists feel uncomfortable recognizing cardiac presentations of Chagas disease in children and omit it from the differential, except for Latin American immigrants](chagas-recognition-discomfort-differential-diagnosis.md) — related
 - [Only 57.5% of surveyed cardiologists would test a newborn with maternal positive T. cruzi serology for congenital Chagas disease](congenital-chagas-newborn-testing-gap.md) — related
 - [Most U.S. pediatric cardiologists have neither seen nor tested for a case of Chagas disease](pediatric-cardiologists-chagas-low-experience-testing.md) — related
+- [Correct answer rates in the Kahoot! quiz exceeded 50% for all questions except one (28.8%)](kahoot-correct-answer-rates.md) — related

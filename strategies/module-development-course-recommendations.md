@@ -45,6 +45,7 @@ The authors distill their AY201b experience into implementable steps: "we recomm
 - [Implement the teach-and-question assignment with brief in-class training, example videos, partner-finding support, required audio recordings, and scattered instructor feedback](tq-implementation-strategy.md)
 - [Classroom demonstration script for WWT tour creation, contrasting numerical narration with interesting facts](wwt-tour-demonstration-script.md)
 - [Guide students through hypothesis-testing discussions instead of providing experimental recipes](st-guided-discussion-hypothesis-testing-questions.md)
+- [Use van Hiele-based modules, with dynamic geometry software where available, to help elementary students progress through van Hiele levels](vanhiele-modules-with-geometry-software-strategy.md)
 
 ## Examples
 -

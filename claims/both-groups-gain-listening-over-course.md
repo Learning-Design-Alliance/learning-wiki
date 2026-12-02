@@ -56,3 +56,4 @@ Two paired-samples t-tests, one per group of 25, on the general listening compre
 - [Both the experimental and control classes improved significantly from pre-test to post-test in listening](otil-both-classes-significant-pre-post-gains.md) — possibly the same claim (merge candidate)
 - EFL learners who listened to humorous songs gained significantly on a listening comprehension test while a control group did not, though the groups were not compared directly — related
 - Ten weeks of MMB instruction for L2 listening comprehension produces a statistically significant difference between pre- and post-test in primary schools, per the study's main hypothesis — related
+- [Iranian intermediate EFL learners' listening comprehension scores rose significantly from pre-test to post-test after twelve weeks of vodcasting tasks, in one uncontrolled pre-post study](vodcasting-tasks-improve-efl-listening-comprehension.md) — a narrower finding that bears on this claim

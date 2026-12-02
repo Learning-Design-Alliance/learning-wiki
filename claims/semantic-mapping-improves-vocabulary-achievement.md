@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-02
 sources:
   - id: nilforoushan-2012
     resource: "https://doi.org/10.5539/elt.v5n10p164"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental group significantly outperformed the control group on the vocabulary achievement posttest (Mann-Whitney U=254, p=0.004). [→ Nilforoushan 2012](#nilforoushan-2012)
@@ -54,3 +55,4 @@ A randomized two-group experiment with 30 experimental and 30 control participan
 - [Fifth-grade female students taught an English unit with e-Mind Maps scored significantly higher on the post achievement test than students taught with the traditional teacher-guide method](e-mind-maps-achievement-posttest-advantage.md) — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related
 - [Teacher-student interactive semantic mapping produced higher EFL reading comprehension posttest scores than teacher-initiated and student-mediated semantic mapping](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) — related
+- [Semantic mapping produced significantly greater vocabulary gains than rote memorisation in a small UAE grade-12 experiment](semantic-mapping-outperforms-rote-memorisation-l2-vocabulary.md) — a narrower finding that bears on this claim

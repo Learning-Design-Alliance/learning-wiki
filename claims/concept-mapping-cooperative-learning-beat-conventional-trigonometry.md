@@ -88,3 +88,4 @@ ANCOVA on post-test scores with pre-test as covariate (Table 2) showed a signifi
 - [Concept mapping outperformed lecture instruction for first-year nursing students' critical review skills in one study, but showed no significant advantage over lecture for junior nursing students in another](concept-mapping-versus-lecture-critical-review-mixed.md) — related
 - [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](concept-maps-raise-overall-history-achievement.md) — related
 - [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](concept-maps-raise-structured-question-history-scores.md) — related
+- [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related

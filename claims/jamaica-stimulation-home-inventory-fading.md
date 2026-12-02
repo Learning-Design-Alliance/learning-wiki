@@ -50,3 +50,4 @@ Analysis of the infant-toddler HOME score during the experimental period, with H
 - [Treated stunted participants caught up to the earnings of a non-stunted comparison group, while the stunted control group remained significantly behind](jamaica-stimulation-earnings-catch-up-nonstunted.md) — related
 - [Early stimulation and teaching activities are associated with better GCSE English grades at age 16 after controlling for maternal education](early-stimulation-predicts-english-grades.md) — related
 - [ECE effects on special education and grade retention grow larger each year after treatment, diverging from the fade-out pattern seen for cognitive skills](ece-effects-grow-over-time-sped-retention.md) — related
+- [PFL effects on learning materials and environmental variety were limited to the early phase: higher at 6 months but faded by 3 years](pfl-learning-material-variety-early-only.md) — related

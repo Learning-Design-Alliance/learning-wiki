@@ -58,9 +58,11 @@ Mnemonic techniques reliably improve immediate and delayed recall of arbitrary a
 5. Fade the mnemonic as fluency develops, so learners access knowledge directly rather than through the cue
 
 ## Related Strategies
+
 - [Acronyms and Acrostics](../strategies/acronyms_and_acrostics.md) — the most common mnemonic family, applied to ordered lists
 - [Spaced Repetition](spaced-repetition-scheduling.md) — distributes practice of the mnemonic-to-content link over time
 - [Chunking](../principles/chunking.md) — the underlying mechanism: recoding many items into one retrievable unit
+- [Use familiar songs as mnemonic devices for practicing and memorizing vocabulary](familiar-song-mnemonic-vocabulary-practice-strategy.md)
 
 ## Examples
 - "My Very Excellent Mother Just Served Us Noodles" for planetary order; "Roy G. Biv" for the visible spectrum; "Never Eat Soggy Waffles" for compass directions

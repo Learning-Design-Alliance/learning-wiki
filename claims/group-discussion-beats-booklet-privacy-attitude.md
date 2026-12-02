@@ -50,3 +50,4 @@ Randomized two-group pretest–posttest study of 60 nursing students (55 analyze
 - [Component-level privacy outcomes favor group discussion, with non-significant attitude differences in social privacy and practice differences significant only in physical and social privacy](privacy-component-level-results-mixed.md) — a narrower finding that bears on this claim
 - [Educational booklets may affect knowledge but are limited for changing practice because learners are passive and reading is uncontrolled](booklet-limits-for-practice-change.md) — related
 - [Case-based learning produced significantly higher patient safety attitude scores than lecture and reflection](cbl-superior-attitude-patient-safety-nurses.md) — related
+- [Attitude and practice scores also improved significantly within each group from baseline to post-intervention (p < 0.001).](smartphone-cme-attitude-practice-gains.md) — related

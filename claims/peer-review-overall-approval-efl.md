@@ -48,3 +48,4 @@ Conclusion-section summary of the questionnaire findings across the three aspect
 - [Collaborative writing improves each of the five writing components (content, organization, grammar, vocabulary, mechanics) in low-intermediate EFL students](collaborative-writing-improves-all-writing-components.md) — related
 - [Learners in the task-based writing course reported progress on content, organization, vocabulary, fluency and logic](tbl-writing-learner-reported-progress.md) — related
 - [Visible growing approval, including early-identified proponents and peer arguments, accelerated acceptance; official NKLM adoption boosted readiness](visibility-of-growing-approval.md) — related
+- [The writing scoring rubric weighted content most heavily, with five components adapted from Reid (1993) and Brown (2006)](five-component-writing-rubric-procedure-text.md) — related

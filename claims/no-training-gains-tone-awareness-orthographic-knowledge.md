@@ -74,3 +74,4 @@ ANCOVA row from Table 2 comparing post-training orthographic knowledge of the ex
 - [A multisensory phonics program significantly improved overall EFL phonemic awareness of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-phonemic-awareness-gain.md) — related
 - [Phonological n-back working memory training did not improve orthographic awareness in Chinese children with dyslexia](phonological-wm-training-no-orthographic-gain.md) — related
 - [Visuospatial n-back working memory training did not improve phonological awareness in Chinese children with dyslexia](visuospatial-wm-training-no-phonological-gain.md) — related
+- [Phonological errors unexpectedly increased in the trained group, interpreted via the dual route model as reliance on the lexical route](phonological-errors-increased-after-training.md) — related

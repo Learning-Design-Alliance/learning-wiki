@@ -70,3 +70,6 @@ Same lottery-based study, older cohort: the review reports significant Montessor
 - [Removing supplementary materials from Montessori classrooms improved letter-word identification and executive function but not vocabulary, theory of mind, maths or social problem-solving](montessori-material-removal-experiment.md) — related
 - [Implementation fidelity matters: classrooms using only Montessori materials produced greater gains than classrooms mixing in other materials](montessori-fidelity-materials-only-gains.md) — related
 - [The stronger a school's adherence to Montessori principles (implementation fidelity), the stronger its positive impact on maths](montessori-fidelity-moderates-maths-impact.md) — related
+- [In Montessori classrooms, initial executive function does not predict academic achievement growth, unlike in conventional schools](montessori-executive-function-achievement-decoupling.md) — related
+- [Montessori preschool halves the income–achievement correlation and closes the income achievement gap by the end of preschool](montessori-preschool-income-achievement-gap.md) — related
+- [Montessori preschool children show steeper theory-of-mind growth than lottery-loser controls](montessori-preschool-theory-of-mind-growth.md) — a narrower finding that bears on this claim

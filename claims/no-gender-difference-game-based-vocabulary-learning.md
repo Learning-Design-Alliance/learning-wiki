@@ -51,3 +51,4 @@ Independent samples T-test comparing 10 male and 10 female learners within the e
 - [Posttest achievement under jigsaw instruction did not differ significantly by gender](no-gender-difference-posttest-jigsaw.md) — related
 - [In the task-based ESP class, male learners significantly outperformed female learners on the technical vocabulary post-test](male-outperform-female-tblt-vocabulary.md) — reports the opposite
 - Learning achievement in game-based learning shows no significant difference between males and females — related
+- [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](gender-no-significant-effect-game-based-outcomes.md) — a broader claim this one bears on

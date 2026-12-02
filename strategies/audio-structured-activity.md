@@ -68,6 +68,8 @@ Audio alone is a transient, single-channel medium; without structure, listeners 
 - [Set up peer tutoring stations with audio prompting as a low-cost supplement to teacher-led instruction](peer-tutoring-stations-audio-prompting-supplement.md)
 - [Deliver video-based listening exercises through a structured online platform with limited replay attempts](moodle-video-listening-exercises.md)
 - [Leverage hearing and everyday audio to build qualitative understanding of the Fourier transform](audio-multisensory-ft-qualitative-entry.md)
+- [Use WhatsApp-mediated flipped pre-class podcast summarization with in-class collaborative discussion](whatsapp-podcast-flipped-preclass-strategy.md)
+- [Deliver imitation materials (YouTube clips and audio tracks with transcripts) via WhatsApp for out-of-class listening before in-class imitation](yati-whatsapp-imitation-delivery-strategy.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — the structured activity most commonly paired with audio; converts listening into retrieval and application

@@ -73,3 +73,4 @@ One-way ANOVA comparing the two conditions after the study found the experimenta
 - Students in the Statecraft X intervention class outperformed control class students on all four essay criteria in a summative writing task — related
 - [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — related
 - [BFP students improved scientific writing from 62% to 83% between pre- and posttests, with significant gains in all six Scientific Writing Rubric categories](bfp-writing-gains-62-to-83.md) — related
+- [Simulation-based flipped instruction produced significantly greater progress in EFL written production than traditional instruction, regardless of pre-treatment level](simulation-instruction-greater-writing-progress.md) — related

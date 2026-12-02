@@ -69,3 +69,4 @@ Per-course ANOVA (Table 3) for item writing flaws: respiratory F=25.711, p=0.000
 - [Non-functioning distractors were significantly fewer in post-training MCQ examinations](fdp-reduces-nonfunctioning-distractors.md) — related
 - [Faculty development workshops significantly improved the difficulty index of MCQ examinations, shifting items toward moderate difficulty](fdp-improves-mcq-difficulty-index.md) — related
 - [Faculty-generated SBMCQs met all three ideal item-analysis criteria more often than ChatGPT-generated SBMCQs (19 vs. 9 of 40)](faculty-sbmcqs-outperform-chatgpt-ideal-criteria.md) — related
+- [A structured faculty development programme significantly increased teacher self-efficacy scores among Bhutanese medical faculty, from 31 to 34 out of 40.](fdp-increased-teacher-self-efficacy-bhutan.md) — related

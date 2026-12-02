@@ -66,3 +66,4 @@ From the same 2019 use ranking (Table 4), the article reports that strategies re
 ## Related Claims
 - [Self-reported knowledge and use of research-based instructional strategies among US introductory physics instructors increased substantially between 2008 and 2019](rbis-knowledge-use-increased-2008-2019-physics.md) — related
 - [Reported lecturing time in introductory physics decreased significantly between 2008 and 2019 but remains high, with fewer than 30% of instructors reaching the two-thirds active-learning threshold](lecture-time-decreased-but-still-high-physics-2019.md) — related
+- [Peer instruction embedded in traditional classroom instruction shows the largest cooperative-learning effect on achievement, but peer instruction as a substitute for faculty instruction does not differ from faculty instruction](peer-instruction-embedded-traditional-instruction.md) — related

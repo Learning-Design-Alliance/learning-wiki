@@ -69,3 +69,5 @@ General linear model on anticipatory negative emotions in the full sample (N = 1
 ## Related Claims
 - [Task difficulty moderates the associations of task values, efficacy beliefs, and RD with negative emotions during the reading task, via a significant attainment value × RD group × task difficulty interaction](task-difficulty-moderates-negative-emotions-associations.md) — related
 - [Efficacy beliefs predict more positive emotions during a reading task for students with No or Mild reading difficulties but not for students with Severe reading difficulties](efficacy-beliefs-positive-emotions-moderated-by-rd.md) — related
+- [Higher regulatory teaching levels are associated with more positive and fewer negative achievement emotions](regulatory-teaching-level-achievement-emotions.md) — related
+- [Higher personal self-regulation levels are associated with more positive and fewer negative class, study and test achievement emotions](self-regulation-level-achievement-emotions.md) — related

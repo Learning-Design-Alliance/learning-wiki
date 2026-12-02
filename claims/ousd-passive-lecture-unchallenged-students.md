@@ -55,3 +55,4 @@ Classroom observations conducted as part of the OUSD equity review, alongside st
 - School engagement with the interventions was low, and the passive or active nature of support was not the key determinant of engagement — related
 - [Students in passive lectures agree more strongly that the class involved them as listeners](passive-lecture-rated-more-listener-focused.md) — related
 - [Students reported that well-organized pre-lecture notes improved course clarity, though some students used them to be more passive in class](pre-lecture-notes-organization-clarity.md) — related
+- [The lecturing-based learning process in the Biology Education program showed low student involvement and did not build pedagogical knowledge.](lecturing-low-involvement-pedagogical-gap.md) — related

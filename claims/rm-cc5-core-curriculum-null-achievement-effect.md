@@ -64,3 +64,4 @@ Confirmatory RQ1 analysis of the MCIS randomized controlled trial: two-level hie
 - [Research-based curriculum materials with curriculum-based PD produce a modest positive effect on high school science achievement relative to business-as-usual](inquiry-approach-modest-positive-achievement-effect.md) — related
 - [The formative assessment intervention did not improve mathematics learning progress relative to control](fa-intervention-no-achievement-effect.md) — related
 - [Arithmetic fluency improved during the intervention but progress did not differ from business-as-usual controls](arithmetic-fluency-improved-not-differential-from-controls.md) — related
+- [In the pilot cluster-RCT, grade 5 students taught with JUMP Math progressed significantly more than school-board peers on math fluency over about 5 months](jump-pilot-math-fluency-gains.md) — related

@@ -45,7 +45,8 @@ The article recommends that teacher preparation institutions use the validated c
 - [Design of learning activities and measurement/evaluation load highest among knowledge and ability components; systematic thinking highest among personal attributes](../claims/idc-subcomponent-highest-loadings.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Implement a systematic mentoring model in the integrated teacher-education curriculum](systematic-mentoring-in-teacher-education-curriculum.md)
 
 ## Examples
 -

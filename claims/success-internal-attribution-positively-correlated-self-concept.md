@@ -55,3 +55,4 @@ The article's interpretive synthesis of the attribution/self-concept literature,
 - [Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation](reading-failure-fixed-ability-attribution.md) — related
 - [Academic self-attributions and self-concepts are content-specific: attributions in verbal areas do not generalize to math outcomes](content-specificity-attributions-self-concepts.md) — related
 - [A single internal-external attribution disposition of the kind proposed in locus-of-control research fails to describe children's academic self-attributions](sas-single-internal-external-model-rejected.md) — related
+- [The dispositional indicators with the largest score differences between positive- and negative-disposition groups were connections, attitude, self-concept, and effort/persistence](disposition-indicator-differences-connections-attitude-self-concept-effort.md) — related

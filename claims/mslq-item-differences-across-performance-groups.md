@@ -49,3 +49,4 @@ Kruskal-Wallis test with Dunn's post-test comparing questionnaire scores across 
 - [Middle-grade students' e-learning performance correlates strongly with self-efficacy for learning and performance](middle-grade-self-efficacy-correlation.md) — related
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related
 - [MSLQ motivation data show modest intrinsic value, higher extrinsic motivation, low interest in physics for its own sake, and high emphasis on grade importance](mslq-motivation-profile-nmsu-physics-students.md) — related
+- [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related

@@ -50,3 +50,4 @@ fNIRS hyperscanning of child-instructor dyads during the interactive sessions co
 - [Scaffolding storytelling yields better novel word learning than passive story-listening in first-grade children during in-person sessions](scaffolding-storytelling-better-word-learning-in-person.md) — related
 - [The scaffolding word-learning advantage disappears in remote (online) learning sessions](scaffolding-advantage-disappears-remote.md) — related
 - [Story schema knowledge is acquired through continuous interaction with stories during a reading intervention](story-schema-acquired-through-intervention.md) — related
+- [Children were least restless in the Elaborative Storytelling condition, and the third story session was the most restless](elaborative-storytelling-least-restless.md) — related

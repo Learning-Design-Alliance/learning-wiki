@@ -52,3 +52,4 @@ Wilcoxon Signed Rank Test on the experimental group's (n=12) LUSPS pretest-postt
 - [ADI-based laboratory instruction improves academic achievement in geometrical optics more than traditional laboratory instruction for pre-service science teachers](adi-lab-instruction-improves-optics-achievement.md) — related
 - Self-efficacy perceptions improved significantly in the ICT-narrative group but not in the control group — related
 - [Teaching practice itself raises pre-service teachers' self-efficacy perceptions in both experimental and control groups](teaching-practice-raises-pst-self-efficacy-both-groups.md) — related
+- [Science teacher candidates' self-rated science teaching self-efficacy did not differ significantly from pre-test to post-test in one group with no comparison group after a Quantum Learning Model seminar and model-aligned laboratory course](quantum-learning-no-self-efficacy-gain.md) — related

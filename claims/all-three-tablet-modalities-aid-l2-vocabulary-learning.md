@@ -47,3 +47,4 @@ Repeated-measures ANOVA on the quasi-experimental classroom study (282 pupils, t
 ## Related Claims
 - [Practicing French vocabulary by writing or typing leads to higher spelling scores than practicing by multiple choice](writing-typing-beat-multiple-choice-spelling.md) — related
 - [Typing practice leads to more correct use of French diacritics than multiple-choice practice, but handwriting does not differ significantly](typing-beats-multiple-choice-diacritics.md) — related
+- [Musical mnemonic instruction significantly improves vocabulary comprehension of new words compared with non-musical instruction](musical-mnemonic-improves-vocabulary-comprehension.md) — related

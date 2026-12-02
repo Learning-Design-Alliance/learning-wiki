@@ -72,3 +72,4 @@ The same observational analysis found the clinical-support rating did not predic
 - [Clinical support (communication, observation, feedback) is strongly related to perceived preparation effectiveness, yet 43% of preservice completers reported less than the required 600 hours of student teaching](clinical-support-related-to-preparedness-600-hours.md) — related
 - [Elementary and special education candidates from programs rated higher on literacy and math preparation have higher odds of passing the TPA](literacy-math-preparation-predicts-tpa-passing.md) — related
 - [Preservice candidates pass teaching performance assessments at higher rates than intern candidates](preservice-candidates-outpass-interns-on-tpas.md) — related
+- [In preservice teacher preparation, intensive clinical experiences show the largest average effect on teaching quality, while ineffective practices average near zero](active-involvement-preservice-practices-largest-effects.md) — related

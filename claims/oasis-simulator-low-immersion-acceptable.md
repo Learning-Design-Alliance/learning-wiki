@@ -48,3 +48,4 @@ Descriptive questionnaire result from the classroom-based simulations. Participa
 - [House officers attribute the effectiveness of psychiatric emergency simulation to realistic immersive scenarios, equipment practice, and peer learning in a safe environment](qualitative-realism-immersion-peer-learning-feedback.md) — related
 - [First-year residents describe VR simulation as a safe and flexible learning tool for training in emergency care](residents-perceive-vr-safe-flexible-emergency-care.md) — related
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related
+- [An immersive first-person simulated MCI experience differs from abstract learning methods such as didactics and tabletop exercises](immersive-first-person-mci-simulation.md) — related

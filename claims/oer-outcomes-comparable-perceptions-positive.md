@@ -80,3 +80,4 @@ The commentary characterizes Hilton's review as "collective evidence to support 
 - [Most U.S. higher education faculty believe OER are a good idea but few actually use them](faculty-believe-oer-but-few-use-them.md) — related
 - [Hilton's reviews find OER equally efficacious to and less expensive than commercial textbooks](oer-equally-efficacious-less-expensive.md) — a broader claim this one bears on
 - [Relative advantage of OER alone will not lead to rapid adoption, especially if framed as cost savings](relative-advantage-alone-insufficient-for-oer-adoption.md) — related
+- [Students rate the open textbook excerpt higher than the commercial textbook excerpt on how well research findings explain the material and how recent the research findings are](open-textbook-rated-higher-research-findings.md) — a narrower finding that bears on this claim

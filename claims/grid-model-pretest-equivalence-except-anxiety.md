@@ -73,3 +73,4 @@ ANOVA of pre-test MSLQ scores (Table 5; test anxiety F = 3,466, p = ,021). Posth
 - [An education-themed movie significantly improves teacher candidates' intrinsic academic motivation, as reported in a quasi-experimental pre-test/post-test control group study](edu-themed-movie-intrinsic-motivation-significant.md) — related
 - [The formative assessment intervention raised students' self-efficacy regarding a forthcoming test](fa-intervention-raises-self-efficacy.md) — related
 - [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
+- [Equivalence across goal orientations holds except for a mastery-orientation-by-setting interaction on self-efficacy](mastery-orientation-self-efficacy-interaction-setting.md) — related

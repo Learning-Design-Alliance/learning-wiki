@@ -1,0 +1,50 @@
+---
+type: claim
+title: "Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks"
+description: "Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks"
+id: digital-posters-improve-efl-engagement
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2019
+sources:
+  - id: samah-zakareya-ahmad-2019
+    resource: "https://doi.org/10.5539/jel.v8n4p169"
+    title: "Samah Zakareya Ahmad. (2019). Digital Posters to Engage EFL Students and Develop Their Reading Comprehension. Journal of Education and Learning, 8(4). https://doi.org/10.5539/jel.v8n4p169"
+    author: Samah Zakareya Ahmad
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2`
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Third-year EFL students who created digital posters scored significantly higher on a student engagement posttest than controls (U = 57.00, p < 0.05). [→ Samah Zakareya Ahmad 2019](#samah-zakareya-ahmad-2019)
+
+## Evidence
+
+### Samah Zakareya Ahmad 2019
+
+Samah Zakareya Ahmad. (2019). Digital Posters to Engage EFL Students and Develop Their Reading Comprehension. Journal of Education and Learning, 8(4). https://doi.org/10.5539/jel.v8n4p169
+
+`q2 · i?` · `causal · r2`
+
+Same quasi-experiment; engagement measured with a 29-item questionnaire adapted from the NSSE (four-point Likert). Mann-Whitney U showed "a significant difference between them in the posttest (U = 57.00; p < 0.05)"; Table 4 reports p = .004. No effect size printed.
+
+> "Whereas it did not indicate a significant difference between the two groups in the pretest (U = 102.00; p > 0.05), it indicated a significant difference between them in the posttest (U = 57.00; p < 0.05)."
+
+## Discussion
+
+
+## Related Claims
+- [Digital-poster production improved EFL college students' reading comprehension more than regular instruction over 12 weeks](digital-posters-improve-efl-reading-comprehension.md) — related
+- [Narrative theory instruction improved overall public welfare poster design performance in a 4-week university graphic design course](narrative-theory-instruction-improved-total-poster-design-score.md) — related
+- [Children learning water-safety content via 360° VR videos, traditional video, or posters show similar learning gains, with 95% improving knowledge and retaining it at one and eight weeks](360-vr-water-safety-learning-gains-retention.md) — related

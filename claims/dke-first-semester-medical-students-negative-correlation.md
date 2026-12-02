@@ -52,3 +52,4 @@ Spearman correlational analysis of N = 426 first-semester medical students' self
 - The worst-performing surgical residents self-rate their performance similarly to the best-performing residents despite large objective differences, demonstrating the Dunning-Kruger effect — related
 - [Platform B participants' perceived comprehension correlated more strongly with actual learning gains (r=0.41 vs r=0.26), yet they reported lower perceived comprehension than Platform A participants](platform-b-better-metacognition-lower-perceived-gains.md) — related
 - [Learners with lower prior knowledge show a greater illusion of understanding, tentatively supporting the Dunning–Kruger effect as a mechanism](low-knowledge-learners-greater-illusion-of-understanding.md) — related
+- [Students overestimate their skill performance under both feedback types, with significantly greater overestimation under positive feedback.](self-assessment-overestimation-both-feedback-types.md) — related

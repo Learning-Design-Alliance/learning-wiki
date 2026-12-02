@@ -62,3 +62,4 @@ Second-year (Fall 1975-Spring 1976) rating procedure in which the interviewer's 
 - [The checklist assessment showed strong interrater reliability, contributing validation evidence](checklist-interrater-reliability-kappa-0875.md) — related
 - [Two consultant interviewers using the pre-defined scoring scheme achieved significant inter-rater correlation and consistency](interview-scheme-interrater-reliability.md) — related
 - [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related
+- [Implementation of the three levels of inquiry was rated very good with high inter-observer reliability](three-levels-inquiry-implementation-very-good-reliability.md) — related

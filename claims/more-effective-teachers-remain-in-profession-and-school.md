@@ -58,3 +58,4 @@ The article's abstract reports the study's average mobility finding for early-ca
 - [Student demographics and achievement levels affect early-career teacher mobility](student-demographics-and-achievement-affect-teacher-mobility.md) — related
 - [Teacher salaries influence entry, supply, and retention in teaching](salary-increases-influence-teacher-supply-and-retention.md) — related
 - [Comprehensive induction had no impact on teacher retention or mobility over the first four years](induction-no-impact-retention-mobility.md) — related
+- [Graduates of professional development schools persist in teaching longer than graduates of traditional teacher preparation programs](professional-development-schools-retention.md) — related

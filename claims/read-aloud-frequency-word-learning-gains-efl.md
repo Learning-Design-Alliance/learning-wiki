@@ -49,3 +49,4 @@ Repeated-measures ANOVA on target vocabulary scores of 45 Taiwanese EFL fourth g
 - [The frequency effect was significant for the picture identification test but not for the L1 meaning-matching test](frequency-effect-picture-identification-only.md) — related
 - [Low-proficiency children showed a significant drop in picture identification scores from the third to the fourth session](low-proficiency-fourth-session-drop.md) — reports the opposite
 - [High-proficiency EFL children consistently outperformed low-proficiency peers in word learning, especially on the L1 meaning-matching test](proficiency-gap-word-learning-matthew-effect.md) — related
+- [Children were least restless in the Elaborative Storytelling condition, and the third story session was the most restless](elaborative-storytelling-least-restless.md) — related

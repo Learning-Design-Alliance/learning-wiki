@@ -52,3 +52,5 @@ Thematic synthesis of approximately forty primary sources in a conceptual review
 - [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — related
 - [A learner's first language predicts L2 phoneme perception more strongly than their proficiency level does.](l1-predicts-l2-phoneme-perception-more-than-proficiency.md) — related
 - [Common serious mispronunciations of Indonesian learners were reported alongside absent L1 phonemes and different sound categorisation in the L1](l1-absence-and-categorization-cause-mispronunciations.md) — a narrower finding that bears on this claim
+- [An auditory temporal training program improves the auditory temporal ordering skill (PPST performance) of children with voiceless/voiced-based orthographic errors](attp-improves-temporal-ordering-ppst.md) — related
+- [Voiceless/voiced-based orthographic errors are believed to be related to auditory temporal processing impairments](voicing-errors-linked-to-temporal-processing.md) — related

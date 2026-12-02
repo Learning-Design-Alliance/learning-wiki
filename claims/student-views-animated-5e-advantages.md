@@ -52,3 +52,4 @@ Qualitative content analysis of semi-structured interviews with experimental-gro
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Focus group interviews identify motivation (fun, attractiveness, clarity) and knowledge transfer (real life, speaking) as student themes about UbD](ubd-student-views-motivation-knowledge-transfer.md) — related
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](students-perceive-gamification-useful-motivating-enjoyable.md) — related
+- [Students evaluated the Lego® simulation positively for process visibility, discovery and interactivity, while citing time demands as the main disadvantage](lego-simulation-student-evaluation.md) — related

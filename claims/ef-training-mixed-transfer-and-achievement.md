@@ -59,3 +59,4 @@ Meta-analyses of EF training reviewed in the training section show "near-transfe
 - [Cognitive training in preschoolers shows significant far-transfer effects to untrained executive processes, with no significant difference between near and far transfer](far-transfer-among-executive-processes-preschoolers.md) — reports the opposite
 - [Individual (vs. group) sessions and longer training duration significantly moderate EF training effects in preschoolers, while number of sessions and computerization do not](moderators-individual-length-significant.md) — a narrower finding that bears on this claim
 - [Working-memory and executive-function training do not differ reliably in their effects, and gains do not vary with training time, adaptivity, or control type](no-moderator-effects-training-type-time-adaptivity.md) — related
+- [The EF training produced far transfer gains in early literacy skills in preschoolers](ef-training-far-transfer-literacy.md) — reports the opposite

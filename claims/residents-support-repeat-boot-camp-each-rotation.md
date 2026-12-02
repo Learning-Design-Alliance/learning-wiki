@@ -48,3 +48,4 @@ Same post-rotation questionnaire (N = 46 respondents). The article reports these
 - [Residents reported that boot camp participation enhanced their confidence and readiness for managing patient care in the NICU](boot-camp-enhanced-resident-confidence-readiness.md) — related
 - [Pediatric residents rated the three-session NICU boot camp highly useful, with 86.95% combined very/extremely useful responses for the overall program](nicu-boot-camp-high-usefulness-ratings.md) — related
 - [A boot camp held several months into intern year (September) still improves confidence and self-perceived competence, suggesting such curricula can benefit trainees throughout the year](bootcamp-september-timing-benefits.md) — related
+- [Most focus-group students wanted the electronic test repeated and suggested practice, prior explanation, and immediate final scores](students-favor-repeating-electronic-testing.md) — related

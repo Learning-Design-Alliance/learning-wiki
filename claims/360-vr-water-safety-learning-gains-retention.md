@@ -57,3 +57,4 @@ Two-way ANOVA on 115 randomly assigned children (360° VR n = 46, TV n = 28, Pos
 - [The virtual learning resource was feasible and perceived as more engaging than traditional teaching in a 12-student pilot](vr-resource-feasibility-pilot-engagement.md) — related
 - [No statistically significant difference in knowledge gains between live, flipped video, and interactive flipped methods (η² = 0.009)](no-between-group-difference-three-teaching-methods.md) — a narrower finding that bears on this claim
 - [Situated 360° scenes increased enjoyment and drew attention to environmental features but did not improve learning and impaired it when content was coherent](situated-scenes-enjoyment-not-learning.md) — related
+- [Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks](digital-posters-improve-efl-engagement.md) — related

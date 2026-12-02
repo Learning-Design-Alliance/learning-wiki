@@ -74,3 +74,4 @@ Same 2009 questionnaire responses: alongside positive reactions, "students also 
 - [Most students reacted positively to the VR experience and felt it contributed to their learning](vr-positive-student-reactions.md) — related
 - [Student reactions to the open-ended remote course were strongly polarized, with substantial frustration alongside high declared interest](bimodal-student-reactions-open-ended-course.md) — related
 - [Surveyed undergraduates report learning difficulties in lecture-based courses that they associate with insufficient visualization of materials](undergraduates-report-visualization-related-learning-difficulties.md) — related
+- [Interview participants experienced the e-portfolio as simple, accessible and user-friendly, improving on the paper portfolio.](eportfolio-experienced-simple-and-accessible.md) — related

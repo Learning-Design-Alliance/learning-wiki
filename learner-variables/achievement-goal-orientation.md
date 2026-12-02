@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 203 claims (114 show a difference, 58 mixed, 31 no difference) · 86 studies (36 associational, 26 causal, 11 review, 9 quant-synthesis, 4 theoretical), `q1`–`q4` · 33 of 86 report an effect size · 199 claims rest on one study
+> **Evidence** · 205 claims (115 show a difference, 59 mixed, 31 no difference) · 88 studies (36 associational, 28 causal, 11 review, 9 quant-synthesis, 4 theoretical), `q1`–`q4` · 33 of 88 report an effect size · 201 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -242,6 +242,8 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [Concept mapping training did not significantly increase mastery goal orientation in 5th grade students](../claims/concept-mapping-did-not-increase-mastery-goals.md) [-W] — measured as an outcome of the instruction studied
 - [Mastery goals had no effect on reading comprehension test scores](../claims/mastery-goals-no-effect-test-scores.md) [-W] — learners who differ on it differ in outcomes
 - [The interaction of academic self-efficacy and condition did not increase mastery goal orientation](../claims/self-efficacy-condition-interaction-no-mastery-effect.md) [-W] — measured as an outcome of the instruction studied
+- [Equivalence across goal orientations holds except for a mastery-orientation-by-setting interaction on self-efficacy](../claims/mastery-orientation-self-efficacy-interaction-setting.md) [~M] — an instructional effect differs with it
+- [Montessori preschool children show greater mastery orientation by the latter half of preschool](../claims/montessori-preschool-mastery-orientation.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

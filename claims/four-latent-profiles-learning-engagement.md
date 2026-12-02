@@ -49,3 +49,4 @@ Latent profile analysis (Mplus 8.0) of cross-sectional questionnaire data from 9
 - [For two engagement profiles the relationship with academic self-efficacy is nonlinear and significant](nonlinear-engagement-self-efficacy-gamm.md) — related
 - [Academic self-efficacy significantly mediates the relationship between engagement profiles and learning anxiety](self-efficacy-mediation-profiles-anxiety.md) — related
 - [Learning engagement dimensions correlate negatively with learning anxiety and positively with academic self-efficacy](engagement-anxiety-negative-correlations.md) — a broader claim this one bears on
+- [Higher self-regulation is associated with higher engagement and lower burnout in university students](self-regulation-engagement-burnout.md) — related

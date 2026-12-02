@@ -43,6 +43,7 @@ The brief describes Cell-Ed's implementable recipe for adult English language le
 
 - [Design adult-learning ed-tech with short lessons, visualizations, mobile-first simplicity, and contextualized integrated content](adult-edtech-design-short-mobile-first-contextualized.md)
 - [Adopt mobile messaging applications, especially WhatsApp, across English-language teaching](adopt-whatsapp-mobile-apps-elt-strategy.md)
+- [Deliver imitation materials (YouTube clips and audio tracks with transcripts) via WhatsApp for out-of-class listening before in-class imitation](yati-whatsapp-imitation-delivery-strategy.md)
 
 ## Examples
 -

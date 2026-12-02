@@ -47,6 +47,7 @@ The article recommends selecting masterpieces from students' writings and publis
 - [Student Blogging](student_blogging.md)
 - [Digital Publishing](digital_publishing.md)
 - [Writing For Real Audiences](writing-for-real-audiences.md)
+- [Recommendations for EFL instruction: producers of content, online reading, and multimodal projects](efl-producer-multimodal-recommendations.md)
 
 ## Examples
 -

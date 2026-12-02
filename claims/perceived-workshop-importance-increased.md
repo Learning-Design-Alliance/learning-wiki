@@ -49,3 +49,4 @@ Wilcoxon signed-rank comparison of the Likert item "Workshops are essential for 
 - [Teachers rated the importance of promoting students’ SEL significantly higher after the Lions Quest workshop, while the comparison group did not change](lq-workshop-increased-perceived-importance-of-sel.md) — related
 - [A renal biopsy simulation workshop significantly increased fifth-year medical students' self-perceived ability to perform renal biopsy](renal-biopsy-simulation-workshop-increased-student-confidence.md) — related
 - [Pre-service teachers' opinions of how interesting and important physics and astronomy are, and how much is left to discover, rise non-significantly from a high baseline](niaq-opinion-gains-not-significant.md) — related
+- [Perceived ability to conduct life skills workshops without assistance increased only modestly after training, reaching 29.8–36.8% across domains](ylsecs-modest-increase-independent-workshop-ability.md) — related

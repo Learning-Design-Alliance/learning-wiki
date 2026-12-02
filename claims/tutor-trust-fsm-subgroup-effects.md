@@ -54,3 +54,4 @@ Subgroup analysis conducted in line with EEF guidance to assess tutoring effecti
 - Any English benefit of the summer school extended to FSM-eligible pupils and boys, with no apparent benefit in maths for these groups — related
 - [No evidence of a positive impact on Key Stage 2 scores for FSM pupils, and a similar null result for boys and girls](chess-primary-schools-null-fsm-gender.md) — related
 - [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](only-6-of-84-eef-outcomes-significant-fsm.md) — a broader claim this one bears on
+- [Using the Inspire Maths materials and teaching approach from September produced a small but significant positive effect on Year 1 pupils' mathematics progress by Term 3](inspire-maths-term3-significant-progress-gain.md) — related

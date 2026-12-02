@@ -55,3 +55,5 @@ Reported result of a quasi-experimental, propensity-score-matched comparison of 
 - [Some SRSD students, particularly those with poor working memory, struggled to implement the planning strategies they were taught](poor-working-memory-hinders-srsd-planning-implementation.md) — related
 - [Tier 1 SRSD instruction delivered by general education teachers improves genre elements and quality of story and opinion essay writing for students with and without behavioral challenges](srsd-tier1-improves-writing-elements-quality.md) — related
 - [AWE systems embedded in comprehensive instructional programs with teacher support show stronger writing outcomes](awe-embedded-instructional-programs.md) — related
+- [No statistically significant difference in writing quality between SRSD instruction alone and SRSD plus the SRL story-tool](srsd-vs-srsd-story-tool-null-h3.md) — related
+- [Fourth graders receiving any of the three writing interventions showed higher writing quality than students in the comparison condition](writing-intervention-groups-beat-comparison-h1.md) — related

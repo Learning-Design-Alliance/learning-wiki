@@ -47,3 +47,4 @@ Qualitative feedback from the simulation study's debrief and screen/video record
 
 ## Related Claims
 - [Using GutGPT in simulated GI bleeding scenarios produced mixed effects on clinician trust and acceptance compared to the dashboard or search engine](gutgpt-mixed-trust-acceptance-effects.md) — related
+- [Participants were concerned that face-to-face feedback was neglected or compromised by electronic feedback in the e-portfolio.](eportfolio-face-to-face-feedback-compromised.md) — related

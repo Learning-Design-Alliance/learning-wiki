@@ -53,3 +53,4 @@ Inter-judge reliability test using Kendall's coefficient of concordance on postt
 - [Expert graders show high agreement among themselves when scoring a written exam on first degree equations](expert-inter-rater-agreement-high-written-exam.md) — a broader claim this one bears on
 - [Trained scorers applied the historical thinking skills rubrics with good overall inter-rater consistency](hts-rubrics-good-inter-rater-consistency.md) — related
 - [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](frisco-rater-agreement-reliable.md) — related
+- [Digital-poster production improved EFL college students' reading comprehension more than regular instruction over 12 weeks](digital-posters-improve-efl-reading-comprehension.md) — related

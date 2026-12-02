@@ -56,3 +56,4 @@ A worked hypothetical illustration (not real or simulated data) of a randomized 
 - [The association between family SES and children's reading is partially mediated, statistically, in parallel by phonological awareness and vocabulary knowledge](ses-reading-partial-parallel-mediation-linguistic-skills.md) — related
 - [Trust in AI and academic self-efficacy serially mediate the literacy-to-continued-use association (literacy → trust → self-efficacy → use)](serial-mediation-literacy-trust-efficacy-use.md) — related
 - [Using the AIED-U system yielded a positive indirect effect on learning gains through a reduction in the effort teachers reported](aied-u-positive-indirect-effect-via-effort-reduction.md) — related
+- [Child rate of communication partially mediates the effect of EMT on total problem behaviors](communication-rate-partially-mediates-emt-total-problems.md) — a narrower finding that bears on this claim

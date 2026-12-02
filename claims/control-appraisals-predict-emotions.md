@@ -52,3 +52,4 @@ Full MSEM models with classroom conditions and appraisals as latent predictors a
 - [Prior teaching experience relates to lower anxiety and higher control appraisals, while coaching by a trained cooperating teacher relates to higher anxiety](prior-experience-lower-anxiety-coaching-higher-anxiety.md) — related
 - [Student teachers experience enjoyment as the predominant emotion during practicum lessons, with intense anxiety in about 14% of lessons](student-teachers-enjoyment-predominant-anxiety-14-percent.md) — related
 - [Perceived control and value are antecedents of enjoyment and anxiety in technology-based learning, with enjoyment positively and anxiety negatively related to both appraisals](tble-enjoyment-anxiety-control-value-appraisals.md) — related
+- [Students report significantly higher positive emotions during ESL lessons, with no significant change in negative emotions or anxiety](esl-increases-student-positive-emotions.md) — related

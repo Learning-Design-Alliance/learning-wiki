@@ -85,6 +85,7 @@ Language-sensitive instruction reduces the extraneous cognitive load of processi
 - [Select dual enrollment courses without English language proficiency requirements or prerequisites to make Early College linguistically accessible](ec-courses-without-english-proficiency-prerequisites.md)
 - [Activate Background Knowledge](activate_background_knowledge.md) — connecting new content to what learners already know, including home-language knowledge
 - [Accommodate Varying Technology Experience](accommodate_varying_technology_experience.md) — a parallel strategy for reducing a different access barrier
+- [Support bilingualism among linguistically impaired children rather than recommending language abandonment](support-bilingualism-linguistically-impaired-children.md)
 
 ## Related Elements
 - [Assigned Readings](../elements/assigned-readings.md) — the site of most language-load decisions; adapted or bilingual texts live here

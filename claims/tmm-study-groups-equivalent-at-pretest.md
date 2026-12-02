@@ -50,3 +50,4 @@ Independent samples t-test comparing the two groups' pre-test vocabulary scores 
 - Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention — related
 - Experimental and control groups were equivalent in vocabulary knowledge before the intervention — possibly the same claim (merge candidate)
 - The treatment and control groups had equivalent vocabulary sizes at pre-test — possibly the same claim (merge candidate)
+- [The two groups were statistically homogeneous in low knowledge of the target words before the experiment](pretest-homogeneity-semantic-mapping-rote-groups.md) — possibly the same claim (merge candidate)

@@ -50,3 +50,4 @@ Keystroke-log analysis across the two web-based deployments (Breached! and Touch
 - [SRL writing-stage clusters differed in production and revision but not in pausing](srl-writing-clusters-production-revision.md) — related
 - [In one keystroke-logging study, spontaneous sentence production under minimal planning is associated with gains in writers' self-rated understanding and with lower initial text quality](spontaneous-sentence-production-in-synthetic-planning-increases-understanding.md) — related
 - [Process measures distinguish how text was entered: classroom writers revised most, left the editor often, and wrote actively for 77% of the session](process-view-reflects-how-text-was-entered.md) — related
+- [University students typing under free-writing conditions type in shorter bursts with longer pauses, more slowly, and with more revisions than when transcribing](free-writing-keystroke-patterns-differ-from-transcription.md) — related

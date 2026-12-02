@@ -58,3 +58,4 @@ Independent-samples t-test on pre-test scores of the CAVI (n=16) and TVI (n=19) 
 - [Pre-test listening proficiency was equivalent between the online and traditional classroom groups](pre-test-proficiency-equivalent-groups.md) — related
 - [Experimental and control groups showed no statistically significant difference in vocabulary performance before the intervention](wm-strategy-pretest-equivalence-efl.md) — related
 - Game-based and traditional-instruction students show no significant difference in learning achievement at pre-test — related
+- [The two groups were statistically homogeneous in low knowledge of the target words before the experiment](pretest-homogeneity-semantic-mapping-rote-groups.md) — possibly the same claim (merge candidate)

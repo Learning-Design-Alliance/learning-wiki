@@ -175,3 +175,4 @@ The chapter reports, citing Furtak et al. (2012), a meta-analysis of 37 studies 
 - [Effectiveness of inquiry-based curricula in K–12 is higher when learners receive more guidance and when learners are older, but meta-analytic findings are mixed and underwhelming](inquiry-k12-effectiveness-higher-with-guidance-and-age.md) — a broader claim this one bears on
 - [Students given minimal guidance engaged in discovery learning minimally, with low overall simulator usage](minimal-guidance-low-simulator-usage.md) — related
 - [Teacher guidance more than doubles the effect of inquiry-based learning in science](teacher-guidance-moderates-inquiry-based-science-learning.md) — related
+- [Inquiry-based learning shows the largest course-based learning method effects, and active learning methods outperform visually based and explanation based learning on student performance](inquiry-based-learning-largest-course-method-effect.md) — related

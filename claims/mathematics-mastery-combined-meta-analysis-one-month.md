@@ -72,3 +72,4 @@ Meta-analytic combination of this Year 7 effectiveness trial with a separate Yea
 - Year 1 pupils in schools adopting Mathematics Mastery scored on average +0.10 standard deviations higher on the Number Knowledge post-test, an effect not statistically significant at the 5% level — related
 - Year 5 pupils taught ReflectED made an average of four months' additional progress in maths compared to control pupils, but the difference was not statistically significant — related
 - [Year 7 pupils in schools adopting Mathematics Mastery made a small, non-significant amount more progress than control pupils (effect size +0.06, about one month)](maths-mastery-secondary-itt-effect-non-significant.md) — related
+- [Using the Inspire Maths materials and teaching approach from September produced a small but significant positive effect on Year 1 pupils' mathematics progress by Term 3](inspire-maths-term3-significant-progress-gain.md) — a narrower finding that bears on this claim

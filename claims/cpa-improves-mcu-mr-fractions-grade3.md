@@ -1,0 +1,52 @@
+---
+type: claim
+title: "The CPA strategy significantly improves third-grade students' mathematical conceptual understanding and mathematical representation on fractions compared with conventional instruction"
+description: "The CPA strategy significantly improves third-grade students' mathematical conceptual understanding and mathematical representation on fractions compared with conventional instruction"
+id: cpa-improves-mcu-mr-fractions-grade3
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2019
+sources:
+  - id: purwadi-2019
+    resource: "https://doi.org/10.29333/iji.2019.12171a"
+    title: "Purwadi, I M. A., Sudiarta, I G. P., & Suparta, I N. (2019). The Effect of Concrete-Pictorial-Abstract Strategy toward Students' Mathematical Conceptual Understanding and Mathematical Representation on Fractions. International Journal of Instruction, 12(1), 1113-1126. https://doi.org/10.29333/iji.2019.12171a"
+    author: "Purwadi, I M. A., Sudiarta, I G. P., & Suparta, I N."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# The CPA strategy significantly improves third-grade students' mathematical conceptual understanding and mathematical representation on fractions compared with conventional instruction
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q3`
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Third graders taught with the CPA strategy scored higher on both mathematical conceptual understanding and mathematical representation of fractions than control-group peers, per a significant multivariate test. [→ Purwadi 2019](#purwadi-2019)
+
+## Evidence
+
+### Purwadi 2019
+
+Purwadi, I M. A., Sudiarta, I G. P., & Suparta, I N. (2019). The Effect of Concrete-Pictorial-Abstract Strategy toward Students' Mathematical Conceptual Understanding and Mathematical Representation on Fractions. International Journal of Instruction, 12(1), 1113-1126. https://doi.org/10.29333/iji.2019.12171a
+
+`q3 · i?` · `causal · r1`
+
+Post-test only control group experiment with 23 experimental and 15 control third graders; one-tailed MANOVA at 5% significance. The multivariate group effect was significant ("F = 6.620 a", sig. 0.004), and Table 3 shows higher experimental means for MCU (20.431 vs 18.366) and MR (14.391 vs 11.86).
+
+> "it shows the statistical values of Pillai's Trace, Wilks'Lambda, Hotelling's Trace, and Roy's Largest Root respective ly F = 6.620 a, and the sign. value equals 0.004"
+
+## Discussion
+
+
+## Learner Variables
+- [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Qualitatively, CPA-taught students showed deeper understanding of fractions and gradually increasing mathematical representation across meetings](cpa-qualitative-deeper-understanding-mr-growth.md) — related
+- [Storytelling improved comparing fractions, equivalent fractions, creating and manipulating representations, and problem solving, with no significant difference for part-whole interpretation or number-line use](storytelling-specific-fraction-skills-gains.md) — related

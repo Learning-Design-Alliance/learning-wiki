@@ -54,3 +54,4 @@ Independent samples t-test comparing the speaking pretest means of the control (
 - [The no-treatment control group showed no significant score changes between pretest and posttest](control-group-no-significant-change.md) — related
 - [Before treatment, the cognition-based and objective-based groups did not differ significantly in speaking proficiency](pbl-groups-homogeneous-pretest-speaking.md) — possibly the same claim (merge candidate)
 - [Drama-based instruction did not significantly change students' speaking accuracy](drama-texts-no-accuracy-gain.md) — related
+- [The experimental and control sections were homogeneous on the speaking pretest before the YATI intervention](yati-pretest-homogeneity.md) — possibly the same claim (merge candidate)

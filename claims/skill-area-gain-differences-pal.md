@@ -48,3 +48,4 @@ Item-level pre/post analysis by skill category (Figure 2) comparing the project-
 ## Related Claims
 - [Project-based nonmajors students made significantly higher TOSLS learning gains than traditional nonmajors and biology majors students (ANCOVA F = 11.380, p < 0.001)](project-based-greater-tosls-gains.md) — related
 - [Posttest TOSLS scores were significantly higher than pretest scores in the project-based, traditional, and biology majors classes at the public research university, but not at the private research university or the midsized state college](tosls-prepost-gains-course-contexts.md) — related
+- [Course-level effects on gains were contrasting and variable across the two studies, suggesting course- or institution-level confounding](course-level-effects-contrasting-across-studies.md) — related

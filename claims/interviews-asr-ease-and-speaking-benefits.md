@@ -53,3 +53,4 @@ Semi-structured interviews with the 17 participants were coded for positive, neg
 - [Twelve semi-structured interviews with university students and lecturers identified twelve knowledge-based design requirements for tutoring GSRs across three knowledge types](twelve-kbd-requirements-gsr-higher-education.md) — related
 - ESL learners trained in metacognitive strategies hold more positive views of the strategies' effectiveness than untrained peers — related
 - [Trainees found text-to-speech websites user-friendly and useful and expressed intent to use them again](tts-reflections-user-friendly-useful.md) — related
+- [Interview participants experienced the e-portfolio as simple, accessible and user-friendly, improving on the paper portfolio.](eportfolio-experienced-simple-and-accessible.md) — related

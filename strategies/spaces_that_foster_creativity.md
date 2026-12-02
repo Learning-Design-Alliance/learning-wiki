@@ -64,6 +64,7 @@ Physical environment is not a neutral backdrop: classroom design features accoun
 - [Makerspaces](makerspaces.md) — a purpose-built creative space organized around tools and iteration
 - [Brainstorming](brainstorming.md) — an activity whose quality depends on the affordances of the space it happens in
 - [Five strategies for improving the pedagogic framework of school spaces (after Martin-Moreno)](martin-moreno-pedagogic-space-strategies.md)
+- [Retrofit existing computer or engineering labs into collaborative ALC-style spaces by rearranging furniture and adding commodity displays and whiteboards](retrofit-lab-into-economy-alc-strategy.md)
 
 ## Examples
 - **High Tech High (San Diego, https://www.hightechhigh.org)** — project-based charter schools with studio-style classrooms, gallery walls of student work, and shared project spaces.

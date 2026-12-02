@@ -13,7 +13,7 @@ generated:
 # Concrete Modeling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (15 for, 6 mixed, 3 against) · 17 studies (8 causal, 3 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 2 of 17 report an effect size · 24 claims rest on one study
+> **Evidence** · 26 claims (15 for, 8 mixed, 3 against) · 18 studies (9 causal, 3 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 3 of 18 report an effect size · 26 claims rest on one study
 
 ## Description
 Concrete modeling is the element in which physical or tangible representations are used to make abstract relationships visible.
@@ -49,6 +49,8 @@ Concrete modeling is the element in which physical or tangible representations a
 - [In structured usability sessions, 90% of students including 100% of students with some vision could distinguish features on the 3D prints and identify individual textures](../claims/structured-students-90-percent-distinguish-3d-print-textures.md) [+M] — attached 2026-11-21 from Carol A. Christian et al. (2024), which proposed "Textured 3D prints of HST star cluster and galaxy imagery with a standard texture vocabulary"; tests this page's relationship.
 - [The tangible model particularly supported learning of dynamic aspects of self-assembly, especially randomness and reversibility](../claims/tangible-model-supports-dynamic-facets.md) [+W] — attached 2026-12-01 from Höst et al. (2013), which proposed "Interactive tangible model of poliovirus capsid self-assembly"; tests this page's relationship.
 - [Tangible model condition students used self-assembly facets more frequently in open-ended posttest explanations than image condition students](../claims/tangible-model-more-facet-use-posttest.md) [+W] — attached 2026-12-01 from Höst et al. (2013), which proposed "Interactive tangible model of poliovirus capsid self-assembly"; tests this page's relationship.
+- [A Lego® concrete dynamic model simulation of cellular respiration produced conceptual learning post-test scores comparable to conventional paper-pen assignments with a static flow diagram](../claims/lego-simulation-no-conceptual-learning-advantage.md) [~W] — attached 2026-12-02 from Michiel Dam; Koen Ottenhof; Carla Van Boxtel; Fred Janssen (2019), which proposed "Lego® concrete dynamic model simulation of cellular respiration embedded in a sediment battery context"; tests this page's relationship.
+- [The Lego® simulation significantly increased situational interest-feeling (enjoyment) relative to the control condition, with a medium effect size](../claims/lego-simulation-increased-si-feeling.md) [~W] — attached 2026-12-02 from Michiel Dam; Koen Ottenhof; Carla Van Boxtel; Fred Janssen (2019), which proposed "Lego® concrete dynamic model simulation of cellular respiration embedded in a sediment battery context".
 
 ## Related Elements
 - [Conceptual Overviews](conceptual-overviews.md)

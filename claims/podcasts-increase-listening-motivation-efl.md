@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-02
 sources:
   - id: shiri-2015
     resource: "http://dx.doi.org/10.7575/aiac.alls.v.6n.3p.155"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group's ELCMS scores rose significantly from pre- to post-administration after the podcast treatment (Wilcoxon Signed Rank test, p = .00). [→ Shiri 2015](#shiri-2015)
@@ -57,3 +58,4 @@ Wilcoxon Signed Rank test on the experimental group's (n = 17) pre- and post-adm
 - [A substantial minority of students report podcasts are less engaging and reduce motivation to complete teaching](podcasts-less-engaging-than-lectures.md) — reports the opposite
 - [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — related
 - [Saudi EFL students reported positive motivation toward podcast-based listening learning (overall M = 3.77)](podcast-motivation-positive-efl-students.md) — related
+- [Iranian intermediate EFL learners' listening comprehension scores rose significantly from pre-test to post-test after twelve weeks of vodcasting tasks, in one uncontrolled pre-post study](vodcasting-tasks-improve-efl-listening-comprehension.md) — related

@@ -51,3 +51,4 @@ Monitoring of students' academic achievements at the final stage of study during
 - Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
 - [Undergraduates in a blended learning environment achieved significantly higher self-regulated learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-srl-posttest-than-traditional.md) — related
 - [Undergraduates in a blended learning environment achieved significantly higher self-directed learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-sdl-posttest-than-traditional.md) — related
+- [Over the experiment, the share of students reaching a high self-regulation level rose on average by 14% in experimental groups versus 4% in control groups](high-self-regulation-share-rose-more-in-experimental-groups.md) — related

@@ -49,3 +49,4 @@ Inductive thematic analysis of focus group interviews with eleven students (five
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
 - Learning qualitative research initially involves considerable anxiety, frustration, and confusion for students, alongside positive emotions such as excitement, surprise, and humility — related
 - [Focus group interviews indicated higher engagement in GBL and gamification conditions than in traditional teaching](fgi-higher-engagement-gbl-gamification.md) — reports the opposite
+- [The Lego® simulation significantly increased situational interest-feeling (enjoyment) relative to the control condition, with a medium effect size](lego-simulation-increased-si-feeling.md) — related

@@ -50,3 +50,4 @@ Repeated-measures ANOVAs in the treatment condition (n = 74) of the 148-student 
 - [A manipulation check confirmed control students referenced the evaporation explanation more often than treatment students](manipulation-check-evaporation-mentions.md) — reports the opposite
 - State epistemic curiosity and situational interest items load on a single latent factor in confirmatory factor analysis — related
 - [Situational interest in a PBL session follows a U-shape: it rises after the problem is presented and falls as knowledge closes the gap (knowledge-deprivation hypothesis)](knowledge-deprivation-hypothesis-situational-interest-u-shape.md) — related
+- [The intervention increased children's epistemic curiosity relative to the control group](science-intervention-increases-epistemic-curiosity.md) — related

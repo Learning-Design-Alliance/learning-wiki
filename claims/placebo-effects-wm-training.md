@@ -71,3 +71,4 @@ The authors' video-game meta-analysis found no placebo effects, indicating the p
 - [Far-transfer effect sizes from music and working memory training are minimal or null when compared with active control groups, being inversely related to experimental design quality](far-transfer-effects-inversely-related-to-design-quality.md) — related
 - [Action-video-game training improves only the cognitive abilities targeted by the specific game played, supporting common-elements theory](video-game-training-domain-specific-gains.md) — related
 - [Gains on working memory measures do not mediate far-transfer gains across studies](wm-gains-do-not-mediate-far-transfer.md) — related
+- [The placebo group showed no statistically significant pre-to-post change in temporal ordering or writing measures](placebo-training-no-significant-change.md) — a narrower finding that bears on this claim

@@ -49,3 +49,4 @@ Component-level independent-sample t tests in the same 12-session pretest/postte
 - Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization — related
 - [More than 70% of participants reported peer review improved multiple aspects of their writing, and the vast majority approved of the method](peer-review-overall-approval-efl.md) — related
 - Online-instruction group fails to improve content-building skill despite gains in other writing components — related
+- [The writing scoring rubric weighted content most heavily, with five components adapted from Reid (1993) and Brown (2006)](five-component-writing-rubric-procedure-text.md) — related

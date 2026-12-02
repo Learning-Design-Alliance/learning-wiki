@@ -80,3 +80,4 @@ Mann–Whitney U and Kruskal–Wallis tests comparing CINS and CBI-30 scores acr
 - [The lifestyle–competency association is stronger among residents working over 8 hours per day and rotating more night shifts](lifestyle-competency-stronger-long-hours-night-shifts.md) — related
 - [No other background variables show statistically significant associations with KM competence dimensions](other-background-variables-null-associations.md) — related
 - [No significant differences in media-requirement subscale medians across gender, practice type, internet access or internet usage](no-sociodemographic-differences-media-subscale-medians.md) — related
+- [Knowledge, attitude, and practice improvements were independent of physician background factors in each study group.](cme-gains-independent-of-background.md) — related

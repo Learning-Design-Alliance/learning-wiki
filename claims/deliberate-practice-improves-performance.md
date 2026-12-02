@@ -132,3 +132,4 @@ The article reports that the meta-analysis by Macnamara et al. (2014), echoed by
 - [Systematic review shows strong evidence for simulation with repetitive practice, mastery learning, and deliberate practice in teaching procedural skills](simulation-competency-based-strong-evidence.md) — related
 - [Interactivity, practice sessions, repetition and feedback are key e-learning features associated with improved learning outcomes (cited meta-analytic evidence)](interactivity-practice-repetition-feedback-key-features.md) — related
 - [The supervisory-styles model explains 26% of variance in trainee doctors' talent development](model-explains-26-percent-variance-talent-development.md) — related
+- [Simulation-based instruction with deliberate practice is far more effective for teaching quality than simulation without deliberate practice](deliberate-practice-simulation-teacher-prep.md) — related

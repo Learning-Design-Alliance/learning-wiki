@@ -75,3 +75,4 @@ In a sophomore-level quantum mechanics class, students sketched a potential ener
 - [Documented student errors with graph interpretation include treating graphs as pictures, confusing slope and height, confusing interval and point, and misreading signed areas](graph-interpretation-student-errors.md) — a broader claim this one bears on
 - [On the final-examination balls-on-ramps question, 83% of students were completely or qualitatively correct with correct reasoning and 14% drew a sloped line in one region](ball-on-ramps-exam-83-percent-correct.md) — a narrower finding that bears on this claim
 - [Students cannot reason with graphs, missing physical implications such as the rolling condition v = rω](graphical-reasoning-difficulty.md) — related
+- [Students had difficulty interpreting position-time graphs, often reading the position curve as if it depicted speed](difficulty-interpreting-position-time-graphs.md) — related

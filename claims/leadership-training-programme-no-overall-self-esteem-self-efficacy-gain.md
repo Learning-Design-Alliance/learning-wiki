@@ -48,3 +48,4 @@ Randomized controlled trial in one Hong Kong secondary school: 180 grade 4 stude
 - [The 7-month exercise intervention significantly increased adolescent self-esteem scores from pre-test to post-test](exercise-intervention-increased-adolescent-self-esteem.md) — related
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
 - [The HIIT-style VPA intervention did not significantly improve internalising or externalising symptoms or self-esteem in young adolescents](fit-to-study-null-mental-health.md) — related
+- [The intervention did not significantly reduce anxiety symptoms, negative automatic thoughts, or improve self-esteem immediately or at 6 months](doremifa-no-anxiety-negative-thoughts-self-esteem-effect.md) — related

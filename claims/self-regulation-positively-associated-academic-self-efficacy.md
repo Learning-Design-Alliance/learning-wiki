@@ -55,3 +55,4 @@ Bivariate correlation analysis (n = 430) found SR "positively with self-efficacy
 - [Trait emotional intelligence showed no significant association with university GPA, despite correlating with engagement, SRL strategies and self-efficacy](trait-ei-no-direct-association-university-gpa.md) — related
 - [Children's perceived PAS as a companion positively affects adolescents' self-regulation and academic achievement three years later](companion-pas-improves-self-regulation-and-achievement.md) — related
 - [Self-regulation is the most potent personal predictor of academic achievement in Colombian adolescents](self-regulation-strongest-personal-predictor-adolescent-achievement.md) — related
+- [Self-regulation in writing, self-efficacy, attitude toward writing, prior achievement, and gender were each significantly related to writing quality in the growth model](covariates-of-writing-quality-growth-model.md) — related

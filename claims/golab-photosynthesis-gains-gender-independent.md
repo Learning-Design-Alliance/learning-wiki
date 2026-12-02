@@ -49,3 +49,4 @@ Gender comparison within the same pre-post study of 92 students (37 males, 55 fe
 - [Fewer students held the alternative idea that plants get their food from the soil at post-test than at pre-test after the Go-LAB inquiry intervention, in one uncontrolled pre-post study](golab-intervention-overturned-soil-food-idea.md) — related
 - [Gender was not a determining factor in FACT efficacy, although only males showed a significant pre-to-post gain](gender-not-determining-factor-facts.md) — related
 - [Science process skills post-test scores did not differ significantly by gender in either the guided-inquiry or the traditional instruction group](no-gender-difference-in-sps-posttest.md) — related
+- [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related

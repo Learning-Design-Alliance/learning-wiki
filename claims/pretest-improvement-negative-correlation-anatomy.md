@@ -47,3 +47,4 @@ Correlational analysis combining both cohorts in the prospective study; the arti
 ## Related Claims
 - [Improvement factor showed no correlation with sex, age, non-traditional status, accelerated degree participation, or undergraduate GPA](improvement-factor-uncorrelated-background-variables.md) — related
 - [Spaced and massed anatomy instruction produced no significant difference in long-term knowledge retention among DPT students](spaced-massed-anatomy-retention-null-dpt.md) — related
+- [Pre-test and post-test listening scores were highly and positively correlated (r = .689)](pre-post-listening-scores-correlated-r689.md) — related

@@ -54,3 +54,4 @@ Quasi-experimental pretest-posttest nonequivalent control group study of 136 ele
 - [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — related
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [RICOSRE yields larger pretest-to-posttest critical thinking gains than conventional learning in both ability groups](ricosre-larger-gains-both-ability-groups.md) — a narrower finding that bears on this claim
+- [A Generative Learning-based biology module improves students' analytical thinking skills more than a conventional module](generative-learning-module-improves-analytical-thinking.md) — related

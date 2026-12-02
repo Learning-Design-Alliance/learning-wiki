@@ -53,3 +53,4 @@ Second-hand citation: the article reports the Minner et al. (2010) meta-analysis
 - [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — related
 - [The thesis reports, citing Klahr and Nigam (2004), that discovered and explicitly taught science knowledge did not differ in quality](klahr-nigam-discovery-knowledge-quality-no-difference-cited.md) — related
 - [One review reports that more teacher guidance within inquiry is associated with larger advantages over traditional instruction, though the two meta-analyses it cites differ in magnitude](teacher-guided-inquiry-larger-effects.md) — related
+- [Inquiry-based learning shows the largest course-based learning method effects, and active learning methods outperform visually based and explanation based learning on student performance](inquiry-based-learning-largest-course-method-effect.md) — related

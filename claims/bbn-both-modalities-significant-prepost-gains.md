@@ -59,3 +59,4 @@ Quasi-experimental pre-test/post-test study of 267 medical students (129 fifth-y
 - [Peer-led simulation-based learning produces knowledge-test gains equivalent to peer-led lectures in PGY-I residents](peer-led-simulation-knowledge-gains-equivalent-to-lecture.md) — related
 - [Simulation-group residents report greater behaviour change and spend more time on self-learning than lecture-group residents](simulation-group-greater-behaviour-change-and-self-learning-time.md) — related
 - [In a single-group pre-post survey, residents self-reported being most comfortable with delivering bad news and symptom management and least comfortable with disease prognostication](residents-least-comfortable-prognostication.md) — related
+- [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](game-based-instruction-beats-etextbook-science-outcomes.md) — related

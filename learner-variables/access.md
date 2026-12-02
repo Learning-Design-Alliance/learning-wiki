@@ -13,7 +13,7 @@ generated:
 # Access
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 141 claims (105 show a difference, 26 mixed, 10 no difference) · 109 studies (40 associational, 17 design, 16 review, 15 causal, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 109 report an effect size · 136 claims rest on one study
+> **Evidence** · 142 claims (106 show a difference, 26 mixed, 10 no difference) · 110 studies (40 associational, 17 design, 16 causal, 16 review, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 110 report an effect size · 137 claims rest on one study
 
 ## Description
 Whether a learner can perceive and operate the material at all: device, bandwidth, screen reader, captions, motor demands. Distinct from [digital literacy](digital-literacy.md), which is whether they can *drive* it. Access is binary in a way the other dimensions are not — a design that cannot be perceived does not teach less, it teaches nothing — which is why it is checked rather than optimised.
@@ -193,6 +193,7 @@ Whether a learner can perceive and operate the material at all: device, bandwidt
 - [Among boys, elevated high-frequency thresholds and speech-in-noise thresholds are associated with higher parent-reported total, social, attention, internalizing, and externalizing problem scores](../claims/boys-hpta-srt-higher-cbcl-problem-scores.md) [+M] — learners who differ on it differ in outcomes
 - All focus group participants expressed the need for information and confirmation about their actions, and screen-reader desynchronisation forced visually impaired participants into extra non-task actions [+M] — learners who differ on it differ in outcomes
 - [Focus group participants with and without visual impairment correctly identified a decreasing function and three spectral emission peaks via audio sonification](../claims/sonouno-audio-identification-peaks-decreasing-function.md) [-M] — learners who differ on it differ in outcomes
+- [The technology domain received the lowest Hybrid satisfaction rating, and Hybrid participants reported technological problems accessing videos due to limited internet](../claims/technology-barriers-dilute-hybrid-learning.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

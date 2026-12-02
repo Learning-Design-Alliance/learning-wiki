@@ -46,6 +46,7 @@ Based on the finding that both strategies significantly outperformed conventiona
 - [Adopt cooperative TGT as an alternative mathematics teaching approach, supported by teacher training and ministry guidelines](tgt-implementation-strategy-religious-schools.md)
 - [Incorporate PBL and concept mapping into the curriculum to enhance students' knowledge structures](combine-pbl-and-concept-mapping-strategy.md)
 - [Use cooperative learning as an alternative to lecture method in biology, supported by teacher training and policy guidelines](cl-alternative-to-lecture-biology-strategy.md)
+- [Recommend mathematics lecturers adopt TPS collaboration with Android m-Learning for trigonometry teaching](recommend-tps-android-trigonometry-teaching.md)
 
 ## Examples
 -

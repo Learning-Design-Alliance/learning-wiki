@@ -50,3 +50,4 @@ Authors' interpretive conclusion in the Discussion/Conclusion section; the artic
 - [Brazilian medical students rate subject-matter expert facilitators higher for motivating self-study (80% vs. 15%)](brazilian-students-expert-facilitators-motivating-self-study.md) — related
 - [Evidence favoring student-centered pedagogy has not translated into widespread faculty adoption, and neither data provision nor workshops has proven sufficient](pedagogical-change-data-workshops-insufficient.md) — related
 - [Facilitators report CBL carries a heavy time commitment relative to didactic teaching, with concerns about excessive workload](cbl-facilitator-time-commitment-concerns.md) — related
+- [Students in both PALS and control environments attributed their learning more to instructor effectiveness than to classroom format](instructor-effectiveness-over-classroom-format.md) — related

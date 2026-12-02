@@ -74,3 +74,4 @@ Meta-analysis of 127 studies (21,171 participants; 90 observational studies and 
 - [Blended learning produces significantly better knowledge outcomes than traditional learning in health professions education (pooled SMD 1.07)](blended-learning-knowledge-outcomes-meta-analysis.md) — related
 - [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](flipped-learning-overall-effect-heterogeneity.md) — related
 - [Flipped learning effects are significantly larger in practical subjects than in theoretical subjects (Q = 13.59, p < 0.001)](subject-type-moderates-flipped-learning-effect.md) — related
+- [The flipped classroom intervention remained a significant predictor of final test scores in multiple linear regression controlling for prior performance and GPA](fc-regression-predicts-final-scores.md) — a narrower finding that bears on this claim

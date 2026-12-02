@@ -73,3 +73,4 @@ A multistate random assignment study of the University of Washington's CEL progr
 - [No differences in student learning gains found between LAUNCH or NLNS principals and comparable or veteran principals](no-learning-gains-differences-launch-nlns-principals.md) — reports the opposite
 - [Literacy coaching responsibilities fall into two major areas: teacher mentoring and literacy program advocacy](coaching-responsibilities-mentoring-and-advocacy.md) — related
 - [Balanced Leadership® may increase school leader retention at the school (potentially positive effects rating)](balanced-leadership-potentially-positive-school-leader-retention.md) — a narrower finding that bears on this claim
+- [Faculty coaching, mentoring, and feedback practices are positively related to student performance and to students' judgments of faculty instruction](faculty-coaching-feedback-student-outcomes.md) — related

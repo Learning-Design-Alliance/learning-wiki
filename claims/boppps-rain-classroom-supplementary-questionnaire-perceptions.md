@@ -77,3 +77,4 @@ Investigator-developed supplementary questionnaire of eight items on five-point 
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related
 - [Students trained in the responsibility program improved significantly more in self-discipline and commitment than controls](responsibility-program-improves-self-discipline-commitment.md) — related
 - [Students reported positive feedback on differentiated calculus instruction across content, methods, motivation, and learning experience](student-feedback-positive-differentiated-calculus.md) — related
+- [Students evaluated the Lego® simulation positively for process visibility, discovery and interactivity, while citing time demands as the main disadvantage](lego-simulation-student-evaluation.md) — related

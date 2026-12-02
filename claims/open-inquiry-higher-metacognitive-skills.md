@@ -51,3 +51,6 @@ Quasi-experimental equivalent post-test only control group study of 60 eleventh-
 - [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Among the four model-by-ability groups, open inquiry with high academic ability scored highest and conventional with low ability lowest](open-inquiry-high-group-highest-metacognitive.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
+- [Free inquiry improves students' creating competence more than conventional teaching](free-inquiry-improves-creating-competence.md) — related
+- [A Generative Learning-based biology module improves students' analytical thinking skills more than a conventional module](generative-learning-module-improves-analytical-thinking.md) — related
+- [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related

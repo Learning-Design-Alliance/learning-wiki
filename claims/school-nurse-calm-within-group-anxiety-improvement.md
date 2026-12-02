@@ -50,3 +50,4 @@ Intent-to-treat longitudinal mixed-model analyses of the pilot RCT (54 children,
 - [School-nurse delivery of brief anxiety interventions was feasible: nurse retention, youth retention, satisfaction, and adherence were high or adequate](school-nurse-calm-feasibility.md) — related
 - [Nurses in CALM used more consultation than CALM-R nurses, but consultation use was not associated with adherence ratings or child outcomes](calm-nurses-consultation-use.md) — related
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — related
+- [The intervention did not significantly reduce anxiety symptoms, negative automatic thoughts, or improve self-esteem immediately or at 6 months](doremifa-no-anxiety-negative-thoughts-self-esteem-effect.md) — related

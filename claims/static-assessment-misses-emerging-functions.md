@@ -63,3 +63,4 @@ Theoretical argument in this review paper, attributed to Vygotsky, that static i
 - Three new forms of mediated assistance emerge from a practice sequence prior to dynamic speaking assessments — related
 - [A key gap in personalized gamification research is static assignment of students to predetermined groups without fluidity](static-personalization-grouping-gap.md) — related
 - [Kozulin and Grab's dynamic assessment study found a negative high pretest-posttest correlation, reported as evidence that a static pretest cannot predict learners' potential](da-pretest-poor-predictor-of-potential-kozulin-grab.md) — a narrower finding that bears on this claim
+- [Dynamic assessment of creative potential could help reveal the creative potential of disadvantaged young students](da-reveals-cp-of-disadvantaged-students.md) — a narrower finding that bears on this claim

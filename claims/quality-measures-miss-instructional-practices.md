@@ -53,3 +53,4 @@ Authors' interpretive argument in the discussion about measurement adequacy, not
 - [The protocol hypothesizes negative SES moderation of intervention effects and positive ECERS-3 moderation of SEMLA effects](ses-ecers-moderation-hypotheses.md) — related
 - [The authors assert that innovative assessment measures capture POG competencies more fully than traditional standardized tests](innovative-assessments-capture-pog-competencies.md) — related
 - [Arrangements made in learning centers provide important contributions to the development of preschool children's language, literacy and mathematics skills](learning-center-arrangements-support-language-literacy-math-skills.md) — related
+- [In PCER, classrooms with a published curriculum showed more literacy and math activities and higher observed quality than classrooms without one, but adjusted differences were not significant](pcer-curricular-status-classroom-activities-quality.md) — related

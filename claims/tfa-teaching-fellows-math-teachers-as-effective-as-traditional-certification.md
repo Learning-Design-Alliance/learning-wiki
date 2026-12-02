@@ -62,3 +62,4 @@ A large-scale random assignment study of secondary school math teachers compared
 - Students of TFA teachers did not perform significantly differently from students of other under-certified teachers — related
 - [Study designs that randomly assign students within schools involve trade-offs, illustrated by the Teach For America evaluation experience](within-school-randomization-trade-offs-tfa.md) — related
 - [Teach For America teachers had no impacts on other outcomes such as attendance, promotion, or disciplinary incidents](tfa-no-impacts-attendance-promotion-discipline.md) — related
+- [No type of teacher certification shows an appreciable advantage for preschool to 12th grade student achievement](teacher-certification-type-negligible-effects.md) — a broader claim this one bears on

@@ -51,3 +51,4 @@ The review reports a US randomized controlled trial (cited as reference 34, Medi
 - [Grief training outcomes were usually measured by immediate self-assessment showing increased knowledge and comfort, with few studies measuring patient care, physician well-being or longitudinal effects](grief-training-outcomes-self-assessed-few-longitudinal.md) — related
 - [Emotional exhaustion and depersonalization show no significant bivariate correlation with patient safety competency](burnout-dimensions-null-bivariate-psc.md) — related
 - [Burnout affects up to 70% of residents and negatively affects clinical performance and decision-making](resident-burnout-up-to-70-percent-impairs-performance.md) — related
+- [In Study 2, attending a reflection-oriented seminar accompanying an internship was related to a decrease in perceived emotional exhaustion at the end of the semester](reflective-seminar-lowered-emotional-exhaustion.md) — related

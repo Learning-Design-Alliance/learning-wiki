@@ -108,3 +108,4 @@ The report's literature review attributes this to a recent meta-analysis of "60 
 - [Mathematics and science PD interventions causally improve in-service teachers' knowledge and classroom instruction, with a pooled average impact estimate of +0.52 SD across randomized studies](pd-teacher-outcomes-pooled-052-sd.md) — related
 - [Prior meta-analyses report moderate positive pooled effect sizes of teacher PD on instructional practice and teacher knowledge outcomes](prior-pd-teacher-practice-meta-analyses-moderate-effects.md) — possibly the same claim (merge candidate)
 - [PD programs with larger impacts on teacher-level outcomes tended to have significantly larger mean impacts on student achievement](pd-teacher-impacts-predict-student-impacts.md) — related
+- [Faculty coaching, mentoring, and feedback practices are positively related to student performance and to students' judgments of faculty instruction](faculty-coaching-feedback-student-outcomes.md) — related

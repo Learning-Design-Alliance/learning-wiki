@@ -70,3 +70,4 @@ Authors' interpretation (type e) offered in the discussion for the unexpected co
 - [The education programme increased health cadres' confidence at midline and endline](education-increased-cadre-confidence.md) — related
 - [In a mixed-effects model, intervention group, baseline knowledge and midline health assessment skill positively predicted endline competency, while age was negatively associated](mixed-model-predictors-of-cadre-competency.md) — related
 - [The no-intervention control group also showed significant knowledge and attitude increases, attributed to confounding](control-group-also-improved-confounding.md) — related
+- [The control class gained significantly more on the skills indicator than the experimental class](control-class-gains-more-skills-than-earthcomm.md) — related

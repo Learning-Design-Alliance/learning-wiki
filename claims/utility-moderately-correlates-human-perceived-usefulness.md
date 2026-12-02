@@ -49,3 +49,4 @@ Human evaluation study where participants answer exam problems after reading a s
 - [Question utility is only weakly correlated with salience and not significantly correlated with expected information gain](utility-uncorrelated-with-salience-and-eig.md) — related
 - [Training on utility-filtered questions yields the highest exam performance, while optimizing for salience or EIG fails to enhance utility](utility-optimization-beats-indirect-metric-optimization.md) — related
 - [High-utility questions are weakly related to exam-question similarity and Bloom's cognitive depth, suggesting they are not paraphrases of exam questions](high-utility-questions-not-exam-paraphrases.md) — related
+- [Perceptions of engaging and understandable writing and of everyday life examples correlate positively with assessment performance, while perceptions of research findings and visuals do not](writing-example-perceptions-correlate-with-learning.md) — related

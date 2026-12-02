@@ -1,0 +1,54 @@
+---
+type: claim
+title: Process writing approach combined with video-based mobile learning produced higher post-test writing scores than conventional process writing instruction for Indonesian vocational EFL learners
+description: Process writing approach combined with video-based mobile learning produced higher post-test writing scores than conventional process writing instruction for Indonesian vocational EFL learners
+id: video-based-mobile-learning-process-writing-improves-efl-writing
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2019
+sources:
+  - id: imelda-2019
+    resource: "https://doi.org/10.29333/iji.2019.12320a"
+    title: "Imelda, Cahyono, B. Y., & Astuti, U. P. (2019). Effect of Process Writing Approach Combined with Video-Based Mobile Learning on Indonesian EFL Learners' Writing Skill Across Creativity Levels. International Journal of Instruction, 12(3), 325-340. https://doi.org/10.29333/iji.2019.12320a"
+    author: "Imelda, Cahyono, B. Y., & Astuti, U. P."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Process writing approach combined with video-based mobile learning produced higher post-test writing scores than conventional process writing instruction for Indonesian vocational EFL learners
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Indonesian vocational high school EFL learners taught with process writing combined with video-based mobile learning achieved significantly higher post-test writing scores than learners taught with the conventional method. [→ Imelda 2019](#imelda-2019)
+
+## Evidence
+
+### Imelda 2019
+
+Imelda, Cahyono, B. Y., & Astuti, U. P. (2019). Effect of Process Writing Approach Combined with Video-Based Mobile Learning on Indonesian EFL Learners' Writing Skill Across Creativity Levels. International Journal of Instruction, 12(3), 325-340. https://doi.org/10.29333/iji.2019.12320a
+
+`q2 · i?` · `causal · r1`
+
+Quasi-experiment with 61 vocational high school learners in two intact classes (experimental n=31, control n=30); independent-sample t-test on post-test scores. The experimental mean was 78.11 (SD 4.64) versus the control mean of 70.05 (SD 3.68), a "significant difference on the post -test scores".
+
+> "The statistical data in Table 5 (p-value = 0.000) indicate d that there was a significant difference on the post -test scores between the experimental and control groups of learners."
+
+## Discussion
+
+
+## Related Claims
+- [Creativity level (high vs low) showed no significant effect on writing skill among learners taught with process writing combined with video-based mobile learning](creativity-level-no-effect-video-mobile-writing.md) — related
+- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
+- [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
+- [Interactive multimedia materials using Wondershare Quizcreator produced significantly higher posttest listening scores than audio materials in a quasi-experiment with 72 undergraduates](wondershare-quizcreator-multimedia-higher-posttest-listening.md) — related
+- [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
+- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related

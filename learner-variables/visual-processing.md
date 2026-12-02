@@ -13,7 +13,7 @@ generated:
 # Visual Processing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 94 claims (61 show a difference, 19 mixed, 14 no difference) · 60 studies (27 causal, 12 associational, 11 review, 4 quant-synthesis, 3 design, 2 qualitative, 1 theoretical), `q2`–`q4` · 12 of 60 report an effect size · 92 claims rest on one study
+> **Evidence** · 97 claims (62 show a difference, 20 mixed, 15 no difference) · 63 studies (30 causal, 12 associational, 11 review, 4 quant-synthesis, 3 design, 2 qualitative, 1 theoretical), `q2`–`q4` · 12 of 63 report an effect size · 95 claims rest on one study
 
 ## Description
 Visual processing is what the brain does with the input that comes through vision: recognising, ordering and interpreting visual information. It lets learners recognise letters, numbers and symbols, read quickly and accurately, copy and solve problems correctly, and work with diagrams, drawings and geometric shapes; visual-motor integration, the coordination of hand and eye, is part of it and supports handwriting. Learners with dyslexia or dyscalculia may process words and numbers visually in different ways, which the LVN traces in many cases to phonological difficulties that disrupt visual attention during reading. It is measured with visual discrimination and matching tasks, figure-copying and design-copying tests, block design and mental rotation tasks, and computer-based tasks that use non-linguistic symbols so language skills do not affect scores. It overlaps closely with [spatial ability](spatial-ability.md), and is distinct from eyesight itself, which [access](access.md) covers.
@@ -133,6 +133,9 @@ Visual processing is what the brain does with the input that comes through visio
 - [A 28-session serious-game intervention based on multiple intelligences produced significantly higher posttest visual attention performance than control in students with ADHD and SLD](../claims/serious-game-mi-intervention-improves-d2-attention.md) [+M] — measured as an outcome of the instruction studied
 - [PASSI showed no significant effect on invented spelling of numbers, drawing, or visual-motor integration, confirming its domain specificity](../claims/passi-null-effects-numbers-drawing-vmi.md) [-S] — measured as an outcome of the instruction studied
 - [PASSI significantly improved kindergarteners' orthographic awareness, with growth also explained by pre-test letter knowledge and visual-motor integration](../claims/passi-improves-orthographic-awareness.md) [+S] — learners who differ on it differ in outcomes
+- [Posttest averages of visual perception sub-scales increased in the Montessori group except the shape-ground connection sub-scale](../claims/montessori-visual-perception-subscale-increases.md) [~M] — measured as an outcome of the instruction studied
+- [Preschool children in the intervention group had decreased errors or execution times on visual analysis and spatial orientation pre-literacy tasks from baseline to post-test](../claims/pep-within-group-pre-literacy-improvements.md) [+M] — measured as an outcome of the instruction studied
+- [Yoga shows no significant advantage over generic PE on visual attention A completion times in 5-year-old children](../claims/yoga-no-advantage-visual-attention-a-vs-pe.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **NAB Visual Discrimination Task** (Stern & White, 2003): a match-to-sample task measuring adults' visual perception and visual-spatial skill.
@@ -159,6 +162,8 @@ Visual processing is what the brain does with the input that comes through visio
 - [Academic and Critical Literacy](academic-and-critical-literacy.md): visual processing underlies handwriting, drawing and mathematical thinking.
 
 ## Examples
+
+- [Enrich ludic-motor programs with additional pre-literacy and executive-function activities](../strategies/revise-pep-add-preliteracy-ef-activities.md)
 
 ## Key Sources
 - Digital Promise. *Learner Variability Navigator*: Visual Processing (Adult Learner, Building Literacy 4-6, Building Literacy 7-12, Building Literacy PK-3, Building Math 3-6, Building Math 7-10, Building Math PK-2, Portrait of a Learner 4-8, Portrait of a Learner 9-12, Portrait of a Learner PK-3). [lvp.digitalpromiseglobal.org](https://lvp.digitalpromiseglobal.org/content-area/adult-learner/factors/visual-processing-adult-learner/summary). Licensed CC BY-NC 4.0.

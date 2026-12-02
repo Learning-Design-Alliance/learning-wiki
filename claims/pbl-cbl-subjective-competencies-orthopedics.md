@@ -154,3 +154,4 @@ Meta-analysis of 2 studies (162 students) on the critical thinking disposition i
 - [The article claims WeChat–PBL stimulates learning interest and enthusiasm, improves self-directed learning and enhances peer collaboration](wechat-pbl-overall-benefits-claim.md) — related
 - [PBL shows significant pooled advantages over LBL on learning attitude, problem-solving skill, self-directed learning skill and collaborative skill](pbl-attitude-skills-outcomes-china.md) — related
 - [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
+- [FC students held significantly more positive attitudes toward and satisfaction with the teaching model than LBL students on most measured attributes](fc-positive-attitudes-satisfaction.md) — related

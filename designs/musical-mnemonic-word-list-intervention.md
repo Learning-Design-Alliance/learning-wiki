@@ -49,4 +49,4 @@ A recorded musical mnemonic treatment in which a list of 14 unrelated vocabulary
 -
 
 ## Key Sources
-- Bahrami, Z. N., Izadpanah, S. & Bijani, H. (2019). The Impact of Musical Mnemonic on Vocabulary Recalling of Iranian Young Learners. International Journal of Instruction, 12(1), 977-994. http://www.e-iji.net
+- Bahrami, Z. N., Izadpanah, S. & Bijani, H. (2019). The Impact of Musical Mnemonic on Vocabulary Recalling of Iranian Young Learners. International Journal of Instruction, 12(1), 977-994. http://www.e-iji.net. [doi:10.29333/iji.2019.12163a](https://doi.org/10.29333/iji.2019.12163a)

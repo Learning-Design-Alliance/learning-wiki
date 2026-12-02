@@ -75,3 +75,4 @@ Case analysis question means in the same post-intervention comparison: "13.14 ±
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
 - [In thoracic surgery teaching, the modified BOPPPS model produced significantly higher clinical imaging analysis ability scores than traditional BOPPPS (P = 0.021, Cohen's d = 0.79)](modified-boppps-higher-imaging-analysis-ability.md) — related
 - [FC+CBL advantage over LBC in pathology lies in clinical case-analysis questions, not basic theoretical knowledge](fc-cbl-advantage-case-analysis-not-basic-knowledge.md) — related
+- [No significant difference between FC and LBL groups on multiple-choice question scores](fc-no-difference-multiple-choice-scores.md) — related

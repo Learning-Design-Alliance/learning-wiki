@@ -89,3 +89,4 @@ Assessment study comparing pre-instruction LCTSR scores of non-science majors in
 - [Preinstruction scientific reasoning level is correlated with probability of passing introductory physics](reasoning-level-correlates-with-passing-intro-physics.md) — related
 - [Community college astronomy enrollments are predominantly non-STEM majors with substantial mathematics remediation need](astronomy-enrollment-profile-nonstem-majors-remediation.md) — related
 - [At least 70% of non-science majors in the author's astronomy courses lacked the concept of units and knowledge of scientific notation](astronomy-nonscience-majors-units-notation-gap.md) — related
+- [Course-level effects on gains were contrasting and variable across the two studies, suggesting course- or institution-level confounding](course-level-effects-contrasting-across-studies.md) — related

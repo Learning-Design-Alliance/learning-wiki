@@ -61,3 +61,4 @@ Inductive thematic analysis of open-ended responses from all 149 students, coded
 - [Students evaluated the remote experimental model positively, reporting improved understanding, motivation, and self-directed learning, while noting time cost, resource limitations, and video quality issues](student-evaluation-remote-model-strengths-weaknesses.md) — related
 - [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](pace-flexibility-appreciated-language-learning-study.md) — related
 - [Students most often cited time management among the flipped classroom's effects on their self-directed learning readiness](sdlr-qualitative-themes-time-management-f41.md) — related
+- [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — related

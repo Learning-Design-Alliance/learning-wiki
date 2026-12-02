@@ -68,3 +68,4 @@ Pre-test comparison in the quasi-experiment before intervention: experimental me
 - [No statistically significant difference in mathematics achievement between objectivist-based and constructivist-based teaching strategies](no-significant-difference-objectivist-constructivist-online-math.md) — related
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](no-significant-posttest-difference-elearning-vs-traditional.md) — related
 - [At pre-test the groups did not differ significantly on History achievement components but did differ significantly on interest](concept-map-history-pre-test-balance.md) — related
+- [Before the intervention, the experimental and control groups were not equivalent in science achievement, differing significantly on the whole test and on the application level.](montessori-study-pretest-nonequivalence.md) — reports the opposite

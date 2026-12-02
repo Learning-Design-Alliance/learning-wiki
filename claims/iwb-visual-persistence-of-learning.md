@@ -68,3 +68,4 @@ Paired-samples t test comparing the experimental group's (n=36) post-test and pe
 - [Advantages of scaffolded case-based learning persist and widen at Week 8, including significant knowledge retention differences](scaffolded-cbd-week8-retention.md) — related
 - [Knowledge persists 4 weeks after a single presentation, but the visual causal model advantage does not and memory drops substantially](retention-decays-visual-advantage-does-not-persist.md) — related
 - [Learning gains from the transformed course persisted when taught four years later by a different instructor using the same materials](deliberate-practice-gains-sustain-second-instructor.md) — related
+- [Reading comprehension improved in both groups, with a between-group difference only at follow-up](comprehension-gains-limited-follow-up-only.md) — related

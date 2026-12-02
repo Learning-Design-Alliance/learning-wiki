@@ -50,3 +50,4 @@ Before–after comparison of 110 healthcare workers with complete pre- and post-
 - [Knowledge scores rose from pre-test to post-test after the tablet tutorial in all professional categories, with the largest average gain among primary healthcare workers (one uncontrolled pre-post study)](mhealth-knowledge-gains-across-professional-categories.md) — related
 - [Community health workers (BHW) show larger knowledge gains from training than formally credentialed healthcare workers](bhw-larger-knowledge-gains-than-formal-workers.md) — related
 - [Nurses begin with low baseline knowledge of diabetic foot care, and educational qualifications may moderate post-training knowledge gains](low-baseline-nurse-knowledge-moderated-by-qualification.md) — related
+- [The six-month SRCC significantly improved diabetes-related knowledge (MCQ) among Malaysian primary care physicians and nurses](srcc-improved-diabetes-knowledge-mcq.md) — related

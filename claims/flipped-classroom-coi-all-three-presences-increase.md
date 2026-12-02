@@ -53,3 +53,4 @@ Pre-post paired t-tests on the 34-item Revised Community of Inquiry instrument w
 - [Students in higher SRL profiles perceive significantly higher teaching, social, and cognitive presence than students in lower SRL profiles](higher-srl-profiles-higher-coi-perceptions.md) — related
 - [No differences in community of inquiry perceptions between higher- and lower-performing students in pre- or post-course surveys](no-achiever-group-differences-coi-perceptions.md) — related
 - [Student perceptions of design and organization of instruction show no significant change in the flipped classroom](no-change-design-organization-subscale.md) — reports the opposite
+- [FCM learners reported higher satisfaction with instruction than UCM learners on the Community of Inquiry questionnaire](coi-fcm-higher-satisfaction-than-ucm.md) — a narrower finding that bears on this claim

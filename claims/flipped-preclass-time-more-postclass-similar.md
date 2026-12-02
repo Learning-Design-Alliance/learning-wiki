@@ -71,3 +71,4 @@ Same questionnaire time estimates. Post-class time did not differ between groups
 - [FC-TCLEBL students spent more time preparing before class but less time reviewing after class than LBC students, with no difference in total time](fc-tclebl-preparation-review-time-tradeoff.md) — related
 - [CBL/FC students are more satisfied with classes than LBT students without spending more preparation time](cbl-fc-satisfaction-without-extra-burden.md) — reports the opposite
 - [Time spent preparing for the exam did not differ significantly between flipped classroom and lecture-based students](flipped-classroom-no-study-hours-difference.md) — reports the opposite
+- [Flipped classroom students invested more study time before class while LBL students invested more after class](fc-shifts-study-time-before-class.md) — related

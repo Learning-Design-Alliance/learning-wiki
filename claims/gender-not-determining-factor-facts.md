@@ -77,3 +77,4 @@ Paired t-tests within the experimental group by gender: males' mean paired diffe
 - [Male participants showed significantly larger normalized gains than female participants in the dataset activity](gender-gap-dataset-activity-gains.md) — related
 - [Two-way ANOVA found no statistically significant interaction between gender and undergraduate/science educator status](no-gender-status-interaction-effect.md) — related
 - [In one uncontrolled pre-post study, learning gains in photosynthesis did not differ between male and female students after the Go-LAB inquiry intervention](golab-photosynthesis-gains-gender-independent.md) — related
+- [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related

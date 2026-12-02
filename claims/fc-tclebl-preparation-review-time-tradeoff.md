@@ -72,3 +72,4 @@ Same self-reported time data; total time (80.625 ± 9.483 min vs. 76 ± 15.425 m
 - [Time spent preparing for the exam did not differ significantly between flipped classroom and lecture-based students](flipped-classroom-no-study-hours-difference.md) — reports the opposite
 - [Self-reported exam preparation time did not differ between groups and did not positively correlate with examination scores](prep-time-null-correlation.md) — reports the opposite
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — related
+- [Flipped classroom students invested more study time before class while LBL students invested more after class](fc-shifts-study-time-before-class.md) — related

@@ -49,3 +49,4 @@ Think-aloud protocols from the test phase were coded into idea units and deliber
 - [The null result may reflect that residents already engage in reflective reasoning naturally, or that the taught procedure was learned but not adopted at test](explanations-for-null-reflection-transfer.md) — related
 - [Learning-by-teaching and control residents did not differ in prior clinical experience with the study's symptoms and diagnoses](no-prior-experience-difference-between-conditions.md) — related
 - [Most residents in the learning-by-teaching condition could describe the deliberate reflection procedure after the learning phase, but not all described it completely](residents-learned-reflection-steps-in-learning-phase.md) — related
+- [Deliberate reflection on clinical cases increases medical students' engagement in a subsequent learning activity, measured as study time](deliberate-reflection-increases-study-time.md) — related

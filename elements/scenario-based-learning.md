@@ -13,7 +13,7 @@ generated:
 # Scenario-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (10 for, 5 mixed) · 12 studies (6 causal, 3 qualitative, 1 review, 1 associational, 1 design), `q2`–`q3` · 0 of 12 report an effect size · 15 claims rest on one study
+> **Evidence** · 16 claims (11 for, 5 mixed) · 13 studies (7 causal, 3 qualitative, 1 review, 1 associational, 1 design), `q2`–`q3` · 0 of 13 report an effect size · 16 claims rest on one study
 
 ## Description
 Scenario-based learning is the element in which instruction is organized around a realistic situation, case, or mission that requires learners to interpret information and make decisions in context. It is useful when the goal is application, transfer, and judgment under conditions that resemble real use.
@@ -58,6 +58,7 @@ Scenario-based learning is the element in which instruction is organized around 
 - [90% of MOOC exit survey respondents agreed or strongly agreed that the virtual patient exercise was helpful to their learning](../claims/vp-mooc-90-percent-helpful.md) [+W] — attached 2026-11-09 from Berman A.H. et al. (2017), which proposed "Two branched-narrative virtual patient scenarios on stress and sleep problems in the KIBEHMEDx behavioral medicine MOOC".
 - [Of 19,236 MOOC enrollees, 2317 completed the stress virtual patient and 1640 the sleep virtual patient, with 740 earning certificates](../claims/vp-mooc-participation-rates.md) [~W] — attached 2026-11-09 from Berman A.H. et al. (2017), which proposed "Two branched-narrative virtual patient scenarios on stress and sleep problems in the KIBEHMEDx behavioral medicine MOOC".
 - [Undergraduate nursing students perceive global linear virtual patients as a relevant learning activity for integrating theory and practice](../claims/nursing-students-perceive-global-linear-vps-relevant-theory-practice.md) [+W] — attached 2026-11-10 from Georg C (2014), which proposed "Two global linear virtual patient cases authored in the Virtual Interactive Case (VIC) system".
+- [Interactive video cases in preparatory lectures significantly increased medical students' self-efficacy in patient-centredness during a psychiatry clerkship](../claims/video-cases-increase-patient-centredness-self-efficacy.md) [+W] — attached 2026-12-02 from Pedersen Kamilla et al. (2019), which proposed "Interactive video case teaching format for the psychiatric diagnostic interview".
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

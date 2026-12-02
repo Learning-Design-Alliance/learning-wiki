@@ -18,7 +18,7 @@ sources:
 # Information Processing Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 155 claims (93 for, 60 mixed, 2 against) · 103 studies (48 causal, 28 associational, 16 review, 5 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 24 of 103 report an effect size · 150 claims rest on one study
+> **Evidence** · 156 claims (94 for, 60 mixed, 2 against) · 104 studies (49 causal, 28 associational, 16 review, 5 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 24 of 104 report an effect size · 151 claims rest on one study
 
 ## Description
 Information Processing Theory treats learning as the movement and transformation of information through attention, working memory, encoding, storage, and retrieval. In broad terms, the theory asks what learners notice, how much they can actively process at once, how they organize new information, and how it becomes retrievable later.
@@ -219,6 +219,7 @@ Information processing models are often criticized as overly linear and serial, 
 - [Schema-congruent information is better remembered than incongruent information, with the benefit emerging after consolidation, and memory follows a U-shape with congruence stronger than novelty](../claims/schema-congruence-u-shape-memory.md) [+W] — attached 2026-12-01 from Muhmenthaler MC et al. (2023), which proposed "Integrative framework of attentional mechanisms and knowledge structures explaining memory costs and gains from cognitive conflict"; tests this page's relationship.
 - [Sleep following learning within a few hours enhances hippocampus-dependent declarative vocabulary memory in high school students](../claims/sleep-after-learning-enhances-declarative-vocabulary-memory.md) [+W] — attached 2026-12-01 from Gais et al. (2006), which proposed "Sleep-dependent memory consolidation extends to hippocampus-dependent declarative memory".
 - [Measures tapping combined processing and storage predict comprehension better than storage-only span measures](../claims/process-plus-storage-beats-storage-only.md) [+W] — attached 2026-12-01 from Meredith Daneman et al. (1996), which proposed "Daneman and Carpenter's working-memory account: comprehension depends on functional capacity shared between processing and storage".
+- [Semantic mapping produced significantly greater vocabulary gains than rote memorisation in a small UAE grade-12 experiment](../claims/semantic-mapping-outperforms-rote-memorisation-l2-vocabulary.md) [+W] — attached 2026-12-02 from Haytham M. Badr et al. (2019), which proposed "Information-processing and connectionist accounts of memory explain semantic mapping's advantage over rote memorisation".
 
 ## The evidence by question
 - *How large should a unit be, and does grouping static material help?* [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S]

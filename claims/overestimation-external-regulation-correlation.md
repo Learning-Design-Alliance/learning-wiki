@@ -48,3 +48,4 @@ Pearson correlation in the same survey. The article reports "r = 0.36, p = 0.01"
 - [Teachers' self-assessed reflection skill exceeds their externally assessed reflection level, with only a low correlation between the two](teacher-reflection-self-external-assessment-gap.md) — related
 - [ChatGPT use boosts university students' self-efficacy for task resolution, but self-efficacy barely tracks actual performance](chatgpt-boosts-self-efficacy-not-performance.md) — related
 - [Perceived usefulness of ChatGPT, an invalid cue, is associated with overestimation of performance](perceived-usefulness-invalid-metacognitive-cue.md) — related
+- [Students overestimate their skill performance under both feedback types, with significantly greater overestimation under positive feedback.](self-assessment-overestimation-both-feedback-types.md) — related

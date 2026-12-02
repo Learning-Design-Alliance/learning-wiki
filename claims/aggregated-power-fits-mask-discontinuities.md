@@ -73,3 +73,4 @@ Further simulations varying the shift-point exponent and first-trial RT distribu
 - [Reaction time means and standard deviations decreased from pre-test to post-test as power functions of practice with the same exponent in one uncontrolled pre-post study](power-function-speedup-and-sd-reduction.md) — related
 - [Autocorrelated residuals show the regular power function deviated systematically from observed aggregated data in two of five cases, while individual-strategy functions showed systematic deviation in only one](residual-autocorrelation-regular-power-function.md) — related
 - [Simulated races between algorithm and memory preserve the power law, with memory dominating after about 16 presentations](simulation-race-memory-dominates.md) — related
+- [Performance in the steering task improved with practice and was well approximated by a power law of practice](steering-performance-power-law-of-practice.md) — related

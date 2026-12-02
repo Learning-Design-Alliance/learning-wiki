@@ -103,3 +103,4 @@ Same thematic analysis of open-ended responses: constraints included needing mor
 - [Students most valued in-class group discussion and at-home video watching as elements improving their learning in the flipped classroom](in-class-discussion-and-videos-most-valued-flipped-elements.md) — related
 - [Students rated student-student interaction, learning materials and effort positively, but only a minority wanted to continue studying in the MOOC-based flipped format](mbfl-experience-survey-mixed.md) — related
 - [Students most often cited time management among the flipped classroom's effects on their self-directed learning readiness](sdlr-qualitative-themes-time-management-f41.md) — related
+- [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — related

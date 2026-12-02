@@ -52,3 +52,4 @@ Quasi-experimental comparison of two English 101 sections (Control n=30, Experim
 - Both ITS and traditionally instructed groups improved significantly from pre-test to post-test — a broader claim this one bears on
 - [The 70-80% ability subset was the only out-of-trend result, with a sudden improvement spike in the Facebook group and uniformly positive course ratings](seventy-eighty-subset-anomaly-spike.md) — a narrower finding that bears on this claim
 - [In Physics II, gains are lower overall, but students taking any Physics Suite component more than doubled their gain over the traditional-format-only group](physics2-any-suite-component-doubled-gain.md) — related
+- [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related

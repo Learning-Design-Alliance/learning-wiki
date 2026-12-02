@@ -61,3 +61,4 @@ Comparison of expert evaluation scores between overestimation and underestimatio
 - [Managers' self‐assessments may overestimate competence relative to staff experiences](self-assessment-may-overestimate-competence.md) — related
 - [Summative self-assessment tends to be inconsistent with external judgments, while consistency improves with experience, guidelines, feedback, and standards](self-assessment-consistency-summative-and-supports.md) — related
 - [Coupling self-assessment with external feedback and explicit benchmarks improves learners' self-assessment accuracy and dialogue quality](sa-feedback-benchmarks-improve-accuracy.md) — related
+- [Negative examiner feedback yields more accurate self-assessment of skill performance than positive feedback among nursing students.](negative-feedback-more-accurate-self-assessment.md) — related

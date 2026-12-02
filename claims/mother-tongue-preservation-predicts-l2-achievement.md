@@ -59,3 +59,4 @@ The review reports the UNESCO investigation by Skutnabb-Kangas and Toukomaa (197
 - [Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students](mother-tongue-fundamental-years-detrimental-impact.md) — related
 - [The article reports that L1 proficiency level is posited to predict L2 proficiency (developmental interdependence)](l1-proficiency-predicts-l2-proficiency-interdependence.md) — related
 - [Standard early-start English instruction with the L1 as medium of instruction produced no significant vocabulary development in the first year](standard-l1-medium-instruction-no-vocabulary-gain.md) — related
+- [Language of instruction is a barrier in Nepal, with basic-education textbooks published in only 24 of 123 identified languages](language-barrier-textbooks-24-languages-nepal.md) — related

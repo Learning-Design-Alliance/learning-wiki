@@ -58,6 +58,7 @@ The article recommends delivering innovative interventions through students' usu
 - [Integrate brief classroom-based SRL strategy training into regular math instruction](integrate-srl-training-into-regular-math-instruction.md)
 - [Train teachers through workshops to design their own task-relevant active math lessons rather than handing out a fixed manual](teacher-workshops-design-active-math-lessons.md)
 - [Implement TPSR through teacher co-design, professional development, and existing PE programs](tpsr-codesign-pd-implementation-strategy.md)
+- [Deliver EF training through regular classroom teachers supported by a manual and a brief concurrent in-service course](teacher-delivered-ef-training-implementation-strategy.md)
 
 ## Examples
 -

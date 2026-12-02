@@ -67,3 +67,4 @@ Multivariate logistic regression on SASS/TFS data controlling for student, teach
 - [Despite rapid expansion of alternative routes into teaching, little research exists to guide judgments about the effectiveness of different teacher training strategies](little-research-teacher-training-strategy-effectiveness.md) — related
 - [Turnover rates are about 50% higher in Title I schools than in non-Title I schools](turnover-50-percent-higher-title-i.md) — related
 - [Offering certification after program completion is associated with larger teacher knowledge gains (g = 1.39 vs. 0.86)](certification-associated-larger-knowledge-gains.md) — related
+- [Graduates of professional development schools persist in teaching longer than graduates of traditional teacher preparation programs](professional-development-schools-retention.md) — related

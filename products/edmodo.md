@@ -13,7 +13,7 @@ generated:
 # Edmodo
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (3 causal), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 Edmodo is a private educational micro-blogging and learning-management platform developed by Edmodo, Inc. for teachers, students, and parents to share assignments, quizzes, feedback, files, polls, calendars, and updates.
@@ -24,12 +24,14 @@ Edmodo is a private educational micro-blogging and learning-management platform 
 - **Edmodo educational social network as the delivery platform for both applications**: Edmodo is an educational social network used throughout the 12-week application in both the scenario based learning and reflective learning groups. The researcher opened group accounts, gave participants a 2-hour training on its use, announced all sharings, and "gave assignments to the prospective teachers over edmodo and collected them over edmodo again", also providing feedback on assignments. Scenarios were distributed over Edmodo a few days before each course session. (Hursen et al. (2017))
 - **Use a closed, secure social learning network such as Edmodo to give students a safe, private setting for self-directed learning activities.**: Edmodo is a closed social learning network considered unique compared to other SNSs because it gives a safe, private setting to users; each student has a private access code provided by the teacher and no strangers can join it. The researcher concluded that this characteristic helped the participants feel safe and hence they had great interest in the task because they realized that no strangers can see their own comments or comment on their own work. (Khodary (2017))
 - **Edmodo educational network used to announce PD PL scores**: Edmodo is the educational network used in PD PL to publish scores after each mechanism execution. The article notes people "could register as an instructor, student, or parent" and use facilities such as creating courses, messaging publicly and privately, making quizzes, and uploading exercises. Students need internet after each run to observe their payoffs. (Noorani et al. (2019))
+- **Edmodo as a secure social learning platform for EFL writing instruction**: Edmodo is a free, secure Web 2.0 social learning platform, described in the article as looking "like Facebook but is far more private and secure as a teaching platform", where only educators create accounts and students join with a group code. Teachers can upload tasks, send quizzes, give feedback, allocate grades, collect assignments and share files; students brainstorm on a discussion board, submit drafts, receive peer and teacher feedback, and keep an online backpack of their writing. In the study it served as the follow-up online environment for the experimental group's process writing. (Nuha Abdullah Alsmari (2019))
 
 ### Claims
 - [Saudi female secondary EFL students who used Edmodo alongside traditional teaching showed more positive EFL learning attitudes than a control group after six weeks](../claims/edmodo-blended-instruction-more-positive-efl-attitudes.md) [+M]
 - [Experimental students' perceptions of Edmodo were highly positive, ranking pedagogical purposes highest and social interaction lowest](../claims/highly-positive-student-perceptions-of-edmodo.md) [+M]
 - [Students reported technical difficulties with Edmodo more than financial ones, with the small mobile screen and slow internet the top challenges](../claims/edmodo-technical-and-financial-challenges.md) [~M]
 - [Scenario based learning produced higher academic achievement than reflective learning in a 12-week Teaching Practice course](../claims/sbl-higher-achievement-than-reflective-learning.md) [+M]
+- [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](../claims/edmodo-blended-improves-efl-paragraph-writing.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -39,3 +41,4 @@ Edmodo is a private educational micro-blogging and learning-management platform 
 - Hursen, C., & Gezer Fasli, F. (2017). Investigating the Efficiency of Scenario Based Learning and Reflective Learning Approaches in Teacher Education. European Journal of Contemporary Education, 6(2). https://doi.org/10.13187/ejced.2017.2.264
 - Khodary, M. M. (2017). Edmodo Use to Develop Saudi EFL Students' Self-Directed Learning. English Language Teaching, 10(2), 123. http://dx.doi.org/10.5539/elt.v10n2p123
 - Noorani, S. F., Manshaei, M. H., Montazeri, M. A., & Omoomi, B. (2019). Fostering Peer Learning through a New Game-Theoretical Approach in a Blended Learning Environment. https://arxiv.org/abs/1910.12235. [doi:10.48550/arxiv.1910.12235](https://doi.org/10.48550/arxiv.1910.12235)
+- Nuha Abdullah Alsmari. (2019). Fostering EFL Students’ Paragraph Writing Using Edmodo. English Language Teaching, 12(10). https://doi.org/10.5539/elt.v12n10p44

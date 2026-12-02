@@ -14,7 +14,7 @@ generated:
 # Inquiry-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 32 claims (18 for, 11 mixed, 3 against) · 31 studies (13 causal, 7 quant-synthesis, 7 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 6 of 31 report an effect size · 28 claims rest on one study
+> **Evidence** · 33 claims (18 for, 12 mixed, 3 against) · 32 studies (14 causal, 7 quant-synthesis, 7 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 6 of 32 report an effect size · 29 claims rest on one study
 
 ## Description
 Inquiry-based learning is the element in which learners investigate questions, evidence, or problems in order to build understanding through guided exploration.
@@ -81,6 +81,7 @@ Inquiry-based learning is the element in which learners investigate questions, e
 - [Prior Nigerian studies on guided inquiry versus conventional teaching report mixed results, with one study finding the conventional method superior](../claims/guided-inquiry-prior-evidence-mixed.md) [~W]
 - [Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course](../claims/inquiry-greater-achievement-gains-than-traditional.md) [+W]
 - [Students most enjoyed conducting experiments during the inquiry-based process and generally gave no negative feedback](../claims/students-enjoyed-conducting-experiments-most.md) [~W]
+- [In one single-group pretest-to-posttest study with no comparison group, students in guided-inquiry laboratory courses showed no overall change in experimental design skills, while lowest-quartile students' EDAT scores rose significantly on all measures](../claims/guided-inquiry-lowest-quartile-edat-gains.md) [~W] — attached 2026-12-02 from Blumer Lawrence S. (2019), which proposed "Bean beetle guided-inquiry laboratory modules with faculty professional development workshops"; tests this page's relationship.
 
 ## The evidence by question
 - *Does inquiry-based teaching raise science achievement over the usual instruction?* [Inquiry Based Teaching Improves Science Achievement](../claims/inquiry-based-teaching-improves-science-achievement.md) [+S]

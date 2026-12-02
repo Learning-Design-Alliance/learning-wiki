@@ -76,3 +76,4 @@ Random-effects meta-analysis for mastery-avoidance goals and depression (Table 3
 - [Mastery-avoidance goals show no significant association with academic dishonesty](mastery-avoidance-null-dishonesty.md) — related
 - Higher trait depression, anxiety, and negative emotionality are associated with setting higher baseline goals (Study 1) — related
 - [Avoidance goals show almost uniformly negative findings in Western cultures](avoidance-goals-uniformly-negative.md) — reports the opposite
+- [Security values are positively related to performance-avoidance goal orientation, but this held only in the academic samples and not in the work sample](security-values-related-performance-avoidance.md) — related

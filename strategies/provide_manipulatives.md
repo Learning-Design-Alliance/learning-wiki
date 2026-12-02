@@ -85,6 +85,7 @@ Manipulatives work by grounding abstract symbols in perceptual, enactive experie
 - [Research-based instructional strategies: jigsaw, discovery-based learning, CRA manipulatives, and technology](focus-instructional-strategies-strategy.md)
 - [Sequence instruction as Experience, Name, Speak, Apply, Repeat for each new abstract concept](ensar-five-component-sequencing-strategy.md)
 - [Mathematica programming assignments to build mental representations of mathematical objects](mathematica-assignments-mental-representations.md)
+- [Teach fractions through the three-stage CPA sequence: concrete objects, then pictorial representation, then abstract writing](cpa-three-stage-fraction-sequence.md)
 
 ## Examples
 - **Cognitively Guided Instruction** ([CGI for Math](../principles/responsive-teaching.md)) — children model word problems with counters and drawings; teachers use the children's own strategies, not a prescribed procedure, to connect actions to notation.

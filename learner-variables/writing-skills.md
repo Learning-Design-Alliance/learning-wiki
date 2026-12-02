@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 243 claims (170 show a difference, 44 mixed, 29 no difference) · 142 studies (74 causal, 29 associational, 16 review, 13 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 43 of 142 report an effect size · 238 claims rest on one study
+> **Evidence** · 244 claims (171 show a difference, 44 mixed, 29 no difference) · 143 studies (75 causal, 29 associational, 16 review, 13 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 43 of 143 report an effect size · 239 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -313,6 +313,7 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [No statistically significant difference between Direct Instruction and Modeling effects on writing quality in either individual or collaborative tasks](../claims/direct-instruction-versus-modeling-no-difference-writing-quality.md) [-M] — measured as an outcome of the instruction studied
 - [Writing quality correlates strongly with conceptual mastery but only weakly with critical thinking skills](../claims/writing-quality-correlates-conceptual-mastery.md) [~M] — learners who differ on it differ in outcomes
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](../claims/ct-infusion-writing-outperforms-writing-only.md) [+M] — measured as an outcome of the instruction studied
+- [Fourth graders receiving any of the three writing interventions showed higher writing quality than students in the comparison condition](../claims/writing-intervention-groups-beat-comparison-h1.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Individual Achievement Test (Third Edition)** (Breaux & Frey, 2010): This multi-battery test can be used in a variety of settings to measure ability and screen for potential learning disabilities. There are extensive written expression sub-tests to analyze Composition abilities.

@@ -55,3 +55,4 @@ Meta-regression across intervention methods in the 28 RCTs. The article reports 
 - [Visuospatial n-back working memory training did not improve phonological awareness in Chinese children with dyslexia](visuospatial-wm-training-no-phonological-gain.md) — a narrower finding that bears on this claim
 - [Phonological n-back working memory training improved fast word naming speed in Chinese children with dyslexia](phonological-wm-training-improved-fast-word-naming.md) — a narrower finding that bears on this claim
 - [Only metalinguistic training improved children's phonological skills, in both Chinese and English, with no significant gains in the working-memory or control groups](metalinguistic-training-phonological-skills-gains.md) — related
+- [Dyslexic groups differed significantly from controls in literacy, working-memory, and phonological measures but not in nonverbal intelligence or receptive vocabulary](dyslexics-profile-literacy-wm-phonology.md) — related

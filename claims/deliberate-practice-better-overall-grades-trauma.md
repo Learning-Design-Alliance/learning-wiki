@@ -51,3 +51,4 @@ In the same RCT, overall grades on the OSCE-based assessment (passing level set 
 - [Deliberate practice students report significantly higher confidence and preparedness than conventional lecture students](deliberate-practice-higher-confidence-preparedness.md) — related
 - [Deliberate practice yields significantly higher OSCE scores than conventional lecture in trauma training for pre-clinical medical students](deliberate-practice-higher-osce-trauma-training.md) — related
 - [Near-peer course participants received substantially higher OSCE grades, with 18 of 25 earning 'very good' versus none in the control group](near-peer-higher-osce-grades.md) — related
+- [Simulation-based instruction with deliberate practice is far more effective for teaching quality than simulation without deliberate practice](deliberate-practice-simulation-teacher-prep.md) — related

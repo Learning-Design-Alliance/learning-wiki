@@ -66,3 +66,4 @@ Post-intervention qualitative survey of providers at both hospitals; 25 of 28 sp
 - [Mental Health First Aid training increases high school teachers' mental health knowledge, with gains sustained at 6 months](mhfa-training-increases-teacher-mental-health-knowledge.md) — related
 - [Pre- and post-exercise surveys of two six-student teams gauged shifts in students' awareness of open-source science and open hardware](student-teams-osh-awareness-surveys.md) — related
 - [A prior intervention (Healthy Start Program) was associated with increased educator confidence, skills and knowledge at six months, but gains were not retained at 12 months.](healthy-start-gains-not-retained-12-months.md) — related
+- [Students who completed at least half the Web-based modules showed greater immediate gains in mental health knowledge and positive automatic thoughts than low completers, with no sustained difference at 6 months](doremifa-high-completion-immediate-gains.md) — related

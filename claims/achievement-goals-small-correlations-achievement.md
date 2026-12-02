@@ -87,3 +87,4 @@ The same meta-analytic section reports "Negative associations were also found be
 - [Approach motivations are associated with higher academic achievement and avoidance motivations with lower academic achievement](approach-goals-higher-avoidance-lower-achievement.md) — possibly the same claim (merge candidate)
 - [Children's mastery goal orientation shows no association with math achievement outcomes in the primary grades](mastery-goals-no-achievement-link-primary-math.md) — reports the opposite
 - [Performance-approach goal orientation was not negatively related to math achievement in this primary-grade sample](performance-approach-not-negative-primary-math.md) — a narrower finding that bears on this claim
+- [Self-direction values are positively related to mastery goal orientation across all three studies](self-direction-values-related-mastery.md) — related

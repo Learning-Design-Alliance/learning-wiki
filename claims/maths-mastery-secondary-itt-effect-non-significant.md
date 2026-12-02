@@ -47,3 +47,4 @@ Clustered RCT with 44 schools and 5,938 pupils analysing Progress in Maths post-
 ## Related Claims
 - [Combining this Year 1 trial with a second randomised controlled trial of Mathematics Mastery in Year 7 yields a statistically significant average impact of one additional month's progress](mathematics-mastery-combined-meta-analysis-one-month.md) — related
 - Year 1 pupils in schools adopting Mathematics Mastery scored on average +0.10 standard deviations higher on the Number Knowledge post-test, an effect not statistically significant at the 5% level — related
+- [Using the Inspire Maths materials and teaching approach from September produced a small but significant positive effect on Year 1 pupils' mathematics progress by Term 3](inspire-maths-term3-significant-progress-gain.md) — related

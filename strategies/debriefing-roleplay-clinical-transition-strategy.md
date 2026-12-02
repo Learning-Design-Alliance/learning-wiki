@@ -48,6 +48,7 @@ The authors argue that role-play with standardized patients and guided debriefin
 - [Blend peer-assisted learning with scenario simulation: role-assigned team simulation with peer feedback and instructor-led debriefing for trauma first aid training](peer-assisted-scenario-simulation-blended-training.md)
 - [Use breakout-room role-play and simulation with instructor and peer observation and immediate real-time feedback](breakout-room-role-play-real-time-feedback.md)
 - [Use role-playing as a teaching method for clinical-skills training of operating room nursing students and revise the curriculum to include empathy](role-playing-teaching-method-or-nursing-curriculum.md)
+- [Standardized-patient simulation sessions with demonstration, practice, self-evaluation, teacher evaluation, and reflection diaries](sp-simulation-session-structure-nursing.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 230 claims (165 show a difference, 27 mixed, 38 no difference) · 188 studies (96 causal, 25 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 32 of 188 report an effect size · 224 claims rest on one study
+> **Evidence** · 232 claims (166 show a difference, 27 mixed, 39 no difference) · 191 studies (99 causal, 25 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 34 of 191 report an effect size · 225 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -287,6 +287,8 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Social problem-solving gains from the IY program were maintained at permanence measurement, while behavioral problem differences were not reported as significant at follow-up](../claims/iy-social-problem-solving-gains-permanence.md) [+M] — measured as an outcome of the instruction studied
 - [Students taught with problem posing achieved better problem-solving ability than students taught conventionally](../claims/problem-posing-better-than-conventional.md) [+M] — measured as an outcome of the instruction studied
 - [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](../claims/problem-solving-strategies-positive-effects.md) [+M] — measured as an outcome of the instruction studied
+- [Montessori and control preschool children show no differences in social problem-solving or creativity across the study](../claims/montessori-null-social-problem-solving-creativity.md) [-S] — measured as an outcome of the instruction studied
+- [The earthcomm learning model significantly improves high school students' environmental problem-solving skills compared to conventional learning](../claims/earthcomm-improves-environmental-problem-solving-skills.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

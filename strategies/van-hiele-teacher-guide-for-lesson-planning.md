@@ -50,6 +50,7 @@ The study recommends that schools "Get the benefit of the teacher guide book whi
 ## Related Strategies
 
 - [Teach two-dimensional shape properties through Logo construction activities sequenced by van Hiele phases](logo-van-hiele-phase-based-shape-instruction.md)
+- [Use van Hiele-based modules, with dynamic geometry software where available, to help elementary students progress through van Hiele levels](vanhiele-modules-with-geometry-software-strategy.md)
 
 ## Examples
 -

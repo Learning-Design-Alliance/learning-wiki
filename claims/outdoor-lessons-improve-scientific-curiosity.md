@@ -70,3 +70,4 @@ Paired-samples t-tests within groups on scientific curiosity: eco-hunt t(62) = -
 - Groups were equivalent at pre-test but differed significantly at post-test — related
 - Curiosity was stimulated by both outdoor and indoor experiential programmes but not by traditional teaching methods, with the outdoor programme more effective — related
 - [Curiosity was the only self-concept domain to change: control-group children showed a pre-to-post increase and scored higher than the tablet-game group at post-test](control-group-curiosity-increase.md) — related
+- [The intervention increased children's epistemic curiosity relative to the control group](science-intervention-increases-epistemic-curiosity.md) — related

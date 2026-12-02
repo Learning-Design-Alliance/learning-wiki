@@ -48,6 +48,7 @@ The study recommends professional development for science teachers centered on t
 ## Related Strategies
 
 - [Recommendations: train teachers on the modules strategy and supply supporting textbooks and references](modules-strategy-teacher-training-and-materials-strategy.md)
+- [Hold teacher training workshops on using the Montessori approach in science classes](montessori-science-teacher-training-workshops.md)
 
 ## Examples
 -

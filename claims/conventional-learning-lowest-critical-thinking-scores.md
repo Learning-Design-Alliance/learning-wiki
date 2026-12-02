@@ -56,3 +56,4 @@ LSD comparison of combination groups in the quasi-experiment: conventional learn
 - [The interaction between learning model and academic ability significantly affects pre-service teachers' critical thinking skills](learning-by-academic-ability-interaction-critical-thinking.md) — related
 - [Under traditional learning, high academic students' creative thinking improvement exceeded low academic students'](traditional-learning-high-academic-improve-more.md) — related
 - [Among the four model-by-ability groups, open inquiry with high academic ability scored highest and conventional with low ability lowest](open-inquiry-high-group-highest-metacognitive.md) — related
+- [The Generative Learning module with high-motivation students yields the highest analytical thinking scores, and lifts low-motivation students to the level of high-motivation conventional-module students](gl-module-hrm-highest-lrm-matches-hrm-conventional.md) — related

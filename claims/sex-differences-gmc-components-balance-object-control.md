@@ -51,3 +51,4 @@ Descriptive statistics by sex (Table 1) from the cross-sectional sample of 451 s
 - [Gross motor competence correlates positively with academic achievement for the total sample, but not for boys' aiming-catching and dynamic balance](gmc-aa-correlations-significant-total-not-all-boys.md) — related
 - [Executive functions fully mediate the association between gross motor competence and academic achievement in boys but not in girls](efs-mediate-gmc-aa-boys-not-girls.md) — related
 - [Beginner basketball players receiving balanced diet, mental training, and throwing practice together made the best progress in free throw success](diet-mental-training-group-best-free-throw-progress.md) — related
+- [Game education improved girls' performance on all measured skills except stopping, and boys' on all except stopping and catching, with ball catching favouring girls](gender-patterns-game-education-motor-gains.md) — related

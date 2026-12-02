@@ -50,6 +50,7 @@ The article recommends virtual human simulation as a means of providing "a safe 
 - [Role Play](role-play.md)
 - [Use standardized patient social history encounters, reflective writing, and a mini-OSCE practice to teach SDH history collection](sp-social-history-reflective-writing-mini-osce-strategy.md)
 - [Offer conversation training with simulated patients to prepare international medical students for patient encounters](conversation-training-simulated-patients-international-students.md)
+- [Provide performance feedback in an emotionally safe environment while working to close the gap between self-rated and objective assessments.](emotionally-safe-feedback-strategy.md)
 
 ## Examples
 -

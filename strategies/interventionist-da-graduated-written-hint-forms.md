@@ -53,6 +53,7 @@ In this study's interventionist DA, the mediator gave every learner the same hin
 
 - [Use structured hints graduated from implicit to explicit during DA mediation](structured-hints-da-mediation-strategy.md)
 - [Hint Design](hint-design.md)
+- [Use graduated prompting mediation in three steps per task during individual dynamic assessment sessions](graduated-prompting-three-step-mediation-strategy.md)
 
 ## Examples
 -

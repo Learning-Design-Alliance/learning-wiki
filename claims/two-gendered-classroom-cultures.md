@@ -82,3 +82,4 @@ From the strong girls section: in the one group where boys did not dominate the 
 - [Classroom observations revealed uneven adherence to training, with repetition and chorus reading still dominating classes](observations-uneven-adherence-chorus-reading.md) — related
 - [Teachers acted on social inequities by flexibly distributing resources, promoting marginalized groups, and critically reflecting on power and their own positionality](acting-on-social-inequities-hpe.md) — related
 - [Girls declined significantly from pretest rule while boys did not, across all conditions](gender-difference-collaboration-decline.md) — related
+- [No gender difference in social skill development except a marginal one in hyperactivity favoring girls](no-gender-difference-social-skill-development-except-hyperactivity.md) — related

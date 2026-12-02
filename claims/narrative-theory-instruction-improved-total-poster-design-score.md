@@ -50,3 +50,4 @@ One-way ANOVA of posttest scores in a matched-group teaching experiment: 30 fres
 - [Narrative theory instruction improved students' visual aesthetic scores for poster design](narrative-theory-improved-visual-aesthetic-scores.md) — a narrower finding that bears on this claim
 - [Narrative theory instruction did not significantly change expressive technique scores for poster design](narrative-theory-no-significant-expressive-technique-difference.md) — related
 - [Posttest scoring by three judges showed high inter-judge reliability across all four poster dimensions](posttest-judge-reliability-kendall-w.md) — related
+- [Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks](digital-posters-improve-efl-engagement.md) — related

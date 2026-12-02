@@ -50,3 +50,4 @@ Technical skill was tested pre- and post-course with an abbreviated BSTAT in a l
 - [Cognitive knowledge scores rose significantly from pre-test to post-test after a one-day introductory bronchoscopy course, in one uncontrolled pre-test/post-test study, among first-year pulmonary and critical care trainees](one-day-bronchoscopy-course-cognitive-knowledge-gain.md) — related
 - [Flexible bronchoscopy simulation-based training improves novice trainees' skills when evaluated in a simulation setting](fb-sbt-effective-simulation-setting.md) — a broader claim this one bears on
 - [Novice bronchoscopists' overall performance score rose from 5.9% to 25.5% (p = 0.002) after simulation self-training, in one uncontrolled pre-post study](simulator-self-training-raises-novice-bronchoscopy-performance.md) — related
+- [The mentoring class showed a large post-test gain while the conventional class showed little gain.](mentoring-class-large-posttest-gain.md) — related

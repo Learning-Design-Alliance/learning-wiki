@@ -50,3 +50,4 @@ Arithmetic fluency (3-min Basic Arithmetic test covering all four operations) an
 - [The multi-component intervention produced statistically significant advantages over business-as-usual on one decoding measure (ES = 0.58) and one fluency measure (ES = 0.46), but not on reading comprehension](intervention-gains-decoding-fluency-not-comprehension.md) — related
 - [Assigning schools to use RM-CC5 as their core Grade 5 mathematics curriculum for a full year did not significantly change state assessment achievement compared with business-as-usual schools](rm-cc5-core-curriculum-null-achievement-effect.md) — related
 - [No transfer effect from addition strategy training to subtraction fluency](no-transfer-to-subtraction-fluency.md) — related
+- [In the pilot cluster-RCT, grade 5 students taught with JUMP Math progressed significantly more than school-board peers on math fluency over about 5 months](jump-pilot-math-fluency-gains.md) — reports the opposite

@@ -49,3 +49,4 @@ Physician assessments of trainee competency at baseline and end-of-rotation in t
 - [OSCAR framework-based training produced greater improvement in trainees' agreement with framework-related statements 1–2 than regular framework training](oscar-greater-framework-statement-improvement.md) — related
 - [OSCAR-based training produced greater improvement in skill-related statements 1–2 than regular framework training](oscar-greater-skill-statement-improvement.md) — related
 - [In the intervention group, self-assessed improvement correlated significantly with physician-assessed improvement; in the regular group it did not](self-physician-correlation-intervention-only.md) — related
+- [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](cl-first-year-blinded-cbl-reasoning-gains.md) — related

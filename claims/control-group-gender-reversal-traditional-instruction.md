@@ -52,3 +52,4 @@ Gender comparison in the traditional-instruction control group (Table 8; 46 male
 - Female groups performed better than male groups when using the AR platform, reversing the gender pattern seen in the print-manual treatment — related
 - Male and female clicker users did not differ significantly in ESP post-test scores, but only males improved significantly from pre-test to post-test — related
 - [Pre-test OSCE scores differed by age and gender, but post-test scores did not](pre-test-osce-scores-differed-by-age-gender.md) — related
+- [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related

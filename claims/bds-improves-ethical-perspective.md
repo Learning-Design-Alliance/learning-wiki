@@ -71,3 +71,4 @@ Item-level WWC calculations in Appendix A4 for the ethical perspective scale: Di
 - [Building Decision Skills combined with service learning has potentially positive effects on high school students' knowledge, attitudes, and values](bds-service-learning-potentially-positive-kav.md) — a broader claim this one bears on
 - [Building Decision Skills plus service learning showed no statistically significant effects on self-esteem, general social responsibility, or anticipated community participation](bds-null-self-esteem-general-responsibility.md) — related
 - Participating youth appeared to develop perspective-taking skills, with 84% of students reporting greater openness to others' perspectives — related
+- [A PBL-based biotechnology module with socioscientific cases produced significantly higher socioscientific decision-making skill scores than school biology textbooks in a quasi-experiment](pbl-biotech-module-higher-ssi-decision-scores.md) — related

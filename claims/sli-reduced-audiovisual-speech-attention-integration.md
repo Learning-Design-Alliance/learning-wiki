@@ -58,3 +58,4 @@ The review reports, citing studies using psychophysics, eye tracking, and EEG/ER
 - [Children with language or attention disorders and second-language learners are more impaired by noise in speech perception than age-matched controls](vulnerable-children-more-noise-impaired-speech-perception.md) — related
 - [Audiovisual attention decomposition via forward encoding and variance partitioning yields VAC, AAC, and SAC as surrogate indicators, not direct measures of attention](audiovisual-attention-decomposition-surrogate-indicators.md) — related
 - [Perceptual fading training improved phonemic discrimination and identification and replaced allophonic discrimination peaks with phonemic peaks in SLI children](perceptual-fading-improves-phonemic-discrimination-sli.md) — related
+- [Voiceless/voiced-based orthographic errors are believed to be related to auditory temporal processing impairments](voicing-errors-linked-to-temporal-processing.md) — related

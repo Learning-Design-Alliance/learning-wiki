@@ -59,3 +59,4 @@ Content analysis of questionnaire responses on motivation factors; Table 12 prin
 - [Remote flipped classrooms give pharmacy students time flexibility to engage with recorded lectures and revisit content at their convenience](remote-flipped-flexibility-recorded-lectures.md) — related
 - [Students most frequently watched and requested surgery/suturing and animal-handling content, and analytics show suturing videos are the most viewed internationally](suturing-and-handling-content-most-demanded.md) — related
 - [Participants most often cited that the course awakened curiosity (Despertar curiosidade, 56% of reports), with new methodologies and contribution to professional performance also prominent](curiosity-awakening-top-positive-point-astronomy-cpd.md) — related
+- [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — a broader claim this one bears on

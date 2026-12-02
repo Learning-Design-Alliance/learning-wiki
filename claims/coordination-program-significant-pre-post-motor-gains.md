@@ -49,3 +49,4 @@ Paired-samples t tests on the experimental group (n=30 per the table rows) acros
 - [At post-test the experimental group significantly outperformed the control group on all six motor tests, at significance levels varying from p<0.05 to p<0.001](post-test-experimental-outperforms-control-motor-tests.md) — related
 - The content of coordination programs that most effectively improves agility remains unclear — related
 - [The Skills4Genius program improved speed and agility but not vertical jump in 9-10-year-old children](skills4genius-speed-agility-not-vertical-jump.md) — related
+- [Post-test motor performance differences between the game-education and control groups favoured the experimental group](game-education-outperforms-daily-activity-posttest.md) — related

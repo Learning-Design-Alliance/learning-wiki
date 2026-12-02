@@ -56,3 +56,4 @@ The review's own synthesis of nine OER efficacy studies, reporting that "Three h
 - [Concerns about whether OER decrease the effectiveness of student learning remain unsolved](oer-effectiveness-concerns-unsolved.md) — reports the opposite
 - OER outcome studies that lack a hypothesized explanatory mechanism are license comparison studies prone to finding no significant differences — related
 - [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](tel-substitutions-nonsignificant-effects.md) — related
+- [College students randomized to read an open versus commercial textbook excerpt show no statistically significant difference in learning performance on a standardized assessment](randomized-open-vs-commercial-textbook-learning-null.md) — a narrower finding that bears on this claim

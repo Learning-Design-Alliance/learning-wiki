@@ -82,3 +82,4 @@ Model 1 main effect of teacher-rated relationship quality (STRS composite of clo
 - [EF strongly predicts mathematics achievement with an unusually large standardized path (β ≈ 0.96–0.97)](ef-strongly-predicts-math-latent-path.md) — related
 - [Age negatively moderates the path from executive function to mathematics achievement, while gender and age moderation is non-significant on all other paths in both models](age-negatively-moderates-ef-mathematics-path.md) — related
 - [Family background covariates relate similarly to Reading and Science but differently to Math, while contextual covariates act similarly across outcomes](background-reading-science-vs-math-pattern.md) — related
+- [In Montessori classrooms, initial executive function does not predict academic achievement growth, unlike in conventional schools](montessori-executive-function-achievement-decoupling.md) — related

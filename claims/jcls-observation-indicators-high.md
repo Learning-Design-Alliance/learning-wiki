@@ -51,3 +51,4 @@ Observation of the 22 valid experimental-group learners using indicators for eng
 - Children perceived the JCLS as highly useful and easy to use, with PU and PEOU means near the scale maximum — related
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Chladni-figure activities made resonance directly observable for students in the sound learning path](chladni-figures-resonance-observability.md) — related
+- [Classroom observation: collaborative TPS/m-Learning lessons showed more active students, presentation courage, and a fun learning atmosphere](observed-engagement-gains-tps-mlearning.md) — related

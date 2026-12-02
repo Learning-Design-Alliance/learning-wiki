@@ -51,3 +51,4 @@ Descriptive fidelity analysis in which teachers videotaped MTP-M/S implementatio
 - [Teachers receiving BEST in CLASS showed higher observed adherence and competence in delivering the intervention practices at posttest than comparison teachers](best-in-class-higher-adherence-competence.md) — related
 - Treatment teachers showed relatively high fidelity to the ECHOS model, with adherence and quality scores increasing slightly from mid-year to year end — related
 - [FSN coaches and teachers implemented core program components with excellent adherence, with implementation quality lower during the teacher phase than the coach phase](fsn-high-fidelity-teacher-phase-quality-lower.md) — related
+- [Most observed teachers implemented their assigned curriculum, but fidelity was questionable for grade 6 business-as-usual classes, where 36% were coded as JUMP lessons](scale-up-implementation-fidelity-grade6-sb2-concern.md) — related

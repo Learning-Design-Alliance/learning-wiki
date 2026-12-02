@@ -90,6 +90,7 @@ Cultural awareness is a precondition for [Culturally Responsive Teaching](../pri
 - [Build identity safety through empathy-building, connection tools, and values affirmation routines](identity-safety-relationship-building-strategies.md)
 - [Implement anti-bias curricular models with four goals to build culturally relevant, strength-based classrooms](anti-bias-curriculum-four-goals-strategy.md)
 - [Intercultural programming to enhance socio-emotional engagement for probation students](intercultural-programming-socioemotional-engagement.md)
+- [Teachers should build positive disposition through awareness, optimized mental functions, and their own positive disposition and social/communication skills](teacher-disposition-awareness-and-skills-recommendations.md)
 
 ## Examples
 - **Culturally Responsive Teaching institutes** (e.g., work based on Gay, 2010, and Hammond's *Culturally Responsive Teaching and the Brain*) combine self-reflection protocols with instructional rehearsal and coaching.

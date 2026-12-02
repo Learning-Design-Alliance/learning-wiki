@@ -51,3 +51,4 @@ Independent t tests in the same quasi-experimental nursing cohort comparing ESL 
 - [Writing self-efficacy is negatively correlated with both state and trait anxiety, but anxiety does not change over a discipline-specific writing course](wse-negatively-correlated-anxiety-stable.md) — related
 - [Self-efficacy positively and test anxiety negatively predicted classroom grades, while test anxiety positively predicted cognitive strategy use but negatively predicted regulatory strategy use](self-efficacy-and-test-anxiety-predict-performance.md) — related
 - [Writing self-efficacy correlates with paper and final grades only when measured proximal to performance (T3), not at earlier time points](wse-grades-correlate-only-proximal-t3.md) — related
+- [Students report significantly higher positive emotions during ESL lessons, with no significant change in negative emotions or anxiety](esl-increases-student-positive-emotions.md) — related

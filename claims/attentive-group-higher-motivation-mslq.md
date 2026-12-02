@@ -79,3 +79,4 @@ MSLQ task value subscale with printed effect size ω2 = 0.137, significant betwe
 - [Attentive-group participants reported higher overall engagement than non-attentive participants, with significant group differences on the focused attention and reward factor subscales but not on perceived usability or aesthetic elements](attentive-group-higher-engagement.md) — related
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related
+- [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related

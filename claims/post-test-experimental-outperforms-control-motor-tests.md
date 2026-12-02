@@ -50,3 +50,4 @@ Independent-samples t tests comparing post-test means of the experimental (n=30)
 - [A one-way ANOVA on the same data verified the t-test finding that the experimental group outperformed the control group on total marks](anova-verifies-prw-total-score-advantage.md) — related
 - The content of coordination programs that most effectively improves agility remains unclear — related
 - [The Skills4Genius program improved speed and agility but not vertical jump in 9-10-year-old children](skills4genius-speed-agility-not-vertical-jump.md) — related
+- [Post-test motor performance differences between the game-education and control groups favoured the experimental group](game-education-outperforms-daily-activity-posttest.md) — possibly the same claim (merge candidate)

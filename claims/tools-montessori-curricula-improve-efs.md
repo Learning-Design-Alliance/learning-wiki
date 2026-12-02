@@ -76,3 +76,6 @@ The review reports a lottery-based comparison of children entering an AMI-approv
 - [An after-school EF/VS intervention improves directly assessed executive function in kindergarten and first-grade children (intent-to-treat)](after-school-intervention-improves-executive-function.md) — related
 - [Curricular interventions including Tools of the Mind and Promoting Alternative Thinking Strategies can improve preschoolers' EF skills](curricular-interventions-improve-preschool-ef.md) — related
 - [By May, kindergarten children in Tools of the Mind classrooms made significantly greater reading progress than children in control classrooms, with three times as many reading at Grade 1 level or higher](tools-rct-greater-reading-progress.md) — related
+- [The EF training improved preschoolers' spontaneous writing performance](ef-training-improves-writing-task.md) — related
+- [Montessori preschool children show greater mastery orientation by the latter half of preschool](montessori-preschool-mastery-orientation.md) — related
+- [Montessori preschool children are relatively more positive about academic tasks than controls](montessori-preschool-school-enjoyment.md) — related

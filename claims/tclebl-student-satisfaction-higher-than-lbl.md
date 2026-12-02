@@ -60,3 +60,4 @@ Student questionnaire (10-point VAS) comparing the TCLEBL group (n = 21) with th
 - [FC-TCLEBL students scored higher than LBC students on clinical practice skills assessment for diabetic retinopathy, including teamwork and individual components](fc-tclebl-higher-clinical-practice-skills-scores.md) — related
 - [FC-TCLEBL students self-reported improved clinical thinking ability and independent learning ability after class, while LBC students did not](fc-tclebl-self-evaluated-ability-gains.md) — related
 - [Teachers rated the FC-TCLEBL class more favorably than the LBC class on student understanding, enjoyment, and expectations](fc-tclebl-teacher-feedback-favorable.md) — related
+- [FC students held significantly more positive attitudes toward and satisfaction with the teaching model than LBL students on most measured attributes](fc-positive-attitudes-satisfaction.md) — related

@@ -143,3 +143,4 @@ This synthesis analyzed 138 studies conducted between 1984 and 2002 addressing t
 - [Students and teachers reported a need to balance student-directed inquiry with teacher-directed instruction when using the simulation](fgd-balance-student-inquiry-teacher-instruction.md) — related
 - [Teacher guidance more than doubles the effect of inquiry-based learning in science](teacher-guidance-moderates-inquiry-based-science-learning.md) — related
 - [Guided discovery is the most frequently used classroom methodology in K-6 CT interventions (63 of 207 studies), with an overall emphasis on interactive, student-centered approaches](guided-discovery-most-common-methodology-k6-ct.md) — related
+- [Inquiry-based learning shows the largest course-based learning method effects, and active learning methods outperform visually based and explanation based learning on student performance](inquiry-based-learning-largest-course-method-effect.md) — related

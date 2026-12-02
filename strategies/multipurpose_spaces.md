@@ -60,8 +60,10 @@ The physical environment functions as a channel of [instruction](../principles/c
 6. Pair the space with pedagogy: a flexible room used for lecture-only delivers no benefit [Active learning improves exam performance.](../claims/active-learning-improves-exam-performance.md) [+S]
 
 ## Related Strategies
+
 - [Acoustics and Noise Management](acoustics_and_noise_management.md) — the sensory precondition that determines whether simultaneous activities can coexist
 - [Flipped Classroom](../principles/flipped-learning.md) — in-class time shifts to interactive work, raising demand for reconfigurable space
+- [Retrofit existing computer or engineering labs into collaborative ALC-style spaces by rearranging furniture and adding commodity displays and whiteboards](retrofit-lab-into-economy-alc-strategy.md)
 
 ## Examples
 - **SCALE-UP (North Carolina State University)** — purpose-built rooms with round tables for nine students, shared laptops, and whiteboards on the walls; replicated at hundreds of institutions ([https://www.ncsu.edu/per/scaleup.html](https://www.ncsu.edu/per/scaleup.html)).

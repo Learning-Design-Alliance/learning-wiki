@@ -54,3 +54,4 @@ Retrospective cost analysis comparing delivery costs: total delivery costs were 
 - [FSP-TCM total cost ($7590.00) was significantly lower than OSP-TCM total cost ($17415.60)](fsp-tcm-lower-cost-than-osp-tcm.md) — related
 - [The emotional stimulus video costs substantially less to produce than the announced practical assessment it replaces](emotional-stimulus-video-lower-cost-than-assessment.md) — related
 - [Virtualizing research seminars saves substantial funds that can be redirected to research positions](virtual-seminars-save-travel-costs.md) — related
+- [The Hybrid course cost roughly 40% less to deliver than the In-person course in both countries](hybrid-course-cost-savings-40-percent.md) — related

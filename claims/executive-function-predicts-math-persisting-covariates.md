@@ -77,3 +77,4 @@ Model B growth model adding receptive vocabulary and processing speed measured a
 - [Children's inhibitory control is positively related to math achievement as a main effect, independent of parental input](inhibitory-control-main-effect-math.md) — a narrower finding that bears on this claim
 - [An after-school EF/VS intervention improves directly assessed executive function in kindergarten and first-grade children (intent-to-treat)](after-school-intervention-improves-executive-function.md) — related
 - [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary and fluid-reasoning gains specific to high-poverty schools](tools-mind-kindergarten-academic-gains.md) — related
+- [In Montessori classrooms, initial executive function does not predict academic achievement growth, unlike in conventional schools](montessori-executive-function-achievement-decoupling.md) — related

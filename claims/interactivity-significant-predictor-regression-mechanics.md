@@ -69,3 +69,4 @@ Regression Model 3 for CSEM Gain (N=154) across the four E&M classes, with inter
 - [CSEM normalized gain increased monotonically with class interactivity level in the E&M classes (ANOVA F = 9.28, p < 0.01)](csem-normalized-gain-increases-with-interactivity.md) — related
 - [The number of questions a student asked during TQ sessions significantly predicted final exam performance above reasoning ability and attendance](questions-asked-predict-final-exam.md) — related
 - [Scaffolding level provides no consistent additional predictive information about subsequent exam performance beyond prior achievement and observed dialogue behavior](scaffolding-little-incremental-exam-prediction.md) — related
+- [The flipped classroom intervention remained a significant predictor of final test scores in multiple linear regression controlling for prior performance and GPA](fc-regression-predicts-final-scores.md) — related

@@ -78,3 +78,4 @@ Self versus yoked post hoc comparisons on retention AD in the same experiment: b
 - [An external focus of attention (on movement effects rather than body movements) enhances motor performance and learning](external-focus-attention-enhances-motor-learning.md) — related
 - [Exploration before instruction led children to gauge their competence more accurately, with ratings predicting retention only in the solve-instruct group](exploration-accurate-competence-gauging.md) — related
 - [Graduated self-evaluative standards surpassed absolute or no standards in motor-skill learning and motivational beliefs](graduated-self-evaluative-standards-motor-skill.md) — related
+- [Negative examiner feedback yields more accurate self-assessment of skill performance than positive feedback among nursing students.](negative-feedback-more-accurate-self-assessment.md) — related

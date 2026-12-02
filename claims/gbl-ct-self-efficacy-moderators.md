@@ -78,3 +78,4 @@ Wilcoxon Signed-Rank subgroup tests in the same one-group study. Significant inc
 - [Female students showed significantly higher learning gain, usability adjective ratings and educational experience than male students, but the SUS difference was not significant](ethics-game-gender-differences-favor-females.md) — related
 - [Male Podium Players showed larger average self-efficacy change than female Podium Players, contradicting the vicarious-experience hypothesis](podium-players-gender-change-contradicts-hypothesis.md) — related
 - [Female-identifying students started lower on self-efficacy items and saw smaller increases, with the PhIS4 shift barely meeting p < 0.05 and the PhIS5 shift not significant](self-efficacy-gains-smaller-for-female-students.md) — related
+- [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](gender-no-significant-effect-game-based-outcomes.md) — related

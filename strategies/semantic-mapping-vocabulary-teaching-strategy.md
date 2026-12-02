@@ -48,6 +48,7 @@ The article recommends that EFL teachers teach vocabulary through semantic mappi
 ## Related Strategies
 
 - [Use teacher-student interactive map construction so the teacher can correct misinformation and introduce new ideas](teacher-student-interactive-map-construction.md)
+- [Use student-generated, unfixed semantic maps rather than teacher pre-planned maps when teaching L2 vocabulary](student-generated-semantic-maps-strategy.md)
 
 ## Examples
 -

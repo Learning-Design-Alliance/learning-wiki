@@ -53,3 +53,4 @@ An anonymous 5-point Likert satisfaction questionnaire was sent 24 hours after t
 - [The number of challenges a student experienced was strongly associated with post-COVID course satisfaction: 81 percent satisfaction with no challenges versus 32 percent with four or more](challenge-count-associated-satisfaction.md) — related
 - [The hybrid group reported higher motivation toward instructional materials than the conventional group, while the digital-only group did not](hybrid-model-higher-imms-motivation-than-conventional.md) — related
 - [Personal instructor messages and reflective assignments showed the largest individual associations with online course satisfaction, and personal messages with fewer motivation problems](personal-messages-largest-satisfaction-effect.md) — related
+- [Satisfaction was higher for the In-person course than the Hybrid course (difference 0.23, p = 0.0021)](in-person-higher-satisfaction-than-hybrid.md) — reports the opposite

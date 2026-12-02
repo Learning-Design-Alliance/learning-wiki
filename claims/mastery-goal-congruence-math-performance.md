@@ -53,3 +53,4 @@ Polynomial regression with response surface analysis of survey data from 4944 st
 - [Congruence between perceived parent and teacher performance goals is associated with mathematics performance but not with language performance](performance-goal-congruence-subject-specific.md) — related
 - [When perceived parent and teacher achievement goals are incongruent, teachers' goals have the stronger impact on students' academic performance](teacher-goals-dominate-incongruence.md) — related
 - [Learning style/teaching style congruency is related to academic performance and to student evaluations of the course and instructor, and S–N preference discrepancy appears to contribute to student dissatisfaction](mbti-congruency-performance-evaluations.md) — related
+- [Mathematical disposition significantly and linearly predicts mathematical power ability in 8th-grade students (Y = 37.106 + 0.567X)](disposition-predicts-mathematical-power-regression.md) — related

@@ -49,3 +49,5 @@ Quasi-experiment (Experiment, part A) in winter term 2011/2012 with 14 students 
 - [Students earn significantly higher scores on interactive electronic tests than on the same tests in paper form](interactive-tests-higher-scores-than-paper.md) — related
 - [In repeated testing after one month, paper-form students did not reach their earlier score while electronic-form students had no problems gaining a satisfactory score](repeated-testing-electronic-satisfactory-score.md) — related
 - [The authors report interactive testing lowers critical thinking and formal notation while increasing motivation and cognitive development](interactive-testing-lowers-critical-thinking-raises-motivation.md) — related
+- [Electronic testing produced significantly higher marks than paper-and-pen testing on the linguistic category in middle-school Arabic, with η² = 0.14](electronic-test-linguistic-category-significant-effect.md) — related
+- [Student views on the time taken by electronic versus paper tests were mixed, splitting into shorter-time, longer-time, and no-difference groups](mixed-student-views-electronic-test-time.md) — related

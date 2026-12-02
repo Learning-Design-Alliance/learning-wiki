@@ -64,3 +64,4 @@ Two-way ANOVA on enhancement of MPSA by MPK category (Table 3): interaction F = 
 - [Mathematics learning strategy positively predicts mathematics achievement (β = .186)](learning-strategy-positive-predictor-math-achievement.md) — related
 - [Learning model significantly influences students' science process skills in Animal Physiology lectures](learning-model-influences-science-process-skills.md) — related
 - [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related
+- [SCT-Exploration learning enhances students' mathematical problem-solving ability significantly more than Direct-Exploration and expository learning across all students](sct-exploration-beats-direct-expository-mpsa.md) — related

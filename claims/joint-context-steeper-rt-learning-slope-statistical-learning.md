@@ -70,3 +70,4 @@ LMM comparison of linear versus quadratic models on modulating-phase RTs (Blocks
 - [Theta-band brain-to-brain coupling increased more steeply during learning in the joint context and was modulated by the presence or absence of statistical regularity](theta-btbc-increases-joint-context-regularity-modulated.md) — related
 - [People automatically represent the goals of a co-actor, impairing individual task performance](automatic-representation-of-coactor-goals-simon-effect.md) — related
 - [In the joint context, NMF-derived BtBC cluster slopes predicted learning: Cluster 1 negatively with RT slope and Cluster 2 positively with intra-brain connectivity slope](btbc-cluster-slopes-predict-learning-outcomes-joint.md) — related
+- [Children in all groups had lower reaction times from pre-test to post-test in the modified Simon task, measured within each group with no comparison group](implicit-learning-fibonacci-grammar-srt-children.md) — related

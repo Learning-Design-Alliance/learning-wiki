@@ -56,3 +56,4 @@ Subgroup analyses of retrospective learning gains per CRM factor among 238 parti
 - [Decision making improves from first to second simulation in both seminar groups, so the gain is not specific to NTS training](decision-making-improved-both-groups.md) — related
 - [Subgroup patterns by professional experience: algorithms improvement significant only for >10 years experience, team communication only for 5–10 years, and handling not significant for 5–10 years](simulation-competency-gains-vary-by-professional-experience.md) — reports the opposite
 - [Competency and necessity perceptions did not differ significantly by department or daily internet use](no-department-internet-use-differences.md) — related
+- [Knowledge, attitude, and practice improvements were independent of physician background factors in each study group.](cme-gains-independent-of-background.md) — related

@@ -50,3 +50,4 @@ Content sensitivity was tested by comparing iRAT distributions across themes usi
 - [IRAT performance shows a stronger association with final exam performance than TRAT performance does](irat-stronger-final-exam-association-than-trat.md) — related
 - [Exploratory theme-level analyses found performance differences between exam formats varied by curricular content area](theme-dependent-performance-variation.md) — related
 - [Year 1 medical students positively receive the ease of accessing learning resources, clearly defined ILOs, interactive sessions, team composition, facilitator support and real-world applicability of weekly themes in integrated TBL.](tbl-elements-positively-received-year1-medical.md) — related
+- [iRAT performance appears to affect end-of-year examination performance in team-based learning](irat-performance-relates-to-examination-scores.md) — related

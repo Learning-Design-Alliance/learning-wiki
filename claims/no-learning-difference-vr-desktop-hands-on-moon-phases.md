@@ -79,3 +79,4 @@ Between-condition comparison of post-test scores in a randomized pre-post study 
 - [A VR Moon-phase activity performed at least as well as traditional teaching methods for introductory astronomy students](vr-moon-phase-performs-comparably-to-traditional.md) — a narrower finding that bears on this claim
 - [Immersive VR assembly training produced significantly higher delayed post-test scores than desktop virtual and physical assembly training among novices](vr-assembly-training-higher-posttest.md) — reports the opposite
 - [Immediate factual knowledge gains are media-equivalent across immersive VR, desktop VR, and control conditions](immediate-factual-learning-media-equivalent.md) — related
+- [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — related

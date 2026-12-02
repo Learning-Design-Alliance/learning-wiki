@@ -64,3 +64,4 @@ Independent sample t-test comparing posttest scores of the 20-student experiment
 - [The task-based cognitive-approach programme produced a significantly higher PET speaking post-test score than regular instruction, with a large effect size](task-based-cognitive-program-outperforms-regular-instruction-speaking.md) — related
 - SL and traditional groups did not differ significantly in speaking achievement at post-test — related
 - [The control group also improved significantly in writing ability under regular instruction](ti-significant-pre-post-writing-gain-iranian-efl.md) — related
+- [EFL students taught with the YATI approach scored significantly higher on a speaking posttest than students taught with the traditional approach](yati-posttest-significant-speaking-gain.md) — related

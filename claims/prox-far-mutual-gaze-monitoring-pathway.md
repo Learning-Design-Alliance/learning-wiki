@@ -47,3 +47,4 @@ Transmodal ordered network analysis comparing prox_close and prox_far contexts i
 ## Related Claims
 - [Adaptive AI support directs regulatory activity toward monitoring while static AI support produces strategy-focused, procedural regulation](adaptive-ai-monitoring-static-strategy-networks.md) — related
 - [Proxemic configuration significantly shifts the relational organization of regulation, from a visually anchored system when far to a strategy-oriented system when close](proxemic-configuration-rr1-relational-shift.md) — related
+- [ESL lessons shift teacher proxemics toward addressing groups and occupying the central classroom space](esl-shifts-teacher-proxemics-toward-groups.md) — related

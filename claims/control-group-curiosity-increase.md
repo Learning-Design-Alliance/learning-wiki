@@ -67,3 +67,4 @@ Mann-Whitney post-test comparison of the curiosity domain between the two 13-chi
 - [Ten weeks of home play with educational tablet games produced no pre-to-post gains in total self-concept or in any of the 13 self-concept domains among 4- to 6-year-old children](tablet-educational-games-no-self-concept-gains.md) — reports the opposite
 - [Experimental and control groups showed no significant difference in total self-concept at post-test after the tablet-game intervention](no-group-difference-total-self-concept-posttest.md) — related
 - [Outdoor school ground lessons produce significantly higher post-test scientific curiosity than conventional teaching, while the control group's curiosity declined](outdoor-lessons-improve-scientific-curiosity.md) — related
+- [The intervention increased children's epistemic curiosity relative to the control group](science-intervention-increases-epistemic-curiosity.md) — reports the opposite

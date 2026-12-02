@@ -63,3 +63,4 @@ Pre-post comparison of OSCE scores for all Year 3 students (n = 43) at one South
 - [A 12-week communication course measurably improved third-year medical students' history-taking and communication skills on all 28 CCOG items](communication-course-improves-medical-student-ccog-scores.md) — related
 - [Students taught with the integrated module achieved higher OSCE total scores than control-module students (68.6 vs 59.3, p = 0.001)](integrated-module-higher-osce-scores.md) — related
 - [Preclinical medical students randomized to access a dermatology e-module scored significantly higher than controls on both module-related and nonmodule exam questions](e-module-group-outperformed-conventional-exam-scores.md) — related
+- [SRCC participation significantly improved clinical and soft skills (OSCE) of physicians and nurses](srcc-improved-osce-skills.md) — related

@@ -85,6 +85,7 @@ Based on the review's findings that distress and burnout hinder performance whil
 - [Deploy multifaceted preventive measures — extracurricular activities, stressor reduction, social support, and community service — to reduce medical student burnout](multifaceted-burnout-prevention-medical-students.md)
 - [Strengthen organisational support for teachers through professional workshops, intervention and training programmes, workload review, and socioemotional competence enhancement](organisational-support-teacher-wellbeing-strategy.md)
 - [Make burnout interventions readily accessible to students and promote burnout awareness among educators and students](accessible-burnout-support-and-awareness-programs.md)
+- [Use the five-level interaction scale as a heuristic for assessing stressful effects and students' emotional health in university classrooms](five-level-scale-heuristic-classroom-assessment-strategy.md)
 
 ## Examples
 -

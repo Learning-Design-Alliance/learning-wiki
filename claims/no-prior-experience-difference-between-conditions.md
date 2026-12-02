@@ -48,3 +48,4 @@ One-way ANOVAs on mean prior-experience ratings (5-point Likert scale) checked i
 ## Related Claims
 - [Learning deliberate reflection through example study plus learning-by-teaching did not improve general-practice residents' diagnostic accuracy on future cases diagnosed without reflection instructions](lbt-deliberate-reflection-no-accuracy-gain.md) — related
 - [Learning-by-teaching deliberate reflection did not increase residents' reflective reasoning (proportion of contradiction units) when diagnosing future cases](lbt-deliberate-reflection-no-contradiction-unit-gain.md) — related
+- [Deliberate reflection on clinical cases increases medical students' engagement in a subsequent learning activity, measured as study time](deliberate-reflection-increases-study-time.md) — related

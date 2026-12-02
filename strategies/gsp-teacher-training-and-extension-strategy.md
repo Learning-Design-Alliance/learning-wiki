@@ -48,6 +48,7 @@ The article's recommendations for mathematics teachers, teacher-training institu
 - [Sustained, rigorous, relevant technology-centered PD with school-district support, collaborative facilitation, and lesson-plan sharing to promote faithful implementation](sustained-collaborative-dg-pd-design.md)
 - [Integrate mathematics content with the context of teaching in methods courses, sequencing content before pedagogy](content-before-pedagogy-methods-course-strategy.md)
 - [Equip classrooms with visualization software such as CAS and DGS so students construct their own knowledge of hard concepts](cas-visualization-classrooms-for-hard-concepts.md)
+- [Use van Hiele-based modules, with dynamic geometry software where available, to help elementary students progress through van Hiele levels](vanhiele-modules-with-geometry-software-strategy.md)
 
 ## Examples
 -

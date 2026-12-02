@@ -71,3 +71,4 @@ Mann-Whitney U comparisons in the control group (13 female, 8 male); post-test m
 - [Knowledge improvement after the SDL package does not differ significantly by gender](no-gender-difference-sdl-ecg-knowledge-gain.md) — related
 - [No significant gender difference in achievement among students taught circle geometry with mastery learning](mastery-learning-no-gender-difference-circle-geometry.md) — related
 - [Retention scores of mastery learning students fall significantly below their posttest scores in circle geometry](mastery-learning-retention-decline-circle-geometry.md) — related
+- [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related

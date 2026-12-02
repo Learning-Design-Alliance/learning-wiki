@@ -19,7 +19,7 @@ sources:
 # JUMP Math
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 JUMP Math is a highly scaffolded K–8 mathematics curriculum and instructional program developed and delivered by JUMP Math, with detailed teacher guides and student practice and assessment materials.
@@ -28,14 +28,16 @@ JUMP Math is a highly scaffolded K–8 mathematics curriculum and instructional 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
+- [In the pilot cluster-RCT, grade 5 students taught with JUMP Math progressed significantly more than school-board peers on math fluency over about 5 months](../claims/jump-pilot-math-fluency-gains.md) [+M]
+- [Classroom observations confirmed the curricula were enacted differently: JUMP teachers spent substantially more time on direct instruction while business-as-usual teachers spent more time facilitating](../claims/observed-instructional-activity-differs-by-curriculum.md) [+M]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
 - JUMP Math — Evidence Rating: Promising. (2023). https://evidenceforessa.org/program/jump-math/
-
 <!-- merged 2026-10-10 from elements/jump-math-program-element ("JUMP Math program"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- Solomon T, Dupuis A, O'Hara A, Hockenberry M-N, Lam J, Goco G, et al. (2019). A cluster-randomized controlled trial of the effectiveness of the JUMP Math program of math instruction for improving elementary math achievement. PLoS ONE 14(10): e0223049. https://doi.org/10.1371/journal.pone.0223049
 
 # JUMP Math program
 

@@ -141,6 +141,7 @@ CRA manages intrinsic cognitive load by giving abstract notation a referent lear
 - [Guide students to begin problem solving with qualitative reasoning and a diagram before formal mathematical manipulation](qualitative-first-diagram-before-formal-manipulation-strategy.md)
 - [Mathematica programming assignments to build mental representations of mathematical objects](mathematica-assignments-mental-representations.md)
 - [Execution-time comparison enactment sequence for elementary algorithm lessons](execution-time-comparison-enactment-sequence.md)
+- [Teach fractions through the three-stage CPA sequence: concrete objects, then pictorial representation, then abstract writing](cpa-three-stage-fraction-sequence.md)
 
 ## Examples
 - **Place value**: learners build 342 with base ten blocks, then draw flats/longs/units, then write the numeral — with the numeral introduced while blocks are still visible

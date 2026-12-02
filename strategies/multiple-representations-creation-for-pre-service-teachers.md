@@ -45,6 +45,7 @@ Observing that participants generated more diverse representations when acting a
 ## Related Strategies
 
 - [Encourage pre-service teachers to approach science learning from the perspective of a teacher to leverage their higher agency](teacher-perspective-encouragement-in-science-courses.md)
+- [Recommendations for EFL instruction: producers of content, online reading, and multimodal projects](efl-producer-multimodal-recommendations.md)
 
 ## Examples
 -

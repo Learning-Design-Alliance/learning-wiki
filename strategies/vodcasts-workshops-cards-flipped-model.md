@@ -55,6 +55,7 @@ The article's concrete flipped model replaced 15 hours of lectures with 24 vodca
 - [Keep flipped-classroom videos concise, ideally no longer than about 10 minutes, splitting longer videos into shorter segments](keep-flipped-videos-concise-strategy.md)
 - [Divide pre-recorded lecture videos into concise recordings of at most 15 minutes to increase viewing and retention](short-pre-recorded-lecture-videos-max-15-min.md)
 - [Limit pre-class video length to 20 minutes to reduce student burden](limit-pre-class-video-length-20-minutes.md)
+- [Schedule vodcasting genres across fixed weekdays in an online group](weekday-genre-schedule-vodcasting-strategy.md)
 
 ## Examples
 -

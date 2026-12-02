@@ -54,3 +54,4 @@ Post-hoc ANCOVA on posttest scores of 17 males and 16 females (experimental grou
 - [Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating](experiential-learning-improves-children-healthy-eating-outcomes.md) — related
 - [Educational games significantly improve self-help for eating food in 8-12-year-old educable mentally retarded girls](educational-games-improve-self-help-eating.md) — related
 - Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction — related
+- [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](gender-no-significant-effect-game-based-outcomes.md) — a broader claim this one bears on

@@ -56,3 +56,4 @@ Homogeneity check on CELT scores before the intervention; the Levene statistic w
 - [Pre-treatment reading comprehension of the two groups was statistically equivalent (Levene sig. 0.247; F = 3.959, sig. 0.051)](circ-pretest-groups-equivalent-homogeneity.md) — related
 - [The three groups were homogeneous in general proficiency and collocation knowledge before treatment](groups-homogeneous-at-pretest.md) — related
 - [Paper-based and weblog-based electronic portfolios produce no significant difference in writing achievement among limited English proficiency students](paper-vs-weblog-portfolio-writing-achievement-no-difference.md) — related
+- [Experimental and control intact classes were comparable in English level before treatment, with no significant OPT difference](opt-comparability-no-significant-difference.md) — related

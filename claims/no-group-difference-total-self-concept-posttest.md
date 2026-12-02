@@ -48,3 +48,4 @@ Mann-Whitney test comparing post-test total self-concept of the 13-child experim
 - [Curiosity was the only self-concept domain to change: control-group children showed a pre-to-post increase and scored higher than the tablet-game group at post-test](control-group-curiosity-increase.md) — related
 - [Ten weeks of home play with educational tablet games produced no pre-to-post gains in total self-concept or in any of the 13 self-concept domains among 4- to 6-year-old children](tablet-educational-games-no-self-concept-gains.md) — related
 - [Adding the PLAN A tabletop serious game to standard airway training does not produce a statistically significant between-group difference in total case-based assessment scores in novice trainees](plan-a-no-between-group-difference-total-score.md) — related
+- [The intervention increased children's epistemic curiosity relative to the control group](science-intervention-increases-epistemic-curiosity.md) — related

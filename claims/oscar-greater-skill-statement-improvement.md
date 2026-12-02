@@ -50,3 +50,4 @@ Self-assessment comparison between regular and intervention groups at end-of-rot
 - [Physician assessments showed greater competency improvement in the intervention group, with the A-step again highest](physician-assessment-oscar-greater-improvement.md) — related
 - [At 4-week follow-up, intervention-group clerks more often applied the acquired skills and reported more satisfied patients, with better retention](oscar-followup-transfer-retention.md) — related
 - [In the intervention group, self-assessed improvement correlated significantly with physician-assessed improvement; in the regular group it did not](self-physician-correlation-intervention-only.md) — related
+- [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](cl-first-year-blinded-cbl-reasoning-gains.md) — related

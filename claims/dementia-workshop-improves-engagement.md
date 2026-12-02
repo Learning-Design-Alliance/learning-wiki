@@ -50,3 +50,4 @@ Paired and independent t-tests on the Engagement subscale, which measures percep
 - [The proportion of registrars who self-rated as confident to diagnose dementia rose from 13.8% before to 60.4% after a dementia workshop, in one uncontrolled pre-post study](registrar-diagnostic-confidence-percentages-rise.md) — related
 - [GP registrars' self-rated confidence in clinical abilities rose significantly from pre-test to post-test after a 3-hour dementia education workshop, with a strong pre-post effect size, in one uncontrolled pre-post study](dementia-workshop-increases-registrar-clinical-confidence.md) — related
 - [Supervisors and registrars differ at baseline in age, prior dementia training and professional dementia care experience](supervisor-registrar-baseline-differences.md) — related
+- [Attitude and practice scores also improved significantly within each group from baseline to post-intervention (p < 0.001).](smartphone-cme-attitude-practice-gains.md) — related
