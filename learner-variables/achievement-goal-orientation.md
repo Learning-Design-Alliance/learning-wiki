@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 200 claims (114 show a difference, 58 mixed, 28 no difference) · 85 studies (36 associational, 25 causal, 11 review, 9 quant-synthesis, 4 theoretical), `q1`–`q4` · 33 of 85 report an effect size · 196 claims rest on one study
+> **Evidence** · 203 claims (114 show a difference, 58 mixed, 31 no difference) · 86 studies (36 associational, 26 causal, 11 review, 9 quant-synthesis, 4 theoretical), `q1`–`q4` · 33 of 86 report an effect size · 199 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -239,6 +239,9 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](../claims/mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) [~M] — learners who differ on it differ in outcomes
 - [Positive teacher feedback increases mastery and performance-approach goals and reduces performance-avoidance goals, while negative feedback does the reverse](../claims/positive-negative-feedback-goal-orientations.md) [+W] — measured as an outcome of the instruction studied
 - [Time pressure moderates the relative effectiveness of induced achievement goals on task performance](../claims/time-pressure-moderates-goal-effects.md) [~M] — an instructional effect differs with it
+- [Concept mapping training did not significantly increase mastery goal orientation in 5th grade students](../claims/concept-mapping-did-not-increase-mastery-goals.md) [-W] — measured as an outcome of the instruction studied
+- [Mastery goals had no effect on reading comprehension test scores](../claims/mastery-goals-no-effect-test-scores.md) [-W] — learners who differ on it differ in outcomes
+- [The interaction of academic self-efficacy and condition did not increase mastery goal orientation](../claims/self-efficacy-condition-interaction-no-mastery-effect.md) [-W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -71,3 +71,4 @@ Descriptive comparison of self-reported math-related PD during the study year. T
 - Treatment teachers received substantially more literacy-focused professional development than control teachers (total PD difference 61.39 hours, ES = 0.77) — related
 - Fidelity of implementation in year one was moderately high (3.9 on a scale from 1 to 5 across six components), with 96 percent of sites meeting the moderate-to-high fidelity standard — related
 - [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
+- [Intervention sessions were delivered with high content fidelity (98% as planned) alongside some deviancies](invented-writing-program-content-fidelity.md) — related

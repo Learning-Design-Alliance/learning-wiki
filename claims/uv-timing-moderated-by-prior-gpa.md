@@ -50,3 +50,4 @@ Exploratory supplementary analysis of a 3-cell subset (UV first, second, or thir
 - [In replication analyses, the variety conditions were particularly beneficial for students with low prior GPAs, while the same-type-only conditions had negligible effect sizes](uv-variety-benefits-low-prior-gpa.md) — related
 - [UV dosage shows a nonmonotonic pattern: one or three UV essays outperform two for grades and continuation](uv-dosage-one-or-three-doses-effective.md) — related
 - The interest-based studying intervention reduced interest-based studying for low-achieving students but increased it for high-achieving students — related
+- [The utility-value intervention was most effective for students with the lowest prior GPAs, but moderation by low performance expectations was not replicated](uv-intervention-most-effective-low-prior-gpa.md) — related

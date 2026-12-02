@@ -51,3 +51,4 @@ Independent-sample t-test on pre-test Vocabulary Knowledge Scale scores before t
 - The flipped and control groups did not differ significantly on pre-test achievement scores — related
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
+- [Control group students began the study with significantly higher pre-test scores than intervention group students (28.4 vs 23.6, p = 0.004)](control-group-higher-pretest-scores.md) — related

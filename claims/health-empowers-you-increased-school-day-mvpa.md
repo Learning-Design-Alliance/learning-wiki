@@ -48,3 +48,4 @@ Comparison of accelerometer-measured mean daily MVPA by randomization status acr
 - [Average daily school-day MVPA declined slightly across the study period, from 21.14 minutes in Grade 4 fall to 18.91 minutes in Grade 5 fall](mvpa-decline-across-semesters.md) — related
 - [Grade 4 school-day MVPA does not predict Grade 5 Fall course grades in residualized longitudinal analyses](mvpa-longitudinal-null-grade5.md) — related
 - [A 10-minute increase in daily school-day MVPA has a significant positive indirect association with math, writing, and spelling grades through cardiorespiratory fitness](mvpa-indirect-positive-cardiorespiratory-fitness.md) — related
+- [Family-based tailored counseling significantly decreased objectively measured MVPA in children compared to control over 12 months](family-counseling-decreased-mvpa-children.md) — related

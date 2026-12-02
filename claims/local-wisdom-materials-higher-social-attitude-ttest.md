@@ -49,3 +49,4 @@ Same one-semester implementation: social attitudes of 47 experimental and 41 con
 - [A local-wisdom-based social studies learning model is judged feasible by expert panels, with CVR > 0 on every assessed item](local-wisdom-model-expert-feasibility-cvr.md) — related
 - When pretest scores were controlled, the posttest attitude difference between the visual-materials and traditional groups was not statistically significant, though the experimental group's adjusted mean was higher — related
 - Before intervention, attitude scores of the pretested experimental and control groups were statistically the same — related
+- [Students' Social Studies scores differed significantly between pre-test and post-test after instruction with instructional materials, in one single-group pre-post study](instructional-materials-pre-post-gain-experimental-group.md) — related

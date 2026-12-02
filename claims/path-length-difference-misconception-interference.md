@@ -47,3 +47,4 @@ In the interference-optics lesson analysis, arising from one-dimensional observa
 ## Related Claims
 - [Student inaccuracies in interference optics originate to a great extent in a terminological jumble of not yet established expressions](interference-terminology-jumble.md) — related
 - [Upper-division electrodynamics students show recurring difficulties with Maxwell equations, conservation-law interpretation, boundary conditions, complex exponentials, and plane-wave vectors](advanced-em-student-difficulties-themes.md) — related
+- [Students have tremendous difficulties developing a qualitative understanding of wave optics at all educational levels](wave-optics-qualitative-understanding-difficulties.md) — a broader claim this one bears on

@@ -48,3 +48,5 @@ In the randomized experiment, PCK application showed "no signiﬁcant effect bet
 - [Integrated presentation increases simultaneous application of PPK and PCK to classroom teaching problems](integrated-presentation-increases-simultaneous-application.md) — reports the opposite
 - [Integrating pedagogical/psychological knowledge with PCK in instruction showed positive effects on teacher training outcomes](integrated-ppk-pck-instruction-positive-effects.md) — a broader claim this one bears on
 - [Prior knowledge does not moderate the effect of integrated presentation on knowledge application](prior-knowledge-no-moderation-integration.md) — related
+- [Efficiency of learning depends on knowledge type: integrated conditions are less efficient for PCK application, but as efficient as separated for PPK and combined application](integration-efficiency-varies-by-knowledge-type.md) — related
+- [Integration conditions do not significantly change application of PCK itself](integration-no-effect-pck-application.md) — possibly the same claim (merge candidate)

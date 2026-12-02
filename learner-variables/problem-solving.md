@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 222 claims (160 show a difference, 26 mixed, 36 no difference) · 182 studies (92 causal, 24 review, 16 qualitative, 15 associational, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 32 of 182 report an effect size · 216 claims rest on one study
+> **Evidence** · 226 claims (162 show a difference, 26 mixed, 38 no difference) · 184 studies (93 causal, 24 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 32 of 184 report an effect size · 220 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -279,6 +279,10 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Within-study contrasts suggest task structure shapes scrutiny, but substitution in convergent tasks remains a hypothesis](../claims/task-structure-within-study-contrasts-hypothesis.md) [~M] — measured as an outcome of the instruction studied
 - [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](../claims/worked-examples-foster-pattern-matching-schemas.md) [+W] — measured as an outcome of the instruction studied
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](../claims/tbl-problem-solving-critical-thinking-divergent.md) [~M] — measured as an outcome of the instruction studied
+- [Interviewed teacher candidates with low and high problem-solving success levels expressed similar ideas about problem solving](../claims/qualitative-ideas-similar-low-high-success.md) [-M] — learners who differ on it differ in outcomes
+- [Montessori method supported by a Social Skills Training Program improves kindergarten children's social problem-solving skills](../claims/montessori-social-skills-training-improves-social-problem-solving.md) [+M] — measured as an outcome of the instruction studied
+- [Primary school teacher candidates with high and low problem-solving success levels show no significant belief differences on the mathematical skill, place of mathematics, and problem-solving skills dimensions](../claims/no-belief-difference-skill-place-problem-solving-dimensions.md) [-M] — learners who differ on it differ in outcomes
+- [Teacher candidates with high problem-solving success levels differ significantly on the understanding-the-problem and importance-of-mathematics belief sub-dimensions](../claims/high-success-candidates-differ-understanding-importance-subdimensions.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

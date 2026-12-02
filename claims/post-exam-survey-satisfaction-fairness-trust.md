@@ -50,3 +50,5 @@ Anonymised web-based survey of all 11 candidates and 8 examiners after the exami
 - [Students rated the structured viva-voce more positively than the traditional viva-voce, particularly in content coverage and clarity of objectives](structured-viva-rated-higher-than-traditional.md) — related
 - [Students preferred the hybrid viva-voce format (56%) over structured (28%) and traditional (16%) formats](students-prefer-hybrid-viva-format.md) — related
 - [Structured oral examinations show higher reliability than traditional formats, with median Cronbach's alpha of 0.75 across studies](soe-outperform-traditional-reliability.md) — related
+- [Examinees in both formats perceived the oral examination as realistic, fair, objective, and efficient](both-exam-forms-perceived-realistic-fair-efficient.md) — related
+- [EM residents found the virtual oral examination less intimidating and most preferred it over the traditional format](virtual-oral-exam-less-intimidating-preferred.md) — related

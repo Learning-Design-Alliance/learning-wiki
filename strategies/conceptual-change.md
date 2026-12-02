@@ -69,6 +69,7 @@ Learners do not enter instruction as blank slates; intuitive misconceptions (e.g
 - [Use group discussions and student presentations to quality-control students' physical intuitions](intuition-quality-control-discussion-presentations.md)
 - [Elicit and critically engage with media-derived claims as a myth-busting approach to media-inflated preconceptions](elicit-confront-media-claims-myth-busting.md)
 - [Use the elicit-confront-resolve strategy to structure tutorial questions that help students refine documented misconceptions](ecr-strategy-tutorial-question-sequencing.md)
+- [Use conceptual change texts to target known misconceptions in physics topics](conceptual-change-texts-pressure-strategy.md)
 
 ## Examples
 - **Physics education research curricula** such as *Tutorials in Introductory Physics* (University of Washington) and *Physics by Inquiry* (McDermott et al.) — built entirely on eliciting common misconceptions, confronting them with experiments, and guided reconstruction.

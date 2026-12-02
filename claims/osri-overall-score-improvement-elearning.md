@@ -62,3 +62,4 @@ Cohort study's statistical analysis section reports Cohen's d for key outcomes; 
 - [Compliance with DPR reporting standards in clinical practice increased from 63.3% to 81.3% after the e-learning module, in one uncontrolled pre-post study](dpr-reporting-compliance-increase.md) — related
 - [E-learning modules improved dental students' identification of radiographic anatomical landmarks and positioning errors on DPRs](landmark-and-error-identification-improvement.md) — a narrower finding that bears on this claim
 - [Dental students' pathology diagnosis on DPRs rose from pre-test to post-test after e-learning modules in one uncontrolled pre-post study, though complex odontoma remained challenging for some](pathology-diagnosis-improvement-dpr.md) — a narrower finding that bears on this claim
+- [Pilot study found no difficulty differences between the pre- and post-knowledge tests](pilot-test-equivalence-modules.md) — related

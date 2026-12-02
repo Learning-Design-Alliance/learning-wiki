@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 78 claims (51 for, 22 mixed, 5 against) · 78 studies (33 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 25 of 78 report an effect size · 64 claims rest on one study
+> **Evidence** · 81 claims (53 for, 23 mixed, 5 against) · 80 studies (35 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 25 of 80 report an effect size · 67 claims rest on one study
 
 ## Description and scope
 
@@ -146,6 +146,9 @@ Claims this page cited before the 2026-10-05 rewrite, or that bear on it, which 
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](../claims/paths-primary-effect-teacher-rated-secchi.md) [+M] — attached 2026-11-09 from Humphrey et al. (2016), which proposed "Universal SEL interventions should form part of a tiered prevention approach rather than stand alone"; tests this page's relationship.
 - [Usual school provision outperformed PATHS on the primary outcomes of teacher-rated peer problems and emotional symptoms](../claims/paths-primary-effects-favoring-usual-provision.md) [-M] — attached 2026-11-09 from Humphrey et al. (2016), which proposed "Universal SEL interventions should form part of a tiered prevention approach rather than stand alone"; tests this page's relationship.
 - [Students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar](../claims/sel-seminar-higher-gpa-four-semesters.md) [+M] — attached 2026-12-01 from Ning Wang et al. (2012), which proposed "Embed social and emotional learning content in first-semester freshman seminars".
+- [Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings](../claims/montessori-social-skills-training-improves-understanding-feelings.md) [+W] — attached 2026-12-02 from Gökhan Kayılı (2016), which proposed "Combine the Montessori method with an explicit social skills training program to support emotional understanding and social problem solving in early childhood"; tests this page's relationship.
+- [When delivered with the intended intensity, the intervention improved cooperation skills, significantly among girls](../claims/together-at-school-dosage-cooperation-girls.md) [+W] — attached 2026-12-02 from Kiviruusu O et al. (2016), which proposed "Deliver universal school-based SEL programs with a high enough dosage (intended intensity)"; tests this page's relationship.
+- [Intervention implemented below the intended intensity showed no effects on any outcome](../claims/together-at-school-below-intended-intensity-null.md) [~W] — attached 2026-12-02 from Kiviruusu O et al. (2016), which proposed "Deliver universal school-based SEL programs with a high enough dosage (intended intensity)"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

@@ -49,3 +49,4 @@ ANCOVA of the stability platform test showed a significant group effect; "group 
 - [Balance and vestibular functioning are impaired in children with ADHD, but evidence is sparse](balance-vestibular-impairment-in-adhd.md) — related
 - [Balance training improves spatial cognition in healthy adults relative to relaxation training](balance-training-improves-spatial-cognition.md) — related
 - [EA training increases the mean frequency of postural fluctuations more than real-error feedback](ea-training-increases-postural-fluctuation-frequency.md) — related
+- [FMT reduces unilateral stance centre of pressure sway velocity relative to no training in children with DCD at 3 and 6 months](fmt-reduces-ust-sway-velocity-dcd.md) — related

@@ -47,7 +47,8 @@ The authors recommend integrating simulation-based learning into nursing curricu
 - [High-fidelity simulation improved auscultation performance in the intervention group, with no statistical or clinical differences between groups (Menon et al. pilot study)](../claims/high-fidelity-simulation-auscultation-pilot.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Pair a brief high-fidelity simulation exercise directly with basic science lectures to bridge basic science content and clinical application](pair-brief-simulation-with-basic-science-lectures.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Pretest-posttest control group experiment with 24 students per group at an Anato
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [Prior chemistry studies cited by the authors also favor PBL over traditional methods](prior-pbl-chemistry-studies-favor-pbl.md) — a broader claim this one bears on
 - A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group — related
+- [PBL is applicable to the gases subject of the 9th-grade chemistry course in a high school setting](pbl-applicability-gases-chemistry.md) — related

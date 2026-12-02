@@ -50,3 +50,4 @@ The synthesized framework treats Discussion as omnipresent rather than sequentia
 - [Boundary-crossing mechanisms unfold sequentially across levels, and broker centrality creates an involvement paradox](boundary-crossing-mechanisms-unfold-sequentially-and-brokers-face-an-involvement-paradox.md) — related
 - [No existing framework in the reviewed literature combined all identified inquiry phases and sub-phases, prompting development of a synthesized framework](no-existing-framework-combining-all-inquiry-phases.md) — related
 - [Systematic review identifies five distinct general inquiry phases: Orientation, Conceptualization, Investigation, Conclusion, and Discussion](five-general-inquiry-phases-identified.md) — a broader claim this one bears on
+- [Multidisciplinary undergraduates' flowcharts rarely connect inspiration to question, conclusion to hypothesis, conclusion to communication, or science to society](spfa-specific-connection-deficits.md) — related

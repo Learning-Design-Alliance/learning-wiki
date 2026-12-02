@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 279 claims (176 show a difference, 69 mixed, 34 no difference) · 233 studies (98 causal, 60 associational, 26 review, 19 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 42 of 233 report an effect size · 275 claims rest on one study
+> **Evidence** · 280 claims (176 show a difference, 70 mixed, 34 no difference) · 235 studies (100 causal, 60 associational, 26 review, 19 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 43 of 235 report an effect size · 275 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -369,6 +369,7 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Seven of eight early Covid-19 studies recorded student learning loss among at least some participants](../claims/seven-of-eight-studies-learning-loss.md) [+M] — learners who differ on it differ in outcomes
 - [Time pressure moderates the relative effectiveness of induced achievement goals on task performance](../claims/time-pressure-moderates-goal-effects.md) [+M] — an instructional effect differs with it
 - [Timing condition significantly moderates sex differences: timed tasks show larger male advantages than untimed tasks, but in verbal-instruction tasks timed conditions produced a female advantage](../claims/timing-moderates-navigation-sex-differences.md) [~M] — an instructional effect differs with it
+- [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ from controls](../claims/leip-low-attendance-higher-self-reported-exclusion.md) [~W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

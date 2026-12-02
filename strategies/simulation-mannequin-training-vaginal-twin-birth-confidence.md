@@ -49,6 +49,7 @@ The article describes a concrete training recipe: quarterly sessions combining a
 ## Related Strategies
 
 - [Hybrid shoulder dystocia training combining theoretical instruction, simulation and 360°-VR](hybrid-vr-shoulder-dystocia-training-strategy.md)
+- [Use low-tech hybrid simulators made from locally available materials for in-situ obstetric emergency simulation](low-tech-hybrid-simulator-strategy.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Observational analysis of online homework logs from four semesters of a large en
 - [Automatically graded online exercises with unlimited attempts were frequently used by students, saving instructor grading time](automatic-grading-unlimited-exercise-attempts.md) — related
 - [Perceived programming learning success was rated highest in the year Artemis was introduced](artemis-introduction-highest-perceived-learning-success.md) — related
 - [The probability of passing Calculus I decreases as the number of attempts increases](calculus-passing-probability-decreases-with-attempts.md) — related
+- [Only 20.6% of attempts to solve the VETM emergency scenario succeeded, with professionals averaging over 8 attempts](vetm-low-scenario-success-rate-logs.md) — related

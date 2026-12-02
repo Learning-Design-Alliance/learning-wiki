@@ -50,3 +50,4 @@ Pearson correlation analyses within the treatment group relating WM measures, tr
 - [WM training produced no effects on timed addition and subtraction verification tasks](wm-training-no-effect-addition-subtraction.md) — related
 - [Five weeks of computerised WM training improved basic number skills (BNST) in the total treatment group at the immediate post-test but not at the seven-month follow-up](wm-training-bnst-improved-t2-not-t3-total-group.md) — related
 - [All correlations between working memory measures and mathematics at both time points are statistically significant](wm-math-correlations-all-significant.md) — related
+- [Working memory training prior to mathematics training showed a small and weak effect on mathematical improvement](jm-first-math-improvement-small-weak.md) — related

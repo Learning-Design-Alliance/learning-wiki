@@ -49,3 +49,4 @@ Fidelity check by an external observer using systematic observation guides in 12
 - [Program activities were delivered as intended 80% of the time, but key messages were omitted in 40% of observed sessions](hl-fidelity-key-messages-suboptimal.md) — related
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](minimally-trained-tutors-high-fidelity.md) — related
 - [Tutoring sessions were implemented with high procedural fidelity (mean 93.4%)](treatment-fidelity-peer-tutoring-sessions.md) — related
+- [Intervention sessions were delivered with high content fidelity (98% as planned) alongside some deviancies](invented-writing-program-content-fidelity.md) — related

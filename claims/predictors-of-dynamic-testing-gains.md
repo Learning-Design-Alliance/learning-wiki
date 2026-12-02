@@ -68,3 +68,4 @@ The same CRT tree analysis split trained higher-initial-ability children by stan
 - [Child cognitive skills other than initial word reading (phonemic decoding, working memory, phonological awareness, rapid letter naming) did not significantly predict exposures to mastery](non-significant-child-predictors-exposures.md) — related
 - [Non-verbal IQ mildly predicts the reading fluency advantage obtained during SFA-On periods, with lower-IQ students benefiting more](iq-predicts-soundfield-effect-score.md) — related
 - [A meta-analysis attributes the strongest predictors of nonresponsiveness to rapid naming and problem behavior](meta-analysis-predictors-of-nonresponsiveness.md) — related
+- [Higher prior working memory predicted larger letter-reading gains, with the combined effect of group and working memory leaving the control group significantly lower than the musical group](working-memory-moderates-letter-reading-gains.md) — related

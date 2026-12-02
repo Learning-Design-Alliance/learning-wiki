@@ -49,3 +49,4 @@ Kirkpatrick behavior/outcomes-level item from the pilot questionnaire (n=31); fi
 - [Nearly all respondents agreed the simulator class increased theoretical knowledge and problem-solving ability, and 29 of 31 reported decreased anxiety or stress](simulator-class-knowledge-anxiety-likert-results.md) — a broader claim this one bears on
 - [At baseline, about 30% of the nurses did not feel prepared to manage postpartum hemorrhage despite most having prior PPH training and about 91% having previously managed a case](nurses-unprepared-baseline-pph.md) — related
 - [The majority of trained staff (48-62%) reported feeling more confident managing shoulder dystocia after PROBE training](staff-confidence-increased-after-probe.md) — related
+- [Knowledge and self-efficacy were positively correlated at training completion overall, but not within doctors and professional nurses except for shoulder dystocia](pronto-knowledge-self-efficacy-correlation.md) — related

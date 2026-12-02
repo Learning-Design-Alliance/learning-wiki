@@ -69,3 +69,4 @@ The image-preference group's best condition was IGenAI Summary, and their lowest
 - [AI-generated summary materials improve reading comprehension, with image summaries raising post-reading test scores by 7.50% over baseline](genai-summary-materials-raise-post-reading-scores.md) — related
 - Auditory learners are the highest scorers under both teaching styles but gain no significant benefit from the experiment format — related
 - [Verbal vs. visual preference learners show distinct gaze patterns, though no statistical correlation is claimed](verbal-visual-preference-gaze-patterns.md) — related
+- [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](style-instruction-match-no-comprehension-benefit.md) — reports the opposite

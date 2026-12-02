@@ -52,7 +52,8 @@ The review concludes that "Educational interventions are needed to address areas
 - [UK medical graduates are reasonably well prepared for history taking and performing full physical examinations](../claims/uk-graduates-prepared-history-taking-examinations.md) [+W]
 
 ## Related Strategies
-- 
+
+- [A structured approach supports safe and confident transitions to after-hours care](prepare-structured-after-hours-transition-approach.md)
 
 ## Examples
 -

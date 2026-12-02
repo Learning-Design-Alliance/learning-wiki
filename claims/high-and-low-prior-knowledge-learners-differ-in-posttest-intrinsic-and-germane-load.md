@@ -91,3 +91,5 @@ Same experiment, prior-knowledge contrast on the CLM extraneous subscale: "no si
 - [Prior knowledge predicts problem-solving ability](prior-knowledge-predicts-problem-solving.md) — related
 - [Extraneous cognitive load does not correlate significantly with usability, and germane load does not correlate significantly with post-training knowledge](cognitive-load-usability-null-correlations.md) — related
 - [Prior-knowledge groups differ in reported intrinsic cognitive load, decreasing with prior knowledge](prior-knowledge-groups-intrinsic-load.md) — a broader claim this one bears on
+- [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
+- [Higher self-perceived learning scores predict higher posttest performance, independent of context condition](self-perceived-learning-predicts-performance.md) — related

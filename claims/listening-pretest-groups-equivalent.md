@@ -63,3 +63,4 @@ Pretest comparison in the same quasi-experiment: independent-samples t-test gave
 - [The experimental and comparison classes were equivalent in reading level before the experiment](pretest-equivalence-reading-classes.md) — related
 - The review reports that digital stories significantly improved English listening comprehension of 6-year-old Spanish learners versus no multimedia lessons — related
 - A cited quasi-experimental study found no visible listening-comprehension difference for multimedia use, though experimental students were more motivated — related
+- [The two groups were equivalent on reading comprehension and DM knowledge before the intervention](dm-study-pretest-equivalence.md) — related

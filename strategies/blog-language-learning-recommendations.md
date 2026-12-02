@@ -47,6 +47,7 @@ In its recommendations the article proposes three implementable uses of blogs fo
 - [Instructor-managed blog activities recommended for maximizing blog learning and teaching potential](instructor-managed-blog-activities-recommendations.md)
 - [Use Web 2.0 tools (wikis, blogs, social networks, sharing services) to provide authentic, participatory learning experiences](web2-tools-authentic-participatory-learning-strategy.md)
 - [Multimodal Learning Logs/Blogs](multimodal-learning-logs-blogs.md)
+- [Train students thoroughly in portfolio purposes and development before implementing portfolio assessment](train-students-before-portfolio-assessment-implementation.md)
 
 ## Examples
 -

@@ -155,6 +155,7 @@ Surprise or confusion during the lesson, a correct answer immediately after it, 
 - [Build on children's anthropomorphic explanations as bridges into scientific concepts instead of correcting them](../strategies/build-on-anthropomorphic-explanations-as-bridges.md)
 - [Seven-text climate change reading task with conflicting source documents](../designs/seven-text-climate-change-reading-task.md)
 - [Use TA grading conflicts as starting points for professional development discussions that elicit and help TAs resolve conflicting ideas](../strategies/pd-elicit-ta-grading-ideas-reflection.md)
+- [Use conceptual change texts to target known misconceptions in physics topics](../strategies/conceptual-change-texts-pressure-strategy.md)
 
 ### Illustrative
 

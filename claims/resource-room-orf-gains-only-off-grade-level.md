@@ -72,3 +72,4 @@ Same pre–post analysis using Woodcock Johnson III standard scores. The results
 - [Some students showed strong standardized-score response while others remained below 90 on WIAT Reading Comprehension](wiat-standard-score-responder-patterns.md) — related
 - [The study's gains are comparable to efficient intervention studies, at 0.38 standard scores gain per hour of intervention in reading comprehension](reading-comprehension-gain-per-hour-benchmark.md) — related
 - [A year-long supplemental reading intervention produces a statistically significant, moderate advantage in sight word reading fluency for middle school students with LD](supplemental-reading-intervention-sight-word-fluency-gain.md) — related
+- [The Reading Partners program had a positive and statistically significant impact on all three measures of reading proficiency assessed, with effect sizes equal to around 0.10.](reading-partners-positive-impact-all-three-reading-measures.md) — related

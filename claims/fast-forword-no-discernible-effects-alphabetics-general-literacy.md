@@ -55,3 +55,4 @@ The WWC's effectiveness rating synthesizes eight studies (about 2,000 students) 
 - [Fast ForWord Language shows no discernible effects on reading achievement of elementary school English language learners](fast-forword-language-no-discernible-reading-achievement-effects.md) — related
 - [The effects of ITSS are not known for adolescent literacy outcomes other than comprehension](itss-effects-unknown-other-outcomes.md) — related
 - [READ 180® has positive effects on general literacy achievement for adolescent readers](read-180-positive-effects-general-literacy.md) — related
+- [Auditory training programs such as Fast ForWord do not have reliable effects on reading performance according to meta-analytic reviews](fastforword-auditory-training-no-reliable-reading-effects.md) — related

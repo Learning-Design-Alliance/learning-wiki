@@ -52,3 +52,4 @@ Meta-regression with gender as covariate found no moderation for either dimensio
 - [Gender did not significantly moderate relationships between social functioning and academic development in preschoolers](gender-does-not-moderate-social-academic-relations.md) — related
 - [The instrument used to measure perfectionism moderates its relationship with academic achievement, particularly for perfectionistic concerns](instrument-moderates-perfectionism-achievement.md) — related
 - [Perfectionistic strivings show a significant small-to-medium positive relationship with academic achievement (r+ = .24)](perfectionistic-strivings-positive-achievement.md) — related
+- [Gender effect is not statistically significant in Social Studies achievement in this study](gender-effect-not-significant-social-studies.md) — related

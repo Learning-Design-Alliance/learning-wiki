@@ -47,6 +47,7 @@ The article's instructional approach integrates Logo programming activities with
 ## Related Strategies
 
 - [Shape Search](shape_search.md)
+- [Use a teacher's guide structured on the van Hiele model to plan school geometry lessons](van-hiele-teacher-guide-for-lesson-planning.md)
 
 ## Examples
 -

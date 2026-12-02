@@ -48,3 +48,4 @@ A small pilot check of the intervention elements reported in the Intervention se
 - [Fitness infusion is the most effective strategy for increasing MVPA during physical education lessons, and prior PE interventions raised MVPA by 24% on average](fitness-infusion-most-effective-mvpa-strategy.md) — related
 - [PAL lessons elicit moderate-to-vigorous heart-rate responses (73% HRmax) versus very light-to-light intensity in NAL lessons (51% HRmax)](pal-moderate-vigorous-heart-rate.md) — related
 - [Children accumulated an average of 19.4 minutes (44.81%) of moderate-to-vigorous heart rate intensity per physical education lesson](mvpa-time-pe-lessons-19-4-min.md) — related
+- [Enriched and traditional PE lessons did not differ in exercise intensity, supporting that effects reflect PE quality rather than quantity](pe-intensity-did-not-differ-between-conditions.md) — reports the opposite

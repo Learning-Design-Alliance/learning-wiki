@@ -89,3 +89,4 @@ Six-month case scenario B results (resuscitation and preterm referral scenarios 
 - [Knowledge-check trajectories differ: ENC 1 knowledge scores decline by 6 months while remaining above pretraining, and ENC 2 knowledge scores stay stable](venc-knowledge-check-trajectories.md) — reports the opposite
 - [Manikin-measured ventilation time is stable from immediately after the course to 6 months, while appropriate ventilation rates show no significant change](venc-manikin-ventilation-stable.md) — related
 - [Training load needed for ventilation rate varies by profession: midwives and pediatricians were predicted to succeed without training while anesthetists needed 36 cases](ventilation-rate-threshold-varies-by-profession.md) — related
+- [First attempt success improves at follow-up but not immediately after simulation training, suggesting continued practice is needed](delayed-first-attempt-success-improvement.md) — related

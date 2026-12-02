@@ -46,3 +46,4 @@ Narrative synthesis entry for Turhan et al. (2023), a three-wave, five-month lon
 
 ## Related Claims
 - [Burnout significantly predicts actual dropout behavior in the small number of studies measuring it directly](burnout-predicts-dropout-behavior.md) — related
+- [Medical student engagement and intention to practise medicine are tracked longitudinally across undergraduate years](student-engagement-intention-practise-longitudinal.md) — related

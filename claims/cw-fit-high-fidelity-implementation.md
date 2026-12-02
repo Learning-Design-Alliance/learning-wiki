@@ -48,3 +48,4 @@ Fidelity data from a 13-item procedural fidelity checklist collected 1 to 2 time
 - [Higher fidelity of CW-FIT implementation is associated with better outcomes on social skill, problem behavior, and academic measures in the treatment group](cw-fit-fidelity-associated-with-better-outcomes.md) — related
 - [Teachers and students report high social validity for CW-FIT](cw-fit-high-social-validity-ratings.md) — related
 - [CW-FIT improves general classroom management practices from about 50% to 84%](cw-fit-improves-classroom-management-practices.md) — related
+- [Teachers implemented CW-FIT with high fidelity averaging 92.4%, while comparison teachers used almost no CW-FIT procedures](cw-fit-implemented-high-fidelity.md) — possibly the same claim (merge candidate)

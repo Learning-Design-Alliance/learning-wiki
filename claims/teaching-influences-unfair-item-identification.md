@@ -49,3 +49,4 @@ Comparative analysis of two additional student groups (lecturers D and L) who to
 - [The proposed method identifies unfair items with positive item-total correlations that the traditional method misses, supported by expert judgments](method-finds-unfair-items-positive-correlation.md) — related
 - [DIF cannot detect items that are unfair for all groups or biased in opposite directions, whereas the proposed method identifies them with a single group](dif-limits-versus-proposed-method.md) — related
 - [Deleting identified unfair items brings fair-item points closer to the ideal line, halving the sum of positive distances](unfair-item-deletion-halves-positive-distances.md) — related
+- [The three familiarity designation methods (lecture slides, instructor, student focus group) did not fully agree in categorizing exam questions](familiarity-methods-disagree.md) — related

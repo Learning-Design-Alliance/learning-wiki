@@ -50,3 +50,4 @@ Random-effects meta-analysis of three phonemic awareness instruction comparisons
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — related
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — reports the opposite
 - [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — related
+- [Phonemic awareness training alone has a limited impact on reading, especially fluent reading](phonemic-awareness-alone-limited-reading-impact.md) — possibly the same claim (merge candidate)

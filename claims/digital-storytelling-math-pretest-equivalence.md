@@ -59,3 +59,4 @@ Pretest analysis of the 14-question Achievement Test in the quasi-experimental s
 - The experiment and control groups were equivalent on the triangles achievement test before instruction — related
 - [Experimental and control classes were equivalent in mathematical analogical ability before treatment](pretest-equivalence-analogy-groups.md) — related
 - The control and experimental groups did not differ significantly on the pre-test — a narrower finding that bears on this claim
+- [The experiment and control groups were equivalent in mathematics achievement and attitudes towards mathematics before the application](pretest-equivalence-achievement-attitude-manipulatives-study.md) — a broader claim this one bears on

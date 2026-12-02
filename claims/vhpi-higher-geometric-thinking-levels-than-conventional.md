@@ -72,3 +72,6 @@ Post-test bar-chart analysis (Figure 4) of van Hiele levels in the experimental 
 - [Paired-samples t-tests show a significant mean-score gain from pre- to post-test in the VHPI group but not in the conventional-instruction group](vhpi-significant-mean-score-gain-paired-ttest.md) — related
 - [Senior high school students taught with generative AI-supported instruction scored significantly higher on geometric reasoning and proof construction than students taught conventionally](genai-instruction-higher-geometry-proof-scores.md) — related
 - Post-test performance differed sharply between groups, with the experimental group scoring 80% and the control group 20% — related
+- [Van Hiele model instruction improves students' attitudes towards geometry more than conventional teaching](van-hiele-improves-attitudes-towards-geometry.md) — related
+- [Van Hiele model instruction improves third-grade students' geometric concepts acquisition more than conventional teaching](van-hiele-improves-geometric-concepts-acquisition.md) — related
+- [Van Hiele model instruction improves third-grade students' learning transfer in geometry more than conventional teaching](van-hiele-improves-learning-transfer-geometry.md) — related

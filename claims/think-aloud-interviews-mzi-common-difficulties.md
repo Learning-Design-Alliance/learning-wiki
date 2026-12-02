@@ -64,3 +64,4 @@ Qualitative interview study during QuILT development. Common difficulties includ
 - [Roughly 30% of students report the classical misconception that light needs a medium to travel](light-needs-medium-misconception.md) — related
 - [Students entering the single-photon interferometer experiment predicted that single photons would not interfere with themselves because photons pick a path at a beam splitter](students-predict-single-photons-not-interfere.md) — a narrower finding that bears on this claim
 - [Students without physics majors produced an alternative Elitzur-Vaidman solution using polarizing beam splitters, and learners across levels enjoyed working with Quantum Flytrap](non-physics-students-solve-elitzur-vaidman-flytrap.md) — related
+- [Students have tremendous difficulties developing a qualitative understanding of wave optics at all educational levels](wave-optics-qualitative-understanding-difficulties.md) — related

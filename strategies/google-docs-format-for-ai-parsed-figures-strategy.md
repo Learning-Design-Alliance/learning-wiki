@@ -45,6 +45,7 @@ Because accurate graph interpretation is central to physics problem-solving and 
 ## Related Strategies
 
 - [Mitigate extraction errors by requiring high-resolution PDFs, equation-editor equations, and legible graph axes, units, and legends](report-submission-practices-to-support-ai-evidence-retrieval.md)
+- [Material designers should produce virtual writing materials in formats such as PowerPoints, documents, PDFs, and videos](virtual-material-design-formats-strategy.md)
 
 ## Examples
 -

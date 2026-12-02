@@ -59,3 +59,4 @@ Independent t-tests on the 30-item Science Attitude Scale's three subfactors, ea
 - [Inquiry-based interventions show no detectable difference from control teaching on students' school science and technology self-concept](inquiry-interventions-no-self-concept-difference.md) — related
 - [The 5E+AI teaching model significantly improved medical students' science communication project scores compared with lecture-based instruction](5e-ai-model-improved-science-communication-project-scores.md) — related
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — reports the opposite
+- [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related

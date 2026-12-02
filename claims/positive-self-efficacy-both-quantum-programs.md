@@ -69,3 +69,4 @@ Interview analysis: three students per program attributed QIS confidence to gene
 - [Interviewed students held positive attitudes toward syntactic parsing instruction and reported benefits including faster reading and greater confidence with long complex sentences](positive-attitudes-toward-syntactic-parsing-instruction.md) — related
 - [Students in both programs reported underdeveloped understanding of QIS careers even after participation, despite strong interest in quantum careers](underdeveloped-qis-career-understanding-both-programs.md) — related
 - [Participation in the Pathways to Quantum immersion program increased high school students' awareness of and interest in QIS and QIS-adjacent careers](pathways-quantum-increased-qis-career-awareness-interest.md) — related
+- [Hearing coaches' experiences validated students' doubts and enhanced their self-efficacy toward academic careers](coach-stories-validate-enhance-self-efficacy.md) — related

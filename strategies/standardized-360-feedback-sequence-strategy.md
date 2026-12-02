@@ -57,6 +57,7 @@ The article prescribes a fixed order for the feedback process after each role-pl
 - [Use role-play of standardized clinical scenarios as the shared active-learning core of communication-skills workshops](role-play-standardized-scenarios-communication-workshops.md)
 - [Use breakout-room role-play and simulation with instructor and peer observation and immediate real-time feedback](breakout-room-role-play-real-time-feedback.md)
 - [Use a staged approach to simulated patient practice: start with peer role-play for comfort and feedback, then progress to standardised patients](staged-peer-then-sp-practice-strategy.md)
+- [Hands-on workshop using video-recorded real cases with role-play and alternating roles for counseling practice](video-case-role-play-counseling-workshop.md)
 
 ## Examples
 -

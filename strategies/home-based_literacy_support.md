@@ -77,6 +77,7 @@ The strongest evidence favors programs that go beyond supplying books or asking 
 - [Train parents to use paired reading supplemented with comprehension, fluency, and vocabulary strategies during summer book reading](parent-paired-reading-multi-strategy-summer-program.md)
 - [Assign take-home copies of modelling videos for periodic review over two months](take-home-modelling-video-homework.md)
 - [Low-cost, schoolwide book distribution without teacher training or incentives as a scalable literacy strategy](no-training-schoolwide-book-distribution-strategy.md)
+- [Parent-implemented at-home active motor training with sticky mittens](parent-implemented-sticky-mittens-home-training.md)
 
 ## Examples
 - **Dialogic reading interventions** ([Whitehurst et al., 1988](https://doi.org/10.1037/0012-1649.24.4.552)) — parents of preschoolers trained in interactive questioning produced significant gains in expressive language compared with controls.

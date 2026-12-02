@@ -73,3 +73,5 @@ The same basic model included FG, URM, and their interactions with the UVI. The 
 - [The UVI influenced short-term performance through engagement and long-term persistence through personal focus, two distinct motivational processes](uvi-two-distinct-motivational-processes.md) — related
 - [Biology course grade partially mediates the UV intervention's effects on course continuation and STEM major persistence](grades-mediate-uv-retention-effects.md) — related
 - [CUREs improve learning, motivation, and retention, and are particularly beneficial for under-represented minorities (reported from prior literature)](cures-improve-motivation-retention-urms.md) — reports the opposite
+- [FG-URM students became particularly engaged with utility-value writing, and essay length partially mediated the intervention's effect on their course grades](uv-essay-engagement-mediates-fg-urm-grade-benefit.md) — related
+- [A utility-value writing intervention reduced the FG-URM achievement gap in biology course grades by 61% via a significant three-way UV × URM × FG interaction](uv-intervention-cuts-fg-urm-grade-gap-61-percent.md) — related

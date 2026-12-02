@@ -13,15 +13,19 @@ generated:
 # Attitudes Towards Teaching Profession Scale (ATTPS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A 12-item, five-point Likert self-report scale developed by Serçe Hüseyin et al. to measure attitudes toward the teaching profession among preservice teachers, practicing teachers, and prospective entrants.
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Attitude Scale towards Teaching Profession used to measure candidates' attitudes**: The Attitude Scale towards Teaching Profession is the second data-collection instrument in the study, used alongside the Academic Motivation Scale to capture teacher candidates' attitudes towards the teaching profession. Its reported dimensions include "love, value and harmony dimensions regarding teaching profession", and it was administered as a pre-test and post-test so attitude change could be compared across groups. (Hakkı Kontaş (2016))
 
 ### Claims
+- [An education-themed movie significantly improves teacher candidates' love dimension of attitude towards the teaching profession](../claims/edu-themed-movie-attitude-love-dimension-significant.md) [+M]
+- [An education-themed movie significantly improves teacher candidates' value dimension of attitude towards the teaching profession](../claims/edu-themed-movie-attitude-value-dimension-significant.md) [+M]
+- [An education-themed movie significantly improves teacher candidates' harmony dimension of attitude towards the teaching profession](../claims/edu-themed-movie-attitude-harmony-dimension-significant.md) [+M]
 
 ## Related Products and Programmes
 
@@ -39,3 +43,4 @@ A 12-item, five-point Likert self-report scale developed by Serçe Hüseyin et a
 
 ## Key Sources
 - Serçe Hüseyin, Aydoğmuş Mevlüt, Şentürk Cihad. (2026). Psychological predictors of professional readiness: modeling the effects of preservice teachers' 21st-century skills on self-efficacy and professional attitudes. BMC Psychology. https://doi.org/10.1186/s40359-026-05039-7
+- Hakkı Kontaş. (2016). The Effect of an Education-Themed Movie on the Academic Motivation of Teacher Candidates and Their Attitude towards Teaching Profession. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i6.1483

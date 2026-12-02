@@ -45,6 +45,7 @@ The article recommends evaluating DAA pedagogies against traditional instruction
 - [Rigorously compare PBL with traditional methods before broad PGME implementation, using larger samples, controls, and follow-up](compare-pbl-traditional-methods-before-pgme-implementation.md)
 - [Use a three-group design (two experimental, one control) to isolate the added explanation principle's effect](three-group-design-react-explanation-comparison.md)
 - [Evaluate instructional innovations against active comparison conditions and account for baseline ability](active-comparator-baseline-adjusted-evaluation-strategy.md)
+- [Convert the same activities into teacher-and-student solved questions for the traditional comparison condition](convert-activities-to-solved-questions-strategy.md)
 
 ## Examples
 -

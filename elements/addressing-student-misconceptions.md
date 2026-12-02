@@ -99,6 +99,7 @@ Just-In-Time Teaching's WarmUps are one concrete mechanism for surfacing misconc
 - [Address AI-use miscalibration through belief-level interventions rather than mere exposure or surface-level nudges](../strategies/belief-level-interventions-ai-use-calibration.md)
 - [Design JiTT web exercises as small clusters of open-ended questions tied to learning outcomes and misconceptions](../strategies/jitt-open-ended-question-clusters-strategy.md)
 - [Emphasize concepts, hands-on experiments and emotion-raising stories in science teaching to ease conceptual change](../strategies/concept-oriented-teaching-hands-on-experiments-suspense-stories.md)
+- [Use conceptual change texts to target known misconceptions in physics topics](../strategies/conceptual-change-texts-pressure-strategy.md)
 
 ## Key Sources
 - Tanner, K., & Allen, D. (2005). Approaches to biology teaching and learning: Understanding the wrong answers — teaching toward conceptual change. *Cell Biology Education, 4*(2), 112-117.

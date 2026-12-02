@@ -49,3 +49,4 @@ One-way ANOVA on the 18-item Attitude Scale towards Science Course in the quasi-
 - [Learning cycle approach-based teaching produced higher motivation scale post-test scores than teacher-centered teaching](learning-cycle-higher-motivation-posttest.md) — related
 - [Learning cycle approach-based teaching produced higher retention test scores eight months after implementation](learning-cycle-higher-retention-8-months.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — related
+- [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related

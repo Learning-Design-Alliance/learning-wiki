@@ -51,3 +51,5 @@ Quasi-experimental pretest-posttest control group study; 38 seventh graders (18 
 - [PBL produced better social science learning outcomes than Direct Instruction in fourth-grade elementary students](pbl-beats-direct-instruction-social-science-elementary.md) — related
 - [No significant difference between inquiry-based and subject matter groups on the first unit posttest](no-first-unit-teaching-method-difference.md) — related
 - Project based learning produced higher post-test achievement than traditional teaching in the ratio, proportion and percentage unit — related
+- [Computer assisted project-based instruction produced significantly higher science achievement than traditional project-based instruction in seventh-grade science](ca-pbi-higher-science-achievement.md) — related
+- [Computer assisted and traditional project-based instruction did not differ significantly on seventh-grade computer course achievement](no-ca-pbi-computer-achievement-difference.md) — related

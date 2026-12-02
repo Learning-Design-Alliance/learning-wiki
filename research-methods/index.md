@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1621 entries** · 0 stable · 1621 in review · 0 drafts
+**1622 entries** · 0 stable · 1622 in review · 0 drafts
 
 ---
 
@@ -782,6 +782,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Kane's argument-based validity framework for assessment score interpretations](kanes-argument-based-validity-framework-for-assessment-score-interpretations.md) - The article applies Messick construct-validity framework and Kane's argument-based approach to interpret LLM examination scores, examining \"evidence concerning scoring, generalization, and extrapolation, together with construct-irrelevant variance and construct underrepresentation\".
 * [Kaupapa Māori Research (KMR) methodology](kaupapa-maori-research-kmr-methodology.md) - The study is framed by Kaupapa Māori Research (KMR) methodology, which the article describes as aligning \"with a Māori inquiry paradigm and provides the theoretical foundations on which to develop research processes\".
 * [Kirkpatrick four-level evaluation model with Level 4a/4b distinction](kirkpatrick-four-level-evaluation-model-with-level-4a4b-distinction.md) - The review organizes its evidence synthesis around the Kirkpatrick model, \"a widely used four-level framework for evaluating the effectiveness of educational interventions, including SBE\".
+* [Kirkpatrick–Moore combined framework for evaluating CPD outcomes at four consecutive levels](kirkpatrickmoore-combined-framework-for-evaluating-cpd-outcomes-at-four-consecutive-levels.md) - The article organises its evaluation using Kirkpatrick's four-level framework combined with Moore's CPD curriculum design model, mapping each oncogenetics module format and assessment onto levels from satisfaction to organisational change.
 * [KLD and MultiMatch as complementary gaze synchrony measures for lecture-video attention](kld-and-multimatch-as-complementary-gaze-synchrony-measures-for-lecture-video-attention.md) - The article proposes assessing gaze synchrony with two established measures chosen for a relatively static slide-based video stimulus: Kullback-Leibler divergence between gaze density maps, which captures the spatial distribution of fixations, and the MultiMatch scanpath comparison, which \"incorpora
 * [Knowledge Space Theory (KST)](knowledge-space-theory-kst.md) - ALEKS's domain model is based on Knowledge Space Theory, a combinatoric and probabilistic model of knowledge assessment in which a student's knowledge state is the set of items the student can complete correctly unaided, and a knowledge structure captures prerequisite relationships among items.
 * [Kozma's micro–meso–macro contextual framework for pedagogical practice](kozmas-micromesomacro-contextual-framework-for-pedagogical-practice.md) - The framework adopts Kozma's (2003) three-level account of contexts shaping pedagogical practice.

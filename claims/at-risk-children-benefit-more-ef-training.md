@@ -47,3 +47,4 @@ Moderator analysis in the three-level meta-analysis categorized risk into childr
 - [Age, gender, developmental status, SES, and sample region do not significantly moderate the inhibitory control–mathematical ability correlation](no-demographic-moderation-inhibitory-control-math.md) — related
 - [PGS–achievement associations did not differ across socio-economic strata: no significant Cog or NonCog PGS × SES interaction was detected](no-pgs-ses-interaction-achievement.md) — related
 - [SES is negatively associated with children's cognitive and academic performance, leading to long-term educational and economic disparities](ses-negative-association-cognitive-academic.md) — related
+- [Training gains in social cognition are larger in preschoolers with externalizing behavior than in typically developing preschoolers](larger-training-gains-eb-than-td-preschoolers.md) — a narrower finding that bears on this claim

@@ -75,3 +75,4 @@ The article reports Lave, Murtaugh, and de la Rocha's (1984) study, in which res
 
 - [Across everyday-mathematics studies, individuals tended to score higher on tasks linked to their everyday practices than on school-format versions of the same questions](everyday-practice-tasks-scored-higher-than-school-format.md) — a broader claim this one bears on
 - Computer-based students were less able to interpret an equation in context: fewer recognized that income would not keep rising with ticket price — related
+- [Standard 3 curriculum knowledge gained through the maths tablet intervention generalized to a paper-and-pencil test](s3-maths-tablet-ckg-generalization.md) — related

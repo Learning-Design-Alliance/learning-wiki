@@ -57,6 +57,7 @@ Students advocated incorporating high-fidelity simulations, role-playing, and ca
 - [Incorporate more clinical exposure and preclinical simulations to improve dental students' TDI management knowledge and confidence.](more-clinical-exposure-preclinical-simulations-tadi.md)
 - [Combine standardized theoretical training with high-fidelity simulation-based practical skills training](combine-theoretical-training-with-simulation-phtls.md)
 - [Include simulation-based experiences with standardized patients focused on basic care from the early stages of nursing education](early-basic-care-sbe-with-standardized-patients.md)
+- [Pair a brief high-fidelity simulation exercise directly with basic science lectures to bridge basic science content and clinical application](pair-brief-simulation-with-basic-science-lectures.md)
 
 ## Examples
 -

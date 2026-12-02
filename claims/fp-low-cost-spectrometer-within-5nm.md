@@ -50,3 +50,5 @@ First-person vignette by Dr. Robert Polak describing a low-cost student spectrom
 - [Small discretization errors in measured distance differences were not problematic for students in the simulation exercises](small-discretization-errors-not-problematic.md) — related
 - [Using the student-built spectrometer in formal classrooms initiates productive discussion of random and systematic measurement errors](spectrometer-error-discussion-classroom.md) — related
 - [Student groups building and using the low-cost spectrometer achieve accurate wavelength measurements within a 15-minute task](student-built-spectrometer-accurate-measurements.md) — related
+- [The simple and inexpensive spectrometer setup has enough accuracy for measuring light spectra in both physics and chemistry classes](low-cost-spectrometer-enough-accuracy-physics-chemistry.md) — a broader claim this one bears on
+- [Light spectra study is hindered in schools because equipment is unaffordable and only a few teachers know how to measure the wavelength of light](spectra-equipment-unaffordable-few-teachers-measure-wavelength.md) — reports the opposite

@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 303 claims (200 show a difference, 65 mixed, 38 no difference) · 209 studies (66 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 56 of 209 report an effect size · 296 claims rest on one study
+> **Evidence** · 307 claims (203 show a difference, 65 mixed, 39 no difference) · 212 studies (69 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 57 of 212 report an effect size · 299 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -358,6 +358,10 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Exposure to increased patient and social complexity is reported by medical students as a barrier to empathy, though it promotes empathy in some students](../claims/patient-complexity-barrier-medical-student-empathy.md) [~M] — measured as an outcome of the instruction studied
 - [Formal empathy teaching, role models, and encouragement can each either enhance or diminish medical student empathy depending on their quality](../claims/bidirectional-empathy-influences.md) [~M] — measured as an outcome of the instruction studied
 - [Empathy training produces a moderate overall improvement in empathy among health care professionals and trainees (Hedges' g = 0.58)](../claims/empathy-training-moderate-overall-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Experimental-group post-test and six-week follow-up scores on both tests showed no significant difference six weeks after the program ended](../claims/montessori-social-skills-gains-maintained-six-weeks.md) [+M] — measured as an outcome of the instruction studied
+- [In the LEIP trial, baseline communication skills, school bond, student-teacher relationships, and sex did not significantly moderate intervention effects on exclusion](../claims/leip-null-moderators-communication-bond-relationship-sex.md) [-S] — an instructional effect differs with it
+- [Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings](../claims/montessori-social-skills-training-improves-understanding-feelings.md) [+M] — measured as an outcome of the instruction studied
+- [Montessori method supported by a Social Skills Training Program improves kindergarten children's social problem-solving skills](../claims/montessori-social-skills-training-improves-social-problem-solving.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

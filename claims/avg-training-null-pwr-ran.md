@@ -75,3 +75,4 @@ Alternative repeated-measures linear mixed effects analysis with time, group and
 - [Phonemic awareness improvements from AVG training are maintained at a 6-month follow-up](avg-phonemic-awareness-gain-6month-maintenance.md) — related
 - [Music training improves phonological awareness (pseudoword repetition and phonemic blending) more than painting training](music-training-phonological-awareness-dyslexia.md) — related
 - [Interventions explicitly described as multisensory do not differ in effectiveness from interventions not characterized as multisensory for students with or at risk for dyslexia](multisensory-instruction-no-differential-effect.md) — related
+- [Working memory did not change from before to after the phonological training programs, with no session-by-group interaction](working-memory-unchanged-phonological-training.md) — related

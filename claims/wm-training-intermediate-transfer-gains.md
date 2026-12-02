@@ -52,3 +52,4 @@ Meta-analysis of intermediate-transfer outcomes. Table 1 reports verbal working 
 - [CCT yields small significant gains in nonverbal memory, working memory, and visuospatial skills, but only weak evidence for verbal memory](cct-domain-gains-nonverbal-wm-visuospatial-verbal-weak.md) — related
 - [Working memory training improves children's mathematical reasoning immediately after training relative to an adaptive control, but the effect is not maintained at 3 months](wm-training-immediate-maths-gains-not-maintained.md) — related
 - [Computerized cognitive training produces a small but statistically significant improvement in cognitive performance in healthy older adults](cct-small-significant-overall-effect-healthy-older-adults.md) — related
+- [Working memory training prior to mathematics training showed a small and weak effect on mathematical improvement](jm-first-math-improvement-small-weak.md) — related

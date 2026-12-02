@@ -66,3 +66,5 @@ Pre-post evaluation of an online EBM course (six online didactic modules and ses
 - [Searching and appraisal skills show only modest gains compared with calculation skills after the course](modest-search-appraisal-gains.md) — related
 - [Postgraduate trainees' knowledge scores rose from pre- to post-course across all five modules after a multilingual e-learning EBM course, in one uncontrolled pre-post study](e-ebm-course-knowledge-gain-all-modules.md) — related
 - [A clinically integrated e-learning EBM course produces knowledge gains not statistically different from an equivalent lecture-based course among postgraduate trainees](elearning-ebm-knowledge-gain-not-significant-vs-lectures.md) — related
+- [Students showed uneven critical-appraisal skills on ARS questions, with only 2% correctly identifying the EBM article's main purpose](ars-appraisal-question-performance-gaps.md) — related
+- [Critical appraisal knowledge of the medical education literature rose significantly from before to after a medical education journal club in a single-group pre-post study](mejc-increases-critical-appraisal-knowledge.md) — related

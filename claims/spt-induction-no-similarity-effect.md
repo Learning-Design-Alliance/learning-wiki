@@ -51,3 +51,4 @@ Preregistered regression from the results robustness table on the 6-item perceiv
 - [Students of treatment teachers perceived more positive relationships with their teachers (Cohen's d = 0.82)](spt-induction-raises-student-tsr-positivity.md) — related
 - [Focal students of treatment teachers attained higher course competency scores (Cohen's d = 0.45)](spt-induction-raises-student-competencies.md) — related
 - [Adding a cross-factor composite from a teacher study yields r = .079, still with an interval including zero, and latent profiles reveal over- and underestimation of competence](expanded-pool-composite-still-null.md) — related
+- [Teacher Treatment improves teachers' perceived teacher-student relationships but shows minimal effect on students' perceived relationships](teacher-treatment-improves-teacher-perceived-tsr-not-student.md) — related

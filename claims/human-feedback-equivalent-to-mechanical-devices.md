@@ -61,3 +61,4 @@ The review reports, citing Pavo et al. (2016), that in a two-rescuer scenario wi
 - [Simultaneous REBOA performance did not interfere with ACLS quality in simulated cardiac arrest resuscitation](reboa-did-not-interfere-acls-quality.md) — related
 - [Previous observational studies report associations between pit-crew implementation and improved outcomes, but they bundled pit-crew training with other interventions](pit-crew-observational-studies-bundled-interventions.md) — related
 - [No included RCT evaluated patient survival, real-resuscitation performance, or cost-effectiveness of feedback-device training](no-evidence-patient-outcomes-cost-effectiveness-feedback-training.md) — related
+- [Post-training BLS test scores rose significantly from the second to the third test in both standard and large groups in within-group pre-post comparisons](bls-scores-increase-over-repeated-group-feedback.md) — related

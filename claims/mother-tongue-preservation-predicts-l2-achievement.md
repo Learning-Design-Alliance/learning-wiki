@@ -58,3 +58,4 @@ The review reports the UNESCO investigation by Skutnabb-Kangas and Toukomaa (197
 - [Children who begin their education in their mother tongue make a better start and continue to perform better than those who start school in a new language](mother-tongue-better-start-better-performance.md) — related
 - [Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students](mother-tongue-fundamental-years-detrimental-impact.md) — related
 - [The article reports that L1 proficiency level is posited to predict L2 proficiency (developmental interdependence)](l1-proficiency-predicts-l2-proficiency-interdependence.md) — related
+- [Standard early-start English instruction with the L1 as medium of instruction produced no significant vocabulary development in the first year](standard-l1-medium-instruction-no-vocabulary-gain.md) — related

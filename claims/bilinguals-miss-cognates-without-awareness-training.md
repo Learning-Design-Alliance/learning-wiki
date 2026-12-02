@@ -49,3 +49,4 @@ Authors' interpretation in the discussion section, not a directly tested result;
 - [Control groups without cognate-awareness instruction showed only slight pre-to-post-test differences, unlike the instructed study group](control-groups-little-vocabulary-gain-without-cognate-instruction.md) — a narrower finding that bears on this claim
 - [Fluent bilingualism is linked to metalinguistic awareness of how the two languages relate](bilingual-fluency-enhances-metalinguistic-awareness.md) — a broader claim this one bears on
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](heritage-language-preservation-supports-english-acquisition.md) — related
+- [The vocabulary advantage of increased input holds for both cognates and non-cognates](input-advantage-cognates-and-non-cognates.md) — related

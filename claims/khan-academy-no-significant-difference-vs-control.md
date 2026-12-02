@@ -50,3 +50,4 @@ Post-test only control-group quasi-experiment in a large suburban North Carolina
 - [Supplemental mathematics instruction (any format) showed no statistically significant score difference compared with ELA enrichment](math-supplement-no-better-than-ela-enrichment.md) — a broader claim this one bears on
 - [Minutes spent using Khan Academy was strongly associated with topics mastered but unrelated to test scores](minutes-spent-topics-mastered-strong-correlation.md) — related
 - [The review reports case study evidence that Summit Learning and Khan Academy implementations improved engagement and performance](summit-khan-case-study-outcomes-review.md) — reports the opposite
+- [A 25-minute wise deliberate practice intervention improved online math performance for lower-achieving fifth and sixth graders, with no significant main effect](wise-intervention-improves-math-lower-achievers-study2.md) — related

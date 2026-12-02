@@ -60,6 +60,7 @@ Family- and parent-focused components reliably strengthen school-based physical 
 - [Offering Multiple Options for Family Engagement](offering_multiple_options_for_family_engagement.md)
 - [Implement home-based digital SEC trainings with screen-time limits and family-participation options](digital-sec-training-implementation-safeguards.md)
 - [Design joint school–family work programs that make parents aware of their support for adolescent physical activity](joint-school-family-parental-support-programs.md)
+- [Parent-implemented at-home active motor training with sticky mittens](parent-implemented-sticky-mittens-home-training.md)
 
 ## Examples
 - **[SPARK](https://sparkpe.org)** (Sports, Play, and Active Recreation for Kids) — an evidence-based elementary PE program that explicitly includes family take-home activities and parent promotion as part of its design ([Sallis et al., 1997](https://doi.org/10.2105/ajph.87.8.1328)).

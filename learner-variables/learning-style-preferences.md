@@ -13,7 +13,7 @@ generated:
 # Learning-Style Preferences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 81 claims (41 show a difference, 17 mixed, 23 no difference) · 50 studies (24 causal, 10 associational, 7 review, 4 design, 2 qualitative, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 11 of 50 report an effect size · 80 claims rest on one study
+> **Evidence** · 90 claims (43 show a difference, 18 mixed, 29 no difference) · 52 studies (26 causal, 10 associational, 7 review, 4 design, 2 qualitative, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 11 of 52 report an effect size · 89 claims rest on one study
 
 ## Bottom line
 
@@ -125,6 +125,15 @@ Learning-style preferences are learners' reported preferences for one mode or fo
 - [Auditory learning preference shows no apparent correlation with course grade, and low-auditory learners' under-performance in traditional settings is not statistically significant](../claims/auditory-preference-no-grade-correlation.md) [-M] — learners reporting different styles differed here; not a test of matching instruction to style
 - [Learning style preference for individual, group, or team environments shows little difference in final physics course grade in either SCALE-UP or traditional sections](../claims/lsp-social-preference-no-grade-correlation.md) [-M] — learners reporting different styles differed here; not a test of matching instruction to style
 - [The authors propose that expressed learning style preferences may not align with the environment that best produces learning, and that students may apply their styles regardless of course structure](../claims/preferences-may-not-align-with-learning-environment.md) [~W] — an effect differed by reported style in this study; matching to style is not supported overall
+- [Auditory learning style preference correlates negatively with listening comprehension aptitude](../claims/auditory-style-negative-listening-aptitude.md) [+M] — learners reporting different styles differed here; not a test of matching instruction to style
+- [Learning style preference does not show the crossover interaction with listening versus reading aptitude predicted by the meshing hypothesis](../claims/no-crossover-style-aptitude-interaction.md) [-M] — an effect differed by reported style in this study; matching to style is not supported overall
+- [Matched self-perceived kinesthetic learners showed a non-significant trend toward higher IV placement success than unmatched kinesthetic learners](../claims/kinesthetic-matched-success-trend.md) [-M] — an effect differed by reported style in this study; matching to style is not supported overall
+- [Matched students rated their assigned teaching style higher than unmatched students, suggesting matching may affect satisfaction rather than performance](../claims/matching-raises-satisfaction-not-performance.md) [~M] — an effect differed by reported style in this study; matching to style is not supported overall
+- [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](../claims/style-instruction-match-no-comprehension-benefit.md) [-M] — an effect differed by reported style in this study; matching to style is not supported overall
+- [Matching medical students' self-perceived learning style to instructor teaching style does not significantly improve IV catheter placement success or reduce attempts](../claims/learning-style-matching-no-procedural-benefit.md) [-M] — an effect differed by reported style in this study; matching to style is not supported overall
+- [Participants with a visual word learning style preference scored higher on both listening and reading aptitude than auditory-preference participants](../claims/visual-word-group-higher-both-aptitudes.md) [+M] — learners reporting different styles differed here; not a test of matching instruction to style
+- [Self-reported kinesthetic learners tended to need fewer IV placement attempts, though not significantly](../claims/kinesthetic-learners-fewer-attempts-trend.md) [-M] — learners reporting different styles differed here; not a test of matching instruction to style
+- [Visual word learning style preference does not positively predict reading comprehension aptitude](../claims/visual-word-style-not-predict-reading-aptitude.md) [-M] — learners reporting different styles differed here; not a test of matching instruction to style
 
 ## The evidence by question
 - *What should the adaptation be based on: responses, or learner styles and preferences?* [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [+S]

@@ -49,3 +49,6 @@ Independent t-tests on the Overall PBL Mark (summed PBL assessment marks, n = 47
 - [Fully online students had significantly higher Final Unit Achievement category placement than face-to-face students in 2018 and 2019](online-pbl-higher-final-achievement-2018-2019.md) — related
 - [Fully online students achieved significantly higher Final Unit Marks than face-to-face students in 2018 and 2019](online-pbl-higher-final-unit-mark-2018-2019.md) — related
 - [For college students who can choose between online and in-person sections, taking a course online lowers grades both in that course and in future courses](online-course-lower-grades-current-and-future.md) — related
+- [Online students obtained significantly lower final marks than face-to-face students in the equivalent-design unit (d = 0.47)](online-final-marks-lower-small-medium-effect.md) — related
+- [Online students scored significantly lower than face-to-face students on the group presentation assessment](online-group-presentation-marks-lower.md) — related
+- [Retention was significantly lower in the online unit than the face-to-face unit](online-retention-lower.md) — related

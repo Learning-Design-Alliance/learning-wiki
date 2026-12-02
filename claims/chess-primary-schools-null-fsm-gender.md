@@ -93,3 +93,4 @@ Summary Table row for FSM pupils: '0.01 (-0.18, 0.19) 0 months', an effect size 
 - [Sub-group effect sizes for FSM-eligible pupils (+0.48) and boys only (+0.26) were larger but based on very small numbers and deemed not secure](rti-subgroup-effects-fsm-boys-not-secure.md) — related
 - [Subgroup effects for FSM-eligible pupils were small and positive for mathematics (+0.09) and near zero for English (−0.03), with no security rating awarded](tutor-trust-fsm-subgroup-effects.md) — related
 - [One year of chess lessons had no positive impact on Key Stage 2 maths, reading or science attainment in a large English clustered RCT](chess-primary-schools-null-ks2-attainment.md) — a broader claim this one bears on
+- [Free school meal status strongly affects performance but not improvement or response to intervention](ses-affects-performance-not-improvement.md) — related

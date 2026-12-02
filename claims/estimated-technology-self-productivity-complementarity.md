@@ -52,3 +52,4 @@ The paper reports that Cunha et al. (2006b) estimate a strong endowment-by-inves
 - [Time-lagged mediation effects persist longitudinally, with non-cognitive skills at earlier ages mediating polygenic score associations with later academic achievement](longitudinal-time-lagged-mediation-noncognitive-skills.md) — related
 - [Ability gaps across socioeconomic groups open up at early ages for both cognitive and noncognitive skills](early-ability-gaps-open-before-school.md) — related
 - [Socioemotional (noncognitive) skills foster cognitive skills, and early programs can boost adult social performance without permanently raising IQ](noncognitive-skills-foster-cognitive-perry.md) — related
+- [Working memory training may be bound to a sensitive period earlier in development](wm-training-sensitive-period-hypothesis.md) — related

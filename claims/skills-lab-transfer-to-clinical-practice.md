@@ -68,3 +68,4 @@ The review reports Lynagh et al.'s 2007 systematic review: of twelve studies exa
 - [Evidence on simulation-based leadership training lacks longitudinal follow-up and objective patient-centered outcomes, limiting causal inference](limited-longitudinal-evidence-simulation-leadership.md) — a broader claim this one bears on
 - [Simulation-based training on a vessel phantom improved first attempt success rate for ultrasound-guided radial artery cannulation in real patients](simulation-phantom-training-improves-first-attempt-success.md) — related
 - [Skills laboratory training shortens the time needed for successful IV cannulation on a patient compared with bedside teaching](skills-lab-training-shorter-cannulation-time.md) — related
+- [The training program showed no statistically significant impact on clinical-setting outcomes: first attempt success, procedural time, IV team calls, or PIVC inventory](no-significant-clinical-setting-impact.md) — related

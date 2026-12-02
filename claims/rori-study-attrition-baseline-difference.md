@@ -51,3 +51,4 @@ Attrition analysis of the 637 baseline participants (336 treatment, 301 control)
 - [Dropouts reported higher learning needs, lower knowledge scores, and more skeptical attitudes toward blended learning than completers](dropout-profile-higher-needs-lower-blended-expectations.md) — related
 - [T1 dropout was largely non-selective: gender, age and patient experience were not significantly associated with dropout, though T1 participants had slightly higher T0 self-assessments on three items](t1-dropout-largely-non-selective.md) — related
 - [Treatment and control groups were statistically equivalent at baseline on math scores, gender, and age](rori-study-baseline-equivalence.md) — related
+- [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related

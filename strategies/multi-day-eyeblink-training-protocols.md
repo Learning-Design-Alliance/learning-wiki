@@ -51,7 +51,8 @@ The article recommends extending human eyeblink conditioning studies beyond sing
 - [Training blocks significantly increase conditioned response percentage in delay eyeblink conditioning](../claims/training-blocks-increase-cr-percentage-eyeblink.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Provide extended multi-week concept mapping training with feedback rather than a single brief session](extended-concept-mapping-training-with-feedback.md)
 
 ## Examples
 -

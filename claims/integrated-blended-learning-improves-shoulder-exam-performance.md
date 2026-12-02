@@ -61,3 +61,4 @@ Randomized, observer-blinded controlled trial of 31 analyzable first-year medica
 - [Face-to-face lecture teaching alone produced no statistically significant pre-to-post gain in funduscopic diagnostic accuracy](f2f-lecture-no-accuracy-gain.md) — related
 - [Students report high satisfaction with all three course formats, particularly the blended learning approach](high-satisfaction-blended-local-anaesthesia-course.md) — related
 - [Post-test blended-learning students scored significantly higher than face-to-face students on intrinsic motivation, attitudes towards English, and satisfaction with the learning climate](blended-learning-higher-motivation-attitudes-satisfaction.md) — related
+- [E-learning students achieved the highest post-test scores, significantly higher than seminar and lecture groups](elearning-outperformed-instructed-groups-pharmacology-posttest.md) — related

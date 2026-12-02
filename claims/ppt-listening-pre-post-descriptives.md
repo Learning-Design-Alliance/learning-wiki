@@ -52,3 +52,4 @@ Descriptive analysis of pre-test and post-test scores for both groups (N = 20 ea
 - Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
 - [The experimental group's mean listening score rose from 51.56 on the pre-test to 69.86 on the post-test](experimental-group-mean-rose-51-56-to-69-86.md) — related
 - [Both groups improved vocabulary retention from pre-test to post-test, with a larger gain in the PowerPoint group](within-group-vocabulary-gains-both-conditions.md) — reports the opposite
+- [The experimental group's total score increased 510 points (32.58%) under CIRC versus 225 points (16.69%) for the control group](circ-larger-score-gain-than-classical-method.md) — related

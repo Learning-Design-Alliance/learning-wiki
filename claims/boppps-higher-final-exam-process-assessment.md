@@ -88,3 +88,4 @@ Mann-Whitney U tests comparing process assessment and final examination scores b
 - [Examination scores did not differ significantly between 2013 NextGenU/flipped classroom students and 2011 lecture-based students](flipped-exam-scores-no-significant-difference.md) — reports the opposite
 - [POGIL-style and lecture-based instruction produced comparable Bayes' theorem final-exam performance in an introductory statistics quasi-experiment](pogil-lecture-comparable-bayes-exam-performance.md) — related
 - [BOPPPS teaching model improves theoretical scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-theoretical-scores-fundamentals-nursing.md) — related
+- [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](flipped-em-clerkship-no-exam-improvement.md) — related

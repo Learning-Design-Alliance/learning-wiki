@@ -51,3 +51,4 @@ In the same quasi-experiment, HLM analyses of spring GM total scores for grades 
 - [A2i use produced a significant intent-to-treat effect on letter-word identification for kindergarten and first-grade students (d = 0.37)](a2i-itt-word-reading-k1-effect.md) — related
 - [The integrated A2i Letters2Meaning assessment correlated highly with standardized reading measures (r ranging from .65 to .76), supporting its validity](a2i-l2m-assessment-validity-correlations.md) — related
 - [Project GLAD teacher training produced no statistically significant Year 1 improvement in fifth-grade reading comprehension or vocabulary for all students](project-glad-year1-no-literacy-effect-all-students.md) — related
+- [Both treatment and comparison groups made substantial standard-score gains in reading over the year, with pretest-to-posttest effect sizes up to 0.97–0.98 on Gates MacGinitie and TOSREC](both-groups-substantial-standard-score-gains.md) — related

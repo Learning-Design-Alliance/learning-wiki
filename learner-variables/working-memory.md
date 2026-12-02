@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 181 claims (105 show a difference, 50 mixed, 26 no difference) · 147 studies (53 causal, 36 associational, 27 review, 16 quant-synthesis, 9 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 31 of 147 report an effect size · 173 claims rest on one study
+> **Evidence** · 184 claims (106 show a difference, 51 mixed, 27 no difference) · 151 studies (57 causal, 36 associational, 27 review, 16 quant-synthesis, 9 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 31 of 151 report an effect size · 175 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -227,6 +227,9 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [The dissociation between working memory gains and absent ADHD symptom reduction suggests strengthening working memory is neither necessary nor sufficient for symptom reduction](../claims/wm-symptom-dissociation-mechanism-accounts.md) [-W] — measured as an outcome of the instruction studied
 - [Working-memory capacity is a better predictor of performance on specific tests of integration (.52) than on global tests of comprehension and vocabulary knowledge (.41)](../claims/specific-integration-better-than-global.md) [+W] — learners who differ on it differ in outcomes
 - [Linguistic and numerical complexity may draw on shared working memory resources, producing overadditive difficulty](../claims/shared-working-memory-overadditive-wp-difficulty.md) [~M] — learners who differ on it differ in outcomes
+- [Benefits of integration are not moderated by prior knowledge or working memory capacity](../claims/integration-benefits-not-moderated-prior-knowledge-wmc.md) [-M] — an instructional effect differs with it
+- [Higher prior working memory predicted larger letter-reading gains, with the combined effect of group and working memory leaving the control group significantly lower than the musical group](../claims/working-memory-moderates-letter-reading-gains.md) [+M] — learners who differ on it differ in outcomes
+- [Jungle Memory training showed short-term support for verbal working memory gains but not visual working memory gains](../claims/jm-short-term-verbal-wm-gains-only.md) [~S] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

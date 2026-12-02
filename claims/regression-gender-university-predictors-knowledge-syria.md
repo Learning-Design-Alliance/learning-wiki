@@ -63,3 +63,4 @@ Multivariable linear regression with HC3 robust standard errors on 500 participa
 - [Male gender is the only significant predictor of lower overall CIA/pCIA knowledge scores in a multivariate regression](male-gender-lower-knowledge-scores.md) — reports the opposite
 - [Male Syrian medical students report higher adjusted career regret than female students](male-students-higher-career-regret-syria.md) — related
 - [Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis](female-sex-mixed-academic-performance-association.md) — reports the opposite
+- [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related

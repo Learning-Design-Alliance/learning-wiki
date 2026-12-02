@@ -22,7 +22,7 @@ sources:
 # Cooperative Integrated Reading and Composition®
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 11 claims (5 for, 5 mixed, 1 against) · 9 studies (7 causal, 2 quant-synthesis), `q2`–`q3` · 3 of 9 report an effect size · 10 claims rest on one study
+> **Evidence** · 12 claims (6 for, 5 mixed, 1 against) · 10 studies (8 causal, 2 quant-synthesis), `q2`–`q3` · 3 of 10 report an effect size · 11 claims rest on one study
 
 ## Description
 A grades 2–6 cooperative reading, comprehension, language arts, and writing curriculum developed by Robert Slavin and Nancy Madden at Johns Hopkins University and distributed by the Success for All Foundation.
@@ -32,6 +32,8 @@ A grades 2–6 cooperative reading, comprehension, language arts, and writing cu
 - **Cooperative Integrated Reading and Composition® (CIRC) program**: CIRC is a reading and writing program for students in grades 2–6, developed in 1983 by Robert Slavin and Nancy Madden at Johns Hopkins University and distributed by the Success for All Foundation. It has "three principal elements: story-related activities, direct instruction in reading comprehension, and integrated language arts/writing." Daily 90-minute lessons have mixed-ability students work in pairs and cooperative teams of four to read to each other, predict story endings, summarize, clarify vocabulary, reread for fluency, and draft, revise, and edit one another's writing, with team-based rewards for motivation. A Spanish version exists for grades 2–5, and the program costs approximatel (Cooperative Integrated Reading and Composition (CIRC))
 - **Cooperative Integrated Reading and Composition® (CIRC) reading and writing program**: CIRC is a reading and writing program for students in grades 2 through 6 with three principal elements: "story-related activities, direct instruction in reading comprehension, and integrated language arts/ writing". Daily 90-minute lessons have mixed-ability teams reading, discussing, rereading for fluency, and working through drafting, revising, and editing, with team-based rewards for motivation. A Spanish version is available for grades 2 through 5, and the program is distributed by the Success for All Foundation as part of the Success for All model or stand-alone. (Cooperative Integrated Reading et al. (2010))
 - **Cooperative Integrated Reading and Composition (CIRC): a cooperative learning model for reading and writing**: CIRC is a cooperative learning program developed by Slavin and associates in the 1980s for reading and writing, in which "students are assigned to four–member heterogeneous learning teams". After a teacher-led story lesson, teams work through prescribed activities including partner reading, treasure-hunt activities, summarization, vocabulary work and composition writing. The article describes three principal elements: direct instruction in reading comprehension, Treasure Hunt activities, and integrated language arts and writing, with activities following teacher presentation, team practice, independent practice, peer pre-assessment, additional practice and test. (Erlidawati et al. (2018))
+- **Cooperative Integrated Reading and Composition (CIRC) technique**: The Cooperative Integrated Reading and Composition (CIRC) technique is a cooperative learning method developed by Slavin (1995) that the article describes as "a comprehensive technique for teaching reading, writing and language arts". Students are organised into teams drawn from different reading groups and work in pairs on activities including "partner reading (reading to each other)", making predictions, summarization, vocabulary, comprehension exercises and story-related writing. (Zainuddin (2015))
+- **CIRC team-and-pair activity structure coordinated with reading-group instruction**: This lesson-level pattern has students "work within cooperative teams on these activities, which are coordinated with reading-group instruction", pursuing objectives in reading comprehension, vocabulary, decoding and spelling. Team motivation is sustained by "a cooperative reward structure in which they may earn certificates or other recognition based on the learning of all team members". (Zainuddin (2015))
 
 ### Claims
 - [The cooperative learning component's added benefit over direct instruction alone with CIRC materials was not statistically significant on main idea identification](../claims/circ-cooperative-component-benefit-unconfirmed.md) [~W]
@@ -45,6 +47,7 @@ A grades 2–6 cooperative reading, comprehension, language arts, and writing cu
 - [WWC finds CIRC has potentially positive effects on general literacy achievement for adolescent learners (average improvement index +2 percentile points)](../claims/circ-potentially-positive-general-literacy-achievement.md) [+W]
 - [WWC finds Cooperative Integrated Reading and Composition® has potentially positive effects on comprehension for adolescent learners (average improvement index +7 percentile points)](../claims/circ-potentially-positive-comprehension-adolescent-learners.md) [+W]
 - [Third-semester English students taught with CIRC achieved significantly higher reading comprehension post-test scores than students taught with the traditional method](../claims/circ-beats-traditional-method-reading-comprehension.md) [+M]
+- [The CIRC technique significantly affected students' reading descriptive text achievement compared with the classical method (t-observed 4.539 > t-table 1.671, df = 58)](../claims/circ-significant-reading-descriptive-text-achievement.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -55,6 +58,7 @@ A grades 2–6 cooperative reading, comprehension, language arts, and writing cu
 <!-- merged 2026-10-10 from elements/circ-program-element ("Cooperative Integrated Reading and Composition® (CIRC) program"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Cooperative Integrated Reading and Composition®. (2010). WWC Intervention Report, Adolescent Literacy. What Works Clearinghouse, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/111
 - Erlidawati & Syarfuni. (2018). The Effect of Cooperative Integrated Reading and Composition on Reading Comprehension of IAIN Lhokseumawe, Indonesia. Advances in Language and Literary Studies, 9(4). https://doi.org/10.7575/aiac.alls.v.9n.4p.153
+- Zainuddin. (2015). The Effect of Cooperative Integrated Reading and Composition Technique on Students' Reading Descriptive Text Achievement. English Language Teaching, 8(5), 11. https://doi.org/10.5539/elt.v8n5p11
 
 # Cooperative Integrated Reading and Composition® (CIRC) program
 

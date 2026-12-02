@@ -76,3 +76,4 @@ Post-hoc simple-effects analysis of the same off-training lab battery: experimen
 - [CCT shows no significant effects on executive functions or attention in healthy older adults](cct-no-effect-executive-attention.md) — related
 - [Both study groups progressed in training performance across sessions, with larger gains in healthy older adults in most modules except attention](both-groups-progress-in-training-healthy-larger-gains.md) — related
 - [Training improved complex but not simple measures of divided attention and working memory, with moderate effect sizes](training-improves-complex-not-simple-cognitive-tasks.md) — related
+- [Working memory did not change from before to after the phonological training programs, with no session-by-group interaction](working-memory-unchanged-phonological-training.md) — related

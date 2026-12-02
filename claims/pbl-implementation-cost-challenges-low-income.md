@@ -52,3 +52,4 @@ Narrative review synthesis of implementation case studies and concern papers fro
 - [Resource limitations, technical hurdles and time constraints were the primary reported barriers to implementing paediatric SBE](sbe-implementation-barriers-cost-faculty-maintenance.md) — related
 - [Universities in developing countries lacked the financial resources and technical infrastructure to purchase and operate e-learning platforms during COVID-19](universities-lacked-finance-infrastructure-e-learning.md) — related
 - [E-learning is resource-intensive in time, cost and labour](e-learning-resource-intensive-barrier.md) — related
+- [The cost study found that the financial and other resources required by schools to implement the Reading Partners program are low, illustrating the program's potential value from the schools' perspective.](low-cost-to-schools-cost-study.md) — related

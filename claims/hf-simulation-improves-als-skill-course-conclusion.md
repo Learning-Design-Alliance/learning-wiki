@@ -68,3 +68,4 @@ Meta-analysis of 21 RCTs measuring skill performance at course conclusion. The p
 - [Prior trials cited by the authors report equivalent HF and LF outcomes, with one exception favoring HF practical performance in interns](mixed-prior-evidence-on-fidelity.md) — reports the opposite
 - [Simulation-based education shows a small-moderate pooled patient benefit versus no intervention (Hedges' g = 0.47)](simulation-patient-outcomes-vs-no-intervention-g047.md) — related
 - [Simulation versus non-simulation instruction shows a small, non-significant pooled patient benefit (g = 0.36)](simulation-vs-nonsimulation-patient-outcomes-g036.md) — related
+- [Lecture, teacher‐guided e‐learning and self‐study take‐home packets produce no significant difference in nurses' knowledge acquisition in a short‐term certification course](no-difference-three-instructional-methods-nurse-knowledge.md) — related

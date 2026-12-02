@@ -67,3 +67,4 @@ The review's synthesis of barriers reported in the included studies (e.g., Frict
 - [Fifty-two of 169 entrants exited during camera setup, mostly citing camera connection or stable-view difficulties](camera-setup-exits-52-of-169.md) — related
 - [WWSL gives students around-the-clock access to experimental setups and lets any Internet-connected student participate regardless of location](wwsl-around-the-clock-and-location-independent-access.md) — related
 - [Focus-group discussion identified poor internet connectivity and limited on-campus IT facilities as key barriers, and students recommended blended rather than replacement implementation](fgd-barriers-and-implementation-suggestions.md) — related
+- [A minority of students preferred the offline task over the online task because of poor internet access](quarter-preferred-offline-due-poor-internet.md) — a narrower finding that bears on this claim

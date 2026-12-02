@@ -134,10 +134,12 @@ This pattern is scoped to cooperative argument on a question that admits more th
 - [Socratic Seminar](../elements/socratic-seminar.md)
 
 ## Examples
+
 - Students debate a policy question, switch sides, and then produce a joint synthesis.
 - Civics learners examining competing policy responses and then writing a synthesis recommendation.
 - Ethics classes switching sides on a controversial dilemma before seeking common ground.
 - History learners arguing multiple interpretations of a contested event.
+- [Implement the EBM obesity session using a presession meta-analysis reading, ARS questions, group whiteboard presentations, and debate](../strategies/ebm-obesity-session-implementation-strategy.md)
 
 ## Key Sources
 - Johnson, D. W., & Johnson, R. T. (2009). Energizing learning: The instructional power of conflict. *Educational Researcher, 38*(1), 37-51. [https://doi.org/10.3102/0013189X08330540](https://doi.org/10.3102/0013189X08330540)

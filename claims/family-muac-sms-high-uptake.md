@@ -52,3 +52,4 @@ Uptake statistics reported from the Mama Aweza trial intervention arm: "94% resp
 - [Direct SMS communication with healthcare workers strengthened patient-provider relationships and trust](sms-communication-strengthens-patient-provider-relationships.md) — related
 - [Mobile apps increased timely, direct communication between parents and educators during remote schooling](mobile-apps-timely-parent-teacher-communication.md) — related
 - Implementation of assigned communication was incomplete but high for weekly messages — related
+- [Response rates to daily SMS messages were high in both intervention groups and consistently higher in the interactive group than the passive group](mcme-response-rates-higher-interactive-group.md) — related

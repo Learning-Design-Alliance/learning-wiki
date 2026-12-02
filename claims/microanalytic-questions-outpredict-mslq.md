@@ -52,3 +52,4 @@ Review reports Cleary et al. (2015), which compared MSLQ responses to examiner-d
 - [Positive relationship between DLC interaction and academic achievement persists when controlling for prior metacognitive abilities](dlc-achievement-persists-controlling-prior-metacognition.md) — related
 - [Completing the Science of Learning to Learn training conferred an effect of about one-third of a letter grade (d ~ 0.3) on subsequent quizzes and exams in the original randomized study](slll-training-letter-grade-effect.md) — related
 - [Quiz-and-reflection and extended-quiz conditions show no significant difference in self-reported metacognitive self-regulation](quiz-reflection-vs-extended-quiz-self-regulation-no-difference.md) — related
+- [Baseline general motivation measured by the MSLQ is not significantly associated with posttest motivation or knowledge scores](baseline-mslq-no-association.md) — related

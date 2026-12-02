@@ -57,3 +57,4 @@ The article states this null interaction finding in its abstract alongside the t
 - Achievement differences favor females over males under both teaching conditions, with a small effect — reports the opposite
 - No statistically significant interaction between teaching method and gender on post-achievement — related
 - [The constructivist model's effects on achievement and scientific thinking did not differ by gender](clm-effects-no-gender-difference.md) — related
+- [Gender effect is not statistically significant in Social Studies achievement in this study](gender-effect-not-significant-social-studies.md) — related

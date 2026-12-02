@@ -92,3 +92,4 @@ Domain-level results from the same study: all five TeamSTEPPS domain scores impr
 - [DSSQ-worry and DSSQ-distress decreased nonsignificantly across all three study groups](dssq-worry-distress-nonsignificant-decreases.md) — related
 - [Individual-level EEG synchronization (student TI) shows no significant correlation with individual TeamSTEPPS scores in virtual SIMBIE](student-ti-no-significant-teamstepps-correlation.md) — related
 - [Teams score best in situation monitoring and worst in mutual support, with profession-specific strengths across TeamSTEPPS domains](teamstepps-domain-strengths-by-profession.md) — related
+- [An education-themed movie significantly improves teacher candidates' love dimension of attitude towards the teaching profession](edu-themed-movie-attitude-love-dimension-significant.md) — related

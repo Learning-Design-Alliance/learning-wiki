@@ -103,3 +103,4 @@ Same longitudinal survey analysis (Lowell, 2022); the review notes confidence in
 - [A single-day workshop increases STEM career interest only with small effect sizes, suggesting one-off interventions are insufficient to shift long-term career trajectories](one-day-workshop-small-career-interest-effects.md) — related
 - [Course participants shifted toward constructivist conceptions of teaching and reported improved teaching ability](tlp-teaching-conceptions-shift.md) — related
 - [Prior evaluation found Teaching and Learning Physics increased student mastery of physics, teaching proficiency, and shifted views from transmissionist to constructivist perspectives](tlp-ucsd-evaluation-outcomes.md) — related
+- [Reflective techniques in healthcare education are associated with learning, changed attitudes, and organisational-level impact](reflective-techniques-associated-with-learning.md) — related

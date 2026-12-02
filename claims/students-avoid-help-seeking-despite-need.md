@@ -55,3 +55,4 @@ Pre-experiment questionnaire administered to the fifteen main-study participants
 - [Not requesting any hints in at least one problem is related to greater wheel-spinning, consistent with help avoidance](hint-avoidance-related-greater-wheel-spinning.md) — related
 - [Early identification and treatment of math anxiety is important because early anxieties can snowball into avoidance of mathematics](early-identification-math-anxiety-importance.md) — related
 - [Online students' learning needs centre on course support and communication with tutors and other students](online-students-learning-needs-support-communication.md) — related
+- [Infants strategically ask for help to avoid making mistakes in a nonverbal memory-monitoring paradigm](infants-strategically-ask-for-help-to-avoid-mistakes.md) — related

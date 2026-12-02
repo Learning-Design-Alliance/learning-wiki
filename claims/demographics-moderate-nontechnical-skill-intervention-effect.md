@@ -72,3 +72,4 @@ Independent t-test and one-way ANOVA comparisons of difference median scores by 
 - [A face-to-face educational intervention significantly improves circulating nurses' overall nontechnical skill scores](educational-intervention-improves-circulating-nurses-nontechnical-skills.md) — related
 - [The experimental and control groups differed significantly in age, nursing seniority, professional level, and department at baseline](group-imbalance-age-seniority-department.md) — related
 - [The training's effectiveness is established in senior nurses at a single cancer hospital and may not generalize to less experienced nurses](spiritual-care-training-effectiveness-limited-to-senior-nurses.md) — related
+- [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related

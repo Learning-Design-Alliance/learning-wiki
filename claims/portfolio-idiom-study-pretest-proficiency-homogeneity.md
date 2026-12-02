@@ -102,3 +102,5 @@ Homogeneity check on TOEFL pretest scores of the 15-member control and 15-member
 - Experimental and control groups showed no significant difference in English achievement before the intervention. — related
 - [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
 - [The two intact classes differed significantly in pretest mathematical problem-solving performance, favoring the experimental group](baseline-difference-intact-classes-lcm-gcf.md) — related
+- [The two groups were equivalent on reading comprehension and DM knowledge before the intervention](dm-study-pretest-equivalence.md) — related
+- [Paper-based and weblog-based electronic portfolios produce no significant difference in writing achievement among limited English proficiency students](paper-vs-weblog-portfolio-writing-achievement-no-difference.md) — related

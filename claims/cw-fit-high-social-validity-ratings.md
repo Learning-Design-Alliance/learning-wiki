@@ -49,3 +49,4 @@ Social validity questionnaires completed by treatment teachers (18 items) and st
 - [CW-FIT improves teacher-rated social skills of elementary students at risk for EBD, with small effect sizes](cw-fit-improves-teacher-rated-social-skills.md) — related
 - [Teachers implement CW-FIT with high procedural fidelity when supported by coaching](cw-fit-high-fidelity-implementation.md) — related
 - [Teachers and students report high satisfaction with CW-FIT, but fewer than half of teachers maintain it after the study](cw-fit-satisfaction-and-maintenance.md) — related
+- [Teachers and students reported high satisfaction with CW-FIT, and 45% of teachers reported continued use the next school year](cw-fit-teacher-student-satisfaction.md) — related

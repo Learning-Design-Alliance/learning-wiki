@@ -71,3 +71,4 @@ Subgroup analysis of virtual versus non-virtual formats. Only two studies met in
 - [Coaching can be effective in all delivery modes: face-to-face, distance, and a combination](coaching-effective-all-delivery-modes.md) — related
 - Most included studies used quasi-experimental pretest/posttest designs, and online delivery was the predominant mode of instruction — related
 - [Satisfaction with first-week simulation was similar for face-to-face (96.2%) and virtual (95.8%) delivery](simulation-satisfaction-similar-face-to-face-virtual.md) — related
+- [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related

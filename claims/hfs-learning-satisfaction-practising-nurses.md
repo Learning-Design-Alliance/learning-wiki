@@ -56,3 +56,4 @@ Random-effects meta-analysis of two RCTs and one quasi-experiment (102 nurses) o
 - [HF simulation improves ALS skill performance at course conclusion versus LF simulation and traditional training (pooled SMD = 0.63) with high heterogeneity](hf-simulation-improves-als-skill-course-conclusion.md) — related
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — reports the opposite
 - [High-fidelity simulation yields higher student satisfaction and self-confidence in learning than low-fidelity models](hfs-3d-printer-moulage-higher-satisfaction-selfconfidence.md) — related
+- [Lecture, teacher‐guided e‐learning and self‐study take‐home packets produce no significant difference in nurses' knowledge acquisition in a short‐term certification course](no-difference-three-instructional-methods-nurse-knowledge.md) — related

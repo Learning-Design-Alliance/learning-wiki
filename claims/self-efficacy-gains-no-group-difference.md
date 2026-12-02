@@ -67,3 +67,4 @@ Between-group ANOVA on post-intervention self-efficacy across the four randomize
 ## Related Claims
 - [All four teaching methods were followed by significant pre-to-post gains in learning, satisfaction and self-efficacy](all-methods-pre-post-gains.md) — a broader claim this one bears on
 - [Self-rated general self-efficacy scores rose modestly from before to after the BOPPPS-PBL course among newly recruited nurses in one uncontrolled pre-post study](boppps-pbl-course-self-efficacy-increase.md) — related
+- [All four study branches improved significantly from pre-test to post-test](all-branches-improved-pre-to-post.md) — related

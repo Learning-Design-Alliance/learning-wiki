@@ -62,3 +62,4 @@ Correlation test on questionnaire and reading-test data from the same 76 partici
 - [PBL improves EFL reading proficiency and metacognitive reading strategies, though some studies lack control groups](pbl-improves-efl-reading-proficiency.md) — related
 - [Reading comprehension and critical thinking skill gains are positively correlated in EFL learners](reading-comprehension-critical-thinking-correlated.md) — related
 - [Reading speed and comprehension are not significantly correlated](reading-speed-comprehension-uncorrelated.md) — related
+- [Saudi EFL learners' recognition of discourse markers correlates strongly and positively with their reading comprehension](dm-knowledge-correlates-reading-comprehension.md) — related

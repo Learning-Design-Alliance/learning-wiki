@@ -55,3 +55,4 @@ Pre-test post-test control group experiment with two intact 8th-grade classes (n
 - [Experimental-group students' listening comprehension scores rose significantly from pre-test to post-test after interactive whiteboard instruction with visual materials](iwb-visual-within-group-gain.md) — a narrower finding that bears on this claim
 - [Experimental and control groups did not differ significantly on the listening pretest](listening-pretest-groups-equivalent.md) — related
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related
+- [Interactive-whiteboard-supported mathematics teaching produces significantly higher adjusted post-test achievement than blackboard teaching in 7th-grade equation topics](iwb-math-achievement-ancova-7th-grade.md) — related

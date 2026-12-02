@@ -48,3 +48,4 @@ Table 5 of the pre/post survey reports mean ratings (1 = best, 5 = least): bedsi
 - [Students in a large analytical chemistry course preferred synchronous videoconference lectures over pre-recorded asynchronous lectures](students-prefer-synchronous-lectures-large-course.md) — related
 - [Reported rheumatology teaching methods include lectures, PBL, inpatient service, shadowing, electives and patient educators](rheumatology-teaching-methods-included-studies.md) — related
 - [The authors interpret the OLM's advantages as stemming primarily from learner autonomy and asynchronicity rather than online delivery per se](autonomy-asynchronicity-interpretation-olm-advantage.md) — reports the opposite
+- [Residents show no significant preference between formats and rate the formats similarly on motivation, efficiency, and effectiveness](no-format-preference-evaluation.md) — reports the opposite

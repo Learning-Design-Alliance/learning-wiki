@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 586 claims (376 for, 185 mixed, 25 against) · 378 studies (169 causal, 82 review, 45 design, 41 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 378 report an effect size · 580 claims rest on one study
+> **Evidence** · 587 claims (377 for, 185 mixed, 25 against) · 379 studies (170 causal, 82 review, 45 design, 41 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 379 report an effect size · 581 claims rest on one study
 
 ## Conditional relationship
 
@@ -584,6 +584,7 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](../claims/less-immersive-vr-better-for-knowledge.md) [+M] — attached 2026-12-02 from Kim Hyeon-Young (2023), which proposed "Choose VR immersion level according to learning goal: less-immersive for knowledge, immersive options for skills"; tests this page's relationship.
 - [VR medical education significantly improves skills of current and prospective health personnel (g = 0.72)](../claims/vr-education-improves-health-personnel-skills.md) [+M] — attached 2026-12-02 from Kim Hyeon-Young (2023), which proposed "Choose VR immersion level according to learning goal: less-immersive for knowledge, immersive options for skills".
 - [Active-engagement IVR learning environments are on par with or superior to other media, while passive IVR environments show no clear advantage](../claims/ivr-active-engagement-environments-superior.md) [~W] — attached 2026-12-02 from Matthias Conrad et al. (2024), which proposed "Base didactic planning of IVR interventions on established engagement models such as ICAP and CAMIL".
+- [Simulation-based mastery training added to standard training improves composite procedural protocol adherence during central venous catheter placement by internal medicine interns](../claims/simulation-mastery-training-improves-cvc-protocol-adherence.md) [+W] — attached 2026-12-02 from Peltan Ithan D. et al. (2015), which proposed "In high-performing clinical systems, use protocol adherence as the proxy outcome when evaluating simulation training for procedural skills"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

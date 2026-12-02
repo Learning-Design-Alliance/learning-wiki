@@ -89,3 +89,4 @@ Descriptive analysis of 5-point Likert responses from the mandatory postcourse s
 - [GPs rate relevance to daily practice, reliability and conciseness as the most important requirements for educational media, while interactivity and graphical material are least valued](cme-media-requirements-relevance-reliability-conciseness.md) — related
 - [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — related
 - [Student feedback improves most teaching quality aspects similarly, with no stable effect for overall ratings of teaching](student-feedback-aspects-differential-effect.md) — related
+- [Residents show no significant preference between formats and rate the formats similarly on motivation, efficiency, and effectiveness](no-format-preference-evaluation.md) — related

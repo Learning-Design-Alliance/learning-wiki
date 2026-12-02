@@ -81,3 +81,4 @@ Baseline comparison in the same assessor-blinded RCT of 50 clinical medical stud
 - [No baseline difference among the four groups on the first theoretical examination](no-baseline-difference-first-theory-exam.md) — related
 - [Trauma card-based group training produces no significant difference in triage improvement compared with direct instruction](trauma-cards-no-difference-versus-direct-instruction.md) — related
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — related
+- [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite

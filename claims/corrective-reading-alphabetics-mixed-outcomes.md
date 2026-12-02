@@ -95,3 +95,4 @@ The WWC-computed domain average effect size for alphabetics was 0.22 across the 
 - Kindergarteners using Bridge to Reading showed greater growth in phonological awareness and phonics/word recognition (ES +0.22 each) — related
 - [Word-reading interventions yield significant positive effects on adolescent literacy outcomes overall (g = 0.30)](word-reading-interventions-significant-adolescent-literacy-g030.md) — related
 - [Phonological decoding is at the core of learning to read words in alphabetic languages, and children do not learn to read words by contextual guessing](phonological-decoding-core-of-reading.md) — related
+- [After the multisensory phonics program, both reading accuracy subskills—decoding efficiency and sight word efficiency—rose significantly from pre-test to post-test in one uncontrolled pre-post study, with a large calculated effect size](multisensory-phonics-reading-accuracy-subskills-gains.md) — related

@@ -41,6 +41,7 @@ The article's practice implications hold that contextual knowledge matters in in
 - [Integrate AI literacy across grades and subject-area learning rather than confining it to electives](integrate-ai-literacy-across-subject-areas.md)
 - [Integrate computational thinking into existing disciplinary teaching across grade bands rather than adding it on](integrate-ct-into-disciplinary-learning.md)
 - [Use a modular lesson structure to keep integrated AI curricula scalable under time constraints](modular-lesson-structure-scalable-integrated-ai-curriculum.md)
+- [Use familiar rather than uncommon diseases when providing paper-patient context for basic science learning](familiar-disease-context-strategy.md)
 
 ## Examples
 -

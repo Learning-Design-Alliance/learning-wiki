@@ -56,3 +56,4 @@ Baseline comparison in the retrospective controlled study found "no significant 
 - [At 3 months, trait anxiety was lower in trained participants than controls but without reaching statistical significance](trait-anxiety-controls-vs-participants-3-months-not-significant.md) — related
 - [At baseline, control-group students scored higher on BBN process and communication skills while self-efficacy did not differ between groups](bbn-trial-baseline-imbalances.md) — related
 - [Smartphone-based video feedback did not improve general self-efficacy as measured by the GSE Scale](video-feedback-no-gse-self-efficacy-change.md) — related
+- [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite

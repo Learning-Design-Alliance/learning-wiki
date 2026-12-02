@@ -51,6 +51,7 @@ The article recommends teachers use other students as models demonstrating succe
 - [Engage Positive Role Models](engage_positive_role_models.md)
 - [Pairing With Positive Role Models](pairing_with_positive_role_models.md)
 - [Positive Self Talk Modeling](positive-self-talk-modeling.md)
+- [Have successful language learners act as informants for less successful peers in Iranian EFL settings](successful-learners-as-informants-strategy.md)
 
 ## Examples
 -

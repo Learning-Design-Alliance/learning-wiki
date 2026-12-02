@@ -50,3 +50,4 @@ t-tests comparing 93 male and 182 female participants on depression, loneliness,
 - [Sex differences in the educational associations of mental disorders: unipolar depression is more strongly associated with lower grades among males, while ADHD, anxiety and OCD associations are stronger among females](sex-differences-disorder-grade-associations.md) — reports the opposite
 - [Stepwise regression explains 44.0% of GPA variance through anxiety, loneliness and gender in physiotherapy students](stepwise-regression-44-percent-gpa-variance.md) — reports the opposite
 - [Female physiotherapy students achieve higher GPAs than male students](female-students-higher-gpa-physiotherapy.md) — reports the opposite
+- [Gender effect is not statistically significant in Social Studies achievement in this study](gender-effect-not-significant-social-studies.md) — related

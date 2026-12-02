@@ -51,3 +51,4 @@ Rating statistics of the 32 statements in the main 2 questionnaire (six-level sc
 - [Program organisers intend QT master's graduates predominantly for industry careers: 82.3% of indicated career outcomes refer to industry versus 17.6% to academic paths](qt-masters-career-outcomes-industry-82-percent.md) — related
 - [Industry reports three fundamental training needs — basic awareness, targeted training and study programs — with group-specific priorities](qt-three-fundamental-training-needs.md) — related
 - [Experts across sectors convened in 2024 widely agreed that significant new national infrastructure is needed to support quantum education at the K-12 and undergraduate levels](workshop-consensus-national-quantum-education-center-needed.md) — related
+- [Presentation and assessment tools were perceived as the most necessary practical tools for future instruction](presentation-assessment-tools-most-necessary.md) — related

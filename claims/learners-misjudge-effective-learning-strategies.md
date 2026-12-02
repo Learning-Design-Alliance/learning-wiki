@@ -180,3 +180,4 @@ A key boundary condition is that the misjudgment is strongest for judgments made
 - [When science education lacks theories offering generalized explanations, teachers construct personal theories that can become educational myths](missing-theories-fuel-teacher-educational-myths.md) — related
 - [Interpreting current performance as a valid measure of learning leads learners and teachers to misjudge learning and prefer poorer conditions of learning](current-performance-misjudged-as-learning.md) — a broader claim this one bears on
 - [Learners often fail to recognize that interleaving helped them even after benefiting from it](learners-fail-to-recognize-interleaving-benefit.md) — a narrower finding that bears on this claim
+- [Students were neutral about whether the flipped classroom increased their autonomy and did not feel they explored suitable self-learning strategies](flipped-classroom-autonomy-ratings-neutral-saudi-efl.md) — related

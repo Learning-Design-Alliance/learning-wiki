@@ -49,3 +49,4 @@ Frequency analysis of a 22-item Likert questionnaire (adapted from Elfatah and A
 - Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [Kuwaiti pre-service teachers held favourable perceptions of flipped learning, with over 90% agreement on six questionnaire items](positive-student-perceptions-flipped-learning.md) — related
 - [Pre-service English language teachers report generally positive perceptions of a flipped statistics classroom](flipped-classroom-positive-perceptions-pre-service-english-teachers.md) — related
+- [Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates](positive-attitudes-flipped-classroom-efl-communication.md) — related

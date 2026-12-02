@@ -73,3 +73,4 @@ Wilcoxon rank-sum tests comparing median domain scores by gender; the printed me
 - [Nurse educators, part-time workers, males and Christians had significantly higher research knowledge and skills scores than their counterparts](predictors-research-knowledge-skills-ghana-nurses.md) — related
 - [Male physicians report higher achalasia knowledge and diagnostic recognition, while female physicians report more self-perceived deficiencies](gender-differences-achalasia-knowledge-turkiye.md) — related
 - [Female physicians scored higher than male physicians on ASD general knowledge and all three knowledge categories](female-physicians-higher-asd-knowledge.md) — related
+- [Critical appraisal knowledge of the medical education literature rose significantly from before to after a medical education journal club in a single-group pre-post study](mejc-increases-critical-appraisal-knowledge.md) — related

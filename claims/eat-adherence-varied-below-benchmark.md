@@ -48,3 +48,4 @@ Adherence analysis of the coded week five intervention consultations against the
 - [Training dietitians in the EAT Intervention significantly increased their delivery of unique motivational and behavioural intervention elements in real-world consultations](eat-training-increased-unique-intervention-elements.md) — related
 - [Dietitian competence in behaviour change counselling was significantly greater after EAT training](eat-training-improved-behaviour-change-competence.md) — related
 - [Dietitian delivery of and competence in the EAT Intervention remained stable over time since training](eat-fidelity-stable-over-time.md) — related
+- [Intervention sessions were delivered with high content fidelity (98% as planned) alongside some deviancies](invented-writing-program-content-fidelity.md) — related

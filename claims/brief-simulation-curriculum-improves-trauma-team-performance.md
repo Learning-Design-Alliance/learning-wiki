@@ -54,3 +54,4 @@ Uncontrolled before-and-after study of 137 trauma team members (staff surgeons, 
 - [Participants believe leadership training for trauma resuscitation should be multidisciplinary and interprofessional, involving emergency physicians, trauma surgeons, and nurses](interprofessional-trauma-leadership-training.md) — related
 - [Developing a cineVR-based trauma training curriculum using real patient-care scenarios at an academic medical center is feasible](cinevr-trauma-curriculum-feasible.md) — related
 - [Team non-technical skills (Oxford NOTECHS II) improved in the active group with borderline significance overall, driven by a significant improvement in the nursing sub-team](notechs-ii-improved-borderline-nurses-significant.md) — related
+- [Strong leadership and teamwork improve processes of care in trauma resuscitation, including completion of primary and secondary surveys](leadership-improves-trauma-resuscitation-processes.md) — related

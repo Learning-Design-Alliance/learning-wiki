@@ -71,3 +71,4 @@ Thematic analysis found enjoyment tied to the tours' scenery, "supported by 23 i
 - [The motivational advantage of VR-based learning over traditional methods narrows over time, suggesting a novelty effect](vr-motivation-novelty-effect.md) — reports the opposite
 - [VR tour-based English lessons enhanced adult online learners' motivation, with spatial presence a key driver of situational interest](vr-tours-boost-adult-online-language-motivation.md) — related
 - [Measures of presence, enjoyment, entitativity, and realism increased over a 10-week networked-VR course, suggesting XRCL advantages may grow as participants adapt](xrcl-advantages-increase-with-adaptation.md) — related
+- [The positive achievement effect of interactive-whiteboard teaching may attenuate over time as novelty fades (authors' stated caution)](iwb-novelty-effect-may-decline-longitudinally.md) — reports the opposite

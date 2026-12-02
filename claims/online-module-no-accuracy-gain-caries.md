@@ -63,3 +63,4 @@ Observational pilot study of the Class of 2016 (n=31): one-tailed t-tests compar
 - [Students most valued MCAT's large radiograph pool, fast simple operation, immediate feedback, and linking of theoretical and practical knowledge](mcat-valued-design-features.md) — related
 - Medical students' ECG interpretation scores rose from pre-test to post-test across all three outcome scores within the participating group after completing the online ECG training session — reports the opposite
 - [Diagnostic accuracy during practice increased significantly between modules 1-3 and possibly to module 5, while per-module practice time decreased through module 8](accuracy-increased-speed-increased-through-practice-modules.md) — related
+- [Pilot study found no difficulty differences between the pre- and post-knowledge tests](pilot-test-equivalence-modules.md) — related

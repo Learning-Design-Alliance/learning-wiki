@@ -55,3 +55,4 @@ Prospective intervention-control study in which 165 fifth-year students (79 flip
 - [Flipped classroom interns score significantly higher than traditional classroom interns in heart, lung, and abdominal physical examination OSCE stations](fc-higher-heart-lung-abdominal-osce.md) — related
 - [Integrated training (simulation plus critical thinking strategies) yields higher OSCE performance than simulation-only training in nursing students](integrated-training-higher-osce-performance.md) — related
 - [Intervention-group students scored significantly better than controls at each of the five OSCE stations (ophthalmology, ENT, abdomen, thorax, neurology)](near-peer-better-each-osce-station.md) — related
+- [Students taught with the integrated module achieved higher OSCE total scores than control-module students (68.6 vs 59.3, p = 0.001)](integrated-module-higher-osce-scores.md) — related

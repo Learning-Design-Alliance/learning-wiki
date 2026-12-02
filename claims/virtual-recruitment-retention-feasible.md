@@ -49,3 +49,4 @@ Feasibility observation from the randomized pilot (n = 12 fourth-year medical st
 - [Participants reported high satisfaction with the progressive laparoscopic program, with 80% strongly agreeing it stimulated learning interest and 64% stating it exceeded expectations](laparoscopic-program-high-satisfaction-interest.md) — related
 - [Self-reported confidence in telemedicine skills improved significantly after the interventions across nearly all domains](tm-training-significant-confidence-gains.md) — related
 - [Participant satisfaction with the simulation model significantly surpassed expectations, with 41% of comments positive](cs-model-rating-surpassed-expectation.md) — related
+- [Recruitment of cardiovascular nurses for Web-based brief MI training exceeded expectations, with 70% of eligible nurses enrolled within 11 days](motiv-coeur-recruitment-exceeded-targets.md) — a narrower finding that bears on this claim

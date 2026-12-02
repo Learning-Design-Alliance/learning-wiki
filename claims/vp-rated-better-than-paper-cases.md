@@ -48,3 +48,4 @@ Post-experience questionnaire item comparing virtual patients with paper cases; 
 - [Students rate virtual patient cases as a rewarding learning experience that prepares them for real patients, but only partially experience authentic clinical decision-making](vp-design-evaluation-student-ratings.md) — related
 - [Participants' self-reported learning experience favours the Virtual Patient format in engagement, stimulation, general opinion and expectations, though group discrepancies were generally small](vp-higher-learning-experience-appraisals.md) — related
 - [Most interviewed clinicians judged the virtual patient usable as an examination tool across competence levels because it standardizes the encounter](vp-standardized-examination-tool-bias-reduction.md) — related
+- [A familiar paper-patient context led to better posttest performance than an unfamiliar context](familiar-context-better-performance.md) — related

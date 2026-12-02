@@ -1,0 +1,50 @@
+---
+type: claim
+title: Retention was significantly lower in the online unit than the face-to-face unit
+description: Retention was significantly lower in the online unit than the face-to-face unit
+id: online-retention-lower
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2016
+sources:
+  - id: garratt-reed-d-2016
+    title: Garratt-Reed D 2016
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Retention was significantly lower in the online unit than the face-to-face unit
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Retention was significantly higher for face-to-face students (96%) than online students (91%), χ2(1, N = 866), p = 0.046. [→ Garratt-Reed D 2016](#garratt-reed-d-2016)
+
+## Evidence
+
+### Garratt-Reed D 2016
+
+Garratt-Reed D, Roberts LD and Heritage B (2016) Grades, Student Satisfaction and Retention in Online and Face-to-Face Introductory Psychology Units: A Test of Equivalency Theory. Front. Psychol. 7:673. https://doi.org/10.3389/fpsyg.2016.00673
+
+`q2 · i?` · `causal · r1`
+
+Chi-square comparison of retention, calculated as students who passed or failed divided by total enrolments, by delivery mode. Retention "was signiﬁcantly higher for face-to-face unit students (96%) than online unit students (91%)"; χ2(1, N = 866) = significant at p = 0.046.
+
+> "The retention rate (students who passed or failed/total number of students) was signiﬁcantly higher for face-to-face unit students (96%) than online unit students (91%); χ2 (1, N= 866, p= 0.046)."
+
+## Discussion
+
+
+## Related Claims
+- [Online students obtained significantly lower final marks than face-to-face students in the equivalent-design unit (d = 0.47)](online-final-marks-lower-small-medium-effect.md) — related
+- [Online students scored significantly lower than face-to-face students on the group presentation assessment](online-group-presentation-marks-lower.md) — related
+- [Fully online students achieved significantly higher Final Unit Marks than face-to-face students in 2018 and 2019](online-pbl-higher-final-unit-mark-2018-2019.md) — related
+- [Fully online students had significantly higher Final Unit Achievement category placement than face-to-face students in 2018 and 2019](online-pbl-higher-final-achievement-2018-2019.md) — related
+- [Fully online students' Overall PBL Mark was significantly lower than face-to-face students' in 2015, with non-significant differences in later years](online-pbl-mark-lower-2015-mixed-afterwards.md) — related

@@ -50,3 +50,4 @@ Null result from the same linear mixed model analysis of the cluster RCT (Time �
 - CALM participants improved in mindful observation compared to controls — related
 - [The growth mindset intervention increased students' growth mindset endorsement directly after the intervention (d = .38) and at 1-year follow-up (d = .25) versus an active control.](explore-your-brain-mindset-gains-post-and-followup.md) — related
 - Junior high students in both the STAC intervention and wait-list control groups increased knowledge and confidence to intervene in bullying, with no significant group difference, suggesting carry-over effects — related
+- [Balint group participation increased psychosocial self-efficacy and possibly decreased burnout, but did not increase knowledge](balint-groups-reflective-outcomes.md) — related

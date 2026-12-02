@@ -71,3 +71,4 @@ Second regression model on the same log-data sample added exposure time (total t
 - [GraphoGame exposure significantly improved grade one students' ciNyanja spelling (decoding) scores relative to control in a randomized Lusaka intervention](graphogame-improves-zambian-grade1-spelling.md) — related
 - [Letter-sound knowledge recorded by GraphoGame correlated significantly with paper-and-pencil spelling (decoding) test scores](graphogame-letter-sound-correlates-spelling-test.md) — related
 - [GraphoGame exposure showed no significant effect on arithmetic (ZAT-M) scores, consistent with the expectation of no Hawthorne effect](graphogame-no-effect-arithmetic.md) — related
+- [Number of levels beaten was more strongly related to substance use knowledge than total time spent playing the game](levels-beaten-more-strongly-related-to-knowledge-than-play-time.md) — related

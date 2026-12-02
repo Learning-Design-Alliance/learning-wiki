@@ -73,3 +73,4 @@ From the same techniques-by-beliefs correlation table, the article reports low e
 - [Growth mindset and control beliefs show no significant association with examination anxiety, contrary to theoretical expectations](mindset-control-no-anxiety-association.md) — related
 - [Research-supported study techniques (high elaboration, retrieval practice, focusing) correlate positively with secondary school grades, while spacing and low elaboration do not](supported-techniques-correlate-grades-secondary.md) — related
 - [Students' fixed mindsets in math positively predict test anxiety and negatively predict self-efficacy, persistence and achievement](student-fixed-mindset-predicts-math-motivation-outcomes.md) — related
+- [Deliberate practice behavior correlates with practice-specific expectancy-value beliefs but not consistently with non-practice-specific beliefs](dpt-correlates-practice-specific-ev-beliefs.md) — related

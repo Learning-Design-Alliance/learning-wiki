@@ -74,3 +74,4 @@ F(1, 152) = 3.97, p = .048, g2p = .03, respectively."
 - [Merely delaying instruction until after problem solving does not improve conceptual understanding when no additional measures trigger knowledge-gap awareness or deep-feature discovery](delaying-instruction-alone-no-conceptual-gain.md) — reports the opposite
 - [Productive failure students significantly outperformed lecture-practice and facilitated complex problem solving students on well-structured and higher-order application post-test problems](pf-outperformed-lp-fcps-post-test-problems.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
+- [A familiar paper-patient context led to better posttest performance than an unfamiliar context](familiar-context-better-performance.md) — related

@@ -53,3 +53,4 @@ Thematic analysis subtheme from the 12 interviews. Residents reported that inter
 - [Decision-making hierarchies limit trainees' implementation of procedures their attending physicians are unfamiliar with](decision-hierarchies-procedure-implementation.md) — related
 - [Competence was sustained through peer supervision, which supported wellbeing, though non-specialist supervisors were felt to lack relevant expertise](peer-supervision-sustains-competence-and-wellbeing.md) — related
 - [Residents value feedback from perceived experts — grounded in de facto clinical practice rather than credentials — including allied healthcare professionals for competencies such as communication](msf-perceived-expertise-over-credentials.md) — related
+- [Trainees' perceptions of entrustable professional activities in residency training are examined using the Consolidated Framework for Implementation Research](epa-trainee-perceptions-cfir-qualitative.md) — related

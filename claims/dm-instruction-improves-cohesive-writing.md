@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-02
 sources:
   - id: nader-assadi-aidinlou-hakimeh-shahrokhi-mehr-2012
     resource: "http://dx.doi.org/10.5430/wje.v2n2p10"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experimental-group learners who received DM instruction outperformed control-group learners on the post-test discourse cloze, significant at the .001 level. [→ Nader Assadi Aidinlou & Hakimeh Shahrokhi mehr 2012](#nader-assadi-aidinlou-hakimeh-shahrokhi-mehr-2012)
@@ -54,3 +55,4 @@ Classroom-based quasi-experiment with 20 Iranian intermediate EFL learners (10 p
 - [Teaching the textual metafunction significantly improved Iranian EFL learners' essay coherence and cohesion ratings compared with essay-writing instruction alone](textual-metafunction-instruction-improves-efl-writing.md) — related
 - Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization — related
 - Drama-based instruction improved Jordanian EFL eighth-grade students' overall writing performance more than traditional textbook-based instruction — related
+- [Explicit instruction in discourse markers improves low-proficiency Saudi EFL learners' reading comprehension relative to regular reading instruction](explicit-dm-instruction-improves-saudi-efl-reading-comprehension.md) — related

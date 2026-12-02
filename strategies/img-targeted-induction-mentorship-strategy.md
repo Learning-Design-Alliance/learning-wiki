@@ -48,6 +48,7 @@ The article recommends targeted support to mitigate barriers international medic
 - [Provide targeted support and resources (mentorship programmes, greater flexibility, grants and bursaries) to candidate groups at increased risk of failing MRCS](targeted-support-at-risk-mrcs-groups.md)
 - [Target UK overseas graduates for additional transition support when returning to practise in the UK](targeted-transition-support-uk-overseas-graduates.md)
 - [Provide targeted support and mentoring for widening-participation medical entrants from non-professional backgrounds](targeted-support-widening-participation-entrants.md)
+- [TRIZ inversion applied to the graduate medical education selection process](triz-inversion-gme-selection-process.md)
 
 ## Examples
 -

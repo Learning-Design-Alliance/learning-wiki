@@ -58,3 +58,4 @@ Focus group theme on occupation-related factors. Conversely, "a more robust prof
 - [Trainees identify personal factors — learning habits, personality and interests — as influences on SDL](personal-factors-shape-sdl-trainees.md) — related
 - [Poor work–life balance and lack of autonomy over job location can separate BME UKG and IMG trainees from family support, with reported stress, anxiety or burnout hindering learning and performance](work-life-balance-wellbeing-differential-attainment.md) — related
 - [Organizational factors — task design, emotional labor, autonomy, supervision and social support — act as burnout triggers and moderators](organizational-risk-factors-trigger-burnout.md) — related
+- [Registered game-play data showed goal accomplishment was more likely when players were motivated and less likely when they lacked time or experienced location as a barrier](balance-it-goal-accomplishment-predictors.md) — related

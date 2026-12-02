@@ -47,3 +47,6 @@ Between-group comparison of final test scores of the 14-child experimental and 1
 ## Related Claims
 - [MUECIP significantly increased the experimental group's general developmental level and sub-dimension scores from pretest to posttest](muecip-experimental-group-prepost-gains.md) — related
 - [MUECIP showed no significant advantage over the standard program on personal-social, language (Denver II) and psychomotor outcomes](muecip-no-advantage-personal-social-language-psychomotor.md) — reports the opposite
+- [The control group of children with hearing impairments improved only in motor and affective/social domains and the total score, with no significant change in language and cognitive domains](control-group-improved-motor-social-only.md) — related
+- [At post-measurement the iPad experimental group outperformed the control group in language, cognitive and affective/social domains and the total score, with no significant between-group difference in motor](ipad-group-outperformed-control-post-test.md) — reports the opposite
+- [Ten sessions of gross-motor playground training did not significantly change five-year-olds' fine-motor task performance, indicating limited transfer from gross- to fine-motor domains](no-fine-motor-gains-from-gross-motor-playground-training.md) — reports the opposite

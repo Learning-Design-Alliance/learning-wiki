@@ -92,3 +92,4 @@ Station-level results show significant advantages for the AI-assisted group on m
 - [UK medical graduates are reasonably well prepared for history taking and performing full physical examinations](uk-graduates-prepared-history-taking-examinations.md) — related
 - [Verbal performance high scores relate to better results on both history and physical examination OSCE stations](verbal-performance-better-history-and-examination-stations.md) — related
 - [AI has been widely adopted in graduate and vocational medical physics education, especially radiation therapy planning and medical image analysis](ai-in-medical-physics-education.md) — related
+- [Students taught with the integrated module achieved higher OSCE total scores than control-module students (68.6 vs 59.3, p = 0.001)](integrated-module-higher-osce-scores.md) — related

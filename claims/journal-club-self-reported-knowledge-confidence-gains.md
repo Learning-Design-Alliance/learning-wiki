@@ -49,3 +49,4 @@ Cross-sectional survey administered immediately after journal club sessions to 2
 - [Qualitative interviews revealed enhanced critical appraisal skills, evidence synthesis capabilities, and professional confidence](qualitative-ebp-competency-gains.md) — related
 - [Fifth-year hospital pharmacy students reported higher critical thinking and presentation skill gains than 3rd-year cardiovascular pharmacology students](journal-club-gains-vary-by-academic-year.md) — related
 - [Students perceived the journal club skills as useful for future careers and reported high satisfaction and willingness to recommend the activity](journal-club-perceptions-satisfaction-future-use.md) — related
+- [Critical appraisal knowledge of the medical education literature rose significantly from before to after a medical education journal club in a single-group pre-post study](mejc-increases-critical-appraisal-knowledge.md) — related

@@ -68,3 +68,4 @@ Summary of the 60 prediction cases (about 14 datasets per course, courses A-2019
 - [Topic-preference features separate grade groups better than Reading Time in all analyzed cases](topic-preference-fdr-beats-reading-time.md) — related
 - [Predictive models trained on one semester's offering of a course identified at-risk students in the subsequent semester with high prediction accuracy](cross-semester-at-risk-prediction-high-accuracy.md) — related
 - [Random-forest models trained on a prior semester showed significantly lower AUC when tested on a new semester's data without retraining](cross-semester-auc-decline-without-retraining.md) — related
+- [Needs analysis showed first-semester EFL students preferred familiar local topics, pictured texts, and 400-to-600-word passages](efl-needs-analysis-local-pictured-text-preferences.md) — related

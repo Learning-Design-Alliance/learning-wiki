@@ -55,3 +55,4 @@ Satisfaction questionnaire (pooled intervention and control data, N=44) reported
 - [Participating veterinarians rated MI skills as highly relevant to their work and reported high satisfaction with the training programme](veterinarians-rate-mi-training-relevant-satisfying.md) — related
 - [An online oncogenetics CPD module produces a statistically significant immediate knowledge gain of almost moderate effect size in general practitioners](online-oncogenetics-cpd-immediate-knowledge-gain.md) — related
 - [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — related
+- [GPs rated the supportive genetics website highly and most often consulted basic-genetics pages such as family tree drawing](website-satisfaction-family-tree-pages.md) — related

@@ -53,6 +53,7 @@ The article recommends that nursing programs "systematically integrate HFS into 
 
 - [Integrate high-fidelity simulation into continuing nursing education and professional development programs](integrate-hfs-continuing-nursing-education.md)
 - [Adopt simulation-based training in nursing education, particularly high-fidelity simulations, to develop students' essential skills](adopt-simulation-based-training-nursing-education-strategy.md)
+- [Use simulated parent-teacher talks as a didactical tool within teacher training programs on counseling](simulations-as-didactical-tool-strategy.md)
 
 ## Examples
 -

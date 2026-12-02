@@ -73,3 +73,4 @@ Repeated measures ANOVA on the experimental group's (n=34) BSTE scores across th
 - Repeated measures ANOVA shows a significant score change in the experimental group from pre-test to post-test — related
 - Within the experimental group, AAT, EIS and EAS scores rose significantly from pre-test to post-test — related
 - Project based learning has a positive effect on students' attitudes towards classification of organisms — related
+- [The program's effects were permanent: experimental-group scores continued to improve significantly between posttest and the three-week monitoring test](mcep-effects-permanent-monitoring-test.md) — related

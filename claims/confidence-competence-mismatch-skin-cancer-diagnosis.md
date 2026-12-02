@@ -47,3 +47,4 @@ Anonymous end-of-attachment questionnaire with 7-point Likert self-ratings compl
 ## Related Claims
 - [UK guideline skin cancer competencies lack an objective evidence base and defined criteria, leaving their practicality and validity untested](bad-guidelines-lack-objective-evidence-base.md) — related
 - [Students' clinical exposure to guideline lesions is universally limited: 82% never see an example of each of the three major skin cancers](limited-clinical-exposure-major-skin-cancers.md) — related
+- [Online training does not change rheumatologists' self-confidence in skin lesion diagnosis](online-training-no-confidence-change.md) — related

@@ -59,3 +59,4 @@ Quasi-experimental pretest-treatment-posttest study of 65 female translation stu
 - [Supplementary textbook use (Gaj) improves reading comprehension of Iranian female high school EFL learners compared with the national textbook alone](gaj-supplementary-textbook-improves-reading-comprehension.md) — related
 - [Supplementary textbook use (Khate Sefid) improves reading comprehension of Iranian female high school EFL learners compared with the national textbook alone](khate-sefid-supplementary-textbook-improves-reading-comprehension.md) — related
 - [PBL instruction significantly improved EFL learners' English reading comprehension compared with traditional reading instruction](pbl-significantly-improves-efl-reading-comprehension-taiwan-university.md) — related
+- [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](ca-pbi-higher-portfolio-scores.md) — related

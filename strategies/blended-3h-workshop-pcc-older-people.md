@@ -51,6 +51,7 @@ The article's intervention is a blended workshop in which both groups "completed
 - [Design PPS training as blended learning with short, concise online modules and in-person workshops focused on role-play skills practice](blended-learning-pps-training-design.md)
 - [Structure pre-clerkship communication education as a lecture-based theory section followed by standardized-patient simulation with feedback and reflection](lbc-then-cbc-communication-curriculum-strategy.md)
 - [Give the face-to-face feedback a more prominent role in order and emphasis when delivering the doktormitSDM module](doktormitsdm-emphasize-face-to-face-feedback.md)
+- [Hands-on workshop using video-recorded real cases with role-play and alternating roles for counseling practice](video-case-role-play-counseling-workshop.md)
 
 ## Examples
 -

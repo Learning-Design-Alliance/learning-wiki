@@ -55,3 +55,4 @@ Pairwise Wald χ2 tests with Benjamini–Yekutieli correction on class-specific 
 - [More noncontent interactions (encouragement, listening to feedback, being polite) predict lower course achievement](noncontent-interactions-predict-lower-achievement.md) — related
 - [Hybrid-section students who took handwritten or typed notes earned significantly higher final grades than those who did not bring notes to class](note-taking-associated-higher-final-grades-hybrid.md) — related
 - [Physics identity differs significantly across latent classes, with the Low professional and identity-based support class lower than both other classes](physics-identity-differs-across-lca-classes.md) — related
+- [Students taught with instructional materials performed better than those taught without in Social Studies](instructional-materials-better-achievement-social-studies.md) — reports the opposite

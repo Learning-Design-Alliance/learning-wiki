@@ -42,7 +42,8 @@ The article recommends that future research on differential attainment apply cau
 - [Adverse impact of SJTs on under-represented groups is generally less than for cognitive or academic tests](../claims/sjt-less-adverse-impact-than-cognitive-tests.md) [+M]
 
 ## Related Strategies
-- 
+
+- [TRIZ inversion applied to the graduate medical education selection process](triz-inversion-gme-selection-process.md)
 
 ## Examples
 -

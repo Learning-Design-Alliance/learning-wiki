@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 207 claims (128 for, 74 mixed, 5 against) · 135 studies (78 causal, 22 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 39 of 135 report an effect size · 199 claims rest on one study
+> **Evidence** · 210 claims (129 for, 76 mixed, 5 against) · 137 studies (80 causal, 22 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 39 of 137 report an effect size · 202 claims rest on one study
 
 ## Conditional relationship
 
@@ -248,6 +248,9 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](../claims/flipped-learning-overall-effect-heterogeneity.md) [+W] — attached 2026-12-02 from Manu Kapur et al. (2022), which proposed "Judge flipped learning by the nature of its implementation, not by the label, because effects depend on what pre-class and in-class activities actually are"; tests this page's relationship.
 - [Flipped learning shows a statistically significant medium overall effect (Hedges' g = 0.68) on nursing education outcomes compared with lecture-style instruction](../claims/flipped-learning-nursing-overall-effect-0-68.md) [+W] — attached 2026-12-02 from Park Inhee (2021), which proposed "Use flipped learning as an effective teaching method in nursing education, prioritizing practical subjects"; tests this page's relationship.
 - [Flipped learning effects are significantly larger in practical subjects than in theoretical subjects (Q = 13.59, p < 0.001)](../claims/subject-type-moderates-flipped-learning-effect.md) [+W] — attached 2026-12-02 from Park Inhee (2021), which proposed "Use flipped learning as an effective teaching method in nursing education, prioritizing practical subjects".
+- [Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates](../claims/positive-attitudes-flipped-classroom-efl-communication.md) [+W] — attached 2026-12-02 from Sarah S. Al-Harbi et al. (2016), which proposed "Use the flipped classroom to free class time for communicative grammar practice in EFL secondary courses".
+- [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](../claims/flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) [~W] — attached 2026-12-02 from Sarah S. Al-Harbi et al. (2016), which proposed "Use the flipped classroom to free class time for communicative grammar practice in EFL secondary courses"; tests this page's relationship.
+- [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](../claims/flipped-em-clerkship-no-exam-improvement.md) [~M] — attached 2026-12-02 from Heitz C et al. (2015), which proposed "Prior preparation benefits learning only when the prepared information is reinforced by use during the session"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

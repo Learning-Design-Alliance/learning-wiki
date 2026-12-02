@@ -73,3 +73,5 @@ The article reports that disappointment with lack of engagement and little perce
 - [Mentorship overlap and regular mentor meetings supported learner progress; same-discipline physician mentors served as role models](mentorship-overlap-and-role-modelling.md) — related
 - [Participants valued mentors who honestly shared the human costs and difficulties of computer science careers](bpdm-qualitative-relatable-mentors.md) — related
 - [Needs-based mentoring, which first identifies a mentee's specific needs, is more helpful than broad person-based mentorship](needs-based-mentoring-physics.md) — related
+- [Coaches were useful where research mentors valued a different type of academic career than the student, because such PIs did not function as effective models](coach-career-type-mismatch.md) — related
+- [Most URM PhD students (71%) perceived their academic career coach relationship as effective at 12-month follow-up, including 90% of those previously dissatisfied with research mentoring](coaches-perceived-effective-urm-students.md) — related

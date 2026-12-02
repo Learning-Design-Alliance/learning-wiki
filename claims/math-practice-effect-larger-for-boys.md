@@ -59,3 +59,4 @@ Moderation analysis (model 8 in Table 4) in the same randomized field experiment
 - [No gender × question-type interaction and no gender main effect on TEMA-3 formal vs. informal math items](no-gender-question-type-interaction-formal-informal-math.md) — related
 - [Benefits of practical life exercises for attention emerge for girls but not boys](practical-life-attention-gender-effect.md) — related
 - TDTS was more effective for girls than for boys, with effect sizes of +0.32 and +0.12 respectively — related
+- [Girls and boys responded similarly to the maths tablet intervention, with no significant gender effects](maths-tablet-gender-null-effect.md) — related

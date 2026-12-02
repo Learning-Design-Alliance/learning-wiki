@@ -65,3 +65,4 @@ Paper-based acceptability and impact survey completed by all 23 learners who fin
 - [Residents rate the prognosis curriculum highly acceptable and relevant (mean 4.5 on a 5-point scale)](prognosis-curriculum-high-acceptability-ratings.md) — related
 - [Simulator scores correlate with self-reported comfort with managing DKA, weeks on Medicine rotation, number of DKA patients treated, and age, but not with residents' months on rotation or gender](dka-simulator-score-correlations.md) — related
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related
+- [Providers rated PRONTO training very positively: 100 % rated it very important for their clinic and 97 % would use the concepts in future work](pronto-provider-acceptance-ratings.md) — related

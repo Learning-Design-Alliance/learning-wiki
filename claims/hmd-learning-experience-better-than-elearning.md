@@ -68,3 +68,4 @@ Likert-scale course evaluation (Table 3) in the same RCT; the e-learning course 
 - [Course tutors rated the intervention group significantly better on four parameters, but could not assess more complex skills](course-tutors-rate-intervention-group-better.md) — related
 - [Participants without prior ultrasound course experience showed greater knowledge gains (26.7 vs 20 points, p = 0.003) despite lower pre- and post-course scores](rush-mooc-novice-greater-gains.md) — related
 - [Structured tutoring improves self-assessed heart ultrasound competency at 6 months, but the self-assessed lung competency difference is not statistically significant](tutoring-self-assessed-heart-competency.md) — related
+- [Self-assessment of knowledge improved in all branches, led by the e-learning group](self-assessment-improved-el-led.md) — related

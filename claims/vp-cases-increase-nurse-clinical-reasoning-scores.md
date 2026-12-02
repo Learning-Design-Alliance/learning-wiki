@@ -50,3 +50,4 @@ Pre-post study of 56 in-service nurses at 10 Rwandan health centers who complete
 - [Virtual patient simulation sessions significantly increase medical students' clinical reasoning scores without lecturer supervision](vps-increases-clinical-reasoning-scores.md) — related
 - [VPS engagement is judged more useful for learning clinical reasoning than for acquiring medical knowledge](vps-more-useful-for-reasoning-than-knowledge.md) — related
 - [Among participating physicians, mean scores on identical multiple-choice tests rose from 43.9% before to 62.6% after a team-based, case-based CPD course on diabetes care; this was a short-term pre-test-to-post-test measurement within the participating group](tbl-cpd-knowledge-gain-43-9-to-62-6-percent.md) — related
+- [All four study branches improved significantly from pre-test to post-test](all-branches-improved-pre-to-post.md) — possibly the same claim (merge candidate)

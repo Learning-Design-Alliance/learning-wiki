@@ -66,3 +66,4 @@ Design-by-treatment interaction model test of the consistency assumption for the
 ## Related Claims
 - [Including didactic teaching is associated with greater intervention effectiveness for teaching empathy to physicians](didactic-teaching-method-empathy-effectiveness.md) — related
 - [Interventions using two teaching methods outperformed those using three, though based on few studies with wide confidence intervals](two-teaching-methods-beat-three-empathy.md) — related
+- [Reflective writing interventions significantly changed student empathy in all analysed studies](reflective-writing-empathy-change.md) — related

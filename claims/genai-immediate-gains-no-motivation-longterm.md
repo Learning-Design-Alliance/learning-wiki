@@ -55,3 +55,4 @@ Post-task Intrinsic Motivation Inventory comparison across the four experimental
 - Control-group students showed no significant change in intrinsic motivation over the same semester — related
 - [Participants' self-rated perceptions of learning with chatbots rose from pre-test to post-test in one uncontrolled pre-post study after a guided ChatGPT session, with the largest gains in perceived competence and enjoyment of learning.](chatgpt-session-improves-chatbot-perceptions.md) — reports the opposite
 - [NeuroChat produced no significant difference in short-term learning outcomes (quiz and essay scores) compared to the control chatbot](neurochat-no-learning-outcome-difference.md) — related
+- [Higher topic-specific motivation immediately before a module is associated with higher posttest knowledge scores](topic-specific-motivation-predicts-knowledge.md) — related

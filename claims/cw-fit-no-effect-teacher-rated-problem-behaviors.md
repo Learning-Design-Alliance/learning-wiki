@@ -49,3 +49,4 @@ RMM analysis of the RCT's problem behavior scales (SSIS and SSBS-2). The article
 - [CW-FIT improves teacher-rated social skills of elementary students at risk for EBD, with small effect sizes](cw-fit-improves-teacher-rated-social-skills.md) — related
 - [In a cluster randomized trial, CW-FIT classes showed a lower percentage of time displaying disruptive behaviors than comparison classes over six months](cw-fit-reduces-disruptive-behaviors-wills-2016.md) — related
 - [CW-FIT has positive effects on student behavior, with strong WWC evidence across six studies in kindergarten through grade 10](cw-fit-positive-effects-student-behavior.md) — reports the opposite
+- [CW-FIT significantly reduced disruptive behavior of students at risk for EBD compared with comparison classes](cw-fit-reduced-disruptive-behavior-at-risk-students.md) — related

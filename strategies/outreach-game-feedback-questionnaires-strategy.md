@@ -46,6 +46,7 @@ The games are "accompanied by short questionnaires, handed-out at exhibitions an
 
 - [Student Feedback on the Class](student_feedback_on_the_class.md)
 - [During a study, researchers should visit regularly, give back to the school community, minimize classroom disruption, and share initial data for feedback](during-study-regular-visits-giving-back.md)
+- [Professional feedback-informed evaluation combining questionnaires, log files, and short interviews](professional-feedback-informed-evaluation-strategy.md)
 
 ## Examples
 -

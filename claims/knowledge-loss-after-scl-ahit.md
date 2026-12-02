@@ -53,3 +53,4 @@ Piecewise linear mixed-model analysis of the post-training segment (immediate po
 - [Knowledge gains from both Jigsaw and traditional teaching persist to three months, with a small decline from post-intervention](knowledge-retention-three-months-both-methods.md) — related
 - [Providers lost to follow-up show significantly worse knowledge retention than those completing 6-month assessment](lost-to-follow-up-worse-knowledge-retention.md) — related
 - [Knowledge change differs by content domain: dehydration knowledge declines over time while pneumonia knowledge shows no significant change](subscore-differential-acquisition-retention.md) — a narrower finding that bears on this claim
+- [Extrapolating residual training effects over 60 months, accounting for attrition, substantially increases the estimated total effect of training](residual-effects-extrapolation-60-months.md) — related

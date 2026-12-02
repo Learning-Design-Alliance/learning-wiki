@@ -80,3 +80,4 @@ Pre/post survey administration by teachers across the five terms (217 responses 
 - [First-year students reported learning about relativity and increased interest from the Real Time Relativity simulation laboratory](rtr-students-reported-learning-and-interest.md) — related
 - [In the pilot cohort's summative assessment, 100% of students felt the lab should be a required curriculum element and 100% felt they gained valuable transferable skills, while the response on lab rigor was mixed.](iron-oxide-lab-summative-assessment-positive-response.md) — related
 - [Students reported the PCTO research experience as formative and as shaping their interest in research careers](pcto-student-reflections-research-career.md) — related
+- [The course shaped career and interest goals for most students, while 15% reported learning they do not want to pursue a research career](phage-discovery-career-goal-influence.md) — related

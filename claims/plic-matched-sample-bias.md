@@ -49,3 +49,4 @@ Partial-sample reliability comparison of 1911 matched respondents against studen
 - [Students show a small statistically significant pre-to-post gain on the PLIC in matched samples](plic-small-prepost-gain.md) — related
 - [PLIC shows course-level test-retest reliability: pre-survey means do not differ across semesters after correction](plic-test-retest-reliability.md) — related
 - [A two-profile latent solution best characterizes students' PLIC critical thinking responses at both pre- and post-instruction in a large multi-institutional dataset](two-profile-plic-latent-structure.md) — related
+- [Matched students rated their assigned teaching style higher than unmatched students, suggesting matching may affect satisfaction rather than performance](matching-raises-satisfaction-not-performance.md) — related

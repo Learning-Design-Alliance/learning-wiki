@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 184 claims (91 for, 79 mixed, 14 against) · 156 studies (36 causal, 28 review, 26 associational, 24 qualitative, 22 quant-synthesis, 15 design, 5 theoretical), `q1`–`q4` · 29 of 156 report an effect size · 181 claims rest on one study
+> **Evidence** · 186 claims (93 for, 79 mixed, 14 against) · 157 studies (37 causal, 28 review, 26 associational, 24 qualitative, 22 quant-synthesis, 15 design, 5 theoretical), `q1`–`q4` · 29 of 157 report an effect size · 183 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.
@@ -210,6 +210,8 @@ Technology integration is the element in which digital tools are used in direct 
 - [Free-text comments raised fairness concerns about pairing with a weaker partner and technical and organizational issues with the digital format](../claims/whisper-exam-fairness-and-digital-format-criticisms.md) [-W]
 - [Within the AI-assisted PBL-CBL group, satisfaction with AI usage (91.67%) was lower than satisfaction with most other aspects of the teaching model](../claims/ai-usage-satisfaction-lag-in-intervention-group.md) [~W]
 - [The integrated '1 + N' one-click teaching platform and modular resource repositories achieve high utilization efficiency in Endodontics education](../claims/one-n-platform-modular-repositories-high-utilization-efficiency.md) [+M] — attached 2026-11-04 from Hou Yepo et al. (2026), which proposed "The '1 + N' one-click accessible teaching platform integrating ChaoXing Learning Platform with multiple teaching tools"; tests this page's relationship.
+- [Computer assisted project-based instruction produced significantly higher science achievement than traditional project-based instruction in seventh-grade science](../claims/ca-pbi-higher-science-achievement.md) [+W] — attached 2026-12-02 from Erdoğan et al. (2015), which proposed "Computer assisted project-based instruction unit for seventh-grade science".
+- [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](../claims/ca-pbi-higher-portfolio-scores.md) [+W] — attached 2026-12-02 from Erdoğan et al. (2015), which proposed "Computer assisted project-based instruction unit for seventh-grade science".
 
 ## The evidence by question
 - *Does building AI tools into instruction raise achievement over teaching the same content without them, and in which settings?* [AI-supported instruction has a moderate positive effect on student achievement in STEM education (g = 0.670 under a random effects model)](../claims/ai-instruction-stem-moderate-positive-effect.md) [+M]

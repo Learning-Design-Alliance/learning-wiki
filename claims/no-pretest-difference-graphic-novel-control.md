@@ -52,3 +52,4 @@ Mann-Whitney U comparison of pre-test scores in the quasi-experiment (control me
 - Before the intervention, experimental and control groups showed no significant difference in water-cycle mental model levels — related
 - [At the start of the experiment the experimental and control groups did not differ significantly in their stated desire to join extracurricular public work](baseline-equivalence-desire-public-work.md) — related
 - SL and traditional groups were equivalent in speaking achievement at pre-test — related
+- [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite

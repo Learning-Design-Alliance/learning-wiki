@@ -48,3 +48,4 @@ Year 1 cluster-randomized trial (61 classes, 782 students) in Texas and Colorado
 - [Fidelity of implementation mediated the effect of assignment on Gates-MacGinitie and TOSRE outcomes in Year 2, but not on AIMSweb](csr-fidelity-mediated-assignment-effect.md) — related
 - [In Year 1, initially struggling readers in CSR classes scored about 3.14 standard score points higher on the Gates-MacGinitie (g = 0.36), a difference that was not statistically significant](csr-year1-struggling-readers-g036.md) — related
 - [The Year 2 replication with more experienced CSR teachers found no statistically significant impact on reading comprehension, with an effect size approximating Year 1](csr-year2-replication-null.md) — related
+- [Both treatment and comparison groups made substantial standard-score gains in reading over the year, with pretest-to-posttest effect sizes up to 0.97–0.98 on Gates MacGinitie and TOSREC](both-groups-substantial-standard-score-gains.md) — related

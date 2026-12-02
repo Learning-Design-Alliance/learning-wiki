@@ -90,3 +90,5 @@ Quasi-experimental comparison of 21 experimental and 13 control students after a
 - [Students new to physics typically have considerable difficulty with Newton's third law, which guided activities can address](students-difficulty-newtons-third-law-guided-activities.md) — related
 - [Elastic-sheet-based Einstein-before-Newton teaching outperformed a Newtonian force-law variant with French 9th-graders](elastic-sheet-einstein-before-newton-outperforms.md) — related
 - [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — a broader claim this one bears on
+- [Group work with concept-based activities produced no statistically significant reduction in 9th graders' Newton's-law misconceptions compared with traditional instruction](group-work-no-significant-misconception-difference-newton-laws.md) — related
+- [Problem-based learning raised 9th-grade chemistry achievement on the gases unit relative to conventional instruction](pbl-gases-achievement-gain.md) — related

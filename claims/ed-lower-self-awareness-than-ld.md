@@ -50,3 +50,4 @@ One-way ANOVA across ED, L&D, and Maternity on four PBCCS subscales. Only self-a
 - [Staff who received formal perinatal bereavement education report greater self-awareness than those who did not](formal-bereavement-education-higher-self-awareness.md) — related
 - [Most surveyed hospital staff report no formal education on perinatal bereavement support](majority-staff-no-formal-perinatal-bereavement-education.md) — related
 - [Lowest-scoring PBCCS items concern responding to bereaved siblings, personal support resources, preparedness, and awareness of the state 24-hour law](lowest-pbccs-items-siblings-resources-law.md) — related
+- [Competency and necessity perceptions did not differ significantly by department or daily internet use](no-department-internet-use-differences.md) — reports the opposite

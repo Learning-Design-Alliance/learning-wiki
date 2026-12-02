@@ -55,3 +55,4 @@ Quasi-experimental pre/post study of 76 fourth-grade students (33 experimental, 
 - Cooperative learning produced significantly higher gain scores than lecture teaching for each of the knowledge, understanding and application objectives — related
 - [Students taught through the STAD model of cooperative learning achieved significantly higher mathematics learning achievement than students taught through problem-based learning.](stad-cooperative-learning-higher-math-achievement-than-pbl.md) — related
 - [Scaffolding instruction produces significantly higher learning achievement than traditional instruction in undergraduate emergency language courses.](scaffolding-higher-achievement-emergency-language.md) — related
+- [Fourth-grade students taught with cooperative learning strategies scored significantly higher on a vocabulary post-test than control-group students](cooperative-learning-higher-vocabulary-posttest-fourth-grade.md) — related

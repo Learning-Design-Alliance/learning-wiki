@@ -60,3 +60,4 @@ Anonymous post-training reaction survey using Likert-scale multiple-choice quest
 - [Participant satisfaction with the simulation model significantly surpassed expectations, with 41% of comments positive](cs-model-rating-surpassed-expectation.md) — related
 - [Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5](high-satisfaction-telestroke-simulation-training.md) — related
 - [APC participants rated the course content as relevant to their work and would recommend it](apc-survey-relevance-recommendation.md) — related
+- [Providers rated PRONTO training very positively: 100 % rated it very important for their clinic and 97 % would use the concepts in future work](pronto-provider-acceptance-ratings.md) — related

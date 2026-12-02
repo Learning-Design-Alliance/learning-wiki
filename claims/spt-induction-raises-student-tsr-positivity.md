@@ -49,3 +49,4 @@ Preregistered student-level regression (controlling for gender and grade) from t
 - [The induction did not increase teachers' perceived similarity with focal students](spt-induction-no-similarity-effect.md) — related
 - [No significant effect on focal students' perceived relationship negativity](spt-induction-no-student-negativity-effect.md) — related
 - [Focal students of treatment teachers attained higher course competency scores (Cohen's d = 0.45)](spt-induction-raises-student-competencies.md) — related
+- [Teacher Treatment improves teachers' perceived teacher-student relationships but shows minimal effect on students' perceived relationships](teacher-treatment-improves-teacher-perceived-tsr-not-student.md) — reports the opposite

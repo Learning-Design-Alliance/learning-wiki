@@ -56,3 +56,4 @@ The commentary cites Watkins and Hattie (1985), who surveyed Australian tertiary
 - [Dropout at follow-up was significantly higher in the intervention group than in the control group](mhfa-elearning-higher-intervention-dropout.md) — related
 - [Students in different dropout trajectories differed significantly on lack of regulation and analysing scores but not on memorizing](dropout-groups-differ-on-lack-of-regulation-and-analysing.md) — related
 - [Attrition before follow-up was significantly more likely in the game condition than the control condition](higher-attrition-game-condition.md) — a narrower finding that bears on this claim
+- [Only 27.6% of the intervention group reported actual use of Balance It, and dropouts were older and more likely to have a non-Dutch background](balance-it-low-uptake-27-6-percent.md) — related

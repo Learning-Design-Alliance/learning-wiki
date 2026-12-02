@@ -82,3 +82,4 @@ Same three-month follow-up of the pilot study; mean knowledge score was 11 ± 3.
 - [Understanding declined from immediately after the collaborative exam to the end-of-semester post-understanding self-reflection but remained significantly higher than after the individual exam, in one group with no comparison group](post-review-understanding-retention.md) — related
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
 - [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — related
+- [Knowledge gains from the blended program partially decay at two-month follow-up, though scores remain above baseline](pivc-knowledge-decay-follow-up.md) — related

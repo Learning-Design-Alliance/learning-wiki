@@ -57,3 +57,4 @@ Cross-sectional survey of 400 students analyzed with independent T-test and one-
 - [Age and gender significantly predict M1 grade, with better grades for male and younger medical students](age-gender-predict-m1-grade.md) — related
 - [Female medical undergraduates had higher total EI scores than males](females-higher-ei-scores-medical-undergraduates.md) — related
 - [Female undergraduates were the only subsample without statistically significant overall improvement](female-undergraduates-no-significant-gain.md) — related
+- [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related

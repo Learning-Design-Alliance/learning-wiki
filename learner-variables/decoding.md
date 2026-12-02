@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 167 claims (110 show a difference, 30 mixed, 27 no difference) · 111 studies (39 causal, 30 associational, 26 quant-synthesis, 10 review, 4 design, 2 theoretical), `q1`–`q4` · 40 of 111 report an effect size · 161 claims rest on one study
+> **Evidence** · 172 claims (115 show a difference, 30 mixed, 27 no difference) · 115 studies (42 causal, 30 associational, 26 quant-synthesis, 11 review, 4 design, 2 theoretical), `q1`–`q4` · 42 of 115 report an effect size · 166 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -221,6 +221,11 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [Under CACE estimation, complier children showed significant gains in word reading accuracy (13.98 words per minute) and phonological awareness (19.72 points)](../claims/cace-word-accuracy-phonological-awareness-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Tier 2 type reading interventions produce a moderate positive effect (mean ES = 0.62) on not-standardized foundational reading skill measures in grades K-3](../claims/tier2-notstandardized-foundational-skills-es062.md) [+M] — measured as an outcome of the instruction studied
 - [Read-aloud interventions did not produce a statistically significant effect on word recognition outcomes](../claims/read-alouds-no-word-recognition-effect.md) [-W] — measured as an outcome of the instruction studied
+- [Behavioral engagement, measured by STARI workbook completion, mediated treatment effects on word recognition, comprehension efficiency, and morphological awareness](../claims/behavioral-engagement-mediation-stari-reading.md) [+W] — measured as an outcome of the instruction studied
+- [Computer-assisted GraphoGame remediation outperformed regular remedial phonics on word reading fluency in at-risk Finnish first graders](../claims/graphogame-outperformed-regular-remedial-phonics-fluency.md) [+M] — measured as an outcome of the instruction studied
+- [School-provided additional reading intervention (ARI) was negatively related to decoding and fluency outcomes in exploratory covariate models](../claims/ari-negatively-related-to-reading-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [STARI improved word recognition, morphological awareness, and efficiency of basic reading comprehension among struggling adolescent readers](../claims/stari-itt-gains-word-recognition-morphology-efficiency.md) [+W] — measured as an outcome of the instruction studied
+- [After the multisensory phonics program, both reading accuracy subskills—decoding efficiency and sight word efficiency—rose significantly from pre-test to post-test in one uncontrolled pre-post study, with a large calculated effect size](../claims/multisensory-phonics-reading-accuracy-subskills-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

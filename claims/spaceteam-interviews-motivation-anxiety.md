@@ -57,3 +57,4 @@ Interview comments from participants in a small study of Spaceteam ESL as a clas
 - [Play rehearsal and performance were perceived as the most exciting and enjoyable RSA stages, building confidence in speaking English](rsa-acting-confidence-enjoyment.md) — related
 - Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
 - [Clinical instructors perceive SBE role-play as mitigating language barriers when teaching international students from non-English-speaking countries](sbe-language-barrier-mitigation.md) — related
+- [Registered game-play data showed goal accomplishment was more likely when players were motivated and less likely when they lacked time or experienced location as a barrier](balance-it-goal-accomplishment-predictors.md) — related

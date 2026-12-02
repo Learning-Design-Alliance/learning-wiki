@@ -45,3 +45,4 @@ Authors' speculative sensitivity analysis of attrition between baseline and foll
 ## Related Claims
 - [The game-based learning treatment effects remain statistically significant under worst-case attrition imputation scenarios](gbl-effects-robust-to-attrition.md) — related
 - [An 18-month programme of supplementary remedial teaching and learning materials significantly raised composite language and mathematics test scores (0.75 SD) in rural Indian primary schools](stripes-supplementary-teaching-composite-gain.md) — related
+- [Extrapolating residual training effects over 60 months, accounting for attrition, substantially increases the estimated total effect of training](residual-effects-extrapolation-60-months.md) — reports the opposite

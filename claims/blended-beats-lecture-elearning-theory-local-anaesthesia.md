@@ -49,3 +49,4 @@ Randomised study of 37 dental students allocated to lecture (n = 12), e-learning
 - [Students report high satisfaction with all three course formats, particularly the blended learning approach](high-satisfaction-blended-local-anaesthesia-course.md) — related
 - [Students view e-learning as a useful supplement to, not a replacement for, practical seminars and lectures in local anaesthesia teaching](elearning-supplement-not-replacement-practical-seminars.md) — related
 - [All three groups report significant self-assessed gains in theoretical knowledge and practical skills after the seminar, with no differences between groups](self-assessed-gains-similar-across-groups.md) — related
+- [E-learning students achieved the highest post-test scores, significantly higher than seminar and lecture groups](elearning-outperformed-instructed-groups-pharmacology-posttest.md) — related

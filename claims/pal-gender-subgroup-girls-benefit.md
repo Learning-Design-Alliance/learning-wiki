@@ -72,3 +72,4 @@ Exploratory sub-group analysis of the numeracy outcome using the same Group-by-G
 - [A nine-month school-based physical activity intervention improved numeracy performance in 14-year-old adolescents compared with controls, with very small to small effect sizes](scim-pa-intervention-improved-numeracy-adolescents.md) — related
 - [The physical activity interventions also improved reading performance versus controls, with very small effect sizes for both PAL and DWBH](scim-pa-intervention-improved-reading-adolescents.md) — related
 - [The knowledge test showed measurement invariance across gender and school grade, with girls and ninth-graders scoring better at small effect sizes](bls-test-measurement-invariance-gender-grade.md) — related
+- [Gender effects were limited: girls scored higher on comprehension and intelligence pre-tests, but boys made greater comprehension gains](gender-effects-limited-comprehension-gains.md) — related

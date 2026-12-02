@@ -43,6 +43,7 @@ The article recommends that language instructors who mainly follow verbal approa
 ## Related Strategies
 
 - [Teach equivocal words (false friends) by embedding each target term in a short humorous story that makes the false-friend reading nonsensical](joke-embedding-false-friends-strategy.md)
+- [Include humour, such as short narrative jokes, alongside other materials in vocabulary teaching and learning](include-humour-in-vocabulary-teaching.md)
 
 ## Examples
 -

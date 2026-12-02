@@ -49,6 +49,7 @@ This strategy gives course participants personal access to a specialist instruct
 - [Integrate social media channels to build community and provide timely feedback in virtual physics courses](social-media-community-feedback-physics-elearning.md)
 - [Lower the barriers to first use and stimulate adherence with new content, reminders, and explicit usage expectations](reduce-startup-barriers-reminders-new-content.md)
 - [Deploy randomized A/B comparisons of email reminders through the LMS as a low-cost embedded experimentation paradigm](ab-comparison-email-reminder-paradigm.md)
+- [Use email reminders, with up to two reminders, to support completion in asynchronous Web-based e-learning studies](email-reminders-asynchronous-elearning-completion.md)
 
 ## Examples
 -

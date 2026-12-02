@@ -51,3 +51,4 @@ Cross-sectional survey reporting never-performed proportions in 188 final-year J
 - [Male students report far less supervisor support for intimate examinations than female students, while general-examination confidence shows no gender difference](supervisor-support-gender-difference-intimate-exams.md) — related
 - [Most Saudi final-year medical students in the surveyed colleges had never performed many types of intimate-area examination during clinical training](saudi-students-never-performed-iae-survey.md) — related
 - [Context factors can act synergistically, allowing adequate performance of an intimate examination without explanation or announcement](context-factors-act-synergistically.md) — related
+- [OBGYN residents' experiences of supervising medical students during intimate physical examination are examined in a qualitative study](obgyn-residents-supervising-intimate-examination-qualitative.md) — related

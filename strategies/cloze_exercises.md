@@ -66,6 +66,7 @@ Cloze tasks convert reading from passive reception into generative retrieval: le
 - [Reading Fluency Practice](reading-fluency-practice.md) — complementary oral-reading work; cloze addresses the comprehension side
 - [Direct textbook exercises at form and meaning of lexical phrases using matching and cloze tasks](textbook-matching-cloze-lexical-phrase-exercises.md)
 - [Progressively answer three questions while reading: what problem, how addressed, what was found](three-question-paper-reading-scaffold.md)
+- [Incorporate DM activities such as discourse cloze questions into EFL textbooks and reading comprehension assessment](dm-activities-discourse-cloze-assessment-strategy.md)
 
 ## Examples
 - **Maze CBM screening** — Curriculum-based measurement (e.g., AIMSweb, FastBridge) uses 3-choice maze passages to monitor reading progress in grades 1–8 several times per year.

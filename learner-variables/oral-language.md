@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 197 claims (125 show a difference, 38 mixed, 34 no difference) · 135 studies (55 causal, 31 associational, 23 review, 22 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 40 of 135 report an effect size · 194 claims rest on one study
+> **Evidence** · 199 claims (127 show a difference, 38 mixed, 34 no difference) · 137 studies (57 causal, 31 associational, 23 review, 22 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 40 of 137 report an effect size · 196 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -277,6 +277,8 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](../claims/podcast-listening-comprehension-gain-saudi-efl.md) [+M] — measured as an outcome of the instruction studied
 - [Working memory is consistently moderately associated with reading, math, and oral language across elementary-school development](../claims/wm-consistently-moderately-associated-with-reading-math-language.md) [+M] — measured as an outcome of the instruction studied
 - [Physical activity interventions do not significantly improve language-related skills (pooled ES 0.16, CI crossing zero)](../claims/pa-interventions-language-skills-null.md) [-W] — measured as an outcome of the instruction studied
+- [The Adapted Dialogic Reading Program promoted language and early literacy skills of Turkish kindergarteners from low socio-economic backgrounds in treatment conditions including home-based intervention](../claims/adr-effective-language-early-literacy-low-ses-kindergarteners.md) [+M] — measured as an outcome of the instruction studied
+- [The increased-input group significantly outperformed the standard-instruction group on receptive vocabulary at post-test](../claims/between-group-posttest-vocabulary-difference.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

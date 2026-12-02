@@ -60,3 +60,4 @@ Quasi-experimental study of 145 10th-grade students in three Turkish high school
 - [Computer modeling in a computer algebra system during all basic mathematical courses is proposed as the way to overcome the contradiction between modern scientific demands and mathematics education's potential](cas-modeling-concept-informatization.md) — related
 - [Teaching higher mathematics with CAS-based computer modeling raised exam performance above reference groups in first- and second-year non-mathematical-specialty groups](cas-modeling-exam-performance-gain.md) — related
 - [Students taught via CAS-based computer modeling showed increased motivation and higher self-estimated knowledge](cas-modeling-motivation-self-attestation.md) — related
+- [Computer assisted and traditional project-based instruction did not differ significantly on seventh-grade computer course achievement](no-ca-pbi-computer-achievement-difference.md) — related

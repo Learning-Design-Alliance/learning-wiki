@@ -56,3 +56,4 @@ Implementation finding from the Oakland evaluation: students received varying LL
 - Very few interviewed staff reported learners receiving the intended two 15-minute sessions a week, and they named timetabling and absence as barriers — related
 - Schools delivered very few RTI sessions in practice, making it impossible to implement, monitor and adjust the intervention as intended — related
 - [Most reviewed SEM interventions fell short of recommended large-unit teaching hours and used low weekly frequency](sem-interventions-insufficient-frequency.md) — related
+- [Intervention implemented below the intended intensity showed no effects on any outcome](together-at-school-below-intended-intensity-null.md) — related

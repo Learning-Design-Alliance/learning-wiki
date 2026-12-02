@@ -47,3 +47,4 @@ Post-test discourse cloze results for the two groups of 10 after the treatment s
 ## Related Claims
 - [Explicit discourse-markers instruction improves EFL learners' ability to produce cohesive and coherent text on discourse cloze tests](dm-instruction-improves-cohesive-writing.md) — possibly the same claim (merge candidate)
 - [Learners' overuse and misuse of discourse markers is attributed to first-language translation, and uninstructed learners may overuse DMs believing this makes text more cohesive](dm-misuse-from-l1-translation-and-overuse.md) — related
+- [Explicit instruction in discourse markers improves low-proficiency Saudi EFL learners' reading comprehension relative to regular reading instruction](explicit-dm-instruction-improves-saudi-efl-reading-comprehension.md) — related

@@ -75,3 +75,4 @@ The same correlational analysis tested teacher and child characteristics as mode
 - [At pretest, social cognition measures correlated positively with individual characteristics and with social adjustment in pre-schoolers](pretest-positive-correlations-social-cognition-adjustment.md) — related
 - [Cognitive training produces a significant low-to-medium overall improvement in executive functions in preschoolers aged 3–6 years](cognitive-training-overall-ef-effect-preschoolers.md) — related
 - [Individual (vs. group) sessions and longer training duration significantly moderate EF training effects in preschoolers, while number of sessions and computerization do not](moderators-individual-length-significant.md) — related
+- [Training gains in social cognition are larger in preschoolers with externalizing behavior than in typically developing preschoolers](larger-training-gains-eb-than-td-preschoolers.md) — related

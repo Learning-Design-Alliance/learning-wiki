@@ -49,3 +49,4 @@ Interaction ANOVAs in the N = 372 survey: ethnic background × response instruct
 - [No significant main effects of gender, ethnic background or first-generation university status on applicant perceptions of an SJT](no-main-subgroup-differences-sjt-perceptions.md) — related
 - [A rating response format receives more favourable applicant perceptions than a pick-one format on applicant differentiation, study relatedness, chance to perform and ease of cheating](sjt-rating-format-more-favourable-than-pick-one.md) — related
 - [Would-do response instructions are perceived as easier to cheat than should-do instructions in an SJT](sjt-would-do-perceived-easier-to-cheat.md) — related
+- [Only 27.6% of the intervention group reported actual use of Balance It, and dropouts were older and more likely to have a non-Dutch background](balance-it-low-uptake-27-6-percent.md) — related

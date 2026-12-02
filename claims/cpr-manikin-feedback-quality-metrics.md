@@ -62,3 +62,4 @@ Objective manikin-based metrics recorded during the 2-minute compression task in
 - [Chest compression depth was adequate in a majority (55% in 40–50 mm) while compression rate exceeded the guideline maximum in half of providers](rural-ems-compression-depth-rate.md) — related
 - [Paramedic trainees with adequate chest compression rate have higher baseline SDNN than those with inadequate rate; compression depth shows no significant difference](baseline-sdnn-adequate-compression-rate.md) — related
 - [CPR feedback devices during training improve compression depth compliance immediately after training (SMD 0.98)](feedback-devices-improve-depth-compliance-acquisition.md) — related
+- [Scores on the 12-item BLS checklist improved significantly on ten of twelve items over the three post-training tests](bls-checklist-items-improved-ten-of-twelve.md) — related

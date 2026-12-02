@@ -56,3 +56,4 @@ Quasi-experimental posttest-only control study with 58 students (29 experimental
 - [Learning physics with the interactive Motion and Vector Analysis software produced higher conceptual understanding than traditional instruction in a quasi-experiment with XI-grade students](interactive-motion-vector-software-improves-conceptual-understanding.md) — related
 - [The inquiry-based integrated thematic model was implemented at a very good level (mean RPP implementation score 92) versus good (83) for thematic instruction](implementation-fidelity-inquiry-thematic-model.md) — related
 - [Learning model and motivation interact significantly in determining physics learning outcomes](learning-model-motivation-interaction-physics-outcomes.md) — related
+- [Van Hiele model instruction improves students' attitudes towards geometry more than conventional teaching](van-hiele-improves-attitudes-towards-geometry.md) — related

@@ -58,3 +58,4 @@ Quasi-experiment in community college technical mathematics: two teachers each t
 - Random assignment produced treatment and control groups balanced in mathematical preparedness before the intervention — related
 - Using a WATS in community college elementary algebra corresponds to a statistically significant 2.59-point post-test gain (Hedges g = 0.32) controlling for pretest — related
 - [Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other](active-training-best-for-problem-solving.md) — related
+- [Traditional teacher-centered instruction and assessment produced no statistically significant change in prospective teachers' problem-solving self-perception](traditional-instruction-no-problem-solving-change.md) — related

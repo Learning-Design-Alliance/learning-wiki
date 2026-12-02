@@ -43,6 +43,7 @@ Based on the finding that the AN package was effective for teaching solid geomet
 
 - [Train teachers to develop computer-based science software with tools such as Macromedia Flash and Adobe Photoshop](teacher-training-develop-cbi-software-strategy.md)
 - [Extend multimedia e-TLM packages across subjects, school levels and adult education](extend-e-tlm-across-levels-strategy.md)
+- [Use multimedia assisted teaching activities when teaching science subjects learners find difficult](multimedia-assisted-teaching-activities-strategy.md)
 
 ## Examples
 -

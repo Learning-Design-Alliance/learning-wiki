@@ -13,7 +13,7 @@ generated:
 # Expectancy-Value Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 67 claims (41 for, 25 mixed, 1 against) · 50 studies (21 causal, 15 associational, 6 review, 3 qualitative, 2 quant-synthesis, 2 theoretical, 1 design), `q1`–`q3` · 14 of 50 report an effect size · 66 claims rest on one study
+> **Evidence** · 69 claims (43 for, 25 mixed, 1 against) · 52 studies (22 causal, 15 associational, 6 review, 3 quant-synthesis, 3 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 16 of 52 report an effect size · 68 claims rest on one study
 
 ## Description
 Expectancy-Value Theory (Wigfield & Eccles, 2000) proposes that achievement behavior is most immediately predicted by two beliefs: **expectancy for success** (whether the learner believes they will do well on an upcoming task) and **task value** (why the learner believes the task is worth doing). Expectancy for success is conceptually distinct from present-tense **ability beliefs** — expectancy is about future potential, ability belief is about current competence — though the two are closely related in practice.
@@ -127,6 +127,8 @@ The theory is explicitly integrative — it is often used as the organizing fram
 - [Interest value mediates the relationship between math anxiety and math achievement in both grades](../claims/interest-value-mediation-math-anxiety-achievement.md) [+W] — attached 2026-11-25 from Triinu Kilp-Kabel (2025), which proposed "Expectancy-value theory of achievement motivation as a framework for math anxiety effects"; tests this page's relationship.
 - [Effort cost mediates the relationship between math anxiety and math achievement in both grades, with anxiety increasing perceived effort cost](../claims/effort-cost-mediation-math-anxiety-achievement.md) [+W] — attached 2026-11-25 from Triinu Kilp-Kabel (2025), which proposed "Expectancy-value theory of achievement motivation as a framework for math anxiety effects"; tests this page's relationship.
 - [Attainment value and utility value do not mediate the relationship between math anxiety and math achievement in either grade](../claims/attainment-utility-value-no-mediation.md) [~W] — attached 2026-11-25 from Triinu Kilp-Kabel (2025), which proposed "Expectancy-value theory of achievement motivation as a framework for math anxiety effects"; tests this page's relationship.
+- [Enjoyment of learning shows a moderate positive meta-analytic correlation with academic performance (ρ = .27)](../claims/enjoyment-positive-correlation-academic-performance-meta-analysis.md) [+M] — attached 2026-12-02 from Camacho-Morles et al. (2021), which proposed "Control-Value Theory of Achievement Emotions as the framework for activity-emotion effects".
+- [A utility-value writing intervention reduced the FG-URM achievement gap in biology course grades by 61% via a significant three-way UV × URM × FG interaction](../claims/uv-intervention-cuts-fg-urm-grade-gap-61-percent.md) [+W] — attached 2026-12-02 from Harackiewicz et al. (2016), which proposed "Expectancy-Value Theory and the four types of subjective task values, with utility value as the value most responsive to intervention".
 
 ## Related Theories
 

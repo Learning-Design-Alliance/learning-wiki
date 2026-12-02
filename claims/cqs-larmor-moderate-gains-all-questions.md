@@ -50,3 +50,4 @@ In-class evaluation comparing pretest (after traditional lecture-based instructi
 - [The CQS did not eliminate the performance gap between classes: the class with higher pretest scores also scored higher on the posttest](cqs-larmor-prior-knowledge-gap-persists.md) — related
 - [Upper-level students' scores on time-dependence of expectation values improve significantly after working on the Larmor precession QuILT](quilt-larmor-precession-pre-post-improvement.md) — related
 - [Question 5 remained the most difficult after the CQS, with Class A averaging below 50% even after implementation](cqs-larmor-question-5-difficulty-persists.md) — related
+- [Students improved on every content-test question, with the largest gains in experimental-logic questions 7, 8, and 10](phage-discovery-question-level-gains.md) — related

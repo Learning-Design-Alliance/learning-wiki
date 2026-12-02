@@ -49,3 +49,4 @@ Qualitative site-visit evidence from spring 2025; one school staff member stated
 - [Compass Care participants reported trusting relationships with staff that improved students' comfort, safety, and emotional expression at school](compass-care-trusting-relationships-wellbeing.md) — related
 - [Using co-regulation strategies helped facilitators and youth build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
 - [Compass Care participants reported increased student self-advocacy and confidence in asking for help](compass-care-student-self-advocacy.md) — related
+- [Teachers report interacting more with underserved Teacher Treatment students, while attendance and tardiness show no intervention effects](teacher-treatment-increases-reported-interactions-not-attendance.md) — related

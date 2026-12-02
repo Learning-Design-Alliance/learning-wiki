@@ -48,3 +48,4 @@ Descriptive institutional study reporting the 2024 consortium's financial data: 
 ## Related Claims
 - [Cost, equipment availability, maintenance and faculty training are reported implementation barriers for laparoscopic simulation, especially in resource-constrained settings](laparoscopic-simulation-implementation-barriers.md) — related
 - [System reconfiguration: breakthroughs reshape relationships among actors, capabilities, and institutional routines](breakthrough-system-reconfiguration-actors-routines.md) — related
+- [The cost study found that the financial and other resources required by schools to implement the Reading Partners program are low, illustrating the program's potential value from the schools' perspective.](low-cost-to-schools-cost-study.md) — related

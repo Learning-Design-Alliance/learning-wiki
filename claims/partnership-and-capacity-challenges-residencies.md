@@ -77,3 +77,4 @@ Partnership Team survey data show administrative capacity gaps: "40 percent of p
 - [Prior residency experience of vetted EPPs and high district engagement enabled TCLAS uptake](prior-experience-and-district-engagement-uptake.md) — related
 - [Resource limitations from the redesigned policy are felt at the program, district, and principal candidate levels](illinois-principal-preparation-resource-limitations.md) — related
 - [Teachers refused monetary rewards for team participation, fearing harm to sustainability, but wanted team accomplishments counted in promotion decisions](rewards-refusal-promotion-recognition-team-pd.md) — related
+- [The cost study found that the financial and other resources required by schools to implement the Reading Partners program are low, illustrating the program's potential value from the schools' perspective.](low-cost-to-schools-cost-study.md) — related

@@ -53,3 +53,4 @@ Stage 2 TSSEM fitted the theory-driven path model to the pooled correlation matr
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — related
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — related
 - [The correlation between morphological awareness and reading comprehension is r = .536 in school-aged readers of English](ma-reading-comprehension-correlation.md) — related
+- [Preschool morphological awareness training produces significantly better reading comprehension in Grade 6 than control, with a printed effect size of .72 (uncontrolled model)](preschool-morpheme-training-grade6-reading-comprehension.md) — a narrower finding that bears on this claim

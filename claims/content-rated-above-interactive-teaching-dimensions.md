@@ -58,3 +58,4 @@ Descriptive survey results from the same 318-student cross-sectional study, repo
 - [Among Pakistani pre-clinical health-sciences students experiencing e-learning for the first time, 81% report overall dissatisfaction with online learning](lmic-preclinical-students-81-percent-dissatisfied-with-e-learning.md) — related
 - [Students rate the interprofessional training's content and teaching methods as appropriate](ipe-content-method-satisfaction-ratings.md) — related
 - [The quality of educational content matters most to online learners, more than interactivity or website design](content-quality-matters-most-to-learners.md) — related
+- [Participants reported high satisfaction with the e-learning course](high-satisfaction-elearning-course.md) — related

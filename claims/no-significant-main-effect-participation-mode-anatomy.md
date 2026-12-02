@@ -46,3 +46,4 @@ Linear mixed-effects model with restricted maximum likelihood estimation on exam
 
 ## Related Claims
 - [Significant main effect of examination topic on learning outcomes, with no significant mode × topic interaction](topic-effect-no-mode-topic-interaction-anatomy.md) — related
+- [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related

@@ -65,3 +65,4 @@ Follow-up informal inquiries at eight schools in the spring of the final project
 
 ## Related Claims
 - [Teachers and students report high social validity for CW-FIT](cw-fit-high-social-validity-ratings.md) — related
+- [Teachers and students reported high satisfaction with CW-FIT, and 45% of teachers reported continued use the next school year](cw-fit-teacher-student-satisfaction.md) — possibly the same claim (merge candidate)

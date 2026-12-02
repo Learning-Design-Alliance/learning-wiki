@@ -52,3 +52,4 @@ One of two alphabetics-domain studies in the WWC synthesis: a randomized control
 - [The extent of evidence for Fast ForWord is small for alphabetics and reading fluency and medium to large for comprehension and general literacy achievement](fast-forword-extent-of-evidence-ratings.md) — related
 - [Of 305 studies of Fast ForWord reviewed for adolescent learners, two met WWC evidence standards, six met standards with reservations, and 297 met neither](fast-forword-evidence-base-305-studies.md) — related
 - [Fast ForWord Language has potentially positive effects on English language development of elementary school English language learners](fast-forword-language-potentially-positive-english-language-development.md) — related
+- [Auditory training programs such as Fast ForWord do not have reliable effects on reading performance according to meta-analytic reviews](fastforword-auditory-training-no-reliable-reading-effects.md) — a broader claim this one bears on

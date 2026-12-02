@@ -51,3 +51,4 @@ Qualitative open-ended interviews conducted by the researcher after the posttest
 - [Both video and text/image groups reported satisfaction with the materials and activities in class](both-groups-satisfied-with-materials-and-activities.md) — related
 - [95% of experimental-learning participants showed sufficient or high levels of lexical skills and speech abilities at course end in a one-group pre-test-to-post-test study with no comparison group](95-percent-sufficient-high-lexical-levels.md) — related
 - [Experimental-group students were more satisfied with teaching scene, individual participation, and teaching content, but not with course discussion, group cooperation, or teacher style](ai-scenario-simulation-selective-satisfaction-gains.md) — related
+- [Students perceived the online HOTS reading-response task as innovative and interesting, though poor internet dampened some enthusiasm](hots-task1-online-response-positive-perceptions.md) — related

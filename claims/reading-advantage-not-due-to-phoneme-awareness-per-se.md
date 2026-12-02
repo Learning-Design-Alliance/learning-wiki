@@ -51,3 +51,4 @@ Within the randomized trial comparing the three training conditions, the article
 ## Related Claims
 - [Invented-spelling and phoneme-segmentation children outperform storybook-reading children on phoneme awareness](invented-spelling-and-segmentation-improve-phoneme-awareness-over-storybook-reading.md) — related
 - [Guided invented spelling training helps at-risk kindergartners learn to read more words than phoneme segmentation or storybook reading training](invented-spelling-training-more-words-read-than-comparison-conditions.md) — related
+- [Phonemic awareness training alone has a limited impact on reading, especially fluent reading](phonemic-awareness-alone-limited-reading-impact.md) — related

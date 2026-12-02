@@ -173,3 +173,4 @@ Structured-response survey item on hardware/software problem frequency; ten perc
 - [Scalability and accessibility gaps persist: software systems struggle to reach under-resourced regions while robot systems face high hardware costs](tutoring-systems-scalability-gaps.md) — related
 - [Technical and infrastructure deficiencies, including unreliable internet, outdated devices, and lack of IT support, hinder consistent digital integration](infrastructure-deficiencies-hinder-digital-integration.md) — related
 - [Minoritized race/ethnicity college students in the US were more likely to experience frequent internet connectivity problems than non-minoritized students during remote learning](minoritized-students-connectivity-problems-us-remote-learning.md) — related
+- [A minority of students preferred the offline task over the online task because of poor internet access](quarter-preferred-offline-due-poor-internet.md) — related

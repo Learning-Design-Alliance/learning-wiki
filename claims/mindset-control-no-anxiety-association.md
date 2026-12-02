@@ -49,3 +49,4 @@ Correlational analysis among belief scales (n = 2,414, Bonferroni-corrected). Th
 - [Students' fixed mindsets in math positively predict test anxiety and negatively predict self-efficacy, persistence and achievement](student-fixed-mindset-predicts-math-motivation-outcomes.md) — reports the opposite
 - [Class-level math test anxiety unexpectedly related positively to class-level math achievement](class-level-test-anxiety-positive-achievement-unexpected.md) — related
 - [Supported techniques show higher associations with self-efficacy, growth mindset, control beliefs and learning goals than unsupported techniques, but low elaboration relates to more exam anxiety](supported-techniques-beliefs-associations.md) — related
+- [Deliberate practice behavior correlates with practice-specific expectancy-value beliefs but not consistently with non-practice-specific beliefs](dpt-correlates-practice-specific-ev-beliefs.md) — related

@@ -50,3 +50,4 @@ Univariate ANOVAs following a MANOVA on standardized MA, TA and performance scor
 - [Girls report higher mathematics anxiety than boys in secondary school](girls-higher-math-anxiety-secondary.md) — related
 - [Girls report higher test anxiety than boys in secondary school](girls-higher-test-anxiety-secondary.md) — related
 - [Boys rate their mathematics ability under challenge significantly higher than girls at every level of observed mathematics ability, including the highest (p < 0.001)](boys-higher-math-ability-beliefs-under-challenge-same-observed-ability.md) — related
+- [Girls and boys responded similarly to the maths tablet intervention, with no significant gender effects](maths-tablet-gender-null-effect.md) — related

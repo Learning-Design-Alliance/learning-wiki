@@ -69,3 +69,4 @@ Same interview study; 23 students were coded as receiving appraisal support from
 - [Coaching support was not always perceived as needed or accessible: some students relied on supportive mentors, and others could not engage due to time constraints and infrequent group meetings](coaching-support-not-always-accessible.md) — related
 - [Diverse, noncompetitive coaching groups provided a constant community of support for URM students who lacked supportive peer networks in early graduate school](coaching-group-community-of-support.md) — related
 - [Student resistance to feedback and demands for proof of skill make coaching authority fragile, prompting coaches to curate visible markers of expertise](student-resistance-fragile-coaching-authority.md) — related
+- [Hearing coaches' experiences validated students' doubts and enhanced their self-efficacy toward academic careers](coach-stories-validate-enhance-self-efficacy.md) — a narrower finding that bears on this claim

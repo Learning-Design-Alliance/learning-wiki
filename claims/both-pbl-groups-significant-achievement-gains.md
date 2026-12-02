@@ -51,3 +51,4 @@ Paired-samples t-tests within each group of the quasi-experimental study (n=30 p
 - [Interviewed students reported that VMs supported learning (understanding, quick feedback, correcting mistakes) and independence from the teacher, but also reported fatigue, stress, distraction, and repetitive examples](vm-interview-themes-positive-and-negative.md) — related
 - [e-PBL participants' attitude scores rose significantly from pretest to posttest](e-pbl-attitude-pretest-posttest-gain.md) — related
 - [Consistent and knowledgeable use of manipulatives improves students' mathematical achievement and attitudes toward mathematics](manipulatives-improve-math-achievement-and-attitudes.md) — related
+- [Both the manipulatives group and the traditional-instruction group improved significantly in mathematics achievement from pretest to posttest](within-group-achievement-gains-both-groups-manipulatives-study.md) — related

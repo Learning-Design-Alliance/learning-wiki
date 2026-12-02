@@ -48,3 +48,4 @@ Authors' interpretation of their observational study of 168 participants across 
 - [Senior participants' length and distance rose from pre-test to post-test, particularly among senior midwives, in one single-group pre-post study](senior-midwives-greatest-gains.md) — a narrower finding that bears on this claim
 - [A 30-minute sandwich-mode MLE simulation course significantly improved mean incision length, angle and distance parameters across 82 perinatal care providers](mle-simulation-improves-three-parameters.md) — related
 - [Obstetricians rate the WCCS highly effective for training McDonald cerclage stitches](wccs-rated-effective-for-cerclage-training.md) — related
+- [Training midwives to perform cervical length measurement significantly reduced waiting times for women with symptoms of preterm labour compared with obstetrician management](midwife-clm-training-reduced-waiting-time.md) — related

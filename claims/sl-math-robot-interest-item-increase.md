@@ -50,3 +50,4 @@ Wilcoxon signed-rank test on the single interest item in the same 28-student one
 - Students' self-rated fear of mathematics did not change significantly from pre-test to post-test after Second Life-based mathematics instruction, in one uncontrolled pre-post study (z=1.93, p>.05) — related
 - Self-reported answers to the paired learn/fear items did not change significantly from pre-test to post-test in one group with no comparison group after Second Life-based instruction (z=1.85, p>.05) — related
 - A one-group pretest-posttest study found no significant difference in total mathematics attitude scores before and after Second Life-based instruction — related
+- [Minimally instructed self-study students exceeded the lecture group but did not differ significantly from the seminar group](self-study-exceeded-lecture-not-seminar.md) — related

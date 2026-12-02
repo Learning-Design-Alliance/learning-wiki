@@ -47,3 +47,4 @@ Quantitative observational Google Analytics data reported by the author for her 
 ## Related Claims
 - [A newsletter issue featuring a specific teaching activity yielded a higher email open rate than previous research-focused content, and teaching-activity content drove engagement](newsletter-teaching-activities-higher-engagement.md) — related
 - [Teachers engaged with research beyond reading: over 2,600 subscribers clicked a link to an academic article on test anxiety, and many requested the survey and research-methods information](teachers-eager-to-conduct-research-themselves.md) — related
+- [Website visitor numbers steadily increased with a stable share of returning visitors, indicating sustained GP interest in the supportive genetics website](website-visitor-growth-sustained-interest.md) — related

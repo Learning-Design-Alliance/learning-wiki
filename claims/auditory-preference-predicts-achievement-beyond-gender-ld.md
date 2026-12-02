@@ -75,3 +75,5 @@ In the second step of the same hierarchical regression, auditory preference was 
 - [LMS activity contributes only modestly to explained variance in exam grades, and gender-by-LMS interactions add no explained variance in any course](lms-activity-no-gap-reduction.md) — related
 - Auditory learners are the highest scorers under both teaching styles but gain no significant benefit from the experiment format — related
 - [Auditory learning preference shows no apparent correlation with course grade, and low-auditory learners' under-performance in traditional settings is not statistically significant](auditory-preference-no-grade-correlation.md) — reports the opposite
+- [Auditory learning style preference correlates negatively with listening comprehension aptitude](auditory-style-negative-listening-aptitude.md) — related
+- [Visual word learning style preference does not positively predict reading comprehension aptitude](visual-word-style-not-predict-reading-aptitude.md) — related

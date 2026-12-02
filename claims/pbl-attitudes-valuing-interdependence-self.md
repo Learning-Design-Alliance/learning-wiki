@@ -75,3 +75,4 @@ Qualitative analysis of written reflections from Australian teacher education st
 - [Students describe structured reflection and journaling as supporting self-awareness, recognition of behavioral patterns, and reoriented future actions](structured-reflection-self-awareness-growth.md) — related
 - [Qualified listening within the action research process made dental students feel heard and valued and surfaced problems that would otherwise remain unnoticed.](qualified-listening-fostered-trust-and-surfaced-overlooked-issues.md) — related
 - [Introverted students reported PBL collaboration as both their main difficulty and a valued training ground for expressing opinions](introvert-students-pbl-collaboration-growth.md) — related
+- [Interviewed teacher candidates with low and high problem-solving success levels expressed similar ideas about problem solving](qualitative-ideas-similar-low-high-success.md) — related

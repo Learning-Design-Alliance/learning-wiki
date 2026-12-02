@@ -78,3 +78,5 @@ Blinded Bayesian machine-learning robustness analysis (Bayesian causal forest) r
 - [Prior academic achievement is the most important predictor of growth mindset intervention effectiveness on GPA.](prior-achievement-predicts-mindset-intervention-effectiveness.md) — related
 - [The growth mindset intervention had a small but statistically significant positive effect on GPA.](small-significant-gpa-effect-of-mindset-intervention.md) — related
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — possibly the same claim (merge candidate)
+- [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — related
+- [The wise deliberate practice intervention improved end-of-semester college grades, driven by lower-achievers](wise-intervention-improves-college-grades-study3.md) — related

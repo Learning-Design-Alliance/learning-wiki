@@ -49,3 +49,4 @@ Rajhans Vidyut, Memon Usman, Patil Vidula, Goyal Aditya. (2020). Impact of COVID
 - [Respondents rated online class usefulness modestly: 31.5% very helpful, 44.9% somewhat helpful, 23.5% not helpful on a 1–10 Likert scale](likert-usefulness-online-classes-distribution.md) — related
 - [93.58% of surveyed Indian optometry educators switched to e-learning mode within a very short period during the COVID-19 lockdown](optometry-educators-switched-e-learning-lockdown.md) — related
 - [Indian optometry education shifted from teacher-centric classroom teaching toward student-centric, competency-based e-learning between 2018 and 2020](shift-teacher-centric-to-competency-based-e-learning.md) — related
+- [Student satisfaction was high in both delivery modes of the equivalent online unit](high-satisfaction-both-modes.md) — related

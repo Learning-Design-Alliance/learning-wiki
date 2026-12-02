@@ -105,3 +105,6 @@ Systematic review of 22 peer-reviewed studies of morphological intervention with
 - [Academic vocabulary instruction improves morphological awareness skills](alias-academic-vocabulary-improves-morphological-awareness.md) — a narrower finding that bears on this claim
 - [Vocabulary and comprehension interventions show larger mean effects than other intervention types, though vocabulary effects rest on older studies](intervention-type-moderator-effects.md) — related
 - [Intervention effects on reading comprehension and text reading outcomes are smaller than effects on word reading/spelling and phonological awareness outcomes for students with or at risk for dyslexia](outcome-domain-moderator-dyslexia-interventions.md) — related
+- [The morphological and phonological training groups did not differ significantly from each other on Grade 6 reading comprehension](morpheme-phoneme-groups-no-difference.md) — related
+- [Preschool morphological training improved both reading comprehension and word reading at the end of Grade 1 relative to control](morpheme-training-grade1-word-and-text-reading.md) — reports the opposite
+- [Preschool morphological awareness training produces significantly better reading comprehension in Grade 6 than control, with a printed effect size of .72 (uncontrolled model)](preschool-morpheme-training-grade6-reading-comprehension.md) — related

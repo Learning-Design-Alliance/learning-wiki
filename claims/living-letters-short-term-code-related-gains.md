@@ -54,3 +54,4 @@ Complex Samples Analyses (General Linear Model) in an RCT of 110 at-risk kinderg
 - [Guided invented spelling training helps at-risk kindergartners learn to read more words than phoneme segmentation or storybook reading training](invented-spelling-training-more-words-read-than-comparison-conditions.md) — related
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — related
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — a broader claim this one bears on
+- [Invented writing group spelled more orthographically challenging words correctly at the follow-up test](invented-writing-orthographic-spelling-followup.md) — related

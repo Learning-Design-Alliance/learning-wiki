@@ -49,3 +49,4 @@ Flow map analysis of the experimental group identified "atomic microscope/telesc
 - Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely — related
 - [Students in computer-based inquiry environments still held misconceptions about force and energy after instruction](persistent-misconceptions-computer-based-ibl.md) — related
 - [The misconception that atoms of solids do not move persists across a wide range of understanding, selected by 48% of middle school, 40% of high school, and 29% of college students across items testing it.](solids-atoms-not-moving-misconception-persists.md) — related
+- [All students in the study held buoyancy misconceptions at pretest, and misconceptions were reduced or eliminated after instruction in both groups](buoyancy-misconceptions-prevalent-reduced.md) — related

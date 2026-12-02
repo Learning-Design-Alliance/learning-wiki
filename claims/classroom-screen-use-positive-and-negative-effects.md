@@ -49,3 +49,4 @@ The review reports, citing Kerawalla et al. (2007) and Sergi et al. (2017), that
 - [Children's frequency of writing with touch screen tablets at home is positively associated with print awareness, print knowledge and sound knowledge](tablet-writing-frequency-positively-associated-emergent-literacy.md) — related
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related
 - [Students valued tablets for freehand drawing during group modeling activities in both classroom types](tablets-valued-group-modeling.md) — related
+- [Prior evidence on interactive whiteboards and mathematics achievement is mixed, with some studies finding no achievement effect or negative effects of whole-lesson use](iwb-achievement-literature-mixed.md) — a narrower finding that bears on this claim

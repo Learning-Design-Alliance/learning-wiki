@@ -54,3 +54,4 @@ Meta-analytic moderator analysis comparing scaffolding types positioned on a sel
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [Instructional support has a moderate positive effect on diagnostic competences in higher education (g = 0.39)](instructional-support-moderate-effect-diagnostic-competences.md)
 - [The degree and type of guidance determines the effectiveness of digital inquiry, moderated by learners' prior knowledge](guidance-moderates-digital-inquiry.md) — possibly the same claim (merge candidate)
+- [Experienced professional users wanted less guidance and scaffolding and more advanced options in the VETM game, seeing it as suited to novices](vetm-experts-want-less-scaffolding.md) — a narrower finding that bears on this claim

@@ -54,3 +54,5 @@ Multisite randomized replication trial rated Meets WWC Group Design Standards Wi
 - [CW-FIT improves general classroom management practices from about 50% to 84%](cw-fit-improves-classroom-management-practices.md) — related
 - [CW-FIT group contingency intervention significantly increases class-wide on-task behavior in elementary classrooms](cw-fit-increases-class-wide-on-task-behavior.md) — related
 - [CW-FIT significantly increases teacher praise and attention to appropriate behaviors](cw-fit-increases-teacher-praise.md) — related
+- [CW-FIT significantly increased on-task behavior of students at risk for EBD compared with comparison classes](cw-fit-increased-on-task-at-risk-students.md) — related
+- [Students unresponsive to class-wide CW-FIT improved further with the tier 2 self-management enhancement](cw-fit-tier2-self-management-gains.md) — related

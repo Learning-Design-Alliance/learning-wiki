@@ -46,3 +46,4 @@ Authors' interpretation (type e) in the Impact section: the article reports posi
 
 ## Related Claims
 - [Tan-Q students progress to university study and return as mentors, which the authors cite as evidence of the program's educational success](tan-q-students-return-as-mentors.md) — related
+- [Website visitor numbers steadily increased with a stable share of returning visitors, indicating sustained GP interest in the supportive genetics website](website-visitor-growth-sustained-interest.md) — a narrower finding that bears on this claim

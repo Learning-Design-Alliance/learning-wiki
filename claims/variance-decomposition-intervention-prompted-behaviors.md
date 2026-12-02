@@ -68,3 +68,4 @@ Same decomposition procedure: adding daily readings raised adjusted R² from 0.3
 - [Quiz participation and accessing daily readings are each positively associated with endline test scores when considered alone](quiz-participation-and-readings-associated-endline.md) — related
 - [Quiz performance has a stronger, though not statistically significant, association with endline scores when daily readings or online CME courses are also accessed](quiz-performance-interacts-with-readings-courses.md) — related
 - [Performance on daily SMS quizzes is the strongest predictor of endline medical knowledge scores among HIV clinicians in an mCME intervention](sms-quiz-performance-predicts-endline-knowledge.md) — a broader claim this one bears on
+- [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related
