@@ -62,3 +62,4 @@ Participant-observer finding from the case study; students enjoyed gauging their
 - [Domain-specific variables matter: foreign-language lessons for reading, sense of competition for maths and science, and test-difficulty perception and reading enjoyment for science](pisa-domain-specific-variables.md) — related
 - [Students preferred competitive TP environments, with 53% selecting individual competition with one clicker per student as the environment in which they learned best.](students-prefer-individual-competition-tp.md) — related
 - [Assessment attributes were the most common game attributes used, most often combined with conflict/challenge](assessment-conflict-challenge-most-common-attributes.md) — related
+- [Group competition raised student interest and the authors attribute motivation gains to interest-based instruction](group-competition-raises-interest-motivation.md) — related

@@ -48,7 +48,8 @@ Because most residents rarely appraise the evidence behind online materials, the
 - [GPs prefer pre-appraised evidence sources over independently searching and appraising primary research](../claims/gps-prefer-pre-appraised-evidence-sources.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Use expert-defined topics and topic modeling to prioritize and organize FOAM resources for residency curricula](nlp-prioritize-organize-foam-resources.md)
 
 ## Examples
 -

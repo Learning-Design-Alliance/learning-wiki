@@ -50,3 +50,4 @@ Synthesis of the consulted reviews (Hinshaw 1991; Murphy 1994; Suinn 1985, 1997)
 - [Evidence that domain-general perceptual-cognitive skills distinguish athletes is mixed; expertise appears domain-specific](expertise-domain-specific-not-general.md) — related
 - [Whether a skill is open or closed does not have an established effect on mental simulation effectiveness](open-closed-skills-inconclusive.md) — related
 - Practice between or during film demonstrations did not aid perceptual-motor learning — related
+- [The authors conclude that mental rehearsal combined with a balanced diet significantly improves learning and performance of athletes](mental-rehearsal-balanced-diet-improves-learning-performance.md) — reports the opposite

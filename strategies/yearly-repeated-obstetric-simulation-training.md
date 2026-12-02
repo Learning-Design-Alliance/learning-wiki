@@ -62,6 +62,7 @@ The article's discussion aligns with professional societies and guidelines "reco
 - [Counter skill decay with repeated training and periodic formative assessments](repeated-training-formative-assessments-skill-retention.md)
 - [Structure self-directed e-learning with a delivery schedule over fixed time periods and recurrent facilitator-led feedback sessions](scheduled-elearning-with-facilitator-feedback-sessions.md)
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
+- [Train nearly all eligible personnel and provide at least yearly refresher training to sustain behavior change](train-near-all-personnel-yearly-refreshers.md)
 
 ## Examples
 -

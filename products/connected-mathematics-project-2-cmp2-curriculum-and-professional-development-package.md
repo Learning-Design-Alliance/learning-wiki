@@ -27,7 +27,8 @@ Connected Mathematics Project 2 is a problem-centered grades 6–8 mathematics c
 - [CMP2 did not have a statistically significant effect on grade 6 students' TerraNova mathematics achievement in a cluster randomized trial of Mid-Atlantic schools](../claims/cmp2-no-significant-terranova-effect.md) [-M]
 
 ## Related Products and Programmes
--
+
+- [Early Learning in Mathematics](early-learning-in-mathematics.md)
 
 ## Key Sources
 - Martin, T., Brasiel, S. J., Turner, H., & Wise, J. C. (2012). Effects of the Connected Mathematics Project 2 (CMP2) on the Mathematics Achievement of Grade 6 Students in the Mid-Atlantic Region (NCEE 2012-4017). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ncee.ed.gov

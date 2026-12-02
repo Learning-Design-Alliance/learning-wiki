@@ -69,3 +69,4 @@ ANCOVA on post-test EAS with RT as covariate in the same quasi-experimental stud
 - [Scenario-based animation training produced higher post-test e-learning attitudes than routine skill video training, which alone did not change attitudes](rom-animation-higher-attitude.md) — related
 - [ANCOVA with pre-test as covariate confirms significant post-intervention increases in total attitude score and subscales 2 and 3](ancova-conflict-attitude-adjusted.md) — related
 - [No statistically significant difference in learning gains between the AI and Excel groups at the overall level or in any domain after controlling for pre-test scores](no-learning-gain-difference-ai-vs-excel-ancova.md) — related
+- [Reading-skill gains after WM training were not attributable to group differences in motivation or attitude](wm-training-gains-not-motivation-artifact.md) — related

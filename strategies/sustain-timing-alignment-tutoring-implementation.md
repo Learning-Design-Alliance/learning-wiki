@@ -45,6 +45,7 @@ Based on the null long-term findings, the authors recommend that future tutoring
 - [Test, track and extend readiness support programs for disadvantaged children](readiness-support-program-research-agenda-strategy.md)
 - [Schedule reinforcement follow-up when designing sepsis education interventions to sustain nurses' knowledge](reinforcement-follow-up-sustain-sepsis-knowledge.md)
 - [Evaluate AI tutoring with consistent support assignments over months and external standardized assessments](longitudinal-consistent-support-ai-tutoring-evaluation.md)
+- [Use repeated, standards-aligned outdoor EE spread across the school year to supplement science instruction for all students, including those with ECBD](repeated-standards-aligned-outdoor-ee-strategy.md)
 
 ## Examples
 -

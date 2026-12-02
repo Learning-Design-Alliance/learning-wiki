@@ -52,3 +52,4 @@ The article's framing section enumerates four skills, stating that "Learning to 
 - [Sensorimotor action supports learning when it makes concept-relevant relations easier to process](action-helps-when-concept-relevant-relations-easier.md) — related
 - Graphing difficulties cluster into graph construction, variable ordering, and data translation categories, with construction difficulties most frequent — related
 - [Preliminary informal-education experience indicates weather stations have strong potential for developing students' data collection, graphing, and interpretation skills](weather-station-preliminary-data-skills-potential.md) — related
+- [Professors planned and thought about data before graph construction, while most undergraduates relied on intuition and task data when reflecting](expert-novice-graph-reasoning-differences.md) — a narrower finding that bears on this claim

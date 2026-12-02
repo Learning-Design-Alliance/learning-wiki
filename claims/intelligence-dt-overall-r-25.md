@@ -57,3 +57,4 @@ Three-level meta-analysis of 849 coefficients from 112 studies (N = 34,610), cor
 - [The intelligence–DT correlation decreases as the percentage of females in samples increases](gender-ratio-negative-moderator-dt-intelligence.md) — related
 - [The correlation between creativity test scores and IQ scores is small and positive (weighted mean r = .174), indicating a negligible relationship](negligible-iq-creativity-correlation-meta-analysis.md) — related
 - [Gf, FDI, and DT-creativity are positively intercorrelated in school-age children, and all correlate with age](gf-fdi-dt-correlations-children.md) — a narrower finding that bears on this claim
+- [Creative thinking and in-game creative performance were positively and very strongly correlated at pre-test, with the correlation decreasing by post-test](creative-thinking-game-creativity-correlation.md) — related

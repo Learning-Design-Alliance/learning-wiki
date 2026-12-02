@@ -44,6 +44,7 @@ A lesson-level instructional pattern with six ordered syntax steps: (1) presenta
 ## Related Designs
 
 - [Five-phase lesson structure for ILSC mathematics learning](ilsc-five-phase-lesson-structure.md)
+- [Three-phase RME lesson structure: realistic problem introduction, collaborative contextual work, and discussion-based assessment](rme-three-phase-lesson-structure.md)
 
 ## Examples
 -

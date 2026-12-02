@@ -13,7 +13,7 @@ generated:
 # Mindset
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 116 claims (66 show a difference, 40 mixed, 10 no difference) · 56 studies (29 associational, 11 causal, 8 review, 4 quant-synthesis, 4 theoretical), `q1`–`q4` · 17 of 56 report an effect size · 114 claims rest on one study
+> **Evidence** · 128 claims (68 show a difference, 47 mixed, 13 no difference) · 59 studies (29 associational, 13 causal, 8 review, 5 quant-synthesis, 4 theoretical), `q1`–`q4` · 20 of 59 report an effect size · 126 claims rest on one study
 
 ## Description
 Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset holds that ability is set, a growth mindset that it can be developed. It is measured with short self-report scales. Research tests it as a predictor of achievement, as a moderator, and above all as an outcome of brief growth-mindset interventions. Large preregistered trials and meta-analyses find that the average effect of those interventions on achievement is small and concentrated in lower-achieving students in supportive settings, and that the correlation between mindset and achievement is weak.
@@ -150,6 +150,18 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [Incremental theories significantly predict goal operating: negatively with helpless-oriented strategies (r = -.238) and positively with mastery-oriented strategies (r = .227)](../claims/incremental-theories-predict-goal-operating.md) [+M] — learners who differ on it differ in outcomes
 - [Perseverance benefits of a mindset intervention were significant only early in a challenging task and largest for students with pre-existing fixed mindsets](../claims/intervention-perseverance-benefits-limited-to-early-questions.md) [~M] — an instructional effect differs with it
 - [Growth mindset weakly predicts learning goals and resilience, and mindset accounted for only about 1% of variance in goal proclivities, contradicting the theory's mechanism chain](../claims/mindset-mechanism-chain-unsupported.md) [~W] — learners who differ on it differ in outcomes
+- [A growth mindset intervention sustained Hungarian high achievers' intelligence mindset beliefs at 3 weeks post-test while control-group scores declined, but the difference disappeared by semester's end](../claims/mindset-intervention-sustained-iq-mindset-short-term.md) [~M] — measured as an outcome of the instruction studied
+- [An online growth mindset intervention significantly increased rural adolescent girls' growth mindsets at immediate posttest relative to an attention-matched control](../claims/growth-mindset-intervention-posttest-shift-rural-girls.md) [+M] — measured as an outcome of the instruction studied
+- [Cultural background moderates the ITI–achievement link: entity beliefs correlate negatively with achievement in North America but positively in Europe](../claims/cultural-background-moderates-iti-link.md) [~M] — learners who differ on it differ in outcomes
+- [Gender does not moderate the link between implicit theories of intelligence and academic achievement](../claims/gender-does-not-moderate-iti-achievement.md) [-M] — learners who differ on it differ in outcomes
+- [Growth mindsets were not associated with school belonging, contrary to predictions](../claims/growth-mindsets-no-belonging-effect.md) [-M] — learners who differ on it differ in outcomes
+- [Implicit theories of intelligence are positively but weakly associated with students' academic achievement overall (r = 0.07)](../claims/iti-achievement-low-positive-association.md) [+W] — learners who differ on it differ in outcomes
+- [Incremental beliefs positively predict achievement while entity beliefs overall do not, and the two differ significantly](../claims/incremental-positive-entity-null-achievement.md) [~W] — learners who differ on it differ in outcomes
+- [ITI associations are stronger for specific verbal and quantitative domains than for general assessment grades](../claims/iti-stronger-specific-domains.md) [~W] — learners who differ on it differ in outcomes
+- [ITI show no significant association with students' self-reported grades](../claims/iti-self-reported-grades-null.md) [-M] — learners who differ on it differ in outcomes
+- [The growth mindset intervention increased personality mindset beliefs at 3 weeks post-test, an effect that disappeared by the second follow-up](../claims/mindset-intervention-increased-personality-mindset-short-term.md) [~M] — measured as an outcome of the instruction studied
+- [The incremental-belief–achievement link is strongest in middle school and weakens across higher educational levels](../claims/educational-level-moderates-iti-link.md) [~W] — learners who differ on it differ in outcomes
+- [Growth mindset shifts indirectly predicted higher final 10th-grade averages, though the total effect on grades was not significant](../claims/mindset-indirect-effect-grades.md) [~W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [+S]

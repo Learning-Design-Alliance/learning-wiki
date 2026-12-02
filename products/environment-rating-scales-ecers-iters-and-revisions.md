@@ -27,7 +27,8 @@ A family of observation-based rating scales developed for assessing process qual
 - [ERS scores do not depend on scale characteristics (infant–toddler vs early childhood version, original vs revised, full vs shortened)](../claims/ers-scores-independent-of-scale-version.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [ECTA early childhood intervention performance checklists](ecta-early-childhood-intervention-performance-checklists.md)
 
 ## Key Sources
 - Harriet J. Vermeer, Marinus H. van IJzendoorn, Rodrigo A. Cárcamo, Linda J. Harrison. (2016). Quality of Child Care Using the Environment Rating Scales: A Meta-Analysis of International Studies. IJEC 48:33–60. https://doi.org/10.1007/s13158-015-0154-9

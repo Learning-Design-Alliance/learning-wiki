@@ -51,3 +51,4 @@ Narrative literature review attributing this finding to Pascarella and Terenzini
 - [Fall-to-fall retention was significantly higher for the 2015 Summer Bridge cohort than for controls](summer-bridge-fall-to-fall-retention-cohort-2015.md) — a narrower finding that bears on this claim
 - [Summer Bridge participants at a Hispanic-serving community college outperformed non-participants in gatekeeper course pass rates, with gains growing across cohorts](summer-bridge-gatekeeper-pass-rates-hispanic-community-college.md) — a narrower finding that bears on this claim
 - [Bridging showed mixed attitude effects: a possible buffering of attitude slippage in year one, but no attitude, enjoyment, or rating differences in year two](bridging-attitude-effects-mixed.md) — related
+- [Most programs measuring GPA reported success, but seven compared bridge students to others without controlling for prior academic ability](bridge-gpa-outcomes-methodological-variation.md) — related

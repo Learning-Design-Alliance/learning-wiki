@@ -43,7 +43,8 @@ A preschool training pattern in which morphemes, rather than phonemes, are the w
 - [Preschool Morpheme Training Grade6 Reading Comprehension](../claims/preschool-morpheme-training-grade6-reading-comprehension.md) [+M]
 
 ## Related Designs
-- 
+
+- [Word-family board-game training progressing from transparent to opaque compounds](word-family-board-game-compound-training.md)
 
 ## Examples
 -

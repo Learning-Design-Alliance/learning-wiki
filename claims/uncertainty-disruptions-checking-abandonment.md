@@ -66,3 +66,4 @@ Figure 2 illustrates the interaction between observed disruptions from different
 ## Related Claims
 - [Contextual support—including supervisors performing uncertainty and allowing residents to be uncertain—mediated residents' tolerance of uncertainty and adaptive practices](contextual-support-uncertainty-tolerance.md) — related
 - [Residents attributed CDM competency gains to the VP platform's structured design: systematic diagnostic reasoning, adaptive competence under uncertainty, and reflective learning](vp-structured-design-mechanisms-qualitative.md) — related
+- [When an app level became too challenging, kindergarten children abandoned the app or used trial and error to advance, with weaker children doing so more often](overly-challenging-apps-trigger-abandonment-or-trial-and-error.md) — related

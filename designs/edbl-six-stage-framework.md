@@ -45,6 +45,7 @@ EDBL is a pedagogical approach grounded in problem-based learning and constructi
 ## Related Designs
 
 - [CREATE: a six-strategy meta-creative pedagogy for fostering creative thinking](create-meta-creative-pedagogy.md)
+- [Collaborative Creativity Learning (CCL) model: a collaborative-based scientific creativity learning model grounded in motivational, cognitive psychology, and social constructivist theory](ccl-model-theory.md)
 
 ## Examples
 -

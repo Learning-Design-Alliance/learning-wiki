@@ -54,3 +54,4 @@ The same two-way ANOVA on pre- and post-test scores of the 111-participant sampl
 - [In the task-based ESP class, male learners significantly outperformed female learners on the technical vocabulary post-test](male-outperform-female-tblt-vocabulary.md) — reports the opposite
 - [Only the gender × activity interaction is significant among the interaction effects on vocabulary achievement (F(3,168)=4.28, p=.006)](gender-activity-interaction-vocabulary-achievement.md) — related
 - [Post-teaching activity performance exceeds pre-teaching performance, with a significant main effect of time (F(1,168)=4.21, p=.042)](post-teaching-beats-pre-teaching-vocabulary-performance.md) — related
+- [Female students show significantly higher critical thinking skills than male students, with a small effect size](gender-difference-critical-thinking-female-higher.md) — related

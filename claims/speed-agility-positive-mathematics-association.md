@@ -50,3 +50,4 @@ Review synthesis of seven observational studies, six using the shuttle run. Two 
 - [Speed-agility fitness is associated with writing and written expression skills in children with overweight/obesity](speed-agility-associated-writing-skills.md) — related
 - [Fitness mediation of the gross motor competence-academic achievement relationship is more relevant in girls, especially through cardiorespiratory fitness and speed/agility](fitness-mediation-more-relevant-girls-gmc-academic-achievement.md) — related
 - [Complex movement test times (soda pop foot, soda pop hand, Illinois Agility) correlate with multiple academic outcomes in fourth-grade girls](complex-movement-tests-correlate-academics-girls.md) — related
+- [The Skills4Genius program improved speed and agility but not vertical jump in 9-10-year-old children](skills4genius-speed-agility-not-vertical-jump.md) — related

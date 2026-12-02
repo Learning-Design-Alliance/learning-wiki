@@ -20,6 +20,7 @@ An expert-validated essay assessment rubric and accompanying items used to score
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Critical thinking essay test scoring rubric (Zubaidah et al., 2015)**: A scoring rubric with a scale of 0-5, modified from the Illinois Critical Thinking Essay Test (Finken & Ennis), used to assess students' critical thinking skills through essay tests. The article states it was chosen because the test format "has been widely used among educators in Indonesia" and can accommodate each critical thinking indicator effectively. It served as the sole dependent measure in this study. (Fuad et al. (2017))
 
 ### Claims
 
@@ -33,3 +34,4 @@ An expert-validated essay assessment rubric and accompanying items used to score
 
 ## Key Sources
 - Saputri, W., Corebima, A. D., Susilo, H., & Suwono, H. (2020). QASEE: A potential learning model to improve the critical thinking skills of pre-service teachers with different academic abilities. European Journal of Educational Research, 9(2), 853-864. https://doi.org/10.12973/eu-jer.9.2.853
+- Fuad, N.M., Zubaidah, S., Mahanal, S., & Suarsini, E. (2017). Improving Junior High Schools' Critical Thinking Skills Based on Test Three Different Models of Learning. International Journal of Instruction, 10(1), 101-116. https://doi.org/10.12973/iji.2017.1017a

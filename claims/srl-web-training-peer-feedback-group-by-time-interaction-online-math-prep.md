@@ -140,3 +140,4 @@ Follow-up univariate repeated-measures ANOVAs in the same randomized trial: SRL 
 - [Self-reflection prompts do not improve self-reported confidence or self-efficacy despite observed skill gains](self-reflection-no-gain-self-reported-confidence-efficacy.md) — reports the opposite
 - [Daily automated feedback had no effect on trait-level self-reported SRL strategies measured pre to post](feedback-no-effect-trait-srl.md) — related
 - [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](chatbots-positive-srl-process-outcomes.md) — related
+- [The innovative self-reflection-based course did not significantly outperform the traditional theoretical course on self-efficacy or learning-strategy outcomes](intervention-not-superior-to-traditional-course.md) — related

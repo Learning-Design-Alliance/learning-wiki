@@ -81,3 +81,4 @@ Random-effects meta-analysis of four psychosocial treatment studies assessing an
 - [Adding medication to CBT shows no significant short-term effect on anxiety in school refusal](cbt-medication-no-anxiety-effect-school-refusal.md) — related
 - The divergence between attendance and anxiety effects may reflect increased school exposure, which improves attendance quickly but may raise anxiety short-term — related
 - [In the single study with both-group follow-up, attendance improvements were maintained at 4.5 months and self-reported fear and anxiety decreased significantly](school-refusal-followup-attendance-maintained-anxiety-decreased.md) — related
+- [Education did not significantly change the proportion of prescribed doses documented as refused by patients or family members](nurse-education-did-not-change-patient-refusal-of-vte-prophylaxis.md) — related

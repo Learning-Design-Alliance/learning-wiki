@@ -49,6 +49,7 @@ From comparing the 60 degree maps, the authors distill five recommendations depa
 ## Related Strategies
 
 - [Recommendations for undergraduate particle physics education](undergraduate-particle-physics-education-recommendations.md)
+- [Provide teachers with map-aligned materials that show prerequisites, conceptual connections, and multiple pathways to learning goals](map-aligned-materials-prerequisites-pathways.md)
 
 ## Examples
 -

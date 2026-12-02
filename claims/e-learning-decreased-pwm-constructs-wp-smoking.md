@@ -48,3 +48,4 @@ Between-group comparison of prototype-willingness model construct mean scores at
 - [Positive prototype about non-water-pipe-smoking persons increased in the experimental group after the e-learning intervention](e-learning-increased-positive-non-smoker-prototype.md) — related
 - [E-learning intervention reduced past-month water pipe smoking frequency in adolescent females compared to control](e-learning-reduced-wp-smoking-frequency-adolescent-females.md) — related
 - [The overall proportion of smokers was significantly higher in the control group than in the PBL group, with no significant time-by-intervention interaction](pbl-smoking-proportion-lower-than-control.md) — related
+- [The program significantly improved the reasoned-action descriptors of attitudes and intentions](responsibility-program-improves-attitudes-intentions.md) — related

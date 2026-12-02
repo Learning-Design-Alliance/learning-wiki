@@ -36,7 +36,8 @@ A University of Chicago School Mathematics Project curriculum package for second
 - [The WWC rates UCSMP Algebra as having potentially positive effects on mathematics achievement for secondary students](../claims/wwc-rating-ucsmp-algebra-potentially-positive.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [Early Learning in Mathematics](early-learning-in-mathematics.md)
 
 ## Key Sources
 - University of Chicago School Mathematics Project. (2016). University of Chicago School Mathematics Project (UCSMP) — WWC Intervention Report, Secondary Mathematics. What Works Clearinghouse. https://ucsmp.uchicago.edu

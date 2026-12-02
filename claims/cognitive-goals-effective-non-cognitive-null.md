@@ -53,3 +53,4 @@ DiD analyses interacting participation with program goal characteristics (Fig 3;
 - [MSBLP remedial teaching produced significant gain-score differences over traditional teaching in English skills among grade-3 primary students](msblp-significant-gains-over-traditional-english-teaching.md) — related
 - [The timing and organization of remediation programs were not related to participants' learning growth, and gains were largest in higher grades](timing-organization-null-higher-grades-larger.md) — related
 - [Selection into Dutch COVID-19 remediation programs was strongly linked to disadvantage, with students with extremely low test scores most likely to participate](remediation-selection-linked-to-disadvantage.md) — related
+- [Bridge programs targeting academically underprepared students reported success remediating students into higher course placement](bridge-remediation-programs-report-success.md) — a narrower finding that bears on this claim

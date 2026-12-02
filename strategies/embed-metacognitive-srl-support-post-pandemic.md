@@ -47,6 +47,7 @@ The article's implications section recommends a fundamental shift in educational
 - [Mandate math word problems in the curriculum together with self-regulating and metacognitive strategy instruction](mandatory-word-problems-with-metacognitive-strategies.md)
 - [Embed SRL-promoting activities in post-secondary teacher education lessons](embed-srl-activities-teacher-education.md)
 - [Design balanced IVR learning environments that incorporate SRL elements, explicit metacognitive instruction, and adaptive scaffolds](balanced-ivr-srl-design-strategy.md)
+- [Include self-reflection and self-assessment activities in teacher education classes to raise students' awareness of their learning behaviors](self-reflection-activities-teacher-education-strategy.md)
 
 ## Examples
 -

@@ -125,6 +125,7 @@ Prompts work by triggering self-explanations and strategic processing that learn
 - [Use PCA facilitation messages that prompt reflection on task goals, metacognition, and motivation during collaborative explanation tasks](../strategies/pca-facilitation-prompt-types.md)
 - [Graduated prompts training hierarchy: general metacognitive prompts, then explicit cognitive prompts, then direct scaffolding](../strategies/graduated-prompts-hierarchy-tablet.md)
 - [Use self-explanation prompts after example study to boost transfer when instructional time or learner effort is limited](../strategies/self-explanation-prompts-after-example-study-strategy.md)
+- [Use journals and metacognitive questions during science methods coursework to prompt metacognitive strategy use](../strategies/journals-and-metacognitive-questions-in-science-methods-course.md)
 
 ## Key Sources
 - Chi, M. T. H., Bassok, M., Lewis, M. W., Reimann, P., & Glaser, R. (1989). Self-explanations: How students study and use examples in learning to solve problems. *Cognitive Science, 13*(2), 145–182. [doi:10.1207/s15516709cog1302_1](https://doi.org/10.1207/s15516709cog1302_1)

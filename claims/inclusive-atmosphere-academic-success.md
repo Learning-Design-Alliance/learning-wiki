@@ -51,3 +51,4 @@ The article's stated review finding that "an inclusive atmosphere encourages inc
 - [Closed membership restricted by invitation, together with inclusive social activities, was credited by participants with building a friendly collaborative atmosphere that extends beyond the meetings](closed-membership-social-activities-atmosphere-cme.md) — related
 - [Teachers taught for social cohesion through inclusive environments, culturally inclusive pedagogies, heterogeneous cooperative groupings, and developing personal and social responsibility](teaching-social-cohesion-hpe-practices.md) — related
 - [Trainees reported a favorable institutional atmosphere for EBM implementation](favorable-institutional-atmosphere-ebm.md) — related
+- [NGSS addresses culturally diverse classrooms in three ways: success-oriented atmosphere, varied methods, and deep learning](ngss-three-ways-cultural-diversity.md) — related

@@ -64,3 +64,4 @@ Self-report satisfaction questionnaire completed by the 60 intervention-group st
 - [All students ranked the multimedia software as the best study method and would recommend or pay for it](students-prefer-multimedia-over-printed-text.md) — related
 - [Participant feedback on ASP2022 was generally positive, with most participants satisfied and willing to recommend ASP to colleagues](asp2022-feedback-generally-positive.md) — related
 - [Both groups were satisfied with the usability and usefulness of the learning materials, and 76.8% of the intervention group found combining DNAT recommendations with reading materials useful](dnat-acceptable-and-useful-to-learners.md) — related
+- [Participants rated the educational materials favorably, with about a third reporting the information was confusing](participant-feedback-material-ratings.md) — related

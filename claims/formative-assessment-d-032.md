@@ -46,3 +46,4 @@ The review reports meta-analytic evidence for formative assessment (learning pro
 
 ## Related Claims
 - [Effect sizes are higher against education-as-usual controls and lower against reading-treatment control conditions](control-condition-moderates-word-reading-effects.md) — related
+- [A 2011 meta-analysis found formative assessment's effect size was only 0.20, far below expectations from feedback research](formative-assessment-meta-analysis-small-effect-size.md) — related

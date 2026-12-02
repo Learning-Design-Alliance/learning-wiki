@@ -53,3 +53,4 @@ Behavioural experiment in which seven sighted and seven early-onset blind partic
 - [Endogenous spatial cueing speeds detection at the attended parafoveal location and slows it at the unattended location](covert-cueing-speeds-parafoveal-detection.md) — related
 - [The authors interpret blind participants' number-space congruency processing as restricted to a controlled, working-memory-dependent cognitive level](blind-number-processing-working-memory-interpretation.md) — related
 - [In catch trials, large numbers elicit greater right-hemisphere P300 positivity than small numbers](catch-trial-number-hemisphere-p300.md) — related
+- [Spatial separation of digits congruent with the rules of arithmetic facilitates calculation performance](spatial-digit-grouping-facilitates-arithmetic.md) — related

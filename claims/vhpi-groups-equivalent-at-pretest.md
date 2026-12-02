@@ -86,3 +86,4 @@ Chi-square test on the 2×4 contingency table of group by van Hiele level (VHL 0
 - Experimental and control groups showed no significant difference in English achievement before the intervention. — related
 - [The control group showed no test effect, and pre-test knowledge did not differ between treatment groups or genders.](no-test-effect-control-group.md) — related
 - [No pre-treatment differences in biofuels content knowledge existed between adaptive and innovative students before the treatment](pretest-equivalence-adaptive-innovative-groups.md) — related
+- [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related

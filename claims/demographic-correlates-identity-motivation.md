@@ -63,3 +63,4 @@ Initial descriptive correlational analyses (Table 1) of the 600-adolescent sampl
 - [Demographic factors show statistically significant but very small associations with self-reported preparedness](demographic-effects-on-preparedness-very-small.md) — related
 - [School belonging shows small-to-moderate positive correlations with motivational, social-emotional and behavioural outcomes (r between .30 and .39)](school-belonging-motivational-social-behavioural-correlations.md) — related
 - [Students who dropped out of the trial scored lower on entry measures of self-regulation, self-efficacy and task value, but not mastery or performance goal orientation](attrition-linked-to-lower-self-regulation-self-efficacy-task-value.md) — related
+- [Overall intervention effects on self-regulation were limited: hypotheses were only partially confirmed and effect sizes ranged from very small to moderate](srl-intervention-partial-confirmation-small-effects.md) — related

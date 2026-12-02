@@ -51,3 +51,6 @@ Linear mixed model with random intercept and random slope for learning rate, fit
 ## Related Claims
 - [Participants in the game-based training condition estimated fraction magnitudes more accurately during training than participants in the non-game-based condition](game-based-training-higher-accuracy-during-training.md) — related
 - [Game-based and non-game-based number line estimation training produced statistically indistinguishable pretest-to-posttest learning gains in fraction magnitude understanding](game-elements-no-differential-learning-gains-number-line.md) — related
+- [In a randomized comparison, the game intervention improved number line estimation while practice without feedback did not (condition × time interaction)](feedback-condition-interaction-number-line-study2.md) — related
+- [In Study 1, fraction number line estimation accuracy rose greatly from pretest to posttest after a brief fraction number line game intervention, in one group with no comparison group](fraction-game-large-number-line-gains-study1.md) — related
+- [The intervention produced a smaller, condition × time interaction on fraction magnitude comparison, with the experimental group's gain only marginal](magnitude-comparison-interaction-study2.md) — related

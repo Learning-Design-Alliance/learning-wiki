@@ -61,3 +61,4 @@ Analysis of identical pre- and after-class quizzes for all 178 participants in a
 - [Both learning groups showed a significant pre-to-post increase in global health knowledge quiz scores](global-health-knowledge-quiz-pre-post-gain.md) — related
 - [Within the e-learning group, quiz scores improved significantly from pre- to post-quiz in all four modules of the reproductive health e-course](e-learning-module-pre-post-quiz-gains.md) — related
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related
+- [Pre-test sexual health knowledge scores did not differ significantly across the three teaching conditions](pretest-scores-similar-across-three-conditions.md) — related

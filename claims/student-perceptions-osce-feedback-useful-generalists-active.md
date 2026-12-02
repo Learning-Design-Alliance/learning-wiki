@@ -69,3 +69,4 @@ Same questionnaire study. Items on active involvement favored generalists after 
 - [Students' active involvement during formative OSCE feedback is average to low across tutor profiles](osce-feedback-student-active-involvement-low.md) — related
 - [Lack of feedback training and shorter OSCE supervision experience negatively influence the feedback process beyond tutor profile](feedback-training-and-experience-influence-osce-feedback-process.md) — related
 - [Students rated pre-class videos as useful to their learning (mean 4.034 on a 5-point scale)](flipped-preclass-videos-perceived-useful.md) — related
+- [A formative assessment intervention made students perceive their teacher's feedback as more useful than in the control condition](fa-intervention-increases-perceived-usefulness-of-feedback.md) — related

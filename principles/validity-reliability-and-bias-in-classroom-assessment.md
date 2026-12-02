@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 530 claims (288 for, 213 mixed, 29 against) · 398 studies (127 associational, 101 design, 70 causal, 49 review, 31 theoretical, 14 quant-synthesis, 6 qualitative), `q1`–`q3` · 39 of 398 report an effect size · 519 claims rest on one study
+> **Evidence** · 532 claims (289 for, 214 mixed, 29 against) · 400 studies (127 associational, 101 design, 72 causal, 49 review, 31 theoretical, 14 quant-synthesis, 6 qualitative), `q1`–`q3` · 39 of 400 report an effect size · 521 claims rest on one study
 
 ## Conditional relationship
 
@@ -374,6 +374,8 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Probability of exact agreement between the first examiner mark and the final mark generally reduces exponentially with the maximum mark of the item](../claims/seed-agreement-decreases-item-maximum-mark.md) [+W] — attached 2026-12-01 from Stephen Rhead et al. (2016), which proposed "Use of marking consistency metrics must not compromise live on-line marker monitoring procedures".
 - [Trained nonphysician assessors and physician examiners produce checklist scores with no significant main-effect difference in a high-stakes OSCE history-taking stations](../claims/ta-pe-checklist-no-main-effect-difference.md) [~W] — attached 2026-12-01 from Susan Humphrey-Murto et al. (2005), which proposed "Use trained nonphysician assessors with medical backgrounds as a valid alternative to physician examiners for scoring checklists in high-stakes OSCE history-taking stations"; tests this page's relationship.
 - [Pass/fail agreement between scorer types was poor, with opposing classifications at every station, and physician examiners failed more examinees in every station](../claims/pass-fail-misclassification-trained-assessors.md) [+W] — attached 2026-12-01 from Susan Humphrey-Murto et al. (2005), which proposed "Use trained nonphysician assessors with medical backgrounds as a valid alternative to physician examiners for scoring checklists in high-stakes OSCE history-taking stations"; tests this page's relationship.
+- [No differences between ESL and non-ESL students, or between more and less experienced writers, in grades, WSE, anxiety, or grammar/APA knowledge](../claims/no-esl-or-writing-experience-differences.md) [~W] — attached 2026-12-02 from Mitchell KM et al. (2017), which proposed "Do not assume ESL nursing students are worse writers or overly scrutinize their work based on ESL status"; tests this page's relationship.
+- [Case/Caucasian race was associated with students' ratings, negatively for appropriateness of actions and professionalism but positively for competence](../claims/case-race-associated-with-physician-ratings.md) [+W] — attached 2026-12-02 from Ladha M et al. (2017), which proposed "Medical schools should monitor for bias in evaluations of faculty and act accordingly".
 
 ## Objective and learner-valued goal
 

@@ -54,6 +54,7 @@ The essay recommends establishing group norms and procedural roles that support 
 - [Use inclusive design, calibrated supports, and clear delegation norms to preserve learner agency and epistemic diversity](inclusive-design-and-epistemic-diversity-governance.md)
 - [Build conflict-resolution and communication skills into multidisciplinary team projects](conflict-resolution-modules-multidisciplinary-teams.md)
 - [Actively address status hierarchies through the multiple abilities intervention and the assigning competence intervention.](status-interventions-multiple-abilities-assigning-competence.md)
+- [Promote quality group experiences by monitoring groups, setting norms, using peer evaluation, assigning roles, and prompting elaborated explanations.](monitor-groups-set-norms-roles-elaborated-explanations.md)
 
 ## Examples
 -

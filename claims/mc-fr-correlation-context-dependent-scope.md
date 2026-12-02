@@ -50,3 +50,5 @@ Authors' stated limitation: in this study both formats presented the same quanti
 - [OSU students scored dramatically higher on multiple-choice than free-response CUE versions for some questions, with a 7-fold increase on the dipole-moment question](cue-fr-mc-score-discrepancies-osu.md) — related
 - [Scores on the multiple-choice CUE do not differ significantly from scores on the free-response version in an upper-division electrostatics course](mc-cue-scores-match-fr-cue.md) — related
 - [Correlations between rubric-graded free-response and simulated multiple-choice performance are higher for weighted than dichotomous scoring](weighted-mc-correlation-higher-than-dichotomous.md) — related
+- [MTF and FR question scores correlate under both partial-credit and all-or-nothing MTF scoring, with all-or-nothing MTF scores closer to FR scores](mtf-fr-score-correlations-scoring-models.md) — related
+- [Incorrect response rates do not correlate significantly between MTF and FR formats](mtf-fr-incorrect-response-rates-uncorrelated.md) — related

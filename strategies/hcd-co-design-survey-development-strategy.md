@@ -41,6 +41,7 @@ The article recommends grounding survey development in collaborative design with
 - [Convene cross-sector stakeholders in a structured eight-step process to co-develop practice-driven, equity-centered R&D agendas](eight-step-practice-driven-equity-centered-rd-agenda-convening.md)
 - [Inclusive Innovation Process](inclusive_innovation_process.md)
 - [Engage teachers, families, and designers in participatory, iterative co-design of CT learning activities rather than adopting packaged solutions](participatory-iterative-co-design-ct.md)
+- [Participatory, stakeholder-involved design of sexual health games adapted to socio-cultural norms](participatory-stakeholder-design-sexual-health-games.md)
 
 ## Examples
 -

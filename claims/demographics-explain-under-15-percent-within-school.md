@@ -52,3 +52,5 @@ R2 estimation from conditional two- and three-level hierarchical models with stu
 - [School-level ICCs for science achievement range from 0.172 to 0.312 across three states and grades, with lower values in Texas](science-icc-range-0172-0312-two-level.md) — related
 - [In three-level models, school-level variance in science achievement exceeds district-level variance in Texas and Wisconsin but not consistently in Michigan](three-level-icc-school-exceeds-district.md) — related
 - [Demographic characteristics are less effective covariates than pretests, explaining up to one half of between-school variance but little additional variance beyond the pretest.](demographic-covariates-little-beyond-pretest.md) — related
+- [Between-school differences and covariate-explained variance vary widely across countries and educational outcomes](design-parameters-vary-widely-across-countries-outcomes.md) — related
+- [Sociodemographic covariates explain outcome variance at both student and school levels in PISA data](sociodemographic-covariates-explain-l1-l2-variance.md) — related

@@ -55,3 +55,4 @@ Post-program interviews summarized from the authors' companion psychosocial stud
 - [Mentees' physics and researcher identity shifted from low-level to higher-level over the remote REU program](remote-reu-identity-growth.md) — a narrower finding that bears on this claim
 - [Seven of ten mentees rated project self-efficacy 8-10 by interview six, and mentees reported further self-efficacy improvements by interview nine](remote-reu-self-efficacy-ratings.md) — a narrower finding that bears on this claim
 - [Mentees' sense of belonging grew out of community and social interactions and from scientific contribution](belonging-from-interaction-and-contribution.md) — related
+- [Psychosocial outcomes (interest, belonging, preparedness, self-efficacy, networking) were measured by few programs and mostly reported positively, with one self-efficacy decrease](bridge-psychosocial-outcomes-review.md) — related

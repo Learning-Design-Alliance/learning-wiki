@@ -52,3 +52,4 @@ Descriptive N-gain comparison reported in Results (Table 2 and Figure 1) for the
 - [Across all four measured HOTS skills, the experimental group's posttest means exceeded the control group's, and pretest-posttest values were significantly linear](experiment-group-higher-means-all-skills.md) — related
 - Pupils taught with the learning technologies reached a higher complex assessment of educational skills than control pupils (63.4% vs 50.4% of maximum) — related
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
+- [DSI alone improves critical thinking skills more than conventional instruction](dsi-beats-conventional-critical-thinking.md) — related

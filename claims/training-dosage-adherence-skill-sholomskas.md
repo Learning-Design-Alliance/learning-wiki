@@ -55,3 +55,4 @@ A randomized comparison of three training conditions for CBT for substance abuse
 - [The review literature indicates didactic methods and supervision alone are insufficient to change trainee behavior or improve client outcomes, motivating experiential supplements](didactic-training-insufficient-for-procedural-skill.md) — reports the opposite
 - [Therapist knowledge improves after training in an evidence-based practice](knowledge-improves-after-ebp-training.md) — related
 - [Change in therapist behavior and client outcomes occurs only when training addresses each SC level and includes active learning](behavior-change-requires-all-sc-levels-active-learning.md) — related
+- [Web-centered training in CBT-E significantly increases therapist competence scores in both supported and independent forms](web-centered-training-increases-competence-scores.md) — related

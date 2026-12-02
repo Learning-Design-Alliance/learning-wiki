@@ -49,3 +49,4 @@ Meta-analysis pooling Hedges' g effect sizes from 136 studies (2013–2023, chil
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [Guided play outperforms direct instruction or free play on a few early-childhood outcomes, with no reliable difference on most others, in one meta-analysis](play-based-learning-improves-outcomes.md) — related
 - [Gamification has a statistically significant, moderate positive effect on learner behavioral change in educational settings](gamification-moderate-positive-behavioral-change-effect.md) — related
+- [Students in GBL and gamification conditions reported higher motivation than traditional teaching students across ARCS components](gbl-gamification-higher-motivation-arcs.md) — a narrower finding that bears on this claim

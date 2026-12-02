@@ -55,3 +55,4 @@ Post-instruction survey of 40 intermediate Turkish learners of English in a flip
 - [Students in the active-learning flipped course reported strongly positive attitudes, and course retention was higher than in the control group](active-learning-positive-attitudes-and-retention-ap.md) — related
 - Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [K-12 student attitudes toward flipped classrooms are mixed: generally satisfied, but some studies report significantly lower satisfaction than traditional classrooms](k12-flipped-classroom-attitude-mixed.md) — related
+- [Female English majors in both flipped courses reported positive attitudes and satisfaction toward the flipped learning model](positive-student-attitudes-toward-flipped-learning.md) — a narrower finding that bears on this claim

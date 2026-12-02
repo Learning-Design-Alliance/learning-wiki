@@ -69,3 +69,4 @@ Descriptive profile distributions from the same pre/post VASS administration: at
 - [Most Extensive-section students report positive attitudes toward the active-learning pedagogies and judge the preparation workload worthwhile](extensive-section-positive-pedagogy-attitudes.md) — related
 - [PBL instruction produces a larger shift toward physics expert-like attitude than traditional instruction among secondary students](pbl-greater-expert-like-attitude-shift-than-traditional.md) — a broader claim this one bears on
 - [Attitudes toward science measured by the CLASS survey showed no significant differences between the concepts-first and active-learning-only sections, and neither section's scores appreciably changed](class-attitudes-no-section-differences.md) — related
+- [Control-group students taught by lecture showed no statistically significant attitude change toward biology](lecture-cg-attitude-change-not-significant.md) — related

@@ -24,7 +24,8 @@ A grade-specific English and mathematics teaching-materials package developed fo
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [Early Learning in Mathematics](early-learning-in-mathematics.md)
 
 ## Key Sources
 - Boone Peter, Camara Alpha, Eble Alex, Elbourne Diana, Fernandes Samory, Frost Chris, Jayanty Chitra, Lenin Maitri, Silva Ana Filipa. (2015). Remedial after-school support classes offered in rural Gambia (The SCORE trial): study protocol for a cluster randomized controlled trial. Trials. https://doi.org/10.1186/s13063-015-1081-7

@@ -52,3 +52,4 @@ Per-skill OSCE comparison at 12 months post-training in the cluster randomized c
 - [The TRAD arm scored better on knowledge tests at baseline and immediately after training in some thematic areas, such as AMTSL and neonatal resuscitation](trad-better-early-knowledge-scores.md) — related
 - [The authors hypothesize simulation-based LDHF/m-Mentoring will yield better satisfaction, knowledge and skill outcomes and greater cost-effectiveness than group-based training](ldhf-hypothesis-better-outcomes-cost.md) — related
 - [A cluster randomized trial is planned comparing LDHF/m-Mentoring versus traditional group-based training across 60 Nigerian health facilities (protocol, no results yet)](ldhf-vs-trad-cluster-rct-protocol.md) — related
+- [PRONTO training increased complete AMTSL performance at 4 months post-intervention in Mexican hospitals](pronto-increased-complete-amtsl-four-months.md) — related

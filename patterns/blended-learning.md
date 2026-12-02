@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 129 claims (85 for, 41 mixed, 3 against) · 91 studies (46 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 22 of 91 report an effect size · 127 claims rest on one study
+> **Evidence** · 131 claims (87 for, 41 mixed, 3 against) · 92 studies (47 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 23 of 92 report an effect size · 129 claims rest on one study
 
 ## Description and scope
 
@@ -156,6 +156,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [The presence of exercises in blended courses is associated with larger knowledge gains than courses without exercises](../claims/exercises-yield-larger-effects.md) [+W] — attached 2026-12-01 from Liu Q et al. (2016), which proposed "Use blended learning with pretests, exercises, and objective assessment when designing health professions instruction".
 - [Blended learning shows a large positive pooled effect on knowledge acquisition compared with no intervention in health professions education](../claims/blended-learning-large-effect-versus-no-intervention.md) [+W] — attached 2026-12-01 from Liu Q et al. (2016), which proposed "Use blended learning with pretests, exercises, and objective assessment when designing health professions instruction"; tests this page's relationship.
 - [Dental students' feedback reveals distinct preferences: video demonstrations commended for repeatability and clarity, live demonstrations valued for real-time interaction and guidance](../claims/student-feedback-split-preferences-video-live-demonstrations.md) [+W] — attached 2026-12-02 from Rawan N. AlKahtani et al. (2025), which proposed "Integrate live and video demonstrations strategically, leveraging videos' accessibility and repeatability alongside live demonstrations' interactivity".
+- [Blended learning yields higher postcourse knowledge than pure e-learning for the hypertension-management module among rural Chinese primary health care workers](../claims/blended-beats-elearning-knowledge-hypertension-module.md) [+M] — attached 2026-12-02 from Zhan X et al. (2017), which proposed "Combine online theoretical learning with face-to-face case-study discussion when training rural health workers"; tests this page's relationship.
+- [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](../claims/blended-higher-satisfaction-interest-interaction.md) [+W] — attached 2026-12-02 from Zhan X et al. (2017), which proposed "Combine online theoretical learning with face-to-face case-study discussion when training rural health workers"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

@@ -64,3 +64,5 @@ Group-comparison analysis (Table 2) of the 54 participants (39 female, 15 male) 
 - [Female medical undergraduates performed better than males at the final MBBS examination](females-better-final-mbbs-performance.md) — related
 - [Female medical undergraduates had higher total EI scores than males](females-higher-ei-scores-medical-undergraduates.md) — related
 - [Men estimated higher performance than women on both examinations, yet women outperformed men, particularly on the OSCE](gender-gap-in-estimates-favours-men-women-outperform.md) — related
+- [Female students show significantly higher critical thinking skills than male students, with a small effect size](gender-difference-critical-thinking-female-higher.md) — related
+- [Male sex of the depicted physician was positively associated with medical students' ratings of trustworthiness, competence, professionalism and appropriateness of actions](male-sex-positively-correlated-physician-ratings.md) — related

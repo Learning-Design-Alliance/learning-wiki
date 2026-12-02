@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1622 entries** · 0 stable · 1622 in review · 0 drafts
+**1623 entries** · 0 stable · 1623 in review · 0 drafts
 
 ---
 
@@ -234,6 +234,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Concepts of Interest (COIs) spatiotemporal eye-tracking analysis framework](concepts-of-interest-cois-spatiotemporal-eye-tracking-analysis-framework.md) - The COI framework redefines the unit of analysis for eye tracking in video learning.
 * [Conceptual Assessment Framework (CAF)](conceptual-assessment-framework-caf.md) - The CAF is the blueprint layer of ECD: 'The blueprint for an assessment is called the Conceptual Assessment Framework,' divided into pieces called models that answer questions such as 'What are we measuring?' and 'How do we measure it?'.
 * [Conceptual framework for GTA professional development research and evaluation](conceptual-framework-for-gta-professional-development-research-and-evaluation.md) - The article is grounded in a framework (from Reeves et al., 2016) in which \"The framework articulates three key PD program outcomes variables: GTA cognition; GTA teaching practice; and undergraduate student outcomes.\" These outcomes are posited to be linearly and probabilistically related: PD change
+* [Conceptualization-operationalization-measurement framework for developing evidence-informed performance checklist indicators](conceptualization-operationalization-measurement-framework-for-developing-evidence-informe.md) - The article describes a three-step framework, based on Babbie's interrelated steps, used to develop the performance checklists.
 * [Concurrent think-aloud protocol analysis with process mining](concurrent-think-aloud-protocol-analysis-with-process-mining.md) - This analytic element combines concurrent think-aloud protocols with process mining to study the sequential structure of self-regulated learning.
 * [Conditional persistence rate framework](conditional-persistence-rate-framework.md) - The article introduces a meta-regression framework in which follow-up effect sizes on a skill are regressed on post-test effect sizes for the same skill.
 * [Confidence judgement](confidence-judgement.md) - The article introduces 'confidence judgement', a novel measure defined as \"the accuracy of one's own judgement in relation to one's ability at an online or written test\", conceptualised as an aspect of metacognition.

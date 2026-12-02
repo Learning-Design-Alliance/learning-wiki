@@ -60,3 +60,4 @@ In the quasi-experimental comparison, the Mathematics Attitude Questionnaire (38
 - [Consistent and knowledgeable use of manipulatives improves students' mathematical achievement and attitudes toward mathematics](manipulatives-improve-math-achievement-and-attitudes.md) — related
 - [Posttest attitudes towards mathematics differed significantly in favor of the manipulatives group over the traditional-instruction group](manipulatives-posttest-attitude-advantage-grade7.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related
+- [Reading-skill gains after WM training were not attributable to group differences in motivation or attitude](wm-training-gains-not-motivation-artifact.md) — related

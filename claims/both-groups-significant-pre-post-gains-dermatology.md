@@ -49,3 +49,5 @@ In the same prospective two-group study, paired pre/post comparisons were analyz
 - [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — possibly the same claim (merge candidate)
 - Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's — related
 - [No statistically significant difference existed between the blended and control groups on the pretest (p=0.7)](no-pretest-difference-dermatology-groups.md) — related
+- [Preclinical medical students randomized to access a dermatology e-module scored significantly higher than controls on both module-related and nonmodule exam questions](e-module-group-outperformed-conventional-exam-scores.md) — related
+- [A difference-score analysis indicated a significant training effect of the dermatology e-module in the interventional group relative to the conventional group](dermatology-e-module-training-effect-difference-score.md) — related

@@ -63,6 +63,7 @@ The review's future-directions recommendations call for comparative and better-p
 - [Evaluate microlearning effectiveness with an RCT adding objective outcomes to self-report measures](planned-rct-microlearning-evaluation-strategy.md)
 - [Future flipped classroom research should use larger multi-site samples, standardized facilitator training, and mixed-methods data collection](flipped-classroom-future-research-recommendations.md)
 - [Compare an AR experimental group with a non-AR control group using a non-AR version of BIMxAR](bimxar-non-ar-control-test-case.md)
+- [Adopt project-based learning in teaching and learning situations and verify it against traditional methods in Arab countries](adopt-pbl-and-research-arab-countries-strategy.md)
 
 ## Examples
 -

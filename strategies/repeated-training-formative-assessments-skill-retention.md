@@ -55,6 +55,7 @@ Because both instructional groups showed significant competency decline at least
 - [Non-routine practitioners of advanced procedural skills should receive periodic reinforcement or retraining after initial simulator training](periodic-retraining-rarely-used-procedural-skills.md)
 - [Schedule refresher training at biannual intervals for complex procedural skills and annually for easier ones](biannual-refresher-complex-skills-strategy.md)
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
+- [Train nearly all eligible personnel and provide at least yearly refresher training to sustain behavior change](train-near-all-personnel-yearly-refreshers.md)
 
 ## Examples
 -

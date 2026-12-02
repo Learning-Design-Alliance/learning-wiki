@@ -56,3 +56,4 @@ Pre-post STEBI administration to students in the LA-supported 2009-2010 classes.
 - Self-efficacy perceptions improved significantly in the ICT-narrative group but not in the control group — related
 - [Pre-service teachers' self-efficacy and instructional-planning levels were relatively high, but Bloom taxonomy classification was low](preservice-planning-high-taxonomy-low.md) — related
 - [Students evaluated the Learning Assistant role positively, with 88% agreeing LAs were valuable team members and 92% understanding and appreciating the role](positive-student-evaluations-of-las.md) — related
+- [Metacognitive strategies did not significantly change prospective teachers’ science teaching self efficacy belief](metacognitive-strategies-no-significant-science-teaching-self-efficacy-gain.md) — related

@@ -51,3 +51,4 @@ Quasi-experimental comparison of experimental vs. control class post-test scores
 - [Scores for translation among modes of representation rose from pre-test to post-test, with low normalized gains and large effect sizes on both topics, in one uncontrolled pre-post study](translation-among-modes-low-gain-large-effect.md) — related
 - The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [GBSRI significantly improved Thai undergraduates' overall English paragraph writing scores after eight weeks](gbsri-improves-thai-undergraduate-writing-scores.md) — related
+- [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](teaching-material-writing-larger-conceptual-gains.md) — related

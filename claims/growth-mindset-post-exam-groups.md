@@ -53,3 +53,4 @@ Survey two weeks after the exam with 36 control and 13 experimental responses on
 - Pupils in both interventions achieved higher growth mindset scores than controls, but with low security — related
 - [Introductory astronomy students strongly agree with standard growth-mindset statements, stably across semesters and course delivery modes](astronomy-students-strong-growth-mindset-endorsement.md) — related
 - [Many growth mindset studies fail to demonstrate or report that the intervention changed students' mindsets, and mindset measures have validity problems](manipulation-checks-often-missing-or-failed.md) — related
+- [A growth mindset intervention sustained Hungarian high achievers' intelligence mindset beliefs at 3 weeks post-test while control-group scores declined, but the difference disappeared by semester's end](mindset-intervention-sustained-iq-mindset-short-term.md) — related

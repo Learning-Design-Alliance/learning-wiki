@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 108 claims (66 for, 38 mixed, 4 against) · 86 studies (45 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 17 of 86 report an effect size · 100 claims rest on one study
+> **Evidence** · 110 claims (67 for, 39 mixed, 4 against) · 87 studies (46 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 17 of 87 report an effect size · 102 claims rest on one study
 
 ## Conditional relationship
 
@@ -189,6 +189,8 @@ Claims read against the model on 2026-10-19 that do not change it. Each says why
 - [Both interactive post-lecture conditions outperformed lecture-only instruction on adjusted post-test scores, while MR and ET did not differ significantly](../claims/interactive-conditions-outperform-lecture-only.md) [+W] — attached 2026-11-21 from Sharmin Akter et al. (2026), which proposed "Design post-lecture interactive supports as targeted conceptual extensions to lecture, not replacements or general engagement tools"; tests this page's relationship.
 - [Interactive engagement students achieved higher mean quantum physics scores than traditional-lecture students among senior secondary students](../claims/interactive-engagement-higher-quantum-achievement.md) [+W] — attached 2026-12-01 from Benson Adesina Adegoke (2012), which proposed "Physics teachers should adopt an interactive engagement approach in physics classes"; tests this page's relationship.
 - [Interactive engagement narrowed the gender gap in quantum physics learning outcomes among senior secondary students](../claims/interactive-engagement-narrows-gender-gap.md) [+W] — attached 2026-12-01 from Benson Adesina Adegoke (2012), which proposed "Physics teachers should adopt an interactive engagement approach in physics classes".
+- [A hands-on Gram stain workshop yields significantly higher overall quiz scores than discussion or lecture in first-year medical students](../claims/gram-stain-workshop-higher-quiz-score.md) [+W] — attached 2026-12-02 from Delfiner MS et al. (2016), which proposed "Incorporate hands-on practical experience with laboratory techniques into pre-clinical medical training"; tests this page's relationship.
+- [Hands-on workshop significantly improves memorization-category performance relative to lecture, with a non-significant trend over discussion](../claims/gram-stain-workshop-memorization-gain.md) [~W] — attached 2026-12-02 from Delfiner MS et al. (2016), which proposed "Incorporate hands-on practical experience with laboratory techniques into pre-clinical medical training"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

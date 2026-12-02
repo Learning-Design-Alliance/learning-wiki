@@ -50,3 +50,5 @@ Quasi-experimental study of 41 students randomly divided into blended and tradit
 - [Blended learning raises fifth graders' achievement in My Beautiful Language Textbook more than traditional instruction](blended-learning-improves-arabic-textbook-achievement-grade5.md) — related
 - [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
 - [Learning-style-based homogeneous grouping with tailored content raises academic success in an e-learning course (17.65 vs 12.60 out of 20)](learning-style-grouping-raises-academic-success.md) — related
+- [Blended learning yields higher postcourse knowledge than pure e-learning for the health-records-management module](blended-beats-elearning-knowledge-records-module.md) — related
+- [Blended learning yields higher postcourse knowledge than pure e-learning for the vaccination module](blended-beats-elearning-knowledge-vaccination-module.md) — related

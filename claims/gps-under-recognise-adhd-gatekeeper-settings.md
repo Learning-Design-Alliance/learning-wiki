@@ -52,3 +52,4 @@ Thematic narrative synthesis of the review's included surveys, reporting GP self
 - [GPs in gatekeeper settings show little interest in becoming more involved in active ADHD care or shared care](gps-reluctant-shared-care-adhd.md) — related
 - [Only a small minority of GPs had received formal ADHD training, and GPs commonly relied on media as an information source](gp-adhd-training-paucity-media-sources.md) — related
 - [GPs attribute ADHD to parenting and family factors as strongly as or more strongly than to biological factors](gps-attribute-adhd-to-parenting-over-biology.md) — related
+- [Students readily recognized most in-game characters as unwell and expressed willingness to help with common disorders, but recognition and helping dropped for bipolar disorder and schizophrenia](stigma-stop-character-recognition-patterns.md) — related

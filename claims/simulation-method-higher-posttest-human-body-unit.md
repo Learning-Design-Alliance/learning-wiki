@@ -61,3 +61,4 @@ Pretest/post-test control-group quasi-experiment with 35 experimental and 35 con
 - [Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course](inquiry-greater-achievement-gains-than-traditional.md) — related
 - [A ChatGPT-supported virtual manipulative learning environment produces higher anatomy academic achievement than simulation-only and traditional teaching](chatgpt-virtual-manipulatives-higher-anatomy-achievement.md) — related
 - [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
+- [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](cl-raised-grade10-biology-achievement-bhutan.md) — related

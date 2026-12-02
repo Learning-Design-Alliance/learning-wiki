@@ -53,3 +53,4 @@ Between- and within-group attitude comparisons in the randomized experiment (n =
 - Caricature animations in the online learning environment did not significantly change students' attitudes toward humor — related
 - [Scenario-based animation and routine skill video both increased nursing students' ROM exercise knowledge, with no significant difference between the groups](rom-animation-skill-video-equal-knowledge-gains.md) — related
 - [Animated instruction videos on tablets alone produced no significant change in episiotomy rates in intervention hospitals](animated-tablet-instruction-no-episiotomy-change.md) — related
+- [Reading-skill gains after WM training were not attributable to group differences in motivation or attitude](wm-training-gains-not-motivation-artifact.md) — related

@@ -49,3 +49,4 @@ Pre-experiment survey of 80 students with 8 YES/NO questions (Table 1). The arti
 - [Learners hold positive perceptions of explicit bottom-up listening activities and report increased listening confidence](positive-learner-perceptions-bu-activities.md) — related
 - Intermediate EFL students hold positive attitudes toward e-portfolio use across awareness, work/activity, and pros and cons — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
+- [Omani students hold positive attitudes towards using the 3D-lab in teaching](3dl-positive-student-attitudes-oman.md) — related

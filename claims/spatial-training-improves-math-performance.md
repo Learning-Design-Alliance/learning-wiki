@@ -110,3 +110,4 @@ The authors' meta-analysis of 29 studies (N = 3765) using rigorous pre-post desi
 - Spatial training's math effect is concentrated in missing term problems — a narrower finding that bears on this claim
 - [Treatment-inherent outcome measures produce far larger effect sizes than measures of content taught in both groups](treatment-inherent-measures-inflate-effects.md) — related
 - [Technology-based interventions generally improve math self-efficacy but show limited transfer to math outcomes](technology-interventions-raise-self-efficacy-limited-outcome-transfer.md) — related
+- [Students with high spatial ability score higher on understanding of geometry concepts than students with low spatial ability in both teaching conditions](spatial-ability-main-effect-geometry-understanding.md) — a narrower finding that bears on this claim

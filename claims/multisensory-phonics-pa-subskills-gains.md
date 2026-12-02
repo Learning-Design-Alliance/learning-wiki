@@ -50,3 +50,4 @@ One-group pre-post quasi-experiment (n=40); t-tests on rhyme supply (t=18.535), 
 ## Related Claims
 - [A multisensory phonics program significantly improved overall EFL phonemic awareness of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-phonemic-awareness-gain.md) — a broader claim this one bears on
 - [A multisensory phonics program significantly improved overall EFL reading accuracy of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-reading-accuracy-gain.md) — related
+- [Onset-rime-level phonological training did not improve lexical tone awareness or orthographic knowledge](no-training-gains-tone-awareness-orthographic-knowledge.md) — related

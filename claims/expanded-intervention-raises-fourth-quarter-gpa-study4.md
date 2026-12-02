@@ -54,3 +54,6 @@ Randomized field experiment with sixth graders (N = 427, ~78% of invited) compar
 - [Exploratory analyses suggest intervention effects concentrate among underserved students, narrowing the achievement gap by about two-thirds](similarity-intervention-effects-concentrated-underserved-students.md) — related
 - [Teacher Treatment likely raises students' end-of-quarter grades but not mid-quarter grades](teacher-treatment-raises-end-of-quarter-grades.md) — related
 - [A 25-minute wise deliberate practice intervention improved online math performance for lower-achieving fifth and sixth graders, with no significant main effect](wise-intervention-improves-math-lower-achievers-study2.md) — related
+- [Among high-GPA students, the short-term amotivation reduction was driven by low-Grit students, whose amotivation dropped by almost 40% at the first post-test](low-grit-students-drove-short-term-amotivation-drop.md) — related
+- [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — reports the opposite
+- [The growth mindset intervention reduced academic amotivation at 3 weeks post-test, but the reduction disappeared by the end of the semester](mindset-intervention-reduced-amotivation-short-term.md) — related

@@ -47,3 +47,4 @@ Survey data from 37 of 44 MS3 students completing post-activity evaluations afte
 ## Related Claims
 - [AI-powered simulated patient practice with automated rubric-based feedback: medical students' headache history-taking OSCE scores rose from pre-test to post-test in a single-group pre-post study](aisp-cortex-improves-headache-osce-scores.md) — related
 - [ChatGPT-integrated instruction produced significantly higher post-test writing motivation scores than conventional instruction among EFL learners, with a medium effect size](chatgpt-instruction-enhanced-efl-writing-motivation.md) — related
+- [NLP mapped third-year medical students' clinical notes to UMLS concepts to detect goals-of-care discussions and differential generation (Denny et al.)](nlp-umls-mapping-student-notes-goals-of-care.md) — related

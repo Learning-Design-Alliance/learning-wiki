@@ -68,3 +68,4 @@ This is a genuine, well-instrumented quasi-experiment with interrater reliabilit
 - [Group work and discussion in the flipped classroom provided immediate feedback and supported shy students' participation, per the authors' observations](group-work-immediate-feedback-shy-students.md) — related
 - [Treatment teachers provide significantly more minutes of focal, scaffolded, small-group math support than control teachers](treatment-teachers-more-math-support-minutes.md) — related
 - [Encouraging teachers to discuss feedback with their class increases the effect of student feedback interventions](discuss-feedback-with-class-increases-effect.md) — related
+- [Treatment students showed significantly higher teacher-rated classroom engagement, with an effect size of 0.47 SD, participating more in discussions and giving up less quickly](mooc-treatment-higher-classroom-engagement.md) — related

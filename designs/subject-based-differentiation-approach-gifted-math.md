@@ -48,7 +48,8 @@ The article develops a differentiation approach for teaching mathematics to gift
 - [Differentiation Approach Benefits Non Gifted Students](../claims/differentiation-approach-benefits-non-gifted-students.md) [+M]
 
 ## Related Designs
-- 
+
+- [Differentiated instruction as a pedagogical approach modifying content, process, products, and environment](differentiated-instruction-approach-tomlinson.md)
 
 ## Examples
 -

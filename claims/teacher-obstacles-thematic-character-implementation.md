@@ -48,3 +48,4 @@ Narrative review attribution: the article reports this secondhand from Muhtadi (
 ## Related Claims
 - [Teachers' lack of ICT knowledge and skills is reported as a major obstacle to ICT implementation, pointing to the need for further teacher training](teacher-ict-knowledge-gap-obstacle.md) — related
 - [Most U.S. schools report teachers are not sufficiently trained to use technology, and half of teachers cite lack of training as a major obstacle](teacher-technology-training-gap.md) — related
+- [The article reports four obstacles that limited implementation of the local culture-based 7E learning cycle model.](culture-based-7e-implementation-obstacles.md) — related

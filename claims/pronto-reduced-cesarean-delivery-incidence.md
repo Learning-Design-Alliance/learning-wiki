@@ -50,3 +50,7 @@ Pair-matched hospital-based controlled trial of 24 Mexican public hospitals (12 
 - [Eclampsia incidence was marginally lower in PRONTO intervention hospitals at 12 months posttraining](pronto-eclampsia-marginally-lower-12-months.md) — related
 - [PRONTO was associated with a 40% reduction in hospital-based neonatal mortality at 8 months postintervention, but not at 4 or 12 months](pronto-neonatal-mortality-reduction-8-months-only.md) — related
 - [A cluster-randomized PRONTO-based quality improvement package in Kenya and Uganda reduced neonatal mortality and stillbirth among intervention facilities](pronto-cluster-randomized-reduced-neonatal-mortality.md) — related
+- [PRONTO training increased complete AMTSL performance at 4 months post-intervention in Mexican hospitals](pronto-increased-complete-amtsl-four-months.md) — related
+- [PRONTO training increased delayed cord clamping at 12 months post-intervention](pronto-increased-delayed-cord-clamping-twelve-months.md) — related
+- [The apparent 8-month increase in fundal pressure was driven by an unexplained decrease in the control group](fundal-pressure-increase-control-driven.md) — related
+- [PRONTO training showed a marginal increase in skin-to-skin contact at 4 months post-intervention](pronto-marginal-increase-skin-to-skin-contact.md) — related

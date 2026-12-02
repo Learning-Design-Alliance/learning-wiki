@@ -51,3 +51,4 @@ Null result from Models 4–5 in which five school-level sociodemographic covari
 - [The EA-PGI-by-school interaction is stronger for maths and reading than for English](pgi-school-interaction-subject-specific.md) — related
 - [Five school sociodemographic measures could not explain the ADHD-by-school interactions](school-sociodemographics-cannot-explain-adhd-interaction.md) — possibly the same claim (merge candidate)
 - [Intervention effectiveness did not differ by subject area, course change, or teacher and classroom sociodemographic characteristics](mtp-s-no-moderation-subject-demographics.md) — related
+- [Sociodemographic covariates explain outcome variance at both student and school levels in PISA data](sociodemographic-covariates-explain-l1-l2-variance.md) — related

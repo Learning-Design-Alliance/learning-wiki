@@ -47,3 +47,5 @@ Single-factor repeated-measures ANOVA for the 33 control-group students taught w
 ## Related Claims
 - [TPACK-based education applications raise prospective science teachers' self-efficacy belief levels toward science education more than the current curriculum after a 14-week course](tpack-applications-raise-prospective-teacher-science-self-efficacy.md) — related
 - [Both microlearning and webinars significantly increase EMT self-efficacy, while the control group shows no significant change](both-interventions-raise-self-efficacy-control-null.md) — related
+- [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related
+- [Metacognitive strategies did not significantly change prospective teachers’ science teaching self efficacy belief](metacognitive-strategies-no-significant-science-teaching-self-efficacy-gain.md) — related

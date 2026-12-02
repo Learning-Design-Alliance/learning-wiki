@@ -72,3 +72,5 @@ Descriptive comparison of mean pretest and posttest MCTA scores between the ILSC
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — related
 - [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — related
 - A debate model in yellow book learning can increase students' critical thinking skills relative to conventional learning models — related
+- [DSI alone improves critical thinking skills more than conventional instruction](dsi-beats-conventional-critical-thinking.md) — related
+- [Learning model significantly affects junior high students' critical thinking skills, with DSI combined with mind map producing the highest scores](dsi-mind-map-highest-critical-thinking.md) — related

@@ -146,3 +146,4 @@ This claim is one of the most robust premises in educational psychology, but its
 - [Correlations of prior knowledge with posttest knowledge and with knowledge gains differ significantly and are only weakly associated across studies](posttest-and-gain-correlations-partially-independent.md) — a narrower finding that bears on this claim
 - [Prior knowledge on average does not significantly predict normalized knowledge gains (rNG+ = −.059), with a very large spread across studies](prior-knowledge-predictive-power-gains-near-zero.md) — possibly the same claim (merge candidate)
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — a narrower finding that bears on this claim
+- [Children with less initial fraction knowledge showed greater pretest-to-posttest gains, reversing the typical Matthew effect](lower-initial-knowledge-greater-gains.md) — related

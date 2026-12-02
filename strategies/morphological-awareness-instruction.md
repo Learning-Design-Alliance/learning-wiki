@@ -67,6 +67,7 @@ Morphological instruction leverages the systematic structure of English — the 
 - [Teach decoding and morphological analysis with words connected to unit themes](stari-component-skills-linked-to-themes.md)
 - [Teach word-learning strategies — context clues, word parts (morphology), and cognates — so students can independently figure out word meanings](word-learning-strategies-context-morphology-cognates.md)
 - [Train secondary English teachers through workshops to apply the Structural Method of Teaching Vocabulary](smtv-teacher-training-workshops-strategy.md)
+- [Teach morphology systematically and sequentially from the earliest school years via multisensory classroom games](early-systematic-morphological-instruction-classroom-games.md)
 
 ## Examples
 - **Words Their Way** (Bear, Invernizzi, Templeton, & Johnston) — developmental word study program using word sorts that include derivational relations stages; widely used in elementary classrooms.

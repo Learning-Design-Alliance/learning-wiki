@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 124 claims (78 show a difference, 18 mixed, 28 no difference) · 77 studies (31 causal, 29 associational, 7 review, 6 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 24 of 77 report an effect size · 122 claims rest on one study
+> **Evidence** · 129 claims (80 show a difference, 20 mixed, 29 no difference) · 82 studies (33 causal, 29 associational, 9 quant-synthesis, 7 review, 2 design, 2 theoretical), `q1`–`q4` · 28 of 82 report an effect size · 126 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -180,6 +180,11 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [The multisensory phonics program significantly improved each phonemic awareness subskill (rhyme supply, onset and rime, blending, segmenting) with a large calculated effect size](../claims/multisensory-phonics-pa-subskills-gains.md) [+M] — measured as an outcome of the instruction studied
 - [The phonological training improved narrow phonological awareness with small effect sizes, and adding the musical training added no significant benefit](../claims/phonological-training-improves-narrow-awareness.md) [+M] — measured as an outcome of the instruction studied
 - [The phonological training is the best predictor of narrow phonological awareness at t4, with the combined training significant but smaller](../claims/phonological-training-best-predictor-narrow-t4.md) [+M] — measured as an outcome of the instruction studied
+- [Effects of phonological-based instruction on rhyme awareness and letter knowledge are inconsistent across EFL comparisons, with only some significant](../claims/rhyme-letter-knowledge-effects-inconsistent-efl.md) [~M] — measured as an outcome of the instruction studied
+- [Onset-rime-level phonological awareness training significantly improves onset awareness, rime awareness, and rapid naming in Chinese children with dyslexia](../claims/phonological-training-improves-onset-rime-awareness-rapid-naming.md) [+M] — measured as an outcome of the instruction studied
+- [Phonological-based instruction yields a moderate median effect size (Hedge's g = 0.62) on phonemic awareness in primary-school EFL students](../claims/pa-instruction-moderate-phonemic-awareness-efl.md) [+M] — measured as an outcome of the instruction studied
+- [Training changed the association between rime awareness and Chinese character reading from non-significant to significant in the experimental group only](../claims/rime-awareness-reading-correlation-changed-after-training.md) [~M] — an instructional effect differs with it
+- [Visuospatial n-back working memory training did not improve phonological awareness in Chinese children with dyslexia](../claims/visuospatial-wm-training-no-phonological-gain.md) [-W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

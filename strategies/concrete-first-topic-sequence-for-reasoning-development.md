@@ -38,7 +38,8 @@ The authors propose reordering the traditional conceptual physics sequence, whic
 - conceptual physics and astronomy content knowledge
 
 ## Related Strategies
-- 
+
+- [Three course designs for sequencing attainable and extraordinary moral exemplar stories](exemplar-sequencing-course-design-models.md)
 
 ## Examples
 -

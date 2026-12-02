@@ -63,3 +63,4 @@ Content analysis of open-ended questionnaire responses from the experimental gro
 - [Using videos for home viewing frees curriculum time so teachers can give immediate assistance and richer in-class discussion](video-home-viewing-frees-class-time.md) — related
 - [Students perceived peer instruction and group discussion as motivating and helpful in the flipped statistics class](flipped-peer-instruction-group-discussion-perceived-positive.md) — related
 - [Students most valued in-class group discussion and at-home video watching as elements improving their learning in the flipped classroom](in-class-discussion-and-videos-most-valued-flipped-elements.md) — related
+- [Students valued the teacher's lecture on key points and question-and-answer sessions above peer discussion in the flipped classroom](teacher-lecture-qa-rated-above-peer-discussion.md) — related

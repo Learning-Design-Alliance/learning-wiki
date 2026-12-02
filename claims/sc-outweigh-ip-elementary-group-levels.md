@@ -54,3 +54,4 @@ Multilevel meta-analytic results for the total student population in elementary 
 - [The prognostic power of domain-identical pretests degrades with longer pre-posttest time lags, most strongly at the student level](ip-validity-decay-time-lags.md) — related
 - [Demographic characteristics are less effective covariates than pretests, explaining up to one half of between-school variance but little additional variance beyond the pretest.](demographic-covariates-little-beyond-pretest.md) — reports the opposite
 - [Pretest scores used as covariates typically explain over three quarters of between-school variance and over one half of within-school variance in all and low-SES schools, but somewhat less in low-achievement schools.](pretest-covariates-explain-school-variance.md) — reports the opposite
+- [Sociodemographic covariates explain outcome variance at both student and school levels in PISA data](sociodemographic-covariates-explain-l1-l2-variance.md) — related

@@ -53,3 +53,4 @@ Qualitative post-survey responses from the UNLV undergraduate cohort echo the hi
 - [Pre-survey baselines show high astronomy familiarity but low prior exposure to gravitational waves and neutron stars in both cohorts](gw-explorer-pre-survey-baselines.md) — related
 - [Computer simulations visualize dynamic model components and student exercises applying the models support learning to handle models](computer-simulation-supports-model-construction.md) — related
 - [The authors assert that coupling interactive 3D visualizations with manipulable parameters and immediate visual feedback translates abstract concepts into visualizations that facilitate understanding](interactive-widgets-immediate-feedback-facilitate-understanding.md) — related
+- [Improvements in logical and visual thinking are observed with 3D-lab use](3dl-logical-visual-thinking-improvements.md) — related

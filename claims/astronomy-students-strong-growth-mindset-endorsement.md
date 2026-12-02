@@ -56,3 +56,4 @@ Presurvey and postsurvey results across five semesters of an introductory astron
 - [Postsurvey growth-mindset beliefs are only weakly correlated with final course grades (ρ = 0.2)](mindset-beliefs-weakly-correlated-final-grades-astronomy.md) — related
 - [Both groups showed a general growth mindset after the exam, with the experimental group disagreeing more strongly with fixed-intelligence statements, though not statistically significantly](growth-mindset-post-exam-groups.md) — related
 - [Many growth mindset studies fail to demonstrate or report that the intervention changed students' mindsets, and mindset measures have validity problems](manipulation-checks-often-missing-or-failed.md) — related
+- [A growth mindset intervention sustained Hungarian high achievers' intelligence mindset beliefs at 3 weeks post-test while control-group scores declined, but the difference disappeared by semester's end](mindset-intervention-sustained-iq-mindset-short-term.md) — related

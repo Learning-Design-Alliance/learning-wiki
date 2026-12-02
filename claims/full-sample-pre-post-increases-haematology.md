@@ -54,3 +54,4 @@ In the quasi-experiment's full-sample analysis, pre-to-post change scores were t
 - [EBP interventions significantly increased nursing students' EBP efficacy scores from a mean of 2.30 ('a little confident') to 3.05 ('confident')](nursing-ebp-efficacy-scores-increased.md) — related
 - [Self-efficacy for ultrasound procedural performance increased significantly after training among Korean Medicine students (p < .001, d = 1.44)](ultrasound-training-self-efficacy-increase-km.md) — related
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related
+- [A retracted study examined the effectiveness of using a flipped classroom strategy on academic achievement and self-efficacy among education students of Princess Nourah bint Abdulrahman University](retracted-flipped-classroom-achievement-self-efficacy-study.md) — related

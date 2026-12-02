@@ -102,3 +102,4 @@ Reliability analysis of the four questionnaire domains (perceived learning effec
 - [Participants and program directors perceive strong educational value in the one-day bronchoscopy course](bronchoscopy-course-strong-perceived-educational-value.md) — related
 - [Both CSBT and TSBT groups report high satisfaction with simulation-based training usefulness, realism, and teaching quality](high-satisfaction-both-csbt-and-tsbt-groups.md) — related
 - [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — related
+- [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related

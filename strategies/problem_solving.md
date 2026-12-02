@@ -65,6 +65,7 @@ Problem solving works because generating a solution forces retrieval, elaboratio
 - [Case-Based Learning](../patterns/case-based-learning.md) — problems embedded in narrative cases; supplies the authenticity problem solving needs
 - [Productive Failure](productive-failure.md) — a specific sequencing of problem solving before instruction
 - [Provide real-time learning-process support to distant learners during case study solution](real-time-learning-process-support-strategy.md)
+- [Design group tasks that are complex and ill-structured, engage interest through relevant issues and authentic audiences, and align explicitly with shared learning goals.](complex-ill-structured-relevant-group-tasks.md)
 
 ## Related Elements
 - [Coaching](../elements/coaching.md) — the facilitation stance that keeps problem solving guided without taking over

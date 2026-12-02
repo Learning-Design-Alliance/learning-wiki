@@ -62,6 +62,8 @@ The article recommends using both delivery modes together rather than choosing o
 - [Design blended preceptor education by combining web-based modules with face-to-face case-based learning and planning logistics in the initial design phase](blend-wcp-case-based-preceptor-training-strategy.md)
 - [Design e-learning for information-giving skills to support transfer to clinical practice rather than knowledge enhancement](elearning-transfer-to-clinical-practice-strategy.md)
 - [Use virtual distance-based writing instruction so teachers can handle multiple classes and shy students can participate without attending](virtual-writing-instruction-flexibility-strategy.md)
+- [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
+- [Deliver discipline-specific writing instruction in both online and classroom formats, as both are feasible for introducing discipline-specific writing](online-and-classroom-writing-instruction-strategy.md)
 
 ## Examples
 -

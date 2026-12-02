@@ -49,3 +49,4 @@ Interaction model restricted to be-fluent and be-original/creative instructions 
 - [The intelligence–DT correlation is higher under test-like instructions than game-like instructions](test-like-instruction-stronger-dt-intelligence-link.md) — related
 - [No modality-congruence advantage: congruent DT and intelligence task modalities did not yield stronger correlations](no-modality-congruence-effect-dt-intelligence.md) — related
 - [Average sample age is positively associated with the intelligence–DT correlation](sample-age-positive-moderator-dt-intelligence.md) — related
+- [Creative thinking and in-game creative performance were positively and very strongly correlated at pre-test, with the correlation decreasing by post-test](creative-thinking-game-creativity-correlation.md) — related

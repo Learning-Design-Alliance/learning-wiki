@@ -68,3 +68,4 @@ Meta-regression of country covariates (Table 4): Indonesia coefficient 0.69 (p =
 - [The effect of constructivist learning models on student outcomes varies significantly by location, with Turkey (ES=.87) and Indonesia (ES=1.07) showing high-level effects and China (ES=.58) and mixed-country samples (ES=.67) medium-level effects](clm-effect-varies-by-location.md) — related
 - [RME is more effective in Indonesia, Malaysia, Turkey, and Thailand than in Greece and the United States](rme-effect-varies-by-country.md) — related
 - [Type of intelligence moderates the intelligence–performance relationship, explaining 35% of variance, with general and implicit intelligence significant](intelligence-type-moderator-35-percent.md) — related
+- [Between-school differences and covariate-explained variance vary widely across countries and educational outcomes](design-parameters-vary-widely-across-countries-outcomes.md) — related

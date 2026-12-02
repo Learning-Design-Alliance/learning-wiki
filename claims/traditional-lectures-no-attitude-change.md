@@ -47,3 +47,4 @@ Paired samples t-test for the Control group of 24 students receiving traditional
 ## Related Claims
 - Students using the CSTPP in class without parental participation showed no significant pre-post change in overall attitudes to learning English — related
 - Control-group LD students taught by traditional lecture show no significant pre-test to post-test difference — related
+- [Control-group students taught by lecture showed no statistically significant attitude change toward biology](lecture-cg-attitude-change-not-significant.md) — related

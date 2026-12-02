@@ -53,3 +53,4 @@ Observational study of students working in small groups on a software design pro
 - [Automatic DAC coding of dialogue acts agrees substantially with manual coding (79.0% agreement, kappa 0.75)](dac-automatic-coding-agrees-with-manual-coding.md) — related
 - [A simulated learning companion using menu-based dialogue in an ITS encourages student reflection and articulation, enhancing learning](menu-based-learning-companion-encourages-reflection-articulation.md) — related
 - [Blackboard-based instruction is associated with more balanced participation than face-to-face discussion, where one or two participants tend to dominate](blackboard-more-balanced-participation-than-face-to-face.md) — related
+- [Groups that are gender balanced, ethnically diverse, and mixed in problem-solving approaches exhibit enhanced collaboration.](diverse-group-composition-enhances-collaboration.md) — related

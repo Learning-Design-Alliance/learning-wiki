@@ -49,3 +49,4 @@ Wilcoxon signed-ranks analysis of pre/post scores for the semi-immersion group (
 - [Listening comprehension does not improve after one year of EMI in either group, with slightly lower scores at post-test](emi-listening-no-improvement.md) — related
 - [Full-immersion EMI students show no statistically significant gains in any measured language domain over one year, despite descriptive improvement trends](full-immersion-emi-no-significant-gains.md) — related
 - [Academic performance improved significantly over the one-year interval while mental health scores showed no significant change](academic-gains-stable-mental-health-over-year.md) — a narrower finding that bears on this claim
+- [Control group showed no significant pre-to-post gain, ruling out cloze practice effects](control-group-no-cloze-practice-effect.md) — related

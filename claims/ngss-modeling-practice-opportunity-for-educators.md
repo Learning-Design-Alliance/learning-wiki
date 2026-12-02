@@ -46,3 +46,4 @@ Framing statement from the article's abstract: the authors position the standard
 
 ## Related Claims
 - [Best leverage points for improving performance lie in teacher strategies for classroom context, mindsets, and learning strategies](leverage-points-context-mindsets-learning-strategies.md) — related
+- [NGSS addresses culturally diverse classrooms in three ways: success-oriented atmosphere, varied methods, and deep learning](ngss-three-ways-cultural-diversity.md) — related

@@ -46,6 +46,7 @@ The article's experimental course followed a structured flipped pattern: before 
 
 - [OCW-integrated flipped classroom: pre-class self-study of open course materials followed by in-class collaborative group learning with TA support](ocw-flipped-classroom-two-stage-design.md)
 - [Four-step lesson algorithm: motivation, lecture, game training, reflection](motivation-lecture-game-training-reflection-lesson-algorithm.md)
+- [Four-stage 135-minute flipped ECG unit structure with pre-class micro-videos and group work](flipped-ecg-unit-four-stage-structure.md)
 
 ## Examples
 -

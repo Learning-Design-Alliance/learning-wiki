@@ -49,6 +49,7 @@ The authors recommend that "Future studies should be designed to allow subjects 
 - [Integrate mind and concept maps into preclinical curricula with structured training, weekly review use, and collaborative mapping](integrate-mapping-structured-training-preclinical.md)
 - [Introduce concept mapping through direct training, attend to computer ability, and start with familiar topics](concept-mapping-implementation-recommendations-efl.md)
 - [Use mind maps as an in-class learning-teaching instrument in physical education to develop cognitive and psychomotor skills together](mind-maps-in-pe-classes-strategy.md)
+- [Implement DSI combined with mind map in science learning to train critical thinking](implement-dsi-mind-map-science-strategy.md)
 
 ## Examples
 -

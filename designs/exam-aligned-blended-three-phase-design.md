@@ -43,7 +43,8 @@ A course-level design pattern in which online resources (courseware library, mic
 - 
 
 ## Related Designs
-- 
+
+- [Four-stage 135-minute flipped ECG unit structure with pre-class micro-videos and group work](flipped-ecg-unit-four-stage-structure.md)
 
 ## Examples
 -

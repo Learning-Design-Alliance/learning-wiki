@@ -56,3 +56,4 @@ Moderator analyses in the HLM models (Table 5) added a Language × Treatment int
 - [Intervention effects on WJIII passage comprehension were moderated by pretest: only students starting at or above the 60th percentile benefited](pretest-moderation-wjiii-passage-comprehension.md) — related
 - [Students with the lowest initial word decoding skills benefited most from the intervention (significant interaction of group assignment and initial decoding)](lowest-decoders-benefited-most-interaction.md) — related
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related
+- [The effect of Tools of the Mind did not vary with children's initial language skills](tools-effect-not-moderated-by-initial-language.md) — related

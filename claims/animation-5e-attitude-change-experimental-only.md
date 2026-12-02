@@ -61,3 +61,4 @@ Pre/post attitude scale comparison within each group in the quasi-experiment, us
 - [Puzzle-based teaching raises total motivation toward instructional material more than lecture alone](puzzle-teaching-raises-instructional-material-motivation.md) — related
 - [Project Physics, a humanistic history-based physics curriculum, improved students' attitudes towards science while successfully teaching physics content](project-physics-attitudes-content.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related
+- [Reading-skill gains after WM training were not attributable to group differences in motivation or attitude](wm-training-gains-not-motivation-artifact.md) — related

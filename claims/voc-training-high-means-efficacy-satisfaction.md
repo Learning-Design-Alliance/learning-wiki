@@ -87,3 +87,4 @@ Reaction data from the posttraining survey showed very high satisfaction and wil
 - [Interactive e-learning on diabetes distress is acceptable to credentialled diabetes educators, with 93% rating the time commitment as about right and 93% rating difficulty as about right](e-learning-diabetes-distress-acceptable-cdes.md) — a narrower finding that bears on this claim
 - [Participants rate real-time objective feedback as highly useful and easy to use during CPR manikin training](participants-rate-real-time-feedback-highly-useful.md) — related
 - [Midwives rated the compact training highly, with 81% rating it excellent and all stating they would recommend it](high-satisfaction-compact-training.md) — related
+- [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related

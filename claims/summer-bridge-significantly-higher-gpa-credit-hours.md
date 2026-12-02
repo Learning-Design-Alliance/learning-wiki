@@ -51,3 +51,4 @@ Second-stage analysis comparing intervention and control groups using t tests an
 - [In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates](nvcc-bridge-program-full-retention.md) — related
 - Student engagement with the STAR Lite program increased across successive cohorts — related
 - [Credits earned and GPA are strongly correlated (r = .59) in Dutch higher education](credits-earned-gpa-strongly-correlated-dutch-higher-education.md) — related
+- [Most programs measuring GPA reported success, but seven compared bridge students to others without controlling for prior academic ability](bridge-gpa-outcomes-methodological-variation.md) — related

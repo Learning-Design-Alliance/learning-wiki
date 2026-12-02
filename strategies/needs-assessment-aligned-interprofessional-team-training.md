@@ -47,7 +47,8 @@ The article recommends that educational designs for team trainings be aligned to
 - [Self-perceived confidence improved significantly across all ten surveyed pediatric CPR and interprofessional collaboration items (p < 0.001 each)](../claims/ipstar-confidence-gains.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Target on-site support outreach by provider role: clinicians need OSS to apply classroom training, while supporting providers need OSS to contribute to emergency team care](oss-targeting-by-provider-role-strategy.md)
 
 ## Examples
 -

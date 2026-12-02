@@ -52,3 +52,4 @@ Authors' discussion of the survey and coded open-question data (Atlas.ti categor
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
 - [Students most frequently reported active participation, student-teacher interaction, flexibility, repetitive watching, and peer interaction as advantages of the flipped classroom](flipped-classroom-perceived-advantages.md) — related
 - [Remote flipped classrooms give pharmacy students time flexibility to engage with recorded lectures and revisit content at their convenience](remote-flipped-flexibility-recorded-lectures.md) — related
+- [Students valued the teacher's lecture on key points and question-and-answer sessions above peer discussion in the flipped classroom](teacher-lecture-qa-rated-above-peer-discussion.md) — related

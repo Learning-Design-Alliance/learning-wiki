@@ -50,3 +50,4 @@ Qualitative thematic analysis of FGDs; a CBR worker described carrying "somethin
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — a broader claim this one bears on
 - [Students' emotions evolve positively across simulation-based experience, from initial nervousness toward calm, control, and self-confidence](positive-emotional-evolution-across-simulation.md) — a broader claim this one bears on
 - [Multi-modal training combining role-plays with immediate feedback, field practice and participatory teaching contributed to early competence development](multimodal-training-role-plays-feedback-field-practice.md) — related
+- [Playing Stigma-Stop significantly reduces stigma toward schizophrenia among secondary students, with a strong effect on dangerousness and a weak effect on stereotypes](stigma-stop-reduces-schizophrenia-stigma.md) — related

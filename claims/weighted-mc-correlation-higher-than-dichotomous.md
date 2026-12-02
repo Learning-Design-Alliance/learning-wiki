@@ -94,3 +94,4 @@ Dichotomous simulation correlations in the same Table IX analysis (N=153): the c
 - [Free-response answers in course A could be matched to the a priori multiple-choice choices for 84% (Question 1) and 88% (Question 2) of students](fr-answers-match-apriori-mc-choices.md) — related
 - [Correspondence between free-response and multiple-choice performance across courses is better when partial credit is awarded for both](partial-credit-improves-fr-mc-correspondence.md) — related
 - [The good MC–FR correlations may not generalize when the MC and FR questions differ more in context or representation](mc-fr-correlation-context-dependent-scope.md) — related
+- [MTF and FR question scores correlate under both partial-credit and all-or-nothing MTF scoring, with all-or-nothing MTF scores closer to FR scores](mtf-fr-score-correlations-scoring-models.md) — related

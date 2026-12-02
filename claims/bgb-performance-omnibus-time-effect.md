@@ -47,3 +47,4 @@ Omnibus 3x3 (Treatment condition x Time) repeated measures MANOVA on Stoptask, S
 ## Related Claims
 - [In a placebo-controlled multiple-EF game training for children with ADHD, visuospatial STM and WM (CBTT forward and backward) improved more in the full-active condition than in the placebo condition](bgb-full-active-visuospatial-stm-wm-gains.md) — related
 - [Parent-rated EF behavior and general problem behavior improved significantly over time in all conditions, without differing between treatment conditions](bgb-ef-and-problem-behavior-nonspecific-gains.md) — related
+- [No overall condition effect or Time × Condition interaction on the EF composite, despite gains in all groups](no-omnibus-condition-effect-ef-composite.md) — related

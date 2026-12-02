@@ -64,3 +64,4 @@ ANCOVA treatment*gender analysis in the same quasi-experiment (Table 3) failed t
 - [Module benefit held for both male and female students, with no treatment × gender interaction](module-benefit-gender-uniform.md) — related
 - [Female students were significantly more likely than male students to revisit learning objectives from the feedback report](gender-difference-revisiting-objectives.md) — related
 - [Female EFL learners outperform male peers in vocabulary learning, with a significant gender effect (F(1,168)=28.40, partial η²=.145)](female-learners-outperform-males-vocabulary-gain.md) — reports the opposite
+- [No significant interaction between learning model and gender on critical thinking skills](no-model-gender-interaction-critical-thinking.md) — related

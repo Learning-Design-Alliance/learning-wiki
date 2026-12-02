@@ -105,3 +105,5 @@ Random-effects meta-analysis of 273 effect sizes from 162 independent samples (N
 - [The meta-analytic relationship between SES and academic performance in higher education is positive but weak (ES = .06)](ses-weak-positive-relationship-higher-education.md) — related
 - [Implicit intelligence predicts academic achievement better than global intelligence, supporting belief-focused interventions](implicit-intelligence-beats-global.md) — reports the opposite
 - [The association between students' mindsets and academic achievement is weak, accounting for about 1% of variance](mindset-achievement-association-weak.md) — related
+- [Implicit theories of intelligence are positively but weakly associated with students' academic achievement overall (r = 0.07)](iti-achievement-low-positive-association.md) — possibly the same claim (merge candidate)
+- [Growth mindset shifts indirectly predicted higher final 10th-grade averages, though the total effect on grades was not significant](mindset-indirect-effect-grades.md) — related

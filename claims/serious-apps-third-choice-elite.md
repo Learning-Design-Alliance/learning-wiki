@@ -47,3 +47,4 @@ Chi-square comparison of app-category rankings from four-week log data. "serious
 ## Related Claims
 - [Elite students use serious apps longer than general students, while total smartphone use time does not differ](elite-students-longer-serious-app-use.md) — related
 - [TCI traits and serious app use time predict elite student group membership in hierarchical logistic regression](tci-serious-apps-predict-elite-group.md) — related
+- [When given choice, kindergarten children were drawn to creative and entertaining apps rather than more pedagogically accurate apps](children-prefer-creative-entertaining-apps.md) — related

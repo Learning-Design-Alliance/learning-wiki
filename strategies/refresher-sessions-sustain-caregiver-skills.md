@@ -85,6 +85,7 @@ The article recommends that to sustain and extend the benefits of simulation-bas
 - [Use retention data to design frequent, shorter refresher courses for high-stakes, low-frequency clinical skills](retention-informed-refresher-courses-strategy.md)
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
 - [Strengthen video skills research and practice: reassess at three months, use a widely accepted tool such as the OSCE, and assure video quality](video-skills-research-recommendations-strategy.md)
+- [Train nearly all eligible personnel and provide at least yearly refresher training to sustain behavior change](train-near-all-personnel-yearly-refreshers.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Authors' stated limitations in the Limitations and clinical application section,
 - [Online and offline FMA-LE training produce no significant difference in scoring accuracy among novice physical therapy students](online-offline-fma-le-scoring-no-difference.md) — related
 - [Both online and offline FMA-LE training groups significantly improved overall scoring accuracy from first practice to final test](fma-le-scoring-accuracy-improves-with-training.md) — related
 - [Flipped classrooms depend on student participation and home technology access, limiting applicability](flipped-classroom-participation-and-access-barriers.md) — a broader claim this one bears on
+- [Results may not generalize beyond college students, per the authors' stated limitation](differentiated-calculus-results-college-only-limitation.md) — related

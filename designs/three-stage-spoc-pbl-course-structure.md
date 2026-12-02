@@ -45,7 +45,9 @@ The article's blended neurology course divides teaching into three stages. Befor
 - [Spoc Pbl Higher Teaching Satisfaction](../claims/spoc-pbl-higher-teaching-satisfaction.md) [+M]
 
 ## Related Designs
+
 - Problem Based Learning
+- [Four-stage 135-minute flipped ECG unit structure with pre-class micro-videos and group work](flipped-ecg-unit-four-stage-structure.md)
 
 ## Examples
 -

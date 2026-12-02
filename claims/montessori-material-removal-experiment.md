@@ -72,3 +72,4 @@ Same removal experiment: the review reports no significant gains on vocabulary, 
 - [Children admitted by random lottery to high-fidelity Montessori schools performed better or the same as waitlisted controls on academic, executive function, and social measures, never worse](montessori-lottery-studies-better-or-same-outcomes.md) — related
 - [In a lottery-based comparison, Montessori children showed advantages on academic, executive function, social and theory-of-mind measures, with no differences on all measures](montessori-lottery-study-advantages.md) — related
 - [The stronger a school's adherence to Montessori principles (implementation fidelity), the stronger its positive impact on maths](montessori-fidelity-moderates-maths-impact.md) — related
+- [Neither intervention improved theory of mind or letter-word literacy relative to BAU](tom-literacy-no-condition-effects.md) — related

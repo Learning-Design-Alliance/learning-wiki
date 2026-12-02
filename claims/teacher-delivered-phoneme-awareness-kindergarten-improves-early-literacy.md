@@ -85,3 +85,5 @@ Controlled intervention study in inner-city kindergarten classrooms with 84 trea
 - [Preschool phonological awareness training produced no durable effects on Grade 6 reading measures relative to control](phoneme-training-no-grade6-effect.md) — related
 - [Phonological training with or without musical support produced significantly larger gains than traditional teaching on the letter-name reading task in young EFL learners](phonological-training-improves-efl-letter-naming.md) — related
 - [Phonological training improved initial sound identification in both experimental groups while the traditionally taught control group showed no improvement](phonological-training-improves-initial-sound-identification.md) — related
+- [Phonological-based instruction yields a moderate median effect size (Hedge's g = 0.62) on phonemic awareness in primary-school EFL students](pa-instruction-moderate-phonemic-awareness-efl.md) — related
+- [Teacher-led instruction significantly outperformed self-directed use of a phonics application using integrated picture cues in first-year letter-sound learning](tli-outperformed-integrated-cue-phonics-app.md) — related

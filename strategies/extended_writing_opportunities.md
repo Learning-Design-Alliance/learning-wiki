@@ -61,9 +61,11 @@ Frequent writing practice builds fluency by automating transcription and sentenc
 5. Periodically publish or share writing with a real audience to sustain motivation ([Authentic Audiences & Purposes](../principles/authentic-audiences-purposes.md)).
 
 ## Related Strategies
+
 - [5-minute writing conferences](5-minute_writing_conferences.md) — individualized feedback mechanism that pairs naturally with regular writing practice
 - [Action-oriented feedback](action-oriented-feedback.md) — feedback framing that makes revision actionable
 - [3-source rule](3-source_rule.md) — a content constraint that structures research-based extended writing
+- [Use process oriented writing activities in teacher education writing courses](process-oriented-writing-activities-strategy.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — extended writing is distributed, feedback-informed practice of a complex skill

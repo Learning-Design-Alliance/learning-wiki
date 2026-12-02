@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-02
 recheck_by: 2018
 sources:
   - id: cooper-z-2015
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
+> **Currency** · newest study 2015 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` Best cut points on person-location ability were identified for three test-length sets, with sensitivity around 0.909 and specificity 0.881–0.907. [→ Cooper Z. 2015](#cooper-z-2015)

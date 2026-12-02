@@ -106,3 +106,4 @@ ERP interference suppression scores (incongruent minus congruent amplitude, 460�
 - [Interference inhibition correlates more strongly with mathematical ability than response inhibition](interference-inhibition-stronger-than-response-inhibition-math.md) — related
 - None of the five reviewed studies of executive function in adolescents with MDD reported quantitative educational achievement results — related
 - [The worst performance rule: slowest responses predict g-loaded measures better than fastest responses, but the effect is absent in a top-1% ability group](worst-performance-rule-reaction-time.md) — related
+- [The correlation between ANS-task performance and mathematical performance appears significant only when incongruent trials requiring inhibition are considered](ans-math-link-incongruent-trials-inhibition.md) — related

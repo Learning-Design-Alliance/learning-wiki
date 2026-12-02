@@ -53,3 +53,4 @@ Bootstrapped indirect-effect tests (Table 9) in the 689-student survey: QAF→LM
 - [AIGC feedback quality predicts satisfaction but not self-efficacy, and satisfaction does not predict self-regulated learning](feedback-quality-satisfaction-not-srl.md) — related
 - [Self-efficacy and learning motivation serially mediate the link from AIGC affordance to self-regulated learning](serial-mediation-affordance-efficacy-motivation-srl.md) — related
 - [Co-creation does not directly affect student satisfaction; its effect is indirect through experience value.](co-creation-no-direct-effect-satisfaction.md) — related
+- [Formative assessment affected interest indirectly via perceived usefulness of feedback, but not via self-efficacy](indirect-effect-on-interest-via-perceived-usefulness.md) — related

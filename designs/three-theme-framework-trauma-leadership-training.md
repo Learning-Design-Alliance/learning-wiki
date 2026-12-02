@@ -46,7 +46,8 @@ The article organizes its qualitative findings into three major themes of percei
 - [Interprofessional Trauma Leadership Training](../claims/interprofessional-trauma-leadership-training.md) [+M]
 
 ## Related Designs
-- 
+
+- [Full Range Leadership Model as a framework for resident leadership training](frlm-resident-leadership-framework.md)
 
 ## Examples
 -

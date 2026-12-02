@@ -108,3 +108,4 @@ Systematic review of 22 peer-reviewed studies of morphological intervention with
 - [The morphological and phonological training groups did not differ significantly from each other on Grade 6 reading comprehension](morpheme-phoneme-groups-no-difference.md) — related
 - [Preschool morphological training improved both reading comprehension and word reading at the end of Grade 1 relative to control](morpheme-training-grade1-word-and-text-reading.md) — reports the opposite
 - [Preschool morphological awareness training produces significantly better reading comprehension in Grade 6 than control, with a printed effect size of .72 (uncontrolled model)](preschool-morpheme-training-grade6-reading-comprehension.md) — related
+- [Training effects on spelling varied by morphological transparency: Grade 1 improved on both transparent and opaque compounds while Grade 2 improved significantly only on opaque items](transparency-moderates-spelling-training-gains.md) — related

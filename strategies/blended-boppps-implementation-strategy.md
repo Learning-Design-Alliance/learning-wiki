@@ -60,6 +60,7 @@ The article recommends popularizing the online and offline blended BOPPPS teachi
 - [Adopt BOPPPS integrated with Rain Classroom as a blended approach for clinical clerkship teaching](adopt-boppps-rain-classroom-clerkship-strategy.md)
 - [Blend VSO with offline practical teaching using the BOPPPS model for high-risk laboratory skills](vso-boppps-blended-teaching-strategy.md)
 - [Use effective curriculum design and MOOC-based blending to increase engagement in blended learning programs](curriculum-design-and-moocs-increase-blended-engagement.md)
+- [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
 
 ## Examples
 -

@@ -62,3 +62,4 @@ One-way ANCOVAs (baseline mindset covariate) comparing intervention (n = 72) and
 - [The difference between groups in finding the training method enjoyable and effective was not statistically significant](pechakucha-enjoyable-effective-null.md) — a narrower finding that bears on this claim
 - [Adult learners show no statistically significant difference in recall performance across the four learning conditions](ai-synthetic-video-no-recall-difference.md) — related
 - [Perseverance benefits of a mindset intervention were significant only early in a challenging task and largest for students with pre-existing fixed mindsets](intervention-perseverance-benefits-limited-to-early-questions.md) — related
+- [The growth mindset intervention produced no change in intrinsic or extrinsic academic motivation](mindset-intervention-no-intrinsic-extrinsic-motivation-change.md) — related

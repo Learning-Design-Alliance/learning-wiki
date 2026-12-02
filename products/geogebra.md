@@ -19,7 +19,7 @@ sources:
 # GeoGebra
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 GeoGebra is a free dynamic mathematics software platform developed and maintained by GeoGebra for interactive work across algebra, geometry, calculus, and spreadsheets.
@@ -30,10 +30,12 @@ GeoGebra is a free dynamic mathematics software platform developed and maintaine
 - **GeoGebra open-source dynamic mathematics software**: GeoGebra, designed by Markus Hohenwater, is described as "an open-source dynamic mathematics software that incorporates geometry, algebra and calculus into a single, open-source, user-friendly package". It is free, connects geometry and algebra, and ships with wide-ranging online help, a 42-page pdf help manual, downloadable tutorials, and video-based step-by-step example lessons. In this study it served as the primary scaffold for exploring circles. (Shadaan et al. (2013))
 - **Dynamic geometry environments as tools for model-data comparison in physics education**: The article frames the use of a dynamic geometry environment (DGE) such as GeoGebra as serving multiple goals at once in physics experimentation: speeding up data sampling, deepening competences in analytic geometry, showing unexpected applications such as understanding fitting, offering a captivating multimedia way of conducting an experiment, and strengthening computer expertness. Within this framing, GeoGebra is used to bypass mathematical difficulties and to obtain a visualisation of the physical meaning of fitting, connecting model building to empirical validation as in Hestenes' modeling perspective the authors cite. (Vera Montalbano et al. (2014))
 - **Geogebra as an open dynamic-mathematics environment for modeling in mathematics and physics**: Geogebra, an open-source dynamic-geometry software, is presented as an open environment intended for use at any school level that dynamically unites geometry, algebra, spreadsheets, graphs and statistics. The authors describe it as widely used for building mathematical models and suitable for physics teaching, particularly vector modeling and geometric optics, with student-built examples including decomposition of weight force on an inclined plane and geometric modeling of the Mirascope. It can be used in problem-solving mode or in demonstrative mode where the teacher prepares a worksheet students interact with individually or in groups. (Lucia Lupo (2015))
+- **GeoGebra dynamic mathematics software as visualization tool in geometry teaching**: GeoGebra is open source software created by Markus Hohenwarter in 2001, described as "a dynamic mathematics software combining Geometry, Algebra, and Calculus". It can be used both for solving mathematical problems and for creating virtual learning media or drawing geometrical objects and functional graphs, and gives clear information through figures and graphs essential for understanding mathematical concepts. In this study it served as the visualization tool in the Experiencing step of the REACT strategy, letting students see directly and instantly the relationship between analytic and visual representations of mathematical concepts. (Jelatu et al. (2018))
 
 ### Claims
-
 - [A geometry-software model of the quilt problem helped an informal educator understand its spatial relations, by her own report](../claims/geometry-software-model-helped-informal-educator-understand-spatial-relations.md) [+W]
+- [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](../claims/geogebra-react-higher-geometry-concept-understanding.md) [+M]
+- [No interaction between learning strategy and spatial ability on understanding of geometry concepts: the GeoGebra-aided REACT advantage holds for both high and low spatial ability students](../claims/no-strategy-spatial-ability-interaction-geometry.md) [+M]
 
 ## Related Products and Programmes
 
@@ -46,6 +48,7 @@ GeoGebra is a free dynamic mathematics software platform developed and maintaine
 - Shadaan, P., & Leong, K. E. (2013). Effectiveness of Using Geogebra on Students' Understanding in Learning Circles. The Malaysian Online Journal of Educational Technology, 1(4). https://www.mojet.net
 - Vera Montalbano and Mauro Sirigu. (2014). Seeing How Fitting Process Works. University of Siena, Italy. https://www.geogebra.org
 - Lucia Lupo, Aurelio Agliolo Gallitto. (2015). Tirocinio Formativo Attivo: il Laboratorio Pedagogico Didattico TIC della Classe A049 nell'Ateneo di Palermo. https://www.geogebra.org
+- Jelatu, S., Sariyasa, & Ardana, I. M. (2018). Effect of GeoGebra-Aided REACT Strategy on Understanding of Geometry Concepts. International Journal of Instruction, 11(4), 325-336. https://doi.org/10.12973/iji.2018.11421a
 
 # GeoGebra as the dynamic mathematics environment for function art creation and data collection
 

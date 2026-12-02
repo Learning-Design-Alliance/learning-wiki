@@ -49,3 +49,4 @@ Bravais-Pearson inter-correlations computed per condition in the RCT (Table 1); 
 - [Adding learner choice strengthens learning under ZPDES but is detrimental to learning under the predefined linear curriculum](choice-synergy-with-zpdes-detrimental-with-predef.md) — related
 - [After 15 activity steps, ZPDES-based conditions reach and succeed at more diverse and difficult activities than the linear-curriculum conditions](zpdes-curricula-more-diverse-difficult-after-15-steps.md) — related
 - [Children using the ZPDES learning-progress-personalized ITS learn more mathematics than children using a hand-designed predefined linear sequence](zpdes-outperforms-predef-learning-gains.md) — related
+- [When given choice, kindergarten children were drawn to creative and entertaining apps rather than more pedagogically accurate apps](children-prefer-creative-entertaining-apps.md) — related

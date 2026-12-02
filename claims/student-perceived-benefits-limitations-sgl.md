@@ -71,3 +71,4 @@ Descriptive comparison of entrance versus exit survey responses on perceived lim
 - [Students in small-group learning sections earned higher final exam class averages than students in individual work-based sections of a fourth-year university biology course](sgl-higher-final-exam-averages-biology.md) — related
 - [Self-reported student attitudes toward group work showed significant positive shifts over one SGL term in one single-group pre-post study, on three of four SAGE subscores, including a large drop in frustration](sgl-improved-student-attitudes-sage.md) — related
 - [Open-ended responses show the simulator awakens interest and motivates learning](simulator-awakens-interest-motivates.md) — related
+- [Tenth graders' interest, understanding and satisfaction rose and perceived difficulty of biology fell from pre-test to post-test after cooperative learning, in one uncontrolled pre-post study](cl-improved-attitude-toward-biology-eg.md) — related

@@ -45,6 +45,7 @@ The resource letter closes each topic section with concrete recommendations for 
 - [Match beliefs and self-efficacy survey choice to purpose: CLASS for quick broad measurement, SOSEC-P for detailed self-efficacy, PSEQ for short combined use](match-beliefs-self-efficacy-survey-to-purpose.md)
 - [Mix and match assessment activities and forms for better coverage of students' understanding of computation](multiple-assessment-methods-computation.md)
 - [Cross-match course goals with student activities and graded items to assess goal-activity alignment](goal-activity-grading-alignment-matching.md)
+- [Use multiple or hybrid question formats, matching format to assessment purpose](multi-format-assessment-recommendations.md)
 
 ## Examples
 -

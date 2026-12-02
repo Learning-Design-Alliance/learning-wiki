@@ -53,3 +53,4 @@ Quasi-experimental case-control study of 63 second-year medical students at Al-N
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — reports the opposite
 - [Flipped learning did not produce a significantly greater knowledge gain than traditional lectures in the haematology course, though the increase was significant within the flipped group](flipped-learning-knowledge-gain-not-significant-haematology.md) — related
+- [Post-test achievement did not differ significantly between the two flipped course groups](no-posttest-difference-between-flipped-course-groups.md) — related

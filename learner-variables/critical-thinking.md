@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 216 claims (159 show a difference, 34 mixed, 23 no difference) · 153 studies (69 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 30 of 153 report an effect size · 214 claims rest on one study
+> **Evidence** · 221 claims (162 show a difference, 35 mixed, 24 no difference) · 155 studies (71 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 32 of 155 report an effect size · 219 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -274,6 +274,11 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [In Study 1, prior knowledge and critical thinking disposition did not moderate the effect of learning condition on critical reading comprehension](../claims/no-moderation-prior-knowledge-critical-thinking-study1.md) [-M] — an instructional effect differs with it
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](../claims/tbl-problem-solving-critical-thinking-divergent.md) [~M] — measured as an outcome of the instruction studied
 - [Case-based learning significantly improves critical thinking dispositions among Chinese nursing students (pooled MD = 26.39 on CTDI-CV)](../claims/cbl-improves-ctdi-cv-chinese-nursing.md) [+M] — measured as an outcome of the instruction studied
+- [DSI alone improves critical thinking skills more than conventional instruction](../claims/dsi-beats-conventional-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [Learning model significantly affects junior high students' critical thinking skills, with DSI combined with mind map producing the highest scores](../claims/dsi-mind-map-highest-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [No significant interaction between learning model and gender on critical thinking skills](../claims/no-model-gender-interaction-critical-thinking.md) [-M] — measured as an outcome of the instruction studied
+- [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](../claims/writing-task-variation-critical-thinking-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Writing quality correlates strongly with conceptual mastery but only weakly with critical thinking skills](../claims/writing-quality-correlates-conceptual-mastery.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

@@ -48,3 +48,4 @@ The article reports, citing Li and colleagues (under review), a synthesis of exp
 - [One year of pre-primary programme attendance is associated with 0.10 SD higher mathematics test scores at age 15, and two or more years with 0.22 SD higher scores, controlling for basic sociodemographic characteristics](pisa-pre-primary-math-association.md) — related
 - [Mean age at first parity was almost two years higher for the treated group (d = .52)](abecedarian-later-first-parity.md) — related
 - [The stimulation intervention raised the quality of the home environment during treatment, but the effect on maternal stimulation activities faded after the intervention ended](jamaica-stimulation-home-inventory-fading.md) — a narrower finding that bears on this claim
+- [ECE effects on special education and grade retention grow larger each year after treatment, diverging from the fade-out pattern seen for cognitive skills](ece-effects-grow-over-time-sped-retention.md) — related

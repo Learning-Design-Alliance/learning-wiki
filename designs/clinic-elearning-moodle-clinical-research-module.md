@@ -45,6 +45,8 @@ CLINIC E-LEARNING is a learning management system developed on "Moodle platform 
 ## Related Designs
 
 - [Two interactive e-learning modules: DPR interpretation and a virtual dental clinic for communication skills](dpr-vdc-interactive-elearning-modules.md)
+- [Moodle-based BPHS training platform with blended case-study delivery](moodle-bphs-blended-training-platform.md)
+- [Web-based self-study modules for self-care and nonprescription drug topics](self-care-web-based-self-study-modules-pharmacy.md)
 
 ## Examples
 -

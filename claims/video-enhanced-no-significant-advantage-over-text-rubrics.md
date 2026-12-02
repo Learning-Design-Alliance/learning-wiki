@@ -53,3 +53,4 @@ In the mixed ANOVA comparing the video-enhanced (n = 51) and text-based (n = 57)
 - The authors report that measured achievement differences between the experimental and reference groups were marginal — related
 - [A single exposure to video materials produced a marginal advantage in comprehension and vocabulary test scores over text-based materials in an ESP setting](single-video-exposure-marginal-advantage-esp-comprehension.md) — related
 - [Experimental group outperformed control group on oral presentation of text](sct-tblt-oral-presentation-outperformed.md) — related
+- [Video and text presentations of the same oral history interviews produced no statistically significant differences in achievement or student reports](video-versus-text-oral-history-no-difference.md) — related

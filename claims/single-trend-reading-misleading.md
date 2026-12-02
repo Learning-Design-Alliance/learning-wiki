@@ -52,3 +52,4 @@ The guide's interpretive walkthrough of illustrative school profiles (Schools A 
 - CPS academic productivity gains peaked in 1997, with 1999 gains uniformly lower than 1997 gains at all grades — related
 - [Chicago graduation rates improved steadily since the early 1990s except for the first two cohorts subject to the eighth-grade promotion standard, and age-16 dropout rates declined for the last five years](cps-graduation-improving-trend.md) — related
 - [For cohorts born since 1990, reading progress increased while math progress slowed](post-1990-reading-up-math-slowed.md) — related
+- [Teachers struggle to use learning progressions with assessment data, judging students as having attained or not attained a level](teachers-struggle-learning-progressions-assessment-data.md) — related

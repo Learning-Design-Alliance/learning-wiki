@@ -81,3 +81,4 @@ Same FC questionnaire, offline-course items: 90.5% liked teacher-student interac
 - [Students reported that well-organized pre-lecture notes improved course clarity, though some students used them to be more passive in class](pre-lecture-notes-organization-clarity.md) — related
 - [Students report high confidence, preference for video review, and positive perceptions of the iPod touch videos](student-perceptions-favor-just-in-time-videos.md) — related
 - [All interviewed students found the pre-class videos beneficial, mainly because they could repeat them, but some found scheduling time for them difficult](pre-class-videos-beneficial-interview-flipped-efl.md) — related
+- [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related

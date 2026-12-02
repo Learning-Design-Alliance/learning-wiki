@@ -53,3 +53,5 @@ Comparison study by Roth et al. (2011) of STeLLA teachers versus teachers receiv
 - [All 35 reviewed studies used models or modeling, and curriculum without PD support yielded worse outcomes than older curriculum with none](pd-models-and-curriculum-support.md) — a broader claim this one bears on
 - [Collaboration appeared in 32 of 35 reviewed studies, and collaborative PD models showed student achievement gains](pd-collaboration-prevalence-and-gains.md) — a broader claim this one bears on
 - [Professional development focused on teachers' understanding of mathematics content and pedagogy had little impact on student achievement](pd-content-pedagogy-little-impact-elementary-math.md) — related
+- [STeLLA VbPD significantly improved teachers' science content knowledge, pedagogical content knowledge, and teaching practice relative to a content deepening comparison](stella-vbpd-improves-teacher-outcomes.md) — related
+- [Preliminary RESPeCT scale-up results show significant teacher and student learning gains when STeLLA VbPD is led by teacher leaders in an urban district](respect-scale-up-preliminary-gains.md) — related

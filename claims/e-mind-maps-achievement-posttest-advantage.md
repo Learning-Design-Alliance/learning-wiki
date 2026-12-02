@@ -61,3 +61,5 @@ Quasi-experiment with 30 fifth-grade female students in two groups of 15; Mann-W
 - Children who worked with mind maps achieved better science skills post-test scores than children who did not — related
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](semantic-mapping-improves-vocabulary-achievement.md) — related
 - [A generative learning model supported by mind mapping media produced higher physics knowledge post-test scores than the teacher's usual model also supported by mind mapping media](generative-model-mind-mapping-higher-physics-posttest.md) — related
+- [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](concept-maps-raise-overall-history-achievement.md) — related
+- [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](concept-maps-raise-structured-question-history-scores.md) — related

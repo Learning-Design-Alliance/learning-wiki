@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 195 claims (129 show a difference, 39 mixed, 27 no difference) · 144 studies (69 causal, 24 associational, 16 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 33 of 144 report an effect size · 194 claims rest on one study
+> **Evidence** · 196 claims (130 show a difference, 39 mixed, 27 no difference) · 145 studies (70 causal, 24 associational, 16 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 33 of 145 report an effect size · 195 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -250,6 +250,7 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](../claims/scaffolded-prompts-error-based-self-explanation-study2.md) [+W] — measured as an outcome of the instruction studied
 - [Prompts for adaptive action-related error responses increase metacognitive strategy use (Study 2)](../claims/action-related-prompts-increase-metacognitive-strategy-use.md) [+M] — measured as an outcome of the instruction studied
 - [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](../claims/tailored-scaffolding-self-regulation-effects.md) [~W] — measured as an outcome of the instruction studied
+- [Metacognitive strategies embedded in a science methods course increased prospective teachers’ metacognitive awareness](../claims/metacognitive-strategies-increased-prospective-teacher-metacognitive-awareness.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

@@ -93,3 +93,4 @@ Same quantile regression analysis of both comprehension measures. The article re
 - [RAVE instruction did not improve standardized general reading comprehension in Year 1](rave-no-gmrt-effect-year1.md) — related
 - [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — related
 - [The intervention produced no significant effects on word reading, fluency, or broader reading comprehension measures](tier2-intervention-no-effects-word-reading-fluency-comprehension.md) — reports the opposite
+- [Phonics instruction significantly improved EFL reading comprehension in three of four reviewed comparisons, with printed effect sizes of 2.35, 1.05, and 0.50](comprehension-phonics-favoring-efl-mixed.md) — related

@@ -52,3 +52,4 @@ SEM path analysis in the same 639-respondent survey shows compatibility signific
 - [Perceived usefulness partially mediates the effect of perceived ease of use on behavioral intention to use m-learning apps](pu-partially-mediates-peou-bi.md) — related
 - [Habit has a positive significant effect on perceived usefulness and perceived ease of use of mobile library applications](habit-positive-effect-pu-peou-mla.md) — related
 - [External influence factors positively affect perceived ease of use and perceived usefulness, with slightly larger coefficients than personal influence factors](external-factors-drive-peu-pu-blended-imaging.md) — related
+- [Learners are more likely to accept an online course they perceive as advantageous, technically easy, and compatible with their values](online-course-acceptance-advantage-ease-compatibility.md) — related

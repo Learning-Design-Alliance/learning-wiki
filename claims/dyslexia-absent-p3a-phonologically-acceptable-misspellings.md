@@ -50,3 +50,4 @@ ERP experiment with 12 dyslexic and 12 control adults performing ortho-semantic 
 - [Dyslexic adults are less accurate and slower than controls on sentence-completion judgment tasks, with homophone endings hardest](dyslexia-behavioral-accuracy-rt-deficits-sentence-judgment.md) — related
 - [N1 amplitude is overall smaller in dyslexic readers but shows no experimental modulation, and the authors urge caution in interpreting it](dyslexia-reduced-n1-amplitude-no-modulation.md) — related
 - [P3a amplitudes correlate with reaction times, linking attentional engagement during word analysis to processing efficiency](p3a-amplitude-correlates-reaction-times.md) — related
+- [Both dyslexic and skilled readers show word superiority and word inversion effects in a non-reading similarity judgment task, indicating intact sensitivity to orthographic regularity in dyslexia](both-groups-word-superiority-inversion-effects.md) — related

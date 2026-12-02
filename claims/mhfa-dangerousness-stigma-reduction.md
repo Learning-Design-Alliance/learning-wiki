@@ -74,3 +74,4 @@ Weak-not-sick subscale scores were highly skewed and dichotomised at the median 
 - [Mental Health First Aid training improved school staff mental health knowledge, attitudes and confidence in helping colleagues](mhfa-improves-staff-mental-health-literacy.md) — related
 - [Intervention participants reported more actual mental health first aid actions toward a close other during the trial](mhfa-elearning-increases-actual-first-aid-actions.md) — related
 - [The MHFA eLearning course decreased UK medical students' stigmatising attitudes (ITT)](mhfa-elearning-reduces-personal-stigma-itt.md) — related
+- [Playing Stigma-Stop significantly reduces stigma toward schizophrenia among secondary students, with a strong effect on dangerousness and a weak effect on stereotypes](stigma-stop-reduces-schizophrenia-stigma.md) — related

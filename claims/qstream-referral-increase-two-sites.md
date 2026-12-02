@@ -47,3 +47,4 @@ Observational comparison of referral data at two metropolitan hospital sites ove
 ## Related Claims
 - [Eight of eleven interviewed clinicians said the QStream program would change how they refer women for genetic counselling and testing](qstream-perceived-referral-behaviour-change.md) — related
 - [A majority of clinician participants reported that a brief QStream program helped update their knowledge about referring women for genetic assessment and testing](qstream-updated-clinician-referral-knowledge.md) — related
+- [Informed clinical opinion based on available referral information would enroll more than 75% of children in early intervention at younger ages than traditional multidisciplinary assessment](informed-clinical-opinion-earlier-eligibility.md) — related

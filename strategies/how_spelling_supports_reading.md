@@ -64,6 +64,7 @@ Spelling and reading rely on shared orthographic representations, so systematic 
 - [Morphological Analysis](morphological-analysis-instruction.md) — extends word study beyond phonology to meaning units
 - [Dictation and Encoding Practice](dictation-and-encoding-practice.md) — the retrieval-based practice format that builds orthographic memory
 - [Embed spelling (encoding) practice of taught words in decoding lessons](embed-spelling-encoding-in-decoding-lessons.md)
+- [Teach morphology systematically and sequentially from the earliest school years via multisensory classroom games](early-systematic-morphological-instruction-classroom-games.md)
 
 ## Examples
 - **Words Their Way** (Bear, Invernizzi, Templeton, & Johnston) — developmental word study with pattern sorts; widely used in K–8 classrooms.

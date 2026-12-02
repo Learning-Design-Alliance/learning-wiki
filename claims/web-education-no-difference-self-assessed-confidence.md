@@ -57,3 +57,4 @@ Null secondary outcome from the questionnaire in the cluster randomised controll
 - [Most students value school CPR training and report increased confidence and sufficient knowledge after training, with no difference between web-course and control groups](students-value-cpr-training-confidence.md) — related
 - [A preparatory web course before CPR training does not improve 13-year-old students' practical CPR skills at 6 months or directly after training](web-course-before-cpr-no-skill-gain.md) — related
 - [A preparatory web course before CPR training does not significantly increase willingness to act in a cardiac arrest situation, though willingness regarding a friend was marginally higher at 6 months](web-course-cpr-willingness-null.md) — reports the opposite
+- [Blended and pure e-learning groups do not differ on perceived knowledge improvement, confidence, relevance, or willingness to repeat the training](no-group-differences-other-satisfaction-items.md) — related

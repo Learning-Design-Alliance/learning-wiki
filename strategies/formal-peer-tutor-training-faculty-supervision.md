@@ -58,6 +58,7 @@ The review recommends formal tutor training programs embedded in undergraduate s
 - [Develop structured post-FLS simulation curricula with advanced skills, regular faculty coaching, and early orientation to simulation resources](post-fls-structured-simulation-curricula-strategy.md)
 - [Use faculty development programs to provide structured training in teaching skills and support the transition from teacher to facilitator](faculty-development-teaching-style-transition-strategy.md)
 - [Train all OSCE tutors to systematically challenge students' clinical reasoning and address communication and professionalism in feedback](train-osce-tutors-clinical-reasoning-communication-feedback.md)
+- [Support student tutors with faculty-led tutor training, close monitoring, and reduced responsibilities to manage their psychological burden](tutor-training-support-strategy.md)
 
 ## Examples
 -

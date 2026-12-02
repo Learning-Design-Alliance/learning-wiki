@@ -56,3 +56,4 @@ The review reports, citing Kulju et al. (2024), a study of second-year pre-servi
 - Formulating an essential question about a picture is harder than supplying a title, and ability to frame essential questions grows steadily through the school years — related
 - [Learning-styles models (particularly VAK) continue to be believed in by most teachers and persist in teacher training despite evidence of no positive impact on educational outcomes](learning-styles-vak-persist-teacher-training.md) — related
 - Prior studies report low understanding of climate change among students and pre-service or early-career teachers — related
+- [Cross-validation evidence questions the usefulness of the EBI for properly addressing epistemic beliefs](ebi-insufficient-for-properly-epistemic-beliefs.md) — related

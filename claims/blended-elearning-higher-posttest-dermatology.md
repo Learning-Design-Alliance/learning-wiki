@@ -49,3 +49,5 @@ Prospective quasi-experimental study of 44 second-year medical students at the U
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [Blended learning raises medical students' communication knowledge by roughly 17 points over a face-to-face lecture alone](blended-learning-raises-communication-knowledge-rct.md) — related
 - [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — reports the opposite
+- [Preclinical medical students randomized to access a dermatology e-module scored significantly higher than controls on both module-related and nonmodule exam questions](e-module-group-outperformed-conventional-exam-scores.md) — related
+- [A difference-score analysis indicated a significant training effect of the dermatology e-module in the interventional group relative to the conventional group](dermatology-e-module-training-effect-difference-score.md) — related

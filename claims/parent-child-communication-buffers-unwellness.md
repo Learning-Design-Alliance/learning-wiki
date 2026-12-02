@@ -52,3 +52,4 @@ Interaction terms in HLM Model 2 on the CEPS panel; the article reports "β = 0.
 - [Only mother-child communication is positively associated with performance in all three subjects; father-child communication and non-academic activity involvement show no association](mother-child-communication-main-effect.md) — related
 - [Including parental involvement variables diminishes but does not eliminate the negative effect of mental unwellness on academic performance](parental-involvement-diminishes-unwellness-effect.md) — a broader claim this one bears on
 - [Mental unwellness correlates weakly and negatively with all three Grade 8 subjects; parental involvement variables correlate weakly to moderately and positively](unwellness-involvement-correlations-ceps.md) — related
+- [Open parental communication styles positively correlate with social responsibility factors and reasoned-action descriptors](open-parental-style-correlates-responsibility.md) — related

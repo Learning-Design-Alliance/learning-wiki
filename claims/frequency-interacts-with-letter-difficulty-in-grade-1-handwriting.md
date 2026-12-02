@@ -53,3 +53,4 @@ Main experiment in which 65 French students in Grades 1, 3 and 5 wrote eight fiv
 - [A pre-experiment cluster analysis identified b, f, g and p as the most graphomotor-difficult cursive consonants for 1st graders](pre-experiment-difficult-letters-bfgp.md) — related
 - [Graphemic complexity of the final letters has only marginal effects, limited to letter size](graphemic-complexity-marginal-letter-size-effect.md) — related
 - [ITS for psychomotor skills cluster in medicine, with sport second and other domains marginal](its-domain-distribution-medicine.md) — related
+- [Before intervention, spelling accuracy was significantly lower than meaning and analogy accuracy only among first graders](spelling-lags-meaning-and-analogy-in-grade-1.md) — related

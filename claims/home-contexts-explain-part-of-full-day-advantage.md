@@ -71,3 +71,4 @@ Model 2 of the ECLS-K piecewise HLM also predicted the post-kindergarten slope. 
 - [Prior observational studies find full-day kindergarten literacy advantages that fail to persist beyond the kindergarten year](observational-full-day-advantages-fade-first-grade.md) — related
 - [The academic achievement advantage of full-day kindergarten fades out and is no longer apparent by third grade](fdk-achievement-fadeout-by-third-grade.md) — related
 - [In raw descriptive means, part-day kindergartners outscore full-day kindergartners on math and reading by the spring of third grade, and the gap widens slightly by fifth grade](descriptive-reversal-favoring-part-day-by-third-grade.md) — related
+- [ECE effects on special education and grade retention grow larger each year after treatment, diverging from the fade-out pattern seen for cognitive skills](ece-effects-grow-over-time-sped-retention.md) — related

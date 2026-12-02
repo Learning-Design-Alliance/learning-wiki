@@ -48,3 +48,4 @@ Spearman correlation analysis relating the qualitative checklist measure to the 
 - [The 66% KP frequency also produced a qualitatively superior movement pattern in older learners, especially in the last four blocks](kp-66-superior-movement-pattern-qualitative.md) — related
 - [The 66% KP frequency group showed better retention and transfer performance than the 100% and 33% groups in older learners](kp-66-superior-retention-transfer-older.md) — related
 - [Older learners transferred the learned free throw to a modified task condition, contradicting claims that acquisition and transfer processes age differently](older-adults-transfer-learned-motor-skill.md) — related
+- [Beginner basketball players receiving balanced diet, mental training, and throwing practice together made the best progress in free throw success](diet-mental-training-group-best-free-throw-progress.md) — related

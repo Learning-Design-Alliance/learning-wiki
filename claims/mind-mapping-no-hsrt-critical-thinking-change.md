@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2010
+source_checked: 2026-12-02
 sources:
   - id: dantoni-av-2010
     resource: "https://doi.org/10.1186/1472-6920-10-61"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` ANOVA comparing pre- and post-HSRT total scores and subscores (analysis, inference, evaluation, induction, deduction) between SNT and MM groups found no significant differences. [→ D'Antoni AV 2010](#dantoni-av-2010)
@@ -53,3 +54,4 @@ In the same quasi-experimental study of 131 first-year medical students, ANOVA c
 - [Mind mapping is not superior to standard note-taking for short-term recall of domain-based information in first-year medical students](mind-mapping-not-superior-short-term-recall-medical-students.md) — related
 - [The ARDESOS-DIAPROVE intervention significantly improved critical thinking skills, with higher PENCRISAL medians after intervention in the total score and all five factors](ardesos-diaprove-improves-pencrisal-scores.md) — related
 - [The TEFA-T model improves students' critical thinking skills on all measured indicators compared with conventional instruction](tefa-t-improves-critical-thinking-skills.md) — related
+- [Learning model significantly affects junior high students' critical thinking skills, with DSI combined with mind map producing the highest scores](dsi-mind-map-highest-critical-thinking.md) — reports the opposite

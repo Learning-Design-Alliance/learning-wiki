@@ -73,3 +73,4 @@ One-year follow-up in the same LMM analysis of the cluster RCT; the Time × Cond
 - [Academic behaviors have the most immediate effect on course grades; directly targeting grit is not an evidenced lever](academic-behaviors-most-immediate-effect-grades.md) — related
 - [The intervention did not affect school burnout symptoms; both conditions reported increased burnout from pre to 1-year follow-up.](explore-your-brain-no-burnout-effect.md) — related
 - [E-learning produced a small immediate effect on situation-monitoring attitudes that was not sustained at one-year follow-up](elpas-situation-monitoring-effect-not-sustained.md) — related
+- [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — related

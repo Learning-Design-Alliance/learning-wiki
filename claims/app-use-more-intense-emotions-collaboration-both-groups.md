@@ -70,3 +70,4 @@ Same observational record across treatment and control sections: "students in th
 - [Classroom observations during the pilot showed students deliberately adjusting motion toward the target graph, spontaneous strategy discussions, and previously passive students becoming actively involved](missionmotion-observations-engagement.md) — related
 - [With the rotation-compensated apps, no student group results were entirely inconsistent with measured motion](no-inconsistent-results-with-rotation-compensated-apps.md) — related
 - [Pilot observation found student pairs remained task-focused while using the module](pilot-pairs-task-focused-observation.md) — related
+- [Kindergarten children spontaneously collaborated when using mathematical apps in a play-based environment](ipad-app-use-promotes-child-collaboration.md) — related

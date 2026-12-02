@@ -50,3 +50,4 @@ Multigroup moderation analysis comparing a model with structural paths free vers
 - [Incremental ITEI in 10th grade positively predicts trait EI (perceiving/understanding and managing/regulating emotion) in 11th grade](incremental-itei-predicts-trait-ei-next-year.md) — related
 - [Trait and ability EI mediate, at a low level, the link between entity ITEI and negative emotions and Portuguese grades](ei-mediation-of-entity-itei-effects.md) — related
 - [ACE-outcome associations did not differ between girls and boys](no-gender-differences-ace-associations.md) — related
+- [Gender does not moderate the link between implicit theories of intelligence and academic achievement](gender-does-not-moderate-iti-achievement.md) — related

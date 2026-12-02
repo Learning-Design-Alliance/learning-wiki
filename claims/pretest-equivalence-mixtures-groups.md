@@ -55,3 +55,4 @@ Independent-samples t-test on pretest MAT scores (control X = 10,46; experimenta
 - The two groups did not differ significantly on the pretest before instruction — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - Game-based and traditional-instruction students show no significant difference in learning achievement at pre-test — related
+- [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related

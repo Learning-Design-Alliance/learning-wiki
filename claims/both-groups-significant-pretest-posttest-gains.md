@@ -76,3 +76,4 @@ Paired-samples t-test for related samples (Table 3): experimental pretest-postes
 - [Posttest scores improved significantly from pretest in both the blended and control groups (p<0.01)](both-groups-significant-pre-post-gains-dermatology.md) — possibly the same claim (merge candidate)
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related
 - [Within-group knowledge, confidence, and skills improve significantly after the blended training in each group when it receives the intervention](within-group-pivc-gains-after-training.md) — related
+- [Control-group students showed no improvement in emotional competence over the seven-week period](control-group-no-ei-improvement.md) — related

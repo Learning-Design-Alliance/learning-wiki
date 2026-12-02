@@ -51,3 +51,4 @@ Fixed-effect estimates from the fully adjusted negative-binomial mixed-effects m
 - [The competency-rating–prescribing association is consistent across sensitivity analyses using raw ratings, individual domains, imputed counts, and inverse-probability weighting](sensitivity-analyses-competency-prescribing-robust.md) — related
 - [Residency program and practice-state prescribing levels are additively associated with early-career antibiotic prescribing](program-and-state-prescribing-additive.md) — related
 - [Residency programs account for more prescribing variance than individual competency ratings, but competency ratings improve model fit](variance-components-program-vs-competency.md) — related
+- [Male sex of the depicted physician was positively associated with medical students' ratings of trustworthiness, competence, professionalism and appropriateness of actions](male-sex-positively-correlated-physician-ratings.md) — related

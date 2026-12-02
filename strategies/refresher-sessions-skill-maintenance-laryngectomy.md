@@ -70,6 +70,7 @@ The article recommends that future programmes address skill decay by building in
 - [Schedule refresher training at biannual intervals for complex procedural skills and annually for easier ones](biannual-refresher-complex-skills-strategy.md)
 - [Comprehensive standardized training with scheduled refresher courses and attitude education for post-rape care providers](comprehensive-training-refresher-attitude-education-strategy.md)
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
+- [Train nearly all eligible personnel and provide at least yearly refresher training to sustain behavior change](train-near-all-personnel-yearly-refreshers.md)
 
 ## Examples
 -

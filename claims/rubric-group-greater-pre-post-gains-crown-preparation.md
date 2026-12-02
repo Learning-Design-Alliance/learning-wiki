@@ -52,3 +52,4 @@ Paired t-test analysis of pre- and post-training preparations in the RCT. The re
 - Both groups improved from pretest to posttest, with most experimental students passing the KKM threshold of 60 — related
 - [Students studying musculoskeletal anatomy with an interactive 3D digital model show greater pre-to-post test score improvement than students studying textbook images](3d-model-greater-score-gains-than-textbook-images.md) — related
 - [Rubric group scored significantly higher on every individual crown preparation parameter post-training](rubric-group-higher-all-individual-crown-parameters.md) — possibly the same claim (merge candidate)
+- [Experimental class writing quality exceeded control class writing quality across both assignments](writing-quality-experimental-exceeds-control.md) — related

@@ -49,3 +49,4 @@ Baseline assessment of all 48 participants using a 14-item perceived-competence 
 - [Users of the virtual-patient e-learning tool showed statistically significant improvements in perceived competence in almost every item, with overall agreement rising from 8.3% to 75.0%](vp-elearning-users-perceived-competence-improved.md) — related
 - [Students evaluated the e-learning tool positively, with 75.0% overall agreement on functionality and satisfaction and 87.5% on scope](vp-elearning-high-satisfaction-evaluation.md) — related
 - [Non-users of the e-learning tool improved far less, with overall agreement reaching only 33.3% and significant gains on only two items](vp-elearning-nonusers-limited-improvement.md) — related
+- [Students reported feeling unprepared for dermatology by their required curriculum, and module users reported improved understanding and preparedness](student-survey-favorable-dermatology-e-module-perceptions.md) — related

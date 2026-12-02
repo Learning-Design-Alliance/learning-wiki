@@ -53,3 +53,4 @@ Review's mapping of clinical scenario characteristics (RQ3, Table 3). The review
 - [VP diagnoses and disease onset are broadly comparable to German healthcare data](vp-diagnoses-comparable-to-healthcare-data.md)
 - [Multiple barriers hinder infectious disease training, including lack of standardized scenarios, insufficient hands-on training, unclear guidelines, and low accessibility across roles](fgi-barriers-standardized-scenarios-hands-on-guidelines.md) — related
 - [Scenario simulation is reported as an effective strategy for training clinical skills in treating infectious diseases](scenario-simulation-effective-infectious-disease-training.md) — related
+- [Students readily recognized most in-game characters as unwell and expressed willingness to help with common disorders, but recognition and helping dropped for bipolar disorder and schizophrenia](stigma-stop-character-recognition-patterns.md) — related

@@ -77,3 +77,5 @@ The review's cross-study synthesis of 10 teaching-and-learning-method studies ca
 - [Students reported majority-positive experiences with the peer review process and perceived experiential learning in the video project](positive-peer-review-experience-experiential-learning.md) — a narrower finding that bears on this claim
 - [Nearly all students reported a better sense of which outreach product types suit them personally, though three did not feel confident designing and implementing products](better-sense-of-suitable-outreach-formats.md) — related
 - [Traditional simulation development is resource-intensive: a single PhET simulation is reported to take 6-12 months and hundreds of person-hours](traditional-simulation-development-cost-barrier.md) — related
+- [Flipped experiential students reported far more complete lack of confidence in self-care topics than traditional students](not-confident-at-all-reports-flipped-group.md) — related
+- [After one exposure to self-care material, traditional didactic students outperformed flipped experiential students (66% vs. 55%)](one-exposure-didactic-outperformed-flipped-rotation.md) — related

@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 484 claims (313 show a difference, 121 mixed, 50 no difference) · 347 studies (140 associational, 99 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 93 of 347 report an effect size · 472 claims rest on one study
+> **Evidence** · 488 claims (315 show a difference, 121 mixed, 52 no difference) · 350 studies (140 associational, 102 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 94 of 350 report an effect size · 476 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -560,6 +560,10 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Comments-only feedback raises intrinsic motivation, while grades alone yield less favorable motivational outcomes than comments](../claims/grades-versus-comments-motivation.md) [+M] — measured as an outcome of the instruction studied
 - [An education-themed movie significantly improves teacher candidates' extrinsic motivation external regulation dimension of academic motivation](../claims/edu-themed-movie-extrinsic-external-regulation-significant.md) [+M] — measured as an outcome of the instruction studied
 - [Baseline general motivation measured by the MSLQ is not significantly associated with posttest motivation or knowledge scores](../claims/baseline-mslq-no-association.md) [-M] — learners who differ on it differ in outcomes
+- [The formative assessment intervention marginally increased interest and had a statistically significant total effect on interest change](../claims/fa-intervention-total-effect-on-interest.md) [+M] — measured as an outcome of the instruction studied
+- [The growth mindset intervention produced no change in intrinsic or extrinsic academic motivation](../claims/mindset-intervention-no-intrinsic-extrinsic-motivation-change.md) [-M] — measured as an outcome of the instruction studied
+- [An online growth mindset intervention significantly increased rural adolescent girls' growth mindsets at immediate posttest relative to an attention-matched control](../claims/growth-mindset-intervention-posttest-shift-rural-girls.md) [+M] — measured as an outcome of the instruction studied
+- [Growth mindsets were not associated with school belonging, contrary to predictions](../claims/growth-mindsets-no-belonging-effect.md) [-M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

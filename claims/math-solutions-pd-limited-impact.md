@@ -50,3 +50,4 @@ Three-year evaluation of the Math Solutions PD program in one urban district, us
 - [Prior meta-analysis reports a pooled mean effect size of 0.21 SD on student achievement for mathematics and science teacher PD and curriculum improvement interventions](pd-student-achievement-pooled-021-lynch-2019.md) — a broader claim this one bears on
 - [Teachers evaluated the PD moderately positively, and about three-quarters reported actually using what they learned in their mathematics lessons](teacher-evaluation-pd-uptake.md) — related
 - [Video-based professional development positively affects classroom interactions and assessment practices](vbpd-positive-effects-classroom-interactions.md) — reports the opposite
+- [Preliminary RESPeCT scale-up results show significant teacher and student learning gains when STeLLA VbPD is led by teacher leaders in an urban district](respect-scale-up-preliminary-gains.md) — reports the opposite

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-02
 sources:
   - id: courbet-2025
     resource: "https://doi.org/10.1007/s10802-024-01220-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3` · `i1` small
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` The intervention significantly reduced the family-level negative mental health outcome (d = 0.265) and SDQ emotional problems, conduct problems, peer relationship problems, and STRS conflict versus wait-list control. [→ Courbet 2025](#courbet-2025)

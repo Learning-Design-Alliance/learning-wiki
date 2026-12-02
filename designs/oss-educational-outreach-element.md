@@ -47,3 +47,4 @@ OSS was an educational outreach package delivered monthly over nine months at ea
 
 ## Key Sources
 - Weaver MR, Crozier I, Eleku S, Makanga G, Mpanga Sebuyira L, et al. (2012) Capacity-Building and Clinical Competence in Infectious Disease in Uganda: A Mixed-Design Study with Pre/Post and Cluster-Randomized Trial Components. PLoS ONE 7(12): e51319. https://doi.org/10.1371/journal.pone.0051319
+- Martin Kayitale Mbonye, Sarah M. Burnett, Sarah Naikoba, Allan Ronald, Robert Colebunders, Jean-Pierre Van Geertruyden and Marcia R. Weaver. (2016). Effectiveness of educational outreach in infectious diseases management: a cluster randomized trial in Uganda. BMC Public Health 16:714. https://doi.org/10.1186/s12889-016-3375-4

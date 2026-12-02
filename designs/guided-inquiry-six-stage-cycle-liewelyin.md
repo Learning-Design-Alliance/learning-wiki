@@ -43,6 +43,7 @@ The article implements guided inquiry as a six-stage inquiry cycle from Liewelyi
 ## Related Designs
 
 - [Inquiry as teaching science as science is done, with facilitator-guided student investigation](inquiry-as-science-is-done-with-facilitation.md)
+- [Six-phase inquiry cycle within DSI](six-phase-inquiry-cycle-dsi.md)
 
 ## Examples
 -

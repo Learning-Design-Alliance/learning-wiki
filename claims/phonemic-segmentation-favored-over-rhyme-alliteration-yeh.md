@@ -81,3 +81,4 @@ Yeh (2003) print knowledge finding from a letter-sound matching measure; the ear
 - Pre-K children receiving explicit nursery rhyme instruction significantly improved their phonological awareness (PALS-Pre-K) scores — related
 - Gains from nursery rhyme training were greatest in rhyme awareness and least in beginning sound awareness — related
 - [Reading and writing measures show moderate correlations, with stronger overlap in lower-level processes than higher-level processes](reading-writing-overlap-lower-level-processes.md) — related
+- [Effects of phonological-based instruction on rhyme awareness and letter knowledge are inconsistent across EFL comparisons, with only some significant](rhyme-letter-knowledge-effects-inconsistent-efl.md) — related

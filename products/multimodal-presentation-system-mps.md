@@ -26,7 +26,8 @@ A multimodal presentation and interactive-whiteboard software system developed b
 
 
 ## Related Products and Programmes
--
+
+- [Explain Everything](explain-everything.md)
 
 ## Key Sources
 - Kuo, F.-O., Yu, P.-T., & Hsiao, W.-H. (2013). Develop and evaluate the effects of multimodal presentation system on elementary ESL students. The Turkish Online Journal of Educational Technology, 12(4). https://www.tojet.net/

@@ -137866,5 +137866,309 @@
  "media-design\tstatic images showing oscillating electric field vectors at successive instants\tconventional sinusoidal-curve visualization": {
   "label": "Electric-field-vector visualization vs sinusoidal-curve visualization",
   "treatment_is_a": true
+ },
+ "active-learning\tactive learning approach\ttraditional method": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning approach in science lessons\ttraditional method": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcommunicational method containing active learning approach\ttraditional method": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning\tregular lecture teaching": {
+  "label": "cooperative learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning method\tregular lecture method": {
+  "label": "cooperative learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning method\tregular teaching method": {
+  "label": "cooperative learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning techniques\ttraditional teamwork without cooperative structure": {
+  "label": "structured cooperative learning vs unstructured teamwork",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\tlecture-based learning (LBL)": {
+  "label": "flipped classroom vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped hepatology classroom\ttraditional classroom": {
+  "label": "flipped classroom vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning\tpre-test baseline": {
+  "label": "flipped learning vs pre-test baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tgroup learning\tindividual learning": {
+  "label": "group learning vs individual learning",
+  "treatment_is_a": true
+ },
+ "active-learning\thands-on Gram stain workshop\tlecture": {
+  "label": "hands-on workshop vs lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tindividual learning\tgroup learning": {
+  "label": "group learning vs individual learning",
+  "treatment_is_a": false
+ },
+ "active-learning\tinteractive learner-centric dynamic scenario-based education\tlinear static education with voiceover": {
+  "label": "interactive dynamic scenario-based learning vs linear static voiceover instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive learner-centric dynamic scenario-based module\tlinear static module with voiceover": {
+  "label": "interactive dynamic scenario-based learning vs linear static voiceover instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tteacher question-and-answer sessions\tpeer discussion": {
+  "label": "peer discussion vs teacher question-and-answer",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tinstruction supporting students’ autonomy and competence\tinstruction lacking such support": {
+  "label": "autonomy-supportive instruction vs autonomy-nonsupportive instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tDirect Instruction\tControl": {
+  "label": "Direct instruction vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tDirect Instruction\tcontrol instruction": {
+  "label": "Direct instruction vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tDirect Instruction of planning and drafting strategies\tControl instruction without strategy instruction": {
+  "label": "Direct strategy instruction vs no strategy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tDirect instruction in planning and drafting strategies\tControl instruction on argumentative-text features": {
+  "label": "Direct strategy instruction vs alternative instruction on text features",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect instruction in writing strategies\tstrategy modeling": {
+  "label": "Direct strategy instruction vs strategy modeling",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect instruction of planning and drafting strategies\tmodeling of planning and drafting strategies": {
+  "label": "Direct strategy instruction vs strategy modeling",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect teaching of planning and drafting strategies\tcontrol instruction on argumentative-text features": {
+  "label": "Direct strategy instruction vs alternative instruction on text features",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\told-for-new semantic radical instruction\tbusiness-as-usual": {
+  "label": "Semantic-radical instruction vs business-as-usual",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\told-for-new semantic radical teaching\tbusiness-as-usual control": {
+  "label": "Semantic-radical instruction vs business-as-usual",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tphonics instruction\tnon-phonological instruction": {
+  "label": "Phonological-based instruction vs non-phonological instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tphonological awareness or phonics instruction\tnon-phonological instruction": {
+  "label": "Phonological-based instruction vs non-phonological instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tphonological-based instruction\tnon-phonological comparison instruction": {
+  "label": "Phonological-based instruction vs non-phonological instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tphonological-based instruction\tnon-phonological instruction": {
+  "label": "Phonological-based instruction vs non-phonological instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-test after semantic-radical instruction\tpre-test before instruction": {
+  "label": "Post-instruction vs pre-instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-training onset awareness\tpre-training onset awareness": {
+  "label": "Post-training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-training rapid naming\tpre-training rapid naming": {
+  "label": "Post-training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-training rime awareness\tpre-training rime awareness": {
+  "label": "Post-training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tquiet eye gaze training\ttechnical movement instruction": {
+  "label": "Quiet-eye training vs technical movement instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tquiet eye gaze training\ttechnical movement training": {
+  "label": "Quiet-eye training vs technical movement instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tquiet eye training instructions\ttechnical movement instructions": {
+  "label": "Quiet-eye training vs technical movement instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tself-regulated-learning course in either format\tno-course control classes": {
+  "label": "Self-regulated-learning course vs no-course control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsemantic mapping with morpho-phonemic analysis\tsemantic mapping with whole word study": {
+  "label": "Semantic mapping with morpho-phonemic analysis vs semantic mapping with whole-word study",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsemantic mapping with morpho-phonemic analysis\tsemantic mapping with whole-word study": {
+  "label": "Semantic mapping with morpho-phonemic analysis vs semantic mapping with whole-word study",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsemantic-radical instruction\tbusiness-as-usual control": {
+  "label": "Semantic-radical instruction vs business-as-usual",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttaught semantic radicals\tuntaught semantic radicals": {
+  "label": "Taught semantic radicals vs untaught semantic radicals",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher lecture on key points\tpeer discussion": {
+  "label": "Teacher lecture vs peer discussion",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfraction game with instruction and feedback\tfraction number-line practice without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment\tcomparison condition without formative assessment": {
+  "label": "formative assessment vs no formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment intervention with process-oriented feedback\tcontrol condition without specific performance assessment or feedback": {
+  "label": "process-oriented formative feedback vs no specific performance assessment or feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment with written process-oriented feedback\tno specific performance assessment or feedback": {
+  "label": "process-oriented formative feedback vs no specific performance assessment or feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tuse as formative assessment throughout instruction\tuse as practice tests near summative assessment": {
+  "label": "formative assessment throughout instruction vs practice tests near summative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tusing learning progressions with assessment data\tnot stated": {
+  "label": "learning-progressions-based assessment vs unspecified assessment",
+  "treatment_is_a": true
+ },
+ "gamification\t4 months of math game play\tactive control condition": {
+  "label": "game-based math learning vs control condition",
+  "treatment_is_a": true
+ },
+ "gamification\t4 months of math game play\tcontrol conditions": {
+  "label": "game-based math learning vs control condition",
+  "treatment_is_a": true
+ },
+ "gamification\t4 months of math game play\tno-treatment and active control conditions": {
+  "label": "game-based math learning vs control condition",
+  "treatment_is_a": true
+ },
+ "gamification\t4 months of math game play\tno-treatment condition": {
+  "label": "game-based math learning vs control condition",
+  "treatment_is_a": true
+ },
+ "gamification\tInsuOnline electronic game\ttraditional onsite CME": {
+  "label": "electronic serious game vs traditional onsite CME",
+  "treatment_is_a": true
+ },
+ "gamification\tInsuOnline electronic serious game\ttraditional onsite CME session": {
+  "label": "electronic serious game vs traditional onsite CME",
+  "treatment_is_a": true
+ },
+ "gamification\tStigma-Stop serious game\tunrelated video game": {
+  "label": "serious game vs unrelated video game",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based preschool math curriculum\tno-treatment and active control conditions": {
+  "label": "game-based math learning vs control condition",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification\ttraditional teaching": {
+  "label": "gamification vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification with badges, leaderboards, and points\ttraditional teaching": {
+  "label": "gamification vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified intervention\tnongamified intervention": {
+  "label": "gamified intervention vs nongamified intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified version with map, virtual guide, progress bar, and badges\tnongamified version with the same information and exercises": {
+  "label": "gamified intervention vs nongamified intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified well-being intervention\tnongamified well-being intervention": {
+  "label": "gamified intervention vs nongamified intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tgroup board-game training in word families\tregular classroom teaching without intervention": {
+  "label": "board-game-based word-family training vs regular classroom teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tmorphological compound training through classroom board games\tpre-intervention performance in the experimental group": {
+  "label": "board-game-based morphological training vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tmorphological compound training through classroom board games\tregular classroom teaching": {
+  "label": "board-game-based morphological training vs regular classroom teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tmorphological word-family board-game training\tregular classroom teaching": {
+  "label": "board-game-based word-family training vs regular classroom teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tword-family board-game training\tregular classroom teaching": {
+  "label": "board-game-based word-family training vs regular classroom teaching",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tinquiry-based learning\tlecture-based instruction": {
+  "label": "guided discovery vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tFTC-SD group\tintegrated-picture-cue self-directed group": {
+  "label": "form-taking pictorial cues vs integrated pictorial cues",
+  "treatment_is_a": true
+ },
+ "media-design\tTLI class\tFTC-SD group": {
+  "label": "teacher-led instruction vs self-directed application",
+  "treatment_is_a": true
+ },
+ "media-design\tTLI class\tintegrated-picture-cue self-directed group": {
+  "label": "teacher-led instruction vs self-directed application",
+  "treatment_is_a": true
+ },
+ "media-design\tapps with manageable difficulty\tapps that were too challenging": {
+  "label": "manageable difficulty vs excessive difficulty",
+  "treatment_is_a": true
+ },
+ "media-design\tcreative and entertaining mathematics apps\tpedagogically accurate, less creative mathematics apps": {
+  "label": "creative and entertaining design vs pedagogically accurate design",
+  "treatment_is_a": true
+ },
+ "media-design\tform-taking pictorial-cue application (FTC-SD)\tintegrated pictorial-cue application (IC-SD)": {
+  "label": "form-taking pictorial cues vs integrated pictorial cues",
+  "treatment_is_a": false
+ },
+ "media-design\tintegrated picture-cue self-directed application\tteacher-led drill and practice": {
+  "label": "teacher-led instruction vs self-directed application",
+  "treatment_is_a": false
+ },
+ "media-design\tphysician pictured wearing a white coat\tphysician pictured without a white coat": {
+  "label": "physician pictured with a white coat vs without a white coat",
+  "treatment_is_a": true
  }
 }

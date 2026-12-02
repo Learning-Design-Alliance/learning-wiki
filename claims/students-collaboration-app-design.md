@@ -53,3 +53,4 @@ Teacher interview in the Mathematical thinking skills and mobile CT section. The
 - [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — related
 - [The collective intelligence of groups is higher when members have greater social sensitivity](collective-intelligence-social-sensitivity.md) — related
 - [Students developed mobile CT concepts, practices, and perspectives through app development activities](students-developed-mobile-ct-competencies.md) — related
+- [Kindergarten children spontaneously collaborated when using mathematical apps in a play-based environment](ipad-app-use-promotes-child-collaboration.md) — a narrower finding that bears on this claim

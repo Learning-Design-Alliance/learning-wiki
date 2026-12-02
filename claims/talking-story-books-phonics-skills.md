@@ -53,3 +53,4 @@ MANCOVA between-subjects result from the four-week intervention. The article rep
 - [Talking story books significantly improved Saudi young EFL learners' reading-based spelling skills relative to the control group](talking-story-books-spelling-skills.md) — related
 - [Talking story books significantly improved Saudi young EFL learners' reading-based retelling skills relative to traditional reading instruction](talking-story-books-retelling-skills.md) — related
 - [Talking story books significantly improved Saudi young EFL learners' understanding of talking-story-book content relative to the control group](talking-story-books-understanding-true-false.md) — related
+- [Phonics instruction significantly improved EFL reading comprehension in three of four reviewed comparisons, with printed effect sizes of 2.35, 1.05, and 0.50](comprehension-phonics-favoring-efl-mixed.md) — related

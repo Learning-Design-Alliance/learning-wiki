@@ -40,7 +40,8 @@ The study compared three instructional approaches to visualizing light waves. In
 - [Phasors Static Images Outperform Conventional Wave Visualization](../claims/phasors-static-images-outperform-conventional-wave-visualization.md) [+M]
 
 ## Related Designs
-- 
+
+- [Visualize light waves with phasors or oscillating electric field vectors rather than sinusoidal curves to develop deeper understanding of wave optics](visualize-light-waves-phasors-or-field-vectors.md)
 
 ## Examples
 -

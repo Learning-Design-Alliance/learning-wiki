@@ -68,3 +68,4 @@ Comment analysis from the same end-of-term survey: 35% of respondents (N = 61) v
 - [Students rated the peer-assisted simulation workshops highly, with mean satisfaction scores above 4 of 5](high-satisfaction-peer-simulation-workshops.md) — related
 - [Experimental-group students reported very high satisfaction with the scenario-based simulation course, averaging above 4.4 of 5 across 11 items](simulation-course-high-satisfaction.md) — related
 - [A large majority of students in both transformed semesters rated the course aspects as useful or very useful for their learning](transformed-em-ii-student-approval.md) — related
+- [Student responses to CCL-PhET learning were very positive, averaging about 90% across the four groups](ccl-phet-very-positive-student-response.md) — related

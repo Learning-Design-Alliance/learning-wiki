@@ -65,3 +65,4 @@ Weighted linear regression moderator analysis across cross-sectional effect size
 - [Country of origin moderates the validity of Extraversion for college grades, with substantial positive validity only for East Asian studies](country-moderates-extraversion-grades-validity.md) — related
 - [The effect of embodied learning does not vary significantly across regions](embodied-learning-region-null-moderator.md) — related
 - [Variance in ERS scores is higher within North America than within Europe and Asia](ers-score-variance-higher-north-america.md) — related
+- [Cultural background moderates the ITI–achievement link: entity beliefs correlate negatively with achievement in North America but positively in Europe](cultural-background-moderates-iti-link.md) — related

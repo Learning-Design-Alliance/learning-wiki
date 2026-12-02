@@ -69,3 +69,4 @@ Paired-samples t-tests within groups on scientific curiosity: eco-hunt t(62) = -
 - [Within the eco-hunt group, all six science process skill dimensions improved significantly, with classifying improving most (39.3%) and predicting least (9.2%)](sps-dimension-gains-classifying-most-predicting-least.md) — related
 - Groups were equivalent at pre-test but differed significantly at post-test — related
 - Curiosity was stimulated by both outdoor and indoor experiential programmes but not by traditional teaching methods, with the outdoor programme more effective — related
+- [Curiosity was the only self-concept domain to change: control-group children showed a pre-to-post increase and scored higher than the tablet-game group at post-test](control-group-curiosity-increase.md) — related

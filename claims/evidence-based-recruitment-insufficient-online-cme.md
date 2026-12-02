@@ -49,3 +49,5 @@ The authors' discussion of the trial's recruitment experience reports that evide
 - [The admission-probability effect of contact is increasing in applicant SAT score, particularly when contact is costly](contact-effect-increasing-in-sat-score.md) — related
 - [The authors conclude online training options are unlikely to achieve high uptake among rural GPs even with evidence-based recruitment](online-training-low-uptake-conclusion.md) — a broader claim this one bears on
 - [Only 23.3% of rural GPs enrolled and 5.5% completed an online diabetes learning module despite evidence-based recruitment strategies](rural-gps-low-uptake-online-diabetes-alm.md) — possibly the same claim (merge candidate)
+- [Only 2% of invited GPs accessed an online OSA education module and four completed it over four months](gp-online-osa-module-uptake-2-percent.md) — related
+- [Completers of the online OSA module were mainly motivated by interest in OSA rather than by professional development points](gp-module-completion-motivations.md) — related

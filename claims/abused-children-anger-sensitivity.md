@@ -66,3 +66,4 @@ Narrative review synthesis of cognitive-task studies in physically abused childr
 
 ## Related Claims
 - [Maltreated and neglected children show less accurate facial emotion identification, difficulty with positive emotions, and higher rumination](maltreated-children-emotion-identification-deficits.md) — related
+- [CSRP-treated adolescents showed faster reaction times to angry and sad faces, suggesting heightened sensitivity to negative emotional stimuli](csrp-heightened-emotional-sensitivity.md) — related

@@ -50,3 +50,4 @@ Quasi-experimental comparison of conceptual understanding gains on electromagnet
 - [Scaffolding between planning and translating stages produced high-effectiveness improvement in pre-service physics teachers' ability to write teaching materials](scaffolding-high-effect-writing-teaching-materials.md) — related
 - [Experimental class significantly outperformed control class in conceptual understanding of electromagnetism](kruskal-wallis-significant-conceptual-difference.md) — related
 - [The misconception that radio telescopes collect sound waves decreased after instruction, with 84% post-course correctly identifying electromagnetic waves](ska-sound-wave-misconception-reduced-post-course.md) — related
+- [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](teaching-material-writing-larger-conceptual-gains.md) — related

@@ -13,7 +13,7 @@ generated:
 # Tools-of-the-Mind programme
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 1 claim rests on one study
+> **Evidence** · 5 claims (5 for) · 3 studies (3 causal), `q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 A play-based early-childhood curriculum developed by the Tools of the Mind programme that uses cultural tools and teacher scaffolding to support children's self-regulation, language, and learning.
@@ -22,15 +22,21 @@ A play-based early-childhood curriculum developed by the Tools of the Mind progr
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **Montessori education and Tools-of-the-Mind as exemplar active learning programmes**: The article cites two contemporary programmes as instances of the Janus-faced balance. Montessori preschools and schools are described as 'promoting active, hands-on learning with select tools and scaffolding, which is a well-tested 33 alternative to typical classroom approaches to teaching and learning at the more constructivist side'. Tools-of-the-Mind programmes are described as using cultural tools as a major component 'in a play-based sociocultural alternative implementing a balance of play and teacher-scaffolded activity'. (Robin Samuelsson (2023))
 - **Tools of the Mind kindergarten program: self-regulation-focused curriculum grounded in Vygotskian theory**: Tools of the Mind is an educational approach that embeds support for self-regulation, particularly executive functions, into literacy, mathematics, and science instruction. Building on Vygotsky, Luria, and post-Vygotskian scholars, "the program blends teacher-led scaffolding of a comprehensive curriculum of literacy, mathematics, and science activities aligned with the Common Core Standards with child-directed activities and structured sociodramatic play." Teachers provide individualized, differentiated scaffolding, children set weekly individual Learning Plans and review goals, and peer interaction is structured to build self-regulation, social competence, and intrinsic motivation. The theory holds that fostering attention, emotion, and stress-response regulation supports executive function development and thereby academic progress. (Blair C (2014))
+- **Choose Tools of the Mind for preschool classrooms with children experiencing greater self-regulation challenges; both play-based curricula are viable for diverse classrooms**: Based on their trial, the authors suggest both Tools and YMCA PTL are effective curriculum choices for a diverse preschool classroom, while Tools 'may be advantageous in classrooms with children experiencing greater challenges with self-regulation.' The recommendation rests on both programs promoting quality play and the two groups faring similarly well overall. (Solomon T et al. (2018))
+- **Tools of the Mind preschool curriculum**: Tools of the Mind is a play-based preschool and kindergarten curriculum emphasizing self-control, language and literacy, grounded in Vygotsky's socio-cultural theory. The article describes how 'Tools aims to improve self-regulation by providing frequent, structured opportunities for children to use these cognitive tools to practice self-regulation in the social context,' through explicit, scripted, teacher-directed activities built around pretend play and self-regulatory language. (Solomon T et al. (2018))
 
 ### Claims
 - [Tools of the Mind improves kindergarten children's working memory (backward digit span) relative to control classrooms](../claims/tools-mind-improves-working-memory-kindergarten.md) [+M]
 - [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary and fluid-reasoning gains specific to high-poverty schools](../claims/tools-mind-kindergarten-academic-gains.md) [+M]
 - [Academic benefits of Tools of the Mind are sustained and increase into first grade, including faster growth in reading](../claims/tools-mind-gains-sustain-first-grade.md) [+M]
+- [Tools of the Mind produced greater gains on a behavioral executive function measure than YMCA Playing to Learn, significant only for children initially high in parent-rated hyperactivity/inattention](../claims/tools-ef-gains-moderated-by-hyperactivity.md) [+M]
+- [The effect of Tools of the Mind did not vary with children's initial language skills](../claims/tools-effect-not-moderated-by-initial-language.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [YMCA Playing to Learn (PTL)](ymca-playing-to-learn-ptl.md)
 
 ## Key Sources
 - Robin Samuelsson. (2023). The two-faced process of learning and the importance of Janus-faced solutions. npj Science of Learning. https://doi.org/10.1038/s41539-023-00210-w
 - Blair C, Raver CC (2014) Closing the Achievement Gap through Modification of Neurocognitive and Neuroendocrine Function: Results from a Cluster Randomized Controlled Trial of an Innovative Approach to the Education of Children in Kindergarten. PLoS ONE 9(11): e112393. https://doi.org/10.1371/journal.pone.0112393
+- Solomon T, Plamondon A, O’Hara A, Finch H, Goco G, Chaban P, Huggins L, Ferguson B and Tannock R (2018) A Cluster Randomized-Controlled Trial of the Impact of the Tools of the Mind Curriculum on Self-Regulation in Canadian Preschoolers. Front. Psychol. 8:2366. https://doi.org/10.3389/fpsyg.2017.02366

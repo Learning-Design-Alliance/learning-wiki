@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/dsi-mind-map-highest-critical-thinking.md
+---
+
+# Revision history: [claims/dsi-mind-map-highest-critical-thinking](../claims/dsi-mind-map-highest-critical-thinking.md)
+
+### 2026-12-02 · ingest · process:wiki-ingest
+Ingested from oa-w2609107999 (Improving Junior High Schools’ Critical Thinking Skills Based on Test Three Different Models of Learning) via eval_harness.py + ingest_extractions.py

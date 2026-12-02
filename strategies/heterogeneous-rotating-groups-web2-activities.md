@@ -43,6 +43,7 @@ Based on interview complaints and field notes, the article recommends that teach
 ## Related Strategies
 
 - [Assign small mixed-ability groups and manage group functioning and rotation for collaborative feedback tasks](small-mixed-ability-groups-for-cfts.md)
+- [Use heterogeneous grouping with formative and summative observation to target individual student needs after class](heterogeneous-grouping-formative-observation-strategy.md)
 
 ## Examples
 -

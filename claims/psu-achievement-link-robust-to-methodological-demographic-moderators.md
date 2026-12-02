@@ -68,3 +68,4 @@ Univariate meta-regressions (Table 2) tested sex, region, PSU assessment, achiev
 - [Several hypothesized moderators show no significant effects: gender, sample origin, ethnicity, publication status, measurement time, achievement indicator, specificity, domain, and domain matching](null-moderators-self-handicapping-correlation.md) — related
 - [Learning disability status, gender, reading domain, and age do not significantly moderate the reading anxiety–achievement correlation](reading-anxiety-moderators-null.md) — related
 - [Sex, age, evolutive stage, geographical region and country showed no significant moderating role in the EI-performance meta-analytic models](age-sex-region-no-moderating-role-ei-performance.md) — related
+- [Gender does not moderate the link between implicit theories of intelligence and academic achievement](gender-does-not-moderate-iti-achievement.md) — related

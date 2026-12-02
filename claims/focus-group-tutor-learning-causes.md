@@ -48,3 +48,5 @@ Qualitative grounded-theory analysis of 4 focus groups (2 with tutors, 2 with tu
 - [Tutees attribute their learning during peer tutoring to significant materials, direct and adjusted help from tutors, and dialogue between partners](focus-group-tutee-learning-causes.md) — related
 - [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — a broader claim this one bears on
 - [Pre-service teachers identify key implementation factors for peer tutoring in primary classrooms after experiencing it](pt-implementation-factors-identified.md) — related
+- [Thirteen subordinate concepts in three categories describe the interactions among tutees, tutors and faculty in CYPT](cypt-three-categories-concepts.md) — related
+- [CYPT enhances reflective learning for both tutors and tutees beyond what faculty-led teaching fosters](cypt-reflective-learning-tutors-tutees.md) — related

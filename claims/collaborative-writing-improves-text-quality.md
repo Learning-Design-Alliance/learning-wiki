@@ -95,3 +95,5 @@ Twenty-eight 10- and 11-year-olds in one mixed-ability class were all trained in
 - [Thesis Writer supports the scaling of writing instruction in group assignment settings](thesis-writer-scales-writing-instruction-group-assignments.md) — a narrower finding that bears on this claim
 - [Students perceive peer review as improving composition quality, with ideas and structure benefiting most](peer-review-composition-quality-perception.md) — a narrower finding that bears on this claim
 - [Writer's Workshop with sharing shifted first-grade ELL students' writing attitudes from mechanics-focused to strategies-focused](writers-workshop-writing-attitudes-ell.md) — a narrower finding that bears on this claim
+- [Collaborative and individual writing tasks showed similar patterns of intervention effects on text quality](collaborative-and-individual-tasks-similar-effects.md) — related
+- [Collaborative writing improved on all measures except text length in both intervention conditions](collaborative-writing-improved-all-measures-except-length.md) — a narrower finding that bears on this claim

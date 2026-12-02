@@ -62,3 +62,4 @@ Self-report perception survey of intervention-group participants in the pilot RC
 - [A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms](majority-willing-reuse-game-future-classrooms.md) — related
 - [Most medical students believe physical activity affects academic achievement, but a minority believe the effect is negative](student-beliefs-activity-academic-impact.md) — related
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related
+- [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related

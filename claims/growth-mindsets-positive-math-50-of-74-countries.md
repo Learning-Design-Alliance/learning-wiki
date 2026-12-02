@@ -57,3 +57,5 @@ Country-by-country weighted regression models (Model 1) on the PISA 2022 analyti
 - [The socioeconomic status moderation of the mindset–achievement association remained robust across alternative model specifications](ses-moderation-robustness-checks.md) — related
 - [The mediated interaction between SES and growth mindset is small but positive (about 0.006), indicating only minimal moderation of the SES effect](mediated-interaction-ses-mindset-minimal.md) — related
 - [Growth mindset mediates only a small share (about 2.9–3.2%) of the effect of SES on academic achievement across 73 countries](growth-mindset-mediation-of-ses-effect-small-pisa-2022.md) — related
+- [Students who took the MOOC reported significantly higher growth mindset, perceptions of mathematics as creative, and lower fear of math than control students](mooc-improved-math-mindset-beliefs.md) — related
+- [Students who took the mathematical-mindset MOOC achieved significantly higher scores on SBAC mathematics assessments than control students](mooc-treatment-higher-sbac-math-scores.md) — related

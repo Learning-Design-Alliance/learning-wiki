@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 317 claims (230 show a difference, 50 mixed, 37 no difference) · 221 studies (90 causal, 63 associational, 22 review, 21 design, 12 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 54 of 221 report an effect size · 311 claims rest on one study
+> **Evidence** · 319 claims (232 show a difference, 50 mixed, 37 no difference) · 223 studies (92 causal, 63 associational, 22 review, 21 design, 12 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 54 of 223 report an effect size · 313 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -362,6 +362,8 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Perceived authenticity of the observed models significantly affects triggered but not maintained situational interest](../claims/perceived-authenticity-affects-triggered-not-maintained-interest.md) [~M] — measured as an outcome of the instruction studied
 - [Presence explains additional variance in posttest bridge interest beyond pretest interest and group, while representation fidelity does not](../claims/presence-predicts-posttest-bridge-interest.md) [+M] — measured as an outcome of the instruction studied
 - [Presence explains additional variance in posttest interest in VR for learning beyond pretest interest and group](../claims/presence-predicts-posttest-vr-interest.md) [+M] — measured as an outcome of the instruction studied
+- [Concept map teaching significantly raised Form Two students' interest in learning History compared with conventional teaching](../claims/concept-maps-raise-interest-in-history.md) [+M] — measured as an outcome of the instruction studied
+- [The formative assessment intervention marginally increased interest and had a statistically significant total effect on interest change](../claims/fa-intervention-total-effect-on-interest.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

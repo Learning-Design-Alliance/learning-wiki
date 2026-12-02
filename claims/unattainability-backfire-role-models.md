@@ -47,3 +47,5 @@ Synthesis across the review's 55-article sample of the attainability moderator. 
 ## Related Claims
 - [Role model competence shows an inverted-U relationship with ingroup students' STEM motivation: competent models motivate, exceptionally competent models can demotivate](role-model-competence-inverted-u-stem-motivation.md) — related
 - [The range of motivating role models is narrower and backfire risk greater for underrepresented-group students than for majority-group students](narrower-role-model-range-underrepresented-students.md) — related
+- [Attainable exemplars were perceived as significantly easier to emulate than unattainable or historic exemplars in both experiments](attainable-exemplars-easier-to-emulate.md) — a narrower finding that bears on this claim
+- [Logistic regression showed attainable exemplars were more likely than unattainable exemplars to produce post-test service engagement](attainable-vs-unattainable-binary-engagement.md) — a narrower finding that bears on this claim

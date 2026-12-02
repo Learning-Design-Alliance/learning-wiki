@@ -65,6 +65,7 @@ Explicit, systematic phonics produces stronger word-reading and decoding outcome
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — phoneme awareness activities activate the oral-language base that letter–sound mapping attaches to
 - Cumulative review and retrieval routines — phonics sequences depend on spaced, cumulative practice to reach automaticity
 - [Use systematic, direct phonics instruction delivered one-to-one when teaching decoding to students with intellectual disability](systematic-direct-phonics-one-to-one-strategy-id.md)
+- [Use self-directed phonics applications for constrained knowledge to free teacher time for higher-order learning](self-directed-phonics-apps-free-teacher-time.md)
 
 ## Examples
 - **[Reading Mastery](https://www.mheonline.com)** — a Direct Instruction program with tightly scripted phonics lessons, choral responding, and built-in correction procedures.

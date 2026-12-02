@@ -48,3 +48,4 @@ This is the article's own theoretical argument, not a tested result: it proposes
 - [Parent engagement in physical activity promotion increases child physical activity and intervention efficacy](parent-engagement-increases-child-physical-activity.md) — related
 - [Parental academic support and involvement predict child academic achievement](parental-academic-support-predicts-child-achievement.md) — related
 - [Physical activity interventions show beneficial effects on academic outcomes in pediatric populations](physical-activity-interventions-benefit-academic-outcomes.md) — related
+- [Using everyday activities as sources of child learning opportunities yields child and parent benefits superior to embedding traditional intervention practices in everyday activities](everyday-activities-superior-to-embedded-traditional-practices.md) — related

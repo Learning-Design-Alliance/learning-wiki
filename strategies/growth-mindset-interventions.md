@@ -65,6 +65,7 @@ Mindset interventions work by changing how learners interpret difficulty: setbac
 - [Deliver growth mindset messages once, near the start of college or around first exams, in roughly 30-minute sessions](single-30-minute-growth-mindset-session-timing.md)
 - [Theory-guided content revisions for adolescent mindset interventions: strategies over hard work, prosocial motives, peer norms, reactance, and self-persuasion](theory-guided-mindset-content-revisions.md)
 - [Classroom strategies for developing student psycho-social supports and academic mindsets](classroom-psycho-social-support-strategies.md)
+- [Infuse mindset messages into mathematics content rather than delivering mindset interventions separately from subject teaching](infuse-mindset-messages-into-math-content.md)
 
 ## Examples
 - **[PERTS / National Study of Learning Mindsets](https://www.perts.net)** — the scalable online two-session intervention used in Yeager et al. (2019), which raised grades for lower-achieving U.S. high school students across 65 schools.

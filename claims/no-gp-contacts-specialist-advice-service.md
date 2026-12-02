@@ -48,3 +48,4 @@ Use of the online specialist advice request form was assessed using a log of con
 - [Intensive evidence-based recruitment including incentives and repeated contact yielded under one quarter GP enrolment, suggesting intensive contact may be needed but is costly](evidence-based-recruitment-insufficient-online-cme.md) — related
 - [Only 23.3% of rural GPs enrolled and 5.5% completed an online diabetes learning module despite evidence-based recruitment strategies](rural-gps-low-uptake-online-diabetes-alm.md) — related
 - [The authors conclude online training options are unlikely to achieve high uptake among rural GPs even with evidence-based recruitment](online-training-low-uptake-conclusion.md) — related
+- [Only 2% of invited GPs accessed an online OSA education module and four completed it over four months](gp-online-osa-module-uptake-2-percent.md) — related

@@ -41,7 +41,8 @@ The article describes "Help, it's itchy!", a Web-based asynchronous continuing m
 - [Web Cme Reduced Ad Referrals](../claims/web-cme-reduced-ad-referrals.md) [+M]
 
 ## Related Designs
-- 
+
+- [Web-based self-study modules for self-care and nonprescription drug topics](self-care-web-based-self-study-modules-pharmacy.md)
 
 ## Examples
 -

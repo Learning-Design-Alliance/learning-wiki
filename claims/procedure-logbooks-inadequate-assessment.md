@@ -48,3 +48,4 @@ Focus group theme on method of assessment; residents concluded logs "should not 
 - [Internal Medicine residents report acquiring procedural skills through resident-directed learning with no formal mechanism to ensure acquisition or maintenance of skills](resident-directed-procedural-skill-acquisition.md) — related
 - [Residents report that clinical observation rarely comes with appropriate feedback and that expert staff feedback is scarce and highly valued](lack-of-expert-staff-feedback.md) — related
 - [Residents perceived procedural skills assessment on the OSCE as a useful formative tool for direct observation and immediate feedback](osce-formative-procedural-assessment.md) — reports the opposite
+- [Teachers struggle to use learning progressions with assessment data, judging students as having attained or not attained a level](teachers-struggle-learning-progressions-assessment-data.md) — related

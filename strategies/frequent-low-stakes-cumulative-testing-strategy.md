@@ -67,6 +67,7 @@ The commentary recommends that instructors "use frequent, low-stakes, cumulative
 - [Give students practice with the long-menu format during the term before a graded examination](lm-format-practice-before-exam.md)
 - [Adopt programmatic assessment to diversify assessment and reduce reliance on high-stakes final examinations](programmatic-assessment-reduces-high-stakes-reliance.md)
 - [Provide retrieval practice with both multiple-choice and short answer formats, matching final test format, regardless of precise timing](retrieval-practice-classroom-implementation-recommendations.md)
+- [Use multiple or hybrid question formats, matching format to assessment purpose](multi-format-assessment-recommendations.md)
 
 ## Examples
 -

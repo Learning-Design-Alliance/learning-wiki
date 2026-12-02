@@ -46,3 +46,4 @@ The authors' concluding observation across the video activity; they report that 
 
 ## Related Claims
 - [Pre-recording lectures added little production time once equipment was set up, but moving problem sets online increased grading workload](production-time-and-grading-workload-remote.md) — related
+- [Teachers invested far more preparation time in the flipped classroom than in lecture-based learning](teacher-time-investment-flipped-higher.md) — related

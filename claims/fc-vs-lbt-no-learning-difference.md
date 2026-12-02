@@ -67,3 +67,5 @@ Bonferroni post hoc analysis of learning scores in the three-group quasi-experim
 - [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
 - [Dental students' knowledge and confidence scores rose significantly from pre-course to post-course for didactic lecture-based and PBL items over a Head and Neck Anatomy course, in one single-group pre-post study](pbl-didactic-short-term-knowledge-confidence-gains.md) — related
 - [Flipped learning benefits were greatest when the flipped class included a lecture, while labs, case studies, and regular quizzes favored traditional control classes](flipped-lecture-in-class-advantage-over-control.md) — related
+- [After one exposure to self-care material, traditional didactic students outperformed flipped experiential students (66% vs. 55%)](one-exposure-didactic-outperformed-flipped-rotation.md) — reports the opposite
+- [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related

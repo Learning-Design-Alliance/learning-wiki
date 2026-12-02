@@ -56,3 +56,4 @@ Chi-square comparison of the enjoyable-and-effective opinion item in Table 3 of 
 - [Nursing students report higher satisfaction with PechaKucha-based DB&C training than with traditional PowerPoint instruction](pechakucha-higher-satisfaction-vas.md) — related
 - [The PechaKucha group rated the training significantly higher than the control group on comprehensibility, attractiveness, adequacy of training time, and absence of distractions](pechakucha-perceived-comprehensibility-attractiveness.md) — related
 - [Overall training satisfaction is descriptively higher under step-by-step teaching (96.0% vs. 72.0%) but not statistically significant](sbs-overall-satisfaction-not-significant.md) — related
+- [Gamification did not increase behavioral engagement, enjoyment, usability, or satisfaction in a single session](gamification-no-behavioral-engagement-effect.md) — related

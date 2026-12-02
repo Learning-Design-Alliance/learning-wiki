@@ -50,3 +50,4 @@ In the same Mann-Whitney analysis of the six-section engineering graphics quasi-
 - [Synchronous online students' learning performance scores were greater than face-to-face students' scores for all learner categories except Convergers was not statistically significant](online-advantage-nonsignificant-nonconvergers.md) — reports the opposite
 - [The Converging learning style dominates among mechanical engineering graphics students in both synchronous online and face-to-face sections](converging-style-dominates-engineering-graphics.md) — related
 - Synchronous online learning was statistically comparable to face-to-face learning for both cognitive and affective outcomes — a broader claim this one bears on
+- [Online and classroom delivery of discipline-specific writing instruction show no differences on most outcomes, with mixed final-grade results across online sections](online-classroom-writing-instruction-comparable.md) — related

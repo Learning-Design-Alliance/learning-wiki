@@ -50,6 +50,7 @@ The article recommends exploiting nearby, lesser-known ancient monuments rather 
 - [Use prior knowledge questions before, during and after reading comprehension passages](prior-knowledge-questions-reading-strategy.md)
 - [Incorporate outdoor school ground lessons into primary science teaching and curriculum as an additional instructional method](outdoor-school-ground-lessons-in-science-curriculum.md)
 - [Bring nature and nature-based pedagogy into mainstream formal education, with institutional support for outdoor classes and partnerships](mainstream-nature-based-pedagogy-strategy.md)
+- [Use repeated, standards-aligned outdoor EE spread across the school year to supplement science instruction for all students, including those with ECBD](repeated-standards-aligned-outdoor-ee-strategy.md)
 
 ## Examples
 -

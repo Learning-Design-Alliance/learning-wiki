@@ -51,3 +51,4 @@ Structural model in AMOS with educational processes as mediator, controlling age
 - [Gender moderates the link between educational processes and children's social–emotional competence, with stronger associations for girls than boys](gender-moderates-educational-processes-to-social-emotional-competence-link.md) — related
 - [Conditional indirect effects of the home learning environment through educational processes are larger for girls than for boys](conditional-indirect-effects-larger-for-girls-than-boys.md) — related
 - [Family-side evidence on GenAI guidance is thin, largely descriptive, and centered on parental beliefs and mediation strategies](family-side-parental-mediation-genai.md) — related
+- [Effects of family-centered practices on parent-child interactions and child development are mediated by parents' self-efficacy beliefs and well-being](family-centered-practices-mediated-by-parent-beliefs.md) — related

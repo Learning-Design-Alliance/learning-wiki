@@ -1,0 +1,51 @@
+---
+type: claim
+title: Math-trained preschool children show immediate gains on symbolic mathematical skills
+description: Math-trained preschool children show immediate gains on symbolic mathematical skills
+id: math-games-immediate-symbolic-gains
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2017
+sources:
+  - id: dillon-2017
+    resource: "https://doi.org/10.1126/science.aal4724"
+    title: "Dillon, Moira R.; Kannan, Harini; Spelke, Elizabeth S.; Dean, Joshua Thomas; Duflo, Esther. (2017). Cognitive Science in the field: A preschool intervention durably enhances intuitive but not formal mathematics. Science 357, 6346. https://doi.org/10.1126/science.aal4724"
+    author: Dillon, Moira R.; Kannan, Harini; Spelke, Elizabeth S.; Dean, Joshua Thomas; Duflo, Esther
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: "?"
+---
+
+# Math-trained preschool children show immediate gains on symbolic mathematical skills
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r?` · `q3`
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Children who played the math games showed immediate gains on symbolic mathematical skills. [→ Dillon 2017](#dillon-2017)
+
+## Evidence
+
+### Dillon 2017
+
+Dillon, Moira R.; Kannan, Harini; Spelke, Elizabeth S.; Dean, Joshua Thomas; Duflo, Esther. (2017). Cognitive Science in the field: A preschool intervention durably enhances intuitive but not formal mathematics. Science 357, 6346. https://doi.org/10.1126/science.aal4724
+
+`q3 · i?` · `causal · r?`
+
+In the same randomized field experiment, the article reports that "Math-trained children also showed immediate gains on symbolic mathematical skills"; the gains were immediate rather than enduring on formal measures. No effect size is printed.
+
+> "Math-trained children also showed immediate gains on symbolic mathematical skills but displayed no advantage in subsequent learning of the language and concepts of school mathematics."
+
+## Discussion
+
+
+## Related Claims
+- [Four months of preschool math game play yields marked and enduring improvement on exercised intuitive mathematical abilities relative to no-treatment and active controls](math-games-durable-intuitive-gains.md) — related
+- [Math game training confers no advantage in subsequent learning of the language and concepts of school mathematics](math-games-no-formal-math-advantage.md) — related
+- [Number Board Games Improve Numerical Knowledge](number-board-games-improve-numerical-knowledge.md) — related
+- [Brief practice on non-symbolic approximate numerical addition or comparison tasks speeds subsequent exact symbolic arithmetic in first graders compared with non-numerical magnitude tasks](brief-ans-practice-speeds-symbolic-arithmetic-children.md) — related

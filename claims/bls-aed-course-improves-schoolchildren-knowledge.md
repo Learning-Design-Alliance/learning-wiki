@@ -69,3 +69,5 @@ Results table row from the confirmatory Study 2 (N = 611), same pre/post design 
 - [Nurses with Basic Life Support certification obtained within the previous two years showed a significantly higher overall self-efficacy gain](recent-blsl-certification-higher-self-efficacy-gain.md) — related
 - [Any form of BLS training and current certification are associated with higher competency, while experience and CPR frequency are not](bls-training-certification-competency-association.md) — related
 - [Theoretical post-test scores rose from pre-test to post-test among undergraduate nursing students after an online basic life support course, in one uncontrolled pre-post study](online-bls-course-increased-theoretical-test-scores.md) — related
+- [Hands-on workshop significantly improves memorization-category performance relative to lecture, with a non-significant trend over discussion](gram-stain-workshop-memorization-gain.md) — related
+- [A hands-on Gram stain workshop yields significantly higher overall quiz scores than discussion or lecture in first-year medical students](gram-stain-workshop-higher-quiz-score.md) — related

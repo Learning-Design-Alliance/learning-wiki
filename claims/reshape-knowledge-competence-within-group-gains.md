@@ -56,3 +56,4 @@ Descriptive within-group change in a pilot cluster randomized trial: mhGAP Knowl
 - [Training primary care practitioners with cofacilitation by people with lived experience of mental illness is feasible and acceptable in a pilot cluster randomized trial in Nepal](reshape-pilot-feasibility-acceptable.md) — related
 - [Pilot findings suggest larger reduction in explicit stigma (Social Distance Scale) among primary care practitioners in RESHAPE than control training at 16 months](reshape-sds-reduction-pilot.md) — related
 - [CBR worker competence improved across training and 12 months of field delivery, with mean ENACT-E scores rising from 1.97 at training week 1 to 2.95 at pilot month 11](cbr-worker-competence-improves-over-12-months.md) — related
+- [Both interventions improved diabetes- and insulin-related attitudes, in 4 of 9 items after the game and 3 of 9 after the onsite activity](insuonline-attitudes-improved-both-groups.md) — related

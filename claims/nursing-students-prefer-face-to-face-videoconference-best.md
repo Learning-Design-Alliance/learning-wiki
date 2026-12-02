@@ -70,3 +70,4 @@ Within the teaching-methodologies theme, students valued videoconferences most: 
 - [Most surveyed US K-12 teachers reported knowledge, comfort, and confidence for online teaching during early COVID-19, but only 19% preferred online teaching to classroom teaching](k12-teachers-covid-self-efficacy-online-teaching.md) — related
 - [Students expressed a clear preference for traditional blackboard lectures and most did not want to attend lectures only online (AS1)](students-preferred-blackboard-lectures-not-online-only-as1.md) — related
 - [Students at DICAM preferred synchronous online lectures with recordings available afterwards, expressed in the ex ante survey AS1](students-preferred-synchronous-lectures-with-recordings-as1.md) — related
+- [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related
